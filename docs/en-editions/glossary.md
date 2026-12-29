@@ -123,3 +123,10 @@
 | 膨らむ・膨らませる | swell／inflate |
 | しっくりこない | does not sit right（しっくり感＝sense of fit） |
 | 題辞 | epigraph |
+| 人間関係のスキル | interpersonal skills |
+| 人と関わる力 | abilities for relating to people |
+| 感情処理 | emotional processing |
+| 記号情報処理 | symbolic information processing |
+| 心の情報 | information of the mind |
+| 心の守り | the mind's protection |
+| 耳の痛い話 | unwelcome truth |

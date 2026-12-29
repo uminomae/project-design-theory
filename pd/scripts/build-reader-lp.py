@@ -1043,6 +1043,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 人間関係のスキルとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/what-is-interpersonal-skills/READER-what-is-interpersonal-skills-en.md",
+        ROOT / "scripts/reader-what-is-interpersonal-skills-en-template.html",
+        ROOT / "reader/what-is-interpersonal-skills-en.html",
+        "flow",
+    ),
+    (
         # 会議とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
         ROOT / "knowledge/research/meeting/READER-meeting.md",
         ROOT / "scripts/reader-meeting-template.html",

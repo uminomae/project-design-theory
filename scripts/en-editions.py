@@ -210,8 +210,10 @@ def new(k: str, draft: Path) -> None:
     要るときだけ term・contrib・note・meta・og（{file, alt}。専用の共有画像があるとき）"""
     c = json.loads((draft / f"{k}.json").read_text(encoding="utf-8"))
     src, jt, out = pages()[k]
-    if out.parent.name != "reader" or src == out:
-        sys.exit("ERROR: いまは build-reader-lp.py で組む pd/reader のページだけ")
+    if src == out:
+        sys.exit("ERROR: いまは build-reader-lp.py で組むページだけ")
+    d = out.parent.name  # reader か ai-collab
+    base = SITE.replace("reader/", d + "/")
     today, j = date.today().isoformat(), jt.read_text(encoding="utf-8")
     ja_date = re.search(r"最終更新：(\d{4}-\d\d-\d\d)", out.read_text(encoding="utf-8")).group(1)
     status = re.search(r'pd-page-status" content="(\w+)"', j).group(1)
@@ -229,7 +231,7 @@ date: {today}
     t, desc = j, c["desc"]
     hd, h1 = html.escape(desc, quote=True), c.get("h1", c["title"])
     t = re.sub(r"<!--\n  ⚠️.*?-->", lambda m: f"""<!--
-  ⚠️ This is the template of a generated file. Do not edit reader/{k}-en.html directly.
+  ⚠️ This is the template of a generated file. Do not edit {d}/{k}-en.html directly.
   Source: {en_src.relative_to(PD).as_posix()}
   Rebuild: python3 scripts/build-reader-lp.py
   - English edition of {k}.html (translated by Claude, {today}). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
@@ -244,11 +246,11 @@ date: {today}
   Claude is responsible for the text and the translation.
   ============================================================================
 -->""", t, count=1, flags=re.S)
-    t = sub1(t, '<html lang="ja">', '<html lang="en">').replace(f"{SITE}{k}.html", f"{SITE}{k}-en.html")
+    t = sub1(t, '<html lang="ja">', '<html lang="en">').replace(f"{base}{k}.html", f"{base}{k}-en.html")
     t = re.sub(r"<title>.*?</title>", lambda m: f"<title>{html.escape(c['title'], quote=False)} | Project Design</title>", t)
-    alt = (f'\n    <link rel="alternate" hreflang="ja" href="{SITE}{k}.html">'
-           f'\n    <link rel="alternate" hreflang="en" href="{SITE}{k}-en.html">')
-    can = f'<link rel="canonical" href="{SITE}{k}-en.html">'
+    alt = (f'\n    <link rel="alternate" hreflang="ja" href="{base}{k}.html">'
+           f'\n    <link rel="alternate" hreflang="en" href="{base}{k}-en.html">')
+    can = f'<link rel="canonical" href="{base}{k}-en.html">'
     t = sub1(re.sub(r'\n    <link rel="alternate" hreflang=[^>]*>', "", t), can, can + alt)
     if 'name="robots"' not in t:
         vp = '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
@@ -284,7 +286,7 @@ date: {today}
     t = re.sub(r'"author": \{[^}]*\}', '"author": {"@type": "Person", "name": "Claude", "description": "Anthropic\'s AI. Responsible for the text and the translation"}', t, count=1)
     if c.get("contrib"):
         t = re.sub(r'"contributor": \{[^}]*\}', lambda m: '"contributor": ' + json.dumps({"@type": "Person", "name": "pjdhiro", "description": c["contrib"]}), t, count=1)
-    t = re.sub(r'\n *"isPartOf"', lambda m: f'\n          "isBasedOn": "{SITE}{k}.html",\n          "isPartOf"', t, count=1)
+    t = re.sub(r'\n *"isPartOf"', lambda m: f'\n          "isBasedOn": "{base}{k}.html",\n          "isPartOf"', t, count=1)
     for a, b in c.get("meta", {}).items():
         t = re.sub(rf'<meta name="{a}" content="[^"]*">', lambda m: f'<meta name="{a}" content="{b}">', t)
     t = re.sub(r"<!-- トップと同じ Menu.*?-->", "<!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->", t)
@@ -318,7 +320,7 @@ date: {today}
 
     # 日本語版のひな形：hreflang の対と JA/EN のボタン
     if "lang-toggle" not in j:
-        jc = f'<link rel="canonical" href="{SITE}{k}.html">'
+        jc = f'<link rel="canonical" href="{base}{k}.html">'
         j = sub1(sub1(j, jc, jc + alt), btn, btn + toggle("言語の切り替え", "ja"))
         j = sub1(j, "\n-->", f"\n  - 英語版 {k}-en.html（Claude の訳・{today}・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる\n-->")
         jt.write_text(j, encoding="utf-8")
@@ -326,24 +328,24 @@ date: {today}
     # 登録（組み立ての一覧・科研の区分・読み物の一覧）
     p = PD / "scripts/build-reader-lp.py"
     s = p.read_text(encoding="utf-8")
-    if f"reader/{k}-en.html" not in s:
-        m = re.search(rf'        ROOT / "reader/{re.escape(k)}\.html",\n        "flow",.*\n    \),\n', s)
+    if f"{d}/{k}-en.html" not in s:
+        m = re.search(rf'        ROOT / "{d}/{re.escape(k)}\.html",\n        "flow",.*\n    \),\n', s)
         s = s[:m.end()] + f'''    (
         # {c["ja_title"]}の英語版（{today}・Claude の訳・noindex）
         ROOT / "{en_src.relative_to(PD).as_posix()}",
         ROOT / "{en_tpl.relative_to(PD).as_posix()}",
-        ROOT / "reader/{k}-en.html",
+        ROOT / "{d}/{k}-en.html",
         "flow",
     ),
 ''' + s[m.end():]
         p.write_text(s, encoding="utf-8")
     for p, line, row in (
-            (ROOT / "docs/release-stages/kaken-assign.tsv", rf"^page\t{re.escape(k)}\t.*\n", f"page\t{k}-en\t-\treader/{k}-en.html\t英語版\n"),
+            (ROOT / "docs/release-stages/kaken-assign.tsv", rf"^page\t{re.escape(k)}\t.*\n", f"page\t{k}-en\t-\t{d}/{k}-en.html\t英語版\n"),
             (PD / "reader/README.md", rf"^\| `{re.escape(k)}\.html` \|.*\n",
              f"| `{k}-en.html` | `{en_src.relative_to(PD).as_posix()}`（英語版・{today}。Claude の全訳。日本語版を直したら同じ作業で合わせる） | "
              f"flow（{'**工事中＝noindex**' if status == 'draft' else 'noindex。検索に出すかは pjdhiro の判定'}） |\n")):
         s = p.read_text(encoding="utf-8")
-        if f"reader/{k}-en.html" not in s and f"`{k}-en.html`" not in s:
+        if f"{d}/{k}-en.html" not in s and f"`{k}-en.html`" not in s:
             m = re.search(line, s, re.M)
             if m:
                 at = m.end()
@@ -357,7 +359,7 @@ date: {today}
 
 
 def relink(k: str, anchors: dict) -> None:
-    pat = re.compile(r"\[(?P<l>[^\]]*)\]\((?P<d>(?:\.\./reader/)?)" + re.escape(k) + r"\.html(?P<a>#[^)]*)?\)(?P<q>[\"”]?)"
+    pat = re.compile(r"\[(?P<l>[^\]]*)\]\((?P<d>(?:\.\./(?:reader|ai-collab)/)?)" + re.escape(k) + r"\.html(?P<a>#[^)]*)?\)(?P<q>[\"”]?)"
                      r"(?P<j> \(in Japanese(?:; under construction)?\)|, in Japanese)?")
     for f in sorted({x[i] for n, x in pages().items() if n.endswith("-en") and n != f"{k}-en" for i in (0, 1)}):
         old = f.read_text(encoding="utf-8")
@@ -380,6 +382,7 @@ def relink(k: str, anchors: dict) -> None:
 def entry(k: str) -> None:
     title = html.unescape(re.search(r'og:title" content="([^"]*)', pages()[f"{k}-en"][1].read_text(encoding="utf-8")).group(1))
     index, data = PD / "index.html", PD / "src/content/site-data.mjs"
+    base = SITE.replace("reader/", pages()[k][2].parent.name + "/")
     h, d = index.read_text(encoding="utf-8"), data.read_text(encoding="utf-8")
     m = re.search(rf'href="\./reader/{re.escape(k)}\.html" data-i18n-key="(shelfItem\.\w+)">', h)
     if m and f"reader/{k}-en.html" not in d:
@@ -394,11 +397,25 @@ def entry(k: str) -> None:
         index.write_text(h, encoding="utf-8")
         data.write_text(d, encoding="utf-8")
         print(f"HOME の棚：{key}")
+    elif base != SITE:  # AI 協働のノートは、棚の行が英語の題とリンクごと書いてある
+        n = re.search(rf'("shelfItem\.\w+": "<a href=\\"\./ai-collab/{re.escape(k)})\.html\\">([^"\\]*) \(in Japanese\)</a>"', d)
+        if n:
+            d = d.replace(n[0], f'{n[1]}-en.html\\" hreflang=\\"en\\">{html.escape(title, quote=False)}</a>"')
+            data.write_text(d, encoding="utf-8")
+            print("HOME の棚（AI 協働）")
+        else:
+            print("手で見る：HOME の英語の棚に、決まった形の行が無い")
+        arts = PD / "knowledge/research/reader-shelves/ai-collab-articles.json"
+        a = arts.read_text(encoding="utf-8")
+        one = f'      "ja": "{k}.html"\n'
+        if one in a:
+            arts.write_text(a.replace(one, f'      "ja": "{k}.html",\n      "en": "{k}-en.html"\n'), encoding="utf-8")
+            print("カードの一覧：ai-collab-articles.json")
     elif not m:
         print("手で見る：HOME の棚に、決まった形の行が無い")
     say = f'"{title}", translated by Claude ({date.today().isoformat()}). The Japanese page may be newer.'
-    for name, pat, line in (("llms.txt", rf"- URL: {SITE}{re.escape(k)}\.html\n(?:- .*\n)+", f"- English version: {SITE}{k}-en.html — {say}\n"),
-                            ("llms-full.txt", rf"(?:URL|Page): {SITE}{re.escape(k)}\.html\n\n.*", f" English version: {SITE}{k}-en.html — {say}")):
+    for name, pat, line in (("llms.txt", rf"- URL: {base}{re.escape(k)}\.html\n(?:- .*\n)+", f"- English version: {base}{k}-en.html — {say}\n"),
+                            ("llms-full.txt", rf"(?:URL|Page): {base}{re.escape(k)}\.html\n\n.*", f" English version: {base}{k}-en.html — {say}")):
         p = PD / name
         t = p.read_text(encoding="utf-8")
         m = re.search(pat, t)
