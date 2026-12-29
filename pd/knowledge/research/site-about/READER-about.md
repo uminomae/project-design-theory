@@ -1,4 +1,4 @@
-# このサイトの目次
+# このサイトについて - 目次
 
 <div class="reader-lead glow-card" id="abt-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を Claude がまとめ、このサイトが何を書いているか、どこから読むとよいかを案内しています。</p>

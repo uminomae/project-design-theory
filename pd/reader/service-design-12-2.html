@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/service-design-12-2.html を直接編集しないでください。
+  正本:   knowledge/research/service-design-12/READER-service-design-12-2.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「サービス設計12箇条の第2条を、実際にやる」のページです（工事中）。第2条「事実を詳細に把握する」の言葉を取り出して、することにつなぐやり方のページ。手順は Claude の案。段階ごとの返事のわけは推測で、人を段階で判定するためのものではない。
+  使いどき：第2条に沿って現状を調べようとして、何から手を付けるかに迷ったとき。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：分かったつもりの所に気づく手がかりと、手順ごとに確かめる問いと、次へ渡すものを並べる">
+    <title>サービス設計12箇条の第2条を、実際にやる | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="サービス設計12箇条の第2条「事実を詳細に把握する」を、実際にやる形にする。分かったつもりの所に気づいて、それを脇に置き、現場で起きたことと解釈を分けて一件ずつ見て、平均に隠れた一件を数字で探し、原因の線を確かめた線と推測の線に分けて、検討に渡す。">
+    <meta property="og:title" content="サービス設計12箇条の第2条を、実際にやる">
+    <meta property="og:description" content="サービス設計12箇条の第2条「事実を詳細に把握する」を、実際にやる形にする。分かったつもりの所に気づいて、それを脇に置き、現場で起きたことと解釈を分けて一件ずつ見て、平均に隠れた一件を数字で探し、原因の線を確かめた線と推測の線に分けて、検討に渡す。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/service-design-12-2.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「サービス設計12箇条の第2条を、実際にやる」。二つの群を、一本の線が渡る図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/service-design-12-2.png">
+    <meta name="twitter:title" content="サービス設計12箇条の第2条を、実際にやる">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "サービス設計12箇条の第2条を、実際にやる",
+          "description": "サービス設計12箇条の第2条「事実を詳細に把握する」を、実際にやる形にする。分かったつもりの所に気づいて、それを脇に置き、現場で起きたことと解釈を分けて一件ずつ見て、平均に隠れた一件を数字で探し、原因の線を確かめた線と推測の線に分けて、検討に渡す。",
+          "keywords": "サービス設計12箇条, サービスデザイン, デジタル庁, 行政サービス, プロジェクトデザイン, プロジェクトデザイン論, 現状把握, 事実, 観察, 因果関係",
+          "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-28",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "サービス設計12箇条"}, {"@type": "Thing", "name": "現状把握"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いを出した"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「サービス設計12箇条の第2条を、実際にやる」のページです（工事中）。サービス設計12箇条の第2条「事実を詳細に把握する」を、実際にやる形にする。分かったつもりの所に気づいて、それを脇に置き、現場で起きたことと解釈を分けて一件ずつ見て、平均に隠れた一件を数字で探し、原因の線を確かめた線と推測の線に分けて、検討に渡す。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/service-design-12/READER-service-design-12-2.md">GitHub の原稿</a><br>
+                注記：いまは、この第2条を作っています。
+            </div>
+            <header class="reader-hero">
+                <h1>サービス設計12箇条の第2条を、実際にやる <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">現場で起きていることを、一件ずつ見に行く</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sd2-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、サービス設計12箇条の第2条を、このサイトの知見を使って実際にやる形にしています。</p>
+<p>問い：「事実を詳細に把握する」は、何をすればできるのでしょうか。</p>
+<p>今のところの答え：分かったつもりの所に気づき、それを脇に置いて、現場で起きていることを一件ずつ見ます。</p>
+<p>骨格：第2条の原文から言葉を取り出し、<a href="#sd2-steps">四つの手順</a>につなぎます。手順の行を押すと、やり方が小窓で開きます。</p>
+</div>
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="what-is-service-design-12.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/what-is-service-design-12.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">サービス設計12箇条とは</span><span class="reader-linkcard__sub">日本の政府が示した十二の条の、中身と成り立ち（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/what-is-service-design-12.html</span></span>
+</a>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/service-design-12-2.png" width="1200" height="630" alt="「サービス設計12箇条の第2条を、実際にやる」。二つの群を、一本の線が渡る図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>事実を見るのは、当たり前のことに思えます。それでも、業務をよく知っている人ほど、見る前に分かったつもりになり、事実を見過ごすことがあります。何をすれば、起きていることを見られるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>政府の手引き（DS-120）は、先入観を持たずに、まず現場へ行って見るよう書いています。このページは、その手前に、業務の進み方を先に書き出して、脇に置くやり方を足します。現場では、起きたことと自分の解釈を分けて書きます。数字からも、平均に隠れた一件を探します。原因と結果のつながりは、確かめたものと推測のものに分けてから、検討に渡します。</p>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>手順の分け方と、どの手順でどのページを開くかは、Claude の案です。実際の現場で試してはいません。</li><li>現場で起きていることを、LLM の推測で埋めないでください。見たこと、聞いたこと、解釈を分けて扱います。</li><li>推測の線を、確かめた因果として渡さないでください。</li><li>「このサイトに無いもの」に挙げたことを、このサイトの知見として答えないでください。工事中のものは未解明と伝え、外に知識があるものは、行き先の資料を読んでください。</li><li>発達の段階の表は、返事のわけの種類を広げるためのものです。職員や利用者がどの段階かを判定するために使わないでください。</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="第2条とは" open><summary><h2 class="sec-h2">第2条とは</h2></summary><div class="secbody">
+
+
+<h3 id="第2条の原文">第2条の原文</h3>
+<p><a id="sd2-original" data-peek="section"></a>政府の実行計画に書かれている文です。</p>
+<blockquote class="reader-callout reader-source"><p><strong>第2条　事実を詳細に把握する</strong></p><p>実態の十分な分析を伴わない思い込みや仮説に基づいてサービスを設計するのではなく、現場では何が起きているのか、事実に基づいて細かな粒度で一つ一つ徹底的に実態を把握し、課題の可視化と因果関係の整理を行った上でサービスの検討に反映する。データに基づく定量的な分析も重要である。</p></blockquote>
+
+<p>出典：<a href="https://web.archive.org/web/2022/https://cio.go.jp/sites/default/files/uploads/documents/2020_dg_all.pdf">『デジタル・ガバメント実行計画』</a>（2020 年 12 月 25 日 閣議決定）p.11</p>
+<h3 id="原文の言葉とすること">原文の言葉と、すること</h3>
+<p>原文から言葉を取り出し、政府の手引き（DS-120）の説明と、このページですることを並べました。</p>
+<div class="tablefit cols-3 ks-stack" id="sd2-map">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>原文から取り出した言葉</th>
+<th>手引きが言っていること</th>
+<th>すること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="原文から取り出した言葉">「思い込みや仮説に基づいてサービスを設計するのではなく」</td>
+<td data-label="手引きが言っていること">業務をよく知る人ほど、頭の中で説明をつけて、事実を見過ごすことがある</td>
+<td data-label="すること"><a href="#sd2-1">1　分かったつもりの所に気づく</a></td>
+</tr>
+<tr>
+<td data-label="原文から取り出した言葉">「現場では何が起きているのか」「細かな粒度で一つ一つ」</td>
+<td data-label="手引きが言っていること">推測でなく、現場に行って、起きている事実を見る</td>
+<td data-label="すること"><a href="#sd2-2">2　現場で、一件ずつ見る</a></td>
+</tr>
+<tr>
+<td data-label="原文から取り出した言葉">「データに基づく定量的な分析も重要である」</td>
+<td data-label="手引きが言っていること">平均や合計でなく、ばらつきを見る</td>
+<td data-label="すること"><a href="#sd2-3">3　平均に隠れた一件を、数字で探す</a></td>
+</tr>
+<tr>
+<td data-label="原文から取り出した言葉">「課題の可視化と因果関係の整理を行った上で」</td>
+<td data-label="手引きが言っていること">問題が見えるようになれば、因果関係を整理して、改善策を打てる</td>
+<td data-label="すること"><a href="#sd2-4">4　課題を見えるようにし、原因をたどる</a></td>
+</tr>
+<tr>
+<td data-label="原文から取り出した言葉">「サービスの検討に反映する」</td>
+<td data-label="手引きが言っていること">現状の調べの結果は、次の業務とシステムの形を決めるための、大事な材料になる</td>
+<td data-label="すること"><a href="#sd2-end">サービスの検討に渡す</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="ps-sub" id="sd2-howtos"><summary>手順ごとに使う、やり方の一覧</summary>
+
+<div class="tablefit years ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>手順</th>
+<th>使うやり方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="手順"><a href="#sd2-1">1　分かったつもりの所に気づく</a></td>
+<td data-label="使うやり方"><a href="shikan.html#howto-notice" data-peek-remote>いつもの自分との、ずれに気づく</a><br><a href="knowledge-trust.html#howto-explain" data-peek-remote>知っているつもりのことを、書いてみる</a><br><a href="service12-lib.html#s12-source" data-peek-remote>出どころを添えて、推測を分ける</a></td>
+</tr>
+<tr>
+<td data-label="手順"><a href="#sd2-2">2　現場で、一件ずつ見る</a></td>
+<td data-label="使うやり方"><a href="#sd2-w-go">見に行く先を選ぶ</a><br><a href="#sd2-w-tell">話す人に、何のための調べかを伝える</a><br><a href="#sd2-w-follow">一つの申請や処理を、始めから終わりまで追う</a><br><a href="service12-lib.html#s12-split" data-peek-remote>起きたこと・聞いた言葉・解釈を、分けて書く</a><br><a href="holding.html#howto-unknown" data-peek-remote>分からないことを、分からないまま置く</a><br><a href="#sd2-w-record">記録を一緒に見ながら尋ねる</a><br><a href="#sd2-stages">「特に無い」のわけを、ほかにも探す</a><br><a href="listening-mind.html#lm-ease" data-peek-remote>守らなくてよい所をつくる</a><br><a href="blind-men-elephant.html#howto-lineup" data-peek-remote>食い違う答えを、並べる</a></td>
+</tr>
+<tr>
+<td data-label="手順"><a href="#sd2-3">3　平均に隠れた一件を、数字で探す</a></td>
+<td data-label="使うやり方"><a href="#sd2-w-data">何を知りたいかを決めて、記録を集める</a><br><a href="service12-lib.html#s12-outlier" data-peek-remote>平均に隠れた一件を探す</a><br><a href="#sd2-w-record">記録を一緒に見ながら尋ねる</a></td>
+</tr>
+<tr>
+<td data-label="手順"><a href="#sd2-4">4　課題を見えるようにし、原因をたどる</a></td>
+<td data-label="使うやり方"><a href="service12-lib.html#s12-name" data-peek-remote>つないで、課題に仮の名前を付ける</a><br><a href="service12-lib.html#s12-cause" data-peek-remote>原因を、人の側と仕組みの側に分けて書く</a><br><a href="service12-lib.html#s12-lines" data-peek-remote>確かめた線と、推測の線を分ける</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+</div></details><details class="sec" id="このサイトに無いもの"><summary><h2 class="sec-h2">このサイトに無いもの</h2></summary><div class="secbody">
+<h3 id="construction-まだ解けていない問い">🚧 まだ解けていない問い</h3>
+<p><a id="sd2-open" data-peek="section"></a></p>
+<ul>
+<li>どこまで細かく見れば、足りたと言えるか</li>
+<li>見に行くことで現場のふるまいが変わる分を、どう見るか</li>
+<li>「もう分かっている」と言う人と、どう一緒に見に行くか</li>
+</ul>
+<h3 id="construction-作業が追いついていないもの">🚧 作業が追いついていないもの</h3>
+<ul>
+<li>実際の現場で試した記録</li>
+<li>第3条から第12条の手順（<a href="service-design-12.html#sd-stroke">下書き</a>）</li>
+</ul>
+<h3 id="外の資料に任せるもの">外の資料に任せるもの</h3>
+<p><a id="sd2-outside" data-peek="section"></a></p>
+<ul>
+<li>調べる拠点の選び方：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=149">PDF p.149–150</a></li>
+<li>実績のデータの分析：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=151">PDF p.151–158</a></li>
+<li>業務フローと業務ルールの書き方：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=158">PDF p.158–163</a></li>
+<li>課題の優先順位の付け方：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=164">PDF p.164–165</a></li>
+</ul>
+</div></details><details class="sec" id="手順" open><summary><h2 class="sec-h2">手順</h2></summary><div class="secbody">
+
+
+<details id="fig-service-design-12-2-uml-props" data-peek hidden><summary>第2条を実際にやる手順の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「サービス設計12箇条」</li>
+<li>操作：「1. 分かったつもりの所に気づく」「2. 現場で、一件ずつ見る」「3. 平均に隠れた一件を、数字で探す」「4. 課題を見えるようにし、原因をたどる」</li>
+<li>行う人：「サービスを作る人」</li>
+<li>順に渡すもの：「見る前に書いた進み方」→「書いたことと違った所」→「離れていた一件」→「線を分けた図」。一巡：違うと言われた、推測の線が残った</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>第2条を実際にやる手順の図</b> <a class="info-i" href="#fig-service-design-12-2-uml-props" aria-label="第2条を実際にやる手順の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-service-design-12-2-uml" data-zoom data-zoom-title="第2条を実際にやる手順の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 658" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第2条の手順が順に並ぶ図。分かったつもりの所に気づく・現場で、一件ずつ見る・平均に隠れた一件を、数字で探す・課題を見えるようにし、原因をたどる。違うと言われた所や、推測の線が残ったら、一つめに戻る。行う人は、サービスを作る人。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="860" height="496" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="what-is-service-design-12.html" aria-label="「サービス設計12箇条」のページへ"><title>「サービス設計12箇条」のページへ</title>
+<rect class="uml-link__hit" x="26" y="19" width="848" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="450.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">サービス設計12箇条</text>
+<path transform="translate(856 22) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<line x1="20" y1="68" x2="880" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="84" cy="122" r="13" fill="#0f172a"/><path d="M84,135 V181 M78,172 L84,181 L90,172" fill="none" stroke="#334155" stroke-width="2"/><path d="M67.0,200 L84.0,183 L101.0,200 L84.0,217 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M101.0,200 H121.0 M112.0,194 L121.0,200 L112.0,206" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-分かったつもりの所に気づく" aria-label="「1. 分かったつもりの所に気づく」の章へ"><title>「1. 分かったつもりの所に気づく」の章へ</title>
+<rect x="123.0" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="210.3" y="184.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text class="uml-link__name" x="210.3" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">分かったつもりの所</text>
+<text class="uml-link__name" x="210.3" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">に気づく()</text>
+</a>
+<path d="M297.5,200 H317.5 M308.5,194 L317.5,200 L308.5,206" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="319.5" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="367.5" y="195.7" font-size="15" text-anchor="middle" fill="#0f172a">見る前に書</text>
+<text x="367.5" y="215.2" font-size="15" text-anchor="middle" fill="#0f172a">いた進み方</text>
+<path d="M415.5,200 H435.5 M426.5,194 L435.5,200 L426.5,206" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#2-現場で一件ずつ見る" aria-label="「2. 現場で、一件ずつ見る」の章へ"><title>「2. 現場で、一件ずつ見る」の章へ</title>
+<rect x="437.5" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="524.8" y="195.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. 現場で、</text>
+<text class="uml-link__name" x="524.8" y="217.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">一件ずつ見る()</text>
+</a>
+<path d="M612.0,200 H632.0 M623.0,194 L632.0,200 L623.0,206" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="634.0" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="682.0" y="195.7" font-size="15" text-anchor="middle" fill="#0f172a">書いたこと</text>
+<text x="682.0" y="215.2" font-size="15" text-anchor="middle" fill="#0f172a">と違った所</text>
+<path d="M730.0,200 H752.0 V291.0 H84 V382 H121.0 M112.0,376 L121.0,382 L112.0,388" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#3-平均に隠れた一件を数字で探す" aria-label="「3. 平均に隠れた一件を、数字で探す」の章へ"><title>「3. 平均に隠れた一件を、数字で探す」の章へ</title>
+<rect x="123.0" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="210.3" y="366.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="210.3" y="388.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">平均に隠れた一件</text>
+<text class="uml-link__name" x="210.3" y="410.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">を、数字で探す()</text>
+</a>
+<path d="M297.5,382 H317.5 M308.5,376 L317.5,382 L308.5,388" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="319.5" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="367.5" y="376.8" font-size="18" text-anchor="middle" fill="#0f172a">離れてい</text>
+<text x="367.5" y="400.2" font-size="18" text-anchor="middle" fill="#0f172a">た一件</text>
+<path d="M415.5,382 H435.5 M426.5,376 L435.5,382 L426.5,388" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#4-課題を見えるようにし原因をたどる" aria-label="「4. 課題を見えるようにし、原因をたどる」の章へ"><title>「4. 課題を見えるようにし、原因をたどる」の章へ</title>
+<rect x="437.5" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="524.8" y="366.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="524.8" y="388.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">課題を見えるように</text>
+<text class="uml-link__name" x="524.8" y="410.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">し、原因をたどる()</text>
+</a>
+<path d="M612.0,382 H632.0 M623.0,376 L632.0,382 L623.0,388" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="634.0" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="682.0" y="376.8" font-size="18" text-anchor="middle" fill="#0f172a">線を分け</text>
+<text x="682.0" y="400.2" font-size="18" text-anchor="middle" fill="#0f172a">た図</text>
+<path d="M730.0,382 H750.0 M741.0,376 L750.0,382 L741.0,388" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M752.0,382 L769.0,365 L786.0,382 L769.0,399 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="784.0" y="368" font-size="16" fill="#334155">[else]</text>
+<path d="M786.0,382 H823.0 M814.0,376 L823.0,382 L814.0,388" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="840.0" cy="382" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="840.0" cy="382" r="9" fill="#0f172a"/>
+<path d="M769.0,399 V486 H44 V200 H65.0 M56.0,194 L65.0,200 L56.0,206" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="406.5" y="474" font-size="18" text-anchor="middle" fill="#c2410c">[違うと言われた、推測の線が残った]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="450.0" cy="24" r="11"/><path d="M450.0,35 V64 M430.0,46 H470.0 M450.0,64 L435.0,86 M450.0,64 L465.0,86"/></g>
+<text x="450.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">サービスを作る人</text>
+<path d="M450.0,120 V144 M444.0,133 L450.0,144 L456.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="464.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>第2条の手順。4 のあとは、サービスの検討に渡します（手順の節から描いた図）</figcaption>
+</figure>
+
+<p><a id="sd2-steps"></a>番号は、おおよその順です。行き来しながら進めてかまいません。記録が先に手に入るなら、3 を 2 より先にすることもあります。行を押すと、やり方が小窓で開きます。</p>
+<h3 id="1-分かったつもりの所に気づく">1　分かったつもりの所に気づく</h3>
+<p class="reader-lead"><a id="sd2-1" data-peek="section"></a><span class="reader-lead__label">原文から</span>「思い込みや仮説に基づいてサービスを設計するのではなく」</p>
+
+<p class="reader-lead"><span class="reader-lead__label">いつ</span>現場へ行く前。それから、もう分かっている、いつものことだ、と感じたとき。</p>
+
+<h4 id="すること">すること</h4>
+<ol type="1">
+<li>「もう分かっている」「いつものことだ」と浮かんだら、その言葉を書く</li>
+<li><a href="shikan.html#howto-notice" data-peek-remote>いつもの自分との、ずれに気づく</a></li>
+<li><a href="knowledge-trust.html#howto-explain" data-peek-remote>その業務の進み方を、見ないで書いてみる</a></li>
+<li><a href="service12-lib.html#s12-source" data-peek-remote>書けた所に、出どころを添える</a>（「推測」と書いた所は、まだ分からない所の一覧に入れます）</li>
+</ol>
+<h4 id="手に残るもの">手に残るもの</h4>
+<ul>
+<li>見る前に書いた、業務の進み方（現場で見るあいだは、脇に置いておきます）</li>
+<li>まだ分からない所の一覧（書いていて止まった所と、推測）</li>
+</ul>
+<p><a href="#sd2-x1">1 の解説：なぜ、見る前に書くのか</a></p>
+<h3 id="2-現場で一件ずつ見る">2　現場で、一件ずつ見る</h3>
+<p class="reader-lead"><a id="sd2-2" data-peek="section"></a><span class="reader-lead__label">原文から</span>「現場では何が起きているのか、事実に基づいて細かな粒度で一つ一つ徹底的に実態を把握し」</p>
+
+<h4 id="行く前にすること">行く前にすること</h4>
+<ol type="1">
+<li><a href="#sd2-w-go">見に行く先を選ぶ</a></li>
+<li><a href="#sd2-w-tell">話す人に、何のための調べかを伝える</a></li>
+</ol>
+<h4 id="見に行く">見に行く</h4>
+<ol start="3" type="1">
+<li><a href="#sd2-w-follow">一つの申請や処理を、始めから終わりまで追う</a></li>
+<li><a href="service12-lib.html#s12-split" data-peek-remote>起きたこと・聞いた言葉・解釈を、分けて書く</a></li>
+</ol>
+<h4 id="見たり聞いたりしていてこうなったら">見たり聞いたりしていて、こうなったら</h4>
+<p>行く前に、目を通しておきます。</p>
+<ul>
+<li><a href="holding.html#howto-unknown" data-peek-remote>わけの分からないことに出会ったら、分からないまま残す</a>（書き留めに「？」を付けます）</li>
+<li><a href="#sd2-w-record">「特に無い」と返ってきたら、記録を一緒に見ながら尋ねる</a></li>
+<li><a href="#sd2-stages">それでも「特に無い」なら、ほかにありうるわけを探す</a></li>
+<li><a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、話さなくてもよいと伝える</a></li>
+</ul>
+<h4 id="戻ったあとにすること">戻ったあとにすること</h4>
+<ol start="5" type="1">
+<li><a href="blind-men-elephant.html#howto-lineup" data-peek-remote>人や場所で食い違う話を、消さずに並べる</a></li>
+<li>見る前に書いたものを出し、違った所と、分かった所に印を付ける</li>
+</ol>
+<h4 id="手に残るもの-1">手に残るもの</h4>
+<ul>
+<li>起きたこと、聞いた言葉、解釈に分けた書き留め</li>
+<li>見る前に書いたことと違った所と、わけの分からない所</li>
+</ul>
+<p><a href="#sd2-x2">2 の解説：一か所だけで決めない</a></p>
+<h3 id="3-平均に隠れた一件を数字で探す">3　平均に隠れた一件を、数字で探す</h3>
+<p class="reader-lead"><a id="sd2-3" data-peek="section"></a><span class="reader-lead__label">原文から</span>「データに基づく定量的な分析も重要である」（原文では、最後の文です）</p>
+
+<h4 id="すること-1">すること</h4>
+<ol type="1">
+<li><a href="#sd2-w-data">何を知りたいかを決めて、記録を集める</a>（問い合わせや要望の記録も入れます）</li>
+<li><a href="service12-lib.html#s12-outlier" data-peek-remote>ほかと離れている所を探し、一件を選ぶ</a></li>
+<li><a href="#sd2-w-record">現場で、その一件の記録を一緒に見ながら尋ねる</a></li>
+</ol>
+<h4 id="手に残るもの-2">手に残るもの</h4>
+<ul>
+<li>ほかと離れていた所と、そのとき起きていたこと</li>
+</ul>
+<p><a href="#sd2-x3">3 の解説：数字は、聞きに行く所を教える</a></p>
+<h3 id="4-課題を見えるようにし原因をたどる">4　課題を見えるようにし、原因をたどる</h3>
+<p class="reader-lead"><a id="sd2-4" data-peek="section"></a><span class="reader-lead__label">原文から</span>「課題の可視化と因果関係の整理を行った上で」</p>
+
+<h4 id="すること-2">すること</h4>
+<ol type="1">
+<li><a href="service12-lib.html#s12-name" data-peek-remote>2 と 3 で分かったことをつなぎ、課題に仮の名前を付ける</a></li>
+<li><a href="service12-lib.html#s12-cause" data-peek-remote>ありうる原因を、人の側と仕組みの側に分けて、図に足す</a></li>
+<li><a href="service12-lib.html#s12-lines" data-peek-remote>原因の線を、確かめた線と推測の線に分ける</a></li>
+<li>現場の人に図を見せて、実際と違う所を直してもらう</li>
+</ol>
+<h4 id="手に残るもの-3">手に残るもの</h4>
+<ul>
+<li>仮の名前の付いた課題と、線を分けた図</li>
+</ul>
+<h4 id="次へ">次へ</h4>
+<ul>
+<li>現場の人に違うと言われた所や、推測の線で支えている課題が残ったら、<a href="#sd2-1">1</a> へ戻って進み方を書き直し、もう一度見に行きます</li>
+<li>残らなければ、サービスの検討に渡します</li>
+</ul>
+<p><a href="#sd2-x4">4 の解説：「担当者のやる気の問題」で止めない</a></p>
+<h3 id="サービスの検討に渡す">サービスの検討に渡す</h3>
+<p class="reader-lead"><a id="sd2-end" data-peek="section"></a><span class="reader-lead__label">原文から</span>「サービスの検討に反映する」</p>
+
+<h4 id="すること-3">すること</h4>
+<ol type="1">
+<li>名前の付いた課題と、もとになった書き留めを渡す</li>
+<li>推測の線は、推測だと書いて添える</li>
+<li>わけの分からないまま残ったことも、一覧にして添える</li>
+</ol>
+</div></details><details class="sec" id="手順の解説"><summary><h2 class="sec-h2">手順の解説</h2></summary><div class="secbody">
+<p><a id="sd2-explain"></a>手順の番号ごとに、そうするわけと、できたかを確かめる問いを置きます。</p>
+<details class="ps-sub" id="sd2-x1" data-peek><summary>1 の解説 — なぜ、見る前に書くのか</summary>
+
+<p>手引きは、業務の経験が長い「プロ」の人ほど、いろいろなことに頭の中で説明をつけてしまい、かえって事実を見過ごすことがある、と書いています（DS-120 PDF p.147）。</p>
+<p>手引きの例です。申請の審査に時間がかかるわけを調べるとします。「審査する職員の能力が大事だ」と思っていると、職員どうしを比べたくなります。思い込みを持たずに見ていると、審査に入る前の待ち時間が長いことや、書類の不備で差し戻しになっていることが見えるかもしれません（同 p.146）。</p>
+<p>分かったつもりでいると、見に行く必要を感じにくくなります。書いてみると、どこまで知っているかが見えます。人は、仕組みの説明について、実際より深く分かっていると感じがちで、説明を書かせると自分の評価が下がった、という研究があります（「<a href="knowledge-trust.html#認知の研究では頼っていることが見えにくいとされた" data-peek-remote>知への信頼とは</a>」）。</p>
+<p>手引きは、最初の現場の観察で仮説を持っていると、大事なことを見落としかねない、とも書いています（PDF p.146）。第1条の手順では、推測を仮説にして見に行きました。ここでは、書き出したものをいったん脇に置いて、見終わってから比べます。</p>
+<p>確かめる問い：書いていて止まった所は、どこか。「たぶん」でつないだ所は、どこか。</p>
+</details>
+
+<details class="ps-sub" id="sd2-x2" data-peek><summary>2 の解説 — 一か所だけで決めない</summary>
+
+<p>一か所の現場で見たことには、その現場だけの事情が混ざっているかもしれません。手引きは、一か所だけの分析の結果を、全体に広げないよう書いています（DS-120 PDF p.149）。食い違う話は、どれかが間違いなのでなく、別の所を見て言っているのかもしれません。</p>
+<p>確かめる問い：書き留めの中で、起きたことの列だけを読んで、ほかの人にも場面が分かるか。見る前に書いたことと違うことが、一つでもあったか。</p>
+<p>違うことが一つも無いときは、見たいものだけを見てきたのかもしれません。</p>
+</details>
+
+<details class="ps-sub" id="sd2-x3" data-peek><summary>3 の解説 — 数字は、聞きに行く所を教える</summary>
+
+<p>手引きの例です。ある精算の業務では、終わるまでの平均の日数を測っていましたが、どこに原因があるのかは分かりませんでした。一件ごとに、だれの所で何日止まったかを図に並べると、長く止まった所が見えました。その記録を見せながら、理由を聞きに行けました（DS-120 PDF p.153）。</p>
+<p>手引きは、準備をせずに聞きに行くと一般的な答えしか返ってこないけれど、実際のデータを示して、そのとき何が起きていたかを聞くと、具体的な答えが得られる、と書いています（同 p.153）。</p>
+<p>確かめる問い：その平均の下には、どんな一件が隠れているか。数字だけで、わけまで決めていないか。</p>
+</details>
+
+<details class="ps-sub" id="sd2-x4" data-peek><summary>4 の解説 — 「担当者のやる気の問題」で止めない</summary>
+
+<p>3 と同じ、手引きの例です。精算が遅いのは、はじめは「最後は、担当者のやる気の問題」のように受け止められていました。調べてみると、もとになる決まりが込み入っていて、部署の間でそろっていないことが分かりました。仕事が特定の人に集まっていることも見えました（DS-120 PDF p.153）。</p>
+<p>人の行いを見るとき、状況の働きを少なく、その人の性質の働きを多く見積もりやすいことは、心理学でも書かれています（「<a href="surrounding-power.html">周囲の力</a>」）。原因を、その人の側と、決まりや仕組みの側に分けて書くのは、決まりや仕組みの側を数え忘れないためです。</p>
+<p>確かめる問い：名前と線のもとになったのは、見たことか、推測か。担当者を替えても、同じことが起きそうか。</p>
+</details>
+
+<details class="ps-sub" id="sd2-norm"><summary>補足 — 手引きの進め方と、このページの手順</summary>
+
+<p>手引きの進め方：業務を観察する → 実績のデータを分析する → 業務を見えるようにする → 課題を整理して分析する（DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=146">PDF p.146–166</a>）。一般的な進め方は、この手引きのとおりに進むと想定しています。このページの手順は、その途中で、思い込みと、起きていることを分けるために使います。</p>
+</details>
+
+</div></details><details class="sec" id="場面と見方をつなぐ表" open><summary><h2 class="sec-h2">場面と見方をつなぐ表</h2></summary><div class="secbody">
+
+
+<p><a id="sd2-adapters"></a>現場で起きることを、このサイトの見方で読むための表です。答えを一つに決めるためでなく、ありうることを増やすために使います。</p>
+<h3 id="困りごとを尋ねた返事からありうるわけへ">困りごとを尋ねた返事から、ありうるわけへ</h3>
+<p>手引きは、現場の人が、過去のことを覚えていないかもしれないと書いています（DS-120 PDF p.150）。話を聞かれる担当の人が、余計なことを言って宿題をもらいたくない、責任を追及されたくない、と身構えることがある、とも書いています（同 p.148–149）。同じ問いでも、聞こえ方は人によって違いそうです。</p>
+<details class="ps-sub" id="sd2-stages" data-peek data-peek-more="#sd2-stages-basis"><summary>「特に無い」のわけを、ほかにも探す</summary>
+
+<ol type="1">
+<li>ありうるわけを、二つ以上選びます。</li>
+<li>わけごとに、「試すこと」のとおりにしてみます。</li>
+</ol>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>ありうるわけ</th>
+<th>試すこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="ありうるわけ">覚えていない</td>
+<td data-label="試すこと">次に起きたら書き留めてもらえるか、相談する</td>
+</tr>
+<tr>
+<td data-label="ありうるわけ">宿題を増やされたくない、責任を問われたくない</td>
+<td data-label="試すこと"><a href="#sd2-w-tell">何のための調べか</a>を、もう一度伝える</td>
+</tr>
+<tr>
+<td data-label="ありうるわけ">いつものことで、困りごとだと思っていない</td>
+<td data-label="試すこと"><a href="#sd2-w-follow">一つの処理を、始めから終わりまで</a>一緒に見せてもらう</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p><strong>手に残るもの</strong><br>ありうるわけと、試したこと。</p>
+</details>
+
+<details class="ps-sub" id="sd2-stages-basis" data-peek data-peek-more="" data-peek-title="ほかのわけを、発達段階の表で探す"><summary>ほかのわけを、発達段階の表で探す</summary>
+
+<p>上の二つのわけは、手引きが書いているものです（DS-120 PDF p.150、p.148–149）。三つ目のわけと、試すことは、Claude の案です。</p>
+<p>「今の作業で、困っていることを教えてください。」と尋ねたとき、どう聞こえ、何が返ってきそうかを並べた表です。右の列だけを読んで、すぐに「これだろう」と思ったもののほかに、ありうるわけを探します。相手がどの段階の人かを決めるためには、使いません。</p>
+<p>行は、<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>自我の発達段階</a>ごとに分けてあります。段階の上下は、優劣ではありません。問いの一言は Claude が作りました。右の列は、原典の段階の記述からの Claude の推測です。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述</th>
+<th>この一言がどう聞こえそうか（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護（2/3）</td>
+<td data-label="根拠にした原典の記述">知られるほどつけこまれる（p.26）、人のせいにする・投影（p.27）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">言えば自分のせいにされる、と先に読むかもしれない。よその課や前の担当の話から出てきそう</td>
+</tr>
+<tr>
+<td data-label="段階">順応（3）</td>
+<td data-label="根拠にした原典の記述">否定的な気持ちを打ち消す（p.33）、波風を立てない（p.31）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">「特にありません」と答えそう。困っていると言うことが、職場への不満に聞こえないかを気にするかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">専門家（3/4）</td>
+<td data-label="根拠にした原典の記述">「私のするとおりにすれば大丈夫」（p.39）、弱みを見せない（p.40）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">困りごとより、正しい手順の説明が返ってきそう。自分のことでなく「周りが手順を守らない」と話すかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">達成者（4）</td>
+<td data-label="根拠にした原典の記述">知識と測定と予測で統制する（p.50）、フィードバックを聞ける（p.43）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">件数や時間を添えて、改善の案まで話すかもしれない。数に出ない困りごとは、後回しになりそう</td>
+</tr>
+<tr>
+<td data-label="段階">多元（4/5）</td>
+<td data-label="根拠にした原典の記述">何を問題とするかを見定める（p.56）、場面によって違うふるまい（p.57）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">誰にとっての困りごとかを、聞き返すかもしれない。窓口の人と利用者とで話が違う、と言いそう</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家（5）</td>
+<td data-label="根拠にした原典の記述">歴史の視野と一生の見通し（pp.62–63）、それぞれの人生の劇の役者（p.69）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">なぜその作業ができたのかから話すかもしれない。困りごとが、別の所を守っていることにも触れそう</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（5/6）</td>
+<td data-label="根拠にした原典の記述">全体を包む地図を作る（pp.77–78）、すぐ裁く癖を妨げと感じる（p.81）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">「困りごと」と名付けたときに、何がそこから外れるかを気にするかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ（6）</td>
+<td data-label="根拠にした原典の記述">とらわれずに見届ける（pp.86–87）、ぶつかり合いを見届ける（p.88）</td>
+<td data-label="この一言がどう聞こえそうか（推測）">困っていることも、回っていることも、評さずにそのまま話すかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+</div></details><details class="sec" id="手引きにある一覧" open><summary><h2 class="sec-h2">手引きにある一覧</h2></summary><div class="secbody">
+
+
+<p><a id="sd2-words"></a>手引き（DS-120）から取った、見に行く先、話す人に伝えること、一件の追い方、記録を使った尋ね方、記録の集め方です。</p>
+<details class="ps-sub" id="sd2-w-go" data-peek data-peek-more="#sd2-w-go-basis"><summary>見に行く先を選ぶ</summary>
+
+<ol type="1">
+<li>扱うサービスや地域などの違いで、現場をいくつかのグループに分けます。</li>
+<li>それぞれのグループから、見に行く現場を選びます。</li>
+<li>その現場で作ったマニュアルや、引き継ぎの文書を集めます。</li>
+<li>標準のマニュアルと並べて、足してある工夫を見ます。</li>
+</ol>
+<p><strong>手に残るもの</strong><br>見に行く現場の一覧と、足してある工夫。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-go-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：見に行く先を選ぶ"><summary>もとにした見方</summary>
+
+<p>手引きのやり方を、短くしました（DS-120 PDF p.148–149）。いくつ選べばよいかは、一概には言えないと書かれています。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-tell" data-peek data-peek-more="#sd2-w-tell-basis"><summary>話す人に、何のための調べかを伝える</summary>
+
+<p>守れることだけを伝えます。</p>
+<ul>
+<li>調べるのは、サービスや業務を良くするためだということ</li>
+<li>責任がだれにあるかを探しているのではないこと</li>
+<li>だれが、どの部署が言ったかが分かる形では、公表しないこと</li>
+<li>現場の人にとっても、どう役に立つか</li>
+</ul>
+<p><strong>手に残るもの</strong><br>話す前に伝える言葉。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-tell-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：話す人に、何のための調べかを伝える"><summary>もとにした見方</summary>
+
+<p>四つは手引きから取りました（DS-120 PDF p.149）。守れることだけ、というのは Claude が足した注意です。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-follow" data-peek data-peek-more="#sd2-w-follow-basis"><summary>一つの申請や処理を、始めから終わりまで追う</summary>
+
+<ol type="1">
+<li>申請や処理を、一件選びます。</li>
+<li>受け付けから終わりまで、だれの手を通るかを順に見ます。</li>
+<li>手を通るごとに、していること、かかった時間、使っている書類を書きます。</li>
+<li>次の人へ渡るまでに、待っていた時間も書きます。</li>
+</ol>
+<p><strong>手に残るもの</strong><br>一件が通った順と、かかった時間、待っていた時間。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-follow-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：一つの申請や処理を、始めから終わりまで追う"><summary>もとにした見方</summary>
+
+<p>見る所は、手引きが挙げているものです（DS-120 PDF p.148、p.153–154）。現場で一件を追う形にしたのは、Claude の案です。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-record" data-peek data-peek-more="#sd2-w-record-basis"><summary>記録を一緒に見ながら尋ねる</summary>
+
+<ol type="1">
+<li>日付や件名の分かる、一件の記録を出します。手元に無ければ、最近の一件を、相手に見せてもらいます。</li>
+<li>一緒に見ながら、「このとき、何が起きていましたか」と尋ねます。</li>
+<li>思い出せないときは、そこで終えます。次に起きたときに、すぐ書き留めておいてもらえるかを相談します。</li>
+</ol>
+<p><strong>手に残るもの</strong><br>その一件で起きていたこと。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-record-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：記録を一緒に見ながら尋ねる"><summary>もとにした見方</summary>
+
+<p>手引きは、現場の人は忙しく、過去のことを覚えていないかもしれないと書いています（DS-120 PDF p.150）。記録を示して聞くと具体的な答えが返りやすい、とも書いています（同 p.153）。組み合わせ方と、尋ねる言葉は、Claude の案です。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-data" data-peek data-peek-more="#sd2-w-data-basis"><summary>何を知りたいかを決めて、記録を集める</summary>
+
+<ol type="1">
+<li>知りたいことを、一つ書きます。</li>
+<li>それが載っていそうな記録を挙げます。受け付けや処理の日時、問い合わせや要望、システムの記録などです。</li>
+<li>平均や合計にまとめる前の、一件ずつの記録をもらいます。</li>
+</ol>
+<p><strong>手に残るもの</strong><br>知りたいことと、一件ずつの記録。</p>
+</details>
+
+<details class="ps-sub" id="sd2-w-data-basis" data-peek data-peek-more="" data-peek-title="数字の見る所"><summary>数字の見る所</summary>
+
+<p>次の四つは、手引きが挙げている、数字の見る所です。何を知りたいかを決めるときの手がかりにします。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見る所</th>
+<th>見えてくること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見る所">ばらつき</td>
+<td data-label="見えてくること">時間帯、曜日、利用者による違い。平均や合計には出ない</td>
+</tr>
+<tr>
+<td data-label="見る所">かかった時間と、待っていた期間</td>
+<td data-label="見えてくること">作業そのものは短いのに、止まっていた所</td>
+</tr>
+<tr>
+<td data-label="見る所">一番混む時期</td>
+<td data-label="見えてくること">そのとき、だれが、何のために来ているか</td>
+</tr>
+<tr>
+<td data-label="見る所">問い合わせや要望の記録</td>
+<td data-label="見えてくること">同じ原因になるまで細かく分けると、何に困っているか</td>
+</tr>
+</tbody>
+</table></div>
+<p>順に DS-120 PDF p.151–152、p.152–153、p.155–156、p.150–151 と p.156–158 です。詳しい手順は、<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=151">手引き</a>に任せます。</p>
+</details>
+
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<p><a id="sd2-method"></a>足場にしたのは、条文と、DS-120 の第2条に当たる所です。「手引き」と書いた所は DS-120 の中身を Claude が言い直したもので、手順の分け方、確かめる問い、どの手順でどのページを開くかは Claude の案です。実際の現場では試していません。pjdhiro が第2条をこう解釈すると、確かめたものでもありません。</p>
+<p>「ほかのわけを、発達段階の表で探す」の表は、発達段階の論文の記述から、Claude が推測したものです。担当の人の答えに当てたのは類推です。</p>
+<p>条をまたいで使うやり方は「<a href="service12-lib.html">サービス設計12箇条で使う、小さなやり方</a>」に、人の話を聞くときの心の保ち方は「<a href="listening-mind.html">話を聞いているあいだ、自分の心をどう保つか</a>」に分けて置いています。</p>
+<p>前の条は「<a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a>」、十二の条の中での位置は「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」にあります。</p>
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="sd2-sources"></a></p>
+<ul>
+<li>閣議決定（2020）『デジタル・ガバメント実行計画』（2020 年 12 月 25 日）。2.1 節「『サービス設計 12 箇条』に基づくサービスデザイン思考の導入・展開」。第2条の原文は p.11（刷りの頁）。<a href="https://web.archive.org/web/2022/https://cio.go.jp/sites/default/files/uploads/documents/2020_dg_all.pdf">Wayback の記録</a></li>
+<li>デジタル庁（2026）『デジタル・ガバメント推進標準ガイドライン実践ガイドブック』DS-120（2026-06-12 改定）。第2条に当たる所 pp.146–163、課題の整理 pp.164–166（PDF の通し番号）。<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf">公式の PDF</a></li>
+<li>Cook-Greuter, S. R. (2013) <em>Nine Levels of Increasing Embrace in Ego Development</em>。発達の段階ごとの表の根拠。頁は論文の刷りの頁で、表の中に示した。<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Wayback の写し</a></li>
+</ul>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-org.html">経営学と金融の目次</a><a class="reader-trail__prev" rel="prev" href="service-design-12-1.html">← 前へ：サービス設計12箇条の第1条を、実際にやる</a><a class="reader-trail__next" rel="next" href="listening-mind.html">次へ：話を聞いているあいだ、自分の心をどう保つか →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="service-design-12-1.html">サービス設計12箇条の第1条を、実際にやる</a> ・
+                <a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a> ・
+                <a href="what-is-service-design-12.html">サービス設計12箇条とは</a> ・
+                <a href="guide-ds120.html">DS-120 から引く、このサイトの案内</a> ・
+                <a href="requirements-help.html">このサイトは、要件定義のどこに役立つか</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="design-rules.html">プロジェクトデザインの方法の案内</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

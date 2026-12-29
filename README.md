@@ -13,7 +13,7 @@
 - [プロジェクトデザイン論の目次](https://uminomae.github.io/project-design-theory/reader/susumekata.html)（随時更新中・ベータ版）：プロジェクトデザインとはなにか、から入る概論です。プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、このサイトのどこに何があるかを案内します。
 - [Love駆動開発と呼びたいもの β](https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html)：何に駆られてプロジェクトを行うのか、から入る読み物です。人やプロジェクトを動かしているもの（駆動源）が何かを探します。プロジェクトデザイン論の中では、pjdhiro のやり方の事例にあたります。
 
-サイトの使い方と作り方は、「[このサイトの目次](https://uminomae.github.io/project-design-theory/reader/about.html)」のページにまとめています。
+サイトの使い方と作り方は、「[このサイトについて - 目次](https://uminomae.github.io/project-design-theory/reader/about.html)」のページにまとめています。
 
 ## この repo の狙い
 

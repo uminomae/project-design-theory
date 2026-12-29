@@ -1,0 +1,9 @@
+{
+  "about": "第 7 版を、文を変えずに別の分野で試す組。三本は進化生物学の原典、control は五段階に当たらないはずの対照。pages は PDF の頁",
+  "items": [
+    {"id": "t1", "file": "D04_sagan_1967_origin-mitosing-cells.pdf", "pages": [[1, 54]], "min_chars": 250, "cut_after": ["^\\s*REFERENCES\\s*$", "^The author acknowledges with pleasure"]},
+    {"id": "t2", "file": "D04_van-valen_1973_new-evolutionary-law.pdf", "pages": [[1, 1], [14, 22]], "cut_after": ["^\\s*Notes\\s*$"]},
+    {"id": "t3", "file": "D04_moran-et-al_2021_genomic-consequences-of-hybridization.pdf", "pages": [[2, 28]], "min_chars": 250, "cut_after": ["^\\s*Acknowledgements\\s*$"]},
+    {"id": "t4", "file": "D29_broido-clauset_2019_scale-free-rare.pdf", "pages": [[1, 9]], "cut_after": ["^\\s*ACKNOWLEDGMENTS\\s*$"], "control": true}
+  ]
+}

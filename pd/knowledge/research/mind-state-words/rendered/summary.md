@@ -474,7 +474,7 @@
 
 <div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -827,7 +827,7 @@
 
 <div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
 
 <div class="tablefit ks-stack">
 

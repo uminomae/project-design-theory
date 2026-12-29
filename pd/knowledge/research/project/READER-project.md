@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-project">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次 — 概論：プロジェクトとは</span><span class="reader-linkcard__sub">プロジェクトという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次：プロジェクトとは</span><span class="reader-linkcard__sub">プロジェクトという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project</span></span>
 </a>
 </div>
 

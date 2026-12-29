@@ -131,7 +131,7 @@ def expand(body):
             out.append(f'<details><summary>{e(x["name"])}（{len(x["classes"])}）</summary><ul>' + "".join(map(item, x["classes"])) + "</ul></details>")
         if v.get("undecided"):
             out.append(f'<details><summary>迷って、まだ置いていないもの（{len(v["undecided"])}）</summary><ul>' + "".join(f'<li>{link(x["class"])}：{e(x["why"])}</li>' for x in v["undecided"]) + "</ul></details>")
-    reading = "".join(f'<p><b>{e(v["button"])}</b></p><ul>' + "".join(f"<li>{e(t)}</li>" for t in v["reading"]) + "</ul>" for v in d["views"])
+    reading = "".join(f'<p><b>{e(v["button"])}</b></p><ul>' + "".join(f"<li>{e(t)}</li>" for t in [*v["reading"], f'この並べ方を作った日：{v["date"]}']) + "</ul>" for v in d["views"])
     return body.replace("<!--UML-OVERVIEW:figure-->", "".join(out) + "</div>").replace("<!--UML-OVERVIEW:reading-->", reading), [DATA]
 
 

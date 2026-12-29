@@ -24,8 +24,22 @@
 
 <!--FIGURE:subtraction-kinds-definition-->
 
+<details><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+🚧 工事中です。
+
+</details>
+
+## 引き算を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+🚧 工事中です。
+
 ## 二乗した姿の差と、根 — 二つの根が重なる 0
 
+<!--CP:shadow-details-->
 <!--OPEN-->
 
 2 乗すると 4 になる数は、2 と −2 の二つです。このような数を、4 の根（平方根）と呼びます。
@@ -140,6 +154,7 @@ sin(x + π) = −sin x なので、二つを足すと、どの x でも sin x + 
 
 ## 引き算は、どう定義されてきたか
 
+<!--CP:sayings-->
 <!--OPEN-->
 
 <a id="su-defs"></a>ここまでは、九つの形の引き算を見てきました。もとのふつうの引き算も、一つの決め方だけで定められてきたわけではありません。古代ギリシャの幾何学から、日本の学校の算数と数学、大学の教科書まで、原典で照らせた定め方を並べます。
@@ -170,6 +185,27 @@ sin(x + π) = −sin x なので、二つを足すと、どの x でも sin x + 
 
 </details>
 
+## 引き算という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## なぜ、引き算という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## プロジェクトデザインの中で、引き算は何を指すか
+
+<!--CP:in-this-site-->
+<!--OPEN-->
+
+🚧 工事中です。
+
 ## やり方
 
 <!--OPEN-->
@@ -177,6 +213,13 @@ sin(x + π) = −sin x なので、二つを足すと、どの x でも sin x + 
 - **引き算する**：二つの数の差をとる。
 
 どの順で何をするかは、🚧 工事中です。
+
+## 保持論点
+
+<!--CP:open-questions-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## このページの言葉が出てくる読み物
 
@@ -190,3 +233,10 @@ sin(x + π) = −sin x なので、二つを足すと、どの x でも sin x + 
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">回転の掛け算とは</span><span class="reader-linkcard__sub">虚軸と i、四元数の掛ける順番を、数直線から順に説明しています。</span><span class="reader-linkcard__url">project-design-theory/reader/rotation-multiplication.html</span></span>
 </a>
 </div>
+
+## このページについて
+
+<!--CP:how-made-->
+<!--OPEN-->
+
+🚧 工事中です。

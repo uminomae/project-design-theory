@@ -355,7 +355,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 このページが引いた、サイトのページと記録です。数は、repo の git の記録と、規約・台帳から数えました。
 
-- [プロジェクトデザイン論の目次 — 概論](../reader/susumekata.html)
+- [プロジェクトデザイン論の目次](../reader/susumekata.html)
 - [プロジェクトデザインのフローの目次 — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [ナレッジタイプとは](../reader/knowledge-type.html)

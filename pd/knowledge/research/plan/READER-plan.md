@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="pl-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が出典を調べ、計画という概念を解説しています。</p>
 <p>問い：計画とは、何でしょうか。</p>
-<p>今のところの答え：計画は、あらかじめ方法や順序を考えることとされています。事典は、外れるわけに、予測できない変動や合意の無さを挙げています。見積もりが甘くなりやすい、という心のくせも挙げられています。計画どおりに進まないことは、分野をまたいで書かれてきました。</p>
+<p>今のところの答え：計画は、あらかじめ方法や順序を考えることとされ、外れるわけには、予測できない変動や合意の無さ、見積もりが甘くなりやすい心のくせが挙げられてきました。</p>
 <p>骨格：何を計画と呼ぶかから始め、なぜ外れるとされるか、計画に絡む心のくせ、計画どおりに進まないことの書かれ方を経て、段階による受け取られ方へと進みます。</p>
 </div>
 
@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-plan">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次 — 概論：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
 </a>
 </div>
 
@@ -33,6 +33,12 @@
 
 <!--FIGURE:plan-definition-->
 
+<details><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+🚧 工事中です。
+
+</details>
+
 ## 何を計画と呼ぶか
 
 <!--OPEN-->
@@ -49,6 +55,20 @@
 
 </div>
 <!--UML:genset 言い方 | 辞書・事典・ミンツバーグの狭い定義・このサイトの一旦の定義 | このサイトの一旦の定義-->
+
+## 計画という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## なぜ、計画という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## 計画は、なぜ外れるとされているか
 
@@ -253,3 +273,17 @@
 </div>
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
+
+## 保持論点
+
+<!--CP:open-questions-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## このページについて
+
+<!--CP:how-made-->
+<!--OPEN-->
+
+🚧 工事中です。

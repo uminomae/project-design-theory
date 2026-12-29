@@ -2,7 +2,7 @@
 
 <div class="reader-lead glow-card" id="inf-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、pjdhiro が影響を受けてきた論と本を、短い説明と pjdhiro の言葉とともに、一か所に並べています。</p>
-<p>骨格：心理学から始め、経営学・哲学・文学へと進みます。分野・語・pjdhiro の言葉の有無で絞り込めます。</p>
+<p>骨格：心理学から始めて、経営学・哲学・文学へと進み、分野・語・pjdhiro の言葉の有無で絞り込めます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>

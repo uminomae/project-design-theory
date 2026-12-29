@@ -24,8 +24,14 @@
 <polyline points="651.8,70 651.8,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M643.8,94.0 L651.8,110 L659.8,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="661.8" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="576.8" y1="178" x2="1103.2" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="594.8" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 定義 = 二つの外側をしばらくつなぐ喉</text>
-<text x="594.8" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 通れるか = すぐ閉じ、光も渡れない</text>
+<a class="uml-link" href="#アインシュタインローゼン橋を一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
+<rect class="uml-link__hit" x="582.8" y="185" width="514.4000000000001" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="594.8" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 定義 = 二つの外側をしばらくつなぐ喉</text>
+</a>
+<a class="uml-link" href="#アインシュタインローゼン橋を一旦どう定義するか" aria-label="性質「通れるか」の章へ"><title>性質「通れるか」の章へ</title>
+<rect class="uml-link__hit" x="582.8" y="241" width="514.4000000000001" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="594.8" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 通れるか = すぐ閉じ、光も渡れない</text>
+</a>
 <a class="uml-link" href="#アインシュタインとローゼンは粒子を橋で描こうとした" aria-label="性質「1935 年の名」の章へ"><title>性質「1935 年の名」の章へ</title>
 <rect class="uml-link__hit" x="582.8" y="297" width="514.4000000000001" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="594.8" y="331" font-size="19" text-anchor="start" fill="#0f172a">1935 年の名 = 二枚のシートをつなぐ「橋」</text>

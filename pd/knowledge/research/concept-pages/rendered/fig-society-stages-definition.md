@@ -25,7 +25,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">似て見える所 = 古い形も共に残る（ベラーの記述）</text>
+<a class="uml-link" href="#社会の発達段階を一旦どう定義するか" aria-label="性質「似て見える所」の章へ"><title>性質「似て見える所」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">似て見える所 = 古い形も共に残る（ベラーの記述）</text>
+</a>
 <a class="uml-link" href="#社会の段階は何に置かれてきたか" aria-label="性質「段階の語を使わない論」の章へ"><title>性質「段階の語を使わない論」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">段階の語を使わない論 = 三つの契機（バーガーとルックマンの枠</text>
