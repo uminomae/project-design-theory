@@ -2072,6 +2072,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "psyche-effectuation-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "psyche-effectuation.html": [
       {
         "kind": "ai",
