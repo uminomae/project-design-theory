@@ -1,6 +1,15 @@
 {
   "about": "読み物のレビューの台帳。どのページの、どの版を、誰がレビューしたか。頭の注意書きの最終レビューの行はここから生成する（pd/scripts/review_log.py・付箋 i20261210041149jmj・2026-12-10）",
   "pages": {
+    "abilities-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "abilities.html": [
       {
         "kind": "ai",
