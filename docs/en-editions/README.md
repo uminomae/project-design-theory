@@ -22,7 +22,7 @@
 2. `python3 scripts/en-editions.py new <ページ> <置き場>`：英語版の正本・ひな形・登録・相互リンクができ、元の版が記録される。
 3. `python3 scripts/en-editions.py relink <ページ>`：ほかの英語版の「(in Japanese)」のリンクを向け直す。「手で見る」と出た行は手で直す。
 4. `python3 scripts/en-editions.py entry <ページ>`：HOME の英語の棚（`pd/src/content/site-data.mjs`）と `pd/llms.txt`・`pd/llms-full.txt` に、英語版への道を足す。
-5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。
+5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。 ほかの英語版のリンクを直したときは、そのページの名前も並べる。`ai-collab/` の英語版を組み直したら `shelf-ai-collab-en` も、`love-driven-dev-en` を組み直すなら `ldd-*-en` と `business-words-en` も並べる（カードと移した章の目印が、そのページから組まれるため）。
 6. `python3 scripts/en-editions.py check <ページ>`：見出し・表の行・引用カード・出典・アンカーの数を日英で比べる。候補を知らせるだけで、commit は止めない。
 7. 点検の表（skill `public-page-review`）と画面（PC と 375px）。commit は一枚ずつ。
 
