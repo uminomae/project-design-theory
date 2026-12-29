@@ -1,7 +1,7 @@
 # Does 'Consciousness' Exist?（1904）の鍵の文 — 原文と日本語訳
 
 - 原典：William James, "Does 'Consciousness' Exist?", *The Journal of Philosophy, Psychology and Scientific Methods* 1, September 1, 1904, pp.477–491。著者はウィリアム・ジェームズ（1842–1910）。のちに『根本的経験論集（Essays in Radical Empiricism）』（1912）に収められた。`james-1863-substance-and-shadow.md` の著者ヘンリー・ジェイムズ（父）とは別の人。
-- 訳した範囲：論文の頭の段（pp.477–478）・節 I の頭（p.478）・節 VIII の終わり（p.491）から、鍵の文 5 か所。読む順のリンク集「ウィリアム・ジェームズを原典で読む」のために Claude が選んだ所だけで、論文のほかの所は訳していない。論文は全文を訳す決まり（`docs/rules/sources.md` §11 の 5）なので、全文の訳は残した仕事として `README.md` の表に書いた。選び方は、調べの記録 `../research/william-james/README.md` の §5 に合わせた。
+- 訳した範囲：論文の頭の段（pp.477–478）・節 I の頭（p.478）・節 VIII の終わり（p.491）から、鍵の文 5 か所。読む順のリンク集「ウィリアム・ジェームズの「I と Me」を、原典で読む」のために Claude が選んだ所だけで、論文のほかの所は訳していない。論文は全文を訳す決まり（`docs/rules/sources.md` §11 の 5）なので、全文の訳は残した仕事として `README.md` の表に書いた。選び方は、調べの記録 `../research/william-james/README.md` の §5 に合わせた。
 - 原文：初出の誌面の走査（Internet Archive の [`jstor-2011942`](https://archive.org/details/jstor-2011942)。JSTOR が早い時期の雑誌として無料で出したもの）の OCR の文字（`2011942_djvu.txt`）から起こし、York 大学の Christopher D. Green が置く写し（[Classics in the History of Psychology](http://psychclassics.yorku.ca/James/consciousness.htm)）と突き合わせた（2026-11-24・#189）。頁は誌面の頁。
 - 直したのは次のとおり。写しとの違いは誌面に合わせた：節 I の「then knowing can easily be explained」（写しは「the knowing」）、「one of its 'terms'」（写しは「one if its」）、節 VIII の「the 'I breathe'」（写しは「I breath」）。OCR の「T breathe'」は「'I breathe'」。脚注の印は外した。斜体は写していない。
 - **訳は Claude（AI）によるもの。** 2026-11-24 に訳した。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（ウィリアム・ジェームズ：表）でそろえた。`訳注：` の行は Claude の注。

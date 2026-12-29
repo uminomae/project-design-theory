@@ -1,7 +1,7 @@
 # The Varieties of Religious Experience（1902）の鍵の文 — 原文と日本語訳
 
 - 原典：William James, *The Varieties of Religious Experience: A Study in Human Nature. Being the Gifford Lectures on Natural Religion Delivered at Edinburgh in 1901–1902*, New York, London: Longmans, Green, and Co., 1902。著者はウィリアム・ジェームズ（1842–1910）。`james-1863-substance-and-shadow.md` の著者ヘンリー・ジェイムズ（父）とは別の人。
-- 訳した範囲：第 1 講・第 8 講・第 10 講・第 16 と 17 講（神秘主義）・第 20 講（結論）から、鍵の文 10 か所。読む順のリンク集「ウィリアム・ジェームズを原典で読む」のために Claude が選んだ所だけで、本のほかの所は訳していない（`docs/rules/sources.md` §11 の 5）。選び方は、調べの記録 `../research/william-james/README.md` の §4 に合わせた。
+- 訳した範囲：第 1 講・第 8 講・第 10 講・第 16 と 17 講（神秘主義）・第 20 講（結論）から、鍵の文 10 か所。読む順のリンク集「ウィリアム・ジェームズの「I と Me」を、原典で読む」のために Claude が選んだ所だけで、本のほかの所は訳していない（`docs/rules/sources.md` §11 の 5）。選び方は、調べの記録 `../research/william-james/README.md` の §4 に合わせた。
 - 原文：Internet Archive の走査（[`cu31924006651610`](https://archive.org/details/cu31924006651610)。コーネル大学図書館の所蔵）の OCR の文字（`cu31924006651610_djvu.txt`）から起こした（2026-11-24・#189）。頁は柱の頁。OCR の柱は p.515 を「615」、p.423 を「433」と読んでいるので、前後の柱で頁を決めた。
 - 直したのは次のとおり。OCR の文字の誤り（spficial→special、unmaskftd→unmasked、thftir→their、surroundinss→surroundings、Uke→like、quaUty→quality、feehng→feeling、IJnhappiness→Unhappiness、i£→if、Uterallyand→literally and ほか）。行末で切れた語のつなぎ（achieve-ment・after-time などは語に戻した）。OCR が拾った柱の文字と脚注の印は外した。この走査には、もとの読み手の鉛筆の書き込み（下線・余白の線）があり、OCR はそれを文字や句読点に読んでいる所がある（p.515 の「ourselves,」「that\」）。p.515 は頁の画像で照らし、書き込みを外した。斜体は写していない。
 - **訳は Claude（AI）によるもの。** 2026-11-24 に訳した。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（ウィリアム・ジェームズ：表）でそろえた。`訳注：` の行は Claude の注。
