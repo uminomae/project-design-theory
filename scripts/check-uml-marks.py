@@ -56,6 +56,7 @@
    ひらがなの読み（pd/src/content/word-readings.json）の無い言葉が無いか。
 20. メソッドの章（§8.5「メソッドの決め方」7・2026-12-28）：op の印のあるページに、章「やり方」か「Falling」（段の並びが
    そのままやり方のページは「作り方の流れ」）があり、メソッドの名が全部出ているか。
+21. クラス・プロパティ・メソッドの一覧（2026-12-29）：pd/knowledge/research/uml-map/CLASSES.md が今の印と合い、手で直されていないか。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
@@ -72,6 +73,7 @@ REPO = Path(__file__).resolve().parent.parent
 PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
 import svg_text_fit  # noqa: E402
+import uml_class_list  # noqa: E402
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
 import uml_relations  # noqa: E402
@@ -388,6 +390,9 @@ def main():
     old = uml_relations.behind()
     if old:
         errs.append(f"クラスと関連の線：{old}")
+    old = uml_class_list.behind()
+    if old:
+        errs.append(old)
     old = uml_overview.behind()
     if old:
         errs.append(f"UML全体図：{old}")

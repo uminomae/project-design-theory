@@ -3658,6 +3658,8 @@ def main() -> None:
     subprocess.run([sys.executable, "-I", str(ROOT.parent / "scripts" / "build-pages-json.py")], check=True)
     # 全ページの UML の印を集めたモデル（git に入れない生成物）も、部品表のあとに作り直す（2026-12-23）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_model.py")], check=True)
+    # 同じ印から、クラス・プロパティ・メソッドの一覧（git に入れる）も作り直す（2026-12-29）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_class_list.py")], check=True)
     update_sitemaps()
 
 
