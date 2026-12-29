@@ -29,7 +29,7 @@ WORDS = {
     "ja": {
         "title": '{name}（{who}、{year} 年）',
         "page": '（{p}）',
-        "ref": '{link}「{title}」<i>{venue}</i>（<a href="{copy}">{copy_label}</a>の本文で確認）',
+        "ref": '{link}「{title}」<i>{venue}</i>（<a href="{copy}">{copy_label}</a>の本文で確認{note}）',
         "original": '原典',
         "paper": '論文',
         "origin": '原典：{who}、{year} 年（{link}）。{note}',
@@ -108,8 +108,10 @@ def _ref_link(r):
 
 
 def _ref_full(r):
+    # copy_label は「置き場。頁の断り」の形。断りは「の本文で確認」のあとに分けて置く
+    label, _, note = r["copy_label"].partition("。")
     return W["ref"].format(link=_ref_link(r), title=_e(r["title"]), venue=_e(r["venue"]),
-                           copy=_e(r["copy"]), copy_label=_e(r["copy_label"]))
+                           copy=_e(r["copy"]), copy_label=_e(label), note=_e(f"。{note}" if note else ""))
 
 
 def entry(m, data):

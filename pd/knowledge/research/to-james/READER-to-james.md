@@ -35,7 +35,7 @@ I と me の区別は、体では、どう感じられるのか。
 
 <!--UML:slot ジェームズ = 批判だけ-->
 
-ジェームズのプラグマティズムは、読み物 Love駆動開発の章「[確かめは、実践の中で起こる](ldd-viewpoints.html#ldd-pragmatism)」でも引いています。I と me を書いた『心理学原理』（1890）と、その短縮版（1892）は、体験のあとで読みました。
+ジェームズのプラグマティズムは、読み物「Love駆動開発：五つの視点で見る」の章「[確かめは、実践の中で起こる](ldd-viewpoints.html#ldd-pragmatism)」でも引いています。I と me を書いた『心理学原理』（1890）と、その短縮版（1892）は、体験のあとで読みました。
 
 ## 文法だと思っていた
 
@@ -191,7 +191,7 @@ James, W. (1904). Does 'Consciousness' Exist? *Journal of Philosophy, Psychology
 
 <details><summary>出典 — ジェームズ『心理学原理』第 10 章の温かさと親しさ</summary>
 
-James (1890) 第 10 章 pp.331・333・337–339・400–401（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「Each thought, out of a multitude of other thoughts of which it may think, is able to distinguish those which belong to its own Ego from those which do not. The former have a warmth and intimacy about them of which the latter are completely devoid, being merely conceived, in a cold and foreign fashion」（p.331）。「The character of 'warmth,' then, in the present self, reduces itself to either of two things, — something in the feeling which we have of the thought itself, as thinking, or else the feeling of the body's actual existence at the moment, — or finally to both.」（p.333）。「The 'owner' symbolizes here that 'section' of consciousness, or pulse of thought … and the 'brand' symbolizes the characters of warmth and continuity」（p.337）。「It is a Thought, at each moment different from that of the last moment, but appropriative of the latter」（p.401）。短縮版 p.176「I call these 'discriminated aspects,' and not separate things, because the identity of I with me, even in the very act of their discrimination, is perhaps the most ineradicable dictum of common-sense」。訳は Claude。
+James (1890) 第 10 章 pp.331・333–335・337–339・400–401（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「Each thought, out of a multitude of other thoughts of which it may think, is able to distinguish those which belong to its own Ego from those which do not. The former have a warmth and intimacy about them of which the latter are completely devoid, being merely conceived, in a cold and foreign fashion」（p.331）。「The character of 'warmth,' then, in the present self, reduces itself to either of two things, — something in the feeling which we have of the thought itself, as thinking, or else the feeling of the body's actual existence at the moment, — or finally to both.」（p.333）。「The 'owner' symbolizes here that 'section' of consciousness, or pulse of thought … and the 'brand' symbolizes the characters of warmth and continuity」（p.337）。「It is a Thought, at each moment different from that of the last moment, but appropriative of the latter」（p.401）。短縮版 p.176「I call these 'discriminated aspects,' and not separate things, because the identity of I with me, even in the very act of their discrimination, is perhaps the most ineradicable dictum of common-sense」。訳は Claude。
 
 </details>
 
