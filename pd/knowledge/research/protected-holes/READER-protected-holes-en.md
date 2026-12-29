@@ -130,7 +130,7 @@ Beneath the single phrase kinds of fear, there are a number of ways of dividing 
 
 </div>
 
-The three do not correspond one to one. Riso and Hudson, too, caution that their table lining up the types with personality disorders (the names of diagnoses in DSM-IV) is to be taken as a very rough approximation. This page does not use the names of disorders as diagnoses. It places them as names given to the most prominent vortex. As for disorders occurring together, pjdhiro sees this too through the same image of the sea: besides the most prominent vortex, there are many other vortices (the words are in the card in "[Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html#the-first-step-enters-through-the-classification-of-personality-disorders)").
+The three do not correspond one to one. Riso and Hudson, too, caution that their table lining up the types with personality disorders (the names of diagnoses in DSM-IV) is to be taken as a very rough approximation. This page does not use the names of disorders as diagnoses. It places them as names given to the most prominent vortex. As for disorders occurring together, pjdhiro sees this too through the same image of the sea: besides the most prominent vortex, there are many other vortices (the words are in the card in "[Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html#the-first-step-starts-from-the-classification-of-personality-disorders)").
 
 <details><summary>Sources</summary>
 
