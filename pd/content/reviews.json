@@ -2713,6 +2713,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "site-game-world-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "site-grimoire-en.html": [
       {
         "kind": "ai",
