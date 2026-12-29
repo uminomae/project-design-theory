@@ -131,7 +131,7 @@ This is the place where the emotion received changes form inside the mind.
 | What happens | Concept |
 |---|---|
 | Badness is forgiven and weakness is saved | [What Are Forgiveness and Salvation](forgiveness-salvation.html) (in Japanese) |
-| Value is sensed out of intricate movements of the mind | [What Is Value](value-en.html) |
+| Value is sensed from intricate movements of the mind | [What Is Value](value-en.html) |
 | 🚧 Under construction (where one can tell that it has been digested) | — |
 
 </div>

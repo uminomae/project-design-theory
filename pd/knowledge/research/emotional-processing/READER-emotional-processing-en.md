@@ -243,7 +243,7 @@ In seeing everything from receiving to putting out as one flow, it is the same a
 | Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion](emotional-contagion-en.html); [What Is Empathy](empathy.html#気持ちがうつる情動伝染) (in Japanese) |
 | Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition.html) (in Japanese); [What is the self-other boundary?](self-other-boundary.html) (in Japanese) |
 | Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Holding (*hōji*)](holding.html) (in Japanese) |
-| Processing | Digesting | Value. Sensing value out of intricate movements of the mind | [What Is Value](value-en.html); [What Are Forgiveness and Salvation](forgiveness-salvation.html) (in Japanese) |
+| Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value](value-en.html); [What Are Forgiveness and Salvation](forgiveness-salvation.html) (in Japanese) |
 | Output | Passing on | Interpretation and compassion. Putting out the emotion after processing | [What Is Interpretation](interpretation-en.html); [What Is Compassion](compassion-en.html) |
 | Output | Accumulating, leaking | What cannot be fully processed accumulates or leaks (projection, acting out and so on) | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
 
@@ -301,7 +301,7 @@ Going from a place where one's own and other people's emotions are not separated
 
 <details class="ps-sub" id="value" open><summary>Value: it arises, one finds it, one understands it</summary>
 
-pjdhiro sees people as sensing "value" out of the various emotions of themselves and others and out of intricate movements of the mind such as good and bad, liking and disliking. pjdhiro also sees this value as existing as a balance of many dimensions, like a radar chart, and sees defining and evaluating it as important.
+pjdhiro sees people as sensing "value" from the various emotions of themselves and others and from intricate movements of the mind, such as feeling something to be good or bad, liking and disliking. pjdhiro also sees this value as existing as a balance of many dimensions, like a radar chart, and sees defining and evaluating it as important.
 
 The content of the term for this stage is in "[What Is Value](value-en.html)".
 
