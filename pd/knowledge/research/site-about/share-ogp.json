@@ -41,7 +41,7 @@
 "debt-shapes": ["adapter", "技術・経営・心・理解の負債を、負債の形につなぐ", "理解負債と似た差を、同じ項目で並べる", 0],
 "debt-shapes-en": ["adapter", "The Shape of Debt Across Code, Management, Mind and Comprehension", "Lining up gaps that resemble comprehension debt in the same columns", 0],
 "decision-circle": ["own-lib", "決めることを、円と二つの軸で見る（仮案１）", "違和感を、捨てることになる量の知らせと置いてみる", 0],
-"decision-circle-en": ["own-lib", "Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)", "Supposing that the sense of something being off tells us the amount that will be thrown away", 0],
+"decision-circle-en": ["own-lib", "Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)", "Supposing that the sense that something is off tells us the amount that will be thrown away", 0],
 "decision-guide": ["proc", "意思決定のやり方", "決める前から決めたあとまでの、六つの動き", 6],
 "decision-guide-en": ["proc", "How to Make a Decision", "Six Moves, from Before Deciding to After", 6],
 "decision-making": ["concept", "意思決定", ["一旦の定義", "辞書の定義", "見る範囲"]],
