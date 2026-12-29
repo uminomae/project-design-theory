@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「心の状態遷移」
-- 性質（属性）：「状態」「見分けるもの」「移ること」「動かすもの」「目印」「変わっている」「分かれ道」「場」
+- 性質（属性）：「状態」「見分けるもの」「移ること」「動かすもの」「目印」「変わっている」「分かれ道」「場」「心の資源」
 - メソッド：「遷移する」
 - つながり（関連）：「共感」「抱持」「心理的防衛機制」
 - 区別するもの：「創造の5段階」
@@ -17,9 +17,9 @@
 <p class="fig-title"><b>心の状態遷移のクラス図</b> <a class="info-i" href="#fig-state-loop-definition-props" aria-label="心の状態遷移のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-state-loop-definition" data-zoom data-zoom-title="心の状態遷移のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 965" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「見分けるもの」（恐れと囚われを芯に、耐性・圧・支えも合わせる）、「移ること」（力の釣り合いが変わり、前と違う応じ方になる）、「動かすもの」（圧・耐性・支え）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっている」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の状態と、時間・お金・体・情報）です。メソッドは、「遷移する」（力の釣り合いが変わって、前と違う応じ方になる）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1440" height="965" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="667" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1045" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「見分けるもの」（恐れと囚われを芯に、耐性・圧・支えも合わせる）、「移ること」（力の釣り合いが変わり、前と違う応じ方になる）、「動かすもの」（圧・耐性・支え）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっている」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の状態と、時間・お金・体・情報）、「心の資源」（耐性と支え。足りていると、揺れを問いのまま持てる（抱持））です。メソッドは、「遷移する」（力の釣り合いが変わって、前と違う応じ方になる）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="1045" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="747" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心の状態遷移</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,10 +27,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="636" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
-<rect x="541.5" y="741" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="765" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="716" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="740" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="821" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="845" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#状態に名前を付ける" aria-label="性質「状態」の章へ"><title>性質「状態」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">状態 = どの恐れが、どのくらいの囚われの強さで出ているか</text>
@@ -63,10 +63,15 @@
 <rect class="uml-link__hit" x="546.0" y="577" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="611" font-size="19" text-anchor="start" fill="#0f172a">場 = ほかの人の状態と、時間・お金・体・情報</text>
 </a>
-<line x1="540.0" y1="672" x2="1140.0" y2="672" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#人と人では何が起きているか" aria-label="性質「心の資源」の章へ"><title>性質「心の資源」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="633" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="667" font-size="19" text-anchor="start" fill="#0f172a">心の資源 = 耐性と支え。足りていると、揺れを問いのまま持てる</text>
+<text class="uml-link__name" x="558.0" y="691" font-size="19" text-anchor="start" fill="#0f172a">（抱持）</text>
+</a>
+<line x1="540.0" y1="752" x2="1140.0" y2="752" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="679" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="713" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
+<rect class="uml-link__hit" x="546.0" y="759" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="793" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
 </a>
 <a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -106,10 +111,10 @@
 <text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 857H1408L1420 869V945H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 857V869H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="891" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
-<text x="36" y="923" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
-<polyline points="1140.0,757 1432,757 1432,901.0 1420,901.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 937H1408L1420 949V1025H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 937V949H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="971" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
+<text x="36" y="1003" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
+<polyline points="1140.0,837 1432,837 1432,981.0 1420,981.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>心の状態遷移を、一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

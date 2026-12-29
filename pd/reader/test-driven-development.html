@@ -109,7 +109,7 @@
                 注記：「創造の5段階にあてはめると」「段階によって、どう受け取られるか」の二章と、名前をだれが初めに使ったかは、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
+                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
                 <p class="reader-subtitle">作る前に置いたテストが、次の一歩を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -140,6 +140,7 @@
 <li>何の一種か（汎化）：「開発」</li>
 <li>性質（属性）：「駆動源」「先に置くもの」「進み方」「答えのある所」</li>
 <li>メソッド：「テストを先に置く」「テストに合うように作る」「書き方を整える」「次を決める」「LLM と、見て確かめながら作る」</li>
+<li>つながり（関連）：「素朴なテスト駆動開発」</li>
 <li>区別するもの：「テストファースト」「ソフトウェアテスト」</li>
 <li>制約：「全部のテストが通れば誤りが無い、と読まない」</li>
 <li>下位の組（言い方）：「隔たりを操る技法（ベック 2002）」「二つのルール（ベック 2002）」「五つの手順（ベック 2023）」「コーディングを導く（ISTQB）」「このサイトの一旦の定義」</li>
@@ -152,7 +153,7 @@
 <p class="fig-title"><b>テスト駆動開発のクラス図</b> <a class="info-i" href="#fig-test-driven-development-definition-props" aria-label="テスト駆動開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-test-driven-development-definition" data-zoom data-zoom-title="テスト駆動開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1217" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「テスト駆動開発」のクラスがあります。上に、開発が一般の語として置かれます。性質は、駆動源（先に置いたテストの結果）・先に置くもの（どうなれば合っているかを書いたテスト）・進み方（一つずつ）・答えのある所（書いてある・いまある物の中にある・まだ、どこにも無い）です。することは、テストを先に置く・テストに合うように作る・書き方を整える・次を決める・LLM と、見て確かめながら作る、の五つです。下位の組「言い方」に、ベックの二つの言い方・五つの手順・ISTQB の説明・このサイトの一旦の定義が並びます。区別に、テストファーストとソフトウェアテストがあります。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1217" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「テスト駆動開発」のクラスがあります。一般の語「開発」の下位に立ちます。性質は、「駆動源」（先に置いたテストの結果）、「先に置くもの」（どうなれば合っているかを書いたテスト）、「進み方」（一つずつ）、「答えのある所」（書いてある・いまある物の中にある・まだ、どこにも無い）です。メソッドは、「テストを先に置く」（どうなれば合っているかを、作る前に書く）、「テストに合うように作る」（実際と突き合わせ、合わなければ、合うように作る）、「書き方を整える」（動きを変えずに、書き方を直す。しなくてもよい）、「次を決める」（返ってきた結果を見て、次のテストを選ぶ）、「LLM と、見て確かめながら作る」です。下位の組「言い方」に、「隔たりを操る技法（ベック 2002）」「二つのルール（ベック 2002）」「五つの手順（ベック 2023）」「コーディングを導く（ISTQB）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「素朴なテスト駆動開発」（答えを先に書けないものを、人の判断で確かめながら作る）へ伸びます。区別の線が、「テストファースト」（先に書くことだけを指し、一つずつ進むことや整えることまでは言わない）、「ソフトウェアテスト」（開発のどの段階でも、期待どおりに動くかを確かめる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「全部のテストが通れば誤りが無い、と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="1217" fill="#ffffff"/>
 <a class="uml-link" href="development.html" aria-label="開発のページへ"><title>開発のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -213,17 +214,25 @@
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="138" font-size="16" text-anchor="start" fill="#1d4ed8">テストの結果に導かれて進む、開発の</text>
 <text x="856" y="158" font-size="16" text-anchor="start" fill="#1d4ed8">やり方の一つ</text>
+<a class="uml-link" href="naive-tdd.html" aria-label="素朴なテスト駆動開発のページへ"><title>素朴なテスト駆動開発のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">テストファースト</text>
-<text x="256" y="33.0" font-size="11" text-anchor="start" fill="#334155">«区別» 先に書くことだけを指し、</text>
-<text x="256" y="46.0" font-size="11" text-anchor="start" fill="#334155">一つずつ進むことや整えることまでは言わ</text>
-<text x="256" y="59.0" font-size="11" text-anchor="start" fill="#334155">ない</text>
-<polyline points="540.0,204 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="16" text-anchor="middle" fill="#0f172a">素朴なテスト駆動開発</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">答えを先に書けないものを、</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">人の判断で確かめながら作る</text>
+<polyline points="230,66.0 476,66.0 540.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">ソフトウェアテスト</text>
-<text x="256" y="128.0" font-size="13" text-anchor="start" fill="#334155">«区別» 開発のどの段階でも、</text>
-<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">期待どおりに動くかを確かめる</text>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">テストファースト</text>
+<text x="256" y="117.0" font-size="11" text-anchor="start" fill="#334155">«区別» 先に書くことだけを指し、</text>
+<text x="256" y="130.0" font-size="11" text-anchor="start" fill="#334155">一つずつ進むことや整えることまでは言わ</text>
+<text x="256" y="143.0" font-size="11" text-anchor="start" fill="#334155">ない</text>
 <polyline points="540.0,204 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">ソフトウェアテスト</text>
+<text x="256" y="212.0" font-size="13" text-anchor="start" fill="#334155">«区別» 開発のどの段階でも、</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">期待どおりに動くかを確かめる</text>
+<polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -1059,6 +1068,8 @@
 
 
 <p><a id="tdd-site"></a>プロジェクトの図や言葉のように、期待する結果を先に書けないものを、一つずつ確かめながら作るやり方は、<a href="project-tdd.html">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</a>で扱います。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">アダプタ「決めて、確かめて、次を決める」 → 素朴なテスト駆動開発</span></p>
+
 <p>このサイトでは「テストコード」を、使う前や使うときの確かめを書いたページの種類の名にも使っています（「<a href="knowledge-type.html">ナレッジタイプとは</a>」）。このページのテストとは、別のものです。</p>
 </div></details><details class="sec" id="段階によってどう受け取られるか" open><summary><h2 class="sec-h2">段階によって、どう受け取られるか</h2></summary><div class="secbody">
 
