@@ -1029,7 +1029,7 @@
      },
      {
       "label": "Current answer",
-      "text": "It is a method, made by Simon Brown, for turning the design (architecture) of software into diagrams. It divides how the software is built into the levels software system, container, component and code, and draws a diagram for each level. It does not call for a fixed notation, and recommends, among other things, giving each diagram a title and a key."
+      "text": "It is a method, made by Simon Brown, for turning the design (architecture) of software into diagrams. It divides how the software is built into the levels software system, container, component and code, and draws a diagram at each level. Not every level has to be drawn, only those that are useful. It does not call for a fixed notation, and recommends, among other things, giving each diagram a title and a key."
      }
     ]
    }
@@ -1727,7 +1727,7 @@
      },
      {
       "label": "Current answer",
-      "text": "When people design, they meet very similar problems again and again. A design pattern is a way of solving one that went well, written down together with the situations in which it can be used and what happens when it is used, and given a short name. With a name, ideas about design can be conveyed to others without a long explanation. This way of thinking began in the design of buildings and towns, was tried in software in 1987, and spread through a book by four authors in 1994."
+      "text": "When people design, they meet very similar problems again and again. A design pattern is a solution that has worked, written down together with the situations in which it can be used and what happens when it is used, and given a short name. With a name, ideas about design can be conveyed to others without a long explanation. This way of thinking began in the design of buildings and towns, was tried in software in 1987, and spread through a book by four authors in 1994."
      }
     ]
    }
@@ -3394,11 +3394,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "A knowledge type is a kind that divides what about a page, and how?"
+      "text": "What about a page does its knowledge type tell, and how are the types divided?"
      },
      {
       "label": "Current answer",
-      "text": "It is a kind given to one page by comparing it to a part of a program. It is given in two layers. Layer 1 is which part of the site the page is (a place, such as explanation, design documents, main body or tools). Layer 2 is what it does within that place (a working, such as contents page, how-to, library or test code). The important thing to look for in dividing is whether there is a procedure, and what is seen is a form in which a how-to page, which writes a procedure, calls a library page, which writes the meaning of a term."
+      "text": "It is a kind given to one page by comparing it to a part of a program. It is given in two layers. Layer 1 is which part of the site the page is (a place, such as explanation, design documents, main body or tools). Layer 2 is what the page does within that place (its working, such as serving as a contents page, a how-to, a library or test code). An important thing to look for in dividing is whether there is a procedure. How-to pages, which give a procedure, are seen as calling library pages, which explain what a term means."
      }
     ]
    }
