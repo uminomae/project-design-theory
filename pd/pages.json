@@ -227,6 +227,7 @@
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
@@ -5302,7 +5303,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.052",
+   "version": "1.053",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -6263,7 +6264,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
@@ -7111,6 +7112,7 @@
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
@@ -8857,7 +8859,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.022",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -8880,6 +8882,35 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
+   "path": "pd/reader/service-design-12-2.html",
+   "title": "サービス設計12箇条の第2条を、実際にやる | Project Design",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.005",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+    "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/surrounding-power.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
    "path": "pd/reader/service-design-12.html",
    "title": "サービス設計12箇条を、このサイトにつなぐ | Project Design",
@@ -8889,7 +8920,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-ds120.html",
@@ -8949,6 +8980,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/shape-of-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
@@ -8997,7 +9029,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
@@ -9009,7 +9041,9 @@
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12.html"
    ]
@@ -9267,7 +9301,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.051",
+   "version": "1.053",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -9302,6 +9336,7 @@
     "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
@@ -9885,6 +9920,7 @@
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
@@ -10245,6 +10281,7 @@
     "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
     "https://uminomae.github.io/project-design-theory/reader/saintification.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
@@ -11698,7 +11735,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -11710,6 +11747,7 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html"
    ]
   },

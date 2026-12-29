@@ -4508,6 +4508,10 @@
   },
   "reader/service-design-12-2.html": {
    "title": "サービス設計12箇条の第2条を、実際にやる",
+   "image": "assets/ogp/service-design-12-2.png",
+   "alt": "「サービス設計12箇条の第2条を、実際にやる」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
