@@ -10,7 +10,7 @@ date: 2026-12-29
 <p>On this page Claude, at pjdhiro's request, lines up this site's pages on decision-making in the order of a single decision.</p>
 <p>Question: when deciding one thing, what does one do, and in what order?</p>
 <p>Answer for now: it seems possible to divide it into six moves and line them up, from settling oneself to what comes after deciding and acting.</p>
-<p>Outline: the page follows the six moves in order, places at each one the pages that can be read now and what has not yet been written, and goes on to cautions before use.</p>
+<p>Outline: the page follows the six moves in order. For each move it gives the pages that can be read now and says what has not yet been written. It then goes on to cautions before use.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,7 +18,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>When deciding one thing, what does one do, and in what order?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>First, settle oneself, notice that a wave has risen, and separate it. Look at the words received and at the other person, hold what was seen against values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back.</p>
+<p>First, settle oneself, notice that a wave has risen, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back.</p>
 <p>What the word decision-making points to is in "<a href="decision-making.html#dm-definition">What Is Decision-Making</a>" (in Japanese).</p>
 </div>
 
@@ -26,11 +26,11 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="dg-steps"></a>The numbers are an order for reading. In practice the moves overlap and go back and forth. After acting, one returns to the first again. The clues for going back partway are lined up in "[When to review the method itself](asis-tobe-loops.html#atl-when)" (in Japanese). The order inside the first move was taken from the steps of "[The Process of Emotional Processing](emotional-processing-mine-en.html)". The links from the first move to the fourth were provisionally placed by Claude.
+<a id="dg-steps"></a>The numbers are an order for reading. In practice the moves overlap and go back and forth. After acting, one returns to the first again. The clues for going back partway are lined up in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)". The order inside the first move was taken from the steps of "[The Process of Emotional Processing](emotional-processing-mine-en.html)". How the first four moves connect to one another is a provisional arrangement by Claude.
 
 ### 1. Settle, notice, and separate — preparation before deciding, and when a wave rises
 
-<a id="dg-1"></a>Settle the mind into its usual state, so that even small waves can be noticed. When a wave rises on hearing something or receiving an invitation, point at it in the mind, and separate whether it is one's own or came from another person.
+<a id="dg-1"></a>Settle the mind into its usual state, so that even small waves can be noticed. When a wave rises on hearing something or receiving an invitation, point at it in the mind, and tell whether it is one's own or came from another person.
 
 <div class="tablefit ks-stack">
 
@@ -38,7 +38,7 @@ date: 2026-12-29
 |---|---|---|
 | Settle | [The Process of Emotional Processing: settling](emotional-processing-mine-en.html#epm-1) | The analogy of a quiet sea surface is in "[What Is Shikan](shikan.html#sk-pjdhiro)" (in Japanese) |
 | Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine-en.html#epm-2) | Emotions that pass over from other people are in "[What Is Emotional Contagion](emotional-contagion-en.html)", and the signals received in "[What Is a Signal](signal-en.html)" |
-| Separate | [The Process of Emotional Processing: separating and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese) |
+| Separate | [The Process of Emotional Processing: dividing and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese) |
 
 </div>
 
@@ -60,11 +60,11 @@ Noticing and holding are separate ("[Where does the sense that something is off 
 
 🚧 Under construction (how far to look before going on to the next. The answers of outside theories are lined up in "[When to Stop Looking, Decide, and Revisit](decision-stopping-en.html#dst-table)")
 
-As for how to stop when looking at the other person's mind, "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#matching-stops-at-clues)" says to keep it to clues. Whether the same holds for deciding as a whole has not yet been written.
+As for where to stop when looking at the other person's mind, "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#matching-stops-at-clues)" says to treat what the matching shows as clues and go no further. Whether the same holds for deciding as a whole has not yet been written.
 
-### 3. Hold it against values on many axes — do not decide by one side alone
+### 3. Consider it in the light of values on many axes — do not decide by one side alone
 
-<a id="dg-3"></a>Hold what was seen against values on many axes, not against a single yardstick alone.
+<a id="dg-3"></a>Consider what was seen in the light of values on many axes, not by a single yardstick alone.
 
 <div class="tablefit cols-2">
 
@@ -87,12 +87,12 @@ As for how to stop when looking at the other person's mind, "[People Side of Cur
 | What one wants to know | Page to read |
 |---|---|
 | Holding, and what supports it | [What Is Holding (*hōji*)](holding.html) (in Japanese) |
-| A provisional idea that sees the sense that something is off as a notice of the amount that will be thrown away | [Seeing the Act of Deciding with a Circle and Two Axes: Provisional Idea 1](decision-circle-en.html) |
-| The example of Hamlet, who went to the match with a bad feeling although he stood to lose nothing by the reckoning of gain and loss | [What Is Lack](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
+| A provisional idea that sees the sense that something is off as telling how much would be thrown away if one decided now | [Seeing the Act of Deciding with a Circle and Two Axes: Provisional Idea 1](decision-circle-en.html) |
+| The example of Hamlet, who took part in the match with a bad feeling, although by the reckoning of gain and loss there was nothing to trouble him | [What Is Lack](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
 
 </div>
 
-How long to hold it changes with the situation, and there is no right answer, as pjdhiro sees it. One tries deciding and acting, and if it does not fit, takes in what has come back and returns. That loop is in the sixth move.
+How long to hold it changes with the situation, and there is no right answer, as pjdhiro sees it. One tries deciding and acting, and if the result does not fit, takes in what has come back and returns to an earlier move. That loop is in the sixth move.
 
 ### 5. Decide — choose one act
 
@@ -103,21 +103,21 @@ How long to hold it changes with the situation, and there is no right answer, as
 | What one wants to know | Page to read |
 |---|---|
 | The definition behind this way of putting it, and research on ways of deciding | [What Is Decision-Making](decision-making.html#dm-definition) (in Japanese) |
-| A way of deciding beforehand how much one can afford to lose | [The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation.html#pe-loss) (in Japanese) |
+| A way of deciding beforehand how much one can afford to lose | [The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html#pe-loss) |
 
 </div>
 
-🚧 Under construction (what it takes to say that something has been decided. How to keep a record of what was not chosen. The answers of outside theories to the first question are lined up in "[When to Stop Looking, Decide, and Revisit](decision-stopping-en.html#dst-table)")
+🚧 Under construction (what it takes to say that something has been decided. How to keep what was not chosen. The answers of outside theories to the first question are lined up in "[When to Stop Looking, Decide, and Revisit](decision-stopping-en.html#dst-table)")
 
 ### 6. Act, and take in what comes back — on to the next decision
 
-<a id="dg-6"></a>When one acts, things sometimes miss.
+<a id="dg-6"></a>When one acts, things sometimes do not turn out as expected.
 
 <div class="tablefit cols-2">
 
 | What one wants to know | Page to read |
 |---|---|
-| The view that a miss is reflected in later decisions | [Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when) |
+| The view that what did not turn out as expected is reflected in later decisions | [Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when) |
 | The flow back from carrying out to design and to analysis of the current state | [The Flow of Project Design](design-flow.html) (in Japanese) |
 | That a failure looks different while one is in it and when one looks back on it | [The Direction of Time](no-road-ahead-en.html#nr-fail) |
 
