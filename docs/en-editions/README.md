@@ -51,3 +51,4 @@
 - psyche-effectuation：五つの原則の名と短い言い方は effectuation.org の原文。列の名は What to ask books and experts／Pages that give a method／Pages that explain the thinking。士業の名は日本の資格のまま英訳。「溶け込み、戻って、分けて見る」は英語版の psyche-asis-en に同じ節が無く、`#pa-merge` へ張った。LLM への申し送りは `llm-handover.json` の英語の行。
 - vibe-to-code：論文の英語は、日本語版と調べの記録に原文がある所だけ引用符で当て、ほかは趣旨にした（「あきらめたい気分だ」「確率の鏡」など）。英語の引用に添えた日本語訳の文は重なるので省き、「訳は Claude」は「英語の引用のほかは Claude の言葉」にした。HOME の棚には日本語版も無い。
 - susumekata：題は「目次」に合わせて Project Design Theory: Contents（HOME の英語の名も合わせた）。フローの図は `design-flow.js` が `lang="en"` を見て英語で描くので、日本語の静的な写しの印は置かない。ガイドの三列の表は、狭い幅で読めるように `ks-stack` を足した。キーガンの「大人のカリキュラム」は原文が見つからず、引用符を外した。
+- ai-cherny-12：ノートの題の頭「AI 協働状況のテスト」は AI Collaboration Status Test。チャーニーの投稿の中身は、英語の原文ではなく、日本語版の要約からの訳（引用符を付けない）。共有画像は、日本語版の絵の字を英語にした写し。

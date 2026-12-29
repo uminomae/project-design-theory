@@ -104,7 +104,24 @@
      "label": "注意",
      "text": "一つの repo の一事例です。12 項目を repo に当てた読みと、四つの分け方は、Claude のものです。Cherny は、誰にでも合う一つのやり方は無い、と断っています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When the present way of using Claude Code that Boris Cherny wrote about is held, item by item, against a repo of one person and an AI, what is already there, what can be copied, and what is better not copied?"
+     },
+     {
+      "label": "Current answer",
+      "text": "For many items, something facing the same way was already there, such as documents of principles and steps for checking on screen. What was lacking was a means of finding places left unfixed that do not show on screen, a system for looking regularly at what piles up, and a review of how much procedure has to be read. These three were adopted. Running everything in the cloud, and leaving even approval to AI, were not copied. This is because some material exists only on the local machine, and because this is a repo where a person decides whether to publish. Whether the three that were adopted reduce errors has not been measured yet."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case, from one repo. The reading that holds the 12 items against the repo, and the division into four, are Claude's. Cherny notes that there is no one way that suits everyone."
+     }
+    ]
+   }
   },
   "ai-collab/ai-collab.html": {
    "title": "AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方",

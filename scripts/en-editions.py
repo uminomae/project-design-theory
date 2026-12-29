@@ -402,6 +402,13 @@ def relink(k: str, anchors: dict) -> None:
 
 def entry(k: str) -> None:
     title = html.unescape(re.search(r'og:title" content="([^"]*)', pages()[f"{k}-en"][1].read_text(encoding="utf-8")).group(1))
+    # 日本語版のひな形の頭に「英語版は無い」とあれば、英語版の名に替える
+    tpl = PD / f"scripts/reader-{k}-template.html"
+    if tpl.is_file():
+        old = tpl.read_text(encoding="utf-8")
+        new_ = re.sub(r"英語版は無い(?:（\d{4}-\d{2}-\d{2}）)?", f"英語版は {k}-en.html（{date.today()}）", old, count=1)
+        if new_ != old:
+            tpl.write_text(new_, encoding="utf-8")
     index, data = PD / "index.html", PD / "src/content/site-data.mjs"
     base = SITE.replace("reader/", pages()[k][2].parent.name + "/")
     h, d = index.read_text(encoding="utf-8"), data.read_text(encoding="utf-8")

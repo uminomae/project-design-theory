@@ -844,6 +844,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らすの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-cherny-12/READER-ai-cherny-12-en.md",
+        ROOT / "scripts/reader-ai-cherny-12-en-template.html",
+        ROOT / "ai-collab/ai-cherny-12-en.html",
+        "flow",
+    ),
+    (
         # AI と理解負債（AI協働のやり方のノート・AI 10X のノートの 2・3 章から分けた・工事中・2026-12-19）
         ROOT / "knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md",
         ROOT / "scripts/reader-ai-comprehension-debt-template.html",

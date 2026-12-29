@@ -468,6 +468,30 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12-en.html",
+   "path": "pd/ai-collab/ai-cherny-12-en.html",
+   "title": "AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It | Project Design",
+   "lang": "en",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "polish",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
    "path": "pd/ai-collab/ai-cherny-12.html",
    "title": "AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす | プロジェクトデザイン",
@@ -477,7 +501,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "polish",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -706,6 +730,7 @@
    "version": null,
    "parents": [],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html"

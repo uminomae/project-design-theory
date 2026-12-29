@@ -8039,6 +8039,83 @@
         }
       ]
     },
+    "method-ai-cherny-12-en": {
+      "about": "method-ai-cherny-12 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "Drawn to the phrase \"how its maker uses it,\" and picks out only the items that look quick to try",
+          "use": "It becomes an entrance: choose one item of interest from the table of 12 and try it"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Read in search of items that would make things easier if copied, and items that need not be done",
+          "use": "The results table in Chapter 7 can be used as a list for first taking out the items one does not need"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Received as the right model to follow, because it is the way of the person who made Claude Code",
+          "use": "The table of 12 items can be used as a checklist for finding what is not yet in one's own place"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "Looks at how the check and the checklist are made, and at how rough the counting in Chapter 6 is",
+          "use": "The checking tool and the records of the numbers are in the public repo, so they can be rechecked with one's own hands"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Read in order to choose which items would raise the results of one's own work",
+          "use": "The division into copy, change the form, and do not copy can be used as steps of judgment before adopting a tool"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "Read as differences between places, with the note that there is no one way that suits everyone at the core",
+          "use": "The difference between a team making product code and a one-person repo making text can be looked at beside one's own place"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "Read as a way of putting together a whole system: what to leave to AI, and where to keep human judgment",
+          "use": "The way Chapter 5 divides review and approval can be used as material for redrawing the boundaries in one's own system"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "The 12 items and the division into four are both read as one way of cutting things out",
+          "use": "The places where an item does not apply can be used as a clue for looking again at one's own yardstick"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "What was copied and what was not are both received as part of a flow in which the work of people and AI keeps changing form",
+          "use": "It can be used as one sheet for looking at the present form of one's own work, without deciding good or bad"
+        }
+      ]
+    },
     "emotion-naming": {
       "about": "感情を言い表す言葉の細かさ（Cook-Greuter 2013 の要約）。自我の発達段階とは と 信頼とは の両方が、ここから出す。items は重なる記述で、文のほうが広い行もある",
       "page_check": "none",
