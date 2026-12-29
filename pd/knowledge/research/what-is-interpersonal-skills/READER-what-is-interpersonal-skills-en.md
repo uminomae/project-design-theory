@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="iw-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude answers a question from pjdhiro by following other pages and their sources, and explains the concept of interpersonal skills.</p>
 <p>Question: what have interpersonal skills (the abilities needed when getting along with people and dealing with one another) been called, and why do they matter?</p>
-<p>Answer for now: they have been called by names such as social intelligence and emotional intelligence, and are provisionally placed here as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing. Emotional processing, which runs alongside, changes how words and knowledge come across, so this page sees a need for the ability to handle both, not words alone.</p>
+<p>Answer for now: they have been called by names such as social intelligence and emotional intelligence, and are provisionally placed here as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing. Emotional processing, which runs alongside, changes how words and knowledge come across, so this page sees a need for the ability to handle both, not words alone.</p>
 <p>Outline: the page starts from a provisional definition that divides what the person does into four, looks at the other names, the history of the term, why the term was cut out and the skills hidden in its shadow, goes on to the five stages of creation, examples of why the skills matter and how the term may be received at different stages of development, and ends with questions that have no answer yet.</p>
 </div>
 
@@ -18,7 +18,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>What have interpersonal skills (the abilities needed when getting along with people and dealing with one another) been called, and why do they matter?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. This page provisionally defines interpersonal skills as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing (<a href="#iw-definition">provisional definition</a>).</p>
+<p>What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two terms refer to the same area, but what they contain does not match completely. This page provisionally defines interpersonal skills as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing (<a href="#iw-definition">provisional definition</a>).</p>
 <p>This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both.</p>
 <p>For example, knowledge flows on trust in the person who conveys it ("<a href="knowledge-trust-en.html">What is trust in knowledge?</a>"). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding ("<a href="mind-state-words.html">How words are misread by state of mind</a>", in Japanese).</p>
 <p>There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled ("<a href="defense-mechanisms.html">What Are Psychological Defense Mechanisms</a>", in Japanese).</p>
@@ -26,8 +26,8 @@ date: 2026-12-29
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
 
-- **Definition**: an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing. The aim is to be received as appropriate and worthy of trust (<a href="#iw-definition">provisional definition</a>).
-- **This page's viewpoint**: the same unwelcome truth can be easy to hear from one person and impossible to hear from another. The content of the words is the same, so the difference may lie in what has built up between the two people until then. This page looks at whether it went well not only by the way of speaking but together with what has built up. It looks at how words were received within the relationship the two have had so far and the time that follows.
+- **Definition**: an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing. The aim is to be received as appropriate and worthy of trust (<a href="#iw-definition">provisional definition</a>).
+- **This page's viewpoint**: there are times when an unwelcome truth can be heard from one person and the same truth cannot be heard from another. The content of the words is the same, so the difference may lie in what has built up between the two people until then. This page looks at whether it went well not only by the way of speaking but together with what has built up. It looks at how words were received within the relationship the two have had so far and the time that follows.
 - **Conditions where it works**: even the same behavior comes across differently depending on the relationship between the two, how the other person reads it, and the setting. It is not placed here as a way of doing things that works equally on everyone.
 
 </details>
@@ -48,14 +48,14 @@ This page looks at interpersonal skills by dividing them into four abilities.
 
 1. **Handling the relationship and emotional processing**: noticing what is moving within oneself and within the relationship between the two, and choosing words and behavior to suit it.
 2. **Trying to know how the other person reads things**: expecting that the same words will be read differently depending on the workings of the mind's protection, the stage of development, and fear.
-3. **Taking in the other person's judgment**: when something is received differently from what one meant, listening to that and responding.
+3. **Taking in the other person's judgment**: when something is received differently from what one meant, listening to how the other person took it, and responding.
 4. **Growing trust**: not ending with a single interaction, but taking time and building up behavior worthy of trust.
 
 It was Claude who divided them into four; no researcher divided them into these four. How far they grow with practice has not yet been looked into on this page.
 
-### How something is received is not decided by that person alone
+### How something is received is not decided by the speaker alone
 
-<a id="iw-stages-between"></a>Skills belong to the person. But how something is actually received is not decided by that person alone. It changes with the other person, the relationship the two have had so far, and the time that follows. Even with the skills, there are times when one is not received well.
+<a id="iw-stages-between"></a>Skills belong to the person. But how something is actually received is not decided by that person alone. It changes with the other person, the relationship the two have had so far, and the time that follows. Even with the skills, there are times when what one says is not received.
 
 This page looks at what happens between oneself and the other person when the skills are used by dividing it into four stages. The four abilities above each answer to one of these stages.
 
@@ -64,9 +64,9 @@ This page looks at what happens between oneself and the other person when the sk
 3. **The other person judges, within the relationship and time**: whether it was fitting, and whether it is worthy of trust, is judged by the other person within the relationship between the two and the setting. This can differ from one's own judgment. It can also change in the time that follows.
 4. **Trust comes into being**: as being received as appropriate and worthy of trust happens again and again, trust comes into being, and the knowledge conveyed through symbolic information processing is also carried on it. The trust that has built up also supports how the next words are received.
 
-An unwelcome truth may be disliked on the spot and yet come to be received differently later. The management scholars Levine and Cohen ran an experiment in which one of two people in a close relationship was asked to tell the other one criticism of them directly. The other person's reaction was not as bad as the person telling it had expected beforehand.
+An unwelcome truth may be disliked on the spot and yet come to be received differently later. The management scholars Levine and Cohen ran an experiment with pairs of people in a close relationship, in which one of the two was asked to give the other, directly, one piece of critical feedback. The other person's reaction was not as bad as the person telling it had expected beforehand.
 
-However, the reactions were asked about right after the talk, and the experiment did not check how trust changes over time. The two also write that, in situations where the harm is greater, people who tell the truth will probably be seen in a bad light.
+However, the reactions were asked about right after the talk, and the experiment did not check how trust changes over time. The two also write that, in situations where honesty does cause harm, the people told would probably judge those who tell the truth negatively.
 
 Being received as worthy of trust and actually being worthy of it are not always the same either. Salovey and Mayer, who defined emotional intelligence, write that the ability to lift people's moods can also be used to manipulate people ("[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)").
 
@@ -90,7 +90,7 @@ The two kinds of processing in the definition look close in direction to the way
 
 <!--OPEN-->
 
-<a id="iw-names"></a>Interpersonal skills is not the term of a particular researcher but an everyday term. In research and education, the same place has been called by many names. This page places them as other names for interpersonal skills. What the outside names have measured and this page's provisional definition do not match completely. Where they do not match is in the table of the page that connects outside definitions to interpersonal skills, "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)".
+<a id="iw-names"></a>Interpersonal skills is not the term of a particular researcher but an everyday term. In research and education, the same area has been called by many names. This page places them as other names for interpersonal skills. What the outside names have measured and this page's provisional definition do not match completely. Where they do not match is in the table of the page that connects outside definitions to interpersonal skills, "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)".
 
 - Social intelligence: in 1920 the psychologist Thorndike placed it as the intelligence that deals with people, alongside the intelligence that deals with ideas and the intelligence that deals with things ("[As one of the intelligences of the head: social intelligence](interpersonal-abilities-en.html#as-one-of-the-intelligences-of-the-head-social-intelligence)").
 - Interpersonal intelligence and emotional intelligence: the interpersonal intelligence of Gardner's theory of multiple intelligences, and the emotional intelligence that Salovey and Mayer defined in 1990 as a part of social intelligence ("[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)").
@@ -136,7 +136,7 @@ Universities taught technique, but did not provide anything to make up for the s
 
 For example, someone who joins a workplace and works for years beside the same senior colleague can learn how to decline and how to ask by watching. If teams are rearranged every few months, there is no such time. This page reads it this way: what had grown within daily life became harder to grow, and so a need arose to take it out as a skill, give it a name and teach it.
 
-However, Mayo's view comes from a side that depicts the communities of the past and the order of industry as good things. Whether apprentices in the past all got along with their fellows cannot be known from this book. Mayo too writes that the solution is not to go back to the old apprenticeship system.
+However, Mayo writes from a position that depicts the communities of the past and the order of industry as good things. Whether apprentices in the past all got along with their fellows cannot be known from this book. Mayo too writes that the solution is not to go back to the old apprenticeship system.
 
 ## Fine points hidden in the shadow
 
@@ -164,9 +164,9 @@ Skills also differ in direction. Mayo's social skill begins with receiving. This
 <a id="iw-five"></a>Claude's reading: the five stages are tentatively applied to the process in which interpersonal skills grow within one person.
 
 - **Field**: one's usual way of saying things mostly gets through. Even when using the skills, one does not notice it.
-- **Wave**: meaning to help, one says "Shall I do that for you?", and the other person falls silent. Something catches: "Hm?"
-- **Edge**: one learns that what was kindness to oneself had sounded to the other person like "I can't leave this to you". The wish to make excuses and the way the other person received it collide within oneself.
-- **Vortex**: while checking how the other person heard it, one tries saying it another way. A way of saying it that holds both what one wants to say and how it sounds to the other person gradually forms within that person.
+- **Wave**: meaning to help, one says "Shall I do that for you?", and the other person falls silent. One feels that something is off: "Hm?"
+- **Edge**: one learns that what one meant as a kindness had sounded to the other person like "I can't leave this to you". The wish to make excuses and the way the other person received it collide within oneself.
+- **Vortex**: while checking how the other person heard it, one tries saying it another way. A way of saying it that holds both what one wants to say and how it sounds to the other person gradually forms within the person who is speaking.
 - **Bundle**: that way of saying it is acquired, and next time it can be used in interactions with a different person too. It becomes one's usual way of saying things. If only the form is left, it also becomes a set phrase used without looking at the other person.
 
 There are times when, even after coming as far as the edge, it does not become a vortex. It is when one pushes through with "But I said it out of kindness", or falls silent and moves away.
@@ -185,15 +185,15 @@ The [provisional definition](#iw-definition) placed these two sides as symbolic 
 
 #### Knowledge is carried on trust in people
 
-People who receive knowledge do not use it after checking all of it themselves. They use it believing that experts or the people above them must know. This site gives the name trust in knowledge to the relationship in which, when knowledge passes from person to person, the person receiving believes the person conveying, and the person conveying is worthy of that trust ("[What is trust in knowledge?](knowledge-trust-en.html#kt-definition)"). Knowledge is on the side of the processing that handles symbols, but from person to person it is carried on the side of the mind, on trust.
+People who receive knowledge have not checked all of it for themselves when they use it. They use it believing that experts or the people above them must know. This site gives the name trust in knowledge to the relationship in which, when knowledge passes from person to person, the person receiving believes the person conveying, and the person conveying is worthy of that trust ("[What is trust in knowledge?](knowledge-trust-en.html#kt-definition)"). Knowledge belongs to the processing that handles symbols, but from person to person it is carried by trust, which belongs to the side of the mind.
 
 There are times when only saying what is correct does not get across. Building up behavior worthy of trust day by day also becomes an ability to get knowledge across.
 
 #### The same words come across differently depending on who receives them
 
-The same words can be received by different people in entirely different meanings. One of the reasons, this page thinks, lies in the stage of development of the person receiving them. Knowledge too is taken in differently depending on the [stage of ego development](developmental-stages-en.html) of the person receiving it, and this may lead to misunderstanding the knowledge the other person speaks of. How words may be received at each stage is lined up in "[How words are misread by state of mind](mind-state-words.html)" (in Japanese), inferred from descriptions in developmental research.
+The same words can be received by different people in entirely different meanings. One of the reasons, this page thinks, lies in the stage of development of the person receiving them. Knowledge too is taken in differently depending on the [stage of ego development](developmental-stages-en.html) of the person receiving it, and this may lead to misunderstanding the knowledge the other person speaks of. How words may be received at each stage is lined up in the contents page "[How words are misread by state of mind](mind-state-words.html)" (in Japanese), inferred from descriptions in developmental research.
 
-How words come across may also change with what a person fears and what they feel they do not want to lose. How the other person reads things cannot be decided from outside. Even so, expecting that one will be read differently, and checking how it sounded, can be done from one's own side.
+How words come across may also change with what a person fears and what they feel they do not want to lose. How the other person reads things cannot be decided from outside. Even so, one can, from one's own side, expect that one's words will be read differently and check how they sounded.
 
 The judgment of whether something was fitting can also differ between the person who spoke and the person who received it (stage 3 of the [provisional definition](#iw-definition)). Spitzberg sums up that the correlation between a person's own evaluation and how they are received by the other person is usually between 0.25 and 0.50. Spitzberg also writes that any single viewpoint alone is biased. The other person's judgment is one of these too.
 
@@ -211,7 +211,7 @@ There are examples besides these two in which emotional processing changes how t
 
 - **Handling the relationship and emotional processing**: noticing what is moving within oneself and within the relationship between the two, and choosing words and behavior to suit it.
 - **Trying to know how the other person reads things**: expecting that the same words will be read differently.
-- **Taking in the other person's judgment**: listening to a way of receiving that differs from what one meant, and responding.
+- **Taking in the other person's judgment**: when something is received differently from what one meant, listening to how the other person took it, and responding.
 - **Growing trust**: taking time and building up behavior worthy of trust.
 
 What to do in what order is 🚧 Under construction.
@@ -230,7 +230,7 @@ What to do in what order is 🚧 Under construction.
 
 - How are interpersonal skills acquired, and how far do they grow with practice?
 - What is needed on the side of the person who is judged by the other to be worthy of trust ("[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html#ti-gap)")?
-- How does trust grow out of a place where people can speak ("[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html#pi-gap)")?
+- How does trust grow out of a setting where people can speak ("[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html#pi-gap)")?
 - How does having one's feelings sensed lead to trust on the part of the other person ("[Reading Empathy Through the Four Stages of Interpersonal Skills](empathy-interpersonal-en.html#ei-gap)")?
 
 ## About this page
@@ -245,7 +245,7 @@ The sources for the history of the term, why it was cut out and the fine points 
 
 Sources: the two aspects of content and relationship in stage 1 are from §2.34 of Watzlawick, Beavin & Jackson (1967) *Pragmatics of Human Communication* (Norton. A book, with no DOI. Read by full-text search in the [Internet Archive library copy](https://archive.org/details/pragmaticsofhum000watz), a copy with limited lending), p.54: "Every communication has a content and a relationship aspect such that the latter classifies the former". Stages 3 and 4 are from Spitzberg ([2013](https://doi.org/10.4081/jphr.2013.e23)) ([full text at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4147740/); no page numbers, article e23): the abstract, "Communication competence is defined as an impression of appropriateness and effectiveness", and the text, "positive relational outcomes such as trust … are mediated by the impression of competence". The conjecture about which of oneself and the other person can judge better is from the text: "a communicator is the best judge of his or her own effectiveness, and the other communicators in that context are the best judge(s) of that person’s appropriateness". That competence is seen as an impression is from "Competence is an impression, or an evaluative inference, rather than an ability or set of skills or behaviors per se", and that the other components, including motivation, knowledge and skills, are what predict it is from "they do not constitute competence". The correlation between a person's own evaluation and how the other person receives them, the bias of a single viewpoint, and how assertion is received are from the section on the third axiom, that communication skills are evaluated differently depending on who is looking. The two domains are from Riggio ([2024](https://doi.org/10.52499/2024007)) ([PDF from the publisher, NACA](https://naca.org/asset/B3814F0F%2D1870%2D48CD%2DBF628E50D03EA8C1)), p.68: "These same communication skills operate in two domains: the emotional/nonverbal domain, and the verbal/social domain". In the Japanese original, the translations from English are by Claude.
 
-Sources: the experiment on unwelcome truths is Study 3 of [Levine, E. E., & Cohen, T. R. (2018)](https://doi.org/10.1037/xge0000488) "You Can Handle the Truth: Mispredicting the Consequences of Honest Communication" *Journal of Experimental Psychology: General* 147(9), 1400–1429 (checked against the text in the [authors' copy](https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/3234/files/2023/07/12.-Handle-the-Truth-2018.pdf)). The expectation about situations where the harm is great is in "Limitations and Future Directions".
+Sources: the experiment on unwelcome truths is Study 3 of [Levine, E. E., & Cohen, T. R. (2018)](https://doi.org/10.1037/xge0000488) "You Can Handle the Truth: Mispredicting the Consequences of Honest Communication" *Journal of Experimental Psychology: General* 147(9), 1400–1429 (checked against the text in the [authors' copy](https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/3234/files/2023/07/12.-Handle-the-Truth-2018.pdf)). The expectation about situations where honesty does cause harm is in "Limitations and Future Directions".
 
 Sources: the early example of interpersonal skills is [Lippitt, R. (1943)](https://doi.org/10.2307/2785182) "The Psychodrama in Leadership Training" *Sociometry* 6(3), 286–292 (checked against the text in the [full text of the issue at the Internet Archive](https://archive.org/details/sim_social-psychology-quarterly_1943-08_6_3)). "interpersonal relationship skills", "to practice new styles in interpersonal skills", and that in real life one is "playing the game of life "for keeps"" are on p.286; the recommendation of the method of trying things out by playing roles is on p.287. The example from the following year is [Zander, A., & Lippitt, R. (1944)](https://doi.org/10.2307/2785406) "Reality-Practice as Educational Method" *Sociometry* 7(2), 129 (checked against the text in the [full text of the issue at the Internet Archive](https://archive.org/details/sim_social-psychology-quarterly_1944-05_7_2)); "the teaching of attitudes and interpersonal skills" is on p.131.
 
