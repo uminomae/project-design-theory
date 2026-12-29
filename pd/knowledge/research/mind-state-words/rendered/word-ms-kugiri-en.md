@@ -9,7 +9,7 @@
 | Achiever | Time: Picturing a span of 5 to 10 years (p.41); Proceeding by plan, and reviewing (p.42) | Place milestones for checking results along the way to a long-term goal. Measure the results at each milestone |
 | Pluralist | Self and others: From outcomes to process and relationships (p.57). Time: The future cannot really be known (p.61) | Make the end of each unit a place both for checking results and for reviewing process and relationships |
 | Strategist | Time: A view of history and an outlook over a lifetime (pp.62–63); Moved by a larger purpose (p.64) | The units may differ from portion to portion. Layer a long purpose with short trials, and choose by the situation which portion to run at which length |
-| Construct-aware / Ego-aware | Time: Time and the self as constructs too (p.73); Sowing seeds of the unknown (p.84) | Allow portions whose units are not decided beforehand, and divide them after seeing how they grow |
+| Construct-aware / Ego-aware | Time: Time and the ego, too, are constructs (p.73); Sowing seeds of the unknown (p.84) | Allow portions whose units are not decided beforehand, and divide them after seeing how they grow |
 
 </div>
 

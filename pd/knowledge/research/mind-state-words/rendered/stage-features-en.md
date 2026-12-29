@@ -2,7 +2,7 @@
 
 <details class="acc stage-features__fold" id="stage-features-impulsive" data-peek-title="Impulsive"><summary>Impulsive</summary>
 
-A stage at which the world and other people are taken in by whether one’s wants are met right away. There are still few means of coping calmly, and one relies on support from those around. (pp.21–23)
+A stage at which one sees the world and other people in terms of whether one’s wants are met right away. There are still few means of coping calmly, and one relies on support from those around. (pp.21–23)
 
 <div class="sf-aspect" id="sf-impulsive-other" data-peek-title="Impulsive › Self and others">
 
@@ -31,7 +31,7 @@ A stage at which the world and other people are taken in by whether one’s want
 <div class="sf-aspect" id="sf-impulsive-control" data-peek-title="Impulsive › Control and uncertainty">
 
 - **Control and uncertainty**
-    - <span class="sf-item" id="sf-im-control-1"><span class="sf-no">7</span>Impulses not yet held in check (p.21)</span>
+    - <span class="sf-item" id="sf-im-control-1"><span class="sf-no">7</span>Not yet able to hold back impulses (p.21)</span>
     - <span class="sf-item" id="sf-im-control-2"><span class="sf-no">8</span>Few means of coping (p.22)</span>
     - <span class="sf-item" id="sf-im-control-3"><span class="sf-no">9</span>Needing protection and guardianship (p.23)</span>
 
@@ -56,7 +56,7 @@ A stage at which protecting oneself and gaining in the moment come first. Dealin
 
 - **Self and others**
     - <span class="sf-item" id="sf-sp-oth-1"><span class="sf-no">1</span>If one understands, one can move things as one likes (p.25)</span>
-    - <span class="sf-item" id="sf-sp-trust"><span class="sf-no">2</span>Oneself on one side, everyone else on the other (p.25)</span>
+    - <span class="sf-item" id="sf-sp-trust"><span class="sf-no">2</span>Always oneself, and then everyone else (p.25)</span>
     - <span class="sf-item" id="sf-sp-things"><span class="sf-no">3</span>Things that show one’s position of power (p.25)</span>
     - <span class="sf-item" id="sf-sp-oth-2"><span class="sf-no">4</span>The more one is known, the more one is taken advantage of (p.26)</span>
     - <span class="sf-item" id="sf-sp-oth-3"><span class="sf-no">5</span>Friend or enemy (p.27)</span>
@@ -106,7 +106,7 @@ A stage at which protecting oneself and gaining in the moment come first. Dealin
 <div class="sf-aspect" id="sf-self-protective-defense" data-peek-title="Self-protective › Defenses">
 
 - **Defenses**
-    - <span class="sf-item" id="sf-sp-def"><span class="sf-no">16</span>Blame and projection (p.27)</span>
+    - <span class="sf-item" id="sf-sp-def"><span class="sf-no">16</span>Blaming others, and projection (p.27)</span>
 
 </div>
 
@@ -152,7 +152,7 @@ A stage at which being accepted by the group one belongs to is one’s support. 
 
 - **Rules and rightness**
     - <span class="sf-item" id="sf-conf-boat"><span class="sf-no">14</span>Not making waves (p.31)</span>
-    - <span class="sf-item" id="sf-conf-rules"><span class="sf-no">15</span>Rules taken as given (p.32)</span>
+    - <span class="sf-item" id="sf-conf-rules"><span class="sf-no">15</span>Following the rules without questioning them (p.32)</span>
     - <span class="sf-item" id="sf-conf-appear"><span class="sf-no">16</span>Judging by clothes and ways of speaking (p.32)</span>
     - <span class="sf-item" id="sf-conf-rules-2"><span class="sf-no">17</span>Our way is right (p.34)</span>
     - <span class="sf-item" id="sf-conf-instr"><span class="sf-no">18</span>Clear instructions preferred (p.34)</span>
@@ -170,8 +170,8 @@ A stage at which being accepted by the group one belongs to is one’s support. 
 <div class="sf-aspect" id="sf-conformist-fear" data-peek-title="Conformist › Anxiety and fear">
 
 - **Anxiety and fear**
-    - <span class="sf-item" id="sf-conf-main"><span class="sf-no">21</span>Being left out (p.34)</span>
-    - <span class="sf-item" id="sf-conf-main-2"><span class="sf-no">22</span>Losing approval (p.34)</span>
+    - <span class="sf-item" id="sf-conf-main"><span class="sf-no">21</span>Having no place in the group, or being driven out (p.34)</span>
+    - <span class="sf-item" id="sf-conf-main-2"><span class="sf-no">22</span>Not being approved of by people who matter (p.34)</span>
     - <span class="sf-item" id="sf-conf-main-3"><span class="sf-no">23</span>Losing the accepted self (p.34)</span>
 
 </div>
@@ -187,7 +187,7 @@ A stage at which being accepted by the group one belongs to is one’s support. 
 
 - **Organizations**
     - <span class="sf-item" id="sf-conf-lead"><span class="sf-no">25</span>Expecting direction from above (p.31)</span>
-    - <span class="sf-item" id="sf-conf-org"><span class="sf-no">26</span>Clear ranks and direction (p.34)</span>
+    - <span class="sf-item" id="sf-conf-org"><span class="sf-no">26</span>Organizations with clear ranks (p.34)</span>
 
 </div>
 
@@ -246,14 +246,14 @@ A stage at which one sets oneself up as different from others through the knowle
     - <span class="sf-item" id="sf-ex-main"><span class="sf-no">19</span>Losing what makes one special (p.40)</span>
     - <span class="sf-item" id="sf-ex-main-2"><span class="sf-no">20</span>Being absorbed by the crowd (p.40)</span>
     - <span class="sf-item" id="sf-ex-main-3"><span class="sf-no">21</span>Losing certainty (p.40)</span>
-    - <span class="sf-item" id="sf-ex-main-4"><span class="sf-no">22</span>Hiding weakness (p.40)</span>
+    - <span class="sf-item" id="sf-ex-main-4"><span class="sf-no">22</span>Countering fear with a tough stance (p.40)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-expert-defense" data-peek-title="Expert › Defenses">
 
 - **Defenses**
-    - <span class="sf-item" id="sf-ex-def"><span class="sf-no">23</span>Rationalizing and blaming circumstances (p.39)</span>
+    - <span class="sf-item" id="sf-ex-def"><span class="sf-no">23</span>Intellectualization, rationalization, excuses (p.39)</span>
 
 </div>
 
@@ -261,8 +261,8 @@ A stage at which one sets oneself up as different from others through the knowle
 
 - **Organizations**
     - <span class="sf-item" id="sf-ex-detail"><span class="sf-no">24</span>Attention goes to detail (p.37)</span>
-    - <span class="sf-item" id="sf-ex-org"><span class="sf-no">25</span>Where technical professions fit (p.39)</span>
-    - <span class="sf-item" id="sf-ex-noq"><span class="sf-no">26</span>Confident that all is well if others do as one does (p.39)</span>
+    - <span class="sf-item" id="sf-ex-org"><span class="sf-no">25</span>A stage that suits some professionals (p.39)</span>
+    - <span class="sf-item" id="sf-ex-noq"><span class="sf-no">26</span>Telling others it will be fine if they do as one does (p.39)</span>
     - <span class="sf-item" id="sf-ex-lead"><span class="sf-no">27</span>A practical style of leading (p.39)</span>
 
 </div>
@@ -330,7 +330,7 @@ A stage at which one moves toward goals of one’s own choosing, through repeate
 
 - **Anxiety and fear**
     - <span class="sf-item" id="sf-ach-dep"><span class="sf-no">23</span>Guilt at having fallen short of one’s ideals (p.50)</span>
-    - <span class="sf-item" id="sf-ach-fear"><span class="sf-no">24</span>Slipping back into dependence (p.50)</span>
+    - <span class="sf-item" id="sf-ach-fear"><span class="sf-no">24</span>Being drawn back into depending and obeying (p.50)</span>
     - <span class="sf-item" id="sf-ach-fear-2"><span class="sf-no">25</span>Losing momentum and control (p.50)</span>
 
 </div>
@@ -338,7 +338,7 @@ A stage at which one moves toward goals of one’s own choosing, through repeate
 <div class="sf-aspect" id="sf-achiever-defense" data-peek-title="Achiever › Defenses">
 
 - **Defenses**
-    - <span class="sf-item" id="sf-ach-def"><span class="sf-no">26</span>Rationalizing, keeping the shadow down (p.49)</span>
+    - <span class="sf-item" id="sf-ach-def"><span class="sf-no">26</span>Intellectualization, rationalization, keeping the shadow down (p.49)</span>
 
 </div>
 
@@ -401,7 +401,7 @@ A stage at which one notices that one’s accustomed view is one of many, and at
 <div class="sf-aspect" id="sf-pluralist-control" data-peek-title="Pluralist › Control and uncertainty">
 
 - **Control and uncertainty**
-    - <span class="sf-item" id="sf-pl-problem"><span class="sf-no">19</span>Finding out what the problem is (p.56)</span>
+    - <span class="sf-item" id="sf-pl-problem"><span class="sf-no">19</span>Working out what to treat as the problem (p.56)</span>
 
 </div>
 
@@ -409,12 +409,12 @@ A stage at which one notices that one’s accustomed view is one of many, and at
 
 - **Anxiety and fear**
     - <span class="sf-item" id="sf-pl-box"><span class="sf-no">20</span>Pulled back into convention (p.53)</span>
-    - <span class="sf-item" id="sf-pl-parts"><span class="sf-no">21</span>Holding a divided self together (p.58)</span>
-    - <span class="sf-item" id="sf-pl-dep-a"><span class="sf-no">22</span>Back in the race for achievement (p.58)</span>
+    - <span class="sf-item" id="sf-pl-parts"><span class="sf-no">21</span>The differing parts within oneself (p.58)</span>
+    - <span class="sf-item" id="sf-pl-dep-a"><span class="sf-no">22</span>Pulled back into the Achiever’s competition (p.58)</span>
     - <span class="sf-item" id="sf-pl-dep-b"><span class="sf-no">23</span>A life of routine work (p.58)</span>
-    - <span class="sf-item" id="sf-pl-dep-c"><span class="sf-no">24</span>Unable to find one’s own definition (p.58)</span>
+    - <span class="sf-item" id="sf-pl-dep-c"><span class="sf-no">24</span>Unable to find a way to define oneself (p.58)</span>
     - <span class="sf-item" id="sf-pl-dep-d"><span class="sf-no">25</span>The troubles of growing beyond convention (p.58)</span>
-    - <span class="sf-item" id="sf-pl-text"><span class="sf-no">26</span>No one takes the lead (p.59)</span>
+    - <span class="sf-item" id="sf-pl-text"><span class="sf-no">26</span>No one steps forward to decide any more (p.59)</span>
 
 </div>
 
@@ -481,7 +481,7 @@ A stage at which one looks over differing views, compares and chooses, and tries
 <div class="sf-aspect" id="sf-strategist-rules" data-peek-title="Strategist › Rules and rightness">
 
 - **Rules and rightness**
-    - <span class="sf-item" id="sf-st-rules"><span class="sf-no">21</span>Comparing views, then choosing (p.66)</span>
+    - <span class="sf-item" id="sf-st-rules"><span class="sf-no">21</span>Weighing several views and bringing them together (p.66)</span>
     - <span class="sf-item" id="sf-st-creative"><span class="sf-no">22</span>Thinking outside the frame (p.69)</span>
 
 </div>
@@ -500,9 +500,9 @@ A stage at which one looks over differing views, compares and chooses, and tries
 - **Anxiety and fear**
     - <span class="sf-item" id="sf-st-dep"><span class="sf-no">26</span>Possibilities left unfulfilled (p.71)</span>
     - <span class="sf-item" id="sf-st-loved"><span class="sf-no">27</span>No longer being needed (p.71)</span>
-    - <span class="sf-item" id="sf-st-main"><span class="sf-no">28</span>Unused potential (p.72)</span>
-    - <span class="sf-item" id="sf-st-main-2"><span class="sf-no">29</span>Not realizing oneself (p.72)</span>
-    - <span class="sf-item" id="sf-st-main-3"><span class="sf-no">30</span>Failing one’s principles (p.72)</span>
+    - <span class="sf-item" id="sf-st-main"><span class="sf-no">28</span>Falling short of one’s potential (p.72)</span>
+    - <span class="sf-item" id="sf-st-main-2"><span class="sf-no">29</span>Unable to actualize oneself (p.72)</span>
+    - <span class="sf-item" id="sf-st-main-3"><span class="sf-no">30</span>Being unable to live by universal principles (p.72)</span>
     - <span class="sf-item" id="sf-st-main-4"><span class="sf-no">31</span>Losing courage (p.72)</span>
 
 </div>
@@ -510,7 +510,7 @@ A stage at which one looks over differing views, compares and chooses, and tries
 <div class="sf-aspect" id="sf-strategist-defense" data-peek-title="Strategist › Defenses">
 
 - **Defenses**
-    - <span class="sf-item" id="sf-st-def"><span class="sf-no">32</span>Mature defenses such as humor and altruism (p.72)</span>
+    - <span class="sf-item" id="sf-st-def"><span class="sf-no">32</span>Suppression, altruism, humor (p.72)</span>
 
 </div>
 
@@ -520,8 +520,8 @@ A stage at which one looks over differing views, compares and chooses, and tries
     - <span class="sf-item" id="sf-st-lead"><span class="sf-no">33</span>Leading as service and stewardship (p.64)</span>
     - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">34</span>Measuring by more than one yardstick (p.65)</span>
     - <span class="sf-item" id="sf-st-stake"><span class="sf-no">35</span>Choosing whom to involve (p.66)</span>
-    - <span class="sf-item" id="sf-st-lead-2"><span class="sf-no">36</span>Deciding with chosen stakeholders (p.66)</span>
-    - <span class="sf-item" id="sf-st-lead-3"><span class="sf-no">37</span>Charisma and moral vision (pp.70–71)</span>
+    - <span class="sf-item" id="sf-st-lead-2"><span class="sf-no">36</span>Deciding with knowledge of the situation (p.66)</span>
+    - <span class="sf-item" id="sf-st-lead-3"><span class="sf-no">37</span>A moral leader with charisma (pp.70–71)</span>
 
 </div>
 
@@ -530,9 +530,9 @@ A stage at which one looks over differing views, compares and chooses, and tries
 
 <details class="acc stage-features__fold" id="stage-features-construct-aware" data-peek-title="Construct-aware / Ego-aware"><summary>Construct-aware / Ego-aware <span class="msw-tag">provisional</span></summary>
 
-A stage at which one notices that words, theories and the image of oneself are all put together by people, and watches that putting-together at work. While the view widens, the small number of people with whom it can be shared becomes a loneliness. (pp.73–85)
+A stage at which one notices that words, theories and the image of oneself are all put together by people, and watches how that putting-together works. While the view widens, having so few people to share it with brings loneliness. (pp.73–85)
 
-The author notes that the descriptions of this stage are more provisional than those up to the Strategist, because few people fall in it and they rest on a sentence completion test (p. 74).
+The author notes that the descriptions of this stage are more provisional than those up to and including the Strategist, because few people are at this stage and the descriptions rest on a sentence completion test (p. 74).
 
 <div class="sf-aspect" id="sf-construct-aware-other" data-peek-title="Construct-aware / Ego-aware › Self and others">
 
@@ -561,7 +561,7 @@ The author notes that the descriptions of this stage are more provisional than t
 <div class="sf-aspect" id="sf-construct-aware-time" data-peek-title="Construct-aware / Ego-aware › Time">
 
 - **Time**
-    - <span class="sf-item" id="sf-tm-ca"><span class="sf-no">13</span>Time and the self as constructs too (p.73)</span>
+    - <span class="sf-item" id="sf-tm-ca"><span class="sf-no">13</span>Time and the ego, too, are constructs (p.73)</span>
     - <span class="sf-item" id="sf-ca-seeds"><span class="sf-no">14</span>Sowing seeds of the unknown (p.84)</span>
 
 </div>
@@ -569,7 +569,7 @@ The author notes that the descriptions of this stage are more provisional than t
 <div class="sf-aspect" id="sf-construct-aware-rules" data-peek-title="Construct-aware / Ego-aware › Rules and rightness">
 
 - **Rules and rightness**
-    - <span class="sf-item" id="sf-ca-rules"><span class="sf-no">15</span>Noticing the habit of judging (pp.80–81)</span>
+    - <span class="sf-item" id="sf-ca-rules"><span class="sf-no">15</span>The habit of judging good and bad (pp.80–81)</span>
 
 </div>
 
@@ -585,7 +585,7 @@ The author notes that the descriptions of this stage are more provisional than t
 <div class="sf-aspect" id="sf-construct-aware-fear" data-peek-title="Construct-aware / Ego-aware › Anxiety and fear">
 
 - **Anxiety and fear**
-    - <span class="sf-item" id="sf-ca-futile"><span class="sf-no">19</span>The futility of drawing by map (p.78)</span>
+    - <span class="sf-item" id="sf-ca-futile"><span class="sf-no">19</span>The futility of describing things with maps (p.78)</span>
     - <span class="sf-item" id="sf-ca-dep"><span class="sf-no">20</span>Despair at being alone (p.85)</span>
     - <span class="sf-item" id="sf-ca-main"><span class="sf-no">21</span>Being understood by almost no one (p.85)</span>
     - <span class="sf-item" id="sf-ca-main-2"><span class="sf-no">22</span>Is this fear itself arrogant? (p.85)</span>
@@ -596,7 +596,7 @@ The author notes that the descriptions of this stage are more provisional than t
 <div class="sf-aspect" id="sf-construct-aware-defense" data-peek-title="Construct-aware / Ego-aware › Defenses">
 
 - **Defenses**
-    - <span class="sf-item" id="sf-ca-def"><span class="sf-no">24</span>Mature defenses such as sublimation (p.84)</span>
+    - <span class="sf-item" id="sf-ca-def"><span class="sf-no">24</span>Sublimation, humor, setting things in brackets (p.84)</span>
 
 </div>
 
@@ -613,14 +613,14 @@ The author notes that the descriptions of this stage are more provisional than t
 
 <details class="acc stage-features__fold" id="stage-features-unitive" data-peek-title="Unitive"><summary>Unitive <span class="msw-tag">provisional</span></summary>
 
-A stage at which one watches what is happening through, without hurrying to change it. Being one person and being connected with what is around are felt together. (pp.86–89)
+A stage at which one stays watching what is happening, without hurrying to change it. Being one person and being connected with what is around are felt together. (pp.86–89)
 
-The author notes that the descriptions of this stage are more provisional than those up to the Strategist, because few people fall in it and they rest on a sentence completion test (p. 74).
+The author notes that the descriptions of this stage are more provisional than those up to and including the Strategist, because few people are at this stage and the descriptions rest on a sentence completion test (p. 74).
 
 <div class="sf-aspect" id="sf-unitive-other" data-peek-title="Unitive › Self and others">
 
 - **Self and others**
-    - <span class="sf-item" id="sf-un-self-1"><span class="sf-no">1</span>Watching without being caught (pp.86–87)</span>
+    - <span class="sf-item" id="sf-un-self-1"><span class="sf-no">1</span>Watching without getting caught up in it (pp.86–87)</span>
     - <span class="sf-item" id="sf-un-oth-1"><span class="sf-no">2</span>Open boundaries (p.87)</span>
     - <span class="sf-item" id="sf-un-oth-2"><span class="sf-no">3</span>Close relationships that ask for nothing (p.88)</span>
     - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">4</span>Appearing aloof (p.88)</span>
@@ -657,7 +657,7 @@ The author notes that the descriptions of this stage are more provisional than t
 
 - **Control and uncertainty**
     - <span class="sf-item" id="sf-un-goal"><span class="sf-no">13</span>Not attached to goals (p.88)</span>
-    - <span class="sf-item" id="sf-un-conflict"><span class="sf-no">14</span>Watching conflicts through (p.88)</span>
+    - <span class="sf-item" id="sf-un-conflict"><span class="sf-no">14</span>Witnessing conflicts (p.88)</span>
 
 </div>
 
