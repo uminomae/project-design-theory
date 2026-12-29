@@ -7,24 +7,24 @@ date: 2026-12-29
 # AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It
 
 <div class="reader-lead glow-card" id="bc-gist"><span class="reader-lead__label">In short</span>
-<p>At pjdhiro's request, Claude took the 12 items in which Boris Cherny, who made Claude Code, describes how they use it, held them against the repo (the place where files and their history are kept) of this site, which is made with AI, and shows here what the check found.</p>
-<p>Question: Of the ways its maker uses it now, which are useful for a repo of one person and an AI to copy?</p>
-<p>Answer for now: Three were adopted: a means of checking, a regular round, and a way of asking that does not spell out too much. The full move to the cloud and the automation of approval were not copied.</p>
-<p>Outline: The page holds the 12 items against the repo in four groups (how to put Claude to work, how to ask, what to hand over, and review and understanding), then sums up the three that were copied and the results.</p>
+<p>At pjdhiro's request, Claude took the 12 items in which Boris Cherny, who made Claude Code, describes how they use it, compared them one by one with how work is done in the repo (the place where files and their history are kept) of this site, which is made with AI, and shows here what the comparison found.</p>
+<p>Question: Of the ways the maker of Claude Code uses it now, which are useful for a repo of one person and an AI to copy?</p>
+<p>Answer for now: Three were adopted: a check for places left unfixed, a weekly look at what piles up, and instructions that are not too detailed. The full move to the cloud and the automation of approval were not copied.</p>
+<p>Outline: The page compares the 12 items with the repo in four groups (how to put Claude to work, how to ask, what to hand over, and review and understanding), then sums up the three that were copied and the results.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Question</span>
-When the present way of using Claude Code that Boris Cherny wrote about is held, item by item, against a repo of one person and an AI, what is already there, what can be copied, and what is better not copied?
+When the way Boris Cherny now uses Claude Code is compared, item by item, with a repo of one person and an AI, what is already there, what can be copied, and what is better not copied?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>For many items, something facing the same way was already there, such as documents of principles and steps for checking on screen. What was lacking was a means of finding places left unfixed that do not show on screen, a system for looking regularly at what piles up, and a review of how much procedure has to be read. These three were adopted.</p>
+<p>For many items, the repo already had something similar, such as documents of principles and steps for checking on screen. What was lacking was a means of finding places left unfixed that do not show on screen, a system for looking regularly at what piles up, and a review of how much procedure has to be read. These three were adopted.</p>
 <p>Running everything in the cloud, and leaving even approval to AI, were not copied. This is because some material exists only on the local machine, and because this is a repo where a person decides whether to publish. Whether the three that were adopted reduce errors has not been measured yet.</p>
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case, from one repo. The reading that holds the 12 items against the repo, and the division into four, are Claude's. Cherny notes that there is no one way that suits everyone.</p>
+<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case, from one repo. Claude compared the 12 items with the repo and divided them into four groups. Cherny notes that there is no one way that suits everyone.</p>
 
 ## 1. The original posts: Boris Cherny's 12 items
 
@@ -34,9 +34,9 @@ Boris Cherny is the person who made Claude Code at Anthropic. On December 24, 20
 
 The original posts: [Boris Cherny's posts (X)](https://x.com/bcherny/status/2135821781680509089)
 
-<div class="tablewrap"><table><tr><th>Item</th><th>What the post says</th><th>Chapter</th></tr><tr><td data-label="Item">1. Projects</td><td data-label="What the post says">Does 95% of their work in Projects. When given a large piece of work, Claude divides it among subagents, moves it forward, and asks when it needs help</td><td data-label="Chapter"><a href="#ch-work">Chapter 2</a></td></tr><tr><td data-label="Item">2. The cloud</td><td data-label="What the post says">Runs almost everything in the cloud. Only work that can be done nowhere but on the local machine is run locally</td><td data-label="Chapter"><a href="#ch-work">Chapter 2</a></td></tr><tr><td data-label="Item">3. Auto mode</td><td data-label="What the post says">Leaves the judgment of whether to allow a command to another Claude, so that work does not stop for each confirmation</td><td data-label="Chapter"><a href="#ch-work">Chapter 2</a></td></tr><tr><td data-label="Item">4. A means of checking</td><td data-label="What the post says">Makes it possible for Claude to check its own work from end to end. The steps are written in a skill</td><td data-label="Chapter"><a href="#ch-copy">Chapter 6</a></td></tr><tr><td data-label="Item">5. Regular work</td><td data-label="What the post says">Leaves maintenance, such as deleting unused code and updating documents, to Claude at set times</td><td data-label="Chapter"><a href="#ch-copy">Chapter 6</a></td></tr><tr><td data-label="Item">6. How to ask</td><td data-label="What the post says">Does not spell out the steps, but conveys the goal, as when asking a colleague</td><td data-label="Chapter"><a href="#ch-copy">Chapter 6</a></td></tr><tr><td data-label="Item">7. Tools and context</td><td data-label="What the post says">Connects the tools used at work to Claude too, so that it can see the same context as the person</td><td data-label="Chapter"><a href="#ch-give">Chapter 4</a></td></tr><tr><td data-label="Item">8. Documents of principles</td><td data-label="What the post says">Writes the principles of product, design and security in documents inside the repo</td><td data-label="Chapter"><a href="#ch-give">Chapter 4</a></td></tr><tr><td data-label="Item">9. Review and approval</td><td data-label="What the post says">Claude does the code review, the tending of fixes, and much of the approval</td><td data-label="Chapter"><a href="#ch-review">Chapter 5</a></td></tr><tr><td data-label="Item">10. Optimization</td><td data-label="What the post says">Sets targets for things like test time and loading speed, and has Claude repeat until they are reached</td><td data-label="Chapter"><a href="#ch-review">Chapter 5</a></td></tr><tr><td data-label="Item">11. Explanatory artifacts</td><td data-label="What the post says">Has Claude make videos and interactive pages, in order to grasp the whole picture of the code</td><td data-label="Chapter"><a href="#ch-review">Chapter 5</a></td></tr><tr><td data-label="Item">12. Things that seem too hard</td><td data-label="What the post says">Asks at a size that seems impossible. If it cannot be done, tries again a month or two later</td><td data-label="Chapter"><a href="#ch-ask">Chapter 3</a></td></tr></table></div>
+<div class="tablewrap"><table><tr><th>Item</th><th>What the post says</th><th>Chapter</th></tr><tr><td data-label="Item">1. Projects</td><td data-label="What the post says">Does 95% of their work in Projects. When given a large piece of work, Claude divides it among subagents, moves it forward, and asks when it needs help</td><td data-label="Chapter"><a href="#ch-work">Chapter 2</a></td></tr><tr><td data-label="Item">2. The cloud</td><td data-label="What the post says">Runs almost everything in the cloud. Only work that can be done nowhere but on the local machine is run locally</td><td data-label="Chapter"><a href="#ch-work">Chapter 2</a></td></tr><tr><td data-label="Item">3. Auto mode</td><td data-label="What the post says">Leaves the judgment of whether to allow a command to another Claude, so that work does not stop for each confirmation</td><td data-label="Chapter"><a href="#ch-work">Chapter 2</a></td></tr><tr><td data-label="Item">4. A means of checking</td><td data-label="What the post says">Makes it possible for Claude to check its own work from end to end. The steps are written in a skill</td><td data-label="Chapter"><a href="#ch-copy">Chapter 6</a></td></tr><tr><td data-label="Item">5. Regular work</td><td data-label="What the post says">Leaves maintenance, such as deleting unused code and updating documents, to Claude at set times</td><td data-label="Chapter"><a href="#ch-copy">Chapter 6</a></td></tr><tr><td data-label="Item">6. How to ask</td><td data-label="What the post says">Conveys the goal, as when asking a colleague, without spelling out every step</td><td data-label="Chapter"><a href="#ch-copy">Chapter 6</a></td></tr><tr><td data-label="Item">7. Tools and context</td><td data-label="What the post says">Connects the tools used at work to Claude too, so that it can see the same context as the person</td><td data-label="Chapter"><a href="#ch-give">Chapter 4</a></td></tr><tr><td data-label="Item">8. Documents of principles</td><td data-label="What the post says">Writes the principles of product, design and security in documents inside the repo</td><td data-label="Chapter"><a href="#ch-give">Chapter 4</a></td></tr><tr><td data-label="Item">9. Review and approval</td><td data-label="What the post says">Claude does much of the code review, the follow-up on fixes, and the approval</td><td data-label="Chapter"><a href="#ch-review">Chapter 5</a></td></tr><tr><td data-label="Item">10. Optimization</td><td data-label="What the post says">Sets targets for things like test time and loading speed, and has Claude repeat until they are reached</td><td data-label="Chapter"><a href="#ch-review">Chapter 5</a></td></tr><tr><td data-label="Item">11. Explanatory artifacts</td><td data-label="What the post says">Has Claude make videos and interactive pages, in order to grasp the whole picture of the code</td><td data-label="Chapter"><a href="#ch-review">Chapter 5</a></td></tr><tr><td data-label="Item">12. Things that seem too hard</td><td data-label="What the post says">Asks for tasks so big that they seem impossible. If it cannot be done, tries again a month or two later</td><td data-label="Chapter"><a href="#ch-ask">Chapter 3</a></td></tr></table></div>
 
-This article holds the items against the repo in four groups, and sums up the three that were copied in Chapter 6.<a class="info-i" href="#bc-material" aria-label="About the repo being examined"></a>
+This article compares the items with the repo in four groups, and sums up the three that were copied in Chapter 6.<a class="info-i" href="#bc-material" aria-label="About the repo being examined"></a>
 
 <details id="bc-material" data-peek hidden><summary>The repo being examined</summary>
 
@@ -54,7 +54,7 @@ Cherny writes that they used to go back and forth between many terminal windows,
 
 In this repo, a separate copy (worktree) is made for each piece of work, and Claude sessions run side by side. Nothing in this repo's working rules uses Projects. It is pjdhiro who decides which work to send out and goes back and forth between the sessions, so the form is still close to the one Cherny writes of having left.
 
-Moving everything to the cloud was not copied. The PDFs of the original sources, and the list of words that are not to be made public, are kept only on the local machine and are not put into git. A Claude running in the cloud cannot reach them, so checking against the sources and part of the check before publication could not be done.
+Moving everything to the cloud was not copied. The PDFs of the original sources, and the list of words that are not to be made public, are kept only on the local machine and are not put into git. A Claude running in the cloud cannot reach them, so it would not be able to check against the sources or do part of the check before publication.
 
 Auto mode was used in the session that wrote this article too. On top of that, git operations that cannot be undone, and commits that skip the checks, are forbidden in the settings.
 
@@ -64,11 +64,11 @@ Auto mode was used in the session that wrote this article too. On top of that, g
 
 <!--OPEN-->
 
-Cherny writes that the 12th item is the one that most people get wrong. The point is that models get smarter every few months, yet the size of what people ask for stays as it was when they started using them.
+Cherny writes that the 12th item is the one that most people get wrong. The point is that models get smarter every few months, yet people keep asking for tasks of the same size as when they started using them.
 
-This repo too has work that was asked for at a large size. In "Exploring Creation," Claude has been asked to check the theories of 30 fields against the primary literature. However, no trace was found of recording what an earlier model could not do and asking a new model again.
+This repo too has given Claude large tasks. In "Exploring Creation," Claude has been asked to check the theories of 30 fields against the primary literature. However, no trace was found of recording what an earlier model could not do and asking a new model again.
 
-The sixth item, not spelling out the steps, was a place where this repo fell short. <a href="#ch-copy">Chapter 6</a> looks at it.
+The sixth item, not spelling out every step, was a place where this repo fell short. <a href="#ch-copy">Chapter 6</a> looks at it.
 
 ## 4. What to hand over: tools, context, documents of principles
 
@@ -96,13 +96,13 @@ What differs is the amount. Cherny names three kinds of principles. The rules of
 
 <!--OPEN-->
 
-Cherny writes that Claude does much of the review and approval. Asked in a reply to the posts whether they still read every diff themselves, Cherny answers that they have not read them for some time.
+Cherny writes that Claude does much of the review and approval. Asked in a reply to the posts whether they still read every diff themselves, Cherny answers that they have not done so for some time.
 
-Then how does a person who no longer reads the diffs understand what has been made? An article by the Claude Code team writes that nobody on the team keeps the whole picture in their head, and that they do not think anyone needs to. When someone wants to understand a part, they have Claude write an explanation of that part. The videos and interactive pages of the 11th item are for this too.
+Then how does a person who no longer reads every diff understand what has been made? An article by the Claude Code team writes that nobody on the team keeps the whole picture in their head, and that they do not think anyone needs to. When someone wants to understand a part, they have Claude write an explanation of that part. The videos and interactive pages of the 11th item are for this too.
 
 Source: [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/)
 
-This repo calls the gap that opens when understanding does not keep up with what has been made comprehension debt. For the core of the theory, pjdhiro writes it themselves and repays the understanding; the surroundings are left to AI, and work moves on with that understanding still borrowed. The way described in the team's article looks like a form of repaying the understanding of the part that is needed, when it is needed. This is Claude's reading.
+This repo calls the gap that opens when understanding does not keep up with what has been made comprehension debt. pjdhiro pays down that debt in the core of the theory by writing it personally; the periphery is left to AI, and work moves on with the debt there still outstanding. The way described in the team's article looks like a form of paying down the debt for each part when an understanding of that part is needed. This is Claude's reading.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-comprehension-debt-en.html">
@@ -134,13 +134,13 @@ The three that were found to be lacking were adopted on the day the posts were r
 
 Steps for opening a fixed page on screen and checking it (the skill named verify) were there before. Even so, one kind of error kept happening: a title was changed, but the old title remained on other pages. This is because, on screen, only the page that was fixed is looked at.
 
-So a check was added that, before a commit, points out candidates for places left unfixed. It lists places where a title or chapter title that was taken away remains on other pages, and places where the content changed greatly but the summary for AI is still the old one. When five cases were picked from the record of past places left unfixed and the check was run on them again, it caught two. One was a title that had been taken away but remained on another page, and the other was a summary left as it was although the content had changed greatly. It did not catch leftover words copied from the source of a copy, leftover pointers to an English edition, or a summary that was only partly fixed.
+So a check was added that, before a commit, points out candidates for places left unfixed. It lists places where a title or chapter title that was taken away remains on other pages, and places where the content changed greatly but the summary for AI is still the old one. When five cases were picked from the record of past places left unfixed and the check was run on them again, it caught two. One was a title that had been taken away but remained on another page, and the other was a summary left as it was although the content had changed greatly. It did not catch wording left over from the page that a new page had been copied from, leftover pointers to an English edition, or a summary that was only partly fixed.
 
 <details><summary>More — the number of errors, and the trial of the check</summary>
 
 Errors recorded as missed checks after generating or replacing text numbered 0 in the 15 days from December 1, and 10 in the roughly 7 days from December 16. Of these, 5 took the form of places left unfixed (they were chosen differently from the five cases run again above). The two periods differ in the content of the work and in how records were kept, so the reason for the increase cannot be stated.
 
-The check was run on the 727 commits from December 16 to 24 that touched the readers. It gave a notice on 71 of them. How many of these were real places left unfixed has not been counted. The check only points out candidates, and does not stop a commit.
+The check was run on the 727 commits from December 16 to 24 that touched this site's articles. It gave a notice on 71 of them. How many of these were real places left unfixed has not been counted. The check only points out candidates, and does not stop a commit.
 
 </details>
 
@@ -168,7 +168,7 @@ With a result attached to each, the 12 items look like this.
 
 <div class="tablewrap"><table><tr><th>Item</th><th>This repo now</th><th>Result</th></tr><tr><td data-label="Item">1. Projects</td><td data-label="This repo now">Sessions run side by side, and pjdhiro goes back and forth between them</td><td data-label="Result">The form differs</td></tr><tr><td data-label="Item">2. The cloud</td><td data-label="This repo now">Runs on the local machine. Some material exists only there</td><td data-label="Result">Not copied</td></tr><tr><td data-label="Item">3. Auto mode</td><td data-label="This repo now">Used in the session for this article. Forbidden operations are stopped by the settings</td><td data-label="Result">Already there</td></tr><tr><td data-label="Item">4. A means of checking</td><td data-label="This repo now">A check for places left unfixed was added to checking on screen</td><td data-label="Result">Copied</td></tr><tr><td data-label="Item">5. Regular work</td><td data-label="This repo now">A weekly round that only reads was added</td><td data-label="Result">Copied</td></tr><tr><td data-label="Item">6. How to ask</td><td data-label="This repo now">The checklist was divided so that only the parts that apply are read</td><td data-label="Result">Copied</td></tr><tr><td data-label="Item">7. Tools and context</td><td data-label="This repo now">The standards for judgment and their background are written in the repo, and Claude reads them</td><td data-label="Result">Only in part</td></tr><tr><td data-label="Item">8. Documents of principles</td><td data-label="This repo now">There are the design specification, the publication check and the ledger of ways of seeing</td><td data-label="Result">Already there</td></tr><tr><td data-label="Item">9. Review and approval</td><td data-label="This repo now">Claude also does reviews; a person does the approval</td><td data-label="Result">Approval not copied</td></tr><tr><td data-label="Item">10. Optimization</td><td data-label="This repo now">No numerical targets are set</td><td data-label="Result">Does not apply</td></tr><tr><td data-label="Item">11. Explanatory artifacts</td><td data-label="This repo now">There are pages that show things in diagrams. There are no videos</td><td data-label="Result">Only in part</td></tr><tr><td data-label="Item">12. Things that seem too hard</td><td data-label="This repo now">Large requests are sometimes made. There is no record of trying again</td><td data-label="Result">Only in part</td></tr></table></div>
 
-Not many of the maker's ways of using it could be copied as they are by a one-person repo. What was useful was going through the items in order and finding what was lacking in one's own place.
+Not many of the maker's ways of using it could be copied as they are by a one-person repo. What was useful was going through the items in order and finding what was lacking in one's own way of working.
 
 The three that were copied are not in Cherny's form either. The check only gives notice, the round only reads, and the checklist was divided without being reduced. This is in order to start in a form that can be undone, and to decide the next step after seeing the effect.
 
@@ -188,7 +188,7 @@ For the check for places left unfixed, what it should find could be decided beca
 
 <!--OPEN-->
 
-<a id="bc-stages"></a>Here is how this way of working may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the reader "<a href="../reader/developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>". The two columns on the right are Claude's inference. The reading at every stage can be used as it is.
+<a id="bc-stages"></a>Here is how this way of working may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the reader "<a href="../reader/developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>". The two columns on the right are Claude's conjecture. The reading at every stage can be used as it is.
 
 <div class="tablefit cols-3">
 
@@ -204,7 +204,7 @@ For the check for places left unfixed, what it should find could be decided beca
 
 <details id="bc-ai-howto" data-peek hidden><summary>Having an AI read this page</summary>
 
-For example, you might hand this page and the original posts to Claude or ChatGPT, hold the 12 items against your own project, and look for what is lacking. What the AI should keep to when it does is listed in the next fold.
+For example, you might hand this page and the original posts to Claude or ChatGPT, compare the 12 items with your own project, and look for what is lacking. What the AI should keep to when it does is listed in the next fold.
 
 </details>
 
@@ -215,7 +215,7 @@ For example, you might hand this page and the original posts to Claude or ChatGP
 - When someone wants to decide whether to bring a way of using AI that others recommend into their own project
 - When someone wants to look again at what to leave to AI and where to keep human judgment
 
-#### Do not fold it into one
+#### Do not generalize from this one case
 
 - This is one case. Do not recommend the 12 items, or the three copied here, as a procedure that fits everyone
 - The effect of the three that were copied has not been measured yet. Do not cite them as an example that worked
@@ -236,14 +236,14 @@ For example, you might hand this page and the original posts to Claude or ChatGP
 
 <!--OPEN-->
 
-<a id="bc-links"></a>These notes hold the same repo against other yardsticks.
+<a id="bc-links"></a>These notes look at the same repo with other yardsticks.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-10x-2027.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast (in Japanese)</span><span class="reader-linkcard__sub">A note that holds the repo, section by section, against investor Elad Gil's forecast of what is ahead.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail (in Japanese)</span><span class="reader-linkcard__sub">A note that holds the claims of this site's theory against the trail of 42 days of work.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration Against the Design Flow: Testing the Theory's Claims on the Trail and Looking Again from Other Viewpoints (in Japanese)</span><span class="reader-linkcard__sub">A note that holds the claims of this site's theory against the trail of 42 days of work.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 

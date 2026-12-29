@@ -26,6 +26,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "ai-cherny-12-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "05d4c72a771662baecdde75c8f6d7ff4e94f2053",
+        "version": "05d4c72a7",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "ai-cherny-12.html": [
       {
         "kind": "ai",
@@ -44,15 +53,6 @@
         "model": "Claude Fable 5.2"
       }
     ],
-    "ai-comprehension-debt.html": [
-      {
-        "kind": "ai",
-        "date": "2026-12-25",
-        "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
-        "version": "1.035",
-        "model": "Claude Fable 5.2"
-      }
-    ],
     "ai-comprehension-debt-en.html": [
       {
         "kind": "ai",
@@ -60,6 +60,15 @@
         "commit": "e4c1b4750d716e39cc05598e3dd4937582bb17bd",
         "version": "e4c1b4750",
         "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "ai-comprehension-debt.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-25",
+        "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
+        "version": "1.035",
+        "model": "Claude Fable 5.2"
       }
     ],
     "ai-kabeuchi-self.html": [
