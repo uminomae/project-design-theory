@@ -25,7 +25,7 @@ In every one of the fields of psychology, organizations, economics, nature and t
 
 ## The words "the self-destruction of the good"
 
-<a id="gs-word"></a>The self-destruction of the good is pjdhiro's name for a phenomenon they have been careful of since the time they were looking at the five stages of creation. It is placed as pjdhiro's own view in the chapter "[How do idealization and trust differ?](trust.html#ldd-idealize)" of "What Is Trust" (in Japanese). It is the view that, around things that pass for "correct answers", such as justice, perfection, affection, value, being creative, knowledge, diversity, joy, power and peace, one judges the fluctuation on the opposite side as "bad", chooses only the "good", and becomes fixed there.
+<a id="gs-word"></a>The self-destruction of the good is pjdhiro's name for a phenomenon they have been careful of since the time they were looking at the five stages of creation. It is placed as pjdhiro's own view in the chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" of "What Is Trust" (in Japanese). It is the view that, around things that pass for "correct answers", such as justice, perfection, affection, value, being creative, knowledge, diversity, joy, power and peace, one judges the fluctuation on the opposite side as "bad", chooses only the "good", and becomes fixed there.
 
 In a dialogue that read self-reference and echo chambers as driving sources of projects, pjdhiro said that they wanted to gather this phenomenon from the side of cases.
 
@@ -161,7 +161,7 @@ Sources: ironic processes = [Wegner (1994)](https://doi.org/10.1037/0033-295X.10
 
 It may be that the self-destruction of the good is hard to stop because pursuing the good feels like happiness to the person who is pursuing it. Theories that preach good things make the people who read them positive. This page thinks that, if one goes on taking in only such a theory, the side that the theory has cut off (fluctuations, collisions, the bad side) may become hard to see. In *Strategy Safari*, Mintzberg and coauthors lined up views of strategy as ten schools, and placed at the opening the poem of the blind men and the elephant. That flatness is looked at in "[Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html)". How to aim for Nonaka's ideal is in "[Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement-en.html)".
 
-The movement of seeing the good side as large has been called idealization in psychoanalysis (Freud). Klein tied idealization to the movement of separating the good side and the bad side. These two movements are looked at in the chapter "[How do idealization and trust differ?](trust.html#ldd-idealize)" of "What Is Trust" (in Japanese).
+The movement of seeing the good side as large has been called idealization in psychoanalysis (Freud). Klein tied idealization to the movement of separating the good side and the bad side. These two movements are looked at in the chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" of "What Is Trust" (in Japanese).
 
 ## Falling
 
@@ -169,7 +169,7 @@ The movement of seeing the good side as large has been called idealization in ps
 
 - **Destroying oneself**: while seeking something good, one brings about the opposite result.
 
-This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling.html), in Japanese). There is no how-to for it.
+This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling-en.html)). There is no how-to for it.
 
 ## Still being gathered
 

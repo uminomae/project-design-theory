@@ -198,9 +198,9 @@ The next table places, on the structure, the actions for which this site has a p
 |---|---|---|
 | *Shikan* | Settling oneself; noticing; dividing and knowing | [People Side of Current State Analysis: initializing the observer's mind](psyche-asis-en.html#pa-zero) (in pjdhiro's case)<br>[Love-Driven Development: Training and Practice](ldd-practice-en.html) |
 | Merging into the other person, returning, and looking at the two separately | Receiving from the other person; dividing and knowing | [People Side of Current State Analysis: merging into the other](psyche-asis-en.html#pa-merge) (in pjdhiro's case) |
-| Thinking back over a dream | Accepting and holding | [Touching, in dreams, the side that does not go as one wishes](unconscious.html#ldd-dream) (in Japanese; in pjdhiro's case) |
+| Thinking back over a dream | Accepting and holding | [Touching, in dreams, the side that does not go as one wishes](unconscious-en.html#ldd-dream) (in Japanese; in pjdhiro's case) |
 | Digesting, as if it were one's own, what was felt as if fusing with the other person | Accepting and holding; digesting | [People Side of Current State Analysis: pages useful for responding](psyche-asis-en.html#pa-response) (in pjdhiro's case) |
-| When talking does not get through, saying first what will not be lost | Passing on | [Say first what will not be lost](loss-first.html) (in Japanese) |
+| When talking does not get through, saying first what will not be lost | Passing on | [Say first what will not be lost](loss-first-en.html) |
 | Checking whether one's reaction is leaning toward protection | Accumulating, leaking | [Checks for using the map of fear](fear-stages-use.html#使うときの手がかり) (in Japanese) |
 
 </div>

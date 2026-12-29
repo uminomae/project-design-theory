@@ -56,7 +56,7 @@ The map of the house in the lieutenant's head had no fire from the basement. Com
 
 <a id="lk-imaginary"></a>Why the imaginary axis stands at right angles to the original number line is on the prerequisite page "[What Is the Multiplication of Rotations?](rotation-multiplication-en.html)". The value on an axis standing at right angles comes out as 0 when measured on the original axis.
 
-pjdhiro sees it as possible that an axis of being stands at right angles to the axis of the action of "thinking and deciding". Symbols such as words and numbers are things lined up on the axis of "thinking and deciding". When the column in "[Signals of Survival and Trust](survival-trust-signals.html#as-contour)" (in Japanese) wrote that even where symbols show 0 the body is receiving something, this is the 0 it meant.
+pjdhiro sees it as possible that an axis of being stands at right angles to the axis of the action of "thinking and deciding". Symbols such as words and numbers are things lined up on the axis of "thinking and deciding". When the column in "[Signals of Survival and Trust](survival-trust-signals-en.html#as-contour)" wrote that even where symbols show 0 the body is receiving something, this is the 0 it meant.
 
 People sometimes feel this magnitude, which does not show up in numbers, as something important. pjdhiro sees the value on this imaginary axis as also being value for humankind. Here it connects with what management studies has called "value creation".
 
@@ -147,7 +147,7 @@ A reading of the same chapter from the side of what drives creation is in the Ex
 
 <!--OPEN-->
 
-Lack is easily mistaken for the mismatch with the predictions that the brain makes moment by moment. Lack is about a length of time in which the person can notice it. The difference between the two is in the fold of "[Signals well up from inside the body](survival-trust-signals.html#ldd-body)" (in Japanese).
+Lack is easily mistaken for the mismatch with the predictions that the brain makes moment by moment. Lack is about a length of time in which the person can notice it. The difference between the two is in the fold of "[Signals well up from inside the body](survival-trust-signals-en.html#ldd-body)".
 
 ## Applied to the five stages of creation
 

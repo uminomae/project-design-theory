@@ -8,6 +8,7 @@
   - 人類の man（説明書）を集めるガイドの独立ページ（pjdhiro 2026-11-26・DESIGN-INTENT G4・stance 1-4）
   - 各 man から定義と解説のページへ、そのページからこのページへ戻す
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 man-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -45,6 +46,8 @@
     <meta name="robots" content="noindex">
     <title>数学の関数を、man の書き方につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/man.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/man.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/man-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページ。一つの関数ごとに、何を受け取り何を返すか・定義・何をしているか・式に書かれずに置かれている既定値・例・使い所・注意・関連を書き、詳しく解説するページへつなぐ。最初の一件は exp(z)（複素数の指数関数）。exp の説明書は、ライブラリの説明書によく書かれる中身に、書き足した行を色で示す。">
     <meta property="og:title" content="数学の関数を、man の書き方につなぐ">
@@ -95,6 +98,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="man.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="man-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -111,7 +118,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/man/READER-man.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>数学の関数を、man の書き方につなぐ <span class="reader-version" data-reader-version="1.044" title="版。直すたびに 0.001 上がります">ver. 1.044</span></h1>
+                <h1>数学の関数を、man の書き方につなぐ <span class="reader-version" data-reader-version="1.045" title="版。直すたびに 0.001 上がります">ver. 1.045</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="man-gist"><span class="reader-lead__label">ざっくりいうと</span>

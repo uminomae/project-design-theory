@@ -6,7 +6,8 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
-  - 英語版は無い。同じ中身の英語は ldd-unconscious-en.html の一つめの章にある（2026-12-25）
+  - 英語版は unconscious-en.html（2026-12-29）。同じ中身の英語は ldd-unconscious-en.html の一つめの章にある（2026-12-25）
+  - 英語版 unconscious-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>無意識とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/unconscious.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/unconscious.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/unconscious-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="無意識という語を解説する概念ページ（工事中）。精神分析が無意識と呼んできたもの（フロイト 1915・ユング 1917）を原典で並べ、人の心理は自分が思っているようにはできていない、という pjdhiro の見方と、夢の体験、夢の研究三つを見て、一旦の定義を置く。">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="unconscious.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="unconscious-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 注記：まだ部品の多くが工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>無意識とは <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
+                <h1>無意識とは <span class="reader-version" data-reader-version="1.009" title="版。直すたびに 0.001 上がります">ver. 1.009</span></h1>
                 <p class="reader-subtitle">意識に上らずに動いている側</p>
             </header>
             <article class="reader-article prose-block">

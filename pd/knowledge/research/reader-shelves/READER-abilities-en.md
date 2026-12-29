@@ -36,7 +36,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 <!--OPEN-->
 
 - [Contents: Cognitive Abilities](cognitive-abilities-en.html) (under construction): how has what is counted as cognitive ability been divided up? How do thinking and intelligence differ? It is a guide to the following pages.
-  - [What Is Thinking?](thinking.html) (in Japanese) (under construction): what has the word "think" been used to point to, in the history of philosophy and in psychology?
+  - [What Is Thinking?](thinking-en.html) (under construction): what has the word "think" been used to point to, in the history of philosophy and in psychology?
     - [What Is Reasoning?](reasoning.html) (in Japanese) (under construction): how many kinds has reasoning been counted as? How have deduction, induction, hypothesis (abduction) and analogy been placed in relation to one another?
       - [What Is Analogy?](analogy.html) (in Japanese) (under construction): how has the working of laying the structures of distant things over each other been studied?
   - [What Is Information Processing?](information-processing-en.html) (under construction): what does information processing point to? How do the processing of symbols and the processing of emotions bear on each other?

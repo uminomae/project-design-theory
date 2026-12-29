@@ -203,7 +203,7 @@ Cook-Greuter's stages are stages of ego development that take over Loevinger's t
 
 </div>
 
-Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. While one cannot yet name feelings separately, words that point to feelings (sadness, regret and disappointment, or trust and reassurance) are also taken in without fine differences (Claude's reading). It is a difference that comes before the difference in how the same word is received. The question of whether people can, within themselves, tell trust apart from faith and expectation is dealt with in the chapter "[Why are feelings similar to trust hard to tell apart?](trust.html#ldd-discern)" (in Japanese) of "What Is Trust".
+Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. While one cannot yet name feelings separately, words that point to feelings (sadness, regret and disappointment, or trust and reassurance) are also taken in without fine differences (Claude's reading). It is a difference that comes before the difference in how the same word is received. The question of whether people can, within themselves, tell trust apart from faith and expectation is dealt with in the chapter "[Why are feelings similar to trust hard to tell apart?](trust-en.html#ldd-discern)" of "What Is Trust".
 
 <!--REF:Psychology-->
 

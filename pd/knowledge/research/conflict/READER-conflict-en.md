@@ -160,7 +160,7 @@ How cognitive dissonance differs from conflict is in the section on conflict in 
 
 - **Being in conflict**: movements in opposite directions work at the same time, and one stays without settling either way.
 
-This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling.html), in Japanese). There is no how-to for it.
+This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling-en.html)). There is no how-to for it.
 
 ## How might it be received, depending on the stage of development?
 

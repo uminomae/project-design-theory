@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 comprehension-debt-term-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>理解負債とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="AI 社会の語の一つ、理解負債の説明。コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前で、確かめられた最も早い使い方はコー 2017、AI が生むコードに当てた早い使い方はゴーマン 2025 年 9 月。ゴーマンは、差そのものは新しくなく新しいのは規模だと書く。オスマニと M.-A. ストーリーの言い方と語の帰属、ナウア 1985 の文書に写せない理論を、原典で照らして置く。">
     <meta property="og:title" content="理解負債とは">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="comprehension-debt-term.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="comprehension-debt-term-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 注記：まだ確かめの途中のページです。2017 年より前の使い方は、まだ探しきれていません。
             </div>
             <header class="reader-hero">
-                <h1>理解負債とは <span class="reader-version" data-reader-version="1.068" title="版。直すたびに 0.001 上がります">ver. 1.068</span></h1>
+                <h1>理解負債とは <span class="reader-version" data-reader-version="1.069" title="版。直すたびに 0.001 上がります">ver. 1.069</span></h1>
                 <p class="reader-subtitle">何と何の差か</p>
             </header>
             <article class="reader-article prose-block">

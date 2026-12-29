@@ -31,7 +31,7 @@ When we team up with AI and make things fast, how should we carry the gap that o
 
 <!--OPEN-->
 
-When we team up with AI, the amount written exceeds the amount a person can read. On this site, the readers and the pages that translate original texts went from 13 to 198 between November 7 and December 17. The main writer is Claude. A gap opens in which the understanding of the person who made something cannot keep up with what was made. This gap is called <a href="../reader/comprehension-debt-term.html" hreflang="ja">comprehension debt</a> (in Japanese).
+When we team up with AI, the amount written exceeds the amount a person can read. On this site, the readers and the pages that translate original texts went from 13 to 198 between November 7 and December 17. The main writer is Claude. A gap opens in which the understanding of the person who made something cannot keep up with what was made. This gap is called <a href="../reader/comprehension-debt-term-en.html">comprehension debt</a>.
 
 <details><summary>Note — where the numbers come from</summary><p>The page counts are in the note “<a href="ai-42days-1.html" hreflang="ja">42 days of AI collaboration, the record</a>” (in Japanese).</p></details>
 
@@ -43,7 +43,7 @@ This note looks at comprehension debt as borrowing. What it asks is where to bor
 
 | What this chapter does | Pages that write the way of doing it | Pages that write the way of thinking |
 |---|---|---|
-| Call the gap between what was made and the understanding of it comprehension debt | — | [What Is Comprehension Debt?](../reader/comprehension-debt-term.html) (in Japanese) |
+| Call the gap between what was made and the understanding of it comprehension debt | — | [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html) |
 | See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) / [What is debt?](../reader/debt.html) (in Japanese) |
 
 </div>
@@ -241,7 +241,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 The numbers and facts on this page were taken from the following pages of this site.
 
 - [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese)
-- [What Is Comprehension Debt?](../reader/comprehension-debt-term.html) (in Japanese)
+- [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html)
 - [What is debt?](../reader/debt.html) (in Japanese)
 - [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html)
 - [42 days of AI collaboration, the approach: use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese)

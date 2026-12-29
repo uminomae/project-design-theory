@@ -124,6 +124,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 無意識とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/unconscious/READER-unconscious-en.md",
+        ROOT / "scripts/reader-unconscious-en-template.html",
+        ROOT / "reader/unconscious-en.html",
+        "flow",
+    ),
+    (
         # 上の章「無意識とは、何か」を概念ページに分けたあとの、残りの章のページ（2026-12-25）。unconscious.html のあとに作る
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-unconscious.md",
         ROOT / "scripts/reader-ldd-unconscious-template.html",
@@ -150,6 +157,13 @@ PAGES = [
         ROOT / "knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
         ROOT / "scripts/reader-survival-trust-signals-template.html",
         ROOT / "reader/survival-trust-signals.html",
+        "flow",
+    ),
+    (
+        # 生存と信頼の信号とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/survival-trust-signals/READER-survival-trust-signals-en.md",
+        ROOT / "scripts/reader-survival-trust-signals-en-template.html",
+        ROOT / "reader/survival-trust-signals-en.html",
         "flow",
     ),
     (
@@ -507,6 +521,13 @@ PAGES = [
         ROOT / "knowledge/research/witness-and-code/READER-witness-and-code.md",
         ROOT / "scripts/reader-witness-and-code-template.html",
         ROOT / "reader/witness-and-code.html",
+        "flow",
+    ),
+    (
+        # 自己を、計算機科学の言葉につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/witness-and-code/READER-witness-and-code-en.md",
+        ROOT / "scripts/reader-witness-and-code-en-template.html",
+        ROOT / "reader/witness-and-code-en.html",
         "flow",
     ),
     (
@@ -1063,6 +1084,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 境界物の論を、AI と働く場につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/boundary-objects-ai/READER-boundary-objects-ai-en.md",
+        ROOT / "scripts/reader-boundary-objects-ai-en-template.html",
+        ROOT / "reader/boundary-objects-ai-en.html",
+        "flow",
+    ),
+    (
         # 負債の形とは（自作ライブラリ・工事中・noindex・2026-12-24）。五つの負債への当てはめは debt-shapes.html
         ROOT / "knowledge/research/shape-of-debt/READER-shape-of-debt.md",
         ROOT / "scripts/reader-shape-of-debt-template.html",
@@ -1070,10 +1098,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 負債の形とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/shape-of-debt/READER-shape-of-debt-en.md",
+        ROOT / "scripts/reader-shape-of-debt-en-template.html",
+        ROOT / "reader/shape-of-debt-en.html",
+        "flow",
+    ),
+    (
         # 技術・経営・心・理解の負債を、負債の形につなぐ（アダプタ・工事中・noindex・2026-12-20）。清算のページの比べる表を移した
         ROOT / "knowledge/research/debt-shapes/READER-debt-shapes.md",
         ROOT / "scripts/reader-debt-shapes-template.html",
         ROOT / "reader/debt-shapes.html",
+        "flow",
+    ),
+    (
+        # 技術・経営・心・理解の負債を、負債の形につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/debt-shapes/READER-debt-shapes-en.md",
+        ROOT / "scripts/reader-debt-shapes-en-template.html",
+        ROOT / "reader/debt-shapes-en.html",
         "flow",
     ),
     (
@@ -1145,6 +1187,13 @@ PAGES = [
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",
         ROOT / "reader/loss-first.html",
+        "flow",
+    ),
+    (
+        # 何が失われないかを先に伝えるの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/loss-first/READER-loss-first-en.md",
+        ROOT / "scripts/reader-loss-first-en-template.html",
+        ROOT / "reader/loss-first-en.html",
         "flow",
     ),
     (
@@ -1328,6 +1377,13 @@ PAGES = [
         "flow",
     ),
     (
+        # デザインとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/design/READER-design-en.md",
+        ROOT / "scripts/reader-design-en-template.html",
+        ROOT / "reader/design-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/project/READER-project.md",
         ROOT / "scripts/reader-project-template.html",
         ROOT / "reader/project.html",
@@ -1490,6 +1546,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 理解負債とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/comprehension-debt-term/READER-comprehension-debt-term-en.md",
+        ROOT / "scripts/reader-comprehension-debt-term-en-template.html",
+        ROOT / "reader/comprehension-debt-term-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/breath-filter/READER-breath-filter.md",
         ROOT / "scripts/reader-breath-filter-template.html",
         ROOT / "reader/breath-filter.html",
@@ -1626,6 +1689,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 構想のやり方の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/kousou-guide/READER-kousou-guide-en.md",
+        ROOT / "scripts/reader-kousou-guide-en-template.html",
+        ROOT / "reader/kousou-guide-en.html",
+        "flow",
+    ),
+    (
         # メタデザインを、名前で読み分ける（アダプタ・工事中）。一般の使われ方と、このサイトの「〇〇のメタデザイン」を用語で読み分ける（2026-12-26）
         ROOT / "knowledge/research/metadesign-names/READER-metadesign-names.md",
         ROOT / "scripts/reader-metadesign-names-template.html",
@@ -1662,6 +1732,13 @@ PAGES = [
         ROOT / "knowledge/research/euler-unfolded/READER-euler-unfolded.md",
         ROOT / "scripts/reader-euler-unfolded-template.html",
         ROOT / "reader/euler-unfolded.html",
+        "flow",
+    ),
+    (
+        # オイラーの等式が、たたんだものの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/euler-unfolded/READER-euler-unfolded-en.md",
+        ROOT / "scripts/reader-euler-unfolded-en-template.html",
+        ROOT / "reader/euler-unfolded-en.html",
         "flow",
     ),
     (
@@ -1792,6 +1869,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 思考とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/thinking/READER-thinking-en.md",
+        ROOT / "scripts/reader-thinking-en-template.html",
+        ROOT / "reader/thinking-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/cognitive-abilities/READER-cognitive-abilities.md",
         ROOT / "scripts/reader-cognitive-abilities-template.html",
         ROOT / "reader/cognitive-abilities.html",
@@ -1827,6 +1911,13 @@ PAGES = [
         ROOT / "knowledge/research/structural-similarity/READER-structural-similarity.md",
         ROOT / "scripts/reader-structural-similarity-template.html",
         ROOT / "reader/structural-similarity.html",
+        "flow",
+    ),
+    (
+        # 構造類似とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/structural-similarity/READER-structural-similarity-en.md",
+        ROOT / "scripts/reader-structural-similarity-en-template.html",
+        ROOT / "reader/structural-similarity-en.html",
         "flow",
     ),
     (
@@ -2128,6 +2219,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 数学の関数を、man の書き方につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/man/READER-man-en.md",
+        ROOT / "scripts/reader-man-en-template.html",
+        ROOT / "reader/man-en.html",
+        "flow",
+    ),
+    (
         # 公的な能力の枠組みの項目にページを当てた照合の表（docs/RELEASE-STAGES.md 3.1 の段 1・pjdhiro 2026-11-26）
         ROOT / "knowledge/research/competency-frameworks/READER-competency-frameworks.md",
         ROOT / "scripts/reader-competency-frameworks-template.html",
@@ -2387,10 +2485,24 @@ PAGES = [
         "flow",
     ),
     (
+        # Falling とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/falling/READER-falling-en.md",
+        ROOT / "scripts/reader-falling-en-template.html",
+        ROOT / "reader/falling-en.html",
+        "flow",
+    ),
+    (
         # 恐れの種類とは（工事中・叩き台）。リソの型 × 発達のレベルを状態の見取りとして読む概念ページ（2026-12-07）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/protected-holes/READER-protected-holes.md",
         ROOT / "scripts/reader-protected-holes-template.html",
         ROOT / "reader/protected-holes.html",
+        "flow",
+    ),
+    (
+        # 恐れの種類とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/protected-holes/READER-protected-holes-en.md",
+        ROOT / "scripts/reader-protected-holes-en-template.html",
+        ROOT / "reader/protected-holes-en.html",
         "flow",
     ),
     (
@@ -2590,6 +2702,13 @@ PAGES = [
         "flow",
     ),
     (
+        # シャドーとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/shadow/READER-shadow-en.md",
+        ROOT / "scripts/reader-shadow-en-template.html",
+        ROOT / "reader/shadow-en.html",
+        "flow",
+    ),
+    (
         # リーダーシップとは（工事中）。リーダーシップの語を、権利の切れた本と無料で読める論文で本文を読めたところだけで置く
         # 概念ページ。社会的影響力は、集団や組織の内と外に向く影響で分けて置く（2026-12-14）
         ROOT / "knowledge/research/leadership/READER-leadership.md",
@@ -2610,6 +2729,13 @@ PAGES = [
         ROOT / "knowledge/research/effectuation/READER-effectuation.md",
         ROOT / "scripts/reader-effectuation-template.html",
         ROOT / "reader/effectuation.html",
+        "flow",
+    ),
+    (
+        # エフェクチュエーションとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/effectuation/READER-effectuation-en.md",
+        ROOT / "scripts/reader-effectuation-en-template.html",
+        ROOT / "reader/effectuation-en.html",
         "flow",
     ),
     (
@@ -2693,11 +2819,25 @@ PAGES = [
         "flow",
     ),
     (
+        # ジュリア集合とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/julia-set/READER-julia-set-en.md",
+        ROOT / "scripts/reader-julia-set-en-template.html",
+        ROOT / "reader/julia-set-en.html",
+        "flow",
+    ),
+    (
         # 場の量子論とは（工事中）。場をもとに置き、粒子を場の励起として描く物理の枠組みを、Tong の講義ノートを原典に
         # 定義する外部ライブラリの概念ページ。やり方のページ creation-framework-use.html の事例 1 から呼ばれる（2026-12-21）
         ROOT / "knowledge/research/quantum-field-theory/READER-quantum-field-theory.md",
         ROOT / "scripts/reader-quantum-field-theory-template.html",
         ROOT / "reader/quantum-field-theory.html",
+        "flow",
+    ),
+    (
+        # 場の量子論とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/quantum-field-theory/READER-quantum-field-theory-en.md",
+        ROOT / "scripts/reader-quantum-field-theory-en-template.html",
+        ROOT / "reader/quantum-field-theory-en.html",
         "flow",
     ),
     (
@@ -2721,6 +2861,13 @@ PAGES = [
         ROOT / "knowledge/research/time/READER-time.md",
         ROOT / "scripts/reader-time-template.html",
         ROOT / "reader/time.html",
+        "flow",
+    ),
+    (
+        # 時間とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/time/READER-time-en.md",
+        ROOT / "scripts/reader-time-en-template.html",
+        ROOT / "reader/time-en.html",
         "flow",
     ),
     (
@@ -2799,6 +2946,13 @@ PAGES = [
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
         ROOT / "reader/psyche-asis-loop.html",
+        "flow",
+    ),
+    (
+        # 心の動きを、状態の移り変わりで見る（私の場合）の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop-en.md",
+        ROOT / "scripts/reader-psyche-asis-loop-en-template.html",
+        ROOT / "reader/psyche-asis-loop-en.html",
         "flow",
     ),
     (
@@ -2887,6 +3041,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 人の情報処理の語を、意識とはの地図につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/human-information-processing/READER-human-information-processing-en.md",
+        ROOT / "scripts/reader-human-information-processing-en-template.html",
+        ROOT / "reader/human-information-processing-en.html",
+        "flow",
+    ),
+    (
         # 記号情報処理とは（工事中・骨組みだけ）。広い意味の情報処理のうち、記号の面を主に見た側面を定義する概念ページ。感情処理とはと対（2026-12-20）
         ROOT / "knowledge/research/symbolic-processing/READER-symbolic-processing.md",
         ROOT / "scripts/reader-symbolic-processing-template.html",
@@ -2936,6 +3097,13 @@ PAGES = [
         ROOT / "knowledge/research/trust/READER-trust.md",
         ROOT / "scripts/reader-trust-template.html",
         ROOT / "reader/trust.html",
+        "flow",
+    ),
+    (
+        # 信頼とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/trust/READER-trust-en.md",
+        ROOT / "scripts/reader-trust-en-template.html",
+        ROOT / "reader/trust-en.html",
         "flow",
     ),
 ]

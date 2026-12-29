@@ -82,7 +82,7 @@
     { "x": 340, "y": 242, "s": 10, "href": "reader/developmental-stages.html", "hrefEn": "reader/developmental-stages-en.html", "ja": "自我の発達段階とは↗", "en": "Developmental stages↗" },
     { "x": 340, "y": 256, "s": 10, "href": "reader/metacognition.html", "ja": "メタ認知とは↗", "en": "Metacognition↗" },
     { "x": 208, "y": 278, "s": 10, "a": "end", "o": 0.85, "ja": "情報処理", "en": "Information processing" },
-    { "x": 208, "y": 291, "s": 10, "a": "end", "href": "reader/thinking.html", "ja": "思考とは↗", "en": "Thinking↗" },
+    { "x": 208, "y": 291, "s": 10, "a": "end", "href": "reader/thinking.html", "hrefEn": "reader/thinking-en.html", "ja": "思考とは↗", "en": "Thinking↗" },
     { "x": 208, "y": 304, "s": 10, "a": "end", "href": "ks/", "ja": "欠損駆動思考（ks）↗", "en": "Lack-driven thinking (ks)↗" },
     { "x": 208, "y": 317, "s": 10, "a": "end", "href": "reader/mind-state-words.html", "ja": "心の状態で誤解される言葉の目次↗", "en": "How words are misread by state of mind↗" },
     { "x": 334, "y": 278, "s": 10, "href": "reader/emotional-processing.html", "hrefEn": "reader/emotional-processing-en.html", "ja": "感情処理とは↗", "en": "Emotional processing↗" },
@@ -99,7 +99,7 @@
     { "x": 658, "y": 523, "s": 9, "a": "middle", "o": 0.85, "ja": "入れ子<br>（フローで、フローを直す）", "en": "Nesting: the flow<br>improves the flow" },
     { "x": 591, "y": 474, "s": 9, "a": "end", "ja": "フィードバック・<br>改善", "en": "Feedback /<br>improvement" },
     { "x": 590, "y": 414, "s": 10, "a": "end", "href": "reader/kousou.html", "ja": "構想とは↗", "en": "Envisioning↗" },
-    { "x": 590, "y": 428, "s": 10, "a": "end", "href": "reader/design.html", "ja": "デザインとは↗", "en": "Design↗" },
+    { "x": 590, "y": 428, "s": 10, "a": "end", "href": "reader/design.html", "hrefEn": "reader/design-en.html", "ja": "デザインとは↗", "en": "Design↗" },
     { "x": 745, "y": 176, "s": 11, "w": 600, "a": "middle", "ja": "入力", "en": "Input" },
     { "x": 656, "y": 215, "s": 11, "key": "request", "ja": "要求", "en": "Request" },
     { "x": 656, "y": 229, "s": 10, "href": "reader/shelf-ai-society.html", "ja": "AI 社会の諸問題の目次↗", "en": "Problems of the AI society↗" },
@@ -113,7 +113,7 @@
 
     { "x": 828, "y": 64, "s": 13, "sEn": 9, "w": 700, "a": "middle", "key": "env", "ja": "外部・<br>環境", "en": "External /<br>environment" },
 
-    { "x": 723, "y": 98, "s": 10, "href": "reader/falling.html", "ja": "Falling とは↗", "en": "Falling↗" },
+    { "x": 723, "y": 98, "s": 10, "href": "reader/falling.html", "hrefEn": "reader/falling-en.html", "ja": "Falling とは↗", "en": "Falling↗" },
     { "x": 792, "y": 624, "s": 10, "a": "end", "o": 0.85, "ja": "全体（システム）", "en": "The whole (system)" },
     { "x": 792, "y": 639, "s": 11, "a": "end", "href": "cs/", "ja": "創造の探索（cs）↗", "en": "Creation (cs)↗" },
     { "x": 792, "y": 653, "s": 10, "a": "end", "href": "reader/shelf-number.html", "ja": "数と回転の目次↗", "en": "Numbers and rotation↗" },

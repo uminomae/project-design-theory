@@ -17,6 +17,19 @@
    <pre> のまま読めて、写してエディタやブラウザのコンソールで動かせる。依存ライブラリなし。 */
 
 (function () {
+  /* 英語版（<html lang="en">）のときの字 */
+  var EN = {
+    'JavaScript のコード（書き換えて実行できる）': 'JavaScript code (you can rewrite it and run it)',
+    '（「実行」をクリックすると、ここに結果が出ます）': '(Click "Run" and the result appears here)',
+    'エラー：': 'Error: ',
+    '（出力はありませんでした）': '(There was no output)',
+    '実行': 'Run',
+    '元に戻す': 'Reset',
+    'コピー': 'Copy',
+    'コピーしました': 'Copied'
+  };
+  var isEn = document.documentElement.lang === 'en';
+  function t(s) { return isEn && EN[s] || s; }
   var hosts = [].slice.call(document.querySelectorAll('.code-run'));
   hosts.forEach(function (host) {
     var pre = host.querySelector('pre');
@@ -26,7 +39,7 @@
     var box = document.createElement('textarea');
     box.className = 'code-run__code';
     box.spellcheck = false;
-    box.setAttribute('aria-label', 'JavaScript のコード（書き換えて実行できる）');
+    box.setAttribute('aria-label', t('JavaScript のコード（書き換えて実行できる）'));
     box.value = original;
     box.rows = original.split('\n').length + 1;
 
@@ -45,7 +58,7 @@
     var out = document.createElement('pre');
     out.className = 'code-run__out';
     out.setAttribute('aria-live', 'polite');
-    out.textContent = '（「実行」をクリックすると、ここに結果が出ます）';
+    out.textContent = t('（「実行」をクリックすると、ここに結果が出ます）');
 
     function fmt(v) {
       if (typeof v === 'string') return v;
@@ -61,16 +74,16 @@
         /* 読者がこの欄に書いたコードを、読者のブラウザの中で動かす */
         new Function('console', box.value)(con);
       } catch (e) {
-        lines.push('エラー：' + e.message);
+        lines.push(t('エラー：') + e.message);
       }
-      out.textContent = lines.length ? lines.join('\n') : '（出力はありませんでした）';
+      out.textContent = lines.length ? lines.join('\n') : t('（出力はありませんでした）');
     }
 
-    var runBtn = button('実行', run);
+    var runBtn = button(t('実行'), run);
     runBtn.classList.add('code-run__btn--main');
-    button('元に戻す', function () { box.value = original; });
-    var copyBtn = button('コピー', function () {
-      var done = function () { copyBtn.textContent = 'コピーしました'; setTimeout(function () { copyBtn.textContent = 'コピー'; }, 1500); };
+    button(t('元に戻す'), function () { box.value = original; });
+    var copyBtn = button(t('コピー'), function () {
+      var done = function () { copyBtn.textContent = t('コピーしました'); setTimeout(function () { copyBtn.textContent = t('コピー'); }, 1500); };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(box.value).then(done, function () { box.select(); });
       } else {
