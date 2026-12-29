@@ -1455,10 +1455,10 @@ Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivas
 
 <details><summary>More — how development, projects and creation are generally placed</summary>
 
-<a id="ldd-development-nested"></a>The current definitions of project and plan are as follows (translated by Claude). The details are in "[An Introduction to Project Design](susumekata.html#ps-definitions)" (in Japanese).
+<a id="ldd-development-nested"></a>The current definitions of project and plan are as follows (translated by Claude). The details are in "[Project Design Theory: Contents](susumekata-en.html#ps-definitions)".
 
-- [Project](susumekata.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
-- [Plan](susumekata.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
+- [Project](susumekata-en.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
+- [Plan](susumekata-en.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
 
 Creation, in the dictionary, is "making something new for the first time by one's own ideas or skills" and "God making the universe and all things" (translated by Claude).
 
@@ -1468,7 +1468,7 @@ The three are sometimes placed as if nested. In a product development project, f
 
 <!--REF:Words and dictionaries-->
 
-Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [An Introduction to Project Design](susumekata.html#ps-definitions) (in Japanese).
+Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [Project Design Theory: Contents](susumekata-en.html#ps-definitions).
 
 </details>
 

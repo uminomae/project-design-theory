@@ -1119,6 +1119,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザイン論の目次の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/susumekata/READER-susumekata-en.md",
+        ROOT / "scripts/reader-susumekata-en-template.html",
+        ROOT / "reader/susumekata-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/kousou/READER-kousou.md",
         ROOT / "scripts/reader-kousou-template.html",
         ROOT / "reader/kousou.html",

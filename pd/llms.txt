@@ -90,6 +90,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - URL: https://uminomae.github.io/project-design-theory/reader/susumekata.html
 - One-line: What is project design? The entrance overview gives working definitions of project, project management, plan and design, considers why words are taken differently even when the definitions agree, from the side of information processing and the side of emotional processing, and points to what is where on this site.
 - Status: updated over time (beta). Written by Claude from primary sources; pjdhiro's views are marked.
+- English version: https://uminomae.github.io/project-design-theory/reader/susumekata-en.html — "Project Design Theory: Contents", translated by Claude (2026-12-29). The Japanese page may be newer.
 
 ### Love駆動開発の定義
 - URL: https://uminomae.github.io/project-design-theory/reader/ldd-concept.html

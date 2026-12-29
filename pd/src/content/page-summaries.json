@@ -5202,7 +5202,24 @@
      "label": "一旦の定義",
      "text": "プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Project Design Theory: Contents",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is project design, and where does it sit among the academic fields?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way it proceeds. This page sees it as standing between management studies, industrial engineering and design studies. pjdhiro sees that textbooks have dealt richly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose."
+     },
+     {
+      "label": "Provisional definitions",
+      "text": "Different writers put the weight of the words project, project management, plan and design in different places. This page therefore defines each of them provisionally, from what the definitions have in common."
+     }
+    ]
+   }
   },
   "reader/symbolic-processing.html": {
    "title": "記号情報処理とは",

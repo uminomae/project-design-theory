@@ -237,7 +237,7 @@ date: {today}
   - English edition of {k}.html (translated by Claude, {today}). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
 -->""", t, count=1, flags=re.S)
     summ = f'This is the English edition ({word}; Japanese original: {k}.html, "{c["ja_title"]}") of "{c["title"]}". {desc}'
-    t = re.sub(r"<!--\n  =+\n  LLM READER.*?-->", lambda m: f"""<!--
+    t = re.sub(r"<!--\n(?:  =+\n)?  LLM READER.*?-->", lambda m: f"""<!--
   ============================================================================
   LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
   ============================================================================
@@ -287,7 +287,7 @@ date: {today}
     if c.get("alt_headline"):
         t = re.sub(r'"alternativeHeadline": "[^"]*"', lambda m: '"alternativeHeadline": ' + json.dumps(c["alt_headline"], ensure_ascii=False), t, count=1)
     # 章の名（hasPart）・パンくずの名は、日本語→英語の組で渡す
-    for a, b in {"プロジェクトデザイン論": "Project Design Theory", c["ja_title"]: c["title"], **c.get("names", {})}.items():
+    for a, b in {"プロジェクトデザイン": "Project Design", "プロジェクトデザイン論": "Project Design Theory", c["ja_title"]: c["title"], **c.get("names", {})}.items():
         t = t.replace(f'"name": {json.dumps(a, ensure_ascii=False)}', f'"name": {json.dumps(b, ensure_ascii=False)}')
     if c.get("contrib"):
         t = re.sub(r'"contributor": \{[^}]*\}', lambda m: '"contributor": ' + json.dumps({"@type": "Person", "name": "pjdhiro", "description": c["contrib"]}), t, count=1)

@@ -47,7 +47,7 @@
     { "d": "M330 673 H366", "w": 2, "_": "凡例" }
   ],
   "texts": [
-    { "x": 440, "y": 24, "s": 13, "w": 700, "a": "middle", "href": "reader/susumekata.html", "ja": "プロジェクトデザインとは（概論）↗", "en": "What is project design? (Introduction)↗" },
+    { "x": 440, "y": 24, "s": 13, "w": 700, "a": "middle", "href": "reader/susumekata.html", "hrefEn": "reader/susumekata-en.html", "ja": "プロジェクトデザインとは（概論）↗", "en": "What is project design? (Introduction)↗" },
     { "x": 636, "y": 52, "s": 11, "a": "end", "ja": "Love の場合＝", "en": "When it is Love: " },
     { "x": 638, "y": 52, "s": 11, "href": "reader/love-driven-dev.html", "hrefEn": "reader/love-driven-dev-en.html", "ja": "Love駆動開発↗", "en": "Love-Driven Dev↗" },
     { "x": 650, "y": 82, "s": 13, "w": 700, "a": "middle", "key": "driver", "ja": "駆動源", "en": "Driving source" },

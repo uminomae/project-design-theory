@@ -221,6 +221,7 @@ export const TRANSLATIONS = {
     "overview.make.sub": "デザインフローの作り方",
     "overview.naive.title": "pjdhiro の素朴体験",
     "repo.gairon": "プロジェクトデザイン論の目次",
+    "repo.gairon.href": "./reader/susumekata.html",
     "repo.gaironDesc":
       "プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、このサイトのどこに何があるかを案内する概論",
     "repo.frame": "プロジェクトデザインの枠",
@@ -705,7 +706,7 @@ export const TRANSLATIONS = {
     "hero.noticeScope":
       'A project is an event that also includes "<a href="#direction">what we are drawn into (Falling)</a>."',
     "hero.noticeGuide":
-      'How do we carry forward something that changes as it moves? We explore this in the <a href="./reader/susumekata.html">Introduction</a>.',
+      'How do we carry forward something that changes as it moves? We explore this in the <a href="./reader/susumekata-en.html">Introduction</a>.',
     "heroGallery.label": "Figures",
     "heroGallery.overviewTitleFirst": "What is project",
     "heroGallery.overviewTitleLast": " design?",
@@ -776,9 +777,10 @@ export const TRANSLATIONS = {
     "overview.make.title": "The design flow of the “project design flow”",
     "overview.make.sub": "How to make a design flow",
     "overview.naive.title": "pjdhiro's naive experience",
-    "repo.gairon": "Introduction to Project Design",
+    "repo.gairon": "Project Design Theory: Contents",
+    "repo.gairon.href": "./reader/susumekata-en.html",
     "repo.gaironDesc":
-      "Gives working definitions of the terms project, project management, plan and design, considers why these words are taken differently, then points to what is where on this site (in Japanese)",
+      "Gives working definitions of the terms project, project management, plan and design, considers why these words are taken differently, then points to what is where on this site",
     "repo.frame": "The frame of project design (in Japanese)",
     "repo.frameDesc": "Objects, scope and domain, and the principles of action, environmental adaptation and communication for looking at what we do: the frame of what project design covers",
     "section.doing.title": "What We Do - Doing",

@@ -22,7 +22,7 @@
 2. `python3 scripts/en-editions.py new <ページ> <置き場>`：英語版の正本・ひな形・登録・相互リンクができ、元の版が記録される。
 3. `python3 scripts/en-editions.py relink <ページ>`：ほかの英語版の「(in Japanese)」のリンクを向け直す。「手で見る」と出た行は手で直す。
 4. `python3 scripts/en-editions.py entry <ページ>`：HOME の英語の棚（`pd/src/content/site-data.mjs`）と `pd/llms.txt`・`pd/llms-full.txt` に、英語版への道を足す。
-5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。 ほかの英語版のリンクを直したときは、そのページの名前も並べる。`ai-collab/` の英語版を組み直したら `shelf-ai-collab-en` も、`love-driven-dev-en` を組み直すなら `ldd-*-en` と `business-words-en` も並べる（カードと移した章の目印が、そのページから組まれるため）。
+5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。 ほかの英語版のリンクを直したときは、そのページの名前も並べる。`ai-collab/` の英語版を組み直したら `shelf-ai-collab-en` も、`love-driven-dev-en` を組み直すなら `ldd-*-en` と `business-words-en` も並べる（カードと移した章の目印が、そのページから組まれるため）。 フローの図から指されるページなら、`python3 -I pd/scripts/build-design-flow-json.py` で図の英語の行き先も作り直す。互いにリンクする英語版は、組にして一度に足す（一枚ずつだとリンク切れになるため）。
 6. `python3 scripts/en-editions.py check <ページ>`：見出し・表の行・引用カード・出典・アンカーの数を日英で比べる。候補を知らせるだけで、commit は止めない。
 7. 点検の表（skill `public-page-review`）と画面（PC と 375px）。commit は一枚ずつ。
 
@@ -50,3 +50,4 @@
 - reading-directions：題は Notes from Claude to LLMs。「面」＝face、「最初に取りやすい読み」＝the reading Claude tends to take first、「対処」＝*taisho* (dealing with things)、「主体は私」の私は “I”。構想は conceiving のまま、リンク先の題に合わせて (vision) を添える。専用の共有画像は英語で描き直した。
 - psyche-effectuation：五つの原則の名と短い言い方は effectuation.org の原文。列の名は What to ask books and experts／Pages that give a method／Pages that explain the thinking。士業の名は日本の資格のまま英訳。「溶け込み、戻って、分けて見る」は英語版の psyche-asis-en に同じ節が無く、`#pa-merge` へ張った。LLM への申し送りは `llm-handover.json` の英語の行。
 - vibe-to-code：論文の英語は、日本語版と調べの記録に原文がある所だけ引用符で当て、ほかは趣旨にした（「あきらめたい気分だ」「確率の鏡」など）。英語の引用に添えた日本語訳の文は重なるので省き、「訳は Claude」は「英語の引用のほかは Claude の言葉」にした。HOME の棚には日本語版も無い。
+- susumekata：題は「目次」に合わせて Project Design Theory: Contents（HOME の英語の名も合わせた）。フローの図は `design-flow.js` が `lang="en"` を見て英語で描くので、日本語の静的な写しの印は置かない。ガイドの三列の表は、狭い幅で読めるように `ks-stack` を足した。キーガンの「大人のカリキュラム」は原文が見つからず、引用符を外した。
