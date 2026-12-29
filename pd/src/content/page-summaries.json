@@ -671,7 +671,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Agile is not the name of one method. It is the name that advocates of lightweight development methods such as XP and Scrum took together in 2001, when they gathered and put their shared values into the \"Manifesto for Agile Software Development\". The manifesto wrote that, while there is value in following a plan, more value is placed on responding to change. The name of its representative method, Scrum, comes from the scrum in rugby. Ken Schwaber, who made Scrum, cites the 1986 paper by Takeuchi and Nonaka in a paper presented in 1995, and writes that they call their own way of proceeding Scrum after the scrum in rugby. The paper by Takeuchi and Nonaka was not about software; it described the development of new products at Japanese and American companies through an analogy with rugby."
+      "text": "Agile is not the name of one method. It is the name that advocates of lightweight development methods such as XP and Scrum took together in 2001, when they gathered and put their shared values into the \"Manifesto for Agile Software Development\". The manifesto wrote that, while there is value in following a plan, more value is placed on responding to change. The name of its representative method, Scrum, comes from the scrum in rugby. Ken Schwaber, who made Scrum together with Jeff Sutherland, cites the 1986 paper by Takeuchi and Nonaka in a paper presented in 1995. There Schwaber writes that “we” call our own way of proceeding Scrum, after the scrum in rugby. The paper by Takeuchi and Nonaka was not about software; it described the development of new products at Japanese and American companies through an analogy with rugby."
      }
     ]
    }
@@ -6176,7 +6176,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Two things can be seen when they are lined up. One is an overlap of leanings: the fact that DITA has many explanations of terms and translations of original texts may be the fact that knowledge types have many libraries, seen from the side of the form of the content. The other is a mismatch between the views. Pages that fall under the same adapter in knowledge types divide into a number of types in DITA. Even when the working is the same, the form of the content is not necessarily the same."
+      "text": "Two things can be seen when they are lined up. One is that the leanings of the two divisions overlap. Divided by DITA, many of this site's pages are explanations of terms or translations of original texts. This may be the same leaning that shows up as many libraries when the pages are divided by knowledge type, seen from the side of the form of the content. The other is a mismatch between the views. Pages that all fall under the one type called adapter in knowledge types divide into a number of types in DITA. Even when the working is the same, the form of the content is not necessarily the same."
      }
     ]
    }

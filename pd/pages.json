@@ -12827,19 +12827,16 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-dita-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-game-world-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
     "https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
+    "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html"
    ],
    "adapts": {
     "hub": "Connecting this site to four ways of drawing a design",

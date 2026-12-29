@@ -99,7 +99,7 @@ The list below takes the axes named here, “a view not divided into two” and 
 <details>
 <summary>A view not divided into two</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -120,7 +120,7 @@ For those who want to see this form of 6.0 and 6.5 in images, the end of another
 <details>
 <summary>Relation to states</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -137,7 +137,7 @@ For those who want to see this form of 6.0 and 6.5 in images, the end of another
 <details>
 <summary>The span of time</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -156,7 +156,7 @@ For those who want to see this form of 6.0 and 6.5 in images, the end of another
 <details>
 <summary>Looking from the side of oneself alone, or from between people</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -175,7 +175,7 @@ Individual and collective here do not mean whether one values the individual or 
 <details>
 <summary>Belonging, and being uniquely oneself</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -194,7 +194,7 @@ This is what Cook-Greuter writes in the descriptions of self-identity (as whom o
 <details>
 <summary>The triple loop</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -211,7 +211,7 @@ This is what Cook-Greuter writes in the descriptions of self-identity (as whom o
 <details>
 <summary>Handling emotions</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -228,7 +228,7 @@ This is what Cook-Greuter writes in the descriptions of self-identity (as whom o
 <details>
 <summary>Premises about knowing</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -245,7 +245,7 @@ This is what Cook-Greuter writes in the descriptions of self-identity (as whom o
 <details>
 <summary>The complexity of tasks</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -262,7 +262,7 @@ This is what Cook-Greuter writes in the descriptions of self-identity (as whom o
 <details>
 <summary>Authority</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
@@ -279,7 +279,7 @@ This is what Cook-Greuter writes in the descriptions of self-identity (as whom o
 <details>
 <summary>Including oneself in care</summary>
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Band | The authors' descriptions (materials) |
 |---|---|
