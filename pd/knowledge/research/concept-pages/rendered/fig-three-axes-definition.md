@@ -17,7 +17,7 @@
 <p class="fig-title"><b>三つの軸で照らすのクラス図</b> <a class="info-i" href="#fig-three-axes-definition-props" aria-label="三つの軸で照らすのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-three-axes-definition" data-zoom data-zoom-title="三つの軸で照らすのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 660" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「三つの軸で照らす」のクラスがあります。性質は、「使う所」（人への説明・LLM への渡し）、「書かないもの」（指す所そのもの）です。メソッドは、「三つの見方を選ぶ」（互いに遠い三つの見方を選ぶ）、「釣り合う所を指す」（三つが引き合い、釣り合う所を指す）です。つながりの線が、「心の現状分析手法」（遠い三つで照らす）、「AI 壁打ち」（遠い面を選ぶ）、「このサイトを、四つの設計の描き方につなぐ」（三つの側を見方として並べる）へ伸びます。区別の線が、「収束的妥当性」（測りの一致か、遠い三つか）、「平均を取ること」（足し合わせず、並べたまま）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「指す所を、中身の重なりや足し合わせと読まない」「三つが無相関だと確かめたと読まない」「指す所を言い切ったと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 660" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「三つの軸で照らす」のクラスがあります。性質は、「使う所」（人への説明・LLM への渡し）、「書かないもの」（指す所そのもの）です。メソッドは、「三つの見方を選ぶ」（互いに遠い三つの見方を選ぶ）、「釣り合う所を指す」（三つが引き合い、釣り合う所を指す）です。つながりの線が、「心の現状分析手法」（遠い三つで照らす）、「AI 壁打ち」（遠い面を選ぶ）、「このサイトを、四つの設計の描き方につなぐ」（三つの側を見方として並べる）へ伸びます。区別の線が、「収束的妥当性」（測りの一致か、遠い三つか）、「平均を取ること」（足し合わせず、並べたまま）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「指す所を、中身の重なりや足し合わせと読まない」「三つが無相関だと確かめたと読まない」「指す所を言い切ったと読まない」。">
 <rect width="1440" height="660" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="315" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
@@ -77,10 +77,11 @@
 </a>
 <polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 520H1408L1420 532V640H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 520V532H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="554" font-size="17" text-anchor="start" fill="#0f172a">{指す所を、中身の重なりや足し合わせと読まない}</text>
 <text x="36" y="586" font-size="17" text-anchor="start" fill="#0f172a">{三つが無相関だと確かめたと読まない}</text>

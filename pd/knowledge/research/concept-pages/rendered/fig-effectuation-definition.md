@@ -18,7 +18,7 @@
 <p class="fig-title"><b>エフェクチュエーションのクラス図</b> <a class="info-i" href="#fig-effectuation-definition-props" aria-label="エフェクチュエーションのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-effectuation-definition" data-zoom data-zoom-title="エフェクチュエーションのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 757" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「エフェクチュエーション」のクラスがあります。一般の語「決め方の過程」の下位に立ちます。性質は、「出発点」（手元の手段の組）、「拠る論理」（予測より、制御）、「目標」（願いから、時間とともに生まれる）です。メソッドは、「手段から選ぶ」（手元の手段を出発点にして、その手段で作れる結果の中から選ぶ）です。つながりの線が、「Love駆動開発」（駆動源を起業家の心に置く考え方として、表に並べる）、「起業家の漸化式」（入れ子の深さ優先探索）へ伸びます。区別の線が、「コーゼーション」（結果を与え、手段から選ぶ）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「コーゼーションと、二つに一つと読まない」「熟練の起業家にも、いつも正しいと読まない」「成功の確率を上げる手順と読まない」「作られる結果を、よいものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 757" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「エフェクチュエーション」のクラスがあります。一般の語「決め方の過程」の下位に立ちます。性質は、「出発点」（手元の手段の組）、「拠る論理」（予測より、制御）、「目標」（願いから、時間とともに生まれる）です。メソッドは、「手段から選ぶ」（手元の手段を出発点にして、その手段で作れる結果の中から選ぶ）です。つながりの線が、「Love駆動開発」（駆動源を起業家の心に置く考え方として、表に並べる）、「起業家の漸化式」（入れ子の深さ優先探索）へ伸びます。区別の線が、「コーゼーション」（結果を与え、手段から選ぶ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「コーゼーションと、二つに一つと読まない」「熟練の起業家にも、いつも正しいと読まない」「成功の確率を上げる手順と読まない」「作られる結果を、よいものと読まない」。">
 <rect width="1440" height="757" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">決め方の過程</text>
@@ -76,10 +76,11 @@
 </a>
 <polyline points="1038.6,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1038.6,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1038.6,214 1130,214 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 585H1408L1420 597V737H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 585V597H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="619" font-size="17" text-anchor="start" fill="#0f172a">{コーゼーションと、二つに一つと読まない}</text>
 <text x="36" y="651" font-size="17" text-anchor="start" fill="#0f172a">{熟練の起業家にも、いつも正しいと読まない}</text>

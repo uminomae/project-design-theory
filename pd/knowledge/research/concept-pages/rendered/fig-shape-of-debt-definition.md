@@ -15,7 +15,7 @@
 <p class="fig-title"><b>負債の形のクラス図</b> <a class="info-i" href="#fig-shape-of-debt-definition-props" aria-label="負債の形のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-shape-of-debt-definition" data-zoom data-zoom-title="負債の形のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 512" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債の形」のクラスがあります。性質は、「始まり」（先へ進むために、要る手間を後に回す）、「成り行き」（差が積もり、圧のかかる場面で表に出る）、「返し方」（手間をかけて、作り直すか扱い直す）です。つながりの線が、「負債」（先に得て、あとに負担が残る約束を、たとえに借りる）と「理解負債」（この成り行きで見る差の一つ）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「後に回すのは悪い、と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 512" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債の形」のクラスがあります。性質は、「始まり」（先へ進むために、要る手間を後に回す）、「成り行き」（差が積もり、圧のかかる場面で表に出る）、「返し方」（手間をかけて、作り直すか扱い直す）です。つながりの線が、「負債」（先に得て、あとに負担が残る約束を、たとえに借りる）と「理解負債」（この成り行きで見る差の一つ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「後に回すのは悪い、と読まない」。">
 <rect width="1440" height="512" fill="#ffffff"/>
 <rect x="593.9" y="110" width="492.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">負債の形</text>
@@ -58,10 +58,11 @@
 </a>
 <polyline points="1086.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1086.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1086.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 436H1408L1420 448V492H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 436V448H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{後に回すのは悪い、と読まない}</text>
 <polyline points="1086.1,336 1432,336 1432,464.0 1420,464.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>

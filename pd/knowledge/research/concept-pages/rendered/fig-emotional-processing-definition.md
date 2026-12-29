@@ -18,7 +18,7 @@
 <p class="fig-title"><b>感情処理のクラス図</b> <a class="info-i" href="#fig-emotional-processing-definition-props" aria-label="感情処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotional-processing-definition" data-zoom data-zoom-title="感情処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 870" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「入力」（出来事に触れる）、「処理しきれないもの」（考えや行動の乱れとして残る）です。メソッドは、「評価する」（出来事の意味を、すばやく、意識しないうちに見積もる）、「体験する」（感情を、一つのまとまりとして感じる）、「気づく」（感情に気づき、見分ける）、「名づける」（見分けた感情に名をつけ、もとの出来事と結びつける）、「表す」（感情を、ふさわしい形で外に出す）です。つながりの線が、「止観」（整えて気づく行動）、「心の現状分析手法」（処理の実装例）、「Love駆動開発」（感情処理の考えが流れ込む）、「心理的安全性」（思ったことを言えるか）へ伸びます。クラスの箱には「一旦の定義」、部分とつながりの箱を囲む枠には「このサイトでの使い方」の題が付きます。区別の線が、「感情調整」（目的のために、感情に働きかける）、「感情表出」（含むかどうかが、論によって違う）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 870" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「入力」（出来事に触れる）、「処理しきれないもの」（考えや行動の乱れとして残る）です。メソッドは、「評価する」（出来事の意味を、すばやく、意識しないうちに見積もる）、「体験する」（感情を、一つのまとまりとして感じる）、「気づく」（感情に気づき、見分ける）、「名づける」（見分けた感情に名をつけ、もとの出来事と結びつける）、「表す」（感情を、ふさわしい形で外に出す）です。つながりの線が、「止観」（整えて気づく行動）、「心の現状分析手法」（処理の実装例）、「Love駆動開発」（感情処理の考えが流れ込む）、「心理的安全性」（思ったことを言えるか）へ伸びます。クラスの箱には「一旦の定義」、部分とつながりの箱を囲む枠には「このサイトでの使い方」の題が付きます。区別の線が、「感情調整」（目的のために、感情に働きかける）、「感情表出」（含むかどうかが、論によって違う）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
 <rect width="1440" height="870" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -155,15 +155,17 @@
 <text x="256" y="775.0" font-size="11" text-anchor="start" fill="#334155">«区別» 含むかどうかが、論によって違う</text>
 <polyline points="593.9,659 476,782.0 230,782.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,774.0 L230,782.0 L246.0,790.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1086.1,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1086.1,214 1130,214 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1086.1,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1086.1,214 1130,214 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 </svg>
 <figcaption>感情処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -18,7 +18,7 @@
 <p class="fig-title"><b>要件定義のクラス図</b> <a class="info-i" href="#fig-requirements-definition-definition-props" aria-label="要件定義のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-requirements-definition-definition" data-zoom data-zoom-title="要件定義のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1105" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「要件定義」のクラスがあります。性質は、「決めること」（作るものが何を満たせばよいか）、「入力」（関わる人の望みと必要）、「出力」（合意できる形に書き表した要件）、「書くものの区分」（業務要件・機能要件・非機能要件など）です。メソッドは、「引き出す」（関わる人の望みと必要を集める）、「分析する」（集めた要求を調べる）、「書く」（合意できる形に書き表す）、「確かめる」（書いた要求が合っているかを見る）、「管理する」（合意を、時を経て保つ）です。下位の組「言い方」に、「辞典の説明」「国際規格（29148）」「知識体系（SWEBOK など）」「資格（IREB）」「日本の公的な手引き」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「アジャイル」（要件を少しずつ決めていく進め方）、「プロジェクトデザイン」（作るものの中身と範囲を決める所で重なる）、「プロジェクトマネジメント」（要求を満たすことが届く先（PMI））、「計画」（日程や体制は、計画の側に置かれることがある）へ伸びます。区別の線が、「要望」（望みや困りごとで、まだ整理していない）、「設計」（どう実現するかを決める。境目は見る位置で動く）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「どの標準も同じ範囲を指すと読まない」「機能の一覧を作ることだと読まない」「初めに全部を決めきることだと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1105" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「要件定義」のクラスがあります。性質は、「決めること」（作るものが何を満たせばよいか）、「入力」（関わる人の望みと必要）、「出力」（合意できる形に書き表した要件）、「書くものの区分」（業務要件・機能要件・非機能要件など）です。メソッドは、「引き出す」（関わる人の望みと必要を集める）、「分析する」（集めた要求を調べる）、「書く」（合意できる形に書き表す）、「確かめる」（書いた要求が合っているかを見る）、「管理する」（合意を、時を経て保つ）です。下位の組「言い方」に、「辞典の説明」「国際規格（29148）」「知識体系（SWEBOK など）」「資格（IREB）」「日本の公的な手引き」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「アジャイル」（要件を少しずつ決めていく進め方）、「プロジェクトデザイン」（作るものの中身と範囲を決める所で重なる）、「プロジェクトマネジメント」（要求を満たすことが届く先（PMI））、「計画」（日程や体制は、計画の側に置かれることがある）へ伸びます。区別の線が、「要望」（望みや困りごとで、まだ整理していない）、「設計」（どう実現するかを決める。境目は見る位置で動く）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「どの標準も同じ範囲を指すと読まない」「機能の一覧を作ることだと読まない」「初めに全部を決めきることだと読まない」。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。">
 <rect width="1440" height="1105" fill="#ffffff"/>
 <rect x="574.9" y="110" width="530.2" height="595" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">要件定義</text>
@@ -109,10 +109,11 @@
 </a>
 <polyline points="1105.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1105.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1105.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,741 840.0,721.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,705 L848.0,721.0 L832.0,721.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="733" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="741" x2="1275.0" y2="741" stroke="#6d28d9" stroke-width="2"/>

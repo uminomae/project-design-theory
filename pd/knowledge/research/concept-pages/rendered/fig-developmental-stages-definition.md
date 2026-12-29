@@ -17,7 +17,7 @@
 <p class="fig-title"><b>自我の発達段階のクラス図</b> <a class="info-i" href="#fig-developmental-stages-definition-props" aria-label="自我の発達段階のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-developmental-stages-definition" data-zoom data-zoom-title="自我の発達段階のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自我の発達段階」のクラスがあります。性質は、「組み替わるもの」（自分と世界への意味のつけ方）、「見分ける所」（何を対象にでき、何の中から見るか）、「受け取り」（同じ言葉が段階で違って届く）、「視点」（自我の発達・意味づけの構造・防衛・固着と退行）です。下位の組「言い方」に、「クック＝グロイター」「トーバート」「オファロン」が並びます。つながりの線が、「心理的防衛機制」（守り方が段階で違う）、「メタ認知」（自己の対象化が同じ所を指す）へ伸びます。区別の線が、「意味の発達段階」（キーガンと呼び分ける）、「状態」（一時的に移る見る位置）、「リビドーの発達段階」（物差しが違う）へ伸びます。読み違えを止める三つの制約の注があります：「後の段階を、より良い・より幸せと読まない」「人を一つの段階に固定されたものと読まない」「同じ段階なら同じように戻ると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自我の発達段階」のクラスがあります。性質は、「組み替わるもの」（自分と世界への意味のつけ方）、「見分ける所」（何を対象にでき、何の中から見るか）、「受け取り」（同じ言葉が段階で違って届く）、「視点」（自我の発達・意味づけの構造・防衛・固着と退行）です。下位の組「言い方」に、「クック＝グロイター」「トーバート」「オファロン」が並びます。つながりの線が、「心理的防衛機制」（守り方が段階で違う）、「メタ認知」（自己の対象化が同じ所を指す）へ伸びます。区別の線が、「意味の発達段階」（キーガンと呼び分ける）、「状態」（一時的に移る見る位置）、「リビドーの発達段階」（物差しが違う）へ伸びます。読み違えを止める三つの制約の注があります：「後の段階を、より良い・より幸せと読まない」「人を一つの段階に固定されたものと読まない」「同じ段階なら同じように戻ると読まない」。満たす約束の interface は、「創造の5段階」です。">
 <rect width="1440" height="740" fill="#ffffff"/>
 <rect x="574.9" y="110" width="530.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自我の発達段階</text>
@@ -61,10 +61,11 @@
 <text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 物差しが違う</text>
 <polyline points="574.9,398 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1105.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1105.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,476 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="570.0" y1="476" x2="1110.0" y2="476" stroke="#6d28d9" stroke-width="2"/>

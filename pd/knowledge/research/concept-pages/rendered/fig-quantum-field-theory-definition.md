@@ -15,7 +15,7 @@
 <p class="fig-title"><b>場の量子論のクラス図</b> <a class="info-i" href="#fig-quantum-field-theory-definition-props" aria-label="場の量子論のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-quantum-field-theory-definition" data-zoom data-zoom-title="場の量子論のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 632" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「場の量子論」の Class（もとに置くもの・粒子・扱えるもの）があります。創造の現状分析フレームワーク・創造の形とのつながりの線と、読み違えを止める制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 632" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「場の量子論」の Class（もとに置くもの・粒子・扱えるもの）があります。創造の現状分析フレームワーク・創造の形とのつながりの線と、読み違えを止める制約の注があります。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
 <rect width="1440" height="632" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="270" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">場の量子論</text>
@@ -60,10 +60,11 @@
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 120H1408.0L1420.0 132V164H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 120V132H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="148" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,142 1195.0,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 460H1408L1420 472V612H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 460V472H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{粒子を、はじめからある小さな玉と読まない}</text>
 <text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{真空を、何も無い所と読まない}</text>

@@ -16,7 +16,7 @@
 <p class="fig-title"><b>プロジェクトのクラス図</b> <a class="info-i" href="#fig-project-definition-props" aria-label="プロジェクトのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-definition" data-zoom data-zoom-title="プロジェクトのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「プロジェクト」を一つのクラスとして描き、独自・一時的・向かう先・不確かさ・成果の幅の属性と、PMI・APM・AXELOS・英国政府・辞書と一旦の定義を並べた言い方の下位、取り組み・組織・計画の見方の下位、日々の業務との区別、約束「段階の受け取られ方」への実現の線、一つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「プロジェクト」を一つのクラスとして描き、独自・一時的・向かう先・不確かさ・成果の幅の属性と、PMI・APM・AXELOS・英国政府・辞書と一旦の定義を並べた言い方の下位、取り組み・組織・計画の見方の下位、日々の業務との区別、約束「創造の5段階」「段階の受け取られ方」への実現の線、一つの制約を添えた図。">
 <rect width="1440" height="860" fill="#ffffff"/>
 <rect x="555.9" y="110" width="568.2" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクト</text>
@@ -46,16 +46,17 @@
 <text x="256" y="59.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じことを繰り返す</text>
 <polyline points="555.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1179.1 40H1408.0L1420.0 52V84H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1299.1" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1179.1" y="40" width="240.9000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1299.1" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1299.1" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1124.1,154 1153.1,154 1153.1,62 1179.1,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1124.1,134 1139.1,134 1139.1,68 1163.1,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,68 L1163.1,76.0 L1163.1,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="1179.1" y="100" width="240.9000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1299.1" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1299.1" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<rect x="1179.1" y="120" width="240.9000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1299.1" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1299.1" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1124.1,134 1139.1,134 1139.1,128 1163.1,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,128 L1163.1,136.0 L1163.1,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1124.1,134 1139.1,134 1139.1,148 1163.1,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,148 L1163.1,156.0 L1163.1,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,560 840.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,524 L848.0,540.0 L832.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="560" x2="1275.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
