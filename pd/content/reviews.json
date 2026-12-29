@@ -2676,6 +2676,15 @@
         "note": "「どう定義されてきたか」の章だけ"
       }
     ],
+    "surrounding-power-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "susumekata-en.html": [
       {
         "kind": "ai",

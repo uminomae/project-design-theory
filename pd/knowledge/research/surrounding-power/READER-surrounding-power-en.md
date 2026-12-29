@@ -9,13 +9,13 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="srp-gist"><span class="reader-lead__label">In short</span>
 <p>This page was written by Claude, looking into research on the basis of pjdhiro's view, and explains the concept "the power of the surroundings taken for personal ability".</p>
 <p>Question: what kind of power is "the power of the surroundings taken for personal ability"?</p>
-<p>Answer for now: it is the share of what is seen as a person's ability that may be coming from the surroundings, such as the support of colleagues or a role.</p>
-<p>Outline: the page places a definition from research on star analysts, looks at why this power is hard to see and how it differs from "ability", and goes on to what one can ask when looking at people.</p>
+<p>Answer for now: it is the part of what is seen as a person's ability that may in fact be coming from the person's surroundings, such as the support of colleagues or a role.</p>
+<p>Outline: drawing on research on star analysts, the page gives Claude's provisional definition, looks at why this power is hard to see and how it differs from "ability", and goes on to what one can ask when looking at people.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>What kind of power is "the power of the surroundings taken for personal ability"? Is the power of the surroundings not included in what looks like personal ability?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What kind of power is "the power of the surroundings taken for personal ability"? Could some of what looks like personal ability be the power of the surroundings?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>When we see someone who keeps producing good results, we want to think that the person has ability. But part of it may be power coming from the surroundings, such as colleagues and the workplace. This site calls that "the power of the surroundings taken for personal ability". Because this is long, from here on it is written in short as "the power of the surroundings".</p>
@@ -28,7 +28,7 @@ date: 2026-12-29
 
 | Item | Content |
 |---|---|
-| This page's definition | The share of the results and behavior seen as a person's ability that may be coming from the surroundings |
+| This page's definition | Of the results and behavior seen as a person's ability, the part that may be coming from the person's surroundings |
 | This page's viewpoint | Looks not only at the person who produced the results but also at that person's surroundings |
 | Conditions where it works | When one is about to judge a person's ability by looking at results or behavior |
 
@@ -48,12 +48,12 @@ When the two interviewed people before the study, both the analysts themselves a
 
 The power of the individual was certainly visible too. Past performance was a guide to later performance. But whether a star could go on being a star was also clearly influenced by the quality of the colleagues in the same organization. This included even colleagues in a different department, sales.
 
-Does high performance belong to the individual or to the organization? Asked this, the two answer that it is both.
+Does high performance belong to the individual or to the organization? Asked this, the two answer, "Both."
 
-This can be read as saying that the power of the surroundings was also included in what had been thought to be individual talent. In the interviews, the analysts themselves did not see it that way either.
+This can be read as saying that the power of the surroundings was also included in what had been thought to be individual talent. In the interviews, even the analysts themselves had not seen it that way.
 
 <div class="reader-lead" id="srp-definition"><span class="reader-lead__label">Provisional definition</span>
-<p>"The power of the surroundings taken for personal ability" is the share of the results and behavior seen as a person's ability that may be coming from the surroundings, such as the support of colleagues and the workplace, or the way a role makes the person look.</p>
+<p>"The power of the surroundings taken for personal ability" is, of the results and behavior seen as a person's ability, the part that may be coming from the person's surroundings, such as the support of colleagues and the workplace, or the way a role makes the person look.</p>
 </div>
 
 Whether the power of the surroundings is always included in what is thought to be personal ability has not been confirmed yet. This view is a hypothesis, and that is why "may" is there.
@@ -66,7 +66,7 @@ Whether the power of the surroundings is always included in what is thought to b
 
 Among the terms of research that deal with something close is the "fundamental attribution error". In a paper of 1977, the psychologist Ross and colleagues explain it as the tendency, when looking at people's actions and their outcomes, to estimate the working of the situation as too small and the working of the person's dispositions as too large. It is the name of an error that happens on the side of the one who looks. "The power of the surroundings" is a name given to the side that is being underestimated at that time.
 
-## Why was the term "the power of the surroundings" cut out?
+## Why was the term "the power of the surroundings" singled out?
 
 <!--OPEN-->
 
@@ -90,7 +90,7 @@ Things that are hard to see seem easy to leave out of the count when they have n
 
 <!--OPEN-->
 
-In a Japanese dictionary, *nōryoku* (ability) is the power to be able to accomplish things. One encyclopedia explains it as something formed within the individual (the opening of "[Contents: Abilities](abilities-en.html#abl-word)"). The encyclopedia, too, writes that the environment grows ability and helps it to show in results.
+In a Japanese dictionary, *nōryoku* (ability) is the power to accomplish things. One encyclopedia explains it as something formed within the individual (the opening of "[Contents: Abilities](abilities-en.html#abl-word)"). The encyclopedias, too, write that the environment grows ability and helps it to show in results.
 
 <div class="tablefit ks-stack">
 
@@ -98,7 +98,7 @@ In a Japanese dictionary, *nōryoku* (ability) is the power to be able to accomp
 |---|---|---|
 | Where is the power? | Inside the person | In the person's surroundings |
 | What does the surrounding environment do? | It grows ability. It helps ability to show in results | It has become part of what looks like ability |
-| When results drop, what does one look at? | The person's power, and the conditions for showing it | What changed in the surroundings |
+| When results drop, what does one look at? | The person's power, and the conditions for putting it to use | What changed in the surroundings |
 
 </div>
 
@@ -118,26 +118,26 @@ The three columns on the left are Claude's reading; the column on the right is w
 
 | Where it comes from | The ability it is taken for | Its effect on how things look | What is written |
 |---|---|---|---|
-| Colleagues | The power to produce high performance | The ability that is there shows well | The quality of colleagues in the same organization influenced the star analysts' performance (Groysberg and Lee) |
-| Psychological safety | Openness to revising one's thinking | The ability that is there shows well | When it is lacking, inconvenient news is denied, or defended against in some other form (Schein; "[What Is Psychological Safety?](psychological-safety-en.html#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment)") |
-| Role | Being knowledgeable | Looks higher than it actually is | The role of questioner in the quiz made the person look that way (Ross and colleagues) |
+| Colleagues | The power to produce high performance | The ability the person has comes through well | The quality of colleagues in the same organization influenced the star analysts' performance (Groysberg and Lee) |
+| Psychological safety | Openness to revising one's thinking | The ability the person has comes through well | When it is lacking, people deny unwelcome news, or defend themselves against it in other ways (Schein; "[What Is Psychological Safety](psychological-safety-en.html#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment)") |
+| Role | Being knowledgeable | The ability looks higher than it actually is | The role of questioner in the quiz made the person look that way (Ross and colleagues) |
 
 </div>
 
 ### What is "the power of the surroundings" doing?
 
-What "the power of the surroundings" does can, it seems, be divided into two. Colleagues and psychological safety in the table above correspond to "supporting the showing of ability", and the role corresponds to "making it look as if there is ability".
+What "the power of the surroundings" does can, it seems, be divided into two. Colleagues and psychological safety in the table above correspond to "helping people put their ability to use", and the role corresponds to "making people look as if they have ability".
 
 <div class="tablefit cols-4 ks-stack">
 
 | What it is doing | Ability itself | Results | After the surroundings change |
 |---|---|---|---|
-| Supporting the showing of ability | Taken not to change | Go up | Results may drop |
-| Making it look as if there is ability | Taken not to change | Do not change (in the quiz, the written scores) | Only the look may go back to what it was |
+| Helping people put their ability to use | Taken not to change | Go up | Results may drop |
+| Making people look as if they have ability | Taken not to change | Do not change (in the quiz, the written scores) | Only the look may go back to what it was |
 
 </div>
 
-Read all the way through, the quiz experiment goes like this. Where it comes from is the role of questioner. The role makes it look as if there is ability. The person then looks higher than they actually are, and being knowledgeable is taken for the person's ability.
+Read all the way through, the quiz experiment goes like this. Where it comes from is the role of questioner. The role makes the person look as if they have ability. The person then looks more knowledgeable than they actually are, and that knowledge is taken for the person's own ability.
 
 <details><summary>Note — reading these as the power of the surroundings</summary>
 
@@ -148,7 +148,7 @@ Lining up the three as examples of "the power of the surroundings", and dividing
 ### What this page does not say
 
 - **It does not say that the environment is everything.** In the research on star analysts, too, the person's own past performance was a guide to later performance.
-- **It does not include here the environment growing ability.** For example, Kahneman and Klein write that an expert's intuition does not grow without two things: a regular environment and enough opportunity to learn ("[What Is Decision-Making](decision-making.html)" (in Japanese)). Intuition that has grown is already the person's own ability.
+- **It does not include here the environment growing ability.** For example, Kahneman and Klein write that an expert's intuition does not grow without two things: an environment regular enough for its patterns to be predictable, and enough opportunity to learn them ("[What Is Decision-Making?](decision-making.html)" (in Japanese)). Intuition that has grown is already the person's own ability.
 - **The quiz experiment was carried out with students of one university.** The questioners themselves did not rate themselves as especially knowledgeable. Ross and colleagues, too, write that one should not generalize hastily from this result.
 - **This page cannot show how much of it is the power of the surroundings.** It seems likely to differ with the work and with the person.
 
@@ -186,8 +186,8 @@ Applying the stages is on hold. Whether "the power of the surroundings" can be s
 There is no page yet that uses this term within its argument. The pages related to it are the following three.
 
 - [Contents: Abilities](abilities-en.html): the way in to the pages that have to do with abilities. It leads to this page from its opening explanation of "ability" in a dictionary and an encyclopedia
-- [What Is Decision-Making](decision-making.html) (in Japanese): in what environment skilled intuition grows
-- [What Is Psychological Safety?](psychological-safety-en.html): how news is received when safety is lacking
+- [What Is Decision-Making?](decision-making.html) (in Japanese): in what environment skilled intuition grows
+- [What Is Psychological Safety](psychological-safety-en.html): how news is received when safety is lacking
 
 ## How might it be received, depending on the stage of development?
 
@@ -212,5 +212,5 @@ This page has not looked into the whole of the theories on ability and environme
 
 - Star analysts: an interview with the two authors in Working Knowledge of Harvard Business School, [The Key to Managing Stars? Think Team](https://www.library.hbs.edu/working-knowledge/the-key-to-managing-stars-think-team) (14 May 2007; checked against the text. The Japanese in the original page is Claude's translation. The study by the two is [Groysberg & Lee (2008)](https://doi.org/10.1002/job.558) "The effect of colleague quality on top performance: the case of security analysts" *Journal of Organizational Behavior* 29(8), 1123–1144. This page was checked against the interview, not the paper).
 - The quiz experiment: Ross, L. D., Amabile, T. M., & Steinmetz, J. L. (1977) "[Social Roles, Social Control, and Biases in Social-Perception Processes](https://doi.org/10.1037/0022-3514.35.7.485)" *Journal of Personality and Social Psychology* 35(7), 485–494 (checked against the text in a publicly available copy. How the roles were decided is on p.486, the number of correct answers on p.488, the answerers' ratings on p.489, the written quiz on p.490 [questioners 7.75, answerers 7.71, out of 15], and the ratings by those who watched and the "fundamental attribution error" on p.491. The Japanese in the original page is Claude's translation).
-- Skilled intuition: [Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526. The copy that was read and the pages are in the sources of "[What Is Decision-Making](decision-making.html)" (in Japanese).
-- Psychological safety: [Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831 (checked in the text. Defense and everyday news on p.6, psychological safety on pp.6–7. The same as in the sources of "[What Is Psychological Safety?](psychological-safety-en.html)").
+- Skilled intuition: [Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526. The copy that was read and the pages are in the sources of "[What Is Decision-Making?](decision-making.html)" (in Japanese).
+- Psychological safety: [Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831 (checked in the text. Defense and everyday news on p.6, psychological safety on pp.6–7. The same as in the sources of "[What Is Psychological Safety](psychological-safety-en.html)").

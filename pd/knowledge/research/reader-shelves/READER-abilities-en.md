@@ -17,7 +17,7 @@ date: 2026-12-29
 
 This page is a list of modules that have to do with abilities. What has been counted as cognitive ability (the working of "thinking", and intelligence, which has been measured as the differences between people in it) is one part of abilities. Among the names of abilities there are also stances of the mind, powers of the body, and abilities for relating to people. Each page can be read on its own. For pages not yet written, only the title and the question are placed here, without a link.
 
-<a id="abl-word"></a>In a Japanese dictionary, *nōryoku* (ability) is the power to be able to accomplish things. Its examples include "to be equipped with ability" and "to show one's ability" (translated by Claude). One encyclopedia explains it as something formed within the individual.
+<a id="abl-word"></a>In a Japanese dictionary, *nōryoku* (ability) is the power to accomplish things. Its examples include "to be equipped with ability" and "to show one's ability" (translated by Claude). One encyclopedia explains it as something formed within the individual.
 
 <details><summary>More — what two encyclopedias write about the environment</summary>
 
