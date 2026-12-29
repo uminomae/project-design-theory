@@ -15,7 +15,7 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>はじめに、自分をそろえ、波が立ったことに気づき、それを分けます。受け取った言葉と相手を見て、多軸の価値に当て、残る違和感を見ます。そのあとで決め、動いて、また受けます。</p>
-<p>意思決定という語が何を指すかは「<a href="decision-making.html#dm-definition">意思決定とは</a>」にあります。考えて決めているとは思えない、という問いから入る読み物は「<a href="../joushiki/think-and-decide.html">私は、考えて決めているのか</a>」です。</p>
+<p>意思決定という語が何を指すかは「<a href="decision-making.html#dm-definition">意思決定とは</a>」にあります。</p>
 </div>
 
 <!--UML:operations 意思決定 | 決める人-->

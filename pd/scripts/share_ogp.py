@@ -326,8 +326,6 @@ def head(page_html: str, md: str, out: Path) -> str:
     if out.parent.name not in ("reader", "joushiki") or '<meta property="og:image"' in page_html:
         return page_html
     page, word = out.stem, word_of(page_html, md, out.stem)
-    if out.parent.name == "joushiki" and word and word[0] != "joushiki":  # 目次の画像は、三本そろうときに決める
-        return page_html
     if not word:
         return page_html
     known = words()

@@ -185,10 +185,25 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - One-line: A how-to (procedure) page for using the creation as-is analysis framework: (1) decide the scale in time and space, (2) fit what is there to the five words within that range, (3) write down the resulting insight as the next question, which becomes the next fluctuation. Gives check questions for each step, walks through one example (The Bremen Town Musicians; Claude applied the five words to the plot), and lists how readers at different developmental stages may read the method. Definitions of the five words open in small windows from the concept page.
 - Status: updated over time (beta). Written by Claude.
 
+### 「私の常識を疑ってみる」の目次
+- URL: https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html
+- One-line: The contents page of the series "私の常識を疑ってみる" (questioning what I take for granted). Each article starts from one personal but widely shared question from pjdhiro, and Claude answers it by following the knowledge on this site; narrow side branches in each article lead to the pages the answer came from. Articles can be filtered by category (deciding, movements of the mind, relations with people, work and organizations), sorted, and searched through their full text.
+- Status: updated over time (beta). Written by Claude.
+
 ### 私は、考えて決めているのか — 直感で決めるとき、働いているもの
 - URL: https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html
 - One-line: The first article in the series "私の常識を疑ってみる" (questioning what I take for granted), in which Claude answers a personal question from pjdhiro by following the knowledge on this site. The question: do I decide by thinking? It starts from a fire lieutenant in the United States who ordered his crew out of a burning house without knowing why, and from interviews with 26 fire commanders in which more than one option was identified at only 28 of 156 decision points (Klein et al.), then looks at the layers under thought: signals of body and mind, processing of emotion and cognition, thought and words. The answer for now: it may not be thinking alone that decides; moods, concerns and a sense that something is off work together with it, and thinking checks and puts into words what comes up. The page also keeps the situations where deciding by thinking fits.
 - Status: updated over time (beta). Written by Claude; pjdhiro's question is quoted and marked.
+
+### 私は、良くしようとして、壊していないか — 良かれと思ってしたことが、裏目に出るとき
+- URL: https://uminomae.github.io/project-design-theory/joushiki/good-intentions.html
+- One-line: The second article in the series. The question: am I breaking things by trying to improve them, without noticing? It starts from the old Chinese story of a man who pulled up his seedlings to help them grow and from a trial on food allergy. The answer for now: it may well happen, and it may go unnoticed because what is broken does not show up on the measure used to check whether things improved; that measure may change with what is driving the person. The page also keeps the situations where care fits, such as tending the soil around the plant.
+- Status: updated over time (beta). Written by Claude; pjdhiro's question is quoted and marked.
+
+### 私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき
+- URL: https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html
+- One-line: The third article in the series. The question: do others move because I move? It starts from the king who commands the sunset and the flower left on its star in Le Petit Prince, and from the picture of gravity as a well. At its core is a hypothesis of pjdhiro's, offered as a figure of speech and not as a shared law: what pjdhiro wants to call Love may draw people's minds and intentions even without moving, like a gravity well, and a business executive may have such a side too. The answer for now: one's own movement does reach others at times, but underneath, oneself and others may both be drawn by something that does not move. The page also keeps the situation where moving first fits, with a street study of people looking up.
+- Status: updated over time (beta). Written by Claude; pjdhiro's question and view are quoted and marked.
 
 ### 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする
 - URL: https://uminomae.github.io/project-design-theory/reader/love-trajectory.html
@@ -688,7 +703,4 @@ These pages are public drafts under construction. They carry noindex so that sea
 - [AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す](https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html) — pjdhiro が AI（Claude）と 42 日でサイトを作った跡を、論の主張のテスト・フローの図・ほかの視点（エフェクチュエーション・デザイン思考ほか）から見直す。落ちた主張は無かったが、落ちにくいテストだった。
 - [このサイトの歩み：12 月 7 日から](https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html) — 2026 年 12 月 7 日からのこのサイトの作業を、出来事と量で短くたどるページ（区切りごとに書き足す）。12 月 17 日までの 11 日で、読み物と原典の訳のページは 133 本から 198 本になった。
 - [このサイトの歩み：一つにまとめてからの一か月](https://uminomae.github.io/project-design-theory/ai-collab/site-history.html) — 2026 年 11 月 7 日に四つのサイトを一つにまとめてから、12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどるページ。書き手の主力は Claude Opus 5.5。読み物と原典の訳のページは 13 本から 133 本になった。
-- [私は、良くしようとして、壊していないか — 良かれと思ってしたことが、裏目に出るとき](https://uminomae.github.io/project-design-theory/joushiki/good-intentions.html) — 良くしようとしてしたことが、かえって壊してしまうことがあるのでしょうか。良かれと思ってしたことが裏目に出るとき、何が起きているのかを、苗を引っぱって枯らした人の話と、アレルギーの試験からたどります。
-- [「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す](https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html) — 当たり前だと思っていることは、本当にそうなっているのでしょうか。考えて決めているのか、のような一つの問いから見直すシリーズの目次です。問いを言葉やカテゴリで探せて、どの記事からも、答えの出所になったページへたどれます。
-- [私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき](https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html) — 自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様と、星に残った花の話からたどります。
 <!-- draft-pages:end -->

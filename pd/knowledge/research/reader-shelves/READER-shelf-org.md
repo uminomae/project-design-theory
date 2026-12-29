@@ -11,7 +11,7 @@
 
 このページは、プロジェクトの語の定義と、経営学と金融の見方を扱うモジュールの並びです。一つずつ、単独で読めます。
 
-チームの大きさを数で見る読み物（なぜ 3 と 7 だけが特別なのか）は、HOME の[探索ログ](../index.html#questions)に並べています。
+チームの大きさを数で見る読み物（なぜ 3 と 7 だけが特別なのか）は、HOME の[その他の探索](../index.html#questions)に並べています。
 
 ほかの並びは、[心の動きの目次](shelf-mind.html)・[自我の目次](shelf-self.html)・[能力の目次](abilities.html)・[Love と駆動源の目次](shelf-love.html)・[数と回転の目次](shelf-number.html)・[AI 社会の諸問題の目次](shelf-ai-society.html)・[原典の日本語訳の目次](shelf-translations.html)です。
 

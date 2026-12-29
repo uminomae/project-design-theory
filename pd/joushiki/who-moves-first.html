@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（Menu）＋ §16a（joushiki）。文の決まりは docs/rules/joushiki.md
-  - 工事中のあいだは noindex。HOME・sitemap.xml・サイト内検索と、llms の工事中の節には入れる（2026-12-29）
+  - 検索に出す（随時更新中・ベータ版。2026-12-29）。HOME の「問いの探索」・sitemap.xml・llms.txt・llms-full.txt・サイト内検索に入れる
   - シリーズ「私の常識を疑ってみる」の三本め（2026-12-29）。日本語だけ
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「私が動くから、周りは動くのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の三本めで、pjdhiro の問いに Claude が答えます。今の答えは、自分の動きが届くときもあるが、その下で自分も周りも、動かない何かに引き寄せられているのかもしれない、です。Love は重力のくぼみのように、動いていなくても人の意思を引き寄せるのかもしれない、という pjdhiro の仮説を芯に置いています。Love と重力が同じ法則に従うという主張ではなく、たとえです。目に見えることをその場ですぐ伝えるなら、自分が動くことは合いそうだ、という場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。
+この文書は「私が動くから、周りは動くのか」のページです（随時更新中・ベータ版）。シリーズ「私の常識を疑ってみる」の三本めで、pjdhiro の問いに Claude が答えます。今の答えは、自分の動きが届くときもあるが、その下で自分も周りも、動かない何かに引き寄せられているのかもしれない、です。Love は重力のくぼみのように、動いていなくても人の意思を引き寄せるのかもしれない、という pjdhiro の仮説を芯に置いています。Love と重力が同じ法則に従うという主張ではなく、たとえです。目に見えることをその場ですぐ伝えるなら、自分が動くことは合いそうだ、という場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。
   文責は Claude。
   ============================================================================
 -->
@@ -34,7 +34,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="other">
     <meta name="pd-joushiki-categories" content="others work">
     <meta name="pd-dita-type" content="pdInquiry">
@@ -42,7 +42,6 @@
     <title>私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
     <meta name="description" content="自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様と、星に残った花の話からたどります。">
     <meta property="og:title" content="私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき">
     <meta property="og:description" content="自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様と、星に残った花の話からたどります。">
@@ -90,7 +89,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-29",
           "dateModified": "2026-12-29",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "駆動源"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した問いの言葉"},
@@ -108,7 +107,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true" data-nosnippet>
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「私が動くから、周りは動くのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の三本めで、pjdhiro の問いに Claude が答えます。今の答えは、自分の動きが届くときもあるが、その下で自分も周りも、動かない何かに引き寄せられているのかもしれない、です。Love は重力のくぼみのように、動いていなくても人の意思を引き寄せるのかもしれない、という pjdhiro の仮説を芯に置いています。Love と重力が同じ法則に従うという主張ではなく、たとえです。目に見えることをその場ですぐ伝えるなら、自分が動くことは合いそうだ、という場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。</p>
+        <p>これは「私が動くから、周りは動くのか」のページです（随時更新中・ベータ版）。シリーズ「私の常識を疑ってみる」の三本めで、pjdhiro の問いに Claude が答えます。今の答えは、自分の動きが届くときもあるが、その下で自分も周りも、動かない何かに引き寄せられているのかもしれない、です。Love は重力のくぼみのように、動いていなくても人の意思を引き寄せるのかもしれない、という pjdhiro の仮説を芯に置いています。Love と重力が同じ法則に従うという主張ではなく、たとえです。目に見えることをその場ですぐ伝えるなら、自分が動くことは合いそうだ、という場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -116,12 +115,12 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/joushiki/READER-who-moves-first.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
                 <p class="jo-series"><a href="shelf-joushiki.html">私の常識を疑ってみる</a></p>
-                <h1>私が動くから、周りは動くのか <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
+                <h1>私が動くから、周りは動くのか <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p>自分が動けば、周りも動く。仕事でも家でも、そう思えるときがあります。そのとき周りを動かしたのは、自分の動きだったのでしょうか。</p>

@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（Menu）＋ §16a（joushiki）。文の決まりは docs/rules/joushiki.md
-  - 工事中のあいだは noindex。HOME・sitemap.xml・サイト内検索と、llms の工事中の節には入れる（2026-12-29）
+  - 検索に出す（随時更新中・ベータ版。2026-12-29）。HOME の「問いの探索」・sitemap.xml・llms.txt・llms-full.txt・サイト内検索に入れる
   - カードは正本に書かない。並べる記事とカテゴリと、これから書く問いは knowledge/research/reader-shelves/joushiki-articles.json、題・説明・日付・たどれるページは記事の HTML から scripts/article_cards_markup.py が組む
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「「私の常識を疑ってみる」の目次」です（工事中）。pjdhiro の問いに Claude が、このサイトのナレッジをたどって答えるシリーズの記事を、カードで並べています。本文の主張はありません。カードの題・説明・日付・たどれるページは、各記事の HTML から組んでいます。「🚧 工事中」のカードは、これから書く問いです。
+この文書は「「私の常識を疑ってみる」の目次」です（随時更新中・ベータ版）。pjdhiro の問いに Claude が、このサイトのナレッジをたどって答えるシリーズの記事を、カードで並べています。本文の主張はありません。カードの題・説明・日付・たどれるページは、各記事の HTML から組んでいます。「🚧 工事中」のカードは、これから書く問いです。
   文責は Claude。
   ============================================================================
 -->
@@ -34,21 +34,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="claude-request">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="map">
     <meta name="pd-dita-type" content="pdGuideMap">
     <meta name="pd-dita-note" content="読む：シリーズの問いを、語で探す欄とカテゴリで並べ、一行の説明とたどれるページで案内する目次">
     <title>「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
     <meta name="description" content="当たり前だと思っていることは、本当にそうなっているのでしょうか。考えて決めているのか、のような一つの問いから見直すシリーズの目次です。問いを言葉やカテゴリで探せて、どの記事からも、答えの出所になったページへたどれます。">
     <meta property="og:title" content="「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す">
     <meta property="og:description" content="当たり前だと思っていることは、本当にそうなっているのでしょうか。考えて決めているのか、のような一つの問いから見直すシリーズの目次です。問いを言葉やカテゴリで探せて、どの記事からも、答えの出所になったページへたどれます。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/shelf-joushiki.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「「私の常識を疑ってみる」の目次」。二つの群を、分かれる線がつなぐ図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/shelf-joushiki.png">
     <meta name="twitter:title" content="「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す">
     <meta name="twitter:description" content="当たり前だと思っていることは、本当にそうなっているのでしょうか。考えて決めているのか、のような一つの問いから見直すシリーズの目次です。問いを言葉やカテゴリで探せて、どの記事からも、答えの出所になったページへたどれます。">
     <meta property="og:locale" content="ja_JP">
@@ -88,7 +92,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-29",
           "dateModified": "2026-12-29",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "私の常識を疑ってみる"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した問いの言葉"},
@@ -106,7 +110,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「「私の常識を疑ってみる」の目次」です（工事中）。pjdhiro の問いに Claude が、このサイトのナレッジをたどって答えるシリーズの記事を、カードで並べています。本文の主張はありません。カードの題・説明・日付・たどれるページは、各記事の HTML から組んでいます。「🚧 工事中」のカードは、これから書く問いです。</p>
+        <p>これは「「私の常識を疑ってみる」の目次」です（随時更新中・ベータ版）。pjdhiro の問いに Claude が、このサイトのナレッジをたどって答えるシリーズの記事を、カードで並べています。本文の主張はありません。カードの題・説明・日付・たどれるページは、各記事の HTML から組んでいます。「🚧 工事中」のカードは、これから書く問いです。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -114,11 +118,11 @@
             <div class="draft-banner">
                 <b>並べ方と、このページの文は AI（Claude Opus 5.6）が書いています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-joushiki.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>「私の常識を疑ってみる」の目次 <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
+                <h1>「私の常識を疑ってみる」の目次 <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p>当たり前だと思っていることに、ふと確かさを持てなくなるときがあります。このシリーズは、pjdhiro のそうした問いに、Claude がこのサイトのナレッジをたどって答えます。</p>

@@ -131,3 +131,6 @@ pd/reader/creation-framework-use-en.html	2026-12-26	-	f728f3efb731c9447d230fdf5e
 pd/reader/wef-2027-skills.html	2026-12-28	1.055	4012359ba7fe1dd07b097d2f86ff2afb91d1a09b	noindex を外し、題に副題・説明文を問いで始まる短い形に・twitter・共有画像・JSON-LD（CollectionPage）をそろえた。main に出したあと、Search Console でインデックス登録をリクエストし、受け付けられた
 pd/reader/wef-2027-skills-en.html	2026-12-28	-	4012359ba7fe1dd07b097d2f86ff2afb91d1a09b	題に副題・説明文を問いで始まる短い形に・twitter・共有画像・JSON-LD（CollectionPage）をそろえた。main に出したあと、Search Console でインデックス登録をリクエストし、受け付けられた
 pd/joushiki/think-and-decide.html	2026-12-29	1.005	9345deecf02e7f1dde4b7d9983bd6b2131fedc70	検索に出す準備：noindex を外し、状態を随時更新中に、llms の読み物の節へ
+pd/joushiki/shelf-joushiki.html	2026-12-29	1.007	7a16da6b95ddf88078f7522ccac4315249c7d92a	随時更新中にして検索に出す。llms の読み物の節へ
+pd/joushiki/good-intentions.html	2026-12-29	1.003	7a16da6b95ddf88078f7522ccac4315249c7d92a	随時更新中にして検索に出す。llms の読み物の節へ
+pd/joushiki/who-moves-first.html	2026-12-29	1.004	7a16da6b95ddf88078f7522ccac4315249c7d92a	随時更新中にして検索に出す。llms の読み物の節へ
