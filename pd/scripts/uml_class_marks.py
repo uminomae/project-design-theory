@@ -102,6 +102,7 @@ def check_near(md):
 def parse(md):
     check_near(md)
     m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "op": [], "wip": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
+    named = {}
     refs = []  # 接続の印（関連の三つ目の欄・§8.5）：（相手, 参照している所の名）。確かめるのは uml_refs.py
     for kind, body in MARK.findall(md):
         if kind not in m or kind not in FIELDS:
@@ -134,7 +135,9 @@ def parse(md):
             m[kind].append((parts[0], parts[1] if len(parts) > 1 else ""))
             if kind == "assoc" and len(parts) > 2:
                 refs.append((parts[0], parts[2]))
+                named[(parts[0], parts[1])] = parts[2]
     m["refs"] = refs
+    m["named"] = named  # （相手, 読み）→ 接続の印。同じ相手へ線が二本あるとき、名を取り違えないため（2026-12-30）
     m["interfaces"] = [(ja, state(md, cid)) for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
     if not m["class"]:
         raise ValueError("<!--UML:class …-->（か <!--UML:define …-->）が無い")

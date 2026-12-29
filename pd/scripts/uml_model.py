@@ -102,7 +102,7 @@ def collect():
                     **({"op": [{"name": a, "body": b} for a, b in c["op"]]} if c["op"] else {}),
                     **({"wip": dict(c["wip"])} if c["wip"] else {}),
                     "part": [{"to": a, "label": b} for a, b in c["part"]],
-                    "assoc": [{"to": a, "label": b, **({"ref": dict(c["refs"])[a]} if a in dict(c["refs"]) else {})} for a, b in c["assoc"]],
+                    "assoc": [{"to": a, "label": b, **({"ref": c["named"][(a, b)]} if (a, b) in c["named"] else {})} for a, b in c["assoc"]],
                     "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],
                     "constraint": c["constraint"],
                     "genset": [{"name": a, "subs": b, "strong": t} for a, b, t in c["genset"]],

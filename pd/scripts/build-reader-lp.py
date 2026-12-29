@@ -972,7 +972,7 @@ PAGES = [
         "flow",
     ),
     (
-        # リーダーシップを、能力・行動・現象に読み分ける（アダプタ・題は仮・工事中・noindex・2026-12-29）
+        # リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中・noindex・2026-12-29）
         ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
         ROOT / "scripts/reader-leadership-names-template.html",
         ROOT / "reader/leadership-names.html",
