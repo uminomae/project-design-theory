@@ -8,7 +8,6 @@
 - この概念を部分に持つもの（集約の全体）：「感情処理」（感情メタ認知の段）
 - つながり（関連）：「自我の発達段階」「止観」
 - 区別するもの：「他者視点取得」
-- 制約：「他者の視点を取ることを、誰にとっても成長になると読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」
 - 下位の組（言い方）：「フラベル」「キーガンの主体と客体」「止観の指さし」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -18,8 +17,8 @@
 <p class="fig-title"><b>メタ認知のクラス図</b> <a class="info-i" href="#fig-metacognition-definition-props" aria-label="メタ認知のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-metacognition-definition" data-zoom data-zoom-title="メタ認知のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタ認知」のクラスがあります。性質は、「動き」（中から見ていたものが対象になる）です。メソッドは、「自分の考えや感情を対象として見る」（止観をやり方にして、考えていること・感じていることを、考えの対象にする）、「気持ちに、名前を付ける」です。下位の組「言い方」に、「フラベル」「キーガンの主体と客体」「止観の指さし」が並びます。つながりの線が、「自我の発達段階」（何を対象にできるかが段階で違う）、「止観」（心で指さしていく）へ伸びます。区別の線が、「他者視点取得」（相手から見える物事を見る）へ伸びます。読み違えを止める三つの制約の注があります：「他者の視点を取ることを、誰にとっても成長になると読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」。">
-<rect width="1440" height="714" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 564" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタ認知」のクラスがあります。性質は、「動き」（中から見ていたものが対象になる）です。メソッドは、「自分の考えや感情を対象として見る」（止観をやり方にして、考えていること・感じていることを、考えの対象にする）、「気持ちに、名前を付ける」です。下位の組「言い方」に、「フラベル」「キーガンの主体と客体」「止観の指さし」が並びます。つながりの線が、「自我の発達段階」（何を対象にできるかが段階で違う）、「止観」（心で指さしていく）へ伸びます。区別の線が、「他者視点取得」（相手から見える物事を見る）へ伸びます。">
+<rect width="1440" height="564" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタ認知</text>
 <rect x="641.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -84,11 +83,6 @@
 <rect x="990.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1110.0" y="519.0" font-size="17" text-anchor="middle" fill="#0f172a">止観の指さし</text>
 </a>
-<path class="uml-link__edge" d="M20 574.0H1408L1420 586.0V694.0H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 574.0V586.0H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="608.0" font-size="17" text-anchor="start" fill="#0f172a">{他者の視点を取ることを、誰にとっても成長になると読まない}</text>
-<text x="36" y="640.0" font-size="17" text-anchor="start" fill="#0f172a">{他者の視点を、自分を指さす代わりと読まない}</text>
-<text x="36" y="672.0" font-size="17" text-anchor="start" fill="#0f172a">{周りの目に留まることを、メタ認知と読まない}</text>
-<polyline points="1038.6,349 1432,349 1432,634.0 1420,634.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>メタ認知を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

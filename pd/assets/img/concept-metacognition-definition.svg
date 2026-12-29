@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 564" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="714" fill="#ffffff"/>
+<rect width="1440" height="564" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタ認知</text>
 <rect x="641.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -65,9 +65,4 @@
 <rect x="990.0" y="484.0" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1110.0" y="519.0" font-size="17" text-anchor="middle" fill="#0f172a">止観の指さし</text>
 </a>
-<path class="uml-link__edge" d="M20 574.0H1408L1420 586.0V694.0H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 574.0V586.0H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="608.0" font-size="17" text-anchor="start" fill="#0f172a">{他者の視点を取ることを、誰にとっても成長になると読まない}</text>
-<text x="36" y="640.0" font-size="17" text-anchor="start" fill="#0f172a">{他者の視点を、自分を指さす代わりと読まない}</text>
-<text x="36" y="672.0" font-size="17" text-anchor="start" fill="#0f172a">{周りの目に留まることを、メタ認知と読まない}</text>
-<polyline points="1038.6,349 1432,349 1432,634.0 1420,634.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
