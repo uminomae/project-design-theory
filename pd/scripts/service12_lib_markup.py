@@ -29,8 +29,9 @@ def _e(s):
 
 
 def _rich(s):
-    """文の中の [字](行き先) だけをリンクにする"""
-    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', _e(s))
+    """文の中の [字](行き先) だけをリンクにする。章を指すもの（#…）は、その章を小窓で開く"""
+    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)",
+                  lambda m: f'<a href="{m[2]}"{" data-peek-remote" if "#" in m[2] else ""}>{m[1]}</a>', _e(s))
 
 
 def _find(data, iid):
@@ -65,12 +66,13 @@ def index(data):
 
 
 def item(i):
-    """小窓に写るのは <div id> の中だけ。することと手に残るものに絞り、もとにした見方と図は外の畳みに置く"""
+    """小窓に写るのは <div id> の中だけ。することと手に残るものに絞る。もとにした見方と図は外の畳みに置き、
+    小窓の下の帯から、同じ小窓で開く（data-peek-more。このページの概要は出さない・2026-12-29）"""
     tag = "ol" if i.get("ordered", True) else "ul"
     do = "".join(f"<li>{_rich(x)}</li>" for x in i["do"])
-    return (f'<div id="s12-{i["id"]}" data-peek-title="{_e(i["name"])}"><{tag}>{do}</{tag}>'
+    return (f'<div id="s12-{i["id"]}" data-peek-title="{_e(i["name"])}" data-peek-more="#s12-{i["id"]}-basis"><{tag}>{do}</{tag}>'
             f"<p><strong>手に残るもの</strong><br>{_rich(i['keep'])}</p></div>"
-            f'<details class="ps-sub"><summary>もとにした見方</summary><p>{_rich(i["basis"])}</p>{howto_lib_markup.look(i)}</details>')
+            f'<details class="ps-sub" id="s12-{i["id"]}-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：{_e(i["name"])}"><summary>もとにした見方</summary><p>{_rich(i["basis"])}</p>{howto_lib_markup.look(i)}</details>')
 
 
 def expand(md):
