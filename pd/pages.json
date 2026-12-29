@@ -5612,7 +5612,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.090",
+   "version": "1.091",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -5622,6 +5622,7 @@
     "https://uminomae.github.io/project-design-theory/reader/guide-essence.html",
     "https://uminomae.github.io/project-design-theory/reader/guide-pm2.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -5632,15 +5633,18 @@
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
     "https://uminomae.github.io/project-design-theory/reader/design.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling.html",
     "https://uminomae.github.io/project-design-theory/reader/kousou-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
-    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
    ]
   },
   {
@@ -6732,7 +6736,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdGuideMap",
    "status": "beta",
-   "version": "1.468",
+   "version": "1.469",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -6766,6 +6770,7 @@
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/influences.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou.html",
     "https://uminomae.github.io/project-design-theory/reader/lack.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
