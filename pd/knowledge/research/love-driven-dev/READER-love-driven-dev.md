@@ -202,35 +202,26 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 言葉や数値のような記号は一列に並んでいるので、記号で受け取ると、生存の値は分かっても、信頼の値は未知のまま残ることがあります。そのとき湧く違和感の出どころは、記号の上には見当たりません。
 
-この章の本文は、別のページに分けました。
+### 信号は、体の内側から湧く
+
+<a id="ldd-body-why"></a>では、その違和感は、どこから来るのでしょうか。
+
+苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。けれど、その出どころの一部は、空腹のような、体の内側の信号かもしれません。
+
+[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。
+
+違和感の出どころが記号の上に見当たらないのは、このためかもしれません。Love と呼びたいものを、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。
+
+なぜ生存とは別に信頼を置くのかは「[切り取り方は、受け取る側で決まる](survival-trust-signals.html#ldd-signals)」で、体の内側の感覚の研究は「[信号は、体の内側から湧く](survival-trust-signals.html#ldd-body)」で見ます。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="survival-trust-signals.html#ldd-signals">
+<a class="reader-linkcard glow-link" href="survival-trust-signals.html">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">生存と信頼の信号とは：切り取り方は、受け取る側で決まる</span><span class="reader-linkcard__sub">なぜ、生存とは別に信頼を置くのか。二つの入り込み合いと、記号に乗りきらない値。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/survival-trust-signals.html#ldd-signals</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">生存と信頼の信号とは</span><span class="reader-linkcard__sub">二つの入り込み合いと、記号に乗りきらない値。空腹と苛立ちを測った研究と、体の内側の感覚。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/survival-trust-signals.html</span></span>
 </a>
 </div>
 
 <!--MOVED-ANCHORS:survival-trust-signals.html-->
-
-## 信号は、体の内側から湧く
-
-<!--OPEN-->
-
-<a id="ldd-body-why"></a>前の章で、記号の上に出どころの見えない違和感が湧く、と見ました。その違和感は、どこから来るのでしょうか。
-
-苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。けれど、その出どころの一部は、空腹のような、体の内側の信号かもしれません。
-
-[「意識とは」](https://uminomae.github.io/project-design-theory/as/)は、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。違和感の出どころが記号の上に見当たらないのは、このためかもしれません。Love と呼びたいものを、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。
-
-この章の本文は、別のページに分けました。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="survival-trust-signals.html#ldd-body">
-<img class="reader-linkcard__thumb" src="../assets/thumbs/awareness-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">生存と信頼の信号とは：信号は、体の内側から湧く</span><span class="reader-linkcard__sub">空腹と苛立ちを測った研究と、体の内側の感覚。予測とのずれと、人が感じる欠けは、どう違うのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/survival-trust-signals.html#ldd-body</span></span>
-</a>
-</div>
 
 ## 信号と考えがずれると、欠けを感じる
 
