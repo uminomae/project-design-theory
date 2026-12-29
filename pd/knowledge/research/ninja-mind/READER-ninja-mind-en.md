@@ -7,8 +7,8 @@ date: 2026-12-29
 # How to Hold One's Mind, as Written in the Books of the Ninja Arts
 
 <div class="reader-lead glow-card" id="nm-gist"><span class="reader-lead__label">In short</span>
-<p>This page takes up the thinking that puts the mind at the root of the ninja arts, and that does not move the mind in dangerous places. Claude chose passages from three Edo-period books of the ninja arts, read them in images of the manuscripts, and added transcriptions and gists.</p>
-<p>Outline: the page starts from the <em>Bansenshūkai</em> and goes on to the <em>Shōninki</em> and the <em>Ninpiden</em>, lining up passages book by book. Each passage has a transcription, a gist and a link to the frame of the manuscript.</p>
+<p>This page takes up a way of thinking: the mind is the root of the ninja arts, and one keeps it unshaken in dangerous places. Claude chose passages on it from three Edo-period books of the ninja arts, read them in images of the manuscripts, and added transcriptions and summaries of what they say (gists).</p>
+<p>Outline: the page starts from the <em>Bansenshūkai</em> and goes on to the <em>Shōninki</em> and the <em>Ninpiden</em>, lining up passages book by book. Each passage has a transcription, a gist and a link to the image of that part of the manuscript.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -37,14 +37,14 @@ date: 2026-12-29
 
 <details><summary>What was not in the manuscripts looked at — “a heart under a blade” and the character 「耐」</summary>
 
-- The saying that the character 「忍」 (read *nin* or *shinobi*, as in *ninja*) is written with a heart under a blade was not found in the parts of these manuscripts that could be read. The *Bansenshūkai* writes 「刄ノ心ト書」 (written as the heart of the blade), and the *Shōninki* writes 「刃に心を置たる形」 (a form with a heart placed on a blade).
+- The character 「忍」 is read *nin*, as in *ninja*, and also *shinobi*. The saying that it is written with a heart (心) under a blade (刃) was not found in the parts of these manuscripts that could be read. The *Bansenshūkai* writes 「刄ノ心ト書」 (written as the heart of the blade), and the *Shōninki* writes 「刃に心を置たる形」 (a form with a heart placed on a blade).
 - The wording with above and below, “a heart under a blade”, has been seen only in an article in which a researcher introduces 『当流奪口忍之巻註』 (held by the Iga-ryū Ninja Museum) (Yūji Yamada, “[「忍」のもつ意味](https://www.igaportal.co.jp/ninja/1804)” (the meanings held by 忍), Iga Portal, in Japanese). The original of that book has not been seen.
-- The character 「耐」 (to endure) was not found in the parts of these manuscripts that could be read. Enduring is written as 「堪忍」, 「忍」 or 「こらへ」. In the passage on the *hari* (lookout) in the *Bansenshūkai*, it is written with the character 「怺」 (*koraeru*, to hold out), as 「怺ヘ情」 and 「怺情」 (the power to hold out).
+- The character 「耐」 (to endure) was not found in the parts of these manuscripts that could be read. Enduring is written as 「堪忍」, 「忍」 or 「こらへ」. In the passage on the *hari* (lookout) in the *Bansenshūkai*, it is written with the character 「怺」 (*koraeru*, to hold out), as 「怺ヘ情」 and 「怺情」 (patience, the disposition to hold out).
 - In the *Ninpiden*, all the frames were looked through, and in the parts that could be read, no place was found that explains the character 「忍」 by blade and heart, or that teaches forbearance (堪忍).
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">On this site</span>The “In the ninja arts” folds in the reader “<a href="psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind</a>” point to passages on this page.</p>
+<p class="reader-lead"><span class="reader-lead__label">On this site</span>The “In the ninja arts” sections of the reader “<a href="psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind</a>” draw on the same books. In its Japanese version, they link to passages on this page.</p>
 
 ## The *Bansenshūkai* puts the mind at the root of the ninja arts
 
@@ -76,7 +76,7 @@ Location: booklet 1, [frame 22](https://www.digital.archives.go.jp/img/4465133#2
 
 > 此文意ヲ見トキハ忍ノ方術曽テ私欲ノ爲ナラス無道ノ君ノ爲ニ不謀ヿヲ知ヘシ
 
-These are the opening sentences of the volume on the right mind. The root of 忍 is the right mind, and its branches are secret schemes and deceptive plans. If the mind is not rightly settled, one cannot carry out plans that adapt to the moment, it writes. It goes on to set down that the right mind is to keep benevolence, righteousness, loyalty and sincerity. After citing a theory of 鄭友賢, it writes: know that the art of 忍 is not for selfish desire, and that one does not scheme with it for a lord who has lost the Way.
+The first quotation is the opening sentence of the volume on the right mind. The root of 忍 is the right mind, and its branches are secret schemes and deceptive plans. If the mind is not rightly settled, one cannot carry out plans that adapt to the moment, it writes. It goes on to set down that the right mind is to keep benevolence, righteousness, loyalty and sincerity. After citing a theory of 鄭友賢, it writes: know that the art of 忍 is not for selfish desire, and that one does not scheme with it for a lord who has lost the Way.
 
 Location: booklet 2, [frame 4, left page](https://www.digital.archives.go.jp/img/4465135#4); [frame 5, left page](https://www.digital.archives.go.jp/img/4465135#5) ○ · [Link to this passage](#nm-bansen-2-4l)
 
@@ -126,7 +126,7 @@ Location: booklet 2, [frame 11](https://www.digital.archives.go.jp/img/4465135#1
 
 > <a id="nm-bansen-2-18r"></a>人欲ノ心衰テ次第ニ私欲ウスク成行テ彼露レ難キ道心浮雲ノ晴タル月ノコトク明ニ露ハルヽ故ニ自仁義忠信ノ道ニ通達スルトキハ我心忍ノ一字トナル也心忍ノ字トナル時ハ更ニ外物ノ爲ニ犯サルヽヿナキニ因テ万端ニツキ聊モ倒顛スルヿナクメ義理ノ勇ニナル也
 
-This is the conclusion of a passage saying that in the breast the mind of selfish desire (人心) and the mind of the Way (道心) are mingled. Strive day by day to make the mind of the Way the master and have the mind of desire follow it. Then selfish desire gradually thins, and the mind of the Way, which rarely shows itself, appears clearly, like the moon when the clouds have parted. When one has mastered the way of benevolence, righteousness, loyalty and sincerity, one's mind becomes the single character 忍. When the mind becomes the character 忍, it is not violated by outside things, does not falter in the least in anything, and becomes the courage that comes from duty, it writes.
+This is the conclusion of a passage saying that in the breast the mind of selfish desire (人心) and the mind of the Way (道心) are mingled. Strive day by day to make the mind of the Way the master and have the mind of desire follow it. Then selfish desire gradually thins, and the mind of the Way, which does not easily show itself, appears clearly, like the moon when the clouds have parted. When one has mastered the way of benevolence, righteousness, loyalty and sincerity, one's mind becomes the single character 忍. When the mind becomes the character 忍, it is not violated by outside things, does not falter in the least in anything, and becomes the courage that comes from duty, it writes.
 
 Location: booklet 2, [frame 18](https://www.digital.archives.go.jp/img/4465135#18), right page to left page ○ · [Link to this passage](#nm-bansen-2-18r)
 
@@ -140,7 +140,7 @@ Location: booklet 2, [frame 28](https://www.digital.archives.go.jp/img/4465135#2
 
 > <a id="nm-bansen-2-28l"></a>一身ハ皆五行ナルヲ我物ト思ヒテ執着シ我フカシ
 
-People who are lost think of the body, which is made of the five elements, as their own thing, and are attached to it. So they hate death, and when they face an enemy they become cowardly, unlike their usual selves, it goes on.
+People who do not see this think of the body, which is made of the five elements, as their own, and are attached to it. So they hate death, and when they face an enemy they become cowardly, unlike their usual selves, it goes on.
 
 Location: booklet 2, [frame 28](https://www.digital.archives.go.jp/img/4465135#28), left page to [frame 29](https://www.digital.archives.go.jp/img/4465135#29), right page ○ · [Link to this passage](#nm-bansen-2-28l)
 
@@ -156,7 +156,7 @@ Location: booklet 2, [frame 31](https://www.digital.archives.go.jp/img/4465135#3
 
 > <a id="nm-bansen-2-38r"></a>人ト戦ハント思フ時必脇指ノ目クキヲ抜ヘシ目釘ヲ抜ハ必勝利アルヘシ…能々考ヲツケ案シ見ヘシ忍ノ一字ノ心是ニテ合点ユクベシ
 
-It cites the words of a certain strong warrior: when you mean to fight someone, pull out the peg that fixes the blade of your short sword to the hilt; if you pull it out, you will surely win. Think hard about what this means, it writes, and with this you will understand the mind of the single character 忍. Just before this it places the story of 王鎮悪 (Wang Zhen'e), who let the boats drift away, cut off the way of retreat, and won because the soldiers threw away their lives.
+It cites the words of a certain strong warrior: when you mean to fight someone, pull out the peg that fixes the blade of your short sword to the hilt; if you pull it out, you will surely win. Think hard about what this means, it writes, and with this you will understand the mind of the single character 忍. Just before this it places the story of 王鎮悪 (Wang Zhen'e), who let the boats drift away, cut off the way of retreat, and won because the soldiers fought with no thought for their own lives.
 
 Location: booklet 2, [frame 38](https://www.digital.archives.go.jp/img/4465135#38), right page ○ · [Link to this passage](#nm-bansen-2-38r)
 
@@ -176,7 +176,7 @@ Location: booklet 2, [frame 38](https://www.digital.archives.go.jp/img/4465135#3
 
 > 諍論スルコトヲ不好柔和ニメ然モ威有テ義深ク
 
-This passage lists ten conditions for a ninja who is to be taken into service. Being gentle in everyday life, deep in duty, and having few desires. Knowing the decree of heaven, having the principles of both Confucianism and Buddhism, always keeping in mind that death and life are decreed, and making it a daily practice to be apart from the selfishness of human desire. Not liking to quarrel with others, being gentle and yet having authority, and being deep in duty. One who has all ten is called a *jōnin* (上忍, a superior ninja), it writes.
+This passage lists ten conditions for a ninja who is to be taken into service. Being gentle in everyday life, having a deep sense of obligation (義理), and having few desires. Knowing the decree of heaven, having the principles of both Confucianism and Buddhism, always keeping in mind that death and life are decreed, and making it a daily practice to be apart from the selfishness of human desire. Not liking to quarrel with others, being gentle and yet having authority, and being deep in righteousness (義). One who has all ten is called a *jōnin* (上忍, a superior ninja), it writes.
 
 Location: booklet 3, [frame 29](https://www.digital.archives.go.jp/img/4351709#29), left page to [frame 30](https://www.digital.archives.go.jp/img/4351709#30), right page ○ · [Link to this passage](#nm-bansen-3-29l)
 
@@ -196,17 +196,17 @@ Location: booklet 5, [frame 44](https://www.digital.archives.go.jp/img/4352568#4
 
 The term 「三病」 (three illnesses) was found only in this booklet, as far as looking through all 11 booklets shows. Warnings against thinking too much also appear in other volumes. The conclusion of volume 9, 近入之篇, writes 「思過度則反失時宜」 (when thinking goes beyond the right degree, one on the contrary misses the time) (booklet 4, [frame 49](https://www.digital.archives.go.jp/img/4351711#49), left page ○). Volume 13, 家忍篇, writes that old people are calm, but that they sometimes 「思案過テ圖ヲハヅス」 (think too much and miss the chance) (booklet 6, [frame 43](https://www.digital.archives.go.jp/img/4465137#43), left page to [frame 44](https://www.digital.archives.go.jp/img/4465137#44), right page ○).
 
-### <span class="toc-sec"></span>For the role of *hari*, choose someone with the power to hold out — volume 15, 陰忍五, 「剛盗夜討」 (robbery and night attacks), article 9, 「張ノ亊」 (on the *hari*)
+### <span class="toc-sec"></span>For the role of *hari*, choose someone with the patience to hold out — volume 15, 陰忍五, 「剛盗夜討」 (robbery and night attacks), article 9, 「張ノ亊」 (on the *hari*)
 
 > <a id="nm-bansen-7-22r"></a>取分張ニハ性氣ハ落付怺ヘ情ノ有者ヲ可撰用
 
-This is one of the things to keep in mind in a night attack. The *hari* (張) is the lookout, who watches for enemies coming from outside, tells those inside, and holds off the enemies outside. For every role one chooses people who have courage and a quiet mind, but for the *hari* above all, choose someone with a settled temperament and the power to hold out (怺ヘ情), it writes.
+This is one of the things to keep in mind in a night attack. The *hari* (張) is the lookout, who watches for enemies coming from outside, tells those inside, and holds off the enemies outside. For every role one chooses people who have courage and a quiet mind, but for the *hari* above all, choose someone with a settled temperament and the patience to hold out (怺ヘ情), it writes.
 
-If someone unsuited to the *hari* is placed there, it goes on, there is much harm. When those who stole in do not come out for a long time, they grow tired of waiting and leave the agreed place. When someone comes running out from inside, they panic and strike down their own side. When driven out and retreating, they flee in all directions, with no care for enemy or friend. Even when someone comes from outside, they do not tell their side inside, and do not hold off the enemy either. The lines on these four harms are a reading of cursive script, and some characters are uncertain (○).
+If someone unsuited to the *hari* is placed there, it goes on, there is much harm. When those who stole in do not come out for a long time, such a lookout grows tired of waiting and leaves the agreed place. When someone comes fleeing from inside, the lookout panics and strikes down one of their own side. When driven back, such lookouts scatter, with no care for enemy or friend. Even when someone comes from outside, the lookout does not tell their side inside, and does not hold off the enemy either. The lines on these four harms are a reading of cursive script, and some characters are uncertain (○).
 
 Location: booklet 7, [frame 22](https://www.digital.archives.go.jp/img/4465139#22), right page ◎ (the lines on the harms: [frame 22](https://www.digital.archives.go.jp/img/4465139#22), right page to left page ○) · [Link to this passage](#nm-bansen-7-22r)
 
-The same character also appears in the passage on the *hari* in volume 13, 家忍篇: 「取分張ニハ卒忽ニメ怺情ノナキ者ヲ置事大ニ悪シ」 (above all, to place as *hari* someone who is rash and has no power to hold out is very bad) (booklet 6, [frame 43](https://www.digital.archives.go.jp/img/4465137#43), right page ◎).
+The same character also appears in the passage on the *hari* in volume 13, 家忍篇: 「取分張ニハ卒忽ニメ怺情ノナキ者ヲ置事大ニ悪シ」 (above all, to place as *hari* someone who is rash and has no patience to hold out is very bad) (booklet 6, [frame 43](https://www.digital.archives.go.jp/img/4465137#43), right page ◎).
 
 ### <span class="toc-sec"></span>The separate book 『萬川集海軍要秘記』 — the three cautions of a general, and leaving partiality behind
 
@@ -220,13 +220,13 @@ Location: booklet 11, [frame 24](https://www.digital.archives.go.jp/img/4465954#
 
 > <a id="nm-bansen-11-25r"></a>恐懼ニカタヨレバ鵜ヲ敵ノ旗ト見ル…心暗キ時ハ敵ノ虚実変化難移是ヲ離ルヽトキハ謀自ラ生ズ譬言ハ明鏡ニ万像［？］不残移ルカ如シ
 
-This is part of a passage teaching that people lose their wisdom when they lean toward something. If one leans toward desire, rewards and punishments are no longer right; if one leans toward fear, one sees cormorants as the enemy's banners. Whichever of joy, anger, sorrow, pleasure and worry one leans toward, one cannot see rightly and the mind becomes dark. In a dark mind, the changes of the enemy's emptiness and fullness are not reflected. If one leaves partiality behind, plans arise of themselves, and it is as when all things without exception are reflected in a clear mirror, it writes.
+This is part of a passage teaching that people lose their wisdom when they lean toward something. If one leans toward desire, rewards and punishments are no longer right; if one leans toward fear, one sees cormorants as the enemy's banners. Whichever of joy, anger, sorrow, pleasure and worry one leans toward, one cannot see rightly and the mind becomes dark. A dark mind does not reflect how the enemy's weak and strong points (虚実) are changing. If one leaves partiality behind, plans arise of themselves, and it is as when all things without exception are reflected in a clear mirror, it writes.
 
 Location: booklet 11, [frame 25](https://www.digital.archives.go.jp/img/4465954#25), right page ◎ (the passage begins at [frame 24](https://www.digital.archives.go.jp/img/4465954#24), left page) · [Link to this passage](#nm-bansen-11-25r)
 
-The *Bansenshūkai* looks for the name 忍 in the character written as the heart of the blade, and places at the root of the art making the mind one and keeping it firm and right. Forbearance appears as the attitude of one who has entrusted their life to a lord. Cowardice is written of as something that comes from attachment to the body, and as rust of the mind that should be polished daily. In the volumes on the arts, it gives fear, contempt and thinking too much as the three illnesses of the ninja arts, and writes that for the role of *hari* one should choose someone with the power to hold out.
+The *Bansenshūkai* looks for the name 忍 in the character written as the heart of the blade, and places at the root of the art making the mind one and keeping it firm and right. Forbearance appears as the attitude of one who has entrusted their life to a lord. Cowardice is written of as something that comes from attachment to the body, and as rust of the mind that should be polished daily. In the volumes on the arts, it gives fear, contempt and thinking too much as the three illnesses of the ninja arts, and writes that for the role of *hari* one should choose someone with the patience to hold out.
 
-## The *Shōninki* asks that one not move the mind in dangerous places
+## The *Shōninki* asks that one keep the mind unshaken in dangerous places
 
 <!--OPEN-->
 
@@ -234,11 +234,11 @@ The *Bansenshūkai* looks for the name 忍 in the character written as the heart
 
 Manuscript: the National Diet Library Digital Collections, [Heaven](https://dl.ndl.go.jp/pid/12865777), [Earth](https://dl.ndl.go.jp/pid/12865778) and [Man](https://dl.ndl.go.jp/pid/12865779). The link for each passage opens that frame.
 
-### <span class="toc-sec"></span>Only one who does not move the mind in dangerous places, and who has quick wit and wisdom, can carry the plan through — Heaven, preface
+### <span class="toc-sec"></span>Only one who keeps the mind unshaken in dangerous places, and who has quick wit and wisdom, can carry the plan through — Heaven, preface
 
 > <a id="nm-shoninki-ten-3l"></a>臨撃柝誰何之際苟不動其心而非辨捷多智之精卒則得而不能遂其謀也
 
-This is in the preface, which says that the art of the ninja soldier is the key to a plan, and that advance and retreat, gain and loss, depend on it. When the wooden clappers of the night watch sound and one is about to be challenged (called to a halt and asked who one is), only one who does not move the mind, and who is also quick and full of wisdom, can carry the plan through, it writes. It asks not only for calm but, side by side with it, for quick wit and wisdom.
+This is in the preface, which says that the art of the ninja soldier is the key to a plan, and that advance and retreat, advantage and disadvantage, depend on it. When the wooden clappers of the night watch sound and one is about to be challenged (called to a halt and asked who one is), only one whose mind is unshaken, and who is also quick and full of wisdom, can carry the plan through, it writes. It asks not only for calm but, side by side with it, for quick wit and wisdom.
 
 Location: Heaven, [frame 3, left page](https://dl.ndl.go.jp/pid/12865777/1/3) to [frame 4, right page](https://dl.ndl.go.jp/pid/12865777/1/4) ○ · [Link to this passage](#nm-shoninki-ten-3l)
 
@@ -250,13 +250,13 @@ The character 忍 is a form with a heart placed on a blade, it writes. It cannot
 
 Location: [Heaven, frame 13, right page](https://dl.ndl.go.jp/pid/12865777/1/13) ○ · [Link to this passage](#nm-shoninki-ten-13r)
 
-### <span class="toc-sec"></span>Keep your own mind quiet, and enter from the slack in the other's mind — Heaven, first volume, 忍出立の習 (the teaching on how to dress for going in secretly)
+### <span class="toc-sec"></span>Keep your own mind quiet, and go in where the other is off guard — Heaven, first volume, 忍出立の習 (the teaching on how to dress for going in secretly)
 
 <a id="nm-shoninki-ten-22l"></a>This chapter explains forms of disguise. It writes that one should think 「心静かに」 (with a quiet mind), without breaking the form ([Heaven, frame 22, left page](https://dl.ndl.go.jp/pid/12865777/1/22) ○; the line before is guesswork). At the end of the chapter, it lists the ten kinds of 忍 of the old method.
 
 > <a id="nm-shoninki-ten-23l"></a>如焔忍　人ノ心ニユダンアレハ入ル
 
-This is the note on 如焔忍 (忍 like a flame), one of the ten. If there is slack in the other person's mind, one enters, it writes. It concludes that the ten kinds of 忍 are the whole mind of this book from beginning to end, so they are written down in the first teaching, and that one should discern them deeply.
+This is the note on 如焔忍 (忍 like a flame), one of the ten. If the other person's mind is off guard, one goes in, it writes. It concludes that the ten kinds of 忍 are the whole mind of this book from beginning to end, so they are written down in the first teaching, and that one should discern them deeply.
 
 Location: Heaven, [frame 23, left page](https://dl.ndl.go.jp/pid/12865777/1/23); [frame 24, right page](https://dl.ndl.go.jp/pid/12865777/1/24) ○ · [Link to this passage](#nm-shoninki-ten-23l)
 
@@ -278,7 +278,7 @@ Location: Heaven, [frame 43, left page](https://dl.ndl.go.jp/pid/12865777/1/43) 
 
 > 慎て本心をうしなふべからず
 
-The chapter begins by saying that a ninja accomplishes the task only by keeping their life whole. At the end of the chapter, it concludes that in this way one must be careful and not lose the true mind. In between there seems to be talk of a scheme in which the enemy draws people in by offering drink and amusements, but there is much guesswork, so it is not quoted and not included in the gist.
+The chapter begins by saying that a ninja accomplishes the task only by staying alive. At the end of the chapter, it concludes that on this path one must be careful and not lose the true mind. In between there seems to be talk of a scheme in which the enemy draws people in by offering drink and amusements, but there is much guesswork, so it is not quoted and not included in the gist.
 
 Location: [Earth, frame 12, right and left pages](https://dl.ndl.go.jp/pid/12865778/1/12) ○ · [Link to this passage](#nm-shoninki-chi-12r)
 
@@ -286,11 +286,11 @@ Location: [Earth, frame 12, right and left pages](https://dl.ndl.go.jp/pid/12865
 
 > <a id="nm-shoninki-jin-14r"></a>人の不知所を能察し不及所を能はかる［？］こらへ難キ所を堪忍し
 
-This chapter says that to settle the mind is not to be drawn by feeling, but to accord with reason. Discern well what others do not know, measure well what one cannot reach, forbear where it is hard to hold out, and go forward, it writes. This is the only place in this volume where the word 「堪忍」 (forbearance) was seen. Most of the reading of the rest of the chapter is guesswork, so it is not quoted.
+This chapter says that to settle the mind is not to be drawn by feeling, but to accord with reason. Discern well what others do not know, gauge well what lies beyond reach, forbear where it is hard to hold out, and go forward, it writes. This is the only place in this volume where the word 「堪忍」 (forbearance) was seen. Most of the reading of the rest of the chapter is guesswork, so it is not quoted.
 
 Location: [Man, frame 14, right page](https://dl.ndl.go.jp/pid/12865779/1/14) ○ (the line with 「こらへ難キ所を堪忍」 ◎) · [Link to this passage](#nm-shoninki-jin-14r)
 
-The *Shōninki* writes in separate chapters of not moving the mind in dangerous places, of the comparison with a quiet water bird, of not losing the true mind, and of forbearing where it is hard to hold out. It writes that the character 忍 is a form with a heart placed on a blade.
+The *Shōninki* writes in separate chapters of keeping the mind unshaken in dangerous places, of the comparison with a quiet water bird, of not losing the true mind, and of forbearing where it is hard to hold out. It writes that the character 忍 is a form with a heart placed on a blade.
 
 ## The *Ninpiden* adds how to hold one's mind briefly to passages on the arts
 
@@ -300,7 +300,7 @@ The *Shōninki* writes in separate chapters of not moving the mind in dangerous 
 
 Manuscript: *Ninpiden*, held by the Tohoku University Library (Kanō Bunko). [Kokusho Database](https://kokusho.nijl.ac.jp/biblio/100331067/1) (DOI 10.20730/100331067). The link for each passage opens that frame.
 
-### <span class="toc-sec"></span>Honest, like a small child — 竊盗 (stealing in)
+### <span class="toc-sec"></span>Honest, like a small child — 竊盗 (characters for theft, also read *shinobi*)
 
 > <a id="nm-ninpiden-19r"></a>口イ　小児ノ如ク正直ニト［？］セ［？］
 
@@ -316,7 +316,7 @@ Location: [frame 19, right page](https://kokusho.nijl.ac.jp/biblio/100331067/19)
 
 > 連々工夫鍛錬
 
-Keep these passages always in mind, it writes. To those who do not keep in mind the one mind, the law of the Buddha and the power of the gods (it was read as saying that this must not be passed on to them, but what follows this place could not be read), it goes on, and writes that one should constantly work at it and train.
+Keep these passages always in mind, it writes. It then speaks of those who do not keep in mind the one mind, the law of the Buddha and the power of the gods. Claude read this as saying that the teaching must not be passed on to them, but what follows could not be read. It also writes that one should constantly work at it and train.
 
 Location: [frame 24, right page](https://kokusho.nijl.ac.jp/biblio/100331067/24) ○ · [Link to this passage](#nm-ninpiden-24r)
 
@@ -332,7 +332,7 @@ Location: [frame 26, right page](https://kokusho.nijl.ac.jp/biblio/100331067/26)
 
 > <a id="nm-ninpiden-28l"></a>聞所モ表ノ聞所ヲ聞是ハ何ノ故ニト裏ニマハリテ思慮シ聞タル所ヲ猶心ヲ付テ工夫スルハ丁寧ノ心也
 
-This is what to keep in mind when seeing and hearing how things are in another province. When listening too, first listen on the surface. Then go around to the back, consider what the reason for this is, and work further at what was heard with an attentive mind. That is a careful mind (丁寧ノ心), it writes.
+This is what to keep in mind when seeing and hearing how things are in another province. When listening too, first listen on the surface. Then look behind it, consider what the reason for this is, and think further, with an attentive mind, about what was heard. That is a careful mind (丁寧ノ心), it writes.
 
 Location: [frame 28, left page](https://kokusho.nijl.ac.jp/biblio/100331067/28) ○ · [Link to this passage](#nm-ninpiden-28l)
 
@@ -344,9 +344,9 @@ This is what to keep in mind when passing through another province at night. If 
 
 Location: [frame 31, left page](https://kokusho.nijl.ac.jp/biblio/100331067/31) ○ · [Link to this passage](#nm-ninpiden-31l)
 
-### <span class="toc-sec"></span>Of 「内忍外忍」, only the name remains — 忍間大陽之巻
+### <span class="toc-sec"></span>Of 「内忍外忍」, there is only the name — 忍間大陽之巻
 
-<a id="nm-ninpiden-34l"></a>After volume 4 there is a list that gives only the names of articles. Among them are names that seem to concern how to hold one's mind, such as 「内忍外忍」 (inner 忍, outer 忍), 「去私知大勇」 (leaving selfishness and knowing great courage) and 「忍仁義信勇之使」 (the use of 忍, benevolence, righteousness, sincerity and courage). This manuscript has no text explaining the articles. The English in parentheses only follows the characters; the meaning is not guessed from the names and filled in.
+<a id="nm-ninpiden-34l"></a>After volume 4 there is a list that gives only the names of articles. Among them are names that seem to concern how to hold one's mind, such as 「内忍外忍」, 「去私知大勇」 and 「忍仁義信勇之使」. This manuscript has no text explaining the articles. The meaning is not guessed from the names, so they are left untranslated here.
 
 Location: [frame 34, left page](https://kokusho.nijl.ac.jp/biblio/100331067/34) ○ · [Link to this passage](#nm-ninpiden-34l)
 
