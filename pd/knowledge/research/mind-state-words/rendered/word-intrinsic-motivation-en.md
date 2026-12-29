@@ -13,7 +13,7 @@
 
 <details><summary>More — about the table of How "intrinsic motivation" is received</summary>
 
-The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), the places that touch on how people are seen and how rightness is divided, and lines them up by number and heading. The headings were given by Claude. The original source has no table in this form. The inference column is Claude's inference, applying the basis in the same row to the term "intrinsic motivation".
+The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), the places that touch on how people are seen and how rightness is divided, and lines them up by heading and page. The headings were given by Claude. The original source has no table in this form. The inference column is Claude's inference, applying the basis in the same row to the term "intrinsic motivation".
 
 The original source does not write about how the term "intrinsic motivation" is received at each stage.
 
