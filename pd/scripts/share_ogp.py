@@ -37,6 +37,8 @@ VIOLET, VIOLET_SOFT, VIOLET_FACE = "#6a5488", "#cfc3e0", "#f5f1fa"
 ALT = {"map": "二つの群を、分かれる線がつなぐ図", "proc": "二つの群を、一本の線が渡る図", "adapter": "形の違う二つの口を、間の部品がつなぐ図",
        "test": "確かめる項目が、一本の線に並ぶ図", "own-lib": "等高線の一か所を、拡大して見る図",
        "log": "二つの群を、足あとが渡っていく図"}
+ALT_EN = {"map": "Two groups joined by branching lines", "proc": "A single line crossing two groups", "adapter": "A part in the middle joining two openings of different shapes",
+          "test": "Items to check, lined up on one line", "own-lib": "One spot of a contour map, seen enlarged", "log": "Footprints crossing two groups"}
 em, esc = uml_class_marks.ems, html.escape
 
 
@@ -256,13 +258,16 @@ def words() -> dict:
 
 def word_of(page_html: str, md: str, page: str) -> "list | None":
     """画像に入れる字。[種類, …]。対象でないページは None。"""
-    if '<html lang="ja"' not in page_html:
+    english = '<html lang="en"' in page_html
+    if not english and '<html lang="ja"' not in page_html:
         return None
 
     def text(s: str) -> str:
         return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
     title = re.search(r'<meta property="og:title" content="([^"]*)"', page_html)
     concept = page in {Path(p["html"]).stem for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"] if p["type"] == "concept" and p["html"]}
+    if english and title and re.match(r"(What (Is|Are)|Definition of)\b", title.group(1), re.I):
+        return None  # 概念ページの箱は UML の印から描く。印は日本語版だけにある
     # 台帳では読み物でも、標準ライブラリで題が「〇〇とは」「〇〇の定義」のページは、同じ箱にする
     if concept or (title and re.search(r"とは$|の定義$", title.group(1)) and '<meta name="pd-knowledge-type" content="std-lib">' in page_html):
         m = uml_class_marks.parse(md)
@@ -296,7 +301,8 @@ def head(page_html: str, md: str, out: Path) -> str:
         known[page] = word
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
-    alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept" else f"「{word[1]}」。{ALT[word[0]]}")
+    alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept" else 
+           f"{word[1]}. {ALT_EN[word[0]]}" if '<html lang="en"' in page_html else f"「{word[1]}」。{ALT[word[0]]}")
     url = f"{SITE}{DIR}{page}.png"
     tags = "".join(f"    <meta {t}>\n" for t in (
         f'property="og:image" content="{url}"', 'property="og:image:width" content="1200"', 'property="og:image:height" content="630"',

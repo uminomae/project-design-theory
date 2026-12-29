@@ -1,0 +1,42 @@
+# 英語版（#296）
+
+読み物の英語版を作る・合わせるための、置き場・道具・決まり。公開の順番と進みは #296 に書く。
+
+## 置き場
+
+| 中身 | 場所 |
+|---|---|
+| どの日本語版から訳したか | `translated-from.tsv`（この一か所だけ。ページの帯の「Translated by Claude on …」は読者向けの日付） |
+| 訳語 | `glossary.md` |
+| 英語版の正本・ひな形 | 日本語の正本の隣の `<正本>-en.md`・`pd/scripts/reader-<ページ>-en-template.html` |
+| 道具 | `scripts/en-editions.py`（一本） |
+| 英語版の有無と古さの一覧 | `docs/page-ledger.md` の「英語」の列、または `python3 scripts/en-editions.py list` |
+
+元の版は、日本語の正本 md の blob の番号で書く。枝を載せ直すと commit の番号は変わるが、blob の番号は中身だけで決まるから。版（ver. 1.xxx）は読むための添え書き。「履歴から」とある行は、2026-12-29 に git の履歴（英語版を足した commit・日英を同じ commit で直した所）から入れた。訳した人の記録ではない。
+
+古さは、記録した正本から今の正本までに変わった行の数。印だけの直し（コメント）は数えない。行の数は目安で、訳し直しが要るかは差を読んで決める。
+
+## 一枚を作る順
+
+1. 日本語の正本を頭から終わりまで読み、`<置き場>/<ページ>.md`（全訳）と `<ページ>.json`（題・説明など。鍵は `new` の説明にある）を、repo の外の一時の置き場に書く。
+2. `python3 scripts/en-editions.py new <ページ> <置き場>`：英語版の正本・ひな形・登録・相互リンクができ、元の版が記録される。
+3. `python3 scripts/en-editions.py relink <ページ>`：ほかの英語版の「(in Japanese)」のリンクを向け直す。「手で見る」と出た行は手で直す。
+4. HOME の英語の棚（`pd/src/content/site-data.mjs`）と `pd/llms.txt`・`pd/llms-full.txt` に、日本語版と同じ扱いで足す。
+5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。
+6. `python3 scripts/en-editions.py check <ページ>`：見出し・表の行・引用カード・出典・アンカーの数を日英で比べる。候補を知らせるだけで、commit は止めない。
+7. 点検の表（skill `public-page-review`）と画面（PC と 375px）。commit は一枚ずつ。
+
+日本語版を直して英語版も合わせたときは、`python3 scripts/en-editions.py stamp <ページ>` を同じ commit で回す。
+
+## 決まり
+
+- 全訳。意味を足さない・減らさない。日本語版に誤りを見つけたら、英語版だけを直さず、日本語版の誤りとして知らせる。
+- 英語版は noindex で始める。検索に出すかは pjdhiro が決める。日本語版の robots は変えない。
+- 原典が英語の引用は、訳し戻さず原典の原文を当てる。原文を確かめられなければ、引用符を外して趣旨を書き、「一枚ごとの控え」に残す。
+- pjdhiro の言葉は `pjdhiro's view (translated by Claude):` の形で出す。
+- 図の印（UML・FIGURE）と小窓（DW）は日本語版だけ。英語版では、語をそのまま書くか、日本語のページへ「(in Japanese)」を付けてリンクする。
+- `reader-request`・アンカー・状態の行は、日本語版と同じ形にそろえる。アンカーの名は英語にし、日本語版に英数のアンカーがあれば同じ名を使う。
+
+## 一枚ごとの控え
+
+訳に迷った語・引用符を外した所・わざと構造を変えた所を、一行ずつ書く。

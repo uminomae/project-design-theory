@@ -1,0 +1,35 @@
+# どの日本語版から訳したか（#296）。英語版ごとに一行。列：ページ・日本語の正本 md の blob の番号・その版（ver.）・その日付・メモ
+# 訳した・日本語版に合わせ直したときに python3 scripts/en-editions.py stamp <ページ> で足す（手で書かない）。中身を読むのは git show <blob の番号>
+# 「履歴から」の行は 2026-12-29 に git の履歴から引いた：ページに書いた版か、英語版を足した commit を起点に、日英を同じ commit で直した所まで進めた。その先の英語版だけの直しで日本語版に追いついた分は、拾えていないことがある
+ai-collab	72028c05837f8670c2de23133f7face7d564710d	1.034	2026-12-18	履歴から：英語版を足した commitが起点
+ai-kabeuchi	6450c3bedd3d364df1ad4f2f74c1e59f988e937a	1.046	2026-12-18	履歴から：英語版を足した commitが起点
+ai-kabeuchi-self	4f5cd0dc425898fcf777694b2c223b46cff0420b	1.029	2026-12-18	履歴から：英語版を足した commitが起点
+business-words	555e04e07ab1c4b7a506f6f95416cfacec9719c2	1.003	2026-12-13	履歴から：英語版を足した commitが起点
+creation-framework	0d6c2ea48936be486a4b46f7727e04f776b7a11e	1.042	2026-12-27	履歴から：英語版を足した commitが起点
+creation-framework-use	d856eebce80c38ca7f7616e456e01b8ee84c0e51	1.034	2026-12-27	履歴から：英語版を足した commitが起点
+creative-thinking	2f6ccb63e30dcd860f8efa5cbe2592bcbdaa9da3	1.057	2026-12-18	履歴から：英語版を足した commitが起点
+gravity-love	285223fe04e4599afcd2d6f6afafb68311b957b8	-	2026-12-26	履歴から：日英を同じ commit で直した所。手書きの HTML が正本
+influences	991e201c8ebfbefa5907e44a82fef04b36d7cab9	1.041	2026-12-27	履歴から：英語版を足した commitが起点
+insight	5b24f7573d42b510ae74a8351f673c03ea45174c	1.006	2026-12-18	履歴から：英語版を足した commitが起点
+intrinsic-motivation	fc67d6a16c717f4c8db8998908bbbbfbf97f443a	1.067	2026-12-26	履歴から：英語版を足した commitが起点
+ldd-compare	0c517f6d49f276ebfb1a3582bf187dde71ad8a60	1.001	2026-12-23	履歴から：書いてある版 1.001が起点
+ldd-concept	cd2a9a19a8f0b9ccc9e2b39254526fbcfab9ade4	1.024	2026-12-23	履歴から：書いてある版 1.024が起点
+ldd-creation	91dcdc9345b3f9a454f208427a5e85f2cf44a8ba	1.001	2026-12-13	履歴から：英語版を足した commitが起点
+ldd-development	2d7e3c12f3c23d2e56e2574f0f26ed0c76af4a6e	1.005	2026-12-23	履歴から：書いてある版 1.005が起点
+ldd-drivers	7dcd11521f0bcba3f36c0490ada765db651367d7	1.006	2026-12-27	履歴から：書いてある版 1.004が起点
+ldd-input	a21f8bd8813a4e6b895c3fd9f43b65521a979ebc	1.024	2026-12-23	履歴から：書いてある版 1.022が起点
+ldd-love	e7430eb99f79176e4a7f54f31f2efd7fd0dd8eb9	1.015	2026-12-26	履歴から：書いてある版 1.013が起点
+ldd-physics	f4d3d57b815935b5e397f9c856287f62d55a970a	1.024	2026-12-22	履歴から：英語版を足した commitが起点
+ldd-practice	7974960d0a439276b1d125a00942cebee82a5123	1.007	2026-12-23	履歴から：書いてある版 1.005が起点
+ldd-unconscious	17d19a1d192388b368131c58f9d3491cb155626f	1.001	2026-12-13	履歴から：英語版を足した commitが起点
+ldd-viewpoints	3064d168d7a87c1a5da5a629421f68af10c47319	1.014	2026-12-16	履歴から：英語版を足した commitが起点
+love-driven-dev	5bce0bf83b577ba4829eaa546cc456c371e2975c	1.312	2026-12-05	履歴から：書いてある版 1.312が起点
+love-driven-dev-refs	b776f2d3a971d0aba86388262f268134fe614b60	1.029	2026-12-23	履歴から：英語版を足した commitが起点
+management-drivers	6c6e0d4cd01096d8a7db9006e5c1e7b671cfcf97	1.040	2026-12-26	履歴から：英語版を足した commitが起点
+mintzberg-schools	02cb3ae933d028b3ac660af5b2afc7c736993b9f	1.042	2026-12-25	履歴から：英語版を足した commitが起点
+psyche-asis	22d8c434e5cd5a2608d2edf4749d0bd311f38f7e	1.209	2026-12-13	履歴から：書いてある版 1.208が起点。短い版（全訳でない）
+psychological-safety	96c25f13daba896cda0f6dc93a50005e446eb564	1.082	2026-12-25	履歴から：書いてある版 1.079が起点
+rotation-multiplication	81d5f7889748f466fbef20251104a280e752f423	1.040	2026-12-26	履歴から：英語版を足した commitが起点
+shelf-ai-collab	9bf0fd80cf2a2f883e7f941638f8385a22450253	1.003	2026-12-14	履歴から：英語版を足した commitが起点
+three-and-seven	67150e66c8d26fe7399f24ba6c89124120147d2a	1.056	2026-12-26	履歴から：書いてある版 1.054が起点
+wef-2027-skills	fd58550f5f32ab87b8d826de604c0ed59c95442c	1.003	2026-12-14	履歴から：英語版を足した commitが起点
