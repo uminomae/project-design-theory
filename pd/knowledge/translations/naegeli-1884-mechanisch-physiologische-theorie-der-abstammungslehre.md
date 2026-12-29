@@ -109,9 +109,9 @@
 
 > Ferner wurden, wie bereits erwähnt, die Bearbeitungen nicht unter dem Einfluss der exacten physiologischen Methode, sondern vom Standpunkte der beschreibenden Naturgeschichte aus unternommen. Da die letztere die Beantwortung allgemeiner Fragen betreffend den Zusammenhang der Dinge nur durch erweiterte Induction und durch Analogieschlüsse zu Stande bringt und bloss zur Wahrscheinlichkeit, nicht zur Gewissheit gelangt, so ist es begreiflich, dass sie immer zum Ausbau des Systems drängt, um jedes Einzelne im Zusammenhange mit dem Uebrigen und als Theil des Ganzen zu betrachten und zu prüfen. Daher beurtheilt auch der beschreibende Naturkundige, der ein Abstammungssystem aufgestellt hat, eine neue Thatsache, die ihm von anderer Seite geboten wird, nicht sowohl nach den Beobachtungen, aus denen sie erschlossen wurde, sondern vor allem nach dem Verhältniss, in welchem sie zu seinem System steht. Da er gewohnt ist, auf seinem Wege nur zur anfechtbaren Hypothese, nicht zum sicheren Gesetz zu kommen, so betrachtet er alles, auch das auf dem Wege genauer Beobachtung und strenger Kritik gewonnene, nicht als Thatsache, sondern als Meinungssache. Dies war beispielsweise der Fall mit der Thatsache von der gemeinschaftlichen Entstehung der Pflanzenarten und mit derjenigen von der Bedeutungslosigkeit der klimatischen und Ernährungseinflüsse auf die Entstehung der Varietäten, die ich beide hinlänglich begründet zu haben glaube[注1], und die ein unbefangener und gewissenhafter Beobachter leicht prüfen und bestätigen kann. [p.8] Diese Thatsachen fügten aber dem ganzen Meinungsgebäude der Abstammungslehre, wie es jetzt besteht, den schwersten Schaden zu und konnten daher von demselben auch nicht berücksichtigt werden, ohne sich selber aufzugeben. Sie wurden daher stillschweigend ad acta gelegt, — in gleicher Weise wie die neuen mikroskopischen und entwicklungsgeschichtlichen Thatsachen des dritten und vierten Decenniums unsers Jahrhunderts von einem berühmten Naturphilosophen, in dessen System sie nicht passten, mit den Worten beseitigt wurden: »Das kann ich nicht brauchen.«
 
-さらに、すでに述べたように、これらの仕事は、厳密な生理学の方法の影響のもとでではなく、記載の博物学の立場から企てられた。記載の博物学は、事物のつながりに関わる一般的な問いへの答えを、拡げた帰納と類推によってしか出せず、確からしさに達するだけで確かさには達しない。だから、それがいつも体系を組み上げる方へ向かうのは理解できる。個々のものを残りのものとのつながりの中で、全体の部分として見て、確かめるためである。そのため、由来の体系を立てた記載の博物学者は、ほかの方面から差し出された新しい事実を、それを導いた観察によってよりも、何よりもそれが自分の体系とどんな関係にあるかによって判断する。彼は、自分のやり方では争いうる仮説にしか行き着かず、確かな法則には行き着かないことに慣れている。そのため、あらゆるものを、精密な観察と厳しい批判によって得られたものまでも、事実としてではなく意見の問題として見る。たとえば、植物の種（Pflanzenarten）が近縁の形と同じ所に交じって生じる（gemeinschaftliche Entstehung）という事実と、気候と栄養の影響（Ernährungseinflüsse）が変種（Varietäten）の成り立ちにとって意味を持たないという事実が、そうであった。私はこの二つを十分に根拠づけたと思っている[注1]。偏りがなく良心的な観察者なら、たやすく確かめ、裏付けることができる。しかしこれらの事実は、由来論のいまある意見の建物全体にもっとも重い損害を与えた。したがって、その建物の側からは、自分自身を捨てることなしには、これらを考えに入れることもできなかった。そこでこれらの事実は黙って棚上げされた（ad acta gelegt）。――ちょうど、今世紀の三番目と四番目の十年（おおよそ 1820 年代と 30 年代）の、顕微鏡と発生史の新しい事実が、ある名高い自然哲学者によって、自分の体系に合わなかったために「それは私には使えない」という言葉で片づけられたのと同じように。
+さらに、すでに述べたように、これらの仕事は、厳密な生理学の方法の影響のもとでではなく、記載の博物学の立場から企てられた。記載の博物学は、事物のつながりに関わる一般的な問いへの答えを、拡げた帰納と類推によってしか出せず、確からしさに達するだけで確かさには達しない。だから、それがいつも体系を組み上げる方へ向かうのは理解できる。個々のものを残りのものとのつながりの中で、全体の部分として見て、確かめるためである。そのため、由来の体系を立てた記載の博物学者は、ほかの方面から差し出された新しい事実を、それを導いた観察によってよりも、何よりもそれが自分の体系とどんな関係にあるかによって判断する。彼は、自分のやり方では争いうる仮説にしか行き着かず、確かな法則には行き着かないことに慣れている。そのため、あらゆるものを、精密な観察と厳しい批判によって得られたものまでも、事実としてではなく意見の問題として見る。たとえば、植物の種（Pflanzenarten）が共に生じる（gemeinschaftliche Entstehung）という事実と、気候と栄養の影響（Ernährungseinflüsse）が変種（Varietäten）の成り立ちにとって意味を持たないという事実が、そうであった。私はこの二つを十分に根拠づけたと思っている[注1]。偏りがなく良心的な観察者なら、たやすく確かめ、裏付けることができる。しかしこれらの事実は、由来論のいまある意見の建物全体にもっとも重い損害を与えた。したがって、その建物の側からは、自分自身を捨てることなしには、これらを考えに入れることもできなかった。そこでこれらの事実は黙って棚上げされた（ad acta gelegt）。――ちょうど、今世紀の三番目と四番目の十年（おおよそ 1820 年代と 30 年代）の、顕微鏡と発生史の新しい事実が、ある名高い自然哲学者によって、自分の体系に合わなかったために「それは私には使えない」という言葉で片づけられたのと同じように。
 
-訳注：「gemeinschaftliche Entstehung」は、注の第二の論文の題「Das gesellschaftliche Entstehen neuer Species」に合わせて読んだ。その論文は、近縁の植物の形が同じ所に交じって住むことから、新しい種は親の形から離れた所でなく、近縁の形と共に住む中で生じる、とする（同誌 1873 年、pp.322–323・pp.343–344）。「名高い自然哲学者」は本文に名指しがない。「des dritten und vierten Decenniums unsers Jahrhunderts」は、今世紀（19 世紀）の第三と第四の十年。
+訳注：「gemeinschaftliche Entstehung（共に生じること）」は、注の第二の論文の題「Das gesellschaftliche Entstehen neuer Species」と合わせると、近縁の形と同じ所に交じって住む中で生じる、の意と読める。その論文は、近縁の植物の形が同じ所に交じって住むことから、新しい種は親の形から離れた所でなく、近縁の形と共に住む中で生じる、とする（同誌 1873 年、pp.322–323・pp.343–344）。「名高い自然哲学者」は本文に名指しがない。「des dritten und vierten Decenniums unsers Jahrhunderts」は、今世紀（19 世紀）の第三と第四の十年。
 
 ### ¶16　p.8
 
@@ -123,7 +123,7 @@
 
 > Vorliegende Abhandlung hat nicht den Zweck, die Abstammungslehre mit Rücksicht auf ihren sicheren thatsächlichen Inhalt überhaupt zu besprechen. Sie will vorzugsweise bloss untersuchen, ob und inwiefern in dem letzteren bereits mechanisch-physiologische Principien zur Anwendung zu gelangen vermögen. Und da die Mechanik des Organischen fast ausschliesslich auf molecularphysiologischem Gebiete sich bewegt, so muss sie, soweit es möglich ist, die Erscheinungen auf dieses Gebiet zurückführen.
 
-本論は、由来論を、その確かな事実の中身に照らして全般的に論じることを目的としない。主として、その事実の中身に、すでに力学的・生理学的な原理を当てはめることができるかどうか、またどこまでできるかだけを調べようとする。そして有機的なものの力学は、ほとんどもっぱら分子生理学の領域で動くのだから、できる限り、現象をこの領域へ帰着させなければならない。
+本論は、由来論を、その確かな事実の中身に照らして全般的に論じることを目的としない。主として、その事実の中身に、すでに機械論的・生理学的な原理（mechanisch-physiologische Principien）を当てはめることができるかどうか、またどこまでできるかだけを調べようとする。そして有機的なものの力学は、ほとんどもっぱら分子生理学の領域で動くのだから、できる限り、現象をこの領域へ帰着させなければならない。
 
 訳注：「so muss sie」の sie は、文法のうえでは、すぐ前の da の文の主語 die Mechanik（有機的なものの力学）を受けるのがまず素直な読み。前の文の主語 Sie（＝Abhandlung・本論）を受けるとも読める。訳では主語を出さず、どちらとも決めない。
 
@@ -132,6 +132,8 @@
 > Die wissenschaftliche Betrachtung eines Dinges fragt zuerst, *wie* es ist, und nachher *warum* es ist. Die Erkenntniss ist beendigt, wenn es als die nothwendige Folge bestimmter Ursachen [p.9] sich nachweisen lässt. Dieses *ursächliche* Erkennen nennen wir im Gebiete des Stofflichen auch ein *mechanistisches*, weil jede natürliche Erscheinung durch Bewegungen zu Stande kommt und weil die Mechanik die Bewegungen bestimmt, welche unter dem Einfluss von Kräften erfolgen. Eine Naturwissenschaft nähert sich daher um so mehr der Vollkommenheit, jemehr die mechanischen Principien in ihr Anwendung finden.
 
 ある事物を学問的に考えるときは、まず、それが*どのように*あるかを問い、次に、*なぜ*あるかを問う。認識が終わるのは、その事物が、決まった原因の必然の帰結であると示せるときである。この*原因による*認識を、私たちは物質の領域では*力学的な*（mechanistisch）認識とも呼ぶ。なぜなら、どの自然の現象も運動によって生じ、力学は、力の影響のもとで起こる運動を決めるからである。したがって、自然科学は、その中で力学の原理が用いられるほど、完全さに近づく。
+
+訳注：mechanisch・mechanistisch は、文に合わせて「力学的」「機械論的」「機械的」と訳し分けた。Mechanik は「力学」とした。
 
 ### ¶19　p.9
 
@@ -209,7 +211,7 @@
 
 > Ich habe dies früher das *Vervollkommnungsprincip* genannt, unter dem Vollkommneren die zusammengesetztere Organisation verstehend. Minder Weitsichtige haben darin Mystik finden wollen. Es ist aber mechanischer Natur und stellt das Beharrungsgesetz im Gebiet der organischen Entwicklung dar. Sowie die Entwicklungsbewegung einmal im Gange ist, so kann sie nicht stille stehen [p.13] und sie muss in ihrer Richtung beharren. *Vervollkommnung* in meinem Sinne ist also nichts anderes als der Fortschritt zum complicirteren Bau und zu grösserer Theilung der Arbeit und würde, da man im allgemeinen geneigt ist, dem Worte mehr Bedeutung zu gewähren als dem ihm zu Grunde liegenden Begriff, vielleicht besser durch das unverfängliche Wort *Progression* ersetzt.
 
-私はこれを以前、*完成化の原理*と呼んだ。より完全なものとは、より組み合わさった体制のことと解してである。見通しの利かない人たちは、そこに神秘主義を見ようとした。しかしこれは機械論の性質のものであり、生物の発展の領域での慣性の法則を表している。発展の動きはいったん動き出すと、止まることができず、その向きにとどまらなければならない。したがって、私の言う*完成化*とは、より込み入った構造と、より大きな分業への前進にほかならない。人はふつう、言葉の下にある概念より言葉のほうに重みを与えがちなので、この語は、差し障りのない*前進（Progression）*という語に置き換えたほうがよいかもしれない。
+私はこれを以前、*完成化の原理*と呼んだ。より完全なものとは、より組み合わさった体制のことと解してである。見通しの利かない人たちは、そこに神秘主義を見ようとした。しかしこれは機械論の性質のものであり、生物の発展の領域での慣性の法則を表している。発展の動きはいったん動き出すと、止まることができず、その向きにとどまらなければならない。したがって、私の言う*完成化*とは、より込み入った構造と、より大きな分業への前進にほかならない。人はふつう、言葉の下にある概念より言葉のほうに重みを与えがちなので、この語は、差し障りのない<i>前進（Progression）</i>という語に置き換えたほうがよいかもしれない。
 
 訳注：「Beharrungsgesetz」を「慣性の法則」、「in ihrer Richtung beharren」を「その向きにとどまる」と訳した（Beharrung）。「Theilung der Arbeit」は「分業」。
 
@@ -445,7 +447,7 @@ III. 変化の原因
 
 > Die Eigenschaften, welche dauernd sind und sich somit vererben, sind in dem Idioplasma enthalten, welches sie von den Eltern auf die Kinder überträgt. Eine Ursache, welche die Organismen bleibend verändert, muss das Idioplasma umbilden. Wie ohnmächtig in dieser Beziehung die Ernährung, der wirksamste unter den äusseren Einflüssen, gegenüber den inneren Ursachen ist, ergibt sich am überzeugendsten aus den Erscheinungen bei der Fortpflanzung. Auf den Gegensatz zwischen Vererbung und Ernährung habe ich schon im Jahre 1856 hingewiesen (»die Individualität in der Natur«), indem ich sagte, dass nur die erste Keimanlage durch feste (organisirte) Substanz der Eltern erzeugt werde, und dass dieselbe fortan gemäss ihrer Organisation selbständig und ungestört durch die von der Mutter empfangene, gelöste (nicht organisirte) Nahrung sich entwickle.
 
-持続し、したがって遺伝する性質は、イディオプラズマ（Idioplasma）に含まれている。イディオプラズマがそれらを両親から子へ移す。生物を持続的に変える原因は、イディオプラズマを作り変えなければならない。この点で、外からの影響のうち最も働きの強い栄養（Ernährung）が、内的な原因に比べてどれほど無力であるか。それは生殖での現象から最も説得力をもって明らかになる。遺伝と栄養の対立については、私はすでに 1856 年に指摘した（「自然における個体性」）。そのとき私は、こう述べた。最初の胚の原基（Keimanlage）だけが両親の固い（組織された）物質によって生み出され、それ以後は、その体制に従い、母から受け取る溶けた（組織されていない）栄養に乱されず、自分で発生するのだ、と。
+持続し、したがって遺伝する性質は、イディオプラズマ（Idioplasma）に含まれている。イディオプラズマがそれらを両親から子へ移す。生物を持続的に変える原因は、イディオプラズマを作り変えなければならない。この点で、外からの影響のうち最も働きの強い栄養（Ernährung）が、内的な原因に比べてどれほど無力であるか。それは生殖での現象から最も説得力をもって明らかになる。遺伝と栄養の対立については、私はすでに 1856 年に指摘した（「自然における個体性」）。そのとき私は、こう述べた。最初の胚の原基（Keimanlage）だけが両親の固い（体制化された）物質によって生み出され、それ以後は、その体制に従い、母から受け取る溶けた（体制化されていない）栄養に乱されず、自分で発生するのだ、と。
 
 訳注：「»die Individualität in der Natur«」は誌面のとおり引用符つき。注3 の公開講演（1856 年の月報に掲載）の題。Keimanlage は、熱が届き栄養を受けて発生する胚のもとを指すので「胚の原基」とした。原基に含まれる個々の性質の Anlagen は「素質」とした。
 
@@ -519,7 +521,7 @@ III. 変化の原因
 
 > Niemand wird bestreiten wollen, dass im Ei der ganze Umwandlungsprocess durch innere Ursachen erfolgt. Derselbe beginnt, wenn die Brütwärme die Keimanlage erreicht, und dann folgen die Entwicklungsstadien regelmässig auf einander, indem jedes mit mechanischer Nothwendigkeit aus dem nächst früheren hervorgeht. Wenn aber innerhalb der Eischale durch innere Ursachen aus einem Plasmatröpfchen sich ein Vogel entwickeln kann, warum sollten nicht in ganz analogen Entwicklungsprocessen innere Ursachen aus einem Urplasmatröpfchen durch eine Reihe von Organismen ebenfalls ein organisirtes Wesen zu Stande bringen können?
 
-卵の中の変わっていく過程の全体が内的な原因によって起こることは、誰も否定しようとはしないだろう。その過程は、孵卵の温度が胚の原基に届くと始まり、そこから発生の段階が規則正しく次々に続く。それぞれの段階は、機械的な必然性で、すぐ前の段階から出てくる。しかし、卵の殻の中で内的な原因によって一粒のプラズマの滴から一羽の鳥が発生しうるのなら、まったく類比的な発生の過程で、内的な原因が一粒の原プラズマ（Urplasma）の滴から、一連の生物を経て、同じように一つの組織された存在を生み出せないはずがあろうか。
+卵の中の変わっていく過程の全体が内的な原因によって起こることは、誰も否定しようとはしないだろう。その過程は、孵卵の温度が胚の原基に届くと始まり、そこから発生の段階が規則正しく次々に続く。それぞれの段階は、機械的な必然性で、すぐ前の段階から出てくる。しかし、卵の殻の中で内的な原因によって一粒のプラズマの滴から一羽の鳥が発生しうるのなら、まったく類比的な発生の過程で、内的な原因が一粒の原プラズマ（Urplasma）の滴から、一連の生物を経て、同じように一つの体制化された存在を生み出せないはずがあろうか。
 
 ### ¶77　p.113
 
@@ -645,7 +647,7 @@ III. 変化の原因
 
 > Unter den in der Natur stattfindenden Processen gibt es einerseits solche, welche in irgend einer Weise kreisförmig verlaufen, so dass das materielle System schliesslich wieder in seinen Anfangszustand zurückkehrt, und andrerseits solche, welche die Natur mit Vorliebe in einer bestimmten Richtung erfolgen lässt und bei denen ein Körper sich nicht in den Anfangszustand zurückverwandeln kann, indem, wenn wir die begünstigte Richtung als positiv bezeichnen, die positiven Schritte der Veränderung entweder grösser oder häufiger sind, als die negativen. Im ersten Falle bleibt ein materielles System während unbestimmter Zeit im allgemeinen gleich; im zweiten Falle verwandelt es sich stetig in der nämlichen Weise und sein Verwandlungsinhalt nimmt immer mehr zu.
 
-自然の中で起こる過程には、一方で、何らかのしかたで円をなして進み、物質の系が最後にはふたたびはじめの状態に戻るものがある。他方で、自然が好んで一定の向きに起こさせ、そこでは物体ははじめの状態に戻ることができない。なぜなら、好まれる向きを正と呼ぶとすれば、変化の正の歩みが負の歩みよりも大きいか、多いからである。前者の場合、物質の系は定まらない長さの時間にわたって、おおむね同じままである。後者の場合、系は同じしかたでたえず変わり、その変換の内容（Verwandlungsinhalt）はますます増える。
+自然の中で起こる過程には、一方で、何らかのしかたで円をなして進み、物質の系が最後にはふたたびはじめの状態に戻るものがある。他方で、自然が好んで一定の向きに起こさせ、そこでは物体がはじめの状態に戻ることのできないものがある。なぜなら、好まれる向きを正と呼ぶとすれば、変化の正の歩みが負の歩みよりも大きいか、多いからである。前者の場合、物質の系は定まらない長さの時間にわたって、おおむね同じままである。後者の場合、系は同じしかたでたえず変わり、その変換の内容（Verwandlungsinhalt）はますます増える。
 
 訳注：Verwandlungsinhalt は、119 頁で本文自身が「der Verwandlungsinhalt oder die Entropie」と言い換えている。
 

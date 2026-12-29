@@ -79,7 +79,7 @@
 
 （2）神秘の状態からは、その外に立つ人に、その啓示を批判なしに受け容れる義務を負わせるような権威は出てこない。
 
-[p.423]（3）神秘の状態は、理解と感覚だけに拠る、神秘的でない、すなわち合理主義の意識の権威を崩す。それが意識の一つの種類にすぎないことを示す。
+[p.423]（3）神秘の状態は、知性（understanding）と感覚だけに拠る、神秘的でない、すなわち合理主義の意識の権威を崩す。それが意識の一つの種類にすぎないことを示す。
 
 訳注：神秘の状態が真理の保証になるかという問いへの、ジェームズの三つに分けた答え。
 
@@ -87,6 +87,6 @@
 
 > Disregarding the over-beliefs, and confining ourselves to what is common and generic, we have in the fact that the conscious person is continuous with a wider self through which saving experiences come, a positive content of religious experience which, it seems to me, is literally and objectively true as far as it goes.
 
-上乗せの信仰（over-beliefs）を外し、共通で一般的なものだけに限るなら、意識している人は、救いの経験がそこを通ってやって来る、より広い自己と続いている、という事実の中に、宗教的経験の積極的な中身がある。それは、私には、そこまでは文字どおり客観的に真であるように思われる。
+上乗せの信仰（over-beliefs）を外し、共通で一般的なものだけに限るなら、意識している人は、救いの経験がそこを通ってやって来る、より広い自己と続いている、という事実の中に、宗教的経験の積極的な中身がある。それは、私には、そこまでは、文字どおりに、また客観的に真であるように思われる。
 
 訳注：第 20 講「結論（Conclusions）」。このあとジェームズは、この広がりの先の限りについての自分の仮説を述べれば、それは自分の上乗せの信仰になる、と断る。

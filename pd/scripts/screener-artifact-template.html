@@ -184,7 +184,7 @@ textarea{font:inherit;width:100%;box-sizing:border-box;min-height:56px;padding:1
       </div>
       <div class="card">
         <h3>五つの帯</h3>
-        <p class="small">帯の名前と定義と段階ごとの典型的な取り違えは Terri O'Fallon の STAGES モデルの論文を、段階の記述の補いは Cook-Greuter の自我発達理論を、自分の言葉で要約して借りています。数字は段階を表す便宜上の記号です。</p>
+        <p class="small">帯の名前と定義は Terri O'Fallon の STAGES モデルの論文を、段階の記述の補いは Cook-Greuter の自我発達理論を、自分の言葉で要約して借りています。数字は段階を表す便宜上の記号です。</p>
         <div class="bands" id="bands"></div>
       </div>
       <div class="card" id="chatCard" hidden>
@@ -322,7 +322,7 @@ textarea{font:inherit;width:100%;box-sizing:border-box;min-height:56px;padding:1
     <details>
       <summary>何を借り、何を判断したか</summary>
       <ul class="notes">
-        <li><strong>借りたもの</strong>：帯の名前と定義と、段階ごとの典型的な取り違え（STAGES の論文の要約）、段階の記述の補い（Cook-Greuter の要約）。</li>
+        <li><strong>借りたもの</strong>：帯の名前と定義（STAGES の論文の要約）、段階の記述の補い（Cook-Greuter の要約）。</li>
         <li><strong>このページで判断したもの</strong>：16 の問い、各選択肢の文、各選択肢がどの帯に当たるか。「段階のしくみ」の表の「対象にできない」の列（資料からの読み取り）。</li>
         <li><strong>LLM がまとめたもの</strong>：「三つの軸のほかに」の軸の分け方。各理論の原文で、段階の軸を定めている箇所を確かめてまとめました。</li>
         <li><strong>求めている正確さ</strong>：各選択肢が、借りた定義と合っていること（内容の妥当性）まで。同じ人が何度答えても同じ結果になるか、STAGES の正式な測定（訓練を受けた採点者による文章完成法）と一致するかは確かめていません。</li>
@@ -516,7 +516,7 @@ $("save").onclick = () => {
 window.claude?.use?.("sample").then(s => { sample = s; $("qhelp").hidden = !s; $("chatCard").hidden = !s; }).catch(() => {});
 
 const BAND_TEXT = BANDS.map(b => `- ${bandName(b)}：視座＝${b.perspective}。観えているもの＝${b.metacognition}。取り込むもの＝${b.inclusion}。`).join("\n");
-const COMMON = `このスクリーナー（ものの見方の広さスクリーナー、バージョン ${DATA.version}）は、視座・メタ認知・インクルーシブ（包摂）——どの視点から観ているか、何が観えているか、どこまでを含めて観ているか——を16問×5択で確かめる。6.0・6.5 では、二つに分かれていない見方（時間や境界に限られないものと日常とが二つに分かれていないこと。「区別が消えて一つになる」ではない）も見る。帯の定義と段階ごとの典型的な取り違えは Terri O'Fallon の STAGES モデル、段階の記述の補いは Cook-Greuter の自我発達理論の要約で、各選択肢がどの帯に当たるかは、このページの判断。診断ではなく、内容の妥当性までを求めた目安。主な対象は、自分のものの見方を確かめてみたい人、意味や生き方・孤独や死といった実存的な課題に向き合っている人、非二元性や瞑想・内省に関心がある人。`;
+const COMMON = `このスクリーナー（ものの見方の広さスクリーナー、バージョン ${DATA.version}）は、視座・メタ認知・インクルーシブ（包摂）——どの視点から観ているか、何が観えているか、どこまでを含めて観ているか——を16問×5択で確かめる。6.0・6.5 では、二つに分かれていない見方（時間や境界に限られないものと日常とが二つに分かれていないこと。「区別が消えて一つになる」ではない）も見る。帯の定義は Terri O'Fallon の STAGES モデル、段階の記述の補いは Cook-Greuter の自我発達理論の要約で、各選択肢がどの帯に当たるかは、このページの判断。診断ではなく、内容の妥当性までを求めた目安。主な対象は、自分のものの見方を確かめてみたい人、意味や生き方・孤独や死といった実存的な課題に向き合っている人、非二元性や瞑想・内省に関心がある人。`;
 const QHELP = `${COMMON}
 あなたは回答中の説明役。回答者がいま答えている問いの言葉や選択肢の違いについて、質問に答える。
 厳守：

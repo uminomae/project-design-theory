@@ -11,7 +11,7 @@
 
 > 1) Every thought tends to be part of a personal consciousness. 2) Within each personal consciousness thought is always changing. 3) Within each personal consciousness thought is sensibly continuous. 4) It always appears to deal with objects independent of itself. 5) It is interested in some parts of these objects to the exclusion of others, and welcomes or rejects — chooses from among them, in a word — all the while.
 
-1）どの思考も、ある人の意識（personal consciousness）の一部をなす傾向がある。2）人の意識の中で、思考はいつも変わっている。3）人の意識の中で、思考は感じとして続いている。4）思考は、いつも、自分から独立した対象を扱っているように見える。5）思考は、その対象のある部分に関心を持ってほかを除き、絶えず迎え入れたり退けたり、一言でいえば、その中から選んでいる。
+1）どの思考も、ある個人の意識（personal consciousness）の一部をなす傾向がある。2）それぞれの個人の意識の中で、思考はいつも変わっている。3）それぞれの個人の意識の中で、思考は感じとして続いている。4）思考は、いつも、自分から独立した対象を扱っているように見える。5）思考は、その対象のある部分に関心を持ってほかを除き、絶えず迎え入れたり退けたり、一言でいえば、その中から選んでいる。
 
 訳注：章の頭に置かれた、思考の五つの性格。章はこの五つを順に扱う。
 
@@ -41,7 +41,7 @@
 
 > Suppose we try to recall a forgotten name. The state of our consciousness is peculiar. There is a gap therein; but no mere gap. It is a gap that is intensely active. A sort of wraith of the name is in it, beckoning us in a given direction, making us at moments tingle with the sense of our closeness, and then letting us sink back without the longed-for term.
 
-忘れた名前を思い出そうとするとしよう。そのときの意識の状態は独特である。そこには隙間がある。けれども、ただの隙間ではない。強く働いている隙間である。その中には名前の幽霊のようなものがいて、私たちをある向きへ手招きし、ときには、もう近いという感じで私たちをうずうずさせ、そして求める語を出さないまま、私たちを沈ませる。
+忘れた名前を思い出そうとするとしよう。そのときの意識の状態は独特である。そこには隙間がある。けれども、ただの隙間ではない。強く働いている隙間である。その中には名前の幽霊のようなものがいて、私たちをある向きへ手招きし、ときには、もう近いという感じで私たちをうずうずさせ、そして求める語を出さないまま、私たちをもとへ沈み戻らせる。
 
 訳注：このあとジェームズは、違う名前を出されると、このはっきりした隙間はすぐにそれを退ける、と書く。一つの語の隙間は、別の語の隙間と同じには感じられない、とも書く。
 

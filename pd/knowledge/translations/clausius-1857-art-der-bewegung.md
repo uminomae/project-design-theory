@@ -164,9 +164,9 @@
 
 > Ich werde daher auch im Folgenden, wie bisher, wenn von einem Gase die Rede ist, immer ein solches darunter verstehen, welches die vorigen Bedingungen *vollkommen* erfüllt, und welches *Regnault*, da alle wirklich vorhandenen Gase nur eine Annäherung an diese Zustände zeigen, ein *ideelles* Gas nennt.
 
-そこで以下でも、これまでと同じく、気体と言うときには、いつも先の条件を*完全に*満たす気体を意味することにする。実際にある気体はどれもこの状態に近づいているにすぎないので、レニョーはこうした気体を*理念上の*（ideell）気体と呼んでいる。
+そこで以下でも、これまでと同じく、気体と言うときには、いつも先の条件を*完全に*満たす気体を意味することにする。実際にある気体はどれもこの状態に近づいているにすぎないので、レニョーはこうした気体を*理想的な*（ideell）気体と呼んでいる。
 
-訳注：ideelles Gas は今の「理想気体」に当たるが、ここでは原語の ideell（理念上の、考えの中の）に沿って訳した。
+訳注：ideelles Gas は今の「理想気体」（ideales Gas）に当たる。原語は ideell（考えの中の、の意を含む語）で、このページでは「理想的な」にそろえた。
 
 ### ¶23　p.359
 
@@ -438,7 +438,7 @@
 
 > Es giebt bekanntlich einige einfache Stoffe, welche im gasförmigen Zustande nicht dasjenige Volumen einnehmen, welches man nach ihrem Atomgewichte und nach dem Volumen ihrer Verbindungen erwarten sollte, sondern ein [p.370] anderes in den meisten Fällen kleineres, welches zu jenem in einem einfachen Verhältniss steht. Eine speciellere Betrachtung dieser Stoffe würde hier um so weniger an ihrem Orte seyn, als zwei derselben, Schwefel und Phosphor, auch in anderer Beziehung, durch die Mannichfaltigkeit der Zustände, welche sie annehmen können, ein so auffälliges Verhalten zeigen, dass man wohl von der Chemie noch besondere Aufschlüsse über diese Körper erwarten darf, welche dann zugleich mit den anderen Unregelmässigkeiten vielleicht auch diejenigen des Dampfvolumens erklären. Indessen möchte ich doch an einen Umstand erinnern, der möglicher Weise in einigen Fällen zur Erklärung beitragen kann, nämlich den, dass die obige Annahme, dass die Molecüle der einfachen Stoffe aus je *zwei* Atomen bestehen, zwar die einfachste, aber nicht die einzig mögliche ist.
 
-知られているように、いくつかの単体は、気体の状態で、その原子量（Atomgewicht）とその化合物の体積から期待される体積を占めず、[p.370] 別の、たいていはより小さい体積を占める。その体積は期待される体積と簡単な比をなしている。これらの単体をここでくわしく考えるのは、場違いであろう。そのうちの二つ、硫黄と燐は、とりうる状態の多様さという別の点でも、きわめて目立つふるまいを示すので、これらの物体については化学からさらに特別な解明が期待してよいだろう。そのことを思えば、なおさら場違いである。その解明は、ほかの不規則さとともに、おそらく蒸気の体積の不規則さも説明するだろう。それでも、場合によっては説明の助けになりうる一つの事情を思い出してもらいたい。すなわち、単体の分子はそれぞれ*二つ*の原子からできているという先の仮定は、もっとも単純ではあるが、ただ一つありうるものではない、ということである。
+知られているように、いくつかの単体は、気体の状態で、その原子量（Atomgewicht）とその化合物の体積から期待される体積を占めず、[p.370] 別の、たいていはより小さい体積を占める。その体積は期待される体積と簡単な比をなしている。これらの単体をここでくわしく考えるのは、場違いであろう。そのうちの二つ、硫黄と燐は、とりうる状態の多様さという別の点でも、きわめて目立つふるまいを示すので、これらの物体については化学からさらに特別な解明が期待してよいだろう。そのことを思えば、なおさら場違いである。その解明は、ほかの不規則さとともに、ことによると蒸気の体積の不規則さも説明するかもしれない。それでも、場合によっては説明の助けになりうる一つの事情を思い出してもらいたい。すなわち、単体の分子はそれぞれ*二つ*の原子からできているという先の仮定は、もっとも単純ではあるが、ただ一つありうるものではない、ということである。
 
 訳注：zwei は誌面で斜体。um so weniger … als は「…なので、なおさら…でない」の意で、ここでは理由の文（als 以下）を後ろに回して訳した。
 
@@ -640,7 +640,7 @@
 
 (6<sub>a</sub>) (3/2)<i>pv</i> = <i>nmu</i><sup>2</sup>/2
 
-の形に書くと、右辺は*気体の分子の進む運動（fortschreitende Bewegung）の活力（lebendige Kraft）*を表す [注4]。ところで、マリオットの法則とゲイ＝リュサックの法則によれば、絶対温度を <i>T</i> とすると
+の形に書くと、右辺は<i>気体の分子の進む運動（fortschreitende Bewegung）の活力（lebendige Kraft）</i>を表す [注4]。ところで、マリオットの法則とゲイ＝リュサックの法則によれば、絶対温度を <i>T</i> とすると
 
 <i>pv</i> = <i>T</i>・定数
 
@@ -908,7 +908,7 @@
 
 (13) <i>K</i>/<i>H</i> = 3/2・(<i>γ'</i> − <i>γ</i>)/<i>γ</i>
 
-気体の状態が完全でないことに由来する外れを考えに入れず、すべての気体を理想の状態にあるものと考えれば、私が論文「熱の動力について」 [注5] で示したように、差 <i>γ'</i> − <i>γ</i> はすべての気体で等しい。したがって、比 <i>K</i>/<i>H</i> は*体積の単位あたりで数えた気体の真の比熱に反比例する*。
+気体の状態が完全でないことに由来する外れを考えに入れず、すべての気体を理想的な状態にあるものと考えれば、私が論文「熱の動力について」 [注5] で示したように、差 <i>γ'</i> − <i>γ</i> はすべての気体で等しい。したがって、比 <i>K</i>/<i>H</i> は*体積の単位あたりで数えた気体の真の比熱に反比例する*。
 
 訳注：「unvollkommenen Gaszustande」は、気体が理想の気体からずれている状態（実在の気体であること）を指す。
 
@@ -932,7 +932,7 @@
 
 <i>K</i>/<i>H</i> = 0.6315
 
-これに対し、化合のときに体積が減った化合物の気体では、<i>γ</i> は大きく、それに応じて <i>K</i>/<i>H</i> は小さい。その度合いは、構成部分（Bestandtheil）をすべて気体と考えたときの体積の和に比べて、化合物（Verbindung）の体積が小さいほど大きい。
+これに対し、化合のときに体積が減った化合物の気体では、<i>γ</i> はより大きく、それに応じて <i>K</i>/<i>H</i> はより小さい。その度合いは、構成部分（Bestandtheil）をすべて気体と考えたときの体積の和に比べて、化合物（Verbindung）の体積が小さいほど大きい。
 
 訳注：誌面の小数点はコンマ（1,421・0,6315）。訳では小数点で書いた。einfache Gase は単体の気体（酸素・窒素・水素など）、zusammengesetzte Gase は化合物の気体。
 
