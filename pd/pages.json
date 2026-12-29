@@ -12666,7 +12666,7 @@
     ],
     "ground": {
      "kind": "frame",
-     "note": "The names of the reading called the game world model (the setting materials of this world) are applied to the contents of the types of pages"
+     "note": "The names of the reading called the game world model (the reference materials of this world) are applied to the page “Contents: Types of Pages”"
     }
    }
   },

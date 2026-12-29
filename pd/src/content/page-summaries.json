@@ -5960,7 +5960,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 403 枚のうち 398 枚）。そのページだけの部品を持つのは 44 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 447 枚のうち 442 枚）。そのページだけの部品を持つのは 49 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -5968,11 +5968,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "What holds what among the pages of this site, and where do they run?"
+      "text": "How do the parts of this site fit inside one another, and where do they run?"
      },
      {
       "label": "Current answer",
-      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by type of page (components in C4), and the kinds depend on one another through links. The part that runs in the browser (JavaScript) is held by almost every page, if the shared parts for contents and search are counted too (398 of the 403 public HTML pages counted). 44 pages have parts of their own. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a type of page (chapter \"Rereading: applying the C4 levels to this site\")."
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (442 of the 447 public HTML pages counted). 49 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
      }
     ]
    }
@@ -6074,11 +6074,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "When this site is read as a game world model (the setting materials of this world), what can the types of pages be called?"
+      "text": "When this site is read as a game world model (the reference materials that set out what this world is like), what can the types of pages be called?"
      },
      {
       "label": "Current answer",
-      "text": "Read as setting materials with which someone born without memory of a previous world feels their way toward knowing how this world works, a contents page corresponds to a world map, a method to a walkthrough, a library to the specs of the world, and a record to a play record. The subject matter of the site (such as the signal processing of the mind and the emotions) corresponds to the laws of physics and the status specs of that world. This analogy looks from the side of a person who lives in the world and reads its specs. It does not go as far as saying how the pages are made or where they are placed."
+      "text": "Think of someone born without memory of a previous world, who feels their way toward knowing how this world works. When this site is read as reference materials for that person, a contents page corresponds to a world map, a how-to page to a walkthrough, a library to the specs of the world, and a record to a play record. The subject matter of the site (such as the signal processing of the mind and the emotions) corresponds to the laws of physics and the status specs of that world. This analogy looks from the side of a person who lives in the world and reads its specs. It does not go as far as saying how the pages are made or where they are placed."
      }
     ]
    }
@@ -6194,7 +6194,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 423 枚のうち 415 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 447 枚のうち 439 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ],
    "en": {
