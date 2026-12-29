@@ -228,8 +228,8 @@ def draw_concept(name: str, attrs: "list[str]") -> str:
     return "".join(out)
 
 
-def draw_joushiki(page: str, title: str, total: int, on: int) -> str:
-    """シリーズの名と題の下に、記事の点の図（全体の中の数）を置く。数や説明の字は入れない。"""
+def draw_joushiki(page: str, title: str, total: int, *ons: int) -> str:
+    """シリーズの名と題の下に、記事の点の図（全体の中の数。二つを比べる図なら左右に）を置く。数や説明の字は入れない。"""
     size, lines = next(((z, x) for z in (78, 70, 62) for x in [fold(title, 1040 / z, False) or fold(title, 1040 / z)] if x), (0, []))
     if not lines:
         sys.exit(f"ERROR: 共有画像の題が二行に収まらない（{page}）：{title}")
@@ -238,11 +238,11 @@ def draw_joushiki(page: str, title: str, total: int, on: int) -> str:
     y = 234
     out += [f'<text x="76" y="{y + i * size * 1.25:.0f}" font-size="{size}" fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
     top = y + (len(lines) - 1) * size * 1.25 + 66
-    cols = 26
+    cols = 26 if len(ons) == 1 else 20
     rows = -(-total // cols)
-    step = min(1040 / cols, (590 - top) / rows)
-    out += [f'<circle cx="{80 + step * (i % cols + .5):.1f}" cy="{top + step * (i // cols + .5):.1f}" r="{step * .3:.1f}" '
-            f'fill="{NAVY if i < on else NAVY_SOFT}"/>' for i in range(total)]
+    step = min(1040 / (cols * len(ons) + 2 * (len(ons) - 1)), (590 - top) / rows)
+    out += [f'<circle cx="{80 + step * (g * (cols + 2) + i % cols + .5):.1f}" cy="{top + step * (i // cols + .5):.1f}" r="{step * .3:.1f}" '
+            f'fill="{NAVY if i < on else NAVY_SOFT}"/>' for g, on in enumerate(ons) for i in range(total)]
     return f'<g font-family="Hiragino Mincho ProN, Noto Serif JP, serif">{"".join(out)}</g>'
 
 
@@ -289,8 +289,8 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
         return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
     title = re.search(r'<meta property="og:title" content="([^"]*)"', page_html)
     if '<meta name="pd-joushiki-categories"' in page_html:  # シリーズ「私の常識を疑ってみる」の記事。点の図が無ければ描かない
-        m = re.search(r"<!--JO-DOTS:\s*(\d+)\s*\|\s*(\d+)\s*\|", md)
-        return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), int(m.group(1)), int(m.group(2))] if m and title else None
+        m = re.search(r"<!--JO-DOTS:\s*(\d+)\s*\|\s*(\d+)\s*\|[^|]*\|(?:\s*(\d+)\s*\|)?", md)
+        return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), *(int(x) for x in m.groups() if x)] if m and title else None
     concept = page in {Path(p["html"]).stem for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"] if p["type"] == "concept" and p["html"]}
     # 台帳では読み物でも、標準ライブラリで題が「〇〇とは」「〇〇の定義」のページは、同じ箱にする
     if concept or (title and re.search(r"とは$|の定義$", title.group(1)) and '<meta name="pd-knowledge-type" content="std-lib">' in page_html):
@@ -328,7 +328,7 @@ def head(page_html: str, md: str, out: Path) -> str:
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
     alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept"
-           else f"題「{word[1]}」と、{word[2]} の点のうち {word[3]} が濃い図" if word[0] == "joushiki" else f"「{word[1]}」。{ALT[word[0]]}")
+           else f"題「{word[1]}」と、{word[2]} の点のうち {' と '.join(map(str, word[3:]))} が濃い図" if word[0] == "joushiki" else f"「{word[1]}」。{ALT[word[0]]}")
     url = f"{SITE}{DIR}{page}.png"
     tags = "".join(f"    <meta {t}>\n" for t in (
         f'property="og:image" content="{url}"', 'property="og:image:width" content="1200"', 'property="og:image:height" content="630"',

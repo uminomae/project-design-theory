@@ -180,6 +180,8 @@ body.reader-flow.joushiki .reader-article .jo-figure figcaption {
     text-align: left;
     color: var(--mid);
 }
+body.reader-flow.joushiki .reader-article .jo-dots__name { margin: 0 0 0.5em; font-size: 0.88rem; line-height: 1.8; }
+body.reader-flow.joushiki .reader-article .jo-dots + .jo-dots__name { margin-top: 1.5em; }
 body.reader-flow.joushiki .jo-dots { display: block; width: 100%; height: auto; }
 body.reader-flow.joushiki .jo-dots path { fill: none; stroke-linecap: round; stroke-width: 5; }
 body.reader-flow.joushiki .jo-dots .jo-dots__rest { stroke: var(--mute); opacity: 0.45; }

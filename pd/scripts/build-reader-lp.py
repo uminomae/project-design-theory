@@ -2352,6 +2352,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/joushiki/READER-good-intentions.md",
+        ROOT / "scripts/reader-good-intentions-template.html",
+        ROOT / "joushiki/good-intentions.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reader-shelves/READER-shelf-joushiki.md",
         ROOT / "scripts/reader-shelf-joushiki-template.html",
         ROOT / "joushiki/shelf-joushiki.html",

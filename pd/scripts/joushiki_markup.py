@@ -9,6 +9,7 @@
   ページの題と章の題は、行き先から読む。抜粋の文と章の id が行き先に無ければ、組むのを止める。
   近い所がほかにもあれば、「 | 行き先#id | そこで読めること」を後ろに足す（二つまで）。
 - <!--JO-DOTS:156 | 28 | 絵の説明 | 下の一文-->：全体の中の数を、点の数で見せる図。
+  同じ全体で二つの組を比べるときは <!--JO-DOTS:100 | 14 | 一つめの札 | 2 | 二つめの札 | 下の一文-->。
 - <!--JO-LAYERS:上 / 中 / 下 | 下の一文-->：重なる層の図。
 
 使い方：build-reader-lp.py が、組むときに expand()（pandoc の前）と roles()（章を畳んだあと）を呼ぶ。
@@ -101,15 +102,19 @@ def branch(m: "re.Match") -> str:
 
 
 def dots(m: "re.Match") -> str:
-    total, on, alt, cap = parts(m.group(1), 4, "JO-DOTS")
-    total, on, cols, step = int(total), int(on), 26, 10
+    pair = m.group(1).count("|") == 5
+    total, *sets, cap = parts(m.group(1), 6 if pair else 4, "JO-DOTS")
+    total, cols, step = int(total), 25 if pair else 26, 10
     rows = -(-total // cols)
 
     def path(a: int, b: int) -> str:
         return "".join(f"M{i % cols * step + 4.5} {i // cols * step + 4.5}h0" for i in range(a, b))
-    return (f'<figure class="jo-figure"><svg class="jo-dots" viewBox="0 0 {cols * step} {rows * step}" role="img" aria-label="{e(alt)}">'
-            f'<path class="jo-dots__rest" d="{path(on, total)}"/><path class="jo-dots__on" d="{path(0, on)}"/></svg>'
-            f"<figcaption>{e(cap)}</figcaption></figure>")
+    body = "".join(
+        (f'<p class="jo-dots__name">{e(name)}</p>' if pair else "")
+        + f'<svg class="jo-dots" viewBox="0 0 {cols * step} {rows * step}" role="img" aria-label="{e(name)}">'
+        f'<path class="jo-dots__rest" d="{path(int(on), total)}"/><path class="jo-dots__on" d="{path(0, int(on))}"/></svg>'
+        for on, name in zip(sets[::2], sets[1::2]))
+    return f'<figure class="jo-figure">{body}<figcaption>{e(cap)}</figcaption></figure>'
 
 
 def layers(m: "re.Match") -> str:

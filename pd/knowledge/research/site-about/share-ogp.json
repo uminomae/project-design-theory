@@ -67,6 +67,7 @@
 "fundamental-theorem-of-algebra": ["concept", "代数学の基本定理", ["言うこと", "平面で足りる", "数え方"]],
 "fundamental-theorem-of-algebra-analogy": ["own-lib", "代数学の基本定理から、構造の類似を考える", "平面に並ぶいくつもの答えを、何に当てるか", 0],
 "glossary": ["map", "用語集 - 目次", "", 0],
+"good-intentions": ["joushiki", "私は、良くしようとして、壊していないか", 100, 14, 2],
 "good-self-destruction": ["own-lib", "良いの自滅", "良いを調達しようとして、逆の結果になる話を集める", 0],
 "gravity-well": ["concept", "重力の井戸", ["くぼみの深さ", "中心は動かない", "中心は何もないかに見える"]],
 "guide-charter": ["map", "「プロジェクト憲章の作成」から引く、このサイトの目次", "総務省の実践ガイドの四つのワークごとに、読むページを並べる", 0],

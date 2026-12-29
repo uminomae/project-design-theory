@@ -6,14 +6,10 @@
     {"id": "work", "ja": "仕事と組織"}
   ],
   "articles": [
-    {"ja": "think-and-decide.html"}
+    {"ja": "think-and-decide.html"},
+    {"ja": "good-intentions.html"}
   ],
   "coming": [
-    {
-      "title": "私は、良くしようとして、壊していないか",
-      "desc": "良かれと思ってしたことが、逆の結果になるとき、何が起きているのかをたどります。",
-      "categories": ["mind", "work"]
-    },
     {
       "title": "私が動くから、周りは動くのか",
       "desc": "先に動いて見せれば、周りもついてくる。その見え方の隣に、別の動き方を探します。",
