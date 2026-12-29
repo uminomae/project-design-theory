@@ -944,6 +944,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 素朴なテスト駆動開発のやり方（やり方・工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/naive-tdd/READER-naive-tdd.md",
+        ROOT / "scripts/reader-naive-tdd-template.html",
+        ROOT / "reader/naive-tdd.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・題は仮・2026-12-27）
         ROOT / "knowledge/research/project-pattern-state/READER-project-pattern-state.md",
         ROOT / "scripts/reader-project-pattern-state-template.html",

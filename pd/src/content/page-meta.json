@@ -525,6 +525,9 @@
   "reader/mintzberg-schools.html": [
    "interface"
   ],
+  "reader/naive-tdd.html": [
+   "operations"
+  ],
   "reader/negative-capability.html": [
    "class"
   ],

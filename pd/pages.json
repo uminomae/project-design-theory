@@ -187,6 +187,7 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
     "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
     "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
@@ -3008,7 +3009,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -3024,6 +3025,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
@@ -7041,6 +7043,7 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
     "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
     "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
@@ -7408,6 +7411,28 @@
      "note": "十の学派も、駆動源と創造の流れも、戦略の形づくられ方という同じ象を、どこでどう切るかのスライスとして重ねる"
     }
    }
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
+   "path": "pd/reader/naive-tdd.html",
+   "title": "素朴なテスト駆動開発のやり方 | Project Design",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
+   ]
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
@@ -7909,7 +7934,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -7925,8 +7950,8 @@
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/theory-frame.html"
@@ -9850,6 +9875,7 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
     "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
     "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
@@ -10238,6 +10264,7 @@
     "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
@@ -11219,6 +11246,7 @@
     "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/middle-voice.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
     "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
     "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",

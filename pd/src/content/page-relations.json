@@ -128,6 +128,7 @@
 {"name":"知能","type":"一般的な概念","path":"reader/intelligence-structure.html"},
 {"name":"知識の境目","type":"一般的ではない他者の論","path":"reader/knowledge-boundaries.html"},
 {"name":"社会の段階","type":"一般的な概念","path":"reader/society-stages.html"},
+{"name":"素朴なテスト駆動開発","type":"やり方・手順","path":"reader/naive-tdd.html"},
 {"name":"細かく見ていくこと","type":"このサイトの言葉","path":"reader/looking-closer.html"},
 {"name":"美","type":"一般的な概念","path":"reader/beauty.html"},
 {"name":"群盲象を評す","type":"一般的な概念","path":"reader/blind-men-elephant.html"},

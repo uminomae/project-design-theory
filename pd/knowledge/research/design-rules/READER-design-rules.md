@@ -44,6 +44,9 @@
 <a class="reader-linkcard glow-link" href="project-tdd.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">テスト駆動開発を、素朴なテスト駆動開発につなぐ（🚧 工事中）</span><span class="reader-linkcard__sub">人の判断がテストになる作り方を、「素朴なテスト駆動開発」と名付けます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="naive-tdd.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">素朴なテスト駆動開発のやり方（🚧 工事中）</span><span class="reader-linkcard__sub">一つ決めて、人が見て確かめ、分かったことで次を決める、三つの手順です。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/naive-tdd.html</span></span>
+</a>
 </div>
 
 ## それは何か — 概念を定義する

@@ -317,6 +317,7 @@ page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、素朴なテスト駆動開発につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
+page	naive-tdd	-	reader/naive-tdd.html	素朴なテスト駆動開発のやり方（やり方・工事中。区分は中身が決まってから当てる）
 page	project-pattern-state	-	reader/project-pattern-state.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が入ってから当てる）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
 page	asis-tobe-loops	80010	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図・デザインの方法の作り方
