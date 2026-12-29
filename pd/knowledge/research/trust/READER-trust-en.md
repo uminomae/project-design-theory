@@ -706,7 +706,7 @@ Applying the stages is on hold. There are theories that write of trust as a proc
 
 <a id="tr-site"></a>Trust is treated in many pages of this site, each from the side of its own theme.
 
-- The reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)": it sees trust as one more signal that stands beside the signal of survival (the concept page "[Signals of Survival and Trust](survival-trust-signals-en.html#ldd-signals)"). Part 4 looks at how the feelings of trust and love have sources the person cannot see. The chapters in Part 2 of this page were taken from the end of Part 4 and from Part 5 of that reader.
+- The reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)": it sees trust as one more signal that stands beside the signal of survival (the concept page "[Signals of Survival and Trust](survival-trust-signals-en.html#ldd-signals)"). Part 4 looks at how the feelings of trust and love have sources the person cannot see. The chapters in Part 2 of this page are the ones that the last chapter of Part 4 of that reader leads to.
 - The concept page "[What Is Anshin (Peace of Mind)](anshin.html)" (in Japanese): the chapter on which comes first, *anshin* or trust, lines up Yamagishi's distinction between assurance (*anshin*) and trust with the wording of government reports.
 - The concept page "[What Is Psychological Safety](psychological-safety-en.html)": the chapter "How do trust and psychological safety differ?" looks at the difference between the psychological safety of a team and trust between two people.
 - The concept page "[What Is Trust in Knowledge?](knowledge-trust-en.html)": it looks at trust when knowledge passes from person to person.
