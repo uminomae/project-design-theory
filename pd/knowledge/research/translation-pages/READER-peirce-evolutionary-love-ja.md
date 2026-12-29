@@ -78,6 +78,8 @@
 | tychastic・anancastic・agapastic | 「偶然による」「必然による」「愛による」と訳し、段の初めに原語を括弧で残しました |
 | tychism・anancism・agapism、synechism | 原語のまま書きました。synechism は、初めに「連続の論」を添えました |
 | Gospel of Greed | 貪欲の福音 |
+| feeling | 感情。この論文では日常の意味で使われているので、「心の法則」の訳の「感じ」とは分けました |
+| general idea | 一般観念（「心の法則」の訳と同じ） |
 | sympathy・habit・idea・mind | 共感・習慣・考え・心。idea は、心の中の観念の意味が強い段では「観念（idea）」としました |
 
 </div>
