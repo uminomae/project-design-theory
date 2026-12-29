@@ -7,10 +7,10 @@ date: 2026-12-29
 # What Is the Heart Sutra?
 
 <div class="reader-lead glow-card" id="hs-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude answers a question from pjdhiro by looking into the original sources. The page translates and reads the text of the Heart Sutra passage by passage, and sets side by side, still divided, the readings of the schools and the debate over how the sutra came into being.</p>
+<p>On this page Claude answers a question from pjdhiro by looking into the original sources. The page translates and reads the text of the Heart Sutra passage by passage, and sets out the differing readings of the schools and the unsettled debate over how the sutra came into being, without choosing among them.</p>
 <p>Question: what does the Heart Sutra say, and how has it been read?</p>
-<p>Answer for now: it is a sutra that teaches that the five aggregates are all empty and that pairs do not stand within emptiness, and that closes with a mantra. The readings of emptiness are divided by school, and the theories of how it came into being are divided too.</p>
-<p>Outline: a provisional definition is placed first. The page then looks at what has been said of the sutra, reads it passage by passage, and looks at where its name came from, why it was cut out, the research, and the details hidden in its shadow. It goes on to the five stages, its meaning on this site, and the stages of development.</p>
+<p>Answer for now: it is a sutra that teaches that the five aggregates (the five groups that make up body and mind) are all empty, and that within emptiness there is, for example, neither arising nor ceasing. The widely read short text ends with a mantra. The readings of emptiness are divided by school, and the theories of how it came into being are divided too.</p>
+<p>Outline: a provisional definition is placed first. The page then looks at what has been said of the sutra, reads it passage by passage, and looks at where its name came from, why part of a longer sutra became a sutra of its own, the research, and the details hidden in its shadow. It goes on to the five stages, its meaning on this site, and the stages of development.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -20,7 +20,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>What does the Heart Sutra say, and how has it been read?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>In the short text, which is the one widely read, the Heart Sutra begins by saying that the bodhisattva Avalokiteśvara, in the practice of deep wisdom, saw by its light that the five groups that make up body and mind (the five aggregates) are all empty. It teaches that within emptiness pairs such as arising and ceasing, or defiled and pure, do not stand, and it places a mantra at the end (<a href="#hs-read">Reading the sutra passage by passage</a>). The long text has an introduction before this and a conclusion after it (<a href="#hs-origin">Where did the name Heart Sutra come from?</a>).</p>
+<p>In the short text, which is the one widely read, the Heart Sutra begins by saying that the bodhisattva Avalokiteśvara, in the practice of deep wisdom, saw by its light that the five groups that make up body and mind (the five aggregates) are all empty. It teaches that within emptiness pairs such as arising and ceasing, or defiled and pure, do not hold, and it places a mantra at the end (<a href="#hs-read">Reading the sutra passage by passage</a>). The long text has an introduction before this and a conclusion after it (<a href="#hs-origin">Where did the name Heart Sutra come from?</a>).</p>
 <p>Madhyamaka, Yogācāra, Huayan, Zen and Shingon have each read emptiness by applying it to the core of their own teaching (<a href="#hs-sayings">What has been said of the Heart Sutra?</a>). In modern research, theories are divided over whether the sutra was composed in Sanskrit in India or put together from Chinese texts in China (<a href="#hs-research">the debate in research</a>).</p>
 </div>
 
@@ -30,8 +30,8 @@ date: 2026-12-29
 
 | Item | Content |
 |---|---|
-| The definition on this page | A sutra that gathers the teaching of the Mahāyāna Prajñāpāramitā sutras (that the five aggregates are all empty, and that pairs do not stand within emptiness) into a short text and closes with a mantra (in the long text, a closing scene follows). In East Asia, the short text in Xuanzang's translation has been widely read |
-| The viewpoint of this page | It reads the text of the sutra by the lines of the original, and sets the readings of the schools and the debate over how it came into being side by side, still divided |
+| The definition on this page | A sutra that gathers the teaching of the Mahāyāna Prajñāpāramitā sutras (that the five aggregates are all empty, and that within emptiness pairs such as arising and ceasing do not hold) into a short text and closes with a mantra (in the long text, a closing scene follows). In East Asia, the short text in Xuanzang's translation has been widely read |
+| The viewpoint of this page | It reads the text of the sutra against the lines of the original, and sets out the differing readings of the schools and the debate over how it came into being, without choosing among them |
 | Conditions under which it works | It may serve as a clue when looking without at once taking a stand on either of two things that have been divided |
 
 </div>
@@ -44,7 +44,7 @@ date: 2026-12-29
 
 <a id="hs-definition"></a>This page provisionally defines the Heart Sutra as follows.
 
-**The Heart Sutra is a sutra that gathers the teaching of the Mahāyāna Prajñāpāramitā sutras (that the five aggregates are all empty, and that pairs do not stand within emptiness) into a short text and closes with a mantra (in the long text, a closing scene follows). In East Asia, the short text in Xuanzang's translation has been widely read.**
+**The Heart Sutra is a sutra that gathers the teaching of the Mahāyāna Prajñāpāramitā sutras (that the five aggregates are all empty, and that within emptiness pairs such as arising and ceasing do not hold) into a short text and closes with a mantra (in the long text, a closing scene follows). In East Asia, the short text in Xuanzang's translation has been widely read.**
 
 What the sutra was put together for, and where it was made, are not included in this definition, because theories are divided on both.
 
@@ -55,7 +55,7 @@ What the sutra was put together for, and where it was made, are not included in 
 <a id="hs-sayings"></a>Schools differ in which core of their teaching they apply to form and emptiness when they read them. Commentaries on the sutra, and a treatise that became a source for reading it, are lined up here, limited to the places that could be checked in the original.
 
 - **Madhyamaka**: Nāgārjuna's *Zhonglun* (『中論』, the Treatise on the Middle) is not a commentary on the Heart Sutra, but it is a treatise that became a source for reading emptiness. It says that what arises by conditions is emptiness, is a provisional name, and is the middle way. Emptiness is read not as there being nothing, but as arising by conditions and having no fixed content of its own.
-- **Yogācāra**: on the phrases about form and emptiness, Kuiji's *Youzan* (『般若心経幽賛』, a commentary on the Heart Sutra) first gives the reading of those who hold emptiness highest (勝空者). On this reading, “form does not differ from emptiness” is a phrase that breaks the attachment of thinking that there is a separate, true emptiness outside form. It then gives an objection from the standpoint of Yogācāra (如応者). The Yogācāra way of reading emptiness is shown in the first fascicle: it divides the ways things are into three (the three natures), and it is a contemplation in which what is set up by mistaken belief is dismissed, while what arises by conditions and the true way of being are kept (遣虚存実, dismissing the false and keeping the real).
+- **Yogācāra**: on the phrases about form and emptiness, Kuiji's *Youzan* (『般若心経幽賛』, a commentary on the Heart Sutra) first gives the reading of those who give weight to emptiness (勝空者). On this reading, “form does not differ from emptiness” is a phrase that breaks the attachment of thinking that there is a separate, true emptiness outside form. It then gives an objection from the standpoint of Yogācāra (如応者). The Yogācāra way of reading emptiness is shown in the first fascicle as a contemplation. It divides the ways in which things exist into three (the three natures), dismisses what is set up by mistaken belief, and keeps what arises by conditions and the true way of being (遣虚存実, dismissing the false and keeping the real).
 - **Huayan**: Fazang's *Lüeshu* (『般若心経略疏』, a brief commentary on the Heart Sutra) reads the relation of form and emptiness from three sides: they are opposed to each other (when one is set up, the other disappears), they do not obstruct each other, and they make each other possible. It says that form, appearing provisionally, does not obstruct emptiness, and that true emptiness does not hinder provisional form.
 - **Zen**: on the phrase “form is emptiness”, the commentary of Lanxi Daolong (蘭渓道隆) writes that form is, as it is, the working of emptiness, and emptiness is, as it is, the body of form. To the phrase “form does not differ from emptiness, emptiness does not differ from form”, Hakuin's *Dokugo shingyō* (『毒語心経』) attaches a verse saying that form and emptiness are not two. Both take the form of speaking to the reader in short words and verses rather than laying out arguments.
 - **Shingon**: Kūkai's *Hannya shingyō hiken* (『般若心経秘鍵』) sees this sutra as a gate of teaching that sets out the mantra and the samādhi (settling the mind on one point) of the Great Prajñā Bodhisattva. It applies the phrases on form and emptiness (from 「色不異空」 to 「亦復如是」) to the samādhi gate of the Tathāgata Konryū (建立如来, the bodhisattva Samantabhadra). Whether the sutra is an exoteric or an esoteric one, it says, is decided not by the sutra but by the person who reads it.
@@ -101,15 +101,15 @@ The sutra begins: when the bodhisattva Avalokiteśvara was practicing the deep p
 
 ### Form does not differ from emptiness
 
-<a id="hs-shiki"></a>Calling out to Śāriputra (a disciple of Śākyamuni), the sutra goes on: form does not differ from emptiness, and emptiness does not differ from form; form is emptiness, and emptiness is form. Sensation, perception, volition and consciousness, it says, are the same.
+<a id="hs-shiki"></a>Calling out to 舎利子 (Śāriputra, the disciple of Śākyamuni whose name is also written 舎利弗), the sutra goes on: form does not differ from emptiness, and emptiness does not differ from form; form is emptiness, and emptiness is form. Sensation, perception, volition and consciousness, it says, are the same.
 
-Form points to what exists as a thing, such as visible shapes and sounds. Emptiness has been read as form's having no fixed content, not as there being nothing (<a href="#hs-sayings">What has been said of the Heart Sutra?</a>). It is not that there is emptiness apart from shapes, nor that there are shapes apart from emptiness. The place where this phrase is seen as not two (nonduality) is in the concept page “[What Is Funi (Nonduality)](nondual.html#nd-shingyo)” (in Japanese).
+Form points to what exists as a thing, such as visible shapes and sounds. Emptiness has been read as form having no fixed content, not as there being nothing (<a href="#hs-sayings">What has been said of the Heart Sutra?</a>). The phrase says that there is no emptiness apart from form, and no form apart from emptiness. The place where this phrase is seen as not two (nonduality) is in the concept page “[What Is Funi (Nonduality)](nondual.html#nd-shingyo)” (in Japanese).
 
 ### The pairs are negated one by one
 
 <a id="hs-pairs"></a>All things have emptiness as their way of being: they neither arise nor cease, are neither defiled nor pure, neither increase nor decrease, the sutra says. Therefore, within emptiness, the negations continue: there are no five aggregates, no senses such as eye and ear, no objects of the senses, no old age and death, no suffering or cause of suffering, no wisdom, and no attaining.
 
-Claude's conjecture: this form, which negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing, can be read as a form of ceasing to stand on either of two things that have been divided. The negation does not take one side and throw away the other. It takes the form of setting up neither side of the pair.
+Claude's conjecture: this form, which negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing, can be read as no longer taking a stand on either of two things that have been divided. The negation does not take one side and throw away the other. It affirms neither side of the pair.
 
 ### Because there is nothing to attain, there is no fear
 
@@ -148,13 +148,13 @@ In China, Korea and Japan, the short text in Xuanzang's translation has been at 
 
 </details>
 
-## Why was this sutra cut out?
+## Why did part of a longer sutra become a sutra of its own?
 
 <!--OPEN-->
 
 <a id="hs-why"></a>The central phrases of the Heart Sutra are found within a much longer Prajñāpāramitā sutra. In the 習応品 chapter of 『摩訶般若波羅蜜経』 (the Large Prajñāpāramitā, 大品般若), translated by Kumārajīva, the call to Śāriputra, the phrases on form and emptiness, and the phrase on neither arising nor ceasing appear, overlapping almost character by character with the Heart Sutra held to be Kumārajīva's translation.
 
-As to why this part of the long sutra was cut out as one short sutra, there are the following views. The first is a view about how the sutra was used, and the second is a view about where and from what the sutra was made. They do not cancel each other out.
+As to why this part of the long sutra became one short sutra of its own, there are the following views. The first is a view about how the sutra was used, and the second is a view about where and from what the sutra was made. They do not cancel each other out.
 
 - The view that it is not so much a sutra as a dhāraṇī text (a text of phrases to be chanted) centered on the mantra at the end. Attwood introduces this as a theory put forward by Fumimasa Fukui in 1987. According to Attwood, Nattier also supports this view.
 - The view that it was made in China by joining a passage of the Large Prajñāpāramitā with a mantra. This is Nattier's theory, in the next chapter.
@@ -177,7 +177,7 @@ Harada writes that scholars agree on one point: the short text came first, and t
 
 In 1992 Jan Nattier put forward the theory that the Heart Sutra was made in China by joining a passage of the Large Prajñāpāramitā in Chinese with a mantra, and that the Sanskrit text was translated from that Chinese (the content of the theory follows the summaries in the three papers below). Attwood takes up this theory and argues that the unnatural places in the wording of the Sanskrit text fit what the theory leads one to expect.
 
-Against this, Kōsei Ishii argues that the form of the Sanskrit phrases cannot be explained as a translation back from Chinese, and concludes that Nattier's theory does not hold as a proof. Kengo Harimoto compares it with two Chinese translations of the Large Prajñāpāramitā older than Kumārajīva's, and concludes that the Sanskrit Heart Sutra cannot be called a translation from Chinese.
+Against this, Kōsei Ishii argues that the form of the Sanskrit phrases cannot be explained as a translation back from Chinese, and concludes that Nattier's theory does not hold as a proof. Kengo Harimoto compares the central part of the Sanskrit Heart Sutra with two Chinese translations of the Large Prajñāpāramitā older than Kumārajīva's, and concludes that the Sanskrit Heart Sutra cannot be called a translation from Chinese.
 
 It has not yet been settled which side of this debate is right. This page does not take either side.
 
@@ -236,7 +236,7 @@ The phrases of negation (「不生不滅・不垢不淨・不增不減」, neith
 - [What Is Funi (Nonduality)](nondual.html#nd-shingyo) (in Japanese): where form and emptiness are seen as not two
 - [Love-Driven Development: Seen from five viewpoints](ldd-viewpoints-en.html#ldd-zen): in the chapter on the viewpoint of Zen, as one of the words cited
 - [A Year of Making the App Called Me Readable](love-trajectory-en.html#ldd-shingyo): in “From emotion processing to what is not two”, as a clue by which the yardsticks of good and bad come off
-- [What Is Shikan (Calming and Insight)](shikan.html) (in Japanese): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
+- [What Is Shikan (Stopping and Seeing)](shikan.html) (in Japanese): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
 - [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-zero): where the mind of the one who looks is brought by shikan to a calm baseline state (through shikan)
 
 In the chapter on the viewpoint of Zen in Love-Driven Development, pjdhiro sees the closeness of this sutra and this theory as follows.
@@ -247,7 +247,7 @@ In the chapter on the viewpoint of Zen in Love-Driven Development, pjdhiro sees 
 
 <!--OPEN-->
 
-<a id="hs-stages"></a>The word “emptiness” (空, *kū*), too, may sound like different things depending on the stage of development of the person who receives it. The inference column of the table is this page's inference. It is set in pairs, row by row, with the descriptions by Cook-Greuter used as its basis.
+<a id="hs-stages"></a>The word “emptiness” (空, *kū*), too, may sound like different things depending on the stage of development of the person who receives it. The column of inferences in the table is this page's own. Each row sets the inference beside the descriptions by Cook-Greuter that it is based on.
 
 <div id="hs-stage-table" data-peek-title="How “emptiness” is received">
 
@@ -262,7 +262,7 @@ In the chapter on the viewpoint of Zen in Love-Driven Development, pjdhiro sees 
 - Is the Heart Sutra to be read as a sutra that sets out a teaching, or as a dhāraṇī text centered on the mantra?
 - Which was made first, the Sanskrit text or the Chinese text?
 - What way of saying it would convey emptiness without its being mistaken for there being nothing?
-- How far does the sutra's form of “setting up neither side of the pair” overlap with this site's view of not two (nonduality), and where does it differ?
+- How far does the sutra's form of “affirming neither side of the pair” overlap with this site's view of not two (nonduality), and where does it differ?
 
 ## How this page was made
 
