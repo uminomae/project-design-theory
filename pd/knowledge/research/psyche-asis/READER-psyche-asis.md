@@ -581,8 +581,8 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 このとき、恐れは同じでも、圧と耐性の釣り合いが変われば、囚われの強さが変わり、応じ方も変わりえます。何が変わると、どの状態へ移りうるのかは、次のページで見ています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは（工事中）</span><span class="reader-linkcard__sub">力の釣り合いが変わり、前と違う応じ方になること</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<a class="reader-linkcard glow-link" href="psyche-asis-loop.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合・工事中）</span><span class="reader-linkcard__sub">心の現状分析手法で見たものを五つの値で受け取り、次に移りうる先を考える四つの手順</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>
 </a>
 </div>
 
