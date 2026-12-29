@@ -7,26 +7,26 @@ date: 2026-12-29
 # Design Patterns of Information Processing
 
 <div class="reader-lead glow-card" id="ipp-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude, at pjdhiro's request, looks for the patterns that appear again and again in ways of receiving information, changing it and passing it on, and lines them up and explains them from the side of symbols.</p>
-<p>Question: what patterns are there in information processing, and seen from the side of symbols, what is each of them doing?</p>
-<p>Clues so far: three things are read side by side with the same weight: this site's symbolic information processing, the design patterns of software, and the symbol processing of cognitive science.</p>
-<p>Outline: the page begins with what a pattern is and what it means to look from the side of symbols, lines up the patterns of receiving and decoding, changing, choosing, gathering together, checking against, dividing and connecting, and repeating and going back, puts them together into the information processing of a project, and goes on to what patterns cannot handle.</p>
+<p>On this page Claude, at pjdhiro's request, looks for the patterns that appear again and again in ways of receiving information, changing it and passing it on, and sets them side by side and explains them in terms of symbols.</p>
+<p>Question: what patterns are there in information processing, and what is each of them doing when we look at it in terms of symbols?</p>
+<p>Clues so far: three views are set side by side and given equal weight: this site's symbolic information processing, the design patterns of software, and the symbol processing of cognitive science.</p>
+<p>Outline: the page begins with what a pattern is and what it means to look in terms of symbols, lines up the patterns of receiving and decoding, changing, choosing, gathering together, checking one thing against another, dividing and connecting, and repeating and going back, puts them together into the information processing of a project, and goes on to what patterns cannot handle.</p>
 </div>
 
-The definition of the term is on the following page.
+The definition of "information processing" is on the following page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="information-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, containing the two aspects.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, taking in both of its aspects, symbolic information processing and emotional processing.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
 </a>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>What patterns are there in information processing, and seen from the side of symbols, what is each of them doing?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What patterns are there in information processing, and what is each of them doing when we look at it in terms of symbols?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Clues so far</span>
-<p>For now, three ways of reading from the side of symbols are lined up with the same weight: this site's symbolic information processing (decoding, interpretation, encoding), the design patterns of software, and the symbol processing of cognitive science.</p>
+<p>For now, three ways of looking at information processing in terms of symbols are set side by side and given equal weight: this site's symbolic information processing (decoding, interpretation, encoding), the design patterns of software, and the symbol processing of cognitive science.</p>
 </div>
 
 ## What is a pattern?
@@ -35,11 +35,11 @@ The definition of the term is on the following page.
 
 🚧 Under construction
 
-## What does it mean to look from the side of symbols?
+## What does it mean to look in terms of symbols?
 
 <!--OPEN-->
 
-<a id="ipp-three"></a>This page lines up three ways of reading from the side of symbols, with the same weight.
+<a id="ipp-three"></a>This page sets side by side three ways of looking at information processing in terms of symbols, and gives them equal weight.
 
 - This site's symbolic information processing: decoding, interpretation, encoding (the concept page "[What Is Symbolic Information Processing](symbolic-processing-en.html)")
 - The design patterns of software
@@ -71,7 +71,7 @@ The definition of the term is on the following page.
 
 🚧 Under construction
 
-## Checking against
+## Checking one thing against another
 
 <!--OPEN-->
 
@@ -105,10 +105,10 @@ The definition of the term is on the following page.
 
 <!--OPEN-->
 
-- Do the three ways of reading point to the same patterns, or to different ones?
+- Do the three ways of looking point to the same patterns, or to different ones?
 - What decides the number of patterns and the way they are divided?
 
-## About this page
+## How this page was made
 
 🚧 Under construction
 
