@@ -186,7 +186,7 @@ pjdhiro は、手順の定義に、無意識にやってしまうことも含め
 
 <!--OPEN-->
 
-このページは、読み物「Love駆動開発と呼びたいもの β」の第七部の章「開発とは、何を指すか」のうち、Love駆動開発での見方の段を移して組み直したものです。辞書・来歴・戦略の研究の段は、概念ページ「[開発とは](development.html)」に移しました。
+このページは、読み物「Love駆動開発と呼びたいもの β」の第六部の章「開発とは、何を指すか」のうち、Love駆動開発での見方の段を移して組み直したものです。辞書・来歴・戦略の研究の段は、概念ページ「[開発とは](development.html)」に移しました。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
