@@ -1276,7 +1276,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.065",
+   "version": "1.066",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
@@ -2105,7 +2105,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.097",
+   "version": "1.099",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -2354,7 +2354,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -3831,7 +3831,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.088",
+   "version": "1.089",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -4712,7 +4712,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.051",
+   "version": "1.052",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -8179,7 +8179,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.312",
+   "version": "1.313",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -9379,7 +9379,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.046",
+   "version": "1.047",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11591,7 +11591,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "beta",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
