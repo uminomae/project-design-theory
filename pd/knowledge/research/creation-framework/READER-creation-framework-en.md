@@ -418,7 +418,7 @@ In the five stages, a fluctuation is where a wave rises in the field. (The defin
 <a id="cf-in-site"></a>This site uses this framework in the following places.
 
 - [Exploring Creation](../cs/?lang=en): applies the five words to theories from 30 fields, lines them up, and looks at whether similar shapes are reported
-- The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What is conflict?](conflict.html#創造の5段階), in Japanese)
+- The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What is conflict?](conflict-en.html#applied-to-the-five-stages-of-creation))
 - [People Side of Current State Analysis](psyche-asis-en.html): applies the edge stage to the part of a relationship between two people that involves intimacy or closeness
 - [Love-Driven Development](ldd-creation-en.html): describes the shape of development in the five words
 

@@ -1120,10 +1120,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 会議とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/meeting/READER-meeting-en.md",
+        ROOT / "scripts/reader-meeting-en-template.html",
+        ROOT / "reader/meeting-en.html",
+        "flow",
+    ),
+    (
         # 根回しとは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
         ROOT / "knowledge/research/nemawashi/READER-nemawashi.md",
         ROOT / "scripts/reader-nemawashi-template.html",
         ROOT / "reader/nemawashi.html",
+        "flow",
+    ),
+    (
+        # 根回しとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/nemawashi/READER-nemawashi-en.md",
+        ROOT / "scripts/reader-nemawashi-en-template.html",
+        ROOT / "reader/nemawashi-en.html",
         "flow",
     ),
     (
@@ -1138,6 +1152,13 @@ PAGES = [
         ROOT / "knowledge/research/conflict/READER-conflict.md",
         ROOT / "scripts/reader-conflict-template.html",
         ROOT / "reader/conflict.html",
+        "flow",
+    ),
+    (
+        # 葛藤とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/conflict/READER-conflict-en.md",
+        ROOT / "scripts/reader-conflict-en-template.html",
+        ROOT / "reader/conflict-en.html",
         "flow",
     ),
     (
@@ -1677,6 +1698,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 人と関わる力の研究を、人間関係のスキルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/interpersonal-abilities/READER-interpersonal-abilities-en.md",
+        ROOT / "scripts/reader-interpersonal-abilities-en-template.html",
+        ROOT / "reader/interpersonal-abilities-en.html",
+        "flow",
+    ),
+    (
         # 信頼を、人間関係のスキルにつなぐ（工事中・アダプタ）。概念ページ「信頼とは」と人間関係のスキルの定義をつなぐ（2026-12-21）
         ROOT / "knowledge/research/trust/READER-trust-interpersonal.md",
         ROOT / "scripts/reader-trust-interpersonal-template.html",
@@ -1684,10 +1712,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 信頼を、人間関係のスキルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/trust/READER-trust-interpersonal-en.md",
+        ROOT / "scripts/reader-trust-interpersonal-en-template.html",
+        ROOT / "reader/trust-interpersonal-en.html",
+        "flow",
+    ),
+    (
         # 心理的安全性を、人間関係のスキルにつなぐ（工事中・アダプタ）。概念ページ「心理的安全性とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-interpersonal.md",
         ROOT / "scripts/reader-psychological-safety-interpersonal-template.html",
         ROOT / "reader/psychological-safety-interpersonal.html",
+        "flow",
+    ),
+    (
+        # 心理的安全性を、人間関係のスキルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-interpersonal-en.md",
+        ROOT / "scripts/reader-psychological-safety-interpersonal-en-template.html",
+        ROOT / "reader/psychological-safety-interpersonal-en.html",
         "flow",
     ),
     (
@@ -1744,6 +1786,13 @@ PAGES = [
         ROOT / "knowledge/research/empathy/READER-empathy-interpersonal.md",
         ROOT / "scripts/reader-empathy-interpersonal-template.html",
         ROOT / "reader/empathy-interpersonal.html",
+        "flow",
+    ),
+    (
+        # 共感を、人間関係のスキルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/empathy/READER-empathy-interpersonal-en.md",
+        ROOT / "scripts/reader-empathy-interpersonal-en-template.html",
+        ROOT / "reader/empathy-interpersonal-en.html",
         "flow",
     ),
     (
@@ -2111,6 +2160,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 人間関係のスキルの目次の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/interpersonal-skills/READER-interpersonal-skills-en.md",
+        ROOT / "scripts/reader-interpersonal-skills-en-template.html",
+        ROOT / "reader/interpersonal-skills-en.html",
+        "flow",
+    ),
+    (
         # 間にある概念（工事中）。重要な概念を集め、ハブや橋のような結び目を分類しながら考えるページ。概念ページではない（2026-12-08）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/knowledge-map/READER-knowledge-map.md",
         ROOT / "scripts/reader-knowledge-map-template.html",
@@ -2231,6 +2287,13 @@ PAGES = [
         ROOT / "knowledge/research/leadership/READER-leadership.md",
         ROOT / "scripts/reader-leadership-template.html",
         ROOT / "reader/leadership.html",
+        "flow",
+    ),
+    (
+        # リーダーシップとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/leadership/READER-leadership-en.md",
+        ROOT / "scripts/reader-leadership-en-template.html",
+        ROOT / "reader/leadership-en.html",
         "flow",
     ),
     (

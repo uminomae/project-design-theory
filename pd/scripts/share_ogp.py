@@ -71,7 +71,7 @@ def fold(s: str, room: float, split: bool = True) -> "list[str] | None":
 def heading(page: str, title: str, sub: str, face: str) -> "tuple[str, float, float]":
     """左上の題と副題と脚。戻り値は、絵・字の下の端・字の右の端。"""
     # 語の途中で折るより、字を小さくするほうを先に選ぶ
-    for size, split in [(z, False) for z in (64, 58, 52, 46, 40)] + [(z, True) for z in (64, 58, 52, 46, 40)]:
+    for size, split in [(z, False) for z in (64, 58, 52, 46, 40)] + [(z, True) for z in (64, 58, 52, 46, 40)] + [(z, False) for z in (36, 32)]:  # 36・32 は、英語の長い題だけ
         lines = fold(title, 1040 / size, split)
         if lines:
             break

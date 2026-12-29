@@ -129,7 +129,7 @@ One reviews when a wave rises again at what has come back, or when a sense that 
 
 <!--OPEN-->
 
-<a id="dg-others"></a>The six moves are written in the form they take when one person decides alone. When several people decide, similar things happen between them as well. That deciding creates tension in the room is in "[What Is a Meeting?](meeting.html#mt-link)" (in Japanese), and talking with people one by one before the occasion for deciding is in "[What Is *Nemawashi*?](nemawashi.html)" (in Japanese).
+<a id="dg-others"></a>The six moves are written in the form they take when one person decides alone. When several people decide, similar things happen between them as well. That deciding creates tension in the room is in "[What Is a Meeting?](meeting-en.html#mt-link)", and talking with people one by one before the occasion for deciding is in "[What Is *Nemawashi*?](nemawashi-en.html)".
 
 🚧 Under construction (how the six moves change when several people decide)
 

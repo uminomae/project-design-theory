@@ -32,7 +32,7 @@ date: 2026-12-29
 
 </details>
 
-The list of pages that belong to interpersonal skills is in the contents page "[Guide to interpersonal skills](interpersonal-skills.html)" (in Japanese).
+The list of pages that belong to interpersonal skills is in the contents page "[Contents: Interpersonal Skills](interpersonal-skills-en.html)".
 
 ## How can interpersonal skills be provisionally defined?
 
@@ -68,7 +68,7 @@ An unwelcome truth may be disliked on the spot and yet come to be received diffe
 
 However, the reactions were asked about right after the talk, and the experiment did not check how trust changes over time. The two also write that, in situations where the harm is greater, people who tell the truth will probably be seen in a bad light.
 
-Being received as worthy of trust and actually being worthy of it are not always the same either. Salovey and Mayer, who defined emotional intelligence, write that the ability to lift people's moods can also be used to manipulate people ("[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities.html#感情を読んで使う知能として情動知能)", in Japanese).
+Being received as worthy of trust and actually being worthy of it are not always the same either. Salovey and Mayer, who defined emotional intelligence, write that the ability to lift people's moods can also be used to manipulate people ("[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)").
 
 <details><summary>More — where the four stages were taken from</summary>
 
@@ -90,17 +90,17 @@ The two kinds of processing in the definition look close in direction to the way
 
 <!--OPEN-->
 
-<a id="iw-names"></a>Interpersonal skills is not the term of a particular researcher but an everyday term. In research and education, the same place has been called by many names. This page places them as other names for interpersonal skills. What the outside names have measured and this page's provisional definition do not match completely. Where they do not match is in the table of the page that connects outside definitions to interpersonal skills, "[How abilities for relating to people have been studied](interpersonal-abilities.html#ia-across)" (in Japanese).
+<a id="iw-names"></a>Interpersonal skills is not the term of a particular researcher but an everyday term. In research and education, the same place has been called by many names. This page places them as other names for interpersonal skills. What the outside names have measured and this page's provisional definition do not match completely. Where they do not match is in the table of the page that connects outside definitions to interpersonal skills, "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)".
 
-- Social intelligence: in 1920 the psychologist Thorndike placed it as the intelligence that deals with people, alongside the intelligence that deals with ideas and the intelligence that deals with things ("[As one of the intelligences of the head: social intelligence](interpersonal-abilities.html#頭の知能の一つとして社会的知能)", in Japanese).
-- Interpersonal intelligence and emotional intelligence: the interpersonal intelligence of Gardner's theory of multiple intelligences, and the emotional intelligence that Salovey and Mayer defined in 1990 as a part of social intelligence ("[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities.html#感情を読んで使う知能として情動知能)", in Japanese).
-- Relationship skills and collaboration: names that frameworks for schools and workplaces gave to skills that are learned and developed. There are CASEL's social awareness and relationship skills, and the OECD's collaboration and engaging with others ("[As skills and personality traits: frameworks for schools and workplaces](interpersonal-abilities.html#技能と性格の特性として学校と職場の枠組み)", in Japanese).
+- Social intelligence: in 1920 the psychologist Thorndike placed it as the intelligence that deals with people, alongside the intelligence that deals with ideas and the intelligence that deals with things ("[As one of the intelligences of the head: social intelligence](interpersonal-abilities-en.html#as-one-of-the-intelligences-of-the-head-social-intelligence)").
+- Interpersonal intelligence and emotional intelligence: the interpersonal intelligence of Gardner's theory of multiple intelligences, and the emotional intelligence that Salovey and Mayer defined in 1990 as a part of social intelligence ("[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)").
+- Relationship skills and collaboration: names that frameworks for schools and workplaces gave to skills that are learned and developed. There are CASEL's social awareness and relationship skills, and the OECD's collaboration and engaging with others ("[As skills and personality traits: frameworks for schools and workplaces](interpersonal-abilities-en.html#as-skills-and-personality-traits-frameworks-for-schools-and-workplaces)").
 
 Set beside the [provisional definition](#iw-definition), all of these definitions are the same in pointing to an intelligence or skill that the person has. Thorndike's social intelligence includes not only understanding people but also the side of dealing with them, so it looks close to this definition, which places the skills as the ability to interact with another person.
 
 There are also places where they differ. The psychologists Kihlstrom and Cantor write that there are many aspects of social cognition in which emotion is not much involved. Holding that emotional intelligence and social intelligence are not the same thing, the two also give the example that there is nothing particularly social about snake phobia. They also write, however, that emotions often arise in situations with people, and that the two resemble each other like members of a family. This provisional definition differs in direction from social intelligence as the two see it, in that it sees emotional processing as running alongside every exchange of words.
 
-CASEL's relationship skills include communicating clearly in their content. In addition to communicating, this provisional definition includes within the ability listening to how the other person received it and responding. The original sources for each are in "[How abilities for relating to people have been studied](interpersonal-abilities.html)" (in Japanese).
+CASEL's relationship skills include communicating clearly in their content. In addition to communicating, this provisional definition includes within the ability listening to how the other person received it and responding. The original sources for each are in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)".
 
 Soft skills and non-cognitive skills are not other names but broader ones. They are names that give a new label to what lies outside the abilities of the head measured by tests, and they also include attitudes that do not involve relating to people, such as the power to see things through. Interpersonal skills correspond to the side of them that involves relating to people ("[What Are Soft Skills and Non-Cognitive Skills](soft-skills.html)", in Japanese).
 
@@ -181,7 +181,7 @@ In this view, the skills grow within the person, and are something the person ta
 
 <strong>pjdhiro's view (translated by Claude):</strong> Communication has, broadly, two sides. There is the side of words and information, caught with the ears and eyes, and the side of emotion, felt through the reactions of the mind.
 
-The [provisional definition](#iw-definition) placed these two sides as symbolic information processing and emotional processing, running side by side. Even if only the words are put in order, the other side remains. Emotional processing, which runs alongside, changes how words and knowledge come across. This is why this page sees it as important that each person acquires the ability to handle both. First, two examples show what happens and what the skills do there. After that, other examples are lined up. The pages where one can read in detail are gathered in the contents page "[Guide to interpersonal skills](interpersonal-skills.html#is-frame)" (in Japanese).
+The [provisional definition](#iw-definition) placed these two sides as symbolic information processing and emotional processing, running side by side. Even if only the words are put in order, the other side remains. Emotional processing, which runs alongside, changes how words and knowledge come across. This is why this page sees it as important that each person acquires the ability to handle both. First, two examples show what happens and what the skills do there. After that, other examples are lined up. The pages where one can read in detail are gathered in the contents page "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-frame)".
 
 #### Knowledge is carried on trust in people
 
@@ -229,9 +229,9 @@ What to do in what order is 🚧 Under construction.
 <!--OPEN-->
 
 - How are interpersonal skills acquired, and how far do they grow with practice?
-- What is needed on the side of the person who is judged by the other to be worthy of trust ("[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal.html#ti-gap)", in Japanese)?
-- How does trust grow out of a place where people can speak ("[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal.html#pi-gap)", in Japanese)?
-- How does having one's feelings sensed lead to trust on the part of the other person ("[Reading Empathy Through the Four Stages of Interpersonal Skills](empathy-interpersonal.html#ei-gap)", in Japanese)?
+- What is needed on the side of the person who is judged by the other to be worthy of trust ("[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html#ti-gap)")?
+- How does trust grow out of a place where people can speak ("[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html#pi-gap)")?
+- How does having one's feelings sensed lead to trust on the part of the other person ("[Reading Empathy Through the Four Stages of Interpersonal Skills](empathy-interpersonal-en.html#ei-gap)")?
 
 ## About this page
 
@@ -239,7 +239,7 @@ What to do in what order is 🚧 Under construction.
 
 This page was written by Claude in answer to a question from pjdhiro, following the other pages of this site and the original sources cited there. The way the provisional definition is divided into four abilities is Claude's arrangement. The four stages of what happens between oneself and the other person are a sequence that Claude put together from the original sources of Watzlawick and colleagues and of Spitzberg and from other pages of this site; no researcher divided it into these four.
 
-The sources for the history of the term, why it was cut out and the fine points are in the fold below. The sources for each example are on the pages where one can read in detail. The list of other names was taken from the original sources of "[How abilities for relating to people have been studied](interpersonal-abilities.html)" (in Japanese). The list of pages where one can read in detail about each reason is in the contents page "[Guide to interpersonal skills](interpersonal-skills.html)" (in Japanese). Claude is responsible for the text.
+The sources for the history of the term, why it was cut out and the fine points are in the fold below. The sources for each example are on the pages where one can read in detail. The list of other names was taken from the original sources of "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)". The list of pages where one can read in detail about each reason is in the contents page "[Contents: Interpersonal Skills](interpersonal-skills-en.html)". Claude is responsible for the text.
 
 <details><summary>Sources</summary>
 

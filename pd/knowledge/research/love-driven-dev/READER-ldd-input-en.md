@@ -405,7 +405,7 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 </details>
 
-Of the rest, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management (on the word leadership, see "[What is leadership?](leadership.html)" (in Japanese)).
+Of the rest, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management (on the word leadership, see "[What is leadership?](leadership-en.html)").
 
 ### Useful when one's way of working and the situation do not match
 

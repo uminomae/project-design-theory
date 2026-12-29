@@ -377,7 +377,7 @@ The two can be written of separately, but they are not apart. The 1999 definitio
 
 Trust itself is looked at in Parts 4 and 5 of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-discern), side by side with expectation, faith, idealization, assurance and dependence, and attachment.
 
-A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Reading psychological safety through the four steps of interpersonal skills](psychological-safety-interpersonal.html) (in Japanese, under construction).
+A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Reading psychological safety through the four steps of interpersonal skills](psychological-safety-interpersonal-en.html) (in Japanese, under construction).
 
 Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0b5726a8-443d-4629-9e75-736679b870fc.pdf) *Managing the risk of learning: Psychological safety in work teams*. HBS Working Paper 02-062 (checked in the text. pp.8–10) / [Terai, Morita & Yamagishi (2003)](https://doi.org/10.14966/jssp.KJ00004224827) p.173 (in Japanese) / [Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.6–7
 

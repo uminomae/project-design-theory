@@ -159,6 +159,9 @@
   "reader/comprehension-debt.html": [
    "class"
   ],
+  "reader/conflict-en.html": [
+   "class"
+  ],
   "reader/conflict.html": [
    "class"
   ],
@@ -267,6 +270,9 @@
   "reader/emotional-processing.html": [
    "class"
   ],
+  "reader/empathy-interpersonal-en.html": [
+   "interface"
+  ],
   "reader/empathy-interpersonal.html": [
    "interface"
   ],
@@ -347,6 +353,9 @@
   ],
   "reader/intelligence-structure.html": [
    "class"
+  ],
+  "reader/interpersonal-abilities-en.html": [
+   "interface"
   ],
   "reader/interpersonal-abilities.html": [
    "interface"
@@ -462,6 +471,9 @@
   "reader/ldd-viewpoints.html": [
    "class"
   ],
+  "reader/leadership-en.html": [
+   "class"
+  ],
   "reader/leadership.html": [
    "class"
   ],
@@ -509,6 +521,9 @@
   ],
   "reader/material-checklist.html": [
    "tests"
+  ],
+  "reader/meeting-en.html": [
+   "class"
   ],
   "reader/meeting.html": [
    "class"
@@ -559,6 +574,9 @@
    "class"
   ],
   "reader/negotiation.html": [
+   "class"
+  ],
+  "reader/nemawashi-en.html": [
    "class"
   ],
   "reader/nemawashi.html": [
@@ -638,6 +656,9 @@
   ],
   "reader/psychological-safety-en.html": [
    "class"
+  ],
+  "reader/psychological-safety-interpersonal-en.html": [
+   "interface"
   ],
   "reader/psychological-safety-interpersonal.html": [
    "interface"
@@ -794,6 +815,9 @@
   ],
   "reader/to-james.html": [
    "instances"
+  ],
+  "reader/trust-interpersonal-en.html": [
+   "interface"
   ],
   "reader/trust-interpersonal.html": [
    "interface"

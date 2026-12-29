@@ -1135,7 +1135,20 @@
      "label": "今の答え",
      "text": "葛藤は、逆を向く動きが同時に働いて、どちらにも決まらずにいる状態です（一旦の定義）。心の中の葛藤と、人と人の対立は、同じ形をしています。人が置いた場が、相手の心の中に葛藤を生むことがあります。心の中で片づかないものが、人との対立として表に出ることもある、とこのページは見立てています（二つを照らし合わせると）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Conflict?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is conflict, and how are conflict within the mind and opposition between people connected?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Conflict is a state in which movements in opposite directions work at the same time and nothing is settled either way (provisional definition). Conflict within the mind and opposition between people have the same form. A situation that one person sets up can give rise to conflict within another person's mind. This page's reading is that what is not settled within the mind can also come out as opposition with other people (setting the two side by side)."
+     }
+    ]
+   }
   },
   "reader/consciousness-hypothesis.html": {
    "title": "心と身体の間の仮説",
@@ -1816,7 +1829,20 @@
      "label": "今の答え",
      "text": "「共感とは」は、共感を、相手の気持ちを見たり思い描いたりして、相手と同じ形の気持ちを持ち、それが相手から来たと分かっている状態、と一旦置いています。相手の気持ちを感じ取る側から書かれた定義です。人間関係のスキルのやりとりでは、届ける側も受け取る側も、相手の気持ちを感じ取ります。 当たり方は、段によって違います。はじめの段には、表情や声や姿勢を通って気持ちがうつる、情動伝染が当たります。受け取る人が読む段には、相手の心の状態を推し量る心の理論と視点取得と、段階ごとに共感がどう受け取られうるかの表が当たります。相手が判定する段には、同じ出来事に同じ語が違う意味で当てられる、誤解の章が当たります。 空いているのは、信頼の段です。「共感とは」には、信頼の語が出てきません。共感が信頼にどうつながるのかは、このページでなく「共感とは」の側で育てる問いとして置きます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Empathy Through the Four Stages of Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "At which stages of interpersonal skills can what is written in the concept page \"What Is Empathy\" be used?"
+     },
+     {
+      "label": "Current answer",
+      "text": "\"What Is Empathy\" provisionally places empathy as the state in which, by seeing or imagining the other person's feelings, one has feelings of the same form as the other person's, and knows that they came from the other person. It is a definition written from the side that senses the other person's feelings. In the interactions of interpersonal skills, both the side that delivers and the side that receives sense the other person's feelings. How it applies differs by stage. At the first stage, what applies is emotional contagion, in which feelings pass over through facial expression, voice and posture. At the stage in which the person receiving reads, what applies is theory of mind and perspective-taking, which infer the other person's state of mind, and the table of how empathy may be received at each stage of development. At the stage in which the other person judges, what applies is the chapter on misunderstandings, in which the same term is applied to the same event with different meanings. What is empty is the stage of trust. The word trust does not appear in \"What Is Empathy\". How empathy links to trust is placed as a question to be developed not on this page but on the side of \"What Is Empathy\"."
+     }
+    ]
+   }
   },
   "reader/empathy.html": {
    "title": "共感とは",
@@ -2510,7 +2536,23 @@
      "label": "今の答え",
      "text": "人と関わる力は、百年ほどのあいだに、少なくとも四つの見方で研究されてきました。一つ目は、頭の知能の一つとしてです。1920 年に心理学者のソーンダイクが社会的知能を知能の一つとして置きましたが、テストで測ると、言葉や一般の知能と分けにくい結果が多く出ました。二つ目は、感情を読んで使う知能としてです。1990 年に情動知能が、社会的知能の一部として定められました。三つ目は、技能と性格の特性としてです。学校と職場の枠組みが、共感・関係を築く力・協力のような名前を付けました。四つ目は、一人でなく集まりの性質としてです。2010 年には、集まりの成績に共通して現れる因子が報告され、2021 年の分析し直しでは、それを最も強く予測したのは集まりの協働の過程でした。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段には、どの見方も触れていました。相手が判定する段は、情動知能に近い記述があるだけでした。信頼の段では、OECD が、人を信じる度合いを一人ずつ測っていました。信頼に値することを、その語で力として書いた原典は、このページで読んだ範囲には見当たりませんでした。 頭の知能の一つとして：社会的知能：名付けと、測る試みの百年です。 感情を読んで使う知能として：情動知能：社会的知能の一部として定められました。 比べる量でなく、持っている知識として：知能の語の、もう一つの意味からの見方です。 技能と性格の特性として：学校と職場の枠組み：社会情動的学習と、性格の特性の枠組みです。 一人の力から、集まりの性質へ：集団の知能と、場の話です。 相手の心を推し量る働き：心の理論・視点取得・共感のページへの道案内です。 並べて見えること：四つの見方を、人間関係のスキルの四つの問いで読み直します。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Research on Abilities for Relating to People with Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How have abilities for relating to people been divided, and how have they been studied, until now?"
+     },
+     {
+      "text": "Interpersonal skills is an everyday term. Outside research has measured such things under separate names, such as social intelligence, emotional intelligence, relationship skills and collective intelligence. When this site refers to them together, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. Interpersonal skills are provisionally defined in \"What Are Interpersonal Skills?\". This page rereads outside research by turning the four stages of the provisional definition into questions, and shows in a table where the two overlap and where there are gaps."
+     },
+     {
+      "label": "Current answer",
+      "text": "Over about a hundred years, abilities for relating to people have been studied from at least four views. The first is as one of the intelligences of the head. In 1920 the psychologist Thorndike placed social intelligence as one kind of intelligence, but when it was measured by tests, many results came out in which it was hard to separate from verbal or general intelligence. The second is as an intelligence that reads and uses emotions. In 1990 emotional intelligence was defined as a part of social intelligence. The third is as skills and personality traits. Frameworks for schools and workplaces gave names such as empathy, the ability to build relationships, and cooperation. The fourth is as a property not of one person but of a group. In 2010 a factor that appears in common across the performance of groups was reported, and in a reanalysis in 2021 what predicted it most strongly was the process of collaboration in the group. When these are reread by the four stages of the provisional definition of interpersonal skills (the relationship frames the content; the person receiving reads; the other person judges, within the relationship and time; trust comes into being), every view touched on the first two stages. For the stage in which the other person judges, there were only descriptions close to it in emotional intelligence. At the stage of trust, the OECD measured, person by person, how far one trusts others. Within what was read for this page, no original source was found that wrote of being worthy of trust, in that word, as an ability. As one of the intelligences of the head: social intelligence: the naming, and a hundred years of attempts to measure it. As an intelligence that reads and uses emotions: emotional intelligence: it was defined as a part of social intelligence. Not as a quantity to compare, but as knowledge a person has: a view from another meaning of the word intelligence. As skills and personality traits: frameworks for schools and workplaces: social and emotional learning, and a framework of personality traits. From one person's ability to a property of groups: collective intelligence, and the setting. The working of inferring another person's mind: a signpost to the pages on theory of mind, perspective taking and empathy. What comes into view when they are lined up: the four views are reread through the four questions of interpersonal skills."
+     }
+    ]
+   }
   },
   "reader/interpersonal-skills.html": {
    "title": "人間関係のスキルの目次",
@@ -2523,7 +2565,16 @@
      "text": "人間関係のスキル（人と付き合い、関わり合うときに要る力）を扱うページの目次。概念ページ「人間関係のスキルとは」が挙げる、なぜ重要かの例（話が通じないときの感情の側面・心の守り・言葉の届き方・知識と信頼・信頼と安心）で括り、それぞれを扱うページへ案内する。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Contents: Interpersonal Skills",
+    "overview": [
+     {
+      "text": "A contents page for the pages that deal with interpersonal skills (the abilities needed when getting along with people and dealing with one another). It groups them by the examples of why the skills matter given in the concept page \"What Are Interpersonal Skills?\" (the side of emotion when talk does not get through, t…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/interpretation.html": {
    "title": "解釈とは",
@@ -3162,7 +3213,20 @@
      "label": "今の答え",
      "text": "このページが本文を読めた原典では、リーダーシップを、率いる人ひとりの性質としてより、率いる人と集団のあいだで働くものとして書く言い方が目立ちます。フォレットは、率いる人は集団の内からしか率いられず、その力は集団を統合する力だ、と書きました（1918 年）。三隅二不二は、集団の目標の達成に向けて集団を動かす「集団状況的機能」と定め、目標の達成と集団の維持の二つの働きに分けました（1965 年）。 影響の向きで見ると、ここに並べた原典の多くは、集団や組織の内に向く影響を書いています。外に向く影響の章は、🚧 工事中です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Leadership?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What has leadership been said to be doing? Is it a power held by the one person who leads?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In the original sources whose text could be read for this page, ways of writing about leadership as something that works between those who lead and the group stand out, more than as a trait of the one person who leads. Follett wrote that one can lead only from within the group, and that the power of leadership is the power of integrating the group (1918). Jyuji Misumi defined it as a \"group-situational function\" that moves a group toward achieving its goals, and divided it into two workings, achieving the goals and maintaining the group (1965). Seen by the direction of influence, many of the original sources lined up here write about influence directed inside a group or organization. The chapter on influence directed outside is 🚧 Under construction."
+     }
+    ]
+   }
   },
   "reader/letting-design.html": {
    "title": "デザインさせる方法",
@@ -3482,7 +3546,20 @@
      "label": "今の答え",
      "text": "会議は、人が集まり、言葉を交わして、物事を決めたり、分かち合ったりする場です（一旦の定義）。話が進むと、参加した人の間に張りつめたものが生まれ、笑いや、ねぎらいでほどけていくことがあります。会議は、組織が感情を処理する場の一つでもある、とこのページは見立てています（決めることと、感情の動き）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Meeting?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is a meeting an occasion for doing?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A meeting is an occasion where people gather and exchange words to decide things and share things (provisional definition). As the talk goes on, something tense arises among the people taking part, and sometimes it comes undone with laughter or words of appreciation. This page's reading is that a meeting is also one of the occasions on which an organization processes emotions (deciding and the movement of emotions)."
+     }
+    ]
+   }
   },
   "reader/metacognition.html": {
    "title": "メタ認知とは",
@@ -3819,7 +3896,20 @@
      "label": "今の答え",
      "text": "根回しは、正式に決める前に、関わる人と非公式の場で個別に話し、合意を整えておくことです（一旦の定義）。もとは、木を移す前に根の周りを掘って、新しい細い根を出させておく手入れの名でした。人の根回しも、変化の前に時間をかけて、一人ずつの不安を受け止めておくこととして読める、とこのページは見立てています（木の根回しと、人の根回し）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Nemawashi?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does one do when one does nemawashi?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Nemawashi is talking individually, in informal settings, with the people involved before a formal decision, and getting agreement into shape (provisional definition). It was originally the name of a way of caring for a tree: before the tree is moved, the soil around its roots is dug so that it puts out new fine roots. This page's reading is that the nemawashi of people, too, can be read as taking time before a change and receiving the anxiety of each person, one by one (the nemawashi of trees and the nemawashi of people)."
+     }
+    ]
+   }
   },
   "reader/ninja-mind.html": {
    "title": "忍術の伝書に書かれた、心の持ち方",
@@ -4268,7 +4358,7 @@
       "text": "Because it cannot be fully described in words, the page lights it from three viewpoints, like the blind men describing an elephant: Eastern books of the ninja arts, Western research in psychiatry and clinical psychology, and an anime song that wishes for the growth of young children."
      },
      {
-      "text": "pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (Interpersonal Skills, in Japanese)."
+      "text": "pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (Interpersonal Skills)."
      }
     ]
    }
@@ -4343,7 +4433,20 @@
      "label": "今の答え",
      "text": "「心理的安全性とは」は、信頼を相手についての期待、心理的安全を自分についての感じ、と分けています。心理的安全性の焦点は、ほかの人が自分を善意に解釈してくれるかどうか、という自分の側にあります。対人関係のリスクを取って話す側から、場がどう受け取るかを見る語です。人間関係のスキルの定義では、話す側は、言葉と情報を届ける側に当たります。 当たり方は、段によって違います。はじめの段には、新しいことを学んでも、自分らしさや、できるという感覚を失わずに済む、というシャイン（1995 年）の感じが当たります。チームで共有された信念とした 1999 年の定義も、ここに並びます。受け取る人が読む段には、同じ「心理的安全性を高めよう」が自我の発達段階によって違う守りの求めとして届くかもしれない、という推測の表が当たります。相手が判定する段には、脅威が無いことと安全の合図があることを分けて見る章が当たります。信頼が生まれる段には、信頼との違いの章が当たります。 ただし、信頼の段では向きが逆です。1999 年の定義は、心理的安全性の確信が、互いの尊重と信頼から生まれる、と置いています。信頼は、心理的安全性の土台の側にあります。話せる場から信頼がどう育つかは、「心理的安全性とは」にはまだ章がありません。この問いは、このページでなく「心理的安全性とは」の側で育てます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Psychological Safety Through the Four Stages of Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "At which stages of interpersonal skills can what is written in the concept page \"What Is Psychological Safety\" be used?"
+     },
+     {
+      "label": "Current answer",
+      "text": "\"What Is Psychological Safety\" tells trust and psychological safety apart: trust is an expectation about the other person, and psychological safety is a feeling about oneself. The focus of psychological safety is on one's own side: whether others will give oneself the benefit of the doubt. It is a term that looks, from the side of the person who takes an interpersonal risk and speaks, at how the setting will receive it. In the definition of interpersonal skills, the person speaking corresponds to the side that delivers words and information. How it applies differs by stage. At the first stage, what applies is the feeling, in Schein (1995), that one can learn something new without losing who one is or one's sense of competence. The 1999 definition, which made it a belief shared by the team, also stands here. At the stage in which the person receiving reads, what applies is the table inferring that the same \"Let's raise psychological safety\" may reach people as a request for different kinds of protection, depending on the stage of ego development. At the stage in which the other person judges, what applies is the chapter that looks separately at the absence of threat and the presence of cues of safety. At the stage in which trust comes into being, what applies is the chapter on the difference from trust. At the stage of trust, however, the direction is reversed. The 1999 definition places the confidence of psychological safety as stemming from mutual respect and trust. Trust is on the side of the foundation of psychological safety. As for how trust grows out of a place where people can speak, \"What Is Psychological Safety\" does not yet have a chapter. This question is to be developed not on this page but on the side of \"What Is Psychological Safety\"."
+     }
+    ]
+   }
   },
   "reader/psychological-safety.html": {
    "title": "心理的安全性とは",
@@ -5576,7 +5679,23 @@
     {
      "text": "人と関わる力の研究を同じ四つの段で読んだページは「人と関わる力の研究を、人間関係のスキルにつなぐ」です。二枚を並べると、どの段が研究で埋まり、どの段が概念の側で埋まるかが見えます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Trust Through the Four Stages of Interpersonal Skills",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "At which stages of interpersonal skills can what is written in the concept page \"What Is Trust\" be used?"
+     },
+     {
+      "label": "Current answer",
+      "text": "\"What Is Trust\" writes of trust as a stance of the mind on the side that trusts. In the definition of interpersonal skills, the one who trusts is the other person, who receives the words. \"What Is Trust\" therefore applies to the four stages from the side of the person receiving. How it applies differs by stage. At the first stage, what applies is the view, in Love-Driven Development, of a signal of trust that stands beside survival. At the stage in which the person receiving reads, what applies is the chapter saying that the same \"I trust you\" points to different things from person to person. At the stage in which the other person judges, what applies is the distinction between assurance (anshin) within an arrangement and trust based on a judgment of the other person's character. At the stage in which trust comes into being, what applies is the provisional definition, and the questions left open without being put into the definition. What is empty is the side that is worthy of trust. On what it takes to be judged worthy of trust by the other person, \"What Is Trust\" does not yet have a chapter. This question is to be developed not on this page but on the side of \"What Is Trust\"."
+     },
+     {
+      "text": "The page that reads research on abilities for relating to people through the same four stages is \"Connecting Research on Abilities for Relating to People with Interpersonal Skills\". When the two pages are set side by side, one can see which stages are filled by research and which stages are filled from the side of concepts."
+     }
+    ]
+   }
   },
   "reader/trust.html": {
    "title": "信頼とは",

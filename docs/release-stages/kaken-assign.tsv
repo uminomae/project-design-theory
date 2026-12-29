@@ -88,9 +88,13 @@ page	influences-management	-	reader/influences-management.html	転送のペー�
 page	influences-psychology	-	reader/influences-psychology.html	転送のページ（影響を受けた論へ）
 page	influences-psychology-en	-	reader/influences-psychology-en.html	転送のページ（影響を受けた論の英語版へ）
 page	interpersonal-abilities	10010 10020 07060	reader/interpersonal-abilities.html	社会的知能・情動知能・社会情動的スキル・集団の知能（社会心理学・知能と性格の測定・組織のチーム）
+page	interpersonal-abilities-en	-	reader/interpersonal-abilities-en.html	英語版
 page	trust-interpersonal	10010 10020	reader/trust-interpersonal.html	信頼・人間関係のスキル
+page	trust-interpersonal-en	-	reader/trust-interpersonal-en.html	英語版
 page	psychological-safety-interpersonal	10010 10020	reader/psychological-safety-interpersonal.html	心理的安全性・人間関係のスキル
+page	psychological-safety-interpersonal-en	-	reader/psychological-safety-interpersonal-en.html	英語版
 page	empathy-interpersonal	10010 10020	reader/empathy-interpersonal.html	共感・人間関係のスキル
+page	empathy-interpersonal-en	-	reader/empathy-interpersonal-en.html	英語版
 page	intrinsic-motivation	10020 10010	reader/intrinsic-motivation.html	自己決定理論
 page	intrinsic-motivation-en	-	reader/intrinsic-motivation-en.html	英語版
 page	intrinsic-motivation-misreadings	10020 10010	reader/intrinsic-motivation-misreadings.html	自己決定理論
@@ -253,6 +257,7 @@ page	what-is-service-design-12	-	reader/what-is-service-design-12.html	サービ
 page	shadow	-	reader/shadow.html	ユングの語、影（シャドー）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	unconscious	-	reader/unconscious.html	無意識という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	leadership	-	reader/leadership.html	リーダーシップの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	leadership-en	-	reader/leadership-en.html	英語版
 page	effectuation	-	reader/effectuation.html	エフェクチュエーションの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	heart-sutra	-	reader/heart-sutra.html	般若心経の本文と、学派ごとの読み・成り立ちの論争を並べる概念（工事中のため、区分は中身が入ってから当てる）
 page	ninja-mind	-	reader/ninja-mind.html	忍術の伝書（萬川集海・正忍記・忍秘伝）の心の持ち方の条を、写本で読んで並べる（工事中のため、区分は中身が入ってから当てる）
@@ -261,12 +266,16 @@ page	emotion-history	10040 10010	reader/emotion-history.html	感情の理論の�
 page	falling	-	reader/falling.html	Falling に関わるページの道案内（中身は呼ぶ先のページの側）
 page	protected-holes	-	reader/protected-holes.html	守りたい穴（脆弱性）・エニアグラムの型と発達のレベル（叩き台・工事中のため、区分は中身が入ってから当てる）
 page	interpersonal-skills	-	reader/interpersonal-skills.html	人間関係のスキルのガイド（目次。中身は呼ぶ先のページの側）
+page	interpersonal-skills-en	-	reader/interpersonal-skills-en.html	英語版
 page	what-is-interpersonal-skills	10010 10020	reader/what-is-interpersonal-skills.html	人間関係のスキルの言い方と一旦の定義、重要な理由（感情処理・防衛・知への信頼・発達段階による言葉の届き方・信頼と安心）
 page	what-is-interpersonal-skills-en	-	reader/what-is-interpersonal-skills-en.html	英語版
 page	meeting	-	reader/meeting.html	会議とは（工事中の枠）
+page	meeting-en	-	reader/meeting-en.html	英語版
 page	nemawashi	-	reader/nemawashi.html	根回しとは（工事中の枠）
+page	nemawashi-en	-	reader/nemawashi-en.html	英語版
 page	negotiation	-	reader/negotiation.html	交渉とは（工事中の枠）
 page	conflict	-	reader/conflict.html	葛藤とは（工事中の枠）
+page	conflict-en	-	reader/conflict-en.html	英語版
 page	knowledge-map	-	reader/knowledge-map.html	重要な概念を集めて分類しながら考える見取り（工事中。中身は呼ぶ先のページの側）
 page	debt	-	reader/debt.html	負債を貸し手と借り手の間の約束として見る概念（叩き台・工事中のため、区分は中身が入ってから当てる。候補は 07040 金融およびファイナンス・07080 会計学。図と詳しい読み方は理解負債の読み物の側）
 page	knowledge-trust	01010 10010 10030	reader/knowledge-trust.html	知識における依存と信頼（ハードウィグの認識論）・交換記憶と知識の共同体・認識の信頼（臨床心理）

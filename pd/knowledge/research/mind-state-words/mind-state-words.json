@@ -5289,6 +5289,93 @@
       }
     },
     {
+      "id": "leadership-en-self-protective",
+      "word": "leadership-en",
+      "stage": "self-protective",
+      "text": "Leadership may be received as a power to know what others want and move them as one likes, or as a power to bind one's allies together and face the enemy",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-conformist",
+      "word": "leadership-en",
+      "stage": "conformist",
+      "text": "Leadership may be received less as something one has oneself than as something held by those above or those who lead, who give guidance",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-expert",
+      "word": "leadership-en",
+      "stage": "expert",
+      "text": "Leadership may be received as a person of sure skill showing the correct way and having people follow that standard",
+      "basis": {
+        "items": [
+          "ex-lead",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-achiever",
+      "word": "leadership-en",
+      "stage": "achiever",
+      "text": "Leadership may be received as a role to take on when needed in order to reach a goal. The person may see deciding for everyone's sake as the content of that role",
+      "basis": {
+        "items": [
+          "ach-lead",
+          "ach-control-2"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-pluralist",
+      "word": "leadership-en",
+      "stage": "pluralist",
+      "text": "Leadership may be received with hesitation, as a power of standing above others that clashes with values that prize equality and each person's voice",
+      "basis": {
+        "items": [
+          "pl-text",
+          "pl-love",
+          "pl-lead"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-strategist",
+      "word": "leadership-en",
+      "stage": "strategist",
+      "text": "Leadership may be received as a working that helps people grow and serves the larger system and future generations. Choosing which voices to heed in deciding may also be part of that working",
+      "basis": {
+        "items": [
+          "st-oth-3",
+          "st-lead",
+          "st-lead-2",
+          "st-lead-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-en-construct-aware",
+      "word": "leadership-en",
+      "stage": "construct-aware",
+      "text": "Leadership may be received less as a fixed role in an organization than as one form of the work one sees as one's contribution to humanity, and as a role to leave once it is done",
+      "basis": {
+        "items": [
+          "ca-lead",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
       "id": "creation-framework-self-protective",
       "word": "creation-framework",
       "stage": "self-protective",
@@ -5777,6 +5864,104 @@
       }
     },
     {
+      "id": "conflict-en-self-protective",
+      "word": "conflict-en",
+      "stage": "self-protective",
+      "text": "Conflict may be received as a struggle for power between enemies and allies. Even being torn within one's own mind may look like something that happened because of someone else",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-conformist",
+      "word": "conflict-en",
+      "stage": "conformist",
+      "text": "Conflict may be received as something that must not happen among one's group. Even when a different opinion comes up, the person may treat it as if it had not happened, or try to have someone above decide",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-boat",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-expert",
+      "word": "conflict-en",
+      "stage": "expert",
+      "text": "Conflict may be received as a problem of deciding which side is right. Opposition to one's own idea may sound like blame aimed at one's whole self",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-achiever",
+      "word": "conflict-en",
+      "stage": "achiever",
+      "text": "Conflict may be received as one of the problems to be solved on the way to the goal. The person can listen to opposing opinions, but may find it hard to choose to leave things undecided",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-pluralist",
+      "word": "conflict-en",
+      "stage": "pluralist",
+      "text": "Conflict may draw interest in itself, as differences coming into the open. While making room for every voice, it may also happen that no one can decide any longer",
+      "basis": {
+        "items": [
+          "pl-diff",
+          "pl-oth-4",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-strategist",
+      "word": "conflict-en",
+      "stage": "strategist",
+      "text": "Conflict may be received as a tension that is always there between two values that depend on each other. The person may not hurry to settle on one side, and may also leave room for the other person's own way of resolving it",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-paradox",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-construct-aware",
+      "word": "conflict-en",
+      "stage": "construct-aware",
+      "text": "The person may first notice their own habit of naming something conflict and wanting to decide whether it is good or bad. They may accept the other person's way of resolving it while also seeing its limits",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "conflict-en-unitive",
+      "word": "conflict-en",
+      "stage": "unitive",
+      "text": "Conflict may be witnessed as a part of being, which need not be resolved or cancelled out",
+      "basis": {
+        "items": [
+          "un-conflict"
+        ]
+      }
+    },
+    {
       "id": "meeting-self-protective",
       "word": "meeting",
       "stage": "self-protective",
@@ -5870,6 +6055,107 @@
       "word": "meeting",
       "stage": "unitive",
       "text": "会議は、決まることも決まらないことも、過度に張りつめずに見届ける場として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-self-protective",
+      "word": "meeting-en",
+      "stage": "self-protective",
+      "text": "A meeting may be received as an occasion for seeing who holds power. The person may feel that if they speak their wishes or troubles aloud, others will take advantage of them",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-conformist",
+      "word": "meeting-en",
+      "stage": "conformist",
+      "text": "A meeting may be received as an occasion for confirming that one is there as one of the group. Even with a different idea, the person may not make waves, and may go along with what those above say",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-lead",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-expert",
+      "word": "meeting-en",
+      "stage": "expert",
+      "text": "A meeting may be received as an occasion for showing the correct way of doing things. The person may listen to the other's words and then add their own opinion, and a criticism of a proposal they put forward may sound like a rebuke of their whole self",
+      "basis": {
+        "items": [
+          "ex-oth-3",
+          "ex-rules",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-achiever",
+      "word": "meeting-en",
+      "stage": "achiever",
+      "text": "A meeting may be received as an occasion for deciding, on the way to the goal. The person also takes an interest in people's feelings, but a meeting that ends without a decision may look like time slipping away",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-urgent",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-pluralist",
+      "word": "meeting-en",
+      "stage": "pluralist",
+      "text": "A meeting may be received as something for making room for every voice. Interest may turn to the process and the relationships rather than the conclusion, and it may also happen that no one takes the lead and decides any longer",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-process",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-strategist",
+      "word": "meeting-en",
+      "stage": "strategist",
+      "text": "A meeting may be received as an occasion for comparing different views and bringing them together, while choosing whose voices are needed. When strong feelings come out, the person may treat them as a clue to what should be looked at",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-rules",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-construct-aware",
+      "word": "meeting-en",
+      "stage": "construct-aware",
+      "text": "The person may be there while noticing that the purposes and divisions decided in the meeting are also things people made. They may also notice their own habit of wanting to decide at once whether something is good or bad",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "meeting-en-unitive",
+      "word": "meeting-en",
+      "stage": "unitive",
+      "text": "A meeting may be received as an occasion for witnessing, without excessive tension, both what gets decided and what does not",
       "basis": {
         "items": [
           "un-goal",
@@ -6065,6 +6351,104 @@
       "word": "nemawashi",
       "stage": "unitive",
       "text": "根回しは、まとめようと力まずに、一人ひとりと会っておくこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-self-protective",
+      "word": "nemawashi-en",
+      "stage": "self-protective",
+      "text": "Nemawashi may be received as a scheme going on where one cannot see it. When doing it oneself, it may be grasped as gaining more allies and making the first move",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-conformist",
+      "word": "nemawashi-en",
+      "stage": "conformist",
+      "text": "Nemawashi may be received as consideration for not making waves in front of everyone. On finding out that one was the only one not told, one may feel left out of the group",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-main",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-expert",
+      "word": "nemawashi-en",
+      "stage": "expert",
+      "text": "Nemawashi may be received as a roundabout chore that a correct proposal would not need. Even when doing it, the person may tend to argue for the correctness of their own proposal rather than listen to the other person",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-achiever",
+      "word": "nemawashi-en",
+      "stage": "achiever",
+      "text": "Nemawashi may be received as an arrangement for reaching the goal quickly. What was carried forward in the belief that it was for everyone may sometimes look to others like a one-sided decision",
+      "basis": {
+        "items": [
+          "ach-control-2",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-pluralist",
+      "word": "nemawashi-en",
+      "stage": "pluralist",
+      "text": "Nemawashi may be received with suspicion, as power at work where it is not in the open. At the same time, the person may see worth in hearing each voice in advance, one by one",
+      "basis": {
+        "items": [
+          "pl-rules-2",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-strategist",
+      "word": "nemawashi-en",
+      "stage": "strategist",
+      "text": "Nemawashi may be received as choosing whose opinions are needed before deciding, and listening to them. The person may take care both to reach a settlement quickly and to keep differing voices",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-construct-aware",
+      "word": "nemawashi-en",
+      "stage": "construct-aware",
+      "text": "While going around talking in the belief that it is for the other person's sake, one may also notice within oneself a wish for the other person to change",
+      "basis": {
+        "items": [
+          "ca-shadow",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "nemawashi-en-unitive",
+      "word": "nemawashi-en",
+      "stage": "unitive",
+      "text": "Nemawashi may be received as meeting with each person beforehand, without straining to bring things together",
       "basis": {
         "items": [
           "un-goal",
@@ -6821,7 +7205,7 @@
           "sp-rules"
         ]
       },
-      "example": "「変えて、あとで責められないか」と先に確かめる"
+      "example": "The person first checks, \"If I change it, won't I be blamed later?\""
     },
     {
       "id": "metadesign-en-conformist",
@@ -6834,7 +7218,7 @@
           "conf-rules"
         ]
       },
-      "example": "自由に直せる表を渡されて、「正しい使い方を教えてください」と聞く"
+      "example": "Handed a table that can be freely corrected, the person asks, \"Please teach me the correct way to use it\""
     },
     {
       "id": "metadesign-en-expert",
@@ -6847,7 +7231,7 @@
           "ex-delegate"
         ]
       },
-      "example": "ほかの人が足した欄を、元の形に戻しておく"
+      "example": "The person puts a column that someone else added back to its original form"
     },
     {
       "id": "metadesign-en-achiever",
@@ -6861,7 +7245,7 @@
           "ach-control"
         ]
       },
-      "example": "目標だけをそろえて、表の使い方は各自に任せる"
+      "example": "The person agrees only on the goal, and leaves the way the table is used to each person"
     },
     {
       "id": "metadesign-en-pluralist",
@@ -6874,7 +7258,7 @@
           "pl-text"
         ]
       },
-      "example": "欄を足すかどうかを話し合い続けて、表が決まらない"
+      "example": "The person goes on discussing whether to add a column, and the table is never settled"
     },
     {
       "id": "metadesign-en-strategist",
@@ -6888,7 +7272,7 @@
           "st-recipient"
         ]
       },
-      "example": "使い方の例をいくつか置いて、あとは相手の工夫を待つ"
+      "example": "The person sets out a few examples of use, and then waits for the other side's own devising"
     },
     {
       "id": "metadesign-en-construct-aware",
@@ -6901,7 +7285,7 @@
           "ca-dispensable"
         ]
       },
-      "example": "表がひとりで育ち始めたら、手を離す"
+      "example": "When the table begins to grow by itself, the person lets go of it"
     },
     {
       "id": "letting-design-self-protective",
@@ -7005,7 +7389,7 @@
           "sp-rules"
         ]
       },
-      "example": "「それで、私に何の得がありますか」と聞く"
+      "example": "The person asks, \"And what do I gain from it?\""
     },
     {
       "id": "letting-design-en-conformist",
@@ -7018,7 +7402,7 @@
           "conf-feedback"
         ]
       },
-      "example": "「前と同じ形でよいですか」と確かめる"
+      "example": "The person checks, \"Is the same form as before all right?\""
     },
     {
       "id": "letting-design-en-expert",
@@ -7031,7 +7415,7 @@
           "ex-crit"
         ]
       },
-      "example": "渡した図面を、夜のうちに自分で描き直す"
+      "example": "The person redraws, by themselves and overnight, the drawing that was handed over"
     },
     {
       "id": "letting-design-en-achiever",
@@ -7044,7 +7428,7 @@
           "ach-control"
         ]
       },
-      "example": "目標と期限だけを渡して、途中のずれに後で気づく"
+      "example": "The person hands over only the goal and the deadline, and notices only later that things drifted along the way"
     },
     {
       "id": "letting-design-en-pluralist",
@@ -7057,7 +7441,7 @@
           "pl-text"
         ]
       },
-      "example": "「みんなで決めよう」と言って、決める人がいない"
+      "example": "The person says \"Let's all decide together\", and there is no one who decides"
     },
     {
       "id": "letting-design-en-strategist",
@@ -7070,7 +7454,7 @@
           "st-recipient"
         ]
       },
-      "example": "「どうしたいですか」と問い返して、相手が困る"
+      "example": "The person asks back, \"What would you like to do?\", and the other side is at a loss"
     },
     {
       "id": "letting-design-en-construct-aware",
@@ -7083,7 +7467,7 @@
           "ca-maps"
         ]
       },
-      "example": "手順書を渡しながら、「合わなければ捨ててください」と添える"
+      "example": "While handing over the written procedure, the person adds, \"If it does not fit, please throw it away\""
     }
   ],
   "tables": {
@@ -11108,6 +11492,52 @@
       "kind": "test"
     },
     {
+      "id": "leadership-en",
+      "page": "leadership-en",
+      "lang": "en",
+      "term": "\"Leadership\"",
+      "title": "How \"leadership\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How leadership may be received (inference)"
+      },
+      "notes": [
+        "The basis column lines up, with the name of the facet, statements from Cook-Greuter's (2013) descriptions of each stage: those that use the words leader or leadership (the facet is \"Organizations\"), and those about how people relate to others and decide that are close to leading. The description of the Self-protective stage (pp.24–27) does not contain the words leader or leadership, so only how people relate to others is included. The inference column is Claude's inference, from the basis in the same row, of how the word leadership may be received. It is not something a researcher wrote about how the word \"leadership\" is received. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fit them and because they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "leadership-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "leadership-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "leadership-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "leadership-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "leadership-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "leadership-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "leadership-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "creation-framework",
       "page": "creation-framework",
       "lang": "ja",
@@ -11369,6 +11799,58 @@
       "kind": "test"
     },
     {
+      "id": "conflict-en",
+      "page": "conflict-en",
+      "lang": "en",
+      "term": "\"Conflict\"",
+      "title": "How \"conflict\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How conflict may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"conflict\" (<em>kattō</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The Conformist and Unitive rows are based on statements that directly describe how people face clashes. The other rows also use statements about how people relate to others, how they protect themselves, how they decide, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to conflict. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "conflict-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "conflict-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "conflict-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "conflict-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "conflict-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "conflict-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "conflict-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "conflict-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "meeting",
       "page": "meeting",
       "lang": "ja",
@@ -11417,6 +11899,58 @@
         {
           "stage": "unitive",
           "reading": "meeting-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "meeting-en",
+      "page": "meeting-en",
+      "lang": "en",
+      "term": "\"Meeting\"",
+      "title": "How \"meeting\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How a meeting may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"meeting\" (<em>kaigi</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The Pluralist and Strategist rows are based on statements that directly describe how decisions are made within a group. The other rows use statements about how people relate to others, how they protect themselves, how they decide, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to meetings. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "meeting-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "meeting-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "meeting-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "meeting-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "meeting-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "meeting-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "meeting-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "meeting-en-unitive"
         }
       ],
       "kind": "test"
@@ -11523,6 +12057,58 @@
         {
           "stage": "unitive",
           "reading": "nemawashi-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "nemawashi-en",
+      "page": "nemawashi-en",
+      "lang": "en",
+      "term": "\"Nemawashi\"",
+      "title": "How \"nemawashi\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How nemawashi may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"nemawashi\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The Strategist row is based on a statement that directly describes whose opinions are heard before deciding. The other rows use statements about how people relate to others, how they protect themselves, how they decide, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to nemawashi. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "nemawashi-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "nemawashi-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "nemawashi-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "nemawashi-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "nemawashi-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "nemawashi-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "nemawashi-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "nemawashi-en-unitive"
         }
       ],
       "kind": "test"
@@ -11979,7 +12565,8 @@
           "reading": "metadesign-en-construct-aware"
         }
       ],
-      "kind": "test"
+      "kind": "test",
+      "compact": true
     },
     {
       "id": "letting-design",
@@ -12074,7 +12661,8 @@
           "reading": "letting-design-en-construct-aware"
         }
       ],
-      "kind": "test"
+      "kind": "test",
+      "compact": true
     }
   ]
 }

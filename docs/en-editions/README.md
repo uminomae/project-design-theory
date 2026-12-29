@@ -58,3 +58,4 @@
 - metadesign・letting-design：互いにリンクするので一度に足した。「デザインさせる」＝having others design、「任せる・渡す」＝entrust・hand over。五段階の図と UML の図は、英語版には置いていない。
 - decision-guide・decision-stopping・decision-circle：互いにリンクするので一度に足した。decision-circle の円の図は、図の中の字と凡例も英語にした。UML の図は、英語版には置いていない。
 - vulnerability・via-vulnerability・vulnerability-questions：互いにリンクするので一度に足した。vulnerability は日本語版と同じ工事中。五段階の図と UML の図は、英語版には置いていない。
+- interpersonal-skills・nemawashi・conflict・leadership・meeting・interpersonal-abilities・empathy-interpersonal・trust-interpersonal・psychological-safety-interpersonal：目次を通して互いにリンクするので一度に足した。根回し＝nemawashi、安心（仕組みの中の）＝assurance (*anshin*)。段階の表の小窓の一覧と UML の図は、英語版には置いていない。共有画像の題が長いときのために、share_ogp.py に小さい字の段を足した。

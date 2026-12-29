@@ -8,15 +8,19 @@ ai-kabeuchi	6450c3bedd3d364df1ad4f2f74c1e59f988e937a	1.046	2026-12-18	履歴か�
 ai-kabeuchi-self	4f5cd0dc425898fcf777694b2c223b46cff0420b	1.029	2026-12-18	履歴から：英語版を足した commitが起点
 asis-tobe-loops	9716c543590b4483cb685ae9a2f15c33e8652af7	1.036	2026-12-29
 business-words	555e04e07ab1c4b7a506f6f95416cfacec9719c2	1.003	2026-12-13	履歴から：英語版を足した commitが起点
+conflict	649a1b567fbd3d9dd12353c3747718f5115afd0c	1.017	2026-12-29
 creation-framework	0d6c2ea48936be486a4b46f7727e04f776b7a11e	1.042	2026-12-27	履歴から：英語版を足した commitが起点
 creation-framework-use	d856eebce80c38ca7f7616e456e01b8ee84c0e51	1.034	2026-12-27	履歴から：英語版を足した commitが起点
 creative-thinking	2f6ccb63e30dcd860f8efa5cbe2592bcbdaa9da3	1.057	2026-12-18	履歴から：英語版を足した commitが起点
 decision-circle	f6fd800bd35333377f4a092b02050b6edc3c0525	1.004	2026-12-29
 decision-guide	b6f4dfa4371c6a0470f6211a33fa468d8a09d4fe	1.011	2026-12-29
 decision-stopping	234314248981e21c21655fab95c03fada7927b11	1.006	2026-12-29
+empathy-interpersonal	102e11f15c8910993bf3887aaf69b21aea3fc8ee	1.012	2026-12-29
 gravity-love	285223fe04e4599afcd2d6f6afafb68311b957b8	-	2026-12-26	履歴から：日英を同じ commit で直した所。手書きの HTML が正本
 influences	991e201c8ebfbefa5907e44a82fef04b36d7cab9	1.041	2026-12-27	履歴から：英語版を足した commitが起点
 insight	5b24f7573d42b510ae74a8351f673c03ea45174c	1.006	2026-12-18	履歴から：英語版を足した commitが起点
+interpersonal-abilities	12cfad9b9a11d0e7ec3bd95f510da9ed7990a72b	1.052	2026-12-29
+interpersonal-skills	1f891deb297c6d1a7a9a703fda364c33a1779662	1.069	2026-12-29
 intrinsic-motivation	fc67d6a16c717f4c8db8998908bbbbfbf97f443a	1.067	2026-12-26	履歴から：英語版を足した commitが起点
 ldd-compare	0c517f6d49f276ebfb1a3582bf187dde71ad8a60	1.001	2026-12-23	履歴から：書いてある版 1.001が起点
 ldd-concept	cd2a9a19a8f0b9ccc9e2b39254526fbcfab9ade4	1.024	2026-12-23	履歴から：書いてある版 1.024が起点
@@ -29,19 +33,23 @@ ldd-physics	f4d3d57b815935b5e397f9c856287f62d55a970a	1.024	2026-12-22	履歴か�
 ldd-practice	7974960d0a439276b1d125a00942cebee82a5123	1.007	2026-12-23	履歴から：書いてある版 1.005が起点
 ldd-unconscious	17d19a1d192388b368131c58f9d3491cb155626f	1.001	2026-12-13	履歴から：英語版を足した commitが起点
 ldd-viewpoints	3064d168d7a87c1a5da5a629421f68af10c47319	1.014	2026-12-16	履歴から：英語版を足した commitが起点
+leadership	a36ce8559beac999b7468950909c5f7cbc6e2662	1.038	2026-12-29
 letting-design	647784a4714695bc057c341c487edfcce1fee08c	1.005	2026-12-29
 love-driven-dev	5bce0bf83b577ba4829eaa546cc456c371e2975c	1.312	2026-12-05	履歴から：書いてある版 1.312が起点
 love-driven-dev-refs	b776f2d3a971d0aba86388262f268134fe614b60	1.029	2026-12-23	履歴から：英語版を足した commitが起点
 love-trajectory	b54f19909ca431e4cbd3b60dcd19e955807577b3	1.047	2026-12-29
 management-drivers	6c6e0d4cd01096d8a7db9006e5c1e7b671cfcf97	1.040	2026-12-26	履歴から：英語版を足した commitが起点
+meeting	bf62069fa02aaf5cd8aa7dfab93e61d6f67dd4d6	1.020	2026-12-29
 metadesign	64e61847f5881c217b6126621afc0df6f045470f	1.015	2026-12-29
 metadesign-names	2ddeb3cb52845588e613879aa140534158d06faf	1.010	2026-12-29
 mintzberg-schools	02cb3ae933d028b3ac660af5b2afc7c736993b9f	1.042	2026-12-25	履歴から：英語版を足した commitが起点
+nemawashi	a272bbe6e5893ef0803a2f6e034e0daafc224a90	1.018	2026-12-29
 project-word-misreadings	31863c0577bd591bc3e28f055e23511ab1fa3845	1.009	2026-12-29
 psyche-asis	22d8c434e5cd5a2608d2edf4749d0bd311f38f7e	1.209	2026-12-13	履歴から：書いてある版 1.208が起点。短い版（全訳でない）
 psyche-asis-summary	baf8469a84be1d62c4a660bba5c1673b673eb975	1.045	2026-12-29
 psyche-effectuation	6b7ad1d1321466e61a87b1440f5243e1cc7b7138	1.088	2026-12-29
 psychological-safety	96c25f13daba896cda0f6dc93a50005e446eb564	1.082	2026-12-25	履歴から：書いてある版 1.079が起点
+psychological-safety-interpersonal	0fb05da328daf96024d49730192998a8f98368dc	1.012	2026-12-29
 reading-directions	444e749cddaec0d8a0881388548cc4717c4e5e30	1.084	2026-12-29
 rotation-multiplication	81d5f7889748f466fbef20251104a280e752f423	1.040	2026-12-26	履歴から：英語版を足した commitが起点
 saintification	241b42508cc7e0c52bfffaaf5de021db00f2b91d	1.014	2026-12-29
@@ -49,6 +57,7 @@ shelf-ai-collab	9bf0fd80cf2a2f883e7f941638f8385a22450253	1.003	2026-12-14	履歴
 stage-descriptions	1cd009b9d77efd8971ca1d22211627aded8bb00f	1.012	2026-12-29
 susumekata	5c0a4f1a75f44a273d24dde7f965c1bf3c9e1515	1.184	2026-12-29
 three-and-seven	67150e66c8d26fe7399f24ba6c89124120147d2a	1.056	2026-12-26	履歴から：書いてある版 1.054が起点
+trust-interpersonal	95d000bdd66be1b385a12ece7f18a247f6d5b839	1.011	2026-12-29
 via-vulnerability	f045b46eb65f8ee5d4cc0997ffa7114fae68d529	1.043	2026-12-29
 vibe-to-code	228b7ce16272147cd0390c2f0a73bd8092c5e337	1.044	2026-12-29
 vulnerability	dbb9229f5e22575156620fc82e1e8c428d87e206	1.018	2026-12-29
