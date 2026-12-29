@@ -1,9 +1,9 @@
-/* article-cards.js — ノートを束ねるガイドページ（ai-collab/shelf-ai-collab.html・-en.html）の、カードの絞り込み・並べ替え・語の検索。
+/* article-cards.js — 記事を束ねる目次（ai-collab/shelf-ai-collab.html・-en.html・joushiki/shelf-joushiki.html）の、カードの絞り込み・並べ替え・語の検索。
    カードと操作の部品は pd/scripts/article_cards_markup.py が静的な HTML に組む。JS が無くても、カードは静的なリンクとして読める。
    状態は URL のクエリに載せ、その状態のままリンクを貼れるようにする（pjdhiro 2026-12-13）：
      cat  … カテゴリの id（例 ai-kabeuchi）。無ければすべて
      sort … updated（更新の新しい順・既定。ノートは書き直し続けるため）・new（公開の新しい順）・old（公開の古い順）・title（題の順）
-     q    … 語。空白で区切った語の全部を、題と説明に含むカードだけを出す
+     q    … 語。空白で区切った語の全部を、題・説明・たどれるページの名に含むカードだけを出す
    例：shelf-ai-collab.html?cat=ai-kabeuchi&sort=old */
 (function () {
     "use strict";
@@ -26,7 +26,8 @@
     }
     items.forEach(function (li) {
         li._title = li.querySelector(".ac-card__title").textContent;
-        li._text = norm(li._title + " " + li.querySelector(".ac-card__desc").textContent);
+        var trail = li.querySelector(".ac-card__trail");
+        li._text = norm(li._title + " " + li.querySelector(".ac-card__desc").textContent + " " + (trail ? trail.textContent : ""));
         li._cats = (li.getAttribute("data-cats") || "").split(/\s+/);
     });
 
@@ -71,6 +72,8 @@
             var ma = a.getAttribute("data-modified"), mb = b.getAttribute("data-modified");
             var byTitle = collator.compare(a._title, b._title);
             if (state.sort === "title") return byTitle;
+            // 日付の無いもの（これから書く問い）は、どの日付の順でも終わりに、正本の並びのまま置く
+            if (!pa || !pb) return pa ? -1 : pb ? 1 : 0;
             if (state.sort === "old") return pa < pb ? -1 : pa > pb ? 1 : byTitle;
             // 更新は日付だけなので、同じ日なら公開の新しい順、それも同じなら題の順（2026-12-19）
             if (state.sort === "updated") return ma < mb ? 1 : ma > mb ? -1 : pa < pb ? 1 : pa > pb ? -1 : byTitle;

@@ -27,6 +27,9 @@ import re
 import sys
 from urllib.parse import urljoin, urlsplit
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "pd", "scripts"))
+from unlinked_pages import is_held  # noqa: E402
+
 REPO = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 BASE = "https://uminomae.github.io/project-design-theory/"
 OUT = os.path.join(REPO, "pd", "pages.json")
@@ -179,7 +182,7 @@ def pages():
     for rel in rels:
         s = open(os.path.join(REPO, rel), encoding="utf-8").read()
         kt = meta(s, "pd-knowledge-type")
-        if kt in (None, "outside"):
+        if kt in (None, "outside") or is_held(rel):
             continue
         t = re.search(r"<title>(.*?)</title>", s, flags=re.S)
         lang = re.search(r'<html[^>]*(?<![\w-])lang="([^"]+)"', s)
@@ -278,7 +281,7 @@ def page_meta(pages_list):
     forms = uml_forms()
     uml = {}
     for p in pages_list:
-        m = re.fullmatch(r"pd/(?:reader|translations|ai-collab)/([a-z0-9-]+)\.html", p["path"])
+        m = re.fullmatch(r"pd/(?:reader|translations|ai-collab|joushiki)/([a-z0-9-]+)\.html", p["path"])
         if not m:
             continue
         f = forms.get(COPY.sub("", m.group(1)))

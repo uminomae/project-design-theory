@@ -204,8 +204,8 @@ def build() -> str:
             )
 
     # AI協働のノート（ai-collab/・2026-12-18）は読み物と一緒に並べる
-    reader = sorted(n for n in pages if pages[n][2].parent.name in ("reader", "ai-collab"))
-    trans = sorted(n for n in pages if pages[n][2].parent.name not in ("reader", "ai-collab"))
+    reader = sorted(n for n in pages if pages[n][2].parent.name in ("reader", "ai-collab", "joushiki"))
+    trans = sorted(n for n in pages if pages[n][2].parent.name not in ("reader", "ai-collab", "joushiki"))
     # 検索に出すページを先に
     def searched(n: str) -> bool:
         return page_facts(pages[n][2].read_text(encoding="utf-8"))[2]
@@ -230,7 +230,7 @@ def resolve(page: str) -> str:
     p = ROOT / page
     if p.exists():
         return rel(p)
-    for d in ("pd/reader", "pd/ai-collab", "pd/translations"):
+    for d in ("pd/reader", "pd/ai-collab", "pd/joushiki", "pd/translations"):
         if (ROOT / d / page).exists():
             return f"{d}/{page}"
     sys.exit(f"ERROR: {page} が見つからない")

@@ -13,6 +13,9 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from unlinked_pages import is_held  # noqa: E402
+
 REPO = Path(__file__).resolve().parents[2]
 # 層 1（置き場）と層 2（働き）の呼び名と並び（DESIGN-page-kinds.md §4・§4.0）
 PLACES = (("説明", "readme"), ("設計の文書", "docs"), ("本体", "src"), ("原典", "vendor"), ("道具", "bin"), ("外", "outside"))
@@ -36,7 +39,7 @@ def counts():
         os.chdir(cwd)
         k, p = Counter(), Counter()
         for f in fs:
-            if f.endswith("-en.html"):
+            if f.endswith("-en.html") or is_held("pd/" + f):
                 continue
             s = (REPO / "pd" / f).read_text(encoding="utf-8")
             r = cpk.roles(s)

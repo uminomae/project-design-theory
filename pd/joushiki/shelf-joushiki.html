@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 joushiki/shelf-joushiki.html を直接編集しないでください。
+  正本:   knowledge/research/reader-shelves/READER-shelf-joushiki.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（Menu）＋ §16a（joushiki）。文の決まりは docs/rules/joushiki.md
+  - 工事中のあいだは noindex。HOME・sitemap.xml・llms.txt・サイト内検索にも入れない
+  - カードは正本に書かない。並べる記事とカテゴリと、これから書く問いは knowledge/research/reader-shelves/joushiki-articles.json、題・説明・日付・たどれるページは記事の HTML から scripts/article_cards_markup.py が組む
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「「私の常識を疑ってみる」の目次」です（工事中）。pjdhiro の問いに Claude が、このサイトのナレッジをたどって答えるシリーズの記事を、カードで並べています。本文の主張はありません。カードの題・説明・日付・たどれるページは、各記事の HTML から組んでいます。「🚧 工事中」のカードは、これから書く問いです。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdGuideMap">
+    <meta name="pd-dita-note" content="読む：シリーズの問いを、語で探す欄とカテゴリで並べ、一行の説明とたどれるページで案内する目次">
+    <title>「私の常識を疑ってみる」の目次 | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="当たり前だと思っていることを、一つの問いから見直すシリーズ「私の常識を疑ってみる」の目次です。問いをカテゴリで絞り込み、言葉で探し、並べ替えられます。どの記事からも、答えの出所になったページへたどれます。">
+    <meta property="og:title" content="「私の常識を疑ってみる」の目次">
+    <meta property="og:description" content="当たり前だと思っていることを、一つの問いから見直すシリーズ「私の常識を疑ってみる」の目次です。問いをカテゴリで絞り込み、言葉で探し、並べ替えられます。どの記事からも、答えの出所になったページへたどれます。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="「私の常識を疑ってみる」の目次">
+    <meta name="twitter:description" content="当たり前だと思っていることを、一つの問いから見直すシリーズ「私の常識を疑ってみる」の目次です。問いをカテゴリで絞り込み、言葉で探し、並べ替えられます。どの記事からも、答えの出所になったページへたどれます。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/article-cards.css">
+    <link rel="stylesheet" href="../src/styles/joushiki.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "headline": "「私の常識を疑ってみる」の目次",
+          "description": "当たり前だと思っていることを、一つの問いから見直すシリーズ「私の常識を疑ってみる」の目次です。問いをカテゴリで絞り込み、言葉で探し、並べ替えられます。どの記事からも、答えの出所になったページへたどれます。",
+          "keywords": "私の常識を疑ってみる, 常識, 問い, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "私の常識を疑ってみる"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow joushiki">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「「私の常識を疑ってみる」の目次」です（工事中）。pjdhiro の問いに Claude が、このサイトのナレッジをたどって答えるシリーズの記事を、カードで並べています。本文の主張はありません。カードの題・説明・日付・たどれるページは、各記事の HTML から組んでいます。「🚧 工事中」のカードは、これから書く問いです。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>並べ方と、このページの文は AI（Claude。モデルの記録はありません）が書いています。</b>最終更新：2026-12-29<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-joushiki.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>「私の常識を疑ってみる」の目次 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<p>当たり前だと思っていることに、ふと確かさを持てなくなるときがあります。このシリーズは、pjdhiro のそうした問いに、Claude がこのサイトのナレッジをたどって答えます。</p>
+<p>どの記事も、一つの問いから始まり、今の答えで終わります。途中で分かれる細い枝は、その答えの出所になったページへ続いています。</p>
+<!--ac-shelf:start--><div class="ac-shelf" data-ac-shelf><form class="ac-controls" role="search" aria-label="問いを絞る・並べ替える" data-ac-controls hidden><label class="ac-search"><span class="ac-label">語で探す</span><input type="search" name="q" placeholder="問い・説明・たどれるページから探す" autocomplete="off" data-ac-q></label><div class="ac-cats" role="group" aria-label="カテゴリ"><span class="ac-label">カテゴリ</span><button type="button" class="ac-chip" data-ac-cat="" aria-pressed="true">すべて</button><button type="button" class="ac-chip" data-ac-cat="decide" aria-pressed="false">決める</button><button type="button" class="ac-chip" data-ac-cat="mind" aria-pressed="false">心の動き</button><button type="button" class="ac-chip" data-ac-cat="others" aria-pressed="false">人との関わり</button><button type="button" class="ac-chip" data-ac-cat="work" aria-pressed="false">仕事と組織</button></div><label class="ac-sort"><span class="ac-label">並べ替え</span><select name="sort" data-ac-sort><option value="updated">更新の新しい順</option><option value="new">公開の新しい順</option><option value="old">公開の古い順</option><option value="title">題の順</option></select></label><p class="ac-status"><span data-ac-count data-ac-count-tpl="{n} 件">3 件</span><button type="button" class="ac-textbtn" data-ac-reset>条件を消す</button><button type="button" class="ac-textbtn" data-ac-copy>この状態のリンクをコピー</button></p></form><ul class="ac-cards" aria-label="問いの一覧" data-ac-cards><li class="ac-item" data-cats="decide mind" data-published="2026-12-29" data-modified="2026-12-29"><a class="ac-card" href="think-and-decide.html"><span class="ac-card__body"><span class="ac-card__cats"><span class="ac-card__cat">決める</span><span class="ac-card__cat">心の動き</span></span><span class="ac-card__title">私は、考えて決めているのか</span><span class="ac-card__desc">大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。</span><span class="ac-card__trail"><b>たどれるページ</b>欠けとは・意思決定とは・感情処理とは・思考は心理の影響を受けるのか・構想とは</span><span class="ac-card__date">公開 <time datetime="2026-12-29">2026-12-29</time></span></span></a></li><li class="ac-item ac-item--coming" data-cats="mind work" data-published="" data-modified=""><div class="ac-card"><span class="ac-card__body"><span class="ac-card__cats"><span class="ac-card__cat">心の動き</span><span class="ac-card__cat">仕事と組織</span></span><span class="ac-card__title">私は、良くしようとして、壊していないか</span><span class="ac-card__desc">良かれと思ってしたことが、逆の結果になるとき、何が起きているのかをたどります。</span><span class="ac-card__date">🚧 工事中</span></span></div></li><li class="ac-item ac-item--coming" data-cats="others work" data-published="" data-modified=""><div class="ac-card"><span class="ac-card__body"><span class="ac-card__cats"><span class="ac-card__cat">人との関わり</span><span class="ac-card__cat">仕事と組織</span></span><span class="ac-card__title">私が動くから、周りは動くのか</span><span class="ac-card__desc">先に動いて見せれば、周りもついてくる。その見え方の隣に、別の動き方を探します。</span><span class="ac-card__date">🚧 工事中</span></span></div></li></ul><p class="ac-empty" data-ac-empty hidden>条件に合う問いはありません。</p></div><!--ac-shelf:end-->
+
+<p class="jo-note">記事は、pjdhiro と Claude の対話のまとめです。書き方の分担は「<a href="../reader/about.html">このサイトについて</a>」と「<a href="../ai-collab/ai-collab.html">AI協働の進め方</a>」にあります。</p>
+
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="../reader/about.html">このサイトについて</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/article-cards.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

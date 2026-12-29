@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 joushiki/think-and-decide.html を直接編集しないでください。
+  正本:   knowledge/research/joushiki/READER-think-and-decide.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（Menu）＋ §16a（joushiki）。文の決まりは docs/rules/joushiki.md
+  - 工事中のあいだは noindex。HOME・sitemap.xml・llms.txt・サイト内検索にも入れない
+  - シリーズ「私の常識を疑ってみる」の一本め（2026-12-29）。日本語だけ
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「私は、考えて決めているのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-joushiki-categories" content="decide mind">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：考えて決めているのか、という一つの問いを立て、場面・研究・見方・合う場面をたどって今の答えを置く">
+    <title>私は、考えて決めているのか | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。">
+    <meta property="og:title" content="私は、考えて決めているのか">
+    <meta property="og:description" content="大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="私は、考えて決めているのか">
+    <meta name="twitter:description" content="大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/joushiki.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "私は、考えて決めているのか",
+          "description": "大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。",
+          "keywords": "意思決定, 直観, 考えて決める, 認知主導の意思決定, 心の層",
+          "url": "https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "意思決定"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow joushiki">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「私は、考えて決めているのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/joushiki/READER-think-and-decide.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <p class="jo-series"><a href="shelf-joushiki.html">私の常識を疑ってみる</a></p>
+                <h1>私は、考えて決めているのか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<p>大事なことは、よく考えて決めている。そう思えるときは多くあります。では、決めた瞬間を思い出すと、そこで考えていたでしょうか。</p>
+<p>pjdhiro は、そこに確かさを持てず、Claude に聞きました。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の問い：</strong>私は、考えて決めているのか。私には、そうは思えていないのです。</p>
+</blockquote>
+<p>決めているのに、考えて決めたとは思えない。そのとき、何が働いているのでしょうか。Claude が、このサイトのナレッジをたどって答えます。</p>
+<details class="sec" id="わけが分からないまま家を出ろと命じた" open><summary data-title="わけが分からないまま、家を出ろと命じた" data-sub="場面"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3-1-5 1-9z"/></svg>場面</span><h2 class="sec-h2">わけが分からないまま、家を出ろと命じた</h2></summary><div class="secbody">
+
+
+
+
+<p>アメリカで、ある消防の隊長が、燃えている家の一階にいました。水をかけても、炎は思ったように弱まりません。部屋は異様に熱く、異様に静かでした。</p>
+<p>何が起きているのか分からないまま、隊長は、隊に家から出るよう命じました。一分もしないうちに、床が抜けました。火元は、思ってもいなかった地下でした。隊長は、この判断を「第六感」だと話しています。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">人は、何かが足りない、合わない、と内側から感じることがあります。</p><p class="jo-branch__to"><a href="../reader/lack.html#何が合わないのかを言えないまま感じる">欠けとは</a><span>隊長に届いていたものを、「欠け」として読む</span></p></aside>
+
+</div></details><details class="sec" id="決めているとは感じていなかった" open><summary data-title="決めているとは、感じていなかった" data-sub="研究"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg>研究</span><h2 class="sec-h2">決めているとは、感じていなかった</h2></summary><div class="secbody">
+
+
+
+
+<figure class="jo-figure"><svg class="jo-dots" viewBox="0 0 260 60" role="img" aria-label="156 の決定の場面のうち、選択肢が二つ以上挙がったのは 28"><path class="jo-dots__rest" d="M24.5 14.5h0M34.5 14.5h0M44.5 14.5h0M54.5 14.5h0M64.5 14.5h0M74.5 14.5h0M84.5 14.5h0M94.5 14.5h0M104.5 14.5h0M114.5 14.5h0M124.5 14.5h0M134.5 14.5h0M144.5 14.5h0M154.5 14.5h0M164.5 14.5h0M174.5 14.5h0M184.5 14.5h0M194.5 14.5h0M204.5 14.5h0M214.5 14.5h0M224.5 14.5h0M234.5 14.5h0M244.5 14.5h0M254.5 14.5h0M4.5 24.5h0M14.5 24.5h0M24.5 24.5h0M34.5 24.5h0M44.5 24.5h0M54.5 24.5h0M64.5 24.5h0M74.5 24.5h0M84.5 24.5h0M94.5 24.5h0M104.5 24.5h0M114.5 24.5h0M124.5 24.5h0M134.5 24.5h0M144.5 24.5h0M154.5 24.5h0M164.5 24.5h0M174.5 24.5h0M184.5 24.5h0M194.5 24.5h0M204.5 24.5h0M214.5 24.5h0M224.5 24.5h0M234.5 24.5h0M244.5 24.5h0M254.5 24.5h0M4.5 34.5h0M14.5 34.5h0M24.5 34.5h0M34.5 34.5h0M44.5 34.5h0M54.5 34.5h0M64.5 34.5h0M74.5 34.5h0M84.5 34.5h0M94.5 34.5h0M104.5 34.5h0M114.5 34.5h0M124.5 34.5h0M134.5 34.5h0M144.5 34.5h0M154.5 34.5h0M164.5 34.5h0M174.5 34.5h0M184.5 34.5h0M194.5 34.5h0M204.5 34.5h0M214.5 34.5h0M224.5 34.5h0M234.5 34.5h0M244.5 34.5h0M254.5 34.5h0M4.5 44.5h0M14.5 44.5h0M24.5 44.5h0M34.5 44.5h0M44.5 44.5h0M54.5 44.5h0M64.5 44.5h0M74.5 44.5h0M84.5 44.5h0M94.5 44.5h0M104.5 44.5h0M114.5 44.5h0M124.5 44.5h0M134.5 44.5h0M144.5 44.5h0M154.5 44.5h0M164.5 44.5h0M174.5 44.5h0M184.5 44.5h0M194.5 44.5h0M204.5 44.5h0M214.5 44.5h0M224.5 44.5h0M234.5 44.5h0M244.5 44.5h0M254.5 44.5h0M4.5 54.5h0M14.5 54.5h0M24.5 54.5h0M34.5 54.5h0M44.5 54.5h0M54.5 54.5h0M64.5 54.5h0M74.5 54.5h0M84.5 54.5h0M94.5 54.5h0M104.5 54.5h0M114.5 54.5h0M124.5 54.5h0M134.5 54.5h0M144.5 54.5h0M154.5 54.5h0M164.5 54.5h0M174.5 54.5h0M184.5 54.5h0M194.5 54.5h0M204.5 54.5h0M214.5 54.5h0M224.5 54.5h0M234.5 54.5h0M244.5 54.5h0M254.5 54.5h0"/><path class="jo-dots__on" d="M4.5 4.5h0M14.5 4.5h0M24.5 4.5h0M34.5 4.5h0M44.5 4.5h0M54.5 4.5h0M64.5 4.5h0M74.5 4.5h0M84.5 4.5h0M94.5 4.5h0M104.5 4.5h0M114.5 4.5h0M124.5 4.5h0M134.5 4.5h0M144.5 4.5h0M154.5 4.5h0M164.5 4.5h0M174.5 4.5h0M184.5 4.5h0M194.5 4.5h0M204.5 4.5h0M214.5 4.5h0M224.5 4.5h0M234.5 4.5h0M244.5 4.5h0M254.5 4.5h0M4.5 14.5h0M14.5 14.5h0"/></svg><figcaption>指揮官 26 人が話した、156 の決定の場面。濃い 28 が、選択肢が二つ以上挙がった場面。</figcaption></figure>
+
+<p>指揮官たちは、ほかの選択肢に気づいていませんでした。考えて選んだという覚えが無い所は、pjdhiro の問いに近い話に見えます。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">報告書は、だから彼らは、自分が決定をしていると感じていなかった、と書いています。</p><p class="jo-branch__to"><a href="../reader/decision-making.html#比べずに決める現場の決め方">意思決定とは</a><span>比べずに決める、現場の決め方</span></p></aside>
+
+<p>研究したクラインの説明では、先に一つの案が浮かび、時間があれば、それを頭の中で動かしてみます。考えは、浮かんだ案を確かめる所にいた、と Claude は読みます。</p>
+</div></details><details class="sec" id="考えの下で動いているもの" open><summary data-title="考えの下で、動いているもの" data-sub="見方"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg>見方</span><h2 class="sec-h2">考えの下で、動いているもの</h2></summary><div class="secbody">
+
+
+
+
+<figure class="jo-figure"><ol class="jo-layers"><li>思考・言葉</li><li>感情や認知の処理</li><li>体や心の信号</li></ol><figcaption>このサイトの見方。三つの層は、同時に動く。</figcaption></figure>
+
+<p>下の層で起きていることは、上からは見えにくく、気分や気がかりとして届きます。</p>
+<p>先ほどの隊長には、「第六感」は届いていて、地下の火という理由は届いていませんでした。この見方に当てると、そう読めます。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">上の層は、下の層が処理した結果の上で動きます。</p><p class="jo-branch__to"><a href="../reader/emotional-processing.html#ep-layers">感情処理とは</a><span>心の層を、通信の七つの層と並べて見る</span></p></aside>
+
+</div></details><details class="sec" id="考えて決めるが合うとき" open><summary data-title="考えて決める、が合うとき" data-sub="合う場面"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 20h14M4 8h16M4 8l-2 6h5zM20 8l-3 6h5z"/></svg>合う場面</span><h2 class="sec-h2">考えて決める、が合うとき</h2></summary><div class="secbody">
+
+
+
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>決め方</th>
+<th>助けになりそうなとき</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="決め方">浮かんだ案から進む</td>
+<td data-label="助けになりそうなとき">手がかりと結果の結びつきが安定していて、学ぶ機会も十分にあった</td>
+</tr>
+<tr>
+<td data-label="決め方">案を並べて比べる</td>
+<td data-label="助けになりそうなとき">初めてのことや、手がかりの乏しいこと</td>
+</tr>
+</tbody>
+</table></div>
+<p class="jo-note">上の段は、直観が育つ条件の研究から。下の段は、Claude の見立て。</p>
+
+<p>同じ報告書によれば、一週間続いたポンプ場の火災では、意識して考えを重ねた決定が、およそ六割ありました。クラインも、どちらにもそれぞれの働きがあると書いています。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">胸騒ぎが、危険を知らせていることも、昔の恐れをなぞっていることもあります。</p><p class="jo-branch__to"><a href="../reader/mind-in-thinking.html#影響は妨げになるだけではない">思考は心理の影響を受けるのか</a><span>感じが、考えを助けるときと、曇らせるとき</span></p></aside>
+
+</div></details><details class="sec" id="考えだけで決めているのではなさそう" open><summary data-title="考えだけで、決めているのではなさそう" data-sub="今の答え"><span class="jo-role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>今の答え</span><h2 class="sec-h2">考えだけで、決めているのではなさそう</h2></summary><div class="secbody">
+
+
+
+
+<p>考えて決めている、と言える所はありそうです。ただ、そこには、気分や気がかりや、わけの言えない違和感も一緒に働いています。考えは、そこから浮かんだものを確かめ、言葉にしているのかもしれません。</p>
+<p>そうだとすると、考えて決めたとは思えないのは、考えていないからとは限りません。働いているもののうち、考えとして見えるのが一部だからかもしれません。</p>
+<p>Claude のこの答えの出所は二つです。先に案が浮かぶことは指揮官の研究から、下の働きが上から見えにくいことは心の層の見方から受け取りました。</p>
+<p>問いが一つ残ります。浮かんでくるものは、自分で決めたものと言えるのでしょうか。</p>
+<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">自分が作ろうとしているようで、場が渦を巻くように生まれてくる</p><p class="jo-branch__to"><a href="../reader/kousou.html#構想を一旦どう定義するか">構想とは</a><span>像が湧いてくることを、どう言葉にするか</span></p></aside>
+
+<h3 id="ではどう決めればよいのか">では、どう決めればよいのか</h3>
+<p>一つのことを決めるとき、どの順で何をするかは、「<a href="../reader/decision-guide.html">意思決定のやり方</a>」にまとめてあります。</p>
+<p class="jo-note">この問いの元の記事は、「<a href="../../blog/posts/2026-12-25-am-i-thinking.html">私は、考えて決めているのか</a>」（blog）です。この記事は、pjdhiro と Claude の対話のまとめで、書き方の分担は「<a href="../reader/about.html">このサイトについて</a>」と「<a href="../ai-collab/ai-collab.html">AI協働の進め方</a>」にあります。</p>
+
+<details class="acc"><summary>詳しく — 考えを重ねて決めた、ポンプ場の火災</summary>
+
+<p>報告書によれば、石油のポンプ場の火災では、決定のおよそ 59% が、意識して考えを重ねる過程を通っていました。そのほとんどは、集団での相談です。報告書は、この考えを重ねる部分は、一人の決め方よりも、集団で決める面に当てはまるのかもしれない、と断っています。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>隊長の話・選択肢の数・「感じていなかった」・ポンプ場の火災：<a href="https://doi.org/10.21236/ADA199492">Klein, Calderwood &amp; Clinton-Cirocco (1988)</a> <em>Rapid Decision Making on the Fire Ground</em>, ARI Technical Report 796, U.S. Army Research Institute（<a href="https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf">DTIC の PDF の Wayback の記録</a>で本文照合済。pp.11–13・17–19・付録 B）</li>
+<li>案を頭の中で動かす・それぞれの働き：Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making", <em>Decision Making in Action: Models and Methods</em>, Ablex（<a href="https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf">編者クラインの会社のサイトに置かれた本の PDF</a>で本文照合済。pp.138–147）</li>
+<li>直観が育つ二つの条件：<a href="https://doi.org/10.1037/a0016755">Kahneman &amp; Klein (2009)</a> "Conditions for intuitive expertise: A failure to disagree", <em>American Psychologist</em> 64(6), 515–526（<a href="https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf">リュブリャナ大学のサイトに置かれた誌面の写し</a>で本文照合済。権利は確かめていない。p.520）</li>
+</ul>
+<p>訳は Claude。</p>
+</details>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-joushiki.html">「私の常識を疑ってみる」の目次</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="shelf-joushiki.html">「私の常識を疑ってみる」の目次</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

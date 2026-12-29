@@ -48,7 +48,7 @@ const results = {};
 // 印と帯の文の照らしは scripts/check-page-kinds.py が行い、ここでは印と noindex・JSON-LD を照らす。
 {
   const hits = [];
-  for (const f of [...ls('pd/reader', /\.html$/), ...ls('pd/ai-collab', /\.html$/), ...ls('cs/reader', /\.html$/)]) {
+  for (const f of [...ls('pd/reader', /\.html$/), ...ls('pd/ai-collab', /\.html$/), ...ls('pd/joushiki', /\.html$/), ...ls('cs/reader', /\.html$/)]) {
     const html = read(f).replace(/<!--[\s\S]*?-->/g, ' ');
     if (/http-equiv="refresh"/.test(html)) continue;
     const st = [...html.matchAll(/<meta name="pd-page-status" content="([^"]*)">/g)].map((m) => m[1]);
@@ -73,7 +73,7 @@ const results = {};
 {
   const files = [
     ...ls('pd/reader', /\.html$/),
-    ...ls('pd/ai-collab', /\.html$/),
+    ...ls('pd/ai-collab', /\.html$/), ...ls('pd/joushiki', /\.html$/),
     ...ls('pd/translations', /\.html$/),
     ...['pd/index.html', 'cs/index.html', 'as/index.html', 'ks/index.html'].filter((f) => existsSync(join(ROOT, f))),
   ];
@@ -126,7 +126,7 @@ const results = {};
 // ---- tables
 {
   const hits = [];
-  for (const f of [...ls('pd/reader', /\.html$/), ...ls('pd/ai-collab', /\.html$/), ...ls('pd/translations', /\.html$/)]) {
+  for (const f of [...ls('pd/reader', /\.html$/), ...ls('pd/ai-collab', /\.html$/), ...ls('pd/joushiki', /\.html$/), ...ls('pd/translations', /\.html$/)]) {
     const html = read(f);
     if (!/<body[^>]*class="[^"]*\breader-flow\b/.test(html)) continue;
     const wraps = (html.match(/<div class="tablewrap"/g) || []).length;
@@ -146,7 +146,7 @@ const results = {};
 {
   const files = [
     ...ls('pd/reader', /\.html$/),
-    ...ls('pd/ai-collab', /\.html$/),
+    ...ls('pd/ai-collab', /\.html$/), ...ls('pd/joushiki', /\.html$/),
     ...ls('pd/translations', /\.html$/),
     ...ls('cs/reader', /\.html$/),
     ...ls('pd/scripts', /template.*\.html$/),

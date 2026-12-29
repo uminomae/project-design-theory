@@ -1,0 +1,319 @@
+/* joushiki.css — シリーズ「私の常識を疑ってみる」（pd/joushiki/）のデザインシステム（2026-12-29）。
+   HOME の字と色（tokens.css の明朝・紺・金の細い線・白いガラス）を継ぎ、静かに読む随筆の頁に寄せる。
+   reader-flow.css の上に載せる。部品は pd/scripts/joushiki_markup.py が組む。
+   決まりの表は pd/docs/DESIGN-RULES.md §16a、文の側の決まりは docs/rules/joushiki.md。
+   - 字は明朝だけ。強弱は太さでなく、大きさと余白で付ける
+   - 色は墨・紺・金の三つ。塗りの面と影を使わず、金の細い線で区切る
+   - 角の丸い箱を本文に置かない */
+
+body.reader-flow.joushiki {
+    --jo-line: color-mix(in srgb, var(--gold) 38%, transparent);
+    --jo-measure: 35rem;
+}
+body.reader-flow.joushiki .reader-wrap {
+    max-width: 780px;
+    padding: 8px clamp(20px, 6vw, 64px) 56px;
+    background: var(--glass-bg-strong);
+    border-radius: 2px;
+}
+body.reader-flow.joushiki .reader-wrap :is(p, li, summary, th, td, figcaption, h1, h2, h3, a, span, button, input, select, time) {
+    font-family: var(--serif-jp);
+}
+
+/* ===== 頭：状態の帯・シリーズの名・題 ===== */
+body.reader-flow.joushiki .draft-banner {
+    margin: 18px 0 0;
+    padding: 0 0 12px;
+    font-family: var(--serif-jp);
+    font-size: 0.78rem;
+    line-height: 1.9;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid var(--jo-line);
+    border-radius: 0;
+}
+body.reader-flow.joushiki .draft-banner b { font-weight: 500; }
+body.reader-flow.joushiki .draft-banner a { color: var(--navy); text-underline-offset: 4px; }
+body.reader-flow.joushiki .reader-hero { padding: clamp(40px, 9vw, 76px) 0 clamp(28px, 6vw, 48px); }
+body.reader-flow.joushiki .jo-series {
+    margin: 0 0 18px;
+    font-size: 0.85rem;
+    letter-spacing: 0.18em;
+    line-height: 1.8;
+    color: var(--gold);
+}
+body.reader-flow.joushiki .jo-series a { color: inherit; text-decoration: none; }
+body.reader-flow.joushiki .jo-series a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 5px; }
+body.reader-flow.joushiki .reader-hero h1 {
+    margin: 0;
+    font-size: clamp(1.7rem, 5.4vw, 2.5rem);
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    line-height: 1.65;
+    word-break: auto-phrase;
+}
+body.reader-flow.joushiki .reader-version { font-size: 0.75rem; letter-spacing: 0.05em; }
+
+/* ===== 本文 ===== */
+body.reader-flow.joushiki .reader-article { padding: 0 0 3rem; }
+body.reader-flow.joushiki .reader-article :is(p, li) {
+    max-width: var(--jo-measure);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 2.15;
+    color: var(--mid);
+}
+body.reader-flow.joushiki .reader-article p { margin: 0 0 1.5em; }
+
+/* 問いのカード：箱にせず、金の細い線を添えて、少し大きく置く */
+body.reader-flow.joushiki .reader-article blockquote.reader-callout.reader-request {
+    margin: 2.4em 0;
+    padding: 0.2em 0 0.2em 1.6em;
+    background: none;
+    border: 0;
+    border-left: 1px solid var(--gold);
+    border-radius: 0;
+}
+body.reader-flow.joushiki .reader-article blockquote.reader-request p {
+    margin: 0;
+    font-size: 1.18rem;
+    line-height: 2;
+    color: var(--ink);
+}
+body.reader-flow.joushiki .reader-article blockquote.reader-request strong {
+    display: block;
+    margin-bottom: 0.4em;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    color: var(--gold);
+}
+
+/* ===== 章：開いたまま一続きに読む。役（線のアイコンと言葉）を題の上に置く ===== */
+body.reader-flow.joushiki .reader-article details.sec { margin-top: clamp(44px, 9vw, 72px); overflow: visible; background: none; box-shadow: none; }
+body.reader-flow.joushiki .reader-article details.sec > summary {
+    display: block;
+    margin-bottom: 1.4em;
+    padding: 0 28px 0 0;
+    font-size: clamp(1.25rem, 4vw, 1.5rem);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.75;
+    border-bottom: 0;
+    word-break: auto-phrase;
+}
+body.reader-flow.joushiki .reader-article details.sec > summary::before { content: none; }
+body.reader-flow.joushiki .reader-article details.sec > summary::after {
+    right: 4px;
+    top: 0;
+    bottom: auto;
+    font-size: 0.95rem;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+body.reader-flow.joushiki .reader-article details.sec > summary:is(:hover, :focus-visible)::after,
+body.reader-flow.joushiki .reader-article details.sec:not([open]) > summary::after { opacity: 1; }
+body.reader-flow.joushiki .reader-article details.sec .secbody { padding: 0; }
+body.reader-flow.joushiki .jo-role {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    margin-bottom: 0.5em;
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    line-height: 1.6;
+    color: var(--gold);
+}
+body.reader-flow.joushiki .jo-role::after {
+    content: "";
+    flex: 0 1 4.5em;
+    border-top: 1px solid var(--jo-line);
+}
+body.reader-flow.joushiki .jo-role svg {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ===== 枝：出所の案内。本文の途中から細い線が分かれ、右に寄る。本文の幅を塞がない ===== */
+body.reader-flow.joushiki .reader-article .jo-branch {
+    position: relative;
+    box-sizing: border-box;
+    width: 25rem;
+    max-width: 76%;
+    margin: -0.6em 0 2.4em auto;
+    padding: 14px 0 0 46px;
+}
+body.reader-flow.joushiki .reader-article .jo-branch::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -8px;
+    width: 32px;
+    height: 38px;
+    border: solid var(--gold);
+    border-width: 0 0 1px 1px;
+    border-bottom-left-radius: 26px;
+}
+body.reader-flow.joushiki .reader-article .jo-branch p { margin: 0; font-size: 0.88rem; line-height: 1.95; }
+body.reader-flow.joushiki .reader-article .jo-branch__quote::before { content: "「"; margin-left: -1em; }
+body.reader-flow.joushiki .reader-article .jo-branch__quote::after { content: "」"; }
+body.reader-flow.joushiki .reader-article .jo-branch .jo-branch__to { margin-top: 0.5em; }
+body.reader-flow.joushiki .reader-article .jo-branch a { font-weight: 500; }
+body.reader-flow.joushiki .reader-article .jo-branch__to span { display: block; font-size: 0.8rem; }
+
+/* ===== 図と表：地に直に置く ===== */
+body.reader-flow.joushiki .reader-article .jo-figure { margin: 2em 0; max-width: 30rem; }
+body.reader-flow.joushiki .reader-article .jo-figure figcaption {
+    margin-top: 0.9em;
+    font-size: 0.85rem;
+    line-height: 1.9;
+    text-align: left;
+    color: var(--mid);
+}
+body.reader-flow.joushiki .jo-dots { display: block; width: 100%; height: auto; }
+body.reader-flow.joushiki .jo-dots path { fill: none; stroke-linecap: round; stroke-width: 5; }
+body.reader-flow.joushiki .jo-dots .jo-dots__rest { stroke: var(--mute); opacity: 0.45; }
+body.reader-flow.joushiki .jo-dots .jo-dots__on { stroke: var(--navy); }
+body.reader-flow.joushiki .reader-article .jo-layers { margin: 0; padding: 0; list-style: none; }
+body.reader-flow.joushiki .reader-article .jo-layers li {
+    max-width: none;
+    margin: 0;
+    padding: 0.55em 0;
+    text-align: center;
+    color: var(--ink);
+    border-top: 1px solid var(--jo-line);
+}
+body.reader-flow.joushiki .reader-article .jo-layers li::before { content: none; }
+body.reader-flow.joushiki .reader-article .jo-layers li:last-child { border-bottom: 1px solid var(--jo-line); }
+body.reader-flow.joushiki .reader-article .jo-layers li + li { letter-spacing: 0.04em; color: var(--mid); }
+body.reader-flow.joushiki .reader-article .tablewrap {
+    margin: 2em 0 1em;
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+body.reader-flow.joushiki .reader-article .tablewrap :is(th, td) {
+    padding: 0.9em 1.2em 0.9em 0;
+    font-size: 0.92rem;
+    font-weight: 400;
+    line-height: 1.9;
+    border-bottom: 1px solid var(--jo-line);
+}
+body.reader-flow.joushiki .reader-article .tablewrap thead th { background: none; color: var(--gold); font-size: 0.8rem; letter-spacing: 0.12em; }
+body.reader-flow.joushiki .reader-article .tablewrap tbody tr:last-child td { border-bottom: 1px solid var(--jo-line); }
+body.reader-flow.joushiki .reader-article .jo-note,
+body.reader-flow.joushiki .reader-article .jo-note p { font-size: 0.85rem; line-height: 1.95; }
+
+/* ===== 畳み（出典・詳しく）：箱にせず、線の間に置く ===== */
+body.reader-flow.joushiki .reader-article details.acc {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--jo-line);
+    border-radius: 0;
+    box-shadow: none;
+}
+body.reader-flow.joushiki .reader-article details.acc > summary::before { content: none; }
+body.reader-flow.joushiki .reader-article details.acc:last-of-type { border-bottom: 1px solid var(--jo-line); }
+body.reader-flow.joushiki .reader-article details.acc > summary {
+    margin: 0;
+    padding: 1em 2.4em 1em 0;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+body.reader-flow.joushiki .reader-article details.acc > summary:hover { background: none; color: var(--gold); }
+body.reader-flow.joushiki .reader-article details.acc > summary::after { right: 4px; color: var(--gold); }
+body.reader-flow.joushiki .reader-article details.acc :is(p, li) { font-size: 0.88rem; line-height: 2; }
+body.reader-flow.joushiki .reader-footer,
+body.reader-flow.joushiki .reader-footer a { font-family: var(--serif-jp); }
+
+/* 右の目次も明朝にそろえる */
+body.reader-flow.joushiki #toc-btn,
+body.reader-flow.joushiki #toc,
+body.reader-flow.joushiki #toc :is(a, span, button) { font-family: var(--serif-jp); }
+
+/* ===== 目次：問いを、本の目次のように縦に並べて絞り込む（部品は article_cards_markup.py） ===== */
+body.reader-flow.joushiki .ac-controls {
+    gap: 1rem;
+    margin: 0 0 2.2rem;
+    padding: 1.3rem 0;
+    background: none;
+    border: solid var(--jo-line);
+    border-width: 1px 0;
+    border-radius: 0;
+}
+body.reader-flow.joushiki .ac-label { min-width: 5em; font-size: 0.8rem; letter-spacing: 0.12em; color: var(--gold); }
+body.reader-flow.joushiki .ac-search input,
+body.reader-flow.joushiki .ac-sort select {
+    padding: 0.4rem 0.1rem;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid var(--glass-border-faint);
+    border-radius: 0;
+}
+body.reader-flow.joushiki .ac-cats { gap: 0.3rem 1.3rem; }
+body.reader-flow.joushiki .ac-chip {
+    min-height: 32px;
+    padding: 0.2rem 0;
+    font-size: 0.92rem;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid transparent;
+    border-radius: 0;
+}
+body.reader-flow.joushiki .ac-chip:hover { color: var(--navy); border-bottom-color: var(--jo-line); }
+body.reader-flow.joushiki .ac-chip[aria-pressed="true"] { color: var(--navy); background: none; border-bottom-color: var(--gold); }
+body.reader-flow.joushiki .reader-article .ac-status { max-width: none; margin: 0; font-size: 0.8rem; line-height: 1.9; }
+body.reader-flow.joushiki .reader-article ul.ac-cards { display: block; margin: 0 0 2.5rem; }
+body.reader-flow.joushiki .reader-article ul.ac-cards > li.ac-item { max-width: none; border-bottom: 1px solid var(--jo-line); }
+body.reader-flow.joushiki .reader-article .ac-card,
+body.reader-flow.joushiki .reader-article a.ac-card {
+    display: block;
+    height: auto;
+    overflow: visible;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+body.reader-flow.joushiki .reader-article a.ac-card:hover { transform: none; box-shadow: none; }
+body.reader-flow.joushiki .reader-article a.ac-card:hover .ac-card__title { color: var(--gold); }
+body.reader-flow.joushiki .ac-card__body { gap: 0.5rem; padding: 1.9rem 0; }
+body.reader-flow.joushiki .ac-card__cats { gap: 0 1.1em; }
+body.reader-flow.joushiki .ac-card__cat { padding: 0; font-size: 0.78rem; letter-spacing: 0.12em; border: 0; border-radius: 0; }
+body.reader-flow.joushiki .ac-card__title {
+    font-size: clamp(1.2rem, 4vw, 1.45rem);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.75;
+    color: var(--navy);
+    word-break: auto-phrase;
+}
+body.reader-flow.joushiki .ac-card__desc { display: block; max-width: var(--jo-measure); font-size: 0.92rem; font-weight: 400; line-height: 2; }
+body.reader-flow.joushiki .ac-card__trail,
+body.reader-flow.joushiki .ac-card__date { font-size: 0.8rem; line-height: 1.9; color: var(--mid); }
+body.reader-flow.joushiki .ac-card__trail b { margin-right: 0.8em; font-weight: 400; letter-spacing: 0.08em; color: var(--gold); }
+body.reader-flow.joushiki .ac-item--coming .ac-card__title { color: var(--mid); }
+
+@media (max-width: 640px) {
+    body.reader-flow.joushiki .reader-article .jo-branch { max-width: 88%; padding-left: 38px; }
+    body.reader-flow.joushiki .reader-article .jo-branch::before { width: 24px; }
+    body.reader-flow.joushiki .ac-chip { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    body.reader-flow.joushiki .reader-article details.sec > summary::after { transition: none; }
+}
+
+/* 巻末の「この並び」と行き先の行：左を本文の端にそろえる */
+body.reader-flow.joushiki .reader-trail { padding-inline: 0; margin-inline: 0; }
+body.reader-flow.joushiki .reader-trail__row { padding-inline: 0; max-width: none; }
+
+/* 問いのカード：終わりの一、二字だけが次の行へ落ちないように折る */
+body.reader-flow.joushiki .reader-article blockquote.reader-request p { text-wrap: pretty; }

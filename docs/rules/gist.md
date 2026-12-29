@@ -8,6 +8,7 @@
 
 - 題のすぐ後、概要（`reader-summary__title`）の前に置く。
 - 形：`<div class="reader-lead glow-card" id="<略号>-gist"><span class="reader-lead__label">ざっくりいうと</span><p>…</p>…</div>`
+- 例外：シリーズ「私の常識を疑ってみる」（`pd/joushiki/`）には置かない。問いから読み始め、答えを終わりに置く形のため（`joushiki.md` 4・2026-12-29）。
 - 英語版は `In short` の札で、日本語版の枠を訳して合わせる。英語版だけの決まりは作らない。
 
 ## 2. 四つの要素

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 joushiki/think-and-decide.html を直接編集しないでください。
+  正本:   knowledge/research/joushiki/READER-think-and-decide.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（Menu）＋ §16a（joushiki）。文の決まりは docs/rules/joushiki.md
+  - 工事中のあいだは noindex。HOME・sitemap.xml・llms.txt・サイト内検索にも入れない
+  - シリーズ「私の常識を疑ってみる」の一本め（2026-12-29）。日本語だけ
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「私は、考えて決めているのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-joushiki-categories" content="decide mind">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：考えて決めているのか、という一つの問いを立て、場面・研究・見方・合う場面をたどって今の答えを置く">
+    <title>私は、考えて決めているのか | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。">
+    <meta property="og:title" content="私は、考えて決めているのか">
+    <meta property="og:description" content="大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="私は、考えて決めているのか">
+    <meta name="twitter:description" content="大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/joushiki.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "私は、考えて決めているのか",
+          "description": "大事なことは、よく考えて決めている。そう思っていても、決めた瞬間に考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長の話と、決め方の研究と、心の層の見方から、決めるときに何が働いているのかをたどります。",
+          "keywords": "意思決定, 直観, 考えて決める, 認知主導の意思決定, 心の層",
+          "url": "https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-29",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "意思決定"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow joushiki">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「私は、考えて決めているのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE-->
+            </div>
+            <header class="reader-hero">
+                <p class="jo-series"><a href="shelf-joushiki.html">私の常識を疑ってみる</a></p>
+                <h1>私は、考えて決めているのか</h1>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="shelf-joushiki.html">「私の常識を疑ってみる」の目次</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
