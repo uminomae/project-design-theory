@@ -430,7 +430,7 @@ How to actually look with the framework is on the how-to page, “[How to Use th
 
 <a id="cf-stages"></a>The current state analysis framework for creation may look like a different thing depending on the developmental stage of the person who receives it. For example, it may look like a set of rules for applying the words correctly, like a tool for predicting what happens next, or like one of many ways of seeing.
 
-The view that the same words are received differently depending on the stage is a hypothesis of this site. The features of each stage as a whole are in “<a href="stage-descriptions.html#stage-features" data-peek-remote>Stage features</a>” (in Japanese).
+The view that the same words are received differently depending on the stage is a hypothesis of this site. The features of each stage as a whole are in “<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>”.
 
 The next table sets side by side, one row per stage, what the developmental researcher Cook-Greuter writes and how, inferring from it, Claude thinks the framework might be received.
 

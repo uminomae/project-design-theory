@@ -23,7 +23,8 @@
       "cite": "O'Fallon (2020)",
       "url": "https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf",
       "pages": "雑誌の刷りの頁",
-      "short": "オファロン"
+      "short": "オファロン",
+      "short_en": "O'Fallon"
     }
   },
   "stages": [
@@ -33,6 +34,7 @@
       "en": "Impulsive",
       "no": "2",
       "summary": "求めがすぐ満たされるかどうかで、世界と人を受け取る段階です。落ち着いて対処する手立てがまだ少なく、周りの支えに頼ります。",
+      "summary_en": "A stage at which the world and other people are taken in by whether one’s wants are met right away. There are still few means of coping calmly, and one relies on support from those around.",
       "summary_pages": "pp.21–23"
     },
     {
@@ -41,6 +43,7 @@
       "en": "Self-protective",
       "no": "2/3",
       "summary": "身を守ることと、目の前で得をすることが先に立つ段階です。人との関わりは、力の取り合いとして受け取られやすくなります。",
+      "summary_en": "A stage at which protecting oneself and gaining in the moment come first. Dealings with people are easily taken as a contest of power.",
       "summary_pages": "pp.24–27"
     },
     {
@@ -49,6 +52,7 @@
       "en": "Conformist",
       "no": "3",
       "summary": "属している集団に受け入れられることが、自分の支えになる段階です。皆と同じであることが安心になり、違いやもめごとは脅かすものになります。",
+      "summary_en": "A stage at which being accepted by the group one belongs to is one’s support. Being the same as everyone is a reassurance, and differences and disputes become threats.",
       "summary_pages": "pp.28–35"
     },
     {
@@ -57,6 +61,7 @@
       "en": "Expert",
       "no": "3/4",
       "summary": "身に付けた知識ややり方で、人と違う自分を立てる段階です。正確さと手際が強みになり、その分、批判や別のやり方は受け取りにくくなります。",
+      "summary_en": "A stage at which one sets oneself up as different from others through the knowledge and methods one has acquired. Accuracy and skill become strengths, and to that extent criticism and other ways of doing things become hard to take in.",
       "summary_pages": "pp.35–40"
     },
     {
@@ -65,6 +70,7 @@
       "en": "Achiever",
       "no": "4",
       "summary": "自分で選んだ目標へ、計画と見直しを重ねて進む段階です。人の話も自分の内側も、目標に生かす手がかりになります。思いどおりに進められないことが、重くのしかかります。",
+      "summary_en": "A stage at which one moves toward goals of one’s own choosing, through repeated planning and review. What others say and what goes on inside oneself both become clues to be used for the goals. Not being able to proceed as one wishes weighs heavily.",
       "summary_pages": "pp.41–50"
     },
     {
@@ -73,6 +79,7 @@
       "en": "Pluralist",
       "no": "4/5",
       "summary": "慣れた見方も数ある見方の一つだと気づき、自分の感じ方や、場による違いに目が向く段階です。多くの声を大事にする分、決めることや、よりどころを持つことが難しくなります。",
+      "summary_en": "A stage at which one notices that one’s accustomed view is one of many, and attention turns to one’s own way of feeling and to differences from setting to setting. To the extent that many voices are valued, it becomes hard to decide and to have something to stand on.",
       "summary_pages": "pp.53–61"
     },
     {
@@ -81,6 +88,7 @@
       "en": "Strategist",
       "no": "5",
       "summary": "違う見方を見渡し、比べて選び、長い時間の中で人と仕組みを育てようとする段階です。限界を承知で引き受ける分、自分の力を生かしきれないことが気がかりになります。",
+      "summary_en": "A stage at which one looks over differing views, compares and chooses, and tries to grow people and systems over a long span of time. To the extent that one takes things on knowing the limits, not making full use of one’s own powers becomes a concern.",
       "summary_pages": "pp.62–72"
     },
     {
@@ -90,15 +98,18 @@
       "no": "5/6",
       "short": "構成への気づき",
       "summary": "言葉も理論も自分という像も、人が組み立てたものだと気づき、その組み立ての働きを見る段階です。視野が広がる一方で、分かち合える相手の少なさが寂しさになります。",
+      "summary_en": "A stage at which one notices that words, theories and the image of oneself are all put together by people, and watches that putting-together at work. While the view widens, the small number of people with whom it can be shared becomes a loneliness.",
       "summary_pages": "pp.73–85"
     },
     {
       "id": "unitive",
       "ja": "ユニティブ",
       "note": "原典は、この段階の主な不安を挙げていない",
+      "note_en": "The source does not name a main anxiety for this stage",
       "en": "Unitive",
       "no": "6",
       "summary": "起きていることを、変えようと急がずに見届ける段階です。一人の人であることと、周りとつながっていることが、一緒に感じられます。",
+      "summary_en": "A stage at which one watches what is happening through, without hurrying to change it. Being one person and being connected with what is around are felt together.",
       "summary_pages": "pp.86–89"
     }
   ],
@@ -110,7 +121,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": "主な不安",
-      "label": "おぼろげな脅かされる感じ"
+      "label": "おぼろげな脅かされる感じ",
+      "label_en": "A dim sense of being threatened"
     },
     {
       "id": "im-fear-2",
@@ -119,7 +131,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "label": "混乱し、圧倒される"
+      "label": "混乱し、圧倒される",
+      "label_en": "Confused and overwhelmed"
     },
     {
       "id": "im-oth-1",
@@ -128,7 +141,8 @@
       "source": "cg2013",
       "page": "22",
       "heading": null,
-      "label": "すぐ満たしてほしい"
+      "label": "すぐ満たしてほしい",
+      "label_en": "Wanting to be satisfied right away"
     },
     {
       "id": "im-oth-2",
@@ -137,7 +151,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "label": "一つの向きからしか見られない"
+      "label": "一つの向きからしか見られない",
+      "label_en": "Can see only from one direction"
     },
     {
       "id": "im-oth-3",
@@ -146,7 +161,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "label": "求めを満たしてくれる相手"
+      "label": "求めを満たしてくれる相手",
+      "label_en": "Others as those who meet one’s wants"
     },
     {
       "id": "im-emo-1",
@@ -155,7 +171,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "label": "泣く・叫ぶ・引きこもる"
+      "label": "泣く・叫ぶ・引きこもる",
+      "label_en": "Crying, shouting, withdrawing"
     },
     {
       "id": "im-emo-2",
@@ -164,7 +181,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "label": "気持ちを体の言葉で言う"
+      "label": "気持ちを体の言葉で言う",
+      "label_en": "Speaking of feelings in the language of the body"
     },
     {
       "id": "im-control-1",
@@ -173,7 +191,8 @@
       "source": "cg2013",
       "page": "21",
       "heading": null,
-      "label": "衝動をまだ抑えられない"
+      "label": "衝動をまだ抑えられない",
+      "label_en": "Impulses not yet held in check"
     },
     {
       "id": "im-control-2",
@@ -182,7 +201,8 @@
       "source": "cg2013",
       "page": "22",
       "heading": null,
-      "label": "対処の手立てが少ない"
+      "label": "対処の手立てが少ない",
+      "label_en": "Few means of coping"
     },
     {
       "id": "im-control-3",
@@ -191,7 +211,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "label": "保護と後見が要る"
+      "label": "保護と後見が要る",
+      "label_en": "Needing protection and guardianship"
     },
     {
       "id": "im-rules",
@@ -200,7 +221,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "label": "罰はでたらめ、仕返し"
+      "label": "罰はでたらめ、仕返し",
+      "label_en": "Punishment as arbitrary, as retaliation"
     },
     {
       "id": "sp-main",
@@ -219,7 +241,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "関心事",
-      "label": "支配され、操られ、だまされる"
+      "label": "支配され、操られ、だまされる",
+      "label_en": "Being dominated, manipulated, deceived"
     },
     {
       "id": "sp-dep",
@@ -228,7 +251,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "抑うつ",
-      "label": "欲しいものが手に入らない"
+      "label": "欲しいものが手に入らない",
+      "label_en": "Not getting what one wants"
     },
     {
       "id": "sp-def",
@@ -337,7 +361,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": "抑うつ",
-      "label": "理想を果たせなかった罪悪感"
+      "label": "理想を果たせなかった罪悪感",
+      "label_en": "Guilt at having fallen short of one’s ideals"
     },
     {
       "id": "ach-fear",
@@ -406,7 +431,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "抑うつ",
-      "label": "決まりきった仕事の暮らし"
+      "label": "決まりきった仕事の暮らし",
+      "label_en": "A life of routine work"
     },
     {
       "id": "pl-dep-c",
@@ -415,7 +441,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "抑うつ",
-      "label": "自分の定義を見つけられない"
+      "label": "自分の定義を見つけられない",
+      "label_en": "Unable to find one’s own definition"
     },
     {
       "id": "pl-dep-d",
@@ -424,7 +451,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "抑うつ",
-      "label": "慣習を越えて育つ悩み"
+      "label": "慣習を越えて育つ悩み",
+      "label_en": "The troubles of growing beyond convention"
     },
     {
       "id": "pl-text",
@@ -453,7 +481,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": "抑うつ",
-      "label": "可能性を果たせていない"
+      "label": "可能性を果たせていない",
+      "label_en": "Possibilities left unfulfilled"
     },
     {
       "id": "st-main",
@@ -512,7 +541,8 @@
       "source": "cg2013",
       "page": "85",
       "heading": "抑うつ",
-      "label": "独りであることへの絶望"
+      "label": "独りであることへの絶望",
+      "label_en": "Despair at being alone"
     },
     {
       "id": "ca-main",
@@ -561,7 +591,8 @@
       "source": "cg2013",
       "page": "24–25",
       "heading": null,
-      "label": "行動の人"
+      "label": "行動の人",
+      "label_en": "A person of action"
     },
     {
       "id": "tm-sp-2",
@@ -570,7 +601,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": null,
-      "label": "いましていることで自分を捉える"
+      "label": "いましていることで自分を捉える",
+      "label_en": "Grasping oneself by what one is doing now"
     },
     {
       "id": "tm-conf",
@@ -579,7 +611,8 @@
       "source": "cg2013",
       "page": "29",
       "heading": null,
-      "label": "日々のことをこなす"
+      "label": "日々のことをこなす",
+      "label_en": "Getting through daily affairs"
     },
     {
       "id": "tm-conf-2",
@@ -588,7 +621,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": null,
-      "label": "具体的で目に見えるもの"
+      "label": "具体的で目に見えるもの",
+      "label_en": "What is concrete and visible"
     },
     {
       "id": "tm-ex",
@@ -597,7 +631,8 @@
       "source": "cg2013",
       "page": "36–37",
       "heading": null,
-      "label": "直線の時間で捉え始める"
+      "label": "直線の時間で捉え始める",
+      "label_en": "Beginning to grasp things in linear time"
     },
     {
       "id": "tm-ach",
@@ -606,7 +641,8 @@
       "source": "cg2013",
       "page": "41",
       "heading": null,
-      "label": "5〜10 年の幅で思い描く"
+      "label": "5〜10 年の幅で思い描く",
+      "label_en": "Picturing a span of 5 to 10 years"
     },
     {
       "id": "tm-ach-2",
@@ -615,7 +651,8 @@
       "source": "cg2013",
       "page": "42",
       "heading": null,
-      "label": "計画的に進め、見直す"
+      "label": "計画的に進め、見直す",
+      "label_en": "Proceeding by plan, and reviewing"
     },
     {
       "id": "tm-ach-3",
@@ -624,7 +661,8 @@
       "source": "ofallon2020",
       "page": "29–30",
       "heading": null,
-      "label": "思い描いた目標と着いた現実"
+      "label": "思い描いた目標と着いた現実",
+      "label_en": "The goal pictured and the reality arrived at"
     },
     {
       "id": "tm-pl",
@@ -633,7 +671,8 @@
       "source": "cg2013",
       "page": "61",
       "heading": null,
-      "label": "未来は本当には知りえない"
+      "label": "未来は本当には知りえない",
+      "label_en": "The future cannot really be known"
     },
     {
       "id": "tm-st",
@@ -642,7 +681,8 @@
       "source": "cg2013",
       "page": "64",
       "heading": null,
-      "label": "大きな目的に動かされる"
+      "label": "大きな目的に動かされる",
+      "label_en": "Moved by a larger purpose"
     },
     {
       "id": "tm-ca",
@@ -651,7 +691,8 @@
       "source": "cg2013",
       "page": "73",
       "heading": null,
-      "label": "時間も自我も構成物"
+      "label": "時間も自我も構成物",
+      "label_en": "Time and the self as constructs too"
     },
     {
       "id": "ach-oth-3",
@@ -660,7 +701,8 @@
       "source": "cg2013",
       "page": "44",
       "heading": null,
-      "label": "怒りを変えるための動きに"
+      "label": "怒りを変えるための動きに",
+      "label_en": "Turning anger into movement for change"
     },
     {
       "id": "ach-oth-4",
@@ -669,7 +711,8 @@
       "source": "cg2013",
       "page": "46",
       "heading": null,
-      "label": "忠誠は信念や理想に向く"
+      "label": "忠誠は信念や理想に向く",
+      "label_en": "Loyalty goes to beliefs and ideals"
     },
     {
       "id": "ach-like-me",
@@ -678,7 +721,8 @@
       "source": "cg2013",
       "page": "45",
       "heading": null,
-      "label": "人にも自分のようであってほしい"
+      "label": "人にも自分のようであってほしい",
+      "label_en": "Wanting others to be like oneself"
     },
     {
       "id": "ach-oth-2",
@@ -687,7 +731,8 @@
       "source": "cg2013",
       "page": "49",
       "heading": null,
-      "label": "気持ちや動機を目標に生かす"
+      "label": "気持ちや動機を目標に生かす",
+      "label_en": "Putting feelings and motives to use for goals"
     },
     {
       "id": "ach-oth-5",
@@ -696,7 +741,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": null,
-      "label": "「どんな感じですか」"
+      "label": "「どんな感じですか」",
+      "label_en": "Asking how something feels"
     },
     {
       "id": "sp-oth-1",
@@ -705,7 +751,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "label": "分かれば思うように動かせる"
+      "label": "分かれば思うように動かせる",
+      "label_en": "If one understands, one can move things as one likes"
     },
     {
       "id": "sp-trust",
@@ -714,7 +761,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "label": "「いつも私と、その他みんな」"
+      "label": "「いつも私と、その他みんな」",
+      "label_en": "Oneself on one side, everyone else on the other"
     },
     {
       "id": "sp-oth-2",
@@ -723,7 +771,8 @@
       "source": "cg2013",
       "page": "26",
       "heading": null,
-      "label": "知られるほどつけこまれる"
+      "label": "知られるほどつけこまれる",
+      "label_en": "The more one is known, the more one is taken advantage of"
     },
     {
       "id": "sp-oth-3",
@@ -732,7 +781,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": null,
-      "label": "味方か敵か"
+      "label": "味方か敵か",
+      "label_en": "Friend or enemy"
     },
     {
       "id": "conf-oth-1",
@@ -741,7 +791,8 @@
       "source": "cg2013",
       "page": "30",
       "heading": null,
-      "label": "集団の一員の頼り合い"
+      "label": "集団の一員の頼り合い",
+      "label_en": "Mutual reliance as a member of the group"
     },
     {
       "id": "conf-oth-2",
@@ -750,7 +801,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "label": "仲間か敵か"
+      "label": "仲間か敵か",
+      "label_en": "One of us or an enemy"
     },
     {
       "id": "conf-oth-3",
@@ -759,7 +811,8 @@
       "source": "cg2013",
       "page": "33",
       "heading": null,
-      "label": "期待されるふるまいで見る"
+      "label": "期待されるふるまいで見る",
+      "label_en": "Seeing people by the conduct expected of them"
     },
     {
       "id": "conf-oth-4",
@@ -768,7 +821,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": null,
-      "label": "人に認められることにかかる値打ち"
+      "label": "人に認められることにかかる値打ち",
+      "label_en": "Worth that depends on others’ approval"
     },
     {
       "id": "ex-oth-1",
@@ -777,7 +831,8 @@
       "source": "cg2013",
       "page": "35",
       "heading": null,
-      "label": "自分の考えと基準に見合うか"
+      "label": "自分の考えと基準に見合うか",
+      "label_en": "Does it measure up to one’s own ideas and standards?"
     },
     {
       "id": "ex-oth-2",
@@ -786,7 +841,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "label": "批判に傷つく"
+      "label": "批判に傷つく",
+      "label_en": "Hurt by criticism"
     },
     {
       "id": "ex-oth-3",
@@ -795,7 +851,8 @@
       "source": "cg2013",
       "page": "38",
       "heading": null,
-      "label": "意見を足して上に立つ"
+      "label": "意見を足して上に立つ",
+      "label_en": "Adding an opinion to come out on top"
     },
     {
       "id": "ex-delegate",
@@ -804,7 +861,8 @@
       "source": "cg2013",
       "page": "38",
       "heading": null,
-      "label": "任せても、自分のやり方を求める"
+      "label": "任せても、自分のやり方を求める",
+      "label_en": "Delegating, yet asking for one’s own way of doing it"
     },
     {
       "id": "ex-oth-4",
@@ -813,7 +871,8 @@
       "source": "cg2013",
       "page": "40",
       "heading": null,
-      "label": "弱みを見せない"
+      "label": "弱みを見せない",
+      "label_en": "Not showing weakness"
     },
     {
       "id": "ex-oth-5",
@@ -822,7 +881,8 @@
       "source": "cg2013",
       "page": "36",
       "heading": null,
-      "label": "自分の望みを言い表し始める"
+      "label": "自分の望みを言い表し始める",
+      "label_en": "Beginning to put one’s own wishes into words"
     },
     {
       "id": "ex-oth-6",
@@ -831,7 +891,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "label": "特別であるから受け入れられたい"
+      "label": "特別であるから受け入れられたい",
+      "label_en": "Wanting to be accepted for being special"
     },
     {
       "id": "pl-oth-2",
@@ -840,7 +901,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "label": "場面によって違うふるまい"
+      "label": "場面によって違うふるまい",
+      "label_en": "Conduct that differs from situation to situation"
     },
     {
       "id": "pl-oth-3",
@@ -849,7 +911,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": null,
-      "label": "裁くことが少なくなる"
+      "label": "裁くことが少なくなる",
+      "label_en": "Judging becomes less frequent"
     },
     {
       "id": "pl-oth-4",
@@ -858,7 +921,8 @@
       "source": "cg2013",
       "page": "59",
       "heading": null,
-      "label": "自分の見方も解釈の一つ"
+      "label": "自分の見方も解釈の一つ",
+      "label_en": "One’s own view is one interpretation too"
     },
     {
       "id": "pl-oth-5",
@@ -867,7 +931,8 @@
       "source": "cg2013",
       "page": "60",
       "heading": null,
-      "label": "共感し、受け容れる力が増す"
+      "label": "共感し、受け容れる力が増す",
+      "label_en": "A growing capacity to empathize and accept"
     },
     {
       "id": "st-oth-1",
@@ -876,7 +941,8 @@
       "source": "cg2013",
       "page": "62",
       "heading": null,
-      "label": "幅広い人を包む"
+      "label": "幅広い人を包む",
+      "label_en": "Including a wide range of people"
     },
     {
       "id": "st-oth-2",
@@ -885,7 +951,8 @@
       "source": "cg2013",
       "page": "63",
       "heading": null,
-      "label": "加害者でも被害者でもありうる"
+      "label": "加害者でも被害者でもありうる",
+      "label_en": "One may be the one who harms and the one who is harmed"
     },
     {
       "id": "st-oth-3",
@@ -894,7 +961,8 @@
       "source": "cg2013",
       "page": "65",
       "heading": null,
-      "label": "人が育つのを助けたい"
+      "label": "人が育つのを助けたい",
+      "label_en": "Wanting to help people grow"
     },
     {
       "id": "st-oth-4",
@@ -903,7 +971,8 @@
       "source": "cg2013",
       "page": "68",
       "heading": null,
-      "label": "強い気持ちを分かち合う"
+      "label": "強い気持ちを分かち合う",
+      "label_en": "Sharing strong feelings"
     },
     {
       "id": "st-oth-5",
@@ -912,7 +981,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "label": "それぞれの人生の劇の役者"
+      "label": "それぞれの人生の劇の役者",
+      "label_en": "Each an actor in the drama of their own life"
     },
     {
       "id": "st-oth-6",
@@ -921,7 +991,8 @@
       "source": "cg2013",
       "page": "70",
       "heading": null,
-      "label": "原理に立った怒り"
+      "label": "原理に立った怒り",
+      "label_en": "Anger that stands on principle"
     },
     {
       "id": "st-oth-7",
@@ -930,7 +1001,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": null,
-      "label": "相手の自律を認める"
+      "label": "相手の自律を認める",
+      "label_en": "Recognizing the other’s autonomy"
     },
     {
       "id": "st-trust-next",
@@ -939,7 +1011,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": null,
-      "label": "次の世代をどう信頼するか"
+      "label": "次の世代をどう信頼するか",
+      "label_en": "How to trust the next generation"
     },
     {
       "id": "pl-love",
@@ -948,7 +1021,8 @@
       "source": "cg2013",
       "page": "95",
       "heading": null,
-      "label": "力のある立場と愛"
+      "label": "力のある立場と愛",
+      "label_en": "Positions of power, and love"
     },
     {
       "id": "st-love",
@@ -957,7 +1031,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "label": "在ることとしての愛"
+      "label": "在ることとしての愛",
+      "label_en": "Love as being"
     },
     {
       "id": "st-loved",
@@ -966,7 +1041,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": "抑うつ",
-      "label": "もう必要とされない"
+      "label": "もう必要とされない",
+      "label_en": "No longer being needed"
     },
     {
       "id": "ca-oth-1",
@@ -975,7 +1051,8 @@
       "source": "cg2013",
       "page": "81",
       "heading": null,
-      "label": "すぐ裁く癖を妨げと感じる"
+      "label": "すぐ裁く癖を妨げと感じる",
+      "label_en": "Feeling the habit of quick judgment as a hindrance"
     },
     {
       "id": "ca-oth-2",
@@ -984,7 +1061,8 @@
       "source": "cg2013",
       "page": "82",
       "heading": null,
-      "label": "分かってくれる人はほとんどいない"
+      "label": "分かってくれる人はほとんどいない",
+      "label_en": "Hardly anyone understands"
     },
     {
       "id": "ca-oth-3",
@@ -993,7 +1071,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": null,
-      "label": "深く共感的に共にいる"
+      "label": "深く共感的に共にいる",
+      "label_en": "Being with others in deep empathy"
     },
     {
       "id": "ca-oth-4",
@@ -1002,7 +1081,8 @@
       "source": "cg2013",
       "page": "84",
       "heading": null,
-      "label": "弱さを見せてつながる"
+      "label": "弱さを見せてつながる",
+      "label_en": "Connecting by showing vulnerability"
     },
     {
       "id": "ca-oth-5",
@@ -1011,7 +1091,8 @@
       "source": "cg2013",
       "page": "85",
       "heading": null,
-      "label": "傷を負った癒し手"
+      "label": "傷を負った癒し手",
+      "label_en": "The wounded healer"
     },
     {
       "id": "un-oth-1",
@@ -1020,7 +1101,8 @@
       "source": "cg2013",
       "page": "87",
       "heading": null,
-      "label": "開いた境"
+      "label": "開いた境",
+      "label_en": "Open boundaries"
     },
     {
       "id": "un-oth-2",
@@ -1029,7 +1111,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "label": "求めない濃い関係"
+      "label": "求めない濃い関係",
+      "label_en": "Close relationships that ask for nothing"
     },
     {
       "id": "un-oth-3",
@@ -1038,7 +1121,8 @@
       "source": "cg2013",
       "page": "89",
       "heading": null,
-      "label": "生きるもの全てとつながる"
+      "label": "生きるもの全てとつながる",
+      "label_en": "Connected with all living things"
     },
     {
       "id": "un-goal",
@@ -1047,7 +1131,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "label": "目標に執着しない"
+      "label": "目標に執着しない",
+      "label_en": "Not attached to goals"
     },
     {
       "id": "un-aloof",
@@ -1056,7 +1141,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "label": "超然として見える"
+      "label": "超然として見える",
+      "label_en": "Appearing aloof"
     },
     {
       "id": "un-time",
@@ -1065,7 +1151,8 @@
       "source": "cg2013",
       "page": "89",
       "heading": null,
-      "label": "過去と未来を含む瞬間"
+      "label": "過去と未来を含む瞬間",
+      "label_en": "A moment that holds past and future"
     },
     {
       "id": "sp-rules",
@@ -1134,7 +1221,8 @@
       "source": "cg2013",
       "page": "55",
       "heading": null,
-      "label": "常識と理屈を信頼しにくい"
+      "label": "常識と理屈を信頼しにくい",
+      "label_en": "Hard to trust common sense and reasoning"
     },
     {
       "id": "pl-rules-2",
@@ -1203,7 +1291,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "label": "不確かさは意識に上らない"
+      "label": "不確かさは意識に上らない",
+      "label_en": "Uncertainty does not come to awareness"
     },
     {
       "id": "ex-right",
@@ -1212,7 +1301,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "label": "物事を正しくする"
+      "label": "物事を正しくする",
+      "label_en": "Doing things right"
     },
     {
       "id": "ex-eff",
@@ -1241,7 +1331,8 @@
       "source": "cg2013",
       "page": "48",
       "heading": null,
-      "label": "本当に人に任せられる"
+      "label": "本当に人に任せられる",
+      "label_en": "Able to truly entrust work to others"
     },
     {
       "id": "ach-trust",
@@ -1250,7 +1341,8 @@
       "source": "cg2013",
       "page": "43",
       "heading": null,
-      "label": "フィードバックを聞ける"
+      "label": "フィードバックを聞ける",
+      "label_en": "Able to hear feedback"
     },
     {
       "id": "ach-control-2",
@@ -1259,7 +1351,8 @@
       "source": "cg2013",
       "page": "48–49",
       "heading": null,
-      "label": "皆のために一方的に決める"
+      "label": "皆のために一方的に決める",
+      "label_en": "Deciding one-sidedly for everyone’s sake"
     },
     {
       "id": "pl-process",
@@ -1268,7 +1361,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "label": "成果から過程と関係へ"
+      "label": "成果から過程と関係へ",
+      "label_en": "From outcomes to process and relationships"
     },
     {
       "id": "st-history",
@@ -1277,7 +1371,8 @@
       "source": "cg2013",
       "page": "62–63",
       "heading": null,
-      "label": "歴史の視野と一生の見通し"
+      "label": "歴史の視野と一生の見通し",
+      "label_en": "A view of history and an outlook over a lifetime"
     },
     {
       "id": "st-limits",
@@ -1296,7 +1391,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": null,
-      "label": "逆説と解けない問いを抱える"
+      "label": "逆説と解けない問いを抱える",
+      "label_en": "Holding paradoxes and questions that cannot be solved"
     },
     {
       "id": "ca-uncert",
@@ -1305,7 +1401,8 @@
       "source": "cg2013",
       "page": "76",
       "heading": null,
-      "label": "行き渡った分からなさ"
+      "label": "行き渡った分からなさ",
+      "label_en": "A not-knowing that reaches everywhere"
     },
     {
       "id": "ca-seeds",
@@ -1314,7 +1411,8 @@
       "source": "cg2013",
       "page": "84",
       "heading": null,
-      "label": "分からない種をまく"
+      "label": "分からない種をまく",
+      "label_en": "Sowing seeds of the unknown"
     },
     {
       "id": "sp-emo-1",
@@ -1323,7 +1421,8 @@
       "source": "cg2013",
       "page": "26",
       "heading": "感情の扱い",
-      "label": "気持ちを外へ投影する"
+      "label": "気持ちを外へ投影する",
+      "label_en": "Projecting feelings outward"
     },
     {
       "id": "sp-emo-2",
@@ -1332,7 +1431,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "感情の扱い",
-      "label": "ごく単純な気持ちだけを分ける"
+      "label": "ごく単純な気持ちだけを分ける",
+      "label_en": "Telling apart only very simple feelings"
     },
     {
       "id": "conf-emo-1",
@@ -1341,7 +1441,8 @@
       "source": "cg2013",
       "page": "33",
       "heading": "感情の扱い",
-      "label": "否定的な気持ちを打ち消す"
+      "label": "否定的な気持ちを打ち消す",
+      "label_en": "Canceling out negative feelings"
     },
     {
       "id": "conf-emo-2",
@@ -1350,7 +1451,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": "感情の扱い",
-      "label": "「受け入れられる」気持ちを言う"
+      "label": "「受け入れられる」気持ちを言う",
+      "label_en": "Speaking of the feelings that are accepted"
     },
     {
       "id": "ro-trust",
@@ -1359,7 +1461,8 @@
       "source": "cg2013",
       "page": "28",
       "heading": "規則志向",
-      "label": "決まりに従えば守られる"
+      "label": "決まりに従えば守られる",
+      "label_en": "Keep to the rules and one is protected"
     },
     {
       "id": "conf-love-ex",
@@ -1368,7 +1471,8 @@
       "source": "cg2013",
       "page": "35",
       "heading": null,
-      "label": "愛する人の世話に喜ぶ"
+      "label": "愛する人の世話に喜ぶ",
+      "label_en": "Joy in caring for loved ones"
     },
     {
       "id": "exp-emo-1",
@@ -1377,7 +1481,8 @@
       "source": "cg2013",
       "page": "39",
       "heading": "感情の扱い",
-      "label": "「〜すべき」と恥や罪悪感"
+      "label": "「〜すべき」と恥や罪悪感",
+      "label_en": "Shoulds, shame and guilt"
     },
     {
       "id": "exp-emo-2",
@@ -1386,7 +1491,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "label": "抑えた気持ちに気づく課題"
+      "label": "抑えた気持ちに気づく課題",
+      "label_en": "The task of noticing suppressed feelings"
     },
     {
       "id": "exp-emo-3",
@@ -1395,7 +1501,8 @@
       "source": "cg2013",
       "page": "38–39",
       "heading": null,
-      "label": "極端に理屈に寄る"
+      "label": "極端に理屈に寄る",
+      "label_en": "Leaning to the extreme of reasoning"
     },
     {
       "id": "ach-emo-1",
@@ -1404,7 +1511,8 @@
       "source": "cg2013",
       "page": "44",
       "heading": "感情の扱い",
-      "label": "合わない気持ちを探る"
+      "label": "合わない気持ちを探る",
+      "label_en": "Exploring feelings that do not fit"
     },
     {
       "id": "ach-emo-2",
@@ -1413,7 +1521,8 @@
       "source": "cg2013",
       "page": "49",
       "heading": "感情の扱い",
-      "label": "細かく分けた気持ち"
+      "label": "細かく分けた気持ち",
+      "label_en": "Finely distinguished feelings"
     },
     {
       "id": "plu-emo-1",
@@ -1422,7 +1531,8 @@
       "source": "cg2013",
       "page": "56",
       "heading": "感情の扱い",
-      "label": "今ここの体験・感覚を頼る"
+      "label": "今ここの体験・感覚を頼る",
+      "label_en": "Relying on here-and-now experience and sensation"
     },
     {
       "id": "plu-emo-2",
@@ -1431,7 +1541,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": "感情の扱い",
-      "label": "気持ちと考えと体の感覚"
+      "label": "気持ちと考えと体の感覚",
+      "label_en": "Feelings, thoughts and bodily sensations"
     },
     {
       "id": "plu-body-1",
@@ -1440,7 +1551,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": "感情の扱い",
-      "label": "体と心のつながり"
+      "label": "体と心のつながり",
+      "label_en": "The connection of body and mind"
     },
     {
       "id": "str-emo-1",
@@ -1449,7 +1561,8 @@
       "source": "cg2013",
       "page": "67",
       "heading": "感情の扱い",
-      "label": "両価的な気持ちは自然"
+      "label": "両価的な気持ちは自然",
+      "label_en": "Ambivalent feelings are natural"
     },
     {
       "id": "str-emo-2",
@@ -1458,7 +1571,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": "感情の扱い",
-      "label": "強い気持ちは手がかり"
+      "label": "強い気持ちは手がかり",
+      "label_en": "Strong feelings as clues"
     },
     {
       "id": "str-body-1",
@@ -1467,7 +1581,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": "感情の扱い",
-      "label": "感覚と感情に感じ入る"
+      "label": "感覚と感情に感じ入る",
+      "label_en": "Attuned to sensations and emotions"
     },
     {
       "id": "str-trust-emo",
@@ -1476,7 +1591,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": "感情の扱い",
-      "label": "ふたたび確かさを持つ"
+      "label": "ふたたび確かさを持つ",
+      "label_en": "Having certainty once more"
     },
     {
       "id": "ca-emo-1",
@@ -1485,7 +1601,8 @@
       "source": "cg2013",
       "page": "80",
       "heading": "感情の扱い",
-      "label": "考えや気持ちの移ろい"
+      "label": "考えや気持ちの移ろい",
+      "label_en": "The shifting of thoughts and feelings"
     },
     {
       "id": "ca-emo-2",
@@ -1494,7 +1611,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": "感情の扱い",
-      "label": "感情の確かさを問い直す"
+      "label": "感情の確かさを問い直す",
+      "label_en": "Questioning again the certainty of emotions"
     },
     {
       "id": "ca-body-1",
@@ -1503,7 +1621,8 @@
       "source": "cg2013",
       "page": "81",
       "heading": "感情の扱い",
-      "label": "体の状態も知の源"
+      "label": "体の状態も知の源",
+      "label_en": "Bodily states as a source of knowing too"
     },
     {
       "id": "uni-emo-2",
@@ -1512,7 +1631,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": "感情の扱い",
-      "label": "境の無い所に境を作る"
+      "label": "境の無い所に境を作る",
+      "label_en": "Making boundaries where there are none"
     },
     {
       "id": "sp-uncert",
@@ -1521,7 +1641,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "label": "攻撃は深い不確かさから"
+      "label": "攻撃は深い不確かさから",
+      "label_en": "Aggression comes from deep uncertainty"
     },
     {
       "id": "sp-things",
@@ -1530,7 +1651,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "label": "力の位置を示す「物」"
+      "label": "力の位置を示す「物」",
+      "label_en": "Things that show one’s position of power"
     },
     {
       "id": "sp-causal",
@@ -1539,7 +1661,8 @@
       "source": "cg2013",
       "page": "26",
       "heading": null,
-      "label": "失敗に責任を感じない"
+      "label": "失敗に責任を感じない",
+      "label_en": "Not feeling responsible for failure"
     },
     {
       "id": "conf-feedback",
@@ -1548,7 +1671,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "label": "講評は批判として受け取る"
+      "label": "講評は批判として受け取る",
+      "label_en": "Taking feedback as criticism"
     },
     {
       "id": "conf-boat",
@@ -1557,7 +1681,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "label": "波風を立てない"
+      "label": "波風を立てない",
+      "label_en": "Not making waves"
     },
     {
       "id": "conf-model",
@@ -1566,7 +1691,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "label": "上司と同じ車"
+      "label": "上司と同じ車",
+      "label_en": "The same car as the boss"
     },
     {
       "id": "conf-appear",
@@ -1575,7 +1701,8 @@
       "source": "cg2013",
       "page": "32",
       "heading": null,
-      "label": "服装や話し方で判断する"
+      "label": "服装や話し方で判断する",
+      "label_en": "Judging by clothes and ways of speaking"
     },
     {
       "id": "conf-diverse",
@@ -1584,7 +1711,8 @@
       "source": "cg2013",
       "page": "32",
       "heading": null,
-      "label": "違いや多様さに戸惑う"
+      "label": "違いや多様さに戸惑う",
+      "label_en": "Perplexed by difference and diversity"
     },
     {
       "id": "ex-crit",
@@ -1593,7 +1721,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "label": "批判は人の全体への叱責"
+      "label": "批判は人の全体への叱責",
+      "label_en": "Criticism as a rebuke to the whole person"
     },
     {
       "id": "ex-detail",
@@ -1602,7 +1731,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "label": "細部に目が向く"
+      "label": "細部に目が向く",
+      "label_en": "Attention goes to detail"
     },
     {
       "id": "ex-auth",
@@ -1611,7 +1741,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "label": "専門の知識で際立つ"
+      "label": "専門の知識で際立つ",
+      "label_en": "Standing out by expert knowledge"
     },
     {
       "id": "ex-solo",
@@ -1620,7 +1751,8 @@
       "source": "cg2013",
       "page": "38",
       "heading": null,
-      "label": "一人で成果を出したい"
+      "label": "一人で成果を出したい",
+      "label_en": "Wanting to get results alone"
     },
     {
       "id": "ex-noq",
@@ -1629,7 +1761,8 @@
       "source": "cg2013",
       "page": "39",
       "heading": null,
-      "label": "「私のするとおりにすれば大丈夫」"
+      "label": "「私のするとおりにすれば大丈夫」",
+      "label_en": "Confident that all is well if others do as one does"
     },
     {
       "id": "ach-frame",
@@ -1638,7 +1771,8 @@
       "source": "cg2013",
       "page": "42",
       "heading": null,
-      "label": "問題の立て方そのもの"
+      "label": "問題の立て方そのもの",
+      "label_en": "The very way a problem is framed"
     },
     {
       "id": "ach-ideal",
@@ -1647,7 +1781,8 @@
       "source": "cg2013",
       "page": "42",
       "heading": null,
-      "label": "自分の立場が皆に最善"
+      "label": "自分の立場が皆に最善",
+      "label_en": "One’s own position as best for everyone"
     },
     {
       "id": "ach-result",
@@ -1656,7 +1791,8 @@
       "source": "cg2013",
       "page": "45",
       "heading": null,
-      "label": "良い結果で報われる"
+      "label": "良い結果で報われる",
+      "label_en": "Rewarded by good results"
     },
     {
       "id": "ach-urgent",
@@ -1665,7 +1801,8 @@
       "source": "cg2013",
       "page": "47",
       "heading": null,
-      "label": "時間が過ぎていく切迫"
+      "label": "時間が過ぎていく切迫",
+      "label_en": "The urgency of time passing"
     },
     {
       "id": "ach-society",
@@ -1674,7 +1811,8 @@
       "source": "cg2013",
       "page": "47",
       "heading": null,
-      "label": "社会は統制でき、良くできる"
+      "label": "社会は統制でき、良くできる",
+      "label_en": "Society can be controlled and made better"
     },
     {
       "id": "ach-measure",
@@ -1703,7 +1841,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "label": "困難を見落とす"
+      "label": "困難を見落とす",
+      "label_en": "Overlooking difficulties"
     },
     {
       "id": "pl-room",
@@ -1712,7 +1851,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "label": "余地と時間があれば価値を持ち込む"
+      "label": "余地と時間があれば価値を持ち込む",
+      "label_en": "Bringing in value, given room and time"
     },
     {
       "id": "pl-diff",
@@ -1721,7 +1861,8 @@
       "source": "cg2013",
       "page": "59",
       "heading": null,
-      "label": "違いそのものが関心の中心"
+      "label": "違いそのものが関心の中心",
+      "label_en": "Difference itself at the center of concern"
     },
     {
       "id": "pl-dreamer",
@@ -1730,7 +1871,8 @@
       "source": "cg2013",
       "page": "61",
       "heading": null,
-      "label": "夢を見るだけの人と見られる"
+      "label": "夢を見るだけの人と見られる",
+      "label_en": "Seen as someone who only dreams"
     },
     {
       "id": "st-design",
@@ -1739,7 +1881,8 @@
       "source": "cg2013",
       "page": "66–67",
       "heading": null,
-      "label": "頼り合う二つの価値"
+      "label": "頼り合う二つの価値",
+      "label_en": "Two values that depend on each other"
     },
     {
       "id": "st-creative",
@@ -1748,7 +1891,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "label": "枠の外で考える"
+      "label": "枠の外で考える",
+      "label_en": "Thinking outside the frame"
     },
     {
       "id": "st-wise",
@@ -1757,7 +1901,8 @@
       "source": "cg2013",
       "page": "70",
       "heading": null,
-      "label": "時代と地域を越えて賢く決める"
+      "label": "時代と地域を越えて賢く決める",
+      "label_en": "Deciding wisely across ages and regions"
     },
     {
       "id": "st-stake",
@@ -1766,7 +1911,8 @@
       "source": "cg2013",
       "page": "66",
       "heading": null,
-      "label": "誰を関わらせるかを選ぶ"
+      "label": "誰を関わらせるかを選ぶ",
+      "label_en": "Choosing whom to involve"
     },
     {
       "id": "st-intangible",
@@ -1775,7 +1921,8 @@
       "source": "cg2013",
       "page": "65",
       "heading": null,
-      "label": "複数の物差しで測る"
+      "label": "複数の物差しで測る",
+      "label_en": "Measuring by more than one yardstick"
     },
     {
       "id": "st-recipient",
@@ -1784,7 +1931,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "label": "受け手の求めを軽んじうる"
+      "label": "受け手の求めを軽んじうる",
+      "label_en": "May make light of what the receiver asks for"
     },
     {
       "id": "ca-maps",
@@ -1803,7 +1951,8 @@
       "source": "cg2013",
       "page": "78",
       "heading": null,
-      "label": "「それで？」"
+      "label": "「それで？」",
+      "label_en": "A feeling of \"so what?\""
     },
     {
       "id": "ca-futile",
@@ -1812,7 +1961,8 @@
       "source": "cg2013",
       "page": "78",
       "heading": null,
-      "label": "地図で描くことの虚しさ"
+      "label": "地図で描くことの虚しさ",
+      "label_en": "The futility of drawing by map"
     },
     {
       "id": "ca-dismantle",
@@ -1831,7 +1981,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": null,
-      "label": "自分が要らなくなるとき"
+      "label": "自分が要らなくなるとき",
+      "label_en": "When one is no longer needed"
     },
     {
       "id": "ca-shadow",
@@ -1840,7 +1991,8 @@
       "source": "cg2013",
       "page": "84",
       "heading": null,
-      "label": "変革者の根の影"
+      "label": "変革者の根の影",
+      "label_en": "The shadow at the root of the change agent"
     },
     {
       "id": "un-grain",
@@ -1849,7 +2001,8 @@
       "source": "cg2013",
       "page": "87",
       "heading": null,
-      "label": "一粒の砂に世界を見る"
+      "label": "一粒の砂に世界を見る",
+      "label_en": "Seeing a world in a grain of sand"
     },
     {
       "id": "un-drop",
@@ -1858,7 +2011,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "label": "営みの池の一滴"
+      "label": "営みの池の一滴",
+      "label_en": "A drop in the pool of life’s workings"
     },
     {
       "id": "un-catalyst",
@@ -1867,7 +2021,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "label": "人の生の触媒"
+      "label": "人の生の触媒",
+      "label_en": "A catalyst in people’s lives"
     },
     {
       "id": "un-conflict",
@@ -1876,7 +2031,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "label": "ぶつかり合いを見届ける"
+      "label": "ぶつかり合いを見届ける",
+      "label_en": "Watching conflicts through"
     },
     {
       "id": "un-names",
@@ -1895,7 +2051,8 @@
       "source": "cg2013",
       "page": "89",
       "heading": null,
-      "label": "かけがえのない一生の仕事"
+      "label": "かけがえのない一生の仕事",
+      "label_en": "One’s irreplaceable life work"
     },
     {
       "id": "conf-lead",
@@ -1984,7 +2141,8 @@
       "source": "cg2013",
       "page": "30",
       "heading": null,
-      "label": "人間関係の基本のスキル"
+      "label": "人間関係の基本のスキル",
+      "label_en": "Basic interpersonal skills"
     },
     {
       "id": "st-iskill",
@@ -1993,7 +2151,8 @@
       "source": "cg2013",
       "page": "64",
       "heading": null,
-      "label": "専門を高めるスキル"
+      "label": "専門を高めるスキル",
+      "label_en": "Skills that heighten one’s expertise"
     },
     {
       "id": "st-iskill-risk",
@@ -2002,7 +2161,8 @@
       "source": "cg2013",
       "page": "70–71",
       "heading": null,
-      "label": "抑えの無いときの危うさ"
+      "label": "抑えの無いときの危うさ",
+      "label_en": "The danger when there is no restraint"
     },
     {
       "id": "ca-iskill",
@@ -2011,7 +2171,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": null,
-      "label": "磨かれたスキルと洞察"
+      "label": "磨かれたスキルと洞察",
+      "label_en": "Refined skills and insight"
     },
     {
       "id": "ex-self-1",
@@ -2020,7 +2181,8 @@
       "source": "cg2013",
       "page": "35",
       "heading": null,
-      "label": "自分を対象として見始める"
+      "label": "自分を対象として見始める",
+      "label_en": "Beginning to see oneself as an object"
     },
     {
       "id": "ach-self-1",
@@ -2029,7 +2191,8 @@
       "source": "cg2013",
       "page": "45",
       "heading": null,
-      "label": "自分の内を省みる"
+      "label": "自分の内を省みる",
+      "label_en": "Reflecting on one’s inner life"
     },
     {
       "id": "pl-self-1",
@@ -2038,7 +2201,8 @@
       "source": "cg2013",
       "page": "55",
       "heading": null,
-      "label": "文化を見る側へ移る"
+      "label": "文化を見る側へ移る",
+      "label_en": "Moving to the side that looks at culture"
     },
     {
       "id": "pl-self-2",
@@ -2047,7 +2211,8 @@
       "source": "cg2013",
       "page": "55",
       "heading": null,
-      "label": "自分の信じることを吟味する"
+      "label": "自分の信じることを吟味する",
+      "label_en": "Examining what one believes"
     },
     {
       "id": "st-self-1",
@@ -2056,7 +2221,8 @@
       "source": "cg2013",
       "page": "64",
       "heading": null,
-      "label": "広がった気づき"
+      "label": "広がった気づき",
+      "label_en": "A widened awareness"
     },
     {
       "id": "ca-self-1",
@@ -2065,7 +2231,8 @@
       "source": "cg2013",
       "page": "82",
       "heading": null,
-      "label": "考えや気持ちの行き来を見届ける"
+      "label": "考えや気持ちの行き来を見届ける",
+      "label_en": "Watching thoughts and feelings come and go"
     },
     {
       "id": "un-self-1",
@@ -2074,7 +2241,8 @@
       "source": "cg2013",
       "page": "86–87",
       "heading": null,
-      "label": "とらわれずに見届ける"
+      "label": "とらわれずに見届ける",
+      "label_en": "Watching without being caught"
     }
   ],
   "readings": [
@@ -8898,8 +9066,10 @@
         "construct-aware",
         "unitive"
       ],
-      "note": "この段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的なものだ、と著者は断っています（p.74）。"
-    }
+      "note": "この段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的なものだ、と著者は断っています（p.74）。",
+      "note_en": "The author notes that the descriptions of this stage are more provisional than those up to the Strategist, because few people fall in it and they rest on a sentence completion test (p. 74)."
+    },
+    "title_en": "Features of the stages"
   },
   "words": [
     {

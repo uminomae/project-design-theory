@@ -1001,6 +1001,13 @@ PAGES = [
         "flow",
     ),
     (
+        # クック＝グロイターの段階の記述の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/stage-descriptions/READER-stage-descriptions-en.md",
+        ROOT / "scripts/reader-stage-descriptions-en-template.html",
+        ROOT / "reader/stage-descriptions-en.html",
+        "flow",
+    ),
+    (
         # このサイトを、魔導書につなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-grimoire.md",
         ROOT / "scripts/reader-site-grimoire-template.html",

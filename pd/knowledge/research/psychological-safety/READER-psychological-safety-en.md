@@ -50,7 +50,7 @@ This chapter also looks at stages of psychological safety: the four stages set o
 
 For the side of the person who receives the term, there are descriptions of stages of ego development. Cook-Greuter described, stage by stage, what looks most threatening (the main fear) and how people protect themselves against it (defense). For some stages she also wrote about the kinds of organization people are drawn to.
 
-Each stage's anxiety and fear and its defenses are listed in <a href="stage-descriptions.html#stage-features" data-peek-remote>Stage features</a> (in Japanese). From these and from the descriptions of organizations, the next table infers how "Let's raise psychological safety" tends to sound.
+Each stage's anxiety and fear and its defenses are listed in <a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>. From these and from the descriptions of organizations, the next table infers how "Let's raise psychological safety" tends to sound.
 
 <a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages.html) (in Japanese). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
 

@@ -107,3 +107,9 @@
 | 良し悪し | good or bad |
 | 起業家 | entrepreneur |
 | 発達の段階の記述 | descriptions of developmental stages |
+| 段階の特徴 | features of the stages |
+| 面（段階の記述の分け方） | facet |
+| 暫定 | provisional |
+| 統制と不確かさ | control and uncertainty |
+| 不安・おそれ | anxiety and fear |
+| 見出し（Claude が付けたもの） | heading |

@@ -156,7 +156,7 @@ For each of the words project, project outcome, project management, way of proce
 #### クック＝グロイターの段階の記述
 URL: https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html
 
-A numbered list of selected descriptions that the adult-development researcher Cook-Greuter (2013) wrote for each stage of ego development, arranged by stage (from Impulsive to Unitive) and by facet (self and others, feelings, time horizon, rules and rightness, control and uncertainty, anxiety, fear, defense, organizations). The grounds of the site's table of words for states of mind point to descriptions by these numbers. Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
+A numbered list of selected descriptions that the adult-development researcher Cook-Greuter (2013) wrote for each stage of ego development, arranged by stage (from Impulsive to Unitive) and by facet (self and others, feelings, time horizon, rules and rightness, control and uncertainty, anxiety, fear, defense, organizations). The grounds of the site's table of words for states of mind point to descriptions by these numbers. Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked. English version: https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html — "Cook-Greuter's Stage Descriptions", translated by Claude (2026-12-29). The Japanese page may be newer.
 
 #### 人間関係のスキルとは
 URL: https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html
