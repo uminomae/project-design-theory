@@ -1,4 +1,4 @@
-# サイトの評価の案内
+# サイトの評価の目次
 
 <div class="reader-lead glow-card" id="se-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、このサイトを国・国際機関・団体が出した外の基準や報告で測った結果のページ四つと、公的な基準を土台にした物差し一つを並べています。</p>

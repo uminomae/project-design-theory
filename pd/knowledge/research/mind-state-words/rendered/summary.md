@@ -724,7 +724,7 @@
 
 <div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」・「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -1536,7 +1536,7 @@
 
 <div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -1890,11 +1890,11 @@
 
 </details>
 
-<details class="msw-word" data-yomi="すすめかたからみなおそう" data-updated="2026-12-25" data-page="2" data-page-title="プロジェクトデザイン論の案内" data-rows="8" data-basis="15"><summary><span class="msw-head">「進め方から見直そう」の受け取られ方<span class="msw-meta">プロジェクトデザイン論の案内・8 段階・最終更新 2026-12-25</span></span></summary>
+<details class="msw-word" data-yomi="すすめかたからみなおそう" data-updated="2026-12-25" data-page="2" data-page-title="プロジェクトデザイン論の目次" data-rows="8" data-basis="15"><summary><span class="msw-head">「進め方から見直そう」の受け取られ方<span class="msw-meta">プロジェクトデザイン論の目次・8 段階・最終更新 2026-12-25</span></span></summary>
 
 <div id="msw-word-susumekata-minaoshi" data-peek-title="「進め方から見直そう」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン論の案内</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン論の目次</a>」</p>
 
 根拠は、「<a href="mind-state-words.html#msw-word-susumekata" data-peek-remote>「プロジェクトデザイン」の受け取られ方</a>」の表の、同じ段階の行の記述です。
 

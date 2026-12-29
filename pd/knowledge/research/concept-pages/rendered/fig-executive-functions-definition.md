@@ -26,7 +26,10 @@
 <polyline points="640.4,70 640.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M632.4,94.0 L640.4,110 L648.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="650.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">筋 = 知能検査の因子とは別の筋で分けられてきた頭の働き</text>
+<a class="uml-link" href="#実行機能と作業記憶を一旦どう定義するか" aria-label="性質「筋」の章へ"><title>性質「筋」の章へ</title>
+<rect class="uml-link__hit" x="571.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">筋 = 知能検査の因子とは別の筋で分けられてきた頭の働き</text>
+</a>
 <a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="性質「実行機能の向き」の章へ"><title>性質「実行機能の向き」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="241" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">実行機能の向き = 目当てに沿って動かす</text>
@@ -59,12 +62,12 @@
 <text x="852" y="565" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 頭の働きの分け方</text>
 <line x1="705.0" y1="573" x2="975.0" y2="573" stroke="#6d28d9" stroke-width="2"/>
 <line x1="705.0" y1="573" x2="705.0" y2="607" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="「実行機能」の章へ"><title>「実行機能」の章へ</title>
+<a class="uml-link" href="#実行機能と作業記憶を一旦どう定義するか" aria-label="「実行機能」の章へ"><title>「実行機能」の章へ</title>
 <rect x="585.0" y="607" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="705.0" y="642" font-size="17" text-anchor="middle" fill="#0f172a">実行機能</text>
 </a>
 <line x1="975.0" y1="573" x2="975.0" y2="607" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="「作業記憶」の章へ"><title>「作業記憶」の章へ</title>
+<a class="uml-link" href="#実行機能と作業記憶を一旦どう定義するか" aria-label="「作業記憶」の章へ"><title>「作業記憶」の章へ</title>
 <rect x="855.0" y="607" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="975.0" y="642" font-size="17" text-anchor="middle" fill="#0f172a">作業記憶</text>
 </a>

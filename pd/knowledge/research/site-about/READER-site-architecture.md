@@ -1,4 +1,4 @@
-# ページの種類の案内
+# ページの種類の目次
 
 <div class="reader-lead glow-card" id="sarc-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、このサイトのページを四つの見方で描いたページと、それをたとえで読み替えるページ・まとめのページを並べて、どこから読むかを案内しています。</p>

@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="ct-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、創造的思考という概念を解説し、終わりに Love駆動開発が関わりそうなことを並べます。</p>
 <p>問い：創造的思考とは何を指し、新しい考えはどんな過程で生まれるのでしょうか。</p>
-<p>今のところの答え：定義は一つに決まっていません。PISA 2022 は、新しく役に立つ考えを生んで確かめ、よくする力と定義しています。考えは取り組んでいないあいだにも生まれる、とも書かれてきました。</p>
+<p>今のところの答え：定義は一つに決まっていませんが、PISA 2022 は、新しく役に立つ考えを生んで確かめ、よくする力と定義していて、考えは取り組んでいないあいだにも生まれる、とも書かれてきました。</p>
 <p>骨格：定義の来歴から始め、仕事のスキルとしての扱い、考えを生み・確かめ・よくする力、取り組んでいないあいだに生まれる考えへと進み、Love駆動開発との関わりで閉じます。</p>
 </div>
 
@@ -37,7 +37,7 @@
 
 </details>
 
-思考・推論・頭の能力を一つずつ分けて見る独立ページへの道案内は、「[頭脳の能力の案内](cognitive-abilities.html)」にあります。能力にまつわるページの並びは「[能力の案内](abilities.html)」にあります。
+思考・推論・頭の能力を一つずつ分けて見る独立ページへの道案内は、「[頭脳の能力の目次](cognitive-abilities.html)」にあります。能力にまつわるページの並びは「[能力の目次](abilities.html)」にあります。
 
 <!--PART:第一部|創造的思考の定義と研究-->
 
@@ -84,6 +84,20 @@
 出典：Guilford, J. P. (1950) "[Creativity](https://doi.org/10.1037/h0063487)", *American Psychologist* 5(9):444–454（図書館の雑誌の走査で本文照合済。写しは出版社のものでないので、リンクは DOI だけにした。pp.444・451・452）／Torrance, E. P. (1977) *Creativity in the Classroom: What Research Says to the Teacher*. National Education Association（[米国教育省の文献データベース ERIC の ED132593](https://files.eric.ed.gov/fulltext/ED132593.pdf) で本文照合済。p.6）／Amabile, T. M. (2012) "[Componential Theory of Creativity](https://www.hbs.edu/ris/Publication%20Files/12-096.pdf)", Harvard Business School Working Paper 12-096（ハーバード・ビジネス・スクールの公開の版で本文照合済。PDF の pp.3・7）／Boden, M. A. (2009) "Computer Models of Creativity", *AI Magazine* 30(3):23–34（[Internet Archive に残る出版社の版](http://web.archive.org/web/20220520135524/https://ojs.aaai.org/index.php/aimagazine/article/download/2254/2100)で本文照合済。p.24）／"[creative thinking](https://dictionary.apa.org/creative-thinking)", *APA Dictionary of Psychology*（アメリカ心理学会の公開の頁。本文照合済）／梅本尭夫「[創造的思考](https://kotobank.jp/word/創造的思考-89527)」、『日本大百科全書』と、同じ頁の『ブリタニカ国際大百科事典 小項目事典』（コトバンク。本文照合済）／World Economic Forum (2021) *Building a Common Language for Skills at Work: A Global Taxonomy*（[Internet Archive に残る世界経済フォーラムの PDF](http://web.archive.org/web/20220508100156/https://www3.weforum.org/docs/WEF_Skills_Taxonomy_2021.pdf) で本文照合済。p.19）／OECD (2023) *PISA 2022 Assessment and Analytical Framework*, 第 4 章（[OECD の公開の PDF](https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/08/pisa-2022-assessment-and-analytical-framework_a124aec8/dfe0bf9c-en.pdf) で本文照合済。p.144）。訳は Claude。
 
 </details>
+
+## 創造的思考という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## なぜ、創造的思考という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## 仕事のスキルとしての、創造的思考
 

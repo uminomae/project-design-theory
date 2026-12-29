@@ -36,6 +36,19 @@
 
 <!--FIGURE:reasoning-definition-->
 
+<details><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+🚧 工事中です。
+
+</details>
+
+## 推論を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+🚧 工事中です。
+
 ## 推論は、いくつに数えられてきたか
 
 <!--OPEN-->
@@ -78,6 +91,13 @@
 - 『スタンフォード哲学百科事典』「Abduction」（Igor Douven、2011 初出・2025 改訂）：「Abduction is normally thought of as being one of three major types of inference, the other two being deduction and induction.」帰納とアブダクションは「both are ampliative」で、アブダクションには説明への訴えがある。
 
 </details>
+
+## 推論という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## 四つの形を、何から何へ推論するかで並べる
 
@@ -202,9 +222,16 @@
 
 このページの定め方では、知識を広げる側の形は、どれも「似ている」ことを当てにします。形が互いの中に見つかるのも、そのためかもしれません（このページの読み）。どの形も、それだけでは知識を確かなものにしきれません。
 
-「考える」という語が何を指してきたかは「[思考とは](thinking.html)」に、頭の能力がどう分けられ、測られてきたかは「[頭脳の能力の案内](cognitive-abilities.html)」にあります。新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」にあります。推論の形の一つとしての類推は、「[類推とは](analogy.html)」で見ています。
+「考える」という語が何を指してきたかは「[思考とは](thinking.html)」に、頭の能力がどう分けられ、測られてきたかは「[頭脳の能力の目次](cognitive-abilities.html)」にあります。新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」にあります。推論の形の一つとしての類推は、「[類推とは](analogy.html)」で見ています。
 <!--UML:assoc 思考 | 「考える」が指すもの-->
 <!--UML:assoc 創造的思考 | 考えを生み、確かめる力-->
+
+## プロジェクトデザインの中で、推論は何を指すか
+
+<!--CP:in-this-site-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## やり方
 
@@ -213,6 +240,13 @@
 - **推論する**：分かることから、分からないことを引く。
 
 どの順で何をするかは、🚧 工事中です。
+
+## 保持論点
+
+<!--CP:open-questions-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 <!--PART:巻末|原典と、このページの作り方-->
 

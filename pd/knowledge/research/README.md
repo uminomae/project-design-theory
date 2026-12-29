@@ -59,7 +59,7 @@
 | `time/` | 「時間とは」（副題「時間は、どう定義されてきたか」・2026-12-16・工事中・noindex・骨組みだけ）。正本は `READER-time.md`（`pd/reader/time.html`）。時間という語を定義する概念ページ。部品の見出しと印だけを置いた。子の読み物は `no-road-ahead/`（時間とは：時間の向き - 僕の前に道はない） |
 | `insight/` | 「洞察とは」（副題「洞察は、どう言われてきたか」・2026-12-18・工事中・noindex・#271）。正本は `READER-insight.md`（`pd/reader/insight.html`）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く |
 | `development/` | 「開発とは」（2026-12-23・工事中・noindex・#277）。正本は `READER-development.md`（`pd/reader/development.html`）。開発という語を定義する標準ライブラリの概念ページ。Love駆動開発での見方は `love-driven-dev/READER-ldd-development.md`（アダプタ） |
-| `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第六部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
+| `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第五部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
 | `agile/` | 「アジャイルとは」（副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex）。正本は `READER-agile.md`（`pd/reader/agile.html`）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯をたどる。原典の写しは本体の `.cache/raw/agile/`（git の外） |
 | `requirements-definition/` | 「要件定義とは」（副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex）。正本は `READER-requirements-definition.md`（`pd/reader/requirements-definition.html`）。世間の標準を同じ項目で並べる標準ライブラリの概念ページ。 |
 | `requirements-help/` | 「要件定義の標準を、このサイトにつなぐ」（2026-12-27・アダプタ・工事中・noindex）。正本は `READER-requirements-help.md`（`pd/reader/requirements-help.html`）。標準の中身は `requirements-definition/` が持つ。 |
@@ -111,5 +111,5 @@
 | `metadesign/` | 「メタデザインとは」（副題「デザインの進め方や環境を、デザインする」・2026-12-26・随時更新中・標準ライブラリ）。正本は `READER-metadesign.md`（`pd/reader/metadesign.html`）。読めた原典と、載せなかった原典のわけは `README.md` |
 | `metadesign-names/` | 「メタデザインを、名前で読み分ける」（2026-12-26・随時更新中・アダプタ）。正本は `READER-metadesign-names.md`（`pd/reader/metadesign-names.html`）。用語の付け方の決まりは `README.md` |
 | `letting-design/` | 「デザインさせる方法」（2026-12-26・やり方・工事中・noindex）。正本は `READER-letting-design.md`（`pd/reader/letting-design.html`） |
-| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜から引く、このサイトの案内」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
+| `similar-guides/` | 「プロジェクトを設計する人のためのガイド」（2026-12-24・目次・工事中・noindex・#285）。正本は `READER-project-guides.md`（`pd/reader/project-guides.html`）。ガイドごとの目次から当たるページへつなぐ「〜から引く、このサイトの目次」は `READER-guide-*.md`（Essence・Disciplined Agile・ICB4・Praxis・PM²・DS-120・プロジェクト憲章の作成の七枚。`pd/reader/guide-*.html`）。調べの記録は `SURVEY-similar-guides-20261224.md` |
 | `debt-shapes/` | 「技術・経営・心・理解の負債を、負債の形につなぐ」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-debt-shapes.md`（`pd/reader/debt-shapes.html`） |

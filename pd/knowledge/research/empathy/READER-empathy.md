@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、共感という概念を解説しています。</p>
 <p>問い：「共感」という言葉は、何を指しているのでしょうか。</p>
 <p>今のところの答え：共感は広くも狭くも定義されてきた語で、相手と同じ状態になってしまう現象に近い心理学の名は、情動伝染です。</p>
-<p>骨格：一旦の定義を先に置き、語の二つの流れと定義の広さ、情動伝染・模倣・心の理論・同情・共感的理解を見て、pjdhiro の現象と使い分けへ進み、誤解の生まれる所と見分け方で終えます。</p>
+<p>骨格：一旦の定義から、定義の広さと語の二つの流れ、情動伝染・模倣・心の理論・同情・共感的理解を見て、pjdhiro の現象と使い分け、誤解の生まれる所と見分け方を経て、pjdhiro のやり方で終えます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -63,6 +63,59 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 <!--UML:genset 言い方 | sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義 | このサイトの一旦の定義-->
 
 <!--PART:第一部|「共感」と呼ばれてきたもの-->
+
+## 共感は、広くも狭くも定義されてきた
+
+<!--CP:sayings-->
+
+<a id="em-width"></a>pjdhiro の言う解像度の低さは、日常の言葉だけの話ではありません。研究の中でも、同じ語が違う広さで使われています。
+
+広く取る側の例は、心理学者のプレストンと、霊長類学者のドゥ・ヴァールの 2002 年の論文です。二人は、共感を、相手の状態に注意を向けて知覚することで、自分の側に、自分の前の状態や場面よりも、相手の状態や場面に当てはまる状態が生まれる、あらゆる過程、と定義しました。ここでの知覚には、相手をじかに見ることのほか、連想や想像を通して相手の状態を捉えることも含まれます。この定義では、共感は上位の範疇で、情動伝染も、同情も、相手の心を推し量る共感も、助ける行いも、その下に入ります。二人は、どの形の共感にも、表象の水準だけであっても、いくらかの情動伝染が含まれる、と書いています。
+
+狭く取る側の例は、哲学者のドゥ・ヴィニュモンと、神経科学者のジンガーの 2006 年の論文です。二人は、先行の論に続いて共感を狭く取り、四つの条件がそろった状態と定義しました。
+
+<div class="tablefit cols-2">
+
+| 項目 | 中身 |
+|---|---|
+| 一 | 自分が、感情の状態にある |
+| 二 | その状態が、相手の感情の状態と同じ形をしている |
+| 三 | その状態が、相手の感情の状態を見るか想像することで生まれた |
+| 四 | 自分の感情の源が相手だと、自分で分かっている |
+
+</div>
+
+この定義では、似た言葉は、どの条件を欠くかで分かれます。相手の視点に立って推し量る認知的な視点取得は、相手の感情を推し量っても、自分は感情の状態にない（一を欠く）。同情は、相手と同じ形の感情でない（二を欠く）。情動伝染は、感情は分かち合われていても、自分と相手の区別がない（四を欠く）。二人が挙げた情動伝染の例は、ほかの乳児が泣くと泣き出す乳児です。
+<!--UML:distinct 情動伝染 | 源が相手だと分かっていない-->
+<!--UML:distinct 視点取得 | 自分は感情の状態にない-->
+
+二つの定義を並べると、同じ現象が、片方では共感の一つに入り、もう片方では共感の外に置かれます。情動伝染は、広い定義では共感の土台で、狭い定義では共感の手前です。社会神経科学者のデセティとジャクソンは、2004 年に、共感を、感情の分かち合い・自分と相手の区別の自覚・相手の視点に移る心の柔軟さと調整の働き、の三つの成分で書きました。この書き方に重ねると、狭い定義の条件は、広い過程の中の成分として並んでいるように読めます。
+
+プレストンとドゥ・ヴァールは、情動伝染・同情・視点取得の区別は経験に基づくものだが、気が散るほどに強調されすぎてきた、とも書いています。どちらの広さが正しいかは、研究の中でも決まっていません。このページでは、どちらが正しいかを決めず、言葉ごとに、何が同じになり、区別があるかを書いていきます。
+
+<details><summary>詳しく — 原文の鍵の文</summary>
+
+<div class="tablefit cols-2">
+
+| 原典 | 書かれていること |
+|---|---|
+| プレストンとドゥ・ヴァール 2002 | 「any process where the attended perception of the object's state generates a state in the subject that is more applicable to the object's state or situation than to the subject's own prior state or situation」（p.4） |
+| 同 | 「All forms of empathy involve some level of emotional contagion and personal distress (if only at the representational level)」（p.4） |
+| ドゥ・ヴィニュモンとジンガー 2006 | 「(i) one is in an affective state; (ii) this state is isomorphic to another person's affective state; (iii) this state is elicited by the observation or imagination of another person's affective state; (iv) one knows that the other person is the source of one's own affective state」（p.435） |
+| 同 | 「emotional contagion involves affect sharing but does not meet the condition of self–other distinction」（p.435） |
+| デセティとジャクソン 2004 | 「Empathy accounts for the naturally occurring subjective experience of similarity between the feelings expressed by self and others without loosing sight of whose feelings belong to whom」（p.71） |
+
+</div>
+
+ドゥ・ヴィニュモンとジンガーは、共感の応答が必ず意識されるのかには争いがある、とも書いています。哲学者の一部は意識された経験として扱い、神経科学者は自動的で意識されない共有として扱う、という争いです（p.436）。現象学の側からは、同じ形の感情を条件にする定義そのものへの批判もあります（Zahavi 2011）。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：[Preston & de Waal (2002)](https://doi.org/10.1017/S0140525X02000018) "Empathy: Its ultimate and proximate bases", *Behavioral and Brain Sciences* 25(1):1–20（ドゥ・ヴァールの研究所〔エモリー大学 Living Links〕のサイトにあった出版社の版の [Wayback の記録](https://web.archive.org/web/20140327152421/http://www.emory.edu:80/LIVING_LINKS/publications/articles/Preston_deWaal_2002.pdf)で本文照合済。広い定義と上位の範疇は p.4、区別が強調されすぎてきた、は p.2）／[de Vignemont & Singer (2006)](https://doi.org/10.1016/j.tics.2006.08.008) "The empathic brain: how, when and why?", *Trends in Cognitive Sciences* 10(10):435–441（機関リポジトリ [HAL に置かれた誌面の版](https://hal.science/ijn_00169584v1/file/empathy_TICS.pdf)で本文照合済。pp.435–436）／[Decety & Jackson (2004)](https://doi.org/10.1177/1534582304267187) "The functional architecture of human empathy", *Behavioral and Cognitive Neuroscience Reviews* 3(2):71–100（デセティのシカゴ大学の頁にあった誌面の版の [Wayback の記録](https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf)で本文照合済。pp.71・75）／[Zahavi (2011)](https://doi.org/10.1007/s13164-011-0070-3) "Empathy and direct social perception: A phenomenological proposal", *Review of Philosophy and Psychology* 2(3):541–558（著者の研究所のサイトにあった刊行前の原稿の [Wayback の記録](https://web.archive.org/web/20111128174544/http://cfs.ku.dk:80/staff/zahavi-publications/Empathy_and_direct_social_perception.pdf/)で本文照合済。著者稿 pp.2–7）。ドゥ・ヴィニュモンとジンガーと、ザハヴィの照合の記録は、「[意識とは](https://uminomae.github.io/project-design-theory/as/)」の間主観性の記録にあります。
+
+</details>
 
 ## 「共感」の語には、二つの流れがある
 
@@ -146,59 +199,6 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 <details><summary>出典</summary>
 
 出典：Hume, D. (1739–40) *A Treatise of Human Nature*。読んだのは Selby-Bigge 編の 1888 年の版（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)。本文照合済。pp.316–317）／Smith, A. (1759) *The Theory of Moral Sentiments*（[初版の走査](https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1759)。本文照合済。p.1）／Vischer, R. (1873) *Ueber das optische Formgefühl: Ein Beitrag zur Aesthetik*. Leipzig: Credner（[Internet Archive の走査](https://archive.org/details/ueberdasoptisch00viscgoog)。ハーバード大学の所蔵。本文照合済。序 pp.V–VII）／Lipps, T. (1903) *Ästhetik*. 第 1 部（[Internet Archive の走査](https://archive.org/details/sthetikgrundleg00lippgoog)。本文照合済。p.96）／Lipps, T. (1907) "Das Wissen von fremden Ichen", *Psychologische Untersuchungen* 1. Leipzig: Engelmann（[Internet Archive の走査](https://archive.org/details/psychologischeu01lippgoog)。プリンストン大学の所蔵。本文照合済。pp.694・697–698・713）／Titchener, E. B. (1909) *Lectures on the Experimental Psychology of the Thought-Processes*（[Internet Archive の走査](https://archive.org/details/cu31924024573176)。本文照合済。p.21）／井上哲次郎ほか（1881）『哲学字彙』東京大学三学部（[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/752942/1/47)。コマ 47 の画像で確認）／井上哲次郎・元良勇次郎・中島力造（1912）『英独仏和 哲学字彙』丸善（[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/752943/1/83)。コマ 83・99・102 の画像で確認）。洋書は OCR の文字で、字典は画像で読みました。
-
-</details>
-
-## 共感は、広くも狭くも定義されてきた
-
-<!--CP:sayings-->
-
-<a id="em-width"></a>pjdhiro の言う解像度の低さは、日常の言葉だけの話ではありません。研究の中でも、同じ語が違う広さで使われています。
-
-広く取る側の例は、心理学者のプレストンと、霊長類学者のドゥ・ヴァールの 2002 年の論文です。二人は、共感を、相手の状態に注意を向けて知覚することで、自分の側に、自分の前の状態や場面よりも、相手の状態や場面に当てはまる状態が生まれる、あらゆる過程、と定義しました。ここでの知覚には、相手をじかに見ることのほか、連想や想像を通して相手の状態を捉えることも含まれます。この定義では、共感は上位の範疇で、情動伝染も、同情も、相手の心を推し量る共感も、助ける行いも、その下に入ります。二人は、どの形の共感にも、表象の水準だけであっても、いくらかの情動伝染が含まれる、と書いています。
-
-狭く取る側の例は、哲学者のドゥ・ヴィニュモンと、神経科学者のジンガーの 2006 年の論文です。二人は、先行の論に続いて共感を狭く取り、四つの条件がそろった状態と定義しました。
-
-<div class="tablefit cols-2">
-
-| 項目 | 中身 |
-|---|---|
-| 一 | 自分が、感情の状態にある |
-| 二 | その状態が、相手の感情の状態と同じ形をしている |
-| 三 | その状態が、相手の感情の状態を見るか想像することで生まれた |
-| 四 | 自分の感情の源が相手だと、自分で分かっている |
-
-</div>
-
-この定義では、似た言葉は、どの条件を欠くかで分かれます。相手の視点に立って推し量る認知的な視点取得は、相手の感情を推し量っても、自分は感情の状態にない（一を欠く）。同情は、相手と同じ形の感情でない（二を欠く）。情動伝染は、感情は分かち合われていても、自分と相手の区別がない（四を欠く）。二人が挙げた情動伝染の例は、ほかの乳児が泣くと泣き出す乳児です。
-<!--UML:distinct 情動伝染 | 源が相手だと分かっていない-->
-<!--UML:distinct 視点取得 | 自分は感情の状態にない-->
-
-二つの定義を並べると、同じ現象が、片方では共感の一つに入り、もう片方では共感の外に置かれます。情動伝染は、広い定義では共感の土台で、狭い定義では共感の手前です。社会神経科学者のデセティとジャクソンは、2004 年に、共感を、感情の分かち合い・自分と相手の区別の自覚・相手の視点に移る心の柔軟さと調整の働き、の三つの成分で書きました。この書き方に重ねると、狭い定義の条件は、広い過程の中の成分として並んでいるように読めます。
-
-プレストンとドゥ・ヴァールは、情動伝染・同情・視点取得の区別は経験に基づくものだが、気が散るほどに強調されすぎてきた、とも書いています。どちらの広さが正しいかは、研究の中でも決まっていません。このページでは、どちらが正しいかを決めず、言葉ごとに、何が同じになり、区別があるかを書いていきます。
-
-<details><summary>詳しく — 原文の鍵の文</summary>
-
-<div class="tablefit cols-2">
-
-| 原典 | 書かれていること |
-|---|---|
-| プレストンとドゥ・ヴァール 2002 | 「any process where the attended perception of the object's state generates a state in the subject that is more applicable to the object's state or situation than to the subject's own prior state or situation」（p.4） |
-| 同 | 「All forms of empathy involve some level of emotional contagion and personal distress (if only at the representational level)」（p.4） |
-| ドゥ・ヴィニュモンとジンガー 2006 | 「(i) one is in an affective state; (ii) this state is isomorphic to another person's affective state; (iii) this state is elicited by the observation or imagination of another person's affective state; (iv) one knows that the other person is the source of one's own affective state」（p.435） |
-| 同 | 「emotional contagion involves affect sharing but does not meet the condition of self–other distinction」（p.435） |
-| デセティとジャクソン 2004 | 「Empathy accounts for the naturally occurring subjective experience of similarity between the feelings expressed by self and others without loosing sight of whose feelings belong to whom」（p.71） |
-
-</div>
-
-ドゥ・ヴィニュモンとジンガーは、共感の応答が必ず意識されるのかには争いがある、とも書いています。哲学者の一部は意識された経験として扱い、神経科学者は自動的で意識されない共有として扱う、という争いです（p.436）。現象学の側からは、同じ形の感情を条件にする定義そのものへの批判もあります（Zahavi 2011）。
-
-</details>
-
-<details><summary>出典</summary>
-
-出典：[Preston & de Waal (2002)](https://doi.org/10.1017/S0140525X02000018) "Empathy: Its ultimate and proximate bases", *Behavioral and Brain Sciences* 25(1):1–20（ドゥ・ヴァールの研究所〔エモリー大学 Living Links〕のサイトにあった出版社の版の [Wayback の記録](https://web.archive.org/web/20140327152421/http://www.emory.edu:80/LIVING_LINKS/publications/articles/Preston_deWaal_2002.pdf)で本文照合済。広い定義と上位の範疇は p.4、区別が強調されすぎてきた、は p.2）／[de Vignemont & Singer (2006)](https://doi.org/10.1016/j.tics.2006.08.008) "The empathic brain: how, when and why?", *Trends in Cognitive Sciences* 10(10):435–441（機関リポジトリ [HAL に置かれた誌面の版](https://hal.science/ijn_00169584v1/file/empathy_TICS.pdf)で本文照合済。pp.435–436）／[Decety & Jackson (2004)](https://doi.org/10.1177/1534582304267187) "The functional architecture of human empathy", *Behavioral and Cognitive Neuroscience Reviews* 3(2):71–100（デセティのシカゴ大学の頁にあった誌面の版の [Wayback の記録](https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf)で本文照合済。pp.71・75）／[Zahavi (2011)](https://doi.org/10.1007/s13164-011-0070-3) "Empathy and direct social perception: A phenomenological proposal", *Review of Philosophy and Psychology* 2(3):541–558（著者の研究所のサイトにあった刊行前の原稿の [Wayback の記録](https://web.archive.org/web/20111128174544/http://cfs.ku.dk:80/staff/zahavi-publications/Empathy_and_direct_social_perception.pdf/)で本文照合済。著者稿 pp.2–7）。ドゥ・ヴィニュモンとジンガーと、ザハヴィの照合の記録は、「[意識とは](https://uminomae.github.io/project-design-theory/as/)」の間主観性の記録にあります。
 
 </details>
 

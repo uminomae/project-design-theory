@@ -85,7 +85,13 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 
 <!--OPEN-->
 
-<a id="ac-ai"></a>This page can also be given to an AI to read and use. For example, when you hand readers on this site to Claude or ChatGPT, it can be used to let the AI know first whose words they are and how they were written. What the AI should keep to at that time is drawn from the body and listed in the fold below.
+<a id="ac-ai"></a>This page can also be given to an AI to read and use. <a class="info-i" href="#ac-ai-howto" aria-label="About having an AI read this page"></a>
+
+<details id="ac-ai-howto" data-peek hidden><summary>Having an AI read this page</summary>
+
+For example, when you hand readers on this site to Claude or ChatGPT, it can be used to let the AI know first whose words they are and how they were written. What the AI should keep to at that time is drawn from the body and listed in the fold below.
+
+</details>
 
 <details><summary>What the AI should keep to</summary>
 

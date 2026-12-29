@@ -1,4 +1,4 @@
-# 経営学と金融の案内
+# 経営学と金融の目次
 
 <div class="reader-lead glow-card" id="sorg-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、プロジェクトの語の定義と、経営学と金融の見方を扱うページを集めて並べ、どこから読むかを案内しています。</p>
@@ -13,7 +13,7 @@
 
 チームの大きさを数で見る読み物（なぜ 3 と 7 だけが特別なのか）は、HOME の[探索ログ](../index.html#questions)に並べています。
 
-ほかの並びは、[心の動きの案内](shelf-mind.html)・[自我の案内](shelf-self.html)・[能力の案内](abilities.html)・[Love と駆動源の案内](shelf-love.html)・[数と回転の案内](shelf-number.html)・[AI 社会の諸問題の案内](shelf-ai-society.html)・[原典の日本語訳の案内](shelf-translations.html)です。
+ほかの並びは、[心の動きの目次](shelf-mind.html)・[自我の目次](shelf-self.html)・[能力の目次](abilities.html)・[Love と駆動源の目次](shelf-love.html)・[数と回転の目次](shelf-number.html)・[AI 社会の諸問題の目次](shelf-ai-society.html)・[原典の日本語訳の目次](shelf-translations.html)です。
 
 ## プロジェクトの語
 
@@ -26,6 +26,7 @@
 - [要件定義の標準を、このサイトにつなぐ](requirements-help.html)（工事中）：標準ごとに、このサイトのプロジェクトデザインとの境目と、続けて読めるページを並べます。
 - [サービス設計12箇条を、このサイトにつなぐ](service-design-12.html)（工事中）：デジタル庁のサービス設計12箇条を、一条ずつ、このサイトの言葉に読み替えます。
 - [サービス設計12箇条の第1条を、実際にやる](service-design-12-1.html)（工事中）：第1条「利用者のニーズから出発する」を、利用者に寄って戻る手順にし、見る側の心の保ち方は小窓で呼び出します。
+- [サービス設計12箇条の第2条を、実際にやる](service-design-12-2.html)（工事中）：第2条「事実を詳細に把握する」を、分かったつもりのことを脇に置いてから一件ずつ見る手順にし、やり方は小窓で呼び出します。
 - [話を聞いているあいだ、自分の心をどう保つか](listening-mind.html)（工事中）：人の話を聞くときの心の保ち方を、一つずつ取り出して使える小さなやり方に分けます。
 - [サービス設計12箇条で使う、小さなやり方](service12-lib.html)（工事中）：条をまたいで使うやり方を一か所に集め、条のページから小窓で呼び出します。
 - [サービス設計12箇条とは](what-is-service-design-12.html)（工事中）：十二の条の中身と来歴を、政府の文書で照らして並べます。

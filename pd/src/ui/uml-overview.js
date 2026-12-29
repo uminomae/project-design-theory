@@ -1,10 +1,11 @@
-// uml-overview.js — 「UML 全体図の案内」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
+// uml-overview.js — 「UML 全体図 - 目次」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
 // views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
 import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';
 import { arrange, rows, settle, BOX } from './uml-overview-layout.js';
 
 const LINES = [['関連', 'rel', '関連（ページの UML の印）'], ['要る', 'need', '要る（試し。矢の先が、要るもの）'], ['助け', 'help', '助け（試し。矢の先が、助けるもの）']];
+const OPEN_AGAIN = 600; // 選んだ直後の続けた押しでは、ページを開かない（ミリ秒）
 const LINE = Object.fromEntries(LINES.map(([kind, key]) => [kind, key]));
 
 /** 平面の図：重ねた所で、スペースを押したままスクロールすると、指している所を中心に大きさが変わる。
@@ -57,9 +58,9 @@ function spaceZoom(box, root, changed) {
   return leave;
 }
 
-function drawFlat(view, a, at, pick, zoomed) {
+function drawFlat(view, a, at, press, zoomed) {
   const h = a.half;
-  const root = svg('svg', { viewBox: `${-h} ${-h} ${2 * h} ${2 * h}`, role: 'group', 'aria-label': `UML全体図。${view.button.replace(/並べ替える$/, '並べた')}平面の図` });
+  const root = svg('svg', { viewBox: `${-h} ${-h} ${2 * h} ${2 * h}`, role: 'group', 'aria-label': `UML 全体図。${view.button.replace(/並べ替える$/, '並べた')}平面の図` });
   const defs = svg('defs', {});
   LINES.slice(1).forEach(([, key]) => defs.append(svg('marker', { id: `uo-tip-${key}`, viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 13, markerHeight: 13, markerUnits: 'userSpaceOnUse', orient: 'auto' }, svg('path', { class: `uo-tip-${key}`, d: 'M0 0L10 5L0 10z' }))));
   root.append(defs);
@@ -76,9 +77,10 @@ function drawFlat(view, a, at, pick, zoomed) {
 
   const nodes = {};
   const node = (name, ...inside) => {
-    const g = svg('g', { class: 'pr-node', tabindex: 0, role: 'button', 'aria-label': name }, svg('title', {}, name), ...inside);
-    g.addEventListener('click', () => pick(name));
-    g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(name); } });
+    const g = svg('g', { class: 'pr-node', tabindex: 0, role: 'button', 'aria-pressed': false, 'aria-label': name }, svg('title', {}, name), ...inside);
+    // もう一度押してページを開くのは、人の手の押し（isTrusted）と Enter だけ。スペースは大きさを変えるのにも使うので、選ぶだけ
+    g.addEventListener('click', (e) => press(name, e.isTrusted && e.detail < 2));
+    g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (!e.repeat) press(name, e.key === 'Enter'); } });
     root.append(g);
     nodes[name] = g;
     return g;
@@ -110,7 +112,7 @@ function drawFlat(view, a, at, pick, zoomed) {
     leave,
     select(name, near) {
       box.classList.toggle('is-on', !!name);
-      Object.entries(nodes).forEach(([k, g]) => { g.classList.toggle('is-hit', !!name && (k === name || near.has(k))); g.classList.toggle('is-me', k === name); });
+      Object.entries(nodes).forEach(([k, g]) => { g.classList.toggle('is-hit', !!name && (k === name || near.has(k))); g.classList.toggle('is-me', k === name); g.setAttribute('aria-pressed', k === name); });
       lines.forEach(([l, p]) => p.classList.toggle('is-hit', !!name && (l.a === name || l.b === name)));
       if (nodes[name] && box.classList.contains('is-big')) center(nodes[name]);
     },
@@ -138,25 +140,33 @@ function build(given, base, first, start) {
 
   const root = el('div', 'uo-view');
   const info = el('div', 'pr-info');
-  info.setAttribute('aria-live', 'polite');
   const count = el('p', 'pr-small');
-  let chosen = '';
+  const tag = el('p', 'uo-tag'); // 選んだ言葉のページへの入口。図の前にあり、読み上げもここだけが知らせる
+  tag.setAttribute('role', 'status');
+  let chosen = '', since = 0;
   const select = el('select', '', new Option('（全部を見る）', ''), ...base.nodes.map((n) => new Option(n.name, n.name)));
   select.addEventListener('change', () => pick(select.value));
   const clear = button('', '選択を外す', () => { pick(''); select.focus(); });
   const go = (name) => button('pr-go', name, () => { pick(name); info.querySelector('.pr-info__title').focus(); });
 
-  const flat = drawFlat(view, a, at, pick, (on) => big.setAttribute('aria-pressed', on));
+  const flat = drawFlat(view, a, at, press, (on) => markBig(on));
   const middle = view.layers[0].classes.length === 1 ? view.layers[0].classes[0].class : '';
   const ball = drawBall({ center: middle, core, ball: { shells: a.shells }, links: a.links, nodes: base.nodes.filter((n) => a.ball[n.name]).map((n) => ({ name: n.name, type: n.type, ball: a.ball[n.name] })) }, pick, (t) => { count.textContent = t; });
 
+  /** 図の箱か名前を押したとき。選んである箱なら、そのページを開く */
+  function press(name, again) {
+    if (again && chosen && (a.inside[name] || name) === chosen && performance.now() - since > OPEN_AGAIN) location.href = pageLink('', at[chosen].path).href;
+    else pick(name);
+  }
   function pick(name) {
     name = a.inside[name] || name;
+    if (name !== chosen) since = performance.now();
     chosen = at[name] ? name : '';
     select.value = chosen;
     clear.disabled = !chosen;
     flat.select(chosen, near[chosen] || new Set());
     ball.select(chosen, near[chosen] || new Set());
+    tag.replaceChildren(chosen ? pageLink(`「${chosen}」のページを開く`, at[chosen].path) : '箱か名前を押すと、つながる相手が濃く残ります');
     show();
   }
   function show() {
@@ -185,25 +195,45 @@ function build(given, base, first, start) {
       ...says(chosen, k).map(([who, text]) => el('p', '', text, ' ', el('small', '', `（印は「${who}」のページ）`)))))));
   }
 
-  const big = button('', '大きく見る', () => size(big.getAttribute('aria-pressed') !== 'true'));
-  const size = (on) => { big.setAttribute('aria-pressed', on); flat.size(on, chosen); };
-  big.setAttribute('aria-pressed', 'false');
+  let large = false;
+  const big = button('', '大きく見る', () => size(!large));
+  function markBig(on) { large = on; big.textContent = on ? '全体を見る' : '大きく見る'; }
+  const size = (on) => { markBig(on); flat.size(on, chosen); };
   const plus = button('', '＋', () => ball.zoom(1.3)), minus = button('', '−', () => ball.zoom(1 / 1.3));
   plus.setAttribute('aria-label', '大きくする');
   minus.setAttribute('aria-label', '小さくする');
   const spin = button('', '', () => { turning = !turning; showSpin(); });
   const showSpin = () => { spin.textContent = turning ? '回転を止める' : '回転させる'; ball.turn(turning); };
   showSpin();
-  const tools2 = el('span', 'pr-tools__set', big, el('span', 'pr-small uo-hint', 'スペース＋スクロールでもできます')), tools3 = el('span', 'pr-tools__set', spin, plus, minus, button('', '向きを戻す', () => ball.home()));
-  const legend = el('p', 'pr-kinds', ...LINES.filter(([k]) => a.links.some((l) => l.kind === k)).map(([, key, text]) => el('span', '', el('i', `uo-key uo-key--${key}`), ` ${text}`)));
-  const view2 = el('div', '', flat.box, legend), view3 = el('div', '', ball.canvas, count);
+  const tools2 = el('span', 'pr-tools__set', big), tools3 = el('span', 'pr-tools__set', spin, plus, minus, button('', '向きを戻す', () => ball.home()));
+  const kinds = () => KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${name}`));
+  const legend = el('p', 'pr-kinds uo-legend', ...kinds(), ...LINES.filter(([k]) => a.links.some((l) => l.kind === k)).map(([, key, text]) => el('span', '', el('i', `uo-key uo-key--${key}`), ` ${text}`)));
+  ball.canvas.setAttribute('aria-label', '三次元の図。指かマウス、矢印キーで回せます。中身は「言葉を選ぶ」の一覧からも読めます');
+  const view2 = el('div', '', flat.box, legend), view3 = el('div', '', ball.canvas, el('p', 'pr-kinds uo-legend', ...kinds()), count);
+  /* 図の枠の上端：操作と印の説明を開くボタンと、選んだ言葉のページへの入口 */
+  const lists = (title, list) => [el('p', 'pr-info__head', title), el('ul', '', ...list.map((t) => el('li', '', t)))];
+  const layered = !auto, has = (test) => a.links.some(test);
+  const how2 = el('div', '', ...lists('操作', ['箱か名前を押すと、つながる相手と線が濃く残ります。', 'もう一度押すか、「ページを開く」を押すと、そのページへ移ります。', '「大きく見る」で、字が読める大きさになります。大きくした図は、なぞるかスクロールして動かします。', el('span', 'uo-hint', '図の上でスペースを押したままスクロールすると、指した所を中心に大きさが変わります。')]),
+    ...lists('線と形', [
+      ...(has((l) => l.when) ? ['点線は、条件つきの「要る」です。'] : []),
+      ...(has((l) => l.tree === false) ? ['薄い線は、内側からたどるときに通らない関連です。'] : []),
+      ...(layered ? ['色の付いた輪は、内側から順に重ねた層です。', '色の輪の外にある名前は、層に入れていない言葉です。線を多くたどるものほど、外側にあります。', '太い枠の箱は、「湧く・なってしまう・意識の外で動く」と読んだ言葉です。'] : ['細い輪は、線を何本たどれば届くかを表します。']),
+    ]));
+  const how3 = el('div', '', ...lists('操作', ['点か名前を押すと、つながる相手と線が濃く残ります。「ページを開く」で、そのページへ移ります。', 'なぞると回り、＋と−で大きさが変わります。矢印キーでも回せます。', 'キーボードでは、「言葉を選ぶ」の一覧から選べます。']));
+  const guide = el('div', 'uo-guide', button('uo-guide__close', '×', () => { open(false); ask.focus(); }), how2, how3);
+  guide.querySelector('button').setAttribute('aria-label', '使い方と凡例を閉じる');
+  const open = (on) => { guide.hidden = !on; ask.setAttribute('aria-expanded', on); };
+  const ask = button('uo-ask', '使い方と凡例', () => open(guide.hidden));
+  guide.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); open(false); ask.focus(); } });
+  open(false);
+  const bar = el('div', 'uo-bar', ask, tag);
   const looks = [button('', '平面', () => look(false)), button('', '三次元', () => look(true))];
   function look(three) {
     root.three = three;
     looks[0].setAttribute('aria-pressed', !three);
     looks[1].setAttribute('aria-pressed', three);
-    view2.hidden = tools2.hidden = three;
-    view3.hidden = tools3.hidden = !three;
+    view2.hidden = tools2.hidden = how2.hidden = three;
+    view3.hidden = tools3.hidden = how3.hidden = !three;
     if (three) ball.select(chosen, near[chosen] || new Set());
   }
   const set = el('span', 'pr-tools__set', ...looks);
@@ -213,9 +243,8 @@ function build(given, base, first, start) {
   const undecided = Object.keys(wait).filter((k) => at[k]);
   const outside = el('details', 'pr-outside', el('summary', '', auto ? `${core}から線の届かないもの（${a.apart.length}）` : `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
     ...(auto ? [] : [el('p', 'pr-info__head', '迷って層に入れていないもの'), names(undecided, wait), el('p', 'pr-info__head', '層の中へ届く線の無いもの')]), names(a.apart));
-  root.append(el('div', 'pr-tools', set, el('label', '', '選ぶ ', select), clear, tools2, tools3),
-    el('p', 'pr-kinds', ...KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${name}`))),
-    el('div', 'pr-see', el('div', 'pr-see__fig', view2, view3), info), outside, el('p', 'pr-small', `この並べ方を作った日：${view.date}`));
+  root.append(el('div', 'pr-tools', set, el('label', '', '言葉を選ぶ ', select), clear, tools2, tools3),
+    el('div', 'pr-see', el('div', 'pr-see__fig uo-frame', bar, guide, view2, view3), info), outside);
   look(!!start);
   pick(first || '');
   root.start = () => { if (root.clientWidth < 700) size(true); };
@@ -250,8 +279,10 @@ function whole(base, d) {
     stage.replaceChildren(next);
     now = next;
     next.start();
+    const b = buttons[d.views.indexOf(v)];
+    group.scrollLeft = b.offsetLeft - group.offsetLeft - 24; // 狭い画面では横に送る列なので、選んだボタンを見える所へ
   }
-  const group = el('div', 'pr-tools', ...buttons);
+  const group = el('div', 'pr-tools uo-views', ...buttons);
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', '並べ方');
   root.append(group, stage);
@@ -273,14 +304,14 @@ export async function openDialog(from) {
   if (!dialog) {
     dialog = el('dialog', 'peek uml-overview-dialog');
     dialog.setAttribute('aria-labelledby', 'uml-overview-title');
-    const title = el('p', 'peek__title', 'UML全体図 ');
+    const title = el('p', 'peek__title', '概念とやり方のページのつながり（UML 全体図） ');
     title.id = 'uml-overview-title';
     const close = button('peek__close', '×', () => dialog.close());
     close.setAttribute('aria-label', '閉じる');
     const more = pageLink('図だけのページを開く', 'reader/uml-overview.html');
     more.className = 'peek__go';
     /* 図の読み方は、小窓の中で開け閉めする */
-    const reading = el('div', 'uo-reading', ...d.views.flatMap((v) => [el('p', '', el('b', '', v.button)), el('ul', '', ...v.reading.map((t) => el('li', '', t)))]));
+    const reading = el('div', 'uo-reading', ...d.views.flatMap((v) => [el('p', '', el('b', '', v.button)), el('ul', '', ...v.reading.map((t) => el('li', '', t)), el('li', '', `この並べ方を作った日：${v.date}`))]));
     reading.id = 'uml-overview-dialog-reading';
     reading.hidden = true;
     const info = el('a', 'info-i');

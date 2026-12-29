@@ -112,7 +112,8 @@ def interface(md):
         if not firsts:  # 章に表が無ければ、どの章にも出る、段の頭の太字の札＝操作（感情は何に駆られて動くのか・2026-12-24）
             tags = [re.findall(r"<p[^>]*><strong>([^<]+)</strong>", c) for c in chs[1::2]]
             ops = [t for t in tags[0] if all(t in x for x in tags)] if tags else []
-        real = [re.sub(r"\s*\{#[^{}]+\}$", "", r) for r in real]
+        # 見出しの頭の目次の印（<span class="toc-sec"></span>）は、名に入れない（2026-12-29）
+        real = [re.sub(r"<[^>]+>", "", re.sub(r"\s*\{#[^{}]+\}$", "", r)).strip() for r in real]
         if not ops:
             raise ValueError("interface の印（章の形）のあとの ### の章に、どれにも出る行を持つ表が無い")
         return {"name": name, "ops": ops, "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)],

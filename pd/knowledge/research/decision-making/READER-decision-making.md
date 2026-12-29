@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、意思決定という概念を解説しています。</p>
 <p>問い：意思決定とは何をすることで、人や組織は実際にどう決めているのでしょうか。</p>
 <p>今のところの答え：研究は、意思決定を見る範囲を、選ぶ一瞬からその前と後へ、そして体・組織・状況のほうへ広げてきました。</p>
-<p>骨格：語の来歴と合理的な選択から始め、限定合理性、判断のずれ、現場の決め方、感情と体、組織の決め方を経て、一旦の定義へと進みます。</p>
+<p>骨格：一旦の定義を置き、語の来歴と合理的な選択から、限定合理性、判断のずれ、現場の決め方、感情と体、組織の決め方を経て、意思決定のいくつもの面を並べます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -40,6 +40,43 @@
 | 組織の決定 | 政府の行動は、一人の選び手の選択としても、組織の手順の出力としても、駆け引きの帰結としても説明できる（アリソン）。選好や手段がはっきりしない組織を模したシミュレーションでは、多くの条件で、問題を解かないまま決まる形のほうが多かった（ゴミ箱モデル） |
 
 </div>
+
+</details>
+
+## 意思決定を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="dm-definition"></a>意思決定という語が指す範囲は、論によって違います。このページでは、それらを見わたすための足場として、意思決定を一旦こう置きます。
+
+<div class="reader-lead"><span class="reader-lead__label">一旦の定義</span>
+<p>意思決定とは、取りうる行為のうちの一つを、人や組織が選ぶこと。</p>
+</div>
+
+はじめの二つの部分は辞書と事典から、残りの一つは組織の決定の論から取りました。組み合わせたのは Claude で、どの著者の定義でもありません。
+
+<div class="tablefit cols-3">
+
+| 部分 | もとにした論 | 条件に入れなかったこと |
+|---|---|---|
+| 取りうる行為のうちの一つを | 『最新 心理学事典』の「実行可能な行為の中から」 | いちばんよい行為であること。サイモンの言う満足化では、十分によいところで止める |
+| 選ぶ | 辞書と事典の「選ぶこと」 | 選択肢を並べて比べること。クラインの調べた指揮官は、多くの場面で比べていなかった。選んだ行為が、うまくいくことも入れない |
+| 人や組織が | アリソンの三つの模型 | 一人の選び手がいること。組織の手順や駆け引きから出てくる決定もある |
+
+</div>
+
+ここでの「選ぶ」は、面の表の「選ぶこと」より広く使います。ほかの案を思い浮かべないまま、一つの行為を取ることも入れます。
+
+気づく、探す、見積もる、見分けるといった、選ぶまでの働きは、決定の過程と呼び分けます。ミンツバーグらも、決定と決定の過程を分けて定義しています。ただし、ミンツバーグらの決定は、選ぶことでなく「行為への特定の約束」です。
+
+この定義に収まりにくいものもあります。ゴミ箱モデルは、決定を、いくつかの流れの帰結か、その解釈として描きました。後から振り返って「あのとき決まった」と呼ばれるものには、選んだ時を指せないことがあるかもしれません。
+
+何が起きたら選んだと言えるのかも、この定義はまだ答えていません。
+
+<details><summary>出典</summary>
+
+出典：辞書と事典（『最新 心理学事典』も）は章「[意思決定という語は、何を指してきたか](#dm-words)」、サイモンは章「[十分によいところで、探すのを止める](#dm-simon)」、アリソンとゴミ箱モデルは第三部、クラインは第二部の出典の畳みにある。決定と決定の過程の定義は、[Mintzberg, Raisinghani & Théorêt (1976)](https://doi.org/10.2307/2392045) p.246（[著者のサイトの誌面の写し](https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf)で本文照合済）。
 
 </details>
 
@@ -303,6 +340,12 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 ## 比べずに決める、現場の決め方
 
+損得を書き出して比べれば、答えは出るのでしょうか。ダーウィンは 1838 年に、結婚するかしないかを紙に書いて考えました。結婚する側には、子どもと、年を取ってからの話し相手を挙げ、ひどく時間を失う、とも書きます。しない側には、好きな所へ行く自由と、本を買うお金が減らずに済むことを挙げます。
+
+結婚する側を書いている途中で、一生を働くだけで過ごすと思うと耐えられない、という文が入ります。暖炉のそばのソファに妻がいる姿を思い描け、と自分に言い、「結婚、結婚、結婚。証明終わり」と結びます。二つの側を差し引きした跡は、メモにはありません。ひとりの暮らしは耐えられないという感じが、答えを引いたように読めます。
+
+では、紙に書き出す時間も無い現場では、人はどう決めているのでしょうか。
+
 <a id="dm-klein"></a>時間に追われる現場で、慣れた人は、いくつもの案を素早く比べて、いちばんよい案を選んでいるのでしょうか。心理学者のゲイリー・クラインらは、1985 年に、アメリカの消防の指揮官たちに聞き取りをしました。燃えている建物を前に、決めることのほとんどを一分足らずで決めた、と振り返る人たちです。経験の平均が 23 年の指揮官 26 人から、難しかった出来事を選んでもらい、156 の決定の場面を聞きました。選択肢が二つ以上挙がったのは 28 の場面だけで、選択肢を比べたと答えたのは 16 の場面でした。80% を超える場面で、指揮官は、経験から、目の前の状況を見覚えのある型の一つだとじかに見分け、その型に合う一つの行動を取っていました。聞き取りで念入りに確かめても、指揮官たちは、ほかの選択肢に気づいていなかった、とはっきり答えました。報告書は、だから彼らは、自分が決定をしていると感じていなかった、と書いています。実験室で調べられてきた、幾つかの選択肢から一つを意識して選ぶ決め方の例は、ほとんど見つからなかった、と報告書は書いています。ただし、一週間続いた石油のポンプ場の火災では、報告書の本文によれば、決定のおよそ 59% が意識して比べる決め方で、そのほとんどが集団での相談でした（同じ報告書の表では、この火災の 22 の決定のうち 8）。
 
 クラインは、ここから、認識主導の意思決定（recognition-primed decision）のモデルを組み立てました。状況をある型として見分けると、もっともな目標、大事な手がかり、次に起こりそうなこと、ふつう取る行動の四つが一緒に見えてきます。そこから最初の一案が出て、時間があれば、その案を頭の中で動かしてみます。うまくいきそうになければ、案を直すか、次の案に移ります。案どうしを比べるのでなく、一つずつ確かめ、いちばんよい案でなく、使える案を探す決め方です。クラインは、決定は状況の見分け方によって呼び起こされるが、見分けるだけで決まり切るのではない、と書いています。そして、最善の決め方があると言っているのではなく、見分けるやり方にも分析するやり方にも、それぞれの働きがある、と断っています。
@@ -336,7 +379,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <details><summary>出典</summary>
 
-出典：[Klein, Calderwood & Clinton-Cirocco (1988)](https://doi.org/10.21236/ADA199492) *Rapid Decision Making on the Fire Ground*, ARI Technical Report 796, U.S. Army Research Institute（[公的機関 DTIC の PDF の Wayback の記録](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf)で本文照合済。公開の許しつきの報告書。要旨の頁・pp.11–13・17–19）。Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making"（pp.138–147）、Orasanu, J. & Connolly, T. (1993) "The reinvention of decision making"（pp.3–20）、Lipshitz, R. (1993) "Decision making as argument-driven action"（pp.172–181）、いずれも Klein, Orasanu, Calderwood & Zsambok 編 *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)で本文照合済）。[Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526（[リュブリャナ大学のサイトに置かれた誌面の写し](https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf)で本文照合済。権利は確かめていない。pp.515–516・519–520・523–525）。[Simon, H. A. (1992)](https://doi.org/10.1111/j.1467-9280.1992.tb00017.x) "What is an 'explanation' of behavior?", *Psychological Science* 3(3), 150–161（[カリフォルニア州立大学ロングビーチ校の授業の頁の誌面の写しの Wayback の記録](https://web.archive.org/web/20220326165500/https://home.csulb.edu/~cwallis/382/readings/482/simon%20What%20is.pdf)で、p.155 の段を本文照合済。授業用の写しで、権利は確かめていない）。訳は Claude。
+出典：ダーウィンの結婚のメモ＝ケンブリッジ大学図書館 DAR 210.8:2（[Darwin Correspondence Project の翻刻](https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage)で本文照合済。もとは *The Correspondence of Charles Darwin* 第 2 巻の付録 IV。1838 年 7 月という日付は、編者の推定。訳は Claude）。[Klein, Calderwood & Clinton-Cirocco (1988)](https://doi.org/10.21236/ADA199492) *Rapid Decision Making on the Fire Ground*, ARI Technical Report 796, U.S. Army Research Institute（[公的機関 DTIC の PDF の Wayback の記録](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf)で本文照合済。公開の許しつきの報告書。要旨の頁・pp.11–13・17–19）。Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making"（pp.138–147）、Orasanu, J. & Connolly, T. (1993) "The reinvention of decision making"（pp.3–20）、Lipshitz, R. (1993) "Decision making as argument-driven action"（pp.172–181）、いずれも Klein, Orasanu, Calderwood & Zsambok 編 *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)で本文照合済）。[Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526（[リュブリャナ大学のサイトに置かれた誌面の写し](https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf)で本文照合済。権利は確かめていない。pp.515–516・519–520・523–525）。[Simon, H. A. (1992)](https://doi.org/10.1111/j.1467-9280.1992.tb00017.x) "What is an 'explanation' of behavior?", *Psychological Science* 3(3), 150–161（[カリフォルニア州立大学ロングビーチ校の授業の頁の誌面の写しの Wayback の記録](https://web.archive.org/web/20220326165500/https://home.csulb.edu/~cwallis/382/readings/482/simon%20What%20is.pdf)で、p.155 の段を本文照合済。授業用の写しで、権利は確かめていない）。訳は Claude。
 
 </details>
 
@@ -502,43 +545,6 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 それでも、どの行も、ほかの行を消してはいません。サイモンは期待効用の物差しを出発点にして置き換えを試みました。カーネマンとトヴェルスキーは、合理的な行為者のモデルを、自分たちの帰無仮説の主な出どころにしました（章「[速い判断と、遅い判断](#dm-two-modes)」）。ゴミ箱モデルの著者たちも、自分たちの描いた過程は、ふつうの合理的な模型の前提が満たされないときにこそ起きる、と書いています。後の論は、前の論を、測るための物差しや、考えの出発点として残しています。
 <!--UML:genset 面 | 選ぶ・探して止める・捉えて見積もる・見分けて試す・体と感情に支えられる・組織から出てくる・選ぶ前と外-->
 <!--UML:constraint 後の論が、前の論を消したと読まない-->
-
-## 意思決定を、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<a id="dm-definition"></a>面の表の七つの行は、同じ所を見ていません。このページでは、七つを見わたすための足場として、意思決定を一旦こう置きます。
-
-<div class="reader-lead"><span class="reader-lead__label">一旦の定義</span>
-<p>意思決定とは、取りうる行為のうちの一つを、人や組織が選ぶこと。</p>
-</div>
-
-はじめの二つの部分は辞書と事典から、残りの一つは組織の決定の論から取りました。組み合わせたのは Claude で、どの著者の定義でもありません。
-
-<div class="tablefit cols-3">
-
-| 部分 | もとにした論 | 条件に入れなかったこと |
-|---|---|---|
-| 取りうる行為のうちの一つを | 『最新 心理学事典』の「実行可能な行為の中から」 | いちばんよい行為であること。サイモンの言う満足化では、十分によいところで止める |
-| 選ぶ | 辞書と事典の「選ぶこと」 | 選択肢を並べて比べること。クラインの調べた指揮官は、多くの場面で比べていなかった。選んだ行為が、うまくいくことも入れない |
-| 人や組織が | アリソンの三つの模型 | 一人の選び手がいること。組織の手順や駆け引きから出てくる決定もある |
-
-</div>
-
-ここでの「選ぶ」は、面の表の「選ぶこと」より広く使います。ほかの案を思い浮かべないまま、一つの行為を取ることも入れます。
-
-気づく、探す、見積もる、見分けるといった、選ぶまでの働きは、決定の過程と呼び分けます。ミンツバーグらも、決定と決定の過程を分けて定義しています。ただし、ミンツバーグらの決定は、選ぶことでなく「行為への特定の約束」です。
-
-この定義に収まりにくいものもあります。ゴミ箱モデルは、決定を、いくつかの流れの帰結か、その解釈として描きました。後から振り返って「あのとき決まった」と呼ばれるものには、選んだ時を指せないことがあるかもしれません。
-
-何が起きたら選んだと言えるのかも、この定義はまだ答えていません。
-
-<details><summary>出典</summary>
-
-出典：辞書と事典（『最新 心理学事典』も）は章「[意思決定という語は、何を指してきたか](#dm-words)」、サイモンは章「[十分によいところで、探すのを止める](#dm-simon)」、アリソンとゴミ箱モデルは第三部、クラインは第二部の出典の畳みにある。決定と決定の過程の定義は、[Mintzberg, Raisinghani & Théorêt (1976)](https://doi.org/10.2307/2392045) p.246（[著者のサイトの誌面の写し](https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf)で本文照合済）。
-
-</details>
 
 ## 創造の5段階にあてはめると
 

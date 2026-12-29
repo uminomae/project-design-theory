@@ -1,5 +1,12 @@
 # 能動・受動と Falling を、自他と認知の円に置く（試し）
 
+<div class="reader-lead glow-card" id="ssc-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の図を Claude が組み、能動・受動と Falling の違いを、一つの円に置いて見せています。</p>
+<p>問い：引かれてなってしまうことは、すること・されることと、どう違うのでしょうか。</p>
+<p>今ある手がかり：図では、することとされることは向きが逆の一対で、なってしまうことは、円の上から自己へ向かう一本の線です。</p>
+<p>骨格：図を見てから、能動・受動と Falling の置き方、図の読み方、Claude が決めたところ、図のデータへ進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>能動（すること）・受動（されること）と、Falling（引かれてなってしまうこと）の違いを、一つの円に置いた試しの図です。下の段階のボタンで、発達の段階ごとの見え方に切り替わります。pjdhiro の図を、Claude が組みました。</p>
@@ -139,6 +146,6 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">クック＝グロイターの段階の記述</span><span class="reader-linkcard__sub">この図と同じクック＝グロイター 2013 の記述を、衝動の段階（2）から先について、段階ごとの短い要約と、面ごとの見出しと頁で案内するページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/stage-descriptions.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の案内</span><span class="reader-linkcard__sub">その記述を根拠に、言葉ごとの受け取られ方を段階ごとに並べた表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の目次</span><span class="reader-linkcard__sub">その記述を根拠に、言葉ごとの受け取られ方を段階ごとに並べた表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>

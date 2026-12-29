@@ -167,7 +167,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状分析の案内：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
+| 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状分析の目次：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
 | 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[恐れの見取りを、使うときに確かめること](fear-stages-use.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 見通しの効かなさを、どう抱えるか | — | 一部だけ：[感情処理のプロセス](emotional-processing-mine.html#epm-two)（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中 | [抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html)<br>[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html) |
 | 驚きを、どう機会に変えるか | 方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP） | 一部だけ：[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions)（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：[仮説思考とは：仮説は、困ったところから出てくる](hypothesis-thinking.html#仮説は困ったところから出てくる)の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中 | — |
@@ -186,9 +186,9 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| いまの状況はどうなっているか | SWOT 分析。業界の五つの力（ファイブフォース）。3C<br>頼める人：中小企業診断士 | [プロジェクトの現状分析の案内：SWOT](situation-analysis.html#sa-swot)（元の使い方：問題を書き出して四つに分け、束ね、話し合って解決案を出す）<br>[プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる) | [ファイブフォース](situation-analysis.html#sa-five-forces)（工事中） |
+| いまの状況はどうなっているか | SWOT 分析。業界の五つの力（ファイブフォース）。3C<br>頼める人：中小企業診断士 | [プロジェクトの現状分析の目次：SWOT](situation-analysis.html#sa-swot)（元の使い方：問題を書き出して四つに分け、束ね、話し合って解決案を出す）<br>[プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる) | [ファイブフォース](situation-analysis.html#sa-five-forces)（工事中） |
 | どこが自分で動かせて、どこが動かせないか | — | 一部だけ：[心の現状分析手法](psyche-asis.html#pa-load)の、内の要因（穴・耐性）と外の要因（圧）に分ける所<br>動かせる所と動かせない所を分ける手順は🚧 工事中 | — |
-| どう進めるか | 小さく試して直す。事業計画書<br>頼める人：中小企業診断士 | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[メンバーの自我の発達段階から、進め方をデザインする：環境の見立てと合わせる](method-stages.html#環境の見立てと合わせる)（環境の見立てを先にし、人の見立てと合わせる） | [プロジェクトデザイン論の案内 — 概論](susumekata.html)<br>[計画とは](plan.html)<br>[プロジェクトマネジメントとは](project-management.html) |
+| どう進めるか | 小さく試して直す。事業計画書<br>頼める人：中小企業診断士 | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[メンバーの自我の発達段階から、進め方をデザインする：環境の見立てと合わせる](method-stages.html#環境の見立てと合わせる)（環境の見立てを先にし、人の見立てと合わせる） | [プロジェクトデザイン論の目次](susumekata.html)<br>[計画とは](plan.html)<br>[プロジェクトマネジメントとは](project-management.html) |
 | どう決めるか | 意思決定の手法（決定木など） | [メンバーの自我の発達段階から、進め方をデザインする：決め方](method-stages.html#決め方) | [意思決定とは](decision-making.html)<br>[意思決定とは：選ぶことの前と、外にあるもの](decision-making.html#選ぶことの前と外にあるもの)の、適切さの論理の三つの問い（どんな状況か・私はどんな者か・私のような者は何をするか） |
 | 届け出・会計・税・許認可をどうするか | 開業届。法人にするときの登記。帳簿と確定申告。業種ごとの許認可。人を雇うときの手続き<br>頼める人：税理士・司法書士・行政書士・社会保険労務士 | このサイトでは扱っていません | — |
 
