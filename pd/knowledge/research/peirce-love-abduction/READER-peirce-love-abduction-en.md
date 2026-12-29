@@ -9,20 +9,20 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, taking up a question from pjdhiro, looks into the original sources and rereads two things in Peirce, creative love and abduction, by connecting them with "what pjdhiro wants to call Love" in Love-Driven Development.</p>
 <p>Question: is what pjdhiro wants to call Love close to Peirce's evolution by creative love?</p>
-<p>Answer for now: in Claude's reading, the two are close in such places as not growing by straining and drawing people before taking form, and differ in the direction toward the good and in how cosmology is treated.</p>
+<p>Answer for now: in Claude's reading, the two are close in several places. In both, straining does not bring growth, and people are drawn to something before it takes form. They differ in whether love has a direction toward the good and in how cosmology is treated.</p>
 <p>Outline: the page starts from a table that puts the same questions to the two theories and to Love-Driven Development, reads the theory of love and abduction in the originals, and lines up where they differ.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>The American philosopher Charles Sanders Peirce (1839–1914) called the working that moves evolution forward "creative love", and called the inference by which new ideas are born "abduction". How close is Peirce's creative love to what pjdhiro wants to call Love? How does abduction come into it?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>The American philosopher Charles Sanders Peirce (1839–1914) called what moves evolution forward "creative love", and called the inference by which new ideas are born "abduction". How close is Peirce's creative love to what pjdhiro wants to call Love? How does abduction come into it?</p>
 
 <p>pjdhiro sees what moves a project as what pjdhiro wants to call Love. While putting that view together in the reader "<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>", pjdhiro asked the following.</p>
 
 <p><strong>pjdhiro's question (translated by Claude):</strong> Isn't what I want to call Love close to Peirce — evolution by creative love (agapasm)? Though I think of the mind as a stimulus of waves, of the kind that are called matter.</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-In Claude's reading, Peirce's creative love is close to what pjdhiro wants to call Love in four places: it does not grow by straining, it draws people before it takes form, it embraces what is opposed, and it places love and lack in one movement. It differs in whether it has a direction toward the good, whether it is discussed as a cosmology, and whether it is divided into three and told apart. Abduction is the inference that goes back from a surprising fact to a hypothesis that explains it, and in a paper of 1908 Peirce placed it as the first stage of inquiry. The two theories look as if they overlap at two points: surprise brightens ideas, and ideas are the ones that draw people first (Claude's reading). In the three papers read for this page, Peirce does not link the two by name. pjdhiro came to Love-Driven Development by self-observation, without having read Peirce's works, and places the hypothesis of a resemblance on the side of values, temperament and personality rather than of theory. The body starts from a table that puts the same questions to the two theories and to Love-Driven Development, reads the two theories in the originals, and lines up where they differ.
+In Claude's reading, Peirce's creative love is close to what pjdhiro wants to call Love in four places: straining does not bring growth, people are drawn to something before it takes form, what is opposed is embraced, and love and lack are placed in one movement. The two differ in whether love has a direction toward the good, whether it is discussed as a cosmology, and whether it is divided into three and told apart. Abduction is the inference that goes back from a surprising fact to a hypothesis that explains it, and in a paper of 1908 Peirce placed it in the first stage of inquiry. In Claude's reading, the two theories look as if they overlap at two points: the place they give to surprise, and an idea at work on people before they possess it. In the three papers read for this page, Peirce does not link the two by name. pjdhiro came to Love-Driven Development by self-observation, without having read Peirce's works, and places the hypothesis of a resemblance on the side of values, temperament and personality rather than of theory. The body starts from a table that puts the same questions to the two theories and to Love-Driven Development, reads the two theories in the originals, and lines up where they differ.
 </div>
 
 <details><summary>Key points — the two terms, where they look as if they overlap, the two senses of the word, pjdhiro's view</summary>
@@ -33,7 +33,7 @@ In Claude's reading, Peirce's creative love is close to what pjdhiro wants to ca
 |---|---|
 | Evolution by creative love (agapasm) | There are three modes of evolution: evolution by fortuitous variation (tychasm), evolution by mechanical necessity (anancasm), and evolution by creative love (agapasm). The three are composed of the same elements, and the first two are held to be degenerate forms of agapasm. Degenerate is a word of geometry: something that belongs to the group in form but lacks the characteristics of the genuine thing (1893) |
 | Abduction | The inference that guesses, from a rule and the result before one's eyes, the case that explains it. The paper of 1878 calls it "hypothesis", and the paper of 1908 calls the inference of the first stage of inquiry retroduction |
-| Where the two look as if they overlap | Surprise brightens ideas, and ideas are the ones that draw people, before people possess them. In the three papers read for this page, Peirce does not link the two theories by name (Claude's reading) |
+| Where the two look as if they overlap | In Claude's reading, there are two points. One is surprise: surprises brighten ideas, and inquiry begins from a surprise. The other is that ideas are at work before people possess them: people are drawn to them, and conjectures come of themselves. In the three papers read for this page, Peirce does not link the two theories by name |
 | The two senses of the word | Peirce's abduction is inference in the setting where hypotheses are generated. What is common in philosophy today is the sense of "inference to the best explanation", in the setting where hypotheses are justified. That the idea of a best explanation does not appear in Peirce's writings on abduction is also held to be one of the large differences from today's idea (Stanford Encyclopedia of Philosophy) |
 | pjdhiro's view | Peirce's creative love is close to what pjdhiro wants to call Love. Without reading the works or papers, self-observation has led to Love-Driven Development. The reason for saying they are alike is placed not in the theory but on the side of values, temperament and personality. Could the misunderstandings of design thinking be cut into from the viewpoint of abduction? |
 
@@ -53,18 +53,18 @@ Claude put together the main points of "Evolutionary Love", and where it is clos
 
 This page connects Peirce's two theories as ways of cutting into what pjdhiro wants to call Love. The same four questions are put, in the same order, to three things: Peirce's creative love, Peirce's abduction, and Love-Driven Development.
 
-1. Does it grow by straining?
-2. Does it draw people before it takes form?
+1. Does straining bring growth?
+2. Are people drawn before it takes form?
 3. How does it embrace what is opposed?
 4. Where does it place lack?
 
 <div class="tablefit ks-stack">
 
-| View | Does it grow by straining? | Does it draw people before it takes form? | How does it embrace what is opposed? | Where does it place lack? |
+| View | Does straining bring growth? | Are people drawn before it takes form? | How does it embrace what is opposed? | Where does it place lack? |
 |---|---|---|---|---|
 | Peirce's creative love | Direct endeavor can achieve almost nothing | People are drawn to ideas before they possess them | It does not have hatred as its contrary, and holds evolution by chance and by necessity too to be degenerate forms of evolution by love | On the side of the one love goes toward (what God loves is what lacks love) |
 | Peirce's abduction | In play that has no purpose (musement), one arrives at the hypothesis of God's reality. The first stage of inquiry also includes toiling in the dark | From a surprising fact, one goes back to a hypothesis that explains it. Hypotheses are spontaneous conjectures of instinctive reason | Not written | Not written |
-| Love-Driven Development | Development is a phenomenon of being developed by the I that one has not noticed and by the surrounding environment | We drift as if drawn by the distortions of the field of Love | Things like the desire for power and the desire to dominate are also aspects of Love | It is felt on the side of the person (the gap between Love and me) |
+| Love-Driven Development | Development is a phenomenon of being developed by "the me I am not aware of" and by the surrounding environment | We drift as if drawn by the distortions of the field of Love | Things like the desire for power and the desire to dominate are also aspects of Love | It is felt on the side of the person (the gap between Love and me) |
 
 </div>
 
@@ -90,7 +90,7 @@ Set beside the text of Love-Driven Development, the close places can be read as 
 
 | Item | Contents |
 |---|---|
-| Close: it does not grow by straining | Peirce writes that direct endeavor can achieve almost nothing, and that the deeper workings of the spirit go on without our taking part. In "[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)", pjdhiro sees development as a phenomenon of being developed by the I that one has not noticed and by the surrounding environment, and adds that the subject is the I. Peirce too writes that when the deeper workings give their signal we may make our effort, and that the mind grows by exercise, and does not throw away the side of effort. |
+| Close: straining does not bring growth | Peirce writes that direct endeavor can achieve almost nothing, and that the deeper workings of the spirit go on without our taking part. In "[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)", pjdhiro sees development as a phenomenon of being developed by "the me I am not aware of" and by the surrounding environment, and adds that the subject is still "me". Peirce too writes that when the deeper workings give their signal we may make our effort, and that the mind grows by exercise, and does not throw away the side of effort. |
 | Close: being drawn before it takes form | Peirce writes that people are drawn to ideas before they possess them. In "[Seeing it not only as a center but also as a distortion of the field](gravity-love-en.html#gl-field)" of "Isn't love like gravity?", pjdhiro puts forward the hypothesis that what drifts as if drawn by the distortions of the field of Love is the universe and us. |
 | Close: embracing even what is opposed, as one aspect of love | Peirce's love does not have hatred as its contrary, and evolution by chance and by necessity too are held to be degenerate forms of evolution by love. In "[What is what I want to call Love not?](ldd-love-en.html#ldd-love-not)" of Love-Driven Development, pjdhiro guesses that things like the desire for power and the desire to dominate are also aspects of Love. |
 | Close: placing love and lack in one movement | Peirce writes that if God's self is love, what God loves is what lacks love. In "[That is the driving source of projects](ldd-love-en.html#ldd-conclusion)" of Love-Driven Development, pjdhiro calls the lack that moves people "the gap between Love and me". The directions look opposite. In Peirce, what is lacking is on the side of the one love goes toward; in Love-Driven Development, the lack is felt on the side of the person, and moves the person. |
@@ -113,7 +113,7 @@ After that, while checking with Claude against the original text how Peirce argu
 
 pjdhiro went on to speak of when, and from what, the thought of a resemblance came, as follows.
 
-<strong>pjdhiro's experience (translated by Claude):</strong> I accepted the helplessness of having no way to express it but as what I want to call Love. The first thing was thinking, wasn't Peirce alike too? When I learned about creative love. From how weak the grounds of the argument are.
+<strong>pjdhiro's experience (translated by Claude):</strong> I accepted the helplessness of having no way to express it but as what I want to call Love. It began with my thinking, wasn't Peirce alike too? When I learned about creative love. From how weak the grounds of the argument are.
 
 Having seen introductions to Peirce's theory through a web search, pjdhiro sees it as follows.
 
@@ -249,19 +249,19 @@ Douven (2011, revised 2025) "[Abduction](https://plato.stanford.edu/entries/abdu
 
 <a id="pa-musement"></a>For example, looking out of a train window, one may start wondering why only that house has a roof of a different color, and think of this reason and that. There is no intention of looking into it. One thinks because it is interesting.
 
-In the 1908 paper "A Neglected Argument for the Reality of God", Peirce writes that there is a pleasant working of the mind that does not yet have a settled name. It is a play of the mind that has no purpose, except the purpose of setting serious purposes aside. It is the very opposite of a vague, dreamy state; it is a lively use of one's powers, and Peirce calls it "Pure Play". Its only rule is the one law of liberty. There is a form of that play in which one notices something wondrous in one of what Peirce calls the three universes of experience, or some connection between two of them, and wonders about its cause. This form Peirce named "Musement".
+In the 1908 paper "A Neglected Argument for the Reality of God", Peirce writes that there is a pleasant activity of the mind that does not yet have a settled name. It is a play of the mind that has no purpose, except the purpose of setting serious purposes aside. It is the very opposite of a vague, dreamy state; it is a lively use of one's powers, and Peirce calls it "Pure Play". Its only rule is the one law of liberty. There is a form of that play in which one notices something wondrous in one of what Peirce calls the three universes of experience, or some connection between two of them, and wonders about its cause. This form Peirce named "Musement".
 
 He also writes of how to begin musement. At first, passively, one drinks in the impression of some corner of the world. The impression soon passes into attentive observation, observation into musing, and musing into a lively exchange between oneself and oneself. Peirce encourages the reader to open the eyes, to be awake to what is around and within, and to talk with oneself, since all meditation is of that kind.
 
 Peirce encourages musement because he sees it as arriving, in time, at the hypothesis of God's reality. This paper calls the way of arriving there one argument (the neglected argument), and argues that it corresponds to the first stage of inquiry.
 
-### The first stage of inquiry is retroduction
+### The inference of the first stage of inquiry is retroduction
 
-In the same paper Peirce divides inquiry into three stages. The first stage is the whole working of the mind from noticing a wondrous phenomenon to accepting for the time being, as plausible, a hypothesis that explains it. It includes searching for the relevant circumstances and getting hold of them (at times without noticing), examining them, toiling in the dark, the bursting out of a startling conjecture, noticing that the conjecture fits exactly, like a key turned back and forth in a lock, and estimating its plausibility. Peirce calls the inference of this stage "Retroduction", and writes that it is reasoning that goes back from consequent to antecedent. The entry on Peirce in the *Stanford Encyclopedia of Philosophy* lists hypothesis, retroduction and abduction as names for the same inference. In the three papers read for this page, the word abduction itself does not appear. The second stage is deduction, and the third is induction.
+In the same paper Peirce divides inquiry into three stages. The first stage is the whole activity of the mind from noticing a wondrous phenomenon to accepting for the time being, as plausible, a hypothesis that explains it. It includes searching for the relevant circumstances and getting hold of them (at times without noticing), examining them, toiling in the dark, the bursting out of a startling conjecture, noticing that the conjecture fits exactly, like a key turned back and forth in a lock, and estimating its plausibility. Peirce calls the inference of this stage "Retroduction", and writes that it is reasoning that goes back from consequent to antecedent. The entry on Peirce in the *Stanford Encyclopedia of Philosophy* lists hypothesis, retroduction and abduction as names for the same inference. In the three papers read for this page, the word abduction itself does not appear. The second stage is deduction, and the third is induction.
 
 Peirce also writes that, since retroduction does not give certainty, the hypothesis must be tested. Even so, he writes that every plank of the bridge by which science advances is first laid by retroduction. Those planks are, in his way of writing, the spontaneous conjectures of instinctive reason.
 
-Where this inference of making hypotheses falls within the general definition of creative thinking and the research on it, and what it has been written to be moved by, are looked at in "[What Is Hypothesis Thinking](hypothesis-thinking.html)" (in Japanese).
+"[What Is Hypothesis Thinking](hypothesis-thinking.html)" (in Japanese) looks at where this inference of making hypotheses falls within the general definition of creative thinking and the research on it, and at what writers have said drives the making of hypotheses.
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -315,7 +315,7 @@ Set beside the text of Love-Driven Development, the places that differ can be re
 | Item | Contents |
 |---|---|
 | Different: whether it has a direction toward the good | Peirce's love has the direction of making the hateful lovely. Peirce sets the Gospel of Greed against the gospel of Christ, and does not hide his own passionate predilection. He acknowledges, however, that evolution by necessity, which goes toward a completion decided beforehand, is also in a broad sense a kind of evolution by love, and writes that some forms of it are easily mistaken for the genuine one. Of the philosophy of Hegel, which he gives as an example, he holds that living freedom is all but missing from its method. In "[Love-Driven Development: What I Want to Call Love: Open questions](ldd-love-en.html#ldd-love-good-evil)", pjdhiro asks, "Might there be no good and bad, no rationality?" |
-| Different: whether it is discussed as a cosmology | From his own philosophy, in which mind is continuous, Peirce discusses love as a mode of evolution at work in the universe. Love-Driven Development is pjdhiro's theory from naive personal experience, and with physics and theories it looks at whether the structures are similar. In the same paper Peirce writes that all matter is really mind. pjdhiro sees the mind as a stimulus of waves of the kind that are called matter. They are close in not making mind and matter separate things, and look opposite in which is placed as the base (Claude's reading). |
+| Different: whether it is discussed as a cosmology | From his own philosophy, in which mind is continuous, Peirce discusses love as a mode of evolution at work in the universe. Love-Driven Development is pjdhiro's theory from naive personal experience. When it is set beside physics or other theories, the question is whether the structures are similar. In the same paper Peirce writes that all matter is really mind. pjdhiro sees the mind as a stimulus of waves of the kind that are called matter. They are close in not making mind and matter separate things, and look opposite in which is placed as the base (Claude's reading). |
 | Different: whether it is divided into three and told apart | Peirce divides the modes of evolution into three, and holds that the line is not sharp but the three are really different. He notes that there is no absolute criterion for telling them apart, and on that basis holds that a sagacious and sympathetic judge of human nature may be able to estimate, from quantitative symptoms, the approximate proportions in which the three influences are mixed. Love-Driven Development overlays every view as one side, and lines them up like the blind men describing an elephant. |
 
 </div>
