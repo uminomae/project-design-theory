@@ -1,4 +1,4 @@
-# UML 全体図の目次
+# UML 全体図 - 目次
 
 <!-- 図だけのページ。解説の章は足さない。並べ方は src/content/uml-overview.json を手で直す（書き方はその _about）。図は src/ui/uml-overview.js。下の印の中身も同じ JSON から入る -->
 

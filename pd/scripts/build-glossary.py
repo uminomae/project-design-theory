@@ -71,7 +71,7 @@ def render() -> str:
     n_def = sum("🚧" not in r for r in rows)
     head = f"""<!-- 生成物：pd/scripts/build-glossary.py が概念ページから作る。手で直さない -->
 
-# 用語の目次
+# 用語集 - 目次
 
 <div class="reader-lead glow-card" id="gl-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、このサイトで「〇〇とは」と題して定義している語を集めて並べ、語ごとに一旦の定義を置いています。</p>

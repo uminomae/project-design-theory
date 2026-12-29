@@ -542,9 +542,9 @@
 </a>
 <path d="M1272,2101.5 C1306,2101.5 1306,2091.0 1340,2091.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <path d="M1272,2101.5 C1306,2101.5 1306,2112.0 1340,2112.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<a class="uml-link" href="glossary.html" aria-label="「用語の目次」のページへ"><title>「用語の目次」のページへ</title>
+<a class="uml-link" href="glossary.html" aria-label="「用語集 - 目次」のページへ"><title>「用語集 - 目次」のページへ</title>
 <rect x="1010" y="2093.0" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="2106.2" font-size="13" fill="#0f172a">用語の目次</text>
+<text class="uml-link__name" x="1017" y="2106.2" font-size="13" fill="#0f172a">用語集 - 目次</text>
 </a>
 <a class="uml-link" href="project-management.html" aria-label="「プロジェクトマネジメントとは」のページへ"><title>「プロジェクトマネジメントとは」のページへ</title>
 <rect x="1010" y="2124.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
@@ -579,9 +579,9 @@
 <text class="uml-link__name" x="1017" y="2199.8" font-size="10.7" fill="#0f172a">Praxis Framework から引く、このサイトの目次</text>
 </a>
 <path d="M942,2196.0 C976,2196.0 976,2196.0 1010,2196.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<a class="uml-link" href="project-guides.html" aria-label="「プロジェクトのガイドの目次」のページへ"><title>「プロジェクトのガイドの目次」のページへ</title>
+<a class="uml-link" href="project-guides.html" aria-label="「ほかのガイドと、このサイト - 目次」のページへ"><title>「ほかのガイドと、このサイト - 目次」のページへ</title>
 <rect x="680" y="2187.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="2200.7" font-size="13" fill="#0f172a">プロジェクトのガイドの目次</text>
+<text class="uml-link__name" x="687" y="2200.7" font-size="13" fill="#0f172a">ほかのガイドと、このサイト - 目次</text>
 </a>
 <a class="uml-link" href="psyche-asis-loop.html" aria-label="「心の動きを、状態の移り変わりで見る（私の場合）」のページへ"><title>「心の動きを、状態の移り変わりで見る（私の場合）」のページへ</title>
 <rect x="1010" y="2208.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
@@ -1403,9 +1403,9 @@
 <rect x="1010" y="4933.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="4946.7" font-size="13" fill="#0f172a">ナレッジタイプとは</text>
 </a>
-<a class="uml-link" href="uml-overview.html" aria-label="「UML 全体図の目次」のページへ"><title>「UML 全体図の目次」のページへ</title>
+<a class="uml-link" href="uml-overview.html" aria-label="「UML 全体図 - 目次」のページへ"><title>「UML 全体図 - 目次」のページへ</title>
 <rect x="1340" y="4954.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="4967.7" font-size="13" fill="#0f172a">UML 全体図の目次</text>
+<text class="uml-link__name" x="1347" y="4967.7" font-size="13" fill="#0f172a">UML 全体図 - 目次</text>
 </a>
 <path d="M1272,4963.0 C1306,4963.0 1306,4963.0 1340,4963.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="site-uml.html" aria-label="「このサイトを、UML につなぐ」のページへ"><title>「このサイトを、UML につなぐ」のページへ</title>
@@ -1437,9 +1437,9 @@
 <text class="uml-link__name" x="1017" y="5030.7" font-size="13" fill="#0f172a">境界物の論を、AI と働く場につなぐ</text>
 </a>
 <path d="M942,5026.0 C976,5026.0 976,5026.0 1010,5026.0" fill="none" stroke="#7c3aed" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
-<a class="uml-link" href="what-to-use-when.html" aria-label="「困りごとから引く、このサイトの目次」のページへ"><title>「困りごとから引く、このサイトの目次」のページへ</title>
+<a class="uml-link" href="what-to-use-when.html" aria-label="「困りごとから引く目次」のページへ"><title>「困りごとから引く目次」のページへ</title>
 <rect x="680" y="5017.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="687" y="5030.7" font-size="13" fill="#0f172a">困りごとから引く、このサイトの目次</text>
+<text class="uml-link__name" x="687" y="5030.7" font-size="13" fill="#0f172a">困りごとから引く目次</text>
 </a>
 <path d="M612,3758.1 C646,3758.1 646,2490.2 680,2490.2" fill="none" stroke="#4d7c0f" stroke-width="1.5"/>
 <path d="M612,3758.1 C646,3758.1 646,2705.5 680,2705.5" fill="none" stroke="#b45309" stroke-width="1.5"/>

@@ -9,7 +9,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「[プロジェクトのガイドの目次](project-guides.html)」に並べています。
+読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「[ほかのガイドと、このサイト - 目次](project-guides.html)」に並べています。
 
 ## 項目ごとのつなぎ先
 
