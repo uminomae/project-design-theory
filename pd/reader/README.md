@@ -192,6 +192,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `letting-design.html` | `knowledge/research/letting-design/READER-letting-design.md`（デザインさせる方法・2026-12-26・工事中・noindex。人や AI に任せるときの六つの動き） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `letting-design-en.html` | `knowledge/research/letting-design/READER-letting-design-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `via-vulnerability.html` | `knowledge/research/via-vulnerability/READER-via-vulnerability.md`（脆弱性から、全体を知る・2026-11-17。付箋帳 i20261117110157oae から。壊れやすい所から全体の形を知る手法を、病理から正常を知る論・し損じと錯視・損傷法とミルの差異法で支え、脆弱性を突く力との関係で置き〔NIST〕、主体が脆弱性を切り分けて見る構えと六つの問い、自己とチーム・組織・システムに使うときを見る。補うためでなく知るための手法。調べの記録は `love-driven-dev/SURVEY-self-via-vulnerability-20261117.md`、下書きは同ディレクトリ `DRAFT-knowing-through-vulnerability-20261117.md`） | flow（トップと同じ Menu。**工事中＝noindex**） |
+| `via-vulnerability-en.html` | `knowledge/research/via-vulnerability/READER-via-vulnerability-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `empathy.html` | `knowledge/research/empathy/READER-empathy.md`（共感とは・#151。第一部＝「共感」の語の二つの流れ〔sympathy と Einfühlung〕と、広い定義〔Preston と de Waal 2002〕・狭い定義〔de Vignemont と Singer 2006〕、第二部＝情動伝染・模倣・心の理論・同情と思いやり・共感的理解を原典の定義で並べる、第三部＝pjdhiro の現象〔全く同じ状態になってしまう・無意識をコピーしたかのよう〕を、シェーラーの一体感・フロイトの無意識どうしの伝わり・ヒュームの弦の共鳴で置き、終わりに言葉の細かな区別と一旦の定義、第四部＝創造の5段階・このサイトでの言葉の使い分け・発達と段階の受け取られ方・誤解・近くの現象との見分け、第五部＝pjdhiro の場合〔心の現状分析手法へのカード〕。工事中・noindex） |
 | `middle-voice.html` | `knowledge/research/middle-voice/READER-middle-voice.md`（中動とは・2026-11-27。能動でも受動でもない動きがどう言い表されてきたかを、トラクス・バンヴェニスト・ギリシア語の文法書・ケマーの定め方で並べる。調べは `knowledge/research/love-driven-dev/SURVEY-middle-voice-20261110.md`） | flow（トップと同じ Menu。随時更新中（ベータ版）。index する。sitemap.xml・llms.txt に入れた・2026-12-01） |
 | `metacognition.html` | `knowledge/research/metacognition/READER-metacognition.md`（メタ認知とは。問い「自分を見ることと、相手の目で見ることは、同じ働きなのか」。四章：メタ認知の定義と自己の対象化〔Flavell 1979・Kegan 2000 の主体と客体。止観のカードは畳み〕・他者視点取得との違い〔Davis 1980。混ざる理由の Mead 1934 は畳み〕・段階で成長にも停滞にもなる〔発達段階とはへリンク〕・よくある取り違えの型。心の脆弱性スキャンの物差しの要点 8 から指される） | flow（トップと同じ Menu。随時更新中（ベータ版）。index し、sitemap.xml・llms.txt に入れた・pjdhiro 2026-11-22） |
@@ -254,6 +255,8 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `psyche-asis-summary-en.html` | `knowledge/research/psyche-asis/READER-psyche-asis-summary-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `metadesign-en.html` | `knowledge/research/metadesign/READER-metadesign-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `decision-stopping-en.html` | `knowledge/research/decision-stopping/READER-decision-stopping-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `vulnerability-en.html` | `knowledge/research/vulnerability/READER-vulnerability-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `vulnerability-questions-en.html` | `knowledge/research/via-vulnerability/READER-vulnerability-questions-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

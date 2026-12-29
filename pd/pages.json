@@ -673,7 +673,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
-    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html"
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html"
    ]
   },
   {
@@ -6587,7 +6587,7 @@
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-law-of-mind-ja.html"
    ]
@@ -8620,7 +8620,7 @@
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html",
-    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html"
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions-en.html"
    ]
   },
   {
@@ -8875,7 +8875,7 @@
     "https://uminomae.github.io/project-design-theory/reader/to-james.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html",
     "https://uminomae.github.io/project-design-theory/reader/value.html",
-    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
    ]
   },
@@ -11893,6 +11893,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
+   "path": "pd/reader/via-vulnerability-en.html",
+   "title": "Knowing the Whole from Its Vulnerabilities | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
    "path": "pd/reader/via-vulnerability.html",
    "title": "脆弱性から、全体を知る | Project Design",
@@ -11902,7 +11924,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11968,6 +11990,42 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/vulnerability-en.html",
+   "path": "pd/reader/vulnerability-en.html",
+   "title": "What Is Vulnerability | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions-en.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions-en.html",
+   "path": "pd/reader/vulnerability-questions-en.html",
+   "title": "Questions for Looking at Vulnerability, and Where to Use Them | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
    "path": "pd/reader/vulnerability-questions.html",
    "title": "脆弱性を見つめる問いと、使う先 | Project Design",
@@ -11977,7 +12035,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
@@ -12000,7 +12058,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -12067,8 +12125,8 @@
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
     "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
-    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
-    "https://uminomae.github.io/project-design-theory/reader/vulnerability.html"
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions-en.html"
    ]
   },
   {

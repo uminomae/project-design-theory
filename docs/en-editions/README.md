@@ -57,3 +57,4 @@
 - asis-tobe-loops：図は `design-flow.js` が英語で描く（日本語の静的な写しは置かず、ひな形で読み込む）。畳みと段が一つずつ少ないのは、図の静的な写しと UML の図を置いていないため。
 - metadesign・letting-design：互いにリンクするので一度に足した。「デザインさせる」＝having others design、「任せる・渡す」＝entrust・hand over。五段階の図と UML の図は、英語版には置いていない。
 - decision-guide・decision-stopping・decision-circle：互いにリンクするので一度に足した。decision-circle の円の図は、図の中の字と凡例も英語にした。UML の図は、英語版には置いていない。
+- vulnerability・via-vulnerability・vulnerability-questions：互いにリンクするので一度に足した。vulnerability は日本語版と同じ工事中。五段階の図と UML の図は、英語版には置いていない。

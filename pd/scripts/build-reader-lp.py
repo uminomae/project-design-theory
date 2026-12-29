@@ -707,6 +707,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 脆弱性から、全体を知るの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/via-vulnerability/READER-via-vulnerability-en.md",
+        ROOT / "scripts/reader-via-vulnerability-en-template.html",
+        ROOT / "reader/via-vulnerability-en.html",
+        "flow",
+    ),
+    (
         # 脆弱性とは（工事中・標準ライブラリ）。読み物「脆弱性から、全体を知る」の脆弱性の語の章を、言葉を変えずに移した概念ページ（2026-12-17）
         ROOT / "knowledge/research/vulnerability/READER-vulnerability.md",
         ROOT / "scripts/reader-vulnerability-template.html",
@@ -714,10 +721,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 脆弱性とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/vulnerability/READER-vulnerability-en.md",
+        ROOT / "scripts/reader-vulnerability-en-template.html",
+        ROOT / "reader/vulnerability-en.html",
+        "flow",
+    ),
+    (
         # 脆弱性を見つめる問いと、使う先（工事中・やり方）。読み物「脆弱性から、全体を知る」の問いと使う先の章を、言葉を変えずに移した（2026-12-17）
         ROOT / "knowledge/research/via-vulnerability/READER-vulnerability-questions.md",
         ROOT / "scripts/reader-vulnerability-questions-template.html",
         ROOT / "reader/vulnerability-questions.html",
+        "flow",
+    ),
+    (
+        # 脆弱性を見つめる問いと、使う先の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/via-vulnerability/READER-vulnerability-questions-en.md",
+        ROOT / "scripts/reader-vulnerability-questions-en-template.html",
+        ROOT / "reader/vulnerability-questions-en.html",
         "flow",
     ),
     (

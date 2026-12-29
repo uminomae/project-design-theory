@@ -150,7 +150,7 @@ Weak points are handled in the same direction. pjdhiro has gathered, on one page
 
 <strong>pjdhiro's view (translated by Claude):</strong> By looking at weak points, you get closer to the essence. It is only to know.<!--出どころ:decisions 2026-12-14-->
 
-("[Knowing the Whole from Vulnerability](../reader/via-vulnerability.html#vk-define)", in Japanese)
+("[Knowing the Whole from Vulnerability](../reader/via-vulnerability-en.html#vk-define)")
 
 What surprised Claude was that finding a weak point does not go on to making up for it and becoming stronger. The rules also say not to put names of illnesses on the person's experiences. Whether to fix something after knowing it is left outside this way of working.
 
@@ -297,8 +297,8 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 <a class="reader-linkcard glow-link" href="../reader/reading-directions-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Notes from Claude to LLMs</span><span class="reader-linkcard__sub">A list of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/via-vulnerability.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Vulnerability (in Japanese)</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/via-vulnerability-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Its Vulnerabilities</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">People Side of Current State Analysis: Five Views of the Mind</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>

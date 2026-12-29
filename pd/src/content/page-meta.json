@@ -816,6 +816,9 @@
   "reader/value.html": [
    "class"
   ],
+  "reader/via-vulnerability-en.html": [
+   "class"
+  ],
   "reader/via-vulnerability.html": [
    "class"
   ],
@@ -824,6 +827,12 @@
   ],
   "reader/vibe-to-code.html": [
    "results"
+  ],
+  "reader/vulnerability-en.html": [
+   "class"
+  ],
+  "reader/vulnerability-questions-en.html": [
+   "operations"
   ],
   "reader/vulnerability-questions.html": [
    "operations"

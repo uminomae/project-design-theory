@@ -5720,7 +5720,26 @@
      "label": "今の答え",
      "text": "壊れた所・し損じた所・異常な所から、ふだん見えない全体の形を知るやり方は、心理学と医学に古くからあります。工学で使われている例は、「脆弱性を見つめる問いと、使う先」にまとめました。フロイトは、結晶は落とすと、前もって決まった割れ目の筋に沿って割れる、とたとえました。このページは、それらを、脆弱性を見つめて全体を知る手法の一つとしてまとめます。主体が、脆弱性を自分から切り分けて対象として見る、という形をとるので、自己にも、チーム・組織・システムにも使えます。弱いところを補って強くなるための手法ではなく、知るための手法です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Knowing the Whole from Its Vulnerabilities",
+    "overview": [
+     {
+      "text": "Looking back, pjdhiro says that when thinking about what they themselves are, they have followed the weak places of the mind. They asked, as follows, whether this way of doing it has a name or a theory."
+     },
+     {
+      "text": "pjdhiro's question (translated by Claude): What am I? What am I like? As a way of doing that self-analysis, you could also say I have pursued it from the mind's vulnerabilities, which are like security holes. Is there any logic or academic theory for that way of doing it?"
+     },
+     {
+      "label": "Question",
+      "text": "Can the shape of a whole that usually cannot be seen be known from the places that break easily?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Ways of knowing the shape of a whole that usually cannot be seen, from the places where it broke, slipped or was abnormal, have long existed in psychology and medicine. Examples used in engineering are gathered in \"Questions for Looking at Vulnerability, and Where to Use Them\". Freud used the analogy of a crystal: when dropped, it breaks along lines of cleavage determined in advance. This page brings these together as one method of looking at vulnerabilities and knowing the whole. It takes the form of a subject separating a vulnerability from itself and looking at it as an object, so it can be used on the self, and also on teams, organizations and systems. It is not a method for making up for weak places and becoming stronger, but a method for knowing."
+     }
+    ]
+   }
   },
   "reader/vibe-to-code.html": {
    "title": "Vibe to Code と並べて見る、pjdhiro のやり方",
@@ -5775,7 +5794,20 @@
      "label": "今の答え",
      "text": "見つめるときの問いは六つあります。どこで壊れるか、そこで壊れるには全体がどんな形をしている必要があるか、別の壊れ方と照らしてもその見当は残るか、どんな力に対しての脆弱性か、見る人は全体の外にいるか中にいるか、見つめても責められない場か、です。自己に使うときは、見る者と見られる者が同じことが、いちばんの条件になります。チーム・組織・システムでは、事故や障害の分析として、同じ形が使われてきました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Questions for Looking at Vulnerability, and Where to Use Them",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When looking at vulnerabilities in order to know the whole, what should one ask, and what should one take care over?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There are six questions for looking. Where does it break? What shape must the whole have, for it to break there? When set beside another way of breaking, does that rough idea still stand? To what force is it a vulnerability? Is the one who looks outside the whole or inside it? Is this a setting where one is not blamed for looking? When they are used on the self, the foremost condition is that the one who looks and the one looked at are the same. On teams, organizations and systems, the same form has been used in the analysis of accidents and failures."
+     }
+    ]
+   }
   },
   "reader/vulnerability.html": {
    "title": "脆弱性とは",
@@ -5792,7 +5824,20 @@
      "label": "今の答え",
      "text": "アメリカ国立標準技術研究所（NIST）の指針は、脆弱性を、情報システムや手続きや実装の中にある、脅威の源に突かれうる弱さ、と定義しています。この定義は、弱さを、それを突く脅威の源と組にして書いています。このページは、そこから一歩進めて、脆弱性を、全体と、全体にかかる力との関係で決まるもの、と読みます。関係で決まるという所は、このページの読みです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Vulnerability",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Is a vulnerability an inferior part, or a defect that should be fixed?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A guide from the US National Institute of Standards and Technology (NIST) defines a vulnerability as a weakness in an information system, procedures or implementation that a threat source could exploit. This definition writes of the weakness as paired with the threat source that exploits it. This page goes one step further and reads a vulnerability as something determined by the relation between a whole and the forces acting on that whole. That it is determined by a relation is this page's reading."
+     }
+    ]
+   }
   },
   "reader/wef-2027-skills.html": {
    "title": "2032 年に求められるスキルと、このサイトの読み物",
