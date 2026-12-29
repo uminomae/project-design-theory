@@ -394,16 +394,14 @@
       "type": "concept",
       "src": "pd/knowledge/research/personality/READER-personality.md",
       "html": "pd/reader/personality.html",
-      "words": [],
+      "words": ["personality"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
         "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
         "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
       }
@@ -474,7 +472,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/beauty/READER-beauty.md",
       "html": "pd/reader/beauty.html",
-      "words": [],
+      "words": ["beauty"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
@@ -484,9 +482,7 @@
         "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
-        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -639,13 +635,12 @@
       "type": "concept",
       "src": "pd/knowledge/research/cognitive-surrender/READER-cognitive-surrender.md",
       "html": "pd/reader/cognitive-surrender.html",
-      "words": [],
+      "words": ["cognitive-surrender"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-08）"},
-        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-08）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-08）"}
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-08）"}
       }
     },
     {
@@ -714,13 +709,11 @@
       "type": "concept",
       "src": "pd/knowledge/research/unconscious/READER-unconscious.md",
       "html": "pd/reader/unconscious.html",
-      "words": [],
+      "words": ["unconscious"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
-        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"}
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"}
       }
     },
     {
@@ -892,7 +885,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/survival-trust-signals/READER-survival-trust-signals.md",
       "html": "pd/reader/survival-trust-signals.html",
-      "words": [],
+      "words": ["survival-trust-signals"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
@@ -954,15 +947,14 @@
       "type": "concept",
       "src": "pd/knowledge/research/time/READER-time.md",
       "html": "pd/reader/time.html",
-      "words": [],
+      "words": ["time"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "summary": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
         "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"},
+        "five-stages": {"value": "no", "note": "章はあるが、当てはめは保留（2026-12-29）"},
         "open-questions": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-16）"}
       }
     },
@@ -1076,15 +1068,13 @@
       "type": "concept",
       "src": "pd/knowledge/research/signal/READER-signal.md",
       "html": "pd/reader/signal.html",
-      "words": [],
+      "words": ["signal"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "sources": {"value": "partial", "note": "「これまでどう言われてきたか」の章の出典だけ。ほかは工事中（2026-12-24）"}
       }
@@ -1095,15 +1085,13 @@
       "type": "concept",
       "src": "pd/knowledge/research/symbolic-processing/READER-symbolic-processing.md",
       "html": "pd/reader/symbolic-processing.html",
-      "words": [],
+      "words": ["symbolic-processing"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
         "sources": {"value": "partial", "note": "「これまでどう言われてきたか」の章の出典だけ。ほかは工事中（2026-12-24）"}
       }

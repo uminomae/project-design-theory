@@ -8395,6 +8395,823 @@
           "un-self-1"
         ]
       }
+    },
+    {
+      "id": "unconscious-self-protective",
+      "word": "unconscious",
+      "stage": "self-protective",
+      "text": "「無意識にやっている」と言われると、弱みを握ろうとする言いがかりとして受け取られるのかもしれない。自分が言うときは、わざとではないから責められない、という言い分になるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2",
+          "sp-causal"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-conformist",
+      "word": "unconscious",
+      "stage": "conformist",
+      "text": "無意識は、自分とは関わりのない、おかしなものの話として受け取られるのかもしれない。認めたくない気持ちがあると言われても、無い、とほんとうに感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-expert",
+      "word": "unconscious",
+      "stage": "expert",
+      "text": "無意識は、専門の知識で説明するものとして受け取られるのかもしれない。人の無意識は言い当てられても、自分のこととなると理屈で退けやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "exp-emo-3",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-achiever",
+      "word": "unconscious",
+      "stage": "achiever",
+      "text": "無意識は、目標の邪魔をしている原因として、突き止めて直すものに見えるのかもしれない。うまく使えば成果につながる力、とも受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-emo-1",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-pluralist",
+      "word": "unconscious",
+      "stage": "pluralist",
+      "text": "無意識は、自分の中にある、まだ声になっていない部分として受け取られるのかもしれない。育った文化が、知らないうちに自分を形づくってきたことにも目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "pl-parts",
+          "pl-self-1",
+          "plu-body-1"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-strategist",
+      "word": "unconscious",
+      "stage": "strategist",
+      "text": "無意識は、なくすことも統制しきることもできない、自分の一部として受け取られるのかもしれない。強い気持ちを、そこからの知らせとして読むのかもしれない",
+      "basis": {
+        "items": [
+          "st-limits",
+          "str-emo-2",
+          "st-self-1"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-construct-aware",
+      "word": "unconscious",
+      "stage": "construct-aware",
+      "text": "意識と無意識を分ける線も、心を描く地図の一つとして受け取られるのかもしれない。自分の影は、どこまで行っても残ると見るのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-shadow",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-unitive",
+      "word": "unconscious",
+      "stage": "unitive",
+      "text": "意識と無意識は、境の無い一つの動きに、あとから付けた二つの名として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "signal-self-protective",
+      "word": "signal",
+      "stage": "self-protective",
+      "text": "体の信号は、弱みとして相手に見られてはいけないものとして受け取られるのかもしれない。相手の出す信号のほうは、つけ入る隙として読むのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-oth-1",
+          "tm-sp"
+        ]
+      }
+    },
+    {
+      "id": "signal-conformist",
+      "word": "signal",
+      "stage": "conformist",
+      "text": "体の信号は、みなと同じようにできなくなる困りごととして受け取られるのかもしれない。つらさに気づいても、打ち消して周りに合わせるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-boat",
+          "conf-main"
+        ]
+      }
+    },
+    {
+      "id": "signal-expert",
+      "word": "signal",
+      "stage": "expert",
+      "text": "信号は、仕組みを正しく説明できる、体の働きとして受け取られるのかもしれない。数値に出ない不調は、気のせいにしやすいのかもしれない",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-auth",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "signal-achiever",
+      "word": "signal",
+      "stage": "achiever",
+      "text": "信号は、目標に向けて体を整えるための知らせとして受け取られるのかもしれない。締め切りが近いと、後回しにしやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-measure",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "signal-pluralist",
+      "word": "signal",
+      "stage": "pluralist",
+      "text": "信号は、頭より先に体が知っている、大事な声として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-body-1",
+          "pl-distrust"
+        ]
+      }
+    },
+    {
+      "id": "signal-strategist",
+      "word": "signal",
+      "stage": "strategist",
+      "text": "信号は、いま何が起きているかの手がかりとして受け取られるのかもしれない。そのまま従うのでも、抑え込むのでもなく、意味を確かめてから動くのかもしれない",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "str-body-1",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "signal-construct-aware",
+      "word": "signal",
+      "stage": "construct-aware",
+      "text": "信号に意味を付けている自分のほうにも、目が向くのかもしれない。確かだと感じた読みも、問い直すのかもしれない",
+      "basis": {
+        "items": [
+          "ca-emo-2",
+          "ca-body-1",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "signal-unitive",
+      "word": "signal",
+      "stage": "unitive",
+      "text": "信号は、自分のものか外のものかを分ける前の、起きては移る動きとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-oth-1"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-self-protective",
+      "word": "symbolic-processing",
+      "stage": "self-protective",
+      "text": "言葉は、相手を動かすか、自分を守るための道具として受け取られるのかもしれない。言葉の裏にねらいがないかを、先に探るのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc",
+          "sp-uncert"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-conformist",
+      "word": "symbolic-processing",
+      "stage": "conformist",
+      "text": "言葉は、みなと同じ意味で使うものとして受け取られるのかもしれない。分からないときは、上の人の言うとおりの意味に取るのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-lead"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-expert",
+      "word": "symbolic-processing",
+      "stage": "expert",
+      "text": "記号の処理は、定義どおりに正しく読み、正しく書くこととして受け取られるのかもしれない。言葉の使い方の誤りに、先に目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-detail",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-achiever",
+      "word": "symbolic-processing",
+      "stage": "achiever",
+      "text": "記号の処理は、要点を取り出して、早く正確に伝えることとして受け取られるのかもしれない。伝わったかどうかを、相手が動いたかどうかで見るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-result",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-pluralist",
+      "word": "symbolic-processing",
+      "stage": "pluralist",
+      "text": "同じ言葉でも、読む人の立場で意味が変わるものとして受け取られるのかもしれない。言葉より、言葉にならないもののほうを信じやすいのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-distrust",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-strategist",
+      "word": "symbolic-processing",
+      "stage": "strategist",
+      "text": "記号の処理は、相手がどんな枠で読むかを見込んで、言葉を選び直すこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-iskill",
+          "st-recipient"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-construct-aware",
+      "word": "symbolic-processing",
+      "stage": "construct-aware",
+      "text": "言葉にしたとたんに、こぼれ落ちるものがあると感じるのかもしれない。それでも、言葉で書くほかないことに、おかしみを見るのかもしれない",
+      "basis": {
+        "items": [
+          "ca-futile",
+          "ca-maps",
+          "ca-def"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-unitive",
+      "word": "symbolic-processing",
+      "stage": "unitive",
+      "text": "言葉は、分かれていないものに付けた仮の名として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "uni-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "beauty-self-protective",
+      "word": "beauty",
+      "stage": "self-protective",
+      "text": "美しいものは、持っていれば強く見える物として受け取られるのかもしれない。欲しいかどうかが、先に立つのかもしれない",
+      "basis": {
+        "items": [
+          "sp-things",
+          "sp-dep"
+        ]
+      }
+    },
+    {
+      "id": "beauty-conformist",
+      "word": "beauty",
+      "stage": "conformist",
+      "text": "美しさは、みなが美しいと言うかどうかとして受け取られるのかもしれない。身なりや持ち物が整っていることが、美しさの目印になるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-appear",
+          "conf-model",
+          "conf-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "beauty-expert",
+      "word": "beauty",
+      "stage": "expert",
+      "text": "美しさは、技の確かさと、細部の仕上がりとして受け取られるのかもしれない。美しくないと感じる人は、見る目が無いように見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-detail",
+          "ex-oth-1",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "beauty-achiever",
+      "word": "beauty",
+      "stage": "achiever",
+      "text": "美しさは、成果に役立つかどうかで受け取られるのかもしれない。整った見た目は、信用や売れ行きを上げるものとして値打ちを持つのかもしれない",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "beauty-pluralist",
+      "word": "beauty",
+      "stage": "pluralist",
+      "text": "美しさは、人や文化ごとに違う感じ方として受け取られるのかもしれない。よいと決めてきたのは誰か、と問いたくなるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-rules-2",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "beauty-strategist",
+      "word": "beauty",
+      "stage": "strategist",
+      "text": "美しさは、逆向きのものが一つに収まっている様子に感じられるのかもしれない。自分の好みも育ってきたものだと見ながら、それでも選ぶのかもしれない",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-design",
+          "st-history"
+        ]
+      }
+    },
+    {
+      "id": "beauty-construct-aware",
+      "word": "beauty",
+      "stage": "construct-aware",
+      "text": "美しいと言ったとたんに、美しくないものを作っている自分に気づくのかもしれない",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "beauty-unitive",
+      "word": "beauty",
+      "stage": "unitive",
+      "text": "美しさは、選び取るものでなく、どの小さなものにも見えてくるものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-self-1"
+        ]
+      }
+    },
+    {
+      "id": "time-self-protective",
+      "word": "time",
+      "stage": "self-protective",
+      "text": "時間は、いまの得か損かとして受け取られるのかもしれない。先の見返りを待つことは、取り上げられることに近く感じるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-rules",
+          "sp-dep"
+        ]
+      }
+    },
+    {
+      "id": "time-conformist",
+      "word": "time",
+      "stage": "conformist",
+      "text": "時間は、日々の決まった用事と、みなで守る約束の時刻として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "tm-conf-2",
+          "conf-rules"
+        ]
+      }
+    },
+    {
+      "id": "time-expert",
+      "word": "time",
+      "stage": "expert",
+      "text": "時間は、まっすぐに並び、むだなく使うものとして受け取られるのかもしれない。手順を磨けば短くできる、と見るのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ex",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "time-achiever",
+      "word": "time",
+      "stage": "achiever",
+      "text": "時間は、数年先の目標から逆算して、割り振るものとして受け取られるのかもしれない。いつも足りないと感じやすいのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ach",
+          "tm-ach-2",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "time-pluralist",
+      "word": "time",
+      "stage": "pluralist",
+      "text": "時間は、人によって流れ方の違う、いまの体験として受け取られるのかもしれない。先のことは分からないので、計画に縛られたくないと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "plu-emo-1",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "time-strategist",
+      "word": "time",
+      "stage": "strategist",
+      "text": "時間は、自分の一生と、前の世代から次の世代への流れを重ねて受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-history",
+          "st-trust-next",
+          "st-wise"
+        ]
+      }
+    },
+    {
+      "id": "time-construct-aware",
+      "word": "time",
+      "stage": "construct-aware",
+      "text": "時間は、人が出来事を並べるために作った仕組みとして受け取られるのかもしれない。そこに並べた自分の物語も、作ったものに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-maps"
+        ]
+      }
+    },
+    {
+      "id": "time-unitive",
+      "word": "time",
+      "stage": "unitive",
+      "text": "時間は、過去と未来も含んだ、いまの広がりとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-time",
+          "un-grain"
+        ]
+      }
+    },
+    {
+      "id": "personality-self-protective",
+      "word": "personality",
+      "stage": "self-protective",
+      "text": "性格は、相手が味方か、使えるか、危ないかを見分ける札として受け取られるのかもしれない。自分の性格を言われると、弱みを突かれたように感じるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "personality-conformist",
+      "word": "personality",
+      "stage": "conformist",
+      "text": "性格は、良い人か悪い人か、感じがよいかどうかとして受け取られるのかもしれない。みなに好かれる性格でいなければ、と感じるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-oth-3",
+          "conf-oth-4",
+          "conf-main"
+        ]
+      }
+    },
+    {
+      "id": "personality-expert",
+      "word": "personality",
+      "stage": "expert",
+      "text": "性格は、型や検査で正しく言い当てるものとして受け取られるのかもしれない。自分の型は、ほかの人と違う特別さのしるしにもなるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-main",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "personality-achiever",
+      "word": "personality",
+      "stage": "achiever",
+      "text": "性格は、強みを伸ばし、弱みを直すためのものとして受け取られるのかもしれない。努力で変えられる、と見やすいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-control",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "personality-pluralist",
+      "word": "personality",
+      "stage": "pluralist",
+      "text": "性格は、場面や相手によって出方が変わる、いくつもの面として受け取られるのかもしれない。型で呼ばれると、枠に押し込められるように感じるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-2",
+          "pl-parts",
+          "pl-box"
+        ]
+      }
+    },
+    {
+      "id": "personality-strategist",
+      "word": "personality",
+      "stage": "strategist",
+      "text": "性格は、これまでの一生の中で身についた形で、いまも育っていくものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-history",
+          "st-oth-3",
+          "st-self-1"
+        ]
+      }
+    },
+    {
+      "id": "personality-construct-aware",
+      "word": "personality",
+      "stage": "construct-aware",
+      "text": "「私はこういう性格だ」という話そのものが、自分で作り続けている物語として見えてくるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "personality-unitive",
+      "word": "personality",
+      "stage": "unitive",
+      "text": "性格は、直すものでも誇るものでもなく、自分にも人にも、そのまま受け容れられるものになるのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-2",
+          "un-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-self-protective",
+      "word": "survival-trust-signals",
+      "stage": "self-protective",
+      "text": "大事なのは生き延びることで、つながりは、そのために使えるかどうかとして受け取られるのかもしれない。人を信じることは、つけこまれる危うさに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-oth-2",
+          "sp-trust"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-conformist",
+      "word": "survival-trust-signals",
+      "stage": "conformist",
+      "text": "つながっていることが、そのまま生き延びることとして受け取られるのかもしれない。二つを分けて考えること自体が、ぴんと来ないのかもしれない",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-oth-1",
+          "conf-main-3"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-expert",
+      "word": "survival-trust-signals",
+      "stage": "expert",
+      "text": "二つの信号は、根拠のある分け方かどうかを、先に問われるのかもしれない。つながりを求める気持ちは、一人で立てない弱さのように見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-solo",
+          "ex-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-achiever",
+      "word": "survival-trust-signals",
+      "stage": "achiever",
+      "text": "二つの信号は、仕事の成果と人間関係の釣り合いの話として受け取られるのかもしれない。どちらも、努力と工夫で手に入れられると見やすいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-oth-2",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-pluralist",
+      "word": "survival-trust-signals",
+      "stage": "pluralist",
+      "text": "信頼の信号は、これまで軽く見られてきた、大事な声として受け取られるのかもしれない。お金や安全の心配のほうを、言い出しにくくなるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-distrust",
+          "pl-oth-5",
+          "pl-idealist"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-strategist",
+      "word": "survival-trust-signals",
+      "stage": "strategist",
+      "text": "二つの信号は、頼り合い、ときに引き合うものとして受け取られるのかもしれない。どちらが鳴っているのかを確かめてから、決めるのかもしれない",
+      "basis": {
+        "items": [
+          "st-design",
+          "str-emo-2",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-construct-aware",
+      "word": "survival-trust-signals",
+      "stage": "construct-aware",
+      "text": "二つに分けたのは見る側だ、と気づくのかもしれない。信号だと感じたものが、いつもの癖だったのではないかと問い直すのかもしれない",
+      "basis": {
+        "items": [
+          "ca-emo-2",
+          "ca-maps",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-unitive",
+      "word": "survival-trust-signals",
+      "stage": "unitive",
+      "text": "自分が生きることと、ほかの生きるものとつながっていることは、分かれていないものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-oth-3",
+          "un-drop"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-self-protective",
+      "word": "cognitive-surrender",
+      "stage": "self-protective",
+      "text": "AI に任せることは、楽に得をするやり方として受け取られるのかもしれない。誤りが出ても、AI のせいにできると感じるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-causal",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-conformist",
+      "word": "cognitive-surrender",
+      "stage": "conformist",
+      "text": "AI の答えは、皆が使い、上の人も認めているなら、問わずに従ってよいものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-lead",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-expert",
+      "word": "cognitive-surrender",
+      "stage": "expert",
+      "text": "認知の降伏は、知識の足りない人に起きることとして受け取られるのかもしれない。自分は見抜けると思うほど、自分の見落としには気づきにくいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-noq",
+          "ex-main-3"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-achiever",
+      "word": "cognitive-surrender",
+      "stage": "achiever",
+      "text": "認知の降伏は、速さと質の釣り合いの問題として受け取られるのかもしれない。確かめる手間を、成果に見合うかどうかで決めるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-urgent",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-pluralist",
+      "word": "cognitive-surrender",
+      "stage": "pluralist",
+      "text": "AI の答えも、誰かの見方で作られた解釈の一つとして受け取られるのかもしれない。答えの中で、誰の声が消えているかが気になるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-self-1",
+          "pl-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-strategist",
+      "word": "cognitive-surrender",
+      "stage": "strategist",
+      "text": "認知の降伏は、自分にも起きるものとして受け取られるのかもしれない。任せる所と、自分で引き受ける所を、分けて決めるのかもしれない",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-self-1",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-construct-aware",
+      "word": "cognitive-surrender",
+      "stage": "construct-aware",
+      "text": "AI の答えに従う前から、自分の言葉や枠にも従ってきた、と気づくのかもしれない",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-maps",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-unitive",
+      "word": "cognitive-surrender",
+      "stage": "unitive",
+      "text": "AI の答えと自分の考えのどちらが勝つかでなく、答えが生まれ、使われていく動きの全体が見届けられるのかもしれない",
+      "basis": {
+        "items": [
+          "un-conflict",
+          "un-self-1"
+        ]
+      }
     }
   ],
   "tables": {
@@ -13984,6 +14801,430 @@
         {
           "stage": "unitive",
           "reading": "insight-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "unconscious",
+      "page": "unconscious",
+      "lang": "ja",
+      "term": "無意識",
+      "yomi": "むいしき",
+      "title": "「無意識」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "無意識の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「無意識」という語の受け取られ方を推測したものです。",
+        "根拠には、自分の見方・統制と不確かさ・守り方などの記述を使いました。原典が、無意識という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を無意識に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "unconscious-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "unconscious-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "unconscious-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "unconscious-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "unconscious-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "unconscious-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "unconscious-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "unconscious-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "signal",
+      "page": "signal",
+      "lang": "ja",
+      "term": "信号",
+      "yomi": "しんごう",
+      "title": "「信号」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "信号の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「信号」という語の受け取られ方を推測したものです。",
+        "根拠には、感情の扱い・感情の見方・統制と不確かさなどの記述を使いました。原典が、信号という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を信号に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "signal-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "signal-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "signal-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "signal-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "signal-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "signal-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "signal-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "signal-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "symbolic-processing",
+      "page": "symbolic-processing",
+      "lang": "ja",
+      "term": "記号情報処理",
+      "yomi": "きごうじょうほうしょり",
+      "title": "「記号情報処理」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "記号情報処理の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「記号情報処理」という語の受け取られ方を推測したものです。",
+        "根拠には、感情の扱い・規則との関わり方・言葉や地図への構えなどの記述を使いました。原典が、記号情報処理という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を記号情報処理に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "symbolic-processing-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "symbolic-processing-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "symbolic-processing-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "symbolic-processing-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "symbolic-processing-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "symbolic-processing-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "symbolic-processing-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "symbolic-processing-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "beauty",
+      "page": "beauty",
+      "lang": "ja",
+      "term": "美",
+      "yomi": "び",
+      "title": "「美」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "美の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「美」という語の受け取られ方を推測したものです。",
+        "根拠には、規則との関わり方・自分と他人の見方・感情の見方などの記述を使いました。原典が、美という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を美に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "beauty-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "beauty-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "beauty-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "beauty-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "beauty-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "beauty-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "beauty-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "beauty-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "time",
+      "page": "time",
+      "lang": "ja",
+      "term": "時間",
+      "yomi": "じかん",
+      "title": "「時間」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "時間の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「時間」という語の受け取られ方を推測したものです。",
+        "根拠には、時間の捉え方・統制と不確かさ・自分の見方などの記述を使いました。原典が、時間という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を時間に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "time-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "time-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "time-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "time-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "time-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "time-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "time-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "time-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "personality",
+      "page": "personality",
+      "lang": "ja",
+      "term": "性格",
+      "yomi": "せいかく",
+      "title": "「性格」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "性格の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「性格」という語の受け取られ方を推測したものです。",
+        "根拠には、自分と他人の見方・守り方・統制と不確かさなどの記述を使いました。原典が、性格という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を性格に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "personality-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "personality-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "personality-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "personality-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "personality-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "personality-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "personality-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "personality-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "survival-trust-signals",
+      "page": "survival-trust-signals",
+      "lang": "ja",
+      "term": "生存と信頼の信号",
+      "yomi": "せいぞんとしんらいのしんごう",
+      "title": "「生存と信頼の信号」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "生存と信頼の信号の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「生存と信頼の信号」という語の受け取られ方を推測したものです。",
+        "根拠には、おそれ・自分と他人の見方・統制と不確かさなどの記述を使いました。原典が、生存と信頼の信号という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を生存と信頼の信号に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "survival-trust-signals-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "survival-trust-signals-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "survival-trust-signals-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "survival-trust-signals-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "survival-trust-signals-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "survival-trust-signals-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "survival-trust-signals-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "survival-trust-signals-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "cognitive-surrender",
+      "page": "cognitive-surrender",
+      "lang": "ja",
+      "term": "認知の降伏",
+      "yomi": "にんちのこうふく",
+      "title": "「認知の降伏」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "認知の降伏の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「認知の降伏」という語の受け取られ方を推測したものです。",
+        "根拠には、自分と他人の見方・規則との関わり方・統制と不確かさなどの記述を使いました。原典が、認知の降伏という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を認知の降伏に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "cognitive-surrender-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "cognitive-surrender-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "cognitive-surrender-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "cognitive-surrender-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "cognitive-surrender-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "cognitive-surrender-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "cognitive-surrender-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "cognitive-surrender-unitive"
         }
       ],
       "kind": "test"
