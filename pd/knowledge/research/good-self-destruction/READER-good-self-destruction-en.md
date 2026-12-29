@@ -7,33 +7,33 @@ date: 2026-12-29
 # The Self-Destruction of the Good
 
 <div class="reader-lead glow-card" id="gs-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude answers a question from pjdhiro by looking for cases in any field, and explains the phenomenon in which the movement of seeking something good brings about the opposite result.</p>
+<p>On this page Claude answers a question from pjdhiro by looking for cases across fields, and explains the phenomenon in which seeking something good brings about the opposite result.</p>
 <p>Question: does seeking "good" ever give rise to self-destruction?</p>
-<p>Answer for now: there are reports in every field. This page thinks that what many of them have in common may be the point where, in trying to keep only the good side, the bad side, fluctuations and connections are cut off.</p>
-<p>Outline: the page starts from the words themselves and lines up these forms: cutting off the bad side, removing fluctuations, turning goodness into numbers and pursuing it, protecting the present goodness, coming out reversed in the whole, and keeping watch over the good as a norm. It then goes on to taking in theories of management to excess.</p>
+<p>Answer for now: there are reports in every field looked at here. This page thinks that what many of them have in common may be the point where, in trying to keep only the good side, the bad side, fluctuations and connections are cut off.</p>
+<p>Outline: the page starts from the words themselves and lines up these forms: cutting off the bad side, removing fluctuations, turning what is good into numbers and pursuing them, protecting what works well now, what is good for each turning into the opposite for the whole, and watching to keep a norm. It then goes on to taking in theories of management to excess.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Question</span>
-Does trying to procure "good" as a driving source ever give rise to self-destruction? If it does, in what forms is this repeated?
+When people try to obtain "good" as the driving source of what they do, does that ever give rise to self-destruction? If it does, in what forms is this repeated?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-In every one of the fields of psychology, organizations, economics, nature and thought, there are reports that the very movement of seeking something good brings about the opposite result. When they are lined up, there are forms that come up again and again, such as cutting off the bad side, removing fluctuations, turning goodness into numbers and pursuing it, and going on protecting the present goodness. For now they are divided into six forms. The way the forms are divided is this page's hypothesis. This page thinks that what many of them have in common may be the point where, in trying to keep only the good side at hand, the bad side, fluctuations and connections are cut off.
+In every one of the fields looked at here (psychology, organizations, economics, nature, and philosophy and religion), there are reports that the very act of seeking something good brings about the opposite result. When they are lined up, there are forms that come up again and again, such as cutting off the bad side, removing fluctuations, turning what is good into numbers and pursuing them, and going on protecting what works well now. For now they are divided into six forms. The way the forms are divided is this page's hypothesis. This page thinks that what many of them have in common may be the point where, in trying to keep only the good side at hand, the bad side, fluctuations and connections are cut off.
 </div>
 
 ## The words "the self-destruction of the good"
 
-<a id="gs-word"></a>The self-destruction of the good is pjdhiro's name for a phenomenon they have been careful of since the time they were looking at the five stages of creation. It is placed as pjdhiro's own view in the chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" of "What Is Trust" (in Japanese). It is the view that, around things that pass for "correct answers", such as justice, perfection, affection, value, being creative, knowledge, diversity, joy, power and peace, one judges the fluctuation on the opposite side as "bad", chooses only the "good", and becomes fixed there.
+<a id="gs-word"></a>The self-destruction of the good is pjdhiro's name for a phenomenon they have been careful of since the time they were looking at the five stages of creation. It is placed as pjdhiro's own view in the chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" of "What Is Trust". It is the view that, around things that look like "correct answers", such as justice, perfection, affection, value, being creative, knowledge, diversity, joy, power and peace, one judges the fluctuation on the opposite side as "bad", chooses only the "good", and holds it fixed.
 
 In a dialogue that read self-reference and echo chambers as driving sources of projects, pjdhiro said that they wanted to gather this phenomenon from the side of cases.
 
 <strong>pjdhiro's question (translated by Claude):</strong> I want to show cases and grounds in which trying to procure "good" as a driving source gives rise to self-destruction.
 
-<strong>pjdhiro's view (translated by Claude):</strong> A reader that gathers lots of paradoxes of the good would be nice. I think the words "the self-destruction of the good" could be shared more widely.
+<strong>pjdhiro's view (translated by Claude):</strong> Something to read that gathers lots of paradoxes of the good would be nice. I think the words "the self-destruction of the good" could be shared more widely.
 
-This page is the place for gathering those cases. What is gathered are stories in which the movement of trying to obtain or protect something held to be good (safety, cleanliness, happiness, success, thrift, goodness) takes one away from what one wants to obtain. Failures that happened without any relation to a movement of seeking something good are not included.
+This page is the place for gathering those cases. What is gathered are cases in which trying to obtain or protect something held to be good (safety, cleanliness, happiness, success, thrift, moral goodness) takes one away from what one wants to obtain. Failures that happened without any relation to seeking something good are not included.
 
 The cases are divided not by shelves of fields but by the forms that are repeated. This is because the same form comes up both in psychology and in nature. The way the forms are divided is this page's hypothesis. One case sometimes spans two forms.
 
@@ -41,9 +41,9 @@ The cases are divided not by shelves of fields but by the forms that are repeate
 
 <a id="gs-cut"></a>The first form is keeping only the good side, and not looking at, or not letting near, the bad side, such as obstacles, dirt and foreign substances. When the bad side is cut off, the good side sometimes stops growing too.
 
-### The more people fantasize pleasantly about a desired future, the lower their achievement
+### The more pleasant people's fantasies about a desired future, the lower their achievement
 
-The psychologist Oettingen and colleagues report, in a number of longitudinal studies, that the more people fantasize pleasantly about a desired future, the lower their later effort and achievement. The expectation that things would go well, by contrast, predicted higher effort and achievement. Positive fantasies let people savor the desired future in their minds, here and now. For this reason, they write, the energy for actually acting becomes less likely to well up, and preparation for obstacles becomes less likely to be made. There are also experiments in which fantasies of an ideal future make energy seem unnecessary and lower actual energy.
+The psychologist Oettingen and colleagues report, in a number of longitudinal studies, that the more pleasant people's fantasies about a desired future were, the lower their later effort and achievement. The expectation that things would go well, by contrast, predicted higher effort and achievement. Positive fantasies let people savor the desired future in their minds, here and now. For this reason, they write, the energy for actually acting becomes less likely to well up, and preparation for obstacles becomes less likely to be made. There are also experiments in which fantasies of an ideal future make energy seem unnecessary and lower actual energy.
 
 The same line of research examines a way in which, after picturing the desired future, one pictures beside it the present reality (the obstacles) that stands in its way. This is called mental contrasting. They write that with mental contrasting the desired future changes from something only to be savored into something to be achieved. They also write that, at that time, commitment to the goal becomes stronger if the expectation of success is high, and weaker if it is low.
 
@@ -53,9 +53,9 @@ Hearing about this research, pjdhiro said the following.
 
 This does not mean throwing away fantasy and looking only at reality. It is the view of having both a strong pull like the North Star and the seeing of reality, and bearing the gap between them. The mental contrasting of Oettingen and colleagues, too, is a way of picturing the desired future beside the obstacles without throwing it away.
 
-### On the side of the body, too, there are reports that avoiding can do harm
+### For the health of the body, too, there are reports that avoidance can do harm
 
-From a survey that followed more than 17,000 children born in Britain in 1958 up to the age of 23, the epidemiologist Strachan reported (1989) that the more other children there were in the family, counted at age 11 (including children living away from home), the less hay fever there was at ages 11 and 23, and that this association was stronger with the number of older children. Strachan then considered that infections received from older siblings in early childhood might be preventing allergic diseases. The hypothesis is that, as families became smaller, household facilities improved and personal cleanliness rose, the opportunities for passing infections to one another decreased, and that this may be why allergic diseases came to appear widely. It later came to be called the hygiene hypothesis. Strachan writes it in a provisional form, as an explanation from an observed association.
+From a survey that followed more than 17,000 children born in Britain in 1958 up to the age of 23, the epidemiologist Strachan reported (1989) that the more other children there were in the family, counted at age 11 (including children living away from home), the less hay fever there was at ages 11 and 23, and that this association was stronger for the number of older children. Strachan then considered that infections received from older siblings in early childhood might be preventing allergic diseases. The hypothesis is that, as families became smaller, household facilities improved and personal cleanliness rose, the opportunities for passing infections to one another decreased, and that this may be why allergic diseases came to appear widely. It later came to be called the hygiene hypothesis. Strachan writes it in a provisional form, as an explanation from an observed association.
 
 For food allergy, there is a trial that showed that avoiding can in fact do harm. The LEAP trial in the United Kingdom (2015) divided 640 infants, aged at least 4 months and under 11 months, who had severe eczema or egg allergy, into a group that avoided peanuts and a group that ate them. Among the children who had no reaction on the skin test, the proportion who had peanut allergy at age 5 was 13.7% in the group that avoided them and 1.9% in the group that ate them. The introduction of the paper also describes how the United Kingdom and the United States at one time recommended that infants prone to allergy avoid peanuts, and how that recommendation was later withdrawn. The subjects are infants prone to allergy.
 
@@ -83,15 +83,15 @@ Calkin and colleagues write about this form in a review (2015) that looks back o
 
 <details><summary>Sources</summary>
 
-Sources: the suppression of wildfires = [Calkin, Thompson & Finney (2015)](https://doi.org/10.1186/s40663-015-0033-8) "Negative consequences of positive feedbacks in US wildfire management", *Forest Ecosystems* 2:9 (checked against the text. What was read is the [publisher's open PDF at SpringerOpen](https://forestecosyst.springeropen.com/counter/pdf/10.1186/s40663-015-0033-8) [CC BY]. On p.2, "attempted "protection" paradoxically caused forest destruction"; on p.3, "changed the distribution of fire behavior to only the most extreme"; the paragraph on institutional incentives is on p.6. It is a review; its subject is the management of wildfires in the United States, and its main example is the western United States. The name wildfire paradox is a quotation from Arno & Brown 1991, and that paper was not checked).
+Sources: the suppression of wildfires = [Calkin, Thompson & Finney (2015)](https://doi.org/10.1186/s40663-015-0033-8) "Negative consequences of positive feedbacks in US wildfire management", *Forest Ecosystems* 2:9 (checked against the text. What was read is the [publisher's open PDF at SpringerOpen](https://forestecosyst.springeropen.com/counter/pdf/10.1186/s40663-015-0033-8) [CC BY]. On p.2, "attempted 'protection' paradoxically caused forest destruction"; on p.3, "changed the distribution of fire behavior to only the most extreme"; the paragraph on institutional incentives is on p.6. It is a review; its subject is the management of wildfires in the United States, and its main example is the western United States. The name wildfire paradox is a quotation from Arno & Brown 1991, and that paper was not checked).
 
 </details>
 
-## Making goodness a target or a number, and pursuing it directly
+## Making what is good a target or a number, and pursuing it directly
 
-<a id="gs-target"></a>The third form is setting goodness itself up as a target and pursuing it straight on. When one has a yardstick for measuring goodness, the yardstick sometimes comes to be what is pursued.
+<a id="gs-target"></a>The third form is setting up what is good itself as a target and pursuing it straight on. When one has a yardstick for measuring how good something is, the yardstick sometimes comes to be what is pursued.
 
-In *The Methods of Ethics* (1874), the philosopher Sidgwick called this the fundamental paradox of hedonism. When the impulse to seek one's own pleasure becomes too strong, Sidgwick writes, that impulse defeats its own aim. Sidgwick also notes that this effect is hardly seen in passive, sensory pleasures, and that it can be said of active enjoyments. Sidgwick also writes that, to obtain pleasure, one must to some extent put the aim of pleasure out of sight.
+In *The Methods of Ethics* (1874), the philosopher Sidgwick wrote that, when the impulse to seek one's own pleasure becomes too strong, that impulse defeats its own aim, and that this might be called the fundamental paradox of hedonism. Sidgwick also notes that this effect is hardly seen in passive, sensory pleasures, and that it can be said of active enjoyments. Sidgwick also writes that, to obtain pleasure, one must to some extent put the aim of pleasure out of sight.
 
 The psychologist Mauss and colleagues reported, in two studies of women in the United States, that the more people value happiness, the more their happiness in fact decreases (2011). One is a correlational study, and the other is an experiment that encouraged people to value happiness. People who value happiness strongly set themselves a standard that is hard to reach, and are disappointed in how they feel. That disappointment decreases happiness, the explanation goes. This effect appeared in positive situations, such as when watching a pleasant film or when the stress of life was low, and did not appear in sad situations. They write that valuing happiness may take people away from happiness just when happiness is within reach.
 
@@ -107,11 +107,11 @@ Sources: Campbell's law = Campbell (1976) "Assessing the impact of planned socia
 
 </details>
 
-## Protecting the present goodness, and going on directing resources there
+## Protecting what works well now, and going on directing resources there
 
-<a id="gs-keep"></a>The fourth form is protecting a goodness that is working well now, and going on putting effort into it. The better the protecting goes, the more one may fall behind the next change.
+<a id="gs-keep"></a>The fourth form is protecting what is good and working well now, and going on putting effort into it. The more successfully one protects it, the more one may fall behind the next change.
 
-The management scholar Christensen examined cases in which large companies with a reputation for being well managed lost the top position in their industry to a new technology that did not fit the axis of performance their present customers had valued, and built the theory of disruptive innovation. A later review (2018), in which Christensen and coauthors summed up the course of the theory, writes that such companies had been widely praised by analysts and the business press. It then explains that present customers, and the way of making a profit that has already been established, constrain investment in new innovations. Listening to the voices of present customers and directing resources to where margins are high are usually called good management. The form is that the mechanism of going on protecting that goodness also becomes a cause of missing the next market.
+The management scholar Christensen examined cases in which large companies with a reputation for being well managed lost the top position in their industry to a new technology that did not fit the measure of performance their present customers had valued, and built the theory of disruptive innovation. A later review (2018), in which Christensen and coauthors summed up the course of the theory, writes that such companies had been widely praised by analysts and the business press. It then explains that present customers, and the way of making a profit that has already been established, constrain investment in new innovations. Listening to the voices of present customers and directing resources to where margins are high are usually called good management. In this form, the very mechanism that keeps protecting those good points also becomes a cause of missing the next market.
 
 <details><summary>Sources</summary>
 
@@ -119,13 +119,13 @@ Sources: disruptive innovation = [Christensen, McDonald, Altman & Palmer (2018)]
 
 </details>
 
-## The goodness of each one comes out reversed in the whole
+## What is good for each one turns into the opposite for the whole
 
-<a id="gs-whole"></a>The fifth form is everyone pursuing at the same time what is good for one person or one part. When the connections between parts are cut off in thinking, the opposite result sometimes comes out in the whole.
+<a id="gs-whole"></a><a id="the-goodness-of-each-one-comes-out-reversed-in-the-whole"></a>The fifth form is everyone pursuing at the same time what is good for one person or one part. When the connections between parts are cut off in thinking, the opposite result sometimes comes out in the whole.
 
 In *The General Theory of Employment, Interest and Money* (1936), the economist Keynes wrote that when everyone together tries to reduce consumption and increase saving, the attempt necessarily defeats itself. This is because one person's spending is another person's income. If everyone stops spending, income falls, and the total of saving does not increase. This is what was later called the paradox of thrift, but that name is not in Keynes's book. In the same book, Keynes quotes at length from the poem of Mandeville's *The Fable of the Bees*. It is a poem in which a hive of bees that became honest and threw away vice and luxury declines, and this poem [can also be read in Japanese](../translations/mandeville-grumbling-hive-ja.html).
 
-In *The Coal Question* (1865), the economist Jevons wrote that devices for economizing fuel, as a rule, in fact increase the consumption of fuel. If the coal used in one furnace decreases in proportion to the output of pig iron, profits increase, new capital comes in, the price of the product falls, and demand increases. The increase in the number of furnaces exceeds the decrease for each one, the explanation goes. Jevons continues that this does not necessarily always happen within a single trade, but that the growth of that trade also increases the consumption of coal in other trades. It was later called the Jevons paradox. What Jevons dealt with was fuel in factories; economizing on household heating is set aside as a separate matter.
+In *The Coal Question* (1865), the economist Jevons wrote that devices for economizing fuel, as a rule, in fact increase the consumption of fuel. If a furnace uses less coal for the amount of pig iron it produces, profits increase, new capital comes in, the price of the product falls, and demand increases. The increase in the number of furnaces exceeds the decrease for each one, the explanation goes. Jevons continues that this does not necessarily always happen within a single trade, but that the growth of that trade also increases the consumption of coal in other trades. It was later called the Jevons paradox. What Jevons dealt with was fuel in factories; economizing on household heating is set aside as a separate matter.
 
 <details><summary>Sources</summary>
 
@@ -135,13 +135,13 @@ Sources: the Jevons paradox = Jevons (1865) *The Coal Question*, London and Camb
 
 </details>
 
-## The more one holds the good as a norm and keeps watch to drive out what goes against it, the more the opposite works
+## The more one holds something good as a norm and watches to drive out what goes against it, the more strongly the opposite comes out
 
 <a id="gs-norm"></a>In the sixth form, the more one holds something good as a rule to be kept and tries to drive out what goes against it, the more strongly what goes against it comes out.
 
 In chapter 7 of the Letter to the Romans, Paul writes that the law is holy, and that the commandment is holy, just and good (7:12). Yet sin, Paul continues, seized the commandment as an opportunity and brought about death through what is good (7:8, 7:13). Paul also writes that the commandment that was directed toward life became something that leads toward death (7:10). And Paul laments, in the first person, not doing the good that is wanted and doing the evil that is not wanted (7:19). However, to the questions whether the law is sin, and whether what is good became death, Paul answers that this is by no means so (7:7, 7:13). What gives rise to the opposite result is held to be not the law but sin, which seized the commandment as an opportunity.
 
-The psychologist Wegner considered that when we try to make our mind go the way we want, two workings move at the same time (1994). They are a working that searches for the desired state, and a working that monitors whether the undesired state is appearing. When something disrupts the attempt to have the mind go one's way, Wegner writes, the monitoring comes to the surface and gives rise to the opposite of the desired state. Wegner gives such examples as that the more we try to sleep, the less we can sleep, and that the more we try not to think about food, the more we think about it. These are called ironic processes.
+The psychologist Wegner considered that when we try to make our mind go the way we want, two mental processes run at the same time (1994). One searches for the desired state, and the other monitors whether the undesired state is appearing. When something disrupts the attempt to have the mind go one's way, Wegner writes, the monitoring comes to the surface and gives rise to the opposite of the desired state. Wegner gives such examples as that the more we try to sleep, the less we can sleep, and that the more we try not to think about food, the more we think about it. These are called ironic processes.
 
 <details><summary>Sources</summary>
 
@@ -159,9 +159,9 @@ Sources: ironic processes = [Wegner (1994)](https://doi.org/10.1037/0033-295X.10
 
 <strong>pjdhiro's view (translated by Claude):</strong> Any theory of management may lead to self-destruction if it is taken in to excess. There is a lot of "good" in them. In knowledge creation, and in *Visionary Company* (*Built to Last*) too. I think a flatness like that of Mintzberg's *Strategy Safari* is just right. It is not that I look down on them. It is whether one understands that one is heading toward self-destruction.
 
-It may be that the self-destruction of the good is hard to stop because pursuing the good feels like happiness to the person who is pursuing it. Theories that preach good things make the people who read them positive. This page thinks that, if one goes on taking in only such a theory, the side that the theory has cut off (fluctuations, collisions, the bad side) may become hard to see. In *Strategy Safari*, Mintzberg and coauthors lined up views of strategy as ten schools, and placed at the opening the poem of the blind men and the elephant. That flatness is looked at in "[Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html)". How to aim for Nonaka's ideal is in "[Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement-en.html)".
+It may be that the self-destruction of the good is hard to stop because pursuing the good feels like happiness to the person who is pursuing it. Theories that speak for good things make the people who read them feel positive. For that reason, this page thinks, going on taking in only that theory may make it hard to see the side that the theory has cut off (fluctuations, collisions, the bad side). In *Strategy Safari*, Mintzberg and coauthors lined up views of strategy as ten schools, and placed at the opening the poem of the blind men and the elephant. That flatness is looked at in "[Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html)". How to aim for Nonaka's ideal is in "[Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement-en.html)".
 
-The movement of seeing the good side as large has been called idealization in psychoanalysis (Freud). Klein tied idealization to the movement of separating the good side and the bad side. These two movements are looked at in the chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" of "What Is Trust" (in Japanese).
+The movement of seeing the good side as larger than it is has been called idealization in psychoanalysis (Freud). Klein tied idealization to the movement of separating the good side and the bad side. These two movements are looked at in the chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" of "What Is Trust".
 
 ## Falling
 
