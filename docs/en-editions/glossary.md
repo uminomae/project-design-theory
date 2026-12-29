@@ -88,3 +88,11 @@
 | ミンツバーグの十の学派 | environmental・learning・political・design・entrepreneurial・cognitive・planning・positioning・cultural・configuration (school) |
 | 「pjdhiro の感想」のカード | pjdhiro's impression (translated by Claude) |
 | 新田信也 | Shinya Nitta |
+| すれ違う | talk past each other |
+| ずれる所 | where they diverge |
+| こう受け取る | taken this way |
+| 進め方 | way of proceeding |
+| 構想 | conceiving（語そのものの話では *kōsō*, conceiving） |
+| 取り違え | misreading |
+| 定義の重心 | the weight of the definition |
+| プロジェクトデザイン論の目次 | Introduction to Project Design（HOME と同じ。日本語の題は 2026-12-29 に「目次」へ変わった） |

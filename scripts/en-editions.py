@@ -3,6 +3,7 @@
 
   python3 scripts/en-editions.py new <ページ> <下書きの置き場>   英語版の正本・ひな形・登録・相互リンクを作る（下書き：<ページ>.json と <ページ>.md）
   python3 scripts/en-editions.py relink <ページ> ['{"日本語のアンカー": "en-anchor"}']   ほかの英語版の「(in Japanese)」のリンクを、この英語版へ向け直す
+  python3 scripts/en-editions.py entry <ページ>                 HOME の英語の棚と llms.txt・llms-full.txt に、英語版への道を足す
   python3 scripts/en-editions.py build <ページ> …              そのページだけを組み、索引を作り直す（全部組むのは build-reader-lp.py）
   python3 scripts/en-editions.py stamp <ページ> [--note 文]      今の日本語の正本から訳した、と記録する
   python3 scripts/en-editions.py list                          英語版が無いページと、日本語版より古い英語版の一覧
@@ -344,9 +345,12 @@ date: {today}
         s = p.read_text(encoding="utf-8")
         if f"reader/{k}-en.html" not in s and f"`{k}-en.html`" not in s:
             m = re.search(line, s, re.M)
-            if not m:
-                sys.exit(f"ERROR: {rel(p)} に {k} の行が無い")
-            p.write_text(s[:m.end()] + row + s[m.end():], encoding="utf-8")
+            if m:
+                at = m.end()
+            else:  # 日本語版の行が無いときは、表のいちばん下
+                at = s.index("\n", s.rindex("\n| `") + 1) + 1
+                print(f"{rel(p)} に日本語版 {k} の行が無い。英語版の行は表のいちばん下に足した")
+            p.write_text(s[:at] + row + s[at:], encoding="utf-8")
     builder.cache_clear()
     pages.cache_clear()
     stamp(k)
@@ -373,6 +377,38 @@ def relink(k: str, anchors: dict) -> None:
                 print(f"手で見る：{rel(f)}:{i}  {x.strip()[:200]}")
 
 
+def entry(k: str) -> None:
+    title = html.unescape(re.search(r'og:title" content="([^"]*)', pages()[f"{k}-en"][1].read_text(encoding="utf-8")).group(1))
+    index, data = PD / "index.html", PD / "src/content/site-data.mjs"
+    h, d = index.read_text(encoding="utf-8"), data.read_text(encoding="utf-8")
+    m = re.search(rf'href="\./reader/{re.escape(k)}\.html" data-i18n-key="(shelfItem\.\w+)">', h)
+    if m and f"reader/{k}-en.html" not in d:
+        key = m[1]
+        h = h.replace(m[0], m[0][:-1] + f' data-i18n-href-key="{key}.href">')
+        spots = list(re.finditer(rf'^( *)"{re.escape(key)}": "(?:[^"\\]|\\.)*",\n', d, re.M))
+        if len(spots) != 2:
+            sys.exit(f"ERROR: site-data.mjs の {key} が日英の二つでない")
+        ja, en = spots
+        d = (d[:ja.end()] + f'{ja[1]}"{key}.href": "./reader/{k}.html",\n' + d[ja.end():en.start()]
+             + f'{en[1]}"{key}": {json.dumps(title, ensure_ascii=False)},\n{en[1]}"{key}.href": "./reader/{k}-en.html",\n' + d[en.end():])
+        index.write_text(h, encoding="utf-8")
+        data.write_text(d, encoding="utf-8")
+        print(f"HOME の棚：{key}")
+    elif not m:
+        print("手で見る：HOME の棚に、決まった形の行が無い")
+    say = f'"{title}", translated by Claude ({date.today().isoformat()}). The Japanese page may be newer.'
+    for name, pat, line in (("llms.txt", rf"- URL: {SITE}{re.escape(k)}\.html\n(?:- .*\n)+", f"- English version: {SITE}{k}-en.html — {say}\n"),
+                            ("llms-full.txt", rf"(?:URL|Page): {SITE}{re.escape(k)}\.html\n\n.*", f" English version: {SITE}{k}-en.html — {say}")):
+        p = PD / name
+        t = p.read_text(encoding="utf-8")
+        m = re.search(pat, t)
+        if m and f"{k}-en.html" not in t:
+            p.write_text(t[:m.end()] + line + t[m.end():], encoding="utf-8")
+            print("足した：", name)
+        elif not m:
+            print(f"手で見る：{name} に {k} の節が無い")
+
+
 def build(names: list) -> None:
     b = builder()
     for s, t, o, style in b.PAGES:
@@ -392,13 +428,13 @@ def build(names: list) -> None:
 
 def main() -> None:
     a = sys.argv[1:]
-    if not a or a[0] not in ("new", "relink", "build", "stamp", "list", "check"):
+    if not a or a[0] not in ("new", "relink", "entry", "build", "stamp", "list", "check"):
         sys.exit(__doc__)
     cmd, rest = a[0], a[1:]
     if cmd == "list":
         return show_list()
     note = rest[rest.index("--note") + 1] if "--note" in rest else ""
-    names = [x for x in (rest[:1] if cmd in ("new", "relink", "stamp") else rest)]
+    names = [x for x in (rest[:1] if cmd in ("new", "relink", "entry", "stamp") else rest)]
     bad = [n for n in names if n not in pages()]
     if bad or (cmd not in ("check",) and not names):
         sys.exit(f"ERROR: ページの名（拡張子なし）を書く：{'・'.join(bad)}")
@@ -406,6 +442,8 @@ def main() -> None:
         new(names[0], Path(rest[1]))
     elif cmd == "relink":
         relink(names[0], json.loads(rest[1]) if len(rest) > 1 else {})
+    elif cmd == "entry":
+        entry(names[0])
     elif cmd == "stamp":
         stamp(names[0], note)
     elif cmd == "build":

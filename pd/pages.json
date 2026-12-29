@@ -7961,6 +7961,26 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings-en.html",
+   "path": "pd/reader/project-word-misreadings-en.html",
+   "title": "Where Do Project Words Get Misread? | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdCatalog",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
    "path": "pd/reader/project-word-misreadings.html",
    "title": "プロジェクトの語は、どこで取り違えられるか | Project Design",
@@ -7970,7 +7990,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "beta",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-icb4.html",

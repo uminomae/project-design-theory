@@ -888,6 +888,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトの語は、どこで取り違えられるかの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/project-word-misreadings/READER-project-word-misreadings-en.md",
+        ROOT / "scripts/reader-project-word-misreadings-en-template.html",
+        ROOT / "reader/project-word-misreadings-en.html",
+        "flow",
+    ),
+    (
         # 知識の境目とは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/knowledge-boundaries/READER-knowledge-boundaries.md",
         ROOT / "scripts/reader-knowledge-boundaries-template.html",

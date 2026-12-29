@@ -141,6 +141,7 @@
 "project-pattern-facade": ["proc", "プロジェクトのデザインパターン：ファサード", "線が集まる所を手がかりに、入口を見つける", 6],
 "project-pattern-state": ["proc", "プロジェクトのデザインパターン：ステート", "人と、いまの状態を、分けて書く", 6],
 "project-word-misreadings": ["test", "プロジェクトの語は、どこで取り違えられるか", "同じ語の、分かれる受け取り方と、ずれる所", 0],
+"project-word-misreadings-en": ["test", "Where Do Project Words Get Misread?", "The ways the same word is taken, and where they diverge", 0],
 "protected-holes": ["concept", "恐れの種類", ["型", "レベル"]],
 "psyche-asis-loop": ["proc", "心の動きを、状態の移り変わりで見る（私の場合）", "手法で見た心のいまから、次に移りうる先を考える", 4],
 "psyche-dynamics": ["concept", "力動", ["力", "関わり方", "表に出るもの"]],

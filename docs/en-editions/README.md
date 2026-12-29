@@ -21,7 +21,7 @@
 1. 日本語の正本を頭から終わりまで読み、`<置き場>/<ページ>.md`（全訳）と `<ページ>.json`（題・説明など。鍵は `new` の説明にある）を、repo の外の一時の置き場に書く。
 2. `python3 scripts/en-editions.py new <ページ> <置き場>`：英語版の正本・ひな形・登録・相互リンクができ、元の版が記録される。
 3. `python3 scripts/en-editions.py relink <ページ>`：ほかの英語版の「(in Japanese)」のリンクを向け直す。「手で見る」と出た行は手で直す。
-4. HOME の英語の棚（`pd/src/content/site-data.mjs`）と `pd/llms.txt`・`pd/llms-full.txt` に、日本語版と同じ扱いで足す。
+4. `python3 scripts/en-editions.py entry <ページ>`：HOME の英語の棚（`pd/src/content/site-data.mjs`）と `pd/llms.txt`・`pd/llms-full.txt` に、英語版への道を足す。
 5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。
 6. `python3 scripts/en-editions.py check <ページ>`：見出し・表の行・引用カード・出典・アンカーの数を日英で比べる。候補を知らせるだけで、commit は止めない。
 7. 点検の表（skill `public-page-review`）と画面（PC と 375px）。commit は一枚ずつ。
@@ -40,3 +40,5 @@
 ## 一枚ごとの控え
 
 訳に迷った語・引用符を外した所・わざと構造を変えた所を、一行ずつ書く。
+
+- project-word-misreadings：四列の表は、狭い画面で英語の語が途中で割れるので、`tablefit cols-4 ks-stack` に包んで縦に積む（日本語版は包んでいない）。「ずれる所」＝where they diverge。「進め方」＝way of proceeding。「構想」＝*kōsō*, conceiving（日本語の語の話なので読みを残す）。「話がすれ違う」＝talk past each other。

@@ -3992,7 +3992,20 @@
      "label": "今の答え",
      "text": "六つの語は、定義の重心の置き所が、論者ごとに違います。どの受け取り方も、どれかの定義や論に根があります。たとえばプロジェクトは、仕事の単位とも、人の集まりや場とも、紙の上の案とも受け取られます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Where Do Project Words Get Misread?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Project, outcome, project management, way of proceeding, plan and design: when people talk past each other, which of these words is out of step, and where in it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Writers put the weight of the definition of each of the six words in different places. Every way of taking a word has its root in some definition or theory. A project, for example, is taken as a unit of work, as a gathering of people or a setting, and as a proposal on paper."
+     }
+    ]
+   }
   },
   "reader/project.html": {
    "title": "プロジェクトとは",

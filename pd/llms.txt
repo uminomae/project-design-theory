@@ -125,6 +125,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - URL: https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html
 - One-line: For each of the words project, project outcome, project management, way of proceeding, plan and design, the page sets two ways the word can be received, drawn from definitions by PMI, APM, AXELOS, P2M, dictionaries, Mintzberg, Simon, Buchanan and others, and shows where they diverge, so that a reader can check in which word, and where in it, a conversation is talking past itself.
 - Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
+- English version: https://uminomae.github.io/project-design-theory/reader/project-word-misreadings-en.html — "Where Do Project Words Get Misread?", translated by Claude (2026-12-29). The Japanese page may be newer.
 
 ### クック＝グロイターの段階の記述
 - URL: https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html
