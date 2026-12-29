@@ -534,7 +534,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 
 どちらにも、はっきりした結果の出なかった調査や実験があります。
 
-作家のジョージ・エリオットは、狙いが届かなかった所を指す異論は役に立つ、と書きました。同じ年、編集者の共感が足りないと腹を立て、連作を閉じています。求めたか、受け入れられているかも、届き方を分けるのかもしれません（見立て）。
+作家のジョージ・エリオットは、狙いが届かなかった所を指す異論は役に立つ、と書きました。同じ年、編集者の共感が足りないと腹を立て、連作を閉じています。次に、長い小説を書きたいとも考えていました（[この時の流れ](#cm-case)）。求めたか、受け入れられているかも、届き方を分けるのかもしれません（見立て）。
 
 <details><summary>詳しく — 聴くと教えるの、そろわない結果</summary>
 
@@ -620,7 +620,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 - Proust, M. Journées de lecture. [*Pastiches et mélanges*](https://fr.wikisource.org/wiki/Pastiches_et_M%C3%A9langes/Texte_entier)（フランス語の原文・Wikisource。1921 年の版）。要約は Claude
 - Castro, D. R., et al. (2018). [Mere listening effect on creativity and the mediating role of psychological safety](https://kclpure.kcl.ac.uk/ws/files/94239382/Castro_Anseel_Kluger_et_al_Mere_listening.pdf)（著者の原稿。大学の公開リポジトリ）. *Psychology of Aesthetics, Creativity, and the Arts*, 12(4), 489–502. [DOI 10.1037/aca0000177](https://doi.org/10.1037/aca0000177)。引いた所：研究 2 と 5、限界
 - Sierksma, J., & Brummelman, E. (2025). ["Here, Let Me Do It for You": Psychological Consequences of Receiving Direct and Indirect Help in Childhood](https://pmc.ncbi.nlm.nih.gov/articles/PMC12379839/). *Child Development*, 96(5), 1660–1674. [DOI 10.1111/cdev.14259](https://doi.org/10.1111/cdev.14259)。引いた所：三つの実験をまとめた分析、研究 2 の考察、限界
-- Cross, J. W.（編）. [*George Eliot's Life, as Related in Her Letters and Journals*, vol. 1](https://archive.org/details/georgeeliotslife01elioiala)。引いた所：1857 年 2 月 4 日の手紙（p.309）と、同じ年の 10 月の日記（pp.336–337）。要約は Claude
+- Cross, J. W.（編）. [*George Eliot's Life, as Related in Her Letters and Journals*, vol. 1](https://archive.org/details/georgeeliotslife01elioiala)。引いた所：1857 年 2 月 4 日の手紙（p.309）、同じ年の 9 月の手紙（pp.333–334）と 10 月の日記（pp.336–337）。要約は Claude
 - Kegan, R., Broderick, M., Drago-Severson, E., Helsing, D., Popp, N., & Portnow, K. (2001). [*Toward a New Pluralism in ABE/ESOL Classrooms*](https://www.govinfo.gov/content/pkg/ERIC-ED465014/pdf/ERIC-ED465014.pdf). NCSALL Reports #19。引いた所：pp.306, 313, 318（頁の下に番号が二つあり、目次と合うほうの番号）
 - Brummelman, E., et al. (2014). [Unconditional regard buffers children's negative self-feelings](https://dspace.library.uu.nl/bitstream/handle/1874/379991/Unconditional.pdf?sequence=1). *Pediatrics*, 134(6), 1119–1126. [DOI 10.1542/peds.2013-3698](https://doi.org/10.1542/peds.2013-3698)。オランダの 11〜15 歳、247 人
 - Brummelman, E., et al. (2014). [On feeding those hungry for praise](https://pure.uva.nl/ws/files/22394371/On_feeding_those_hungry_for_praise.pdf). *Journal of Experimental Psychology: General*, 143(1), 9–14. [DOI 10.1037/a0031917](https://doi.org/10.1037/a0031917)。引いた所：研究 2（8〜13 歳、313 人）
@@ -763,7 +763,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 <!--UML:general 心の状態 | 五つのプロパティを、受け継ぐ-->
 <!--UML:attr 見分けるもの | 恐れ・囚われ・耐性・圧・支え-->
 <!--UML:attr まだ決めていないもの | 何が、開いたままか-->
-<!--UML:attr 気持ちの向かう先 | 作るほうか、下げるほうか、しまうほうか-->
+<!--UML:attr 気持ちの向かう先 | 作る、下げる、しまう、離れる。並ぶこともある-->
 
 <a id="cm-state"></a>ここまで、守っているもの、五つの面、支え、決まりを、別々に見てきました。一つにまとめると、創造的心理は、心の状態の一種として書けそうです。
 
@@ -792,7 +792,7 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 | 足すもの | 何を表すか |
 |---|---|
 | まだ決めていないもの | 何が開いたままか。陶工なら、器の仕上がりは決まっていて、手の動きが開いている |
-| 気持ちの向かう先 | 作るほうか、相手を下げるほうか、しまい込むほうか。同じ羨望でも、ここが分かれる |
+| 気持ちの向かう先 | 作る、相手を下げる、しまい込む、離れる、など。いくつか並ぶこともある。同じ羨望でも、ここが分かれる |
 
 </div>
 
@@ -807,14 +807,48 @@ pjdhiro の仮説は、こうです。人には守りたいものがあり、そ
 | 持ちこたえる | 分からなさや欠けを、急いで埋めない | しているとも、なっているとも言えそう |
 | 遊びに出る | 支えのある所から出て、試し、戻る | 自分でしている |
 | 迎える | 出てきたものを、自分のものともそうでないとも決めずに受け取る | 起きてくる、に近い |
-| 仮に決める | 一つを決め、ほかは開けておく。あとで開き直すこともある | 自分でしている |
-| つながる | 心の中の人や、創っているものとつながる | 両方ありそう |
+| 決める所と、開けておく所を分ける | 一つを決め、ほかは開けておく。決めた所を、あとで開き直すこともある | 自分でしている |
+| つながる | そばにいる人、心の中の人、創っているものとつながる | 両方ありそう |
 
 </div>
 
-「仮に決める」は、「[決めずに迎える](#cm-switch)」の中で見た動きです。残る面の「自分にも創れると思える」は、動きよりも、気持ちが作るほうへ向く条件に見えます。
+「決める所と、開けておく所を分ける」は、「[決めずに迎える](#cm-switch)」の中で見た、仮に決める動きを広げたものです。残る面の「自分にも創れると思える」は、動きよりも、気持ちが作るほうへ向く条件に見えます。
 
 「生み出す」は、ここに入れていません。この状態でいても、良いものが生まれるとは言えないためです。
+
+### <span class="toc-sec"></span>事例で見る — 小説を書き始めた時
+
+<a id="cm-case"></a>作家のジョージ・エリオットは、1856 年に、36 歳で小説を書き始めました。その前後を、本人の日記と手紙で追えます。起きたことは原典から取り、残る二つの欄は Claude の読みです。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 起きたこと | まだ決めていないもの | 気持ちの向かう先 |
+|---|---|---|
+| **書けない年月**：小説を書くのは、昔からのぼんやりした夢だった。筋や会話を作る力が足りない、と思っていた | 書くかどうか、そのもの | しまい込む |
+| **題が浮かぶ朝**：連れ合いのルイスに勧められても、延ばしていた。ある朝、うとうとする中で、題の付いた話を書く自分を思い浮かべた | 題は決まり、中身は開いている | 作る |
+| **書いて、読んで聞かせる**：会話は書けると分かった。悲しみを書けるかは、残っていた。一人になれる晩に書き、帰ってきたルイスに読んだ | 悲しみを書けるか | 作る |
+| **三作めへの異論**：編集者が、描き方をためらった。細かい所は直せるが、人物を自分の見たものから変えたら書けない、と返した | 細かい所。人物は、決めてある | 作る |
+| **連作を閉じる**：編集者の共感の足りなさに不満があり、続けるつもりだった連作を閉じた。約二週間後に、次の小説を始めた | 次の小説 | 連作から離れる。同時に、次を作る |
+
+</div>
+
+最初の話を送ると、編集者は褒めながら欠点も挙げ、本人は少し気を落としました。力が足りないのではという恐れは、書き始めたあとも残っていたようです。恐れが消えるのを待たずに、書いています。変わったのは、囚われ、圧、支えのほうに見えます。
+
+開いている所は、書くかどうかから、話の中身、悲しみの書き方へと移っていきます。五つのプロパティだけでは、この移り方は書けません。
+
+<details><summary>注 — この事例で、どこまで言えるか</summary>
+
+- 一人の、うまくいった例です。書けずに終わった人では、確かめていません。
+- はじめの三つは、連作を終えたあとの本人の回想です。
+- 人物を変えなかったことは、囚われがゆるいとも、強いとも読めます。
+
+</details>
+
+<details><summary>出典</summary>
+
+- Cross, J. W.（編）. [*George Eliot's Life, as Related in Her Letters and Journals*, vol. 1](https://archive.org/details/georgeeliotslife01elioiala)。引いた所：小説を書き始めた時の回想（pp.298–300）、編集者の返事と、その受け止めを伝えるルイスの手紙（pp.301–303）、1857 年 6 月 11 日の手紙（pp.329–330）、同じ年の 10 月の日記（pp.336–337）。要約は Claude
+
+</details>
 
 ### <span class="toc-sec"></span>この形で、書けない所
 
