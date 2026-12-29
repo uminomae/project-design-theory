@@ -187,6 +187,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "asis-tobe-loops-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "1f9351ac5ba45f1c143ded960d61f51400039d65",
+        "version": "1f9351ac5",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "beauty.html": [
       {
         "kind": "ai",
