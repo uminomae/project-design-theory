@@ -4222,6 +4222,101 @@
       }
     },
     {
+      "id": "ms-kugiri-en-impulsive",
+      "word": "ms-kugiri-en",
+      "stage": "impulsive",
+      "text": "Make the units short enough that the result can be seen on the spot. Put one thing to do in each unit, and show at once that it is finished. Show how to redo it when it does not go well, together, within the unit",
+      "basis": {
+        "items": [
+          "im-oth-1",
+          "im-control-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-self-protective",
+      "word": "ms-kugiri-en",
+      "stage": "self-protective",
+      "text": "In each unit, set the work to do now and a form in which its result can be seen. Show long-term goals by tying them to the work within the unit",
+      "basis": {
+        "items": [
+          "tm-sp-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-conformist",
+      "word": "ms-kugiri-en",
+      "stage": "conformist",
+      "text": "Repeat a set cycle in the same form each time. When changing the form of the units, give notice beforehand",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "tm-conf-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-expert",
+      "word": "ms-kugiri-en",
+      "stage": "expert",
+      "text": "Divide by coherent pieces of work, and make them long enough for procedures to be refined",
+      "basis": {
+        "items": [
+          "tm-ex",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-achiever",
+      "word": "ms-kugiri-en",
+      "stage": "achiever",
+      "text": "Place milestones for checking results along the way to a long-term goal. Measure the results at each milestone",
+      "basis": {
+        "items": [
+          "tm-ach",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-pluralist",
+      "word": "ms-kugiri-en",
+      "stage": "pluralist",
+      "text": "Make the end of each unit a place both for checking results and for reviewing process and relationships",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-strategist",
+      "word": "ms-kugiri-en",
+      "stage": "strategist",
+      "text": "The units may differ from portion to portion. Layer a long purpose with short trials, and choose by the situation which portion to run at which length",
+      "basis": {
+        "items": [
+          "st-history",
+          "tm-st"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-en-construct-aware",
+      "word": "ms-kugiri-en",
+      "stage": "construct-aware",
+      "text": "Allow portions whose units are not decided beforehand, and divide them after seeing how they grow",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
       "id": "ms-keikaku-impulsive",
       "word": "ms-keikaku",
       "stage": "impulsive",
@@ -4230,6 +4325,101 @@
         "items": [
           "im-oth-2",
           "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-impulsive",
+      "word": "ms-keikaku-en",
+      "stage": "impulsive",
+      "text": "The person who leads holds the complexity of the whole plan. Show the members the one thing to do now and its procedure. As for preparing for forks ahead, show it on the spot when they come up",
+      "basis": {
+        "items": [
+          "im-oth-2",
+          "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-self-protective",
+      "word": "ms-keikaku-en",
+      "stage": "self-protective",
+      "text": "Show the whole plan to everyone, and then show clearly the one next thing to do now. Hand over the preparation for what may happen in the short form “if this happens, do this”",
+      "basis": {
+        "items": [
+          "tm-sp-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-conformist",
+      "word": "ms-keikaku-en",
+      "stage": "conformist",
+      "text": "Show patterns and procedures first, and give everyone the same plan. Hand over the places that may change together with the procedure for when they do. If uncertainty is handed over as it is, it may be received as anxiety without a procedure",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-uncert"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-expert",
+      "word": "ms-keikaku-en",
+      "stage": "expert",
+      "text": "Those who know the matter investigate and plan. Since it tends to harden into one way of doing things, set a rule of writing out the premises in a form that can be doubted, and of lining up at least one alternative",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-achiever",
+      "word": "ms-keikaku-en",
+      "stage": "achiever",
+      "text": "A plan worked backward from goals and deadlines suits. Write out the conditions under which one believes things can be moved as planned, and check them at the milestones (a list of risks, slack, dates for review)",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-control",
+          "tm-ach-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-pluralist",
+      "word": "ms-keikaku-en",
+      "stage": "pluralist",
+      "text": "Taking it that what lies ahead cannot be known, make a plan of small trials. Before a trial, decide the criteria for whether its result will change the direction",
+      "basis": {
+        "items": [
+          "tm-pl"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-strategist",
+      "word": "ms-keikaku-en",
+      "stage": "strategist",
+      "text": "Choose a pattern for each portion and combine them, and place within the plan the points at which the plan is recombined",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-en-construct-aware",
+      "word": "ms-keikaku-en",
+      "stage": "construct-aware",
+      "text": "Hold the plan as a provisional line, and set the places where results cannot be read as trials whose outcome is not guaranteed",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "ca-seeds"
         ]
       }
     },
@@ -4246,6 +4436,100 @@
       }
     },
     {
+      "id": "ms-kimari-en-impulsive",
+      "word": "ms-kimari-en",
+      "stage": "impulsive",
+      "text": "Show very few rules, in concrete form. Show beforehand what happens when they are not kept, and treat it the same way every time, so that the connection with the behavior can be understood. Also set, as a rule, a place and a procedure to return to when someone falls apart because things do not go as they want",
+      "basis": {
+        "items": [
+          "im-rules",
+          "im-control-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-self-protective",
+      "word": "ms-kimari-en",
+      "stage": "self-protective",
+      "text": "Keep the rules few and show them clearly. Show beforehand, the same to everyone, what is gained by keeping them and what happens when they are broken. Do not make exceptions for particular people",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-conformist",
+      "word": "ms-kimari-en",
+      "stage": "conformist",
+      "text": "Put the rules in writing and show them the same to everyone. Write how exceptions are handled beforehand, too. When rules differ from another team's, show this not as a difference in who is right but as a difference in the setting each is placed in",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-rules-2",
+          "conf-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-expert",
+      "word": "ms-kimari-en",
+      "stage": "expert",
+      "text": "Show rules as standards of quality, and leave room for people with the expertise to refine the procedures. Settle clashes between people with different expertise not by which is right but by what has to be satisfied (acceptance criteria)",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-achiever",
+      "word": "ms-kimari-en",
+      "stage": "achiever",
+      "text": "Show rules together with their purpose, and write into the rules the procedure for changing them (who, for what reason, and whom to tell)",
+      "basis": {
+        "items": [
+          "ach-rules"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-pluralist",
+      "word": "ms-kimari-en",
+      "stage": "pluralist",
+      "text": "Everyone makes the rules together, and they are shown as something that can be changed. On top of that, make just one point firm: until they are changed, they are kept",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-box"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-strategist",
+      "word": "ms-kimari-en",
+      "stage": "strategist",
+      "text": "Remake the rules themselves while proceeding, and add to each rule what thinking it came from",
+      "basis": {
+        "items": [
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-en-construct-aware",
+      "word": "ms-kimari-en",
+      "stage": "construct-aware",
+      "text": "Leave room to review even the yardstick that decides whether a rule is good or bad. In a group with many people at other stages, do not ask everyone for this review",
+      "basis": {
+        "items": [
+          "ca-rules"
+        ]
+      }
+    },
+    {
       "id": "ms-kimekata-impulsive",
       "word": "ms-kimekata",
       "stage": "impulsive",
@@ -4254,6 +4538,101 @@
         "items": [
           "im-oth-2",
           "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-impulsive",
+      "word": "ms-kimekata-en",
+      "stage": "impulsive",
+      "text": "The person who leads mainly carries the deciding. Hand decisions to members in a form that needs comparing in only one direction (choosing from two or three)",
+      "basis": {
+        "items": [
+          "im-oth-2",
+          "im-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-self-protective",
+      "word": "ms-kimekata-en",
+      "stage": "self-protective",
+      "text": "Make clear who decides, and show the reason for the decision and how each person's share was decided. Do not create forms in which things are decided out of sight",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-conformist",
+      "word": "ms-kimekata-en",
+      "stage": "conformist",
+      "text": "Make clear who decides. Deciding by agreement tends to become an agreement in which objections go unsaid, so set, as a rule, time for voicing worries and objections before deciding",
+      "basis": {
+        "items": [
+          "conf-org",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-expert",
+      "word": "ms-kimekata-en",
+      "stage": "expert",
+      "text": "Mark out a range and entrust it. Within the range the person decides; for decisions that cross ranges, agree on the criteria first and then decide",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-achiever",
+      "word": "ms-kimekata-en",
+      "stage": "achiever",
+      "text": "For work whose goal is shared, try leaving the way of doing it to the person in charge. Ask those to whom it was entrusted whether it is leaning toward deciding one-sidedly",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-pluralist",
+      "word": "ms-kimekata-en",
+      "stage": "pluralist",
+      "text": "Make a place for gathering voices. At the same time, before discussing the content, decide the way of deciding itself (the deadline, who decides in the end, the procedure when agreement cannot be reached)",
+      "basis": {
+        "items": [
+          "pl-text",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-strategist",
+      "word": "ms-kimekata-en",
+      "stage": "strategist",
+      "text": "Change the way of deciding with the situation, and discern where to decide and where to entrust. Look at whether irritation when those entrusted do not follow one's own pattern is bringing back a form of deciding from above",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-en-construct-aware",
+      "word": "ms-kimekata-en",
+      "stage": "construct-aware",
+      "text": "For a proposal from the person in charge, ask for that person's own reasons, and look at the limits of the proposal as well",
+      "basis": {
+        "items": [
+          "ca-oth-2"
         ]
       }
     },
@@ -4270,6 +4649,105 @@
       }
     },
     {
+      "id": "ms-fuan-en-impulsive",
+      "word": "ms-fuan-en",
+      "stage": "impulsive",
+      "text": "Anxiety may not come out in a form that has a name. Keep the people and the place that can be relied on in trouble always the same, and do not create forms that feel like being abandoned (leaving someone alone; dropping someone without a word)",
+      "basis": {
+        "items": [
+          "im-main",
+          "im-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-self-protective",
+      "word": "ms-fuan-en",
+      "stage": "self-protective",
+      "text": "Keep shares, order and the criteria of evaluation open, and make fairness visible. When looking back on a failure, start not from whose fault it was but from the facts of what happened",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-preocc",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-conformist",
+      "word": "ms-fuan-en",
+      "stage": "conformist",
+      "text": "Show everyone a role and a place where they belong, and do not leave anyone out. For evaluation, choose a form of recognition within the group over one that exposes a single person",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-expert",
+      "word": "ms-fuan-en",
+      "stage": "expert",
+      "text": "Make it a rule that criticism is directed not at people but at work products and procedures. Provide a place where skill is recognized",
+      "basis": {
+        "items": [
+          "ex-main",
+          "ex-oth-2",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-achiever",
+      "word": "ms-fuan-en",
+      "stage": "achiever",
+      "text": "Show progress that can be measured. Counting only advances can hide deadlocks, so set a yardstick that also counts decisions to stop, go back or quit as results",
+      "basis": {
+        "items": [
+          "ach-dep",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-pluralist",
+      "word": "ms-fuan-en",
+      "stage": "pluralist",
+      "text": "Do not measure only by the yardstick of competition, and leave room by not binding too tightly to patterns. When cynicism continues, ask the person what they are stuck on, and restate the purpose",
+      "basis": {
+        "items": [
+          "pl-dep-a",
+          "pl-dep-b",
+          "pl-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-strategist",
+      "word": "ms-fuan-en",
+      "stage": "strategist",
+      "text": "Share the purpose and the thinking that is valued, and set up roles in which the person's potential comes alive",
+      "basis": {
+        "items": [
+          "st-main",
+          "st-main-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-en-construct-aware",
+      "word": "ms-fuan-en",
+      "stage": "construct-aware",
+      "text": "Provide someone who listens to the complexity as it is. Do not ask too much for explanations to be made short and tidy",
+      "basis": {
+        "items": [
+          "ca-main",
+          "ca-main-3"
+        ]
+      }
+    },
+    {
       "id": "ms-furikaeri-impulsive",
       "word": "ms-furikaeri",
       "stage": "impulsive",
@@ -4278,6 +4756,100 @@
         "items": [
           "im-emo-2",
           "im-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-impulsive",
+      "word": "ms-furikaeri-en",
+      "stage": "impulsive",
+      "text": "Rather than asking for feelings in words, check together, in a visible form, what could be done and what could not. Also take as they are ways of saying it as the condition of the body (tired, angry)",
+      "basis": {
+        "items": [
+          "im-emo-2",
+          "im-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-self-protective",
+      "word": "ms-furikaeri-en",
+      "stage": "self-protective",
+      "text": "Rather than asking about feelings, use a short form: show the result and decide the one next thing",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-conformist",
+      "word": "ms-furikaeri-en",
+      "stage": "conformist",
+      "text": "Problems are unlikely to come out when one asks “Are there any problems?”, so use a pattern that puts problems out as facts (numbers, what happened). Treat a problem as one of procedure, not of people",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-expert",
+      "word": "ms-furikaeri-en",
+      "stage": "expert",
+      "text": "Carry it out as a review of procedures and quality. When dealing with a departure from the rules, check what happened before turning to feelings",
+      "basis": {
+        "items": [
+          "exp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-achiever",
+      "word": "ms-furikaeri-en",
+      "stage": "achiever",
+      "text": "Measure and review at the milestones, and reorient toward the next goal. Feelings and motives can also be included in looking back",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-pluralist",
+      "word": "ms-furikaeri-en",
+      "stage": "pluralist",
+      "text": "Make it a looking back in which people share feelings and thoughts. At the end, place an exit: decide one thing to change next",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-strategist",
+      "word": "ms-furikaeri-en",
+      "stage": "strategist",
+      "text": "Make it a looking back that corrects the way of proceeding itself, and set the role of critic as a rule",
+      "basis": {
+        "items": [
+          "str-emo-1",
+          "st-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-en-construct-aware",
+      "word": "ms-furikaeri-en",
+      "stage": "construct-aware",
+      "text": "Question the feelings and conclusions that came out once more on the spot, and then close",
+      "basis": {
+        "items": [
+          "ca-emo-2"
         ]
       }
     },
@@ -10947,6 +11519,53 @@
       "kind": "test"
     },
     {
+      "id": "ms-kugiri-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "The length of the units",
+      "title": "How to put together the length of the units",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-kugiri-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-kugiri-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kugiri-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kugiri-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kugiri-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kugiri-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kugiri-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kugiri-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ms-keikaku",
       "page": "method-stages",
       "lang": "ja",
@@ -10989,6 +11608,53 @@
         {
           "stage": "construct-aware",
           "reading": "ms-keikaku-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "ms-keikaku-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "How the plan is set",
+      "title": "How to put together the way the plan is set",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-keikaku-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-keikaku-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-keikaku-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-keikaku-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-keikaku-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-keikaku-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-keikaku-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-keikaku-en-construct-aware"
         }
       ],
       "kind": "test"
@@ -11041,6 +11707,53 @@
       "kind": "test"
     },
     {
+      "id": "ms-kimari-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "How rules are shown",
+      "title": "How to put together the way rules are shown",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-kimari-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-kimari-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kimari-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kimari-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kimari-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kimari-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kimari-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kimari-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ms-kimekata",
       "page": "method-stages",
       "lang": "ja",
@@ -11083,6 +11796,53 @@
         {
           "stage": "construct-aware",
           "reading": "ms-kimekata-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "ms-kimekata-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "How to decide",
+      "title": "How to put together the way of deciding",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-kimekata-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-kimekata-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kimekata-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kimekata-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kimekata-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kimekata-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kimekata-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kimekata-en-construct-aware"
         }
       ],
       "kind": "test"
@@ -11135,6 +11895,53 @@
       "kind": "test"
     },
     {
+      "id": "ms-fuan-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "Care for anxiety",
+      "title": "How to put together care for anxiety",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-fuan-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-fuan-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-fuan-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-fuan-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-fuan-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-fuan-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-fuan-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-fuan-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ms-furikaeri",
       "page": "method-stages",
       "lang": "ja",
@@ -11177,6 +11984,53 @@
         {
           "stage": "construct-aware",
           "reading": "ms-furikaeri-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "ms-furikaeri-en",
+      "page": "method-stages-en",
+      "lang": "en",
+      "term": "Looking back",
+      "title": "How to put together looking back",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How to put it together (this page's reading)"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "reading": "ms-furikaeri-en-impulsive"
+        },
+        {
+          "stage": "self-protective",
+          "reading": "ms-furikaeri-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-furikaeri-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-furikaeri-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-furikaeri-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-furikaeri-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-furikaeri-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-furikaeri-en-construct-aware"
         }
       ],
       "kind": "test"

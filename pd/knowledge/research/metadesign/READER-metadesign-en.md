@@ -171,7 +171,7 @@ When the vortex will happen, and what form it will take, cannot be decided by th
 
 | Where they are alike | Where on this site |
 |---|---|
-| Taking the way of proceeding itself as the object of design | In "[Designing How a Project Proceeds](method-design.html)" (in Japanese), the way of proceeding is chosen and put together part by part. "[How the Project Design Flow Is Made](asis-tobe-loops.html)" (in Japanese) goes as far as asking how a way of proceeding is made |
+| Taking the way of proceeding itself as the object of design | In "[Designing How a Project Proceeds](method-design-en.html)", the way of proceeding is chosen and put together part by part. "[How the Project Design Flow Is Made](asis-tobe-loops.html)" (in Japanese) goes as far as asking how a way of proceeding is made |
 | Not making everything at the start, and correcting while using | On noticing a gap between what was decided and what happened, the range under review is widened in the order of design, method, and way of reviewing |
 
 </div>

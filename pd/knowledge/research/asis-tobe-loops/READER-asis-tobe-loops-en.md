@@ -232,8 +232,8 @@ What one does as a matter of course may be hard to notice as missing just by loo
 <a class="reader-linkcard glow-link" href="situation-analysis.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How to Analyze the Current State of a Project (in Japanese)</span><span class="reader-linkcard__sub">A list of methods for analyzing the current state, including As-Is/To-Be analysis.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="method-design.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds (in Japanese)</span><span class="reader-linkcard__sub">A way of designing how to proceed, itself, alongside what is being made.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
+<a class="reader-linkcard glow-link" href="method-design-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds</span><span class="reader-linkcard__sub">A way of designing how to proceed, itself, alongside what is being made.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design-en.html</span></span>
 </a>
 </div>
 

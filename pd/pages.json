@@ -1555,6 +1555,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/agile-en.html",
+   "path": "pd/reader/agile-en.html",
+   "title": "What Is Agile? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
+    "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/agile.html",
    "path": "pd/reader/agile.html",
    "title": "アジャイルとは | Project Design",
@@ -1564,7 +1586,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -1762,7 +1784,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
@@ -3123,7 +3145,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html"
    ],
    "adapts": {
@@ -3756,7 +3778,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
-    "https://uminomae.github.io/project-design-theory/reader/agile.html",
+    "https://uminomae.github.io/project-design-theory/reader/agile-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/compassion-en.html",
@@ -6861,7 +6883,7 @@
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
@@ -6939,7 +6961,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ]
@@ -7616,7 +7638,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
    ]
   },
@@ -7720,6 +7742,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
+   "path": "pd/reader/method-conditions-en.html",
+   "title": "Conditions for Applying Project Methods | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdCatalog",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/agile.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
    "path": "pd/reader/method-conditions.html",
    "title": "プロジェクト手法の適用条件 | Project Design",
@@ -7729,7 +7769,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-da.html",
@@ -7745,6 +7785,36 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
+   "path": "pd/reader/method-design-en.html",
+   "title": "Designing How a Project Proceeds — Which Management Method to Take | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/agile-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/development.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
+    "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/method-design.html",
    "path": "pd/reader/method-design.html",
    "title": "プロジェクトの進め方をデザインする — どの管理手法を採るか | プロジェクトデザイン",
@@ -7754,7 +7824,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -8062,6 +8132,34 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
+   "path": "pd/reader/method-stages-en.html",
+   "title": "Designing the Way Forward from Members' Developmental Stages | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/agile-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/meeting.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/saintification-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/time.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
    "path": "pd/reader/method-stages.html",
    "title": "メンバーの自我の発達段階から、進め方をデザインする | Project Design",
@@ -8071,7 +8169,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -9232,9 +9330,9 @@
     "https://uminomae.github.io/project-design-theory/reader/leadership-en.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
     "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
@@ -9778,7 +9876,7 @@
     "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html"
    ],
    "adapts": {
     "hub": "Saintification",
@@ -12054,7 +12152,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html"
@@ -13027,8 +13125,8 @@
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nemawashi-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",

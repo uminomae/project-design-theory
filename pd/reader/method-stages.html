@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 method-stages-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>メンバーの自我の発達段階から、進め方をデザインする | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/method-stages.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/method-stages.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/method-stages-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="プロジェクトの進め方（管理手法）を、何に合わせて選び、どう組むか。CPM・ロイス・反復の歴史・アジャイルの実証・ベームの合う場・カネヴィンなどの論文を手法ごとに一行で見て、合う場の条件に人の側の条件が入っていることを見る。手法が前提にした人の像を、クック＝グロイターの自我の発達段階の記述と並べると重なって見える、という読みを置き（段階を組織や率い方と結んだ、ルークとトーバートの研究・ラルーの『ティール組織』・グレイヴズの講演も、足場として紹介する）、区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つの進め方の部品を、メンバーの様子に合わせて部品ごとに組む案を、根拠にした原典の記述と一対で示す。段階の名はメンバーの目安で、人を判定する札にしない。">
     <meta property="og:title" content="メンバーの自我の発達段階から、進め方をデザインする">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="method-stages.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="method-stages-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：<b>まだ途中のページです。</b>
             </div>
             <header class="reader-hero">
-                <h1>メンバーの自我の発達段階から、進め方をデザインする <span class="reader-version" data-reader-version="1.055" title="版。直すたびに 0.001 上がります">ver. 1.055</span></h1>
+                <h1>メンバーの自我の発達段階から、進め方をデザインする <span class="reader-version" data-reader-version="1.056" title="版。直すたびに 0.001 上がります">ver. 1.056</span></h1>
                 <p class="reader-subtitle">どの管理手法を採るか、を人の側から考える</p>
             </header>
             <article class="reader-article prose-block">

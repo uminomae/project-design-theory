@@ -334,7 +334,7 @@ pjdhiro takes the flow and structure of emotion as *kanjōshi* (感情子, "emot
 pjdhiro sees exploring this process as leading to the following.
 
 - **Oneself**: understanding oneself deeply and growing
-- **Concepts projects need**: understanding deeply empathy and psychological safety, design thinking and [agile](agile.html) (in Japanese)
+- **Concepts projects need**: understanding deeply empathy and psychological safety, design thinking and [agile](agile-en.html)
 - **Situations where it can be applied**: not only developing businesses and markets but also the project called life, and every situation in which people are involved, such as families and organizations
 
 </details>

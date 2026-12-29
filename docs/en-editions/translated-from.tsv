@@ -2,6 +2,7 @@
 # 訳した・日本語版に合わせ直したときに python3 scripts/en-editions.py stamp <ページ> で足す（手で書かない）。中身を読むのは git show <blob の番号>
 # 「履歴から」の行は 2026-12-29 に git の履歴から引いた：ページに書いた版か、英語版を足した commit を起点に、日英を同じ commit で直した所まで進めた。その先の英語版だけの直しで日本語版に追いついた分は、拾えていないことがある
 abilities	1ee9b937ed226f3e54cbd2ed852aa328329e9cfe	1.066	2026-12-29
+agile	41299c95159ccbe69bd81820d7f87632bff3e442	1.017	2026-12-29
 ai-cherny-12	ea9627675038f0059e8eabcf4f22ec7f275cb5e7	1.015	2026-12-29
 ai-collab	72028c05837f8670c2de23133f7face7d564710d	1.034	2026-12-18	履歴から：英語版を足した commitが起点
 ai-comprehension-debt	305f8592125e8280f2a3c790448f93e98a05937c	1.041	2026-12-29
@@ -54,6 +55,9 @@ management-drivers	6c6e0d4cd01096d8a7db9006e5c1e7b671cfcf97	1.040	2026-12-26	履
 meeting	bf62069fa02aaf5cd8aa7dfab93e61d6f67dd4d6	1.020	2026-12-29
 metadesign	64e61847f5881c217b6126621afc0df6f045470f	1.015	2026-12-29
 metadesign-names	2ddeb3cb52845588e613879aa140534158d06faf	1.010	2026-12-29
+method-conditions	12ace63706b185f61b5d9a457cc0c9b2fe040cda	1.039	2026-12-29
+method-design	c26b480c3892806f7dae9a26cd86ce55766f75b1	1.049	2026-12-29
+method-stages	6e0b6a8aaa85604d3362d5a79b8eae0696c8db33	1.056	2026-12-29
 mintzberg-schools	02cb3ae933d028b3ac660af5b2afc7c736993b9f	1.042	2026-12-25	履歴から：英語版を足した commitが起点
 nemawashi	a272bbe6e5893ef0803a2f6e034e0daafc224a90	1.018	2026-12-29
 project-word-misreadings	31863c0577bd591bc3e28f055e23511ab1fa3845	1.009	2026-12-29

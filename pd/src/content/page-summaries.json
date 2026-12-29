@@ -661,7 +661,20 @@
      "label": "今の答え",
      "text": "アジャイルは、一つの手法の名ではありません。2001 年に、XP・スクラムなどの軽量の開発手法の提唱者たちが集まり、共通の価値を「アジャイルソフトウェア開発宣言」にまとめたときに、まとめて名乗った名です。宣言は、計画に従うことにも価値を認めながら、変化への対応により価値を置く、と書きました。 代表の手法のスクラムの名は、ラグビーのスクラムから来ています。スクラムを作ったケン・シュエイバー（Ken Schwaber）は、1995 年に発表した論文で、竹内と野中の 1986 年の論文を挙げ、ラグビーのスクラムにちなんで自分たちの進め方をスクラムと呼ぶ、と書いています。竹内と野中の論文は、ソフトウェアでなく、日米の会社の新しい製品の開発を、ラグビーのたとえで書いたものでした。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Agile?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does agile refer to, and where did the word come from?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Agile is not the name of one method. It is the name that advocates of lightweight development methods such as XP and Scrum took together in 2001, when they gathered and put their shared values into the \"Manifesto for Agile Software Development\". The manifesto wrote that, while there is value in following a plan, more value is placed on responding to change. The name of its representative method, Scrum, comes from the scrum in rugby. Ken Schwaber, who made Scrum, cites the 1986 paper by Takeuchi and Nonaka in a paper presented in 1995, and writes that they call their own way of proceeding Scrum after the scrum in rugby. The paper by Takeuchi and Nonaka was not about software; it described the development of new products at Japanese and American companies through an analogy with rugby."
+     }
+    ]
+   }
   },
   "reader/ai-society.html": {
    "title": "AI 社会への変わり目の目次",
@@ -3831,7 +3844,20 @@
      "label": "今の答え",
      "text": "手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。その条件には、要求の変わりやすさや規模のような環境の側と、開発者の知識と技能や経験のような人の側が入っています。ソフトウェア開発の実務家に 2017 年に聞いた国際調査（2019 年の論文）では、分析した回答の多く（732 件のうち 562 件）が、いくつかのやり方を組み合わせて使っている、と答えています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Conditions for Applying Project Methods",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "For what settings have the methods for proceeding with a project been written, in papers, to be suitable?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many of the papers that put forward a method, and of the papers that studied one, write the conditions of the settings that suit the method and of those that do not. The conditions include some on the side of the environment, such as how easily requirements change and size, and some on the side of the people, such as the developers' knowledge, skills and experience. In an international survey that asked software development practitioners in 2017 (a paper of 2019), many of the responses analyzed (562 of 732) answer that they are using a combination of several approaches."
+     }
+    ]
+   }
   },
   "reader/method-design.html": {
    "title": "プロジェクトの進め方をデザインする",
@@ -3848,7 +3874,20 @@
      "label": "今の答え",
      "text": "このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法の系譜を見ると、計画を先に立てる工夫と、くり返して少しずつ作る工夫は早くから並んでいて、後から出た手法ほど良い、とは読めません。いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調査でも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、このページで読んだ論文の上では、まだ立っていません。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。関わる人とどう合意するか、進み具合を何で測るかも、進め方といっしょに決まります。そこで、手法の系譜から候補を知ったうえで、状況を環境と人の両方から見立て、部品ごとに組み合わせ、進めながら直す、と考えます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Designing How a Project Proceeds",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In project design, how should a project's way of proceeding (its management method) be chosen and put together?"
+     },
+     {
+      "label": "Current answer",
+      "text": "On this page, to design the way of proceeding means to choose, to fit the situation of that project, in what units the work of the project is divided, with what plans and rules it goes forward, and who decides; to put these together; and to correct them while proceeding. The lineage of methods shows that ways of making the plan first and ways of repeating and building little by little stood side by side from early on, and it cannot be read as saying that later methods are better. Several papers recommend combining methods over keeping to a single one. In surveys, too, many workplaces were using combinations. But a reliable rule saying which combination suits which situation has not yet been established in the papers read for this page. Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions are some on the side of the environment, such as how easily requirements change, size, and whether high assurance is needed, and some on the side of the people, such as knowledge and skills, and collaboration. How to reach agreement with the people involved, and by what to measure progress, are also decided together with the way of proceeding. So the page thinks of it this way: get to know the candidates from the lineage of methods, then read the situation from both the environment and the people, combine part by part, and correct while proceeding."
+     }
+    ]
+   }
   },
   "reader/method-frameworks.html": {
    "title": "経営学の分析の枠組みを、いつ・どう使うか",
@@ -3882,7 +3921,20 @@
      "label": "今の答え",
      "text": "手法を出した論文や、手法を調べた論文の多くは、その手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような外の環境と並んで、知識と技能・計画への向き・同じ場所で協働するかのような人の側の条件も入っています（経験のあるチームかどうかを挙げる報告もあります）。また、いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。そこで、このページは、進め方を一つの型で選ばない案を置きます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りの六つの進め方の部品に分け、メンバーの様子に合わせて部品ごとに組みます。条件に人の側が入っているので、メンバーの様子を読む手がかりに、成人の発達の研究が段階ごとに書いた記述を当てる余地があります。このページは、主にクック＝グロイター（2013 年、出版前の版）の記述を使い、一か所だけテリー・オファロン（2020 年）の記述を足します。段階を、組織や率い方と結んだ論は、前からあります。ルークとトーバートの論文、ラルーの本『ティール組織』、率い方を相手の段階に合わせることを説いたグレイヴズの講演などです（「段階と組織を結んできた研究」）。このページは、六つの部品ごとに組む手順の案を置きます。実際に組むときは、要求の変わりやすさなど、環境の条件を先に確かめます。環境の見立てと人の見立ての合わせ方にも案を置きましたが、確かめてはいません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Designing the Way Forward from Members' Developmental Stages",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "To what should a project's way of proceeding (its management method) be fitted when it is chosen, and how should it be put together?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions, alongside the outside environment, such as how easily requirements change, size, and whether high assurance is needed, there are also conditions on the side of the people, such as knowledge and skills, an orientation toward planning, and whether they collaborate in the same place (some reports also name whether the team is experienced). Several papers also recommend combining methods over keeping to a single one. So this page puts forward the idea of not choosing the way of proceeding as a single pattern. It is divided into six parts of the way of proceeding, namely the length of the units, how the plan is set, how rules are shown, how to decide, care for anxiety, and looking back, and is put together part by part to fit how the members are. Since the side of the people is among the conditions, there is room to apply, as a clue for reading how the members are, the descriptions that research on adult development has written stage by stage. This page mainly uses the descriptions of Cook-Greuter (2013, prepublication version), and in one place adds a description by Terri O'Fallon (2020). Arguments linking the stages with organizations and ways of leading have existed for some time. They include a paper by Rooke and Torbert, Laloux's book *Reinventing Organizations*, and a talk by Graves that argued for fitting the way of leading to the stage of the other person (“[Research that has linked stages and organizations](#research-that-has-linked-stages-and-organizations)”). This page puts forward an idea for a procedure of putting things together for each of the six parts. When actually putting them together, the conditions of the environment, such as how easily requirements change, are checked first. The page also puts forward an idea for how to join the reading of the environment and the reading of the people, but it has not been tested."
+     }
+    ]
+   }
   },
   "reader/middle-voice.html": {
    "title": "中動とは",

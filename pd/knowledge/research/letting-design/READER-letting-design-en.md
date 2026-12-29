@@ -55,7 +55,7 @@ Even when something is handed over in words, the same thing does not necessarily
 
 ### 3. Hand over the method at a level of detail that suits the other side — a procedure, or only a goal?
 
-<a id="lt-3"></a>How finely the method is handed over changes with who receives it. Someone who prefers clear instructions may be at a loss if told only "You are free to do it your way". Someone who wants to work things out for themselves may feel confined if handed a detailed procedure. An example of putting this together from how the other person seems is in "[Designing the Way Forward from Members' Developmental Stages](method-stages.html)" (in Japanese).
+<a id="lt-3"></a>How finely the method is handed over changes with who receives it. Someone who prefers clear instructions may be at a loss if told only "You are free to do it your way". Someone who wants to work things out for themselves may feel confined if handed a detailed procedure. An example of putting this together from how the other person seems is in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)".
 
 There is also the way of handing something over without fully making it. Fischer and Giaccardi named, as a characteristic of metadesign, deliberately leaving places not fully made so that users can create solutions themselves. When this is done, the makers give up some of their power to decide ("[What Is Metadesign?](metadesign-en.html#md-why)").
 
@@ -112,7 +112,7 @@ What changes most is the fifth. To the extent that nothing comes back, the clues
 
 </div>
 
-The table is not for sorting the other side into a stage and deciding how to hand things over. The psychologist Graves, while arguing for fitting the way of leading to the other person's stage, did not recommend sorting working people into stages by a test, and recommended a mechanism by which people can choose and show their own preferences ("[Research that has linked stages and organizations](method-stages.html#段階と組織を結んできた研究)", in Japanese). What way of handing over is good can be asked of the other side.
+The table is not for sorting the other side into a stage and deciding how to hand things over. The psychologist Graves, while arguing for fitting the way of leading to the other person's stage, did not recommend sorting working people into stages by a test, and recommended a mechanism by which people can choose and show their own preferences ("[Research that has linked stages and organizations](method-stages-en.html#research-that-has-linked-stages-and-organizations)"). What way of handing over is good can be asked of the other side.
 
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (prepublication manuscript released by the author. Checked in the text). Page numbers are the printed pages of this manuscript.
 

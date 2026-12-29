@@ -1274,6 +1274,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトの進め方をデザインするの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/flow-patterns/READER-method-design-en.md",
+        ROOT / "scripts/reader-method-design-en-template.html",
+        ROOT / "reader/method-design-en.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの総論の章「経営学の分析の枠組みを、いつ・どう使うか」の詳しいページ。段ごとの id（mf-*）を総論が小窓で呼ぶ
         ROOT / "knowledge/research/flow-patterns/READER-method-frameworks.md",
         ROOT / "scripts/reader-method-frameworks-template.html",
@@ -1352,11 +1359,25 @@ PAGES = [
         "flow",
     ),
     (
+        # メンバーの自我の発達段階から、進め方をデザインするの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/flow-patterns/READER-method-stages-en.md",
+        ROOT / "scripts/reader-method-stages-en-template.html",
+        ROOT / "reader/method-stages-en.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの独立モジュール（#245）。手法ごとの枠は method-conditions.json から <!--METHOD-CONDITIONS--> に差し込む。
         # 枠（#md-<id>）を、ほかのページから小窓（reader-peek.js の data-peek-remote）で開く
         ROOT / "knowledge/research/method-conditions/READER-method-conditions.md",
         ROOT / "scripts/reader-method-conditions-template.html",
         ROOT / "reader/method-conditions.html",
+        "flow",
+    ),
+    (
+        # プロジェクト手法の適用条件の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/method-conditions/READER-method-conditions-en.md",
+        ROOT / "scripts/reader-method-conditions-en-template.html",
+        ROOT / "reader/method-conditions-en.html",
         "flow",
     ),
     (
@@ -2333,6 +2354,13 @@ PAGES = [
         ROOT / "knowledge/research/agile/READER-agile.md",
         ROOT / "scripts/reader-agile-template.html",
         ROOT / "reader/agile.html",
+        "flow",
+    ),
+    (
+        # アジャイルとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/agile/READER-agile-en.md",
+        ROOT / "scripts/reader-agile-en-template.html",
+        ROOT / "reader/agile-en.html",
         "flow",
     ),
     (

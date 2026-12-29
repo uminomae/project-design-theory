@@ -75,13 +75,13 @@ There is also a principle of deciding first how much one can afford to lose. It 
 
 Last Planner is a way of making weekly plans that has been used on construction sites. Only work whose constraints have all been removed, and which the person promising it is confident can be done, goes into the plan (Ballard and Howell 2003, PDF p.11).
 
-When a promise could not be kept, the reason is looked for with the five whys, so that it is not repeated for the same reason (PDF p.10). The settings it fits and its limits are in "[Conditions for Applying Project Methods](method-conditions.html#md-lastplanner)" (in Japanese).
+When a promise could not be kept, the reason is looked for with the five whys, so that it is not repeated for the same reason (PDF p.10). The settings it fits and its limits are in "[Conditions for Applying Project Methods](method-conditions-en.html#md-lastplanner)".
 
 ## In dynamic adaptive policy pathways
 
 Dynamic adaptive policy pathways (DAPP) is a way of making long-term plans when what lies ahead is deeply uncertain. It was written with water management in the Netherlands as its example. One estimates the point at which the present policy will no longer meet its goals, and decides in advance the condition for starting the next policy. This condition is called a trigger (Haasnoot and colleagues 2013, p.486).
 
-It is a form in which the time to revisit is decided before acting. The policies to be taken now, so as to keep the way open for later policies, are also written into the plan (p.490). The settings it fits and its limits are in "[Conditions for Applying Project Methods](method-conditions.html#md-dapp)" (in Japanese).
+It is a form in which the time to revisit is decided before acting. The policies to be taken now, so as to keep the way open for later policies, are also written into the plan (p.490). The settings it fits and its limits are in "[Conditions for Applying Project Methods](method-conditions-en.html#md-dapp)".
 
 ## What the empty cells show
 

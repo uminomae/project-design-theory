@@ -93,6 +93,9 @@
   "reader/acceptance.html": [
    "class"
   ],
+  "reader/agile-en.html": [
+   "class"
+  ],
   "reader/agile.html": [
    "class"
   ],
@@ -573,14 +576,23 @@
   "reader/metadesign.html": [
    "class"
   ],
+  "reader/method-conditions-en.html": [
+   "tests"
+  ],
   "reader/method-conditions.html": [
    "tests"
+  ],
+  "reader/method-design-en.html": [
+   "operations"
   ],
   "reader/method-design.html": [
    "operations"
   ],
   "reader/method-frameworks.html": [
    "tests"
+  ],
+  "reader/method-stages-en.html": [
+   "operations"
   ],
   "reader/method-stages.html": [
    "operations"
