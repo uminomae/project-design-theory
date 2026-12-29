@@ -5,13 +5,13 @@
   "maxWidth": "26rem",
   "noZoom": true,
   "title": {"ja": "「プロジェクトデザインフロー」のデザインフロー", "en": "The design flow of the “project design flow”"},
-  "desc": {"ja": "デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、ノイズを減らし、周囲との差を出して、コントラストを強める。言葉にするためである。そして、重要なことを一つずつ指し示して、それは何かを言い、関係を線でつなぐ。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合がある。つないだら、線に関係の名前を付ける。名付けたら指し示す所へ戻り、くり返す。線が集まる所を手がかりに、しっくりくるものを上に置くと、デザインフローができる。指し示せないときと、つなげないときは、それが何かを分かる所へ戻る。できたものがしっくりこないときは、指し示す所へ戻る。", "en": "How a design flow is made. First, understand what each thing is. Next, raise the contrast: cut the noise so that differences from the surroundings show; this is for putting things into words. Then point out what matters, one thing at a time, saying what each one is, and connect them with lines. Some connect directly; others need an adapter in between that translates and interprets. Then name the relation on each line, go back to pointing out, and repeat. Using the places where lines meet as a clue, put what feels right on top, and a design flow takes shape. When something cannot be pointed out or connected, go back to understanding what it is. When the result does not feel right, go back to pointing out."},
+  "desc": {"ja": "デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、ノイズを減らし、周囲との差を出して、コントラストを強める。言葉にするためである。そして、重要なことを一つずつ指し示して、それは何かを言い、関係を線でつなぐ。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合がある。つないだら、線に関係の名前を付ける。名付けたら指し示す所へ戻り、くり返す。線が集まる所を手がかりに、しっくりくるものを、いったん上に置く。残りは、つなぐ所へ戻って、上のものにつなぐ。収まらないものがあれば、指し示す所へ戻る。残りがつながると、デザインフローができる。指し示せないときと、つなげないときは、それが何かを分かる所へ戻る。できたものがしっくりこないときは、持ち上げる所へ戻り、上に置くものを替える。", "en": "How a design flow is made. First, understand what each thing is. Next, raise the contrast: cut the noise so that differences from the surroundings show; this is for putting things into words. Then point out what matters, one thing at a time, saying what each one is, and connect them with lines. Some connect directly; others need an adapter in between that translates and interprets. Then name the relation on each line, go back to pointing out, and repeat. Using the places where lines meet as a clue, put what feels right on top for now. Go back to connecting, and connect the rest to it. If something does not fit, go back to pointing out. Once the rest is connected, a design flow takes shape. When something cannot be pointed out or connected, go back to understanding what it is. When the result does not feel right, go back to lifting and put something else on top."},
   "shapes": [
     {"t": "rect", "role": "step", "c": "ink", "x": 34, "y": 1, "w": 196, "h": 54, "rx": 8},
     {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 91, "w": 196, "h": 54, "rx": 8},
     {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 181, "w": 196, "h": 54, "rx": 8},
     {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 271, "w": 196, "h": 54, "rx": 8},
-    {"t": "rect", "role": "step", "c": "coral", "x": 172, "y": 359, "w": 156, "h": 54, "rx": 8},
+    {"t": "rect", "role": "step", "c": "coral", "x": 140, "y": 359, "w": 156, "h": 54, "rx": 8},
     {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 447, "w": 196, "h": 54, "rx": 8},
     {"t": "rect", "role": "step", "c": "coral", "x": 34, "y": 537, "w": 196, "h": 54, "rx": 8},
     {"t": "rect", "role": "step", "c": "plum", "x": 34, "y": 627, "w": 196, "h": 54, "rx": 8}
@@ -22,13 +22,15 @@
     {"d": "M132 238V268", "w": 2.2, "c": "ink"},
     {"d": "M132 504V534", "w": 2.2, "c": "ink"},
     {"d": "M132 594V624", "w": 2.2, "c": "ink"},
-    {"d": "M90 328V444", "w": 2.2, "c": "ink"},
-    {"d": "M205 328V356", "w": 2.2, "c": "ink"},
-    {"d": "M205 416V444", "w": 2.2, "c": "ink"},
+    {"d": "M68 328V444", "w": 2.2, "c": "ink"},
+    {"d": "M200 328V356", "w": 2.2, "c": "ink"},
+    {"d": "M200 416V444", "w": 2.2, "c": "ink"},
     {"d": "M233 208H240Q248 208 248 200V44Q248 36 240 36H233", "w": 2.2, "c": "gold", "dash": "6 4"},
-    {"d": "M233 298H322Q330 298 330 290V26Q330 18 322 18H233", "w": 2.2, "c": "gold", "dash": "6 4"},
+    {"d": "M233 286H322Q330 286 330 278V26Q330 18 322 18H233", "w": 2.2, "c": "gold", "dash": "6 4"},
     {"d": "M31 474H28Q20 474 20 466V224Q20 216 28 216H31", "w": 2.2, "c": "coral"},
-    {"d": "M31 654H14Q6 654 6 646V208Q6 200 14 200H31", "w": 2.2, "c": "gold", "dash": "6 4"}
+    {"d": "M233 556H308Q316 556 316 548V320Q316 312 308 312H233", "w": 2.2, "c": "coral"},
+    {"d": "M31 564H14Q6 564 6 556V208Q6 200 14 200H31", "w": 2.2, "c": "gold", "dash": "6 4"},
+    {"d": "M233 654H240Q248 654 248 646V588Q248 580 240 580H233", "w": 2.2, "c": "gold", "dash": "6 4"}
   ],
   "texts": [
     {"x": 46, "y": 24, "s": 16, "w": 500, "c": "ink", "ja": "それが何かを分かる", "en": "Understand what it is"},
@@ -39,8 +41,8 @@
     {"x": 46, "y": 224, "s": 13, "ja": "それは何かを、一つずつ言う", "en": "Say what each one is"},
     {"x": 46, "y": 294, "s": 16, "w": 500, "c": "coral", "ja": "つなぐ", "en": "Connect"},
     {"x": 46, "y": 314, "s": 13, "ja": "関係を、線で結ぶ", "en": "Draw lines for relations"},
-    {"x": 184, "y": 382, "s": 16, "w": 500, "c": "coral", "ja": "アダプター", "en": "Adapter"},
-    {"x": 184, "y": 402, "s": 13, "ja": "翻訳・解釈してつなぐ", "en": "Translate, interpret"},
+    {"x": 152, "y": 382, "s": 16, "w": 500, "c": "coral", "ja": "アダプター", "en": "Adapter"},
+    {"x": 152, "y": 402, "s": 13, "ja": "翻訳・解釈してつなぐ", "en": "Translate, interpret"},
     {"x": 46, "y": 470, "s": 16, "w": 500, "c": "coral", "ja": "名付ける", "en": "Name"},
     {"x": 46, "y": 490, "s": 13, "ja": "線に、関係の名前を付ける", "en": "Name the relation on a line"},
     {"x": 46, "y": 560, "s": 16, "w": 500, "c": "coral", "ja": "持ち上げる", "en": "Lift"},
@@ -48,9 +50,11 @@
     {"x": 46, "y": 650, "s": 16, "w": 500, "c": "plum", "ja": "デザインフロー", "en": "Design flow"},
     {"x": 46, "y": 670, "s": 13, "ja": "構想・設計などのやり方", "en": "How to envision and design"},
     {"x": 256, "y": 114, "s": 13, "ja": "指し<br>示せない", "en": "Can't<br>point out", "sEn": 12},
-    {"x": 246, "y": 290, "s": 13, "ja": "つなげない", "en": "Can't connect", "sEn": 12},
-    {"x": 27, "y": 352, "s": 13, "ja": "くり返す", "en": "Repeat"},
-    {"x": 98, "y": 388, "s": 13, "ja": "素直に<br>つながる", "en": "Connects<br>directly"},
-    {"x": 14, "y": 614, "s": 13, "ja": "しっくりこない", "en": "Doesn't feel right"}
+    {"x": 246, "y": 278, "s": 13, "ja": "つなげない", "en": "Can't connect", "sEn": 12},
+    {"x": 27, "y": 352, "s": 13, "ja": "くり<br>返す", "en": "Loop"},
+    {"x": 75, "y": 388, "s": 13, "ja": "素直に<br>つながる", "en": "Connects<br>directly"},
+    {"x": 244, "y": 470, "s": 13, "ja": "残りを、<br>上のものに<br>つなぐ", "en": "Connect<br>the rest<br>to it"},
+    {"x": 14, "y": 524, "s": 13, "ja": "収まらない", "en": "Doesn't fit"},
+    {"x": 256, "y": 614, "s": 13, "ja": "しっくり<br>こない", "en": "Doesn't<br>feel right"}
   ]
 }

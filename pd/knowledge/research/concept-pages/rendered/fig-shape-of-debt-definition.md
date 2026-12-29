@@ -15,7 +15,7 @@
 <p class="fig-title"><b>負債の形のクラス図</b> <a class="info-i" href="#fig-shape-of-debt-definition-props" aria-label="負債の形のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-shape-of-debt-definition" data-zoom data-zoom-title="負債の形のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債の形」のクラスがあります。性質は、「始まり」（先へ進むために、要る手間を後に回す）、「成り行き」（差が積もり、圧のかかる場面で表に出る）、「返し方」（手間をかけて、作り直すか扱い直す）です。つながりの線が、「負債」（先に得て、あとに負担が残る約束を、たとえに借りる）と「理解負債」（この成り行きで見る差の一つ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「後に回すのは悪い、と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債の形」のクラスがあります。性質は、「始まり」（先へ進むために、要る手間を後に回す）、「成り行き」（差が積もり、圧のかかる場面で表に出る）、「返し方」（手間をかけて、作り直すか扱い直す）、「この形で見る差」（理解負債）です。つながりの線が、「負債」（先に得て、あとに負担が残る約束を、たとえに借りる）、「理解負債」（この成り行きで見る差の一つ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「後に回すのは悪い、と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="640" fill="#ffffff"/>
 <rect x="593.9" y="110" width="492.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">負債の形</text>

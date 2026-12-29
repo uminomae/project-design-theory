@@ -79,6 +79,11 @@ def figure_md(f):
     else:
         out = [f'<figure class="glow-card reader-figure concept-figure" id="fig-{f["id"]}"{zoom}>',
                f'<img src="{html.escape(f["image"], quote=True)}" alt="{html.escape(f["alt"], quote=True)}" loading="lazy">']
+    if f.get("title"):
+        # title：図の題を枠の中の頭に置く。title_peek は、読み方の小窓（ページの details の id）を開く i の印（DESIGN-RULES §16・2026-12-27）
+        tt, peek = html.escape(f["title"], quote=True), f.get("title_peek")
+        info = f' <a class="info-i" href="#{peek}" aria-label="{tt}の読み方"></a>' if peek else ""
+        out.insert(1, f'<p class="fig-title"><b>{tt}</b>{info}</p>')
     if f.get("caption"):
         out.append(f"<figcaption>{f['caption']}</figcaption>")
     out.append("</figure>")

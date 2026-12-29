@@ -17,7 +17,7 @@
 <p class="fig-title"><b>実行機能と作業記憶のクラス図</b> <a class="info-i" href="#fig-executive-functions-definition-props" aria-label="実行機能と作業記憶のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-executive-functions-definition" data-zoom data-zoom-title="実行機能と作業記憶のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 909" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「実行機能と作業記憶」のクラスがあります。性質は、「筋」（知能検査の因子とは別の筋で分けられてきた頭の働き）、「実行機能の向き」（目当てに沿って動かす）、「作業記憶の量」（若い大人で、まとまりが 3 から 5 ほど）です。メソッドは、「切り替える」（構えを切り替える）、「更新する」（作業記憶の中身を更新する）、「抑える」（つい出る反応を抑える）です。下位の組「頭の働きの分け方」に、「実行機能」「作業記憶」が並びます。区別の線が、「知能」（同じと読まないもの）へ伸びます。読み違えを止める三つの制約の注があります：「実行機能を知能と同じと読まない」「作業記憶の容量を g と同じと読まない」「三つの働きの組み合わせを網羅と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 909" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「実行機能と作業記憶」のクラスがあります。性質は、「筋」（知能検査の因子とは別の筋で分けられてきた頭の働き）、「実行機能の向き」（目当てに沿って動かす）、「作業記憶の量」（若い大人で、まとまりが 3 から 5 ほど）です。メソッドは、「切り替える」（構えを切り替える）、「更新する」（作業記憶の中身を更新する）、「抑える」（つい出る反応を抑える）です。下位の組「頭の働きの分け方」に、「実行機能」「作業記憶」が並びます。つながりの線が、「知能」（筋）へ伸びます。区別の線が、「知能」（同じと読まないもの）へ伸びます。読み違えを止める三つの制約の注があります：「実行機能を知能と同じと読まない」「作業記憶の容量を g と同じと読まない」「三つの働きの組み合わせを網羅と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="909" fill="#ffffff"/>
 <rect x="565.4" y="110" width="549.2" height="499" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">実行機能と作業記憶</text>

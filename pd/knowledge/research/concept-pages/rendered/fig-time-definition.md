@@ -16,7 +16,7 @@
 <p class="fig-title"><b>時間のクラス図</b> <a class="info-i" href="#fig-time-definition-props" aria-label="時間のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-time-definition" data-zoom data-zoom-title="時間のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「時間」を一つのクラスとして描き、向きの二つの基準・一方向に流れる素朴な見方・時刻と時間の区別・幅のある今の四つの属性と、意思決定とのつながりの線と、定義が一つにまとまっていると読まない制約の注を添えた図。下には、アリストテレスからエディントンまでの十一の言い方が並ぶ下位の組があります。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「時間」のクラスがあります。性質は、「時刻と時間」（順序の点と、経過の長さ）、「今」（幅のある見かけの現在）、「向き」（自分が向かうか、未来が来るか（時間の向き））、「素朴な見方」（一方向に流れる）です。下位の組「言い方」に、「アリストテレス」「アウグスティヌス」「道元」「ニュートン」「ライプニッツ」「カント」「ベルクソン」「ジェームズ」「アインシュタイン」「マクタガート」「エディントン」が並びます。つながりの線が、「意思決定」（時間の向きの上に決め方の木を置く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「定義が一つにまとまっていると読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="920" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">時間</text>

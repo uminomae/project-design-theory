@@ -110,6 +110,27 @@ PAGES = [
         "flow",
     ),
     (
+        # 注意という語の概念ページ（2026-12-26）。意識の入り口で何が起きているかを芯に置く
+        ROOT / "knowledge/research/attention/READER-attention.md",
+        ROOT / "scripts/reader-attention-template.html",
+        ROOT / "reader/attention.html",
+        "flow",
+    ),
+    (
+        # 判断力という語の概念ページ（2026-12-26）。意思決定とデザインの別の言い方として置く
+        ROOT / "knowledge/research/judgment/READER-judgment.md",
+        ROOT / "scripts/reader-judgment-template.html",
+        ROOT / "reader/judgment.html",
+        "flow",
+    ),
+    (
+        # 判断力・意思決定のやり方・デザイン方法のデザイン方法を並べる目次（2026-12-26）。アダプタに育つかもしれない
+        ROOT / "knowledge/research/judgment-ai-era/READER-judgment-ai-era.md",
+        ROOT / "scripts/reader-judgment-ai-era-template.html",
+        ROOT / "reader/judgment-ai-era.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/unconscious/READER-unconscious.md",
         ROOT / "scripts/reader-unconscious-template.html",
@@ -813,6 +834,13 @@ PAGES = [
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-3.md",
         ROOT / "scripts/reader-ai-42days-3-template.html",
         ROOT / "ai-collab/ai-42days-3.html",
+        "flow",
+    ),
+    (
+        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・工事中・2026-12-27）。日本語だけ
+        ROOT / "knowledge/research/ai-ojt/READER-ai-ojt.md",
+        ROOT / "scripts/reader-ai-ojt-template.html",
+        ROOT / "ai-collab/ai-ojt.html",
         "flow",
     ),
     (

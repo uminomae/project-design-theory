@@ -18,7 +18,7 @@
 <p class="fig-title"><b>恐れの種類のクラス図</b> <a class="info-i" href="#fig-protected-holes-definition-props" aria-label="恐れの種類のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-protected-holes-definition" data-zoom data-zoom-title="恐れの種類のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="恐れの種類のクラス図。恐れの種類は、恐れの一種で、守りたい穴のようなものを恐れと呼ぶ。性質は、型（どの穴を守るか）とレベル（守りの重さ。日ごと刻々と動く）。心理的防衛機制（穴に触れると働く）と性格（どの穴を守るかの違い）につながり、自我の発達段階とは別の並びとして区別する。下位の分け方は、リソのエニアグラムの型・パーソナリティ障害の型・恐れから数え直した穴の種類の三つで、網羅も排他もしない。段階の受け取られ方の切り口を実現し、創造の5段階（保留）は注釈に状態を書き、型を人の種類と、レベルを人の格付けと、障害の名を診断と読まない、という制約を持つ。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「恐れの種類」のクラスがあります。一般の語「恐れ」の下位に立ちます。性質は、「型」（どの穴を守るか）、「レベル」（守りの重さ。日ごと刻々と動く）です。下位の組「穴の分け方」に、「リソのエニアグラムの型」「パーソナリティ障害の型」「恐れから数え直した穴の種類」が並びます。つながりの線が、「エニアグラム」（穴の分け方）、「心理的防衛機制」（穴に触れると働く）、「性格」（どの穴を守るかの違い）へ伸びます。区別の線が、「自我の発達段階」（別の並び）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「型を、人の種類と読まない」「レベルを、人の格付けと読まない」「障害の名を、診断と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="752" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">恐れ</text>
