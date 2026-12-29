@@ -9,6 +9,7 @@
 "angle-rotation": ["concept", "角度", ["読み方", "凸多角形の外角の和", "cos と sin"]],
 "anshin": ["concept", "安心", ["日常の意味", "支えるもの", "二つの向き"]],
 "anxiety": ["concept", "不安", ["湧く所", "向ける先", "書かれ方"]],
+"asis-tobe-loops-en": ["own-lib", "How the Project Design Flow Is Made", "How to Make a Design Method, and When to Review It", 0],
 "beauty": ["concept", "美", ["ありか", "脳の働き", "考えへの働き"]],
 "blind-men-elephant": ["concept", "群盲象を評す", ["対象と見方の対応", "成り立つ条件"]],
 "boundary-objects-ai": ["adapter", "境界物の論を、AI と働く場につなぐ", "博物館を、研究機関・Wikipedia・AI のチームに読み替える", 0],

@@ -1029,6 +1029,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザインフローの作り方の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/asis-tobe-loops/READER-asis-tobe-loops-en.md",
+        ROOT / "scripts/reader-asis-tobe-loops-en-template.html",
+        ROOT / "reader/asis-tobe-loops-en.html",
+        "flow",
+    ),
+    (
         # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",

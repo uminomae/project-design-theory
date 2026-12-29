@@ -225,6 +225,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `project-pattern-state.html` | `knowledge/research/project-pattern-state/READER-project-pattern-state.md`（プロジェクトのデザインパターン：ステート・やり方・2026-12-27・工事中・noindex・題は仮。図は `scripts/build-project-pattern-state-svg.py`） | flow |
 | `creation-framework-patterns.html` | `knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md`（創造の現状分析フレームワークの使い方：情報のデザインパターン・やり方・2026-12-26・工事中・noindex。HOME にも、ほかのページにもリンクを置かない） | flow |
 | `asis-tobe-loops.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md`（プロジェクトデザインフローの作り方〔2026-12-25 に組み直し。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」〕・自作ライブラリ・2026-12-24・随時更新中。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `asis-tobe-loops-en.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `design-words.html` | `knowledge/research/design-words/READER-design-words.md`（デザインの言葉の使い分けの目次・2026-12-25・工事中・noindex。表と出典は `design-words.json` から `scripts/design_words_markup.py` が組む。ほかのページは `<!--DW:id-->` の印で小窓に呼ぶ） | flow |
 | `design-rules.html` | `knowledge/research/design-rules/READER-design-rules.md`（プロジェクトデザインの方法のデザイン・目次・2026-12-25・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `what-to-use-when.html` | `knowledge/research/what-to-use-when/READER-what-to-use-when.md`（こんなときは・目次・2026-12-26・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |

@@ -776,7 +776,23 @@
      "label": "今の答え",
      "text": "することは、概念定義（それは何か、何を持つか）と、関係記述（二つがどう関わるか）の二つにまとまります。二つをくり返すと、線が集まる所が見えてきます。それを手がかりに、しっくりくるものを上に置きます。指し示せない所やつなげない所に当たったら、それが何かを分かる所へ戻ります。何を指し示し、どうつなぐかを変えると、できるデザインフローが変わります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How the Project Design Flow Is Made",
+    "overview": [
+     {
+      "text": "This page deals with how the project design flow is made. From here on, it is called “how the design flow is made” for short. Of the three kinds of design on this site, it corresponds to the top one, 3 (how the design flow is made)."
+     },
+     {
+      "label": "Question",
+      "text": "This site's HOME has a diagram called the “design flow” (in Japanese), which draws the flow of project design. How, then, was this diagram itself made? And what does one change when one changes the way of making it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "What one does comes down to two things: defining concepts (what is it, and what does it have?) and describing relations (how do two things bear on each other?). As the two are repeated, the places where lines meet come into view. With these as a clue, what feels right is put on top. On reaching something that cannot be pointed out or cannot be connected, one goes back to where one can understand what it is. When what is pointed out and how it is connected change, the design flow that results changes."
+     }
+    ]
+   }
   },
   "reader/beauty.html": {
    "title": "美とは",

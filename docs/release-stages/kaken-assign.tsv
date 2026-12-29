@@ -329,6 +329,7 @@ page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェク
 page	project-pattern-state	-	reader/project-pattern-state.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が入ってから当てる）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
 page	asis-tobe-loops	80010	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図・デザインの方法の作り方
+page	asis-tobe-loops-en	-	reader/asis-tobe-loops-en.html	英語版
 page	design-words	-	reader/design-words.html	デザインルールとかデザインパターンとか、言葉をどう使い分けるの？（言葉の一覧・工事中。区分は当てない）
 page	design-rules	-	reader/design-rules.html	プロジェクトデザインの方法のデザイン（目次・工事中。区分は当てない）
 page	what-to-use-when	-	reader/what-to-use-when.html	こんなときは（困りごとからやり方を逆引きする目次・工事中。区分は当てない）

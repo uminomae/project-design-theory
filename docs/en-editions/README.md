@@ -54,3 +54,4 @@
 - ai-cherny-12：ノートの題の頭「AI 協働状況のテスト」は AI Collaboration Status Test。チャーニーの投稿の中身は、英語の原文ではなく、日本語版の要約からの訳（引用符を付けない）。共有画像は、日本語版の絵の字を英語にした写し。
 - ai-comprehension-debt：題と章の「理解負債」は comprehension debt。段の数が一つ少ないのは、段階の表を組む印を英語の印に替えたため。共有画像は、日本語版の絵の字を英語にした写し。
 - psyche-asis-summary：題は People Side of Current State Analysis: Contents Page。手法の流れ図は、字が日本語のまま（alt にそう書いた）。英語の図は `psyche-asis` の図を英語にするときに合わせる。
+- asis-tobe-loops：図は `design-flow.js` が英語で描く（日本語の静的な写しは置かず、ひな形で読み込む）。畳みと段が一つずつ少ないのは、図の静的な写しと UML の図を置いていないため。

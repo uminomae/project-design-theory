@@ -304,7 +304,7 @@ date: {today}
         return f'        <div class="lang-toggle" aria-label="{label}">\n{"".join(cells)}        </div>\n'
     t = re.sub(r' *<div class="lang-toggle".*?</div>\n', "", t, flags=re.S)
     t = sub1(t, btn, btn + toggle("Language switcher", "en"))
-    t = re.sub(r'(<div id="llm-summary".*?>)\n.*?\n    </div>', lambda m: m[1] + '\n        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>'
+    t = re.sub(r'(<div id="llm-summary"[^>]*>)\n.*?\n *</div>', lambda m: m[1] + '\n        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>'
                f'\n        <p>{html.escape(summ, quote=False)} {html.escape(c["orient"], quote=False)} Translated by Claude.</p>\n    </div>', t, count=1, flags=re.S)
     note = c["note"].strip() + " " if c.get("note") else ""
     t = re.sub(r'<div class="draft-banner">.*?</div>', lambda m: f'''<div class="draft-banner">
