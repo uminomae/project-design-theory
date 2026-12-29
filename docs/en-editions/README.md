@@ -49,3 +49,4 @@
 - what-is-interpersonal-skills：「人と関わる力」＝abilities for relating to people、「四つの段」＝four stages（発達の段階・創造の五段階も stage なので、章の中で four stages と書いて分ける）、「場」はスピッツバーグの論では context、ほかは setting。ベアードの六つの群の名は日本語からの訳で、原典の用語には合わせていない。段階の表の英語は `mind-state-words.json` の `interpersonal-skills-en`。
 - reading-directions：題は Notes from Claude to LLMs。「面」＝face、「最初に取りやすい読み」＝the reading Claude tends to take first、「対処」＝*taisho* (dealing with things)、「主体は私」の私は “I”。構想は conceiving のまま、リンク先の題に合わせて (vision) を添える。専用の共有画像は英語で描き直した。
 - psyche-effectuation：五つの原則の名と短い言い方は effectuation.org の原文。列の名は What to ask books and experts／Pages that give a method／Pages that explain the thinking。士業の名は日本の資格のまま英訳。「溶け込み、戻って、分けて見る」は英語版の psyche-asis-en に同じ節が無く、`#pa-merge` へ張った。LLM への申し送りは `llm-handover.json` の英語の行。
+- vibe-to-code：論文の英語は、日本語版と調べの記録に原文がある所だけ引用符で当て、ほかは趣旨にした（「あきらめたい気分だ」「確率の鏡」など）。英語の引用に添えた日本語訳の文は重なるので省き、「訳は Claude」は「英語の引用のほかは Claude の言葉」にした。HOME の棚には日本語版も無い。

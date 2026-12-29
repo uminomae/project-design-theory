@@ -213,6 +213,7 @@
 "value": ["concept", "価値", ["感じ取る元", "形", "生まれる所"]],
 "via-vulnerability": ["own-lib", "脆弱性から、全体を知る", "", 0],
 "vibe-to-code": ["log", "Vibe to Code と並べて見る、pjdhiro のやり方", "生成 AI との対話で、言葉にならないものを言葉にする", 0],
+"vibe-to-code-en": ["log", "pjdhiro's Way, Set Beside Vibe to Code", "Putting into words, in dialogue with a generative AI, what does not easily become words", 0],
 "vulnerability": ["concept", "脆弱性", ["決まり方", "突かれ方"]],
 "vulnerability-questions": ["proc", "脆弱性を見つめる問いと、使う先", "", 0],
 "what-is-interpersonal-skills": ["concept", "人間関係のスキル", ["やりとりの段", "細かな技能", "向き"]],

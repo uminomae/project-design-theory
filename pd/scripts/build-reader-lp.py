@@ -757,6 +757,13 @@ PAGES = [
         "flow",
     ),
     (
+        # Vibe to Code と並べて見る、pjdhiro のやり方の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/vibe-to-code/READER-vibe-to-code-en.md",
+        ROOT / "scripts/reader-vibe-to-code-en-template.html",
+        ROOT / "reader/vibe-to-code-en.html",
+        "flow",
+    ),
+    (
         # AI協働の進め方（分類「AI 協働のやり方」の正本・やり方の紹介のページ・2026-12-14）。
         # Love駆動開発の巻末の節 #ldd-collab から、サイト全体に当たる所を分けた
         ROOT / "knowledge/research/ai-collab/READER-ai-collab.md",

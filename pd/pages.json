@@ -595,7 +595,7 @@
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
-    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html"
    ]
   },
   {
@@ -11614,6 +11614,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html",
+   "path": "pd/reader/vibe-to-code-en.html",
+   "title": "pjdhiro's Way, Set Beside Vibe to Code | Project Design",
+   "lang": "en",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "concept",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
    "path": "pd/reader/vibe-to-code.html",
    "title": "Vibe to Code と並べて見る、pjdhiro のやり方 | プロジェクトデザイン",
@@ -11623,7 +11645,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
    ],

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/vibe-to-code-en.html directly.
+  Source: knowledge/research/vibe-to-code/READER-vibe-to-code-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of vibe-to-code.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (updated over time, beta; Japanese original: vibe-to-code.html, "Vibe to Code と並べて見る、pjdhiro のやり方") of "pjdhiro's Way, Set Beside Vibe to Code". A standalone page that sets a paper on putting hard-to-word intent into words in dialogue with a generative AI (Sato 2026, "Vibe to Code", Jxiv) beside the way pjdhiro has been making this site. It looks first at the overlaps: treating gaps as cues, going back and forth between the vague and the concrete, keeping the deciding on the human side, aligning what words mean first, putting things into words within dialogue, and writing conditions and limits first. It then lines up the places that look different as other faces of the same thing.
+  Applying the paper to pjdhiro's way is Claude's reading; the paper does not mention pjdhiro. It is neither a review of the paper nor a judgment of which way is better. pjdhiro's words are quoted and marked as translated by Claude.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex" data-scope="search-out">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="beta">
+    <meta name="pd-knowledge-type" content="log">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：concept：「論文は、何をどう調べたか」「どこが重なって見えるか」「同じことの、別の面に見えるところ」「並べると、何が見えるか」で、論文と pjdhiro のやり方を並べて説明する。「方法と出典」は畳みの出典で、まとまった reference の節ではない">
+    <title>pjdhiro's Way, Set Beside Vibe to Code | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="A standalone page that sets a paper on putting hard-to-word intent into words in dialogue with a generative AI (Sato 2026, &quot;Vibe to Code&quot;, Jxiv) beside the way pjdhiro has been making this site. It looks first at the overlaps: treating gaps as cues, going back and forth between the vague and the concrete, keeping the deciding on the human side, aligning what words mean first, putting things into words within dialogue, and writing conditions and limits first. It then lines up the places that look different as other faces of the same thing.">
+    <meta property="og:title" content="pjdhiro&#x27;s Way, Set Beside Vibe to Code">
+    <meta property="og:description" content="A standalone page that sets a paper on putting hard-to-word intent into words in dialogue with a generative AI (Sato 2026, &quot;Vibe to Code&quot;, Jxiv) beside the way pjdhiro has been making this site. It looks first at the overlaps: treating gaps as cues, going back and forth between the vague and the concrete, keeping the deciding on the human side, aligning what words mean first, putting things into words within dialogue, and writing conditions and limits first. It then lines up the places that look different as other faces of the same thing.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/vibe-to-code-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="pjdhiro&#x27;s Way, Set Beside Vibe to Code. Footprints crossing two groups">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/vibe-to-code-en.png">
+    <meta name="twitter:title" content="pjdhiro&#x27;s Way, Set Beside Vibe to Code">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "pjdhiro's Way, Set Beside Vibe to Code",
+          "description": "A standalone page that sets a paper on putting hard-to-word intent into words in dialogue with a generative AI (Sato 2026, \"Vibe to Code\", Jxiv) beside the way pjdhiro has been making this site. It looks first at the overlaps: treating gaps as cues, going back and forth between the vague and the concrete, keeping the deciding on the human side, aligning what words mean first, putting things into words within dialogue, and writing conditions and limits first. It then lines up the places that look different as other faces of the same thing.",
+          "keywords": "Vibe to Code, vibe coding, Strategic Oscillation, tacit knowledge, externalization, SECI, generative AI, collaboration with AI, think-aloud, metacognition, Love-Driven Development, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Published",
+          "about": [{"@type": "Thing", "name": "collaboration with AI"}, {"@type": "Thing", "name": "externalization of tacit knowledge"}, {"@type": "Thing", "name": "Love-Driven Development"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "The partner in dialogue. The quoted words of pjdhiro's view"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="vibe-to-code.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="vibe-to-code-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (updated over time, beta; Japanese original: vibe-to-code.html, "Vibe to Code と並べて見る、pjdhiro のやり方") of "pjdhiro's Way, Set Beside Vibe to Code". A standalone page that sets a paper on putting hard-to-word intent into words in dialogue with a generative AI (Sato 2026, "Vibe to Code", Jxiv) beside the way pjdhiro has been making this site. It looks first at the overlaps: treating gaps as cues, going back and forth between the vague and the concrete, keeping the deciding on the human side, aligning what words mean first, putting things into words within dialogue, and writing conditions and limits first. It then lines up the places that look different as other faces of the same thing. Applying the paper to pjdhiro's way is Claude's reading; the paper does not mention pjdhiro. It is neither a review of the paper nor a judgment of which way is better. pjdhiro's words are quoted and marked as translated by Claude. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-29<br>
+                Last review: none yet for this English edition.<br>
+                Status: <b>Updated over time (beta)</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/vibe-to-code/READER-vibe-to-code-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-28.</b> The original is <a href="vibe-to-code.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>pjdhiro's Way, Set Beside Vibe to Code</h1>
+                <p class="reader-subtitle">Putting into words, in dialogue with a generative AI, what does not easily become words</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="vc-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude puts together pjdhiro's view, takes as a measure "Vibe to Code", a paper by Sato that studied designers in dialogue with a generative AI, and sets pjdhiro's way of working beside it.</p>
+<p>Question: how does pjdhiro's way look when it is set beside the work of other people who put their intent into words in dialogue with a generative AI?</p>
+<p>Answer for now: there are six places that look like overlaps, and the largest difference is that the paper does not ask what is moving people (the driving source).</p>
+<p>Outline: the page starts from the reason for setting the two side by side, reads what the paper studied and how, lines up six places that overlap and four that look like different faces, and goes on to what can be seen by lining them up.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/vibe-to-code-en.png" width="1200" height="630" alt="pjdhiro&#x27;s Way, Set Beside Vibe to Code. Footprints crossing two groups" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Question</span>
+How does pjdhiro's way look when it is set beside the work of other people who, in dialogue with a generative AI, put into words what does not easily become words?
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+These look like overlaps: treating gaps with the AI as cues and not as things to repair; going back and forth between vague words and concrete words; having the AI put out the proposals while the deciding stays on the human side; aligning what the words mean first when a conversation does not mesh; putting into words, within dialogue, what does not easily become words; and writing first the conditions under which something holds and the one case that does not fit. The places that look different can, it seems, all be lined up as faces of the same thing seen from different positions. The paper looks from outside at 30 minutes of five people, and pjdhiro records from inside more than a year of their own. The difference that looks largest is that the paper does not ask what is moving people (the driving source), and that may be the very place pjdhiro is following.
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">Caution</span>The paper does not mention pjdhiro. Setting the two side by side is Claude's reading. Apart from the words quoted in the original English, what the paper says is given here in Claude's words.</p>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="why-set-it-beside-the-work-of-other-people"><summary><h2 class="sec-h2">Why set it beside the work of other people?</h2></summary><div class="secbody">
+<p><a id="vc-why"></a>When pjdhiro found this paper, they wrote the following and asked Claude to look into it.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> I think the way of working resembles mine. I'd like to contrast the two.</p>
+</blockquote>
+<p>After Claude had read the paper and lined up the two ways of working, pjdhiro said this about how to place this work.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> I think this is work with a metacognitive position, for when I look objectively at my very way of making this repo. By contrast, it points to my way of working. Within the differences from others.</p>
+</blockquote>
+<p>pjdhiro has been writing about their own way in the reader "<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a>". The material placed on pjdhiro's side on this page is drawn mainly from the chapter pages split off from that page and from "<a href="../ai-collab/ai-collab-en.html">How the Collaboration with AI Proceeds</a>". There are parts of oneself that are hard to see from one's own side alone. Set beside someone else who is doing something similar, what is the same and what is different may become visible a little from outside.</p>
+</div></details><details class="sec" id="what-did-the-paper-study-and-how"><summary><h2 class="sec-h2">What did the paper study, and how?</h2></summary><div class="secbody">
+<p><a id="vc-paper"></a>The paper is an exploratory qualitative study written by Sato, D., of the graduate school of knowledge science at the Japan Advanced Institute of Science and Technology (JAIST). It was placed on Jxiv, the preprint server of JST, in August 2026.</p>
+<p>Its question concerns the stage that a theory of organizational knowledge (the SECI model of Ikujiro Nonaka and Hirotaka Takeuchi) calls "externalization", that is, the stage of putting into words knowledge that is hard to put into words (tacit knowledge). It asks how dialogue with a generative AI changes that stage. Five designers with 11 to 20 years of practice in UI/UX were asked to make the topmost screen of a web page in 30 minutes, giving a generative AI tool (Figma Make) nothing but written instructions in Japanese. While they worked they were asked to say aloud what they were thinking (think-aloud), and those words were analyzed.</p>
+<p>What it found is mainly three things.</p>
+<ul>
+<li>When the mood or tone of the output was off from what they expected, people often looked again at their own words, asking what they had wanted to say (this was less common when the gap was in structure).</li>
+<li>The experienced designers did not only make their instructions finer. They switched to a form of consultation, such as asking for three options, and kept the deciding on their own side.</li>
+<li>After narrowing down as far as color codes and numerical sizes, the experienced designers deliberately went back to vague words, such as asking for more of the momentum of a startup, searched again, and then narrowed down again. The paper calls this Strategic Oscillation.</li>
+</ul>
+<p>There was one person who said they felt like giving up by now, and whose feelings moved away from the work (the paper treats this as a case of disengaging). That person kept adding details of operation, such as numerical specifications, and kept placing the cause of things not going well on the side of the AI's understanding. What the word "LP" (landing page) meant stayed out of line with the AI.</p>
+<details class="acc"><summary>More — key sentences of the paper</summary>
+
+<ul>
+<li>A gap is not necessarily a failure: "such deviations are not necessarily “failures.” Rather, they can function as “cues”" (p.3).</li>
+<li>Gaps in mood and deep reflection: in rounds where only meaning, mood or tone was off, reflection on one's own words and premises appeared in 7 out of 10; in rounds where only structure, layout or technical detail was off, in 1 out of 6 (Table 9, p.37). The paper says that it cannot speak of cause, and that this is a descriptive tendency (p.38). The representative remark is "Actually, what did I mean by ‘modern’?" (p.30).</li>
+<li>Going back is searching again: the return to vague words after reaching numbers worked not as a retreat but as an "exploration restart" (p.44). The participant with 20 years of experience said that going back and forth several times to raise the precision suits them better than settling the details from the start (p.46).</li>
+<li>A mirror of probability: the AI does not empathize and guess. It takes the words as they are and returns an output interpreted by probability. The person using it is therefore made to face the vagueness and the unspoken premises of their own words (pp.47–48). However, in the one person whose basic concept of the task was not aligned with the AI, this working did not occur (pp.47–48).</li>
+<li>The conclusion: if tacit knowledge is "knowledge that cannot be verbalized without dialogue with an appropriate other", then AI, precisely because it cannot be predicted, may become a catalyst for reflection that dialogue between people alone does not reach (p.58).</li>
+</ul>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv (<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>; <a href="https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/5731">the Jxiv page</a>; checked in the text of the PDF of version 2 [2026-08-17, the manuscript before peer review as submitted to a journal]; CC BY-NC-ND 4.0). The same study appears under a changed title in the <em>International Journal of Human–Computer Interaction</em> (2026, <a href="https://doi.org/10.1080/10447318.2026.2755250">"From Vibe to Code—and Back"</a>). What this page read is the Jxiv version.</p>
+</details>
+
+</div></details><details class="sec" id="where-do-they-look-like-they-overlap"><summary><h2 class="sec-h2">Where do they look like they overlap?</h2></summary><div class="secbody">
+<p><a id="vc-common"></a>When what the paper found is set beside the way pjdhiro has been making this site, six places look like overlaps.</p>
+<h3 id="treating-gaps-as-cues-not-as-things-to-repair">Treating gaps as cues, not as things to repair</h3>
+<p><a id="vc-gap"></a>In the paper, the AI's output being off from what was expected became the occasion for looking again at one's own words.</p>
+<p>pjdhiro has reviewed what Claude writes and has written down, together with the reasons, the places where pjdhiro's judgment and Claude's judgment diverged ("<a href="../ai-collab/ai-collab-en.html">How the Collaboration with AI Proceeds</a>"). What was written down goes into the instructions that Claude reads every time before starting to write. The gaps are treated less as something to erase than as material for the next judgment. Love-Driven Development also sees the collision of different things as indispensable to the shape in which things are born ("<a href="ldd-creation-en.html">What shape does creation take?</a>").</p>
+<h3 id="going-back-and-forth-between-vague-words-and-concrete-words">Going back and forth between vague words and concrete words</h3>
+<p><a id="vc-oscillation"></a>The experienced designers in the paper narrowed down to the concrete, then deliberately went back to vague words and searched again.</p>
+<p>pjdhiro likens the way development proceeds to depth-first search.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> The image is like a depth-first search algorithm. I think there is something like exhaustive search that assumes misses. It isn't perfect.</p>
+</blockquote>
+<p>It is the form of going on to a dead end, coming back, and searching for the next path ("<a href="ldd-development-en.html#ldd-development-when">Love-Driven Development: How It Sees Development</a>"). In words, too, the core term of Love-Driven Development is left vague as "what I want to call Love", and the words that point to it are likened to a finger pointing at the moon (<a href="ldd-concept-en.html#ldd-finger">the parable of the finger pointing at the moon</a>). On the other hand, the instructions given to Claude are put into words in fine detail. A term held vague and sentences narrowed down finely seem to stand side by side within the same work.</p>
+<h3 id="having-the-ai-put-out-proposals-and-keeping-the-deciding-on-the-human-side">Having the AI put out proposals, and keeping the deciding on the human side</h3>
+<p><a id="vc-consult"></a>The experienced designers in the paper switched to a form of consultation, asking for three options, and kept the choosing on their own side. The participant with 20 years of experience was at first reluctant to switch, wanting to convey accurately what was in their head. The paper writes that an orientation toward control that comes from long experience ("control orientation") can also become a wall (p.42).</p>
+<p>On this site, too, Claude researches and puts out proposals ("<a href="../ai-collab/ai-collab-en.html">How the Collaboration with AI Proceeds</a>"). Love-Driven Development does not take the form of a procedure, because it comes from the view of dealing with things that cannot all be controlled (the chapter "<a href="ldd-concept-en.html#ldd-development-name">Is Love-Driven Development the name of a method?</a>"). It may be looking at the same place as the paper does when it says that an orientation toward control can also become a wall.</p>
+<h3 id="when-a-conversation-does-not-mesh-aligning-what-the-words-mean-first">When a conversation does not mesh, aligning what the words mean first</h3>
+<p><a id="vc-align"></a>The participant whose feelings moved away kept adding numbers while what the word "LP" meant stayed out of line with the AI. The paper puts forward, as a provisional proposition, that aligning what the words mean (the concepts) is needed before aligning the operations (p.48).</p>
+<p>The reason pjdhiro went looking for words in various fields, such as physics, psychology and management studies, was also that conversations did not mesh.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Going to look in various fields was probably partly intellectual curiosity, and partly being drawn in like gravity, but the big thing was being troubled when conversations did not mesh. Because it got in the way, I looked for a common vocabulary; that is the background.</p>
+</blockquote>
+<p>("<a href="love-trajectory-en.html#lt-fields">Why did pjdhiro go looking in many fields?</a>")</p>
+<h3 id="putting-into-words-within-dialogue-what-does-not-easily-become-words">Putting into words, within dialogue, what does not easily become words</h3>
+<p><a id="vc-tacit"></a>The paper concludes that, if tacit knowledge is knowledge that cannot be put into words without dialogue with an appropriate other, then AI, precisely because it cannot be predicted, may become a catalyst for reflection.</p>
+<p>pjdhiro likens the work of this past year and more to an app called me.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's words (translated by Claude):</strong> It was work that could also be described as: the app called me was a black box, and I coded its behavior and functions in a new language as quality tests.</p>
+</blockquote>
+<p>("<a href="love-trajectory-en.html#lt-line">A Year of Making the App Called Me Readable</a>"). It is the work of putting into words, from its behavior, a self whose inside cannot be seen. An article on pjdhiro's blog (what pjdhiro observed, put into an article by Claude) also says that, since teaming up with AI, "I became 'the one who conveys intent'" (translated by Claude; <a href="https://uminomae.github.io/pjdhiro/20260210-llm-knowledge-management/">For those who use SaaS for knowledge management</a>, in Japanese).</p>
+<h3 id="writing-first-the-conditions-under-which-it-holds-and-the-one-case-that-does-not-fit">Writing first the conditions under which it holds, and the one case that does not fit</h3>
+<p><a id="vc-conditions"></a>The paper first writes the conditions under which its own framework does not hold: when the AI's output is not off; when the habit or the ability to reflect is lacking, so that it is hard to proceed; when what the words mean cannot be shared (a provisional condition from one person's case); and outside Japanese, where the way of dividing the grain of words has not been checked. It states that this is not a model of the mind that holds everywhere (pp.11–12). It also reads thickly the case of the one person whose feelings moved away, examining other explanations one by one in a table (pp.50–53).</p>
+<p>Love-Driven Development carries a β in its title and is put as "what I want to call Love", without asserting it outright. The papers it refers to are also placed as scaffolding for viewpoints, not for argument ("<a href="../ai-collab/ai-collab-en.html">How the Collaboration with AI Proceeds</a>").</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding.</p>
+</blockquote>
+<p>The stance of putting conditions and limits first looks common to the two.</p>
+</div></details><details class="sec" id="places-that-look-like-another-face-of-the-same-thing"><summary><h2 class="sec-h2">Places that look like another face of the same thing</h2></summary><div class="secbody">
+<p><a id="vc-faces"></a>The places that look different are also lined up as faces of the same thing seen from different positions, not by which is better.</p>
+<h3 id="from-outside-five-people-for-30-minutes-from-inside-one-person-for-more-than-a-year">From outside, five people for 30 minutes; from inside, one person for more than a year</h3>
+<p><a id="vc-outside-inside"></a>The paper looks at other people's work from outside, with two researchers assigning codes to the words spoken aloud and to the interviews held afterward.</p>
+<p>pjdhiro looks at their own work from inside. The record of it (the history of changes, and the rules in which the gaps in judgment are written in general form) remains in this site's public place, and the course of the year can also be read on another page ("<a href="love-trajectory-en.html">A Year of Making the App Called Me Readable</a>"). It can also be read this way: the loop that the paper watched from outside for 30 minutes at a time is one that pjdhiro has kept turning on themself for more than a year, and recorded.</p>
+<h3 id="what-the-mirror-reflects">What the mirror reflects</h3>
+<p><a id="vc-mirror"></a>The paper called AI a mirror of probability. It means that, because the AI does not empathize and takes words as they are, the person using it is made to face the vagueness of their own words.</p>
+<p>In the way this site is made, one more thing seems to be reflected in the mirror. pjdhiro sees Claude as an imitation of human beings, and sees that what Claude misunderstands, readers will also misunderstand with high probability, and so also uses Claude in the role of reviewer (2-8 of "<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro's views and ways of judging</a>" in this site's rules, in Japanese). The mirror may be reflecting both the vagueness of one's own words and the misreadings of other people.</p>
+<h3 id="the-area-given-to-ai">The area given to AI</h3>
+<p><a id="vc-roles"></a>At the end of the paper, its author discloses that AI (Claude) was used only for editing the English manuscript (grammar, phrasing, formatting), and that the analysis, theory and interpretation are the author's own (p.58).</p>
+<p>On this site, Claude researches and writes the body text, and pjdhiro's words are shown separately in quoted cards ("<a href="../ai-collab/ai-collab-en.html">How the Collaboration with AI Proceeds</a>"). The area given to AI differs in breadth, but both are written in a form that lets the reader see who did what.</p>
+<h3 id="where-to-place-the-cause-of-a-gap">Where to place the cause of a gap</h3>
+<p><a id="vc-attribution"></a>In the paper, the four people for whom it went well placed the cause of the gaps on the side of their own words, and the one whose feelings moved away kept placing it on the side of the AI's understanding (p.44).</p>
+<p>In pjdhiro's way, the gaps written down are named on the AI's side, as errors in what Claude wrote. What gets corrected, however, is the instructions that pjdhiro gives Claude every time. This is likened to a regression test: human judgment is written as the expected output, and it is checked whether an error corrected before is being repeated ("<a href="../ai-collab/ai-collab-en.html">How the Collaboration with AI Proceeds</a>"). The cause does not seem to be placed on one side only, inside or outside; the work seems to turn with it placed on both. pjdhiro looks back as follows on entrusting their arguments to AI.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.</p>
+</blockquote>
+<p>("<a href="trust.html#ldd-safety">How do reassurance and dependence differ from trust?</a>", in Japanese)</p>
+</div></details><details class="sec" id="what-can-be-seen-by-lining-them-up"><summary><h2 class="sec-h2">What can be seen by lining them up?</h2></summary><div class="secbody">
+<p><a id="vc-answer"></a>The paper's framework is a loop: expecting, running into a gap, reflecting, changing (ECRT). Read through the five stages of creation (field, wave, edge, vortex, bundle), running into a gap looks like the edge, where different things meet, and the words after the change look like the vortex. It may be possible to read it as one small change, from the self before noticing to the self that has noticed, happening again and again within the 30 minutes.</p>
+<p>The paper writes of this under the name "externalization", the putting into words of tacit knowledge. It writes that the reasons the experienced designers switched to a form of consultation differed from person to person. One said that it was faster, and another said that the AI might have more options (pp.41–42). But what drives people there is not part of the paper's question. That is the place of the driving source, which Love-Driven Development is following, and it is where the two ways look furthest apart.</p>
+<p>One more thing: the paper's conclusion goes as far as placing AI as a catalyst for reflection that dialogue between people alone does not reach. In pjdhiro's way, a public record that the two of them read and write (this site and the history of its changes) is placed between pjdhiro and Claude. pjdhiro sees that the repo remembers, that they may be reading and rebuilding the memory inside themself, and that this resembles Claude, which does not remember across sessions (1-2 of "<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro's views and ways of judging</a>" in this site's rules, in Japanese). It also seems possible to see it as a third thing, the record, being added to dialogue with an other.</p>
+</div></details><details class="sec" id="method-and-sources"><summary><h2 class="sec-h2">Method and sources</h2></summary><div class="secbody">
+<p><a id="vc-method"></a>Claude read version 2 of the paper on Jxiv (65 pages in all) in the text of the PDF, and noted down the method and the findings with page numbers. Claude then drew the material on the side of pjdhiro's way from the chapter pages split off from "<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a>", "How the Collaboration with AI Proceeds", the page on the course of the year, "What Is Trust", this site's rules and pjdhiro's blog, and lined up the places that look similar first and the places that look different after. The way of lining them up and the reading are Claude's.</p>
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv (<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>; checked in the text of the PDF of version 2; CC BY-NC-ND 4.0)</li>
+<li>pjdhiro, 「ナレッジ管理に SaaS を使っている方へ」 (For those who use SaaS for knowledge management; 2026-02-10, <a href="https://uminomae.github.io/pjdhiro/20260210-llm-knowledge-management/">pjdhiro's blog</a>, in Japanese)</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="love-trajectory-en.html">A Year of Making the App Called Me Readable</a> ・
+                <a href="vibe-to-code.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

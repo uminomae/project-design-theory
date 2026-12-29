@@ -5600,7 +5600,24 @@
      "label": "注意",
      "text": "論文は pjdhiro に触れていません。二つを並べたのは Claude の読みです。論文の訳は Claude の訳です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "pjdhiro's Way, Set Beside Vibe to Code",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How does pjdhiro's way look when it is set beside the work of other people who, in dialogue with a generative AI, put into words what does not easily become words?"
+     },
+     {
+      "label": "Current answer",
+      "text": "These look like overlaps: treating gaps with the AI as cues and not as things to repair; going back and forth between vague words and concrete words; having the AI put out the proposals while the deciding stays on the human side; aligning what the words mean first when a conversation does not mesh; putting into words, within dialogue, what does not easily become words; and writing first the conditions under which something holds and the one case that does not fit. The places that look different can, it seems, all be lined up as faces of the same thing seen from different positions. The paper looks from outside at 30 minutes of five people, and pjdhiro records from inside more than a year of their own. The difference that looks largest is that the paper does not ask what is moving people (the driving source), and that may be the very place pjdhiro is following."
+     },
+     {
+      "label": "Caution",
+      "text": "The paper does not mention pjdhiro. Setting the two side by side is Claude's reading. Apart from the words quoted in the original English, what the paper says is given here in Claude's words."
+     }
+    ]
+   }
   },
   "reader/vulnerability-questions.html": {
    "title": "脆弱性を見つめる問いと、使う先",
