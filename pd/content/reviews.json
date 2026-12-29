@@ -1599,6 +1599,15 @@
         "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
+    "looking-closer-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "looking-closer.html": [
       {
         "kind": "ai",
