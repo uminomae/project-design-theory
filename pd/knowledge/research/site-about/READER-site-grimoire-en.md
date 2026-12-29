@@ -9,27 +9,27 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="site-grimoire-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, on its own initiative, connects pjdhiro's analogy of a grimoire (a book of magic) with the types of pages on this site, and rereads the names of the boxes in the figures as names from a grimoire.</p>
 <p>Question: when this site is read as a grimoire, what can the types of pages and the boxes in the figures be called?</p>
-<p>Answer for now: every box in the figures of the four views has a grimoire name that fits it. A library is a skill, a method is how to use skills, and a contents page is the contents of the grimoire.</p>
+<p>Answer for now: the boxes in the figures of the four views have grimoire names that fit them, apart from a few that keep their original names. A library is a skill, a how-to page is how to use skills, and a contents page is the contents of the grimoire.</p>
 <p>Outline: the page sets out the analogy of the grimoire, and then, for each of the figures (types of pages, containers, UML, DITA), places a figure with the names replaced and its table.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>When this site is read as the grimoire of a "project designer", an adventurer's job, what can the types of pages, and the boxes in the figures of the four views, be called?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When this site is read as the grimoire of a "project designer" (a job for adventurers), what can the types of pages, and the boxes in the figures of the four views, be called?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>In pjdhiro's analogy, this repository is the grimoire of a "project designer", an adventurer's job in another world called "the real world". Read with those names, a library becomes a skill, a method becomes how to use skills, a contents page becomes the contents of the grimoire, and a record becomes the record of an adventure. In the container figure the knowledge base becomes the pages of the grimoire and the reader becomes an adventurer, and the boxes in the UML and DITA figures also have grimoire names that fit them.</p>
+<p>In pjdhiro's analogy, this repository is the grimoire of a "project designer", which is a job for adventurers in another world called "the real world". Read with those names, a library becomes a skill, a how-to page becomes how to use skills, a contents page becomes the contents of the grimoire, and a record becomes the record of an adventure. In the container figure the knowledge base becomes the pages of the grimoire and the reader becomes an adventurer, and the boxes in the UML and DITA figures also have grimoire names that fit them.</p>
 </div>
 
 ## Reading as a grimoire
 
 <!--OPEN-->
 
-In pjdhiro's analogy, this repository is the grimoire of a project designer, one of the adventurer's jobs in 'another world called "the real world" (with no memory of past lives)', into which pjdhiro was born.<!--出どころ:発言 2026-12-17--> In pjdhiro's analogy, this grimoire does not promise victory. Its main effect is resisting debuffs (status ailments).
+In pjdhiro's analogy, this repository is the grimoire of a project designer, which is one of the jobs for adventurers in 'another world called "the real world" (with no memory of past lives)', into which pjdhiro was born.<!--出どころ:発言 2026-12-17--> In pjdhiro's analogy, this grimoire does not promise victory. Its main effect is resisting debuffs (status ailments).
 
 <details id="sa-i-gr" data-peek hidden><summary>How to read the grimoire figure</summary>
 
-This figure is the figure of knowledge types in "Knowledge Types: Comparing Pages to Parts of Code", with only the names of the boxes replaced by means of the table below. The shapes, the numbers and the explanatory sentences are the same as in the original figure. To the right of [ ] is the type of page before the replacement. Main body, Outside and Outside the kinds, which are not in the table, keep their original names.
+This figure is the figure of knowledge types in "Knowledge Types: Comparing Pages to Parts of Code", with only the names of the boxes replaced by means of the table below. The shapes, the numbers and the explanatory sentences are the same as in the original figure. To the right of [ ] is the type of page before the replacement. Main body, Originals, Outside and Outside the kinds, which are not in the table, keep their original names.
 
 </details>
 
@@ -54,8 +54,8 @@ This is the table used for the replacement. On the left is the type of page, and
 | Self-made | Unique skills | Writes the terms, tentative readings and hypotheses that this site has put forward |
 | External | Others' unique skills | Brings in the terms and theories of outside authors (translations and copies, and concept pages for the terms of outside theories) |
 | Adapter | Skill copy | Makes another person's skill one's own through appraisal and mastery (practice, and the number of times it has been used). It cannot be used right away |
-| Test code | Pre-cast check | Checks, before casting, that this magic is not being used wrongly, around the incantation, the spell formula and the casting conditions<!--出どころ:発言 2026-12-17--> |
-| Record | Adventure record | Keeps the road that has been walked, and what happened there |
+| Test code | Pre-cast check | Checks, before casting, whether this magic is being used wrongly in anything to do with the incantation, the spell formula or the casting conditions<!--出どころ:発言 2026-12-17--> |
+| Record | Adventure record | Records the road that has been walked, and what happened along it |
 
 </div>
 <!-- grimoire-dict:end -->
@@ -155,4 +155,4 @@ This is the table used for the replacement.
 
 <!--OPEN-->
 
-This page is the extra chapter "Reading as a grimoire", moved from "[Contents: Types of Pages](site-architecture-en.html)" without changing its words (2026-12-19). The figures are made by a tool (pd/scripts/build-grimoire-figure.py) from the figures on the pages of the four views. Claude is responsible for the text.
+The Japanese original of this page was an extra chapter, "Reading as a grimoire", of "[Contents: Types of Pages](site-architecture-en.html)". It was moved here on 2026-12-19, and only the words that pointed to where a figure was (such as "above") were changed. The figures are made by a tool (pd/scripts/build-grimoire-figure.py) from the figures on the pages of the four views. Claude is responsible for the text.
