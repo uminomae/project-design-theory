@@ -5859,6 +5859,103 @@
       }
     },
     {
+      "id": "ku-en-self-protective",
+      "word": "ku-en",
+      "stage": "self-protective",
+      "text": "Emptiness may be received as an excuse for making people let go of what they want. From a view in which possessions show where one stands in power, having nothing may look like losing power",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-things"
+        ]
+      }
+    },
+    {
+      "id": "ku-en-conformist",
+      "word": "ku-en",
+      "stage": "conformist",
+      "text": "Emptiness may be received as a venerable teaching, without question. From a view that divides things into right and wrong, a form that sets up neither side of a pair may be hard to grasp",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "ku-en-expert",
+      "word": "ku-en",
+      "stage": "expert",
+      "text": "Emptiness may be received as doctrinal knowledge that has to be understood correctly. Deciding which school's reading is correct may look like what understanding is",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "ku-en-achiever",
+      "word": "ku-en",
+      "stage": "achiever",
+      "text": "Emptiness may be received as a means of putting the mind in order so as to head for a goal. Because staying without knowing is not an option, the person may want to settle the meaning of emptiness as one answer",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "ku-en-pluralist",
+      "word": "ku-en",
+      "stage": "pluralist",
+      "text": "Emptiness may be received as overlapping with the view that every viewpoint is relative. When there seems to be nothing to rely on, the person may lean toward the nihilism that nothing has any meaning",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-def"
+        ]
+      }
+    },
+    {
+      "id": "ku-en-strategist",
+      "word": "ku-en",
+      "stage": "strategist",
+      "text": "Emptiness may be received as a way of seeing that holds two things that oppose and yet depend on each other, without settling on one side",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "ku-en-construct-aware",
+      "word": "ku-en",
+      "stage": "construct-aware",
+      "text": "Emptiness may be received as overlapping with the noticing that even purposes and the ego are constructs made by people. The person may suffer from being unable to explain emptiness fully with the maps of reason",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-dismantle",
+          "ca-futile"
+        ]
+      }
+    },
+    {
+      "id": "ku-en-unitive",
+      "word": "ku-en",
+      "stage": "unitive",
+      "text": "Emptiness may be received as seeing that there is no distinction at the source, while still using names to make distinctions",
+      "basis": {
+        "items": [
+          "un-names",
+          "uni-emo-2"
+        ]
+      }
+    },
+    {
       "id": "leadership-self-protective",
       "word": "leadership",
       "stage": "self-protective",
@@ -7305,6 +7402,101 @@
       }
     },
     {
+      "id": "creation-definition-en-self-protective",
+      "word": "creation-definition-en",
+      "stage": "self-protective",
+      "text": "Creation may be received as something whose worth is decided by whether it brings gain to oneself. Newness that brings no gain may look like something there is no reason to take up",
+      "basis": {
+        "items": [
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-en-conformist",
+      "word": "creation-definition-en",
+      "stage": "conformist",
+      "text": "Creation may be received with caution, as stepping outside custom and making waves. The person may feel that they want to be clearly shown what to make and how",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-en-expert",
+      "word": "creation-definition-en",
+      "stage": "expert",
+      "text": "Creation may be received as polishing one's specialist skill and finishing something other people could not make. A way of making that differs from one's own may look like poor work",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-en-achiever",
+      "word": "creation-definition-en",
+      "stage": "achiever",
+      "text": "Creation may be received as the power to produce results that make society and work better. The person may see it as something whose degree can be measured and increased",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-en-pluralist",
+      "word": "creation-definition-en",
+      "stage": "pluralist",
+      "text": "For people of the Individualist form, it may be received as trying things freely and exploring as if at play, within the room to be oneself. There may be hesitation about deciding which work is superior",
+      "basis": {
+        "items": [
+          "pl-room",
+          "pl-problem",
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-en-strategist",
+      "word": "creation-definition-en",
+      "stage": "strategist",
+      "text": "Creation may be received as solving far-reaching problems in a coherent form, from outside the frame, while taking conventional ways into account rather than rejecting them",
+      "basis": {
+        "items": [
+          "st-creative"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-en-construct-aware",
+      "word": "creation-definition-en",
+      "stage": "construct-aware",
+      "text": "For people of the Construct-aware form, it may be received as making, with devotion, something that embraces the whole, while knowing that meanings are made. For people of the Ego-aware form, it may be received as a movement that falls apart as soon as it is made",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "creation-definition-en-unitive",
+      "word": "creation-definition-en",
+      "stage": "unitive",
+      "text": "Creation may be received as attuning oneself to what comes without being held by it, and witnessing what emerges. The person may also see giving names to what has been made as needed for understanding one another",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-names"
+        ]
+      }
+    },
+    {
       "id": "consciousness-self-protective",
       "word": "consciousness",
       "stage": "self-protective",
@@ -7468,6 +7660,78 @@
       "word": "intrinsic-motivation",
       "stage": "strategist",
       "text": "自分の中にも、成長の向きと保身の向きの両方があるものとして受け取られるのかもしれない。いま動いている動機から始めて、それをどう生かすかに目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-en-self-protective",
+      "word": "intrinsic-motivation-en",
+      "stage": "self-protective",
+      "text": "The call to love one's work may sound like a ploy to make people work without raising their pay. Being asked for one's real motivation may feel like having a weakness seized on",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-en-conformist",
+      "word": "intrinsic-motivation-en",
+      "stage": "conformist",
+      "text": "It may be received as the right kind of motivation, the one a good worker is supposed to have. It may become hard to say that one works for money or for one's family",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-en-expert",
+      "word": "intrinsic-motivation-en",
+      "stage": "expert",
+      "text": "It may be received as the correct way for motivation to be. People who do not reach one's own standards may look like people short of motivation",
+      "basis": {
+        "items": [
+          "ex-oth-3",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-en-achiever",
+      "word": "intrinsic-motivation-en",
+      "stage": "achiever",
+      "text": "It may be received as the way people move who grow of their own accord and produce results. The talk may easily turn into saying that everyone should move the way one does oneself",
+      "basis": {
+        "items": [
+          "ach-like-me",
+          "ach-self-1"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-en-pluralist",
+      "word": "intrinsic-motivation-en",
+      "stage": "pluralist",
+      "text": "It may be received as one name among motivations as many as there are people. There may be hesitation about deciding which motivation is good",
+      "basis": {
+        "items": [
+          "pl-oth-3",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "intrinsic-motivation-en-strategist",
+      "word": "intrinsic-motivation-en",
+      "stage": "strategist",
+      "text": "It may be received as something with both a direction of growth and a direction of self-protection, within oneself as well. Attention may turn to starting from the motivation that is moving now, and to how to make use of it",
       "basis": {
         "items": [
           "st-oth-2",
@@ -8373,6 +8637,102 @@
         {
           "stage": "construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware）",
+          "fear": [
+            "ca-main"
+          ],
+          "defense": [
+            "ca-def"
+          ]
+        }
+      ]
+    },
+    "intrinsic-motivation-en": {
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "Anxiety and fear",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "Defense",
+          "type": "items",
+          "key": "defense"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "fear": [
+            "sp-main"
+          ],
+          "defense": [
+            "sp-def"
+          ]
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "fear": [
+            "conf-main",
+            "conf-main-2"
+          ],
+          "defense": [
+            "conf-def"
+          ]
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "fear": [
+            "ex-main"
+          ],
+          "defense": [
+            "ex-def"
+          ]
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "fear": [
+            "ach-fear",
+            "ach-fear-2"
+          ],
+          "defense": [
+            "ach-def"
+          ]
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "fear": [
+            "pl-parts",
+            "pl-box"
+          ],
+          "defense": [
+            "pl-def"
+          ]
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "fear": [
+            "st-main",
+            "st-main-3"
+          ],
+          "defense": [
+            "st-def"
+          ]
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware / Ego-aware",
           "fear": [
             "ca-main"
           ],
@@ -12668,6 +13028,56 @@
       "kind": "test"
     },
     {
+      "id": "ku-en",
+      "page": "heart-sutra-en",
+      "lang": "en",
+      "term": "\"Emptiness\"",
+      "title": "How \"emptiness\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How emptiness may be received (inference)"
+      },
+      "notes": [
+        "The basis column gives, from the statements Cook-Greuter (2013) wrote for each stage (self and others, fear, rules and rightness, control and uncertainty, defense, time ahead, emotion), the ones used as the source of the inference in the same row. The division into facets given in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fit them and they rest on a sentence completion test (p. 74). Cook-Greuter does not describe emptiness stage by stage. The inference column is this page's inference, from the basis in the same row, of what \"emptiness\" (空, <em>kū</em>) might be received as. Even within one stage there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages?</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ku-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ku-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ku-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ku-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ku-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ku-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ku-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "ku-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "leadership",
       "page": "leadership",
       "lang": "ja",
@@ -13445,6 +13855,58 @@
       "kind": "test"
     },
     {
+      "id": "creation-definition-en",
+      "page": "creation-definition-en",
+      "lang": "en",
+      "term": "\"Creation\"",
+      "title": "How \"creation\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"creation\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column picks out, from the explanations Cook-Greuter (2013) gives for each stage, the places that touch on the distance taken from rules and set ways, how worth is seen, and how new things are sought, and lines them up with numbers and headings. The headings were added by Claude. The original source has no table of this form. The inference column is Claude's inference, applying the basis in the same row to the word \"creation\".",
+        "The original source does not write about how the word \"creation\" is received at each stage. No row is placed for the Impulsive stage, because no statement that could be tied to \"creation\" could be chosen for it.",
+        "The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "creation-definition-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "creation-definition-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "creation-definition-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "creation-definition-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "creation-definition-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "creation-definition-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "creation-definition-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "creation-definition-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "consciousness",
       "page": "consciousness",
       "lang": "ja",
@@ -13537,6 +13999,49 @@
         {
           "stage": "strategist",
           "reading": "intrinsic-motivation-strategist"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "intrinsic-motivation-en",
+      "page": "intrinsic-motivation-misreadings-en",
+      "lang": "en",
+      "term": "\"Intrinsic motivation\"",
+      "title": "How \"intrinsic motivation\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"intrinsic motivation\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), the places that touch on how people are seen and how rightness is divided, and lines them up by number and heading. The headings were given by Claude. The original source has no table in this form. The inference column is Claude's inference, applying the basis in the same row to the term \"intrinsic motivation\".",
+        "The original source does not write about how the term \"intrinsic motivation\" is received at each stage.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages?</a>”, in Japanese). The table is not for judging people, or the people who wrote the theories, either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "intrinsic-motivation-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "intrinsic-motivation-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "intrinsic-motivation-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "intrinsic-motivation-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "intrinsic-motivation-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "intrinsic-motivation-en-strategist"
         }
       ],
       "kind": "test"

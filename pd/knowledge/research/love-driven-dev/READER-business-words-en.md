@@ -233,7 +233,7 @@ To read the theory of intrinsic motivation, you can go from [What is intrinsic m
 
 ### Negative capability
 
-The letter of Keats, who named this word, can be read in "[What is negative capability?](negative-capability.html)" (in Japanese).
+The letter of Keats, who named this word, can be read in "[What is negative capability?](negative-capability-en.html)".
 
 <div class="tablefit cols-2">
 

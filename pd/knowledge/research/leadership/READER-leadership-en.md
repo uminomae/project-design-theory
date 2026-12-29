@@ -173,7 +173,7 @@ The next table lines up, stage by stage, one pair to a row, the statements of th
 <a id="ld-related"></a>The word leadership also appears on the following pages.
 
 - [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html): a paper that follows the formation of strategy as the intertwining of three forces, environment, leadership and organization
-- [Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement.html) (in Japanese): a paper on SECI, *ba* and leadership
+- [Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement-en.html): a paper on SECI, *ba* and leadership
 - [What Is Psychological Safety](psychological-safety-en.html): the stage of development of those who lead and the transformation of organizations (Rooke and Torbert)
 - [Contents: Interpersonal Skills](interpersonal-skills-en.html#is-leadership): as one of the abilities for relating to people
 - [Skills Required in 2032, and the Readers of This Site](wef-2027-skills-en.html): the row "Leadership and social influence"

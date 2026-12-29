@@ -6,6 +6,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 英語版 gravity-well-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
@@ -38,6 +39,8 @@
     <meta name="robots" content="noindex">
     <title>重力の井戸とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/gravity-well.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/gravity-well.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/gravity-well-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="重力の井戸は、重力のはたらきを、すり鉢のようなくぼみとして描いた絵。重力場を重力ポテンシャルの深さとして描いた模式図で、中心は動かず、何もないかのように見え、自分からは見えない。Love駆動開発の読み物は、この絵を、見えない駆動源を考えるたとえとして使う。どこまでが物理の事実で、どこからがたとえかを分けて書く。">
     <meta property="og:title" content="重力の井戸とは">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="gravity-well.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="gravity-well-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -104,7 +111,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/gravity-well/READER-gravity-well.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>重力の井戸とは <span class="reader-version" data-reader-version="1.058" title="版。直すたびに 0.001 上がります">ver. 1.058</span></h1>
+                <h1>重力の井戸とは <span class="reader-version" data-reader-version="1.059" title="版。直すたびに 0.001 上がります">ver. 1.059</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="gw-gist"><span class="reader-lead__label">ざっくりいうと</span>

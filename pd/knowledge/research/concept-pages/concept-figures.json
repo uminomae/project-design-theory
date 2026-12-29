@@ -553,6 +553,27 @@
       "zoom_title": "状態の名前と、その間の道"
     },
     {
+      "id": "state-loop-five-en",
+      "page": "state-loop-en",
+      "anchor": "章「心の状態遷移を、一旦どう定義するか」の、名前の表の後",
+      "purpose": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと",
+      "prompt": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-five-en.svg",
+      "alt": "A figure of four states and the paths between them. From “As usual”, when pressure presses close, to “Shaken”. When there is support, to “Holding”; when the pressure goes beyond tolerance, to “Protecting”. “Protecting” goes back to “Shaken” when the protection comes undone. “Holding” goes to “Protecting” when the pressure grows. From “Holding” to “As usual” runs a thick arrow on which is written “Changing, the grip loosens”.",
+      "caption": "The names of the states, and the paths between them",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-29",
+      "stale_when": "状態の名前か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "The names of the states, and the paths between them"
+    },
+    {
       "id": "state-loop-whole",
       "page": "state-loop",
       "anchor": "章「どんな道で、移るのか」の「詳しく — ほかにも道がある」の畳み",
@@ -574,6 +595,27 @@
       "zoom_title": "場と遅い層に包まれた、全体の図"
     },
     {
+      "id": "state-loop-whole-en",
+      "page": "state-loop-en",
+      "anchor": "章「どんな道で、移るのか」の「詳しく — ほかにも道がある」の畳み",
+      "purpose": "五つの状態の輪が、場と遅い層に包まれていること",
+      "prompt": "五つの状態の輪が、場と遅い層に包まれていること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-whole-en.svg",
+      "alt": "The whole figure. There are fifteen paths among the five states. Besides the six paths of the small figure, there are a path of being drawn and going willingly to be shaken, a path of laughing and coming undone, a path of having already fallen on noticing, a path of protecting without noticing, and others. Around them is the field, made of people, relations, environment and work; below is the slow layer, made of upbringing, the hole being protected, what has been left behind, and tolerance.",
+      "caption": "The whole figure, wrapped in the field and the slow layer",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-29",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "The whole figure, wrapped in the field and the slow layer"
+    },
+    {
       "id": "state-loop-between",
       "page": "state-loop",
       "anchor": "章「人と人では、何が起きているか」",
@@ -593,6 +635,27 @@
       "stale_when": "五つの状態か、その間の道を直したとき",
       "inline": true,
       "zoom_title": "二人の状態が、互いを動かす"
+    },
+    {
+      "id": "state-loop-between-en",
+      "page": "state-loop-en",
+      "anchor": "章「人と人では、何が起きているか」",
+      "purpose": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること",
+      "prompt": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-between-en.svg",
+      "alt": "A figure of two people. On the left, “Person shaken now”; on the right, “Person nearby”. Both have three states: shaken, holding, protecting. The shaking on the left passes to the right. If the right is holding, it becomes support for the left to hold. If the right is protecting, it becomes pressure that turns the left toward protecting.",
+      "caption": "The states of two people move each other",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-29",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "The states of two people move each other"
     },
     {
       "id": "psyche-asis-loop-uml",

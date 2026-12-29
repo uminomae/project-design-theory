@@ -53,13 +53,13 @@ Several explorations overlap in this year. There was also a time when pjdhiro lo
 
 Because phenomena similar to the five stages of creation are common across fields, “Exploring Creation” has researched similar things in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains). In the course of looking for the driving source, pjdhiro likened the shape of creation to the sea and its waves ([What shape does creation take?](ldd-creation-en.html)). When they tried to picture what moves things behind it, applying the words nothingness, zero or emptiness only caused more confusion, and they were looking for a shape that could be grasped with the eyes and plain senses.
 
-What pjdhiro then asked for was a schematic diagram of the universe with the concept of love placed at its sun-like center. From this request were born the picture of the [gravity well](gravity-well.html) (in Japanese) and the reader “[Isn't love like gravity?](gravity-love-en.html)”.
+What pjdhiro then asked for was a schematic diagram of the universe with the concept of love placed at its sun-like center. From this request were born the picture of the [gravity well](gravity-well-en.html) and the reader “[Isn't love like gravity?](gravity-love-en.html)”.
 
 ### From emotion processing to what is not two
 
 While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are in the chapter “[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)” of “Training and Practice”.
 
-In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With “不生不滅 不垢不浄 不増不減” (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the concept page “[What Is the Heart Sutra](heart-sutra.html#hs-pairs)” (in Japanese).
+In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With “不生不滅 不垢不浄 不増不減” (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the concept page “[What Is the Heart Sutra](heart-sutra-en.html#hs-pairs)”.
 
 The hypothesis “Might there be no good and bad, no rationality?” (in “[Open questions](ldd-love-en.html#ldd-love-good-evil)” of “What I Want to Call Love”) came out of this history.
 

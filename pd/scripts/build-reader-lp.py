@@ -160,6 +160,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 欠けとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/lack/READER-lack-en.md",
+        ROOT / "scripts/reader-lack-en-template.html",
+        ROOT / "reader/lack-en.html",
+        "flow",
+    ),
+    (
         # 価値とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
         ROOT / "knowledge/research/value/READER-value.md",
         ROOT / "scripts/reader-value-template.html",
@@ -197,6 +204,13 @@ PAGES = [
         ROOT / "knowledge/research/development/READER-development.md",
         ROOT / "scripts/reader-development-template.html",
         ROOT / "reader/development.html",
+        "flow",
+    ),
+    (
+        # 開発とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/development/READER-development-en.md",
+        ROOT / "scripts/reader-development-en-template.html",
+        ROOT / "reader/development-en.html",
         "flow",
     ),
     (
@@ -278,6 +292,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 重力の井戸とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/gravity-well/READER-gravity-well-en.md",
+        ROOT / "scripts/reader-gravity-well-en-template.html",
+        ROOT / "reader/gravity-well-en.html",
+        "flow",
+    ),
+    (
         # 影響を受けた論（工事中）。心理学・経営学・哲学の三枚を一枚にまとめ、文学を足した（2026-12-26）
         ROOT / "knowledge/research/influences/READER-influences.md",
         ROOT / "scripts/reader-influences-template.html",
@@ -328,6 +349,13 @@ PAGES = [
         ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md",
         ROOT / "scripts/reader-intrinsic-motivation-misreadings-template.html",
         ROOT / "reader/intrinsic-motivation-misreadings.html",
+        "flow",
+    ),
+    (
+        # 内発的動機の誤解を、欠けの駆動につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings-en.md",
+        ROOT / "scripts/reader-intrinsic-motivation-misreadings-en-template.html",
+        ROOT / "reader/intrinsic-motivation-misreadings-en.html",
         "flow",
     ),
     (
@@ -503,6 +531,13 @@ PAGES = [
         ROOT / "knowledge/research/peirce-love-abduction/READER-peirce-love-abduction.md",
         ROOT / "scripts/reader-peirce-love-abduction-template.html",
         ROOT / "reader/peirce-love-abduction.html",
+        "flow",
+    ),
+    (
+        # パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/peirce-love-abduction/READER-peirce-love-abduction-en.md",
+        ROOT / "scripts/reader-peirce-love-abduction-en-template.html",
+        ROOT / "reader/peirce-love-abduction-en.html",
         "flow",
     ),
     (
@@ -769,15 +804,36 @@ PAGES = [
         "flow",
     ),
     (
+        # 美とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/beauty/READER-beauty-en.md",
+        ROOT / "scripts/reader-beauty-en-template.html",
+        ROOT / "reader/beauty-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/julia-potential/READER-julia-potential.md",
         ROOT / "scripts/reader-julia-potential-template.html",
         ROOT / "reader/julia-potential.html",
         "flow",
     ),
     (
+        # 起業家の漸化式と、ジュリア集合の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/julia-potential/READER-julia-potential-en.md",
+        ROOT / "scripts/reader-julia-potential-en-template.html",
+        ROOT / "reader/julia-potential-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/no-road-ahead/READER-no-road-ahead.md",
         ROOT / "scripts/reader-no-road-ahead-template.html",
         ROOT / "reader/no-road-ahead.html",
+        "flow",
+    ),
+    (
+        # 時間とは：時間の向き - 僕の前に道はないの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/no-road-ahead/READER-no-road-ahead-en.md",
+        ROOT / "scripts/reader-no-road-ahead-en-template.html",
+        ROOT / "reader/no-road-ahead-en.html",
         "flow",
     ),
     (
@@ -943,6 +999,13 @@ PAGES = [
         ROOT / "knowledge/research/good-self-destruction/READER-good-self-destruction.md",
         ROOT / "scripts/reader-good-self-destruction-template.html",
         ROOT / "reader/good-self-destruction.html",
+        "flow",
+    ),
+    (
+        # 良いの自滅の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/good-self-destruction/READER-good-self-destruction-en.md",
+        ROOT / "scripts/reader-good-self-destruction-en-template.html",
+        ROOT / "reader/good-self-destruction-en.html",
         "flow",
     ),
     (
@@ -1225,6 +1288,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザインの枠の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/theory-frame/READER-theory-frame-en.md",
+        ROOT / "scripts/reader-theory-frame-en-template.html",
+        ROOT / "reader/theory-frame-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",
@@ -1489,9 +1559,23 @@ PAGES = [
         "flow",
     ),
     (
+        # 重力の井戸とは：細かく見ていくと、何が起きるかの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/looking-closer/READER-looking-closer-en.md",
+        ROOT / "scripts/reader-looking-closer-en-template.html",
+        ROOT / "reader/looking-closer-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/negative-capability/READER-negative-capability.md",
         ROOT / "scripts/reader-negative-capability-template.html",
         ROOT / "reader/negative-capability.html",
+        "flow",
+    ),
+    (
+        # ネガティブ・ケイパビリティとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/negative-capability/READER-negative-capability-en.md",
+        ROOT / "scripts/reader-negative-capability-en-template.html",
+        ROOT / "reader/negative-capability-en.html",
         "flow",
     ),
     (
@@ -1565,6 +1649,13 @@ PAGES = [
         ROOT / "knowledge/research/fundamental-theorem-of-algebra-analogy/READER-fundamental-theorem-of-algebra-analogy.md",
         ROOT / "scripts/reader-fundamental-theorem-of-algebra-analogy-template.html",
         ROOT / "reader/fundamental-theorem-of-algebra-analogy.html",
+        "flow",
+    ),
+    (
+        # 代数学の基本定理から、構造の類似を考えるの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/fundamental-theorem-of-algebra-analogy/READER-fundamental-theorem-of-algebra-analogy-en.md",
+        ROOT / "scripts/reader-fundamental-theorem-of-algebra-analogy-en-template.html",
+        ROOT / "reader/fundamental-theorem-of-algebra-analogy-en.html",
         "flow",
     ),
     (
@@ -1667,6 +1758,13 @@ PAGES = [
         ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement.md",
         ROOT / "scripts/reader-nonaka-complement-template.html",
         ROOT / "reader/nonaka-complement.html",
+        "flow",
+    ),
+    (
+        # 野中郁次郎の理想を目指すとき、どこに気をつけるかの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement-en.md",
+        ROOT / "scripts/reader-nonaka-complement-en-template.html",
+        ROOT / "reader/nonaka-complement-en.html",
         "flow",
     ),
     (
@@ -2523,6 +2621,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 般若心経とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/heart-sutra/READER-heart-sutra-en.md",
+        ROOT / "scripts/reader-heart-sutra-en-template.html",
+        ROOT / "reader/heart-sutra-en.html",
+        "flow",
+    ),
+    (
         # 創造の定義（工事中）。創造の語の一般の言われ方を原典で並べる標準ライブラリの概念ページ。
         # このサイトの五段階の定義は cs/reader/five-stages.html に分け、ここでは対応づけない（#288・2026-12-24）
         ROOT / "knowledge/research/creation-definition/READER-creation-definition.md",
@@ -2531,10 +2636,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の定義の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/creation-definition/READER-creation-definition-en.md",
+        ROOT / "scripts/reader-creation-definition-en-template.html",
+        ROOT / "reader/creation-definition-en.html",
+        "flow",
+    ),
+    (
         # 創造の定義を、創造の5段階につなぐ（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
         ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages.md",
         ROOT / "scripts/reader-creation-definition-five-stages-template.html",
         ROOT / "reader/creation-definition-five-stages.html",
+        "flow",
+    ),
+    (
+        # 創造の定義を、創造の5段階につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages-en.md",
+        ROOT / "scripts/reader-creation-definition-five-stages-en-template.html",
+        ROOT / "reader/creation-definition-five-stages-en.html",
         "flow",
     ),
     (
@@ -2587,6 +2706,13 @@ PAGES = [
         ROOT / "knowledge/research/ninja-mind/READER-ninja-mind.md",
         ROOT / "scripts/reader-ninja-mind-template.html",
         ROOT / "reader/ninja-mind.html",
+        "flow",
+    ),
+    (
+        # 忍術の伝書に書かれた、心の持ち方の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/ninja-mind/READER-ninja-mind-en.md",
+        ROOT / "scripts/reader-ninja-mind-en-template.html",
+        ROOT / "reader/ninja-mind-en.html",
         "flow",
     ),
     (
@@ -2662,6 +2788,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の状態遷移とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/state-loop/READER-state-loop-en.md",
+        ROOT / "scripts/reader-state-loop-en-template.html",
+        ROOT / "reader/state-loop-en.html",
+        "flow",
+    ),
+    (
         # 心の動きを、状態の移り変わりで見る（私の場合）（やり方・下書き。2026-12-27。2026-12-28 にアダプタから変えた）
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
@@ -2673,6 +2806,13 @@ PAGES = [
         ROOT / "knowledge/research/psyche-dynamics/READER-psyche-dynamics.md",
         ROOT / "scripts/reader-psyche-dynamics-template.html",
         ROOT / "reader/psyche-dynamics.html",
+        "flow",
+    ),
+    (
+        # 力動とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/psyche-dynamics/READER-psyche-dynamics-en.md",
+        ROOT / "scripts/reader-psyche-dynamics-en-template.html",
+        ROOT / "reader/psyche-dynamics-en.html",
         "flow",
     ),
     (
