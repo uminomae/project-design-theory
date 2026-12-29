@@ -94,7 +94,7 @@ LABELS = {
 GROUP_LABELS = {
     "joushiki": {
         "controls": "問いを絞る・並べ替える",
-        "search_ph": "問い・説明・たどれるページから探す",
+        "search_ph": "本文の言葉から探す",
         "empty": "条件に合う問いはありません。",
         "list": "問いの一覧",
         "trail": "たどれるページ",
@@ -180,6 +180,8 @@ def items(group: str, lang: str, data: dict) -> list[dict]:
             continue
         it = article(group, a[lang])
         it["cats"] = a["categories"]
+        if group == "joushiki":  # 目次には絵を置かない（共有画像は題のくり返しになり、一件が大きくなる・DESIGN-RULES §16a）
+            it["image"] = None
         out.append(it)
     # 静的な並びは「更新の新しい順」（JS の既定と同じ。ノートは書き直し続けるため）。
     # 更新は日付だけなので、同じ日なら公開の新しい順、それも同じなら題の順（2026-12-19・同じ日の中が題の順で、新しい順に見えなかった）
@@ -250,7 +252,7 @@ def cards_html(out_name: str) -> str:
             f'<span class="ac-card__date">{e(L["coming"])}</span></span></div></li>'
         )
     return (
-        f'{START}<div class="ac-shelf" data-ac-shelf>{controls}'
+        f'{START}<div class="ac-shelf" data-ac-shelf{" data-ac-fulltext" if group == "joushiki" else ""}>{controls}'
         f'<ul class="ac-cards" aria-label="{e(L["list"])}" data-ac-cards>{"".join(lis)}</ul>'
         f'<p class="ac-empty" data-ac-empty hidden>{e(L["empty"])}</p></div>{END}'
     )

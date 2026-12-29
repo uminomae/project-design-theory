@@ -2,8 +2,6 @@
 
 当たり前だと思っていることに、ふと確かさを持てなくなるときがあります。このシリーズは、pjdhiro のそうした問いに、Claude がこのサイトのナレッジをたどって答えます。
 
-どの記事も、一つの問いから始まり、今の答えで終わります。途中で分かれる細い枝は、その答えの出所になったページへ続いています。
-
 <!--ARTICLE-CARDS-->
 
-<p class="jo-note">記事は、pjdhiro と Claude の対話のまとめです。書き方の分担は「<a href="../reader/about.html">このサイトについて</a>」と「<a href="../ai-collab/ai-collab.html">AI協働の進め方</a>」にあります。</p>
+<p class="jo-note">どの記事も、一つの問いから始まり、今の答えで終わります。途中で分かれる細い枝は、その答えの出所になったページへ続いています。記事は、pjdhiro と Claude の対話のまとめです。書き方の分担は「<a href="../reader/about.html">このサイトについて</a>」と「<a href="../ai-collab/ai-collab.html">AI協働の進め方</a>」にあります。</p>

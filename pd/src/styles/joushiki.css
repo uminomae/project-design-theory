@@ -247,9 +247,9 @@ body.reader-flow.joushiki #toc :is(a, span, button) { font-family: var(--serif-j
 
 /* ===== 目次：問いを、本の目次のように縦に並べて絞り込む（部品は article_cards_markup.py） ===== */
 body.reader-flow.joushiki .ac-controls {
-    gap: 1rem;
-    margin: 0 0 2.2rem;
-    padding: 1.3rem 0;
+    gap: 0.5rem 2rem;
+    margin: 0 0 0.6rem;
+    padding: 0.8rem 0;
     background: none;
     border: solid var(--jo-line);
     border-width: 1px 0;
@@ -291,22 +291,37 @@ body.reader-flow.joushiki .reader-article a.ac-card {
 }
 body.reader-flow.joushiki .reader-article a.ac-card:hover { transform: none; box-shadow: none; }
 body.reader-flow.joushiki .reader-article a.ac-card:hover .ac-card__title { color: var(--gold); }
-body.reader-flow.joushiki .ac-card__body { gap: 0.5rem; padding: 1.9rem 0; }
+body.reader-flow.joushiki .ac-card__body { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1.5rem; padding: 1.1rem 0 1.2rem; }
+body.reader-flow.joushiki .ac-card__body > * { grid-column: 1 / -1; }
+body.reader-flow.joushiki .ac-card__body > .ac-card__cats { grid-area: 1 / 1; }
+body.reader-flow.joushiki .ac-card__body > .ac-card__date { grid-area: 1 / 2; margin: 0; }
 body.reader-flow.joushiki .ac-card__cats { gap: 0 1.1em; }
 body.reader-flow.joushiki .ac-card__cat { padding: 0; font-size: 0.78rem; letter-spacing: 0.12em; border: 0; border-radius: 0; }
 body.reader-flow.joushiki .ac-card__title {
-    font-size: clamp(1.2rem, 4vw, 1.45rem);
+    font-size: clamp(1.12rem, 4vw, 1.28rem);
     font-weight: 400;
     letter-spacing: 0.04em;
-    line-height: 1.75;
+    line-height: 1.6;
     color: var(--navy);
     word-break: auto-phrase;
 }
-body.reader-flow.joushiki .ac-card__desc { display: block; max-width: var(--jo-measure); font-size: 0.92rem; font-weight: 400; line-height: 2; }
+body.reader-flow.joushiki .ac-card__desc { max-width: none; font-size: 0.88rem; font-weight: 400; line-height: 1.8; -webkit-line-clamp: 2; }
 body.reader-flow.joushiki .ac-card__trail,
+body.reader-flow.joushiki .ac-card__hit,
 body.reader-flow.joushiki .ac-card__date { font-size: 0.8rem; line-height: 1.9; color: var(--mid); }
-body.reader-flow.joushiki .ac-card__trail b { margin-right: 0.8em; font-weight: 400; letter-spacing: 0.08em; color: var(--gold); }
+body.reader-flow.joushiki .ac-card__hit mark { color: var(--navy); background: none; border-bottom: 1px solid var(--gold); }
+body.reader-flow.joushiki :is(.ac-card__trail, .ac-card__hit) b { margin-right: 0.8em; font-weight: 400; letter-spacing: 0.08em; color: var(--gold); }
 body.reader-flow.joushiki .ac-item--coming .ac-card__title { color: var(--mid); }
+
+/* 目次のページだけ：題と前置きを詰めて、初めの画面に一件めが入るようにする（docs/rules/joushiki.md §7） */
+body.reader-flow.joushiki .reader-wrap:has(.ac-shelf) .reader-hero { padding: 1.6rem 0 1rem; }
+body.reader-flow.joushiki .reader-wrap:has(.ac-shelf) .reader-hero h1 { font-size: clamp(1.35rem, 4.6vw, 1.9rem); }
+@media (min-width: 641px) {
+    body.reader-flow.joushiki .ac-controls { grid-template-columns: 1fr auto; }
+    body.reader-flow.joushiki .ac-cats, body.reader-flow.joushiki .reader-article .ac-status { grid-column: 1 / -1; }
+    body.reader-flow.joushiki .ac-sort { grid-area: 1 / 2; }
+    body.reader-flow.joushiki .ac-sort .ac-label { min-width: 0; }
+}
 
 @media (max-width: 640px) {
     body.reader-flow.joushiki .reader-article .jo-branch { max-width: 88%; padding-left: 38px; }
