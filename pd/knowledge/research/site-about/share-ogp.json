@@ -44,7 +44,7 @@
 "design-patterns": ["concept", "デザインパターン", ["中身", "渡し方", "出どころ"]],
 "design-rules": ["map", "プロジェクトデザインの方法の目次", "", 0],
 "design-words": ["map", "デザインの言葉の使い分けの目次", "似た言葉から、その場に合うものを選ぶ", 0],
-"development": ["concept", "開発", ["指すもの", "辞書の語義"]],
+"development": ["concept", "開発", ["指すもの", "辞書の語義", "進める力"]],
 "developmental-stages": ["concept", "自我の発達段階", ["組み替わるもの", "見分ける所", "受け取り"]],
 "dita": ["concept", "DITA", ["書く形", "単位", "出力"]],
 "effectuation": ["concept", "エフェクチュエーション", ["出発点", "拠る論理", "目標"]],
