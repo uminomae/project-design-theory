@@ -21,7 +21,7 @@
 "c4-model": ["concept", "C4 モデル", ["段の分け方", "記号", "狙い"]],
 "capacity-after-ai": ["own-lib", "AI の時代に、差になるスキルは何か", "身体・思考・心の量と、道具の歴史から", 0],
 "cognitive-abilities": ["map", "頭脳の能力の目次", "思考と知能の分け方への道案内と、測られていない所", 0],
-"cognitive-abilities-en": ["map", "Contents: Cognitive Abilities", "A guide to the ways thinking and intelligence have been divided, and to what has not been measured", 0],
+"cognitive-abilities-en": ["map", "Contents: Cognitive Abilities", "A guide to how thinking and intelligence have been divided up and told apart, and to what has not been measured", 0],
 "cognitive-surrender": ["concept", "認知の降伏", ["委ねるもの", "自信"]],
 "compassion": ["concept", "慈悲", ["このサイトでの置き所", "このサイトで向かう先", "このサイトで渡すもの"]],
 "competency-frameworks": ["log", "公的な能力の枠組みで測った、このサイトの範囲", "", 0],
