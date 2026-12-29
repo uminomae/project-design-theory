@@ -18,7 +18,7 @@
 <p class="fig-title"><b>内発的動機のクラス図</b> <a class="info-i" href="#fig-intrinsic-motivation-definition-props" aria-label="内発的動機のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-intrinsic-motivation-definition" data-zoom data-zoom-title="内発的動機のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 836" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「内発的動機」のクラスがあります。一般の語「欠けに動かされる駆動」の下位に立ちます。性質は、「活動と目的」（切り離せる結果のためでなく、活動そのものに向かう）、「置き場」（人の中と、人と活動の間）です。下位の組「何を単位に言うか」に、「課題の面白さ」「活動に備わる満足」「生まれつきの傾向」「人と課題の結び目」「手段と目的の結びつき」「内発にも外発にもなる駆動」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心理的防衛機制」（駆動がどの向きへ流れるかに関わる）へ伸びます。区別の線が、「外発的動機」（切り離せる結果のため）、「無動機」（行為する意図が無い状態）、「情熱」（同一性に取り込まれた好き）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「成長に向かう良い動きだけと読まない」「続く長さで、本物と偽物に分けて読まない」「人に備わった性格や資質と読まない」「内発か外発か、二つに一つと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 836" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「内発的動機」のクラスがあります。一般の語「欠けに動かされる駆動」の下位に立ちます。性質は、「活動と目的」（切り離せる結果のためでなく、活動そのものに向かう）、「置き場」（人の中と、人と活動の間）です。下位の組「何を単位に言うか」に、「課題の面白さ」「活動に備わる満足」「生まれつきの傾向」「人と課題の結び目」「手段と目的の結びつき」「内発にも外発にもなる駆動」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心理的防衛機制」（駆動がどの向きへ流れるかに関わる）へ伸びます。区別の線が、「外発的動機」（切り離せる結果のため）、「無動機」（行為する意図が無い状態）、「情熱」（同一性に取り込まれた好き）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「成長に向かう良い動きだけと読まない」「続く長さで、本物と偽物に分けて読まない」「人に備わった性格や資質と読まない」「内発か外発か、二つに一つと読まない」。">
 <rect width="1440" height="836" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">欠けに動かされる駆動</text>
@@ -67,10 +67,11 @@
 </a>
 <polyline points="1140.0,234 1169.0,234 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="100" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,234 1169.0,234 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,214 1155.0,214 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,440 840.0,420.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,404 L848.0,420.0 L832.0,420.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="432" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何を単位に言うか</text>
 <line x1="12" y1="440" x2="1275.0" y2="440" stroke="#6d28d9" stroke-width="2"/>

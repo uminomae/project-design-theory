@@ -10744,6 +10744,315 @@
           "un-self-1"
         ]
       }
+    },
+    {
+      "id": "shape-of-debt-self-protective",
+      "word": "shape-of-debt",
+      "stage": "self-protective",
+      "text": "後に回したものを問われることは、責めを負わされることとして受け取られるのかもしれない。表に出た困りごとは、ほかの人のせいに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-causal",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-conformist",
+      "word": "shape-of-debt",
+      "stage": "conformist",
+      "text": "後に回したことがあると認めるのは、決まりを守れていないことのように感じられるのかもしれない。周りも同じなら、言い出しにくいのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-boat",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-expert",
+      "word": "shape-of-debt",
+      "stage": "expert",
+      "text": "負債の形は、正しい手順を省いた証として受け取られるのかもしれない。初めからきちんとやっていれば起きなかった、と見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-eff",
+          "ex-rules"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-achiever",
+      "word": "shape-of-debt",
+      "stage": "achiever",
+      "text": "負債の形は、いつ、どれだけ返すかを決めて管理するものとして受け取られるのかもしれない。早く進むためなら、引き受けてよい負担に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-pluralist",
+      "word": "shape-of-debt",
+      "stage": "pluralist",
+      "text": "何を後に回したと見るかは、立場によって違う、と受け取られるのかもしれない。後回しにされた人の声が、先に気になるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-problem",
+          "pl-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-strategist",
+      "word": "shape-of-debt",
+      "stage": "strategist",
+      "text": "負債の形は、進むことと整えることの、頼り合う二つのあいだに出てくる成り行きとして受け取られるのかもしれない。大きさが前もって分からないことも、込みで考えるのかもしれない",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-limits",
+          "tm-st"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-construct-aware",
+      "word": "shape-of-debt",
+      "stage": "construct-aware",
+      "text": "差があると見ていること自体が、あるべき姿を先に決めているからだ、という所に目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-rules",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-unitive",
+      "word": "shape-of-debt",
+      "stage": "unitive",
+      "text": "積もることも、表に出ることも、流れの中の一つの動きとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-drop",
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-self-protective",
+      "word": "enneagram",
+      "stage": "self-protective",
+      "text": "型を知られることは、弱みを知られることとして受け取られるのかもしれない。相手の型を知れば、思うように動かせると見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-conformist",
+      "word": "enneagram",
+      "stage": "conformist",
+      "text": "エニアグラムは、同じ型の仲間を見つけるものとして受け取られるのかもしれない。人に良く見られる型であってほしい、と思うのかもしれない",
+      "basis": {
+        "items": [
+          "conf-oth-1",
+          "conf-oth-4",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-expert",
+      "word": "enneagram",
+      "stage": "expert",
+      "text": "エニアグラムは、当たっているか、正しく測れるかを問う分類として受け取られるのかもしれない。自分の型の特別な所に、目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-crit",
+          "ex-oth-6"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-achiever",
+      "word": "enneagram",
+      "stage": "achiever",
+      "text": "エニアグラムは、自分と人の動機を知って、仕事や関係に生かす道具として受け取られるのかもしれない。健全さのレベルは、上げていく目標に見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-self-1",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-pluralist",
+      "word": "enneagram",
+      "stage": "pluralist",
+      "text": "人を九つに分けることに、枠へはめられる窮屈さを感じるのかもしれない。場面によって違う自分がいる、という所を大事にするのかもしれない",
+      "basis": {
+        "items": [
+          "pl-box",
+          "pl-oth-2",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-strategist",
+      "word": "enneagram",
+      "stage": "strategist",
+      "text": "型は、自分の囚われと強みの両方を見る手がかりとして受け取られるのかもしれない。認めたくない面も、自分のものとして見るのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "st-self-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-construct-aware",
+      "word": "enneagram",
+      "stage": "construct-aware",
+      "text": "型を当てはめる動きそのものが、自分を守る習慣として見えてくるのかもしれない。型の名は、要るときだけ使う地図になるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-self-1",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-unitive",
+      "word": "enneagram",
+      "stage": "unitive",
+      "text": "九つの型は、一つのものの九つの現れとして受け取られるのかもしれない。型を直そうとせずに、そのまま見ているのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-self-2"
+        ]
+      }
+    },
+    {
+      "id": "witness-self-protective",
+      "word": "witness",
+      "stage": "self-protective",
+      "text": "目撃者は、だれかに見張られていることとして受け取られるのかもしれない。湧いた怒りは、眺めるものでなく、起こした相手のものに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-emo-1",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "witness-conformist",
+      "word": "witness",
+      "stage": "conformist",
+      "text": "目撃者は、いけないことをしないように自分を見張る目として受け取られるのかもしれない。嫌な気持ちが見えると、無かったことにしたくなるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-emo-1",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "witness-expert",
+      "word": "witness",
+      "stage": "expert",
+      "text": "目撃者は、感情に左右されずに自分を観察する、冷静な頭として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "exp-emo-3",
+          "exp-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "witness-achiever",
+      "word": "witness",
+      "stage": "achiever",
+      "text": "目撃者は、自分の内を振り返って、次に生かすための視点として受け取られるのかもしれない。眺めたあとに何が変わるのか、を問いたくなるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-emo-1",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "witness-pluralist",
+      "word": "witness",
+      "stage": "pluralist",
+      "text": "見ている自分も、育った文化や立場から見ている、と受け取られるのかもしれない。いま体で感じていることから離れてしまわないか、が気になるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-oth-4",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "witness-strategist",
+      "word": "witness",
+      "stage": "strategist",
+      "text": "目撃者は、強い気持ちの中にいながら、それに気づいていられる見方として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "str-emo-2",
+          "str-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "witness-construct-aware",
+      "word": "witness",
+      "stage": "construct-aware",
+      "text": "考えや気持ちが行き来するのを見届けることとして、なじみのある話に聞こえるのかもしれない。目撃者という名も、心が作ったものだと見るのかもしれない",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-emo-1",
+          "ca-maps"
+        ]
+      }
+    },
+    {
+      "id": "witness-unitive",
+      "word": "witness",
+      "stage": "unitive",
+      "text": "見る者と見られるものの区切りが、もともと無い所に引いた境として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "uni-emo-2"
+        ]
+      }
     }
   ],
   "tables": {
@@ -17552,6 +17861,165 @@
         {
           "stage": "unitive",
           "reading": "agile-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "shape-of-debt",
+      "page": "shape-of-debt",
+      "lang": "ja",
+      "term": "負債の形",
+      "yomi": "ふさいのかたち",
+      "title": "「負債の形」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "負債の形の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「負債の形」という語の受け取られ方を推測したものです。",
+        "根拠には、統制と不確かさ・時間の見方・守り方などの記述を使いました。原典が、負債の形という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を負債の形に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "shape-of-debt-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "shape-of-debt-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "shape-of-debt-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "shape-of-debt-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "shape-of-debt-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "shape-of-debt-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "shape-of-debt-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "shape-of-debt-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "enneagram",
+      "page": "enneagram",
+      "lang": "ja",
+      "term": "エニアグラム",
+      "yomi": "えにあぐらむ",
+      "title": "「エニアグラム」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "エニアグラムの受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「エニアグラム」という語の受け取られ方を推測したものです。",
+        "根拠には、人の見方・守り方・見方の枠などの記述を使いました。原典が、エニアグラムという語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠をエニアグラムに当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "enneagram-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "enneagram-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "enneagram-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "enneagram-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "enneagram-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "enneagram-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "enneagram-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "enneagram-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "witness",
+      "page": "witness",
+      "lang": "ja",
+      "term": "目撃者",
+      "yomi": "もくげきしゃ",
+      "title": "「目撃者」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "目撃者の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「目撃者」という語の受け取られ方を推測したものです。",
+        "根拠には、自分の見方・感情の扱い・見方の枠などの記述を使いました。原典が、目撃者という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を目撃者に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "witness-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "witness-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "witness-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "witness-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "witness-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "witness-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "witness-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "witness-unitive"
         }
       ],
       "kind": "test"
