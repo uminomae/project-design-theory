@@ -1371,7 +1371,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Japanese dictionaries give two meanings for sōzō (創造, creation): making something new for the first time, and a god making all things. In research, the definition that makes both originality and effectiveness conditions is called the standard definition. For the standard definition too, there are theories that add conditions and theories that take them away. Theories also divide on for whom something has to be new, and on whether it can be called creation before a result has come out. Whether changing oneself is included in creation also divides there."
+      "text": "Japanese dictionaries give two meanings for sōzō (創造, creation): making something new for the first time, and a god making all things. Research has mainly defined creativity (sōzōsei, 創造性 in Japanese), and the definition that requires both originality and effectiveness is called the standard definition. For the standard definition too, there are theories that add conditions and theories that take them away. Theories also differ on whom something has to be new to, and on whether it can be called creation before a result has come out. These differences also decide whether changing oneself counts as creation."
      }
     ]
    }
@@ -2567,11 +2567,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "What does the picture of a gravity well depict? How far is it fact of physics, and from where is it an analogy?"
+      "text": "What does the picture of a gravity well depict? How much of it is physical fact, and where does the analogy begin?"
      },
      {
       "label": "Current answer",
-      "text": "A gravity well is a schematic picture that draws the gravitational field around a mass in three dimensions, as the depth of a hollow (the gravitational potential). Actual space is not sinking downward. The center of the well has three properties: it does not move and yet turns what is around it, it looks as if nothing is there, and it cannot be seen from itself. Gravity, too, has been described through the way the things it moves move, while it itself stays out of direct sight. Love-Driven Development borrows this shape to think about a driving source that cannot be seen. Placing love at the center is an analogy, and whether Love and gravity follow the same law is left at the point before it is checked."
+      "text": "A gravity well is a schematic picture that draws the gravitational field around a mass in three dimensions, as the depth of a hollow (the gravitational potential). Actual space is not sinking downward. In this picture, the center of the well has three properties: it does not move and yet turns what is around it, it looks as if nothing is there, and it cannot be seen from itself. Gravity, too, has been described through the way the things it moves move, while it itself stays out of direct sight. Love-Driven Development borrows this shape to think about a driving source that cannot be seen. Placing love at the center is an analogy, and whether Love and gravity follow the same law is left open. It has not been checked."
      }
     ]
    }
