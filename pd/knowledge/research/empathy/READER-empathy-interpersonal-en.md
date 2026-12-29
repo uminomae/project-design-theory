@@ -7,22 +7,22 @@ date: 2026-12-29
 # Reading Empathy Through the Four Stages of Interpersonal Skills
 
 <div class="reader-lead glow-card" id="ei-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude answers a question from pjdhiro, connects "What Is Empathy", which explains empathy, with the four stages of interpersonal skills, and rereads abilities for relating to people in the words of empathy.</p>
+<p>On this page Claude answers a question from pjdhiro, connects "What Is Empathy", which explains empathy, with the four stages of interpersonal skills, and uses the terms of empathy to look again at abilities for relating to people.</p>
 <p>Question: at which stages of interpersonal skills can what is written in "What Is Empathy" be used?</p>
 <p>Answer for now: "What Is Empathy" is written from the side that senses the other person's feelings, and applies to the first three stages; but the link between empathy and trust is not written.</p>
-<p>Outline: the page checks from which side "What Is Empathy" is looking, lines up in a table the chapters that apply to the four stages, and leaves the empty place as a question.</p>
+<p>Outline: the page checks from which side "What Is Empathy" is looking, lines up in a table the chapters that apply to the four stages, and leaves the stage with no matching chapter as an open question.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>At which stages of interpersonal skills can what is written in the concept page "What Is Empathy" be used?</p>
 
-"[What Are Interpersonal Skills?](what-is-interpersonal-skills-en.html#iw-definition)" provisionally places interpersonal skills as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing. The aim is to be received as appropriate and worthy of trust. What happens between oneself and the other person when that ability is used has four stages: the relationship frames the content; the person receiving reads; the other person judges, within the relationship and time; and trust comes into being. Empathy is explained in "[What Is Empathy](empathy.html)" (in Japanese). This page connects the two.
+"[What Are Interpersonal Skills?](what-is-interpersonal-skills-en.html#iw-definition)" provisionally places interpersonal skills as an ability that each person acquires, the ability to interact with another person while handling both symbolic information processing and emotional processing. The aim is for the other person to see one's words as appropriate and oneself as worthy of trust. What happens between oneself and the other person when that ability is used has four stages: the relationship frames the content; the person receiving reads, that is, interprets, what is said; the other person, who received it, judges it, within the relationship and time; and trust comes into being. Empathy is explained in "[What Is Empathy](empathy.html)" (in Japanese). This page connects the two.
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>"What Is Empathy" provisionally places empathy as the state in which, by seeing or imagining the other person's feelings, one has feelings of the same form as the other person's, and knows that they came from the other person. It is a definition written from the side that senses the other person's feelings. In the interactions of interpersonal skills, both the side that delivers and the side that receives sense the other person's feelings.</p>
-<p>How it applies differs by stage. At the first stage, what applies is emotional contagion, in which feelings pass over through facial expression, voice and posture. At the stage in which the person receiving reads, what applies is theory of mind and perspective-taking, which infer the other person's state of mind, and the table of how empathy may be received at each stage of development. At the stage in which the other person judges, what applies is the chapter on misunderstandings, in which the same term is applied to the same event with different meanings.</p>
-<p>What is empty is the stage of trust. The word trust does not appear in "What Is Empathy". How empathy links to trust is placed as a question to be developed not on this page but on the side of "What Is Empathy".</p>
+<p>How it applies differs by stage. At the first stage, what applies is emotional contagion, in which feelings spread from one person to another through facial expression, voice and posture. At the stage in which the person receiving reads, what applies is theory of mind and perspective-taking, which infer the other person's state of mind, and the table of how empathy may be received at each stage of development. At the stage in which the other person judges, what applies is the chapter on misunderstandings, in which the same term is applied to the same event with different meanings.</p>
+<p>The stage with no matching chapter is the stage of trust. The word trust does not appear in "What Is Empathy". How empathy leads to trust is left as an open question, to be developed in "What Is Empathy" rather than on this page.</p>
 </div>
 
 The page that reads the same four stages from the side of trust is "[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html)", and the page that reads them from the side of psychological safety is "[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html)".
@@ -37,7 +37,7 @@ The page that reads the same four stages from the side of trust is "[Reading Tru
 
 The subject of this definition is the side that senses the other person's feelings. "What Is Trust", which is read in "[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html)", is written from the side of the other person, who receives. "What Is Psychological Safety", which is read in "[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html)", is written from the side of the person speaking.
 
-Empathy is not limited to one side or the other. In the interactions of interpersonal skills, the person receiving reads the words while sensing the feelings of the person delivering them, and the person delivering chooses words while sensing the feelings of the person receiving them. The chapters of "What Is Empathy" can be read as a working on either side.
+Empathy is not limited to one side or the other. In the interactions of interpersonal skills, the person receiving reads the words while sensing the feelings of the person delivering them, and the person delivering chooses words while sensing the feelings of the person receiving them. The chapters of "What Is Empathy" can be read as describing what is at work in either person.
 
 ## Which parts of "What Is Empathy" apply to the four stages?
 
@@ -49,21 +49,21 @@ Empathy is not limited to one side or the other. In the interactions of interper
 
 | What is connected | How are the relationship and emotional processing handled? | How does one come to know the way the other person reads things? | How is the other person's judgment taken in? | How is trust grown? |
 |---|---|---|---|---|
-| "What Is Empathy" (concept page) | The chapter "[Feelings pass over: emotional contagion](empathy.html#em-contagion)" (in Japanese) applies. Hatfield and colleagues defined emotional contagion as the tendency to automatically mimic and synchronize with another person's facial expressions, voice, posture and movements and, as a result, to come closer to that person emotionally. Before the content of the words, feelings are already being exchanged | The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" (in Japanese) applies. It writes that the other person's state of mind (purposes, intentions, knowledge, beliefs and so on) cannot be seen directly, so a working that infers it is needed. That how empathy may be received differs by stage of development is in the table "[How might 'empathy' be received at each stage?](empathy.html#em-stage-table)" (in Japanese) | The chapter "[Where do misunderstandings arise?](empathy.html#em-misunderstanding)" (in Japanese) applies. A person who cried along with a friend who was confiding in them says, "I empathized so much". A person whose work is giving counsel says, "That is less empathy than being drawn in". The same term is applied to the same event with different meanings. How to tell projection and transference from empathy is in the chapter "[How can empathy be told apart from the phenomena near it?](empathy.html#em-skill)" (in Japanese) | There is no chapter that applies yet ("The empty place", below) |
+| "What Is Empathy" (concept page) | The chapter "[How feelings spread from one person to another: emotional contagion](empathy.html#em-contagion)" (in Japanese) applies. Hatfield and colleagues defined emotional contagion as the tendency to automatically mimic and synchronize with another person's facial expressions, voice, posture and movements, so that one's own feelings come to resemble that person's. Before the content of the words, feelings are already being exchanged | The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" (in Japanese) applies. The chapter says that the other person's state of mind (purposes, intentions, knowledge, beliefs and so on) cannot be seen directly, so it has to be inferred. How the word empathy may be received differently at different stages of development is in the table "[How might 'empathy' be received at each stage?](empathy.html#em-stage-table)" (in Japanese) | The chapter "[Where do misunderstandings arise?](empathy.html#em-misunderstanding)" (in Japanese) applies. A person who cried along with a friend who was confiding in them says, "I really empathized with my friend". A person whose work is listening to people's troubles says, "That is less empathy than being drawn in". The same term is applied to the same event with different meanings. How to tell projection and transference from empathy is in the chapter "[How can empathy be told apart from the phenomena near it?](empathy.html#em-skill)" (in Japanese) | There is no chapter that applies yet ("The empty place", below) |
 
 </div>
 
-Read across, the first three cells of the table write of the places where feelings are conveyed, inferred, and given a name. The fourth cell is empty.
+Read across, the first three cells of the table describe where feelings are conveyed, inferred, and given a name. The fourth cell is empty.
 
 ## The empty place: from empathy to trust
 
 <!--OPEN-->
 
-<a id="ei-gap"></a>The definition of interpersonal skills places being received by the other person as worthy of trust as what is aimed at. How does having had one's feelings sensed link to the other person's trust? "What Is Empathy" does not yet have a chapter that answers to this question.
+<a id="ei-gap"></a>In the definition of interpersonal skills, the aim is for the other person to see one as worthy of trust. When the other person's feelings have been sensed, how does that lead to the other person's trust? "What Is Empathy" does not yet have a chapter that addresses this question.
 
 The chapter "[Empathic understanding, which keeps the 'as if'](empathy.html#em-as-if)" (in Japanese) of "What Is Empathy" cites how Rogers gave the therapist's empathic understanding as one of the conditions that Rogers hypothesized to be needed for constructive personality change. It is a place where empathy is written of as a condition that brings something about within a relationship, but it is not written in terms of trust.
 
-This question is placed without adding an answer on this page, as a question to be developed on the side of "What Is Empathy". When chapters are added to "What Is Empathy", the cells of this table will point to them too.
+No answer to this question is added on this page; it is left as an open question to be developed in "What Is Empathy". When chapters are added to "What Is Empathy", the cells of this table will point to them too.
 
 ## How this page was made
 
