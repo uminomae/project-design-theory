@@ -1508,7 +1508,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.018",
+   "version": "1.019",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -1566,7 +1566,7 @@
    "authorship": "claude-request",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -1597,7 +1597,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -1694,7 +1694,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.041",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -1738,7 +1738,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -1874,7 +1874,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.022",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -2061,7 +2061,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.034",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -2087,7 +2087,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.046",
+   "version": "1.047",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -2189,7 +2189,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.023",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -2335,7 +2335,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.070",
+   "version": "1.071",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
@@ -2366,7 +2366,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.281",
+   "version": "1.283",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
@@ -2437,7 +2437,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.023",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -2471,7 +2471,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -2533,7 +2533,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -2647,7 +2647,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.051",
+   "version": "1.052",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -2746,7 +2746,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.082",
+   "version": "1.083",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -2918,7 +2918,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.070",
+   "version": "1.071",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -2998,7 +2998,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.075",
+   "version": "1.077",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -3195,7 +3195,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.060",
+   "version": "1.061",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3231,7 +3231,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.018",
+   "version": "1.019",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3275,7 +3275,6 @@
     "https://uminomae.github.io/project-design-theory/reader/leadership-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
@@ -3314,7 +3313,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3340,7 +3339,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3453,7 +3452,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.053",
+   "version": "1.054",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3485,7 +3484,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3555,7 +3554,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.091",
+   "version": "1.092",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3661,7 +3660,6 @@
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
@@ -3702,7 +3700,6 @@
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -3728,7 +3725,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.047",
+   "version": "1.048",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -3783,7 +3780,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.039",
+   "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -3956,7 +3953,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.036",
+   "version": "1.037",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -4552,7 +4549,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.041",
+   "version": "1.042",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
@@ -4631,7 +4628,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.027",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4825,7 +4822,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.023",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4854,7 +4851,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.035",
+   "version": "1.036",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4985,7 +4982,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.019",
+   "version": "1.020",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5130,7 +5127,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5255,7 +5252,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5464,7 +5461,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5539,7 +5536,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.054",
+   "version": "1.055",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5569,7 +5566,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5625,7 +5622,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.091",
+   "version": "1.092",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -6473,7 +6470,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -6551,7 +6548,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.091",
+   "version": "1.092",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -6585,6 +6582,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
@@ -6619,7 +6617,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
@@ -6819,7 +6817,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdGuideMap",
    "status": "beta",
-   "version": "1.470",
+   "version": "1.471",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -6898,7 +6896,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.068",
+   "version": "1.069",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -7099,7 +7097,6 @@
     "https://uminomae.github.io/project-design-theory/reader/guide-pm2.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
@@ -7157,7 +7154,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -7612,7 +7609,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -7854,7 +7851,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -8052,7 +8049,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.076",
+   "version": "1.077",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -8082,7 +8079,7 @@
    "authorship": "claude-request",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -8150,7 +8147,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.063",
+   "version": "1.065",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -8181,7 +8178,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -8512,7 +8509,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.059",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -8520,7 +8517,6 @@
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -8587,25 +8583,17 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
-    "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
-    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
-    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-dynamics.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html"
    ]
@@ -8669,7 +8657,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.314",
+   "version": "1.315",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -8738,7 +8726,6 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
@@ -8888,7 +8875,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.088",
+   "version": "1.089",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -9031,7 +9018,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -9061,7 +9048,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -9181,7 +9168,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
@@ -9273,13 +9260,12 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
@@ -9306,7 +9292,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.064",
+   "version": "1.065",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -9336,7 +9322,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.076",
+   "version": "1.077",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -9563,7 +9549,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.034",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -9591,7 +9577,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
@@ -9951,7 +9937,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -10034,7 +10020,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.046",
+   "version": "1.047",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -10042,7 +10028,6 @@
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
@@ -10067,7 +10052,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.019",
+   "version": "1.020",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -10895,7 +10880,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.039",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -10917,7 +10902,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11143,7 +11128,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
@@ -11167,7 +11152,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11199,7 +11184,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -11306,7 +11291,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -11449,7 +11434,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -11563,7 +11548,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.029",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -11593,7 +11578,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -11677,7 +11662,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.075",
+   "version": "1.076",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -11915,7 +11900,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -11942,7 +11927,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -11975,7 +11960,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -12008,7 +11993,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -12031,7 +12016,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -12143,7 +12128,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -12291,7 +12276,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.041",
+   "version": "1.042",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -12370,7 +12355,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
