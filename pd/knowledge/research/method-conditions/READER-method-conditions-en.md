@@ -8,8 +8,8 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="mc-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, has studied papers and lines up, for 17 methods of proceeding, the suitable settings and the limitations written in the original sources and the papers studied, with the papers' words and page numbers.</p>
-<p>Question: for what settings have the methods for proceeding with a project been written, in papers, to be suitable?</p>
-<p>Answer for now: many of the papers write conditions of the settings a method suits, such as how easily requirements change and the skills of the developers, and in a survey of practitioners 562 of 732 were combining approaches.</p>
+<p>Question: according to the papers, what settings suit each method for proceeding with a project?</p>
+<p>Answer for now: many of the papers describe conditions under which a method suits a setting, such as how easily requirements change and the skills of the developers, and in a survey of practitioners 562 of the 732 responses analyzed said that they combine approaches.</p>
 <p>Outline: the page lines up the suitable settings and limitations of the 17 methods in three groups, makes them a list that can be narrowed down, and goes on to how this page was made.</p>
 </div>
 
@@ -17,7 +17,7 @@ For those who were looking for the whole question of which management method to 
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="method-design-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds</span><span class="reader-linkcard__sub">Looks over, as a general discussion, how to choose and how to put together a way of proceeding (a management method)</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds — Which Management Method to Take</span><span class="reader-linkcard__sub">Looks over, as a general discussion, how to choose and how to put together a way of proceeding (a management method)</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="method-stages-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing the Way Forward from Members' Developmental Stages</span><span class="reader-linkcard__sub">Sets the image of people assumed by methods beside the stages of ego development, and shows an idea for putting together the parts of the way of proceeding to fit how the members are</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-stages-en.html</span></span>
@@ -26,10 +26,10 @@ For those who were looking for the whole question of which management method to 
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>For what settings have the methods for proceeding with a project been written, in papers, to be suitable?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>According to the papers, what settings suit each method for proceeding with a project?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Many of the papers that put forward a method, and of the papers that studied one, write the conditions of the settings that suit the method and of those that do not. The conditions include some on the side of the environment, such as how easily requirements change and size, and some on the side of the people, such as the developers' knowledge, skills and experience. In an international survey that asked software development practitioners in 2017 (a paper of 2019), many of the responses analyzed (562 of 732) answer that they are using a combination of several approaches.
+Many of the papers that put forward a method, and of the papers that studied one, describe the conditions of the settings that suit the method and of those that do not. The conditions include some on the side of the environment, such as how easily requirements change and how large the team and the product are, and some on the side of the people, such as the developers' knowledge, skills and experience. In an international survey that asked software development practitioners in 2017 (a paper of 2019), many of the responses analyzed (562 of 732) answer that they are using a combination of several approaches.
 </div>
 
 ## Suitable settings and limitations, method by method
@@ -38,7 +38,7 @@ Many of the papers that put forward a method, and of the papers that studied one
 
 Under the name of each method are lined up the suitable settings and conditions, benefits, limitations, and cases of use and spread, as written by the original source or by papers that studied the method, with page numbers. The groups (making the plan first; repeating, and building little by little; choosing to fit the environment, and combining) and the kinds (method; combination of methods; framework for choosing or for reading the situation) were set by this page to make searching easier. They are not the papers' own divisions.
 
-- **Look at the conditions on the side of the environment.** These are conditions such as how easily requirements change and size.
+- **Look at the conditions on the side of the environment.** These are conditions such as how easily requirements change and how large the team and the product are.
 - **Look at the conditions on the side of the people.** These are conditions such as the developers' knowledge, skills and experience.
 
 <!--METHOD-INDEX-EN-->
@@ -58,4 +58,4 @@ Under the name of each method are lined up the suitable settings and conditions,
 
 Of peer-reviewed papers and conference papers, only those whose text Claude opened and whose page numbers Claude checked are included. The descriptions of the methods are summaries of what the papers write, and short quotations from the English are left in the original wording. "Suitable settings and conditions" holds the premises written by the authors and the observations in which results changed with conditions. Cases of use, records of spread, and figures for the share of users were separated into "cases of use and spread".
 
-"Original source" at the head of an entry is a text written by the person who proposed the method or the framework for reading the situation. Besides the paper that first proposed it, there are papers in which the proponents later rewrote the method, and a summary of a talk looking back; which of these it is, is written at the head of the entry. For methods for which no proposing paper is given, the head of the entry says so, and the method is shown through papers that studied it (reviews, surveys, case studies and so on). "Later papers" are papers from after the method appeared, and some of them came out before the text placed at the head of the entry. The names of roles in that part (review, survey, case study, empirical study, verification, critique, history, theory) were added by this page to say in a word what the paper did.
+"Original source" at the head of an entry is a text written by the person who proposed the method or the framework for reading the situation. Besides the paper that first proposed it, there are papers in which the proponents later rewrote the method, and a summary of a talk looking back; which of these it is, is written at the head of the entry. For methods whose original proposing paper is not given, the head of the entry says so, and the method is shown through papers that studied it (reviews, surveys, case studies and so on). "Later papers" are papers from after the method appeared, and some of them came out before the text placed at the head of the entry. The names of roles in that part (review, survey, case study, empirical study, verification, critique, history, theory) were added by this page to say in a word what the paper did.

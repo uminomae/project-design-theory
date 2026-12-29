@@ -384,7 +384,7 @@
    "id": "royce",
    "name": "Managing the development of large software systems (Royce)",
    "en": "",
-   "gist": "Royce (1970), in a paper said to be the origin of waterfall, writes that simply lining up the stages in order is risky and invites failure, and adds five measures, among them building it twice.",
+   "gist": "Royce (1970), in a paper said to be the origin of waterfall, writes that lining up the stages in order, with iteration only between neighboring stages, is risky and invites failure, and adds five measures, among them building it twice.",
    "year": 1970,
    "group": "plan",
    "kind": "method",
@@ -416,13 +416,13 @@
     },
     {
      "k": "twice",
-     "t": "Doing it twice is for checking first, in a small trial version, the parts that will be critical in design and operation when something new is built.",
+     "t": "Doing it twice is for checking first, in a small pilot model, the parts that will be critical in design and operation when something new is built.",
      "p": "p.334"
     }
    ],
    "limits": [
     {
-     "t": "He writes that the form that simply lines up the stages in order is “risky and invites failure”.",
+     "t": "He writes that the form he has just described, in which the stages are lined up in order and iteration takes place between neighboring stages, is “risky and invites failure”.",
      "p": "p.329"
     }
    ],
@@ -444,14 +444,14 @@
    "id": "ccpm",
    "name": "Critical chain (CCPM)",
    "en": "Critical Chain Project Management",
-   "gist": "No paper by its proponent is given here; the entry rests on a paper that examined its premises. Herroelen and Leus (2001) recognize its value as a tool for monitoring with buffers, but write that rebuilding the schedule gave a better forecast of project length.",
+   "gist": "The paper that first proposed it is not given here; the entry rests on a paper that examined its premises. Herroelen and Leus (2001) recognize its value as a tool for monitoring with buffers, but write that rebuilding the schedule gave a better forecast of project length.",
    "year": 2001,
    "group": "plan",
    "kind": "method",
    "origin": {
     "ref": "",
     "who": "",
-    "note": "No paper by its proponent is given here; the entry rests on a paper that examined its premises."
+    "note": "The paper that first proposed it is not given here; the entry rests on a paper that examined its premises."
    },
    "terms": "",
    "conditions": [
@@ -575,7 +575,7 @@
    "conditions": [
     {
      "k": "novel",
-     "t": "They cite Royce as holding that a project involving new elements or unknowns needs a trial version built first (for a 30-month project, a 10-month trial version).",
+     "t": "They cite Royce as holding that a project involving new elements or unknowns needs a pilot model built first (for a 30-month project, 10 months of building the pilot model).",
      "p": "Larman and Basili, printed page 3"
     },
     {
@@ -764,14 +764,14 @@
    "id": "xp",
    "name": "XP (Extreme Programming)",
    "en": "",
-   "gist": "No paper by its proponent is given here; the entry rests on papers that studied XP. There is a claim that it works best in experienced teams, and when requirements changed greatly, its link with quality varied according to whether discretion was given to the team or to each individual.",
+   "gist": "The paper that first proposed it is not given here; the entry rests on papers that studied XP. There is a claim that it works best in experienced teams, and when requirements changed greatly, its link with quality varied according to whether discretion was given to the team or to each individual.",
    "year": 2009,
    "group": "iterate",
    "kind": "method",
    "origin": {
     "ref": "",
     "who": "",
-    "note": "No paper by its proponent is given here; the entry rests on papers that studied XP."
+    "note": "The paper that first proposed it is not given here; the entry rests on papers that studied XP."
    },
    "terms": "",
    "conditions": [
@@ -823,7 +823,7 @@
    "origin": {
     "ref": "",
     "who": "",
-    "note": "No paper by its proponents is given here; the entry rests on papers that studied Scrum teams."
+    "note": "The paper that first proposed it is not given here; the entry rests on papers that studied Scrum teams."
    },
    "terms": "",
    "conditions": [
@@ -841,7 +841,7 @@
    "benefits": [],
    "limits": [
     {
-     "t": "They caution that all the answers were given by the team members about themselves, and that, as a survey at one point in time, it cannot speak of cause and effect. They also caution that the conclusions cannot be extended to fields other than software or to teams in general.",
+     "t": "They caution that all the answers were given by the team members themselves, and that, as a survey at one point in time, it cannot speak of cause and effect. They also caution that the conclusions cannot be extended to fields other than software or to teams in general.",
      "p": "Verwijs and Russo, p.74:36–37"
     },
     {
@@ -861,7 +861,7 @@
      "role": "Case study",
      "points": [
       {
-       "t": "A case study that, through nine months of fieldwork, read one team that introduced Scrum with a model of teamwork.",
+       "t": "A case study that spent nine months in the field with one team that had introduced Scrum, and used a model of teamwork to analyze it.",
        "p": "p.2"
       }
      ]
@@ -872,19 +872,19 @@
    "id": "kanban",
    "name": "Kanban (software development)",
    "en": "",
-   "gist": "No paper by its proponent is given here; the entry rests on three reviews. Kanban is described as a tool of change rather than a replacement: the present process is made visible and then changed little by little. The lack of guidance and the difficulty of changing organizational culture are given as limitations.",
+   "gist": "The paper that first proposed it is not given here; the entry rests on three reviews. Kanban is described as a tool of change rather than a replacement: the present process is made visible and then changed little by little. The lack of guidance and the difficulty of changing organizational culture are given as limitations.",
    "year": 2013,
    "group": "iterate",
    "kind": "method",
    "origin": {
     "ref": "",
     "who": "",
-    "note": "No paper by its proponent is given here; the entry rests on three reviews that studied kanban."
+    "note": "The paper that first proposed it is not given here; the entry rests on three reviews that studied kanban."
    },
    "terms": "The review gives three principles: visualization, limits on WIP (work in progress), and measuring the flow (Al-Baik and Miller, p.29).",
    "conditions": [
     {
-     "t": "They hold that it is best to make the present process visible as it is and then change it little by little, and that kanban is a tool of change, not a replacement. WIP limits are set by agreement among the people upstream and downstream and the management.",
+     "t": "They recommend making the present process visible as it is and then changing it little by little, and that kanban is a tool of change, not a replacement. WIP limits are set by agreement among the people upstream and downstream and the management.",
      "p": "Al-Baik and Miller, pp.24–27"
     },
     {
@@ -943,14 +943,14 @@
    "id": "lean",
    "name": "Lean software development (adding to agile, or moving from it)",
    "en": "",
-   "gist": "No paper by its proponents is given here; the entry rests on papers that studied reports of using lean in agile settings. The most common use was to improve a present agile process with elements of lean.",
+   "gist": "The paper that first proposed it is not given here; the entry rests on papers that studied reports of using lean in agile settings. The most common use was to improve a present agile process with elements of lean.",
    "year": 2012,
    "group": "iterate",
    "kind": "method",
    "origin": {
     "ref": "",
     "who": "",
-    "note": "No paper by its proponents is given here; the entry rests on papers that studied reports of using lean in agile settings."
+    "note": "The paper that first proposed it is not given here; the entry rests on papers that studied reports of using lean in agile settings."
    },
    "terms": "",
    "conditions": [
@@ -1035,7 +1035,7 @@
     },
     {
      "k": "learn",
-     "t": "They recommend looking for the reason a commitment was not kept with the “five whys”, so as not to repeat it for the same reason. As for the percentage completed as planned (PPC), they hold that one should look at how fast it improves rather than at how high it is.",
+     "t": "They recommend looking for the reason a commitment was not kept with the “5 Why’s” technique, so as not to repeat it for the same reason. As for the percentage completed as planned (PPC), they hold that one should look at how fast it improves rather than at how high it is.",
      "p": "PDF p.10"
     }
    ],
@@ -1183,7 +1183,7 @@
       },
       {
        "k": "critical",
-       "t": "They write that agile methods were at first seen as suited to projects that are small, collocated and not life-critical. They write that being small and being collocated have been dealt with in studies of use in large teams and distributed settings, but that regulated settings still remain. They also mention having cited Boehm's words of hesitation about applying agile methods to life-critical systems.",
+       "t": "They write that agile methods were at first seen as suited to projects that are small, have the team in one place, and are not life-critical. They write that studies of use in large teams and distributed settings have since dealt with the first two limits, small size and a single location, but that use in regulated settings still remains to be studied. They also mention having cited Boehm's words of hesitation about applying agile methods to life-critical systems.",
        "p": "p.863"
       },
       {
@@ -1243,7 +1243,7 @@
      "p": "p.468"
     },
     {
-     "t": "They note that “known” here refers not to the knowledge of each individual but to whether something is known to the organization or to society.",
+     "t": "They note that “known” and “knowable” here refer not to the knowledge of individuals but to what is known to the organization or to society.",
      "p": "p.469"
     },
     {
@@ -1277,7 +1277,7 @@
      "role": "Case study",
      "points": [
       {
-       "t": "A case study that read an effort to maintain quality while cutting costs, in one department of a Danish hospital, with a framework combining Cynefin (the version by Snowden and Boone) and Heifetz's adaptive leadership. Its materials were documents, 30 interviews, and 250 hours of observation over three years.",
+       "t": "A case study of an effort to maintain quality while cutting costs in one department of a Danish hospital, analyzed with a framework combining Cynefin (the version by Snowden and Boone) and Heifetz's adaptive leadership. Its materials were documents, 30 interviews, and 250 hours of observation over three years.",
        "p": "p.1, p.3"
       },
       {
@@ -1306,7 +1306,7 @@
    "id": "wicked",
    "name": "Wicked problems",
    "en": "",
-   "gist": "Rittel and Webber (1973) write that problems of social and public planning have no definitive formulation, and that on the side of the problem there is no rule for deciding that it is solved and stopping (one stops for outside reasons such as time and cost).",
+   "gist": "Rittel and Webber (1973) write that problems of social and public planning have no definitive formulation, and that the problem itself gives no rule for deciding that it is solved and that work can stop (one stops for outside reasons such as time and cost).",
    "year": 1973,
    "group": "select",
    "kind": "frame",
@@ -1322,7 +1322,7 @@
      "p": "p.161"
     },
     {
-     "t": "They also write that on the side of the problem there is no rule for stopping (the planner stops for outside reasons such as time and cost), and that each solution is a one-time undertaking.",
+     "t": "They also write that the problem itself gives no rule for when to stop (the planner stops for outside reasons such as time and cost), and that each solution is a one-time undertaking.",
      "p": "pp.161–166; the one-time undertaking is on p.163"
     }
    ],
@@ -1439,7 +1439,7 @@
    "id": "hybrid",
    "name": "Hybrid (combining traditional and agile)",
    "en": "Hybrid development approaches",
-   "gist": "In the international survey by Klünder and colleagues (2019), 562 of the 732 responses analyzed (76.8%) answered that they were using a combined approach. From results in which respondents rated how well the goals they had set were met, the authors also write that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience (they caution that the effect size is small).",
+   "gist": "In the international survey by Klünder and colleagues (2019), 562 of the 732 responses analyzed (76.8%) answered that they were using a combined approach. From results in which respondents rated how well their combined approach suited the goals they had set, the authors also write that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience (they caution that the effect size is small).",
    "year": 2017,
    "group": "select",
    "kind": "mix",
@@ -1457,7 +1457,7 @@
    ],
    "benefits": [
     {
-     "t": "From results in which respondents rated how well the goals they had set were met, they write that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience.",
+     "t": "From results in which respondents rated how well their combined approach suited the goals they had set, they write that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience.",
      "p": "Klünder and colleagues, p.8"
     }
    ],
@@ -1478,7 +1478,7 @@
     },
     {
      "k": "klunder",
-     "t": "Of the 732 responses selected for analysis from the 1,467 responses to the international survey, 562 (76.8%) answered that they were using a combination of several approaches. The numbers count responses that the respondents gave about themselves.",
+     "t": "Of the 732 responses selected for analysis from the 1,467 responses to the international survey, 562 (76.8%) answered that they were using a combination of several approaches. The numbers count what the respondents themselves reported.",
      "p": "Klünder and colleagues, p.3, p.5"
     }
    ],
@@ -1559,7 +1559,7 @@
    ],
    "limits": [
     {
-     "t": "The greatest barrier was finding the dedicated people that agile calls for. One company changed to resting for one week after each two-week interval.",
+     "t": "The greatest barrier was finding the dedicated people that agile calls for. One company stopped work on the project for one week after each two-week sprint, so that members could catch up on their other duties.",
      "p": "Edwards and colleagues, p.20, p.24"
     },
     {

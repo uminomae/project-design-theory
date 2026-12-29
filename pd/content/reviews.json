@@ -1770,6 +1770,15 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "method-conditions-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "e3454e4bbc8f26d3668d5af4d0e570a019623f19",
+        "version": "e3454e4bb",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "method-conditions.html": [
       {
         "kind": "ai",
