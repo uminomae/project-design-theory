@@ -62,6 +62,7 @@
 
 - HOME の字と色を継ぐ。明朝で、墨・紺・金の三色。にぎやかさより、静かで整った形に寄せる。
 - 塗りの面・影・角の丸い箱を本文に置かず、金の細い線と余白で区切る。強弱は太さでなく大きさで付ける。
+- 共有画像は、題と、その記事の図（2026-12-29）。`share_ogp.py` が、題と正本の点の図の印（`JO-DOTS`）から描く。数や説明の字は入れない（案）。点の図が無い記事は、本文ができてから図を一つ選び、描く形をそこへ足す。目次の画像は、三本そろうときに決める。
 - 部品と CSS（`pd/src/styles/joushiki.css`）の表は `pd/docs/DESIGN-RULES.md` §16a。足りない部品は、雛形に書き込まず、そこへ足す。
 
 ## 7. 目次のページ
@@ -71,13 +72,25 @@
 - 「たどれるページ」は、枝の行き先の名。語の検索にも当たるので、読みたいページの名から問いを探せる（案）。
 - カテゴリは「決める・心の動き・人との関わり・仕事と組織」（案）。記事が増えたら、実際の並びを見て直す。
 
+### 検索に出る題と説明
+
+- 見える題（h1）は問いだけ。検索の一覧とタブに出る題（title・og・twitter・JSON-LD）には、「 — 」のあとに副題を添える（2026-12-29）。副題は、人が検索に使う体験の側の言葉で書き、その言葉を本文でも一度は使う。
+- 説明文は問いから始め、答えは書かない（案）。機械向けの要約（`#llm-summary`）には答えがあるので、`data-nosnippet` を付ける。
+- パンくずは「プロジェクトデザイン › 私の常識を疑ってみる › 記事」。目次は `hasPart` に記事を並べる。
+- 二本め・三本めの案（中身が決まってから合わせ直す）：
+
+| 問い | URL の案 | 副題の案 | 説明文の案 |
+|---|---|---|---|
+| 私は、良くしようとして、壊していないか | `good-intentions.html` | 良かれと思ってしたことが、裏目に出るとき | 良くしようとしてしたことが、かえって壊してしまうことがあるのでしょうか。良かれと思ってしたことが裏目に出るとき、何が起きているのかを、一つの場面と研究からたどります。 |
+| 私が動くから、周りは動くのか | `who-moves-first.html` | 自分が動けば周りも動く、と思えるとき | 自分が先に動けば、周りもついてくるのでしょうか。そう見える場面を残したまま、その隣で起きている別の動き方を、一つの場面と研究からたどります。 |
+
 ## 8. 新しい一本を足す
 
 下書きの前に、3 の「書く前に、必ず読む」を済ませる。
 
 1. 正本 `pd/knowledge/research/joushiki/READER-<名>.md` と雛形 `pd/scripts/reader-<名>-template.html`（一本めを写す）を作る。
 2. `build-reader-lp.py` の PAGES の、目次の行の前に足す。
-3. `joushiki-articles.json` の `articles` に足し、`coming` から外す。
+3. `joushiki-articles.json` の `articles` に足し、`coming` から外す。目次の雛形の `hasPart` にも足す。
 4. `pd/reader/README.md` の表・`decisions.md` の行・（pjdhiro の言葉があれば）「出すと決めた本人の言葉」に足す。
 
 見本は一本め（`think-and-decide.html`）。作る前に開いて並べる。
@@ -89,7 +102,12 @@
 - `.github/workflows/pages.yml` の `cp` と `scripts/publish-main.sh` の PATHS に `joushiki/` を足す。
 - `scripts/build-sitemaps.mjs`・`scripts/llms-drafts.mjs`・`pd/scripts/build-search-index.py`・`pd/scripts/home-coverage-check.py`・`pd/scripts/linkcard_thumbs.py`・`pd/scripts/site_shape_markup.py`・`pd/scripts/uml_model.py`・`scripts/check-home-toc.py`・`pd/scripts/build-design-flow-static.mjs` の置き場に足す。
 - `pd/scripts/unlinked_pages.py` の HELD から外す（入っている間は、DITA の一覧・種類の数・`pd/pages.json` に出ない）。
-- 雛形の noindex を外し、状態の印を替え、og:image を置く。HOME の棚に足す。
+- 一本めの雛形の noindex を外し、状態の印と JSON-LD の状態を替える。先に検索に出すのは一本めで、目次は三本そろうまで noindex と工事中のまま、読者にだけ見せる（2026-12-29）。llms では、一本めを「読み物」、目次を「工事中」の節に置く。
+- HOME の「その他のページ」の棚に、目次を親、記事を子にして足す（案）。
+- 「意思決定のやり方」の冒頭の近くと、「意思決定とは」の章「比べずに決める、現場の決め方」の終わりから、一本めへ一つずつリンクする（案）。記事どうしのリンクは足さず、目次に任せる。
+- `docs/seo-pages.md` の 3 に行を足し、`python3 scripts/page-ledger.py seo <ページ> --note "…"` で台帳に記録する。
+- 元の blog の記事は題が同じなので、noindex のままにする（案）。
+- blog へのリンクは絶対 URL で書く。サイトの外の置き場なので、相対では公開したときに切れる。
 
 ## 10. レビュー
 

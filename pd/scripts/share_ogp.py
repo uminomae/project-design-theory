@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """読み物の共有画像（og:image・1200×630）を、ページの種類ごとの決まった形で描く（2026-12-28）。
 
-決まりの正本は docs/rules/writing.md §6 の 9。形は六つ：概念ページはクラスの箱、map は分かれる線、やり方は番号のある一本の線、
+決まりの正本は docs/rules/writing.md §6 の 9。シリーズ「私の常識を疑ってみる」は、題と、その記事の図（docs/rules/joushiki.md 6）。
+形は六つ：概念ページはクラスの箱、map は分かれる線、やり方は番号のある一本の線、
 アダプタは間の部品、テストは確かめる項目の並び、読み物の自作ライブラリは一か所の拡大、記録は足あと。ai-collab/ のノートは、ここでなく docs/rules/ai-collab.md §4-1。
 build-reader-lp.py が、ページを組むたびに head() を呼ぶ。雛形に og:image が書いてあるページは、専用の画像を持つものとして触らない。
 画像に入れる字は、UML の印（概念ページ）か、題・副題・手順の数（ほか）から取る。字が変わったときだけ描き直す（rsvg-convert が要る）。
@@ -227,10 +228,30 @@ def draw_concept(name: str, attrs: "list[str]") -> str:
     return "".join(out)
 
 
+def draw_joushiki(page: str, title: str, total: int, on: int) -> str:
+    """シリーズの名と題の下に、記事の点の図（全体の中の数）を置く。数や説明の字は入れない。"""
+    size, lines = next(((z, x) for z in (78, 70, 62) for x in [fold(title, 1040 / z, False) or fold(title, 1040 / z)] if x), (0, []))
+    if not lines:
+        sys.exit(f"ERROR: 共有画像の題が二行に収まらない（{page}）：{title}")
+    out = [f'<text x="80" y="104" font-size="30" letter-spacing="5" fill="{GOLD}">私の常識を疑ってみる</text>',
+           line("M80 134H1120", GOLD_SOFT, 2)]
+    y = 234
+    out += [f'<text x="76" y="{y + i * size * 1.25:.0f}" font-size="{size}" fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
+    top = y + (len(lines) - 1) * size * 1.25 + 66
+    cols = 26
+    rows = -(-total // cols)
+    step = min(1040 / cols, (590 - top) / rows)
+    out += [f'<circle cx="{80 + step * (i % cols + .5):.1f}" cy="{top + step * (i // cols + .5):.1f}" r="{step * .3:.1f}" '
+            f'fill="{NAVY if i < on else NAVY_SOFT}"/>' for i in range(total)]
+    return f'<g font-family="Hiragino Mincho ProN, Noto Serif JP, serif">{"".join(out)}</g>'
+
+
 def svg(page: str, word: list) -> str:
     kind, *rest = word
     if kind == "concept":
         face, body = WHITE, draw_concept(*rest)
+    elif kind == "joushiki":
+        face, body = WHITE, draw_joushiki(page, *rest)
     else:
         title, sub, steps = rest
         face = {"map": GOLD_FACE, "proc": CORAL_FACE, "adapter": GREY_FACE, "test": GREEN_FACE, "own-lib": TEAL_FACE, "log": VIOLET_FACE}[kind]
@@ -267,6 +288,9 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
     def text(s: str) -> str:
         return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
     title = re.search(r'<meta property="og:title" content="([^"]*)"', page_html)
+    if '<meta name="pd-joushiki-categories"' in page_html:  # シリーズ「私の常識を疑ってみる」の記事。点の図が無ければ描かない
+        m = re.search(r"<!--JO-DOTS:\s*(\d+)\s*\|\s*(\d+)\s*\|", md)
+        return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), int(m.group(1)), int(m.group(2))] if m and title else None
     concept = page in {Path(p["html"]).stem for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"] if p["type"] == "concept" and p["html"]}
     # 台帳では読み物でも、標準ライブラリで題が「〇〇とは」「〇〇の定義」のページは、同じ箱にする
     if concept or (title and re.search(r"とは$|の定義$", title.group(1)) and '<meta name="pd-knowledge-type" content="std-lib">' in page_html):
@@ -290,9 +314,11 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
 
 def head(page_html: str, md: str, out: Path) -> str:
     """専用の画像の無いページなら、画像を今の字にそろえ、head に共有画像の印を入れて返す。"""
-    if out.parent.name != "reader" or '<meta property="og:image"' in page_html:
+    if out.parent.name not in ("reader", "joushiki") or '<meta property="og:image"' in page_html:
         return page_html
     page, word = out.stem, word_of(page_html, md, out.stem)
+    if out.parent.name == "joushiki" and word and word[0] != "joushiki":  # 目次の画像は、三本そろうときに決める
+        return page_html
     if not word:
         return page_html
     known = words()
@@ -301,7 +327,8 @@ def head(page_html: str, md: str, out: Path) -> str:
         known[page] = word
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
-    alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept" else f"「{word[1]}」。{ALT[word[0]]}")
+    alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept"
+           else f"題「{word[1]}」と、{word[2]} の点のうち {word[3]} が濃い図" if word[0] == "joushiki" else f"「{word[1]}」。{ALT[word[0]]}")
     url = f"{SITE}{DIR}{page}.png"
     tags = "".join(f"    <meta {t}>\n" for t in (
         f'property="og:image" content="{url}"', 'property="og:image:width" content="1200"', 'property="og:image:height" content="630"',
