@@ -7,15 +7,15 @@ date: 2026-12-29
 # Contents: Interpersonal Skills
 
 <div class="reader-lead glow-card" id="isk-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude, in answer to a question from pjdhiro, lines up the pages of this site that deal with interpersonal skills, by the examples of why they matter that "What Are Interpersonal Skills?" gives.</p>
-<p>Outline: the page starts from the way in to the explanation of the term, and goes on to the list by reasons why the skills matter (which can be switched to a list by purpose), the way in to research that names and measures them as abilities, and a guide for those who come from the items of other frameworks.</p>
+<p>On this page Claude, in answer to a question from pjdhiro, lines up the pages of this site that deal with interpersonal skills. They are grouped by the examples that "What Are Interpersonal Skills?" gives of why these skills matter.</p>
+<p>Outline: the page starts by pointing to the explanation of the term, and goes on to the list by why the skills matter (which can be switched to a list by purpose), to research that names and measures them as abilities, and to a guide for readers who have met the topic as an item in another framework.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
 <a id="is-concept"></a>This page is a contents page that guides readers to the pages that deal with interpersonal skills. What interpersonal skills are, and why they matter, is in the concept page "[What Are Interpersonal Skills?](what-is-interpersonal-skills-en.html)". Here the reasons why they matter are grouped into five, and the pages where one can read in detail are lined up in the chapter "[How can the pages be grouped, starting from why the skills matter?](#is-frame)". The grouping, and which page is placed where, are Claude's arrangement.
 
-Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, emotional intelligence, relationship skills and the intelligence of groups, it says abilities for relating to people. The two point to the same place, but their contents do not match completely. Where they do not match is in the table in the chapter "What comes into view when they are lined up" of "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)". The list of research on abilities for relating to people can be read from the chapter "[Naming them as abilities, and measuring them](#is-research)".
+Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, emotional intelligence, relationship skills and the intelligence of groups, it says abilities for relating to people. The two terms refer to the same area, but what they cover does not match completely. Where they do not match is in the table in the chapter "What comes into view when they are lined up" of "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)". The list of research on abilities for relating to people can be read from the chapter "[Naming them as abilities, and measuring them](#is-research)".
 
 ## What are interpersonal skills?
 
@@ -43,15 +43,15 @@ The first grouping is by the reasons why interpersonal relationships matter. The
 
 <div id="is-view-answer" data-is-view-panel="answer">
 
-#### When talk does not get through, what is lacking is not always only explanation
+#### When what we say does not get across, explanation may not be the only thing lacking
 
-Lined up here are pages about noticing within oneself, and sensing between oneself and the other person, the side of emotion that moves alongside the side of information.
+Lined up here are pages about emotion, which moves alongside the exchange of information: noticing it within oneself, and sensing it between oneself and the other person.
 
 - [What Is Emotional Processing?](emotional-processing-en.html): the repeating flow of receiving emotions, sorting them out and digesting them.
 - [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols such as words, numbers and diagrams, which runs alongside emotional processing. Processing in the broad sense that enfolds the two is looked at in "[What Is Information Processing?](information-processing-en.html)", and the signals received there in "[What Is a Signal?](signal-en.html)".
 - [What Is Metacognition?](metacognition.html) (in Japanese): what it is to see what is inside oneself as an object. It looks separately at making oneself an object and at seeing from the other person's position.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion.html#自分の感情をどこまで対象として見られるか--発達の段階)" of "What Is Emotion?" (in Japanese): looks at how the way of putting emotions into words changes with the stage of development.
-- [What Is Shikan?](shikan.html) (in Japanese): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing one by one at what has arisen.
+- [What Is Shikan?](shikan.html) (in Japanese): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing out, one by one, what has arisen in it.
 - [What Is Empathy?](empathy.html) (in Japanese): lines up, by the definitions in the original sources, what has been called empathy and the words near it (emotional contagion, theory of mind, compassion, empathic understanding and so on).
 - The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): looks at words for coming closer to the other person not by feeling but by thinking.
 - [What Is the Self-Other Boundary?](self-other-boundary.html) (in Japanese): looks at telling one's own emotions apart from other people's.
@@ -84,14 +84,14 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Knowledge is carried on trust in people
 
-- [What Is Trust in Knowledge?](knowledge-trust-en.html): looks at the trust of the person receiving, and at the person conveying being worthy of trust, when knowledge passes from person to person.
+- [What Is Trust in Knowledge?](knowledge-trust-en.html): looks at how, when knowledge passes from person to person, the one receiving trusts the one conveying it, and the one conveying it is worthy of that trust.
 
 #### Trust and *anshin* can be written about separately, but perhaps cannot be cut apart
 
-- [What Is Trust?](trust-en.html): looks at trust as a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where one can be hurt, expecting that they will do no harm.
+- [What Is Trust?](trust-en.html): looks at trust as a stance of the mind in which, amid uncertainty, one lets oneself be vulnerable to the other person, expecting that they will do no harm.
 - [What Is *Anshin*?](anshin.html) (in Japanese): looks at how *anshin* (reassurance) becomes both a foothold for loosening protection and a working that hardens it.
 - [What Is Psychological Safety](psychological-safety-en.html): looks at whether people on a team can say what they think, from the viewpoint of anxiety and defense.
-- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?" (in Japanese): tell trust apart from similar feelings such as expectation, faith and idealization.
+- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?": tell trust apart from similar feelings such as expectation, faith and idealization.
 
 </div>
 
@@ -106,7 +106,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Conveying: getting words and knowledge across to the other person, and receiving them
 
-- [What Are Developmental Stages?](developmental-stages-en.html): thinks about why the same words come across differently from the stage of development of the person receiving them.
+- [What Are Developmental Stages?](developmental-stages-en.html): considers, in terms of the stage of development of the person receiving them, why the same words come across differently.
 - [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese): tables that infer, word by word, how each may be received at each stage.
 - [What Are the Kinds of Fear?](protected-holes-en.html): what the person receiving fears when they go into protection.
 - [What Is the Enneagram?](enneagram-en.html): the root fear and root wish for each type of person receiving.
@@ -114,7 +114,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Empathy?](empathy.html) (in Japanese): words that have pointed to sensing the other person's mind.
 - The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): words for coming closer to the other person by thinking.
 - [What Is Psychological Safety](psychological-safety-en.html): whether people on a team can say what they think.
-- The chapter "[How can trust in knowledge be provisionally defined?](knowledge-trust-en.html#kt-definition)" of "What Is Trust in Knowledge?" (in Japanese): receiving knowledge carried on trust in people.
+- The chapter "[How can trust in knowledge be provisionally defined?](knowledge-trust-en.html#kt-definition)" of "What Is Trust in Knowledge?": receiving knowledge by way of one's trust in the person who conveys it.
 
 #### Agreeing: bringing different ideas closer together
 
@@ -124,7 +124,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Nemawashi?](nemawashi-en.html): talking with people one by one before the formal decision (🚧 under construction).
 - [What Is Negotiation?](negotiation.html) (in Japanese): talking over and settling wishes and interests that do not match (🚧 under construction).
 - [What Is Conflict?](conflict-en.html): the connection between conflict within the mind and opposition between people (🚧 under construction).
-- The chapter "[From the ability of one person to the properties of a gathering](interpersonal-abilities-en.html#from-one-persons-ability-to-a-property-of-groups)" of "Connecting Research on Abilities for Relating to People with Interpersonal Skills": research in which the results of a gathering were linked with how evenly people took turns speaking, with social sensitivity, and with the process of collaboration.
+- The chapter "[From one person's ability to a property of groups](interpersonal-abilities-en.html#from-one-persons-ability-to-a-property-of-groups)" of "Connecting Research on Abilities for Relating to People with Interpersonal Skills": research in which how well a group performed was linked with how evenly people took turns speaking, with social sensitivity, and with the process of collaboration.
 
 #### Deciding: choosing amid uncertainty
 
@@ -133,17 +133,17 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Holding (*hōji*)?](holding.html) (in Japanese): carrying and keeping the sense that something is off as a question, without processing it at once.
 - [What Is Anxiety?](anxiety.html) (in Japanese): seeing anxiety not as something to erase but as something that wells up where protection comes off.
 
-#### Growing: growing oneself, the relationship and the setting
+#### Growing: developing oneself, and nurturing the relationship and the setting
 
 - [What Is Metacognition?](metacognition.html) (in Japanese): seeing what is inside oneself as an object.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion.html#自分の感情をどこまで対象として見られるか--発達の段階)" of "What Is Emotion?" (in Japanese): that the way of putting emotions into words changes with the stage of development.
-- [What Is Shikan?](shikan.html) (in Japanese): the practice of calming the mind and pointing one by one at what has arisen.
+- [What Is Shikan?](shikan.html) (in Japanese): the practice of calming the mind and pointing out, one by one, what has arisen in it.
 - [What Is Emotional Processing?](emotional-processing-en.html): the flow of receiving emotions, sorting them out and digesting them.
 - [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols, which runs alongside emotional processing.
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): the movements by which the mind protects itself.
 - [What Is *Anshin*?](anshin.html) (in Japanese): *anshin*, which becomes both a foothold for loosening protection and a working that hardens it.
-- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?" (in Japanese): trust, and similar feelings such as expectation, faith and idealization.
-- The chapter "[What outlines do trust and *anshin* show?](trust-en.html#what-outlines-do-trust-and-reassurance-show)" of "What Is Trust?" (in Japanese), and the chapter "[How do trust and psychological safety differ?](psychological-safety-en.html#how-do-trust-and-psychological-safety-differ)" of "What Is Psychological Safety": where trust, *anshin* and psychological safety can be written about separately.
+- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?": trust, and similar feelings such as expectation, faith and idealization.
+- The chapter "[What outlines do trust and *anshin* show?](trust-en.html#what-outlines-do-trust-and-reassurance-show)" of "What Is Trust?", and the chapter "[How do trust and psychological safety differ?](psychological-safety-en.html#how-do-trust-and-psychological-safety-differ)" of "What Is Psychological Safety": where trust, *anshin* and psychological safety can be written about separately.
 
 </div>
 
@@ -153,7 +153,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 <a id="is-research"></a>What corresponds to interpersonal skills has been called by many names, and measured, in research and education.
 
-- [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html): a page that connects the definitions of researchers and institutions to interpersonal skills. It lines up, from the original sources, four views: social intelligence, emotional intelligence, skills for school and the workplace, and the properties of a gathering. Emotional intelligence is in the chapter "[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)" of the same page.
+- [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html): a page that connects the definitions of researchers and institutions to interpersonal skills. It lines up, from the original sources, four views: social intelligence, emotional intelligence, skills for school and the workplace, and the properties of groups. Emotional intelligence is in the chapter "[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)" of the same page.
 - [What Are Soft Skills and Non-Cognitive Skills?](soft-skills.html) (in Japanese): looks at how what lies outside the cognitive abilities measured by tests has been named and measured.
 - [Contents: Abilities](abilities-en.html): a list of the pages that have to do with abilities.
 
