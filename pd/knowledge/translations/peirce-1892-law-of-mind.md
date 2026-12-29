@@ -642,7 +642,7 @@ synechism の（synechistic）哲学が直面する難点は、次のことで�
 
 C・S・パース
 
-### 注98
+### 注98　p.541
 
 > This proposition is substantially the same as a theorem of Cantor, though it is enunciated in a much more general form.
 

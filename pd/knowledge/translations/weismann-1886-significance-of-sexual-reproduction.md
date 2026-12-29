@@ -156,7 +156,7 @@ A. W.
 
 10\. 獲得形質は伝えられない 267
 
-11\. ネーゲリとアレクシス・ジョルダン（Alexis Jordan）の実験 269
+11\. ネーゲリとアレクシ・ジョルダン（Alexis Jordan）の実験 269
 
 12\. 生殖質はきわめて変わりにくい 271
 
@@ -168,7 +168,7 @@ A. W.
 
 16\. 有性生殖は組み合わせをもたらす 279
 
-17\. 有性生殖を若返り（rejuvenescence）の過程とする、E. ファン・ベネーデン（E. van Beneden）と V. ヘンゼン（V. Hensen）の理論 282
+17\. 有性生殖を若返り（rejuvenescence）の過程とする、E. ヴァン・ベネーデン（E. van Beneden）と V. ヘンゼン（V. Hensen）の理論 282
 
 18\. そのような見方への理論上の反論 283
 
@@ -986,7 +986,7 @@ V.
 
 > C. Nägeli, ‘Mechanisch-physiologische Theorie der Abstammungslehre.’ München u. Leipzig, 1884.
 
-C. ネーゲリ（C. Nägeli）『由来の理論の機械論的・生理学的理論（Mechanisch-physiologische Theorie der Abstammungslehre）』ミュンヘンおよびライプツィヒ、1884 年。
+C. ネーゲリ（C. Nägeli）『由来論の機械論的・生理学的理論（Mechanisch-physiologische Theorie der Abstammungslehre）』ミュンヘンおよびライプツィヒ、1884 年。
 
 ### 注2　p.259
 

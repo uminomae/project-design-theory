@@ -2,7 +2,7 @@
 
 - 原典：C. v. Nägeli, *Mechanisch-physiologische Theorie der Abstammungslehre. Mit einem Anhang: 1. Die Schranken der naturwissenschaftlichen Erkenntniss, 2. Kräfte und Gestaltungen im molecularen Gebiet*, München und Leipzig: Druck und Verlag von R. Oldenbourg, 1884（独語・約 820 頁。題は題扉〔`page/n6`〕による）。著者は植物学者カール・ネーゲリ（Carl Nägeli・1817–1891）。
 - 訳した範囲：序論（Einleitung）の全部（pp.3–20）と、第 III 章「変化の原因（Ursachen der Veränderung）」の章の題（p.102）と、その章の二つの節「内的な原因の栄養へのふるまい（Verhalten der inneren Ursachen zur Ernährung）」（pp.108–116）と「内的な原因は分子の力であり、分子の力として働く（Die inneren Ursachen sind Molecularkräfte und wirken als solche）」（pp.116–119）。98 段と、序論の脚注 3。節の名は本文に無く、目次（p.VII）にある。本文では、節の切れ目は短い横線で示される。第 III 章のほかの節（pp.102–108・pp.119–182）と、ほかの章・付録は訳していない（`docs/rules/sources.md` §11 の 5）。
-- 範囲を決めたわけ：パースは「進化的な愛」（1893）の ¶21 で、「ネーゲリは、運動の第一法則と、原形質の特有だが知られていない分子の組み立てとから、形態がますます込み入らなければならないということが、どうにかして帰結すると考える」と書く。本の名も頁も挙げない。この本の目次と本文から、パースの文の二つの部品に当たる所を確かめた。一つは、序論の「完成化の原理（Vervollkommnungsprincip）」の段で、より組み合わさった体制へ進む変化は「慣性（Beharrung）という機械的な原理」で、慣性の法則（Beharrungsgesetz）によって子孫はさらに先へ変わる、とする所（p.13・p.15・p.17）。もう一つは、第 III 章の、内的な原因はイディオプラズマ（Idioplasma）の分子の力であり、結晶の成長と違ってイディオプラズマの成長では慣性が絶えざる変化を生む、とする所（pp.115–117）。p.113–114 には「慣性の法則（Trägheitsgesetz）」の語もある。ヴァイスマンが「自然選択の理論における有性生殖の意味」（1886・英訳 1889）で、この本の p.117 と p.286 を引き（p.286 は序論の p.17 の思考実験を指し直す所）、付録 I で p.118 を引くのも、同じ所である。範囲は、序論と第 III 章の核（約 30 頁）・第 X 章「まとめ」（pp.524–552・約 29 頁。1898 年に英訳の要約として抜き出された章）・第 III 章の全部（pp.102–182・約 81 頁）・序論と第 III 章の全部（約 99 頁）の四つの案を pjdhiro にボタンで示し、「序論＋第 III 章の核」を選んだ（2026-11-25）。
+- 範囲を決めたわけ：パースは「進化的な愛」（1893）の ¶21 で、「ネーゲリは、運動の第一法則と、原形質の特有だが知られていない分子の組み立てとから、形態がますます込み入らなければならないということが、どうにかして帰結すると考える」と書く。本の名も頁も挙げない。この本の目次と本文から、パースの文の二つの部品に当たる所を確かめた。一つは、序論の「完成化の原理（Vervollkommnungsprincip）」の段で、より組み合わさった体制へ進む変化は「慣性（Beharrung）という機械的な原理」で、慣性の法則（Beharrungsgesetz）によって子孫はさらに先へ変わる、とする所（p.12–13・p.15・p.17）。もう一つは、第 III 章の、内的な原因はイディオプラズマ（Idioplasma）の分子の力であり、結晶の成長と違ってイディオプラズマの成長では慣性が絶えざる変化を生む、とする所（pp.115–117）。p.113–114 には「慣性の法則（Trägheitsgesetz）」の語もある。ヴァイスマンが「自然選択の理論における有性生殖の意味」（1886・英訳 1889）で、この本の p.117 と p.286 を引き（p.286 は序論の p.17 の思考実験を指し直す所）、付録 I で p.118 を引くのも、同じ所である。範囲は、序論と第 III 章の核（約 30 頁）・第 X 章「まとめ」（pp.524–552・約 29 頁。1898 年に英訳の要約として抜き出された章）・第 III 章の全部（pp.102–182・約 81 頁）・序論と第 III 章の全部（約 99 頁）の四つの案を pjdhiro にボタンで示し、「序論＋第 III 章の核」を選んだ（2026-11-25）。
 - 原文：走査（[Internet Archive `mechanischphysio00ng`](https://archive.org/details/mechanischphysio00ng)。MBLWHOI 図書館の写し）から起こした（2026-11-25・#175）。頁と画像の対応は、葉の番号 n で p = n − 17（p.3＝`page/n20`〜p.119＝`page/n136`）。文字起こしが無いので、OCR の文字（`mechanischphysio00ng_djvu.xml`。崩れが多い）を下敷きに、読む役（Claude のサブエージェント）五つが三十一頁を画像と一行ずつ照らして起こし訳の案を付け、照らす役五つが段ごとに照らした。
 - 直したのは次のとおり。頁の柱と折丁の印を外した。OCR の文字の誤りを直し、記号の付いた字（ä・ö・ü・æ の合字ほか）を画像で入れた。行末で切れた語をつないだ（もとからハイフンのある複合語は残した。頁をまたいで切れた語は `Verän- [p.17] derung` の形）。字間を空けた強調（隔字体）は `*…*` にした。引用符は誌面の形（» «）のまま。当時の綴り（Theil・nothwendig・Concurrenz・organisirt・Entwickelung ほか）と、綴りの揺れ（modificiert と modificirt）は誌面のまま。
 - 誌面のまま置いたもの：p.119 の「indem [es bloss」の角括弧のような印（訳注に書いた）。誤植と見たものはほかに無い。
@@ -153,7 +153,7 @@
 
 自然の由来というこの一般的な事実の内側では、かつて由来論の中身はすべて仮説の性格のものだった。なぜなら、遠い昔に済んだ出来事には、観察による発生の手続きが当然使えず、類推によって大なり小なりの確からしさを根拠づけられるだけだからである。この仮説の場に、*ダーウィン*は一つの機械論の原理を持ち込んだ。生物界（die organischen Reiche）の一連の現象が、ある決まった原因の必然的な帰結であることを示したのである。由来論が一挙に遂げた途方もない躍進は、この業績のおかげである。さて、*ダーウィン*の原理とは次のものである。
 
-訳注：「die organischen Reiche」（直訳「有機の諸界」＝動物界と植物界）を、受け持ちの中では「生物界」とそろえた。
+訳注：「die organischen Reiche」（直訳「有機の諸界」＝動物界と植物界）を、このページでは「生物界」とそろえた。
 
 ### ¶22　p.10
 
@@ -445,9 +445,9 @@ III. 変化の原因
 
 > Die Eigenschaften, welche dauernd sind und sich somit vererben, sind in dem Idioplasma enthalten, welches sie von den Eltern auf die Kinder überträgt. Eine Ursache, welche die Organismen bleibend verändert, muss das Idioplasma umbilden. Wie ohnmächtig in dieser Beziehung die Ernährung, der wirksamste unter den äusseren Einflüssen, gegenüber den inneren Ursachen ist, ergibt sich am überzeugendsten aus den Erscheinungen bei der Fortpflanzung. Auf den Gegensatz zwischen Vererbung und Ernährung habe ich schon im Jahre 1856 hingewiesen (»die Individualität in der Natur«), indem ich sagte, dass nur die erste Keimanlage durch feste (organisirte) Substanz der Eltern erzeugt werde, und dass dieselbe fortan gemäss ihrer Organisation selbständig und ungestört durch die von der Mutter empfangene, gelöste (nicht organisirte) Nahrung sich entwickle.
 
-持続し、したがって遺伝する性質は、イディオプラズマ（Idioplasma）に含まれている。イディオプラズマがそれらを両親から子へ移す。生物を持続的に変える原因は、イディオプラズマを作り変えなければならない。この点で、外からの影響のうち最も働きの強い栄養（Ernährung）が、内的な原因に比べてどれほど無力であるか。それは生殖での現象から最も説得力をもって明らかになる。遺伝と栄養の対立については、私はすでに 1856 年に指摘した（『自然における個体性』）。そのとき私は、こう述べた。最初の胚の原基（Keimanlage）だけが両親の固い（組織された）物質によって生み出され、それ以後は、その体制に従い、母から受け取る溶けた（組織されていない）栄養に乱されず、自分で発生するのだ、と。
+持続し、したがって遺伝する性質は、イディオプラズマ（Idioplasma）に含まれている。イディオプラズマがそれらを両親から子へ移す。生物を持続的に変える原因は、イディオプラズマを作り変えなければならない。この点で、外からの影響のうち最も働きの強い栄養（Ernährung）が、内的な原因に比べてどれほど無力であるか。それは生殖での現象から最も説得力をもって明らかになる。遺伝と栄養の対立については、私はすでに 1856 年に指摘した（「自然における個体性」）。そのとき私は、こう述べた。最初の胚の原基（Keimanlage）だけが両親の固い（組織された）物質によって生み出され、それ以後は、その体制に従い、母から受け取る溶けた（組織されていない）栄養に乱されず、自分で発生するのだ、と。
 
-訳注：「»die Individualität in der Natur«」は誌面のとおり引用符つきで、書名か論文名と読める。Keimanlage は、熱が届き栄養を受けて発生する胚のもとを指すので「胚の原基」とした。原基に含まれる個々の性質の Anlagen は「素質」とした。
+訳注：「»die Individualität in der Natur«」は誌面のとおり引用符つき。注3 の公開講演（1856 年の月報に掲載）の題。Keimanlage は、熱が届き栄養を受けて発生する胚のもとを指すので「胚の原基」とした。原基に含まれる個々の性質の Anlagen は「素質」とした。
 
 ### ¶67　p.109–110
 
