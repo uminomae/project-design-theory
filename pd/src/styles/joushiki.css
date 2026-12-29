@@ -165,7 +165,11 @@ body.reader-flow.joushiki .reader-article .jo-branch__quote::before { content: "
 body.reader-flow.joushiki .reader-article .jo-branch__quote::after { content: "」"; }
 body.reader-flow.joushiki .reader-article .jo-branch .jo-branch__to { margin-top: 0.5em; }
 body.reader-flow.joushiki .reader-article .jo-branch a { font-weight: 500; }
-body.reader-flow.joushiki .reader-article .jo-branch__to span { display: block; font-size: 0.8rem; }
+body.reader-flow.joushiki .reader-article .jo-branch b { display: block; font-size: 0.76rem; font-weight: 400; line-height: 1.8; color: var(--mid); }
+body.reader-flow.joushiki .reader-article .jo-branch span { display: block; font-size: 0.8rem; }
+body.reader-flow.joushiki .reader-article .jo-branch__more { list-style: none; margin: 0.9em 0 0; padding: 0; }
+body.reader-flow.joushiki .reader-article .jo-branch__more li { margin: 0; padding: 0.7em 0 0.9em; border-top: 1px solid var(--jo-line); font-size: 0.84rem; line-height: 1.85; }
+body.reader-flow.joushiki .reader-article .jo-branch__more li::before { content: none; }
 
 /* ===== 図と表：地に直に置く ===== */
 body.reader-flow.joushiki .reader-article .jo-figure { margin: 2em 0; max-width: 30rem; }

@@ -168,8 +168,8 @@ def article(group: str, name: str) -> dict:
         "modified": mod,
         "image": img.group(1)[len(SITE):] if img and img.group(1).startswith(SITE) else None,
         "alt": html.unescape(alt.group(1)) if alt else title,
-        # 枝でたどれるページの名（同じページへの枝が二つあっても一度だけ）
-        "trail": list(dict.fromkeys(t for _, _, t in joushiki_markup.branches(text))),
+        # 枝でたどれるページの名（枝の一つめの行き先だけ。同じページへの枝が二つあっても一度だけ）
+        "trail": list(dict.fromkeys(p for q, _, p, _ in joushiki_markup.branches(text) if q)),
     }
 
 

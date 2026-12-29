@@ -6,7 +6,8 @@
 - <!--JO-ROLE:scene-->：章の役。章の `<!--OPEN-->` の次の行に置く。章題の上に、線のアイコンと言葉が出る。
   scene（場面）・study（研究）・view（見方）・fit（合う場面）・answer（今の答え）
 - <!--JO-BRANCH:../reader/lack.html#id | 抜粋 | そこで読めること-->：出所の案内（枝）。
-  題は行き先のページから読む。抜粋の文と章の id が行き先に無ければ、組むのを止める。
+  ページの題と章の題は、行き先から読む。抜粋の文と章の id が行き先に無ければ、組むのを止める。
+  近い所がほかにもあれば、「 | 行き先#id | そこで読めること」を後ろに足す（二つまで）。
 - <!--JO-DOTS:156 | 28 | 絵の説明 | 下の一文-->：全体の中の数を、点の数で見せる図。
 - <!--JO-LAYERS:上 / 中 / 下 | 下の一文-->：重なる層の図。
 
@@ -42,21 +43,36 @@ def plain(s: str) -> str:
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", s))
 
 
-def target(href: str, quote: str) -> str:
-    """行き先のページの題を返す。ページ・章・抜粋のどれかが無ければ、わけを添えて止める。"""
+def chapter(page: str, anchor: str) -> str:
+    """id の指す章の題。id が見出し・畳み・章の枠ならその題、段落の中の印なら、その段落が入っている章の題。"""
+    def text(s: str) -> str:
+        return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+    m = re.search(rf'<(\w+)\b[^>]*\bid="{re.escape(anchor)}"', page)
+    head = r"<(h[1-4])\b[^>]*>(.*?)</\1>"
+    if m.group(1) == "details":
+        return text(re.search(r"<summary\b[^>]*>(.*?)</summary>", page[m.start():], re.S).group(1))
+    if m.group(1) in ("section", "h1", "h2", "h3", "h4"):
+        return text(re.search(head, page[m.start():], re.S).group(2))
+    return text(re.findall(head, page[:m.start()], re.S)[-1][1])
+
+
+def target(href: str, quote: str = "") -> "tuple[str, str]":
+    """行き先の（ページの題, 章の題）を返す。ページ・章・抜粋のどれかが無ければ、わけを添えて止める。"""
     name, _, anchor = href.partition("#")
-    path = (DIR / name).resolve()
+    path = ((PD.parent if name.startswith("../ks/") else DIR) / (name[3:] if name.startswith("../ks/") else name)).resolve()
     if not path.exists():
         raise ValueError(f"枝の行き先が無い（{href}）")
     page = path.read_text(encoding="utf-8")
-    if anchor and f'id="{anchor}"' not in page:
+    if not anchor:
+        raise ValueError(f"枝の行き先は、章の id まで書く（{href}）")
+    if f'id="{anchor}"' not in page:
         raise ValueError(f"枝の行き先に、その章が無い（{href}）")
     if plain(quote) not in plain(page):
         raise ValueError(f"枝の抜粋が、行き先の文に無い（{href}・「{quote}」）")
     m = re.search(r'<meta property="og:title" content="([^"]+)"', page)
     if not m:
         raise ValueError(f"枝の行き先に og:title が無い（{href}）")
-    return re.split(r" — |：", html.unescape(m.group(1)))[0].strip()
+    return re.split(r" — |(?<!^Love駆動開発)：", html.unescape(m.group(1)))[0].strip(), chapter(page, anchor).split(" — ")[0]
 
 
 def parts(mark: str, n: int, what: str) -> "list[str]":
@@ -67,13 +83,21 @@ def parts(mark: str, n: int, what: str) -> "list[str]":
 
 
 def branch(m: "re.Match") -> str:
-    href, quote, note = parts(m.group(1), 3, "JO-BRANCH")
+    n = m.group(1).count("|") + 1
+    if n not in (3, 5, 7):
+        sys.exit(f"ERROR: JO-BRANCH の印は、行き先・抜粋・一行の三つと、足す行き先と一行の組（二つまで）で書く（{m.group(1)}）")
+    href, quote, note, *more = parts(m.group(1), n, "JO-BRANCH")
     try:
-        title = target(href, quote)
+        page, title = target(href, quote)
+        rows = [(h, x, *target(h)) for h, x in zip(more[::2], more[1::2])]
     except ValueError as err:
         sys.exit(f"ERROR: {err}")
-    return (f'<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">{e(quote)}</p>'
-            f'<p class="jo-branch__to"><a href="{e(href)}">{e(title)}</a><span>{e(note)}</span></p></aside>')
+    out = (f'<aside class="jo-branch" aria-label="このサイトの出所"><p class="jo-branch__quote">{e(quote)}</p>'
+           f'<p class="jo-branch__to"><b>{e(page)}</b><a href="{e(href)}">{e(title)}</a><span>{e(note)}</span></p>')
+    if rows:
+        out += '<ul class="jo-branch__more">' + "".join(
+            f'<li><b>{e(p)}</b><a href="{e(h)}">{e(t)}</a><span>{e(x)}</span></li>' for h, x, p, t in rows) + "</ul>"
+    return out + "</aside>"
 
 
 def dots(m: "re.Match") -> str:
@@ -116,20 +140,24 @@ def roles(page: str) -> str:
     return page
 
 
-BRANCH = re.compile(r'<aside class="jo-branch"[^>]*><p class="jo-branch__quote">(.*?)</p><p class="jo-branch__to"><a href="([^"]+)">(.*?)</a>', re.S)
+BRANCH = re.compile(r'<aside class="jo-branch"[^>]*><p class="jo-branch__quote">(.*?)</p><p class="jo-branch__to"><b>(.*?)</b><a href="([^"]+)">(.*?)</a>', re.S)
+MORE = re.compile(r'<li><b>(.*?)</b><a href="([^"]+)">(.*?)</a>', re.S)
 
 
 def branches(page: str) -> "list[tuple[str, str, str]]":
-    """組んだページの枝を [(抜粋, 行き先, 題)] で返す。目次のカードも、これで「たどれるページ」を出す。"""
-    return [tuple(html.unescape(x) for x in m) for m in BRANCH.findall(page)]
+    """組んだページの枝を [(抜粋, 行き先, ページの題, 章の題)] で返す。足した行き先の抜粋は空。目次のカードも、これで「たどれるページ」を出す。"""
+    out = []
+    for aside in re.findall(r'<aside class="jo-branch".*?</aside>', page, re.S):
+        out += [(q, h, p, t) for q, p, h, t in BRANCH.findall(aside)] + [("", h, p, t) for p, h, t in MORE.findall(aside)]
+    return [tuple(html.unescape(x) for x in r) for r in out]
 
 
 def check() -> int:
     bad = 0
     for path in sorted(DIR.glob("*.html")):
-        for quote, href, title in branches(path.read_text(encoding="utf-8")):
+        for quote, href, page, title in branches(path.read_text(encoding="utf-8")):
             try:
-                if target(href, quote) != title:
+                if target(href, quote) != (page, title):
                     raise ValueError(f"枝の題が、行き先の今の題と違う（{href}・{title}）")
             except ValueError as err:
                 print(f"NG: {path.name}：{err}")
