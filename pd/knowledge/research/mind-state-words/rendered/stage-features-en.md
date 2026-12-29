@@ -136,7 +136,7 @@ A stage at which being accepted by the group one belongs to is one’s support. 
 
 - **Feelings**
     - <span class="sf-item" id="sf-conf-emo-1"><span class="sf-no">10</span>Canceling out negative feelings (p.33)</span>
-    - <span class="sf-item" id="sf-conf-emo-2"><span class="sf-no">11</span>Speaking of the feelings that are accepted (p.34)</span>
+    - <span class="sf-item" id="sf-conf-emo-2"><span class="sf-no">11</span>Voicing simple feelings that count as “acceptable” (p.34)</span>
 
 </div>
 
@@ -244,7 +244,7 @@ A stage at which one sets oneself up as different from others through the knowle
 
 - **Anxiety and fear**
     - <span class="sf-item" id="sf-ex-main"><span class="sf-no">19</span>Losing what makes one special (p.40)</span>
-    - <span class="sf-item" id="sf-ex-main-2"><span class="sf-no">20</span>Being absorbed by the crowd (p.40)</span>
+    - <span class="sf-item" id="sf-ex-main-2"><span class="sf-no">20</span>Being drawn back into the mass of others (p.40)</span>
     - <span class="sf-item" id="sf-ex-main-3"><span class="sf-no">21</span>Losing certainty (p.40)</span>
     - <span class="sf-item" id="sf-ex-main-4"><span class="sf-no">22</span>Countering fear with a tough stance (p.40)</span>
 
