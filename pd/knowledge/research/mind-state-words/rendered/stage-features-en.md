@@ -55,7 +55,7 @@ A stage at which protecting oneself and gaining in the moment come first. Dealin
 <div class="sf-aspect" id="sf-self-protective-other" data-peek-title="Self-protective › Self and others">
 
 - **Self and others**
-    - <span class="sf-item" id="sf-sp-oth-1"><span class="sf-no">1</span>If one understands, one can move things as one likes (p.25)</span>
+    - <span class="sf-item" id="sf-sp-oth-1"><span class="sf-no">1</span>If one understands others, one can get them to act as one likes (p.25)</span>
     - <span class="sf-item" id="sf-sp-trust"><span class="sf-no">2</span>Always oneself, and then everyone else (p.25)</span>
     - <span class="sf-item" id="sf-sp-things"><span class="sf-no">3</span>Things that show one’s position of power (p.25)</span>
     - <span class="sf-item" id="sf-sp-oth-2"><span class="sf-no">4</span>The more one is known, the more one is taken advantage of (p.26)</span>

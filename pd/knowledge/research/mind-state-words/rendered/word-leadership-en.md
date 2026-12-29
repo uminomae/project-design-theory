@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How leadership may be received (inference) |
 |---|---|---|
-| Self-protective | Self and others: If one understands, one can move things as one likes (p.25); Friend or enemy (p.27) | Leadership may be received as a power to know what others want and move them as one likes, or as a power to bind one's allies together and face the enemy |
+| Self-protective | Self and others: If one understands others, one can get them to act as one likes (p.25); Friend or enemy (p.27) | Leadership may be received as a power to know what others want and move them as one likes, or as a power to bind one's allies together and face the enemy |
 | Conformist | Rules and rightness: Clear instructions preferred (p.34). Organizations: Expecting direction from above (p.31) | Leadership may be received less as something one has oneself than as something held by those above or those who lead, who give guidance |
 | Expert | Self and others: Adding an opinion to come out on top (p.38). Organizations: A practical style of leading (p.39) | Leadership may be received as a person of sure skill showing the correct way and having people follow that standard |
 | Achiever | Control and uncertainty: Deciding one-sidedly for everyone’s sake (pp.48–49). Organizations: Leading when needed (p.46) | Leadership may be received as a role to take on when needed in order to reach a goal. The person may see deciding for everyone's sake as the content of that role |

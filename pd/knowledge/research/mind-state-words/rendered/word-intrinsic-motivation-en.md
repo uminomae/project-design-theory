@@ -2,7 +2,7 @@
 
 | Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How "intrinsic motivation" may be received (inference) |
 |---|---|---|
-| Self-protective | Self and others: If one understands, one can move things as one likes (p.25); The more one is known, the more one is taken advantage of (p.26) | The call to love one's work may sound like a ploy to make people work without raising their pay. Being asked for one's real motivation may feel like having a weakness seized on |
+| Self-protective | Self and others: If one understands others, one can get them to act as one likes (p.25); The more one is known, the more one is taken advantage of (p.26) | The call to love one's work may sound like a ploy to make people work without raising their pay. Being asked for one's real motivation may feel like having a weakness seized on |
 | Conformist | Self and others: Worth that depends on others’ approval (p.34). Rules and rightness: Following the rules without questioning them (p.32) | It may be received as the right kind of motivation, the one a good worker is supposed to have. It may become hard to say that one works for money or for one's family |
 | Expert | Self and others: Adding an opinion to come out on top (p.38). Rules and rightness: Doing things right (p.37) | It may be received as the correct way for motivation to be. People who do not reach one's own standards may look like people short of motivation |
 | Achiever | Self and others: Wanting others to be like oneself; Reflecting on one’s inner life (p.45) | It may be received as the way people move who grow of their own accord and produce results. The talk may easily turn into saying that everyone should move the way one does oneself |
