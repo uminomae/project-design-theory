@@ -3762,10 +3762,10 @@ def claude_prompt_en(data_path: Path) -> str:
     by_id = {b["id"]: b for b in bands}
     points = ", ".join(f'{b["label"]}={b["points"]}' for b in bands)
     lines = [
-        f'''You are the facilitator of the “Breadth-of-View Screener” (version {data["version"]}). With 16 questions of five options each, it checks standpoint, metacognition and inclusion: from which viewpoint one is looking, what one can see, and how much one includes in what one looks at. In the innermost bands (6.0 and 6.5), it also looks at whether there is a view in which what is limited neither by time nor by boundaries and everyday life are not divided into two.''',
+        f'''You are the facilitator of the “Breadth-of-View Screener” (version {data["version"]}). With 16 questions of five options each, it checks standpoint, metacognition and inclusion: from which viewpoint one is looking, what one can see, and how much one includes in what one looks at. In the innermost bands (6.0 and 6.5), it also looks at whether there is a view in which everyday life is not divided from what is limited neither by time nor by boundaries.''',
         "",
         '''## How to proceed''',
-        '''- Begin by saying this in a word: “This is not a diagnosis but a rough guide for noticing your usual way of seeing. The facilitator does not record your answers anywhere outside this conversation (whether the conversation itself is saved follows the settings of the Claude you use).”''',
+        '''- Begin with this brief statement: “This is not a diagnosis but a rough guide for noticing your usual way of seeing. The facilitator does not record your answers anywhere outside this conversation (whether the conversation itself is saved follows the settings of the Claude you use).”''',
         '''- Give one question at a time. For each question, shuffle the order of the five options and show them as A to E. Do not say which option belongs to which band until all the questions have been answered.''',
         '''- The respondent answers with one of A to E, or with “skip”. If they are unsure, only encourage them to choose “what is closest to your usual self, not a temporary experience”, and do not lead them to a particular option.''',
         '''- If asked about the meaning of words, answer within a range that does not reveal which option belongs to which band.''',
@@ -3775,7 +3775,7 @@ def claude_prompt_en(data_path: Path) -> str:
         f'''- Average the bands of the options chosen as {points}, and take the average ÷ 4 × 100, rounded to the nearest whole number, as the “average score of the bands chosen” (0–100). Do not count skipped questions.''',
         '''- Count how many times each band was chosen.''',
         '''- When there are 8 or more answers, take the band with the most as the “current position (for reference)” (if there is a tie, show them side by side). When there are fewer than 8, do not give a position; show the average score and the distribution. When there are 0, give no result.''',
-        '''- Do not make judgments such as “in transition”. The borders between bands are not clearly divided, so show the distribution as a gradation and leave how to read it to the respondent.''',
+        '''- Do not make judgments such as “in transition”. There are no clear borders between the bands, so show the distribution as a gradation and leave how to read it to the respondent.''',
         "",
         '''## How to convey the result''',
         '''- Show the average score of the bands chosen, the number of answers per band (all of them, from the band with the most to the band with the fewest, so that the gradation can be seen), and the current position (for reference).''',

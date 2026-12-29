@@ -8,14 +8,14 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="ssc-gist"><span class="reader-lead__label">In short</span>
 <p>This page is a tool, made by Claude at pjdhiro's request, for checking the breadth of one's usual way of seeing things.</p>
-<p>What it shows: the tendency in how widely one usually sees things, looked at through three axes, standpoint, metacognition and inclusion.</p>
-<p>Limits of the result: the average score of the bands chosen and the distribution over the bands, which come out of the answers to 16 questions, are not a diagnosis but a rough guide to a tendency.</p>
+<p>What it shows: how broad one's usual way of seeing things tends to be, looked at through three axes: standpoint, metacognition and inclusion.</p>
+<p>Limits of the result: each answer to the 16 questions belongs to one of five bands, and the result gives the average score and the number of answers in each band. It is not a diagnosis but a rough guide to a tendency.</p>
 <p>How to use it: read what it shows and the notes before starting, answer the 16 questions in about 5 minutes, and then go on to how to read the result and how the stages work.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-**Standpoint**, **metacognition** and **inclusion**: from which viewpoint one is looking, what one can see, and how much one includes in what one looks at. This is a screener that checks these three in one's usual way of thinking with 16 questions. In the bands 6.0 and 6.5, it also looks at whether there is a view in which what is limited neither by time nor by boundaries and everyday life are not divided into two.
+**Standpoint**, **metacognition** and **inclusion**: from which viewpoint one is looking, what one can see, and how much one includes in what one looks at. This is a screener that checks these three in one's usual way of thinking with 16 questions. In the bands 6.0 and 6.5, it also looks at whether there is a view in which everyday life is not divided from what is limited neither by time nor by boundaries.
 From the five options for each question, choose the one closest to your usual self. It takes about 5 minutes.
 
 **For people like these**: people who want to check their own way of seeing things / people facing existential issues such as meaning, how to live, loneliness or death / people who feel that their way of seeing until now no longer works / people interested in nonduality, meditation or introspection
@@ -25,10 +25,10 @@ From the five options for each question, choose the one closest to your usual se
 - **A clue for looking back on inclusion**: from the sentences you chose, you can look back on how wide a range of viewpoints, human relationships and time you take in when you think.
 - **A clue for looking back on metacognition**: from the sentences you chose, you can look back on whether you notice yourself thinking, and further, whether you can see even “the self that is noticing”.
 - The result shows the average score of the bands chosen and the distribution over the bands. It does not give a value for each axis, such as inclusion or metacognition.
-- **Your experience gains words and boundaries**: what you had been doing without thinking gains a name, and you become able to say how similar experiences differ.
-- **It becomes a guide for noticing that you have no room to spare**: knowing your usual way of seeing gives you something to compare with when you feel you are judging by a narrower standard than usual.
+- **Your experience gains words and boundaries**: what you had been doing without quite putting it into words gains a name, and you become able to say how similar experiences differ.
+- **It becomes a guide for noticing when you have less mental room than usual**: knowing your usual way of seeing gives you something to compare with when you feel you are judging by a narrower standard than usual.
 - **You can put into words why you and someone talked past each other**: you can notice that you and the other person may have been talking while looking at different ranges.
-- **It becomes a clue for existential issues**: pjdhiro's estimate is that noticing the breadth of one's own view is in itself a direct way of dealing with issues about meaning and how to live. It is placed here not as a confirmed effect but as an occasion for noticing.
+- **It becomes a clue for existential issues**: in pjdhiro's view, noticing the breadth of one's own view is in itself a direct way of dealing with issues about meaning and how to live. It is offered here not as a confirmed effect but as a prompt for noticing.
 
 No stage is good or bad.
 
@@ -52,15 +52,15 @@ There is also a version that you answer while talking with Claude (if you open i
 
 ## How to read the result
 
-- **Average score of the bands chosen**: the bands of the options you chose are averaged as up to 3.5 = 0, 4.0–4.5 = 1, 5.0–5.5 = 2, 6.0 = 3 and 6.5 = 4, and converted to a scale of 100. The screener was originally made to see how many features of 6.5 there are, so this is used as the headline. The options other than 6.5 are placed as something to compare 6.5 with.
-- **Current position (for reference)**: the number of questions for which you chose each band is counted, and the band with the most is taken as the position. But the borders between bands are not clearly divided. Look at the distribution as a gradation, and read for yourself how far you spread over which bands. When there are fewer than 8 answers, no position is shown.
+- **Average score of the bands chosen**: the bands of the options you chose are averaged as up to 3.5 = 0, 4.0–4.5 = 1, 5.0–5.5 = 2, 6.0 = 3 and 6.5 = 4, and converted to a scale of 100. The screener was originally made to see how far the features of 6.5 are present, so this is used as the headline. The options other than 6.5 are placed as something to compare 6.5 with.
+- **Current position (for reference)**: the number of questions for which you chose each band is counted, and the band with the most is taken as the position. But there are no clear borders between the bands. Look at the distribution as a gradation, and read for yourself how your answers are spread over the bands. When there are fewer than 8 answers, no position is shown.
 - **Answers and their bands**: after you finish, you can see which band the option you chose for each question belongs to, and which bands the other options belong to. Comparing with the answers you did not choose brings the differences between the bands into view.
 - The numbers do not mean better or worse. Every band is one place on the way to the next way of seeing.
 - If you feel that “I answered by a narrower standard than usual”, use that too as something to compare with your usual self. It does not settle anything.
 
 ## How the stages work
 
-A stage is determined by **how far one embraces** and **what one can take as an object**. In terms of the screener's three axes, embracing corresponds to inclusion, and what one can take as an object to standpoint and metacognition. The STAGES paper defines the stages by three questions: what arises as an object (the concrete, subtle and meta layers), whether one looks from the side of oneself alone or from the side of what is between people, and where one is among receiving, choosing, seeing both, and interpenetrating (O p.18).
+A stage is determined by **how far one embraces** and **what one can take as an object**. In terms of the screener's three axes, embracing corresponds to inclusion, and what one can take as an object to standpoint and metacognition. The STAGES paper defines the stages by three questions: what arises as an object (the concrete, subtle and meta layers), whether one looks mainly from within oneself alone or from the relationships and systems between people, and where one is among receiving, choosing, seeing both, and interpenetrating (O p.18).
 The names and definitions of the stages are borrowed from papers on Terri O'Fallon's STAGES model. The explanations of the bands are summaries of what the papers say, in this page's own words; the originals can be read in the materials at the end of the page. The numbers are signs used for convenience to show the stages.
 
 ### The five bands of the screener
@@ -70,7 +70,7 @@ The result is shown in the following five bands.
 - **Up to 3.5: up to Achiever** (a view of rightness and goals): 3.0 Expert, 3.5 Achiever
 - **4.0–4.5: Pluralist to Strategist** (a view that surveys relationships and systems)
 - **5.0–5.5: Construct Aware to Transpersonal** (a view that notices how meaning is made)
-- **6.0: Universal** (a view in which the absence of time and boundaries is not separate from everyday life)
+- **6.0: Universal** (a view in which everyday life is not separate from what is limited neither by time nor by boundaries)
 - **6.5: Illumined** (a view that illuminates all the layers)
 
 ### What one can take as an object, and how far one embraces
@@ -84,17 +84,17 @@ What one can take as an object at each stage, what one still sees the world thro
 In their stage-by-stage descriptions, Cook-Greuter, Torbert and O'Fallon also write of axes like the following, besides standpoint, metacognition and embracing. This screener looks only at the three axes. The axes below are placed as clues for looking back on one's own way of seeing from another angle.
 
 - **The span of time**: how far ahead (and how far back) one looks when thinking (Time frame at each of Cook-Greuter's stages)
-- **An individual view or a collective view**: with the same object, whether one looks mainly at the inside of oneself alone, or from the side of what is between people, of relationships and systems. This is not a matter of individualism or collectivism (one of the three questions by which STAGES defines the stages; O p.18)
+- **An individual view or a collective view**: with the same object, whether one looks mainly at one's own inner side, or from the relationships and systems between people. This is not a matter of individualism or collectivism (one of the three questions by which STAGES defines the stages; O p.18)
 - **Belonging, and being uniquely oneself**: the feeling of belonging to a group, and the feeling that one is a single, irreplaceable person (the descriptions of self-identity at each of Cook-Greuter's stages)
 - **How deeply noticing changes action**: the triple loop of correcting the action / changing the frame of how things are done / the noticing itself changing (Torbert)
-- **Handling emotions**: the fineness of emotions, and the power to keep hold even of tension and painful emotions (Cook-Greuter)
+- **Handling emotions**: how finely emotions are told apart, and the power to hold tension and painful emotions without pushing them away (Cook-Greuter)
 - **Premises about knowing**: how certain knowledge is, and how it is checked (Cook-Greuter)
-- **The complexity of tasks**: how deeply nested a task one can deal with (the cognitive section of each of Cook-Greuter's stages)
+- **The complexity of tasks**: how many levels of tasks nested within tasks one can deal with (the cognitive section of each of Cook-Greuter's stages)
 - **Authority**: what one takes as authority (Cook-Greuter)
 - **Including oneself in care**: including not only others but also oneself among those who receive compassion (Cook-Greuter)
 
 
-The list below takes the axes named here, “a view not divided into two” and the relation to states, and lines up **what the authors of the theories write stage by stage**, fitted to the bands of the screener. Opening the name of an axis shows the descriptions band by band. O is a description of the STAGES bands themselves; CG and Torbert are descriptions of their own stages, moved to the bands by the correspondence of the names of the stages and the person perspectives (3.0 Expert; 3.5 Achiever; 4.0 Individualist–Pluralist, which Torbert calls Individualist; 4.5 Strategist; 5.0–5.5 Construct-aware and Ego-aware, which in CG are two expressions of the single stage 5/6 and in Torbert the Alchemist). CG's last stage, Unitive, is a single stage. For reference, this page places the same description in both 6.0 and 6.5 of STAGES, and writes 6.5 as “the same as 6.0”. The correspondence between the two systems for the stages after 4.5 has not been confirmed in the validation research either (V pp.44, 47). “—” marks a band for which no description by the authors was found. If an axis interests you, the originals can be read in the materials in parentheses (see “Materials” below). Those who want to know more about each of CG's stages can also refer to the study notes in Japanese, [Notes on the Nine Stages of Ego Development](https://claude.ai/artifact/RU7CnNTSe6qQW2i4EpHyCy) (in Japanese).
+The list below takes the axes named here, “a view not divided into two” and the relation to states, and lines up **what the authors of the theories write stage by stage**, fitted to the bands of the screener. Opening the name of an axis shows the descriptions band by band. O is a description of the STAGES bands themselves; CG and Torbert are descriptions of their own stages, which this page has matched to the bands by the names of the stages and by the person perspective (first-person, second-person and so on) of each (3.0 Expert; 3.5 Achiever; 4.0 Individualist–Pluralist, which Torbert calls Individualist; 4.5 Strategist; 5.0–5.5 Construct-aware and Ego-aware, which in CG are two expressions of the single stage 5/6 and in Torbert the Alchemist). CG's last stage, Unitive, is a single stage. For reference, this page places the same description in both 6.0 and 6.5 of STAGES, and writes 6.5 as “the same as 6.0”. The correspondence between the two systems for the stages after 4.5 has not been confirmed in the validation research either (V pp.44, 47). “—” marks a band for which no description by the authors was found. If an axis interests you, the originals can be read in the materials in parentheses (see “Materials” below). Those who want to know more about each of CG's stages can also refer to the study notes in Japanese, [Notes on the Nine Stages of Ego Development](https://claude.ai/artifact/RU7CnNTSe6qQW2i4EpHyCy) (in Japanese).
 
 <details>
 <summary>A view not divided into two</summary>
@@ -105,15 +105,15 @@ The list below takes the axes named here, “a view not divided into two” and 
 |---|---|
 | **Up to 3.5** | — (no description by the authors found) |
 | **4.0–4.5** | — (no description by the authors found) |
-| **5.0–5.5** | 5.5: what is limited neither by time nor by boundaries is seen, but it is disconnected (O p.29). 5/6: understanding through symbols, however deep, is separated from non-duality (CG p.76) |
+| **5.0–5.5** | 5.5: what is limited neither by time nor by boundaries is seen, but it is disconnected (O p.29). 5/6: understanding through symbols, however deep, is separated from nonduality (CG p.76) |
 | **6.0** | What is limited neither by time nor by boundaries is integrated with relative reality (O p.29). The reciprocity between the two. The metaphor of the ocean and the waves (O p.33) |
 | **6.5** | The one that witnesses (the consciousness that is aware) and the layers that are witnessed interpenetrate (O p.33) |
 
 </div>
 
-The heading “a view not divided into two” is this screener's own name. The authors do not call 6.0 and 6.5 non-dual. In the description of 5/6, CG writes that understanding through symbols is separated from non-duality (pp.76, 79), and at 6.5, O writes that seeing witnessing as a location may be confused with non-dual awakening (p.30).
+The heading “a view not divided into two” is this screener's own name. The authors do not call 6.0 and 6.5 nondual. In the description of 5/6, CG writes that understanding through symbols is separated from nonduality (pp.76, 79), and at 6.5, O writes that seeing witnessing as a location may be confused with nondual awakening (p.30).
 
-For those who want to see this form of 6.0 and 6.5 in images, the end of another reader, “[Isn't Love Like Gravity?](gravity-love-en.html#not-two)”, in the part on what it means to be not two, places 6.0 in the image “field and fluctuation give birth to the vortex”, 6.5 in the image “the watching I and the watched I of *shikan* can no longer be told apart”, and what lies beyond in the image “a connection to an unseen ahead” (the images are conjectures).
+For those who want to see this form of 6.0 and 6.5 in images, the end of another reader, “[Isn't Love Like Gravity?](gravity-love-en.html#not-two)”, in the part on what it means to be not two, places 6.0 in the image “field and fluctuation give birth to the vortex”, 6.5 in the image “the watching I and the watched I of *shikan* (stopping and seeing) can no longer be divided”, and what lies beyond in the image “a connection to something ahead that cannot be seen” (the images are conjectures).
 
 </details>
 
@@ -149,7 +149,7 @@ For those who want to see this form of 6.0 and 6.5 in images, the end of another
 
 </div>
 
-“What is not limited by time” renders O's word timeless. It means what is outside the time that can be measured by a clock and flows from past to future. It is not “a very long time” or “going on forever” (confusing it with infinity and eternity is the typical confusion of 6.0; O p.30). O holds that the sense of time grows in this order: time that is only now (early childhood) → clock time, in which one remembers the past (around age 8) → an outlook on what is ahead → an understanding of eternity; and that, theoretically, after coming to know clock time one can meet timelessness as the empty mirror of it (O pp.23–24). Torbert, too, depicts an “eternal now” as a dimension of time that crosses flowing time at a right angle (Starr & Torbert p.92).
+“What is not limited by time” renders O's word timeless. It means what is outside the time that can be measured by a clock and flows from past to future. It is not “a very long time” or “going on forever” (confusing it with infinity and eternity is the typical confusion of 6.0; O p.30). O holds that the sense of time grows in this order: time that is only now (early childhood) → clock time, in which one remembers the past (around age 8) → an outlook on what is ahead → an understanding of eternity; and that, theoretically, after coming to know clock time one can meet timelessness, as an empty mirror of time (O pp.23–24). Starr and Torbert, too, imagine eternity as a second dimension of time, at a right angle to the time that flows, and write of moments that feel like an “eternal now” (p.92).
 
 </details>
 
@@ -161,14 +161,14 @@ For those who want to see this form of 6.0 and 6.5 in images, the end of another
 | Band | The authors' descriptions (materials) |
 |---|---|
 | **Up to 3.5** | 3.5: an individual view. Looks back on one's own thoughts and feelings and how they relate to one's own actions (O p.28) / 3.0: decides and begins to act as an individual (O p.30) |
-| **4.0–4.5** | 4.5: a collective view. Notices that the other is aware of oneself, and that oneself is aware of the other. The inner and outer contexts and systems of oneself and the other, and each other's paths of growth, are seen (O p.29) |
+| **4.0–4.5** | 4.5: a collective view. Notices that the other person is aware of oneself, and that one is aware of the other person. The inner and outer contexts and systems of oneself and the other, and each other's paths of growth, are seen (O p.29) |
 | **5.0–5.5** | 5.0: the individual watches the meanings and boundaries of words being empty and being taken apart (O p.32) / 5.5: an individual view. Notices the very consciousness that is aware (O p.29) |
 | **6.0** | A collective view. What is limited neither by time nor by boundaries and relative reality work on each other (O p.33, B p.78) |
 | **6.5** | A collective view. The space of witnessing illuminates the interpenetration of all the layers of mind and senses, along with the flow of the evolution of matter, life and mind (O p.29) |
 
 </div>
 
-Individual and collective here do not mean whether one values the individual or the group (individualism or collectivism). O divides the stages by where the weight of the view lies: whether a person at that stage <strong>looks mainly at the inside of oneself alone</strong>, or <strong>looks from the side of what is between people, of relationships and systems</strong> (O p.18).
+Individual and collective here do not mean whether one values the individual or the group (individualism or collectivism). O divides the stages by where the weight of the view lies: whether a person at that stage <strong>looks mainly at their own inner side</strong>, or <strong>looks from the relationships and systems between people</strong> (O p.18).
 
 </details>
 

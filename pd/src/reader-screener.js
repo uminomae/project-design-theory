@@ -199,7 +199,7 @@ function mount(root, data) {
             dist.append(tr);
         });
         parts.push(dist);
-        parts.push(el('p', 'screener-small', (EN ? 'The band with the most answers is taken as the position, but the borders between bands are not clearly divided. Read how far you spread over which bands as a gradation.' : 'いちばん多い帯を位置としていますが、帯の境目ははっきり分かれるものではありません。どの帯にどれだけ広がっているかを、グラデーションとして読み取ってください。')));
+        parts.push(el('p', 'screener-small', (EN ? 'The band with the most answers is taken as the position, but there are no clear borders between the bands. Read how your answers are spread over the bands as a gradation.' : 'いちばん多い帯を位置としていますが、帯の境目ははっきり分かれるものではありません。どの帯にどれだけ広がっているかを、グラデーションとして読み取ってください。')));
 
         parts.push(el('p', 'screener-label', (EN ? 'Your answers and their bands' : 'あなたの回答と対応する帯')));
         const list = el('div', 'screener-answers');
