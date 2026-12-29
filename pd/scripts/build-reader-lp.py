@@ -857,6 +857,13 @@ PAGES = [
         "flow",
     ),
     (
+        # Claude から LLM への申し送りの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/reading-directions/READER-reading-directions-en.md",
+        ROOT / "scripts/reader-reading-directions-en-template.html",
+        ROOT / "reader/reading-directions-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/capacity-after-ai/READER-capacity-after-ai.md",
         ROOT / "scripts/reader-capacity-after-ai-template.html",
         ROOT / "reader/capacity-after-ai.html",

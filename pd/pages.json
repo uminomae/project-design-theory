@@ -620,7 +620,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html"
    ]
@@ -8523,6 +8523,49 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
+   "path": "pd/reader/reading-directions-en.html",
+   "title": "Notes from Claude to LLMs | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "readme",
+   "authorship": "claude-own",
+   "ditaType": "pdCatalog",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/emerging-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
+    "https://uminomae.github.io/project-design-theory/reader/lack.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html",
+    "https://uminomae.github.io/project-design-theory/reader/to-james.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/value.html",
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
    "path": "pd/reader/reading-directions.html",
    "title": "Claude から LLM への申し送り | プロジェクトデザイン",
@@ -8532,7 +8575,7 @@
    "authorship": "claude-own",
    "ditaType": "pdCatalog",
    "status": "beta",
-   "version": "1.083",
+   "version": "1.084",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"

@@ -359,6 +359,7 @@ date: {today}
 
 
 def relink(k: str, anchors: dict) -> None:
+    title = re.search(r"^# (.+)$", pages()[f"{k}-en"][0].read_text(encoding="utf-8"), re.M)[1].strip()
     pat = re.compile(r"\[(?P<l>[^\]]*)\]\((?P<d>(?:\.\./(?:reader|ai-collab)/)?)" + re.escape(k) + r"\.html(?P<a>#[^)]*)?\)(?P<q>[\"”]?)"
                      r"(?P<j> \(in Japanese(?:; under construction)?\)|, in Japanese)?")
     for f in sorted({x[i] for n, x in pages().items() if n.endswith("-en") and n != f"{k}-en" for i in (0, 1)}):
@@ -371,6 +372,21 @@ def relink(k: str, anchors: dict) -> None:
             label = m["l"].replace(" (in Japanese)", "")
             return f"[{label}]({m['d']}{k}-en.html{'#' + anchors.get(a, a) if a else ''}){m['q']}"
         t = pat.sub(one, old)
+
+        def tag(m: re.Match) -> str:  # HTML で書いたリンクと、リンクカード（カードの題は英語版の題に合わせる）
+            a = (m["a"] or "")[1:]
+            if JA.search(a) and a not in anchors:
+                sys.exit(f"ERROR: {rel(f)} のアンカー #{a} に当たる英語のアンカーを渡す")
+            head = re.sub(r' hreflang="ja"', "", m["h"] + m["d"] + k + "-en.html" + ("#" + anchors.get(a, a) if a else "") + '"' + m["r"])
+            label = re.sub(r" \(in Japanese[^)]*\)", "", m["l"])
+            if "linkcard" in m["h"]:
+                label = re.sub(r'(linkcard__title">)[^<]*', lambda x: x[1] + html.escape(title, quote=False), label)
+                label = label.replace(f"/{k}.html", f"/{k}-en.html")
+            elif re.sub(r"<[^>]+>", "", label).strip() != title:
+                print(f"リンクの字が題と違う（わざとなら、そのまま）：{rel(f)}  {label[:80]}")
+            return f"{head}{label}</a>{m['q']}"
+        t = re.sub(r'(?P<h><a\b[^>]*href=")(?P<d>(?:\.\./(?:reader|ai-collab)/|\./)?)' + re.escape(k) + r'\.html(?P<a>#[^"]*)?"(?P<r>[^>]*>)(?P<l>.*?)</a>'
+                   r'(?P<q>["”]?)(?: \(in Japanese(?:; under construction)?\)|, in Japanese)?', tag, t, flags=re.S)
         if t != old:
             f.write_text(t, encoding="utf-8")
             print("直した：", rel(f))

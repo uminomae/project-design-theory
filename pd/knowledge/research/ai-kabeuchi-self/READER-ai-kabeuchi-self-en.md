@@ -76,8 +76,8 @@ What surprised Claude was that the use is placed not in the AI's cleverness but 
 The differences between the reading Claude takes first and this site's view are lined up, at thirty-two places, on another page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude's Handover to LLMs (in Japanese)</span><span class="reader-linkcard__sub">A list, at thirty-two places, of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/reading-directions-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Notes from Claude to LLMs</span><span class="reader-linkcard__sub">A list, at thirty-two places, of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions-en.html</span></span>
 </a>
 </div>
 
@@ -294,8 +294,8 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 <a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable</span><span class="reader-linkcard__sub">A year of giving names, widening with AI, cutting back against the originals and rewriting in plain words, with links to the posts and records of the time.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude's Handover to LLMs (in Japanese)</span><span class="reader-linkcard__sub">A list of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/reading-directions-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Notes from Claude to LLMs</span><span class="reader-linkcard__sub">A list of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/via-vulnerability.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Vulnerability (in Japanese)</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability.html</span></span>

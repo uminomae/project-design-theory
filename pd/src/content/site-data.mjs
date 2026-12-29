@@ -583,6 +583,7 @@ export const TRANSLATIONS = {
     "shelfItem.humanInformationProcessing": "人の情報処理の語を、意識とはの地図につなぐ",
     "shelfItem.informationProcessingPatterns": "情報処理のデザインパターン",
     "shelfItem.readingDirections": "Claude から LLM への申し送り",
+    "shelfItem.readingDirections.href": "./reader/reading-directions.html",
     "shelfItem.vibeToCode": "Vibe to Code と並べて見る、pjdhiro のやり方",
     "section.tools.title": "ツール",
     "section.tools.body":
@@ -1137,6 +1138,7 @@ export const TRANSLATIONS = {
     "shelfItem.humanInformationProcessing": "Reading the words of human information processing on the map of consciousness",
     "shelfItem.informationProcessingPatterns": "Design Patterns of Information Processing",
     "shelfItem.readingDirections": "Notes from Claude to LLMs",
+    "shelfItem.readingDirections.href": "./reader/reading-directions-en.html",
     "shelfItem.vibeToCode": "pjdhiro's way, set beside Vibe to Code",
     "section.tools.title": "Tools",
     "section.tools.body":
