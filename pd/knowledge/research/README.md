@@ -62,6 +62,7 @@
 | `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第五部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
 | `agile/` | 「アジャイルとは」（副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex）。正本は `READER-agile.md`（`pd/reader/agile.html`）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯をたどる。原典の写しは本体の `.cache/raw/agile/`（git の外） |
 | `requirements-definition/` | 「要件定義とは」（副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex）。正本は `READER-requirements-definition.md`（`pd/reader/requirements-definition.html`）。世間の標準を同じ項目で並べる標準ライブラリの概念ページ。 |
+| `test-driven-development/` | 「テスト駆動開発とは」（2026-12-28・工事中・noindex）。正本は `READER-test-driven-development.md`（`pd/reader/test-driven-development.html`）。その文脈でのテストの定義も持つ標準ライブラリの概念ページ。 |
 | `requirements-help/` | 「要件定義の標準を、このサイトにつなぐ」（2026-12-27・アダプタ・工事中・noindex）。正本は `READER-requirements-help.md`（`pd/reader/requirements-help.html`）。標準の中身は `requirements-definition/` が持つ。 |
 | `service-design-12/` | サービス設計12箇条の三枚（2026-12-28 に分けた・工事中・noindex）：概念ページ「サービス設計12箇条とは」、アダプタ「サービス設計12箇条を、このサイトにつなぐ」、やり方「サービス設計12箇条の第1条を、実際にやる」。正本と分け方は同じ置き場の `README.md`。DS-120 の Step ごとの目次は `similar-guides/` が持つ。 |
 | `kousou-guide/` | 「構想のやり方」（2026-12-28・やり方・工事中・noindex）。正本は `READER-kousou-guide.md`（`pd/reader/kousou-guide.html`）。概念ページ「構想とは」のメソッド「構想する」の手順を持つ。 |
@@ -102,6 +103,8 @@
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
+| `project-tdd/` | 『テスト駆動開発を、「素朴なテスト駆動開発」につなぐ』（2026-12-28・アダプタ・題は仮・工事中・noindex）。正本は `READER-project-tdd.md`（`pd/reader/project-tdd.html`）。 |
+| `naive-tdd/` | 『「素朴なテスト駆動開発」のやり方』（2026-12-29・やり方・工事中・noindex）。ほかのやり方から呼び出すための小さなページ。正本は `READER-naive-tdd.md`（`pd/reader/naive-tdd.html`）。 |
 | `project-pattern-state/` | 「プロジェクトのデザインパターン：ステート」（2026-12-27・やり方・工事中・noindex・題は仮）。正本は `READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`）。四枚の役目の分け方と、独立ページに分けるものの一覧は `README.md` |
 | `creation-framework-patterns/` | 「創造の現状分析フレームワークの使い方：情報のデザインパターン」（2026-12-26・題は仮・やり方・工事中・noindex・ほかのページからリンクしない）。正本は `READER-creation-framework-patterns.md`（`pd/reader/creation-framework-patterns.html`）。縁（何と何がぶつかっているか）から GoF の 23 のパターンを引く |
 | `asis-tobe-loops/` | 「プロジェクトデザインフローの作り方」（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・随時更新中）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |

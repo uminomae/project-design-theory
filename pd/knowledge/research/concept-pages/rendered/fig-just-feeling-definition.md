@@ -18,7 +18,7 @@
 <p class="fig-title"><b>ただ感じるのクラス図</b> <a class="info-i" href="#fig-just-feeling-definition-props" aria-label="ただ感じるのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-just-feeling-definition" data-zoom data-zoom-title="ただ感じるのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 808" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ただ感じる」のクラスがあります。性質は、「感じるもの」（体の感覚・感情・浮かんでくる思い）、「足さないもの」（名前・良し悪しの判断・変えようとすること）、「感じている私」（まだ確かめていない）です。メソッドは、「ただ感じる」（湧いている感じを、変えようとせずに、そのまま感じる）です。下位の組「近い所を何と呼ぶか」に、「純粋経験（西田）」「じかに知ること（ジェームズ）」「受（パーリ語の経典）」「感じられている過程（ジェンドリン）」「守りなしに感じること（ヘイズたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「止観」（感じたものを、確かめ、指さす）、「受容」（深い受容は、感じることを通る）、「感情処理」（はじめの段で、心をそろえる）、「Falling」（渦を、そのまま感じている所）へ伸びます。区別の線が、「内受容」（体の内側の変化を感じる働きの名）、「感情」（湧いてくるものの側の名）、「共感」（相手の気持ちに向かう）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「何も感じない、静かな心と読まない」「感情のままに動くことと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 808" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ただ感じる」のクラスがあります。性質は、「感じるもの」（体の感覚・感情・浮かんでくる思い）、「足さないもの」（名前・良し悪しの判断・変えようとすること）、「感じている私」（まだ確かめていない）です。メソッドは、「ただ感じる」（湧いている感じを、変えようとせずに、そのまま感じる）です。下位の組「近い所を何と呼ぶか」に、「純粋経験（西田）」「じかに知ること（ジェームズ）」「受（パーリ語の経典）」「感じられている過程（ジェンドリン）」「守りなしに感じること（ヘイズたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「止観」（感じたものを、確かめ、指さす）、「受容」（深い受容は、感じることを通る）、「感情処理」（はじめの段で、心をそろえる）、「Falling」（渦を、そのまま感じている所）へ伸びます。区別の線が、「内受容」（体の内側の変化を感じる働きの名）、「感情」（湧いてくるものの側の名）、「共感」（相手の気持ちに向かう）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「何も感じない、静かな心と読まない」「感情のままに動くことと読まない」。">
 <rect width="1440" height="808" fill="#ffffff"/>
 <rect x="555.9" y="110" width="568.2" height="315" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ただ感じる</text>
@@ -98,10 +98,11 @@
 </a>
 <polyline points="1124.1,134 1139.1,134 1139.1,68 1163.1,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,68 L1163.1,76.0 L1163.1,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1179.1 120H1408.0L1420.0 132V164H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 120V132H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1299.1" y="148" font-size="14" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1179.1" y="120" width="240.9000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1299.1" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1299.1" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1124.1,154 1153.1,154 1153.1,142 1179.1,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1124.1,134 1139.1,134 1139.1,148 1163.1,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,148 L1163.1,156.0 L1163.1,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,476 840.0,441.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,425 L848.0,441.0 L832.0,441.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 近い所を何と呼ぶか</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>

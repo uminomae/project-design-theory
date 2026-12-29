@@ -73,14 +73,38 @@
 .uo-line--help { stroke: var(--uo-help); stroke-width: 2.2; stroke-opacity: 0.85; }
 .uo-line.is-far { stroke-opacity: 0.16; }
 .uo-tip-need { fill: var(--uo-need); } .uo-tip-help { fill: var(--uo-help); }
-.uo-flat.is-on .uo-line { stroke-opacity: 0.06; }
+.uo-flat.is-on .uo-line:not(.is-hit) { opacity: 0.1; } /* 線ごと薄くする。stroke-opacity では矢じりが濃く残る */
 .uo-flat.is-on .uo-line.is-hit { stroke-opacity: 1; stroke-width: 3.2; }
 .uo-flat.is-on .pr-node.is-me .uo-box { stroke: var(--pr-hot); stroke-width: 4; }
 .uo-key { display: inline-block; width: 26px; vertical-align: middle; border-top: 3px solid var(--uo-rel); }
 .uo-key--need { border-color: var(--uo-need); } .uo-key--help { border-color: var(--uo-help); }
+/* 図の枠：上端に使い方と、選んだ言葉のページへの入口。下端に印の凡例（2026-12-29） */
+.uo-frame { position: relative; border: 1px solid var(--glass-border-faint); border-radius: 8px; background: var(--pr-bg); }
+.uo-frame :is(.pr-flat, .pr-ball) { border-width: 1px 0; border-radius: 0; }
+.uo-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; min-height: 60px; padding: 8px; }
+.uo-ask, .uo-tag a { font: inherit; min-height: 44px; padding: 6px 14px; border-radius: 99px; }
+.uo-ask { flex: none; color: var(--navy); border: 1px solid #64748b; background: var(--white); cursor: pointer; }
+.pr.is-ready .uo-tag { margin: 0; color: var(--pr-sub); line-height: 1.4; overflow-wrap: anywhere; }
+.pr.is-ready .uo-tag a { display: inline-flex; align-items: center; color: var(--white); background: var(--navy); text-decoration: none; }
+.uo-guide { position: absolute; z-index: 2; top: 60px; left: 8px; right: 8px; max-width: 460px; max-height: calc(100% - 76px); overflow-y: auto; padding: 12px 52px 8px 16px; border: 1px solid #64748b; border-radius: 10px; background: var(--white); box-shadow: 0 8px 24px rgb(15 23 42 / 0.18); }
+.pr.is-ready .uo-guide .pr-info__head { margin: 0 0 4px; font-weight: 700; }
+.pr.is-ready .uo-guide ul { padding-left: 1.2em; list-style: disc; }
+.pr.is-ready .uo-guide li { margin: 0 0 4px; }
+.uo-guide__close { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; font: inherit; color: var(--pr-ink); border: 0; background: none; cursor: pointer; }
+.pr.is-ready .uo-legend { margin: 0; padding: 8px 12px; color: var(--pr-ink); }
+.uo-frame .pr-small { padding: 0 12px 4px; }
+@media (hover: none) { .uo-frame .pr-ball { touch-action: pan-y; } .uo-guide li:has(.uo-hint) { display: none; } } /* 縦になぞるとページが動き、横になぞると図が回る */
+@container (max-width: 699px) { /* 狭い画面：並べ方は横に送る一列にし、図を早く、縦長に見せる */
+    .uo-views { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+    .uo-views button { flex: none; }
+    .uo-view .pr-tools label { flex: 1 1 100%; order: 1; }
+    .uo-view .pr-tools select { flex: 1; max-width: none; }
+    .uo-view .pr-tools button:disabled { display: none; }
+    .pr-see .uo-flat { aspect-ratio: auto; height: min(70vh, 560px); }
+}
 /* 小窓：図を見るので、ふつうの小窓より広く取る */
 body.reader-flow .reader-article dialog.peek.uml-overview-dialog { width: min(1280px, calc(100% - 24px)); max-height: min(94vh, 94dvh); }
-dialog.uml-overview-dialog :is(.pr-flat, .pr-ball) { height: min(100cqw, max(300px, calc(94dvh - 270px))); aspect-ratio: auto; }
+dialog.uml-overview-dialog :is(.pr-flat, .pr-ball) { height: min(100cqw, max(300px, calc(94dvh - 330px))); aspect-ratio: auto; }
 html:has(dialog.uml-overview-dialog[open]) { overflow: hidden; }
 .uo-reading { padding: 8px 20px; border-bottom: 1px solid var(--glass-border-soft); max-height: 40vh; overflow-y: auto; }
 /* HOME の章「言葉から探す」（src/ui/home-words.js）：言葉の欄・当てはまる言葉・図・説明だけ */

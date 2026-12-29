@@ -965,6 +965,20 @@ PAGES = [
         "flow",
     ),
     (
+        # テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・題は仮・工事中・noindex・2026-12-28）
+        ROOT / "knowledge/research/project-tdd/READER-project-tdd.md",
+        ROOT / "scripts/reader-project-tdd-template.html",
+        ROOT / "reader/project-tdd.html",
+        "flow",
+    ),
+    (
+        # 「素朴なテスト駆動開発」のやり方（やり方・工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/naive-tdd/READER-naive-tdd.md",
+        ROOT / "scripts/reader-naive-tdd-template.html",
+        ROOT / "reader/naive-tdd.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・題は仮・2026-12-27）
         ROOT / "knowledge/research/project-pattern-state/READER-project-pattern-state.md",
         ROOT / "scripts/reader-project-pattern-state-template.html",
@@ -1614,6 +1628,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サービス設計12箇条の第2条を、実際にやる（工事中・やり方）。分かったつもりの所に気づき、一件ずつ見る手順（2026-12-28）
+        ROOT / "knowledge/research/service-design-12/READER-service-design-12-2.md",
+        ROOT / "scripts/reader-service-design-12-2-template.html",
+        ROOT / "reader/service-design-12-2.html",
+        "flow",
+    ),
+    (
         # プロジェクトのガイドは、心の側をどこまで書いているか（工事中・アダプタ）。七つのガイドの言葉と「心理的安全性とは」をつなぐ（2026-12-24・#291）
         ROOT / "knowledge/research/guides-mind/READER-guides-mind.md",
         ROOT / "scripts/reader-guides-mind-template.html",
@@ -2084,6 +2105,13 @@ PAGES = [
         "flow",
     ),
     (
+        # テスト駆動開発とは（標準ライブラリ・工事中）。その文脈でのテストの定義も同じページに置く（2026-12-28）
+        ROOT / "knowledge/research/test-driven-development/READER-test-driven-development.md",
+        ROOT / "scripts/reader-test-driven-development-template.html",
+        ROOT / "reader/test-driven-development.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",
@@ -2225,6 +2253,13 @@ PAGES = [
         ROOT / "knowledge/research/acceptance/READER-acceptance.md",
         ROOT / "scripts/reader-acceptance-template.html",
         ROOT / "reader/acceptance.html",
+        "flow",
+    ),
+    (
+        # プロジェクトデザインのテスト駆動開発の目次（工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/reader-shelves/READER-tdd-guide.md",
+        ROOT / "scripts/reader-tdd-guide-template.html",
+        ROOT / "reader/tdd-guide.html",
         "flow",
     ),
     (
@@ -3437,6 +3472,7 @@ def mark_overview_end(page: str) -> str:
 
 # 題の下の絵（2026-12-27・全部の種類に広げたのは 2026-12-28）。head の og:image の絵を、「ざっくりいうと」の後・概要の前に置く。
 # 絵の名がページの名と違うもの（ほかのページの絵を借りているもの）は、別の題が出るので置かない。
+# 図が主役のページは、雛形の head の印 <meta name="pd-og-figure" content="off"> で、題の下に置かない（2026-12-29）。
 # 決まりの正本は設計書 DESIGN-page-kinds.md §6「題の下の絵」。雛形と正本 MD に手で書かない
 OG_FIGURE_CLASS = "reader-og"
 OG_OWN_NAME = {"love-driven-dev": "love-driven-dev-dark"}  # 絵の名がページの名と違うが、そのページのために描いた絵
@@ -3461,6 +3497,8 @@ def mark_og_image(page: str, out: Path) -> str:
         return page
     if not (ROOT / "assets/ogp" / name).is_file() or not all(map(og, (":width", ":height", ":alt"))):
         sys.exit(f"ERROR: og:image の絵か、幅・高さ・alt の meta が無い（{out.name}）")
+    if '<meta name="pd-og-figure" content="off">' in page:
+        return page
     # 枠のすぐ下に別のページへの案内があるページは、案内の後（概要の見出しの前）に置く
     at = overview
     if at < 0:  # 概要の見出しが無いページは、枠の終わりのすぐ後
@@ -3676,6 +3714,8 @@ def main() -> None:
     subprocess.run([sys.executable, "-I", str(ROOT.parent / "scripts" / "build-pages-json.py")], check=True)
     # 全ページの UML の印を集めたモデル（git に入れない生成物）も、部品表のあとに作り直す（2026-12-23）
     subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_model.py")], check=True)
+    # 同じ印から、クラス・プロパティ・メソッドの一覧（git に入れる）も作り直す（2026-12-29）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "uml_class_list.py")], check=True)
     update_sitemaps()
 
 

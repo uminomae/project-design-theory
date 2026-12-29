@@ -58,20 +58,6 @@ pjdhiro は、性格を次のように見ています。
 
 </details>
 
-## 性格という語は、どこから来たか
-
-<!--CP:origin-->
-<!--OPEN-->
-
-🚧 工事中
-
-## なぜ、性格という語が切り出されたのか
-
-<!--CP:why-cut-out-->
-<!--OPEN-->
-
-🚧 工事中
-
 ## 型で分けるか、特性の強さで測るか
 
 <!--CP:sayings-->
@@ -107,6 +93,20 @@ pjdhiro は、性格を次のように見ています。
 出典：DSM-5 の十の型＝[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301) *The American Journal of Psychiatry Residents' Journal* 15(3):2–5（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。p.4）／DSM-5 の代わりの案のモデル＝[Clarkin, Caligor & Sowislo (2020)](https://doi.org/10.1159/000508353) *Psychopathology* 53(3–4):141–148（[PMC7949219](https://pmc.ncbi.nlm.nih.gov/articles/PMC7949219/) の本文で確認。節「General Criteria for the Diagnosis of Personality Disorder」の基準 A・B、節「Dimensional Approach versus Categorical Approach」の六つの型、節「Definition of Personality Disorder」の中等度の障害）／ICD-11＝[Bach et al. (2022)](https://doi.org/10.1186/s40479-022-00182-0) *Borderline Personality Disorder and Emotion Dysregulation* 9:12（[PMC8973542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973542/) の本文で確認。ICD-11 の模型を述べた節）／[Samuel & Widiger (2008)](https://doi.org/10.1016/j.cpr.2008.07.002) *Clinical Psychology Review* 28(8):1326–1342（[PMC2614445](https://pmc.ncbi.nlm.nih.gov/articles/PMC2614445/) の本文で確認。要旨・結果の節「Independent Effect Size Calculations」・考察の節「Instrumentation」・結論。境界性の目安は Table 3 の説明）
 
 </details>
+
+## 性格という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中
+
+## なぜ、性格という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中
 
 ## 恐れと、それへの備えから、性格を分ける見方
 
@@ -234,7 +234,23 @@ pjdhiro は、性格を次のように見ています。
 <!--CP:five-stages-->
 <!--OPEN-->
 
-🚧 工事中
+<a id="pn-five"></a>Claude の見立て：性格は、創造の5段階の「束」に当たる、と読めるのではないか。束は、渦が残した形で、次の出来事の場になります。長く続いてきた応じ方が、次に何が起きても同じ形で働く、という見方です。ディケンズの小説『クリスマス・キャロル』のスクルージで、仮に当ててみます。
+
+- **場**：スクルージは、けちで、人を寄せつけず、貝のように一人です。周りの人も、そういう人だと思っています。長く続いた応じ方が、毎日の土台になっています。
+- **波**：クリスマス・イブの夜に、死んだ仕事仲間の幽霊が現れます。
+- **縁**：昔の自分を見せられます。かつての婚約者は、あなたは世の中を恐れすぎている、と言って去ります。その場面に、今のスクルージが立ち会います。
+- **渦**：まだ来ていない日の、自分の墓の前で、私はもう前の私ではない、と叫びます。前の自分と、これからの自分が、一人の中にいます。
+- **束**：朝になって、スクルージは人を助け、よい友、よい主人になります。それからのスクルージは、クリスマスの祝い方をよく知る人だと言われます。
+
+婚約者の言葉をたどると、けちという性格の下に、貧しさを責められることへの恐れが見えてきます。人の性格に困っているときの手がかりは、性格を変えさせることのほかに、その応じ方が何を守ってきたのかを見ることにもあるのかもしれません。
+
+一晩で人が変わるのは、小説だからです。このページで見た定義では、性格は持続するもので、変わるとしても、もっと長くかかるのでしょう。守ってきたものがある、という読みも、婚約者の言葉から Claude が読んだものです。
+
+<details><summary>出典</summary>
+
+出典：Dickens, C. (1843). *A Christmas Carol*（Wikisource の [Stave 1](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_1)・[Stave 2](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_2)・[Stave 4](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_4)・[Stave 5](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_5) で本文を確認。人柄の描写は Stave 1、婚約者の言葉は Stave 2、墓の前は Stave 4、朝からあとは Stave 5）。訳は Claude。
+
+</details>
 
 ## このサイトの中で、性格は何を指すか
 
@@ -248,7 +264,9 @@ pjdhiro は、性格を次のように見ています。
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-🚧 工事中
+性格という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「そういう性格だから」という同じ一言が、言い訳にも、決めつけにも、理解の入口にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。
+
+<!--WORD-TABLE:personality-->
 
 <!--PART:巻末-->
 

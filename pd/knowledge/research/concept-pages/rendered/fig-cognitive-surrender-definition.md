@@ -18,7 +18,7 @@
 <p class="fig-title"><b>認知の降伏のクラス図</b> <a class="info-i" href="#fig-cognitive-surrender-definition-props" aria-label="認知の降伏のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-cognitive-surrender-definition" data-zoom data-zoom-title="認知の降伏のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 519" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「認知の降伏」のクラスがあります。一般の語「AI への任せ方」の下位に立ちます。性質は、「委ねるもの」（判断と努力と責任）、「自信」（誤りが混じっても高く出る）です。メソッドは、「降伏する」（出力を、確かめずに推論の代わりに受け取る）です。つながりの線が、「メタ認知」（主体と客体の見方を借りる）、「心理的防衛機制」（守りの動きとして読む仮説）、「理解負債」（見えにくいわけの仮説）へ伸びます。区別の線が、「認知のオフロード」（自分の推論は働いたまま）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「人の良し悪しの判定と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 519" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「認知の降伏」のクラスがあります。一般の語「AI への任せ方」の下位に立ちます。性質は、「委ねるもの」（判断と努力と責任）、「自信」（誤りが混じっても高く出る）です。メソッドは、「降伏する」（出力を、確かめずに推論の代わりに受け取る）です。つながりの線が、「メタ認知」（主体と客体の見方を借りる）、「心理的防衛機制」（守りの動きとして読む仮説）、「理解負債」（見えにくいわけの仮説）へ伸びます。区別の線が、「認知のオフロード」（自分の推論は働いたまま）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「人の良し悪しの判定と読まない」。">
 <rect width="1440" height="519" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">AI への任せ方</text>
@@ -77,13 +77,14 @@
 </a>
 <polyline points="1030.0,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1030.0,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M1060 170H1408L1420 182V226H1060Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 170V182H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="1076" y="204" font-size="17" text-anchor="start" fill="#0f172a">{人の良し悪しの判定と読まない}</text>
-<polyline points="1030.0,429 1060,198.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,214 1130,214 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<path class="uml-link__edge" d="M1060 190H1408L1420 202V246H1060Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 190V202H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="1076" y="224" font-size="17" text-anchor="start" fill="#0f172a">{人の良し悪しの判定と読まない}</text>
+<polyline points="1030.0,429 1060,218.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>認知の降伏を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

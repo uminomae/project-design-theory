@@ -227,6 +227,12 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 
 置いてみて、しっくりくるかを見て、次を決める。この進め方を、ここでは<strong>素朴なテスト駆動開発</strong>（人の判断がテストのテスト駆動開発）と呼びます。テスト駆動開発は、もとはプログラムの作り方で、先に確かめ方を決め、確かめながら少しずつ作ります。
 
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/project-tdd.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</span><span class="reader-linkcard__sub">人の判断をテストと見て、そう呼ぶわけ。三つのやり方の名前と、弱い所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
+</a>
+</div>
+
 サイトの全体で上に置いたのは、はじめに切り取った<strong>Love駆動開発</strong>です。UML（つながりを描く図）の線も、いちばん多く集まっていました。七週間のあとの 12 月 28 日の「UML全体図」では、40 のページとじかにつながっています。
 
 <details id="oj-fig-overall" data-peek hidden><summary>図の読み方：UML全体図</summary>
@@ -269,7 +275,7 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">持ち上げたあとの、入口のページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/uml-overview.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML 全体図の目次</span><span class="reader-linkcard__sub">概念とやり方のページを、線でつないだ一枚の図。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML 全体図 - 目次</span><span class="reader-linkcard__sub">概念とやり方のページを、線でつないだ一枚の図。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
 </a>
 </div>
 

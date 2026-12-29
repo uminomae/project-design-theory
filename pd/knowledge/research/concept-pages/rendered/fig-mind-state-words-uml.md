@@ -5,7 +5,7 @@
 - 確かめる約束：「段階での受け取られ方」
 - 使う前の制約：「受け取られ方は推測で、人の段階を決めるためのものではない」
 - 使うときの条件：2 件
-- 確かめる場合：「「構想」」「「プロジェクトデザイン」」「「進め方から見直そう」」「「プロジェクト」」「「成果」」「「プロジェクトマネジメント」」「「計画」」「「デザイン」」「「負債」」「理解が追いつかない差の扱われ方」「「理解負債」の語」「「共感」」「「心理的安全性を高めよう」の聞こえ方」「「心理的安全性を高めよう」が、施策やルールになりやすい形」「「感情」」「区切りの長さの組み方」「計画の置き方の組み方」「決まりの示し方の組み方」「決め方の組み方」「不安への手当ての組み方」「振り返りの組み方」「「Falling」」「「恐れの種類」」「「信頼」」「「Love」」「「知への信頼」」「「思考」」「「思考は心理の影響を受ける」」「「空」」「「リーダーシップ」」「「創造の現状分析フレームワーク」」「「人間関係のスキル」」「「葛藤」」「「会議」」「「交渉」」「「根回し」」「「心と身体の間」」「「創造」」「「意識」」「「内発的動機」」「「デザインパターン」」「「構造類似」」「「群盲象を評す」」「「メタデザイン」」「「任せる」」
+- 確かめる場合：「「構想」」「「プロジェクトデザイン」」「「進め方から見直そう」」「「プロジェクト」」「「成果」」「「プロジェクトマネジメント」」「「計画」」「「デザイン」」「「負債」」「理解が追いつかない差の扱われ方」「「理解負債」の語」「「共感」」「「心理的安全性を高めよう」の聞こえ方」「「心理的安全性を高めよう」が、施策やルールになりやすい形」「「感情」」「区切りの長さの組み方」「計画の置き方の組み方」「決まりの示し方の組み方」「決め方の組み方」「不安への手当ての組み方」「振り返りの組み方」「「Falling」」「「恐れの種類」」「「信頼」」「「Love」」「「知への信頼」」「「思考」」「「思考は心理の影響を受ける」」「「空」」「「リーダーシップ」」「「創造の現状分析フレームワーク」」「「人間関係のスキル」」「「葛藤」」「「会議」」「「交渉」」「「根回し」」「「心と身体の間」」「「創造」」「「意識」」「「内発的動機」」「「デザインパターン」」「「構造類似」」「「群盲象を評す」」「「メタデザイン」」「「任せる」」「「受容」」「「安心」」「「慈悲」」「「情動伝染」」「「解釈」」「「欠け」」「「ネガティブ・ケイパビリティ」」「「自己受容」」「「脆弱性」」「「開発」」「「中動」」「「抱持」」「「周囲の力」」「「価値」」「「ただ感じる」」「「力動」」「「洞察」」「「無意識」」「「信号」」「「記号情報処理」」「「美」」「「時間」」「「性格」」「「生存と信頼の信号」」「「認知の降伏」」「「テスト駆動開発」」
 - 読み取り元：tests の印の一文（制約）・正本の JSON の項目（場合。一つずつが、目次のページが畳んで並べるテストコード）
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>段階での受け取られ方の図</b> <a class="info-i" href="#fig-mind-state-words-uml-props" aria-label="段階での受け取られ方の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-mind-state-words-uml" data-zoom data-zoom-title="段階での受け取られ方の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1867" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="段階での受け取られ方を、言葉ごとに確かめる図。使う前の制約は、受け取られ方は推測で、人の段階を決めるためのものではないこと。見るものは二つ：根拠にした原典の記述・受け取られ方（推測）。確かめる場合は、言葉ごとの表の一つずつ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2829" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="段階での受け取られ方を、言葉ごとに確かめる図。使う前の制約は、受け取られ方は推測で、人の段階を決めるためのものではないこと。見るものは二つ：根拠にした原典の記述・受け取られ方（推測）。確かめる場合は、言葉ごとの表の一つずつ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <a class="uml-link" href="#言葉ごとの受け取られ方" aria-label="使う前の制約を書いた章へ"><title>使う前の制約を書いた章へ</title>
 <path class="uml-link__edge" d="M20,20 H546 L560,34 V96 H20 Z M546,20 V34 H560" fill="#fffbea" stroke="#334155" stroke-width="1.6"/>
@@ -33,8 +33,8 @@
 </a>
 <path d="M560,146 H600 V78 H640" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <path d="M910.0,96 V126" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
-<path class="uml-link__edge" d="M640,126 H1166 L1180,140 V1843 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
-<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 45</text>
+<path class="uml-link__edge" d="M640,126 H1166 L1180,140 V2805 H640 Z M1166,126 V140 H1180" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="658" y="154" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">確かめる場合 71</text>
 <text x="1156" y="154" font-size="13" text-anchor="end" fill="#64748b">正本の JSON の項目から</text>
 <a class="uml-link" href="#msw-word-kousou" aria-label="「「構想」」の項目へ"><title>「「構想」」の項目へ</title>
 <rect class="uml-link__hit" x="650.0" y="160" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -215,6 +215,110 @@
 <a class="uml-link" href="#msw-word-letting-design" aria-label="「「任せる」」の項目へ"><title>「「任せる」」の項目へ</title>
 <rect class="uml-link__hit" x="650.0" y="1788" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="658.0" y="1812" font-size="15" text-anchor="start" fill="#0f172a">・「任せる」</text>
+</a>
+<a class="uml-link" href="#msw-word-acceptance" aria-label="「「受容」」の項目へ"><title>「「受容」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="1825" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1849" font-size="15" text-anchor="start" fill="#0f172a">・「受容」</text>
+</a>
+<a class="uml-link" href="#msw-word-anshin" aria-label="「「安心」」の項目へ"><title>「「安心」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="1862" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1886" font-size="15" text-anchor="start" fill="#0f172a">・「安心」</text>
+</a>
+<a class="uml-link" href="#msw-word-compassion" aria-label="「「慈悲」」の項目へ"><title>「「慈悲」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="1899" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1923" font-size="15" text-anchor="start" fill="#0f172a">・「慈悲」</text>
+</a>
+<a class="uml-link" href="#msw-word-emotional-contagion" aria-label="「「情動伝染」」の項目へ"><title>「「情動伝染」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="1936" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1960" font-size="15" text-anchor="start" fill="#0f172a">・「情動伝染」</text>
+</a>
+<a class="uml-link" href="#msw-word-interpretation" aria-label="「「解釈」」の項目へ"><title>「「解釈」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="1973" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="1997" font-size="15" text-anchor="start" fill="#0f172a">・「解釈」</text>
+</a>
+<a class="uml-link" href="#msw-word-lack" aria-label="「「欠け」」の項目へ"><title>「「欠け」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2010" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2034" font-size="15" text-anchor="start" fill="#0f172a">・「欠け」</text>
+</a>
+<a class="uml-link" href="#msw-word-negative-capability" aria-label="「「ネガティブ・ケイパビリティ」」の項目へ"><title>「「ネガティブ・ケイパビリティ」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2047" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2071" font-size="15" text-anchor="start" fill="#0f172a">・「ネガティブ・ケイパビリティ」</text>
+</a>
+<a class="uml-link" href="#msw-word-self-acceptance" aria-label="「「自己受容」」の項目へ"><title>「「自己受容」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2084" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2108" font-size="15" text-anchor="start" fill="#0f172a">・「自己受容」</text>
+</a>
+<a class="uml-link" href="#msw-word-vulnerability" aria-label="「「脆弱性」」の項目へ"><title>「「脆弱性」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2121" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2145" font-size="15" text-anchor="start" fill="#0f172a">・「脆弱性」</text>
+</a>
+<a class="uml-link" href="#msw-word-development" aria-label="「「開発」」の項目へ"><title>「「開発」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2158" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2182" font-size="15" text-anchor="start" fill="#0f172a">・「開発」</text>
+</a>
+<a class="uml-link" href="#msw-word-middle-voice" aria-label="「「中動」」の項目へ"><title>「「中動」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2195" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2219" font-size="15" text-anchor="start" fill="#0f172a">・「中動」</text>
+</a>
+<a class="uml-link" href="#msw-word-holding" aria-label="「「抱持」」の項目へ"><title>「「抱持」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2232" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2256" font-size="15" text-anchor="start" fill="#0f172a">・「抱持」</text>
+</a>
+<a class="uml-link" href="#msw-word-surrounding-power" aria-label="「「周囲の力」」の項目へ"><title>「「周囲の力」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2269" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2293" font-size="15" text-anchor="start" fill="#0f172a">・「周囲の力」</text>
+</a>
+<a class="uml-link" href="#msw-word-value" aria-label="「「価値」」の項目へ"><title>「「価値」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2306" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2330" font-size="15" text-anchor="start" fill="#0f172a">・「価値」</text>
+</a>
+<a class="uml-link" href="#msw-word-just-feeling" aria-label="「「ただ感じる」」の項目へ"><title>「「ただ感じる」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2343" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2367" font-size="15" text-anchor="start" fill="#0f172a">・「ただ感じる」</text>
+</a>
+<a class="uml-link" href="#msw-word-psyche-dynamics" aria-label="「「力動」」の項目へ"><title>「「力動」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2380" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2404" font-size="15" text-anchor="start" fill="#0f172a">・「力動」</text>
+</a>
+<a class="uml-link" href="#msw-word-insight" aria-label="「「洞察」」の項目へ"><title>「「洞察」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2417" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2441" font-size="15" text-anchor="start" fill="#0f172a">・「洞察」</text>
+</a>
+<a class="uml-link" href="#msw-word-unconscious" aria-label="「「無意識」」の項目へ"><title>「「無意識」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2454" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2478" font-size="15" text-anchor="start" fill="#0f172a">・「無意識」</text>
+</a>
+<a class="uml-link" href="#msw-word-signal" aria-label="「「信号」」の項目へ"><title>「「信号」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2491" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2515" font-size="15" text-anchor="start" fill="#0f172a">・「信号」</text>
+</a>
+<a class="uml-link" href="#msw-word-symbolic-processing" aria-label="「「記号情報処理」」の項目へ"><title>「「記号情報処理」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2528" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2552" font-size="15" text-anchor="start" fill="#0f172a">・「記号情報処理」</text>
+</a>
+<a class="uml-link" href="#msw-word-beauty" aria-label="「「美」」の項目へ"><title>「「美」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2565" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2589" font-size="15" text-anchor="start" fill="#0f172a">・「美」</text>
+</a>
+<a class="uml-link" href="#msw-word-time" aria-label="「「時間」」の項目へ"><title>「「時間」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2602" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2626" font-size="15" text-anchor="start" fill="#0f172a">・「時間」</text>
+</a>
+<a class="uml-link" href="#msw-word-personality" aria-label="「「性格」」の項目へ"><title>「「性格」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2639" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2663" font-size="15" text-anchor="start" fill="#0f172a">・「性格」</text>
+</a>
+<a class="uml-link" href="#msw-word-survival-trust-signals" aria-label="「「生存と信頼の信号」」の項目へ"><title>「「生存と信頼の信号」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2676" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2700" font-size="15" text-anchor="start" fill="#0f172a">・「生存と信頼の信号」</text>
+</a>
+<a class="uml-link" href="#msw-word-cognitive-surrender" aria-label="「「認知の降伏」」の項目へ"><title>「「認知の降伏」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2713" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2737" font-size="15" text-anchor="start" fill="#0f172a">・「認知の降伏」</text>
+</a>
+<a class="uml-link" href="#msw-word-test-driven-development" aria-label="「「テスト駆動開発」」の項目へ"><title>「「テスト駆動開発」」の項目へ</title>
+<rect class="uml-link__hit" x="650.0" y="2750" width="506.0" height="36" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="658.0" y="2774" font-size="15" text-anchor="start" fill="#0f172a">・「テスト駆動開発」</text>
 </a>
 </svg>
 <figcaption>使う前の制約・見るもの・確かめる場合（印と JSON の項目から描いた図）</figcaption>

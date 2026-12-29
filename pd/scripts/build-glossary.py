@@ -27,12 +27,15 @@ def term_name(s: str) -> "str | None":
     return None
 
 
-def definition(s: str, name: str) -> "str | None":
+def definition(s: str, name: str, md: str = "") -> "str | None":
     """頭のリードの一旦の定義は一文目を引く。定義が章にあるページは、文を抜き出さず、その章へのリンクにする
     （章の中の定義の形はページごとに違い、機械で一文を選ぶと別の文を拾うため）。どちらも無ければ None。"""
-    m = re.search(r'<span class="reader-lead__label">一旦の定義[^<]*</span>(.*?)</p>', s, re.S)
+    m = re.search(r'<span class="reader-lead__label">(?:pjdhiro の)?一旦の定義[^<]*</span>(.*?)</p>', s, re.S)
     if not m:
         c = re.search(r'<details class="sec" id="([^"]+)"[^>]*><summary><h2 class="sec-h2">([^<]*一旦[^<]*定義[^<]*)</h2>', s)
+        mark = re.search(r"^## (.+)\n+<!--CP:definition-->", md, re.M)  # 題が違っても、定義の章の印があれば、その章
+        if not c and mark:
+            c = re.search(r'<details class="sec" id="([^"]+)"[^>]*><summary><h2 class="sec-h2">(' + re.escape(mark.group(1)) + r')</h2>', s)
         if c and re.sub(r"<[^>]+>|\s+", "", s[c.end():c.end() + 400]).startswith("🚧"):
             return None  # 章はあるが、定義はまだ置いていない
         if c:
@@ -63,12 +66,12 @@ def render() -> str:
         name = (term_name(s) or "").strip()
         if not name:
             sys.exit(f"ERROR: {p['html']} に DefinedTerm の名が無い")
-        d = definition(s, html.name)
+        d = definition(s, html.name, (ROOT.parent / p["src"]).read_text(encoding="utf-8"))
         rows.append(f"- **[{name}]({html.name})**：" + (d if d else "🚧 一旦の定義は工事中"))
     n_def = sum("🚧" not in r for r in rows)
     head = f"""<!-- 生成物：pd/scripts/build-glossary.py が概念ページから作る。手で直さない -->
 
-# 用語の目次
+# 用語集 - 目次
 
 <div class="reader-lead glow-card" id="gl-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、このサイトで「〇〇とは」と題して定義している語を集めて並べ、語ごとに一旦の定義を置いています。</p>

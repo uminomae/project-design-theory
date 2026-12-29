@@ -25,9 +25,18 @@
 <polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">北極星の所 = 多くの視点が届かない一点を置く</text>
-<text x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">駆動源の名 = 散って残らない側にも付く</text>
-<text x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">愛の名 = 一人の論者の中でも一つの所に収まらない</text>
+<a class="uml-link" href="#人生の駆動源を一旦どう定義するか" aria-label="性質「北極星の所」の章へ"><title>性質「北極星の所」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="185" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">北極星の所 = 多くの視点が届かない一点を置く</text>
+</a>
+<a class="uml-link" href="#人生の駆動源を一旦どう定義するか" aria-label="性質「駆動源の名」の章へ"><title>性質「駆動源の名」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">駆動源の名 = 散って残らない側にも付く</text>
+</a>
+<a class="uml-link" href="#人生の駆動源を一旦どう定義するか" aria-label="性質「愛の名」の章へ"><title>性質「愛の名」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="297" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">愛の名 = 一人の論者の中でも一つの所に収まらない</text>
+</a>
 <a class="uml-link" href="#並べた論を二つの見方で見る五つの所と場揺らぎ渦" aria-label="性質「二つの見方」の章へ"><title>性質「二つの見方」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="353" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">二つの見方 = 五つの所と、場・揺らぎ・渦</text>

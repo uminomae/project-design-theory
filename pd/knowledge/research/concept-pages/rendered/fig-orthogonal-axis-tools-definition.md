@@ -25,7 +25,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">扱う道具 = 虚軸のほかにも、いくつもある</text>
+<a class="uml-link" href="#直交する軸を一旦どう定義するか" aria-label="性質「扱う道具」の章へ"><title>性質「扱う道具」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">扱う道具 = 虚軸のほかにも、いくつもある</text>
+</a>
 <a class="uml-link" href="#直交する軸はどう定義されてきたか" aria-label="性質「直交の定義」の章へ"><title>性質「直交の定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">直交の定義 = 隣り合う角が等しい（ユークリッド）・内積が</text>

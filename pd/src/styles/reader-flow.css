@@ -607,18 +607,18 @@ body.reader-flow .reader-article .peek__title {
     color: var(--navy);
 }
 body.reader-flow .reader-article .peek__link {
-    min-height: 36px;
-    padding: 0 14px;
+    min-width: 44px;
+    height: 44px;
+    padding: 0;
+    justify-content: center;
     border: 1px solid var(--glass-border-faint);
     background: var(--glass-bg-faint);
     color: var(--navy);
     border-radius: 99px;
-    font-size: 0.85rem;
     cursor: pointer;
     flex: none;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
 }
 body.reader-flow .reader-article .peek__link-icon { flex: none; }
 body.reader-flow .reader-article .peek__link[hidden] { display: none; }
@@ -1052,3 +1052,9 @@ body.reader-flow .reader-article a.uml-prop:focus-visible::before { background: 
 .reader-article a.info-i.uml-props-i { flex: none; margin-left: 0.6em; color: var(--gold); border-color: var(--gold); }
 .reader-article a.info-i:hover,
 .reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }
+/* 目次の枝（2026-12-29）：章へのリンクを、ページへのリンクより一段下げる。上にページの題を小さく出す */
+body.reader-flow .reader-article .reader-branch { position: relative; margin: -0.3em 0 1.8em 3.2em; padding: 0.5em 0 0 2.6em; font-family: var(--serif-jp); font-size: 0.92rem; line-height: 1.85; color: var(--mid); }
+body.reader-flow .reader-article .reader-branch::before { content: ""; position: absolute; left: 0; top: -6px; width: 28px; height: 36px; border: solid var(--gold); border-width: 0 0 1px 1px; border-bottom-left-radius: 24px; }
+body.reader-flow .reader-article .reader-branch b { display: block; color: var(--mid); font-size: 0.8rem; font-weight: 400; }
+body.reader-flow .reader-article .reader-branch span { display: block; font-size: 0.85rem; }
+@media (max-width: 600px) { body.reader-flow .reader-article .reader-branch { margin-left: 1.4em; padding-left: 2.2em; } body.reader-flow .reader-article .reader-branch::before { width: 22px; } }

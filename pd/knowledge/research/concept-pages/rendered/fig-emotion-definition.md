@@ -25,8 +25,14 @@
 <polyline points="659.4,70 659.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M651.4,94.0 L659.4,110 L667.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="669.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="584.4" y1="178" x2="1095.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="602.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">関わるもの = 体の変化・受け取り方・気持ち</text>
-<text x="602.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">種類の起こり = 生まれつきか、組み立てか</text>
+<a class="uml-link" href="#感情を一旦どう定義するか" aria-label="性質「関わるもの」の章へ"><title>性質「関わるもの」の章へ</title>
+<rect class="uml-link__hit" x="590.4" y="185" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">関わるもの = 体の変化・受け取り方・気持ち</text>
+</a>
+<a class="uml-link" href="#感情を一旦どう定義するか" aria-label="性質「種類の起こり」の章へ"><title>性質「種類の起こり」の章へ</title>
+<rect class="uml-link__hit" x="590.4" y="241" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">種類の起こり = 生まれつきか、組み立てか</text>
+</a>
 <a class="uml-link" href="#感情という語のいくつもの受け止め方" aria-label="性質「研究の語」の章へ"><title>性質「研究の語」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="297" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">研究の語 = 武藤と白井は A・E・F 感情と呼び分ける</text>

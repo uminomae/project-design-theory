@@ -21,7 +21,7 @@
 
 どの管理手法を選び、どう組み合わせるかを探していた方には、「[プロジェクトの進め方をデザインする](method-design.html)」があります。
 
-困りごとから、使えるやり方を探していた方には、「[困りごとから引く、このサイトの目次](what-to-use-when.html)」があります。
+困りごとから、使えるやり方を探していた方には、「[困りごとから引く目次](what-to-use-when.html)」があります。
 
 デザインの進め方のデザインを指す語、メタデザインの意味を探していた方には、「[メタデザインとは](metadesign.html)」があります。
 
@@ -40,6 +40,9 @@
 </a>
 <a class="reader-linkcard glow-link" href="project-pattern-facade.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">何が大事かがまだ見えていないとき、一つずつ指し示し、線で結び、名前を付けて、入口になる言葉を見つけます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="tdd-guide.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのテスト駆動開発の目次（🚧 工事中）</span><span class="reader-linkcard__sub">一つ決めて、人が見て確かめ、次を決める。その進め方の意味と、手順と、例へ案内します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/tdd-guide.html</span></span>
 </a>
 </div>
 

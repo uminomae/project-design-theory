@@ -9,7 +9,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-Essence の節のうち、人の心に関わるものだけを挙げます。ほかの節は Essence に任せます。ほかのガイドは「[プロジェクトのガイドの目次](project-guides.html)」に並べています。
+Essence の節のうち、人の心に関わるものだけを挙げます。ほかの節は Essence に任せます。ほかのガイドは「[ほかのガイドと、このサイト - 目次](project-guides.html)」に並べています。
 
 ## 節ごとのつなぎ先
 

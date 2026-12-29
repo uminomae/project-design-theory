@@ -30,7 +30,10 @@
 <rect class="uml-link__hit" x="590.4" y="185" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">式 = e^iθ = cos θ + i sin θ</text>
 </a>
-<text x="602.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 指すもの = 円の上を θ 回った点</text>
+<a class="uml-link" href="#オイラーの式を一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
+<rect class="uml-link__hit" x="590.4" y="241" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="602.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 指すもの = 円の上を θ 回った点</text>
+</a>
 <a class="uml-link" href="#同じ数を掛け続けると回り続けることがある" aria-label="性質「大きさ 1 の数を掛け続ける」の章へ"><title>性質「大きさ 1 の数を掛け続ける」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="297" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">大きさ 1 の数を掛け続ける = 回り続ける</text>

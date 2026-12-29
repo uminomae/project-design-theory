@@ -15,7 +15,7 @@
 <p class="fig-title"><b>生存と信頼の信号のクラス図</b> <a class="info-i" href="#fig-survival-trust-signals-definition-props" aria-label="生存と信頼の信号のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-survival-trust-signals-definition" data-zoom data-zoom-title="生存と信頼の信号のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（「意識とは」が追う仮説の一つ）、「心と身体の間の仮説」（心と身体の間で起きること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（「意識とは」が追う仮説の一つ）、「心と身体の間の仮説」（心と身体の間で起きること）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。">
 <rect width="1440" height="568" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">生存と信頼の信号</text>
@@ -63,15 +63,17 @@
 <text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">心と身体の間で起きること</text>
 <polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 492H1408L1420 504V548H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 492V504H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{二つに分けて書くが、二つを切り離されたものと読まない}</text>
 <polyline points="1140.0,392 1432,392 1432,520.0 1420,520.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>

@@ -17,7 +17,7 @@
 <p class="fig-title"><b>記号情報処理のクラス図</b> <a class="info-i" href="#fig-symbolic-processing-definition-props" aria-label="記号情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-symbolic-processing-definition" data-zoom data-zoom-title="記号情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 767" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「記号情報処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「主に見る面」（記号（言葉・数・図））、「入力」（メッセージ）、「出力」（メッセージ）です。メソッドは、「解読する」（メッセージの記号を読み解く）、「解釈する」（読み解いた記号の意味を受け取る）、「符号化する」（伝えることを、メッセージの記号にする）です。下位の組「分野ごとの言い方」に、「計算機と人の知能の研究」「認知科学」「放送の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「感情処理」（並んで動き、互いに頼り合う）、「情報処理のデザインパターン」（型を並べる）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 767" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「記号情報処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「主に見る面」（記号（言葉・数・図））、「入力」（メッセージ）、「出力」（メッセージ）です。メソッドは、「解読する」（メッセージの記号を読み解く）、「解釈する」（読み解いた記号の意味を受け取る）、「符号化する」（伝えることを、メッセージの記号にする）です。下位の組「分野ごとの言い方」に、「計算機と人の知能の研究」「認知科学」「放送の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「感情処理」（並んで動き、互いに頼り合う）、「情報処理のデザインパターン」（型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
 <rect width="1440" height="767" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -76,15 +76,17 @@
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">型を並べる</text>
 <polyline points="230,150.0 476,150.0 650.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1030.0,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,214 1130,214 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1030.0,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,214 1130,214 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,653 840.0,633.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,617 L848.0,633.0 L832.0,633.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="645" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分野ごとの言い方</text>
 <line x1="435.0" y1="653" x2="1245.0" y2="653" stroke="#6d28d9" stroke-width="2"/>

@@ -178,7 +178,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/about.html#ai-に読ませて使う">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトの目次：AI に読ませて使う</span><span class="reader-linkcard__sub">サイトと原稿を AI に読み込ませ、見方と判断の基準を推論の前提に使う入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html#ai-に読ませて使う</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて - 目次：AI に読ませて使う</span><span class="reader-linkcard__sub">サイトと原稿を AI に読み込ませ、見方と判断の基準を推論の前提に使う入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html#ai-に読ませて使う</span></span>
 </a>
 </div>
 
@@ -196,7 +196,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/susumekata.html#コミュニケーションという分からない概念">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
 </a>
 </div>
 

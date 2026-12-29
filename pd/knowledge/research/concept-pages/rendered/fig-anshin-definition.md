@@ -18,7 +18,7 @@
 <p class="fig-title"><b>安心のクラス図</b> <a class="info-i" href="#fig-anshin-definition-props" aria-label="安心のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-anshin-definition" data-zoom data-zoom-title="安心のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「安心」のクラスがあります。性質は、「日常の意味」（気がかりが無く落ち着く）、「支えるもの」（出典ごとに違う）、「二つの向き」（向き合う足場にも、守りにも）です。メソッドは、「安心する」（気がかりが無くなり、落ち着く）です。下位の組「言い方」に、「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」が並びます。つながりの線が、「不安」（守りの働き）、「心理的安全性」（心を守るしくみ）、「Love駆動開発」（観る私の先の安定の感覚）へ伸びます。区別の線が、「安堵」（瞬間でなく、続く落ち着き）、「安全」（外の状態と、人の側の判断）、「信頼」（つながり方が違う）へ伸びます。読み違えを止める二つの制約の注があります：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「安心」のクラスがあります。性質は、「日常の意味」（気がかりが無く落ち着く）、「支えるもの」（出典ごとに違う）、「二つの向き」（向き合う足場にも、守りにも）です。メソッドは、「安心する」（気がかりが無くなり、落ち着く）です。下位の組「言い方」に、「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」が並びます。つながりの線が、「不安」（守りの働き）、「心理的安全性」（心を守るしくみ）、「Love駆動開発」（観る私の先の安定の感覚）へ伸びます。区別の線が、「安堵」（瞬間でなく、続く落ち着き）、「安全」（外の状態と、人の側の判断）、「信頼」（つながり方が違う）へ伸びます。読み違えを止める二つの制約の注があります：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
 <rect width="1440" height="748" fill="#ffffff"/>
 <rect x="631.9" y="110" width="416.2" height="227" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">安心</text>
@@ -70,15 +70,17 @@
 <text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» つながり方が違う</text>
 <polyline points="631.9,323 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1048.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1048.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1048.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1048.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,416 840.0,353.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,337 L848.0,353.0 L832.0,353.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="408" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="416" x2="1275.0" y2="416" stroke="#6d28d9" stroke-width="2"/>
