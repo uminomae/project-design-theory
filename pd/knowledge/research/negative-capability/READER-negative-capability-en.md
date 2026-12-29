@@ -10,7 +10,7 @@ date: 2026-12-29
 <p>On this page Claude, at pjdhiro's request, reads the original letter and explains the concept of negative capability, named by the poet Keats.</p>
 <p>Question: what is negative capability, and who named it, in what situation?</p>
 <p>Answer for now: it is the quality of being able to be in uncertainties, mysteries and doubts without irritably reaching for facts and reasons, and the letter that named it contains no word for enduring.</p>
-<p>Outline: the page starts from where Keats named it in a letter to his brothers, sees that the naming sentence has no word for enduring, and goes on to how the term has been used in psychoanalysis and clinical practice.</p>
+<p>Outline: the page starts from where Keats named it in a letter to his brothers, sees that the sentence in which he names it has no word for enduring, and goes on to how the term has been used in psychoanalysis and clinical practice (under construction).</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -20,7 +20,7 @@ What is negative capability? Who named it, and in what situation?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-It is a term that the poet Keats named in a letter he wrote to his brothers George and Thomas in late December 1817. He describes it as being able to be in uncertainties, mysteries and doubts without irritably reaching for facts and reasons, and wrote that it is the quality that makes a person who achieves something, especially in literature, and a quality that Shakespeare had to an enormous degree. This passage of the letter has no word for enduring or effort.
+It is a term that the poet Keats named in a letter he wrote to his brothers George and Thomas in late December 1817. He describes it as being able to be in uncertainties, mysteries and doubts without irritably reaching for facts and reasons, and writes that this quality goes into making someone a person of achievement, especially in literature, and that Shakespeare had it to an enormous degree. This passage of the letter has no word for enduring or effort.
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
@@ -37,13 +37,13 @@ It is a term that the poet Keats named in a letter he wrote to his brothers Geor
 
 <a id="nc-letter"></a>The term appears in a letter that Keats sent to his brothers from Hampstead. In the 1891 collection of letters that contains it, the date at the head of the letter is December 22, 1817.
 
-In the latter half of the letter, Keats writes of walking to and from the Christmas pantomime with his friend Dilke and others. He goes on to write that he had with Dilke not a dispute but a discussion of various subjects. At that time, he says, several things fitted neatly together in his mind, and a certain quality struck him all at once. It is the quality that makes a person who achieves something, especially in literature, and that Shakespeare had to an enormous degree.
+In the latter half of the letter, Keats writes of walking to and from the Christmas pantomime with his friend Dilke and others. He goes on to write that he had with Dilke not a dispute but a discussion of various subjects. At that time, he says, several things fitted neatly together in his mind, and a certain quality struck him all at once. It is a quality that goes into making someone a person of achievement, especially in literature, and that Shakespeare had to an enormous degree.
 
 Keats names that quality as follows.
 
 <strong>Keats's letter:</strong> I mean Negative Capability, that is, when a man is capable of being in uncertainties, mysteries, doubts, without any irritable reaching after fact and reason.
 
-He goes on to give one person as an example of the opposite. Coleridge, for instance, he writes, would let slip a fine but isolated likeness of truth caught from the depths of mystery, because he cannot remain content with half-knowledge.
+He goes on to give one person as an example of the opposite. Coleridge, for instance, he writes, would let slip a fine but isolated semblance of truth caught from the depths of mystery, because he cannot remain content with half-knowledge.
 
 The passage closes like this. Even if this matter were pursued through volumes, it would perhaps take us no further than this: with a great poet, the sense of beauty prevails over every other consideration, or rather wipes out all consideration. After this the letter moves on to the subject of another poet's new poem, and does not return to the term.
 
@@ -53,13 +53,13 @@ Keats, letter to George and Thomas Keats (Letter XXIV in [Colvin (ed.), *Letters
 
 </details>
 
-## The naming sentence has no word for enduring
+## The sentence that names it has no word for enduring
 
-<a id="nc-reading"></a>What the naming sentence speaks of is being "capable of being" in uncertainties. No word for bearing pain, or for carrying on by effort, appears anywhere in this passage.
+<a id="nc-reading"></a>What the sentence that names it speaks of is that one "is capable of being in uncertainties". No word for bearing pain, or for carrying on by effort, appears anywhere in this passage.
 
-Coleridge, the opposite example, is likewise written of not as someone who cannot endure but as someone who cannot remain content with half-knowledge. So it can be thought that this term may be read from the side of being able to be content, more than from the strength of one's endurance.
+Coleridge, the opposite example, is likewise written of not as someone who cannot endure but as someone who cannot remain content with half-knowledge. So this term may be less about how much one can endure than about being able to be content.
 
-However, the same sentence can also be read as holding back the urge to reach for facts. The closing sentence of the passage, that the sense of beauty wipes out consideration, also looks as if it speaks in the direction in which consideration itself disappears before it is held back. The letter does not settle which way to read it.
+However, the same sentence can also be read as saying that one holds back the urge to reach for facts. Then again, the closing sentence of the passage, that the sense of beauty wipes out consideration, also looks as if it says that consideration itself disappears before there is anything to hold back. The letter does not settle which way to read it.
 
 ## How has it been used in psychoanalysis and clinical practice?
 
@@ -77,9 +77,9 @@ However, the same sentence can also be read as holding back the urge to reach fo
 
 <a id="nc-uses"></a>The term appears on several pages of this site.
 
-- "[Isn't love like gravity?](gravity-love-en.html#not-two)": in a table that lines up how the same situation of "not being able to see ahead" appears differently with the breadth of one's view, the term is cited in the row 5.0 to 5.5 as the name of the power to endure uncertainty without filling it in, and is compared with the form of being calm without confirming.
-- "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-negative-capability)": in the part that lines up words about the mind, it is placed beside psychological safety, GRIT and intrinsic motivation, and looked at in four rows: definition, common misunderstanding, view, and conditions where it works.
-- "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html#im-site)": it is named as one of the words of the mind lined up in the same view, and the reader is pointed to the part on words of the mind in Love-Driven Development.
+- "[Isn't love like gravity?](gravity-love-en.html#not-two)": in a table that lines up how the same situation of "not being able to see ahead" appears differently with the breadth of one's view, the term is cited in the row 5.0 to 5.5 as the name of the power to endure uncertainty without rushing to resolve it, and is compared with being calm without needing to make sure of what lies ahead.
+- "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-negative-capability)": in the part that lines up words about the mind, it is placed beside psychological safety, GRIT and intrinsic motivation, and looked at in four rows: definition, common misunderstanding, the viewpoint of Love-Driven Development, and conditions where it works.
+- "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html#im-site)": it is named as one of the words of the mind looked at from the same viewpoint, with a link to the part on words of the mind in Love-Driven Development.
 - "[This site's range, measured by public competency frameworks](competency-frameworks.html#p21-framework-definitions)" (in Japanese): it is one of the terms searched for when looking within the site for pages that explain the ability to "adapt to change" in the P21 framework.
 
 ## How might it be received, depending on the stage of development?
