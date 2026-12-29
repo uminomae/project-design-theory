@@ -186,6 +186,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 私というアプリを、読めるようにした一年の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/love-trajectory/READER-love-trajectory-en.md",
+        ROOT / "scripts/reader-love-trajectory-en-template.html",
+        ROOT / "reader/love-trajectory-en.html",
+        "flow",
+    ),
+    (
         # 同じ設計の §5 の順 9、ほかの人の論との差分（テストコード・2026-12-23）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-compare.md",
         ROOT / "scripts/reader-ldd-compare-template.html",

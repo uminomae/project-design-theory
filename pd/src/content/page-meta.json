@@ -471,6 +471,9 @@
   "reader/love-history.html": [
    "class"
   ],
+  "reader/love-trajectory-en.html": [
+   "instances"
+  ],
   "reader/love-trajectory.html": [
    "instances"
   ],

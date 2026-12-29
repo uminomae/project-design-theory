@@ -1907,7 +1907,7 @@ Writing something whose inside cannot be seen from its behavior. It is the same 
 
 The modules split out separated into Exploring Creation, What Is Consciousness and Kesson-Driven Thinking. Kesson-Driven Thinking was hard to write and was redrawn many times. Trying to write the same behavior as the original, something different from the original came out: such were the twists and turns. In a dialogue on 3 November 2026, the separated roles lined up on one line as the order of one process.
 
-How this year was traveled is laid out in another reader, "[A year of making the app called me readable](love-trajectory.html)" (in Japanese), with pjdhiro's words for each chapter and links to the public posts and records of the time.
+How this year was traveled is laid out in another reader, "[A year of making the app called me readable](love-trajectory-en.html)", with pjdhiro's words for each chapter and links to the public posts and records of the time.
 
 </details>
 
@@ -1955,7 +1955,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [Peirce's creative love, and abduction](peirce-love-abduction.html) (in Japanese): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
 - [What is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
 - [What is intrinsic motivation?](intrinsic-motivation-en.html): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.
-- [A year of making the app called me readable](love-trajectory.html) (in Japanese): follows pjdhiro's year until what I want to call Love-Driven Development came into being.
+- [A year of making the app called me readable](love-trajectory-en.html): follows pjdhiro's year until what I want to call Love-Driven Development came into being.
 
 ### Project Design Theory
 

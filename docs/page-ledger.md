@@ -46,17 +46,17 @@
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.046 | 1.044 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-16・1.014（+32） | 44 行 |
 | `love-driven-dev-refs.html` | Love駆動開発の出典の目次 | 1.035 | 1.034 | 随時更新中（ベータ版） | ○ | 1.030・12-25（+5） | - | - | 12-16・1.008（+27） | 1 行 |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.464 | 1.462 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+175） | - | - | 12-14・1.378（+86） | 1851 行 |
-| `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.046 | 1.045 | 随時更新中（ベータ版） | ○ | 1.006・12-03（+40） | 1.006→1.015・12-14（+31） | - | 12-13・1.015（+31） | - |
-| `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.009 | 1.008 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+4） | - |
+| `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.047 | 1.045 | 随時更新中（ベータ版） | ○ | 1.006・12-03（+41） | 1.006→1.015・12-14（+32） | - | 12-13・1.015（+32） | ○ |
+| `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.010 | 1.008 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+5） | ○ |
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.014 | 1.013 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+11） | - |
-| `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.008 | 1.007 | 随時更新中（ベータ版） | ○ | 1.004・12-25（+4） | - | - | - | - |
+| `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.009 | 1.007 | 随時更新中（ベータ版） | ○ | 1.004・12-25（+5） | - | - | - | ○ |
 | `psyche-asis-summary.html` | 心の現状分析手法の目次 | 1.044 | 1.043 | 随時更新中（ベータ版） | ○ | 1.038・12-25（+6） | - | 1.009・12-13（+35） | 12-22・1.037（+8） | - |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.311 | 1.309 | 随時更新中（ベータ版） | ○ | 1.283・12-25（+28） | - | 1.214・12-13（+97） | 12-22・1.270（+42） | 224 行 |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.087 | 1.085 | 随時更新中（ベータ版） | ○ | 1.079・12-25（+8） | - | - | 12-16・1.038（+50） | - |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.083 | 1.081 | 随時更新中（ベータ版） | ○ | 1.075・12-25（+8） | - | - | 12-13・1.045（+38） | - |
-| `saintification.html` | 聖人化：良い意味だけが残った言葉を集める | 1.013 | 1.011 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.009（+5） | - |
+| `saintification.html` | 聖人化：良い意味だけが残った言葉を集める | 1.014 | 1.011 | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.009（+6） | ○ |
 | `shelf-ai-collab.html` | AI協働のやり方の目次：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.030 | 1.029 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+4） | - | - | 12-20・1.023（+8） | 16 行 |
-| `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.011 | 1.010 | 随時更新中（ベータ版） | ○ | 1.007・12-25（+4） | - | - | - | - |
+| `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.012 | 1.010 | 随時更新中（ベータ版） | ○ | 1.007・12-25（+5） | - | - | - | ○ |
 | `susumekata.html` | プロジェクトデザイン論の目次 — 概論 | 1.183 | 1.181 | 随時更新中（ベータ版） | ○ | 1.166・12-25（+17） | - | - | 12-13・1.134（+49） | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.043 | 1.042 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+4） | - | - | 12-13・1.015（+28） | - |
 | `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | 1.056 | 1.055 | 随時更新中（ベータ版） | ○ | - | - | - | 12-28・1.055（+1） | 220 行 |
@@ -340,7 +340,7 @@
 | ページ | 題 | main | 状態 | 検索 | SEO | 元の版 | ずれ |
 |---|---|---|---|---|---|---|---|
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 | 1.003 | 38 行 |
-| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | 1.042 | 92 行 |
+| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | ≠ | Updated over time (beta) | ○ | 12-26 | 1.042 | 92 行 |
 | `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | ≠ | Updated over time (beta) | ○ | 12-26 | 1.034 | 1 行 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 | 1.057 | 145 行 |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - | - | 6 行 |
@@ -359,16 +359,21 @@
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | 1.007 | 1 行 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | 1.001 | 37 行 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 | 1.014 | 44 行 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | 1.312 | 1851 行 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 | 1.312 | 1851 行 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 | 1.029 | 1 行 |
+| `love-trajectory-en.html` | A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI | - | Updated over time (beta) | × | - | 1.047 | ○ |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | 1.040 | 3 行 |
+| `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | - | Updated over time (beta) | × | - | 1.010 | ○ |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | ≠ | Under construction | × | - | 1.042 | 62 行 |
-| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 | 1.209 | 224 行 |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 | 1.082 | 4 行 |
+| `project-word-misreadings-en.html` | Where Do Project Words Get Misread? | - | Updated over time (beta) | × | - | 1.009 | ○ |
+| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 | 1.209 | 224 行 |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 | 1.082 | 4 行 |
 | `rotation-multiplication-en.html` | What Is the Multiplication of Rotations? | = | Under construction | × | - | 1.040 | 4 行 |
+| `saintification-en.html` | Saintification: Words That Kept Only Their Good Meaning | - | Updated over time (beta) | × | - | 1.014 | ○ |
+| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | - | Updated over time (beta) | × | - | 1.012 | ○ |
 | `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | = | Under construction | × | - | 1.056 | 3 行 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | ≠ | Updated over time (beta) | ○ | 12-28 | 1.003 | 220 行 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 | 1.034 | 14 行 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 | 1.046 | 63 行 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 | 1.029 | 25 行 |
-| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | = | Updated over time (beta) | ○ | 12-20 | 1.003 | 16 行 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 | 1.046 | 63 行 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 | 1.029 | 25 行 |
+| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | ≠ | Updated over time (beta) | ○ | 12-20 | 1.003 | 16 行 |

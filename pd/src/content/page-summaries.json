@@ -3276,7 +3276,15 @@
     {
      "text": "はじめに、いくつもの分野に探しに行ったわけを見ます。続けて、この一年を、名前を付ける・広げて分ける・削る・外に出る・確かめて並べる、の五つの時期に分けてたどります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "A Year of Making the App Called Me Readable",
+    "overview": [
+     {
+      "text": "First, the page looks at why pjdhiro went looking in many fields. It then follows the year in five periods: giving names, widening and dividing, cutting back, going outside, and checking and lining up."
+     }
+    ]
+   }
   },
   "reader/man.html": {
    "title": "数学の関数を、man の書き方につなぐ",

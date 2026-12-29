@@ -113,3 +113,13 @@
 | 統制と不確かさ | control and uncertainty |
 | 不安・おそれ | anxiety and fear |
 | 見出し（Claude が付けたもの） | heading |
+| 作業場 | workshop |
+| 持ち場 | area（投稿の post と紛れないように） |
+| 畑 | farm（分野の field と紛れないように） |
+| 裏山 | the hill behind the house |
+| 一本の線に並ぶ | line up on one line |
+| 可読性を高める | raise the readability |
+| 削る | cut back |
+| 膨らむ・膨らませる | swell／inflate |
+| しっくりこない | does not sit right（しっくり感＝sense of fit） |
+| 題辞 | epigraph |

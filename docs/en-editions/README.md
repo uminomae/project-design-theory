@@ -45,3 +45,4 @@
 - metadesign-names：「〇〇のメタデザイン」＝metadesign of X、「〇〇の、デザイン方法のデザイン方法」＝the method of designing the design method of X（of が重なるので動詞で開いた）。フィッシャーとジャカルディの三つの意味・ジャカルディの「デザインの過程のデザイン」は、原典の写しで原文を確かめて当てた（pp.20・7）。小窓の「デザイン方法論」は文字だけ（design methodology）。
 - saintification：「聖人化」＝saintification。「〇〇では」の章題は語だけにした（Empathy など）。クォン・コンラス・ウェーバーの言葉は、日本語版の出典の欄にある原文を当てた。ほかの引用（チクセントミハイとラーソン・クロプリー・ヨーゼとルーほか）は日本語版でも趣旨の文なので、引用符を付けていない。「英文の訳は Claude です」は、英語版では In the Japanese original を添えた。
 - stage-descriptions：段階ごとの要約と見出しは Claude の日本語の文からの訳で、原典の言い回しには合わせていない（原典の表紙の断りのため）。その旨を「Sources and how to read this」に一行足した。英語の見出し（label_en）と要約（summary_en）は `mind-state-words.json` に置き、日本語の一覧と同じ番号・id で `<!--STAGE-FEATURES-EN-->` が組む。
+- love-trajectory：pjdhiro の言葉のうち、`love-driven-dev-en`・`ai-kabeuchi-self-en` に訳のあるものは同じ訳を使った。ブログの投稿の題は英訳し、投稿は日本語だと本文に一行添えた。「畑」は、分野（fields）と紛れるので farm、「持ち場」は、投稿（posts）と紛れるので area、「作業場」は workshop にした。共有画像は、日本語版と同じ図を英語の題で描いた。出典の一覧（`love-driven-dev-refs-en`）には、同じ出典が既に入っているので足していない。
