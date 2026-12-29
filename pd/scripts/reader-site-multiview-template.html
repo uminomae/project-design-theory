@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex
+  - 英語版 site-multiview-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="pd-adapts-ground" content="same-object | ナレッジタイプ・C4・UML・DITA の四つの見方が、同じこのサイトを、働き・置き場・つながり・中身の形から描いている">
     <title>このサイトを、四つの設計の描き方につなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（ライブラリの多さが DITA でも語の説明と訳の多さとして重なること、アダプタが DITA ではいくつもの型に分かれること）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="site-multiview.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="site-multiview-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

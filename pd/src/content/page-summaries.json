@@ -843,7 +843,26 @@
      "label": "今の答え",
      "text": "美しさが物にあるか見る人にあるかは、古くからの問いです。ヒュームは、美は眺める心の中にだけある、という見方を紹介したうえで、それでも趣味には基準がある、と論じました。数学者たちがいちばん美しいとした式はオイラーの等式で、式を美しいと感じる度合いに応じて働く脳の所は、絵や音楽の美と同じ所でした。その働きは、式を理解した度合いでは説明できませんでした。美の感覚は、新しい考えを選び、引き寄せるものとしても書かれてきました。愛を語るソネットと、日本の寂びは、どちらも一つの性質で言い当てる形をとらず、否定や、相反するものの引き合いで語られています。三つの美に共通するものは、まだ見立ての段階です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Beauty?",
+    "overview": [
+     {
+      "text": "Among the equations that mathematicians have called “the most beautiful” is Euler's equation. pjdhiro set the beauty of this equation beside the beauty of the theory in the manga Orb: On the Movements of the Earth (『チ。―地球の運動について―』) and beside sabi (寂び), a Japanese word for a kind of beauty, and asked the following."
+     },
+     {
+      "text": "pjdhiro's question (translated by Claude): The theoretical beauty of Orb, “the most beautiful equation in the world” (Euler's equation), and the sabi of wabi-sabi. If there is “a certain beauty” that has these three as its extension, how is its definition (its intension) to be interpreted?"
+     },
+     {
+      "label": "Question",
+      "text": "What is happening when we feel that something is beautiful? Is beauty on the side of the thing, or on the side of the one who looks? Is there anything common to beauties of different kinds?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Whether beauty is in the thing or in the one who looks is an old question. Hume introduced the view that beauty exists only in the mind that contemplates, and then argued that taste nevertheless has a standard. The equation that mathematicians rated the most beautiful was Euler's equation, and the place in the brain that works in proportion to how beautiful an equation is felt to be was the same place as for the beauty of pictures and music. That activity could not be explained by how well the equation was understood. The sense of beauty has also been written about as something that selects new ideas and draws people to them. A sonnet that speaks of love, and the Japanese sabi, are both told not by naming a single quality, but by negation, or by opposites that draw on each other. What the three beauties have in common is still at the stage of conjecture."
+     }
+    ]
+   }
   },
   "reader/blind-men-elephant.html": {
    "title": "群盲象を評すとは",
@@ -987,7 +1006,20 @@
      "label": "今の答え",
      "text": "Simon Brown が作った、ソフトウェアの設計（アーキテクチャ）を図にする方法です。作りを software system・container・component・code の段に分け、段ごとに図を描きます。決まった記号は求めず、図ごとに題と凡例を付けることなどを勧めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the C4 Model?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the C4 model draw, and what kind of method is it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is a method, made by Simon Brown, for turning the design (architecture) of software into diagrams. It divides how the software is built into the levels software system, container, component and code, and draws a diagram for each level. It does not call for a fixed notation, and recommends, among other things, giving each diagram a title and a key."
+     }
+    ]
+   }
   },
   "reader/capacity-after-ai.html": {
    "title": "AI の時代に、差になるスキルは何か",
@@ -1267,7 +1299,26 @@
     {
      "text": "表は、おおよそ広い定義から順に並べています。上は、人のほかの出来事や、形になっていないものまで含みます。下へ行くほど、できたものへの値打ちの判断が条件に入り、最後の行では、それを集団が決めます。人としての善悪を条件に書いた定義は、読んだ範囲にはありませんでした。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Telling Definitions of Creation and the Five Stages Apart by Name",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When someone says \"creation\", which creation are they talking about?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The single word \"creation\" is used with different conditions in different theories. This page gives names for telling them apart to the seven general definitions that were read and to this site's definition (the table of terms). The creation of this site is \"creation that rises like a vortex between the waves\". With names, when people talk past each other it becomes possible to tell whether their ideas differ or whether the creation they are pointing to differs."
+     },
+     {
+      "text": "The terms were made on this site for telling the definitions apart. They are not the words of the people who wrote the theories. Nor do they decide which is the right creation, and several names may apply to one event."
+     },
+     {
+      "text": "The table is ordered roughly from the broadest definition down. The upper rows include even events other than those of people, and things that have not taken form. The further down, the more a judgment of the worth of what was made enters the conditions, and in the last row it is a group that decides that worth. Within the range that was read, there was no definition that wrote human good or evil as a condition."
+     }
+    ]
+   }
   },
   "reader/creation-definition.html": {
    "title": "創造の定義",
@@ -1284,7 +1335,20 @@
      "label": "今の答え",
      "text": "辞書では、新しいものを初めて作り出すことと、神が万物をつくることの二つの意味が載っています。研究では、独創と有効の両方を条件にする定義が、標準の定義と呼ばれています。 標準の定義にも、条件を足す論と減らす論があります。誰にとって新しければよいか、結果が出る前から創造と呼べるかも、論ごとに分かれます。自分が変わっていくことを創造に入れるかどうかも、そこで分かれます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Definitions of Creation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word \"creation\" refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Japanese dictionaries give two meanings for sōzō (創造, creation): making something new for the first time, and a god making all things. In research, the definition that makes both originality and effectiveness conditions is called the standard definition. For the standard definition too, there are theories that add conditions and theories that take them away. Theories also divide on for whom something has to be new, and on whether it can be called creation before a result has come out. Whether changing oneself is included in creation also divides there."
+     }
+    ]
+   }
   },
   "reader/creation-framework-patterns.html": {
    "title": "創造の現状分析フレームワークの使い方：情報のデザインパターン",
@@ -1614,7 +1678,20 @@
      "label": "今の答え",
      "text": "設計をしていると、よく似た問題に何度も出会います。うまくいった解き方を、どんな場面で使えて、使うと何が起きるかと一緒に書き、短い名前を付けたものが、デザインパターンです。 名前があると、長い説明をしなくても、設計の考えを人に伝えられます。この考えは、建物や町の設計で始まり、1987 年にソフトウェアで試され、1994 年の四人の本で広まりました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Design Pattern?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is it that design patterns give a name to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When people design, they meet very similar problems again and again. A design pattern is a way of solving one that went well, written down together with the situations in which it can be used and what happens when it is used, and given a short name. With a name, ideas about design can be conveyed to others without a long explanation. This way of thinking began in the design of buildings and towns, was tried in software in 1987, and spread through a book by four authors in 1994."
+     }
+    ]
+   }
   },
   "reader/design-rules.html": {
    "title": "プロジェクトデザインの方法の目次",
@@ -1696,7 +1773,20 @@
      "label": "今の答え",
      "text": "国語辞典が挙げる語義の多くでは、人が主語に立ち、土地や資源や製品を意図して変えていきます。物事が開き始まる、という語義もあります。このサイトは、意図して進めるものも、意図しないまま育つものも、変わっていくものも、開発に入れて読みます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Development?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The development of land, the development of products, the development of abilities. What does this one word, \"development\", point to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In many of the senses that Japanese dictionaries list for kaihatsu (development), a person stands as the subject and intentionally changes land, resources or products. There is also a sense of things opening up and beginning. This site reads the word so that development includes what is moved along intentionally, what grows without being intended, and what changes."
+     }
+    ]
+   }
   },
   "reader/developmental-stages.html": {
    "title": "自我の発達段階とは",
@@ -1743,7 +1833,20 @@
      "label": "今の答え",
      "text": "OASIS が仕様を出している、XML で技術文書を書くための仕組みです。主題ごとにまとまった情報（topic）を、concept・reference・task などの型に分けて書き、map で束ね、使い回します。既にある型から、新しい型を派生させることもできます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is DITA?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of system is DITA, and what does it set down?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is a system for writing technical documents in XML, whose specification is issued by OASIS. Information gathered by subject (a topic) is written divided into types such as concept, reference and task, bundled with a map, and reused. New types can also be derived from existing types."
+     }
+    ]
+   }
   },
   "reader/effectuation.html": {
    "title": "エフェクチュエーションとは",
@@ -2199,7 +2302,26 @@
      "label": "今の答え",
      "text": "今の仮説は三つで、どれも Claude が置いた、これから確かめるものです。認知できる側だけで探して「答えが無い」と出る問いは、探す軸が一本足りないのではないか。自己はいくつかが同じ資格で並び、いま認知できているのはその一つではないか。今の自分から一段遡ると、真逆の向きの二つが残り、どちらだったかは決まらないのではないか。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Thinking About Structural Similarity from the Fundamental Theorem of Algebra",
+    "overview": [
+     {
+      "text": "After Claude began to make pages that explain, one by one, the mathematics in which complex numbers are involved, pjdhiro spoke of the aim of that work as follows."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I am doing this in order to see through to structural similarity, with complex numbers as a hint."
+     },
+     {
+      "label": "Question",
+      "text": "The fundamental theorem of algebra says that when the answers of a polynomial equation are searched for only on the number line, there may not be enough of them, but that once the search is widened to the plane, the number of answers matches the degree exactly. In human consciousness, too, with questions that seem to have \"no answer\" because one searches only on the side that can be cognized, might the same thing be happening?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There are three hypotheses at present, all placed by Claude and still to be checked. When a question seems to have \"no answer\" because one searches only on the side that can be cognized, perhaps one axis to search along is missing. Perhaps the self is a number of selves lined up with equal standing, and the one that can be cognized now is only one of them. Perhaps, when one goes one step back from the present self, two in exactly opposite directions remain, and which of them it was is not decided."
+     }
+    ]
+   }
   },
   "reader/fundamental-theorem-of-algebra.html": {
    "title": "代数学の基本定理とは",
@@ -2255,7 +2377,20 @@
      "label": "今の答え",
      "text": "心理・組織・経済・自然・思想のどの分野にも、良いものを求める動きそのものが逆の結果を招く報告があります。並べてみると、悪い側を切り離す、揺らぎを取り除く、良さを数にして追う、今の良さを守り続ける、などのくり返し出てくる形があり、今のところ六つの形に分けています。形の分け方は、このページの仮説です。多くに共通しているのは、良い側だけを手もとに置こうとして、悪い側・揺らぎ・つながりを切り離すところではないか、と考えます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Self-Destruction of the Good",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Does trying to procure \"good\" as a driving source ever give rise to self-destruction? If it does, in what forms is this repeated?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In every one of the fields of psychology, organizations, economics, nature and thought, there are reports that the very movement of seeking something good brings about the opposite result. When they are lined up, there are forms that come up again and again, such as cutting off the bad side, removing fluctuations, turning goodness into numbers and pursuing it, and going on protecting the present goodness. For now they are divided into six forms. The way the forms are divided is this page's hypothesis. This page thinks that what many of them have in common may be the point where, in trying to keep only the good side at hand, the bad side, fluctuations and connections are cut off."
+     }
+    ]
+   }
   },
   "reader/gravity-love.html": {
    "title": "愛は、重力に似ていないか",
@@ -2320,7 +2455,20 @@
      "label": "今の答え",
      "text": "重力の井戸は、質量のまわりの重力場を、くぼみの深さ（重力ポテンシャル）として立体に描いた模式図です。実際の空間が、下へへこんでいるわけではありません。井戸の中心には、動かないのに周りを回している、何もないかのように見える、自分からは見えない、という三つの性質があります。重力も、直接は見えないまま、動かされているものの動き方で書かれてきました。Love駆動開発は、この形を借りて、見えない駆動源を考えます。中心に愛を置くのはたとえで、Love と重力が同じ法則に従うかは、確かめる手前に置いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Gravity Well",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the picture of a gravity well depict? How far is it fact of physics, and from where is it an analogy?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A gravity well is a schematic picture that draws the gravitational field around a mass in three dimensions, as the depth of a hollow (the gravitational potential). Actual space is not sinking downward. The center of the well has three properties: it does not move and yet turns what is around it, it looks as if nothing is there, and it cannot be seen from itself. Gravity, too, has been described through the way the things it moves move, while it itself stays out of direct sight. Love-Driven Development borrows this shape to think about a driving source that cannot be seen. Placing love at the center is an analogy, and whether Love and gravity follow the same law is left at the point before it is checked."
+     }
+    ]
+   }
   },
   "reader/guide-charter.html": {
    "title": "「プロジェクト憲章の作成」から引く、このサイトの目次",
@@ -2443,7 +2591,24 @@
      "label": "今の答え",
      "text": "般若心経は、広く読まれている小本では、観自在菩薩が、深い智慧の行の中で、身と心を作る五つのまとまり（五蘊）がみな空だと照らし見た、と始まる経です。空の中では、生まれると滅する、汚れると浄らか、のような対が立たない、と説き、終わりに咒（真言）を置きます（経を、段ごとに読む）。大本には、その前後に序と結びがあります（般若心経という名は、どこから来たか）。 空の読みは、中観・唯識・華厳・禅・真言で、それぞれの要に当てて読まれてきました（これまでどう言われてきたか）。近代の研究では、経がインドで梵語で作られたのか、中国で漢文から作られたのかで、論が割れています（研究の論争）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Heart Sutra?",
+    "overview": [
+     {
+      "label": "Note",
+      "text": "This page does not recommend the teachings of Buddhism, and it does not decide on one correct reading of the sutra. The translations from classical Chinese are Claude's. Claude's own readings are marked “Claude's conjecture”."
+     },
+     {
+      "label": "Question",
+      "text": "What does the Heart Sutra say, and how has it been read?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In the short text, which is the one widely read, the Heart Sutra begins by saying that the bodhisattva Avalokiteśvara, in the practice of deep wisdom, saw by its light that the five groups that make up body and mind (the five aggregates) are all empty. It teaches that within emptiness pairs such as arising and ceasing, or defiled and pure, do not stand, and it places a mantra at the end (Reading the sutra passage by passage). The long text has an introduction before this and a conclusion after it (Where did the name Heart Sutra come from?). Madhyamaka, Yogācāra, Huayan, Zen and Shingon have each read emptiness by applying it to the core of their own teaching (What has been said of the Heart Sutra?). In modern research, theories are divided over whether the sutra was composed in Sanskrit in India or put together from Chinese texts in China (the debate in research)."
+     }
+    ]
+   }
   },
   "reader/holding.html": {
    "title": "抱持とは",
@@ -2789,7 +2954,35 @@
     {
      "text": "この表は、このページが章ごとの中身を一行に縮めて組んだもので、どの論の分け方でもありません。表の右の列は、このサイトの読みです。引いた論のどれも、欠けの駆動を書いてはいません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Misreadings of Intrinsic Motivation, Read Through the Drive of Lack",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Intrinsic motivation is a term about the mind that is also used in management settings. Where is this term misread? How can the misreadings be untangled?"
+     },
+     {
+      "text": "This page takes up common misreadings of intrinsic motivation one by one. For each, it first looks in the original sources at why the term is taken that way (which part of the theory's definition serves as the footing), and then untangles it in the view of what pjdhiro wants to call Love-Driven Development."
+     },
+     {
+      "text": "That view is as follows. People feel in the body, as a lack, the gap between themselves and what they want to call Love, and they are moved by that lack. What is called intrinsic motivation, too, is a name given to one of the vortices that this drive gives rise to. The same drive flows in different directions depending on the person, on the period, and on the strength and leaning of the workings that protect the mind (defense)."
+     },
+     {
+      "label": "Current answer",
+      "text": "Read from this view, many of the misreadings arise where people take it that there is a separate, ideal motivation called intrinsic motivation. It looks that way when one frame at one point in the flow is cut out, and only the direction of growing and learning is picked out of it. pjdhiro sees the entry of a judgment of good and bad at that point as the source of the misreadings. In pjdhiro's position, what there is are the motivations by which people move, and there is no way other than to make use of them."
+     },
+     {
+      "text": "The definition of intrinsic motivation, and how this site reads it, are on the page \"What Is Intrinsic Motivation?\"."
+     },
+     {
+      "text": "The seven misreadings are lined up by three things: the words of the theory that serve as the footing, what is written in the original sources, and the view of Love-Driven Development."
+     },
+     {
+      "text": "This table was put together by this page, shortening the content of each chapter to one line; it is not a division made by any of the theories. The right-hand column is this site's reading. None of the theories cited writes of a drive of lack."
+     }
+    ]
+   }
   },
   "reader/intrinsic-motivation.html": {
    "title": "内発的動機とは",
@@ -2873,7 +3066,40 @@
      "label": "今の答え",
      "text": "起業家の一歩の中で、自己と自己の掛け算のようなものが起きている、と見ます。もしも自己が一つでないなら、掛け合わさる自己達そのものが、まだ形になっていない可能性なのかもしれません。Love と呼びたいものを駆動源として、起業家が意思決定していると見たら、その可能性の場は、ジュリア集合のようなものかもしれません。これがこのページの主題です。その場には、美の定義から近寄り、美は起業家のエネルギーに近いのかもしれない、という仮説を置きます。 式を打っていくと、一定の力（c）、一か所へ寄ろうとする渦のような軌跡、その軌跡を惹きつける届かない一点、の三つが見えてきます。起業家を駆るものは、一定の力と届かない一点という、Love の二つの面かもしれません。一定なのは一歩ごとに同じだけ足す働き方で、Love と呼びたいものの c の値は一つに決まらないのかもしれません。「私」は、ありえたいろいろな c の縁の点が重なって、半径 2 の線の内に、横に長い雲として形作るもの（円の雲）で、外へ散ったものでも一点へ寄ったものでもない点によって、ギリギリ保たれます。ジュリア集合は、その軌跡を眺めるために付けた星座の名で、神・愛・美のポテンシャルは、その縁に感じられる所なのかもしれません。 前半で式の変数を起業家に当て、後半でその式のふるまいを神・愛・美として読み、最後に当初の直感から同じ式を読み直します。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Entrepreneur's Recurrence Relation, and Julia Sets",
+    "overview": [
+     {
+      "text": "To hear that the entrepreneur's walk is applied to the formula of a Julia set may sound far-fetched. About the effect of reading this page, pjdhiro sees it as follows."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I don't deny that this is a far-fetched kind of argument. That I am trying to fit things to a Julia set is, if anything, exactly right, and through that I want to do divergent thinking. It is divergence not as a goal but as the next foothold. I reasoned with an image of abduction as something whose precision is about halfway between delusion and deduction. I thought that process might become a foothold for you."
+     },
+     {
+      "text": "The starting point is the following way of seeing by pjdhiro."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): A recurrence relation is like an entrepreneur. What I want to call Love drifts, like gravity. That is like the recurrence relation of a Julia set."
+     },
+     {
+      "text": "This page applies the entrepreneur's one step to z → z² + c, the formula that draws Julia sets. It provisionally places z as the self in the entrepreneur's brain (noticing and deciding are also included in its workings), z² as the multiplication of self and self that happens in the brain, and c as the gravity of what pjdhiro wants to call Love."
+     },
+     {
+      "text": "From this way of seeing, the following question arose."
+     },
+     {
+      "text": "pjdhiro's question (translated by Claude): Isn't something like a Julia set the potential of God, love and beauty?"
+     },
+     {
+      "text": "Potential here is, in pjdhiro's words, “a possibility, something one would want to call a field”."
+     },
+     {
+      "label": "Current answer",
+      "text": "We see something like the multiplication of self and self as happening within the entrepreneur's one step. If the self is not one, then the selves being multiplied may themselves be the possibility that has not yet taken shape. If we see the entrepreneur as making decisions with what pjdhiro wants to call Love as the driving source, the field of that possibility may be something like a Julia set. This is the theme of this page. The page approaches that field from the definition of beauty, and places the hypothesis that beauty may be close to the entrepreneur's energy. As the formula is iterated, three things come into view: a constant force (c), a vortex-like trajectory that tries to close in on one place, and a point, never reached, that attracts that trajectory. What drives the entrepreneur may be two faces of Love: the constant force and the point never reached. What is constant is the way of working, adding the same amount at each step; the value of c, of what pjdhiro wants to call Love, may not be fixed to one. The “I” is what is formed as a horizontally long cloud inside the line of radius 2 (the cloud in the circle), as the edge points of the many possible c overlap. It is barely held together by points that have neither scattered outward nor closed in on the one point. The Julia set is the name of a constellation, given so as to gaze at that trajectory, and the potential of God, love and beauty may be what is felt at its edge. The first half applies the variables of the formula to the entrepreneur, the second half reads the behavior of the formula as God, love and beauty, and at the end the same formula is reread from the initial intuition."
+     }
+    ]
+   }
   },
   "reader/julia-set.html": {
    "title": "ジュリア集合とは",
@@ -3014,7 +3240,20 @@
      "label": "今の答え",
      "text": "一枚のページを、プログラムの部品にたとえて付けた種類です。二つの層で付けます。層 1 は、サイトのどの部分か（説明・設計の文書・本体・道具などの置き場）。層 2 は、その置き場の中で何をするか（目次・やり方・ライブラリ・テストコード などの働き）です。分ける大事な目は手順があるかで、手順を書くやり方のページが、語の意味を書くライブラリのページを呼ぶ、という形を見ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Knowledge Type?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "A knowledge type is a kind that divides what about a page, and how?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is a kind given to one page by comparing it to a part of a program. It is given in two layers. Layer 1 is which part of the site the page is (a place, such as explanation, design documents, main body or tools). Layer 2 is what it does within that place (a working, such as contents page, how-to, library or test code). The important thing to look for in dividing is whether there is a procedure, and what is seen is a form in which a how-to page, which writes a procedure, calls a library page, which writes the meaning of a term."
+     }
+    ]
+   }
   },
   "reader/kousou-guide.html": {
    "title": "構想のやり方",
@@ -3065,7 +3304,20 @@
      "label": "今の答え",
      "text": "考えや心と、体で湧く信号とが別々になるときに、感じやすくなるのかもしれません。 このサイトは、欠けを一つの文で定めず、いくつもの言い方を面として並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Lack?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "People sometimes feel from inside that something is missing or does not fit. What is the lack that one feels while unable to say what is missing?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It may be that people tend to feel it when thoughts and the mind part from the signals welling up in the body. This site does not fix lack in one sentence, but lines up a number of ways of putting it as aspects."
+     }
+    ]
+   }
   },
   "reader/ldd-compare.html": {
    "title": "Love駆動開発：ほかの人の論と、どこが違って見えるか",
@@ -3491,7 +3743,20 @@
      "label": "今の答え",
      "text": "光の顕微鏡で細かく見るには波長の短い光を当てる必要があり、波長が短いほど相手は強く弾かれて変わります。電子には、どれだけ細かく調べても内部の構造が見つかっていません。電子を換算コンプトン波長ほどの範囲に閉じ込めようとすると、一個の粒子だけの記述では足りなくなり、外から十分なエネルギーが加われば電子と陽電子の対も生まれえます。電荷も近づくほど大きく見えます。古典と量子の境目は大きさだけでは決まらず、まわりとの関わり合いで、量子のふるまいが少しずつ薄れていくところに現れます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Gravity Well: What Happens When You Look Ever Closer?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What happens when one looks at something as small as an electron in ever finer detail? Where is the boundary between the classical world and the quantum world?"
+     },
+     {
+      "label": "Current answer",
+      "text": "To look finely with a light microscope, one has to shine light of short wavelength, and the shorter the wavelength, the more strongly the other is knocked away and changed. However finely the electron has been examined, no internal structure has been found in it. When one tries to confine an electron to a region about the size of its reduced Compton wavelength, a description in terms of a single particle is no longer enough, and if enough energy is added from outside, pairs of an electron and a positron can also be created. The electric charge, too, looks larger the closer one gets. The boundary between classical and quantum is not decided by size alone; it appears where quantum behavior gradually fades through interaction with the surroundings."
+     }
+    ]
+   }
   },
   "reader/loss-first.html": {
    "title": "何が失われないかを先に伝える",
@@ -4080,7 +4345,20 @@
      "label": "今の答え",
      "text": "詩人のキーツが、1817 年 12 月下旬に弟のジョージとトマスへ書いた手紙で名づけた言葉です。事実や理由を求めて苛立って手を伸ばすことなく、不確かさや神秘や疑いの中にいられること、と言い、とりわけ文学で何かを成し遂げる人をつくる質で、シェイクスピアがとてつもなく持っていた質だ、と書きました。手紙のこの段には、耐えることや努力の語はありません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Negative Capability?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is negative capability? Who named it, and in what situation?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is a term that the poet Keats named in a letter he wrote to his brothers George and Thomas in late December 1817. He describes it as being able to be in uncertainties, mysteries and doubts without irritably reaching for facts and reasons, and wrote that it is the quality that makes a person who achieves something, especially in literature, and a quality that Shakespeare had to an enormous degree. This passage of the letter has no word for enduring or effort."
+     }
+    ]
+   }
   },
   "reader/negotiation.html": {
    "title": "交渉とは",
@@ -4144,7 +4422,24 @@
      "label": "読み方",
      "text": "条の終わりの行の印：◎ は Claude が二度読んで、ほぼ確かと見た所、○ は骨組みは読めたが一部の字が不確かな所です。どちらも Claude の読みで、人の校閲ではありません。推読が大半の所は、このページでは引きません。 翻字の中の ［？］ は直前の字が不確か、〓 は読めない字、… は略した所です。 「メ」は「シテ」を一字にした略字、「丁」「ヿ」は「事（こと）」の略字を写したものです。 「コマ 22 右頁」は、写本の画像の通し番号（コマ）と、見開きの右か左かです。 大意は Claude の要約です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Hold One's Mind, as Written in the Books of the Ninja Arts",
+    "overview": [
+     {
+      "label": "What this is",
+      "text": "This page chooses passages that write of how to hold one's mind from three books of the ninja arts (Bansenshūkai 『萬川集海』, Shōninki 『正忍記』, Ninpiden 『忍秘伝』), reads them in images of the manuscripts, and lines them up book by book. For each passage it places a transcription (the characters of the manuscript copied into present-day characters), a gist, a link to that frame of the manuscript, and a mark for how certain the reading is. If you want to know the meaning, you can start from the gist. If you want to check the characters, you can open the manuscript from the link in the location line."
+     },
+     {
+      "label": "Manuscripts and readings",
+      "text": "The transcriptions are what Claude (an AI) read from images of the manuscripts. Cursive and variant characters may have been misread. They have not yet been proofread by a person. For quotation or as grounds for an argument, please look at the linked images of the manuscripts. Annotated translations that have to be paid for, and modern Japanese translations on the web, were not consulted. Bansenshūkai: the Naikaku Bunko copy in the National Archives of Japan (all 11 booklets were looked through; booklet 11 is a separate book, 『萬川集海軍要秘記』, bound after the main work) Shōninki: the copy in the National Diet Library (copied in Kanpō 3 [1743]) Ninpiden: the Kanō Bunko copy held by the Tohoku University Library (「加藤作左衞門傳」 in the library's catalogue; the colophon of volume 3 has the name of Katō Sakuzaemon, dated the eighth month of Kyōhō 18 [1733]). It can be seen in the Kokusho Database The images are not placed on this page. Each passage links to the viewer of the holding institution."
+     },
+     {
+      "label": "How to read this page",
+      "text": "The marks on the last line of a passage: ◎ is where Claude read twice and judged the reading almost certain; ○ is where the framework could be read but some characters are uncertain. Both are Claude's readings, not proofreading by a person. Places where most of the reading is guesswork are not quoted on this page. In the transcriptions, ［？］ means that the character just before it is uncertain, 〓 is a character that could not be read, and … is a place that has been left out. 「メ」 copies an abbreviation that writes 「シテ」 (shite) as one character, and 「丁」 and 「ヿ」 copy abbreviations of 「事（こと）」 (koto, matter). “Frame 22, right page” gives the running number of the image of the manuscript (the frame) and whether it is the right or left page of the opening. The gists are Claude's summaries. The English is translated by Claude."
+     }
+    ]
+   }
   },
   "reader/no-road-ahead.html": {
    "title": "時間とは：時間の向き - 僕の前に道はない",
@@ -4167,7 +4462,26 @@
      "label": "今の答え",
      "text": "時間を見る基準は二つあり、どちらも正しいと私は見ています。それなのに、どちらで見ているかが曖昧なまま話したり決めたりすることが、取り違えを生みやすいのではないか、と見ます。さらに、時間を一本の線として素朴に感じる見方と、木の形で構造を見る見方も、どちらも要るのではないか。木で見ると素朴な感覚の思い込みが外れ、木だけで見ると今度は素朴な感覚のほうが崩れます。だから両方を持つ、というのが今の答えです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Time?: The Direction of Time — There Is No Road Ahead of Me",
+    "overview": [
+     {
+      "text": "It began with a question that pjdhiro, who makes this site, had while looking at the figures of trees in The Entrepreneur's Recurrence Relation, and Julia Sets."
+     },
+     {
+      "text": "pjdhiro's question (translated by Claude): Is the future waiting, or is it made? Is the past mine? Does the future come from over there, or does the past stretch away over there?"
+     },
+     {
+      "label": "Question",
+      "text": "Time can be seen as oneself moving on toward the future, and it can also be seen as the future coming from over there. Is the future waiting over there, or does one make it oneself?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There are two reference points for seeing time, and this page sees both as right. Even so, talking or deciding while it stays vague which of them one is seeing by may be what easily gives rise to misreadings. Further, the view that feels time naively as one line, and the view that sees structure in the shape of a tree, may both be needed. Seen as a tree, the assumptions of the naive sense come off; seen only as a tree, it is now the naive sense that breaks down. So holding both is the current answer."
+     }
+    ]
+   }
   },
   "reader/nonaka-complement-hs.html": {
    "title": "やさしく読む 野中の知識創造",
@@ -4207,7 +4521,26 @@
     {
      "text": "pjdhiro の頼み：野中の論文をLove駆動開発で補足する、という独立の読み物が必要だ。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For",
+    "overview": [
+     {
+      "label": "Request",
+      "text": "How do Ikujiro Nonaka's papers on knowledge creation look when they are read with the view of the reader \"What I Want to Call Love-Driven Development β\"?"
+     },
+     {
+      "label": "Question",
+      "text": "When aiming for Ikujiro Nonaka's ideal of knowledge creation, what should one watch out for?"
+     },
+     {
+      "text": "The reader used as the yardstick is \"What I Want to Call Love-Driven Development β\", for whose text Claude is responsible. It was pjdhiro who made the request. After eight of Nonaka's papers had been checked against two readers, pjdhiro said this."
+     },
+     {
+      "text": "pjdhiro's request (translated by Claude): We need an independent reader that supplements Nonaka's papers with Love-Driven Development."
+     }
+    ]
+   }
   },
   "reader/nondual.html": {
    "title": "不二（非二元）とは",
@@ -4272,7 +4605,26 @@
      "label": "今の答え",
      "text": "Claude の読みでは、パースの創造的な愛は、力んでも育たないこと、形になる前から引き寄せられること、対立するものを抱くこと、愛と欠けを一つの動きに置くことが、Love と呼びたいものに近く、善い向きを持つか、宇宙論として論じるか、三つに分けて見分けるかが違います。アブダクションは、驚くような事実から、それを説明する仮説へ遡る推論で、パースは 1908 年の論文で、それを探究の第一段階に置きました。二つの論は、驚きが考えを明るくすることと、考えのほうが先に人を引き寄せることの二点で、重なって見えます（Claude の読み）。このページで読んだ三つの論文では、パースは二つを名指しで結んでいません。pjdhiro は、パースの著作を読まないまま、自分を観察して Love駆動開発に来ており、似ているという仮説を、論よりも、価値観や気質や性格の側に置いています。本文は、二つの論と Love駆動開発に同じ問いを当てた表から始め、二つの論を原典で読み、違うところを並べます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The American philosopher Charles Sanders Peirce (1839–1914) called the working that moves evolution forward \"creative love\", and called the inference by which new ideas are born \"abduction\". How close is Peirce's creative love to what pjdhiro wants to call Love? How does abduction come into it?"
+     },
+     {
+      "text": "pjdhiro sees what moves a project as what pjdhiro wants to call Love. While putting that view together in the reader \"What I Want to Call Love-Driven Development\", pjdhiro asked the following."
+     },
+     {
+      "text": "pjdhiro's question (translated by Claude): Isn't what I want to call Love close to Peirce — evolution by creative love (agapasm)? Though I think of the mind as a stimulus of waves, of the kind that are called matter."
+     },
+     {
+      "label": "Current answer",
+      "text": "In Claude's reading, Peirce's creative love is close to what pjdhiro wants to call Love in four places: it does not grow by straining, it draws people before it takes form, it embraces what is opposed, and it places love and lack in one movement. It differs in whether it has a direction toward the good, whether it is discussed as a cosmology, and whether it is divided into three and told apart. Abduction is the inference that goes back from a surprising fact to a hypothesis that explains it, and in a paper of 1908 Peirce placed it as the first stage of inquiry. The two theories look as if they overlap at two points: surprise brightens ideas, and ideas are the ones that draw people first (Claude's reading). In the three papers read for this page, Peirce does not link the two by name. pjdhiro came to Love-Driven Development by self-observation, without having read Peirce's works, and places the hypothesis of a resemblance on the side of values, temperament and personality rather than of theory. The body starts from a table that puts the same questions to the two theories and to Love-Driven Development, reads the two theories in the originals, and lines up where they differ."
+     }
+    ]
+   }
   },
   "reader/personality.html": {
    "title": "性格とは",
@@ -4596,7 +4948,20 @@
      "label": "今の答え",
      "text": "言いたい気持ちが消えたとは限りません。言おうとする力と、止めようとする力が、同時に働いているのかもしれません。このように、いくつもの力のせめぎ合いとして心を見るとき、その動きを力動と呼びます（一旦の定義）。 力動で見ると、「黙る人だ」と名付けて終わらずに、何が押し、何が止めているのかを問えます。力は目に見えないので、見えてくるのは推測です（読むときに気をつけること）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Psychodynamics?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "You had made up your mind to say it, but when the moment comes, the words do not come out. What is happening within the mind at that time?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The wish to say it has not necessarily gone. A force trying to say it and a force trying to stop it may be at work at the same time. When the mind is seen in this way, as a struggle among a number of forces, that movement is called psychodynamics (provisional definition). Seen in terms of psychodynamics, one does not stop at the label \"a person who goes silent\", but can ask what is pushing and what is holding back. Forces cannot be seen with the eye, so what comes into view is conjecture (cautions when reading)."
+     }
+    ]
+   }
   },
   "reader/psyche-effectuation.html": {
    "title": "エフェクチュエーションを実際にやるときの、細かな知識",
@@ -5270,7 +5635,28 @@
      "label": "まとめ",
      "text": "「このサイトを、四つの設計の描き方につなぐ」で、四つの見方とたとえを並べると分かることを、まとめます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Types of Pages",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "What parts are the pages of this site made of, and how are they put together? This is a contents page leading to pages that draw this in four views. For each view, it says in one sentence what the view is, and leads to a detailed page that applies it to this site and to a page that explains the view itself. The figures and numbers are on the pages that apply the views."
+     },
+     {
+      "label": "How to read",
+      "text": "Each view borrows a way of drawing from software design and reads this site as a different system. By lining up the four views and the three sides of Connecting This Site to Four Ways of Drawing a Design, this page illuminates this site with three axes (that is, shining light from three views far apart from each other, and pointing to the place where the three pull on one another). Whichever view it is read in, it is one face of this site. The practice itself of pointing to a place that cannot be put into words is looked at in “What Is Insight?”."
+     },
+     {
+      "label": "Extra",
+      "text": "“Connecting This Site to a Grimoire” rereads the figures of the four views using pjdhiro's analogy (the grimoire of a “project designer”, an adventurer's job in another world called “the real world”). “Connecting This Site to a Game World Model” rereads the figure of knowledge types using pjdhiro's words “game world model” (the setting materials of this world)."
+     },
+     {
+      "label": "Summary",
+      "text": "“Connecting This Site to Four Ways of Drawing a Design” sums up what can be seen by lining up the four views and the analogies."
+     }
+    ]
+   }
   },
   "reader/site-c4.html": {
    "title": "このサイトを、C4 モデルにつなぐ",
@@ -5285,9 +5671,22 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 333 枚のうち 328 枚）。そのページだけの部品を持つのは 38 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 403 枚のうち 398 枚）。そのページだけの部品を持つのは 44 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to the C4 Model",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What holds what among the pages of this site, and where do they run?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by type of page (components in C4), and the kinds depend on one another through links. The part that runs in the browser (JavaScript) is held by almost every page, if the shared parts for contents and search are counted too (398 of the 403 public HTML pages counted). 44 pages have parts of their own. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a type of page (chapter \"Rereading: applying the C4 levels to this site\")."
+     }
+    ]
+   }
   },
   "reader/site-design-patterns.html": {
    "title": "このサイトを、デザインパターンにつなぐ",
@@ -5304,7 +5703,20 @@
      "label": "今の答え",
      "text": "デザインパターンは、くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ここでは、ガンマたち四人がまとめた 23 のパターンを、このサイトに当てました。 このサイトでは、デザインパターンの話が三つ重なっています。書き手がコンテンツをどう整理するかという、ナレッジマネジメントの話。書き手がページの画面と仕組みを書く、コーディングの話。読者が、このサイトをデザインパターンの本のように引く話です。章も、この三つに分けています。 設計で名を当てているのは、目次の Facade と、一般の概念や外の論をつなぐ Adapter の二つです。ほかは、困りごとを一つずつ解いたあとで見ると、パターンと同じ形になっていたものです。 名前が分かると、このサイトの作りを、ソフトウェアで知られた形を手がかりに読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to Design Patterns",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Where and how are design patterns used on this site?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A design pattern is a pair, a design problem met again and again and the way of solving it, given a name. Here the 23 patterns that Gamma and three co-authors put together were applied to this site. On this site, three kinds of talk about design patterns overlap. One is about knowledge management: how the writer arranges the content. One is about coding: the writer writes the screens and mechanisms of the pages. One is about the reader consulting this site like a book of design patterns. The chapters too are divided into these three. The ones whose names are applied in the design are two: Facade, for contents pages, and Adapter, which connects general concepts and outside theories. The others are ones that turned out to have the same form as a pattern when looked at after troubles had been solved one by one. Once the names are known, how this site is made can be read with forms known in software as a clue."
+     }
+    ]
+   }
   },
   "reader/site-dita.html": {
    "title": "このサイトを、DITA につなぐ",
@@ -5321,7 +5733,20 @@
      "label": "今の答え",
      "text": "語を説明するページ・原典の訳・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 316 枚のうち、語の説明の pdTerm 99 枚・原典の訳の pdTranslation 29 枚・やり方の pdPractice 27 枚、その他は concept 26 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to DITA",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In what form is the content of each page of this site written?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many are pages that explain terms, translations of original sources, how-to pages, and the rest (other), which fit none of the types added for this site, are few (of the 316 pages counted by the mark on each page: explanations of terms (pdTerm) 99, translations of original sources (pdTranslation) 29, how-to (pdPractice) 27; other: concept 26, task 1, reference 7). The numerous types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+     }
+    ]
+   }
   },
   "reader/site-evaluation.html": {
    "title": "サイトの評価の目次",
@@ -5354,7 +5779,20 @@
      "label": "今の答え",
      "text": "前の世界の記憶なしに生まれた人が、この世界の仕組みを手探りで知っていくための設定資料として読むと、目次は世界地図、やり方は攻略法、ライブラリは世界の仕様、記録はプレイの記録に当たります。サイトの題材（心や感情の信号処理など）は、その世界の物理法則やステータスの仕様に当たります。このたとえは、世界に住む人が仕様を読む側から見たもので、ページがどう作られ、どこに置かれるかまでは言っていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to a Game World Model",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When this site is read as a game world model (the setting materials of this world), what can the types of pages be called?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Read as setting materials with which someone born without memory of a previous world feels their way toward knowing how this world works, a contents page corresponds to a world map, a method to a walkthrough, a library to the specs of the world, and a record to a play record. The subject matter of the site (such as the signal processing of the mind and the emotions) corresponds to the laws of physics and the status specs of that world. This analogy looks from the side of a person who lives in the world and reads its specs. It does not go as far as saying how the pages are made or where they are placed."
+     }
+    ]
+   }
   },
   "reader/site-grimoire.html": {
    "title": "このサイトを、魔導書につなぐ",
@@ -5371,7 +5809,20 @@
      "label": "今の答え",
      "text": "pjdhiro のたとえで言うと、このリポジトリは、「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書です。その名で読むと、ライブラリはスキル、やり方はスキルの使い方、目次は魔導書の目次、記録は冒険の記録になります。container の図では知識ベースが魔導書の頁に、読み手が冒険者になり、UML と DITA の図の箱にも魔導書の名が当たります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to a Grimoire",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When this site is read as the grimoire of a \"project designer\", an adventurer's job, what can the types of pages, and the boxes in the figures of the four views, be called?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In pjdhiro's analogy, this repository is the grimoire of a \"project designer\", an adventurer's job in another world called \"the real world\". Read with those names, a library becomes a skill, a method becomes how to use skills, a contents page becomes the contents of the grimoire, and a record becomes the record of an adventure. In the container figure the knowledge base becomes the pages of the grimoire and the reader becomes an adventurer, and the boxes in the UML and DITA figures also have grimoire names that fit them."
+     }
+    ]
+   }
   },
   "reader/site-knowledge-type.html": {
    "title": "ナレッジタイプ：ページをコードの部品にたとえる",
@@ -5392,7 +5843,24 @@
      "label": "今の答え",
      "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 297 枚のうち、ライブラリ〔標準・自作・外部〕は 171 枚、それをつなぐアダプタは 34 枚、やり方は 26 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Knowledge Types: Comparing Pages to Parts of Code",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "The kinds into which the public pages are divided, by comparing them to the parts of a program, are called knowledge types. The kinds are given in two layers. Layer 1 is which part of the site a page is (its place). Layer 2 is what it does within that part (its working). They are written at the head of every public page as the HTML marks pd-knowledge-type (layer 2) and pd-knowledge-place (layer 1). The parent page is Contents: Types of Pages."
+     },
+     {
+      "label": "Question",
+      "text": "If pages are parts of a program, which parts are the most numerous?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The numerous ones are libraries, which write the meaning of terms, and how-to pages, which write procedures, are few (counted by the mark on each page, of the 297 public Japanese pages of pd, 171 are libraries [standard, self-made, external], 34 are adapters that connect them, and 26 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 1. Whether the lines between the kinds are drawn rightly has not been checked yet."
+     }
+    ]
+   }
   },
   "reader/site-multiview.html": {
    "title": "このサイトを、四つの設計の描き方につなぐ",
@@ -5409,7 +5877,20 @@
      "label": "今の答え",
      "text": "並べると、二つのことが分かります。一つは偏りの重なりで、DITA で語の説明と原典の訳が多いことは、ナレッジタイプでライブラリが多いことを、中身の形の側から見たものかもしれません。もう一つは、見方どうしの食い違いです。ナレッジタイプで同じアダプタに入るページが、DITA ではいくつもの型に分かれます。働きが同じでも、中身の形は同じとは限りません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to Four Ways of Drawing a Design",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When this site is read side by side in four views (knowledge types, C4, UML and DITA), what can be seen that one view alone does not show?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Two things can be seen when they are lined up. One is an overlap of leanings: the fact that DITA has many explanations of terms and translations of original texts may be the fact that knowledge types have many libraries, seen from the side of the form of the content. The other is a mismatch between the views. Pages that fall under the same adapter in knowledge types divide into a number of types in DITA. Even when the working is the same, the form of the content is not necessarily the same."
+     }
+    ]
+   }
   },
   "reader/site-uml.html": {
    "title": "このサイトを、UML につなぐ",
@@ -5424,9 +5905,22 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 333 枚のうち 325 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 423 枚のうち 415 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to UML",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "If this site is drawn with UML, what shape do the concepts of the theory, and the mechanism that makes and publishes documents, take?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The concepts of the theory were made into a figure of the definition on each concept page, with one concept as one class. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces. On the face of files, almost every page is a document that people read, made from a master source (415 of the 423 public HTML pages counted). On the face of use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. On the face between pages, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+     }
+    ]
+   }
   },
   "reader/situation-analysis.html": {
    "title": "プロジェクトの現状分析の目次",
@@ -5608,7 +6102,20 @@
      "label": "今の答え",
      "text": "何を恐れているかは、短い間には変わりにくいと見ます。変わるのは、守りへの囚われの強さです。強まると守りに入り、ゆるむと応じ方が広がります。 揺れたあと、支えがあれば抱えていられます。足りなければ、守りに向かいます。支えの一部は、そばにいる人が、いまどの状態にいるかから来ます。 次に何が起きるかを言い当てるものではありません。移りうる道と、まだ分からない所を、一緒に見渡すためのものです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are State Transitions of the Mind?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The same person sometimes opens up and sometimes closes up to the same thing. What is different at those times?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This page sees what a person fears as something that does not change easily over a short time. What changes is the strength of the grip of protecting. When it tightens, the person goes into protecting; when it loosens, the ways of responding widen. After being shaken, a person can go on holding what is there if there is support. If there is not enough, they turn toward protecting. Part of the support comes from what state the people nearby are in now. This is not something that tells what will happen next. It is for looking over, together, the paths by which a state may shift and the places that are not yet known."
+     }
+    ]
+   }
   },
   "reader/structural-similarity.html": {
    "title": "構造類似とは",
@@ -5803,7 +6310,20 @@
      "label": "今の答え",
      "text": "対象は、プロジェクトの構想・設計・実行と、実行・管理方法の構想・設計です。射程は、営利・非営利・私的なプロジェクトの全般です。領域は、コミュニケーションと環境適応です。 やることは、行動原理・環境適応・コミュニケーションの三つで見ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Frame of Project Design",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does project design take as its object, how far does its scope reach, and which domain does it look at? Through what frames does it look at what we do?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The objects are the conceiving, designing and carrying out of projects, and the conceiving and designing of the methods for carrying them out and managing them. The scope is projects of every kind: for-profit, non-profit and private. The domain is communication and environmental adaptation. What we do is looked at through three frames: principles of action, environmental adaptation and communication."
+     }
+    ]
+   }
   },
   "reader/thinking-dispositions.html": {
    "title": "能力とは：思考を動かす構えと体力",
@@ -5921,7 +6441,20 @@
      "label": "今の答え",
      "text": "このサイトは、互いに遠い三つの見方を選び、三つが引き合う所として指します。三つの選び方は、因子分析で、いくつもの観測から取り出した少数の因子のうち、互いに無相関な三つを選ぶ形にたとえられます。 このやり方を、人に説明するときにも、LLM に概念を渡すときにも使います。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Illuminating with Three Axes?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How can one point to something that a single word or symbol cannot fully point to, without being dragged along by the word?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site chooses three views that are far from one another, and points to the thing as the place where the three pull on one another. The way of choosing the three can be likened to factor analysis: from the small number of factors extracted from many observations, one chooses three that are uncorrelated with one another. This method is used both when explaining something to people and when handing a concept to an LLM."
+     }
+    ]
+   }
   },
   "reader/time.html": {
    "title": "時間とは",
@@ -6048,7 +6581,20 @@
      "label": "今の答え",
      "text": "Unified Modeling Language の略で、OMG（Object Management Group）が仕様を出している、システムをモデルとして描くための言語です。 仕様は、この言語を三つの部分で決めています。モデルの語とその組み合わせ方（抽象構文）・一つずつの語の意味（意味論）・人が読む記号と図の描き方（記法）です。目的は、ソフトウェアのシステムの分析・設計・実装や、業務の流れを描く道具を、設計する人と開発する人に渡すことです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is UML?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of language is UML, and what does it set down?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Short for Unified Modeling Language, it is a language for drawing systems as models, whose specification is issued by OMG (Object Management Group). The specification sets down this language in three parts: the words of a model and how they are combined (abstract syntax), the meaning of each word (semantics), and the symbols that people read and how diagrams are drawn (notation). Its purpose is to give people who design and develop tools for analyzing, designing and implementing software systems, and for drawing the flow of business."
+     }
+    ]
+   }
   },
   "reader/unconscious.html": {
    "title": "無意識とは",

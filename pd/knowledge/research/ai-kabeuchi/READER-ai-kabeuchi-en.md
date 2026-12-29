@@ -105,7 +105,7 @@ The same view is used to split checks. This site's reviews of its readers keep t
 
 Because several sides are layered, this page expects the point indicated not to move much even when one side misses (this has not been checked).
 
-The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes.html)" (in Japanese).
+The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes-en.html)".
 
 ## What to do with what misses
 

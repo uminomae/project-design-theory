@@ -119,7 +119,7 @@ The wave is splitting. With differences arising within the same field, customer 
 
 The signals that well up at the edge are the signals of the two directions set out by ["What Is Consciousness"](https://uminomae.github.io/project-design-theory/as/), seen in "[Signals of Survival and Trust](survival-trust-signals.html)" (in Japanese). They well up in the layer of the body, and consciousness receives them.
 
-As for the vortex, value, including the value on the imaginary axis seen in "[What Is Lack?](lack.html#lk-imaginary)" (in Japanese), has many axes, and may be a synthesis of as many axes as there are adjectives.
+As for the vortex, value, including the value on the imaginary axis seen in "[What Is Lack?](lack-en.html#lk-imaginary)", has many axes, and may be a synthesis of as many axes as there are adjectives.
 
 Words and prices that have become a bundle become part of the field again, and enter into the next meeting and into how makers put things in.
 

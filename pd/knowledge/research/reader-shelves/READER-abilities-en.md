@@ -54,7 +54,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 
 - [What Is Creative Thinking?](creative-thinking-en.html) (under construction): what does the term creative thinking point to? Through what process are new ideas born?
   - [What Is Hypothesis Thinking?](hypothesis-thinking.html) (in Japanese) (under construction): how does the thinking that forms hypotheses relate to creative thinking, and what moves it?
-- [Definitions of Creation](creation-definition.html) (in Japanese) (under construction): what does the word "creation" point to?
+- [Definitions of Creation](creation-definition-en.html) (under construction): what does the word "creation" point to?
 - [What Is Decision-Making?](decision-making.html) (in Japanese) (under construction): what is one doing when one makes a decision? How do people actually decide?
 - The ability to apply a conjugate vector (under construction): what is the power to apply the reverse of a misalignment, in the direction and size that match it?
 - [What Are Soft Skills and Non-Cognitive Skills?](soft-skills.html) (in Japanese) (under construction): how has research named, and tried to measure, what lies outside the cognitive abilities measured by tests?
@@ -73,7 +73,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 - [What Is Metacognition?](metacognition.html) (in Japanese) (updated from time to time): are looking at oneself and looking through the other person's eyes the same working?
 - [In the Age of AI, Which Skills Make the Difference?](capacity-after-ai.html) (in Japanese) (under construction): what relation can be seen between changes in tools and the skills that make the difference between people? In the age of AI, what looks likely to make the difference?
 
-Other pages that bear on how abilities are received and how they work are [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese), [What Are Developmental Stages?](developmental-stages-en.html), [Knowing the Whole from Its Vulnerabilities](via-vulnerability.html) (in Japanese), [Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction.html) (in Japanese) and [Kesson-Driven Thinking](../ks/) (in Japanese).
+Other pages that bear on how abilities are received and how they work are [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese), [What Are Developmental Stages?](developmental-stages-en.html), [Knowing the Whole from Its Vulnerabilities](via-vulnerability.html) (in Japanese), [Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html) and [Kesson-Driven Thinking](../ks/) (in Japanese).
 
 Which items of ability this site's public pages covered as of 2026-11-26, measured with public frameworks of ability as the yardstick, is in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese).
 

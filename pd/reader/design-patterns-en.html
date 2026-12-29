@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/design-patterns-en.html directly.
+  Source: knowledge/research/design-patterns/READER-design-patterns-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of design-patterns.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: design-patterns.html, "デザインパターンとは") of "What Is a Design Pattern?". A concept page that defines the design pattern: a name given to a pair, a design problem met again and again and the way of solving it. It checks how design patterns have been described, their history and why the term was cut out against papers and talks of the time. How they are used on this site is taken care of by “Connecting This Site to Design Patterns”.
+  It covers the concept and its history, and does not explain the 23 patterns one by one. The table of how the term may be received at each stage of development is Claude's inference, not a finding, and is not for judging people. How the patterns are used on this site is on a separate page (site-design-patterns-en.html).
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is a Design Pattern? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/design-patterns.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page that defines the design pattern: a name given to a pair, a design problem met again and again and the way of solving it. It checks how design patterns have been described, their history and why the term was cut out against papers and talks of the time. How they are used on this site is taken care of by “Connecting This Site to Design Patterns”.">
+    <meta property="og:title" content="What Is a Design Pattern?">
+    <meta property="og:description" content="A concept page that defines the design pattern: a name given to a pair, a design problem met again and again and the way of solving it. It checks how design patterns have been described, their history and why the term was cut out against papers and talks of the time. How they are used on this site is taken care of by “Connecting This Site to Design Patterns”.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is a Design Pattern?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is a Design Pattern?",
+          "description": "A concept page that defines the design pattern: a name given to a pair, a design problem met again and again and the way of solving it. It checks how design patterns have been described, their history and why the term was cut out against papers and talks of the time. How they are used on this site is taken care of by “Connecting This Site to Design Patterns”.",
+          "keywords": "design pattern, Design Patterns, GoF, pattern language, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Design pattern", "url": "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "design pattern"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="design-patterns.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="design-patterns-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: design-patterns.html, "デザインパターンとは") of "What Is a Design Pattern?". A concept page that defines the design pattern: a name given to a pair, a design problem met again and again and the way of solving it. It checks how design patterns have been described, their history and why the term was cut out against papers and talks of the time. How they are used on this site is taken care of by “Connecting This Site to Design Patterns”. It covers the concept and its history, and does not explain the 23 patterns one by one. The table of how the term may be received at each stage of development is Claude's inference, not a finding, and is not for judging people. How the patterns are used on this site is on a separate page (site-design-patterns-en.html). Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-29<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/design-patterns/READER-design-patterns-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still in progress. It has not yet been proofread by a person. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="design-patterns.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is a Design Pattern?</h1>
+                <p class="reader-subtitle">A name given to a pair: a design problem and the way of solving it</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="dp-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude answers a question from pjdhiro by looking into papers and talks of the time, and explains the concept of the design pattern and its history.</p>
+<p>Question: what is it that design patterns give a name to?</p>
+<p>Answer for now: they give a name to a pair, a design problem met again and again and the way of solving it.</p>
+<p>Outline: the page sets down a provisional definition, looks at how design patterns have been described, their history and why the term was cut out, and goes on to what they contain and how they are divided, what they are easily confused with, and how they are used on this site.</p>
+</div>
+
+<p>Where they are used on this site is on the following page.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="site-design-patterns-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/site-design-patterns-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting This Site to Design Patterns</span><span class="reader-linkcard__sub">The result of applying the 23 patterns from three viewpoints: arranging content, programs, and the theory and its methods</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What is it that design patterns give a name to?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>When people design, they meet very similar problems again and again. A design pattern is a way of solving one that went well, written down together with the situations in which it can be used and what happens when it is used, and given a short name.</p>
+<p>With a name, ideas about design can be conveyed to others without a long explanation. This way of thinking began in the design of buildings and towns, was tried in software in 1987, and spread through a book by four authors in 1994.</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Definition on this page</td>
+<td data-label="Content">A pair of a design problem met again and again and the way of solving it, given a name and put into a form that can be handed to others</td>
+</tr>
+<tr>
+<td data-label="Item">This page's viewpoint</td>
+<td data-label="Content">It looks less at how clever the solutions are than at the fact that experience was made able to be handed on by name</td>
+</tr>
+<tr>
+<td data-label="Item">Conditions where it works</td>
+<td data-label="Content">When the same problem has been met many times, and a solution that went well already exists</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-design-patterns-be-provisionally-defined" open><summary><h2 class="sec-h2">How can design patterns be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p>This site provisionally defines a design pattern as a pair of a design problem met again and again and the way of solving it, given a name and put into a form that can be handed to others.</p>
+<p>In a paper of 1993, Gamma and three co-authors gave <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">three essential parts of a pattern</a> (pp.2–3): an abstract description of how objects are combined, the design problem that it solves, and the consequences of using it. They write that a good name is vital, because it will become part of the design vocabulary (p.4).</p>
+<p>Seen in an example from this site, it looks like this.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Part</th><th>Example: <a href="site-design-patterns-en.html#proxy-going-to-fetch-only-when-pressed">Proxy</a></th></tr></thead><tbody><tr><td data-label="Part">Situation</td><td data-label="Example: Proxy">There are many links that show a passage of another page, as in "<a href="mind-state-words.html#言葉ごとの受け取られ方" hreflang="ja">How words are misread by state of mind</a>" (in Japanese)</td></tr><tr><td data-label="Part">Problem</td><td data-label="Example: Proxy">If everything is loaded beforehand, the page becomes heavy</td></tr><tr><td data-label="Part">Solution</td><td data-label="Example: Proxy">Put a stand-in there, and <a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/src/reader-peek.js#L272-L281">fetch the passage</a> when the link is pressed</td></tr><tr><td data-label="Part">Consequences</td><td data-label="Example: Proxy">It is light at first. After pressing, one waits for it to load</td></tr></tbody></table></div></div></div>
+
+</div></details><details class="sec" id="how-have-design-patterns-been-described-until-now" open><summary><h2 class="sec-h2">How have design patterns been described until now?</h2></summary><div class="secbody">
+
+
+<div><div class="tablefit ks-stack cases even"><div class="tablewrap"><table><thead><tr><th>Who (where to check)</th><th>What they said</th><th>Example they gave</th></tr></thead><tbody><tr><td data-label="Who (where to check)">Beck and Cunningham (<a href="https://c2.com/doc/oopsla87.html">report of 1987</a>)</td><td data-label="What they said">Something that leads a designer to ask the right questions at the right time. It lets the people who use a thing design it themselves</td><td data-label="Example they gave">Five for designing screens, such as "Window Per Task" and "Short Menus"</td></tr><tr><td data-label="Who (where to check)">Gamma and three co-authors (<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper of 1993</a>, pp.1–2)</td><td data-label="What they said">A mechanism for expressing design experience. It becomes a common vocabulary, and also a building block for putting together larger designs</td><td data-label="Example they gave">MVC, a structure that separates the content from how it is shown. How it is shown can be chosen separately from the content</td></tr><tr><td data-label="Who (where to check)">Norvig (<a href="https://norvig.com/design-patterns/design-patterns.pdf">talk of 1996</a>, slides 9–10)</td><td data-label="What they said">In Lisp or Dylan, 16 of the 23 become simpler or invisible. It depends on which language one writes in</td><td data-label="Example they gave"><a href="site-design-patterns-en.html#the-harness-rules-and-tools-for-working-with-ai">Command</a>, <a href="site-design-patterns-en.html#strategy-preparing-several-ways-of-seeing-with-which-to-read-the-same-site">Strategy</a>, <a href="site-design-patterns-en.html#the-background-pictures-a-shared-skeleton-with-parts-swapped-in">Template Method</a> and <a href="site-design-patterns-en.html#page-marks-adding-ways-of-reading-with-visitor">Visitor</a>, in languages where functions can be handled as values</td></tr><tr><td data-label="Who (where to check)">Alexander (<a href="https://www.patternlanguage.com/archive/ieee.html">talk of 1996</a>)</td><td data-label="What they said">As a tool for exchanging ideas they are useful. The power to generate a coherent whole he has not yet seen much of in software patterns</td><td data-label="Example they gave">Buildings built with their own patterns. The daylight and the entrances got better, but they did not reach what had been aimed at</td></tr><tr><td data-label="Who (where to check)">Gamma (<a href="https://www.artima.com/articles/how-to-use-design-patterns">article of 2005</a>)</td><td data-label="What they said">Do not throw them into a design from the start. Put them in once there is trouble, while reworking the design</td><td data-label="Example they gave">A story of someone who tried to use all 23 in one program and managed only 20</td></tr></tbody></table></div></div></div>
+
+<p>The word is the same, but where each one looks is different. Handing on to others, writing down experience, what a language lacks, the coherence of the whole, and the time to use them are each one side of design patterns.</p>
+</div></details><details class="sec" id="where-did-the-term-design-pattern-come-from" open><summary><h2 class="sec-h2">Where did the term design pattern come from?</h2></summary><div class="secbody">
+
+
+<p>The "pattern language", born in architecture, moved to software.</p>
+<div><div class="tablefit ks-stack years"><div class="tablewrap"><table><thead><tr><th>Year (where to check)</th><th>What happened</th></tr></thead><tbody><tr><td data-label="Year (where to check)">1977 (<a href="https://www.patternlanguage.com/labyrinth/apl-tour1.html">introduction on the authors' site</a>)</td><td data-label="What happened">The architect Alexander and his colleagues publish <em>A Pattern Language</em>. It lines up 253 patterns for towns, buildings and construction, so that the people who live there can design for themselves</td></tr><tr><td data-label="Year (where to check)">1987 (<a href="https://c2.com/doc/oopsla87.html">report</a>)</td><td data-label="What happened">Beck and Cunningham hand five patterns for designing screens to specialists in the application area. After one day of practice, they were able to write reasonable screen specifications</td></tr><tr><td data-label="Year (where to check)">1990 (<a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">record by those involved</a>)</td><td data-label="What happened">At a conference in Ottawa, Anderson holds a gathering called "Toward an Architecture Handbook". Gamma and Helm meet for the first time</td></tr><tr><td data-label="Year (where to check)">1991 (<a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">record by those involved</a>)</td><td data-label="What happened">Gamma and Helm begin writing a catalog of patterns in the summer. The four who would later write the book are all present at a workshop of a conference the same year</td></tr><tr><td data-label="Year (where to check)">1992 (<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper of 1993</a>, p.2 and reference 11)</td><td data-label="What happened">Gamma's doctoral thesis becomes a book. The design patterns taken out of ET++, an application framework, become the starting point of the work of the four</td></tr><tr><td data-label="Year (where to check)">1993 (<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper</a>, Table 1 on p.3 and the list on p.13)</td><td data-label="What happened">The four publish their first paper. 23 patterns are already lined up at this point</td></tr><tr><td data-label="Year (where to check)">1994 (<a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">record by those involved</a>)</td><td data-label="What happened">In August, PLoP, the first conference for bringing patterns together. The book by the four, <em>Design Patterns</em>, is ready in time for a conference in October</td></tr><tr><td data-label="Year (where to check)">2009 (<a href="https://www.informit.com/articles/article.aspx?p=1404056">interview with three of them</a>)</td><td data-label="What happened">Three of the authors look back on the book. They talk of a proposal to move <a href="site-design-patterns-en.html#interpreter-reading-a-one-line-mark-and-turning-it-into-a-figure">Interpreter</a> and <a href="site-design-patterns-en.html#the-2-that-overlap-only-in-part">Flyweight</a> to a separate group and to add Null Object and others. Gamma speaks of wanting to drop <a href="site-design-patterns-en.html#singleton-making-only-one-window-used-by-all">Singleton</a></td></tr></tbody></table></div></div></div>
+
+<p>In the 1993 paper there are four names different from today's: Glue, Wrapper, Solitaire and Walker. Comparing the descriptions, they seem to correspond to Facade, Decorator, Singleton and Visitor respectively. The names too may have been chosen again as the patterns were used.</p>
+<p>The four are called the Gang of Four, and GoF is short for this.</p>
+</div></details><details class="sec" id="why-was-the-term-design-pattern-cut-out" open><summary><h2 class="sec-h2">Why was the term design pattern cut out?</h2></summary><div class="secbody">
+
+
+<p>There were already fixed notations and procedures for design. What was lacking was a form for handing on experience.</p>
+<p>The four saw good designers as relying not only on rules of notation and procedure but on a large amount of experience (<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper of 1993</a>, p.1). If that experience has no name, the next person has to find the same solution again from the beginning.</p>
+<p>Rochat and Cunningham tried to replace knowledge that had until then been passed on from generation to generation without being noticed with written patterns (<a href="https://c2.com/doc/oopsla88.html">report of 1988</a>).</p>
+<p>The trouble that the paper and the reports had in view may have been that a design that went well stays inside the person who made it.</p>
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-design-patterns" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of design patterns</h2></summary><div class="secbody">
+
+
+<h3 id="the-three-groups-of-the-23-patterns">The three groups of the 23 patterns</h3>
+<div><div class="tablefit ks-stack cases even"><div class="tablewrap"><table><thead><tr><th>Group (what it helps with)</th><th>Patterns (the links go to a page in Japanese)</th><th>Example on this site</th></tr></thead><tbody><tr><td data-label="Group (what it helps with)"><b>Creating</b> (Creational)<br>How to create objects</td><td data-label="Patterns (the links go to a page in Japanese)"><a href="site-design-patterns-en.html#the-background-pictures-a-shared-skeleton-with-parts-swapped-in">Abstract Factory</a>, <a href="site-design-patterns-en.html#builder-assembling-different-pages-by-the-same-procedure">Builder</a>, <a href="site-design-patterns-en.html#the-background-pictures-a-shared-skeleton-with-parts-swapped-in">Factory Method</a>, <a href="site-design-patterns-en.html#prototype-copying-the-original-passage-and-making-changes">Prototype</a>, <a href="site-design-patterns-en.html#singleton-making-only-one-window-used-by-all">Singleton</a></td><td data-label="Example on this site">Builder: "<a href="debt.html" hreflang="ja">What is debt?</a>" (in Japanese) and "<a href="euler-formula.html" hreflang="ja">Euler's formula</a>" (in Japanese) are assembled by the same procedure</td></tr><tr><td data-label="Group (what it helps with)"><b>Assembling</b> (Structural)<br>How to combine objects</td><td data-label="Patterns (the links go to a page in Japanese)"><a href="site-design-patterns-en.html#adapter-connecting-general-concepts-and-outside-theories-so-that-this-site-can-handle-them">Adapter</a>, <a href="site-design-patterns-en.html#the-background-pictures-a-shared-skeleton-with-parts-swapped-in">Bridge</a>, <a href="site-design-patterns-en.html#composite-a-contents-page-is-also-one-page">Composite</a>, <a href="site-design-patterns-en.html#decorator-layering-onto-the-finished-page-one-by-one">Decorator</a>, <a href="site-design-patterns-en.html#facade-giving-many-pages-one-entrance">Facade</a>, <a href="site-design-patterns-en.html#the-2-that-overlap-only-in-part">Flyweight</a>, <a href="site-design-patterns-en.html#proxy-going-to-fetch-only-when-pressed">Proxy</a></td><td data-label="Example on this site">Adapter: the page "<a href="mintzberg-schools-en.html">Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation</a>" connects an outside theory to this site's way of seeing</td></tr><tr><td data-label="Group (what it helps with)"><b>Behaving</b> (Behavioral)<br>How objects act on one another and divide responsibilities</td><td data-label="Patterns (the links go to a page in Japanese)"><a href="site-design-patterns-en.html#chain-of-responsibility-passing-a-pressed-link-to-a-keeper-who-can-take-it">Chain of Responsibility</a>, <a href="site-design-patterns-en.html#the-harness-rules-and-tools-for-working-with-ai">Command</a>, <a href="site-design-patterns-en.html#interpreter-reading-a-one-line-mark-and-turning-it-into-a-figure">Interpreter</a>, <a href="site-design-patterns-en.html#iterator-going-on-to-the-next-without-returning-to-the-shelf">Iterator</a>, <a href="site-design-patterns-en.html#mediator-gathering-the-opening-and-closing-of-windows-into-one-keeper">Mediator</a>, <a href="site-design-patterns-en.html#memento-going-back-to-the-window-that-was-open-before">Memento</a>, <a href="site-design-patterns-en.html#observer-letting-everyone-know-that-the-language-has-changed">Observer</a>, <a href="site-design-patterns-en.html#the-2-that-overlap-only-in-part">State</a>, <a href="site-design-patterns-en.html#strategy-preparing-several-ways-of-seeing-with-which-to-read-the-same-site">Strategy</a>, <a href="site-design-patterns-en.html#the-background-pictures-a-shared-skeleton-with-parts-swapped-in">Template Method</a>, <a href="site-design-patterns-en.html#page-marks-adding-ways-of-reading-with-visitor">Visitor</a></td><td data-label="Example on this site">Iterator: the "Previous / Next" found at the bottom of "<a href="abilities.html#能力を見る" hreflang="ja">Contents: Abilities</a>" (in Japanese) and elsewhere</td></tr></tbody></table></div></div></div>
+
+<p>The aim of each one is in the list in "<a href="site-design-patterns-en.html">Connecting This Site to Design Patterns</a>".</p>
+<h3 id="what-they-are-easily-confused-with">What they are easily confused with</h3>
+<div><div class="tablefit ks-stack years"><div class="tablewrap"><table><thead><tr><th>Something similar (example)</th><th>Difference from design patterns</th></tr></thead><tbody><tr><td data-label="Something similar (example)">Framework (ET++, from which Gamma took out patterns)</td><td data-label="Difference from design patterns">It is written as a program, and becomes a base that runs as it is. A pattern is a way of thinking, and one writes it oneself each time it is used</td></tr><tr><td data-label="Something similar (example)">Idiom (ways of writing C++ that Coplien collected in a book)</td><td data-label="Difference from design patterns">A concrete way of writing in one particular language. Patterns usually do not depend on the language</td></tr><tr><td data-label="Something similar (example)">Pattern language (the <a href="https://www.patternlanguage.com/labyrinth/apl-tour1.html">253 patterns for towns and buildings</a> of Alexander and his colleagues)</td><td data-label="Difference from design patterns">Many patterns are connected, and lead a design from beginning to end. The four write that their own patterns are not yet as coherent as that</td></tr></tbody></table></div></div></div>
+
+<p>All three are based on chapter 5, "Related Work" (pp.9–10), of the <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper of 1993</a>.</p>
+<p>How they differ from words with similar names, such as design rules and design theory, is in "<a href="design-words.html">Design rules, design patterns and the like: which word to use when</a>" (in Japanese).</p>
+<h3 id="what-this-does-not-say">What this does not say</h3>
+<ul>
+<li>It does not say that the more patterns are used, the better the design becomes. Gamma gives trying to use all 23 as an example of a poor way of using them (<a href="https://www.artima.com/articles/how-to-use-design-patterns">article of 2005</a>).</li>
+<li>Nor does it say that they are new inventions. The four put in their catalog only what had actually been used and had worked (<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper of 1993</a>, p.2).</li>
+</ul>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>The application is on hold. Whether design patterns can be seen as a process in one of the five stages of creation (field, wave, edge, vortex, bundle) has not yet been judged.</p>
+<p>There are three statements that look as if they could be clues.</p>
+<ul>
+<li><strong>They work once there is trouble:</strong> Gamma says that one probably appreciates a pattern only after feeling the pain of a design, such as a single change spreading its effects here and there (<a href="https://www.artima.com/articles/how-to-use-design-patterns">article of 2005</a>).</li>
+<li><strong>The same shape is found in separate places:</strong> Most of the patterns in the catalog of the four have been used at least twice. They were either found independently or have been used in a variety of fields (<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper of 1993</a>, p.2).</li>
+<li><strong>Gathering them does not always make a whole:</strong> Alexander says that many of the pattern languages they made were collections of good ideas but did not generate coherent designs (<a href="https://www.patternlanguage.com/archive/ieee.html">talk of 1996</a>).</li>
+</ul>
+</div></details><details class="sec" id="how-are-design-patterns-used-within-this-site" open><summary><h2 class="sec-h2">How are design patterns used within this site?</h2></summary><div class="secbody">
+
+
+<p>On this site, three kinds of talk about design patterns overlap.</p>
+<ul>
+<li><strong>Arranging content:</strong> This is about knowledge management. The writer uses them to decide the role of a page. A contents page is a Facade, and a page that connects a general concept or an outside theory is an Adapter.</li>
+<li><strong>Programs:</strong> This is about coding. The writer assembles pages and makes the screen work. The small pop-up window has the same form as Proxy.</li>
+<li><strong>The theory and its methods:</strong> This is about the reader consulting this site like a book of design patterns. The reader reads names such as "<a href="shape-of-debt.html">What Is the Shape of Debt?</a>" (in Japanese), given to things that come up again and again.</li>
+</ul>
+<p>How to tell the three apart, with actual examples, is in "<a href="site-design-patterns-en.html#sdp-views">Three viewpoints that are easily mixed up</a>".</p>
+<p>"<a href="information-processing-patterns.html">Design Patterns of Information Processing</a>" (in Japanese), which is under construction, is a page that looks for the patterns that appear many times in the information processing of people and projects. It is not an explanation of the 23 patterns.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>The same term "design pattern" may sound like something different depending on the stage of development of the person receiving it. Here the page looks at what the list of 23 patterns is likely to be received as when someone recommends it.</p>
+<p>From here on is this page's inference. It is lined up row by row with the statements of Cook-Greuter, a researcher of development, that were used as its basis. All the features of each stage are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".</p>
+<div id="dp-stages-table" data-peek-title="How &quot;design pattern&quot; is received">
+
+<div class="tablefit ks-stack cases even">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>How "design pattern" may be received, with examples (inference)</th>
+<th>Source statements used as the basis (Cook-Greuter)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote>Self-protective</a></td>
+<td data-label="How &quot;design pattern&quot; may be received, with examples (inference)">It may sound like a word with which those who know the names gain the upper hand on the spot. The person is likely to use it when it brings a gain right in front of them, or when they would be blamed for not using it.<br>Example: In a meeting someone brings up the name of a pattern, and the person feels that their not knowing it has been exposed</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">Rules mostly followed for immediate advantage or to avoid punishment</a> (p.25)<br><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">If one understands, one can move things as one likes</a> (p.25)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote>Conformist</a></td>
+<td data-label="How &quot;design pattern&quot; may be received, with examples (inference)">It may be received as a rule, “there are 23 correct forms, and one makes things according to them”, and the person may wait for instructions on which to use. That everyone uses them is likely to become the reason for using them.<br>Example: The person asks first, “Which one should I use in this situation?”</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">Rules taken as given</a> (p.32)<br><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">Clear instructions preferred</a> (p.34)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote>Expert</a></td>
+<td data-label="How &quot;design pattern&quot; may be received, with examples (inference)">It may be received as a skill to be acquired and mastered perfectly. It is also likely that other people's designs are measured by how many patterns they know and whether they are written according to the definition.<br>Example: Looking at what someone else wrote, the person says “That is not a Strategy” and corrects the difference from the definition</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">One right way</a> (pp.37–38)<br><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">Adding an opinion to come out on top</a> (p.38)<br><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">Standing out by expert knowledge</a> (p.37)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote>Achiever</a></td>
+<td data-label="How &quot;design pattern&quot; may be received, with examples (inference)">It may be received as a tool for making things quickly and so that they are easy to fix. The person is likely to choose what fits the goal and to check the effect by the results.<br>Example: The person puts one in at a place that needs many fixes, and looks at whether the work of fixing has gone down</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">Proceeding by plan, and reviewing</a> (p.42)<br><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">Rewarded by good results</a> (p.45)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote>Pluralist</a></td>
+<td data-label="How &quot;design pattern&quot; may be received, with examples (inference)">It may be received as one of many ways of seeing. The person is likely to ask first who called what a “problem”, and to find it hard to decide whether the list of 23 is right.<br>Example: Before opening the list, the person talks it over with others: “For whom is that a problem?”</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">All views seem equally valid</a> (p.53)<br><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">Finding out what the problem is</a> (p.56)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote>Strategist</a></td>
+<td data-label="How &quot;design pattern&quot; may be received, with examples (inference)">It may be received as a word for comparing good points and drawbacks and judging whether something fits the situation. Not using it is also likely to become one of the things that can be chosen.<br>Example: The person uses them only in places that change easily, and does not use them in a small program</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">Comparing views, then choosing</a> (p.66)<br><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">Two values that depend on each other</a> (pp.66–67)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote>Construct-aware / Ego-aware</a></td>
+<td data-label="How &quot;design pattern&quot; may be received, with examples (inference)">The very act of giving names and marking things off may look like a frame that people made. While knowing that it is useful, the person is likely to question that marking off too.<br>Example: The person takes up, as a topic in itself, how the lines were drawn that divided them into 23</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">Time and the self as constructs too</a> (p.73)<br><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">A not-knowing that reaches everywhere</a> (p.76)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "design pattern" is received</summary>
+
+<p>The basis column shows the headings given to the statements and the pages of the original source. Pressing one opens, in a small window, a short summary of that stage and the list of its headings. The examples were made up by Claude to help picture the scene, and they too are inference.</p>
+<p>The basis column picks out, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on rules and rightness, how other people are seen, feelings, looking ahead, and control, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the term design pattern is received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to the term "design pattern". Even within one stage there can be many ways of receiving it.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.</p>
+</details>
+
+</div>
+
+<p>Patterns were made as a common vocabulary for conveying ideas about design to one another. Even when people use the same names, if some hear them as rules to be kept and others as tools to be chosen, they may talk past each other.</p>
+<p>Source: <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (a pre-publication draft made public by the author). The page numbers are those printed in this draft. In the Japanese original, the translation is by Claude.</p>
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>As patterns are gathered, do they become a coherent whole?</li>
+</ul>
+<details class="acc"><summary>More — where this question comes from</summary>
+
+<p>Alexander says that in the buildings built with their own patterns too, parts got better, but they did not reach what had been aimed at (<a href="https://www.patternlanguage.com/archive/ieee.html">talk of 1996</a>).</p>
+</details>
+
+</div></details><details class="sec" id="how-this-page-was-made"><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+<p>The 1993 paper by the four was read in the Wayback record of a copy that had been placed on a course page of Duke University. The page numbers are those of that copy. The aims and groups of the 23 were checked against the table and list in the paper and against course materials of Carnegie Mellon University. The events from 1990 to 1994 are based on a record that those involved wrote afterwards. How design patterns may be received at each stage is Claude's inference, and has not been checked by asking people. Claude is responsible for the text.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<ul>
+<li>Beck, K. &amp; Cunningham, W. (1987). <a href="https://c2.com/doc/oopsla87.html">Using Pattern Languages for Object-Oriented Programs</a>. Technical Report CR-87-43.</li>
+<li>Rochat, R. &amp; Cunningham, W. (1988). <a href="https://c2.com/doc/oopsla88.html">The Vision of the Pattern Language of Programs</a>.</li>
+<li>Gamma, E., Helm, R., Johnson, R. &amp; Vlissides, J. (1993). <a href="https://doi.org/10.1007/3-540-47910-4_21">Design Patterns: Abstraction and Reuse of Object-Oriented Design</a>. ECOOP ’93, LNCS 707, 406–431. (<a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">Copy on a university course page</a>)</li>
+<li>Alexander, C. (1996). <a href="https://www.patternlanguage.com/archive/ieee.html">The Origins of Pattern Theory</a>. Record of a talk at OOPSLA ’96.</li>
+<li>Norvig, P. (1996). <a href="https://norvig.com/design-patterns/design-patterns.pdf">Design Patterns in Dynamic Programming</a>. Slides of a talk.</li>
+<li>Venners, B. (2005). <a href="https://www.artima.com/articles/how-to-use-design-patterns">How to Use Design Patterns: A Conversation with Erich Gamma, Part I</a>.</li>
+<li>O’Brien, L. (2009). <a href="https://www.informit.com/articles/article.aspx?p=1404056">Design Patterns 15 Years Later</a>.</li>
+<li><a href="https://c2.com/ppr/wiki/WikiPagesAboutWhatArePatterns/HistoryOfPatterns.html">History Of Patterns</a>. Portland Pattern Repository (a wiki page written by those involved).</li>
+<li><a href="https://www.patternlanguage.com/labyrinth/apl-tour1.html">An Introduction to A Pattern Language, the Book</a>. PatternLanguage.com.</li>
+<li>Cook-Greuter, S. R. (2013). <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Nine Levels of Increasing Embrace in Ego Development</a>. A pre-publication draft made public by the author.</li>
+<li>Le Goues, C. &amp; Vasilescu, B. (2022). <a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">A Quick Tour of all 23 GoF Design Patterns</a>. Course material.</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="site-architecture-en.html">Contents: Types of Pages</a> ・
+                <a href="site-design-patterns-en.html">Connecting This Site to Design Patterns</a> ・
+                <a href="design-patterns.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

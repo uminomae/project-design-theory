@@ -72,7 +72,7 @@ As for how to stop when looking at the other person's mind, "[People Side of Cur
 |---|---|
 | How to look at value when deciding | [Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-use) |
 | The word value | [What Is Value](value-en.html) |
-| What can happen when only one yardstick is pursued | [The Self-Destruction of the Good](good-self-destruction.html#gs-target) (in Japanese) |
+| What can happen when only one yardstick is pursued | [The Self-Destruction of the Good](good-self-destruction-en.html#gs-target) |
 
 </div>
 
@@ -88,7 +88,7 @@ As for how to stop when looking at the other person's mind, "[People Side of Cur
 |---|---|
 | Holding, and what supports it | [What Is Holding (*hōji*)](holding.html) (in Japanese) |
 | A provisional idea that sees the sense that something is off as a notice of the amount that will be thrown away | [Seeing the Act of Deciding with a Circle and Two Axes: Provisional Idea 1](decision-circle-en.html) |
-| The example of a fire commander who decided at once to pull out while unable to say what did not fit | [What Is Lack](lack.html#何が合わないのかを言えないまま感じる) (in Japanese) |
+| The example of a fire commander who decided at once to pull out while unable to say what did not fit | [What Is Lack](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
 
 </div>
 
@@ -119,7 +119,7 @@ How long to hold it changes with the situation, and there is no right answer, as
 |---|---|
 | The view that a miss is reflected in later decisions | [Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when) |
 | The flow back from carrying out to design and to analysis of the current state | [The Flow of Project Design](design-flow.html) (in Japanese) |
-| That a failure looks different while one is in it and when one looks back on it | [The Direction of Time](no-road-ahead.html#nr-fail) (in Japanese) |
+| That a failure looks different while one is in it and when one looks back on it | [The Direction of Time](no-road-ahead-en.html#nr-fail) |
 
 </div>
 

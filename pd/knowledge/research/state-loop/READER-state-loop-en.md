@@ -1,0 +1,392 @@
+---
+title: "What Are State Transitions of the Mind?"
+status: English edition of READER-state-loop.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+date: 2026-12-29
+---
+
+# What Are State Transitions of the Mind?
+
+<div class="reader-lead glow-card" id="sl-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, connects explanations from within this site and explains state transitions of the mind.</p>
+<p>Question: what is a state of the mind, and how does it shift?</p>
+<p>Answer for now: a state of the mind is which fear is showing, and with how strong a grip. A state transition of the mind is a change in which the balance of the forces on the mind changes, the grip of protecting tightens or loosens, and the way of responding becomes different from before.</p>
+<p>Outline: the page sets out what a state of the mind is, looks at what moves a state and by what paths it shifts, and then widens the view to person and person, to one person and a group, and to things such as time and money.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>The same person sometimes opens up and sometimes closes up to the same thing. What is different at those times?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>This page sees what a person fears as something that does not change easily over a short time. What changes is the strength of the grip of protecting. When it tightens, the person goes into protecting; when it loosens, the ways of responding widen.</p>
+<p>After being shaken, a person can go on holding what is there if there is support. If there is not enough, they turn toward protecting. Part of the support comes from what state the people nearby are in now.</p>
+<p>This is not something that tells what will happen next. It is for looking over, together, the paths by which a state may shift and the places that are not yet known.</p>
+</div>
+
+<details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<div class="tablefit cols-2">
+
+| Item | Content |
+|---|---|
+| This page's definition | A state of the mind is which fear is showing, and with how strong a grip. To tell states apart, tolerance, pressure and support are looked at together with these. A state transition of the mind is a change in which the balance of the forces on the mind changes, the grip of protecting tightens or loosens, and the way of responding becomes different from before |
+| This page's viewpoint | It looks not at a person's personality or ability, but at their present state and at the field around them |
+| Conditions where it works | When you notice that another person's reaction, or your own, is different from usual. It is not used to judge people |
+
+</div>
+
+</details>
+
+## How can state transitions of the mind be provisionally defined?
+
+<!--OPEN-->
+
+### Starting from one question
+
+Suppose that at work someone asks you, "What happened with that matter?" There are days when you answer smoothly, days when you are at a loss for words, and days when you bristle.
+
+The same person is being asked the same thing. It is hard to think that ability or personality is swapped from day to day. What differs may be the state at that moment.
+
+### What a state of the mind is — the fear, and the strength of the grip
+
+<a id="sl-weight"></a>"[People Side of Current State Analysis](psyche-asis-en.html)" matches events against types of personality and levels of state. The two look at different things.
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>What is looked at</th><th>What it distinguishes</th><th>How easily it moves</th></tr></thead><tbody>
+<tr><td><b>Fear</b> (type)</td><td>Which weak spot the mind is unconsciously trying to protect</td><td>Does not change easily</td></tr>
+<tr><td><b>Grip</b> (level)</td><td>How strongly one is in the grip of that protecting. The stronger it is, the more defensive, reactive and automatic one becomes; the weaker it is, the looser</td><td>Goes up and down from day to day and from moment to moment</td></tr>
+</tbody></table></div></div>
+
+pjdhiro reads the combination of type and level not as a kind of person but as a present state ("[What are the kinds of fear?](protected-holes.html)", in Japanese). This page uses this as its definition of a state of the mind.
+
+<div class="reader-lead" id="sl-definition"><span class="reader-lead__label">Provisional definition</span>
+<p><b>A state of the mind</b> is which fear is showing, and with how strong a grip.</p>
+<p>To tell states apart, tolerance, pressure and support are looked at together with these.</p>
+<p><b>A state transition of the mind</b> is a change in which the balance of the forces on the mind changes, the grip of protecting tightens or loosens, and the way of responding becomes different from before.</p>
+</div>
+
+Fear and grip are the core, taken from the method. However, "answering smoothly" and "being at a loss for words" sometimes cannot be told apart by the strength of the grip alone. So the power to hold up (tolerance), the load that falls (pressure), and outside resources such as people and opportunities (support) are looked at together with them.
+
+If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop.html#pal-core)" (in Japanese, under construction), and how the five were decided on is in "[How the properties of a state were decided](project-pattern-state.html#pps-props)" (in Japanese, under construction).
+
+That the mind moves as many forces struggle with one another is called [psychodynamics](psyche-dynamics-en.html). Even while forces are struggling, there are times when the way of responding does not change. The point where the balance changes and even the way of responding changes is what this page calls "shifting". What moves over a short time is mainly the strength of the grip.
+
+When there are two or more things a person wants to protect, the grip, too, is looked at separately for each of them. This is because it seems likely that only one of them may loosen.
+
+There is no need to assign a level number. What is looked at is whether the way of responding in the same situation has become heavier than before.
+
+The sources for this way of writing, with types, levels, and movement from day to day, are in "[What Is the Enneagram](enneagram.html#型の中の健全さの九つのレベル)" and "[What are the kinds of fear?](protected-holes.html)" (both in Japanese).
+
+### Giving names to states
+
+<a id="five-states"></a>The strength of the grip is continuous. As it is, it is hard to talk about, so names are given to four places on it, looking also at the balance between the pressure and the tolerance and support.
+
+<div><div class="tablefit cols-4 ks-stack"><table><thead><tr><th>Name</th><th>Grip</th><th>Pressure, against tolerance and support</th><th>To "What happened with that matter?"</th></tr></thead><tbody>
+<tr><td><b>As usual</b> (in casual Japanese, <i>futsū</i>, "normal")</td><td>Medium or loose</td><td>The pressure is small and stays within tolerance</td><td>Answers smoothly</td></tr>
+<tr><td><b>Shaken</b></td><td>Medium or loose</td><td>The pressure presses close to the limit of tolerance; only just holding up</td><td>Is at a loss for words</td></tr>
+<tr><td><b>Protecting</b></td><td>Strong</td><td>Tends to come about when the pressure goes beyond tolerance</td><td>Bristles, and changes the subject</td></tr>
+<tr><td><b>Holding</b></td><td>Does not tighten; on the loosening side</td><td>The pressure continues but stays within tolerance and support</td><td>Says "It hasn't been decided yet", and thinks about it together with the other person</td></tr>
+</tbody></table></div></div>
+
+The fifth name, **changing**, points to the movement in which the grip goes on loosening. In the figure it is drawn not as a box but as a thick arrow. Where it arrives is, again, "as usual".
+
+<!--FIGURE:state-loop-five-en-->
+
+<details id="sl-values"><summary>More — seen by the five values</summary>
+
+This table divides the column "Pressure, against tolerance and support" in the table above into separate values. The three words strong, medium and loose are rough guides for looking quickly. They are not for diagnosing people.
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>State</th><th>Fear</th><th>Grip</th><th>Tolerance</th><th>Pressure</th><th>Support</th></tr></thead><tbody>
+<tr><td><b>As usual</b></td><td>Present</td><td>Medium or loose</td><td>Enough</td><td>Small; stays within tolerance</td><td>Either way</td></tr>
+<tr><td><b>Shaken</b></td><td>Present</td><td>Medium or loose</td><td>Only just enough</td><td>Presses close to the limit of tolerance</td><td>Only just enough, together with tolerance</td></tr>
+<tr><td><b>Protecting</b></td><td>Present</td><td>Strong</td><td>Tends to come about when it runs out. May continue even after it returns</td><td>Tends to come about when it goes beyond tolerance. May continue even after it settles</td><td>Either way</td></tr>
+<tr><td><b>Holding</b></td><td>Present</td><td>Does not tighten; on the loosening side</td><td>Enough. Internalized psychological resources also work</td><td>Continues, but stays within bounds</td><td>Works on tolerance when it is made use of. Even with little of it, one can go on holding</td></tr>
+<tr><td><b>Changing (arrow)</b></td><td>Present</td><td>Goes on loosening compared with before</td><td>Goes on increasing. It sometimes happens after tolerance has been used up</td><td>Stays within bounds even if it continues, or has been released</td><td>Being made use of</td></tr>
+</tbody></table></div></div>
+
+What separates the states is the strength of the grip and the size of the pressure. The pressure is looked at in comparison with tolerance and support.
+
+</details>
+
+The names are landmarks, not clear dividing lines. pjdhiro sees a state not as switching suddenly at a certain point but as shifting while the proportions change little by little. When one has two states half and half, that is conflict. So when it is hard to settle on one, one looks at which two states one is between, and which of them one is closer to.
+
+Protecting is not a bad state. "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese) sees protecting not as a sign of illness but as a coping response. This page also sees it as very rare for fear to disappear completely.
+
+### Before giving a name, decide the span of time
+
+<a id="sl-span"></a>Suppose you were asked "What happened with that matter?" and bristled. It may have been only for that one moment. Or you may have been avoiding the subject ever since the morning. When the span of time being looked at differs, the name given changes too.
+
+The name of a state is given to a way of responding that continues within the span that was decided. If the same way of responding is seen at two points apart from each other, it is taken to be continuing. A moment's anger or hesitation does not determine the state over a large span, but it is a clue to what is happening.
+
+The way of deciding a span and looking in order is in "[Looking quickly, on the spot](psyche-asis-loop.html#pal-quick)" (in Japanese, under construction).
+
+Within a short movement, too, a similar shape can sometimes be seen: being shaken, holding, and starting to move again. pjdhiro sees similar shapes as appearing [nested, in large and small spans](creation-framework-en.html#cf-scale). Because the shapes are similar, things of different spans become easy to mistake for one another.
+
+When two people's readings do not agree, too, one may be looking at a remark made just now and the other at this past year. Before asking which is right, they can try matching their spans.
+
+### Tracing it in one person
+
+How one person passes through the states is traced, using *Run, Melos!* and *Frieren: Beyond Journey's End* as examples, in "[A design pattern for projects: State](project-pattern-state.html#pps-stories)" (in Japanese, under construction).
+
+## What moves a state?
+
+<!--OPEN-->
+
+<a id="sl-causes"></a>If what moves is mainly the strength of the grip, the next thing one wants to know is what tightens it and what loosens it. "People Side of Current State Analysis" divides what bears on the mind into factors inside and outside. Here they are lined up by the side that tightens and the side that loosens.
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>What moves it</th><th>The side on which the grip tightens</th><th>The side on which the grip loosens</th></tr></thead><tbody>
+<tr><td><b>Pressure</b> (outside): the load that falls on the mind from the environment</td><td>It goes beyond tolerance. Words arrive that touch the weak spot one wants to protect</td><td>It decreases and comes within tolerance</td></tr>
+<tr><td><b>Tolerance</b> (inside): the power to hold up</td><td>It decreases through tiredness or poor condition. When fixation is strong, <a href="developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある">one tends to return to an earlier place</a> (in Japanese)</td><td>Physical strength returns. One can separate the boundary between oneself and others. With <a href="shikan.html"><i>shikan</i></a> (stopping and seeing; in Japanese), one can notice what has welled up</td></tr>
+<tr><td><b>Support</b> (outside): resources that are outside, such as people and opportunities</td><td>There is none. Or there is, but one cannot make use of it</td><td>There is someone who listens with empathy. One confides in someone and relies on them. One can get meals and rest (<a href="defense-mechanisms.html#防衛はゆるむことがある">defenses sometimes loosen</a>, in Japanese)</td></tr>
+</tbody></table></div></div>
+
+What is counted under pressure and tolerance is in "[holes, pressure, tolerance](psyche-asis-en.html#pa-load)". The item name support does not appear in the method. It was read as corresponding to what is written there as the power to let the load go outside, and as opportunities for recovery.
+
+There are also things that do not fit fully into the three. An example is moving by [being drawn](falling.html) (in Japanese), as with curiosity or falling in love. It cannot be said for certain to be either pressure or support.
+
+### The conditions at the fork — a similar shape seen in the theories of three people
+
+The shape in which the path divides after being shaken can also be seen in separate theories.
+
+<div><div class="tablefit cols-4 ks-stack"><table><thead><tr><th>Author</th><th>Where one is shaken</th><th>Where the path divides to</th><th>The condition that divides it</th></tr></thead><tbody>
+<tr><td>Schein (<a href="psychological-safety-en.html">What Is Psychological Safety</a>)</td><td>News arrives that goes against expectations</td><td>The entrance to change, or denial and defense</td><td>Whether there is enough psychological safety</td></tr>
+<tr><td>Rogers (<a href="anxiety.html">What Is Anxiety</a>, in Japanese)</td><td>One's image of oneself and one's experience disagree, and one becomes anxious</td><td>Whether a change of personality takes place</td><td>Whether six conditions of the relationship continue over a certain period</td></tr>
+<tr><td>Maslow (<a href="self-realization.html">What Is Self-Realization</a>, in Japanese)</td><td>There is anxiety about growing</td><td>Growing forward, or staying in safety</td><td>Which is greater, the delight or the anxiety</td></tr>
+</tbody></table></div></div>
+
+It was Claude who lined them up. It cannot be said that the three are saying the same thing.
+
+### Three clues for looking at the conditions
+
+- **Look at the balance.** The size of the pressure alone does not decide it. The path seems to change with the balance against tolerance and support.
+- **Look at whether it continues.** Rogers requires that the conditions continue over a certain period. One word of encouragement is not necessarily enough.
+- **Look at what is holding it back.** There is a view that removing the forces that hold something back is easier than adding forces that push ("[What Is Psychological Safety](psychological-safety-en.html)").
+
+This page sees the side of these conditions as mainly where the people around can lend a hand. The state itself cannot be changed even by ordering it.
+
+## By what paths does it shift?
+
+<!--OPEN-->
+
+<a id="sl-paths"></a>When the conditions change, what path does a state take? Five paths are taken out of the explanations within this site.
+
+<div><div class="tablefit cols-4 ks-stack"><table><thead><tr><th>Path</th><th>From where</th><th>What changes</th><th>To where</th></tr></thead><tbody>
+<tr><td><b>Being shaken</b></td><td>As usual</td><td>The pressure presses close to the limit of tolerance</td><td>Shaken</td></tr>
+<tr><td><b>Being shaken</b> (the returning side)</td><td>Protecting</td><td>The protection begins to come undone</td><td>Shaken</td></tr>
+<tr><td><b>Protecting</b></td><td>Shaken</td><td>The pressure goes beyond tolerance, and the grip tightens</td><td>Protecting</td></tr>
+<tr><td><b>Holding</b></td><td>Shaken</td><td>The continuing pressure comes within bounds, for example by making use of support</td><td>Holding</td></tr>
+<tr><td><b>Changing</b></td><td>Holding</td><td>The grip goes on loosening</td><td>As usual</td></tr>
+<tr><td><b>Going back</b></td><td>Holding; or as usual, after the grip has loosened</td><td>Strong pressure falls, and the grip tightens again</td><td>Protecting</td></tr>
+</tbody></table></div></div>
+
+All of these are paths by which a state "may shift"; it is not said that it always shifts this way.
+
+### Being shaken
+
+When the pressure presses close to the limit of tolerance, one is shaken. From protecting, too, one returns to being shaken. pjdhiro takes anxiety as something that arises when one returns from a state in which one was protecting the mind to seeing reality directly ("[What Is Anxiety](anxiety.html)", in Japanese). That it has become painful may also be a sign that the protection has begun to come undone.
+
+### Protecting
+
+When the pressure goes beyond tolerance, the grip tightens and one tends to go into protecting. It gets one through the moment. But the feelings that were not fully processed sometimes [build up or leak out](emotional-processing-mine.html#epm-left) (in Japanese). Even when the pressure has gone, if the grip stays strong, the protecting continues.
+
+### Holding
+
+This is the place where one can stay shaken without going back to protecting. Not knowing, and discomfort, are [held as questions](holding.html) (in Japanese). It takes an environment and relationships that give support. pjdhiro sees spirituality, too, as something that gives support.
+
+### Changing — the grip loosens
+
+While one is holding, the grip sometimes begins to loosen. The chapter "[Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある)" (in Japanese) gives two sides: the side that points at the mind and the side that enfolds it. They are seeing what has welled up in one's own mind, and being in a situation in which one does not have to protect oneself.
+
+The course of loosening seems to show in the depth of acceptance as well. From "It can't be helped. But I can't accept it", through a place where one feels frustration and sadness, one [goes falling](acceptance-names.html#現実逃避から腹に落ちるまで) (in Japanese) to "It is all right as it is". It does not go straight ahead but moves back and forth. When one will fall there cannot be decided.
+
+### Going back
+
+Even after the grip has loosened, under strong pressure one sometimes goes back to protecting. Going back is not only a bad thing. It is written that there are also [people who notice that it is a temporary step back and go on ahead](developmental-stages.html#戻ることは悪いことだけではない) (in Japanese).
+
+<details><summary>More — there are other paths too (the figure of the whole)</summary>
+
+Being shaken is not only painful. Drawn by curiosity, one sometimes goes toward being shaken of one's own accord. After being shaken, one sometimes laughs and it comes undone. And sometimes, as when falling in love, by the time one notices, one has already changed.
+
+<!--FIGURE:state-loop-whole-en-->
+
+In this figure, being in the middle of changing is also shown as one box.
+
+The broken lines in the figure are places where Claude has extended to the movement as a whole what an explanation within the site says about one situation. The arrows mean "may shift"; they do not say that it always shifts.
+
+</details>
+
+### Over how much time does it move?
+
+<a id="sl-time"></a>The speed of movement differs with what is being looked at.
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>What is looked at</th><th>How fast it moves</th><th>Page with more detail</th></tr></thead><tbody>
+<tr><td>Strength of the grip</td><td>Goes up and down from day to day and from moment to moment</td><td><a href="protected-holes.html">What are the kinds of fear?</a> (in Japanese)</td></tr>
+<tr><td>Stage of ego development</td><td>The level one can ordinarily use stably. It can go forward, and it can also go back</td><td><a href="developmental-stages.html">What Are Developmental Stages</a> (in Japanese)</td></tr>
+<tr><td>Type of personality (kind of fear)</td><td>It is written that the basic type does not change to another</td><td><a href="protected-holes.html">What are the kinds of fear?</a> (in Japanese)</td></tr>
+</tbody></table></div></div>
+
+The section "[Stages and states](developmental-stages.html#段階と状態)" (in Japanese) gives the view that states move back and forth regardless of the stage of development. The grip moves even over a short time, but it also seems possible for protecting, or for holding, to continue for many years.
+
+## What is added when looking at a state?
+
+<!--OPEN-->
+
+### Looking separately at "doing" and "ending up"
+
+<a id="sl-do-fall"></a>Two sides are mixed in a way of responding. Leaving one's seat or writing a reply is something one does. Being at a loss for words or flaring up is something one finds one has ended up in.
+
+If they are written mixed together, even what one ended up in looks as if it had been done on purpose. So one tries writing "doing" in the upper row and "ending up" in the lower row. Places where one of them stops the other, or sets it moving, may come into view.
+
+They are separated to make them easier to see. Both are happening to the same one person. Even what the person themselves ended up in can look, to those around, like something the person is doing ("[What Is Falling](falling.html)", in Japanese). What cannot be said to be either is placed between the two rows.
+
+### Seeing resources behind pressure, tolerance and support
+
+<a id="sl-resources"></a>What changed the trigger can sometimes be traced back one more step. Time to rest the body, a mouthful of water, someone who is waiting, news that has arrived. Each of them can probably be seen as one of the resources called people, things, money, time and information.
+
+On the side of the mind, too, there are things that are called resources. One study of stress counts key skills, and traits such as self-efficacy and self-esteem, among personal resources (<a href="https://en-coller.tau.ac.il/sites/coller-english.tau.ac.il/files/RP_310_Westman.pdf">Chen et al. 2015</a>).
+
+This page does not see resources as changing a state directly. It sees them as able to work on the shift by reducing pressure, by restoring tolerance, or by becoming support. The same water or the same rest does not work on some days.
+
+## What is happening between person and person?
+
+<!--OPEN-->
+
+One of the things that move a state was support. Where does support come from?
+
+When one is listening to a friend confide something, strong anxiety sometimes wells up in the listener too. "[What Is Empathy](empathy.html#名前ごとに聞く人の側で起きていること)" (in Japanese) looks separately at the movements that follow. Sometimes, pushed by the anxiety, the listener immediately piles on advice. Sometimes the listener goes on listening while holding the anxiety.
+
+Seen as state transitions, this becomes as follows.
+
+<!--FIGURE:state-loop-between-en-->
+
+The other person's being shaken passes over to oneself. If one can go on holding, that becomes support for the other. If one turns to protecting and hurries them, that becomes pressure for the other.
+
+Seen this way, the field is no longer only a container that surrounds people from outside. **The field is made of the states of other people.**
+
+When one wants the other person to change, where to look first changes too. Before moving the other person, one looks at whether one is now able to go on holding what has been shaken in oneself.
+
+### One person and a group
+
+Let us try applying the names of the states to teams and organizations as well.
+
+- **Shaken:** in a meeting, something tense arises. Sometimes it [comes undone](meeting.html) (in Japanese) with laughter.
+- **Protecting:** rules and behavior that avoid awkwardness continue. The management scholar Argyris writes of this as [organizational defenses](psychological-safety-en.html#that-it-means-being-kind-with-no-rigor). Finding the causes and reducing them is hindered as well.
+- **Changing:** the present level comes undone, and there is a shift to [a new level](psychological-safety-en.html#1947-lewins-three-steps-of-change).
+
+When one person puts their anxiety into words, the field sometimes moves. When the field is avoiding awkwardness, the one person's mouth closes.
+
+However, whether a group may be seen as if it were one large person is not settled. There is [pjdhiro's hypothesis](nonaka-complement-en.html) that the same shape repeats in the entrepreneur, the organization and society. There is also [a theory](society-stages.html) (in Japanese) that the individual and the group are not similar but stand in a relation of complementing each other.
+
+### Time, money, the body, information
+
+Besides people, things have effects too. It does not seem that things directly determine a state. They have effects on how much one is shaken, on whether one can go on holding, and on whether one closes up.
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>Thing</th><th>Where it has an effect</th><th>Clue</th></tr></thead><tbody>
+<tr><td>News that goes against expectations</td><td>Being shaken begins</td><td><a href="psychological-safety-en.html#1995-schein-looks-back-on-lewin">What Is Psychological Safety</a></td></tr>
+<tr><td>Hunger</td><td>One is shaken more, and it sometimes looks like the other person's fault</td><td><a href="survival-trust-signals.html">Signals of Survival and Trust</a> (in Japanese)</td></tr>
+<tr><td>Money for which the amount one can afford to lose was decided in advance</td><td>Even if one misses, one can try the next thing, and one can go on holding</td><td><a href="effectuation.html">Effectuation</a> (in Japanese)</td></tr>
+<tr><td>Time to spare</td><td>One can be nearby and give support</td><td><a href="nonaka-complement-en.html">A page that reads Nonaka's theory</a></td></tr>
+<tr><td>An approaching deadline</td><td>There is an explanation that the team closes up and it becomes hard to reopen the discussion</td><td><a href="psychological-safety-en.html#stages-of-psychological-safety">What Is Psychological Safety</a></td></tr>
+<tr><td>Meals and rest</td><td>They work on the side where the protection comes undone</td><td><a href="defense-mechanisms.html">What Are Psychological Defense Mechanisms</a> (in Japanese)</td></tr>
+</tbody></table></div></div>
+
+Even the same thing works differently depending on what it looks like a sign of. Money becomes a condition for surviving, and it also becomes a sign of one's position among people.
+
+Matching the places where they have an effect to the states is this page's reading.
+
+## Where did the view called state transitions of the mind come from?
+
+<!--OPEN-->
+
+On this site, similar movements were written about on separate pages: protecting and anxiety, acceptance, reviewing the way of doing things, and gaps that were put off. They were laid over one another into one. The definition of a state is taken from the way of reading the types and levels of the Enneagram that People Side of Current State Analysis uses.
+
+The way of writing in which the response to the same call changes with the present state is borrowed from the State pattern in program design. How it is borrowed, and the steps for writing it out, are in "[A design pattern for projects: State](project-pattern-state.html)" (in Japanese, under construction).
+
+## Why was the view called state transitions of the mind needed?
+
+<!--OPEN-->
+
+When things are looked at separately, the connections are overlooked.
+
+Sometimes a person knows that a way of proceeding does not fit and still cannot fix it. If one looks only at the way of doing things, it looks as if there are not enough clues. When what was said about protecting is laid over it, it begins to look as if the clues have arrived and the person may be in a state in which they cannot receive them.
+
+A project is something that is remade while it moves forward. This view was placed here in order to look together, when the remaking stops, at the way of doing things, the states of the people, and the field.
+
+## Fine points in the shadow of state transitions of the mind
+
+<!--OPEN-->
+
+### What goes into the same view
+
+These are subjects tried against the view. They are only seen as similar; it is not said that they follow the same law. Places where nothing is written were left as "empty".
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>Subject</th><th>Shaken</th><th>Protecting</th><th>Holding</th><th>Changing (the loosening movement)</th></tr></thead><tbody>
+<tr><td><a href="acceptance-names.html#現実逃避から腹に落ちるまで">Acceptance</a> (in Japanese)</td><td>Feeling frustration and sadness</td><td>Denying it, trying not to see it</td><td>Pointing at it while feeling it</td><td>It has sunk in, down to the gut</td></tr>
+<tr><td><a href="asis-tobe-loops.html#いつ方法のほうを見直すか">Reviewing the way of doing things</a> (in Japanese)</td><td>It does not sit right</td><td>Going on while it does not fit</td><td>Holding the sense that something is off, as a question</td><td>Reviewing the way of doing things and fixing it</td></tr>
+<tr><td><a href="trust.html">When expectations are betrayed</a> (in Japanese)</td><td>Despairing</td><td>Blaming others</td><td>Empty</td><td>Accepting</td></tr>
+<tr><td><a href="debt-shapes.html">A gap that was put off</a> (in Japanese)</td><td>It comes to the surface in a situation where pressure falls</td><td>Putting it off</td><td>Empty</td><td>Taking the trouble to remake it</td></tr>
+<tr><td><a href="falling.html">Falling in love</a> (in Japanese)</td><td>Empty</td><td>Empty</td><td>Empty</td><td>By the time one notices, one is in love</td></tr>
+</tbody></table></div></div>
+
+### Points that are easy to mistake
+
+- **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Reading Kinds of Acceptance by Depth](acceptance-names.html#謝っているように見えて守っているとき)", in Japanese).
+- **Holding is not always good.** If the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
+- **It is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions.html) (in Japanese).
+
+## Applied to the five stages of creation
+
+<!--OPEN-->
+
+Applying it is on hold. Even though the number five is the same, the two are different ways of cutting. The five stages of creation (field, wave, edge, vortex, bundle) sometimes run at the same time, and they are not drawn as transitions between states.
+
+## Where can state transitions of the mind be used within this site?
+
+<!--OPEN-->
+
+To try it in a situation of one's own, one can ask the following three questions.
+
+1. Whereabouts do I seem to be now? Do not settle on one; name two or more.
+2. Do the people nearby seem able to go on holding while shaken? Do they have enough time and rest?
+3. Among the things that may happen next, which can be checked?
+
+For writing out one case oneself, and for looking at examples that have been written out, "[A design pattern for projects: State](project-pattern-state.html)" (in Japanese, under construction) can be used. For looking at it as a continuation of current state analysis of the mind, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop.html)" (in Japanese, under construction) can be used. For choosing from what is troubling you, there is "[A guide to the pages on states of mind](state-loop-guide.html)" (in Japanese, under construction).
+
+The same questions can also be handed over when consulting an AI. In that case, add "Do not settle on one state" and "Do not make up paths that are not written".
+
+## Falling
+
+<!--OPEN-->
+
+- **Making a transition**: the balance of forces changes, and the way of responding becomes different from before.
+
+This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling.html), in Japanese). There is no how-to for it.
+
+## How might it be received, depending on the stage of development?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Held questions
+
+<!--OPEN-->
+
+- In the place of holding, when does the grip begin to loosen?
+- What should we call the place where the pressure has gone beyond tolerance but the grip has not yet tightened?
+- When one is shaken from being as usual, may we say that the state has shifted even if the strength of the grip has not yet changed?
+- Is it better to place pressure and support on the side of the environment? Or on the side of the person who receives them?
+- Is it better to include the strength of fixation in tolerance? Or does it overlap with the grip?
+- Where there are more than three people, how does being shaken pass from one to another?
+- When there is a difference in power or position, how do support and pressure change?
+- How do the culture and rules of a group change?
+- How can the movement of going toward being shaken of one's own accord, drawn by enjoyment, be told apart from the movement of escaping from pressure?
+
+## How this page was made
+
+This page was written by Claude at pjdhiro's request (2026-12-27). The definition of a state was taken from the way of reading types and levels found in "People Side of Current State Analysis" and "What are the kinds of fear?". On 2026-12-28, the three values that are looked at together to tell states apart, and the explanation of shifting, were added. The sentences added are Claude's proposal. The ways in which states shift were gathered from descriptions, on pages within this site, of protecting growing stronger or loosening. How the states are named, how the paths are divided, and how the subjects are applied are Claude's proposal.
+
+## Sources
+
+- Chen, S., Westman, M., & Hobfoll, S. E. (2015). [The Commerce and Crossover of Resources: Resource Conservation in the Service of Resilience](https://en-coller.tau.ac.il/sites/coller-english.tau.ac.il/files/RP_310_Westman.pdf). (The paragraph on the four ways of dividing resources was checked in the text)
+
+The original sources of the other theories referred to are in the sources of each linked page.

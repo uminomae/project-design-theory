@@ -280,7 +280,7 @@ Splitting them into three and naming them is Claude's arrangement. The three see
 
 ### In pjdhiro's case: seeing the grip of protecting as shifts of state
 
-pjdhiro sees the first dynamics as shifts in the state of the mind. There are five factors: fear, pressure, tolerance, support, and the grip of protecting. Pressure pushes; tolerance and support hold up. When that balance changes, the grip tightens or loosens, and the way of responding can change. The details are in "[What are the state transitions of the mind?](state-loop.html)" (in Japanese, under construction).
+pjdhiro sees the first dynamics as shifts in the state of the mind. There are five factors: fear, pressure, tolerance, support, and the grip of protecting. Pressure pushes; tolerance and support hold up. When that balance changes, the grip tightens or loosens, and the way of responding can change. The details are in "[What are the state transitions of the mind?](state-loop-en.html)" (in Japanese, under construction).
 
 ### The means of protecting: three axes
 

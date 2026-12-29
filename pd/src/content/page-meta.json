@@ -117,6 +117,9 @@
   "reader/asis-tobe-loops.html": [
    "class"
   ],
+  "reader/beauty-en.html": [
+   "class"
+  ],
   "reader/beauty.html": [
    "class"
   ],
@@ -140,6 +143,9 @@
   ],
   "reader/business-words.html": [
    "interface"
+  ],
+  "reader/c4-model-en.html": [
+   "class"
   ],
   "reader/c4-model.html": [
    "class"
@@ -176,6 +182,12 @@
   ],
   "reader/consciousness.html": [
    "class"
+  ],
+  "reader/creation-definition-en.html": [
+   "class"
+  ],
+  "reader/creation-definition-five-stages-en.html": [
+   "interface"
   ],
   "reader/creation-definition-five-stages.html": [
    "interface"
@@ -237,10 +249,16 @@
   "reader/defense-mechanisms.html": [
    "class"
   ],
+  "reader/design-patterns-en.html": [
+   "class"
+  ],
   "reader/design-patterns.html": [
    "class"
   ],
   "reader/design.html": [
+   "class"
+  ],
+  "reader/development-en.html": [
    "class"
   ],
   "reader/development.html": [
@@ -250,6 +268,9 @@
    "class"
   ],
   "reader/developmental-stages.html": [
+   "class"
+  ],
+  "reader/dita-en.html": [
    "class"
   ],
   "reader/dita.html": [
@@ -324,13 +345,22 @@
   "reader/forgiveness-salvation.html": [
    "class"
   ],
+  "reader/fundamental-theorem-of-algebra-analogy-en.html": [
+   "class"
+  ],
   "reader/fundamental-theorem-of-algebra-analogy.html": [
    "class"
   ],
   "reader/fundamental-theorem-of-algebra.html": [
    "class"
   ],
+  "reader/good-self-destruction-en.html": [
+   "class"
+  ],
   "reader/good-self-destruction.html": [
+   "class"
+  ],
+  "reader/gravity-well-en.html": [
    "class"
   ],
   "reader/gravity-well.html": [
@@ -338,6 +368,9 @@
   ],
   "reader/guides-mind.html": [
    "interface"
+  ],
+  "reader/heart-sutra-en.html": [
+   "class"
   ],
   "reader/heart-sutra.html": [
    "class"
@@ -396,10 +429,16 @@
   "reader/intrinsic-motivation-en.html": [
    "class"
   ],
+  "reader/intrinsic-motivation-misreadings-en.html": [
+   "interface"
+  ],
   "reader/intrinsic-motivation-misreadings.html": [
    "interface"
   ],
   "reader/intrinsic-motivation.html": [
+   "class"
+  ],
+  "reader/julia-potential-en.html": [
    "class"
   ],
   "reader/julia-potential-hs.html": [
@@ -426,6 +465,9 @@
   "reader/knowledge-trust.html": [
    "class"
   ],
+  "reader/knowledge-type-en.html": [
+   "class"
+  ],
   "reader/knowledge-type.html": [
    "class"
   ],
@@ -433,6 +475,9 @@
    "operations"
   ],
   "reader/kousou.html": [
+   "class"
+  ],
+  "reader/lack-en.html": [
    "class"
   ],
   "reader/lack.html": [
@@ -521,6 +566,9 @@
   ],
   "reader/listening-mind.html": [
    "operations"
+  ],
+  "reader/looking-closer-en.html": [
+   "class"
   ],
   "reader/looking-closer.html": [
    "class"
@@ -612,6 +660,9 @@
   "reader/mintzberg-schools.html": [
    "interface"
   ],
+  "reader/negative-capability-en.html": [
+   "class"
+  ],
   "reader/negative-capability.html": [
    "class"
   ],
@@ -624,8 +675,14 @@
   "reader/nemawashi.html": [
    "class"
   ],
+  "reader/no-road-ahead-en.html": [
+   "class"
+  ],
   "reader/no-road-ahead.html": [
    "class"
+  ],
+  "reader/nonaka-complement-en.html": [
+   "tests"
   ],
   "reader/nonaka-complement-hs.html": [
    "tests"
@@ -638,6 +695,9 @@
   ],
   "reader/orthogonal-axis-tools.html": [
    "class"
+  ],
+  "reader/peirce-love-abduction-en.html": [
+   "interface"
   ],
   "reader/peirce-love-abduction.html": [
    "interface"
@@ -686,6 +746,9 @@
   ],
   "reader/psyche-asis.html": [
    "operations"
+  ],
+  "reader/psyche-dynamics-en.html": [
+   "class"
   ],
   "reader/psyche-dynamics.html": [
    "class"
@@ -777,25 +840,49 @@
   "reader/signal.html": [
    "class"
   ],
+  "reader/site-c4-en.html": [
+   "interface"
+  ],
   "reader/site-c4.html": [
+   "interface"
+  ],
+  "reader/site-design-patterns-en.html": [
    "interface"
   ],
   "reader/site-design-patterns.html": [
    "interface"
   ],
+  "reader/site-dita-en.html": [
+   "interface"
+  ],
   "reader/site-dita.html": [
+   "interface"
+  ],
+  "reader/site-game-world-en.html": [
    "interface"
   ],
   "reader/site-game-world.html": [
    "interface"
   ],
+  "reader/site-grimoire-en.html": [
+   "interface"
+  ],
   "reader/site-grimoire.html": [
    "interface"
+  ],
+  "reader/site-knowledge-type-en.html": [
+   "results"
   ],
   "reader/site-knowledge-type.html": [
    "results"
   ],
+  "reader/site-multiview-en.html": [
+   "interface"
+  ],
   "reader/site-multiview.html": [
+   "interface"
+  ],
+  "reader/site-uml-en.html": [
    "interface"
   ],
   "reader/site-uml.html": [
@@ -818,6 +905,9 @@
   ],
   "reader/stages-defense.html": [
    "interface"
+  ],
+  "reader/state-loop-en.html": [
+   "class"
   ],
   "reader/state-loop.html": [
    "class"
@@ -855,6 +945,9 @@
   "reader/talent-management.html": [
    "results"
   ],
+  "reader/theory-frame-en.html": [
+   "class"
+  ],
   "reader/theory-frame.html": [
    "class"
   ],
@@ -862,6 +955,9 @@
    "class"
   ],
   "reader/thinking.html": [
+   "class"
+  ],
+  "reader/three-axes-en.html": [
    "class"
   ],
   "reader/three-axes.html": [
@@ -880,6 +976,9 @@
    "interface"
   ],
   "reader/trust.html": [
+   "class"
+  ],
+  "reader/uml-en.html": [
    "class"
   ],
   "reader/uml.html": [

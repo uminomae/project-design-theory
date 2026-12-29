@@ -193,6 +193,8 @@ def lead(ps):
 
 def expand(body_md):
     """印を表に置き換える。印が無ければそのまま返す。"""
+    from markup_en import english  # 英語版の印（-EN）
+    body_md = english(body_md, "DITA", expand)
     if not any(m in body_md for m in (COUNT, TABLE, FIGURE, LEAD)):
         return body_md, []
     ps = pages()

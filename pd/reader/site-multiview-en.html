@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/site-multiview-en.html directly.
+  Source: knowledge/research/site-about/READER-site-multiview-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of site-multiview.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: site-multiview.html, "このサイトを、四つの設計の描き方につなぐ") of "Connecting This Site to Four Ways of Drawing a Design". This page gathers what can be seen when the answers of four views of this site (knowledge types, C4, UML and DITA) are lined up: the large number of libraries overlaps, in DITA too, with the large number of explanations of terms and translations, and adapters divide into a number of types in DITA. It also looks at what does not fit in the four views, at pjdhiro's three readings (design documents, supplying weapons to project managers, game world model), and at how the site may be read, and what can be used, at each stage of development.
+  A summary that reads several views of one site side by side, not the design documents themselves. No single view or reading is chosen as the right one. The names of the three readings are pjdhiro's; the explanations, and how each stage of development may read the site, are Claude's reading and conjecture.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="docs">
+    <meta name="pd-knowledge-authorship" content="claude-own">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdSiteGuide">
+    <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ（偏りの重なりと食い違い）、四つの見方に収まらない所、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
+    <meta name="pd-adapts-hub" content="Connecting this site to four ways of drawing a design">
+    <meta name="pd-adapts-members" content="reader/site-knowledge-type.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
+    <meta name="pd-adapts-ground" content="same-object | The four views of knowledge types, C4, UML and DITA draw this same site from its workings, its places, its connections and the form of its content">
+    <title>Connecting This Site to Four Ways of Drawing a Design | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="This page gathers what can be seen when the answers of four views of this site (knowledge types, C4, UML and DITA) are lined up: the large number of libraries overlaps, in DITA too, with the large number of explanations of terms and translations, and adapters divide into a number of types in DITA. It also looks at what does not fit in the four views, at pjdhiro&#x27;s three readings (design documents, supplying weapons to project managers, game world model), and at how the site may be read, and what can be used, at each stage of development.">
+    <meta property="og:title" content="Connecting This Site to Four Ways of Drawing a Design">
+    <meta property="og:description" content="This page gathers what can be seen when the answers of four views of this site (knowledge types, C4, UML and DITA) are lined up: the large number of libraries overlaps, in DITA too, with the large number of explanations of terms and translations, and adapters divide into a number of types in DITA. It also looks at what does not fit in the four views, at pjdhiro&#x27;s three readings (design documents, supplying weapons to project managers, game world model), and at how the site may be read, and what can be used, at each stage of development.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/site-multiview-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Connecting This Site to Four Ways of Drawing a Design. A part in the middle joining two openings of different shapes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/site-multiview-en.png">
+    <meta name="twitter:title" content="Connecting This Site to Four Ways of Drawing a Design">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Connecting This Site to Four Ways of Drawing a Design",
+          "description": "This page gathers what can be seen when the answers of four views of this site (knowledge types, C4, UML and DITA) are lined up: the large number of libraries overlaps, in DITA too, with the large number of explanations of terms and translations, and adapters divide into a number of types in DITA. It also looks at what does not fit in the four views, at pjdhiro's three readings (design documents, supplying weapons to project managers, game world model), and at how the site may be read, and what can be used, at each stage of development.",
+          "keywords": "four ways of drawing a design, four views, knowledge types, C4, UML, DITA, design documents, game world model, stages of ego development, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Contents: Types of Pages"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="site-multiview.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="site-multiview-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: site-multiview.html, "このサイトを、四つの設計の描き方につなぐ") of "Connecting This Site to Four Ways of Drawing a Design". This page gathers what can be seen when the answers of four views of this site (knowledge types, C4, UML and DITA) are lined up: the large number of libraries overlaps, in DITA too, with the large number of explanations of terms and translations, and adapters divide into a number of types in DITA. It also looks at what does not fit in the four views, at pjdhiro's three readings (design documents, supplying weapons to project managers, game world model), and at how the site may be read, and what can be used, at each stage of development. A summary that reads several views of one site side by side, not the design documents themselves. No single view or reading is chosen as the right one. The names of the three readings are pjdhiro's; the explanations, and how each stage of development may read the site, are Claude's reading and conjecture. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-29<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-multiview-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still partway through. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="site-multiview.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Connecting This Site to Four Ways of Drawing a Design</h1>
+                <p class="reader-subtitle">What can be seen by lining up four views and three readings</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="site-multiview-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, on its own initiative, connects the four views of knowledge types, C4, UML and DITA with pjdhiro's three readings, and reads them side by side.</p>
+<p>Question: when the four views are lined up, what can be seen that one view alone does not show?</p>
+<p>Answer for now: the large number of libraries overlaps, in DITA too, with the large number of explanations of terms and translations; and adapters, seen in DITA, divide into many types.</p>
+<p>Outline: the page lines up the answers of the four views, sets out two things that can be seen and what does not fit, and goes on to pjdhiro's three readings and how the site may be read at each stage.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/site-multiview-en.png" width="1200" height="630" alt="Connecting This Site to Four Ways of Drawing a Design. A part in the middle joining two openings of different shapes" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When this site is read side by side in four views (knowledge types, C4, UML and DITA), what can be seen that one view alone does not show?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Two things can be seen when they are lined up. One is an overlap of leanings: the fact that DITA has many explanations of terms and translations of original texts may be the fact that knowledge types have many libraries, seen from the side of the form of the content. The other is a mismatch between the views. Pages that fall under the same adapter in knowledge types divide into a number of types in DITA. Even when the working is the same, the form of the content is not necessarily the same.</p>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Do not round them into one: the three sides in the chapter "pjdhiro's three readings" (the side that makes, the side that uses, the side that lives in it) and what can be taken home at each stage are placed as separate views with different leanings. They are lined up this way in order to <a href="three-axes-en.html">illuminate with three axes</a> (shining light from three views far apart from each other, and pointing to the place where the three pull on one another). Do not lean toward any one of them and read the site only as design documents, only as a PM's toolbox, or only as a game analogy. Without pressing them into a single average, use them for reasoning while keeping the tension between them.</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="what-does-each-of-the-four-views-answer" open><summary><h2 class="sec-h2">What does each of the four views answer?</h2></summary><div class="secbody">
+
+
+<p>Each of the four views answered as follows.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>View</th>
+<th>On this site</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="View">Knowledge types</td>
+<td data-label="On this site">Many of the pages are libraries, which write the meaning of terms. Methods, which write steps, are few.</td>
+</tr>
+<tr>
+<td data-label="View">C4</td>
+<td data-label="On this site">The knowledge base, which is the content, is placed in three locations: on the maker's own computer, on GitHub Pages, and in the reader's LLM.</td>
+</tr>
+<tr>
+<td data-label="View">UML</td>
+<td data-label="On this site">The concepts of the theory can be drawn with one concept as one class. How the site is put together divides into three faces: the files, the ways it is used, and page to page.</td>
+</tr>
+<tr>
+<td data-label="View">DITA</td>
+<td data-label="On this site">For the content of a single page, the types that explain a term, translate an original text, or raise a question and explore it are many.</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="knowledge-types">Knowledge types</h3>
+<p>Pages are divided by comparing them to the parts of a program. What is looked at is what working a page has within the site. How it is applied is in "<a href="site-knowledge-type-en.html">Knowledge Types: Comparing Pages to Parts of Code</a>".</p>
+<h3 id="c4">C4</h3>
+<p>A system is drawn by going down in steps from large boxes to small boxes. What is looked at is what goes inside what, and where it runs. How it is applied is in "<a href="site-c4-en.html">Connecting This Site to the C4 Model</a>".</p>
+<h3 id="uml">UML</h3>
+<p>The relations between things are drawn with different kinds of lines. What is looked at is how concepts and pages connect with one another. How it is applied is in "<a href="site-uml-en.html">Connecting This Site to UML</a>".</p>
+<h3 id="dita">DITA</h3>
+<p>Documents are divided by the type of writing. What is looked at is the form in which the content of a page is written. How it is applied is in "<a href="site-dita-en.html">Connecting This Site to DITA</a>".</p>
+<h3 id="the-marks-attached-to-a-page">The marks attached to a page</h3>
+<p>A single page can be read in any of the four views. How marks are attached differs from view to view. For knowledge types and DITA, a mark is attached to every page. The marks for UML are only in the manuscripts of pages that draw a figure. C4 has no marks of its own; the types of knowledge types are applied to its components.</p>
+<p>On this site these, together with the marks for the author and the state, are called the metadata of a page (what knowledge management tools call properties). It is a separate thing from Property as a term of UML (an attribute of a class, or an end of an association). The properties of the concept that a page gives form to are also on a separate layer from the metadata.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: OMG, "<a href="https://www.omg.org/spec/UML/2.5.1/PDF">Unified Modeling Language 2.5.1</a>" (formal/17-12-05, 2017). That a Property represents an attribute or an end of an association was checked against the text in §9.5.3 (p. 111: "A Property may represent an attribute of a Classifier, a memberEnd of an Association, or in some cases both simultaneously.").</p>
+</details>
+
+</div></details><details class="sec" id="two-things-that-can-be-seen-when-they-are-lined-up" open><summary><h2 class="sec-h2">Two things that can be seen when they are lined up</h2></summary><div class="secbody">
+
+
+<p>One is the overlap of leanings. Pages that correspond in DITA to explanations of terms and translations of original texts fall under libraries in knowledge types. The fact that these two are many in DITA may be the fact that libraries are many, seen from the side of the form of the content. However, both views divide pages by the same clues: whether a page explains a concept, and whether it is a translation of an original text. It is not that two pieces of evidence, checked separately, have agreed.</p>
+<p>The other is the mismatch between the views. An adapter is brought together as one type by its working, which is to connect outside theories and general terms to this site's angle. Seen in DITA, the same pages divide into a number of types, such as explanations of a concept, guides to this site, and lists. Even when the working of connecting is the same, the form in which the connecting is written differs from page to page.</p>
+<p>The same thing happens within a single page. In DITA one main type is chosen, but some pages have sections of another type inside them. The one type applied to a page is that page's main working or form. Its other workings and forms do not appear in the number of pages for each type.</p>
+<p>Number of pages: counted from the marks on the 316 public Japanese pages of this site (leaving out what is outside the kinds, such as redirects). There are 176 library pages. Of the 99 pages that are explanations of terms, all are libraries. Of the 29 pages that are translations of original texts, all are libraries. The 34 adapter pages divide into 7 types in DITA. 82 pages have sections of another type inside them.</p>
+
+</div></details><details class="sec" id="what-does-not-fit-in-the-four-views" open><summary><h2 class="sec-h2">What does not fit in the four views</h2></summary><div class="secbody">
+
+
+<p>The flow of experience, that is, where people come in and where they go on to a detailed page, does not fit in any of the four views. The working of guiding can be drawn with the contents pages of knowledge types, the entrances with UML, and the parts that move on the screen with C4. The flow itself remains empty.</p>
+<p>The four views all borrow ways of drawing a design, and draw from the side that makes the site. The three readings in the next chapter also include what is seen from the side that uses it and the side that lives in it.</p>
+</div></details><details class="sec" id="pjdhiros-three-readings" open><summary><h2 class="sec-h2">pjdhiro's three readings</h2></summary><div class="secbody">
+
+
+<p>pjdhiro reads this repository from three directions. The three names are pjdhiro's words, and the explanations are Claude's reading.</p>
+<ul>
+<li>Design documents: a reading from the side that makes (the designer). It draws what parts the system that is this site is made of, and how they connect. The figures of the four views, to which "<a href="site-architecture-en.html">Contents: Types of Pages</a>" leads, correspond to this.</li>
+<li>Supplying weapons to project managers: a reading from the side that uses (the project manager). It is a shelf of tools that a reader can pick up in their own project. For example, method pages such as "<a href="psyche-asis-en.html">People Side of Current State Analysis</a>", "<a href="creation-framework-use-en.html">How to Use the Current State Analysis Framework for Creation</a>" and "<a href="../ai-collab/ai-kabeuchi-en.html">An AI Sounding Board for Research</a>" are lined up there.</li>
+<li>Game world model: a reading from the side that lives in it (everyone). The figure of "<a href="site-game-world-en.html">Connecting This Site to a Game World Model</a>" corresponds to this. pjdhiro has one more analogy as well. "<a href="site-grimoire-en.html">Connecting This Site to a Grimoire</a>" calls the same boxes by names from a grimoire (a book of magic).</li>
+</ul>
+<p>Depending on the view, this repository holds the workings of three systems at the same time.</p>
+<p>How to read: it does not matter with which reading one takes it home. pjdhiro sees all of them as right answers.</p>
+<p>This site is also pjdhiro's personal knowledge management. It is still moving, and it contains things that are in the middle of an uncertain exploration. Pages under construction, and tentative readings not yet checked, are lined up on the same shelf.</p>
+</div></details><details class="sec" id="how-it-may-be-read-at-each-stage-of-development" open><summary><h2 class="sec-h2">How it may be read at each stage of development</h2></summary><div class="secbody">
+
+
+<p>This chapter lines up how the four views and the analogies are likely to be read at each stage of development, and what can be used with that reading just as it is. The names of the stages follow the table in "<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">What Are Developmental Stages?</a>" (in Japanese). The two columns on the right are Claude's conjecture. The reading at any stage can be used just as it is.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>How it may be read</th>
+<th>What can be used with that reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Impulsive</td>
+<td data-label="How it may be read">With so many figures and terms, picks out here and there whatever seems useful right now</td>
+<td data-label="What can be used with that reading">Remembering one figure or term that caught the eye makes an entrance to another page later</td>
+</tr>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="How it may be read">Read in search of which page would bring a gain, and where the shortcut is</td>
+<td data-label="What can be used with that reading">The method pages can be used as a shelf of tools within easy reach</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="How it may be read">Takes the way the types of pages are divided as a fixed form. The terms of design, and the two analogies of the <a href="site-game-world.html">game world model</a> (in Japanese) and the <a href="site-grimoire.html">grimoire</a> (in Japanese), may also feel out of place</td>
+<td data-label="What can be used with that reading">The table of types and the dictionary tables can be used just as they are, as tables of correspondence for finding a page</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="How it may be read">Compares with the proper ways of drawing in C4, UML and DITA, and looks at how rough their application to this site is</td>
+<td data-label="What can be used with that reading">The figures are drawn with the terms of design as they are, so they can be checked against the original ways of drawing</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="How it may be read">Read for what this site is useful for, looking for tools that can be used and their manuals</td>
+<td data-label="What can be used with that reading">Methods, libraries and test code can be used as tools, manuals and checks for one's own project</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="How it may be read">Enjoys lining up the four views and the two analogies as views that all hold equally</td>
+<td data-label="What can be used with that reading">It can be used as an example for seeing that the same repository looks like a different system depending on the side it is seen from</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="How it may be read">Read for how to combine the four views and the three readings into one design</td>
+<td data-label="What can be used with that reading">The correspondences between the figures can be followed, and used as a map of the whole site</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware</td>
+<td data-label="How it may be read">Both the analogies and the figures are read as angles on parts cut out with words</td>
+<td data-label="What can be used with that reading">It becomes material for <a href="three-axes.html">illuminating with three axes</a> (in Japanese) (shining light from three views far apart from each other, and pointing to the place where the three pull on one another). What cannot be described in words can be pointed to while the tension between the angles is kept</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="How it may be read">The four views, the analogies and the readings of the other stages are all read, as if watching over them, as things within one whole. No single one is chosen as the right one</td>
+<td data-label="What can be used with that reading">Every reading can be received just as it is, as another face of the same one repository</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>This page is the chapter "Summary: what can be seen by lining up the four ways of drawing" of "<a href="site-architecture-en.html">Contents: Types of Pages</a>", moved here (2026-12-19), then divided into chapters and added to. The numbers of pages are counted by a tool from the marks on each page. Claude is responsible for the text.</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="site-architecture-en.html">Contents: Types of Pages</a> ・
+                <a href="site-grimoire-en.html">Connecting This Site to a Grimoire</a> ・
+                <a href="site-game-world-en.html">Connecting This Site to a Game World Model</a> ・
+                <a href="site-multiview.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

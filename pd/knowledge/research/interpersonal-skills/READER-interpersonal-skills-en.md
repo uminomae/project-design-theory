@@ -129,7 +129,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 #### Deciding: choosing amid uncertainty
 
 - [What Is Decision-Making?](decision-making.html) (in Japanese): a page that looks at deciding itself.
-- [What Is Negative Capability?](negative-capability.html) (in Japanese): being able to stay in uncertainty without hurrying to an answer.
+- [What Is Negative Capability?](negative-capability-en.html): being able to stay in uncertainty without hurrying to an answer.
 - [What Is Holding (*hōji*)?](holding.html) (in Japanese): carrying and keeping the sense that something is off as a question, without processing it at once.
 - [What Is Anxiety?](anxiety.html) (in Japanese): seeing anxiety not as something to erase but as something that wells up where protection comes off.
 

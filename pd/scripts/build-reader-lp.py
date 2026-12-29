@@ -160,6 +160,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 欠けとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/lack/READER-lack-en.md",
+        ROOT / "scripts/reader-lack-en-template.html",
+        ROOT / "reader/lack-en.html",
+        "flow",
+    ),
+    (
         # 価値とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
         ROOT / "knowledge/research/value/READER-value.md",
         ROOT / "scripts/reader-value-template.html",
@@ -197,6 +204,13 @@ PAGES = [
         ROOT / "knowledge/research/development/READER-development.md",
         ROOT / "scripts/reader-development-template.html",
         ROOT / "reader/development.html",
+        "flow",
+    ),
+    (
+        # 開発とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/development/READER-development-en.md",
+        ROOT / "scripts/reader-development-en-template.html",
+        ROOT / "reader/development-en.html",
         "flow",
     ),
     (
@@ -278,6 +292,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 重力の井戸とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/gravity-well/READER-gravity-well-en.md",
+        ROOT / "scripts/reader-gravity-well-en-template.html",
+        ROOT / "reader/gravity-well-en.html",
+        "flow",
+    ),
+    (
         # 影響を受けた論（工事中）。心理学・経営学・哲学の三枚を一枚にまとめ、文学を足した（2026-12-26）
         ROOT / "knowledge/research/influences/READER-influences.md",
         ROOT / "scripts/reader-influences-template.html",
@@ -328,6 +349,13 @@ PAGES = [
         ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md",
         ROOT / "scripts/reader-intrinsic-motivation-misreadings-template.html",
         ROOT / "reader/intrinsic-motivation-misreadings.html",
+        "flow",
+    ),
+    (
+        # 内発的動機の誤解を、欠けの駆動につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings-en.md",
+        ROOT / "scripts/reader-intrinsic-motivation-misreadings-en-template.html",
+        ROOT / "reader/intrinsic-motivation-misreadings-en.html",
         "flow",
     ),
     (
@@ -503,6 +531,13 @@ PAGES = [
         ROOT / "knowledge/research/peirce-love-abduction/READER-peirce-love-abduction.md",
         ROOT / "scripts/reader-peirce-love-abduction-template.html",
         ROOT / "reader/peirce-love-abduction.html",
+        "flow",
+    ),
+    (
+        # パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/peirce-love-abduction/READER-peirce-love-abduction-en.md",
+        ROOT / "scripts/reader-peirce-love-abduction-en-template.html",
+        ROOT / "reader/peirce-love-abduction-en.html",
         "flow",
     ),
     (
@@ -769,15 +804,36 @@ PAGES = [
         "flow",
     ),
     (
+        # 美とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/beauty/READER-beauty-en.md",
+        ROOT / "scripts/reader-beauty-en-template.html",
+        ROOT / "reader/beauty-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/julia-potential/READER-julia-potential.md",
         ROOT / "scripts/reader-julia-potential-template.html",
         ROOT / "reader/julia-potential.html",
         "flow",
     ),
     (
+        # 起業家の漸化式と、ジュリア集合の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/julia-potential/READER-julia-potential-en.md",
+        ROOT / "scripts/reader-julia-potential-en-template.html",
+        ROOT / "reader/julia-potential-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/no-road-ahead/READER-no-road-ahead.md",
         ROOT / "scripts/reader-no-road-ahead-template.html",
         ROOT / "reader/no-road-ahead.html",
+        "flow",
+    ),
+    (
+        # 時間とは：時間の向き - 僕の前に道はないの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/no-road-ahead/READER-no-road-ahead-en.md",
+        ROOT / "scripts/reader-no-road-ahead-en-template.html",
+        ROOT / "reader/no-road-ahead-en.html",
         "flow",
     ),
     (
@@ -946,6 +1002,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 良いの自滅の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/good-self-destruction/READER-good-self-destruction-en.md",
+        ROOT / "scripts/reader-good-self-destruction-en-template.html",
+        ROOT / "reader/good-self-destruction-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/self-realization/READER-self-realization.md",
         ROOT / "scripts/reader-self-realization-template.html",
         ROOT / "reader/self-realization.html",
@@ -1106,6 +1169,13 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、魔導書につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-grimoire-en.md",
+        ROOT / "scripts/reader-site-grimoire-en-template.html",
+        ROOT / "reader/site-grimoire-en.html",
+        "flow",
+    ),
+    (
         # このサイトを、ゲームワールドモデルにつなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-game-world.md",
         ROOT / "scripts/reader-site-game-world-template.html",
@@ -1113,10 +1183,24 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、ゲームワールドモデルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-game-world-en.md",
+        ROOT / "scripts/reader-site-game-world-en-template.html",
+        ROOT / "reader/site-game-world-en.html",
+        "flow",
+    ),
+    (
         # このサイトを、四つの設計の描き方につなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-multiview.md",
         ROOT / "scripts/reader-site-multiview-template.html",
         ROOT / "reader/site-multiview.html",
+        "flow",
+    ),
+    (
+        # このサイトを、四つの設計の描き方につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-multiview-en.md",
+        ROOT / "scripts/reader-site-multiview-en-template.html",
+        ROOT / "reader/site-multiview-en.html",
         "flow",
     ),
     (
@@ -1201,6 +1285,13 @@ PAGES = [
         ROOT / "knowledge/research/theory-frame/READER-theory-frame.md",
         ROOT / "scripts/reader-theory-frame-template.html",
         ROOT / "reader/theory-frame.html",
+        "flow",
+    ),
+    (
+        # プロジェクトデザインの枠の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/theory-frame/READER-theory-frame-en.md",
+        ROOT / "scripts/reader-theory-frame-en-template.html",
+        ROOT / "reader/theory-frame-en.html",
         "flow",
     ),
     (
@@ -1468,9 +1559,23 @@ PAGES = [
         "flow",
     ),
     (
+        # 重力の井戸とは：細かく見ていくと、何が起きるかの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/looking-closer/READER-looking-closer-en.md",
+        ROOT / "scripts/reader-looking-closer-en-template.html",
+        ROOT / "reader/looking-closer-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/negative-capability/READER-negative-capability.md",
         ROOT / "scripts/reader-negative-capability-template.html",
         ROOT / "reader/negative-capability.html",
+        "flow",
+    ),
+    (
+        # ネガティブ・ケイパビリティとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/negative-capability/READER-negative-capability-en.md",
+        ROOT / "scripts/reader-negative-capability-en-template.html",
+        ROOT / "reader/negative-capability-en.html",
         "flow",
     ),
     (
@@ -1544,6 +1649,13 @@ PAGES = [
         ROOT / "knowledge/research/fundamental-theorem-of-algebra-analogy/READER-fundamental-theorem-of-algebra-analogy.md",
         ROOT / "scripts/reader-fundamental-theorem-of-algebra-analogy-template.html",
         ROOT / "reader/fundamental-theorem-of-algebra-analogy.html",
+        "flow",
+    ),
+    (
+        # 代数学の基本定理から、構造の類似を考えるの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/fundamental-theorem-of-algebra-analogy/READER-fundamental-theorem-of-algebra-analogy-en.md",
+        ROOT / "scripts/reader-fundamental-theorem-of-algebra-analogy-en-template.html",
+        ROOT / "reader/fundamental-theorem-of-algebra-analogy-en.html",
         "flow",
     ),
     (
@@ -1646,6 +1758,13 @@ PAGES = [
         ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement.md",
         ROOT / "scripts/reader-nonaka-complement-template.html",
         ROOT / "reader/nonaka-complement.html",
+        "flow",
+    ),
+    (
+        # 野中郁次郎の理想を目指すとき、どこに気をつけるかの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement-en.md",
+        ROOT / "scripts/reader-nonaka-complement-en-template.html",
+        ROOT / "reader/nonaka-complement-en.html",
         "flow",
     ),
     (
@@ -2080,10 +2199,24 @@ PAGES = [
         "flow",
     ),
     (
+        # ページの種類の目次の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-architecture-en.md",
+        ROOT / "scripts/reader-site-architecture-en-template.html",
+        ROOT / "reader/site-architecture-en.html",
+        "flow",
+    ),
+    (
         # ナレッジタイプ（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
         ROOT / "knowledge/research/site-about/READER-site-knowledge-type.md",
         ROOT / "scripts/reader-site-knowledge-type-template.html",
         ROOT / "reader/site-knowledge-type.html",
+        "flow",
+    ),
+    (
+        # ナレッジタイプ：ページをコードの部品にたとえるの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-knowledge-type-en.md",
+        ROOT / "scripts/reader-site-knowledge-type-en-template.html",
+        ROOT / "reader/site-knowledge-type-en.html",
         "flow",
     ),
     (
@@ -2094,10 +2227,24 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、DITA につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-dita-en.md",
+        ROOT / "scripts/reader-site-dita-en-template.html",
+        ROOT / "reader/site-dita-en.html",
+        "flow",
+    ),
+    (
         # UML で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
         ROOT / "knowledge/research/site-about/READER-site-uml.md",
         ROOT / "scripts/reader-site-uml-template.html",
         ROOT / "reader/site-uml.html",
+        "flow",
+    ),
+    (
+        # このサイトを、UML につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-uml-en.md",
+        ROOT / "scripts/reader-site-uml-en-template.html",
+        ROOT / "reader/site-uml-en.html",
         "flow",
     ),
     (
@@ -2115,6 +2262,13 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、C4 モデルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-c4-en.md",
+        ROOT / "scripts/reader-site-c4-en-template.html",
+        ROOT / "reader/site-c4-en.html",
+        "flow",
+    ),
+    (
         # デザインパターンを、このサイトに当てる（工事中・2026-12-24。「このサイトのページの種類」の子）
         ROOT / "knowledge/research/site-about/READER-site-design-patterns.md",
         ROOT / "scripts/reader-site-design-patterns-template.html",
@@ -2122,10 +2276,24 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、デザインパターンにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-design-patterns-en.md",
+        ROOT / "scripts/reader-site-design-patterns-en-template.html",
+        ROOT / "reader/site-design-patterns-en.html",
+        "flow",
+    ),
+    (
         # デザインパターンとは（工事中・2026-12-24）。このサイトへの当てはめは site-design-patterns.html
         ROOT / "knowledge/research/design-patterns/READER-design-patterns.md",
         ROOT / "scripts/reader-design-patterns-template.html",
         ROOT / "reader/design-patterns.html",
+        "flow",
+    ),
+    (
+        # デザインパターンとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/design-patterns/READER-design-patterns-en.md",
+        ROOT / "scripts/reader-design-patterns-en-template.html",
+        ROOT / "reader/design-patterns-en.html",
         "flow",
     ),
     (
@@ -2137,11 +2305,25 @@ PAGES = [
         "flow",
     ),
     (
+        # C4 モデルとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/c4-model/READER-c4-model-en.md",
+        ROOT / "scripts/reader-c4-model-en-template.html",
+        ROOT / "reader/c4-model-en.html",
+        "flow",
+    ),
+    (
         # UML とは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
         # site-uml.html、目次は site-architecture.html（2026-12-17）
         ROOT / "knowledge/research/uml/READER-uml.md",
         ROOT / "scripts/reader-uml-template.html",
         ROOT / "reader/uml.html",
+        "flow",
+    ),
+    (
+        # UML とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/uml/READER-uml-en.md",
+        ROOT / "scripts/reader-uml-en-template.html",
+        ROOT / "reader/uml-en.html",
         "flow",
     ),
     (
@@ -2153,11 +2335,25 @@ PAGES = [
         "flow",
     ),
     (
+        # DITA とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/dita/READER-dita-en.md",
+        ROOT / "scripts/reader-dita-en-template.html",
+        ROOT / "reader/dita-en.html",
+        "flow",
+    ),
+    (
         # ナレッジタイプとは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
         # site-knowledge-type.html、目次は site-architecture.html（2026-12-17）
         ROOT / "knowledge/research/knowledge-type/READER-knowledge-type.md",
         ROOT / "scripts/reader-knowledge-type-template.html",
         ROOT / "reader/knowledge-type.html",
+        "flow",
+    ),
+    (
+        # ナレッジタイプとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/knowledge-type/READER-knowledge-type-en.md",
+        ROOT / "scripts/reader-knowledge-type-en-template.html",
+        ROOT / "reader/knowledge-type-en.html",
         "flow",
     ),
     (
@@ -2304,6 +2500,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 三つの軸で照らすとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/three-axes/READER-three-axes-en.md",
+        ROOT / "scripts/reader-three-axes-en-template.html",
+        ROOT / "reader/three-axes-en.html",
+        "flow",
+    ),
+    (
         # 創造の現状分析フレームワークとは（工事中・呼び名は仮）。場・波・縁・渦・束を物事を見る枠として使う、pjdhiro の
         # 思考の枠組みを定義する自作ライブラリの概念ページ。段階の仮説と検証は cs が持つ（2026-12-21）
         ROOT / "knowledge/research/creation-framework/READER-creation-framework.md",
@@ -2418,6 +2621,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 般若心経とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/heart-sutra/READER-heart-sutra-en.md",
+        ROOT / "scripts/reader-heart-sutra-en-template.html",
+        ROOT / "reader/heart-sutra-en.html",
+        "flow",
+    ),
+    (
         # 創造の定義（工事中）。創造の語の一般の言われ方を原典で並べる標準ライブラリの概念ページ。
         # このサイトの五段階の定義は cs/reader/five-stages.html に分け、ここでは対応づけない（#288・2026-12-24）
         ROOT / "knowledge/research/creation-definition/READER-creation-definition.md",
@@ -2426,10 +2636,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の定義の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/creation-definition/READER-creation-definition-en.md",
+        ROOT / "scripts/reader-creation-definition-en-template.html",
+        ROOT / "reader/creation-definition-en.html",
+        "flow",
+    ),
+    (
         # 創造の定義を、創造の5段階につなぐ（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
         ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages.md",
         ROOT / "scripts/reader-creation-definition-five-stages-template.html",
         ROOT / "reader/creation-definition-five-stages.html",
+        "flow",
+    ),
+    (
+        # 創造の定義を、創造の5段階につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages-en.md",
+        ROOT / "scripts/reader-creation-definition-five-stages-en-template.html",
+        ROOT / "reader/creation-definition-five-stages-en.html",
         "flow",
     ),
     (
@@ -2482,6 +2706,13 @@ PAGES = [
         ROOT / "knowledge/research/ninja-mind/READER-ninja-mind.md",
         ROOT / "scripts/reader-ninja-mind-template.html",
         ROOT / "reader/ninja-mind.html",
+        "flow",
+    ),
+    (
+        # 忍術の伝書に書かれた、心の持ち方の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/ninja-mind/READER-ninja-mind-en.md",
+        ROOT / "scripts/reader-ninja-mind-en-template.html",
+        ROOT / "reader/ninja-mind-en.html",
         "flow",
     ),
     (
@@ -2557,6 +2788,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の状態遷移とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/state-loop/READER-state-loop-en.md",
+        ROOT / "scripts/reader-state-loop-en-template.html",
+        ROOT / "reader/state-loop-en.html",
+        "flow",
+    ),
+    (
         # 心の動きを、状態の移り変わりで見る（私の場合）（やり方・下書き。2026-12-27。2026-12-28 にアダプタから変えた）
         ROOT / "knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md",
         ROOT / "scripts/reader-psyche-asis-loop-template.html",
@@ -2568,6 +2806,13 @@ PAGES = [
         ROOT / "knowledge/research/psyche-dynamics/READER-psyche-dynamics.md",
         ROOT / "scripts/reader-psyche-dynamics-template.html",
         ROOT / "reader/psyche-dynamics.html",
+        "flow",
+    ),
+    (
+        # 力動とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/psyche-dynamics/READER-psyche-dynamics-en.md",
+        ROOT / "scripts/reader-psyche-dynamics-en-template.html",
+        ROOT / "reader/psyche-dynamics-en.html",
         "flow",
     ),
     (
@@ -3525,7 +3770,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
     if "<!-- grimoire-figure" in body_md:
         import importlib
-        body_md = importlib.import_module("build-grimoire-figure").expand(body_md)
+        body_md = importlib.import_module("build-grimoire-figure").expand(body_md, OUT.stem.endswith("-en"))
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）

@@ -157,7 +157,7 @@ There are other methods that write the same two things. The first below is a met
 | Method | What corresponds to defining concepts | What corresponds to describing relations |
 |---|---|---|
 | Logical thinking | Answers “what?”: what it is | Answers “why?”: the relation called a reason |
-| Classes in [UML](uml.html) (in Japanese) | Classes and properties: what it is, and what it has | The lines that join classes: what kind of relation it is |
+| Classes in [UML](uml-en.html) | Classes and properties: what it is, and what it has | The lines that join classes: what kind of relation it is |
 | Modularization with [design rules](ldd-input-en.html#ldd-thinking) | Modules: dividing into parts that can be designed separately | Design rules: what is decided in advance so that the parts work as one when connected |
 | The [Adapter](project-pattern-adapter.html) (in Japanese) design pattern | The two sides to be connected: what words and what form each of them has | The part in between, which connects the two sides without rewriting them |
 

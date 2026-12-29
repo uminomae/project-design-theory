@@ -85,7 +85,7 @@ Just as everyday "liking" divides into kinds, the words that have been translate
 
 Moreover, Love in the sources has not been written only as a feeling directed at people. What it is written as is not one thing: a movement of the mind, a mind or practice to be cultivated, a desire seeking what is lacking, a relationship, a principle or force that moves the world, God itself. What it is directed at also differs from source to source: from one particular person to all living beings and God. Some sources also explained the makeup of the world by love. Nor has it been written only as something good; it has also been written as the root of suffering and the seed of deeds deserving punishment. Modern dictionaries, too, line up affection for family, romantic love, religious uses and more under one word, which shows that the single word Love has been applied to a very broad range.
 
-Who called what Love, and when, is gathered in detail, from the full text of the sources, on the separate page "[What is Love?](love-history.html)" (in Japanese; under construction), in the order of the Buddhist stream, the stream of Western philosophy, and modern dictionaries, psychology and neuroscience. pjdhiro thinks that what is closest, for now, to what pjdhiro wants to call Love is what is in Peirce's "[evolution by creative love](peirce-love-abduction.html)" (in Japanese).
+Who called what Love, and when, is gathered in detail, from the full text of the sources, on the separate page "[What is Love?](love-history.html)" (in Japanese; under construction), in the order of the Buddhist stream, the stream of Western philosophy, and modern dictionaries, psychology and neuroscience. pjdhiro thinks that what is closest, for now, to what pjdhiro wants to call Love is what is in Peirce's "[evolution by creative love](peirce-love-abduction-en.html)".
 
 <details><summary>More — words, ways of writing, objects, good and bad, dictionaries</summary>
 
@@ -103,7 +103,7 @@ What is lined up here is what people other than pjdhiro wrote as Love, and what 
 | A mind or practice to be cultivated | A mind extended without limit to all living beings (the *Metta Sutta*). A mind that gives happiness and removes suffering (*Dà zhìdù lùn*). A practice that comes out as words (Dōgen's loving speech). A commandment (the New Testament) |
 | A desire seeking what is lacking | Socrates' dialogue in Plato's *Symposium* |
 | A relationship | Friendship wishing each other good, with each knowing it of the other (Aristotle). The child's tie to the mother figure (what Bowlby asked how it forms) |
-| A principle or force that moves the world | The working that gathers the four roots into one (Empedocles). The love that moves the sun and the other stars (Dante). A mode of evolution (Peirce; the separate page "[Peirce's creative love, and abduction](peirce-love-abduction.html)" (in Japanese)) |
+| A principle or force that moves the world | The working that gathers the four roots into one (Empedocles). The love that moves the sun and the other stars (Dante). A mode of evolution (Peirce; the separate page "[Peirce's creative love, and abduction](peirce-love-abduction-en.html)") |
 | A weight | The weight that carries oneself (Augustine) |
 | God itself | "God is love" (the First Epistle of John) |
 | A combination of components | The three of intimacy, passion and decision/commitment (Sternberg) |
@@ -193,7 +193,7 @@ This analogy also has places where it does not fit. Under gravity, every thing f
 
 Here, gravity is seen as a gravitational field. A gravitational field arises around a mass. General relativity writes it as the curvature of spacetime. In Newtonian mechanics, the gravitational field around a mass can be drawn as the depth of a hollow (the gravitational potential).
 
-The picture that makes this hollow three-dimensional is the gravity well. What the picture depicts, and how far it is fact of physics and where it becomes an analogy, are gathered in [What is a gravity well?](gravity-well.html) (in Japanese).
+The picture that makes this hollow three-dimensional is the gravity well. What the picture depicts, and how far it is fact of physics and where it becomes an analogy, are gathered in [What is a gravity well?](gravity-well-en.html).
 
 What this reader borrows from gravity is the shape in which a force that draws things can also be written as a distortion of a field. It is borrowed to look side by side at Love's two faces: the force one feels drawn by, and the character of a field.
 
@@ -209,7 +209,7 @@ First, what pjdhiro was looking for.
 
 <strong>pjdhiro's background (translated by Claude):</strong> As the energy that goes field → wave → edge → vortex until it swirls into a vortex, I am looking for a driving engine like a void, a center that is zero and does nothing, like gravity or love.
 
-In the figure of the gravity well, the center never moves once ([three properties of the center](gravity-well.html#gw-center), in Japanese). Even so, every orbit in the figure follows the hollow this unmoving place has made. And, as seen in the main text, from the bottom of the well that very center does not show up.
+In the figure of the gravity well, the center never moves once ([three properties of the center](gravity-well-en.html#gw-center)). Even so, every orbit in the figure follows the hollow this unmoving place has made. And, as seen in the main text, from the bottom of the well that very center does not show up.
 
 If the center cannot be seen from oneself, seeing it means dividing the self that is looking.
 
@@ -960,7 +960,7 @@ Klein also writes that as the infant grows, the loved and hated aspects come to 
 
 This page does not settle on one difference between idealization and trust. Set beside idealization, one aspect of trust comes into view. The working notes of "What Is Consciousness" take, as one of the axes for looking at trust, the side that sees only good outcomes and the side that holds good and bad together. On this axis, idealization is on the former side. Which side trust is on is not yet decided, since what trust is is still being searched for.
 
-Cases, from any field, in which the move of choosing and pursuing only the good side brings about the opposite result are gathered in "[The self-destruction of the 'good'](good-self-destruction.html)" (in Japanese).
+Cases, from any field, in which the move of choosing and pursuing only the good side brings about the opposite result are gathered in "[The self-destruction of the 'good'](good-self-destruction-en.html)".
 
 <details><summary>Sources</summary>
 
@@ -1302,13 +1302,13 @@ Lining up where the theories are alike and where they differ gives the following
 - Different: whether it has a good destination. Peirce's love has the direction of making the hateful lovely. pjdhiro asks, "Isn't it that there is no good and evil, no rationality?" ([What is still not known](#ldd-open)).
 - Different: whether it is discussed as a cosmology. Peirce discusses love as a mode of evolution working in the universe. This reader starts from pjdhiro's experience, and looks at whether its structure is similar to physics and theories.
 
-The key sentences of Peirce's original text and the details of this comparison are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-similar)" (in Japanese).
+The key sentences of Peirce's original text and the details of this comparison are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction-en.html#pa-similar)".
 
 <details><summary>Sources</summary>
 
 <!--REF:Philosophy-->
 
-Sources: C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200. The three modes of evolution (tychasm, anancasm, agapasm), the sentence that makes the first two degenerate forms of agapasm, and the sentence that the movement of love is circular were checked against the text in [the original issue of The Monist vol. 3 no. 2 (Internet Archive)](https://archive.org/details/sim_monist_1893-01_3_2) and in the reprint, [*Chance, Love, and Logic*, edited by Cohen (1923, public domain)](https://archive.org/details/chanceloveandlog00peiruoft). The passages and pages on direct effort, the attraction before possessing, and the love that does not have hatred as its contrary are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-love)" (in Japanese). The page that sets a full Japanese translation beside the original is "[Reading Peirce's 'Evolutionary Love' in Japanese](../translations/peirce-evolutionary-love-ja.html)" (the translation is by Claude and has not yet been reviewed by a person).
+Sources: C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200. The three modes of evolution (tychasm, anancasm, agapasm), the sentence that makes the first two degenerate forms of agapasm, and the sentence that the movement of love is circular were checked against the text in [the original issue of The Monist vol. 3 no. 2 (Internet Archive)](https://archive.org/details/sim_monist_1893-01_3_2) and in the reprint, [*Chance, Love, and Logic*, edited by Cohen (1923, public domain)](https://archive.org/details/chanceloveandlog00peiruoft). The passages and pages on direct effort, the attraction before possessing, and the love that does not have hatred as its contrary are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction-en.html#pa-love)". The page that sets a full Japanese translation beside the original is "[Reading Peirce's 'Evolutionary Love' in Japanese](../translations/peirce-evolutionary-love-ja.html)" (the translation is by Claude and has not yet been reviewed by a person).
 
 </details>
 
@@ -1325,7 +1325,7 @@ These are the places to read the paper by Peirce touched on in this chapter your
 
 </div>
 
-Japanese papers and translations, and an order for reading other papers, are listed at the end of the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-reading)" (in Japanese).
+Japanese papers and translations, and an order for reading other papers, are listed at the end of the separate page "[Peirce's creative love and abduction](peirce-love-abduction-en.html#pa-reading)".
 
 </details>
 
@@ -1831,7 +1831,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 - <span id="term-overlap">**Overlap of circles**</span>: a way of writing that shows what cannot be put into words by piling up the phenomena and words around it. If each exploration or word is seen as a circle, the overlap common to all the circles (the AND of a Venn diagram) shows where what I want to call Love is. It is the same shape as the ring of light in the image of a black hole showing where the center is ([first appearance](ldd-concept-en.html#ldd-overlap)).
 - <span id="term-finger">**The finger pointing at the moon**</span>: the Buddhist parable that the finger pointing at the moon is not the moon itself. Out of the concern that the more clearly something is expressed the more it is misunderstood one-sidedly, the words and hypotheses on this page are placed not as what I want to call Love itself but as fingers pointing at it ([first appearance](ldd-concept-en.html#ldd-finger)).
 - <span id="term-four">**The four explorations**</span>: "Exploring Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](ldd-concept-en.html#ldd-four)).
-- <span id="term-well">**Gravity well**</span>: a picture of a gravitational field drawn as a mortar-shaped hollow around a mass (the depth of the gravitational potential). In the picture, the center does not move, looks as if nothing is there, and cannot be seen from oneself. For more, see [What is a gravity well?](gravity-well.html) (in Japanese) ([first appearance](#ldd-well)).
+- <span id="term-well">**Gravity well**</span>: a picture of a gravitational field drawn as a mortar-shaped hollow around a mass (the depth of the gravitational potential). In the picture, the center does not move, looks as if nothing is there, and cannot be seen from oneself. For more, see [What is a gravity well?](gravity-well-en.html) ([first appearance](#ldd-well)).
 - <span id="term-five">**Field → wave → edge → vortex → bundle**</span>: the five stages of creation set out in "Exploring Creation". A field appears, waves rise, different things meet at an edge, bind as a vortex, and become a new form as a bundle ([first appearance](ldd-creation-en.html#ldd-vortex)).
 - <span id="term-field">**Field**</span>: what spreads beneath, where a vortex swirls. Both the field of the five stages of creation and the field of physics are called by the same word. This is not to say they are the same thing, but to borrow a similar shape from the field of physics and look through it ([first appearance](ldd-creation-en.html#ldd-field)).
 - <span id="term-vortex">**Vortices between the waves**</span>: the image that what can be cut out with words and symbols is the world of the size people have been able to perceive, the vortices seen between the waves of the sea. Vortices are continuous with waves, and waves with the sea ([first appearance](ldd-creation-en.html#ldd-field)).
@@ -1875,7 +1875,7 @@ Because phenomena similar to the five stages of creation are common across field
 
 <strong>pjdhiro's request (translated by Claude):</strong> A schematic diagram of the universe that draws gravity in 3D as a distortion in the z direction. What if, at its sun-like center, there were the concept of love? That the place that does not move is the driving engine. A place that is nothingness, zero, where seeing itself is hard to see from itself. Draw that.
 
-From this request were born the picture of the [gravity well](gravity-well.html) (in Japanese) and the reader "[Isn't love like gravity?](gravity-love-en.html)".
+From this request were born the picture of the [gravity well](gravity-well-en.html) and the reader "[Isn't love like gravity?](gravity-love-en.html)".
 
 </details>
 
@@ -1883,7 +1883,7 @@ From this request were born the picture of the [gravity well](gravity-well.html)
 
 While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are looked at in the Part 8 chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)".
 
-In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the separate page "[What Is the Heart Sutra?](heart-sutra.html#hs-pairs)" (in Japanese; under construction).
+In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the separate page "[What Is the Heart Sutra?](heart-sutra-en.html#hs-pairs)".
 
 <details><summary>Sources</summary>
 
@@ -1942,7 +1942,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 ### Readers opened from this reader
 
 - [Theories and books that influenced pjdhiro](influences-en.html): lines up the theories and books that have influenced pjdhiro (psychology, management, philosophy, literature), with short explanations and pjdhiro's words, to be narrowed down by field or word (under construction).
-- [What is a gravity well?](gravity-well.html) (in Japanese): an explanation of the picture this page uses as an analogy.
+- [What is a gravity well?](gravity-well-en.html): an explanation of the picture this page uses as an analogy.
 - [Breadth-of-perspective screener](stages-screener-en.html): a tool for trying out the work of dividing oneself yourself.
 - [How far do the ideas of management studies work?](management-drivers-en.html): looks at each way of thinking in the Part 1 table, by the situations where it works well and the misreadings likely when it is spread as the right answer.
 - [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html): looks at the ten schools of strategy formation by what they see as the driving source and through the flow of the five stages of creation.
@@ -1952,7 +1952,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [What is personality?](personality.html) (in Japanese): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
 - [What are developmental stages?](developmental-stages-en.html): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
 - [What is anshin?](anshin.html) (in Japanese): follows the word *anshin* (reassurance) in the order of its history.
-- [Peirce's creative love, and abduction](peirce-love-abduction.html) (in Japanese): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
+- [Peirce's creative love, and abduction](peirce-love-abduction-en.html): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
 - [What is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
 - [What is intrinsic motivation?](intrinsic-motivation-en.html): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.
 - [A year of making the app called me readable](love-trajectory-en.html): follows pjdhiro's year until what I want to call Love-Driven Development came into being.

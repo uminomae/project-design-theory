@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 looking-closer-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：電子を細かく見る話を段で説明し、「このサイトで、この話を使っているところ」で閉じる">
     <title>重力の井戸とは：細かく見ていくと、何が起きるか | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/looking-closer.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/looking-closer.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/looking-closer-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="電子をどこまでも細かく見ていくと何が起きるかを、教科書・講義録・論文で照らしてまとめた独立ページ。ハイゼンベルクの顕微鏡（見ること自体が相手を変える）、電子の大きさの上限（2×10⁻²⁰ m より小さい）と陽子の質量の内訳（格子 QCD）、水素原子の電子の雲（基底状態では、確率の密度は中心でいちばん高い）、コンプトン波長と対生成・真空の偏極で近づくほど大きく見える電荷（LEP の L3 の測定）、デコヒーレンス（古典と量子の境目は大きさだけでは決まらない）を扱い、pjdhiro がメタ認知を電子を細かく見ていく作業にたとえたところへつなぐ。">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="looking-closer.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="looking-closer-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/looking-closer/READER-looking-closer.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>重力の井戸とは：細かく見ていくと、何が起きるか <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
+                <h1>重力の井戸とは：細かく見ていくと、何が起きるか <span class="reader-version" data-reader-version="1.031" title="版。直すたびに 0.001 上がります">ver. 1.031</span></h1>
                 <p class="reader-subtitle">電子を細かく見ていった先の、古典と量子の境目</p>
             </header>
             <article class="reader-article prose-block">
