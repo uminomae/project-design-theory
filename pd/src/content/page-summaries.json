@@ -1891,11 +1891,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "What kind of system is DITA, and what does it set down?"
+      "text": "What kind of system is DITA, and what does it lay down rules for?"
      },
      {
       "label": "Current answer",
-      "text": "It is a system for writing technical documents in XML, whose specification is issued by OASIS. Information gathered by subject (a topic) is written divided into types such as concept, reference and task, bundled with a map, and reused. New types can also be derived from existing types."
+      "text": "It is a system for writing technical documents in XML. OASIS issues its specification. Each unit of information on one subject (a topic) is written as one of several types, such as concept, reference and task. Topics are bundled with a map and reused. New types can also be derived from existing types."
      }
     ]
    }
@@ -6945,7 +6945,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Short for Unified Modeling Language, it is a language for drawing systems as models, whose specification is issued by OMG (Object Management Group). The specification sets down this language in three parts: the words of a model and how they are combined (abstract syntax), the meaning of each word (semantics), and the symbols that people read and how diagrams are drawn (notation). Its purpose is to give people who design and develop tools for analyzing, designing and implementing software systems, and for drawing the flow of business."
+      "text": "Short for Unified Modeling Language, it is a language for drawing systems as models, whose specification is issued by OMG (Object Management Group). The specification sets down this language in three parts: the terms used in a model and how they are combined (abstract syntax), the meaning of each term (semantics), and the symbols that people read and how diagrams are drawn (notation). Its purpose is to provide system architects, software engineers and developers with tools for analyzing, designing and implementing software systems, and for modeling business and similar processes."
      }
     ]
    }
