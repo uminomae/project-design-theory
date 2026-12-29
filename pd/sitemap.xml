@@ -285,7 +285,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/blog/posts/2026-12-22-note-gemini.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -670,12 +670,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/gravity-love.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1049,6 +1049,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/naive-tdd.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/negative-capability.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
@@ -1135,6 +1140,11 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/project-tdd.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1425,6 +1435,16 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/talent-management.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/tdd-guide.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/test-driven-development.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
   </url>

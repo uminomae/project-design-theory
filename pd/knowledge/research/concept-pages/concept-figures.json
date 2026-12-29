@@ -1748,6 +1748,27 @@
       "zoom_title": "要件定義のクラス図"
     },
     {
+      "id": "test-driven-development-definition",
+      "page": "test-driven-development",
+      "anchor": "READER-test-driven-development.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "テスト駆動開発を一つのクラスとして、性質・すること・下位・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-test-driven-development.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-test-driven-development-definition.svg",
+      "alt": "中央に「テスト駆動開発」のクラスがあります。上に、開発が一般の語として置かれます。性質は、駆動源（先に置いたテストの結果）・先に置くもの（どうなれば合っているかを書いたテスト）・進み方（一つずつ）・答えのある所（書いてある・いまある物の中にある・まだ、どこにも無い）です。することは、テストを先に置く・テストに合うように作る・書き方を整える・次を決める・LLM と、見て確かめながら作る、の五つです。下位の組「言い方」に、ベックの二つの言い方・五つの手順・ISTQB の説明・このサイトの一旦の定義が並びます。区別に、テストファーストとソフトウェアテストがあります。",
+      "caption": "テスト駆動開発を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-29",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "テスト駆動開発のクラス図"
+    },
+    {
       "id": "creative-thinking-definition",
       "page": "creative-thinking",
       "anchor": "READER-creative-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
@@ -3428,6 +3449,27 @@
       "zoom_title": "サービス設計12箇条とこのサイトをつなぐ図"
     },
     {
+      "id": "project-tdd-uml",
+      "page": "project-tdd",
+      "anchor": "READER-project-tdd.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-project-tdd.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-project-tdd.svg",
+      "alt": "«interface» 決めて、確かめて、次を決めるの図。操作は四つ：答えのある所・確かめ方・合わないとき・このサイトで。決めておいた答えがテストのテスト駆動開発・前の物がテストのテスト駆動開発・人の判断がテストのテスト駆動開発の三つが、それぞれ点線と白い三角で、この約束を満たす。",
+      "caption": "三つのテスト駆動開発（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-28",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "三つのテスト駆動開発の図"
+    },
+    {
       "id": "service-design-12-1-uml",
       "page": "service-design-12-1",
       "anchor": "READER-service-design-12-1.md の UML の印の近く（ページに開いて置く）",
@@ -4329,6 +4371,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "ファサードを使うときの図"
+    },
+    {
+      "id": "naive-tdd-uml",
+      "page": "naive-tdd",
+      "anchor": "READER-naive-tdd.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-naive-tdd.md の UML の印と、章「手順」の番号の節"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-naive-tdd.svg",
+      "alt": "行う人は、作る者と判断する者の二人。「素朴なテスト駆動開発」のクラスの箱の中に、三つの操作を順に行う流れを描いた図。一つ決めると、決めたもの一つが次へ渡る。見て確かめると、判断する者の答えが渡る。分かったことで次を決めると、次に決めることが渡り、決めるものがまだ残っていれば、一つ決めるへ戻る。",
+      "caption": "三つの手順で、何が次へ渡るか（印と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
+      "updated": "2026-12-29",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "「素朴なテスト駆動開発」を使うときの図"
     },
     {
       "id": "creation-framework-patterns-uml",

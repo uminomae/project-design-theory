@@ -53,6 +53,7 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
 .top { display: flex; gap: 10px; align-items: flex-start; }
 .title { flex: 1 1 auto; min-width: 0; text-align: left; background: none; border: 0; padding: 0; font-weight: 500; overflow-wrap: anywhere; }
 .title small { color: var(--muted); font-weight: 400; font-size: 0.75rem; margin-left: 8px; }
+.title .no { margin: 0 8px 0 0; font-weight: 700; font-variant-numeric: tabular-nums; }
 .title .unread { color: var(--claude); font-weight: 700; }
 .st { border: 1px solid transparent; border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; font-weight: 700; background: var(--sunken); color: var(--muted); flex: none; white-space: nowrap; }
 .st.look, .st.work { background: var(--accent-soft); color: var(--accent); }
@@ -114,6 +115,8 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
   const iso = () => new Date().toISOString();
   const fmt = s => { if (!s) return ""; const d = new Date(s); if (isNaN(d)) return ""; const p = n => String(n).padStart(2, "0"); return `${d.getMonth() + 1}/${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`; };
   const firstLine = t => { const l = (String(t).split(/\r?\n/).find(x => x.trim()) || "").trim(); return l.length > 80 ? l.slice(0, 80) + "…" : l; };
+  // 番号：置いた順の通し番号（no）。見せるのは下 3 桁。セッション名の頭に付ける（手順は fusen-cho.md の「番号」）
+  const noOf = d => Number.isInteger(d.no) ? String(d.no % 1000).padStart(3, "0") : "";
   const safeUrl = u => { try { const x = new URL(u); return (x.protocol === "https:" || x.protocol === "http:") ? x.href : null; } catch { return null; } };
   const store = {
     get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
@@ -164,6 +167,7 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
     const card = el("article", "item" + (WAITING.has(d.status) ? " wait" : ""));
     const top = el("div", "top");
     const t = el("button", "title"); t.type = "button"; t.setAttribute("aria-expanded", String(open.has(id)));
+    if (noOf(d)) t.append(el("small", "no", noOf(d)));
     t.append(d.title || firstLine(d.text || "") || "（題なし）");
     t.append(el("small", null, fmt(d.createdAt)));
     if (needsClaude(d)) t.append(el("small", "unread", "Claude まだ"));
@@ -204,9 +208,19 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
       const ta = el("textarea"); ta.id = "reply-" + id; ta.placeholder = "書き足す"; ta.setAttribute("aria-label", "書き足す");
       ta.value = drafts.get(id) || ""; ta.addEventListener("input", () => drafts.set(id, ta.value));
       const row = el("div", "row");
-      const arch = el("button", "quiet", "しまう"); arch.type = "button"; arch.addEventListener("click", () => archiveItem(id));
+      // 並び：書き足す → この付箋だけやる → しまう（pjdhiro 2026-12-08。付箋一枚だけを司令塔に渡す）
       const send = el("button", "primary", "書き足す"); send.type = "button"; send.addEventListener("click", () => addNote(id, ta.value));
-      row.append(arch, send); body.append(ta, row); card.append(body);
+      row.style.justifyContent = "flex-start";
+      row.append(send);
+      if (comments && canSend !== "off" && canSend !== "writers_only") {
+        const one = el("button", "call-btn", "この付箋だけやる"); one.type = "button";
+        one.disabled = canSend !== "available";
+        one.title = canSend === "available" ? "この付箋一枚だけを司令塔のセッションに渡します" : "司令塔のセッションが開いていません";
+        one.addEventListener("click", () => callOne(id, one, ta));
+        row.append(one);
+      }
+      const arch = el("button", "quiet", "しまう"); arch.type = "button"; arch.addEventListener("click", () => archiveItem(id));
+      row.append(arch); body.append(ta, row); card.append(body);
     }
     return card;
   }
@@ -215,6 +229,7 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
     const card = el("article", "item");
     const top = el("div", "top");
     const t = el("button", "title"); t.type = "button"; t.setAttribute("aria-expanded", String(archOpen.has(id)));
+    if (noOf(d)) t.append(el("small", "no", noOf(d)));
     t.append(d.title || firstLine(d.text || "") || "（題なし）");
     t.append(el("small", null, "しまった " + fmt(d.closedAt)));
     t.addEventListener("click", () => { if (archOpen.has(id)) archOpen.delete(id); else archOpen.add(id); render(); });
@@ -305,14 +320,31 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
     if (aid) { const again = document.getElementById(aid); if (again) again.focus(); }
   }
 
+  // 次の番号を取る。最後に使った番号は meta/seq に残すので、しまって消えた付箋の番号を使い回さない
+  async function takeNo() {
+    const ref = db.doc("meta/seq"); const snap = await ref.get();
+    const last = Math.max(0, (snap.exists && snap.data().last) || 0, ...[...items.values()].map(d => d.no || 0));
+    await ref.set({ last: last + 1 });
+    return last + 1;
+  }
+  // 番号の無い付箋（番号を付ける前にしまって、戻したもの）に、古い順に番号を付ける
+  let numbering = false;
+  async function numberMissing() {
+    const miss = [...items.entries()].filter(([, d]) => !Number.isInteger(d.no)).sort((x, y) => (x[1].createdAt || "").localeCompare(y[1].createdAt || ""));
+    if (numbering || !miss.length) return;
+    numbering = true;
+    try { for (const [id] of miss) { const no = await takeNo(); await db.doc("items/" + id).update({ no }); } } catch {}
+    numbering = false;
+  }
+
   $("capture").addEventListener("submit", async ev => {
     ev.preventDefault();
     const text = $("cap-text").value.trim(); if (!text) { $("cap-text").focus(); return; }
     const now = iso();
     const id = "i" + now.replace(/\D/g, "").slice(0, 14) + Math.random().toString(36).slice(2, 5);
     $("cap-send").disabled = true;
-    const ok = await withDb(() => db.collection("items").doc(id).set({
-      text, title: firstLine(text), place: "other", where: "", kind: "指示", status: "new",
+    const ok = await withDb(async () => db.collection("items").doc(id).set({
+      no: await takeNo(), text, title: firstLine(text), place: "other", where: "", kind: "指示", status: "new",
       thread: [], links: [], commits: [], issue: null, session: "",
       createdAt: now, updatedAt: now, lastFrom: "pjdhiro", lastAt: now, claudeReadAt: null,
     }), "置きました");
@@ -364,14 +396,34 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
   async function refreshCan() {
     if (!comments) return;
     let c = "off"; try { c = await comments.canSendToClaude(); } catch { c = "off"; }
-    if (c !== canSend) { canSend = c; renderCall(); }
+    if (c !== canSend) { canSend = c; renderCall(); render(); }
+  }
+  // 付箋一枚だけを司令塔に渡す。書く欄に字があれば、先に書き足してから渡す
+  async function callOne(id, btn, ta) {
+    btn.disabled = true;
+    const draft = (ta && ta.value || "").trim();
+    if (draft) { await addNote(id, draft); }
+    const d = items.get(id) || {};
+    const lines = ["付箋帳の、この付箋だけをやってください（手順は docs/tools/fusen-cho.md）。ほかの付箋には触れないでください。", "付箋：" + (noOf(d) ? noOf(d) + "（" + id + "）" : id), "題：" + (d.title || firstLine(d.text || ""))];
+    try {
+      const anchor = await comments.anchorFor(btn);
+      await comments.sendToClaude({ anchor, text: lines.join("\n").slice(0, 3800) });
+      toast("この付箋を司令塔に渡しました");
+    } catch (e) {
+      const c = e && e.code;
+      if (c === "consent_required") toast("このページからコメントする許可が要ります。許可してから、もう一度押してください。");
+      else if (c === "claude_unavailable") { toast("司令塔に届きませんでした。司令塔のセッションが開いているか確かめてください。"); refreshCan(); }
+      else if (c === "rate_limited") toast("続けて呼びすぎています。少し間を置いてください。");
+      else toast("渡せませんでした。少し置いてもう一度押してください。");
+    }
+    btn.disabled = canSend !== "available";
   }
   $("call-btn").addEventListener("click", async () => {
     const btn = $("call-btn"); btn.disabled = true;
     const waiting = [...items.values()].filter(needsClaude);
     const lines = ["付箋帳を読んでください（手順は docs/tools/fusen-cho.md）。"];
     lines.push(waiting.length ? `Claude がまだ読んでいないもの ${waiting.length} 件：` : "Claude がまだ読んでいないものはありません。");
-    for (const d of waiting.slice(0, 20)) lines.push("・" + (d.title || firstLine(d.text || "")));
+    for (const d of waiting.slice(0, 20)) lines.push("・" + (noOf(d) ? noOf(d) + " " : "") + (d.title || firstLine(d.text || "")));
     try {
       const anchor = await comments.anchorFor(btn);
       await comments.sendToClaude({ anchor, text: lines.join("\n").slice(0, 3800) });
@@ -403,7 +455,7 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
       for (const id of [...open]) if (!items.has(id)) open.delete(id);
       if (!snap.metadata.fromCache) { clearTimeout(timer); setConn(`付箋 ${m.size} 件`); }
       render();
-      if (!purged && !snap.metadata.fromCache) { purged = true; purgeOld(); }
+      if (!purged && !snap.metadata.fromCache) { purged = true; purgeOld(); numberMissing(); }
     }, () => { clearTimeout(timer); setConn("帳面を読めなくなりました。開き直してください。", true); });
   })();
 })();

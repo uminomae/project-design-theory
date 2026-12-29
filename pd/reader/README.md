@@ -132,6 +132,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `insight-en.html` | `knowledge/research/insight/READER-insight-en.md`（洞察とはの英語版・Claude の訳・2026-12-18・工事中・noindex。日本語版を直したら同じ作業で合わせる） |
 | `agile.html` | `knowledge/research/agile/READER-agile.md`（アジャイルとは・副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex。標準ライブラリの概念ページ。プロジェクト手法の適用条件・進め方のデザイン・計画とはから指す。HOME の棚は「プロジェクトの進め方をデザインする」の組の次。ひな形 `scripts/reader-agile-template.html`） | flow |
 | `requirements-definition.html` | `knowledge/research/requirements-definition/READER-requirements-definition.md`（要件定義とは・副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex。標準ライブラリの概念ページ） |
+| `test-driven-development.html` | `knowledge/research/test-driven-development/READER-test-driven-development.md`（テスト駆動開発とは・副題「作る前に置いたテストが、次の一歩を決める」・2026-12-28・工事中・noindex。標準ライブラリの概念ページ） |
 | `requirements-help.html` | `knowledge/research/requirements-help/READER-requirements-help.md`（要件定義の標準を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。標準ごとに、プロジェクトデザインとの境目とつなぎ先を並べる） |
 | `service-design-12.html` | `knowledge/research/service-design-12/READER-service-design-12.md`（サービス設計12箇条を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。外の指針を条ごとにこのサイトへつなぐ） |
 | `what-is-service-design-12.html` | `knowledge/research/service-design-12/READER-what-is-service-design-12.md`（サービス設計12箇条とは・2026-12-28・工事中・noindex・外部ライブラリの概念ページ） |
@@ -215,9 +216,12 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `psyche-asis-loop.html` | `knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md`（心の動きを、状態の移り変わりで見る（私の場合）・やり方・2026-12-27・下書き・noindex。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `psyche-dynamics.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics.md`（力動とは・標準ライブラリ・2026-12-28・工事中・noindex） | flow |
 | `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（心の状態遷移の目次・目次・2026-12-27・工事中・noindex。上の二枚と `project-pattern-state.html` への入口） | flow |
+| `tdd-guide.html` | `knowledge/research/reader-shelves/READER-tdd-guide.md`（プロジェクトデザインのテスト駆動開発の目次・目次・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-state.html` | `knowledge/research/project-pattern-state/READER-project-pattern-state.md`（プロジェクトのデザインパターン：ステート・やり方・2026-12-27・工事中・noindex・題は仮。図は `scripts/build-project-pattern-state-svg.py`） | flow |
+| `project-tdd.html` | `knowledge/research/project-tdd/READER-project-tdd.md`（テスト駆動開発を、「素朴なテスト駆動開発」につなぐ・アダプタ・題は仮・2026-12-28・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `naive-tdd.html` | `knowledge/research/naive-tdd/READER-naive-tdd.md`（「素朴なテスト駆動開発」のやり方・やり方・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `creation-framework-patterns.html` | `knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md`（創造の現状分析フレームワークの使い方：情報のデザインパターン・やり方・2026-12-26・工事中・noindex。HOME にも、ほかのページにもリンクを置かない） | flow |
 | `asis-tobe-loops.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md`（プロジェクトデザインフローの作り方〔2026-12-25 に組み直し。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」〕・自作ライブラリ・2026-12-24・随時更新中。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `design-words.html` | `knowledge/research/design-words/READER-design-words.md`（デザインの言葉の使い分けの目次・2026-12-25・工事中・noindex。表と出典は `design-words.json` から `scripts/design_words_markup.py` が組む。ほかのページは `<!--DW:id-->` の印で小窓に呼ぶ） | flow |

@@ -937,6 +937,20 @@ PAGES = [
         "flow",
     ),
     (
+        # テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・題は仮・工事中・noindex・2026-12-28）
+        ROOT / "knowledge/research/project-tdd/READER-project-tdd.md",
+        ROOT / "scripts/reader-project-tdd-template.html",
+        ROOT / "reader/project-tdd.html",
+        "flow",
+    ),
+    (
+        # 「素朴なテスト駆動開発」のやり方（やり方・工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/naive-tdd/READER-naive-tdd.md",
+        ROOT / "scripts/reader-naive-tdd-template.html",
+        ROOT / "reader/naive-tdd.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・題は仮・2026-12-27）
         ROOT / "knowledge/research/project-pattern-state/READER-project-pattern-state.md",
         ROOT / "scripts/reader-project-pattern-state-template.html",
@@ -2063,6 +2077,13 @@ PAGES = [
         "flow",
     ),
     (
+        # テスト駆動開発とは（標準ライブラリ・工事中）。その文脈でのテストの定義も同じページに置く（2026-12-28）
+        ROOT / "knowledge/research/test-driven-development/READER-test-driven-development.md",
+        ROOT / "scripts/reader-test-driven-development-template.html",
+        ROOT / "reader/test-driven-development.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",
@@ -2204,6 +2225,13 @@ PAGES = [
         ROOT / "knowledge/research/acceptance/READER-acceptance.md",
         ROOT / "scripts/reader-acceptance-template.html",
         ROOT / "reader/acceptance.html",
+        "flow",
+    ),
+    (
+        # プロジェクトデザインのテスト駆動開発の目次（工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/reader-shelves/READER-tdd-guide.md",
+        ROOT / "scripts/reader-tdd-guide-template.html",
+        ROOT / "reader/tdd-guide.html",
         "flow",
     ),
     (

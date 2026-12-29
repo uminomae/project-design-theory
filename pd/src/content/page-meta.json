@@ -525,6 +525,9 @@
   "reader/mintzberg-schools.html": [
    "interface"
   ],
+  "reader/naive-tdd.html": [
+   "operations"
+  ],
   "reader/negative-capability.html": [
    "class"
   ],
@@ -572,6 +575,9 @@
   ],
   "reader/project-pattern-state.html": [
    "operations"
+  ],
+  "reader/project-tdd.html": [
+   "interface"
   ],
   "reader/project-word-misreadings.html": [
    "tests"
@@ -731,6 +737,9 @@
   ],
   "reader/talent-management.html": [
    "results"
+  ],
+  "reader/test-driven-development.html": [
+   "class"
   ],
   "reader/theory-frame.html": [
    "class"

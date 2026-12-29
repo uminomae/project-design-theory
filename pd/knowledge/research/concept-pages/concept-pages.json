@@ -763,6 +763,16 @@
       }
     },
     {
+      "id": "test-driven-development",
+      "title": "テスト駆動開発とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/test-driven-development/READER-test-driven-development.md",
+      "html": "pd/reader/test-driven-development.html",
+      "words": ["test-driven-development"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
+    },
+    {
       "id": "what-is-service-design-12",
       "title": "サービス設計12箇条とは",
       "type": "concept",

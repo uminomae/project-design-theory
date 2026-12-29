@@ -11053,6 +11053,97 @@
           "uni-emo-2"
         ]
       }
+    },
+    {
+      "id": "test-driven-development-self-protective",
+      "word": "test-driven-development",
+      "stage": "self-protective",
+      "text": "失敗の印が出るたびに、自分が責められる材料が増えるように聞こえるのかもしれない。使うのは、書かないと困ることになるときになりそう",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-2"
+        ]
+      },
+      "example": "「合わない」と出た画面を、人に見られる前に消す"
+    },
+    {
+      "id": "test-driven-development-conformist",
+      "word": "test-driven-development",
+      "stage": "conformist",
+      "text": "「先にテストを書く」という決まりとして受け取られるのかもしれない。何を確かめるかより、皆と同じ手順で書いていることが安心になりそう",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      },
+      "example": "「何個書けばいいですか」と先に聞く"
+    },
+    {
+      "id": "test-driven-development-expert",
+      "word": "test-driven-development",
+      "stage": "expert",
+      "text": "ただ一つの正しい手順として受け取られ、磨き上げる技になるのかもしれない。順番が違うものを、テスト駆動開発ではないと正すことも起こりそう",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      },
+      "example": "後からテストを書いた人に、「それはテスト駆動開発ではない」と言う"
+    },
+    {
+      "id": "test-driven-development-achiever",
+      "word": "test-driven-development",
+      "stage": "achiever",
+      "text": "やり直しを減らして、目標に早く着くための道具として受け取られるのかもしれない。効き目を数で確かめ、見合わなければやめそう",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure"
+        ]
+      },
+      "example": "ひと月試し、不具合の数が減ったかを見る"
+    },
+    {
+      "id": "test-driven-development-pluralist",
+      "word": "test-driven-development",
+      "stage": "pluralist",
+      "text": "何を「合っている」とするかを、誰が決めたのかが気になるのかもしれない。先に答えを決めると、ほかの見方が落ちると感じることもありそう",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      },
+      "example": "テストを書く前に、「合っているとは、誰にとってか」と話し合う"
+    },
+    {
+      "id": "test-driven-development-strategist",
+      "word": "test-driven-development",
+      "stage": "strategist",
+      "text": "テストで決められる所と、人の判断に任せる所を分けて、場面ごとに選ぶやり方として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      },
+      "example": "計算の所は先にテストを書き、画面の見た目は人が見て決める"
+    },
+    {
+      "id": "test-driven-development-construct-aware",
+      "word": "test-driven-development",
+      "stage": "construct-aware",
+      "text": "合う・合わないの線を先に引くこと自体が、人の作った枠として見えるのかもしれない。役に立つと知りながら、その線も問い直しそう",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      },
+      "example": "全部通ったあとで、「この問いの立て方でよかったか」と話題にする"
     }
   ],
   "tables": {
@@ -18023,6 +18114,54 @@
         }
       ],
       "kind": "test"
+    },
+    {
+      "id": "test-driven-development",
+      "page": "test-driven-development",
+      "lang": "ja",
+      "term": "テスト駆動開発",
+      "yomi": "てすとくどうかいはつ",
+      "title": "「テスト駆動開発」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「テスト駆動開発」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・統制・感情・先の見通しの記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、テスト駆動開発という語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。例は、作ったものです。推測の列は、同じ行の根拠を「テスト駆動開発」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "test-driven-development-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "test-driven-development-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "test-driven-development-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "test-driven-development-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "test-driven-development-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "test-driven-development-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "test-driven-development-construct-aware"
+        }
+      ],
+      "kind": "test",
+      "compact": true
     }
   ]
 }
