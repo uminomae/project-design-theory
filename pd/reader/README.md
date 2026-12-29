@@ -224,14 +224,14 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `what-to-use-when.html` | `knowledge/research/what-to-use-when/READER-what-to-use-when.md`（こんなときは・目次・2026-12-26・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `shelf-project-patterns.html` | `knowledge/research/reader-shelves/READER-shelf-project-patterns.md`（プロジェクトのデザインパターンの目次。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
 | `shelf-situation-analysis.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis.md`（現状分析のやり方の目次。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
-| `project-guides.html` | `knowledge/research/similar-guides/READER-project-guides.md`（プロジェクトのガイドの目次・目次・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
-| `guide-essence.html` | `knowledge/research/similar-guides/READER-guide-essence.md`（Essence から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「プロジェクトのガイドの目次」の表の Essence の行からつなぐ） | flow |
-| `guide-da.html` | `knowledge/research/similar-guides/READER-guide-da.md`（Disciplined Agile から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「プロジェクトのガイドの目次」の表からつなぐ） | flow |
-| `guide-icb4.html` | `knowledge/research/similar-guides/READER-guide-icb4.md`（ICB4 から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「プロジェクトのガイドの目次」の表からつなぐ） | flow |
-| `guide-praxis.html` | `knowledge/research/similar-guides/READER-guide-praxis.md`（Praxis Framework から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「プロジェクトのガイドの目次」の表からつなぐ） | flow |
-| `guide-pm2.html` | `knowledge/research/similar-guides/READER-guide-pm2.md`（PM² から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「プロジェクトのガイドの目次」の表からつなぐ） | flow |
-| `guide-ds120.html` | `knowledge/research/similar-guides/READER-guide-ds120.md`（DS-120 から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「プロジェクトのガイドの目次」の表からつなぐ） | flow |
-| `guide-charter.html` | `knowledge/research/similar-guides/READER-guide-charter.md`（「プロジェクト憲章の作成」から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「プロジェクトのガイドの目次」の表からつなぐ） | flow |
+| `project-guides.html` | `knowledge/research/similar-guides/READER-project-guides.md`（ほかのガイドと、このサイト - 目次・目次・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `guide-essence.html` | `knowledge/research/similar-guides/READER-guide-essence.md`（Essence から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表の Essence の行からつなぐ） | flow |
+| `guide-da.html` | `knowledge/research/similar-guides/READER-guide-da.md`（Disciplined Agile から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-icb4.html` | `knowledge/research/similar-guides/READER-guide-icb4.md`（ICB4 から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-praxis.html` | `knowledge/research/similar-guides/READER-guide-praxis.md`（Praxis Framework から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-pm2.html` | `knowledge/research/similar-guides/READER-guide-pm2.md`（PM² から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-ds120.html` | `knowledge/research/similar-guides/READER-guide-ds120.md`（DS-120 から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-charter.html` | `knowledge/research/similar-guides/READER-guide-charter.md`（「プロジェクト憲章の作成」から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
 | `debt-shapes.html` | `knowledge/research/debt-shapes/READER-debt-shapes.md`（技術・経営・心・理解の負債を、負債の形につなぐ・アダプタ・2026-12-20・工事中・noindex。技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマを同じ七つの欄で並べる。清算のページの比べる表を移した） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。

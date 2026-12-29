@@ -3409,6 +3409,7 @@ def mark_overview_end(page: str) -> str:
 
 # 題の下の絵（2026-12-27・全部の種類に広げたのは 2026-12-28）。head の og:image の絵を、「ざっくりいうと」の後・概要の前に置く。
 # 絵の名がページの名と違うもの（ほかのページの絵を借りているもの）は、別の題が出るので置かない。
+# 図が主役のページは、雛形の head の印 <meta name="pd-og-figure" content="off"> で、題の下に置かない（2026-12-29）。
 # 決まりの正本は設計書 DESIGN-page-kinds.md §6「題の下の絵」。雛形と正本 MD に手で書かない
 OG_FIGURE_CLASS = "reader-og"
 OG_OWN_NAME = {"love-driven-dev": "love-driven-dev-dark"}  # 絵の名がページの名と違うが、そのページのために描いた絵
@@ -3433,6 +3434,8 @@ def mark_og_image(page: str, out: Path) -> str:
         return page
     if not (ROOT / "assets/ogp" / name).is_file() or not all(map(og, (":width", ":height", ":alt"))):
         sys.exit(f"ERROR: og:image の絵か、幅・高さ・alt の meta が無い（{out.name}）")
+    if '<meta name="pd-og-figure" content="off">' in page:
+        return page
     # 枠のすぐ下に別のページへの案内があるページは、案内の後（概要の見出しの前）に置く
     at = overview
     if at < 0:  # 概要の見出しが無いページは、枠の終わりのすぐ後

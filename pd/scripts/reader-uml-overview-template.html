@@ -12,7 +12,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「UML 全体図 - 目次」です。このサイトの概念とやり方のページを、UML のクラスと見て一枚の図に並べたページ。並べ方はボタンで選ぶ。平面と三次元を切り替えられ、選ぶと、置いた根拠の文と、つながる相手が出る。
+  この文書は「UML 全体図 - 目次」です。このサイトの概念とやり方のページを、関係の線でつないだ一枚の図。目次や索引のように使い、言葉を選んでつながる相手をたどり、そのページを開ける。並べ方はボタンで選び、平面と三次元を切り替えられる。
   文責は Claude。
   ============================================================================
 -->
@@ -42,13 +42,20 @@
     <title>UML 全体図 - 目次 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/uml-overview.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="このサイトの概念とやり方のページを、UML のクラスと見て一枚の図に並べたページ。並べ方はボタンで選ぶ。平面と三次元を切り替えられ、選ぶと、置いた根拠の文と、つながる相手が出る。">
+    <meta name="description" content="このサイトの概念とやり方のページを、関係の線でつないだ一枚の図。目次や索引のように使い、言葉を選んでつながる相手をたどり、そのページを開ける。並べ方はボタンで選び、平面と三次元を切り替えられる。">
     <meta property="og:title" content="UML 全体図 - 目次">
-    <meta property="og:description" content="このサイトの概念とやり方のページを、UML のクラスと見て一枚の図に並べたページ。並べ方はボタンで選ぶ。平面と三次元を切り替えられ、選ぶと、置いた根拠の文と、つながる相手が出る。">
+    <meta property="og:description" content="このサイトの概念とやり方のページを、関係の線でつないだ一枚の図。目次や索引のように使い、言葉を選んでつながる相手をたどり、そのページを開ける。並べ方はボタンで選び、平面と三次元を切り替えられる。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/uml-overview.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
-    <meta name="twitter:card" content="summary">
+    <!-- 共有画像は平面の図のスクリーンショット（scripts/build-uml-overview-ogp.mjs）。すぐ下に本物の図があるので、題の下には出さない（DESIGN-page-kinds.md §6） -->
+    <meta name="pd-og-figure" content="off">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/uml-overview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UML 全体図の平面の図。Falling を中心に、概念とやり方の言葉を輪に並べ、関係の線でつないでいる">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/uml-overview.png">
     <meta name="twitter:title" content="UML 全体図 - 目次">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
@@ -66,7 +73,7 @@
         {
           "@type": "Article",
           "headline": "UML 全体図 - 目次",
-          "description": "このサイトの概念とやり方のページを、UML のクラスと見て一枚の図に並べたページ。並べ方はボタンで選ぶ。平面と三次元を切り替えられ、選ぶと、置いた根拠の文と、つながる相手が出る。",
+          "description": "このサイトの概念とやり方のページを、関係の線でつないだ一枚の図。目次や索引のように使い、言葉を選んでつながる相手をたどり、そのページを開ける。並べ方はボタンで選び、平面と三次元を切り替えられる。",
           "keywords": "UML, 全体図, 概念ページ, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
@@ -90,7 +97,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「UML 全体図 - 目次」です。このサイトの概念とやり方のページを、UML のクラスと見て一枚の図に並べたページ。並べ方はボタンで選ぶ。平面と三次元を切り替えられ、選ぶと、置いた根拠の文と、つながる相手が出る。文責は Claude。</p>
+        <p>これは「UML 全体図 - 目次」です。このサイトの概念とやり方のページを、関係の線でつないだ一枚の図。目次や索引のように使い、言葉を選んでつながる相手をたどり、そのページを開ける。並べ方はボタンで選び、平面と三次元を切り替えられる。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
