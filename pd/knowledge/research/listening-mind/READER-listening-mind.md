@@ -273,7 +273,21 @@ Claude が作った例です。市役所の窓口を、申請のしかたを見�
 
 <!--OPEN-->
 
-<a id="lm-stages"></a>🚧 工事中
+<a id="lm-stages"></a>同じやり方も、読む人の自我の発達段階によって、違う向きで読まれうると推測できます。「自分の側を見ます」という一文が、隙を見せることにも、行儀のよさにも、手がかりを拾うことにも読めうる、ということです。次の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。
+
+<div id="lm-stages-table" data-peek-title="「話を聞く」の受け取られ方">
+
+<!--WORD-TABLE:listening-mind-->
+
+</div>
+
+話している相手を段階に分けるための表ではありません。このページのやり方が見るのは、聞く側の心です。
+
+<details><summary>出典</summary>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
+
+</details>
 
 ## 保持論点
 
