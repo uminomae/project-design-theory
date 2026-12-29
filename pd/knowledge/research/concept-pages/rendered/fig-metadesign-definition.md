@@ -5,7 +5,7 @@
 - クラス：「メタデザイン」
 - 性質（属性）：「前提」「育て方」
 - メソッド：「デザインの進め方をデザインする」
-- つながり（関連）：「プロジェクトの進め方をデザインする」「プロジェクトデザインフローの作り方」「デザイン」
+- つながり（関連）：「進め方のデザイン」「デザインフローの作り方」「デザイン」
 - 区別するもの：「利用者中心のデザイン」「参加型デザイン」
 - 制約：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」
 - 下位の組（言い方）：「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>メタデザインのクラス図</b> <a class="info-i" href="#fig-metadesign-definition-props" aria-label="メタデザインのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-metadesign-definition" data-zoom data-zoom-title="メタデザインのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタデザイン」のクラスがあります。性質は、「前提」（作る時に、使い方を予想しきれない）、「育て方」（種まき・育ち・まき直し）です。メソッドは、「デザインの進め方をデザインする」（進め方や環境を、デザインの対象にする）です。下位の組「言い方」に、「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトの進め方をデザインする」（進め方を対象にする所が似る）、「プロジェクトデザインフローの作り方」（進め方の作り方まで問う）、「デザイン」（もとの語）へ伸びます。区別の線が、「利用者中心のデザイン」（おもに作る時に、使う人のことを考える）、「参加型デザイン」（おもに作る時に、使う人が加わる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタデザイン」のクラスがあります。性質は、「前提」（作る時に、使い方を予想しきれない）、「育て方」（種まき・育ち・まき直し）です。メソッドは、「デザインの進め方をデザインする」（進め方や環境を、デザインの対象にする）です。下位の組「言い方」に、「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「進め方のデザイン」（進め方を対象にする所が似る）、「デザインフローの作り方」（進め方の作り方まで問う）、「デザイン」（もとの語）へ伸びます。区別の線が、「利用者中心のデザイン」（おもに作る時に、使う人のことを考える）、「参加型デザイン」（おもに作る時に、使う人が加わる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」。">
 <rect width="1440" height="740" fill="#ffffff"/>
 <rect x="631.9" y="110" width="416.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタデザイン</text>
@@ -41,18 +41,16 @@
 <rect class="uml-link__hit" x="637.9" y="307" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="649.9" y="341" font-size="19" text-anchor="start" fill="#0f172a">デザインの進め方をデザインする()</text>
 </a>
-<a class="uml-link" href="method-design.html" aria-label="プロジェクトの進め方をデザインするのページへ"><title>プロジェクトの進め方をデザインするのページへ</title>
+<a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトの進め方を</text>
-<text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインする</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">進め方のデザイン</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">進め方を対象にする所が似る</text>
 <polyline points="230,66.0 476,66.0 631.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="asis-tobe-loops.html" aria-label="プロジェクトデザインフローの作り方のページへ"><title>プロジェクトデザインフローの作り方のページへ</title>
+<a class="uml-link" href="asis-tobe-loops.html" aria-label="デザインフローの作り方のページへ"><title>デザインフローの作り方のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトデザインフ</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ローの作り方</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインフローの作り方</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">進め方の作り方まで問う</text>
