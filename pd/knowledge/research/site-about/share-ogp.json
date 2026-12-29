@@ -256,7 +256,7 @@
 "uml-overview": ["map", "UML 全体図の目次", "", 0],
 "unconscious": ["concept", "無意識", ["定義", "中身", "ユングの分け方"]],
 "unmeasured-abilities": ["own-lib", "頭の能力の、まだ測られていない所", "測る方法が拾ってきた働きと、拾ってこなかった働き", 0],
-"unmeasured-abilities-en": ["own-lib", "What Has Not Yet Been Measured in Cognitive Abilities", "Workings that methods of measuring have picked up, and workings they have not", 0],
+"unmeasured-abilities-en": ["own-lib", "What Has Not Yet Been Measured in Cognitive Abilities", "What the methods of measuring have picked up, and what they have not", 0],
 "value": ["concept", "価値", ["感じ取る元", "形", "生まれる所"]],
 "via-vulnerability": ["own-lib", "脆弱性から、全体を知る", "", 0],
 "via-vulnerability-en": ["own-lib", "Knowing the Whole from Its Vulnerabilities", "", 0],

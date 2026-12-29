@@ -345,7 +345,7 @@ A stage at which one moves toward goals of one’s own choosing, through repeate
 <div class="sf-aspect" id="sf-achiever-org" data-peek-title="Achiever › Organizations">
 
 - **Organizations**
-    - <span class="sf-item" id="sf-ach-lead"><span class="sf-no">27</span>Leading when needed (p.46)</span>
+    - <span class="sf-item" id="sf-ach-lead"><span class="sf-no">27</span>Taking on a leading position when needed (p.46)</span>
 
 </div>
 
