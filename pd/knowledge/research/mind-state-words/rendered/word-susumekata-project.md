@@ -7,9 +7,9 @@
 | 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）</li></ul> | 自分の腕を示す場、として受け取るかもしれない |
 | 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | <ul class="cell-list"><li>目標に向かう取り組み</li><li>先は読めて、見通しどおりに運べるもの、と受け取るかもしれない</li></ul> |
 | 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）</li></ul> | 人が関わり合う過程の場、として受け取るかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">18 歴史の視野と一生の見通し</a>（pp.62–63）</li></ul> | 大きな流れの中の一つの試み、として受け取るかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">20 歴史の視野と一生の見通し</a>（pp.62–63）</li></ul> | 大きな流れの中の一つの試み、として受け取るかもしれない |
 | 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | 区切り方しだいで現れるもの、として受け取るかもしれない |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-time">11 過去と未来を含む瞬間</a>（p.89）</li></ul> | 過去と未来を含む、いまの営みの一つ、と受け取るかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-time">12 過去と未来を含む瞬間</a>（p.89）</li></ul> | 過去と未来を含む、いまの営みの一つ、と受け取るかもしれない |
 
 </div>
 

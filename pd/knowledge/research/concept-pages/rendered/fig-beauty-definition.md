@@ -16,7 +16,7 @@
 <p class="fig-title"><b>美のクラス図</b> <a class="info-i" href="#fig-beauty-definition-props" aria-label="美のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-beauty-definition" data-zoom data-zoom-title="美のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 618" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「美」のクラスがあります。性質は、「ありか」（物か、見る人か（古い問い））、「脳の働き」（絵や音楽の美と同じ所）、「考えへの働き」（新しい考えを選び、引き寄せる）、「基準」（批評家たちの一致した評決）、「語られ方」（言い当てられない所を指す）です。下位の組「三つの美」に、「数式の美」「理論の美」「寂び」が並びます。つながりの線が、「美駆動思考」（美の感覚が向かう先を決める）、「Love駆動開発」（何でないかで語る・引き寄せる力）へ伸びます。区別の線が、「理解」（理解の度合いと別）へ伸びます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 618" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「美」のクラスがあります。性質は、「ありか」（物か、見る人か（古い問い））、「脳の働き」（絵や音楽の美と同じ所）、「考えへの働き」（新しい考えを選び、引き寄せる）、「基準」（批評家たちの一致した評決）、「語られ方」（言い当てられない所を指す）です。下位の組「三つの美」に、「数式の美」「理論の美」「寂び」が並びます。つながりの線が、「美駆動思考」（美の感覚が向かう先を決める）、「Love駆動開発」（何でないかで語る・引き寄せる力）へ伸びます。区別の線が、「理解」（理解の度合いと別）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
 <rect width="1440" height="618" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">美</text>
@@ -62,15 +62,17 @@
 <text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 理解の度合いと別</text>
 <polyline points="612.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1067.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1067.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1067.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1067.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 三つの美</text>
 <line x1="570.0" y1="504" x2="1110.0" y2="504" stroke="#6d28d9" stroke-width="2"/>

@@ -19,7 +19,7 @@
 <p class="fig-title"><b>抱持のクラス図</b> <a class="info-i" href="#fig-holding-definition-props" aria-label="抱持のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-holding-definition" data-zoom data-zoom-title="抱持のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 685" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「抱持」のクラスがあります。一般の語「欠損駆動思考の働き」の下位に立ちます。性質は、「支え」（環境や関係と精神性）です。メソッドは、「抱持する」（違和感を、反射的に処理せず、問いとして保つ）、「分からないことを、分からないまま置く」です。下位の組「場合」に、「二軸のまま同時に見る」「識別できないまま包む」が並びます。つながりの線が、「欠け」（欠けから構想が始まる所）、「不二（非二元）」（非二元という意味でもある）、「自我の発達段階」（低次では難しくなると pjdhiro は見る）へ伸びます。区別の線が、「抱えられること」（相手や環境に抱えられる側）、「気づくこと」（持ち続けるのとは別）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「区別が消えると読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 685" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「抱持」のクラスがあります。一般の語「欠損駆動思考の働き」の下位に立ちます。性質は、「支え」（環境や関係と精神性）です。メソッドは、「抱持する」（違和感を、反射的に処理せず、問いとして保つ）、「分からないことを、分からないまま置く」です。下位の組「場合」に、「二軸のまま同時に見る」「識別できないまま包む」が並びます。つながりの線が、「欠け」（欠けから構想が始まる所）、「不二（非二元）」（非二元という意味でもある）、「自我の発達段階」（低次では難しくなると pjdhiro は見る）へ伸びます。区別の線が、「抱えられること」（相手や環境に抱えられる側）、「気づくこと」（持ち続けるのとは別）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「区別が消えると読まない」。">
 <rect width="1440" height="685" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">欠損駆動思考の働き</text>
@@ -82,10 +82,11 @@
 </a>
 <polyline points="1042.4,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1042.4,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1042.4,214 1130,214 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,485 840.0,465.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,449 L848.0,465.0 L832.0,465.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="477" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 場合</text>
 <line x1="705.0" y1="485" x2="975.0" y2="485" stroke="#6d28d9" stroke-width="2"/>
