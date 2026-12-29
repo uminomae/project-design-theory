@@ -26,6 +26,7 @@
 <!--UML:wip プロパティ | 名の無い線 1 本-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 定義 | 情報を受けて、変えて、渡すやり方に、何度も現れる型-->
+<!--UML:attr 対象 | 情報処理-->
 <!--UML:distinct 情報処理 | 語の定義は、概念ページ「情報処理とは」が受け持つ-->
 
 <!--FIGURE:information-processing-patterns-definition-->

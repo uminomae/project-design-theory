@@ -1,48 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1230" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
 <rect width="1440" height="1230" fill="#ffffff"/>
-<rect x="584.4000000000001" y="110" width="511.19999999999993" height="486" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="559.7" y="110" width="560.6" height="486" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">不二（非二元）</text>
-<rect x="584.4000000000001" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="659.4000000000001" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="659.4000000000001" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="659.4000000000001,70 659.4000000000001,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M651.4,94.0 L659.4000000000001,110 L667.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="669.4000000000001" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="584.4000000000001" y1="178" x2="1095.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="585.9000000000001" y="524" width="508.19999999999993" height="34.5" fill="#fff1c2"/>
-<text x="602.4000000000001" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
-<rect x="585.9000000000001" y="560" width="508.19999999999993" height="34.5" fill="#fff1c2"/>
-<text x="602.4000000000001" y="584" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
-<text x="602.4000000000001" y="219" font-size="19" text-anchor="start" fill="#0f172a">言い方 = 仏教の advaya・インドの哲学の advaita</text>
+<rect x="559.7" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="634.7" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="634.7" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="634.7,70 634.7,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M626.7,94.0 L634.7,110 L642.7,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="644.7" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="559.7" y1="178" x2="1120.3" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="561.2" y="524" width="557.6" height="34.5" fill="#fff1c2"/>
+<text x="577.7" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="561.2" y="560" width="557.6" height="34.5" fill="#fff1c2"/>
+<text x="577.7" y="584" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<text x="577.7" y="219" font-size="19" text-anchor="start" fill="#0f172a">言い方 = 仏教の advaya・インドの哲学の advaita</text>
 <a class="uml-link" href="#二つでない法門" aria-label="性質「二つ」の章へ"><title>性質「二つ」の章へ</title>
-<rect class="uml-link__hit" x="590.4000000000001" y="241" width="499.19999999999993" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="602.4000000000001" y="275" font-size="19" text-anchor="start" fill="#0f172a">二つ = 見分けられるのに切り離せない</text>
+<rect class="uml-link__hit" x="565.7" y="241" width="548.6" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="577.7" y="275" font-size="19" text-anchor="start" fill="#0f172a">二つ = 見分けられるのに切り離せない</text>
 </a>
-<text x="602.4000000000001" y="331" font-size="19" text-anchor="start" fill="#0f172a">区別 = 消えずに残る</text>
-<text x="602.4000000000001" y="387" font-size="19" text-anchor="start" fill="#0f172a">多くの例で = 間に一つのまとまりが立つ</text>
+<text x="577.7" y="331" font-size="19" text-anchor="start" fill="#0f172a">区別 = 消えずに残る</text>
+<text x="577.7" y="387" font-size="19" text-anchor="start" fill="#0f172a">多くの例で = 間に一つのまとまりが立つ</text>
 <a class="uml-link" href="#縁と渦で並べる" aria-label="性質「例の読み方」の章へ"><title>性質「例の読み方」の章へ</title>
-<rect class="uml-link__hit" x="590.4000000000001" y="409" width="499.19999999999993" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="602.4000000000001" y="443" font-size="19" text-anchor="start" fill="#0f172a">例の読み方 = 創造の5段階の、縁と渦</text>
+<rect class="uml-link__hit" x="565.7" y="409" width="548.6" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="577.7" y="443" font-size="19" text-anchor="start" fill="#0f172a">例の読み方 = 創造の5段階の、縁と渦。般若心経の、色と空</text>
 </a>
 <a class="uml-link" href="#二つで一つなのに同時には見えにくい" aria-label="性質「見る側」の章へ"><title>性質「見る側」の章へ</title>
-<rect class="uml-link__hit" x="590.4000000000001" y="465" width="499.19999999999993" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="602.4000000000001" y="499" font-size="19" text-anchor="start" fill="#0f172a">見る側 = 同時には両方見えにくい</text>
+<rect class="uml-link__hit" x="565.7" y="465" width="548.6" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="577.7" y="499" font-size="19" text-anchor="start" fill="#0f172a">見る側 = 同時には両方見えにくい</text>
 </a>
-<line x1="584.4000000000001" y1="560" x2="1095.6" y2="560" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="559.7" y1="560" x2="1120.3" y2="560" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="heart-sutra.html" aria-label="般若心経のページへ"><title>般若心経のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">般若心経</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">色と空の句</text>
-<polyline points="230,66.0 476,66.0 584.4000000000001,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,66.0 476,66.0 559.7,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="../cs/reader/five-stages.html" aria-label="創造の5段階のページへ"><title>創造の5段階のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">縁と渦を読む</text>
-<polyline points="230,150.0 476,150.0 584.4000000000001,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,150.0 476,150.0 559.7,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,632 840.0,612.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,596 L848.0,612.0 L832.0,612.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="624" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何が二つでないか</text>
 <line x1="12" y1="632" x2="1275.0" y2="632" stroke="#6d28d9" stroke-width="2"/>
@@ -114,5 +114,5 @@
 <path class="uml-link__edge" d="M20 1122H1408L1420 1134V1210H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1122V1134H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="1156" font-size="17" text-anchor="start" fill="#0f172a">{すべては一つで区別が無い、と読まない}</text>
 <text x="36" y="1188" font-size="17" text-anchor="start" fill="#0f172a">{二つでないとされる対が、伝統をまたいで同じだと読まない}</text>
-<polyline points="1095.6,576 1432,576 1432,1166.0 1420,1166.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1120.3,576 1432,576 1432,1166.0 1420,1166.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

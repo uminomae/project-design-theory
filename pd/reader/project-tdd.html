@@ -60,7 +60,7 @@
     <meta name="twitter:description" content="「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。人とテストが一緒に設計を進めるという見方と、三つ目をさらに絞る名前「テストという境界物が駆動するテスト駆動開発」も置きます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -80,7 +80,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-28",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "テスト駆動開発"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -104,14 +104,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：Claude Fable 5.2・2026-12-28・<a href="https://github.com/uminomae/project-design-theory/blob/4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74/pd/knowledge/research/project-tdd/READER-project-tdd.md">ver. 1.012</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-tdd/READER-project-tdd.md">GitHub の原稿</a><br>
                 注記：どの論がどこに入るかの判定は仮です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発を、「素朴なテスト駆動開発」につなぐ <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
+                <h1>テスト駆動開発を、「素朴なテスト駆動開発」につなぐ <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
                 <p class="reader-subtitle">人の判断がテストになる作り方に、名前を付ける</p>
             </header>
             <article class="reader-article prose-block">
@@ -303,6 +303,8 @@
 
 <p><a id="ptd-facade"></a>「<a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>」は、込み入った営みの手前に置く、入口の言葉の見つけ方です。六つの手順のそれぞれに、確かめる問いが付いています。言葉を指し示し、線でつなぎ、線に名前を付けることをくり返して、しっくりくる言葉を入口に置きます。</p>
 <p>どの言葉がしっくりくるかは、先に書けません。人が見て決めるので、三つのうちの「人の判断がテスト」に入ります。途中には、「関係がある」としか書けない線が無いか、のように、先に決めた問いで確かめる所もあります。</p>
+<p>線を一本つなぐたびに、二つのテストが働きます。先に、決めてあるルールに当てます。合わなければ、結び直します。次に、その線がしっくりくるかを、人が見て決めます。ルールのほうは「決めておいた答えがテスト」、人のほうは「人の判断がテスト」に入ります。</p>
+<p>たとえば、<a href="about.html">このサイト</a>で言葉どうしをつなぐときは、<a href="knowledge-type.html">ナレッジタイプ</a>・<a href="c4-model.html">C4 モデル</a>・<a href="uml.html">UML</a>・<a href="dita.html">DITA</a> のルールを呼び出します。線の名前がどちらの側のことかを言えなければ、結び直します。どのルールにも合うのに、しっくりこないこともあります。そのときは、ルールのほうを直すこともあります。</p>
 <p>ケント・ベックが 2023 年の記事に書いたテスト駆動開発の手順と並べると、次のようになります。</p>
 <div class="tablefit ks-stack">
 

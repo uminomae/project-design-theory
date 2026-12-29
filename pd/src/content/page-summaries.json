@@ -1083,7 +1083,7 @@
   "reader/conflict.html": {
    "title": "葛藤とは",
    "image": "assets/ogp/conflict.png",
-   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所",
+   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所・行き先",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1451,7 +1451,7 @@
   "reader/design-patterns.html": {
    "title": "デザインパターンとは",
    "image": "assets/ogp/design-patterns.png",
-   "alt": "「デザインパターン」のクラスの箱。性質の名は、中身・渡し方・出どころ",
+   "alt": "「デザインパターン」のクラスの箱。性質の名は、中身・渡し方・種類",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1945,7 +1945,7 @@
   "reader/forgiveness-salvation.html": {
    "title": "赦しと救いとは",
    "image": "assets/ogp/forgiveness-salvation.png",
-   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・病の根・罪の置き方",
+   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・健全な処理・病の根",
    "w": 1200,
    "h": 630,
    "overview": [

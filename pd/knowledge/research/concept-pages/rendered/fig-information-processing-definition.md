@@ -17,7 +17,7 @@
 <p class="fig-title"><b>情報処理のクラス図</b> <a class="info-i" href="#fig-information-processing-definition-props" aria-label="情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-definition" data-zoom data-zoom-title="情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 845" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理」のクラスがあります。性質は、「受けるもの」（信号（身体の中を流れ、信号のように扱えるもの全部））、「信号の例」（神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号）、「別の呼び名」（信号処理）です。メソッドは、「処理する」（信号を解き、ほかの形に変えて渡す）です。下位の組「主に見る面」に、「記号情報処理」「感情処理」が並びます。つながりの線が、「信号」（受けて処理する）、「情報処理のデザインパターン」（情報処理の型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 845" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理」のクラスがあります。性質は、「受けるもの」（信号（身体の中を流れ、信号のように扱えるもの全部））、「信号の例」（神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号）、「別の呼び名」（信号処理）です。メソッドは、「処理する」（信号を解き、ほかの形に変えて渡す）です。下位の組「主に見る面」に、「記号情報処理」「感情処理」が並びます。つながりの線が、「信号」（受けて処理する）、「情報処理のデザインパターン」（情報処理の型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="845" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="435" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
@@ -28,7 +28,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="509" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="533" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「受けるもの」の章へ"><title>性質「受けるもの」の章へ</title>
