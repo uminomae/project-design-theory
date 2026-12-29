@@ -802,6 +802,16 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
     margin-left: auto;
 }
 
+/* 図の題：図の枠（figure）の中の頭に置き、本文の段と見分けられる字にする。隣に読み方の i を置く（2026-12-27） */
+.reader-article .fig-title {
+    margin: 0 0 0.8rem;
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--navy);
+}
+.reader-article .fig-title b { font-weight: 700; }
+
 /* 図のキャプション（B4: 全 SVG に 1 行要旨） */
 .reader-figure figcaption {
     margin-top: 0.8rem;
