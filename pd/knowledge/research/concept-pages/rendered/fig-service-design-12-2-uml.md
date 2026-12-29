@@ -3,9 +3,9 @@
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
 - クラス：「サービス設計12箇条」
-- 操作：「1. もう説明がついている所に気づく」「2. 現場で、一件ずつ見る」「3. 平均に隠れた一件を、数字で探す」「4. 課題を見えるようにし、原因をたどる」
+- 操作：「1. 分かったつもりの所に気づく」「2. 現場で、一件ずつ見る」「3. 平均に隠れた一件を、数字で探す」「4. 課題を見えるようにし、原因をたどる」
 - 行う人：「サービスを作る人」
-- 順に渡すもの：「自分の説明」→「説明と違った所」→「離れていた一件」→「線を分けた図」。一巡：違うと言われた、推測の線が残った
+- 順に渡すもの：「見る前に書いた進み方」→「書いたことと違った所」→「離れていた一件」→「線を分けた図」。一巡：違うと言われた、推測の線が残った
 - 読み取り元：operations の印と、章・表
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>第2条を実際にやる手順の図</b> <a class="info-i" href="#fig-service-design-12-2-uml-props" aria-label="第2条を実際にやる手順の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-service-design-12-2-uml" data-zoom data-zoom-title="第2条を実際にやる手順の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 658" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第2条の手順が順に並ぶ図。もう説明がついている所に気づく・現場で、一件ずつ見る・平均に隠れた一件を、数字で探す・課題を見えるようにし、原因をたどる。違うと言われた所や、推測の線が残ったら、一つめに戻る。行う人は、サービスを作る人。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 658" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="サービス設計12箇条の箱の中に、第2条の手順が順に並ぶ図。分かったつもりの所に気づく・現場で、一件ずつ見る・平均に隠れた一件を、数字で探す・課題を見えるようにし、原因をたどる。違うと言われた所や、推測の線が残ったら、一つめに戻る。行う人は、サービスを作る人。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="860" height="496" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -26,15 +26,16 @@
 <line x1="20" y1="68" x2="880" y2="68" stroke="#334155" stroke-width="2"/>
 <circle cx="84" cy="122" r="13" fill="#0f172a"/><path d="M84,135 V181 M78,172 L84,181 L90,172" fill="none" stroke="#334155" stroke-width="2"/><path d="M67.0,200 L84.0,183 L101.0,200 L84.0,217 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
 <path d="M101.0,200 H121.0 M112.0,194 L121.0,200 L112.0,206" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#1-もう説明がついている所に気づく" aria-label="「1. もう説明がついている所に気づく」の章へ"><title>「1. もう説明がついている所に気づく」の章へ</title>
+<a class="uml-link" href="#1-分かったつもりの所に気づく" aria-label="「1. 分かったつもりの所に気づく」の章へ"><title>「1. 分かったつもりの所に気づく」の章へ</title>
 <rect x="123.0" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
 <text class="uml-link__name" x="210.3" y="184.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
-<text class="uml-link__name" x="210.3" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">もう説明がついてい</text>
-<text class="uml-link__name" x="210.3" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">る所に気づく()</text>
+<text class="uml-link__name" x="210.3" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">分かったつもりの所</text>
+<text class="uml-link__name" x="210.3" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">に気づく()</text>
 </a>
 <path d="M297.5,200 H317.5 M308.5,194 L317.5,200 L308.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="367.5" y="205.4" font-size="15" text-anchor="middle" fill="#0f172a">自分の説明</text>
+<text x="367.5" y="195.7" font-size="15" text-anchor="middle" fill="#0f172a">見る前に書</text>
+<text x="367.5" y="215.2" font-size="15" text-anchor="middle" fill="#0f172a">いた進み方</text>
 <path d="M415.5,200 H435.5 M426.5,194 L435.5,200 L426.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#2-現場で一件ずつ見る" aria-label="「2. 現場で、一件ずつ見る」の章へ"><title>「2. 現場で、一件ずつ見る」の章へ</title>
 <rect x="437.5" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
@@ -43,8 +44,8 @@
 </a>
 <path d="M612.0,200 H632.0 M623.0,194 L632.0,200 L623.0,206" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-<text x="682.0" y="194.8" font-size="18" text-anchor="middle" fill="#0f172a">説明と違</text>
-<text x="682.0" y="218.2" font-size="18" text-anchor="middle" fill="#0f172a">った所</text>
+<text x="682.0" y="195.7" font-size="15" text-anchor="middle" fill="#0f172a">書いたこと</text>
+<text x="682.0" y="215.2" font-size="15" text-anchor="middle" fill="#0f172a">と違った所</text>
 <path d="M730.0,200 H752.0 V291.0 H84 V382 H121.0 M112.0,376 L121.0,382 L112.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#3-平均に隠れた一件を数字で探す" aria-label="「3. 平均に隠れた一件を、数字で探す」の章へ"><title>「3. 平均に隠れた一件を、数字で探す」の章へ</title>
 <rect x="123.0" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>

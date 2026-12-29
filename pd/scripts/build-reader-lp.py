@@ -1586,7 +1586,7 @@ PAGES = [
         "flow",
     ),
     (
-        # サービス設計12箇条の第2条を、実際にやる（工事中・やり方）。もう説明がついている自分に気づき、一件ずつ見る手順（2026-12-28）
+        # サービス設計12箇条の第2条を、実際にやる（工事中・やり方）。分かったつもりの所に気づき、一件ずつ見る手順（2026-12-28）
         ROOT / "knowledge/research/service-design-12/READER-service-design-12-2.md",
         ROOT / "scripts/reader-service-design-12-2-template.html",
         ROOT / "reader/service-design-12-2.html",
