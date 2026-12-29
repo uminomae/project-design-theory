@@ -817,7 +817,7 @@
      },
      {
       "label": "Current answer",
-      "text": "What one does comes down to two things: defining concepts (what is it, and what does it have?) and describing relations (how do two things bear on each other?). As the two are repeated, the places where lines meet come into view. With these as a clue, what feels right is put on top. On reaching something that cannot be pointed out or cannot be connected, one goes back to where one can understand what it is. When what is pointed out and how it is connected change, the design flow that results changes."
+      "text": "What one does comes down to two things: defining concepts (what is it, and what does it have?) and describing relations (how are the two related?). As the two are repeated, the things where many lines gather come into view. With these as a clue, one chooses what feels right and puts it on top. On reaching something that cannot be pointed out or cannot be connected, one goes back to where one can understand what it is. When what is pointed out and how it is connected change, the design flow that results changes."
      }
     ]
    }
@@ -1652,7 +1652,7 @@
      },
      {
       "label": "Current answer",
-      "text": "On where to stop looking, there are these answers: when the level one asks for has been reached, when the type of situation has been recognized, and when all the constraints have been removed. On where one can say it has been decided, and on where to revisit, there are also answers that differ by theory. How long to hold the sense that something is off is empty in all five. This site sees it as something that changes with the situation and has no right answer."
+      "text": "On where to stop looking, there are these answers: when an option reaches the level one is looking for, when the type of situation has been recognized, and when all the constraints have been removed. On what it takes to say it has been decided, and on when to revisit, there are also answers that differ by theory. How long to hold on to the sense that something is off is empty in all five. This site sees it as something that changes with the situation and has no right answer."
      }
     ]
    }
@@ -5123,7 +5123,7 @@
     "title": "People Side of Current State Analysis: Contents Page",
     "overview": [
      {
-      "text": "The way in to, and summary of, pjdhiro's method for analyzing the current state of the mind. It gathers the figures and tables of a method that looks at the present state of a person's mind by connecting five views (initialize, merge, match, split into factors, look at the dynamics) like functions and running them at…"
+      "text": "An entry point to, and summary of, pjdhiro's method for analyzing the current state of the mind. It gathers the figures and tables of a method that looks at the present state of a person's mind by connecting five views (initialize, merge, match, split into factors, look at the dynamics) like functions and running them…"
      }
     ],
     "from": "description"
