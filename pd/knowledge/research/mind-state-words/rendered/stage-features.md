@@ -414,7 +414,7 @@
     - <span class="sf-item" id="sf-pl-dep-b"><span class="sf-no">23</span>決まりきった仕事の暮らし（p.58）</span>
     - <span class="sf-item" id="sf-pl-dep-c"><span class="sf-no">24</span>自分の定義を見つけられない（p.58）</span>
     - <span class="sf-item" id="sf-pl-dep-d"><span class="sf-no">25</span>慣習を越えて育つ悩み（p.58）</span>
-    - <span class="sf-item" id="sf-pl-text"><span class="sf-no">26</span>誰も先に立って決めなくなる（p.59）</span>
+    - <span class="sf-item" id="sf-pl-text"><span class="sf-no">26</span>行き過ぎると、誰も先に立って決めなくなる（p.59）</span>
 
 </div>
 
@@ -589,7 +589,7 @@
 - **不安・おそれ**
     - <span class="sf-item" id="sf-ca-futile"><span class="sf-no">19</span>地図で描くことの虚しさ（p.78）</span>
     - <span class="sf-item" id="sf-ca-dep"><span class="sf-no">20</span>独りであることへの絶望（p.85）</span>
-    - <span class="sf-item" id="sf-ca-main"><span class="sf-no">21</span>理解してくれる人はいない（p.85）</span>
+    - <span class="sf-item" id="sf-ca-main"><span class="sf-no">21</span>理解してくれる人は、ほとんどいない（p.85）</span>
     - <span class="sf-item" id="sf-ca-main-2"><span class="sf-no">22</span>そのおそれ自体が傲慢か（p.85）</span>
     - <span class="sf-item" id="sf-ca-main-3"><span class="sf-no">23</span>深い孤独（p.85）</span>
 

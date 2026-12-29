@@ -1215,6 +1215,13 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.042",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "c1f3c48d693fafcb5a34d7ff332257a363424638",
+        "version": "1.091",
+        "model": "ChatGPT（gpt-6.2-astra）"
       }
     ],
     "kronig-theorie-der-gase-ja.html": [
