@@ -110,15 +110,15 @@
     "overview": [
      {
       "label": "Question",
-      "text": "When the present way of using Claude Code that Boris Cherny wrote about is held, item by item, against a repo of one person and an AI, what is already there, what can be copied, and what is better not copied?"
+      "text": "When the way Boris Cherny now uses Claude Code is compared, item by item, with a repo of one person and an AI, what is already there, what can be copied, and what is better not copied?"
      },
      {
       "label": "Current answer",
-      "text": "For many items, something facing the same way was already there, such as documents of principles and steps for checking on screen. What was lacking was a means of finding places left unfixed that do not show on screen, a system for looking regularly at what piles up, and a review of how much procedure has to be read. These three were adopted. Running everything in the cloud, and leaving even approval to AI, were not copied. This is because some material exists only on the local machine, and because this is a repo where a person decides whether to publish. Whether the three that were adopted reduce errors has not been measured yet."
+      "text": "For many items, the repo already had something similar, such as documents of principles and steps for checking on screen. What was lacking was a means of finding places left unfixed that do not show on screen, a system for looking regularly at what piles up, and a review of how much procedure has to be read. These three were adopted. Running everything in the cloud, and leaving even approval to AI, were not copied. This is because some material exists only on the local machine, and because this is a repo where a person decides whether to publish. Whether the three that were adopted reduce errors has not been measured yet."
      },
      {
       "label": "Note",
-      "text": "This is one case, from one repo. The reading that holds the 12 items against the repo, and the division into four, are Claude's. Cherny notes that there is no one way that suits everyone."
+      "text": "This is one case, from one repo. Claude compared the 12 items with the repo and divided them into four groups. Cherny notes that there is no one way that suits everyone."
      }
     ]
    }
@@ -189,11 +189,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "When we team up with AI and make things fast, how should we carry the gap that opens when understanding cannot keep up with the speed of making (comprehension debt)?"
+      "text": "When we team up with AI and make things fast, how should we manage the gap that opens when understanding cannot keep up with the speed of making (comprehension debt)?"
      },
      {
       "label": "Current answer",
-      "text": "With comprehension debt, one looks at the balance of the whole: where to borrow and move ahead, and where to repay. On this site, pjdhiro writes the core of the theory and repays understanding there. The periphery is left to AI, and the work moves ahead with that part still borrowed. The power to repay is increased with rules and mechanisms that guide the AI (a harness). The part that cannot be repaid is marked as under construction, or placed in a layer that only AI reads (such as summaries for machines)."
+      "text": "With comprehension debt, one looks at the balance across the whole work: where to borrow and move ahead, and where to repay. On this site, pjdhiro pays down the debt in the core of the theory by writing it personally, so that understanding catches up there. The periphery is left to AI, and the work moves ahead with the debt there still outstanding. The capacity to repay is increased with rules and mechanisms that guide the AI (a harness). The part of the debt that cannot be repaid is marked as under construction, or placed in a layer that only AI reads (such as summaries for machines)."
      },
      {
       "label": "Note",
