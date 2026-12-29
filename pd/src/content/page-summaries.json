@@ -5194,7 +5194,7 @@
   "reader/test-driven-development.html": {
    "title": "テスト駆動開発とは",
    "image": "assets/ogp/test-driven-development.png",
-   "alt": "「テスト駆動開発」のクラスの箱。性質の名は、先に置くもの・進み方",
+   "alt": "「テスト駆動開発」のクラスの箱。性質の名は、駆動源・先に置くもの・進み方",
    "w": 1200,
    "h": 630,
    "overview": [
