@@ -29,7 +29,7 @@ date: 2026-12-29
 | Item | Content |
 |---|---|
 | Definition on this page | Psychodynamics are the movement within the mind as a number of forces struggle with one another. |
-| This page's viewpoint | Before putting a name to what has come out on the surface, looking at what forces there are and which way they face |
+| This page's viewpoint | Before putting a name to what can be seen on the surface, looking at what forces there are and which way they push |
 | Conditions where it works | 🚧 Under construction |
 
 </div>
@@ -40,17 +40,17 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="pdy-definition"></a>This page provisionally places psychodynamics as follows.
+<a id="pdy-definition"></a>This page provisionally defines psychodynamics as follows.
 
 **Psychodynamics are the movement within the mind as a number of forces struggle with one another.**
 
 For example, suppose that in a meeting you are asked, "What happened with that matter?", and you are stuck for words.
 
-- **The force that pushes**: wanting to answer honestly. Wanting to be helped soon.
-- **The force that holds back**: not wanting it to be known that things are behind. Not wanting to be blamed.
-- **What came out on the surface**: saying "Um..." and then falling silent.
+- **The force that pushes**: wanting to answer honestly. Wanting to get help soon.
+- **The force that holds back**: not wanting anyone to know that the work is behind schedule. Not wanting to be blamed.
+- **What can be seen on the surface**: saying "Um..." and then falling silent.
 
-If one looks only at the silence, it seems as if nothing is happening. Seen in terms of psychodynamics, it can be read as possibly being partway through forces in opposite directions pushing against each other. If either becomes stronger, the person might open up, or might change the subject.
+If one looks only at the silence, it seems as if nothing is happening. Seen in terms of psychodynamics, the silence can be read as a moment when forces in opposite directions may still be pushing against each other. If either becomes stronger, the person might admit the delay, or might change the subject.
 
 "Force" here is an analogy. It is not something weighed and confirmed, like the weight of an object.
 
@@ -58,20 +58,20 @@ If one looks only at the silence, it seems as if nothing is happening. Seen in t
 
 <!--OPEN-->
 
-<a id="pdy-sayings"></a>The view that sees the mind as a struggle among forces has been written about in the line of psychoanalysis. Even within the same line, which forces are looked at differs.
+<a id="pdy-sayings"></a>The view that sees the mind as a struggle among forces has been written about in the psychoanalytic tradition. Even within that tradition, writers differ in which forces they look at.
 
 <div class="tablefit cols-3">
 
-| Theory <a class="info-i" href="#pdy-checked" aria-label="About how far this was checked"></a> | What struggles with what | What it was looked at for |
+| Theory <a class="info-i" href="#pdy-checked" aria-label="About how far this was checked"></a> | What struggles with what | What the authors were trying to do |
 |---|---|---|
 | [Freud](#pdy-freud) (lectures; English translation 1920) | A number of tendencies directed toward aims | To grasp slips of the tongue, dreams and symptoms from the reasons behind them, not only to describe them |
-| [Anna Freud](#pdy-afreud) (1936) | Instinctual impulses and the movements that protect the ego. Opposing impulses with each other | To tell apart what the ego protects itself from, and how |
-| [Vaillant](#pdy-vaillant) (2011) | Sudden change and the working that tries to keep the balance of the mind | To see defenses as coping responses, not as signs of illness |
-| [Di Giuseppe and Perry](#pdy-perry) (2021) | Emotional conflicts and internal and external stress, and defenses that work automatically | To assess how defenses work by arranging them in seven levels |
+| [Anna Freud](#pdy-afreud) (1936) | Instinctual impulses with the movements that protect the ego. Also, opposing impulses with each other | To tell apart what the ego protects itself from, and how |
+| [Vaillant](#pdy-vaillant) (2011) | Sudden change with the mind's effort to keep its balance | To see defenses as coping responses, rather than simply as signs of illness |
+| [Di Giuseppe and Perry](#pdy-perry) (2021) | Emotional conflicts and internal or external stress with defenses that work automatically | To assess how defenses work, using seven levels |
 
 </div>
 
-What the four have in common is that they see what has come out on the surface as the result of something and something else interacting deeper down. The way they are lined up is Claude's arrangement.
+What the four have in common is that they see what appears on the surface as the result of something and something else interacting deeper down. The way they are lined up is Claude's arrangement.
 
 <details id="pdy-checked" data-peek hidden><summary>How far this was checked</summary>
 
@@ -93,7 +93,7 @@ In a later lecture he also stated that the dynamic conception alone is not enoug
 
 <details><summary>More — defense as the beginning of the dynamic view (Anna Freud)</summary>
 
-<a id="pdy-afreud"></a>Anna Freud writes that, within psychoanalytic theory, the term "defense" was the earliest expression of the dynamic standpoint. The term first appears in a study of 1894 by her father, Sigmund Freud. There it referred to the ego's struggle against painful and unbearable ideas and feelings (p.45 of the English translation).
+<a id="pdy-afreud"></a>Anna Freud writes that, within psychoanalytic theory, the term "defense" was the earliest expression of the dynamic standpoint. The term first appears in a study of 1894 by her father, Sigmund Freud. There it referred to the ego's struggle against painful or unbearable ideas or feelings (p.45 of the English translation).
 
 What sets defenses in motion, she says, is mainly three anxieties: anxiety about the instincts, anxiety about the outside world, and anxiety of conscience. Strife between opposing impulses alone can also set defenses in motion (pp.73–74). The order of anxiety and defense is looked at in "[What Is Anxiety](anxiety.html#不安が先か守りが先か)" (in Japanese).
 
@@ -101,15 +101,15 @@ What sets defenses in motion, she says, is mainly three anxieties: anxiety about
 
 <details><summary>More — trying to regain balance (Vaillant)</summary>
 
-<a id="pdy-vaillant"></a>In a paper whose title includes "a psychodynamic perspective", Vaillant wrote of defenses as coping that one does involuntarily. They are an unconscious working that tries to bring a mind disturbed by sudden stress back toward balance. He sees this as the same as fever being the body's coping response (p.366).
+<a id="pdy-vaillant"></a>In a paper whose title includes "a psychodynamic perspective", Vaillant wrote of defenses as ways of coping that one uses involuntarily. They are unconscious processes that try to bring a mind disturbed by sudden stress back toward balance. He sees this as the same as fever being the body's coping response (p.366).
 
 He also writes that defenses are dynamic and can be reversed.
 
 </details>
 
-<details><summary>More — arranging defenses in levels (Di Giuseppe and Perry)</summary>
+<details><summary>More — assessing defenses by level (Di Giuseppe and Perry)</summary>
 
-<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic workings that mediate the response to emotional conflicts and to stress from inside and outside. On that basis they arranged defenses in seven levels (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)" (in Japanese).
+<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic processes that mediate the response to emotional conflicts and to internal or external stress. They describe a way of assessing defenses with a hierarchy of seven levels, which Vaillant had proposed and Perry had made usable for assessment (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)" (in Japanese).
 
 </details>
 
@@ -131,15 +131,15 @@ He also writes that defenses are dynamic and can be reversed.
 
 According to encyclopedias, dynamic psychiatry originally referred to a method in American psychiatry at the beginning of the 20th century that looked at many sides together. After Freud visited America in 1909 and gained supporters, it is said, the tendency grew to use this name for psychiatry based on psychoanalysis. In Japan, they write, it became the mainstream after the Second World War.
 
-*Rikidō* on this page is close to the use of the word in the line of psychoanalysis.
+*Rikidō* on this page is close to the way the word is used in the psychoanalytic tradition.
 
 ## Why was the word psychodynamics needed?
 
 <!--OPEN-->
 
-<a id="pdy-why"></a>Merely sorting and naming what has come out on the surface does not show why it does not change.
+<a id="pdy-why"></a>Merely sorting and naming what appears on the surface does not show why a person does not change.
 
-At first Freud treated patients using hypnosis. The work went forward, but the results were capricious and did not last. Only after he stopped using hypnosis did something become clear. The patients were resisting the removal of their symptoms. Hypnosis, Freud states, had been keeping that resistance out of sight. The idea of grasping neurosis dynamically, he says, is based on the experience of meeting this resistance (p.253 of the English translation).
+At first Freud treated patients using hypnosis. The work went forward, but the results were capricious and did not last. Only after he stopped using hypnosis did he realize that, as long as it was used, the forces that produce the illness could not be understood. Patients resist the removal of their symptoms, and hypnosis, Freud states, could keep that resistance out of the physician's sight. The idea of grasping neurosis dynamically, he says, is based on the experience of meeting this resistance (p.253 of the English translation).
 
 If one looks only at the force that tries to get well, one cannot understand the reason for not getting well. It can be read that a word for the struggle among forces was needed in order to see the force that holds back as well.
 
@@ -149,20 +149,20 @@ If one looks only at the force that tries to get well, one cannot understand the
 
 ### <span class="toc-sec"></span>How it differs from similar words
 
-<a id="pdy-near"></a>All of these are words that look, from different places, at what is happening in the mind of the same one person. The column on differences was provisionally placed by Claude on the basis of the explanations on the linked pages.
+<a id="pdy-near"></a>All of these are words that look, from different places, at what is happening in the mind of the same one person. The column on differences is a provisional proposal by Claude, based on the explanations on the linked pages.
 
 <div class="tablefit cols-3">
 
 | Similar word | How it differs | More |
 |---|---|---|
-| State of mind | How things are now. Psychodynamics are how the forces at work at that time interact | [What Are State Transitions of the Mind?](state-loop-en.html) |
-| State transition of the mind | The balance of forces changes, and the person comes to respond in a way different from before. There are also times when forces are struggling and yet the way of responding does not change | [What Are State Transitions of the Mind?](state-loop-en.html) |
+| State of mind | How things are now. Psychodynamics are how the forces at work at that time interact | [What Are State Transitions of the Mind?](state-loop-en.html) (under construction) |
+| State transition of the mind | The balance of forces changes, and the person comes to respond in a way different from before. There are also times when forces are struggling and yet the way of responding does not change | [What Are State Transitions of the Mind?](state-loop-en.html) (under construction) |
 | Psychological defense mechanism | The movement on the protecting side within psychodynamics | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
 | Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion](emotion.html) (in Japanese) |
 
 </div>
 
-Let us go back to being silent after "What happened with that matter?". The force that wants to say it and the force that holds back push against each other (psychodynamics), the person is stuck for words (state), and when the force that holds back wins, the person changes the subject (defense). If someone says "Let's think about it together" and the force that holds back loosens, the person may be able to open up (state transition).
+Let us go back to being silent after "What happened with that matter?". The force that wants to say it and the force that holds back push against each other (psychodynamics), the person is stuck for words (state), and when the force that holds back wins, the person changes the subject (defense). If someone says "Let's think about it together" and the force that holds back loosens, the person may be able to admit the delay (state transition).
 
 ### <span class="toc-sec"></span>Cautions when reading
 
@@ -188,14 +188,14 @@ Applying it is on hold. The place where forces collide looks similar to the edge
 
 | Page | Its place there |
 |---|---|
-| [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It looks at psychodynamics with three axes: badness and weakness, defense and control, self and other |
-| [What Are State Transitions of the Mind?](state-loop-en.html) | Looks at how the balance of forces changes and the state shifts |
-| [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) | A method that follows, in one situation, how things might move next |
+| [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It looks at psychodynamics with three axes: evil and weakness, defense and control, self and other |
+| [What Are State Transitions of the Mind?](state-loop-en.html) (under construction) | Looks at how the balance of forces changes and the state shifts |
+| [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) (under construction) | A method that follows, in one situation, how things might move next |
 | [What Is Emotion](emotion.html#emo-drive) (in Japanese) | What pushes an emotion that is just being born into its next movement |
 
 </div>
 
-The starting point of the three axes is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta placed anxiety as welling up where a defense has been stripped away. pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
+The starting point of the three axes is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and says that anxiety is itself dissociation. pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
 
 ## How might it be received, depending on the stage of development?
 
@@ -207,7 +207,7 @@ The starting point of the three axes is the integrated psychoanalytic theory of 
 
 <!--OPEN-->
 
-- Into how many forces is it best to divide and look?
+- How many forces is it best to tell apart when looking at the mind?
 - When the struggle goes on and yet the person feels nothing, what can serve as a clue?
 - May it be said that there are psychodynamics between people as well?
 
