@@ -1,7 +1,7 @@
 # Ueber die Darwin'sche Schöpfungstheorie（1864）— 原文（独語）と日本語訳
 
 - 原典：A. Kölliker, "Ueber die Darwin'sche Schöpfungstheorie. Ein am 13. Febr. 1864 in der phys. med. Gesellschaft von Würzburg gehaltener Vortrag", *Zeitschrift für wissenschaftliche Zoologie* 14 (1864), pp.174–186。著者はスイス生まれの解剖学者・発生学者（Albert Kölliker・1817–1905）で、ヴュルツブルク大学の解剖学と生理学の教授。同じ年に Leipzig の W. Engelmann から別刷り（「Abdruck aus der Zeitschrift für wissenschaftliche Zoologie XIV. Band」）が出た。
-- 訳した範囲：全文（題・本文 62 段・脚注 3）。パースが「進化的な愛」（1893）の ¶21 で「Kölliker makes one form generate another after a certain maturation has been accomplished」と書く。
+- 訳した範囲：全文（題を含めて 62 段・脚注 3）。パースが「進化的な愛」（1893）の ¶21 で「Kölliker makes one form generate another after a certain maturation has been accomplished」と書く。
 - 原文：誌面の走査（[Internet Archive `zeitschriftfurwi1418unse`](https://archive.org/details/zeitschriftfurwi1418unse)。Natural History Museum Library, London の本。パブリックドメイン）に合わせた（2026-11-18・#175）。文字起こしが無いので、IA の OCR を下敷きに、読む役（Claude のサブエージェント）が全 13 頁の画像と照らして起こした。頁と画像の対応は p = n − 25（p.174 が `page/n199`、p.186 が `n211`。`n213` は折り込みの図版が重なった p.186 の撮り直し）。OCR の崩れと、頁の左端の欠け（p.175・177・179・181・183・185）は画像から起こした。
 - 別刷り（[Internet Archive `berdiedarwinsch00klgoog`](https://archive.org/details/berdiedarwinsch00klgoog)。p = n − 5）とも照らした。組みは同じでなく、字の違い（beachtenswerth／beachtungswerth、uud／und、Entwickelung／Entwicklung、Punct／Punkt、Sind die／Sind sie、rohen／rothen）は、二つの OCR を語ごとに突き合わせて拾い、両方の画像で確かめ、その段の訳注に書いた。一行ずつ全部を照らしたのではないので、拾いきれていない違いがありうる。原文は誌面に合わせた。
 - 直したのは次のとおり。綴りは誌面のとおり（Thier・Punct・ss など当時の綴り）。誌面の誤植（p.176 の uud）は直さずに置き、訳注に書いた。字間を空けた強調（隔字体）は `*…*` で示した。人名などの斜体には印を付けていない。誌面の脚注は頁ごとに 1) から振られているので、通しの注1〜注3 にした。p.178 と p.183 の終わりの区切りの横線は、次の段の訳注に書いた。

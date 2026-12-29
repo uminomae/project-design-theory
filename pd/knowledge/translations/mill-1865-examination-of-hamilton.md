@@ -136,7 +136,7 @@
 
 「経験が私たちに突きつける事実[注14]であり、たとえ隠せるとしても隠しても無益な事実であるが、私たちが考えうる最高の人間の道徳性を手本にして神を思い描いても、神の自然の摂理の運びが示すすべての現象を説明するには足りない。身体の苦しみが加えられること、道徳的な悪が許されていること、善い人の逆境、悪い人の繁栄、罪ある者の罪が罪のない者の不幸を伴うこと、道徳と宗教の知識が世界に遅れて現れ、偏って配られていること――これらは、どのようにしてかは分からないが、疑いなく神の無限の善さと両立しうる事実である。しかし、その善さのただ一つの、それで足りる型が人間の有限な善さのうちに見いだされる、という想定では、確かに説明できない事実である。」言いかえれば、神に帰せられる無限の善さは、私たちが同胞のうちに知り、愛している善さが、程度において無限であるという点だけで区別されたものではなく、種類が違い、まったく別の性質である、と想定しなければならないということである。一方を有限な善さと呼び、他方を無限な善さと呼ぶとき、私たちは言葉が言い表すことを意味しているのではなく、何か別のことを意味している。違うとみなしているものに、わざと同じ名前を当てているのである。
 
-訳注：誌面では、この段は p.100 の頭で一字下げて始まる普通の段で、マンセルからの引用（「man."」まで）は行頭ごとに引用符を置く。「In other words」からは同じ段の中に続くミルの地の文で、行頭の引用符はない。p.99 の終わり（前の役の受け持ち）の「The following are his direct utterances on the subject」を受ける引用。誌面の「to be」は「to- be」のように見える汚れがあるが、ふつうの語間とした。
+訳注：誌面では、この段は p.100 の頭で一字下げて始まる普通の段で、マンセルからの引用（「man."」まで）は行頭ごとに引用符を置く。「In other words」からは同じ段の中に続くミルの地の文で、行頭の引用符はない。¶18 の終わり（p.99）の「The following are his direct utterances on the subject」を受ける引用。誌面の「to be」は「to- be」のように見える汚れがあるが、ふつうの語間とした。
 
 ### ¶20　p.100–101
 
@@ -230,55 +230,53 @@
 
 ### 注8　p.94
 
-> ‡ Ibid. p. 33.
+> Ibid. p. 33.
 
-‡ 同書、33 頁。
-
-訳注：p.94 の脚注の * と †（p.30・p.31）は、p.93 から続く前の段に付いたもので、ここには入れない。‡ だけがこの段の「a whole」に付く。
+同書 33 頁。
 
 ### 注9　p.95
 
-> \* Limits of Religious Thought, p. 30.
+> Limits of Religious Thought, p. 30.
 
-\* 『宗教的思考の限界』、30 頁。
+『宗教的思考の限界』30 頁。
 
 ### 注10　p.96
 
-> \* Limits of Religious Thought, p. 48.
+> Limits of Religious Thought, p. 48.
 
-\* 『宗教的思考の限界』、48 頁。
+『宗教的思考の限界』48 頁。
 
 ### 注11　p.97
 
-> \* "A thing—an object—an attribute—a person—or any other term signifying one out of many possible objects of consciousness, is by that very relation necessarily declared to be finite. An infinite thing, or object, or attribute, or person, is therefore in the same moment declared to be both finite and infinite. . . And on the other hand, if all human attributes are conceived under the conditions of difference, and relation, and time, and personality, we cannot represent in thought any such attribute magnified to infinity; for this again is to conceive it as finite and infinite at the same time. We can conceive such attributes, at the utmost, only *indefinitely*: that is to say, we may withdraw our thoughts, for the moment, from the fact of their being limited; but we cannot conceive them as *infinite*; that is to say, we cannot positively think of the absence of the limit; for, the instant we attempt to do so, the antagonist elements of the conception exclude one another, and annihilate the whole."—Limits of Religious Thought, p. 60.
+> "A thing—an object—an attribute—a person—or any other term signifying one out of many possible objects of consciousness, is by that very relation necessarily declared to be finite. An infinite thing, or object, or attribute, or person, is therefore in the same moment declared to be both finite and infinite. . . And on the other hand, if all human attributes are conceived under the conditions of difference, and relation, and time, and personality, we cannot represent in thought any such attribute magnified to infinity; for this again is to conceive it as finite and infinite at the same time. We can conceive such attributes, at the utmost, only *indefinitely*: that is to say, we may withdraw our thoughts, for the moment, from the fact of their being limited; but we cannot conceive them as *infinite*; that is to say, we cannot positively think of the absence of the limit; for, the instant we attempt to do so, the antagonist elements of the conception exclude one another, and annihilate the whole."—Limits of Religious Thought, p. 60.
 
-\* 「もの――対象――属性――人格――あるいは、意識のありうる多くの対象のうちの一つを指すほかのどんな語も、まさにその関係によって、必然的に有限であると言い表される。それゆえ、無限なもの、無限な対象、無限な属性、無限な人格は、同じ瞬間に有限でもあり無限でもあると言い表されることになる。……他方で、もし人間の属性がすべて、差異と関係と時間と人格性という条件のもとで考えられるなら、私たちはそのような属性を無限にまで拡大したものを思考の中に表すことはできない。それもまた、その属性を有限であると同時に無限であるものとして考えることになるからである。私たちがそうした属性を考えうるのは、せいぜい*不定に*でしかない。つまり、属性が限られているという事実から、しばしのあいだ思考をそらすことはできる。しかし、属性を*無限な*ものとして考えることはできない。つまり、限界のないことを積極的に考えることはできない。そうしようとした瞬間に、その概念の相反する要素が互いを締め出し、全体を消し去ってしまうからである。」――『宗教的思考の限界』、60 頁。
+「もの――対象――属性――人格――あるいは、意識のありうる多くの対象のうちの一つを指すほかのどんな語も、まさにその関係によって、必然的に有限であると言い表される。それゆえ、無限なもの、無限な対象、無限な属性、無限な人格は、同じ瞬間に有限でもあり無限でもあると言い表されることになる。……他方で、もし人間の属性がすべて、差異と関係と時間と人格性という条件のもとで考えられるなら、私たちはそのような属性を無限にまで拡大したものを思考の中に表すことはできない。それもまた、その属性を有限であると同時に無限であるものとして考えることになるからである。私たちがそうした属性を考えうるのは、せいぜい*不定に*でしかない。つまり、属性が限られているという事実から、しばしのあいだ思考をそらすことはできる。しかし、属性を*無限な*ものとして考えることはできない。つまり、限界のないことを積極的に考えることはできない。そうしようとした瞬間に、その概念の相反する要素が互いを締め出し、全体を消し去ってしまうからである。」――『宗教的思考の限界』、60 頁。
 
 訳注：indefinitely（不定に）と infinite（無限な）の対比は誌面の斜体による強調。限りがあることから目をそらすだけの「不定」と、限りのないことを積極的に考える「無限」とを分けている。
 
 ### 注12　p.97
 
-> † Ibid. p. 39.
+> Ibid. p. 39.
 
-† 同書、39 頁。
+同書 39 頁。
 
 ### 注13　p.97
 
-> ‡ Ibid. p. 45.
+> Ibid. p. 45.
 
-‡ 同書、45 頁。
+同書 45 頁。
 
 ### 注14　p.100
 
 > Limits of Religious Thought, Preface to the fourth edition, p. 13.
 
-『宗教的思考の限界』第四版の序、13 頁。
+『宗教的思考の限界』第 4 版の序、13 頁。
 
 ### 注15　p.100
 
 > Ibid. p. 26.
 
-同書、26 頁。
+同書 26 頁。
 
 ### 注16　p.101
 
