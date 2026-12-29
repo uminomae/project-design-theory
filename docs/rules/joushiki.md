@@ -97,17 +97,14 @@
 
 ## 9. 読者に出すとき
 
-今は四枚とも工事中で、検索にも一覧にも出さず、サイトへも送らない。読者に出すかは、ページを見て pjdhiro が決める。出すと決まったら、次を同じ commit でそろえる：
+サイトに載せる置き場・一覧・入り口のリンクは、2026-12-29 にそろえた。検索に出すのは一本めだけで、二本め・三本め・目次は工事中（noindex）のまま、サイトの中からは読める。
 
-- `.github/workflows/pages.yml` の `cp` と `scripts/publish-main.sh` の PATHS に `joushiki/` を足す。
-- `scripts/build-sitemaps.mjs`・`scripts/llms-drafts.mjs`・`pd/scripts/build-search-index.py`・`pd/scripts/home-coverage-check.py`・`pd/scripts/linkcard_thumbs.py`・`pd/scripts/site_shape_markup.py`・`pd/scripts/uml_model.py`・`scripts/check-home-toc.py`・`pd/scripts/build-design-flow-static.mjs` の置き場に足す。
-- `pd/scripts/unlinked_pages.py` の HELD から外す（入っている間は、DITA の一覧・種類の数・`pd/pages.json` に出ない）。
-- 一本めの雛形の noindex を外し、状態の印と JSON-LD の状態を替える。先に検索に出すのは一本めで、目次は三本そろうまで noindex と工事中のまま、読者にだけ見せる（2026-12-29）。llms では、一本めを「読み物」、目次を「工事中」の節に置く。
-- HOME の「その他のページ」の棚に、目次を親、記事を子にして足す（案）。
-- 「意思決定のやり方」の冒頭の近くと、「意思決定とは」の章「比べずに決める、現場の決め方」の終わりから、一本めへ一つずつリンクする（案）。記事どうしのリンクは足さず、目次に任せる。
-- `docs/seo-pages.md` の 3 に行を足し、`python3 scripts/page-ledger.py seo <ページ> --note "…"` で台帳に記録する。
-- 元の blog の記事は題が同じなので、noindex のままにする（案）。
-- blog へのリンクは絶対 URL で書く。サイトの外の置き場なので、相対では公開したときに切れる。
+記事を足すときは、次をそろえる：
+
+- HOME の「その他のページ」の棚で、目次の子に足す（`pd/index.html` と `site-data.mjs` の日英）。工事中のものは題に「（🚧 工事中）」を付ける。
+- 検索に出すと決まった記事は、雛形の noindex を外し、状態の印を beta、JSON-LD を Published にする。`pd/llms.txt`・`llms-full.txt` の読み物の節に項を足し、HOME の題の「（🚧 工事中）」を外し、`docs/seo-pages.md` の 3 に行を足して `python3 scripts/page-ledger.py seo <ページ> --note "…"` で台帳に記録する。
+- 記事どうしのリンクは足さず、目次に任せる。ほかのページからのリンクは、中身がつながる所に一つずつ置く（一本めは「意思決定のやり方」の冒頭と、「意思決定とは」の章「比べずに決める、現場の決め方」から）。
+- 元の blog の記事は題が同じなので、noindex のままにする（案）。blog へのリンクは絶対 URL で書く。
 
 ## 10. レビュー
 

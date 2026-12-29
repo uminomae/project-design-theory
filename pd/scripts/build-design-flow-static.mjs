@@ -50,7 +50,7 @@ function findPlaces() {
             if (/^READER-.*\.md$/.test(name)) candidates.push(`${research}/${dir.name}/${name}`);
         }
     }
-    for (const dir of ['pd/reader', 'pd/ai-collab']) {
+    for (const dir of ['pd/reader', 'pd/ai-collab', 'pd/joushiki']) {
         for (const name of readdirSync(path.join(repo, dir))) if (name.endsWith('.html')) candidates.push(`${dir}/${name}`);
     }
     return candidates

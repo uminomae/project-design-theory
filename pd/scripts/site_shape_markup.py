@@ -72,7 +72,7 @@ def load(repo=REPO):
         os.chdir(cwd)
     else:
         fs = [str(p.relative_to(repo / "pd")) for p in sorted((repo / "pd").rglob("*.html"))]
-    fs = [f for f in fs if (f == "index.html" or f.split("/")[0] in ("reader", "ai-collab", "translations")) and "/archive/" not in f]
+    fs = [f for f in fs if (f == "index.html" or f.split("/")[0] in ("reader", "ai-collab", "joushiki", "translations")) and "/archive/" not in f]
     pages = {}
     for f in fs:
         s = (repo / "pd" / f).read_text(encoding="utf-8")

@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（Menu）＋ §16a（joushiki）。文の決まりは docs/rules/joushiki.md
-  - 工事中のあいだは noindex。HOME・sitemap.xml・llms.txt・サイト内検索にも入れない
+  - 検索に出す（随時更新中・ベータ版。2026-12-29）。HOME・sitemap.xml・llms.txt・llms-full.txt・サイト内検索に入れる
   - シリーズ「私の常識を疑ってみる」の一本め（2026-12-29）。日本語だけ
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「私は、考えて決めているのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。
+この文書は「私は、考えて決めているのか」のページです（随時更新中・ベータ版）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。
   文責は Claude。
   ============================================================================
 -->
@@ -34,7 +34,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="other">
     <meta name="pd-joushiki-categories" content="decide mind">
     <meta name="pd-dita-type" content="pdInquiry">
@@ -42,7 +42,6 @@
     <title>私は、考えて決めているのか — 直感で決めるとき、働いているもの | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
     <meta name="description" content="大事なことは、考えて決めているのでしょうか。決めた瞬間に、考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長と、決めているとは感じていなかった指揮官たちの話から、直感で決めるときに何が働いているのかをたどります。">
     <meta property="og:title" content="私は、考えて決めているのか — 直感で決めるとき、働いているもの">
     <meta property="og:description" content="大事なことは、考えて決めているのでしょうか。決めた瞬間に、考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長と、決めているとは感じていなかった指揮官たちの話から、直感で決めるときに何が働いているのかをたどります。">
@@ -85,7 +84,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-29",
           "dateModified": "<!--UPDATED-->",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "意思決定"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した問いの言葉"},
@@ -103,7 +102,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true" data-nosnippet>
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「私は、考えて決めているのか」のページです（工事中）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。</p>
+        <p>これは「私は、考えて決めているのか」のページです（随時更新中・ベータ版）。シリーズ「私の常識を疑ってみる」の一本めで、pjdhiro の問いに Claude が答えます。今の答えは、考えだけで決めているのではなさそうで、気分や気がかりや違和感も一緒に働き、考えはそこから浮かんだものを確かめて言葉にしているのかもしれない、です。考えて決めることが合う場面も残します。答えの出所は、ページの途中の枝（jo-branch）が指すこのサイトのページにあります。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">

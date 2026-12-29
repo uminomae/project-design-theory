@@ -5,9 +5,10 @@
 """
 UNLINKED = {"creation-framework-patterns"}
 
-# まだサイトへ送らない置き場（docs/rules/joushiki.md 9・2026-12-29）。公開した所に無いページなので、
+# まだサイトへ送らない置き場。公開した所に無いページなので、
 # DITA の一覧・種類の数・pd/pages.json に、名も出さず数えもしない。出すと決まったら、ここから外して組み直す。
-HELD = ("pd/joushiki/",)
+# 例：HELD = ("pd/joushiki/",)（「私の常識を疑ってみる」を出すまで・2026-12-29）
+HELD = ()
 
 
 def is_held(rel):
