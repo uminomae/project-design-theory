@@ -233,7 +233,7 @@ Love と呼びたいものにも、引き寄せられるように感じる力の
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="lack.html#ldd-kesson">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/kesson-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">欠けとは：何が合わないのかを、言えないまま感じる</span><span class="reader-linkcard__sub">言葉にできないまま退避を決めた隊長の例と、虚軸のたとえ。欠けから構想が始まるときと、逸れるとき。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/lack.html#ldd-kesson</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">欠けとは：何が合わないのかを、言えないまま感じる</span><span class="reader-linkcard__sub">損得では困らないのに、いやな感じを漏らしたハムレットの例と、虚軸のたとえ。欠けから構想が始まるときと、逸れるとき。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/lack.html#ldd-kesson</span></span>
 </a>
 </div>
 

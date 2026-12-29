@@ -371,9 +371,13 @@ Sources: [Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptiv
 
 <!--OPEN-->
 
-People sometimes feel from inside that something is missing or does not fit. There is an example in which someone decided to withdraw while still unable to put into words what did not fit.
+People sometimes feel from inside that something is missing or does not fit. Sometimes they feel this even when, in terms of gain and loss, nothing is troubling them.
 
-In the 1980s, Klein and colleagues interviewed fireground commanders about how they had made their decisions. One lieutenant, on the ground floor of a house, noticed that water on the visible flames did not work as expected, and that the room was unusually hot and unusually quiet. Without knowing what was happening, the lieutenant ordered the crew out of the house. Within a minute of their getting out, the floor collapsed. The seat of the fire was in the basement, where the lieutenant had not expected it. The lieutenant described the decision as coming from a "sixth sense". There was no fire in the basement in the lieutenant's thinking. Even so, this reader reads it as something not fitting having been received.
+Near the end of Shakespeare's *Hamlet*, Prince Hamlet is invited to a fencing match. His opponent, Laertes, has had his father killed by Hamlet. Those placing the wager are Laertes and the king, Hamlet's uncle. Hamlet says that if he loses he will gain nothing but his shame and the odd hits, and he also expects to win. Even so, he lets slip to his friend Horatio "how ill all's here about my heart". He does not say what it is that feels ill.
+
+Horatio tries to stop him: if your mind dislikes anything, obey it. Hamlet goes to the match. Laertes says that he receives the offered love like love and will not wrong it, and takes up his foil. The foil was poisoned. He had plotted it with the king.
+
+Seen on the axis of gain and loss, there is no reason strong enough to decline the match. What was going against him was on another axis, that of relations with people: whether the other person could be trusted. That is how this reader reads it; Hamlet does not say so himself.
 
 How does pjdhiro feel that lack in the body?
 
@@ -381,7 +385,7 @@ How does pjdhiro feel that lack in the body?
 
 The imaginary axis is an axis standing at right angles to the original number line, and its value, measured on the original axis, comes out as 0. It is like how, measuring height from above a map, even the highest mountain comes out as 0. Measured with words and numbers it is 0, and yet the body is receiving something: that is the shape of this image.
 
-The map of the house in the lieutenant's head had no fire from the basement. Comparing flames, water and heat on that map, the fire in the basement appears nowhere. On the map it is 0. Even so, the heat and the quiet were arriving from a direction not on the map. This is not to say that bodily feelings are always right. What is seen here is the shape in which what was received had no place on the map of thought.
+However long one compares the gains and losses of the match, the ill feeling Hamlet had does not appear there. On the axis of gain and loss it is almost 0. Even so, the feeling was arriving from a direction not on that axis. This is not to say that bodily feelings are always right. What is seen here is the shape in which what was received had no place on the axis of gain and loss.
 
 pjdhiro sees that when thoughts and the mind part from the signals welling up in the body, people tend to feel that something is lacking. ["Kesson-Driven Thinking"](https://uminomae.github.io/project-design-theory/ks/) (in Japanese) calls this lack *kesson* (a lack or deficit). It does not fix kesson in one sentence, but lines up pjdhiro's ways of putting it as aspects of kesson. The image above is one of them; others include "Among the things perceived on the real axis, something that was defined as zero because it was zero and treated as meaningless or valueless actually had meaning on the imaginary axis. I think something like that is kesson" and "Feeling a sense of something being off, or of lack. Error is one of those." (translated by Claude). Kesson is also something noticed through error against prediction.
 
@@ -432,11 +436,9 @@ The stability of "one cannot see ahead, and yet one is stable", touched on in [S
 
 <details><summary>Sources</summary>
 
-On the lieutenant's example at the head of the chapter, the report reads the cue as a departure from the pattern in which heat, sound and water usually go together.
+<!--REF:Psychology-->
 
-<!--REF:Decision-making and bias-->
-
-Sources: [Klein, Calderwood & Clinton-Cirocco (1988)](https://apps.dtic.mil/sti/pdfs/ADA199492.pdf) *Rapid Decision Making on the Fire Ground*, Technical Report 796, U.S. Army Research Institute (full text checked against [the record of the DTIC PDF in the Internet Archive's Wayback Machine](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf) (16 February 2024); the order to leave the house, the floor collapsing, the fire being in the basement, the "sixth sense", and the reading that a departure from the pattern of heat, sound and water was the cue on p.13; the interview summary in Appendix B, Incident Summary #4, p.B-8).
+Sources: Shakespeare, *Hamlet*, Act 5, Scene 2 ([the full English text published by MIT](https://shakespeare.mit.edu/hamlet/full.html); checked against this text for the wager, the words on shame and the odd hits, "how ill all's here about my heart", Horatio's words to stop him, Laertes's reply, and the poisoned foil and the king's plot).
 
 </details>
 
