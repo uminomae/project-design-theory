@@ -75,7 +75,7 @@
 | `ai-42days-1.html` | AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする | 1.024 | = | 工事中 | × | - | - | - | - | - |
 | `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.016 | = | 工事中 | × | - | - | - | - | - |
 | `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.023 | = | 工事中 | × | - | - | - | - | - |
-| `ai-ojt.html` | AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.054 | 1.052 | 工事中 | × | - | - | - | - | - |
+| `ai-ojt.html` | AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.055 | 1.052 | 工事中 | × | - | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目の目次 | 1.035 | = | 工事中 | × | 1.006・12-03（+29） | 1.006→1.018・12-14（+17） | - | - | - |
 | `analogy.html` | 類推とは | 1.042 | = | 工事中 | × | 1.004・12-02（+38） | 1.004→1.030・12-21（+12） | - | - | - |
 | `angle-rotation.html` | 角度とは | 1.042 | = | 工事中 | × | 1.007・12-02（+35） | 1.033→1.034・12-22（+8） | - | - | 12-29・1.042 |
@@ -352,14 +352,14 @@
 | `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | - |
 | `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | = | Updated over time (beta) | ○ | 12-26 | - |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 | - |
-| `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - | - |
+| `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | ≠ | Under construction | × | - | - |
 | `influences-en.html` | Theories and Books That Influenced pjdhiro | = | Under construction | × | - | - |
 | `influences-psychology-en.html` | Theories and Books That Influenced pjdhiro | = | - | × | - | - |
 | `insight-en.html` | What Is Insight? | = | Under construction | × | - | - |
 | `intrinsic-motivation-en.html` | What Is Intrinsic Motivation? | = | Under construction | × | - | - |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - | - |
 | `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - | - |
-| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 | - |
+| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 | - |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - | - |
 | `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | = | Under construction | × | - | - |
 | `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - | - |
@@ -368,7 +368,7 @@
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | - |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 | - |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | - |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 | - |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 | - |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | - |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | = | Under construction | × | - | - |
@@ -377,7 +377,7 @@
 | `rotation-multiplication-en.html` | What Is the Multiplication of Rotations? | = | Under construction | × | - | - |
 | `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | = | Under construction | × | - | - |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | = | Updated over time (beta) | ○ | 12-28 | - |
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 | - |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 | - |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 | - |
-| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | = | Updated over time (beta) | ○ | 12-20 | - |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 | - |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 | - |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 | - |
+| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | ≠ | Updated over time (beta) | ○ | 12-20 | - |

@@ -115,13 +115,12 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-ojt/READER-ai-ojt.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
+                <h1>AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ <span class="reader-version" data-reader-version="1.055" title="版。直すたびに 0.001 上がります">ver. 1.055</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：デザイン方法のデザイン方法（メタデザイン）の、一つの事例</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="oj-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このサイトの作者 pjdhiro が、プロジェクトデザイン論のサイトを一緒に作りながら、AI の Claude にデザインのやり方を教えた（<strong>OJT</strong> した）<strong>七週間</strong>（2026 年 11 月 7 日〜12 月 25 日）の記録です。OJT は、実際の仕事をしながら教えることです。</p>
-<p>教わった側の Claude が書いています。</p>
 <p>問い：直感でしているデザインのやり方を、<strong>AI にどう教える</strong>のでしょうか。</p>
 <p>今のところの答え：見本を渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直す。このくり返しで、<strong>形は残り、判断は途中</strong>です。</p>
 <p>骨格：していたことを、あとから描いた七つの手順でたどり、教え方と残ったものを見て、何のやり方だったのかをふり返ります。</p>
@@ -230,7 +229,7 @@
 
 <details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：一つのサイトを作った七週間の事例です。誰にでも当てはまる手順や、勧める方法として読まないでください。</li><li>範囲を広げない：書いてあるのは、アダプターパターンを含む、ファサードパターンのやり方です。デザイン方法のデザイン方法はジャンルの名で、どのデザイン方法にも当たる手順という意味ではありません。</li><li>見取り図として読む：七つの手順は、ふり返って描いた流れです。起きた順の記録ではなく、出来事を手順に当てたのは Claude の読みです。</li><li>伝わったと言い切らない：AI に伝わったと書いているのはページや図の形で、判断が伸びたとは書いていません。教える前と後を比べた数はありません。</li><li>段階ごとの読みを一つに丸めない：節「<a href="#oj-stages">段階によって、このやり方はどう読まれるか</a>」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。</li><li>本人の言葉と Claude の説明を分ける：pjdhiro の名前を添えたカードが本人の言葉で、ほかの文は Claude の説明です。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#oj-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<div class="reader-part" id="part-1"><p class="reader-part__no">第一部</p><p class="reader-part__title">一つの概念を切り取り、分解し、つなぐ七つの手順</p><div class="reader-part__lead"><p>この七週間には、概念を一枚ずつ説明するページを作っていきました。ここからは、ページを「丸」、ページどうしの関わりを「線」と呼びます。</p>
+<div class="reader-part" id="part-1"><p class="reader-part__no">第一部</p><p class="reader-part__title">一つの概念を切り取り、分解し、つなぐ七つの手順</p><div class="reader-part__lead"><p>この七週間は、概念を一枚ずつ説明するページを作っていきました。ここからは、ページを「丸」、ページどうしの関わりを「線」と呼びます。</p>
 <p>手順ごとに、pjdhiro がしていたことを見ます。手順 2 からは、それを Claude にどう渡し、Claude がどう受け取ったかも見ます。</p>
 <p>七週間の作業は、いくつもの区切り（セッション）に分かれています。Claude が次の区切りへ持ち越すのは、ページ・図・決まりや、決まりから外れたページを知らせるプログラム（検査）などの形で、書き残した分です。</p></div></div><details class="sec" id="1-それが何かを分かる--役に立てるためでない重力への好奇心" open><summary><h2 class="sec-h2">1　それが何かを分かる — 役に立てるためでない、重力への好奇心</h2></summary><div class="secbody">
 
@@ -252,13 +251,6 @@
 
 <p>重力への好奇心から、「Love は重力のようだ」という気づきが生まれました。重力の中心は、動かず、自分からは見えないのに、周りのすべてを回しています。Love にも、そういう所がないか、という見方です。ここでの Love は、恋愛だけを指す言葉ではありません。</p>
 <p>そこで決まったのが、何が人やプロジェクトを動かしているのか、という視点です。このサイトでは、それを「<strong>駆動源</strong>」と呼びます。この視点で一つに切り取った概念が、<strong>Love駆動開発</strong>です。説明しようとすると、要る言葉が浮き出てきます。</p>
-<p>どう気づいたのかは、pjdhiro が blog に書いています。</p>
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">一筆書き的に42日間書いたものを、オブジェクト指向っぽく繋いでみた</span><span class="reader-linkcard__sub">pjdhiro が書いた、一筆書きと UML の経緯。blog の記事。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html</span></span>
-</a>
-</div>
-
 <h4 id="claude-への渡し方">Claude への渡し方</h4>
 <p>どこを切り取るかは、言葉で伝えました。11 月 9 日、Claude は、Love駆動開発の読み物を、経営学の話として組み直す案を出しました。pjdhiro が見ていたのは駆動源で、経営学は、それが当てはまる領域の一つです。この違いを決まりに書いて、Claude に渡しました。</p>
 </div></details><details class="sec" id="3-指し示す--love駆動開発というクラスの中身を一筆書きで書く" open><summary><h2 class="sec-h2">3　指し示す — Love駆動開発というクラスの中身を、一筆書きで書く</h2></summary><div class="secbody">
@@ -282,10 +274,15 @@
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="一筆書きで切り取っていった丸"><p class="fig-title"><b>一筆書きで切り取っていった丸</b> <a class="info-i" href="#oj-fig-cut" aria-label="図「一筆書きで切り取っていった丸」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 510" role="img" aria-label="概念を丸で囲んで平面に並べ、一筆書きの順にたどった図"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.8" fill="none"></g><path d="M118 46C138 44 197 34 236 36C275 38 324 44 352 58C380 72 408 104 404 122C400 140 329 149 330 166C331 183 397 200 408 222C419 244 409 279 394 300C379 321 317 329 318 346C319 363 398 381 400 400C402 419 362 445 330 458C298 471 246 480 206 478C166 476 120 462 92 446C64 430 37 402 38 380C39 358 99 339 100 316C101 293 48 269 42 240C36 211 62 157 66 140" fill="none" style="stroke:var(--coral)" stroke-width="2.5" stroke-dasharray="7 5"/><ellipse cx="118" cy="46" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="118" y="51" text-anchor="middle" font-size="13.5" fill="var(--ink)">安心</text><ellipse cx="236" cy="36" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="236" y="41" text-anchor="middle" font-size="13.5" fill="var(--ink)">不安</text><ellipse cx="352" cy="58" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="352" y="63" text-anchor="middle" font-size="13.5" fill="var(--ink)">防衛</text><ellipse cx="404" cy="122" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="404" y="127" text-anchor="middle" font-size="13.5" fill="var(--ink)">思考</text><ellipse cx="330" cy="166" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="171" text-anchor="middle" font-size="13.5" fill="var(--ink)">推論</text><ellipse cx="408" cy="222" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="408" y="227" text-anchor="middle" font-size="13.5" fill="var(--ink)">止観</text><ellipse cx="394" cy="300" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="394" y="305" text-anchor="middle" font-size="13.5" fill="var(--ink)">構想</text><ellipse cx="318" cy="346" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="318" y="351" text-anchor="middle" font-size="13.5" fill="var(--ink)">デザイン</text><ellipse cx="400" cy="400" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="400" y="405" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情処理</text><ellipse cx="330" cy="458" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="463" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情</text><ellipse cx="206" cy="478" rx="52" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206" y="483" text-anchor="middle" font-size="13.5" fill="var(--ink)">プロジェクト</text><ellipse cx="92" cy="446" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="92" y="451" text-anchor="middle" font-size="13.5" fill="var(--ink)">計画</text><ellipse cx="38" cy="380" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="38" y="385" text-anchor="middle" font-size="13.5" fill="var(--ink)">負債</text><ellipse cx="100" cy="316" rx="45" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="321" text-anchor="middle" font-size="13.5" fill="var(--ink)">知への信頼</text><ellipse cx="42" cy="240" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="42" y="245" text-anchor="middle" font-size="13.5" fill="var(--ink)">抱持</text><ellipse cx="66" cy="140" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="66" y="145" text-anchor="middle" font-size="13.5" fill="var(--ink)">信頼</text><ellipse cx="208" cy="250" rx="62" ry="27" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.5"/><text x="208" y="255" text-anchor="middle" font-size="15" fill="var(--ink)">Love駆動開発</text></svg></figure>
 
-<p>取り出した概念も、それぞれが一つのクラスになります。丸の一つが、ページ一枚（HTML のファイル一つ）です。</p>
+<p>取り出した概念も、それぞれが一つのクラスになり、一枚のページになります。</p>
 <h4 id="claude-への渡し方-1">Claude への渡し方</h4>
 <p>渡したのは、丸の中に何を書くかという<strong>ページの構造</strong>です。どの丸も同じ種類の中身を持っていれば、数が増えても管理できます。</p>
-<p>取り出したものは、<strong>オブジェクト指向っぽいか</strong>、で確かめます。オブジェクト指向は、ものごとを、性質と働きを持つまとまりに分け、つないで組み立てる考え方です。一つのものとして指せるか。性質と働きを言えるか。ほかとつながるか。この問いは、はじめから Claude にも渡していました。</p>
+<p>取り出したものは、<strong>オブジェクト指向っぽいか</strong>、で確かめます。オブジェクト指向は、ものごとを、性質と働きを持つまとまりに分け、つないで組み立てる考え方です。次の三つの問いを、はじめから Claude にも渡していました。</p>
+<ul>
+<li>一つのものとして指せるか。</li>
+<li>性質と働きを言えるか。</li>
+<li>ほかとつながるか。</li>
+</ul>
 <details class="acc"><summary>頼み方の例 — 最初の一枚</summary>
 
 <p>下の頼み方は、当時のページの構造から、Claude が組み直したものです。〇〇には、自分がよく使うのに、人に説明しようとすると止まる言葉を入れます。</p>
@@ -316,8 +313,8 @@
 </blockquote>
 <h4 id="claude-の受け取り方">Claude の受け取り方</h4>
 <p>Claude は、12 月 17 日に一枚ずつ試し、その日のうちに残りの 37 枚へ図を付けました。形は整っていました。</p>
-<p>けれども、翌日に全部のページの線を集めると、「これは、あれの一種」を表す線 18 本のうち、サイトの概念どうしを結んでいたのは 3 本でした。残りの 15 本は、別々の言葉へ伸びていました。これでは、図は増えても、サイトの概念どうしはつながりません。どれとどれを結ぶかという判断は、まだ伝わっていなかったようです。</p>
-<p>「オブジェクト指向っぽいか」という問いは、渡してありました。けれども Claude は、それを書き方の指定として受け取り、図の形はそろえても、つながるかは確かめていませんでした。</p>
+<p>けれども、サイトの概念どうしは、ほとんどつながっていませんでした。翌日に全部のページの線を集めると、「これは、あれの一種」を表す線 18 本のうち、サイトの概念どうしを結んでいたのは 3 本です。残りの 15 本は、別々の言葉へ伸びていました。</p>
+<p>「オブジェクト指向っぽいか」という問いは、渡してありました。けれども Claude は、それを書き方の指定として受け取り、図の形はそろえても、つながるかは確かめていませんでした。どれとどれを結ぶかという判断は、まだ伝わっていなかったようです。</p>
 <p>そのあとは、一枚を直し、pjdhiro が見て、次へ進む形に戻りました。</p>
 <details id="oj-fig-line" data-peek hidden><summary>図の読み方：同じ丸に、線を引いたあと</summary>
 
@@ -330,9 +327,9 @@
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="同じ丸に、線を引いたあと"><p class="fig-title"><b>同じ丸に、線を引いたあと</b> <a class="info-i" href="#oj-fig-line" aria-label="図「同じ丸に、線を引いたあと」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 510" role="img" aria-label="同じ丸のあいだに、線を引いた図"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.8" fill="none"><path d="M118 46L236 36"/><path d="M118 46L208 250"/><path d="M236 36L352 58"/><path d="M352 58L400 400"/><path d="M404 122L330 166"/><path d="M404 122L400 400"/><path d="M408 222L208 250"/><path d="M394 300L318 346"/><path d="M394 300L208 250"/><path d="M318 346L92 446"/><path d="M318 346L208 250"/><path d="M400 400L408 222"/><path d="M400 400L208 250"/><path d="M330 458L400 400"/><path d="M100 316L66 140"/><path d="M100 316L400 400"/><path d="M66 140L208 250"/></g><ellipse cx="118" cy="46" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="118" y="51" text-anchor="middle" font-size="13.5" fill="var(--ink)">安心</text><ellipse cx="236" cy="36" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="236" y="41" text-anchor="middle" font-size="13.5" fill="var(--ink)">不安</text><ellipse cx="352" cy="58" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="352" y="63" text-anchor="middle" font-size="13.5" fill="var(--ink)">防衛</text><ellipse cx="404" cy="122" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="404" y="127" text-anchor="middle" font-size="13.5" fill="var(--ink)">思考</text><ellipse cx="330" cy="166" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="171" text-anchor="middle" font-size="13.5" fill="var(--ink)">推論</text><ellipse cx="408" cy="222" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="408" y="227" text-anchor="middle" font-size="13.5" fill="var(--ink)">止観</text><ellipse cx="394" cy="300" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="394" y="305" text-anchor="middle" font-size="13.5" fill="var(--ink)">構想</text><ellipse cx="318" cy="346" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="318" y="351" text-anchor="middle" font-size="13.5" fill="var(--ink)">デザイン</text><ellipse cx="400" cy="400" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="400" y="405" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情処理</text><ellipse cx="330" cy="458" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="463" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情</text><ellipse cx="206" cy="478" rx="52" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206" y="483" text-anchor="middle" font-size="13.5" fill="var(--ink)">プロジェクト</text><ellipse cx="92" cy="446" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="92" y="451" text-anchor="middle" font-size="13.5" fill="var(--ink)">計画</text><ellipse cx="38" cy="380" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="38" y="385" text-anchor="middle" font-size="13.5" fill="var(--ink)">負債</text><ellipse cx="100" cy="316" rx="45" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="321" text-anchor="middle" font-size="13.5" fill="var(--ink)">知への信頼</text><ellipse cx="42" cy="240" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="42" y="245" text-anchor="middle" font-size="13.5" fill="var(--ink)">抱持</text><ellipse cx="66" cy="140" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="66" y="145" text-anchor="middle" font-size="13.5" fill="var(--ink)">信頼</text><ellipse cx="208" cy="250" rx="62" ry="27" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.5"/><text x="208" y="255" text-anchor="middle" font-size="15" fill="var(--ink)">Love駆動開発</text></svg></figure>
 
 <h4 id="素直につながらない所">素直につながらない所</h4>
-<p>素直につながらない所では、あいだに訳す役を一つ置きます。これがアダプターパターンです。</p>
+<p>あいだに、訳す役を一つ置きます。これがアダプターパターンです。</p>
 <p>たとえば、七週間の前からあったページで、経営学者ミンツバーグが分けた戦略の十の学派を、Love駆動開発につないでいます。どちらも書き換えず、学派ごとに、何が駆動源に当たるかを並べた表を、あいだに置きました。</p>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/mintzberg-schools.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/mintzberg-schools.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">ミンツバーグの学派を、駆動源と創造の流れにつなぐ</span><span class="reader-linkcard__sub">アダプターの例。学派ごとの表と、当てはまる先が分からなかった所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mintzberg-schools.html</span></span>
@@ -347,15 +344,15 @@
 <p>線の一本ずつに、関係の名前を書きます。丸・線・丸を続けて読むと、一つの文になります。</p>
 </div>
 
-<p>線の名前は、丸の中に出てきた別の丸が、そこでどう関わっているかを言葉にしたものです。たとえば、構想には「駆動源」という性質があります。構想を動かしているもの、のことです。その値に、Love と呼びたいものが入ることがあります。線にすると、次の表の一行めになります。「構想の駆動源には、Love と呼びたいものが入ることがある」と読めます。</p>
+<p>線の名前は、丸の中に出てきた別の丸が、そこでどう関わっているかを言葉にしたものです。たとえば、構想には「駆動源」という性質があります。構想を動かしているもの、のことです。その値に、Love と呼びたいものが入ることがあります。</p>
+<p>線にすると、次の表の一行めになります。「構想の駆動源には、Love と呼びたいものが入ることがある」と読めます。</p>
 <div class="tablefit ks-stack">
 <div class="tablewrap"><table><thead><tr><th>丸</th><th>線の名前</th><th>丸</th></tr></thead><tbody><tr><td data-label="丸">構想</td><td data-label="線の名前">駆動源</td><td data-label="丸">Love と呼びたいもの</td></tr><tr><td data-label="丸">プロジェクトデザイン</td><td data-label="線の名前">形と進め方をデザインする対象</td><td data-label="丸">プロジェクト</td></tr></tbody></table></div>
 </div>
 
-<h4 id="claude-への渡し方-2">Claude への渡し方</h4>
-<p>名前の付け方は、決まりと検査にして渡しています。Claude が書いた線の名前には、「中心の読み物」のような、ページの案内が混ざっていました。12 月 24 日に、「感情処理の考えが流れ込む」のような、概念どうしの関わりへ書き直し、見分け方を決まりに書きました。</p>
-<p>書き方がまた案内に戻ると、検査が知らせます。</p>
 <p>頭の中にあった「どう接続しているのか」が、一本ずつ<strong>表出化</strong>していく（言葉になっていく）所です。言葉が出てこない線は、まだ分かっていない所を教えてくれます。</p>
+<h4 id="claude-への渡し方-2">Claude への渡し方</h4>
+<p>名前の付け方は、決まりと検査にして渡しています。Claude が書いた線の名前には、「中心の読み物」のような、ページの案内が混ざっていました。12 月 24 日に、「感情処理の考えが流れ込む」のような、概念どうしの関わりへ書き直し、見分け方を決まりに書きました。書き方がまた案内に戻ると、検査が知らせます。</p>
 </div></details><details class="sec" id="6-くり返す--似た線を一つの名前に寄せる" open><summary><h2 class="sec-h2">6　くり返す — 似た線を、一つの名前に寄せる</h2></summary><div class="secbody">
 
 
@@ -377,9 +374,9 @@
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="似た線を、一つの名前に寄せる"><p class="fig-title"><b>似た線を、一つの名前に寄せる</b> <a class="info-i" href="#oj-fig-merge" aria-label="図「似た線を、一つの名前に寄せる」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 480" role="img" aria-label="直す前は、四つの丸から自我の発達段階へ、似た言葉の線が一本ずつ伸びていた。直したあとは、四つの丸が、段階の受け取られ方という一つの名前へつながる"><text x="10" y="18" font-size="13" font-weight="700" fill="var(--ink)">直す前</text><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M58 50H306L372 119"/><path d="M58 96H306L372 119"/><path d="M58 142H306L372 119"/><path d="M58 188H306L372 119"/></g><ellipse cx="58" cy="50" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="55" text-anchor="middle" font-size="13" fill="var(--ink)">構想</text><text x="116" y="44" font-size="12" fill="var(--ink)">時間の見え方で届き方が変わる</text><ellipse cx="58" cy="96" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="101" text-anchor="middle" font-size="13" fill="var(--ink)">計画</text><text x="116" y="90" font-size="12" fill="var(--ink)">段階で違って聞こえる</text><ellipse cx="58" cy="142" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="147" text-anchor="middle" font-size="13" fill="var(--ink)">プロジェクト</text><text x="116" y="136" font-size="12" fill="var(--ink)">語が段階で違って受け取られる</text><ellipse cx="58" cy="188" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="193" text-anchor="middle" font-size="13" fill="var(--ink)">プロマネ</text><text x="116" y="182" font-size="12" fill="var(--ink)">語の受け取られ方が違う</text><ellipse cx="385" cy="119" rx="60" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="385" y="124" text-anchor="middle" font-size="13" fill="var(--ink)">自我の発達段階</text><text x="10" y="258" font-size="13" font-weight="700" fill="var(--ink)">直したあと</text><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"><path d="M58 290H220L330 359"/><path d="M58 336H220L330 359"/><path d="M58 382H220L330 359"/><path d="M58 428H220L330 359"/></g><ellipse cx="58" cy="290" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="295" text-anchor="middle" font-size="13" fill="var(--ink)">構想</text><ellipse cx="58" cy="336" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="341" text-anchor="middle" font-size="13" fill="var(--ink)">計画</text><ellipse cx="58" cy="382" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="387" text-anchor="middle" font-size="13" fill="var(--ink)">プロジェクト</text><ellipse cx="58" cy="428" rx="48" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="58" y="433" text-anchor="middle" font-size="13" fill="var(--ink)">プロマネ</text><ellipse cx="345" cy="359" rx="82" ry="18" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.5"/><text x="345" y="364" text-anchor="middle" font-size="13" fill="var(--ink)">段階の受け取られ方</text></svg></figure>
 
+<p>くり返しは、線を増やすだけでなく、減らしもします。そうして、線の集まる丸も見えてきます。</p>
 <h4 id="claude-への渡し方-3">Claude への渡し方</h4>
 <p>寄せる線と残す線の見分け方も、決まりに書いて、Claude に渡しています。同じことを言う線は寄せ、概念の中身に関わる線は残します。</p>
-<p>くり返しは、線を増やすだけでなく、減らしもします。そうして、線の集まる丸も見えてきます。</p>
 </div></details><details class="sec" id="7-持ち上げる--しっくりくるものを上に置き残りをつなぎ直す" open><summary><h2 class="sec-h2">7　持ち上げる — しっくりくるものを上に置き、残りをつなぎ直す</h2></summary><div class="secbody">
 
 
@@ -404,7 +401,7 @@
 <p>ページの形も変わりました。Love駆動開発は、はじめは一枚の長い読み物でした。いまは、ほとんどの章の本文が別のページに分かれ、元のページには、章の題と短い案内、行き先へのリンクが残っています。</p>
 <p>長い読み物が、入口になりました。込み入った中身の手前に置く、この簡単な入口が、<strong>ファサード</strong>です。</p>
 <p>初めての人が、章の題だけで行き先を選べるかは、まだ確かめていません。</p>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/project-pattern-facade.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/project-pattern-facade.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">持ち上げるときに確かめる問いと、夏祭りの引き継ぎの例、入口の一枚の書き方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
@@ -417,7 +414,8 @@
 
 <h4 id="claude-への渡し方-4">Claude への渡し方</h4>
 <p>何を上に置くかも、手順の言葉にして渡しています。Claude が書いた手順は、はじめ「線が集まる所を、上に置く」でした。作業の記録を見直し、pjdhiro に確かめて、12 月 25 日に「しっくりくるものを、上に置く」へ直しました。線の数は手がかりで、それだけでは決めません。</p>
-<p>上に置いたあとは、前の手順へ戻りながら整えます。</p>
+<h4 id="上に置いたあとの整え方">上に置いたあとの整え方</h4>
+<p>前の手順へ戻りながら整えます。</p>
 <ul>
 <li><strong>残りを、上のものにつなぐ</strong>：手順 4 へ戻る。上のものに含まれるかを、一つずつ確かめる。</li>
 <li><strong>収まらない</strong>：手順 3 へ戻る。括りを立て直すか、混ざっているものを分ける。</li>
@@ -437,16 +435,16 @@
 <li><strong>まんなか</strong>：ほかのどのクラスへも、少ない本数の線でたどり着けるクラス。計算で決まる。</li>
 <li><strong>内側と外側</strong>：まんなかから、線を何本たどれば届くか。大事さの順ではない。</li>
 <li><strong>いまの線</strong>：いまある線で描くので、本文の数と違うことがある。</li>
+<li><strong>ほかに見られる所</strong>：サイトの最初のページ（HOME）の「言葉から探す」にも、同じ作りの図がある。</li>
 </ul>
 </details>
 
 <figure class="glow-card reader-figure"><p class="fig-title"><b>UML全体図</b> <a class="info-i" href="#oj-fig-overall" aria-label="図「UML全体図」の読み方"></a></p><div data-uml-overview-embed="uml"><p>図は、JavaScript が動く画面で出ます。言葉の一覧は、<a href="../reader/uml-overview.html">UML 全体図の目次</a>にあります。</p></div></figure>
 
-<p>同じ作りの図は、サイトの最初のページ（HOME）の「言葉から探す」にもあります。</p>
 <p>サイトには、Love駆動開発を記述するために一筆書きで書いたものとは、別のクラスもあります。このサイトの作りの解説や、AI 協働のやり方などです。いまは、Love駆動開発とはつながっていません。</p>
 <p>いまは、UML を<strong>テスト</strong>のように使っています。線が切れている所や、つながるはずのない線を見つけて、中身か決まりを直します。</p>
 <p>線を引く<strong>接続のルール</strong>も、できました。本文の言葉だけで関係を一文に言えるものを、線の候補にします。引くかどうかは、pjdhiro が一組ずつ確かめて決めます。図の線は、これから変わります。</p>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/uml-overview.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/uml-overview.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">UML 全体図 - 目次</span><span class="reader-linkcard__sub">概念とやり方のページを、線でつないだ一枚の図。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
@@ -465,17 +463,18 @@
 <p><strong>pjdhiro の問い：</strong>では、そのデザインフローを私はどうやって作ったのでしょうか？</p>
 </blockquote>
 <p>この問いに答えようとして、していたことをふり返り、作り方の図を描きました。七つの手順は、その図をたどったものです。</p>
-<p>入口のあるサイトの姿と、構造と決まりを与えて管理する構想は、初めからありました。けれども、進め方の計画は、ありませんでした。ページと直しの記録をたどると、していたことは二つにまとまります。</p>
+<p>入口のあるサイトの姿と、構造と決まりを与えて管理する構想は、初めからありました。けれども、進め方の計画は、ありませんでした。</p>
+<p>ページと直しの記録をたどると、していたことは二つにまとまります。</p>
 <ul>
 <li><strong>概念定義：</strong>それは何か、何を持つかを決める。手順では「コントラストを強める」と「指し示す」。</li>
-<li><strong>関係記述：</strong>二つがどう関わるかを、線と言葉で書く。手順では「つなぐ」と「名付ける」。アダプターパターン（あいだに訳す役を置く作り方）も、ここに入る。</li>
+<li><strong>関係記述：</strong>二つがどう関わるかを、線と言葉で書く。手順では「つなぐ」と「名付ける」。アダプターパターンも、ここに入る。</li>
 </ul>
 <p>二つは、ひと続きです。何を持つかを書いていくと、別の概念が出てきます。その概念とどう関わるかを書こうとすると、もう一度「それは何か」を決める所へ戻ります。</p>
-<p>「くり返す」は、この行き来です。「持ち上げる」も、一つを上に置いて、同じ行き来をもう一度回すことです。ファサードパターン（手前に簡単な入口を置く作り方）のやり方は、概念定義と関係記述のくり返しでできています。</p>
-<p>作りながら、作り方のほうも形になっていきました。デザインのやり方そのものを、作り、作り直すことを、このサイトでは「<strong>デザイン方法のデザイン方法</strong>」と呼びます。メタデザインとも言います。この七週間は、その一つの事例です。</p>
+<p>「くり返す」は、この行き来です。「持ち上げる」も、一つを上に置いて、同じ行き来をもう一度回すことです。ファサードパターンのやり方は、概念定義と関係記述のくり返しでできています。</p>
+<p>作りながら、作り方のほうも形になっていきました。デザインのやり方そのものを、作り、作り直すことを、このサイトでは「<strong>デザイン方法のデザイン方法</strong>」と呼びます。メタデザインとも言います（<a href="../reader/metadesign-names.html">メタデザインを、名前で読み分ける</a>）。この七週間は、その一つの事例です。</p>
 <p>書けたのは、アダプターパターンを含む、ファサードパターンのやり方までです。ほかのデザイン方法や、ほかのプロジェクトでも同じように作れるかは、まだ確かめていません。</p>
 <p>作り方の図と、作り方に使うものの目次は、次の二つのページにあります。</p>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/asis-tobe-loops.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/design-flow-make.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインフローの作り方</span><span class="reader-linkcard__sub">メタデザインフロー（「プロジェクトデザインフロー」のデザインフロー）の図と、二つの詳しい説明、HOME の図の箱が抜けていた話。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</span></span>
@@ -496,7 +495,7 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>claudeにプロジェクトデザインをOJTしたと言えます。</p>
 </blockquote>
-<p>OJT は、実際の仕事をしながら、その仕事を教えることです。どう教えていたのかに、pjdhiro はこの言葉も重ねています。</p>
+<p>どう教えていたのかに、pjdhiro はこの言葉も重ねています。</p>
 <blockquote class="reader-callout"><p>やってみせ　言って聞かせて　させてみて　ほめてやらねば　人は動かじ</p><p>海軍の軍人、山本五十六の言葉として伝わる</p></blockquote>
 
 <details class="acc"><summary>注 — この言葉の出どころ</summary>
@@ -504,27 +503,30 @@
 <p>本人が書き残した書や手紙は、確認されていません。まわりの人が伝えてきた言葉で、伝える人によって言い回しが少しずつ違います（<a href="https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&amp;id=1000343292">練馬区立光が丘図書館の調べ</a>）。1985 年の『山本五十六のすべて』には、「読み人知らず」の伝承だった可能性もある、と書かれています（<a href="https://crd.ndl.go.jp/reference/entry/index.php?id=1000194245&amp;page=ref_view">神戸市外国語大学図書館の調べ</a>）。</p>
 </details>
 
-<p>できたページを見本に渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直してきました。</p>
+<p>できたページを見本に渡し（やってみせ）、構造と決まりを言葉で伝え（言って聞かせて）、一枚ずつ作らせて、直してきました（させてみて）。</p>
 <p>重ならないのは、「ほめてやらねば」の所です。「しっくりくる」と、合っている所は認めます。特にほめてはいない、という具合です。</p>
+<h4 id="残った形と途中の判断">残った形と、途中の判断</h4>
 <p>教える前と後を比べた数は無いので、いま見える範囲で並べます。</p>
 <div class="tablefit ks-stack">
 <div class="tablewrap"><table><thead><tr><th>すること</th><th>残った形</th><th>途中の判断</th></tr></thead><tbody><tr><td data-label="すること"><strong>概念定義</strong><br>それは何か</td><td data-label="残った形">ページの章立て。同じ構造のページが増えていった</td><td data-label="途中の判断">一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td data-label="すること"><strong>関係記述</strong><br>どう関わるか</td><td data-label="残った形">図の描き方</td><td data-label="途中の判断">どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td data-label="すること"><strong>行き来</strong><br>くり返す・持ち上げる</td><td data-label="残った形">目次やカードの並べ方</td><td data-label="途中の判断">どれを上に置くと、しっくりくるか</td></tr></tbody></table></div>
 </div>
 
+<h4 id="判断を決まりに移す">判断を、決まりに移す</h4>
 <p>途中の判断も、決まりにできた分は、次の作業へ持ち越せます。「どれとどれを結ぶか」では、8 章の<strong>接続のルール</strong>が、その一つです。</p>
 <p>しっくりくる理由を言葉にできた分だけ、人の判断から、決めておいた答えへ移ります。線を引くかどうかは、いまも人が決めています。</p>
-<p>一つずつ確かめて、次を決める。この進め方は、プログラムの作り方の「テスト駆動開発」に似ています。先に確かめ方（テスト）を決め、確かめながら少しずつ作るやり方です。何をテストにするかで、二つに分かれます。</p>
+<p>一つずつ確かめて次を決める進め方は、プログラムの作り方の「テスト駆動開発」に似ています。先に確かめ方（テスト）を決め、確かめながら少しずつ作るやり方です。何をテストにするかで、二つに分かれます。</p>
 <ul>
 <li><strong>素朴なテスト駆動開発</strong>（人の判断がテストのテスト駆動開発）：置いてみて、しっくりくるかを人が見て、次を決める。7 章の「上に置く」が、これに当たる。</li>
 <li><strong>決めておいた答えがテストのテスト駆動開発</strong>：どうなれば合っているかを先に書き、それに照らして次を決める。8 章の「接続のルール」が、これに当たる。</li>
 </ul>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/project-tdd.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/project-tdd.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</span><span class="reader-linkcard__sub">人の判断をテストと見て、そう呼ぶわけ。三つのやり方の名前と、弱い所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-tdd.html</span></span>
 </a>
 </div>
 
+<h4 id="問いへの答え">問いへの答え</h4>
 <p>教わった側の Claude には、書き残した見本と決まりが残り、次の作業は、それを読む所から始まります。教えた側の pjdhiro には、つながった概念のページと、言葉と図になった<strong>ファサードパターンのやり方</strong>が残りました。</p>
 <p>冒頭の問いに戻ると、教え方は、見本と構造を渡し、一枚ずつ作らせて、直すことでした。形は残り、判断は、決まりに書けた分から残っています。</p>
 </div></details><details class="sec" id="11-何のやり方だったのか--見る所によって持ち帰れるもの" open><summary><h2 class="sec-h2">11　何のやり方だったのか — 見る所によって、持ち帰れるもの</h2></summary><div class="secbody">
@@ -542,7 +544,7 @@
 <li><strong>デザイン方法のデザイン方法の一例</strong>：「それは何か」と「どう関わるか」を行き来しながら、作り方のほうも形にする。</li>
 </ul>
 <p>ほかの所から見れば、また別のやり方に見えるかもしれません。</p>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/blind-men-elephant.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/blind-men-elephant.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">群盲象を評すとは</span><span class="reader-linkcard__sub">違う答えが並んだとき、同じ一つのものの、別々の所に触れているのかを確かめます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant.html</span></span>
@@ -673,9 +675,8 @@
 <li><strong>アダプター</strong>：素直につながらない二つのあいだに置く、訳す役。</li>
 <li><strong>ステートパターン</strong>：状態と、その移り変わりを描くパターン。</li>
 </ul>
-<h3 id="ジャンルと書けた範囲">ジャンルと、書けた範囲</h3>
+<h3 id="書けた範囲">書けた範囲</h3>
 <ul>
-<li><strong>ジャンル</strong>：<strong>デザイン方法のデザイン方法</strong>。どうやってデザインするかという方法そのものを、作り、作り直すことです。このサイトでは<strong>メタデザイン</strong>とも呼びます（<a href="../reader/metadesign-names.html">メタデザインを、名前で読み分ける</a>）。</li>
 <li><strong>書けたもの</strong>：<strong>ファサードパターンのやり方</strong>（<a href="../reader/project-pattern-facade.html">ファサード</a>。手順 2〜7 を、六つの手順として詳しく書いたページ）。<strong>アダプターパターンのやり方</strong>は、その一部です。関係記述のうち、素直につながらない所で使います（<a href="../reader/project-pattern-adapter.html">アダプター</a>。五つの手順を書いたページ）。</li>
 </ul>
 <h3 id="いま試しているもの">いま試しているもの</h3>
@@ -684,7 +685,7 @@
 <li><strong>デザインさせる方法</strong>：人や AI に任せるときのやり方です。</li>
 <li>能力のページの、<strong>土壌のようなもの</strong>：7 章で例に出した、思考や推論などのページの続きです。能力のうち、ほかの能力を下で支える土壌のようなものを、UML の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。</li>
 </ul>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/letting-design.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/letting-design.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインさせる方法</span><span class="reader-linkcard__sub">人や AI に任せるとき、何を渡し、返ってきたものをどう受けるか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/letting-design.html</span></span>
@@ -737,7 +738,7 @@
 
 <p><a id="oj-links"></a></p>
 <h3 id="同じ七週間のほかの記録">同じ七週間の、ほかの記録</h3>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="ai-42days-1.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-1.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする</span><span class="reader-linkcard__sub">七週間のうち、初めの 42 日の歩み。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html</span></span>
@@ -749,7 +750,7 @@
 </div>
 
 <p>AI協働の進め方の全体と、ほかのノートは、次のページにあります。</p>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="ai-collab.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/ai-collab.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方</span><span class="reader-linkcard__sub">判断のずれを書き留めて、決まりと検査に移すやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
@@ -761,7 +762,7 @@
 </div>
 
 <h3 id="言葉のもと">言葉のもと</h3>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/nonaka-complement.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/nonaka-complement.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">野中郁次郎の理想を目指すとき、どこに気をつけるか</span><span class="reader-linkcard__sub">「表出化」の言葉のもとの論。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/nonaka-complement.html</span></span>
@@ -769,7 +770,7 @@
 </div>
 
 <h3 id="題材になった概念">題材になった概念</h3>
-<div class="reader-linkcards">
+<div class="reader-linkcards reader-linkcards--indent">
 <a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">はじめに切り取った概念。何に駆られてプロジェクトを行うのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
