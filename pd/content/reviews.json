@@ -3354,6 +3354,15 @@
         "base_version": "1.015"
       }
     ],
+    "trust-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "5fc37764ad8da848b795e6317ece361f25cd2279",
+        "version": "5fc37764a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "trust-interpersonal-en.html": [
       {
         "kind": "ai",
