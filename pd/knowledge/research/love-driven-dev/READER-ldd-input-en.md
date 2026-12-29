@@ -60,23 +60,25 @@ Then how can this view be used on the side of giving something form? If the reco
 
 When we hear the word design, we picture the work of a maker shaping a form accurately and beautifully. There is a map that set aside that "accurately". The London Underground map that Harry Beck put together in 1931 was not geographically accurate. It did not place the stations or the distances between them as they are above ground; it chose to make it clear at a glance where each line connected and where one could change trains. The Underground company at first rejected it as too radical. When it was issued on trial in 1932 and passengers' opinions were heard, it was well received, and it was printed the following year. What decided the merit of this map was less its accuracy as a map than the way it was used by people looking for connections underground. It can be read that the work of giving form did not end when the map was drawn, but continued until its merit was recognized within the people who used it.
 
-<a id="ldd-design-field"></a><strong>pjdhiro's view (translated by Claude):</strong> Regarding a project's vision, design and way of working, the recognition and creation of value is design work.
+<a id="ldd-design-field"></a><strong>pjdhiro's view (translated by Claude):</strong> Recognizing value and creating are both the work of design. That work is there in a project's vision, in its design and in its way of working.
 
-The view here is that the state of feeling value is in the consciousness of the one who receives ("[Value is born in the consciousness of the one who receives](love-driven-dev-en.html#ldd-value)"), and that creation is the process in which field and fluctuation produce vortices ("[What shape does creation take?](ldd-creation-en.html)"). If so, what the work called design engages with is both what is given form (the vortex) and the field in which it is born and received. Engaging with the field can be read as working with attention not only to the thing given form and the people who make it, but also to the circumstances and relationships around it, and the oppositions and fluctuations in them. Even engaging with the field does not mean vortices are born as one wishes.
+On this site, value is seen as something felt in the consciousness of the one who receives ("[Value is born in the consciousness of the one who receives](love-driven-dev-en.html#ldd-value)"), and creation as vortices being born from the fluctuations of a field ("[What shape does creation take?](ldd-creation-en.html)"). If so, what the work called design engages with is both what is given form (the vortex) and the field in which it is born and received.
 
-<details><summary>More — people who can see only vortices take the fluctuations of the field lightly</summary>
+In the story of the Tube map, the map is the vortex. The people looking for where to change lines, and the stations they are in, are the field. Engaging with the field means working with attention not only to the thing given form, but also to the circumstances and relationships around it, and the oppositions and fluctuations in them. Even so, vortices are not always born as one wishes.
 
-First, from the field of the receiving side. pjdhiro sees it like this.
+<details><summary>More — what a report carries, and what one receives on site</summary>
 
-<strong>pjdhiro's view (translated by Claude):</strong> People who can see only vortices take the fluctuations of the field lightly.
+pjdhiro gives one likely scene. It is an exchange between a person who makes products and the person who hired them.
 
-For example, pjdhiro says, a job posting seeking a creator who embeds value in products is not a wrong action. But people who believe in it wholeheartedly, pjdhiro also says, will trouble the creator with nonsensical instructions after hiring. And after that, pjdhiro says, the creator may achieve value creation while being puzzled by the instructions. As a likely scene of nonsensical instructions, pjdhiro gives the following example.
+<strong>pjdhiro's example (translated by Claude):</strong> The person who hired: "We don't need market research, so please make a good product."<br>The maker: "I want to see the places where customers use it and sense what is there, so please let me go."<br>The person who hired: "In that case, there is research that has estimated what happens there. Please look at that report."
 
-<strong>pjdhiro's example (translated by Claude):</strong> (pjdhiro's words, restated at pjdhiro's request) The maker asks: "We don't need market research, so let me make a good product. I want to see the places where customers actually use it and sense it through empathy, so let me go." To this, the hiring side replies: "There is research that has estimated the field, so look at that report."
+The person who hired may be trying to help the maker. With a report, one can grasp how many people are doing in a short time.
 
-pjdhiro sees that [language, symbols and numbers are cut-outs of one aspect, pointing at the vortices of the field](ldd-creation-en.html#ldd-vortex). A report is the field put into words and numbers, and is on the side of the vortex. Going to the field is going to touch, with one's body, the fluctuations of the field that produce that vortex.
+Still, what a report carries is what someone has put into words and numbers. In this site's terms, it is [on the side of the vortex](ldd-creation-en.html#ldd-vortex). What the maker wanted to receive was what had not yet become words, beside the people using the product: the fluctuations of the field that produce the vortex.
 
-🚧 How far the difference between the report and the field can be put in the words of vortex and fluctuations of the field is under construction.
+<strong>pjdhiro's view (translated by Claude):</strong> Looking only at the vortex, one comes to take lightly the fluctuations of the field that produce it.
+
+Claude reads reading the report and going to the site as giving different things to receive, so that neither can stand in for the other.
 
 </details>
 

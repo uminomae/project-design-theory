@@ -717,3 +717,6 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-oo） | 五つの見方はどれも対象化の作業・ライブラリは共通のものとその人のものの両方・直せるのは対象にできた所の一部（表の左の列の帰属） | 発言 2026-12-22 | 2026-12-22 |
 | `pd/knowledge/research/joushiki/READER-think-and-decide.md`（導入） | 私は、考えて決めているのか。私には、（問いのカード） | 発言 2026-12-29 | 2026-12-29 |
 | `pd/knowledge/research/joushiki/READER-good-intentions.md`（導入） | 私は、良くしようとして、壊していないか。壊していても、（問いのカード） | 発言 2026-12-29 | 2026-12-29 |
+| `pd/knowledge/research/love-driven-dev/READER-ldd-input.md`（#ldd-design-field）・`pd/knowledge/research/design/READER-design.md` | 価値を認識することも、創造することも、デザインの作業です。（言い直した形） | 発言 2026-11-05 | 2026-12-29 |
+| `pd/knowledge/research/love-driven-dev/READER-ldd-input.md`（#ldd-design-field の畳み） | 雇った人「市場調査はいらないので、（せりふに分け、話し手を直した形） | 発言 2026-11-10 | 2026-12-29 |
+| `pd/knowledge/research/love-driven-dev/READER-ldd-input.md`（#ldd-design-field の畳み） | 渦だけを見ていると、（言い直した形） | 発言 2026-11-10 | 2026-12-29 |
