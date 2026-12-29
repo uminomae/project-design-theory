@@ -10,7 +10,7 @@
 {"name":"Falling","type":"このサイトの言葉","path":"reader/falling.html"},
 {"name":"Love","type":"一般的な概念","path":"reader/love-history.html"},
 {"name":"Love と呼びたいもの","type":"このサイトの言葉","path":"reader/ldd-love.html"},
-{"name":"Love駆動開発","type":"このサイトの言葉","path":"reader/love-driven-dev.html"},
+{"name":"Love駆動開発","type":"このサイトの言葉","path":"reader/love-driven-dev.html","box":{"attr":[["駆動源","Love と呼びたいもの。仮の名に Love を借りる"],["定義","目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論"]],"op":["分析する","対処する"],"wip":{"プロパティ":"名の無い線 8 本","メソッド":"確認待ち"}}},
 {"name":"Love駆動開発を見る五つの視点","type":"このサイトの言葉","path":"reader/ldd-viewpoints.html"},
 {"name":"UML","type":"一般的ではない他者の論","path":"reader/uml.html"},
 {"name":"ただ感じる","type":"一般的な概念","path":"reader/just-feeling.html"},
