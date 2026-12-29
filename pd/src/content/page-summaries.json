@@ -3415,7 +3415,23 @@
     {
      "text": "用語は、読み分けるためにこのサイトで作ったもので、論を書いた人たちの言葉ではありません。どれが正しいかを決めるものでもなく、一つの仕事に、いくつもの名前が当たることもあります。もとの使い方は「メタデザインとは」で解説しています。ここから先は、それをこのサイトで使うために、何をどう調整したかです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Telling Kinds of Metadesign Apart by Name",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When someone says \"metadesign\", which metadesign are they talking about?"
+     },
+     {
+      "label": "Current answer",
+      "text": "On this site the word is used in this sense: metadesign of X = the method of designing the design method of X. A design method is whatever answers the question \"How do you design that?\" Design flows and Gantt charts are among them. In other theories, letting people join in the design, and technology going on to shape human perception, are also called metadesign. Each is given a different name here to keep them apart."
+     },
+     {
+      "text": "The terms were made on this site for telling the uses apart, and are not the words of the people who wrote the theories. They do not settle which use is correct, and one piece of work may fit several of the names. The original uses are explained in \"What Is Metadesign?\" (in Japanese). From here on, the subject is what was adjusted, and how, in order to use them on this site."
+     }
+    ]
+   }
   },
   "reader/metadesign.html": {
    "title": "メタデザインとは",

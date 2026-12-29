@@ -6756,6 +6756,38 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html",
+   "path": "pd/reader/metadesign-names-en.html",
+   "title": "Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign.html"
+   ],
+   "adapts": {
+    "hub": "Say by name which metadesign is meant",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
+     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html"
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "The one word metadesign points to different things in different theories, so each use is given a name and told apart"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
    "path": "pd/reader/metadesign-names.html",
    "title": "メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | プロジェクトデザイン",
@@ -6765,7 +6797,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html"

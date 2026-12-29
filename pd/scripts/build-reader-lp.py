@@ -1339,6 +1339,13 @@ PAGES = [
         "flow",
     ),
     (
+        # メタデザインを、名前で読み分けるの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/metadesign-names/READER-metadesign-names-en.md",
+        ROOT / "scripts/reader-metadesign-names-en-template.html",
+        ROOT / "reader/metadesign-names-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/euler-formula/READER-euler-formula.md",
         ROOT / "scripts/reader-euler-formula-template.html",
         ROOT / "reader/euler-formula.html",

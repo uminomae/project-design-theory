@@ -114,6 +114,7 @@
 "metacognition": ["concept", "メタ認知", ["動き", "効く範囲"]],
 "metadesign": ["concept", "メタデザイン", ["前提", "育て方"]],
 "metadesign-names": ["adapter", "メタデザインを、名前で読み分ける", "AI の時代に、だれが何をデザインするのか", 0],
+"metadesign-names-en": ["adapter", "Telling Kinds of Metadesign Apart by Name", "In the Age of AI, Who Designs What?", 0],
 "method-conditions": ["test", "プロジェクト手法の適用条件", "手法の論文が書いた、合う場と限界", 0],
 "method-design": ["proc", "プロジェクトの進め方をデザインする", "どの管理手法を採るか", 0],
 "method-frameworks": ["test", "経営学の分析の枠組みを、いつ・どう使うか", "進め方を組むときの点検の道具として", 0],

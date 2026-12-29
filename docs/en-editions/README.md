@@ -42,3 +42,4 @@
 訳に迷った語・引用符を外した所・わざと構造を変えた所を、一行ずつ書く。
 
 - project-word-misreadings：四列の表は、狭い画面で英語の語が途中で割れるので、`tablefit cols-4 ks-stack` に包んで縦に積む（日本語版は包んでいない）。「ずれる所」＝where they diverge。「進め方」＝way of proceeding。「構想」＝*kōsō*, conceiving（日本語の語の話なので読みを残す）。「話がすれ違う」＝talk past each other。
+- metadesign-names：「〇〇のメタデザイン」＝metadesign of X、「〇〇の、デザイン方法のデザイン方法」＝the method of designing the design method of X（of が重なるので動詞で開いた）。フィッシャーとジャカルディの三つの意味・ジャカルディの「デザインの過程のデザイン」は、原典の写しで原文を確かめて当てた（pp.20・7）。小窓の「デザイン方法論」は文字だけ（design methodology）。

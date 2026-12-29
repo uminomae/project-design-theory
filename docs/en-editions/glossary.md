@@ -96,3 +96,9 @@
 | 取り違え | misreading |
 | 定義の重心 | the weight of the definition |
 | プロジェクトデザイン論の目次 | Introduction to Project Design（HOME と同じ。日本語の題は 2026-12-29 に「目次」へ変わった） |
+| メタデザイン | metadesign（フィッシャーとジャカルディの語は meta-design） |
+| 〇〇のメタデザイン | metadesign of X |
+| デザイン方法・デザイン方法論 | design method・design methodology |
+| 〇〇にやらせる方法 | how to have … do it |
+| 人が加われるようにする | that lets people join in |
+| 目次（ページの種類） | contents page |
