@@ -530,6 +530,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "decision-circle-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "8c16c917818aab95eefae796fd66766168c8b78a",
+        "version": "8c16c9178",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "decision-guide-en.html": [
       {
         "kind": "ai",
