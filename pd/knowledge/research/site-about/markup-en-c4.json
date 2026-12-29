@@ -11,7 +11,7 @@
   "C4-BOX"
  ],
  "texts": {
-  "数は、この HTML を作ったときのファイルから数えています。範囲は、HOME・読み物・AI協働のノート・原典の訳の公開の HTML # 枚（日本語 # 枚・英語版 # 枚。転送の # 枚を含み、しまったページと cs・as・ks・blog は入れない）です。": "The numbers are counted from the files as they were when this HTML was made. The range is the # public HTML pages of HOME, the readers, the AI collaboration notes and the translations of original sources (# in Japanese, # English editions; # redirects are included, and pages put away and cs, as, ks and blog are not).",
+  "数は、この HTML を作ったときのファイルから数えています。範囲は、HOME・読み物・AI協働のノート・原典の訳の公開の HTML # 枚（日本語 # 枚・英語版 # 枚。転送の # 枚を含み、しまったページと cs・as・ks・blog は入れない）です。": "The numbers are counted from the files as they were when this HTML was made. The range is the # public HTML pages of HOME, the reading pages, the AI collaboration notes and the translations of original sources (# in Japanese, # English editions; # redirects are included, and pages put away and cs, as, ks and blog are not).",
   "から＼へ": "From \\ To",
   "ブラウザのアプリに当たらないページは # 枚です（": "# pages do not correspond to the browser apps (",
   "）。作る script に当たらないページは、HTML を手で書いた # 枚（HOME・": "). The pages that do not correspond to the build scripts are # whose HTML was written by hand (HOME, ",
