@@ -16,6 +16,7 @@
 </div>
 <!--UML:class 意思決定-->
 <!--UML:attr 一旦の定義 | 取りうる行為の一つを選ぶ-->
+<!--UML:op 意思決定する | 取りうる行為のうちの一つを、人や組織が選ぶ-->
 <!--UML:attr 辞書の定義 | 選択肢から一つを選ぶ-->
 <!--UML:attr 見る範囲 | 選ぶ一瞬から前と後・外へ-->
 <!--UML:attr 前の論 | 物差しや出発点として残る-->
@@ -190,7 +191,7 @@
 のちに心理学者のゲルト・ギゲレンツァーらは、サイモンの限定合理性には、人の認知の側と、環境の側の二つの面がある、と強調しました。そして、推論の理論の多くは認知の側だけを見て、限定合理性を「人は限られた情報処理者だ」という言明と同じにし、ヒューリスティクスとバイアスとほぼ同じ意味にしてきた、と書いています。ギゲレンツァーとダニエル・ゴールドスタインは、ドイツの都市のどちらが人口が多いかを当てる課題で、一つの手がかりだけで決める単純な手順を、たくさんの手がかりを重みづけて計算する手法と、計算機の上で競わせました。単純な手順は、速さでも当たりでも、同じかそれを上回りました。ギゲレンツァーらは、こうした近道が、その環境の構造に合っているほど合理的だとし、これを生態学的合理性と呼んでいます。
 
 <a id="dm-effectuation"></a>サイモンの仕事から着想を得た論に、熟練の起業家の決め方を調べたエフェクチュエーションもあります（Read ほか 2009、p.2）。目標を先に決めて手段を選ぶのでなく、手元の手段から始めて、その手段で作れる結果を選んでいく考え方です。詳しくは概念ページ「[エフェクチュエーションとは](effectuation.html)」で見ています。
-<!--UML:assoc エフェクチュエーション | サイモンから着想を得た論-->
+<!--UML:assoc エフェクチュエーション | サイモンから着想を得た論 | 意思決定.決める()-->
 
 <details><summary>詳しく — 原文の鍵の文</summary>
 
@@ -302,6 +303,12 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 ## 比べずに決める、現場の決め方
 
+損得を書き出して比べれば、答えは出るのでしょうか。ダーウィンは 1838 年に、結婚するかしないかを紙に書いて考えました。結婚する側には、子どもと、年を取ってからの話し相手を挙げ、ひどく時間を失う、とも書きます。しない側には、好きな所へ行く自由と、本を買うお金が減らずに済むことを挙げます。
+
+結婚する側を書いている途中で、一生を働くだけで過ごすと思うと耐えられない、という文が入ります。暖炉のそばのソファに妻がいる姿を思い描け、と自分に言い、「結婚、結婚、結婚。証明終わり」と結びます。二つの側を差し引きした跡は、メモにはありません。ひとりの暮らしは耐えられないという感じが、答えを引いたように読めます。
+
+では、紙に書き出す時間も無い現場では、人はどう決めているのでしょうか。
+
 <a id="dm-klein"></a>時間に追われる現場で、慣れた人は、いくつもの案を素早く比べて、いちばんよい案を選んでいるのでしょうか。心理学者のゲイリー・クラインらは、1985 年に、アメリカの消防の指揮官たちに聞き取りをしました。燃えている建物を前に、決めることのほとんどを一分足らずで決めた、と振り返る人たちです。経験の平均が 23 年の指揮官 26 人から、難しかった出来事を選んでもらい、156 の決定の場面を聞きました。選択肢が二つ以上挙がったのは 28 の場面だけで、選択肢を比べたと答えたのは 16 の場面でした。80% を超える場面で、指揮官は、経験から、目の前の状況を見覚えのある型の一つだとじかに見分け、その型に合う一つの行動を取っていました。聞き取りで念入りに確かめても、指揮官たちは、ほかの選択肢に気づいていなかった、とはっきり答えました。報告書は、だから彼らは、自分が決定をしていると感じていなかった、と書いています。実験室で調べられてきた、幾つかの選択肢から一つを意識して選ぶ決め方の例は、ほとんど見つからなかった、と報告書は書いています。ただし、一週間続いた石油のポンプ場の火災では、報告書の本文によれば、決定のおよそ 59% が意識して比べる決め方で、そのほとんどが集団での相談でした（同じ報告書の表では、この火災の 22 の決定のうち 8）。
 
 クラインは、ここから、認識主導の意思決定（recognition-primed decision）のモデルを組み立てました。状況をある型として見分けると、もっともな目標、大事な手がかり、次に起こりそうなこと、ふつう取る行動の四つが一緒に見えてきます。そこから最初の一案が出て、時間があれば、その案を頭の中で動かしてみます。うまくいきそうになければ、案を直すか、次の案に移ります。案どうしを比べるのでなく、一つずつ確かめ、いちばんよい案でなく、使える案を探す決め方です。クラインは、決定は状況の見分け方によって呼び起こされるが、見分けるだけで決まり切るのではない、と書いています。そして、最善の決め方があると言っているのではなく、見分けるやり方にも分析するやり方にも、それぞれの働きがある、と断っています。
@@ -335,7 +342,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <details><summary>出典</summary>
 
-出典：[Klein, Calderwood & Clinton-Cirocco (1988)](https://doi.org/10.21236/ADA199492) *Rapid Decision Making on the Fire Ground*, ARI Technical Report 796, U.S. Army Research Institute（[公的機関 DTIC の PDF の Wayback の記録](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf)で本文照合済。公開の許しつきの報告書。要旨の頁・pp.11–13・17–19）。Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making"（pp.138–147）、Orasanu, J. & Connolly, T. (1993) "The reinvention of decision making"（pp.3–20）、Lipshitz, R. (1993) "Decision making as argument-driven action"（pp.172–181）、いずれも Klein, Orasanu, Calderwood & Zsambok 編 *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)で本文照合済）。[Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526（[リュブリャナ大学のサイトに置かれた誌面の写し](https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf)で本文照合済。権利は確かめていない。pp.515–516・519–520・523–525）。[Simon, H. A. (1992)](https://doi.org/10.1111/j.1467-9280.1992.tb00017.x) "What is an 'explanation' of behavior?", *Psychological Science* 3(3), 150–161（[カリフォルニア州立大学ロングビーチ校の授業の頁の誌面の写しの Wayback の記録](https://web.archive.org/web/20220326165500/https://home.csulb.edu/~cwallis/382/readings/482/simon%20What%20is.pdf)で、p.155 の段を本文照合済。授業用の写しで、権利は確かめていない）。訳は Claude。
+出典：ダーウィンの結婚のメモ＝ケンブリッジ大学図書館 DAR 210.8:2（[Darwin Correspondence Project の翻刻](https://www.darwinproject.ac.uk/tags/about-darwin/family-life/darwin-marriage)で本文照合済。もとは *The Correspondence of Charles Darwin* 第 2 巻の付録 IV。1838 年 7 月という日付は、編者の推定。訳は Claude）。[Klein, Calderwood & Clinton-Cirocco (1988)](https://doi.org/10.21236/ADA199492) *Rapid Decision Making on the Fire Ground*, ARI Technical Report 796, U.S. Army Research Institute（[公的機関 DTIC の PDF の Wayback の記録](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf)で本文照合済。公開の許しつきの報告書。要旨の頁・pp.11–13・17–19）。Klein, G. A. (1993) "A recognition-primed decision (RPD) model of rapid decision making"（pp.138–147）、Orasanu, J. & Connolly, T. (1993) "The reinvention of decision making"（pp.3–20）、Lipshitz, R. (1993) "Decision making as argument-driven action"（pp.172–181）、いずれも Klein, Orasanu, Calderwood & Zsambok 編 *Decision Making in Action: Models and Methods*, Ablex（[編者クラインの会社 ShadowBox のサイトに置かれた本の PDF](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)で本文照合済）。[Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526（[リュブリャナ大学のサイトに置かれた誌面の写し](https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf)で本文照合済。権利は確かめていない。pp.515–516・519–520・523–525）。[Simon, H. A. (1992)](https://doi.org/10.1111/j.1467-9280.1992.tb00017.x) "What is an 'explanation' of behavior?", *Psychological Science* 3(3), 150–161（[カリフォルニア州立大学ロングビーチ校の授業の頁の誌面の写しの Wayback の記録](https://web.archive.org/web/20220326165500/https://home.csulb.edu/~cwallis/382/readings/482/simon%20What%20is.pdf)で、p.155 の段を本文照合済。授業用の写しで、権利は確かめていない）。訳は Claude。
 
 </details>
 
@@ -466,7 +473,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 </div>
 
-マン渓谷の火事では、隊長は、逃げ道の真ん中に見える場所で火を放ち、その焼け跡に伏せて助かりました（ワイク 1993、再録 pp.7・9）。ワイクのこの事例の読みは、[創造とはの経営学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md)にもまとめています。
+マン渓谷の火事では、隊長は、逃げ道の真ん中に見える場所で火を放ち、その焼け跡に伏せて助かりました（ワイク 1993、再録 pp.7・9）。ワイクのこの事例の読みは、[創造の探索の経営学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md)にもまとめています。
 
 </details>
 
@@ -556,10 +563,18 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 - 渡された考えを使うかどうかを決める場面は、「[Love駆動開発：入力を整える](ldd-input.html#ldd-use)」にあります。
 - 決めずに、問いのまま持っておくことは、「[抱持とは](holding.html)」にあります。
 
-<a id="dm-circle"></a>決めることを円と高校の数学でたとえた仮の案は、「[決めることを、円と二つの軸で見る（仮案１）](decision-circle.html)」に分けて置いています。どの順で決めるかは「[意思決定のやり方](decision-guide.html)」に並べています。いつ見るのを止め、いつ決めたと言い、いつ見直すかを、五つの論がどう答えるかは「[いつ止めて、決めて、見直すか](decision-stopping.html)」に並べています。
+<a id="dm-circle"></a>決めることを円と高校の数学でたとえた仮の案は、「[決めることを、円と二つの軸で見る（仮案１）](decision-circle.html)」に分けて置いています。どの順で決めるかは「[意思決定のやり方](decision-guide.html)」に並べています。いつ見るのを止め、いつ決めたと言い、いつ見直すかを、五つの論がどう答えるかは「[意思決定の五つの論を、止め時の問いにつなぐ](decision-stopping.html)」に並べています。
 
-<!--UML:assoc 抱持 | 決めずに、問いのまま持つ-->
-<!--UML:assoc Love駆動開発 | 渡された考えを使うかを決める場面-->
+<!--UML:assoc 抱持 | 決めずに、問いのまま持つ | 意思決定.残る違和感を見る()-->
+<!--UML:assoc Love駆動開発 | 渡された考えを使うかを決める場面 | 意思決定.多軸の価値に当てる()-->
+
+## やり方
+
+<!--OPEN-->
+
+- **意思決定する**：取りうる行為のうちの一つを、人や組織が選ぶ。
+
+どの順で何をするかは「[意思決定のやり方](decision-guide.html)」にあります。
 
 ## 発達の段階によって、どう受け取られうるか
 

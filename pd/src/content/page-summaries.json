@@ -251,9 +251,9 @@
    }
   },
   "ai-collab/shelf-ai-collab.html": {
-   "title": "AI協働のやり方の案内",
+   "title": "AI協働のやり方の目次",
    "image": "assets/ogp/shelf-ai-collab.png",
-   "alt": "題「AI協働のやり方の案内」と、ノートのカードを二段に並べた図",
+   "alt": "題「AI協働のやり方の目次」と、ノートのカードを二段に並べた図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -425,9 +425,9 @@
    "from": "description"
   },
   "cs/": {
-   "title": "創造とは",
+   "title": "創造の探索",
    "image": "cs/assets/ogp/cs.jpg",
-   "alt": "創造とはのページの背景（three.js）。白い線が幾重にも重なって渦を巻く",
+   "alt": "創造の探索のページの背景（three.js）。白い線が幾重にも重なって渦を巻く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -441,7 +441,7 @@
    "title": "創造の駆動源は何？",
    "overview": [
     {
-     "text": "創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。"
+     "text": "創造は、何に動かされて起きるのか。「創造の探索」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。"
     }
    ],
    "from": "description"
@@ -532,7 +532,11 @@
    "from": "description"
   },
   "reader/abilities.html": {
-   "title": "能力の案内",
+   "title": "能力の目次",
+   "image": "assets/ogp/abilities.png",
+   "alt": "「能力の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -547,7 +551,11 @@
    ]
   },
   "reader/about.html": {
-   "title": "このサイトの案内",
+   "title": "このサイトの目次",
+   "image": "assets/ogp/about.png",
+   "alt": "「このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "このページ",
@@ -556,7 +564,11 @@
    ]
   },
   "reader/acceptance-names.html": {
-   "title": "受容と呼ばれるものを、深さで読み替える",
+   "title": "受容と呼ばれるものを、深さのグラデーションにつなぐ",
+   "image": "assets/ogp/acceptance-names.png",
+   "alt": "「受容と呼ばれるものを、深さのグラデーションにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -571,7 +583,7 @@
   "reader/acceptance.html": {
    "title": "受容とは",
    "image": "assets/ogp/acceptance.png",
-   "alt": "「受容」のクラスの箱。性質の名は、受け入れるもの・このサイトの一旦の定義・感情処理の段として",
+   "alt": "「受容」のクラスの箱。性質の名は、受け入れるもの・このサイトの一旦の定義・似た面",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -603,7 +615,11 @@
    ]
   },
   "reader/ai-society.html": {
-   "title": "AI 社会への変わり目の案内",
+   "title": "AI 社会への変わり目の目次",
+   "image": "assets/ogp/ai-society.png",
+   "alt": "「AI 社会への変わり目の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -617,6 +633,10 @@
   },
   "reader/analogy.html": {
    "title": "類推とは",
+   "image": "assets/ogp/analogy.png",
+   "alt": "「類推」のクラスの箱。性質の名は、研究での絞り方・似ている点・系統性",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -637,6 +657,10 @@
   },
   "reader/angle-rotation.html": {
    "title": "角度とは",
+   "image": "assets/ogp/angle-rotation.png",
+   "alt": "「角度」のクラスの箱。性質の名は、読み方・凸多角形の外角の和・cos と sin",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "複素平面の数式を一つずつ見ていた対話の中で、オイラーの式の e を、数直線の世界と平面の世界のつなぎ目としてたどっていたとき、pjdhiro はこう話しています。"
@@ -746,7 +770,7 @@
   "reader/blind-men-elephant.html": {
    "title": "群盲象を評すとは",
    "image": "assets/ogp/blind-men-elephant.png",
-   "alt": "「群盲象を評す」のクラスの箱。性質の名は、形・成り立つ条件",
+   "alt": "「群盲象を評す」のクラスの箱。性質の名は、対象と見方の対応・成り立つ条件",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -761,7 +785,11 @@
    ]
   },
   "reader/boundary-objects-ai.html": {
-   "title": "境界物の論を、AI と働く場に当てる",
+   "title": "境界物の論を、AI と働く場につなぐ",
+   "image": "assets/ogp/boundary-objects-ai.png",
+   "alt": "「境界物の論を、AI と働く場につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -788,6 +816,10 @@
   },
   "reader/breath-filter.html": {
    "title": "聞こえていなかった呼吸の音",
+   "image": "assets/ogp/breath-filter.png",
+   "alt": "「聞こえていなかった呼吸の音」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -804,7 +836,11 @@
    ]
   },
   "reader/business-design-syllabus.html": {
-   "title": "Love駆動開発は、事業構想の授業になるか",
+   "title": "Love駆動開発を、事業構想の授業につなぐ",
+   "image": "assets/ogp/business-design-syllabus.png",
+   "alt": "「Love駆動開発を、事業構想の授業につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "これはたたき台です。本当に開かれている授業ではなく、大学・学部・今ある科目とも関係がありません。事業構想（英語では Project Design）という授業を、プロジェクトデザイン論のトップページと読み物「Love駆動開発と呼びたいもの」をもとに組むとしたらどうなるか、という pjdhiro の考えを Claude が書き起こしました。読むのは、高校を出たばかりの大学一年生を考えています。完成の目標は、2027 年末です。"
@@ -823,7 +859,11 @@
    ]
   },
   "reader/business-words.html": {
-   "title": "Love駆動開発：事業の言葉は、どこで誤解されるか",
+   "title": "Love駆動開発：事業の言葉を、心の言葉につなぐ",
+   "image": "assets/ogp/business-words.png",
+   "alt": "「Love駆動開発：事業の言葉を、心の言葉につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -857,7 +897,7 @@
   "reader/c4-model.html": {
    "title": "C4 モデルとは",
    "image": "assets/ogp/c4-model.png",
-   "alt": "「C4 モデル」のクラスの箱。性質の名は、段の分け方・描き方・記号",
+   "alt": "「C4 モデル」のクラスの箱。性質の名は、段の分け方・記号・狙い",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -873,6 +913,10 @@
   },
   "reader/capacity-after-ai.html": {
    "title": "AI の時代に、差になるスキルは何か",
+   "image": "assets/ogp/capacity-after-ai.png",
+   "alt": "「AI の時代に、差になるスキルは何か」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "歴史の事実は出典の畳みに挙げた資料によるもので、そこから先の見立ては、このページの仮説です。"
@@ -888,14 +932,18 @@
    ]
   },
   "reader/cognitive-abilities.html": {
-   "title": "頭脳の能力の案内",
+   "title": "頭脳の能力の目次",
+   "image": "assets/ogp/cognitive-abilities.png",
+   "alt": "「頭脳の能力の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
      "text": "頭の能力とされてきたものは、これまでどう分けられてきたのでしょうか。時の試練を超えて、いま信頼されている分け方は何で、まだ測られていない所はどこでしょうか。"
     },
     {
-     "text": "このページは、「能力の案内」の中で、頭の能力とされてきたものを見るページへの道案内です。このページの問いは、考える力の整理について話していたときの、pjdhiro の次の見方から立ちました。答えは、並べたそれぞれのページに、Claude が原典を読んで書いています。"
+     "text": "このページは、「能力の目次」の中で、頭の能力とされてきたものを見るページへの道案内です。このページの問いは、考える力の整理について話していたときの、pjdhiro の次の見方から立ちました。答えは、並べたそれぞれのページに、Claude が原典を読んで書いています。"
     },
     {
      "text": "pjdhiro の見方：知能テストの分類も信頼を積み上げてきてる。それも参考になりそう。"
@@ -911,7 +959,7 @@
   "reader/cognitive-surrender.html": {
    "title": "認知の降伏とは",
    "image": "assets/ogp/cognitive-surrender.png",
-   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・受け取り方・自信",
+   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・自信",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -928,7 +976,7 @@
   "reader/compassion.html": {
    "title": "慈悲とは",
    "image": "assets/ogp/compassion.png",
-   "alt": "「慈悲」のクラスの箱。性質の名は、慈の面・悲の面・このサイトでの置き所",
+   "alt": "「慈悲」のクラスの箱。性質の名は、このサイトでの置き所・このサイトで向かう先・このサイトで渡すもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -944,13 +992,17 @@
   },
   "reader/competency-frameworks.html": {
    "title": "公的な能力の枠組みで測った、このサイトの範囲",
+   "image": "assets/ogp/competency-frameworks.png",
+   "alt": "「公的な能力の枠組みで測った、このサイトの範囲」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
      "text": "このサイトで、どの力の説明を読めるのでしょうか。その説明は、どこまで書いてあるのでしょうか（その力が何かの解説か、やり方までか、練習の問いまでか）。"
     },
     {
-     "text": "pjdhiro は、このサイトを使う人が気にするのは、中身を客観的に評価できるかどうかだと考えています。そこで、このサイトが自分で決めた基準でなく、国・国際機関・団体が出した能力の枠組みを物差しにしました。主に照らすのは、経済産業省の社会人基礎力と、OECD の社会情動的スキルの調査（SSES）の二つです。ほかの九つの枠組み（中央教育審議会・OECD・EU・ユネスコ・世界経済フォーラムほか）も、同じやり方で測り、参考として後ろの部に置きました。このサイトを公的な基準で測った結果は、ほかのものも含めて「サイトの評価の案内」に並べています。"
+     "text": "pjdhiro は、このサイトを使う人が気にするのは、中身を客観的に評価できるかどうかだと考えています。そこで、このサイトが自分で決めた基準でなく、国・国際機関・団体が出した能力の枠組みを物差しにしました。主に照らすのは、経済産業省の社会人基礎力と、OECD の社会情動的スキルの調査（SSES）の二つです。ほかの九つの枠組み（中央教育審議会・OECD・EU・ユネスコ・世界経済フォーラムほか）も、同じやり方で測り、参考として後ろの部に置きました。このサイトを公的な基準で測った結果は、ほかのものも含めて「サイトの評価の目次」に並べています。"
     },
     {
      "label": "今の答え",
@@ -968,7 +1020,11 @@
    ]
   },
   "reader/complex-plane.html": {
-   "title": "複素平面の案内",
+   "title": "複素平面の目次",
+   "image": "assets/ogp/complex-plane.png",
+   "alt": "「複素平面の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "複素数が関わる有名な数学の法則十七（オイラーの式・代数学の基本定理・ジュリア集合・フーリエ変換・リーマンのゼータ関数・等角写像・量子力学の波動関数・留数定理・四元数・リーマン面・ポアンカレの円板・ニュートン法のフラクタル・ラプラス変換と z 変換・交流のフェーザ・ガウス整数・量子ビット・i の四つの向きと虚数四進法）を、分野で絞らずに並べ、中学の数学で読める言葉で一つずつ独立したページにしていく目次（工事中）。"
@@ -995,6 +1051,10 @@
   },
   "reader/comprehension-debt.html": {
    "title": "昔から積もった理解負債は、AI で清算されるのか",
+   "image": "assets/ogp/comprehension-debt.png",
+   "alt": "「昔から積もった理解負債は、AI で清算されるのか」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1013,7 +1073,7 @@
   "reader/conflict.html": {
    "title": "葛藤とは",
    "image": "assets/ogp/conflict.png",
-   "alt": "「葛藤」のクラスの箱。性質の名は、形・起きる所",
+   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1062,7 +1122,11 @@
    ]
   },
   "reader/creation-definition-five-stages.html": {
-   "title": "創造の定義と創造の5段階を、名前で読み分ける",
+   "title": "創造の定義を、創造の5段階につなぐ",
+   "image": "assets/ogp/creation-definition-five-stages.png",
+   "alt": "「創造の定義を、創造の5段階につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1099,6 +1163,10 @@
   },
   "reader/creation-framework-patterns.html": {
    "title": "創造の現状分析フレームワークの使い方：情報のデザインパターン",
+   "image": "assets/ogp/creation-framework-patterns.png",
+   "alt": "「創造の現状分析フレームワークの使い方：情報のデザインパターン」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1153,7 +1221,7 @@
     },
     {
      "label": "今の答え",
-     "text": "pjdhiro は、場・波・縁・渦・束という五つの語を、物事を見るために使っています。目の前の物事を五つの語で見て、いま揺らぎが立っているのか、ぶつかり合っているのか、まとまりかけているのかを捉えます。 五つの語の中身は、「創造とは」が置く創造の五段階と同じです。「創造とは」には、創造には段階がある、という仮説と、その検証があります。このページでは、同じ五つの語を、現場で物事を見るために使います。使い方は二つですが、語は同じです。 このフレームワークは、プロジェクトデザインのフローの作業のうち、「現状を分析する」で使います。現状の分析は、実行してフィードバックを受けるたびにやり直すので、このフレームワークもそのたびに使います。"
+     "text": "pjdhiro は、場・波・縁・渦・束という五つの語を、物事を見るために使っています。目の前の物事を五つの語で見て、いま揺らぎが立っているのか、ぶつかり合っているのか、まとまりかけているのかを捉えます。 五つの語の中身は、「創造の探索」が置く創造の五段階と同じです。「創造の探索」には、創造には段階がある、という仮説と、その検証があります。このページでは、同じ五つの語を、現場で物事を見るために使います。使い方は二つですが、語は同じです。 このフレームワークは、プロジェクトデザインのフローの作業のうち、「現状を分析する」で使います。現状の分析は、実行してフィードバックを受けるたびにやり直すので、このフレームワークもそのたびに使います。"
     }
    ],
    "en": {
@@ -1165,7 +1233,7 @@
      },
      {
       "label": "Current answer",
-      "text": "pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together. The content of the five words is the same as the five stages of creation set out in “What Is Creation”. “What Is Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same. In the flow of project design (in Japanese), this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too."
+      "text": "pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together. The content of the five words is the same as the five stages of creation set out in “Exploring Creation”. “Exploring Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same. In the flow of project design (in Japanese), this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too."
      },
      {
       "text": "Where to use it. In an As-Is/To-Be analysis, this framework is used on the As-Is side. SWOT sorts strengths, weaknesses, opportunities and threats, and a gap analysis compares the current state with a desired one. This framework looks at where a movement is now: still calm, starting to differ, colliding, coming together, or settling into a form that lasts. More than one of these can be going on at once. In work meant to create new value, such as starting a business, it may help you see what is taking shape now. It does not measure value."
@@ -1193,7 +1261,7 @@
   "reader/creative-thinking.html": {
    "title": "創造的思考とは",
    "image": "assets/ogp/creative-thinking.png",
-   "alt": "「創造的思考」のクラスの箱。性質の名は、働き・向かう先・生まれる過程",
+   "alt": "「創造的思考」のクラスの箱。性質の名は、向かう先・生まれる過程・仕事のスキル",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1221,7 +1289,11 @@
    }
   },
   "reader/debt-shapes.html": {
-   "title": "負債の形を、技術・経営・心・理解に当てる",
+   "title": "技術・経営・心・理解の負債を、負債の形につなぐ",
+   "image": "assets/ogp/debt-shapes.png",
+   "alt": "「技術・経営・心・理解の負債を、負債の形につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1252,6 +1324,10 @@
   },
   "reader/decision-circle.html": {
    "title": "決めることを、円と二つの軸で見る（仮案１）",
+   "image": "assets/ogp/decision-circle.png",
+   "alt": "「決めることを、円と二つの軸で見る（仮案１）」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1265,6 +1341,10 @@
   },
   "reader/decision-guide.html": {
    "title": "意思決定のやり方",
+   "image": "assets/ogp/decision-guide.png",
+   "alt": "「意思決定のやり方」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1294,7 +1374,11 @@
    ]
   },
   "reader/decision-stopping.html": {
-   "title": "いつ止めて、決めて、見直すか",
+   "title": "意思決定の五つの論を、止め時の問いにつなぐ",
+   "image": "assets/ogp/decision-stopping.png",
+   "alt": "「意思決定の五つの論を、止め時の問いにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1309,7 +1393,7 @@
   "reader/defense-mechanisms.html": {
    "title": "心理的防衛機制とは",
    "image": "assets/ogp/defense-mechanisms.png",
-   "alt": "「心理的防衛機制」のクラスの箱。性質の名は、守るもの・見え方・守り方の並び",
+   "alt": "「心理的防衛機制」のクラスの箱。性質の名は、見え方・守り方の並び・ゆるみ",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1336,9 +1420,9 @@
    ]
   },
   "reader/design-flow.html": {
-   "title": "プロジェクトデザインのフローの案内",
+   "title": "プロジェクトデザインのフローの目次",
    "image": "assets/ogp/design-flow.png",
-   "alt": "プロジェクトデザインのフローの案内の図。左の自分の枠に頭・心・身体の三つの円が入力・処理・出力の三段で重なり、右の作業（現状を分析する・構想する・設計する・実行する）を通って、右端の環境へ出る。上に駆動源がある",
+   "alt": "プロジェクトデザインのフローの目次の図。左の自分の枠に頭・心・身体の三つの円が入力・処理・出力の三段で重なり、右の作業（現状を分析する・構想する・設計する・実行する）を通って、右端の環境へ出る。上に駆動源がある",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1369,7 +1453,11 @@
    ]
   },
   "reader/design-rules.html": {
-   "title": "プロジェクトデザインの方法の案内",
+   "title": "プロジェクトデザインの方法の目次",
+   "image": "assets/ogp/design-rules.png",
+   "alt": "「プロジェクトデザインの方法の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "この目次は、プロジェクトデザインの方法を、作るときと作り直すときに使うものを集めています。このサイトの三種類のデザインのうち、いちばん上の 3（デザインフローの作り方）に当たります。"
@@ -1388,7 +1476,7 @@
      "text": "どの管理手法を選び、どう組み合わせるかを探していた方には、「プロジェクトの進め方をデザインする」があります。"
     },
     {
-     "text": "困りごとから、使えるやり方を探していた方には、「困りごとから引く、このサイトの案内」があります。"
+     "text": "困りごとから、使えるやり方を探していた方には、「困りごとから引く、このサイトの目次」があります。"
     },
     {
      "text": "デザインの進め方のデザインを指す語、メタデザインの意味を探していた方には、「メタデザインとは」があります。"
@@ -1396,7 +1484,11 @@
    ]
   },
   "reader/design-words.html": {
-   "title": "デザインの言葉の使い分けの案内",
+   "title": "デザインの言葉の使い分けの目次",
+   "image": "assets/ogp/design-words.png",
+   "alt": "「デザインの言葉の使い分けの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1411,7 +1503,7 @@
   "reader/design.html": {
    "title": "デザインとは",
    "image": "assets/ogp/design.png",
-   "alt": "「デザイン」のクラスの箱。性質の名は、向かう先・働き・配慮",
+   "alt": "「デザイン」のクラスの箱。性質の名は、向かう先・見た目の形・二つの意味",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1462,7 +1554,7 @@
   "reader/dita.html": {
    "title": "DITA とは",
    "image": "assets/ogp/dita.png",
-   "alt": "「DITA」のクラスの箱。性質の名は、書く形・単位・束ね方",
+   "alt": "「DITA」のクラスの箱。性質の名は、書く形・単位・出力",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1479,7 +1571,7 @@
   "reader/effectuation.html": {
    "title": "エフェクチュエーションとは",
    "image": "assets/ogp/effectuation.png",
-   "alt": "「エフェクチュエーション」のクラスの箱。性質の名は、出発点・選ぶもの・拠る論理",
+   "alt": "「エフェクチュエーション」のクラスの箱。性質の名は、出発点・拠る論理・目標",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1572,7 +1664,7 @@
   "reader/emotional-contagion.html": {
    "title": "情動伝染とは",
    "image": "assets/ogp/emotional-contagion.png",
-   "alt": "「情動伝染」のクラスの箱。性質の名は、指すもの・受けるもの・渡すもの",
+   "alt": "「情動伝染」のクラスの箱。性質の名は、定義・受けるもの・渡すもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1588,6 +1680,10 @@
   },
   "reader/emotional-processing-mine.html": {
    "title": "感情処理のプロセス",
+   "image": "assets/ogp/emotional-processing-mine.png",
+   "alt": "「感情処理のプロセス」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1617,7 +1713,11 @@
    ]
   },
   "reader/empathy-interpersonal.html": {
-   "title": "共感を、人間関係のスキルの四つの段で読む",
+   "title": "共感を、人間関係のスキルにつなぐ",
+   "image": "assets/ogp/empathy-interpersonal.png",
+   "alt": "「共感を、人間関係のスキルにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1667,7 +1767,7 @@
   "reader/enneagram.html": {
    "title": "エニアグラムとは",
    "image": "assets/ogp/enneagram.png",
-   "alt": "「エニアグラム」のクラスの箱。性質の名は、描くもの・型ごとの中身・囚われ",
+   "alt": "「エニアグラム」のクラスの箱。性質の名は、型ごとの中身・囚われ・型の中",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1683,6 +1783,10 @@
   },
   "reader/euler-formula.html": {
    "title": "オイラーの式とは",
+   "image": "assets/ogp/euler-formula.png",
+   "alt": "「オイラーの式」のクラスの箱。性質の名は、式・指すもの・大きさ 1 の数を掛け続ける",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "複素平面の数式を人の意識に照らしていた対話の中で、pjdhiro はこう言いました。"
@@ -1702,6 +1806,10 @@
   },
   "reader/euler-unfolded.html": {
    "title": "オイラーの等式が、たたんだもの",
+   "image": "assets/ogp/euler-unfolded.png",
+   "alt": "「オイラーの等式が、たたんだもの」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "始まりは、禅の円とオイラーの等式が似て見える、という pjdhiro の感じです。その円に e が出てくることに驚いたところから、なぜ e が単位円の世界でこれほど働くのかを探していきます。探す足場は、四元数の側を基本に置き、平面と数直線をその下の段と見る、という pjdhiro の見方です。"
@@ -1736,7 +1844,7 @@
      "text": "知能検査の因子とは別の筋で、頭の働きはどう分けられてきたのでしょうか。"
     },
     {
-     "text": "このページは、「頭脳の能力の案内」から呼ばれるページの一つです。"
+     "text": "このページは、「頭脳の能力の目次」から呼ばれるページの一つです。"
     },
     {
      "label": "今の答え",
@@ -1766,7 +1874,11 @@
    ]
   },
   "reader/fear-stages-personality.html": {
-   "title": "自我の発達段階と性格を、恐れから読む",
+   "title": "自我の発達段階と性格を、恐れにつなぐ",
+   "image": "assets/ogp/fear-stages-personality.png",
+   "alt": "「自我の発達段階と性格を、恐れにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1780,6 +1892,10 @@
   },
   "reader/fear-stages-use.html": {
    "title": "恐れの見取りを、使うときに確かめること",
+   "image": "assets/ogp/fear-stages-use.png",
+   "alt": "「恐れの見取りを、使うときに確かめること」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1794,7 +1910,7 @@
   "reader/forgiveness-salvation.html": {
    "title": "赦しと救いとは",
    "image": "assets/ogp/forgiveness-salvation.png",
-   "alt": "「赦しと救い」のクラスの箱。性質の名は、赦し・救い・病の根",
+   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・病の根・罪の置き方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1822,6 +1938,10 @@
   },
   "reader/fundamental-theorem-of-algebra-analogy.html": {
    "title": "代数学の基本定理から、構造の類似を考える",
+   "image": "assets/ogp/fundamental-theorem-of-algebra-analogy.png",
+   "alt": "「代数学の基本定理から、構造の類似を考える」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "複素数が関わる数学を一つずつ解説するページを作り始めたあと、pjdhiro は、その作業のねらいをこう話しました。"
@@ -1841,6 +1961,10 @@
   },
   "reader/fundamental-theorem-of-algebra.html": {
    "title": "代数学の基本定理とは",
+   "image": "assets/ogp/fundamental-theorem-of-algebra.png",
+   "alt": "「代数学の基本定理」のクラスの箱。性質の名は、言うこと・平面で足りる・数え方",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "複素平面の数式を人の意識に照らしていた対話の中で、pjdhiro はこう言いました。"
@@ -1859,7 +1983,11 @@
    ]
   },
   "reader/glossary.html": {
-   "title": "用語の案内",
+   "title": "用語の目次",
+   "image": "assets/ogp/glossary.png",
+   "alt": "「用語の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "このページ",
@@ -1872,6 +2000,10 @@
   },
   "reader/good-self-destruction.html": {
    "title": "良いの自滅",
+   "image": "assets/ogp/good-self-destruction.png",
+   "alt": "「良いの自滅」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1886,7 +2018,7 @@
   "reader/gravity-love.html": {
    "title": "愛は、重力に似ていないか",
    "image": "assets/ogp/gravity-love.png",
-   "alt": "愛は、重力に似ていないか",
+   "alt": "愛は、重力に似ていないか。重力のくぼみと、愛のくぼみを左右に並べた図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1905,7 +2037,7 @@
      "text": "重力の法則で愛を説明するのではありません。二つの現象の形、つまり構造が似ているかを問います。ふつうは動いているものが動かしていると見るので、井戸の中心も愛も、動かすものとしては数えられにくい存在です。"
     },
     {
-     "text": "そもそも、周りを動かす駆動源としての力とは何か。創造とは でも、これはまだ問いのままです。この読み物は、その駆動源を探す試みの一つです。"
+     "text": "そもそも、周りを動かす駆動源としての力とは何か。創造の探索 でも、これはまだ問いのままです。この読み物は、その駆動源を探す試みの一つです。"
     }
    ],
    "en": {
@@ -1926,7 +2058,7 @@
       "text": "This reader does not explain love by the law of gravity. It asks whether the shapes of the two phenomena, that is, their structures, are similar. Usually one sees what is moving as what does the moving, so neither the center of the well nor love is readily counted among the things that move others."
      },
      {
-      "text": "In the first place, what is power as a driving source, which moves what is around it? In What Is Creation, too, this is still a question. This reader is one of the attempts to look for that driving source."
+      "text": "In the first place, what is power as a driving source, which moves what is around it? In Exploring Creation, too, this is still a question. This reader is one of the attempts to look for that driving source."
      }
     ]
    }
@@ -1949,23 +2081,35 @@
    ]
   },
   "reader/guide-charter.html": {
-   "title": "「プロジェクト憲章の作成」から引く、このサイトの案内",
+   "title": "「プロジェクト憲章の作成」から引く、このサイトの目次",
+   "image": "assets/ogp/guide-charter.png",
+   "alt": "「「プロジェクト憲章の作成」から引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
-     "text": "ユーザー向けガイドの項目のうち、人の心に関わるものを挙げます。ワークの手順と時間配分は、ガイドに任せます。ほかのガイドは「プロジェクトのガイドの案内」に並べています。"
+     "text": "ユーザー向けガイドの項目のうち、人の心に関わるものを挙げます。ワークの手順と時間配分は、ガイドに任せます。ほかのガイドは「プロジェクトのガイドの目次」に並べています。"
     }
    ]
   },
   "reader/guide-da.html": {
-   "title": "Disciplined Agile から引く、このサイトの案内",
+   "title": "Disciplined Agile から引く、このサイトの目次",
+   "image": "assets/ogp/guide-da.png",
+   "alt": "「Disciplined Agile から引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
-     "text": "読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「プロジェクトのガイドの案内」に並べています。"
+     "text": "読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「プロジェクトのガイドの目次」に並べています。"
     }
    ]
   },
   "reader/guide-ds120.html": {
-   "title": "DS-120 から引く、このサイトの案内",
+   "title": "DS-120 から引く、このサイトの目次",
+   "image": "assets/ogp/guide-ds120.png",
+   "alt": "「DS-120 から引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "デジタル庁の標準ガイドライン実践ガイドブック DS-120 の Stepごとに、続きを読めるこのサイトのページを並べた目次です。体制・計画書・利用者のニーズ・現場の観察・定着などの Step から、合意・計画・共感・防衛・動機などのページへつなぎます。"
@@ -1974,39 +2118,59 @@
    "from": "description"
   },
   "reader/guide-essence.html": {
-   "title": "Essence から引く、このサイトの案内",
+   "title": "Essence から引く、このサイトの目次",
+   "image": "assets/ogp/guide-essence.png",
+   "alt": "「Essence から引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
-     "text": "Essence の節のうち、人の心に関わるものだけを挙げます。ほかの節は Essence に任せます。ほかのガイドは「プロジェクトのガイドの案内」に並べています。"
+     "text": "Essence の節のうち、人の心に関わるものだけを挙げます。ほかの節は Essence に任せます。ほかのガイドは「プロジェクトのガイドの目次」に並べています。"
     }
    ]
   },
   "reader/guide-icb4.html": {
-   "title": "ICB4 から引く、このサイトの案内",
+   "title": "ICB4 から引く、このサイトの目次",
+   "image": "assets/ogp/guide-icb4.png",
+   "alt": "「ICB4 から引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
-     "text": "ICB4 の 29 の要素のうち、人の心に関わるものだけを挙げます。ほかの要素は ICB4 に任せます。ほかのガイドは「プロジェクトのガイドの案内」に並べています。"
+     "text": "ICB4 の 29 の要素のうち、人の心に関わるものだけを挙げます。ほかの要素は ICB4 に任せます。ほかのガイドは「プロジェクトのガイドの目次」に並べています。"
     }
    ]
   },
   "reader/guide-pm2.html": {
-   "title": "PM² から引く、このサイトの案内",
+   "title": "PM² から引く、このサイトの目次",
+   "image": "assets/ogp/guide-pm2.png",
+   "alt": "「PM² から引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
-     "text": "PM² の概要の版の節のうち、人の心に関わるものだけを挙げます。ほかの節と、詳しい PM² ガイドの本体は、PM² に任せます。ほかのガイドは「プロジェクトのガイドの案内」に並べています。"
+     "text": "PM² の概要の版の節のうち、人の心に関わるものだけを挙げます。ほかの節と、詳しい PM² ガイドの本体は、PM² に任せます。ほかのガイドは「プロジェクトのガイドの目次」に並べています。"
     }
    ]
   },
   "reader/guide-praxis.html": {
-   "title": "Praxis Framework から引く、このサイトの案内",
+   "title": "Praxis Framework から引く、このサイトの目次",
+   "image": "assets/ogp/guide-praxis.png",
+   "alt": "「Praxis Framework から引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
-     "text": "読んだ八つの頁を挙げます。Praxis の項目には番号が無いので、名から元の頁へ進めます。ほかの項目は Praxis に任せます。ほかのガイドは「プロジェクトのガイドの案内」に並べています。"
+     "text": "読んだ八つの頁を挙げます。Praxis の項目には番号が無いので、名から元の頁へ進めます。ほかの項目は Praxis に任せます。ほかのガイドは「プロジェクトのガイドの目次」に並べています。"
     }
    ]
   },
   "reader/guides-mind.html": {
    "title": "プロジェクトのガイドは、心の側をどこまで書いているか",
+   "image": "assets/ogp/guides-mind.png",
+   "alt": "「プロジェクトのガイドは、心の側をどこまで書いているか」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2042,7 +2206,7 @@
   "reader/holding.html": {
    "title": "抱持とは",
    "image": "assets/ogp/holding.png",
-   "alt": "「抱持」のクラスの箱。性質の名は、違和感・支え",
+   "alt": "「抱持」のクラスの箱。性質の名は、支え",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2057,7 +2221,11 @@
    ]
   },
   "reader/human-information-processing.html": {
-   "title": "人の情報処理の語を、意識とはの地図で読む",
+   "title": "人の情報処理の語を、意識とはの地図につなぐ",
+   "image": "assets/ogp/human-information-processing.png",
+   "alt": "「人の情報処理の語を、意識とはの地図につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2074,7 +2242,7 @@
      "text": "読み替えの表の行は外の語、列はこのサイトの概念で、根の意識とはから、信号、記号情報処理と感情処理へと展開する順に並べます。升は、その外の語が描くものの中に、このサイトの概念の面が見える、という意味です。同じ所を指す、という意味ではありません。"
     },
     {
-     "text": "表の外側には、「創造とは」を置きます。創造とはは、物事が生まれるときの構造と過程を書きます。存在が生まれることも含むので、意識や脳が生まれることも包めるのではないか、という仮説で、確かめられてはいません。細胞の水準の過程のように人に限らないものは、この外側の枠で包みます。"
+     "text": "表の外側には、「創造の探索」を置きます。創造の探索は、物事が生まれるときの構造と過程を書きます。存在が生まれることも含むので、意識や脳が生まれることも包めるのではないか、という仮説で、確かめられてはいません。細胞の水準の過程のように人に限らないものは、この外側の枠で包みます。"
     },
     {
      "text": "この表は、このページが組んだもので、どの原典の分け方でもありません。升の言葉は、下の章の原典の書き方と、意識とはの書き方から読み替えたものです。"
@@ -2084,7 +2252,7 @@
   "reader/hypothesis-thinking.html": {
    "title": "仮説思考とは",
    "image": "assets/ogp/hypothesis-thinking.png",
-   "alt": "「仮説思考」のクラスの箱。性質の名は、働き・駆動源の面",
+   "alt": "「仮説思考」のクラスの箱。性質の名は、駆動源の面",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2106,6 +2274,10 @@
   },
   "reader/influences.html": {
    "title": "影響を受けた論",
+   "image": "assets/ogp/influences.png",
+   "alt": "「影響を受けた論」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "pjdhiro が影響を受けてきた論と本を、一つずつカードにして紹介します。同じ道をなぞるように学びたい人は、上から順に読んでいくことができます。🚧 短い説明と印象は、一部が工事中です。"
@@ -2122,6 +2294,10 @@
   },
   "reader/information-processing-patterns.html": {
    "title": "情報処理のデザインパターン",
+   "image": "assets/ogp/information-processing-patterns.png",
+   "alt": "「情報処理のデザインパターン」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2136,7 +2312,7 @@
   "reader/information-processing.html": {
    "title": "情報処理とは",
    "image": "assets/ogp/information-processing.png",
-   "alt": "「情報処理」のクラスの箱。性質の名は、受けるもの・すること・信号の例",
+   "alt": "「情報処理」のクラスの箱。性質の名は、受けるもの・信号の例・別の呼び名",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2176,7 +2352,7 @@
   "reader/insight.html": {
    "title": "洞察とは",
    "image": "assets/ogp/insight.png",
-   "alt": "「洞察」のクラスの箱。性質の名は、指すもの・置き方・前提",
+   "alt": "「洞察」のクラスの箱。性質の名は、指すもの・前提",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2205,13 +2381,17 @@
   },
   "reader/intelligence-structure.html": {
    "title": "知能とは",
+   "image": "assets/ogp/intelligence-structure.png",
+   "alt": "「知能」のクラスの箱。性質の名は、いまの整理",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
      "text": "知能検査の点は、どんな整理で分けられてきたのでしょうか。いま共通の言葉になっている分け方は何でしょうか。"
     },
     {
-     "text": "このページは、「頭脳の能力の案内」から呼ばれるページの一つです。"
+     "text": "このページは、「頭脳の能力の目次」から呼ばれるページの一つです。"
     },
     {
      "label": "今の答え",
@@ -2224,7 +2404,11 @@
    ]
   },
   "reader/interpersonal-abilities.html": {
-   "title": "人と関わる力は、どう研究されてきたか",
+   "title": "人と関わる力の研究を、人間関係のスキルにつなぐ",
+   "image": "assets/ogp/interpersonal-abilities.png",
+   "alt": "「人と関わる力の研究を、人間関係のスキルにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2240,7 +2424,11 @@
    ]
   },
   "reader/interpersonal-skills.html": {
-   "title": "人間関係のスキルの案内",
+   "title": "人間関係のスキルの目次",
+   "image": "assets/ogp/interpersonal-skills.png",
+   "alt": "「人間関係のスキルの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "人間関係のスキル（人と付き合い、関わり合うときに要る力）を扱うページの目次。概念ページ「人間関係のスキルとは」が挙げる、なぜ重要かの例（話が通じないときの感情の側面・心の守り・言葉の届き方・知識と信頼・信頼と安心）で括り、それぞれを扱うページへ案内する。"
@@ -2266,7 +2454,11 @@
    ]
   },
   "reader/intrinsic-motivation-misreadings.html": {
-   "title": "内発的動機の誤解を、欠けの駆動で解く",
+   "title": "内発的動機の誤解を、欠けの駆動につなぐ",
+   "image": "assets/ogp/intrinsic-motivation-misreadings.png",
+   "alt": "「内発的動機の誤解を、欠けの駆動につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2325,6 +2517,10 @@
   },
   "reader/julia-potential-hs.html": {
    "title": "起業家の進み方と、ジュリア集合の式",
+   "image": "assets/ogp/julia-potential-hs.png",
+   "alt": "「起業家の進み方と、ジュリア集合の式」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2413,6 +2609,10 @@
   },
   "reader/kaken-map.html": {
    "title": "科研費の審査区分で測った、このサイトの範囲",
+   "image": "assets/ogp/kaken-map.png",
+   "alt": "「科研費の審査区分で測った、このサイトの範囲」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2441,7 +2641,11 @@
    ]
   },
   "reader/knowledge-map.html": {
-   "title": "間にある概念の案内",
+   "title": "間にある概念の目次",
+   "image": "assets/ogp/knowledge-map.png",
+   "alt": "「間にある概念の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2462,7 +2666,7 @@
   "reader/knowledge-trust.html": {
    "title": "知への信頼とは",
    "image": "assets/ogp/knowledge-trust.png",
-   "alt": "「知への信頼」のクラスの箱。性質の名は、受け取る側・伝える側・つなぐもの",
+   "alt": "「知への信頼」のクラスの箱。性質の名は、伝える側・つなぐもの・二つの面",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2493,10 +2697,27 @@
     }
    ]
   },
+  "reader/kousou-guide.html": {
+   "title": "構想のやり方",
+   "image": "assets/ogp/kousou-guide.png",
+   "alt": "「構想のやり方」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "構想するとき、どの順で、何をするのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "いまを見て、始める所を選びます。湧いた像を書き留め、組み立て、見積もり、像の出どころを見て、設計へ渡します。構想が要らない場合もあります。 構想という語が何を指すかは「構想とは」にあります。"
+    }
+   ]
+  },
   "reader/kousou.html": {
    "title": "構想とは",
    "image": "assets/ogp/kousou.png",
-   "alt": "「構想」のクラスの箱。性質の名は、向き・湧いてくる像・組み立て",
+   "alt": "「構想」のクラスの箱。性質の名は、向き・湧いてくる像・二つの側",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2589,10 +2810,20 @@
    "alt": "Love駆動開発：創造は、どんな形をしているのか",
    "overview": [
     {
-     "text": "創造の五段階（場・波・縁・渦・束）の概要と海のたとえ、30 の学問領域で似た形が報告されている五つの事例（物理の散逸構造・生化学の受精と化学振動・心理学・恋愛・経営学のイノベーションと組織の進化）を五段階に並べたもの、芸術の事例（『古事記』の国生み）。「Love駆動開発と呼びたいもの β」の第二部の章を分けたページ。"
+     "label": "問い",
+     "text": "できあがったものだけを見ていると、それを生んだまわりの動きは見えません。物事は、どんな流れを通って生まれてくるのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "「創造の探索」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。この形に並べて読める現象が、多くの領域の記録にあります（並べて読んだのは Claude です）。何が渦を巻くまでの波を生み出しているのか、つまり駆動源は、そこでは問われていません。"
+    },
+    {
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」の第二部の章「創造は、どんな形をしているのか」を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
+    },
+    {
+     "text": "Love駆動開発.開発の言葉を、場から切り離さずに、どう確かめるか() → 創造の形"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Love-Driven Development: What shape does creation take?",
     "overview": [
@@ -2604,7 +2835,11 @@
    }
   },
   "reader/ldd-development.html": {
-   "title": "Love駆動開発：開発をどう見るか",
+   "title": "Love駆動開発：開発という語を、この論につなぐ",
+   "image": "assets/ogp/ldd-development.png",
+   "alt": "「Love駆動開発：開発という語を、この論につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2630,7 +2865,11 @@
    }
   },
   "reader/ldd-drivers.html": {
-   "title": "Love駆動開発：経営学は、何を駆動源と見てきたか",
+   "title": "Love駆動開発：経営学の駆動源を、この論につなぐ",
+   "image": "assets/ogp/ldd-drivers.png",
+   "alt": "「Love駆動開発：経営学の駆動源を、この論につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2657,6 +2896,10 @@
   },
   "reader/ldd-input.html": {
    "title": "Love駆動開発：入力を整える",
+   "image": "assets/ogp/ldd-input.png",
+   "alt": "「Love駆動開発：入力を整える」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2721,10 +2964,17 @@
    "alt": "Love駆動開発：物理と、構造はどこまで似ているか",
    "overview": [
     {
-     "text": "心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか。四つの探究と物理の形（重力の井戸・波の位相・観測・場の揺らぎ）、心という解釈装置、神経の中で量子は効いているか（未決着）を見る。「Love駆動開発と呼びたいもの β」の第二部の章を分けたページ。"
+     "label": "問い",
+     "text": "心で感じていることと、物理が描く形とは、どこまで同じ構造をしているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "四つの探究は、それぞれ物理の形と重なって見えます。駆動源と欠損は、見えないものが、見える動きを決めている、という形です。意識と創造は、分けて名前を付けたものが、もとから切り離せない、という形です。同じ法則であるかどうかは、確かめる手前に置いたままです。"
+    },
+    {
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」の第二部の章「物理と、構造はどこまで似ているか」を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Love-Driven Development: How far does it resemble physics in structure?",
     "overview": [
@@ -2737,6 +2987,10 @@
   },
   "reader/ldd-practice.html": {
    "title": "Love駆動開発：鍛える・修行する",
+   "image": "assets/ogp/ldd-practice.png",
+   "alt": "「Love駆動開発：鍛える・修行する」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2773,10 +3027,17 @@
    "alt": "Love駆動開発：信頼や愛の感じは、どこから来るのか",
    "overview": [
     {
-     "text": "信頼や愛の感じは、目の前の相手を見て、そのつど生まれているのか。言葉の分からない舞台の俳優に恋をしたベルリオーズの話から始め、感じのいくらかが、本人の意識していない型から来るという論を、フロイトの転移、クラインの対象関係、ユングの元型で見る。「Love駆動開発と呼びたいもの β」の第四部の章を分けたページ。"
+     "label": "問い",
+     "text": "人は、ある人を信頼したり、好きになったりします。その感じは、目の前の相手を見て、そのつど生まれているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "精神分析は、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人の中にすでにある型からも来る、と書いてきました。フロイト・クライン・ユングが描く型は、それぞれ違います。"
+    },
+    {
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」の第四部の章「信頼や愛の感じは、どこから来るのか」を、別のページに分けたものです。前提になる無意識の語は、「無意識とは」で解説しています。前後の文脈は、元のページで読めます。"
     }
    ],
-   "from": "description",
    "en": {
     "title": "Love-Driven Development: What is the unconscious?",
     "overview": [
@@ -2801,7 +3062,7 @@
      "text": "近さと違いは、どれも Claude の読みです。似ていることは、この見方の論拠にはなりません。 教育：学び合いの手法は、教える中身より先に、教室の関わり合いの形に手を入れています。 計算機科学：できあがるシステムは、それを作る人たちの意思の通い方を写す、と見られてきました。 哲学：知ることを行いから切り離さない流れや、知る私と知られる物を先に分けない流れがあります。流れごとに、違って見える所もあります。 禅：二つに分けて名前を付けても離れてはいない、という言葉が近く見えます。教えを整理して並べるところは、まだ書いていません。 数学：くり返しの式では、境目が、先に引かれずに現れます。違うのは、式の決まった数が、動く点から何も受け取らない所です。この見方では、場と渦は互いに関わり合います。"
     },
     {
-     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」の第八部の章「教育の視点で見る」「計算機科学の視点で見る」「哲学の視点で見る」「禅の視点で見る」「数学の視点で見る」を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
+     "text": "このページは、次の読み物「Love駆動開発と呼びたいもの β」の第七部の章「五つの視点で見る（教育・計算機科学・哲学・禅・数学）」を、別のページに分けたものです。前後の文脈は、元のページで読めます。"
     }
    ],
    "en": {
@@ -2824,7 +3085,7 @@
   "reader/leadership.html": {
    "title": "リーダーシップとは",
    "image": "assets/ogp/leadership.png",
-   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・働きかけ方・まとめるもの",
+   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・まとめるもの・働く所",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2840,6 +3101,10 @@
   },
   "reader/letting-design.html": {
    "title": "デザインさせる方法",
+   "image": "assets/ogp/letting-design.png",
+   "alt": "「デザインさせる方法」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2875,6 +3140,10 @@
   },
   "reader/listening-mind.html": {
    "title": "話を聞いているあいだ、自分の心をどう保つか",
+   "image": "assets/ogp/listening-mind.png",
+   "alt": "「話を聞いているあいだ、自分の心をどう保つか」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2888,6 +3157,10 @@
   },
   "reader/looking-closer.html": {
    "title": "重力の井戸とは：細かく見ていくと、何が起きるか",
+   "image": "assets/ogp/looking-closer.png",
+   "alt": "「重力の井戸とは：細かく見ていくと、何が起きるか」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2901,6 +3174,10 @@
   },
   "reader/loss-first.html": {
    "title": "何が失われないかを先に伝える",
+   "image": "assets/ogp/loss-first.png",
+   "alt": "「何が失われないかを先に伝える」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2913,7 +3190,11 @@
    ]
   },
   "reader/love-driven-dev-refs.html": {
-   "title": "Love駆動開発の出典の案内",
+   "title": "Love駆動開発の出典の目次",
+   "image": "assets/ogp/love-driven-dev-refs.png",
+   "alt": "「Love駆動開発の出典の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "「Love駆動開発と呼びたいもの β」の各章に置いた出典を、分野ごとに集めた一覧。各行から、その出典を置いた章へ戻れる。「Love駆動開発と呼びたいもの β」の巻末の「出典と参照」を分けたページ。"
@@ -2942,12 +3223,16 @@
      "text": "何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。人やプロジェクトを動かしているものを、このページでは駆動源と呼びます。プロジェクトは事業に限らず、人生や家族も含みます。たとえば、スティーブ・ジョブズは、大学をやめたあと、役に立つあてもなく面白くて潜り込んだカリグラフィーの授業が、十年後、最初の Macintosh の美しい書体になった、と話しました。計画より前に、何がジョブズをその授業へ動かしていたのでしょうか。はじめの二つの問いは、pjdhiro が物事の生まれ方や人の意識を探ってきた一年の中で残りました（「なぜこの問いに来たか」）。"
     },
     {
+     "label": "一旦の定義",
+     "text": "Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。動かしているものを、仮に Love と呼びたいものと置いています。詳しくは「Love駆動開発の定義」で見ます。"
+    },
+    {
      "label": "仮説",
      "text": "その駆動源は、「Love と呼びたいもの」ではないか。Love という言葉には、これまでたくさんの定義が与えられてきました。そのどれを指すのかについて、pjdhiro は次のように見ています。 pjdhiro の見方：アガペーだけ、とか、創造的な愛だけ、を Love と呼びたいわけではないのです。最も狭い意味のものでも、その源流に Love のようなものを感じるのです。波間の渦の背後にある、海や風のような大きな流れです。その一部でも自己相似的に起きていて、部分も全体も似たようなことのように思うのです。Love という単語は、群盲象を評すように解釈されてきたのかもしれません。Love という言葉の定義を見直さずにきた理由の一つは、どれも当たっているからではないでしょうか。 アガペーは、新約聖書で使われた愛の語です。群盲象を評すは、目の見えない人たちが象の別々の所に触れ、それぞれ違うものだと言い合う詩です。"
     },
     {
      "label": "今の答え",
-     "text": "私たちは、Love と呼びたい場のようなものの中にいて、その一部なのかもしれません。体は、つながっている安心と、そこからのずれを感じ取っています。そのずれを欠けとして感じて、人は動き出します。プロジェクトの駆動源は、この欠け、Love と呼びたいものと自分とのギャップなのかもしれません。Love駆動開発は、目標や意欲や構想がなぜ生まれるのかをもう一段探し、そこで起きている現象を分析し、対処しようとする、pjdhiro の素朴体験論です。前半（第一〜六部）で一つめの問いを、後半（第七部）で二つめの問いを見て、第八部で二つを束ねます。"
+     "text": "私たちは、Love と呼びたい場のようなものの中にいて、その一部なのかもしれません。体は、つながっている安心と、そこからのずれを感じ取っています。そのずれを欠けとして感じて、人は動き出します。プロジェクトの駆動源は、この欠け、Love と呼びたいものと自分とのギャップなのかもしれません。前半（第一〜五部）で一つめの問いを、後半（第六部）で二つめの問いを見て、第七部で二つを束ねます。"
     },
     {
      "label": "何の役に立つか",
@@ -2990,6 +3275,10 @@
   },
   "reader/love-history.html": {
    "title": "Love とは",
+   "image": "assets/ogp/love-history.png",
+   "alt": "「Love」のクラスの箱。性質の名は、対象",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3014,7 +3303,11 @@
    ]
   },
   "reader/man.html": {
-   "title": "数学の関数を、man の書き方で読む",
+   "title": "数学の関数を、man の書き方につなぐ",
+   "image": "assets/ogp/man.png",
+   "alt": "「数学の関数を、man の書き方につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "読み物「オイラーの等式が、たたんだもの」の巻末で、Claude は exp という関数の説明書に、ページで開いたものを書き足しました。その説明書を読んで、pjdhiro はこう言いました。"
@@ -3037,6 +3330,10 @@
   },
   "reader/management-drivers.html": {
    "title": "経営学の考え方は、どこまで効くか",
+   "image": "assets/ogp/management-drivers.png",
+   "alt": "「経営学の考え方は、どこまで効くか」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3047,7 +3344,7 @@
      "text": "七つの区分に並べた 21 の考え方は、どれも合う場面では効く、とこのページでは見立てます。一つの考え方を、どの場面でも効く正解として扱うと、効かない場面で取り違えが起きます。たとえば株主価値の最大化は、資源を集めて配る判断を一つの物差しで決めるときに効き、広げて、利益の数字が企業の働きのすべてを映していると見なすと、信頼や意欲のように数に表れにくいものが判断から抜けます。"
     },
     {
-     "text": "「Love駆動開発：経営学は、何を駆動源と見てきたか」では、代表的な考え方を、駆動源の違いで七行の表に並べました。このページでは、その考え方を一つずつ取り出して、よく効く場面と、どの場面でも効く正解として広げたときに起きやすい取り違えを、区分ごとの表で見ます。表の分け方と、二つの列の中身は、Claude による整理です。"
+     "text": "「Love駆動開発：経営学の駆動源を、この論につなぐ」では、代表的な考え方を、駆動源の違いで七行の表に並べました。このページでは、その考え方を一つずつ取り出して、よく効く場面と、どの場面でも効く正解として広げたときに起きやすい取り違えを、区分ごとの表で見ます。表の分け方と、二つの列の中身は、Claude による整理です。"
     }
    ],
    "en": {
@@ -3069,6 +3366,10 @@
   },
   "reader/material-checklist.html": {
    "title": "教材としての評価チェックシート",
+   "image": "assets/ogp/material-checklist.png",
+   "alt": "「教材としての評価チェックシート」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3083,7 +3384,7 @@
   "reader/meeting.html": {
    "title": "会議とは",
    "image": "assets/ogp/meeting.png",
-   "alt": "「会議」のクラスの箱。性質の名は、すること・並んで動くもの",
+   "alt": "「会議」のクラスの箱。性質の名は、並んで動くもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3100,7 +3401,7 @@
   "reader/metacognition.html": {
    "title": "メタ認知とは",
    "image": "assets/ogp/metacognition.png",
-   "alt": "「メタ認知」のクラスの箱。性質の名は、芯・動き・効く範囲",
+   "alt": "「メタ認知」のクラスの箱。性質の名は、動き・効く範囲",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3122,6 +3423,10 @@
   },
   "reader/metadesign-names.html": {
    "title": "メタデザインを、名前で読み分ける",
+   "image": "assets/ogp/metadesign-names.png",
+   "alt": "「メタデザインを、名前で読み分ける」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3139,7 +3444,7 @@
   "reader/metadesign.html": {
    "title": "メタデザインとは",
    "image": "assets/ogp/metadesign.png",
-   "alt": "「メタデザイン」のクラスの箱。性質の名は、何か・前提・育て方",
+   "alt": "「メタデザイン」のクラスの箱。性質の名は、前提・育て方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3155,6 +3460,10 @@
   },
   "reader/method-conditions.html": {
    "title": "プロジェクト手法の適用条件",
+   "image": "assets/ogp/method-conditions.png",
+   "alt": "「プロジェクト手法の適用条件」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3168,6 +3477,10 @@
   },
   "reader/method-design.html": {
    "title": "プロジェクトの進め方をデザインする",
+   "image": "assets/ogp/method-design.png",
+   "alt": "「プロジェクトの進め方をデザインする」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3181,6 +3494,10 @@
   },
   "reader/method-frameworks.html": {
    "title": "経営学の分析の枠組みを、いつ・どう使うか",
+   "image": "assets/ogp/method-frameworks.png",
+   "alt": "「経営学の分析の枠組みを、いつ・どう使うか」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3194,6 +3511,10 @@
   },
   "reader/method-stages.html": {
    "title": "メンバーの自我の発達段階から、進め方をデザインする",
+   "image": "assets/ogp/method-stages.png",
+   "alt": "「メンバーの自我の発達段階から、進め方をデザインする」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3246,7 +3567,11 @@
    ]
   },
   "reader/mind-state-words.html": {
-   "title": "心の状態で誤解される言葉の案内",
+   "title": "心の状態で誤解される言葉の目次",
+   "image": "assets/ogp/mind-state-words.png",
+   "alt": "「心の状態で誤解される言葉の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3265,7 +3590,11 @@
    ]
   },
   "reader/mintzberg-schools.html": {
-   "title": "ミンツバーグの学派を、駆動源と創造の流れで見る",
+   "title": "ミンツバーグの学派を、駆動源と創造の流れにつなぐ",
+   "image": "assets/ogp/mintzberg-schools.png",
+   "alt": "「ミンツバーグの学派を、駆動源と創造の流れにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3287,7 +3616,7 @@
      "text": "一つめのスライスは駆動源です。その学派が見ている動きを、何が生んでいるかを見ます。まだわからないものは「わからない」と書きます。"
     },
     {
-     "text": "二つめのスライスは、「創造とは」の創造の五段階です。「創造とは」は、五つを次のように置いています。"
+     "text": "二つめのスライスは、「創造の探索」の創造の五段階です。「創造の探索」は、五つを次のように置いています。"
     },
     {
      "label": "今の答え",
@@ -3317,7 +3646,7 @@
       "text": "The first slice is the driving source. It looks at what gives rise to the movement that the school is looking at. What is not yet known is written \"Not known\"."
      },
      {
-      "text": "The second slice is the five stages of creation of \"What Is Creation\". \"What Is Creation\" places the five as follows."
+      "text": "The second slice is the five stages of creation of \"Exploring Creation\". \"Exploring Creation\" places the five as follows."
      },
      {
       "label": "Current answer",
@@ -3329,7 +3658,7 @@
   "reader/negative-capability.html": {
    "title": "ネガティブ・ケイパビリティとは",
    "image": "assets/ogp/negative-capability.png",
-   "alt": "「ネガティブ・ケイパビリティ」のクラスの箱。性質の名は、名づけ・中身・手を伸ばさない",
+   "alt": "「ネガティブ・ケイパビリティ」のクラスの箱。性質の名は、名づけ・定義・手を伸ばさない",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3346,7 +3675,7 @@
   "reader/negotiation.html": {
    "title": "交渉とは",
    "image": "assets/ogp/negotiation.png",
-   "alt": "「交渉」のクラスの箱。性質の名は、すること・成り立つ条件",
+   "alt": "「交渉」のクラスの箱。性質の名は、成り立つ条件",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3363,7 +3692,7 @@
   "reader/nemawashi.html": {
    "title": "根回しとは",
    "image": "assets/ogp/nemawashi.png",
-   "alt": "「根回し」のクラスの箱。性質の名は、すること・行う所",
+   "alt": "「根回し」のクラスの箱。性質の名は、行う所",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3396,6 +3725,10 @@
   },
   "reader/no-road-ahead.html": {
    "title": "時間とは：時間の向き - 僕の前に道はない",
+   "image": "assets/ogp/no-road-ahead.png",
+   "alt": "「時間とは：時間の向き - 僕の前に道はない」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "始まりは、このサイトを作っている pjdhiro が、起業家の漸化式と、ジュリア集合の木の図を見ていたときの問いでした。"
@@ -3415,6 +3748,10 @@
   },
   "reader/nonaka-complement-hs.html": {
    "title": "やさしく読む 野中の知識創造",
+   "image": "assets/ogp/nonaka-complement-hs.png",
+   "alt": "「やさしく読む 野中の知識創造」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3428,6 +3765,10 @@
   },
   "reader/nonaka-complement.html": {
    "title": "野中郁次郎の理想を目指すとき、どこに気をつけるか",
+   "image": "assets/ogp/nonaka-complement.png",
+   "alt": "「野中郁次郎の理想を目指すとき、どこに気をつけるか」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "頼み",
@@ -3466,6 +3807,10 @@
   },
   "reader/orthogonal-axis-tools.html": {
    "title": "直交する軸とは",
+   "image": "assets/ogp/orthogonal-axis-tools.png",
+   "alt": "「直交する軸」のクラスの箱。性質の名は、扱う道具・直交の定義",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3484,9 +3829,9 @@
    ]
   },
   "reader/peirce-love-abduction.html": {
-   "title": "パースの創造的な愛とアブダクションを、Love と呼びたいもので読む",
+   "title": "パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ",
    "image": "assets/ogp/peirce-love-abduction.png",
-   "alt": "パースの創造的な愛とアブダクションを、Love と呼びたいもので読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
+   "alt": "「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3495,15 +3840,21 @@
      "text": "アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）は、進化を進めるはたらきを「創造的な愛」と呼び、新しい考えが生まれる推論を「アブダクション」と呼びました。パースの創造的な愛は、Love と呼びたいものと、どこまで近いのでしょうか。アブダクションは、そこにどう関わるのでしょうか。"
     },
     {
+     "text": "pjdhiro は、プロジェクトを動かしているものを、Love と呼びたいものと見ています。その見方を読み物「Love駆動開発と呼びたいもの」にまとめる途中で、次のように問いました。"
+    },
+    {
+     "text": "pjdhiro の問い：Loveと呼びたいものは、パース — 創造的な愛による進化（agapasm）に近くないか？私は精神は物質と呼ばれるような波の刺激だと思ってますが。"
+    },
+    {
      "label": "今の答え",
-     "text": "Claude の読みでは、パースの創造的な愛は、力んでも育たないこと、形になる前から引き寄せられること、対立するものを抱くこと、愛と欠けを一つの動きに置くことが、Love と呼びたいものに近く、善い向きを持つか、宇宙論として論じるか、三つに分けて見分けるかが違います。アブダクションは、驚くような事実から、それを説明する仮説へ遡る推論で、パースは 1908 年の論文で、それを探究の第一段階に置きました。pjdhiro は、パースの著作を読まないまま、自分を観察して Love駆動開発に来ており、似ているという仮説を、論よりも、価値観や気質や性格の側に置いています。本文は、二つの論と Love駆動開発に同じ問いを当てた表から始め、二つの論を原典で読み、違うところを並べます。"
+     "text": "Claude の読みでは、パースの創造的な愛は、力んでも育たないこと、形になる前から引き寄せられること、対立するものを抱くこと、愛と欠けを一つの動きに置くことが、Love と呼びたいものに近く、善い向きを持つか、宇宙論として論じるか、三つに分けて見分けるかが違います。アブダクションは、驚くような事実から、それを説明する仮説へ遡る推論で、パースは 1908 年の論文で、それを探究の第一段階に置きました。二つの論は、驚きが考えを明るくすることと、考えのほうが先に人を引き寄せることの二点で、重なって見えます（Claude の読み）。このページで読んだ三つの論文では、パースは二つを名指しで結んでいません。pjdhiro は、パースの著作を読まないまま、自分を観察して Love駆動開発に来ており、似ているという仮説を、論よりも、価値観や気質や性格の側に置いています。本文は、二つの論と Love駆動開発に同じ問いを当てた表から始め、二つの論を原典で読み、違うところを並べます。"
     }
    ]
   },
   "reader/personality.html": {
    "title": "性格とは",
    "image": "assets/ogp/personality.png",
-   "alt": "「性格」のクラスの箱。性質の名は、中身・働き・形づくるもの",
+   "alt": "「性格」のクラスの箱。性質の名は、定義・働き・形づくるもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3546,6 +3897,10 @@
   },
   "reader/production-apparatus.html": {
    "title": "生産装置の変化",
+   "image": "assets/ogp/production-apparatus.png",
+   "alt": "「生産装置の変化」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3558,7 +3913,11 @@
    ]
   },
   "reader/project-guides.html": {
-   "title": "プロジェクトのガイドの案内",
+   "title": "プロジェクトのガイドの目次",
+   "image": "assets/ogp/project-guides.png",
+   "alt": "「プロジェクトのガイドの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3593,6 +3952,10 @@
   },
   "reader/project-pattern-adapter.html": {
    "title": "プロジェクトのデザインパターン：アダプター",
+   "image": "assets/ogp/project-pattern-adapter.png",
+   "alt": "「プロジェクトのデザインパターン：アダプター」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3606,10 +3969,10 @@
   },
   "reader/project-pattern-facade.html": {
    "title": "プロジェクトのデザインパターン：ファサード",
-   "image": "assets/img/project-pattern-facade-steps.svg",
-   "alt": "六つの手順の見取り図。一、ノイズを減らし、周囲との差を出して、コントラストを強める。二、重要なことを一つずつ指し示し、丸を付ける。三、関係を線で結ぶ。四、線に関係の名前を付ける。五、くり返して、隠れていた丸を足す。六、しっくりくるものを上へ持ち上げ、横の線はリンクで残す。使った人が迷ったら、二か三へ戻る。",
-   "w": 640,
-   "h": 900,
+   "image": "assets/ogp/project-pattern-facade.png",
+   "alt": "「プロジェクトのデザインパターン：ファサード」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3623,10 +3986,10 @@
   },
   "reader/project-pattern-state.html": {
    "title": "プロジェクトのデザインパターン：ステート",
-   "image": "assets/img/project-pattern-state-idea.svg",
-   "alt": "同じ問い「間に合うか」が、メロスに届く。メロスの中には、いまの状態を入れる枠が一つある。枠には、いつも通り・守っている、などの状態のどれかが入る。いつも通りのときは「ゆっくり歩こう」、守っているときは「おくれて行くだろう」と応じる。",
-   "w": 640,
-   "h": 470,
+   "image": "assets/ogp/project-pattern-state.png",
+   "alt": "「プロジェクトのデザインパターン：ステート」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3640,6 +4003,10 @@
   },
   "reader/project-tdd.html": {
    "title": "テスト駆動開発を、素朴なテスト駆動開発につなぐ",
+   "image": "assets/ogp/project-tdd.png",
+   "alt": "「テスト駆動開発を、素朴なテスト駆動開発につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3653,6 +4020,10 @@
   },
   "reader/project-word-misreadings.html": {
    "title": "プロジェクトの語は、どこで取り違えられるか",
+   "image": "assets/ogp/project-word-misreadings.png",
+   "alt": "「プロジェクトの語は、どこで取り違えられるか」。確かめる項目が、一本の線に並ぶ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3698,12 +4069,16 @@
     },
     {
      "label": "今の答え",
-     "text": "このページは、二つが恐れでつながっているのではないか、と見ています。ここでいう恐れは、心が無意識に守ろうとする弱いところ（守りたい穴）のようなものです。発達の段階は、何を対象として見られるかの並びです。性格の型は、どの穴を守るかの違いです。恐れの種類の並びと、二つを恐れでつないだ見取りは、「自我の発達段階と性格を、恐れから読む」にまとめています。守りの重さは、リソとハドソンの「発達のレベル」で見ます。型とレベルの組み合わせは、人の種類でなく、いまの状態として読みます。"
+     "text": "このページは、二つが恐れでつながっているのではないか、と見ています。ここでいう恐れは、心が無意識に守ろうとする弱いところ（守りたい穴）のようなものです。発達の段階は、何を対象として見られるかの並びです。性格の型は、どの穴を守るかの違いです。恐れの種類の並びと、二つを恐れでつないだ見取りは、「自我の発達段階と性格を、恐れにつなぐ」にまとめています。守りの重さは、リソとハドソンの「発達のレベル」で見ます。型とレベルの組み合わせは、人の種類でなく、いまの状態として読みます。"
     }
    ]
   },
   "reader/psyche-asis-loop.html": {
    "title": "心の動きを、状態の移り変わりで見る（私の場合）",
+   "image": "assets/ogp/psyche-asis-loop.png",
+   "alt": "「心の動きを、状態の移り変わりで見る（私の場合）」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3716,7 +4091,7 @@
    ]
   },
   "reader/psyche-asis-summary.html": {
-   "title": "心の現状分析手法の案内",
+   "title": "心の現状分析手法の目次",
    "image": "assets/ogp/psyche-asis.png",
    "alt": "心の現状分析手法の図。縦は心の層、横は自分と相手。五つの見方をその平面に置き、見方どうしの関係を矢印で示す",
    "w": 1200,
@@ -3745,7 +4120,7 @@
      "text": "言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つの視点で照らします。"
     },
     {
-     "text": "三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、目次「人間関係のスキルの案内」からたどれます。"
+     "text": "三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、目次「人間関係のスキルの目次」からたどれます。"
     },
     {
      "text": "プログラミングにたとえるなら、心に湧いたものを止観で「ソレ」と指さしてオブジェクトにし、型・状態・メッセージ・ライブラリのように分けて記述していく、オブジェクト指向で書くのに似たやり方です（狙いと注意の章のたとえ）。"
@@ -3797,6 +4172,10 @@
   },
   "reader/psyche-effectuation.html": {
    "title": "エフェクチュエーションを実際にやるときの、細かな知識",
+   "image": "assets/ogp/psyche-effectuation.png",
+   "alt": "「エフェクチュエーションを実際にやるときの、細かな知識」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3813,7 +4192,11 @@
    ]
   },
   "reader/psychological-safety-interpersonal.html": {
-   "title": "心理的安全性を、人間関係のスキルの四つの段で読む",
+   "title": "心理的安全性を、人間関係のスキルにつなぐ",
+   "image": "assets/ogp/psychological-safety-interpersonal.png",
+   "alt": "「心理的安全性を、人間関係のスキルにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3913,7 +4296,7 @@
   "reader/reasoning.html": {
    "title": "推論とは",
    "image": "assets/ogp/reasoning.png",
-   "alt": "「推論」のクラスの箱。性質の名は、働き・第一の切れ目・広げる側の当て",
+   "alt": "「推論」のクラスの箱。性質の名は、第一の切れ目・広げる側の当て・形",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3954,7 +4337,11 @@
    ]
   },
   "reader/requirements-help.html": {
-   "title": "このサイトは、要件定義のどこに役立つか",
+   "title": "要件定義の標準を、このサイトにつなぐ",
+   "image": "assets/ogp/requirements-help.png",
+   "alt": "「要件定義の標準を、このサイトにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -3962,12 +4349,16 @@
     },
     {
      "label": "今の答え",
-     "text": "役立ちそうな所は、三つあります。要件定義の前に、何のために作るのかという構想を立てる所。望みを聞き、話し合う間に、人の心が動く所。組んだ進め方を、見直す所です。 どれも、標準が触れていないわけではありません。IPA の手引きは、良い構想が要ると書き、聞き方や合意の取り方まで示しています。IREB のシラバスは、進め方を場に合わせて組む手順を挙げています。読めた範囲で見当たりにくいのは、その奥の所です。湧いた構想がどう形になるか。望みを言えないとき、心に何が起きているか。組んだ進め方そのものを、いつ疑うか。このサイトは、おもにそこを書いています。 要件に何を書き、どう確かめ、どう管理するかは、標準に任せます。"
+     "text": "役立ちそうな所は、三つあります。要件定義の前に、何のために作るのかという構想を立てる所。望みを聞き、話し合う間に、人の心が動く所。組んだ進め方を、見直す所です。 どれも、標準が触れていないわけではありません。IPA の手引きは、良い構想が要ると書き、聞き方や合意の取り方まで示しています。IREB のシラバスは、進め方を場に合わせて組む手順を挙げています。読めた範囲で見当たりにくいのは、その奥の所です。湧いた構想がどう形になるか。望みを言えないとき、心に何が起きているか。組んだ進め方そのものを、いつ疑うか。このサイトは、おもにそこを書いています。 要件に何を書き、どう確かめ、どう管理するかは、標準に任せます。 つなぎは、まだ途中です。多くの標準では、続けて読むページを挙げただけで、中身の一つずつには触れていません。どこが🚧 工事中かは、どこまでつないだかに並べました。"
     }
    ]
   },
   "reader/rotation-multiplication.html": {
    "title": "回転の掛け算とは",
+   "image": "assets/ogp/rotation-multiplication.png",
+   "alt": "「回転の掛け算」のクラスの箱。性質の名は、虚軸の上の点・四元数の掛け算",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4000,6 +4391,10 @@
   },
   "reader/saintification.html": {
    "title": "聖人化：良い意味だけが残った言葉を集める",
+   "image": "assets/ogp/saintification.png",
+   "alt": "「聖人化：良い意味だけが残った言葉を集める」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4031,7 +4426,7 @@
   "reader/self-other-boundary.html": {
    "title": "自他境界とは",
    "image": "assets/ogp/self-other-boundary.png",
-   "alt": "「自他境界」のクラスの箱。性質の名は、中身・分けられない状態・育ち",
+   "alt": "「自他境界」のクラスの箱。性質の名は、定義・分けられない状態・育ち",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4081,19 +4476,27 @@
   },
   "reader/service-design-12-1.html": {
    "title": "サービス設計12箇条の第1条を、実際にやる",
+   "image": "assets/ogp/service-design-12-1.png",
+   "alt": "「サービス設計12箇条の第1条を、実際にやる」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
-     "text": "第1条に反対する人は、あまりいなさそうです。それでも、作る話が進むうちに、提供者の視点に立ちがちです。何をすれば、利用者の側から考え続けられるのでしょうか。"
+     "text": "第1条に反対する人は、あまりいなさそうです。それでも、作る話が進むうちに、作る側は提供者の視点に立ちがちです。何をすれば、利用者の側から考え続けられるのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "政府の手引き（DS-120）は、ニーズは推測でなく調査で知るものだとしています。二つの問いを出して、利用者のことを意外と知らない、と気づかせてもいます。このページは、そこに、自分の気持ちから気づく道を足します。気づいたら利用者の側に立ってみて、見えたことも推測として、調べに行きます。"
+     "text": "政府の手引き（DS-120）は、ニーズは推測でなく調査で知るものだとしています。二つの問いを出して、利用者のことを意外と知らない、と気づかせてもいます。このページは、そこに、提供者の視点に立っている自分に、気持ちを手がかりに気づくやり方を足します。気づいたら、利用者の側に立ってみます。そこで見えたことも推測として扱い、調べに行きます。"
     }
    ]
   },
   "reader/service-design-12.html": {
-   "title": "サービス設計12箇条で、このサイトはどこに役立つか",
+   "title": "サービス設計12箇条を、このサイトにつなぐ",
+   "image": "assets/ogp/service-design-12.png",
+   "alt": "「サービス設計12箇条を、このサイトにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4107,6 +4510,10 @@
   },
   "reader/service12-lib.html": {
    "title": "サービス設計12箇条で使う、小さなやり方",
+   "image": "assets/ogp/service12-lib.png",
+   "alt": "「サービス設計12箇条で使う、小さなやり方」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4153,7 +4560,11 @@
    ]
   },
   "reader/shelf-ai-society.html": {
-   "title": "AI 社会の諸問題の案内",
+   "title": "AI 社会の諸問題の目次",
+   "image": "assets/ogp/shelf-ai-society.png",
+   "alt": "「AI 社会の諸問題の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4165,7 +4576,11 @@
    ]
   },
   "reader/shelf-love.html": {
-   "title": "Love と駆動源の案内",
+   "title": "Love と駆動源の目次",
+   "image": "assets/ogp/shelf-love.png",
+   "alt": "「Love と駆動源の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4177,7 +4592,11 @@
    ]
   },
   "reader/shelf-mind.html": {
-   "title": "心の動きの案内",
+   "title": "心の動きの目次",
+   "image": "assets/ogp/shelf-mind.png",
+   "alt": "「心の動きの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4189,7 +4608,11 @@
    ]
   },
   "reader/shelf-number.html": {
-   "title": "数と回転の案内",
+   "title": "数と回転の目次",
+   "image": "assets/ogp/shelf-number.png",
+   "alt": "「数と回転の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4204,7 +4627,11 @@
    ]
   },
   "reader/shelf-org.html": {
-   "title": "経営学と金融の案内",
+   "title": "経営学と金融の目次",
+   "image": "assets/ogp/shelf-org.png",
+   "alt": "「経営学と金融の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4219,7 +4646,11 @@
    ]
   },
   "reader/shelf-project-patterns.html": {
-   "title": "プロジェクトのデザインパターンの案内",
+   "title": "プロジェクトのデザインパターンの目次",
+   "image": "assets/ogp/shelf-project-patterns.png",
+   "alt": "「プロジェクトのデザインパターンの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4231,7 +4662,11 @@
    ]
   },
   "reader/shelf-self.html": {
-   "title": "自我の案内",
+   "title": "自我の目次",
+   "image": "assets/ogp/shelf-self.png",
+   "alt": "「自我の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4243,7 +4678,11 @@
    ]
   },
   "reader/shelf-situation-analysis.html": {
-   "title": "現状分析のやり方の案内",
+   "title": "現状分析のやり方の目次",
+   "image": "assets/ogp/shelf-situation-analysis.png",
+   "alt": "「現状分析のやり方の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4253,12 +4692,16 @@
      "text": "このページは、現状分析のやり方のページの並びです。一つずつ、単独で読めます。"
     },
     {
-     "text": "SWOT や PESTEL などの、ほかの手法も含めた案内は、プロジェクトの現状分析の案内にあります。"
+     "text": "SWOT や PESTEL などの、ほかの手法も含めた案内は、プロジェクトの現状分析の目次にあります。"
     }
    ]
   },
   "reader/shelf-translations.html": {
-   "title": "原典の日本語訳の案内",
+   "title": "原典の日本語訳の目次",
+   "image": "assets/ogp/shelf-translations.png",
+   "alt": "「原典の日本語訳の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4272,7 +4715,7 @@
   "reader/shikan.html": {
    "title": "止観とは",
    "image": "assets/ogp/shikan.png",
-   "alt": "「止観」のクラスの箱。性質の名は、止・観・修め方",
+   "alt": "「止観」のクラスの箱。性質の名は、修め方・天台の三つ",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4293,7 +4736,7 @@
   "reader/signal.html": {
    "title": "信号とは",
    "image": "assets/ogp/signal.png",
-   "alt": "「信号」のクラスの箱。性質の名は、指すもの・例・記号とのつながり",
+   "alt": "「信号」のクラスの箱。性質の名は、定義・例・記号とのつながり",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4308,7 +4751,11 @@
    ]
   },
   "reader/site-architecture.html": {
-   "title": "ページの種類の案内",
+   "title": "ページの種類の目次",
+   "image": "assets/ogp/site-architecture.png",
+   "alt": "「ページの種類の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "このページ",
@@ -4316,20 +4763,24 @@
     },
     {
      "label": "読み方",
-     "text": "どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、このサイトを、四つの設計の描き方で読むの三つの側を並べて、このサイトを三つの軸で照らす（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。言葉にし得ない所を指し示すやり方そのものは、「洞察とは」で見ています。"
+     "text": "どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、このサイトを、四つの設計の描き方につなぐの三つの側を並べて、このサイトを三つの軸で照らす（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。言葉にし得ない所を指し示すやり方そのものは、「洞察とは」で見ています。"
     },
     {
      "label": "おまけ",
-     "text": "「このサイトを魔導書で読む」で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、四つの見方の図を読み替えます。「このサイトをゲームワールドモデルで読む」で、pjdhiro の言葉「ゲームワールドモデル」（この世界の設定資料）を使い、ナレッジタイプの図を読み替えます。"
+     "text": "「このサイトを、魔導書につなぐ」で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、四つの見方の図を読み替えます。「このサイトを、ゲームワールドモデルにつなぐ」で、pjdhiro の言葉「ゲームワールドモデル」（この世界の設定資料）を使い、ナレッジタイプの図を読み替えます。"
     },
     {
      "label": "まとめ",
-     "text": "「このサイトを、四つの設計の描き方で読む」で、四つの見方とたとえを並べると分かることを、まとめます。"
+     "text": "「このサイトを、四つの設計の描き方につなぐ」で、四つの見方とたとえを並べると分かることを、まとめます。"
     }
    ]
   },
   "reader/site-c4.html": {
-   "title": "このサイトを、C4 モデルで読む：何が何に入り、どこで動くか",
+   "title": "このサイトを、C4 モデルにつなぐ",
+   "image": "assets/ogp/site-c4.png",
+   "alt": "「このサイトを、C4 モデルにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4337,12 +4788,16 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 334 枚のうち 329 枚）。そのページだけの部品を持つのは 38 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 335 枚のうち 330 枚）。そのページだけの部品を持つのは 38 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ]
   },
   "reader/site-design-patterns.html": {
-   "title": "このサイトで、デザインパターンはどこでどのように使われているか",
+   "title": "このサイトを、デザインパターンにつなぐ",
+   "image": "assets/ogp/site-design-patterns.png",
+   "alt": "「このサイトを、デザインパターンにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4355,7 +4810,11 @@
    ]
   },
   "reader/site-dita.html": {
-   "title": "このサイトを、DITA で読む：一枚の中身の型",
+   "title": "このサイトを、DITA につなぐ",
+   "image": "assets/ogp/site-dita.png",
+   "alt": "「このサイトを、DITA につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4363,12 +4822,16 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・原典の訳・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 317 枚のうち、語の説明の pdTerm 100 枚・原典の訳の pdTranslation 29 枚・やり方の pdPractice 26 枚、その他は concept 27 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・原典の訳・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 318 枚のうち、語の説明の pdTerm 100 枚・原典の訳の pdTranslation 29 枚・やり方の pdPractice 27 枚、その他は concept 27 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ]
   },
   "reader/site-evaluation.html": {
-   "title": "サイトの評価の案内",
+   "title": "サイトの評価の目次",
+   "image": "assets/ogp/site-evaluation.png",
+   "alt": "「サイトの評価の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "このページ",
@@ -4380,7 +4843,11 @@
    ]
   },
   "reader/site-game-world.html": {
-   "title": "このサイトをゲームワールドモデルで読む",
+   "title": "このサイトを、ゲームワールドモデルにつなぐ",
+   "image": "assets/ogp/site-game-world.png",
+   "alt": "「このサイトを、ゲームワールドモデルにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4393,7 +4860,11 @@
    ]
   },
   "reader/site-grimoire.html": {
-   "title": "このサイトを魔導書で読む",
+   "title": "このサイトを、魔導書につなぐ",
+   "image": "assets/ogp/site-grimoire.png",
+   "alt": "「このサイトを、魔導書につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4407,10 +4878,14 @@
   },
   "reader/site-knowledge-type.html": {
    "title": "ナレッジタイプ：ページをコードの部品にたとえる",
+   "image": "assets/ogp/site-knowledge-type.png",
+   "alt": "「ナレッジタイプ：ページをコードの部品にたとえる」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "このページ",
-     "text": "公開のページを、プログラムの部品にたとえて分けた種類を、ナレッジタイプと呼びます。種類は二つの層で付けます。層 1 は、サイトのどの部分か（置き場）。層 2 は、その中で何をするか（働き）です。全部の公開ページの頭に、HTML の印 pd-knowledge-type（層 2）と pd-knowledge-place（層 1）として書いています。親はページの種類の案内です。"
+     "text": "公開のページを、プログラムの部品にたとえて分けた種類を、ナレッジタイプと呼びます。種類は二つの層で付けます。層 1 は、サイトのどの部分か（置き場）。層 2 は、その中で何をするか（働き）です。全部の公開ページの頭に、HTML の印 pd-knowledge-type（層 2）と pd-knowledge-place（層 1）として書いています。親はページの種類の目次です。"
     },
     {
      "label": "問い",
@@ -4418,12 +4893,16 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 298 枚のうち、ライブラリ〔標準・自作・外部〕は 170 枚、それをつなぐアダプタは 35 枚、やり方は 25 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 299 枚のうち、ライブラリ〔標準・自作・外部〕は 172 枚、それをつなぐアダプタは 35 枚、やり方は 26 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ]
   },
   "reader/site-multiview.html": {
-   "title": "このサイトを、四つの設計の描き方で読む",
+   "title": "このサイトを、四つの設計の描き方につなぐ",
+   "image": "assets/ogp/site-multiview.png",
+   "alt": "「このサイトを、四つの設計の描き方につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4436,7 +4915,11 @@
    ]
   },
   "reader/site-uml.html": {
-   "title": "このサイトを、UML で読む：論の概念と、ファイルと使われ方",
+   "title": "このサイトを、UML につなぐ",
+   "image": "assets/ogp/site-uml.png",
+   "alt": "「このサイトを、UML につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4444,12 +4927,16 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 334 枚のうち 326 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 335 枚のうち 327 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ]
   },
   "reader/situation-analysis.html": {
-   "title": "プロジェクトの現状分析の案内",
+   "title": "プロジェクトの現状分析の目次",
+   "image": "assets/ogp/situation-analysis.png",
+   "alt": "「プロジェクトの現状分析の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4486,7 +4973,7 @@
      "text": "テストで測る頭の能力の外にあるものを、研究はどう名づけ、どう測ろうとしてきたのでしょうか。"
     },
     {
-     "text": "このページは、能力にまつわるページの一つで、「能力の案内」から呼ばれています。始まりは、「考える」力のページを並べていたときに、集めた名前の中に、考えることに限らない能力の名前が多く入っていたのを見ての、pjdhiro の次の言葉です。"
+     "text": "このページは、能力にまつわるページの一つで、「能力の目次」から呼ばれています。始まりは、「考える」力のページを並べていたときに、集めた名前の中に、考えることに限らない能力の名前が多く入っていたのを見ての、pjdhiro の次の言葉です。"
     },
     {
      "text": "pjdhiro の見方：能力という上位概念の下に、思考がありますね。心理や身体なども含む。ソフトスキルのようなものの比重が高いのでしょう。知能テストのようなものは、サブセットなのでしょうね。"
@@ -4508,12 +4995,16 @@
    "title": "クック＝グロイターの段階の記述",
    "overview": [
     {
-     "text": "成人の発達の研究者クック＝グロイターは、2013 年の論文で、自我の発達の段階ごとに、その段階の人が何を感じ、何をおそれ、どう振る舞いやすいかを書いています。このページは、段階ごとの特徴を Claude の文で短くまとめ、どの話が論文のどの頁にあるかを、番号と短い見出しで案内します。論文の文や訳は載せていないので、中身は原典の頁で読めます。達成者の先の時間の一つだけは、オファロンの 2020 年の論文の頁です。「心の状態で誤解される言葉の案内」の言葉の表は、この番号で根拠を指しています。"
+     "text": "成人の発達の研究者クック＝グロイターは、2013 年の論文で、自我の発達の段階ごとに、その段階の人が何を感じ、何をおそれ、どう振る舞いやすいかを書いています。このページは、段階ごとの特徴を Claude の文で短くまとめ、どの話が論文のどの頁にあるかを、番号と短い見出しで案内します。論文の文や訳は載せていないので、中身は原典の頁で読めます。達成者の先の時間の一つだけは、オファロンの 2020 年の論文の頁です。「心の状態で誤解される言葉の目次」の言葉の表は、この番号で根拠を指しています。"
     }
    ]
   },
   "reader/stages-defense.html": {
-   "title": "自我の発達段階と心理的防衛機制を、海の像で読む",
+   "title": "自我の発達段階と心理的防衛機制を、海の像につなぐ",
+   "image": "assets/ogp/stages-defense.png",
+   "alt": "「自我の発達段階と心理的防衛機制を、海の像につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4533,7 +5024,7 @@
     },
     {
      "label": "今の答え",
-     "text": "まだ答えは出ていません。段階が違うと、同じ種類の穴の現れ方が違うのではないか、というのは Claude の仮の見立てで、確かめていない問いです。この問いと、守りたい穴の種類は、「自我の発達段階と性格を、恐れから読む」で確かめていきます。🚧 工事中です。"
+     "text": "まだ答えは出ていません。段階が違うと、同じ種類の穴の現れ方が違うのではないか、というのは Claude の仮の見立てで、確かめていない問いです。この問いと、守りたい穴の種類は、「自我の発達段階と性格を、恐れにつなぐ」で確かめていきます。🚧 工事中です。"
     }
    ]
   },
@@ -4549,7 +5040,11 @@
    ]
   },
   "reader/state-loop-guide.html": {
-   "title": "心の状態遷移の案内",
+   "title": "心の状態遷移の目次",
+   "image": "assets/ogp/state-loop-guide.png",
+   "alt": "「心の状態遷移の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4577,7 +5072,7 @@
   "reader/structural-similarity.html": {
    "title": "構造類似とは",
    "image": "assets/ogp/structural-similarity.png",
-   "alt": "「構造類似」のクラスの箱。性質の名は、形・重なるもの",
+   "alt": "「構造類似」のクラスの箱。性質の名は、対象と見方の対応・重なるもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4593,6 +5088,10 @@
   },
   "reader/subtraction-kinds.html": {
    "title": "引き算とは",
+   "image": "assets/ogp/subtraction-kinds.png",
+   "alt": "「引き算」のクラスの箱。性質の名は、ふつうの引き算・引き算の定め方",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4642,7 +5141,7 @@
    ]
   },
   "reader/susumekata.html": {
-   "title": "プロジェクトデザイン論の案内",
+   "title": "プロジェクトデザイン論の目次",
    "overview": [
     {
      "label": "問い",
@@ -4661,7 +5160,7 @@
   "reader/symbolic-processing.html": {
    "title": "記号情報処理とは",
    "image": "assets/ogp/symbolic-processing.png",
-   "alt": "「記号情報処理」のクラスの箱。性質の名は、主に見る面・入力・処理",
+   "alt": "「記号情報処理」のクラスの箱。性質の名は、主に見る面・入力・出力",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4677,6 +5176,10 @@
   },
   "reader/talent-management.html": {
    "title": "人材管理と、このサイトの読み物",
+   "image": "assets/ogp/talent-management.png",
+   "alt": "「人材管理と、このサイトの読み物」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4706,15 +5209,19 @@
    ]
   },
   "reader/theory-frame.html": {
-   "title": "プロジェクトデザイン論の枠",
+   "title": "プロジェクトデザインの枠",
+   "image": "assets/ogp/theory-frame.png",
+   "alt": "「プロジェクトデザインの枠」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
-     "text": "プロジェクトデザイン論は、何を対象にし、どこまでを射程にし、どの領域を見るのでしょうか。やることは、どんな枠で見るのでしょうか。"
+     "text": "プロジェクトデザインは、何を対象にし、どこまでを射程にし、どの領域を見るのでしょうか。やることは、どんな枠で見るのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "対象は、プロジェクトの構想・設計・実行と、実行・管理方法の構想・設計です。主な射程は営利・非営利の事業で、研究や人生のような営み一般へは、構造の類似を手がかりに広げて考えます。領域は、コミュニケーションと環境適応です。 やることは、行動原理・環境適応・コミュニケーションの三つで見ます。"
+     "text": "対象は、プロジェクトの構想・設計・実行と、実行・管理方法の構想・設計です。射程は、営利・非営利・私的なプロジェクトの全般です。領域は、コミュニケーションと環境適応です。 やることは、行動原理・環境適応・コミュニケーションの三つで見ます。"
     }
    ]
   },
@@ -4741,7 +5248,7 @@
   "reader/thinking.html": {
    "title": "思考とは",
    "image": "assets/ogp/thinking.png",
-   "alt": "「思考」のクラスの箱。性質の名は、定義の群・多く出る働き・場所の言い方",
+   "alt": "「思考」のクラスの箱。性質の名は、定義の群・場所の言い方・芯の候補",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4758,7 +5265,7 @@
   "reader/three-and-seven.html": {
    "title": "なぜ 3 と 7 だけが特別なのか",
    "image": "assets/ogp/three-and-seven.png",
-   "alt": "なぜ 3 と 7 だけが特別なのか",
+   "alt": "なぜ 3 と 7 だけが特別なのか。七つの点を、辺と円で結んだ図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4822,7 +5329,7 @@
   "reader/three-axes.html": {
    "title": "三つの軸で照らすとは",
    "image": "assets/ogp/three-axes.png",
-   "alt": "「三つの軸で照らす」のクラスの箱。性質の名は、選ぶもの・指す所・使う所",
+   "alt": "「三つの軸で照らす」のクラスの箱。性質の名は、使う所・書かないもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4855,6 +5362,10 @@
   },
   "reader/to-james.html": {
    "title": "ジェームズに辿り着くまで",
+   "image": "assets/ogp/to-james.png",
+   "alt": "「ジェームズに辿り着くまで」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "このページの体験がどんなものかを、本人の言葉で置きます。"
@@ -4877,7 +5388,11 @@
    ]
   },
   "reader/trust-interpersonal.html": {
-   "title": "信頼を、人間関係のスキルの四つの段で読む",
+   "title": "信頼を、人間関係のスキルにつなぐ",
+   "image": "assets/ogp/trust-interpersonal.png",
+   "alt": "「信頼を、人間関係のスキルにつなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4888,14 +5403,14 @@
      "text": "「信頼とは」は、信頼を、信頼する側の心の構えとして書いています。人間関係のスキルの定義では、信頼するのは言葉を受け取る相手です。そのため、「信頼とは」は、受け取る人の側から四つの段に当たります。 当たり方は、段によって違います。はじめの段には、Love駆動開発の、生存と並ぶ信頼の信号の見方が当たります。受け取る人が読む段には、同じ「信頼しています」が人によって違うものを指す、という章が当たります。相手が判定する段には、仕組みの中の安心と、相手の人柄の判断に基づく信頼の区別が当たります。信頼が生まれる段には、一旦の定義と、定義に入れずに残した問いが当たります。 空いているのは、信頼に値する側です。相手から信頼に値すると判定されるには何が要るのかは、「信頼とは」にはまだ章がありません。この問いは、このページでなく「信頼とは」の側で育てます。"
     },
     {
-     "text": "人と関わる力の研究を同じ四つの段で読んだページは「人と関わる力は、どう研究されてきたか」です。二枚を並べると、どの段が研究で埋まり、どの段が概念の側で埋まるかが見えます。"
+     "text": "人と関わる力の研究を同じ四つの段で読んだページは「人と関わる力の研究を、人間関係のスキルにつなぐ」です。二枚を並べると、どの段が研究で埋まり、どの段が概念の側で埋まるかが見えます。"
     }
    ]
   },
   "reader/trust.html": {
    "title": "信頼とは",
    "image": "assets/ogp/trust.png",
-   "alt": "「信頼」のクラスの箱。性質の名は、不確かさ・傷つけられうる立場・依存との区別",
+   "alt": "「信頼」のクラスの箱。性質の名は、不確かさ・依存との区別",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4910,7 +5425,11 @@
    ]
   },
   "reader/uml-overview.html": {
-   "title": "UML 全体図の案内",
+   "title": "UML 全体図の目次",
+   "image": "assets/ogp/uml-overview.png",
+   "alt": "「UML 全体図の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "このサイトの概念とやり方のページを、UML のクラスと見て一枚の図に並べたページ。並べ方はボタンで選ぶ。平面と三次元を切り替えられ、選ぶと、置いた根拠の文と、つながる相手が出る。"
@@ -4921,7 +5440,7 @@
   "reader/uml.html": {
    "title": "UML とは",
    "image": "assets/ogp/uml.png",
-   "alt": "「UML」のクラスの箱。性質の名は、描くもの・三つの部分・目的",
+   "alt": "「UML」のクラスの箱。性質の名は、三つの部分・目的・出どころ",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4938,7 +5457,7 @@
   "reader/unconscious.html": {
    "title": "無意識とは",
    "image": "assets/ogp/unconscious.png",
-   "alt": "「無意識」のクラスの箱。性質の名は、何か・中身・ユングの分け方",
+   "alt": "「無意識」のクラスの箱。性質の名は、定義・中身・ユングの分け方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4954,6 +5473,10 @@
   },
   "reader/unmeasured-abilities.html": {
    "title": "頭の能力の、まだ測られていない所",
+   "image": "assets/ogp/unmeasured-abilities.png",
+   "alt": "「頭の能力の、まだ測られていない所」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -4964,7 +5487,7 @@
      "text": "三つのページで読んだ、知能検査の点の相関から分ける整理（一般因子・CHC）と、実行機能と作業記憶の筋の文献のどれにも、仮説を思いつく力という名の能力はありません。研究者たち自身も、分類に空きがあると書いています。三つのページの文献を並べて立てた仮説では、測る方法が、人によって差が出て、限られた時間に正誤か数で採点できる働きを拾ってきたので、仮説を一つ思いつく働きは、その形に乗りにくいのかもしれません。"
     },
     {
-     "text": "頭の能力とされてきたものを見るページの並びは、目次「頭脳の能力の案内」にあります。"
+     "text": "頭の能力とされてきたものを見るページの並びは、目次「頭脳の能力の目次」にあります。"
     }
    ]
   },
@@ -4976,7 +5499,7 @@
      "text": "教室や本でよく聞く頭の能力の分け方のうち、測る研究で支えられなかったものは何で、なぜ残らなかったのでしょうか。"
     },
     {
-     "text": "このページは、「頭脳の能力の案内」から呼ばれるページの一つです。"
+     "text": "このページは、「頭脳の能力の目次」から呼ばれるページの一つです。"
     },
     {
      "label": "今の答え",
@@ -5007,6 +5530,10 @@
   },
   "reader/via-vulnerability.html": {
    "title": "脆弱性から、全体を知る",
+   "image": "assets/ogp/via-vulnerability.png",
+   "alt": "「脆弱性から、全体を知る」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "pjdhiro は、自分は何かを考えるとき、心の弱いところをたどってきた、と振り返っています。そのやり方に名前や論があるかを、次のように問いました。"
@@ -5026,6 +5553,10 @@
   },
   "reader/vibe-to-code.html": {
    "title": "Vibe to Code と並べて見る、pjdhiro のやり方",
+   "image": "assets/ogp/vibe-to-code.png",
+   "alt": "「Vibe to Code と並べて見る、pjdhiro のやり方」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5043,6 +5574,10 @@
   },
   "reader/vulnerability-questions.html": {
    "title": "脆弱性を見つめる問いと、使う先",
+   "image": "assets/ogp/vulnerability-questions.png",
+   "alt": "「脆弱性を見つめる問いと、使う先」。二つの群を、一本の線が渡る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5112,7 +5647,7 @@
   "reader/what-is-interpersonal-skills.html": {
    "title": "人間関係のスキルとは",
    "image": "assets/ogp/what-is-interpersonal-skills.png",
-   "alt": "「人間関係のスキル」のクラスの箱。性質の名は、中身・やりとりの段・細かな技能",
+   "alt": "「人間関係のスキル」のクラスの箱。性質の名は、やりとりの段・細かな技能・向き",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5122,7 +5657,7 @@
     },
     {
      "label": "今の答え",
-     "text": "人間関係のスキルに当たるものは、社会的知能・情動知能・関係のスキルなど、いくつもの名で呼ばれてきました。ソフトスキルは、それを含む、より広い名です。人間関係のスキルは、一般の語です。外の研究が社会的知能・対人的知能・情動知能・関係のスキル・協働のような別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。二つは同じ所を指しますが、中身は全部は一致しません。このページは、人間関係のスキルを、一人ひとりが身につける、記号情報処理と感情処理の両方を扱いながら相手とやりとりする力として一旦定義します（一旦の定義）。 重要だと見るのは、コミュニケーションが、記号情報処理だけでできてはいないからです。並んで動く感情処理が、言葉や知識の伝わり方を変えます。言葉を整えるだけでは足りず、両方を扱う力が、一人ひとりに要ります。 たとえば、知識は、伝える人への信頼に乗って流れます（「知への信頼とは」）。また、同じ言葉や知識でも、受け取る人の自我の発達の段階によって受け入れ方が変わり、誤解につながるのかもしれません（「心の状態で誤解される言葉の案内」）。 ほかにもあります。処理しきれない感情が行動に出て、周りの人が困ることは、その一つです（「心理的防衛機制とは」）。"
+     "text": "人間関係のスキルに当たるものは、社会的知能・情動知能・関係のスキルなど、いくつもの名で呼ばれてきました。ソフトスキルは、それを含む、より広い名です。人間関係のスキルは、一般の語です。外の研究が社会的知能・対人的知能・情動知能・関係のスキル・協働のような別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。二つは同じ所を指しますが、中身は全部は一致しません。このページは、人間関係のスキルを、一人ひとりが身につける、記号情報処理と感情処理の両方を扱いながら相手とやりとりする力として一旦定義します（一旦の定義）。 重要だと見るのは、コミュニケーションが、記号情報処理だけでできてはいないからです。並んで動く感情処理が、言葉や知識の伝わり方を変えます。言葉を整えるだけでは足りず、両方を扱う力が、一人ひとりに要ります。 たとえば、知識は、伝える人への信頼に乗って流れます（「知への信頼とは」）。また、同じ言葉や知識でも、受け取る人の自我の発達の段階によって受け入れ方が変わり、誤解につながるのかもしれません（「心の状態で誤解される言葉の目次」）。 ほかにもあります。処理しきれない感情が行動に出て、周りの人が困ることは、その一つです（「心理的防衛機制とは」）。"
     }
    ]
   },
@@ -5136,6 +5671,9 @@
     {
      "label": "今の答え",
      "text": "プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。PMI も、プロジェクトマネジメントの説明で、予測型や適応型のような進め方を場面に合わせて選び、仕立てる、と書いています。進め方を作り直していく点で、プロジェクトデザインの主張はそれと同じです。プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。心理学が示してきた見積もりの甘さや、外れたときの振る舞いのくせも視野に入れて、経営学・経営工学・デザイン学の間に立つ、と見ています。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。"
+    },
+    {
+     "text": "対象 → プロジェクト"
     }
    ]
   },
@@ -5157,7 +5695,11 @@
    ]
   },
   "reader/what-to-use-when.html": {
-   "title": "困りごとから引く、このサイトの案内",
+   "title": "困りごとから引く、このサイトの目次",
+   "image": "assets/ogp/what-to-use-when.png",
+   "alt": "「困りごとから引く、このサイトの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5170,12 +5712,16 @@
      "text": "二つ以上の行が当てはまるときは、近いものから開いてください。"
     },
     {
-     "text": "デザインの方法そのものを、作る、作り直すやり方を探していた方には、「プロジェクトデザインの方法の案内」があります。"
+     "text": "デザインの方法そのものを、作る、作り直すやり方を探していた方には、「プロジェクトデザインの方法の目次」があります。"
     }
    ]
   },
   "reader/witness-and-code.html": {
-   "title": "自己は計算機科学で記述するとどうなるのか",
+   "title": "自己を、計算機科学の言葉につなぐ",
+   "image": "assets/ogp/witness-and-code.png",
+   "alt": "「自己を、計算機科学の言葉につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5206,6 +5752,10 @@
   },
   "reader/zen-circle-hs.html": {
    "title": "禅の円を、高校の数学で読む",
+   "image": "assets/ogp/zen-circle-hs.png",
+   "alt": "「禅の円を、高校の数学で読む」。等高線の一か所を、拡大して見る図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -5219,7 +5769,7 @@
   },
   "translations/buckle-history-of-civilization-ja.html": {
    "title": "バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5240,7 +5790,7 @@
   },
   "translations/carus-onslaught-on-necessity-ja.html": {
    "title": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5265,7 +5815,7 @@
   },
   "translations/clausius-art-der-bewegung-ja.html": {
    "title": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5286,7 +5836,7 @@
   },
   "translations/clausius-bewegende-kraft-der-warme-ja.html": {
    "title": "クラウジウス「熱の動力について」（1850）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "クラウジウス「熱の動力について」（1850）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5307,7 +5857,7 @@
   },
   "translations/darwin-historical-sketch-ja.html": {
    "title": "ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5328,7 +5878,7 @@
   },
   "translations/darwin-wallace-1858-ja.html": {
    "title": "ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5349,7 +5899,7 @@
   },
   "translations/draper-intellectual-development-ja.html": {
    "title": "ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5370,7 +5920,7 @@
   },
   "translations/hamilton-philosophy-of-the-unconditioned-ja.html": {
    "title": "ハミルトン「無条件者の哲学について」（1829）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ハミルトン「無条件者の哲学について」（1829）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5391,7 +5941,7 @@
   },
   "translations/helmholtz-erhaltung-der-kraft-ja.html": {
    "title": "ヘルムホルツ『力の保存について』（1847）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ヘルムホルツ『力の保存について』（1847）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5412,7 +5962,7 @@
   },
   "translations/herapath-mathematical-physics-ja.html": {
    "title": "ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5433,7 +5983,7 @@
   },
   "translations/herschel-quetelet-probabilities-ja.html": {
    "title": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5454,7 +6004,7 @@
   },
   "translations/james-substance-and-shadow-ja.html": {
    "title": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5475,7 +6025,7 @@
   },
   "translations/kolliker-darwinsche-schopfungstheorie-ja.html": {
    "title": "ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5496,7 +6046,7 @@
   },
   "translations/kronig-theorie-der-gase-ja.html": {
    "title": "クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5517,7 +6067,7 @@
   },
   "translations/mandeville-grumbling-hive-ja.html": {
    "title": "マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5538,7 +6088,7 @@
   },
   "translations/mansel-limits-of-religious-thought-ja.html": {
    "title": "マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5559,7 +6109,7 @@
   },
   "translations/maxwell-dynamical-theory-of-gases-ja.html": {
    "title": "マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5580,7 +6130,7 @@
   },
   "translations/mill-examination-of-hamilton-ja.html": {
    "title": "ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5601,7 +6151,7 @@
   },
   "translations/naegeli-abstammungslehre-ja.html": {
    "title": "ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5622,7 +6172,7 @@
   },
   "translations/newcomb-political-economy-ja.html": {
    "title": "ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5643,14 +6193,14 @@
   },
   "translations/peirce-evolutionary-love-ja.html": {
    "title": "パース「進化的な愛」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "パース「進化的な愛」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
    "overview": [
     {
      "label": "これは何か",
-     "text": "アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）の論文「Evolutionary Love（進化的な愛）」（1893）の全文を、段ごとに日本語に訳したページです。進化を、偶然（tychasm）・必然（anancasm）・愛（agapasm）の三つの様式に分け、前の二つを愛による進化の退化した形と見た論文です。解説は、読み物「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」の第一部にあります。"
+     "text": "アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）の論文「Evolutionary Love（進化的な愛）」（1893）の全文を、段ごとに日本語に訳したページです。進化を、偶然（tychasm）・必然（anancasm）・愛（agapasm）の三つの様式に分け、前の二つを愛による進化の退化した形と見た論文です。解説は、読み物「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」の第一部にあります。"
     },
     {
      "label": "原典と訳",
@@ -5664,7 +6214,7 @@
   },
   "translations/peirce-glassy-essence-ja.html": {
    "title": "パース「人間のガラスのような本質」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "パース「人間のガラスのような本質」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5679,7 +6229,7 @@
     },
     {
      "label": "読み方",
-     "text": "段ごとに訳を置き、その下の「原文」の畳みに英語の原文を置きました。 段の頭の「¶4 p.1–2」は、段の通し番号と、誌面の頁です。訳と原文の中の [p.2] は、誌面の頁が変わる所です。 「訳注：」で始まる小さな字の行は、Claude の注です。 前半（¶4〜¶25）は、当時の分子物理学の話で、式があります。パースの論の筋を追うなら、原形質の性質（¶26〜）から読んでもかまいません。 この論文は、パースが『モニスト』に続けて書いた一連の論文の一つです。前の論文の訳は「パース「心の法則」を、日本語で読む」に、次の論文「進化的な愛」（1893）の訳は「パース「進化的な愛」を、日本語で読む」にあります。「進化的な愛」は、この論文を名指しして、習慣の取得を語っています。二つの論文が何を言っているかの解説は、読み物「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」にあります。"
+     "text": "段ごとに訳を置き、その下の「原文」の畳みに英語の原文を置きました。 段の頭の「¶4 p.1–2」は、段の通し番号と、誌面の頁です。訳と原文の中の [p.2] は、誌面の頁が変わる所です。 「訳注：」で始まる小さな字の行は、Claude の注です。 前半（¶4〜¶25）は、当時の分子物理学の話で、式があります。パースの論の筋を追うなら、原形質の性質（¶26〜）から読んでもかまいません。 この論文は、パースが『モニスト』に続けて書いた一連の論文の一つです。前の論文の訳は「パース「心の法則」を、日本語で読む」に、次の論文「進化的な愛」（1893）の訳は「パース「進化的な愛」を、日本語で読む」にあります。「進化的な愛」は、この論文を名指しして、習慣の取得を語っています。二つの論文が何を言っているかの解説は、読み物「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」にあります。"
     },
     {
      "label": "構成",
@@ -5689,7 +6239,7 @@
   },
   "translations/peirce-law-of-mind-ja.html": {
    "title": "パース「心の法則」を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "パース「心の法則」を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5704,7 +6254,7 @@
     },
     {
      "label": "読み方",
-     "text": "段ごとに訳を置き、その下の「原文」の畳みに英語の原文を置きました。 段の頭の「¶2 p.533–534」は、段の通し番号と、誌面の頁です。訳と原文の中の [p.534] は、誌面の頁が変わる所です。 「訳注：」で始まる小さな字の行は、Claude の注です。 パースは翌年の論文「進化的な愛」（1893）で、この論文を挙げて synechism を語っています。その全文の訳は「パース「進化的な愛」を、日本語で読む」にあります。二つの論文が何を言っているかの解説は、読み物「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」にあります。"
+     "text": "段ごとに訳を置き、その下の「原文」の畳みに英語の原文を置きました。 段の頭の「¶2 p.533–534」は、段の通し番号と、誌面の頁です。訳と原文の中の [p.534] は、誌面の頁が変わる所です。 「訳注：」で始まる小さな字の行は、Claude の注です。 パースは翌年の論文「進化的な愛」（1893）で、この論文を挙げて synechism を語っています。その全文の訳は「パース「進化的な愛」を、日本語で読む」にあります。二つの論文が何を言っているかの解説は、読み物「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」にあります。"
     },
     {
      "label": "構成",
@@ -5714,7 +6264,7 @@
   },
   "translations/quetelet-lettres-probabilites-ja.html": {
    "title": "ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5735,7 +6285,7 @@
   },
   "translations/rankine-mechanical-action-of-heat-ja.html": {
    "title": "ランキン「熱の力学的作用について」（1850）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ランキン「熱の力学的作用について」（1850）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5756,7 +6306,7 @@
   },
   "translations/thomson-heat-ja.html": {
    "title": "トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5781,7 +6331,7 @@
   },
   "translations/weismann-significance-of-sexual-reproduction-ja.html": {
    "title": "ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
    "w": 1200,
    "h": 630,
@@ -5802,7 +6352,7 @@
   },
   "translations/william-james-self-ja.html": {
    "title": "ウィリアム・ジェームズの「I と Me」を、原典で読む",
-   "image": "assets/ogp/peirce-love-abduction.png",
+   "image": "assets/ogp/peirce-circular-motion.png",
    "alt": "ウィリアム・ジェームズの「I と Me」を、原典で読む",
    "w": 1200,
    "h": 630,

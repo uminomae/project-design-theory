@@ -37,7 +37,7 @@ META_OUT = os.path.join(REPO, "pd", "src", "content", "page-meta.json")
 # ナレッジタイプの英語の名。日本語の名は設計図書 §4 の表から引く
 TYPE_EN = {"map": "Map", "proc": "Procedure", "std-lib": "Standard library", "own-lib": "Own library",
            "ext-lib": "External library", "adapter": "Adapter", "test": "Test code", "log": "Log", "other": "Other"}
-UML_FORMS = ("class", "operations", "interface", "tests", "results", "instances")
+UML_FORMS = ("class", "define", "operations", "interface", "tests", "results", "instances")
 COPY = re.compile(r"-(en|hs|summary)$")
 DESIGN = os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md")
 DESIGN_GH = "https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/DESIGN-page-kinds.md"
@@ -210,7 +210,8 @@ def pages():
             if t in known and t != r["url"]:
                 calls.add(t)
         r["calls"] = sorted(calls)
-    maps = [r for r in recs if r["knowledgeType"] == "map"]
+    # クラスと入口を兼ねるページ（設計書 §8.5「入口と定義が分かれたクラス」・試し）も、案内の目次の型なら親に数える
+    maps = [r for r in recs if r["knowledgeType"] == "map" or r["ditaType"] == "pdGuideMap"]
     for r in recs:
         r["parents"] = sorted(m["url"] for m in maps if r["url"] in m["calls"])
     # 束ねる約束と、つなぐもの（2026-12-18）：アダプタは head の pd-adapts-hub（約束の名）と pd-adapts-members

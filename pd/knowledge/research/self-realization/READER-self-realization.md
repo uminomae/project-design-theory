@@ -18,6 +18,7 @@
 </div>
 <!--UML:class 自己実現-->
 <!--UML:attr 実現するもの | いまある自己-->
+<!--UML:op 自己を実現する | 生き物が、自分の本性を現実にする（ゴールドスタイン）-->
 <!--UML:attr 始まり | 弱さも悪さも不安も受け容れる-->
 <!--UML:attr 現れ方 | 守りを外した自己が現れる-->
 
@@ -164,7 +165,7 @@
 ### <span class="toc-sec"></span>三つの論を並べると
 
 森田は安心を、ゴールドスタインは存在が脅かされる場面での勇気を、ACT は守りなしに感じることを書きました。三つの論は、pjdhiro が一つの状態に重ねて呼んだものを、それぞれ別の面から書いてきたのかもしれません。不安とは何かは、「[不安とは](anxiety.html)」で見ています。
-<!--UML:assoc 不安 | 不安と共にいられる-->
+<!--UML:assoc 不安 | 不安と共にいられる | 自己実現.始まり-->
 
 <details><summary>出典</summary>
 
@@ -279,6 +280,14 @@ ACT は、受容はそれ自体が目的ではなく、自分の大事にして�
 出典：[Bradley (1876)](https://archive.org/details/ethicalstudies00bradgoog)（本文照合済。上の章と同じ写し。p.73 に「You can not be a whole, unless you join a whole.」）。[Green (1883)](https://archive.org/details/prolegomenatoe00greeuoft)（本文照合済。上の章と同じ写し。§176, pp.182–183 に「the impulse which becomes the source, according to the direction it takes, both of vice and of virtue」と、悪徳を自らを損なう探し方として書く段）。
 
 </details>
+
+## やり方
+
+<!--OPEN-->
+
+- **自己を実現する**：生き物が、自分の本性を現実にする（ゴールドスタイン）。
+
+どの順で何をするかは、🚧 工事中です。
 
 ## 保持論点
 

@@ -1,4 +1,4 @@
-# いつ止めて、決めて、見直すか
+# 意思決定の五つの論を、止め時の問いにつなぐ
 
 <!-- 工事中・noindex（2026-12-25・#293）。reader/decision-stopping.html に組み立てる。種類はアダプタ。「意思決定のやり方」で工事中の問いのうち四つを、五つの論に当てる。空きの升は、推して埋めない。論を足すときは、行と「（論）では」の章を一緒に足す。升の中身は decision-making・effectuation・psyche-effectuation・method-conditions の、原典と照らした記述から取った -->
 

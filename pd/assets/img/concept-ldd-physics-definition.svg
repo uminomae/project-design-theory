@@ -9,7 +9,7 @@
 <polyline points="640.4,70 640.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M632.4,94.0 L640.4,110 L648.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="650.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#物理と構造はどこまで似ているか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
+<a class="uml-link" href="#一つの感じの下に見えない層がある" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">問い = 心と物理はどこまで同じ構造か</text>
 </a>
@@ -41,7 +41,7 @@
 <rect class="uml-link__hit" x="571.4" y="577" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="611" font-size="19" text-anchor="start" fill="#0f172a">見立て = 波動と愛は同じ法則に従うのでは</text>
 </a>
-<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>

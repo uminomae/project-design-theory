@@ -1,4 +1,4 @@
-# 原典の日本語訳の案内
+# 原典の日本語訳の目次
 
 <div class="reader-lead glow-card" id="str-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、原典の全文や一部を段ごとに日本語に訳したページを集めて並べ、どこから読むかを案内しています。</p>
@@ -11,7 +11,7 @@
 
 このページは、原典の全文や一部を、段ごとに日本語に訳したページの並びです。中心は、パースの論文「進化的な愛」（1893）です。訳を主に置き、もとの文は段ごとの畳みに置いています（鍵の文だけを並べたページは、もとの文を訳の上に出しています）。訳は、どれも人の校閲の前です。
 
-ほかの並びは、[心の動きの案内](shelf-mind.html)・[自我の案内](shelf-self.html)・[能力の案内](abilities.html)・[Love と駆動源の案内](shelf-love.html)・[数と回転の案内](shelf-number.html)・[経営学と金融の案内](shelf-org.html)・[AI 社会の諸問題の案内](shelf-ai-society.html)です。
+ほかの並びは、[心の動きの目次](shelf-mind.html)・[自我の目次](shelf-self.html)・[能力の目次](abilities.html)・[Love と駆動源の目次](shelf-love.html)・[数と回転の目次](shelf-number.html)・[経営学と金融の目次](shelf-org.html)・[AI 社会の諸問題の目次](shelf-ai-society.html)です。
 
 ## パースの論文
 

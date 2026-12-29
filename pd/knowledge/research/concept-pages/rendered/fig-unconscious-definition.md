@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「無意識」
-- 性質（属性）：「何か」「中身」「ユングの分け方」
+- 性質（属性）：「定義」「中身」「ユングの分け方」
 - つながり（関連）：「心理的防衛機制」「シャドー」
 - 制約：「体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない」
 - 下位の組（言い方）：「フロイト」「ユング」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>無意識のクラス図</b> <a class="info-i" href="#fig-unconscious-definition-props" aria-label="無意識のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-unconscious-definition" data-zoom data-zoom-title="無意識のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「無意識」のクラスがあります。性質は、「何か」（意識に上らずに動く側）、「中身」（上っていないものと抑圧）、「ユングの分け方」（個人的無意識と集合的無意識）です。下位の組「言い方」に、「フロイト」「ユング」が並びます。つながりの線が、「心理的防衛機制」（意識しないうちに守る）、「シャドー」（気づいていない自分の側）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「無意識」のクラスがあります。性質は、「定義」（意識に上らずに動く側）、「中身」（上っていないものと抑圧）、「ユングの分け方」（個人的無意識と集合的無意識）です。下位の組「言い方」に、「フロイト」「ユング」が並びます。つながりの線が、「心理的防衛機制」（意識しないうちに守る）、「シャドー」（気づいていない自分の側）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない」。">
 <rect width="1440" height="592" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">無意識</text>
@@ -26,9 +26,9 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#無意識を一旦どう定義するか" aria-label="性質「何か」の章へ"><title>性質「何か」の章へ</title>
+<a class="uml-link" href="#無意識を一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 何か = 意識に上らずに動く側</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 定義 = 意識に上らずに動く側</text>
 </a>
 <a class="uml-link" href="#無意識を一旦どう定義するか" aria-label="性質「中身」の章へ"><title>性質「中身」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>

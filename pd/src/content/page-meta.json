@@ -369,6 +369,9 @@
   "reader/knowledge-type.html": [
    "class"
   ],
+  "reader/kousou-guide.html": [
+   "operations"
+  ],
   "reader/kousou.html": [
    "class"
   ],
@@ -382,10 +385,10 @@
    "results"
   ],
   "reader/ldd-concept-en.html": [
-   "class"
+   "define"
   ],
   "reader/ldd-concept.html": [
-   "class"
+   "define"
   ],
   "reader/ldd-creation-en.html": [
    "class"
@@ -458,6 +461,12 @@
   ],
   "reader/loss-first.html": [
    "operations"
+  ],
+  "reader/love-driven-dev-en.html": [
+   "class"
+  ],
+  "reader/love-driven-dev.html": [
+   "class"
   ],
   "reader/love-history.html": [
    "class"
@@ -712,6 +721,9 @@
    "class"
   ],
   "reader/survival-trust-signals.html": [
+   "class"
+  ],
+  "reader/susumekata.html": [
    "class"
   ],
   "reader/symbolic-processing.html": [

@@ -56,8 +56,8 @@ CHROME = {
     "ja": {
         "lang": "ja",
         "title": "創造の5段階 — 現在の定義",
-        "page_title": "創造の5段階 — 現在の定義 | 創造とは",
-        "site": "創造とは",
+        "page_title": "創造の5段階 — 現在の定義 | 創造の探索",
+        "site": "創造の探索",
         "site_url": "https://uminomae.github.io/project-design-theory/cs/",
         "locale": "ja_JP",
         # 書き手の記載（#228 の 10）。形は、pd の読み物の JSON-LD にそろえる
@@ -72,7 +72,7 @@ CHROME = {
         "toc": "目次",
         "updated": "最終更新",
         "other_lang": '<a href="./five-stages-en.html" hreflang="en" lang="en">English</a>',
-        "home": '<a href="../index.html">創造とは</a>',
+        "home": '<a href="../index.html">創造の探索</a>',
         "source": "正本 (GitHub)",
         # 題の上の帯（docs/rules/writing.md §6-8・DESIGN-page-kinds.md §10.2）。{u} に最終更新が入る
         "banner": (
@@ -83,13 +83,13 @@ CHROME = {
         ),
         "L1-INTRO": "この層は、pjdhiro の体感から書いた暫定の定義です。段ごとに、太字の一文が定義で、その下が補いです。",
         "L2-NOTE": "ここに並べた候補は、各分野の論を原典で照らし直す前の報告を、分野を横断して集計したもの（2026 年 3 月）から拾いました。括弧の中の分野の数と信頼度は、その集計の数をそのまま写したもので、まだ確かめていません。原典で照らし直した分野の記録で数え直してから、一つずつ論じます。「仮説」は、その集計から立てた五つの仮説のことで、数字はその番号です。",
-        "footer": '定義は、30 の分野の調べで見つかる特徴を論じ、組み込んで補強していきます。<br><a href="../index.html">創造とは</a> ・ <a href="../sources.html">原典の台帳</a>',
+        "footer": '定義は、30 の分野の調べで見つかる特徴を論じ、組み込んで補強していきます。<br><a href="../index.html">創造の探索</a> ・ <a href="../sources.html">原典の台帳</a>',
     },
     "en": {
         "lang": "en",
         "title": "Five Stages of Creation — Current Definition",
-        "page_title": "Five Stages of Creation — Current Definition | What Is Creation",
-        "site": "What Is Creation",
+        "page_title": "Five Stages of Creation — Current Definition | Exploring Creation",
+        "site": "Exploring Creation",
         "site_url": "https://uminomae.github.io/project-design-theory/cs/?lang=en",
         "locale": "en_US",
         "author": "Anthropic's AI. Responsible for the text and the translation",
@@ -103,7 +103,7 @@ CHROME = {
         "toc": "Contents",
         "updated": "Last updated",
         "other_lang": '<a href="./five-stages.html" hreflang="ja" lang="ja">日本語</a>',
-        "home": '<a href="../index.html?lang=en">What Is Creation</a>',
+        "home": '<a href="../index.html?lang=en">Exploring Creation</a>',
         "source": "Source (GitHub, Japanese)",
         "banner": (
             "<b>This article is researched, judged and written by an AI (<!--MODEL-->), and translated from the Japanese original by Claude.</b> Last updated: {u}<br>\n"
@@ -113,7 +113,7 @@ CHROME = {
         ),
         "L1-INTRO": "This layer is the provisional definition written from pjdhiro's felt sense. For each stage, the sentence in bold is the definition, and the text below it adds to it.",
         "L2-NOTE": "The candidates listed here were taken from an aggregate (March 2026) of reports across fields, made before the theories in each field were re-checked against their original sources. The numbers of fields and the confidence levels in parentheses are copied from that aggregate as they are, and have not yet been checked. They will be recounted from the re-checked records of each field, and then discussed one by one. \"Hypothesis\" refers to the five hypotheses drawn from that aggregate; the number is its index.",
-        "footer": 'The definition is strengthened by discussing and building in the features found in the survey of 30 fields.<br><a href="../index.html?lang=en">What Is Creation</a> · <a href="../sources.html">Source ledger</a>',
+        "footer": 'The definition is strengthened by discussing and building in the features found in the survey of 30 fields.<br><a href="../index.html?lang=en">Exploring Creation</a> · <a href="../sources.html">Source ledger</a>',
     },
 }
 

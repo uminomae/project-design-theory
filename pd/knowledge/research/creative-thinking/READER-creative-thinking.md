@@ -15,7 +15,9 @@
 国際的な学力調査 PISA 2022 は、創造的思考を、新しく、しかも役に立つ考えを生み、確かめ、よくしていく力として定義しています。考えが生まれる過程については、意識して取り組む段と、取り組んでいないあいだの段とがある、と古くから書かれてきました。仮説を立てる思考は、その過程の中で、考えを思いつく段に当たる、と読めます。
 </div>
 <!--UML:class 創造的思考-->
-<!--UML:attr 働き | 考えを生み、確かめ、よくする-->
+<!--UML:op 考えを生む | 新しく、役に立つ考えへ向かう-->
+<!--UML:op 考えを確かめる | 生んだ考えを評価する-->
+<!--UML:op 考えをよくする | 生んだ考えを直していく-->
 <!--UML:attr 向かう先 | 新しく、役に立つ考え-->
 <!--UML:attr 生まれる過程 | 取り組む段と、取り組まない段-->
 
@@ -35,7 +37,7 @@
 
 </details>
 
-思考・推論・頭の能力を一つずつ分けて見る独立ページへの道案内は、「[頭脳の能力の案内](cognitive-abilities.html)」にあります。能力にまつわるページの並びは「[能力の案内](abilities.html)」にあります。
+思考・推論・頭の能力を一つずつ分けて見る独立ページへの道案内は、「[頭脳の能力の目次](cognitive-abilities.html)」にあります。能力にまつわるページの並びは「[能力の目次](abilities.html)」にあります。
 
 <!--PART:第一部|創造的思考の定義と研究-->
 
@@ -179,7 +181,7 @@ PISA の説明は、この二つを分けています。考えを広げる思考
 
 </div>
 
-洞察の研究は、Knoblich ら（1999）です。論文は「Experience is both a help and a hindrance」で始まり、行き詰まりは問題の見方が変わることで破られる、という仮説を立てます。解の制約を緩めて選択肢を広げることを、わざと行うものだと主張しているのではない、と断り、失敗が続くことへの心の応えの一つだ、と提案しています（pp.1534–1535）。この論文は、「創造とは」の心理学の記録で読んでいます。
+洞察の研究は、Knoblich ら（1999）です。論文は「Experience is both a help and a hindrance」で始まり、行き詰まりは問題の見方が変わることで破られる、という仮説を立てます。解の制約を緩めて選択肢を広げることを、わざと行うものだと主張しているのではない、と断り、失敗が続くことへの心の応えの一つだ、と提案しています（pp.1534–1535）。この論文は、「創造の探索」の心理学の記録で読んでいます。
 
 リソとハドソンは、同じ型の健全な側では、霊感は、創る行いそのものの中で、自意識を越え続けることでしか保てない、と書いています。創造の瞬間から退いて振り返ると、霊感に要る自意識の無さを失う、という書き方です（pp.144–145）。エニアグラムの型の記述は、性格の型を描いた本の記述で、実験の研究ではありません。エニアグラムがどんな分類かは「[エニアグラムとは](enneagram.html)」にまとめています。
 
@@ -193,9 +195,19 @@ Wallas (1926) *The Art of Thought*. Jonathan Cape（[クレアモント神学校
 
 Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discovery*, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso)で読める。頁は、電子書籍に埋められた印刷版の頁の印で書き、Internet Archive の印刷版の走査で照らし直した。pp.144–145・149–150・158）。訳は Claude。
 
-Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555（[ケルン大学の公開 PDF](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf) で本文照合済。照合は「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」の心理学の記録のときのもの）。
+Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25.6.1534)) "Constraint relaxation and chunk decomposition in insight problem solving", *Journal of Experimental Psychology: Learning, Memory, and Cognition* 25(6):1534–1555（[ケルン大学の公開 PDF](https://www.kognition.uni-koeln.de/literature/Knoblich_etal_1999.pdf) で本文照合済。照合は「[創造の探索](https://uminomae.github.io/project-design-theory/cs/)」の心理学の記録のときのもの）。
 
 </details>
+
+## やり方
+
+<!--OPEN-->
+
+- **考えを生む**：新しく、役に立つ考えへ向かう。
+- **考えを確かめる**：生んだ考えを評価する。
+- **考えをよくする**：生んだ考えを直していく。
+
+どの順で何をするかは、🚧 工事中です。
 
 <!--PART:第二部|Love駆動開発との関わり-->
 
@@ -205,7 +217,7 @@ Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25
 
 Love駆動開発は、プロジェクトを動かしているものを「Love と呼びたいもの」と見る、pjdhiro の素朴体験論です。関わりそうなことを二つ置きます。仮説思考の駆動源と Love駆動開発の関わりは、「[仮説思考とは](hypothesis-thinking.html#ht-ldd)」に置いています。
 
-<b>一つめ：意図して進めるだけでない開発。</b>Love駆動開発は、開発を、意図して進めるものだけでなく、気づいていない私と周りの環境によって開発されていく現象として見ています（「[開発をどう見るか](ldd-development.html#ldd-development)」）。ポアンカレの無意識の仕事と、パースの「直接の努力ではほとんど何もできない」（「[仮説思考とは](hypothesis-thinking.html#ht-agapasm)」）は、考えの側で同じことを書いているように見えます。
+<b>一つめ：意図して進めるだけでない開発。</b>Love駆動開発は、開発を、意図して進めるものだけでなく、気づいていない私と周りの環境によって開発されていく現象として見ています（「[Love駆動開発：開発という語を、この論につなぐ](ldd-development.html#ldd-development)」）。ポアンカレの無意識の仕事と、パースの「直接の努力ではほとんど何もできない」（「[仮説思考とは](hypothesis-thinking.html#ht-agapasm)」）は、考えの側で同じことを書いているように見えます。
 
 <b>二つめ：創造の五段階。</b>Love駆動開発が基礎に置く創造の五段階（場・波・縁・渦・束。「[創造は、どんな形をしているのか](ldd-creation.html)」）と、ウォーラスの四つの段階は、数も切り方も違います。それでも、準備と孵化の長い揺れのあとに、ふいに一つの考えが結びつく、という並びは、波が立ち、縁で異なるものが出会い、渦として結びつく並びと重なって見えるかもしれません。
 

@@ -46,7 +46,7 @@
 | 段階の特徴から、ありがちなおそれを推測する | [ものの見方の広さスクリーナー](stages-screener.html) | [自我の発達段階とは](developmental-stages.html) |
 | 安心できる関係をつくる | — | [心理的安全性とは](psychological-safety.html)・[不安とは](anxiety.html)・[安心とは](anshin.html) |
 | 自分を鍛える | — | [止観とは](shikan.html) |
-| 人と関わる力 | — | [人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)・[ソフトスキル・非認知能力とは](soft-skills.html)・[メタ認知とは](metacognition.html) |
+| 人と関わる力 | — | [人と関わる力の研究を、人間関係のスキルにつなぐ](interpersonal-abilities.html)・[ソフトスキル・非認知能力とは](soft-skills.html)・[メタ認知とは](metacognition.html) |
 
 </div>
 
@@ -64,13 +64,13 @@
 
 **自分を鍛える**<br>相手のおそれに向き合うには、自分の心を静めて観ることも手がかりになります。「[止観とは](shikan.html)」にあります。
 
-**人と関わる力**<br>コミュニケーションの力やソフトスキルと括られてきたものが何を指すかは、「[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)」「[ソフトスキル・非認知能力とは](soft-skills.html)」に、自分の心を外から見る働きは「[メタ認知とは](metacognition.html)」にあります。
+**人と関わる力**<br>コミュニケーションの力やソフトスキルと括られてきたものが何を指すかは、「[人と関わる力の研究を、人間関係のスキルにつなぐ](interpersonal-abilities.html)」「[ソフトスキル・非認知能力とは](soft-skills.html)」に、自分の心を外から見る働きは「[メタ認知とは](metacognition.html)」にあります。
 
 <details id="ps-word-misreadings"><summary>ほかの言葉では、どう受け取られうるか</summary>
 
 自我の発達段階や心の状態によって、言葉がどう違って受け取られるかは、次の三か所にあります。どれも、押すと小窓で開きます。
 
-- プロジェクトデザイン概論の語（プロジェクト・成果・プロジェクトマネジメント・計画・デザイン）・構想・負債・心理的安全性・共感の段階の表を、言葉ごとに並べたもの：「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で誤解される言葉の案内</a>」
+- プロジェクトデザイン概論の語（プロジェクト・成果・プロジェクトマネジメント・計画・デザイン）・構想・負債・心理的安全性・共感の段階の表を、言葉ごとに並べたもの：「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で誤解される言葉の目次</a>」
 - 真理・フィードバックの、段階ごとの意味：「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote data-peek-title="同じ言葉が、段階で違って受け取られる（自我の発達段階とは）">同じ言葉が、段階で違って受け取られる</a>」（自我の発達段階とは）
 - 信頼・安心：「<a href="trust.html#段階と性格で信頼と安心の見え方はどう変わるか" data-peek-remote data-peek-title="段階と性格で、信頼と安心の見え方は、どう変わるか（信頼とは）">段階と性格で、信頼と安心の見え方は、どう変わるか</a>」（信頼とは）
 
@@ -82,4 +82,4 @@
 
 <!--OPEN-->
 
-このページは、プロジェクトデザイン概論から移した段でできています（2026-12-19）。元のページを指す語だけを直しました。どこに何があるかは「[プロジェクトデザイン論の案内](susumekata.html#ps-matome)」にあります。文責は Claude です。
+このページは、プロジェクトデザイン概論から移した段でできています（2026-12-19）。元のページを指す語だけを直しました。どこに何があるかは「[プロジェクトデザイン論の目次](susumekata.html#ps-matome)」にあります。文責は Claude です。

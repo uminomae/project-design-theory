@@ -1,4 +1,4 @@
-# このサイトを、C4 モデルで読む：何が何に入り、どこで動くか
+# このサイトを、C4 モデルにつなぐ
 
 <div class="reader-lead glow-card" id="sc4-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、C4 モデルとこのサイトをつなぎ、C4 の段の言葉で、このサイトのページの置き場と動き方を読み替えています。</p>
@@ -14,7 +14,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">C4 モデルとは</span><span class="reader-linkcard__sub">Simon Brown が作った、ソフトウェアの設計を段に分けて図にする方法を、公式サイトの本文で定義します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/c4-model.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="site-architecture.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">ページの種類の案内</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ページの種類の目次</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
 </a>
 </div>
 
@@ -60,7 +60,7 @@
 
 ### このサイトでの読み
 
-<div><p>上の五枚の図は、次のように読み替えて描きました。当てはめはすべてこの読みの上に立ちます。</p> <div class="tablefit ks-stack"><table><tr><th>問い</th><th>この見方での読み</th></tr> <tr><td>何のシステムか</td><td>repo 全体を、<b>LLM エージェントという機械にインストールして使うソフトウェア</b>と読む。サイトと repo（プロジェクトデザイン論・創造とは・意識とは・欠損駆動思考の四つの探究）で一つのシステム</td></tr> <tr><td>コードは何か</td><td>ページの文章。<b>コードはすでに自然言語で書かれている</b>。一枚の md が一つの code に当たる</td></tr> <tr><td>インストールとは</td><td>読み手が、ページや llms.txt を自分の LLM（Claude・ChatGPT など）に入れること。ブラウザで読むのは、もう一つの使い方</td></tr> <tr><td>動くとどうなるか</td><td>入れた機械は、LLM の仕様に従い、<b>確率的に文章を出力する</b>。同じ入力にも、毎回同じ文を返すとは限らない</td></tr> <tr><td>誰が使い、誰が作るか</td><td>使う人は読み手で、読み手は自分の Claude などの LLM に入れて使う。作る人は pjdhiro で、pjdhiro の Claude（Claude Code）が書く手伝いをする。二つの Claude は別のもの。判定は pjdhiro だけがする</td></tr> <tr><td>部品（component）は何か</td><td>ページの<b>種類</b>（目次・やり方・標準ライブラリなど。ページの種類の分け方「<a href="site-knowledge-type.html">ナレッジタイプ</a>」による）。語の意味を広げた読み（下の「段と語を、どこまで替えたか」）</td></tr> <tr><td>描かないもの</td><td>論の中身（概念どうしの関係）。描くのは、ファイルがどこにあり、何に入り、どこで動くかだけ</td></tr> </table></div></div>
+<div><p>上の五枚の図は、次のように読み替えて描きました。当てはめはすべてこの読みの上に立ちます。</p> <div class="tablefit ks-stack"><table><tr><th>問い</th><th>この見方での読み</th></tr> <tr><td>何のシステムか</td><td>repo 全体を、<b>LLM エージェントという機械にインストールして使うソフトウェア</b>と読む。サイトと repo（プロジェクトデザイン論・創造の探索・意識とは・欠損駆動思考の四つの探究）で一つのシステム</td></tr> <tr><td>コードは何か</td><td>ページの文章。<b>コードはすでに自然言語で書かれている</b>。一枚の md が一つの code に当たる</td></tr> <tr><td>インストールとは</td><td>読み手が、ページや llms.txt を自分の LLM（Claude・ChatGPT など）に入れること。ブラウザで読むのは、もう一つの使い方</td></tr> <tr><td>動くとどうなるか</td><td>入れた機械は、LLM の仕様に従い、<b>確率的に文章を出力する</b>。同じ入力にも、毎回同じ文を返すとは限らない</td></tr> <tr><td>誰が使い、誰が作るか</td><td>使う人は読み手で、読み手は自分の Claude などの LLM に入れて使う。作る人は pjdhiro で、pjdhiro の Claude（Claude Code）が書く手伝いをする。二つの Claude は別のもの。判定は pjdhiro だけがする</td></tr> <tr><td>部品（component）は何か</td><td>ページの<b>種類</b>（目次・やり方・標準ライブラリなど。ページの種類の分け方「<a href="site-knowledge-type.html">ナレッジタイプ</a>」による）。語の意味を広げた読み（下の「段と語を、どこまで替えたか」）</td></tr> <tr><td>描かないもの</td><td>論の中身（概念どうしの関係）。描くのは、ファイルがどこにあり、何に入り、どこで動くかだけ</td></tr> </table></div></div>
 
 ### 使う段
 

@@ -50,7 +50,7 @@
 
 同じ資料は、中を隠す形と、見せたままにする形の、両方があるとも書いています。プロジェクトの入口では、見せたままにするほうが使いやすそうです。慣れた人は、要る資料をじかに開けるからです。
 
-入口を付けることは、進め方の設計の一部です（「[プロジェクトデザイン論の枠](theory-frame.html)」）。残るのは、入口にどの言葉を置くかです。次の六つの手順で見つけます。
+入口を付けることは、進め方の設計の一部です（「[プロジェクトデザインの枠](theory-frame.html)」）。残るのは、入口にどの言葉を置くかです。次の六つの手順で見つけます。
 
 ## 六つの手順
 
@@ -197,7 +197,7 @@
 <tr><td>引き継ぎ</td><td>することを並べた一枚</td><td>手順書・記録・聞く相手</td></tr>
 </tbody></table></div></div>
 
-このサイトの目次「[心の動きの案内](shelf-mind.html)」も、同じ形です。題の横に一文だけを添え、本文は行き先のページに任せています。
+このサイトの目次「[心の動きの目次](shelf-mind.html)」も、同じ形です。題の横に一文だけを添え、本文は行き先のページに任せています。
 
 ## 成果事例 — プロジェクトデザインのフロー
 
@@ -329,7 +329,7 @@ NASA の手引きは、WBS を、目的の達成に要る成果物をすべて�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">デザインパターンとは</span><span class="reader-linkcard__sub">くり返し出会う設計の問題と、その解き方の組に、名前を付けたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-patterns.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="site-design-patterns.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトで、デザインパターンはどこでどのように使われているか</span><span class="reader-linkcard__sub">23 のパターンを、コンテンツの整理・プログラム・論とやり方の三つの視点で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、デザインパターンにつなぐ</span><span class="reader-linkcard__sub">23 のパターンを、コンテンツの整理・プログラム・論とやり方の三つの視点で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns.html</span></span>
 </a>
 </div>
 

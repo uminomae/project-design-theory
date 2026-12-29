@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "knowledge/research/pjdhiro-howto-lib/pjdhiro-howto-lib.json"
 MARK = re.compile(r"<!--HOWTO(-ITEM|-DO)?:([a-z0-9-]+)\.([a-z0-9-]+)(?:\|([^>|]+))?-->")
-OP = re.compile(r"<!--UML:op (.+?)-->")
+OP = re.compile(r"<!--UML:op ([^|>]+?) *-->")  # 中身（|）の付いた op は、JSON に無いメソッド（設計書 §8.5「メソッドの決め方」）
 
 
 def _e(s):

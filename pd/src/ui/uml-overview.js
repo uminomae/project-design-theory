@@ -1,4 +1,4 @@
-// uml-overview.js — 「UML 全体図の案内」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
+// uml-overview.js — 「UML 全体図の目次」（reader/uml-overview.html）の図を描く（2026-12-27）。ほかのページの小窓（openDialog）も、同じ図を使う。
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
 // views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
 import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';
@@ -97,6 +97,7 @@ function drawFlat(view, a, at, pick, zoomed) {
   });
 
   view.layers.forEach((l, i) => { if (a.radii[i]) root.append(svg('text', { class: 'uo-layer', x: 0, y: 17 - a.rims[i], 'text-anchor': 'middle' }, l.name)); });
+  (view.hubs || []).forEach((c) => { const [x, y] = a.at[c.class]; root.append(svg('text', { class: 'uo-layer', x, y: y + BOX.h / 2 + 24, 'text-anchor': 'middle' }, c.side)); });
   const box = el('div', 'pr-flat uo-flat', root);
   const leave = spaceZoom(box, root, (on) => { box.classList.toggle('is-big', on); zoomed(on); });
   const center = (g) => {
@@ -125,7 +126,7 @@ let turning = !matchMedia('(prefers-reduced-motion: reduce)').matches; // 三次
 
 /** 一つの並べ方の、図と説明の一組 */
 function build(given, base, first, start) {
-  const view = settle(given, base), auto = !!view.auto;
+  const view = settle(given, base), auto = !!view.auto, core = view.hubs ? '二つの入口' : 'まんなか';
   const a = arrange(view, base);
   const at = Object.fromEntries(base.nodes.map((n) => [n.name, n]));
   const notes = Object.fromEntries(view.layers.flatMap((l) => l.classes.map((c) => [c.class, c])));
@@ -147,7 +148,7 @@ function build(given, base, first, start) {
 
   const flat = drawFlat(view, a, at, pick, (on) => big.setAttribute('aria-pressed', on));
   const middle = view.layers[0].classes.length === 1 ? view.layers[0].classes[0].class : '';
-  const ball = drawBall({ center: middle, ball: { shells: a.shells }, links: a.links, nodes: base.nodes.filter((n) => a.ball[n.name]).map((n) => ({ name: n.name, type: n.type, ball: a.ball[n.name] })) }, pick, (t) => { count.textContent = t; });
+  const ball = drawBall({ center: middle, core, ball: { shells: a.shells }, links: a.links, nodes: base.nodes.filter((n) => a.ball[n.name]).map((n) => ({ name: n.name, type: n.type, ball: a.ball[n.name] })) }, pick, (t) => { count.textContent = t; });
 
   function pick(name) {
     name = a.inside[name] || name;
@@ -166,7 +167,8 @@ function build(given, base, first, start) {
     const title = el('p', 'pr-info__title', n.name);
     title.tabIndex = -1;
     const layer = view.layers[a.layerOf[chosen]], c = notes[chosen];
-    const where = auto ? (layer ? 'まんなか。' : a.step[chosen] ? `まんなかから、線を ${a.step[chosen]} 本たどると届きます。` : 'まんなかから届く線がありません。') : layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
+    const paths = (view.hubs || []).map((x, i) => (chosen in a.far[i] && x.class !== chosen ? `${x.class}から線を ${a.far[i][chosen]} 本` : '')).filter(Boolean).join('、');
+    const where = auto ? (layer ? (view.hubs ? `二つの入口の一つ（${c.side}）。${paths ? `${paths}たどると届きます。` : ''}` : 'まんなか。') : !a.step[chosen] ? `${core}から届く線がありません。` : view.hubs ? `${paths}たどると届きます。` : `まんなかから、線を ${a.step[chosen]} 本たどると届きます。`) : layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
     info.append(title, el('p', '', `${n.type}。${where} `, pageLink('ページを開く', n.path)));
     if (c?.quote) info.append(el('p', '', `「${c.quote}」`, ' ', el('small', '', '（', pageLink(`${c.from || chosen}のページ`, at[c.from || chosen].path), '）')));
     if (c?.note) info.append(el('p', '', c.note));
@@ -209,7 +211,7 @@ function build(given, base, first, start) {
   set.setAttribute('aria-label', '見せ方');
   const names = (list, why) => el('ul', why ? '' : 'pr-names', ...list.map((k) => el('li', '', pageLink(k, at[k].path), why ? `：${why[k]}` : '')));
   const undecided = Object.keys(wait).filter((k) => at[k]);
-  const outside = el('details', 'pr-outside', el('summary', '', auto ? `まんなかから線の届かないもの（${a.apart.length}）` : `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
+  const outside = el('details', 'pr-outside', el('summary', '', auto ? `${core}から線の届かないもの（${a.apart.length}）` : `迷って層に入れていないもの（${undecided.length}）と、線の届かないもの（${a.apart.length}）`),
     ...(auto ? [] : [el('p', 'pr-info__head', '迷って層に入れていないもの'), names(undecided, wait), el('p', 'pr-info__head', '層の中へ届く線の無いもの')]), names(a.apart));
   root.append(el('div', 'pr-tools', set, el('label', '', '選ぶ ', select), clear, tools2, tools3),
     el('p', 'pr-kinds', ...KINDS.map(([name, key, sign]) => el('span', '', el('b', `pr-c-${key}`, sign), ` ${name}`))),

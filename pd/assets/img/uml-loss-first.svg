@@ -22,9 +22,10 @@
 <text class="uml-link__name" x="40" y="381" font-size="15" fill="#0f172a">自我の発達段階とは</text>
 <path transform="translate(310 356) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="interpersonal-abilities.html" aria-label="「人と関わる力は、どう研究されてきたか」のページへ"><title>「人と関わる力は、どう研究されてきたか」のページへ</title>
+<a class="uml-link" href="interpersonal-abilities.html" aria-label="「人と関わる力の研究を、人間関係のスキルにつなぐ」のページへ"><title>「人と関わる力の研究を、人間関係のスキルにつなぐ」のページへ</title>
 <rect x="30" y="406" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="435" font-size="13" fill="#0f172a">人と関わる力は、どう研究されてきたか</text>
+<text class="uml-link__name" x="40" y="426" font-size="13" fill="#0f172a">人と関わる力の研究を、</text>
+<text class="uml-link__name" x="40" y="442" font-size="13" fill="#0f172a">人間関係のスキルにつなぐ</text>
 <path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>

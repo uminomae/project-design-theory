@@ -342,7 +342,7 @@ In this view, 2 people, for whom there is not yet a third axis (a place to land)
 
 **One honest reservation about the third party.** That "a third party enters and it closes as in `i·j = k`" is not always a good landing. Even if it is mathematically guaranteed that it "closes", whether that way of closing is good for the relationship is another matter (in Simmel's theory of the triad, the third party may become a mediator, one who profits from the others' quarrel, or one who divides and rules).
 
-This fluctuation of 2 people is not a defect. It is a phase of destructive and uncertain creativity. Overlaid on the picture that the sister inquiry ([What Is Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)) sees in the process of creation, it becomes this: the open back-and-forth of 2 people is the wave and fluctuation; the moment the 3rd person stands is the edge (connection, the right angle out of the plane); and landing and sublation are the vortex. 2 people are the phase of the wave and 3 people are the smallest structure in which a vortex stands, so their roles differ.
+This fluctuation of 2 people is not a defect. It is a phase of destructive and uncertain creativity. Overlaid on the picture that the sister inquiry ([Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)) sees in the process of creation, it becomes this: the open back-and-forth of 2 people is the wave and fluctuation; the moment the 3rd person stands is the edge (connection, the right angle out of the plane); and landing and sublation are the vortex. 2 people are the phase of the wave and 3 people are the smallest structure in which a vortex stands, so their roles differ.
 
 **pjdhiro's impression (translated by Claude):** Lately I think more often about the destructive, uncertain creativity of 2 people. **I dislike it, but it is not bad.** A viewpoint like Klein's undifferentiated state of mother and child. And the creativity of two is what the inquiry into creation calls **fluctuation, wave and vortex**. (2026-07-03)
 
@@ -918,7 +918,7 @@ This reader stands at the crossing of inquiries that have been going on.
 
 - **[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/?lang=en)**: The place that digs into "what is consciousness?" from the supposition about the signals of survival and trust. The starting point of this reader (the two axes of Experience A) and the two-axis view in [§1](#1-pjdhiros-question) lead here.
 - **[Project Design Theory](https://uminomae.github.io/project-design-theory/?lang=en)**: The main body to which this reader belongs. The organizational side of 3 and 7 people (quaternions and octonions) is inquired into here.
-- **[What Is Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)**: An inquiry that looks into the process of creation across 30 academic fields. This reader draws on its results as reference material.
+- **[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)**: An inquiry that looks into the process of creation across 30 academic fields. This reader draws on its results as reference material.
 
 ---
 
@@ -1381,7 +1381,7 @@ This reader is not a finished product. **The exploration still continues, and ea
 This reader is connected with two independent inquiries.
 
 - **[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/?lang=en)**: digs into "what is consciousness?" from the supposition about the signals of survival and trust.
-- **[What Is Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)**: looks into the process of creation across 30 academic fields.
+- **[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)**: looks into the process of creation across 30 academic fields.
 
 Finally, a question is returned to you who have read this. <strong>In your own teams and relationships, have you ever felt that "it suddenly ran smoothly once there were 3 of us" or that "it suddenly turned heavy once we passed 7"?</strong> That feeling may be the same thing as the structure this reader is looking for, or it may have an entirely different reason. Either way, for this exploration it is the next clue.
 

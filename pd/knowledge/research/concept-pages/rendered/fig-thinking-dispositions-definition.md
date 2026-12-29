@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「思考を動かす構えと体力」
-- 性質（属性）：「何か」
+- 性質（属性）：「定義」
 - つながり（関連）：「ソフトスキル・非認知能力」「心理的防衛機制」「自我の発達段階」「メタ認知」「内発的動機」
 - 制約：「技能があれば、使う気質もあると読まない」
 - 下位の組（面）：「考えるべき場面に気づくこと」「考えに向かい楽しむこと」「長く続けること」「それを支える体の状態」
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>思考を動かす構えと体力のクラス図</b> <a class="info-i" href="#fig-thinking-dispositions-definition-props" aria-label="思考を動かす構えと体力のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-dispositions-definition" data-zoom data-zoom-title="思考を動かす構えと体力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 676" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="思考を動かす構えと体力のクラス。性質は 何か：能力が、ある場面で実際に働くかどうかを左右するもの。下位の組 {incomplete, overlapping}「面」に、考えるべき場面に気づくこと・考えに向かい楽しむこと・長く続けること・それを支える体の状態。ソフトスキル・非認知能力・心理的防衛機制・自我の発達段階・メタ認知・内発的動機への関連の線と、制約 {技能があれば、使う気質もあると読まない}。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 676" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考を動かす構えと体力」のクラスがあります。性質は、「定義」（能力が、ある場面で実際に働くかどうかを左右するもの）です。下位の組「面」に、「考えるべき場面に気づくこと」「考えに向かい楽しむこと」「長く続けること」「それを支える体の状態」が並びます。つながりの線が、「ソフトスキル・非認知能力」（構えや気質に付けた名前と、測ろうとしてきたこと）、「心理的防衛機制」（心が自分を守る仕方が、考えの受け取り方に入り込む）、「自我の発達段階」（心の育ちの段階が、考えの受け取り方に入り込む）、「メタ認知」（自分の考えを自分で見る働き）、「内発的動機」（取り組む気持ちの源の一つ）へ伸びます。読み違えを止める一つの制約の注があります：「技能があれば、使う気質もあると読まない」。">
 <rect width="1440" height="676" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="112" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考を動かす構えと体力</text>
@@ -25,7 +25,7 @@
 <polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="564.4" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か = 能力が、ある場面で実際に働くかどうかを左右するもの</text>
+<text x="564.4" y="208" font-size="19" text-anchor="start" fill="#0f172a">定義 = 能力が、ある場面で実際に働くかどうかを左右するもの</text>
 <a class="uml-link" href="soft-skills.html" aria-label="ソフトスキル・非認知能力のページへ"><title>ソフトスキル・非認知能力のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">ソフトスキル・</text>

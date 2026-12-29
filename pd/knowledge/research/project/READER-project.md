@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="susumekata.html#ps-project">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の案内 — 概論：プロジェクトとは</span><span class="reader-linkcard__sub">プロジェクトという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の目次 — 概論：プロジェクトとは</span><span class="reader-linkcard__sub">プロジェクトという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project</span></span>
 </a>
 </div>
 
@@ -30,6 +30,12 @@
 <!--UML:attr 向かう先 | 独自の成果とその先の価値-->
 
 <!--FIGURE:project-definition-->
+
+<details><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+🚧 工事中です。
+
+</details>
 
 ## 団体の定義に共通すること
 
@@ -90,6 +96,20 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 </details>
 <!--UML:genset 言い方 | PMI・APM・AXELOS・英国政府・日本語の辞書・このサイトの一旦の定義 | このサイトの一旦の定義-->
+
+## プロジェクトという語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## なぜ、プロジェクトという語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
 
 ## 成果は、どこまで先を見るか
 
@@ -155,12 +175,19 @@ PMI は、プロジェクトの例に、ゲームの開発、建物の建設、�
 
 このサイトは、さらに研究や人生のような営みにも、似た形を手がかりに広げて考えています。
 
+## 創造の5段階にあてはめると
+
+<!--CP:five-stages-->
+<!--OPEN-->
+
+🚧 工事中です。
+
 ## 段階によって、どう受け取られうるか
 
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-同じ「プロジェクト」や「成果」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン論の案内](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
+同じ「プロジェクト」や「成果」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン論の目次](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
 
 <details class="ps-sub" open><summary>プロジェクト</summary>
 
@@ -183,3 +210,17 @@ PMI は、プロジェクトの例に、ゲームの開発、建物の建設、�
 </details>
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
+
+## 保持論点
+
+<!--CP:open-questions-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## このページの作り方
+
+<!--CP:how-made-->
+<!--OPEN-->
+
+🚧 工事中です。

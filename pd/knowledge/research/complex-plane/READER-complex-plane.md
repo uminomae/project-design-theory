@@ -1,4 +1,4 @@
-# 複素平面の案内
+# 複素平面の目次
 
 <div class="reader-lead glow-card" id="cp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、複素数が関わる数学の法則を分野で絞らずに十七並べ、法則ごとに、人の意識やプロジェクトの駆動源に仮に当てて考えるページへ案内しています。</p>
@@ -23,7 +23,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="man.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">数学の関数を、man の書き方で読む</span><span class="reader-linkcard__sub">数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/man.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">数学の関数を、man の書き方につなぐ</span><span class="reader-linkcard__sub">数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/man.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="orthogonal-axis-tools.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">直交する軸とは</span><span class="reader-linkcard__sub">虚軸・四元数・時間と空間・交流などを、素朴な言葉と数学の二段で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html</span></span>

@@ -142,7 +142,7 @@ From these two, Part 2 thinks about Love from the side of matter. Physics may fe
 
 <!--OPEN-->
 
-"What Is Creation" holds that creation proceeds field → wave → edge → vortex → bundle.
+"Exploring Creation" holds that creation proceeds field → wave → edge → vortex → bundle.
 
 The body of this chapter has been moved to a separate page.
 
@@ -371,9 +371,13 @@ Sources: [Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptiv
 
 <!--OPEN-->
 
-People sometimes feel from inside that something is missing or does not fit. There is an example in which someone decided to withdraw while still unable to put into words what did not fit.
+People sometimes feel from inside that something is missing or does not fit. Sometimes they feel this even when, in terms of gain and loss, nothing is troubling them.
 
-In the 1980s, Klein and colleagues interviewed fireground commanders about how they had made their decisions. One lieutenant, on the ground floor of a house, noticed that water on the visible flames did not work as expected, and that the room was unusually hot and unusually quiet. Without knowing what was happening, the lieutenant ordered the crew out of the house. Within a minute of their getting out, the floor collapsed. The seat of the fire was in the basement, where the lieutenant had not expected it. The lieutenant described the decision as coming from a "sixth sense". There was no fire in the basement in the lieutenant's thinking. Even so, this reader reads it as something not fitting having been received.
+Near the end of Shakespeare's *Hamlet*, Prince Hamlet is invited to a fencing match. His opponent, Laertes, has had his father killed by Hamlet. Those placing the wager are Laertes and the king, Hamlet's uncle. Hamlet says that if he loses he will gain nothing but his shame and the odd hits, and he also expects to win. Even so, he lets slip to his friend Horatio "how ill all's here about my heart". He does not say what it is that feels ill.
+
+Horatio tries to stop him: if your mind dislikes anything, obey it. Hamlet goes to the match. Laertes says that he receives the offered love like love and will not wrong it, and takes up his foil. The foil was poisoned. He had plotted it with the king.
+
+Seen on the axis of gain and loss, there is no reason strong enough to decline the match. What was going against him was on another axis, that of relations with people: whether the other person could be trusted. That is how this reader reads it; Hamlet does not say so himself.
 
 How does pjdhiro feel that lack in the body?
 
@@ -381,7 +385,7 @@ How does pjdhiro feel that lack in the body?
 
 The imaginary axis is an axis standing at right angles to the original number line, and its value, measured on the original axis, comes out as 0. It is like how, measuring height from above a map, even the highest mountain comes out as 0. Measured with words and numbers it is 0, and yet the body is receiving something: that is the shape of this image.
 
-The map of the house in the lieutenant's head had no fire from the basement. Comparing flames, water and heat on that map, the fire in the basement appears nowhere. On the map it is 0. Even so, the heat and the quiet were arriving from a direction not on the map. This is not to say that bodily feelings are always right. What is seen here is the shape in which what was received had no place on the map of thought.
+However long one compares the gains and losses of the match, the ill feeling Hamlet had does not appear there. On the axis of gain and loss it is almost 0. Even so, the feeling was arriving from a direction not on that axis. This is not to say that bodily feelings are always right. What is seen here is the shape in which what was received had no place on the axis of gain and loss.
 
 pjdhiro sees that when thoughts and the mind part from the signals welling up in the body, people tend to feel that something is lacking. ["Kesson-Driven Thinking"](https://uminomae.github.io/project-design-theory/ks/) (in Japanese) calls this lack *kesson* (a lack or deficit). It does not fix kesson in one sentence, but lines up pjdhiro's ways of putting it as aspects of kesson. The image above is one of them; others include "Among the things perceived on the real axis, something that was defined as zero because it was zero and treated as meaningless or valueless actually had meaning on the imaginary axis. I think something like that is kesson" and "Feeling a sense of something being off, or of lack. Error is one of those." (translated by Claude). Kesson is also something noticed through error against prediction.
 
@@ -432,11 +436,9 @@ The stability of "one cannot see ahead, and yet one is stable", touched on in [S
 
 <details><summary>Sources</summary>
 
-On the lieutenant's example at the head of the chapter, the report reads the cue as a departure from the pattern in which heat, sound and water usually go together.
+<!--REF:Psychology-->
 
-<!--REF:Decision-making and bias-->
-
-Sources: [Klein, Calderwood & Clinton-Cirocco (1988)](https://apps.dtic.mil/sti/pdfs/ADA199492.pdf) *Rapid Decision Making on the Fire Ground*, Technical Report 796, U.S. Army Research Institute (full text checked against [the record of the DTIC PDF in the Internet Archive's Wayback Machine](https://web.archive.org/web/20240216151226/https://apps.dtic.mil/sti/pdfs/ADA199492.pdf) (16 February 2024); the order to leave the house, the floor collapsing, the fire being in the basement, the "sixth sense", and the reading that a departure from the pattern of heat, sound and water was the cue on p.13; the interview summary in Appendix B, Incident Summary #4, p.B-8).
+Sources: Shakespeare, *Hamlet*, Act 5, Scene 2 ([the full English text published by MIT](https://shakespeare.mit.edu/hamlet/full.html); checked against this text for the wager, the words on shame and the odd hits, "how ill all's here about my heart", Horatio's words to stop him, Laertes's reply, and the poisoned foil and the king's plot).
 
 </details>
 
@@ -450,13 +452,13 @@ The first answer that comes to mind is: inside the product. It is usual to think
 
 <a id="ldd-value"></a><strong>pjdhiro's view (translated by Claude):</strong> Value is born in the customer's consciousness. Through the signals at the stage before it.
 
-Value is a vague word in which things of different natures are mixed in one term. Let us apply the process of creation set out in ["What Is Creation"](https://uminomae.github.io/project-design-theory/cs/), field → wave → edge → vortex → bundle, to the receiving side, and follow it with the song at the head of the chapter. The song, at the stage of the edge where it meets the listener, becomes a trigger for signals to well up. What pierces the heart is the stage of the vortex, where consciousness receives the many signals that welled up as one important whole: the state of feeling value. The reputation "a great song" and the number sold are the bundle that has become words and numbers. The song did not change; the listener's field changed with the heartbreak. From meeting the same song, a different vortex from before has formed. Seen this way, the maker putting something in and the listener feeling it in their consciousness can be read as one continuous movement. When people usually say "value", the trigger at the edge, the state of the vortex, and the bundle that has become words, evaluations and prices overlap in one word, making it hard to see what is happening where.
+Value is a vague word in which things of different natures are mixed in one term. Let us apply the process of creation set out in ["Exploring Creation"](https://uminomae.github.io/project-design-theory/cs/), field → wave → edge → vortex → bundle, to the receiving side, and follow it with the song at the head of the chapter. The song, at the stage of the edge where it meets the listener, becomes a trigger for signals to well up. What pierces the heart is the stage of the vortex, where consciousness receives the many signals that welled up as one important whole: the state of feeling value. The reputation "a great song" and the number sold are the bundle that has become words and numbers. The song did not change; the listener's field changed with the heartbreak. From meeting the same song, a different vortex from before has formed. Seen this way, the maker putting something in and the listener feeling it in their consciousness can be read as one continuous movement. When people usually say "value", the trigger at the edge, the state of the vortex, and the bundle that has become words, evaluations and prices overlap in one word, making it hard to see what is happening where.
 
 Value, too, may be similar in structure to what I want to call Love: a bundle of signals hard to put into words.
 
 <details><summary>More — five stages on the receiving side</summary>
 
-Makers putting value into a product also really happens. To see how putting it in connects with what is felt in the customer's consciousness, let us divide the word "value". Applying to the receiving side the process of creation set out by ["What Is Creation"](https://uminomae.github.io/project-design-theory/cs/), field → wave → edge → vortex → bundle, seen in the fold "[Words are names for the vortices seen between the waves](ldd-creation-en.html#ldd-vortex)" in the chapter "What shape does creation take?", it can be divided, for example, as follows.
+Makers putting value into a product also really happens. To see how putting it in connects with what is felt in the customer's consciousness, let us divide the word "value". Applying to the receiving side the process of creation set out by ["Exploring Creation"](https://uminomae.github.io/project-design-theory/cs/), field → wave → edge → vortex → bundle, seen in the fold "[Words are names for the vortices seen between the waves](ldd-creation-en.html#ldd-vortex)" in the chapter "What shape does creation take?", it can be divided, for example, as follows.
 
 - Field: the situation the customer lives in, their relationships, what they know, their values. It also includes broad things such as the world, the era and culture.
 - Wave: differences arise within the field and split into customer and product. Like demand and supply, the side that seeks and the side that offers face each other.
@@ -1382,7 +1384,7 @@ This is the place to read the book by Riso and Hudson touched on in this reader 
 
 </div>
 
-A reading of the same chapter from the side of what drives creation is in the What Is Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "What is the Enneagram?" (in Japanese).
+A reading of the same chapter from the side of what drives creation is in the Exploring Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "What is the Enneagram?" (in Japanese).
 
 </details>
 
@@ -1830,9 +1832,9 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 - <span id="term-love">**Love**</span>: a word placed for now, not limited to romantic love, in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field people are in. Each is one aspect, and in Part 6 the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" lines them up with other aspects. Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them ([first appearance](ldd-concept-en.html#ldd-what)).
 - <span id="term-overlap">**Overlap of circles**</span>: a way of writing that shows what cannot be put into words by piling up the phenomena and words around it. If each exploration or word is seen as a circle, the overlap common to all the circles (the AND of a Venn diagram) shows where what I want to call Love is. It is the same shape as the ring of light in the image of a black hole showing where the center is ([first appearance](ldd-concept-en.html#ldd-overlap)).
 - <span id="term-finger">**The finger pointing at the moon**</span>: the Buddhist parable that the finger pointing at the moon is not the moon itself. Out of the concern that the more clearly something is expressed the more it is misunderstood one-sidedly, the words and hypotheses on this page are placed not as what I want to call Love itself but as fingers pointing at it ([first appearance](ldd-concept-en.html#ldd-finger)).
-- <span id="term-four">**The four explorations**</span>: "What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](ldd-concept-en.html#ldd-four)).
+- <span id="term-four">**The four explorations**</span>: "Exploring Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](ldd-concept-en.html#ldd-four)).
 - <span id="term-well">**Gravity well**</span>: a picture of a gravitational field drawn as a mortar-shaped hollow around a mass (the depth of the gravitational potential). In the picture, the center does not move, looks as if nothing is there, and cannot be seen from oneself. For more, see [What is a gravity well?](gravity-well.html) (in Japanese) ([first appearance](#ldd-well)).
-- <span id="term-five">**Field → wave → edge → vortex → bundle**</span>: the five stages of creation set out in "What Is Creation". A field appears, waves rise, different things meet at an edge, bind as a vortex, and become a new form as a bundle ([first appearance](ldd-creation-en.html#ldd-vortex)).
+- <span id="term-five">**Field → wave → edge → vortex → bundle**</span>: the five stages of creation set out in "Exploring Creation". A field appears, waves rise, different things meet at an edge, bind as a vortex, and become a new form as a bundle ([first appearance](ldd-creation-en.html#ldd-vortex)).
 - <span id="term-field">**Field**</span>: what spreads beneath, where a vortex swirls. Both the field of the five stages of creation and the field of physics are called by the same word. This is not to say they are the same thing, but to borrow a similar shape from the field of physics and look through it ([first appearance](ldd-creation-en.html#ldd-field)).
 - <span id="term-vortex">**Vortices between the waves**</span>: the image that what can be cut out with words and symbols is the world of the size people have been able to perceive, the vortices seen between the waves of the sea. Vortices are continuous with waves, and waves with the sea ([first appearance](ldd-creation-en.html#ldd-field)).
 - <span id="term-signals">**Signals of survival and trust**</span>: the two directions in which people cut out the world, set out by "What Is Consciousness": whether they can stay alive (survival), and whether they can stay connected (trust) ([first appearance](#ldd-signals)).
@@ -1871,7 +1873,7 @@ The name came first, and this year has been a search for what it is that I want 
 
 <details><summary>Looking for the driving source</summary>
 
-Because phenomena similar to the five stages of creation are common across fields, "What Is Creation" has researched similar things in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains). In the course of looking for the driving source, when trying to picture what moves things behind the sea and the waves, applying the words nothingness, zero or emptiness only caused more confusion, and pjdhiro was looking for a shape that could be grasped with the eyes and plain senses.
+Because phenomena similar to the five stages of creation are common across fields, "Exploring Creation" has researched similar things in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains). In the course of looking for the driving source, when trying to picture what moves things behind the sea and the waves, applying the words nothingness, zero or emptiness only caused more confusion, and pjdhiro was looking for a shape that could be grasped with the eyes and plain senses.
 
 <strong>pjdhiro's request (translated by Claude):</strong> A schematic diagram of the universe that draws gravity in 3D as a distortion in the z direction. What if, at its sun-like center, there were the concept of love? That the place that does not move is the driving engine. A place that is nothingness, zero, where seeing itself is hard to see from itself. Draw that.
 
@@ -1905,7 +1907,7 @@ The hypothesis "Might there be no good and bad, no rationality?" (in "[Open ques
 
 Writing something whose inside cannot be seen from its behavior. It is the same way of writing as gravity having been described by how the things it moves move, seen in the chapter "What does Love-Driven Development see as the driving source?". It was work begun as analysis, but the amount that could be handled grew, and it was the one writing who changed.
 
-The modules split out separated into What Is Creation, What Is Consciousness and Kesson-Driven Thinking. Kesson-Driven Thinking was hard to write and was redrawn many times. Trying to write the same behavior as the original, something different from the original came out: such were the twists and turns. In a dialogue on 3 November 2026, the separated roles lined up on one line as the order of one process.
+The modules split out separated into Exploring Creation, What Is Consciousness and Kesson-Driven Thinking. Kesson-Driven Thinking was hard to write and was redrawn many times. Trying to write the same behavior as the original, something different from the original came out: such were the twists and turns. In a dialogue on 3 November 2026, the separated roles lined up on one line as the order of one process.
 
 How this year was traveled is laid out in another reader, "[A year of making the app called me readable](love-trajectory.html)" (in Japanese), with pjdhiro's words for each chapter and links to the public posts and records of the time.
 
@@ -1934,7 +1936,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 
 ### The four explorations used as parts
 
-- [What Is Creation](https://uminomae.github.io/project-design-theory/cs/): an exploration comparing the five stages of creation with prior research, from a survey of [30 academic fields](https://uminomae.github.io/project-design-theory/cs/?modal=domains). [The table of the five stages](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html). The sister reader "[Vortices between the waves](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)".
+- [Exploring Creation](https://uminomae.github.io/project-design-theory/cs/): an exploration comparing the five stages of creation with prior research, from a survey of [30 academic fields](https://uminomae.github.io/project-design-theory/cs/?modal=domains). [The table of the five stages](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html). The sister reader "[Vortices between the waves](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)".
 - [What Is Consciousness](https://uminomae.github.io/project-design-theory/as/): the exploration checking, against original sources in neurophenomenology and psychology, the findings that serve as the scaffolding for the signals of survival and trust.
 - [Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/): research on kesson and holding.
 - [Isn't love like gravity?](gravity-love-en.html): the primary source for the hypothesis about the driving source. It answers, hypothetically, what the role of a manager is.

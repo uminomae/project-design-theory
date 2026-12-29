@@ -42,6 +42,7 @@ date: 2026-12-23
 
 国語辞典の「開発」は、森林や荒れ地を切り開いて田畑にすること、天然資源を生かして産業を興すこと、新しい技術や製品を考え出して実用化すること、知恵や能力を引き出すこと、を指します。ここに挙げた語義では、人が主語に立ち、土地や資源や製品を意図して変えていく行為として書かれています。同じ辞書には、物事が開き始まる、という語義も並んでいます。
 <!--UML:attr 辞書の語義 | 人が土地や資源や製品を変えていく行為。物事が開き始まる意味もある | 教科書の事実-->
+<!--UML:op 開発する | 土地や資源や製品を、意図して変えていく-->
 
 🚧 ソフトウェア開発・経済開発・人材開発など、分野ごとの言われ方は、工事中です。
 
@@ -80,7 +81,7 @@ date: 2026-12-23
 <!--CP:neighbors-->
 <!--OPEN-->
 
-<a id="dev-relation"></a>プロジェクトと計画の、今の所の定義は次のとおりです。詳しくは「[プロジェクトデザイン論の案内](susumekata.html#ps-definitions)」にあります。
+<a id="dev-relation"></a>プロジェクトと計画の、今の所の定義は次のとおりです。詳しくは「[プロジェクトデザイン論の目次](susumekata.html#ps-definitions)」にあります。
 
 - [プロジェクト](susumekata.html#ps-project)：独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。
 - [計画](susumekata.html#ps-plan)：行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。段階に分けて形式化した手続きは、計画の一つの形と見ます。
@@ -116,9 +117,17 @@ date: 2026-12-23
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発をどう見るか</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：開発という語を、この論につなぐ</span><span class="reader-linkcard__sub">事業開発は、本当に意図し、コントロールされ、意識的に可能なのか。pjdhiro の見方と、開発の広さの表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development.html</span></span>
 </a>
 </div>
+
+## やり方
+
+<!--OPEN-->
+
+- **開発する**：土地や資源や製品を、意図して変えていく。
+
+どの順で何をするかは、🚧 工事中です。
 
 ## 発達の段階によって、どう受け取られうるか
 

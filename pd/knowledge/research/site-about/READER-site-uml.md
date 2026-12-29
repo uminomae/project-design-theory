@@ -1,4 +1,4 @@
-# このサイトを、UML で読む：論の概念と、ファイルと使われ方
+# このサイトを、UML につなぐ
 
 <div class="reader-lead glow-card" id="suml-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、Claude が自分で、UML とこのサイトをつなぎ、UML の要素と印で、論の概念とファイルと使われ方を読み替えています。</p>
@@ -14,7 +14,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">UML とは</span><span class="reader-linkcard__sub">OMG が仕様を出している、システムをモデルとして描く言語を、仕様の本文で定義します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="site-architecture.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">ページの種類の案内</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ページの種類の目次</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
 </a>
 </div>
 
@@ -38,7 +38,7 @@
 
 <!--OPEN-->
 
-<div><p>上の二枚は、サイトの組み立てを描いた図で、ページの中身は描いていません。ページの中身の図は、そのページに置いています。どれも、ページに置いた印と、章・表の形から機械で描くので、ページを直すと図も直ります。</p><div class="tablefit ks-stack"><table><tr><th>ページの種類</th><th>描くもの</th><th>図のあるページ</th></tr><tr><td>概念ページ</td><td>一つのクラス（何の一種か・性質・つながり・区別・制約）</td><td>クラスの印を置いた <!--UMLN-MARK:class--> 枚（定義の図）。たとえば <a href="protected-holes.html#fig-protected-holes-definition">恐れの種類とは</a>・<a href="gravity-well.html#fig-gravity-well-definition">重力の井戸とは</a>・<a href="trust.html#fig-trust-definition">信頼とは</a>・<a href="effectuation.html#fig-effectuation-definition">エフェクチュエーションとは</a>・<a href="falling.html#fig-falling-definition">Falling とは</a>・<a href="emotional-processing.html#fig-emotional-processing-definition">感情処理とは</a>・<a href="shadow.html#fig-shadow-definition">シャドーとは</a>・<a href="defense-mechanisms.html#fig-defense-mechanisms-definition">心理的防衛機制とは</a>・<a href="kousou.html#fig-kousou-definition">構想とは</a>・<a href="leadership.html#fig-leadership-definition">リーダーシップとは</a>・<a href="design.html#fig-design-definition">デザインとは</a>・<a href="heart-sutra.html#fig-heart-sutra-definition">般若心経とは</a>・<a href="information-processing.html#fig-information-processing-definition">情報処理とは</a></td></tr><tr><td>やり方</td><td>クラスの操作と、操作が頼るやり方（«use»）・考え方（«つながり»）。やり方のページ <!--UMLN-PROC--> 枚のうち、印を置いたのは右の <!--UMLN-MARK:operations--> 枚で、ほかには、まだ当てていない</td><td><!--UMLN-PAGES:operations/proc--></td></tr><tr><td>アダプタ</td><td>切り口の約束（«interface»）と、それを満たす見方</td><td><!--UMLN-PAGES:interface/adapter--></td></tr><tr><td>テストコード</td><td>使う前の制約・使うときの条件・確かめる場合</td><td><!--UMLN-PAGES:tests/test-->。言葉ごとの項目のテストコードは、目次の <a href="mind-state-words.html#fig-mind-state-words-uml">心の状態で誤解される言葉の案内</a></td></tr><tr><td>記録（一度当てて確かめた結果）</td><td>読むときの制約・見たもの・確かめた場合</td><td><!--UMLN-PAGES:results/log--></td></tr><tr><td>記録</td><td>同じ型の、時ごとの姿（実例）</td><td><!--UMLN-PAGES:instances/log--></td></tr></table></div><p>図は、ページの種類ごとに、UML の別の要素で描いています。種類の決まりは「<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a>」にあります。</p></div>
+<div><p>上の二枚は、サイトの組み立てを描いた図で、ページの中身は描いていません。ページの中身の図は、そのページに置いています。どれも、ページに置いた印と、章・表の形から機械で描くので、ページを直すと図も直ります。</p><div class="tablefit ks-stack"><table><tr><th>ページの種類</th><th>描くもの</th><th>図のあるページ</th></tr><tr><td>概念ページ</td><td>一つのクラス（何の一種か・性質・つながり・区別・制約）</td><td>クラスの印を置いた <!--UMLN-MARK:class--> 枚（定義の図）。たとえば <a href="protected-holes.html#fig-protected-holes-definition">恐れの種類とは</a>・<a href="gravity-well.html#fig-gravity-well-definition">重力の井戸とは</a>・<a href="trust.html#fig-trust-definition">信頼とは</a>・<a href="effectuation.html#fig-effectuation-definition">エフェクチュエーションとは</a>・<a href="falling.html#fig-falling-definition">Falling とは</a>・<a href="emotional-processing.html#fig-emotional-processing-definition">感情処理とは</a>・<a href="shadow.html#fig-shadow-definition">シャドーとは</a>・<a href="defense-mechanisms.html#fig-defense-mechanisms-definition">心理的防衛機制とは</a>・<a href="kousou.html#fig-kousou-definition">構想とは</a>・<a href="leadership.html#fig-leadership-definition">リーダーシップとは</a>・<a href="design.html#fig-design-definition">デザインとは</a>・<a href="heart-sutra.html#fig-heart-sutra-definition">般若心経とは</a>・<a href="information-processing.html#fig-information-processing-definition">情報処理とは</a></td></tr><tr><td>やり方</td><td>クラスの操作と、操作が頼るやり方（«use»）・考え方（«つながり»）。やり方のページ <!--UMLN-PROC--> 枚のうち、印を置いたのは右の <!--UMLN-MARK:operations--> 枚で、ほかには、まだ当てていない</td><td><!--UMLN-PAGES:operations/proc--></td></tr><tr><td>アダプタ</td><td>切り口の約束（«interface»）と、それを満たす見方</td><td><!--UMLN-PAGES:interface/adapter--></td></tr><tr><td>テストコード</td><td>使う前の制約・使うときの条件・確かめる場合</td><td><!--UMLN-PAGES:tests/test-->。言葉ごとの項目のテストコードは、目次の <a href="mind-state-words.html#fig-mind-state-words-uml">心の状態で誤解される言葉の目次</a></td></tr><tr><td>記録（一度当てて確かめた結果）</td><td>読むときの制約・見たもの・確かめた場合</td><td><!--UMLN-PAGES:results/log--></td></tr><tr><td>記録</td><td>同じ型の、時ごとの姿（実例）</td><td><!--UMLN-PAGES:instances/log--></td></tr></table></div><p>図は、ページの種類ごとに、UML の別の要素で描いています。種類の決まりは「<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a>」にあります。</p></div>
 
 <details id="suml-i-concept" data-peek hidden><summary>論の概念の UML の図の読み方</summary>
 
@@ -54,11 +54,11 @@
 
 このサイトの四つの見方のうち、型と実例、「の一種」、振る舞い（操作）を分けて描くのは、UML の見方です。「の部分」（全体と部分の関係）は、本文が段や要素として挙げているものだけに描きます。たとえば「<a href="emotional-processing.html#fig-emotional-processing-definition">感情処理とは</a>」の、処理の段です。
 
-概念ページとやり方のページには、ほかのページとどう関わるかを、「関連」の印で書いています。この印を線にして、クラスを一枚の図に並べたのが、下の「UML 全体図の案内」です。並べ方の輪と球の殻は UML の書き方に無いので、UML の図には数えていません。
+概念ページとやり方のページには、ほかのページとどう関わるかを、「関連」の印で書いています。この印を線にして、クラスを一枚の図に並べたのが、下の「UML 全体図の目次」です。並べ方の輪と球の殻は UML の書き方に無いので、UML の図には数えていません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="uml-overview.html" data-uml-overview-peek>
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML 全体図の案内</span><span class="reader-linkcard__sub">同じクラスを、見方ごとに並べ替えた図で見ます（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML 全体図の目次</span><span class="reader-linkcard__sub">同じクラスを、見方ごとに並べ替えた図で見ます（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
 </a>
 </div>
 

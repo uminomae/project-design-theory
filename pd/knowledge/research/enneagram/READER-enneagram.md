@@ -15,7 +15,7 @@
 エニアグラムは、人の性格を九つの型で描く類型です。どの型にも、根の恐れと根の願いがあり、強みと「囚われ」があります。エニアグラム研究所は、囚われを、自分の本質とのつながりを失った痛みに、感情の面で対処するやり方だと説明しています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もあります。ただし、対応は一対一ではなく、確かめた研究はまだ少ないです。
 </div>
 <!--UML:class エニアグラム-->
-<!--UML:attr 描くもの | 性格を九つの型で-->
+<!--UML:op 性格を描く | 性格を九つの型で描く-->
 <!--UML:attr 型ごとの中身 | 強みと囚われ-->
 <!--UML:attr 囚われ | 痛みに対処するやり方-->
 <!--UML:attr 型の中 | 健全さの九つのレベル-->
@@ -368,7 +368,7 @@ pjdhiro は、リソのエニアグラムを実践でどう使ってきたので
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは：「自我の発達段階」と「発達のレベル（リソ）」は、どこが違うか</span><span class="reader-linkcard__sub">型とレベルを掛けて、いまの心の状態を見直します。「自我の発達段階」と「発達のレベル（リソ）」の違いの表もあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html#自我の発達段階と発達のレベルリソはどこが違うか</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#掛け合わせて見る三つのページ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階と性格を、恐れから読む：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階と性格を、恐れにつなぐ：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
 </a>
 </div>
 
@@ -379,6 +379,14 @@ pjdhiro は、リソのエニアグラムを実践でどう使ってきたので
 出典：The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works)」の「The Levels of Development」の節（2026-11-14 に本文を確認）／レベル 9 と障害の名＝The Enneagram Institute の型ごとのページの「Levels of Development」の節（[型 1](https://www.enneagraminstitute.com/type-1/)・[型 2](https://www.enneagraminstitute.com/type-2/)・[型 3](https://www.enneagraminstitute.com/type-3/)・[型 4](https://www.enneagraminstitute.com/type-4/)・[型 5](https://www.enneagraminstitute.com/type-5/)・[型 6](https://www.enneagraminstitute.com/type-6/)・[型 7](https://www.enneagraminstitute.com/type-7/)・[型 8](https://www.enneagraminstitute.com/type-8/)・[型 9](https://www.enneagraminstitute.com/type-9/)。2026-12-25 に本文を確認）／どの型にも共通の成長の道＝[Daniels et al. (2018)](https://doi.org/10.1007/s10804-018-9289-x)（[出版社の公開の版](https://link.springer.com/article/10.1007/s10804-018-9289-x)で確認。p.232）／ICD-11＝[Bach et al. (2022)](https://doi.org/10.1186/s40479-022-00182-0)（[PMC8973542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973542/) の本文で確認）
 
 </details>
+
+## やり方
+
+<!--OPEN-->
+
+- **性格を描く**：性格を九つの型で描く。
+
+どの順で何をするかは、🚧 工事中です。
 
 ## 段階によって、どう受け取られうるか
 

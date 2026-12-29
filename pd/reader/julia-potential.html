@@ -58,7 +58,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/julia-potential.jpg">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-20">
-    <meta property="article:modified_time" content="2026-12-26">
+    <meta property="article:modified_time" content="2026-12-28">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-20",
-          "dateModified": "2026-12-26",
+          "dateModified": "2026-12-28",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "ジュリア集合"}, {"@type": "Thing", "name": "美"}, {"@type": "Thing", "name": "愛"}, {"@type": "Thing", "name": "神"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -180,14 +180,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-26<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/julia-potential/READER-julia-potential.md">ver. 1.177</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/julia-potential/READER-julia-potential.md">GitHub の原稿</a><br>
                 注記：<b>探索中のノートです。</b>このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
             </div>
             <header class="reader-hero">
-                <h1>起業家の漸化式と、ジュリア集合 <span class="reader-version" data-reader-version="1.215" title="版。直すたびに 0.001 上がります">ver. 1.215</span></h1>
+                <h1>起業家の漸化式と、ジュリア集合 <span class="reader-version" data-reader-version="1.216" title="版。直すたびに 0.001 上がります">ver. 1.216</span></h1>
                 <p class="reader-subtitle">起業家を駆るものは、ジュリア集合のような、神・愛・美のポテンシャルか</p>
             </header>
             <article class="reader-article prose-block">
@@ -201,6 +201,7 @@
 <p>図を一つ動かしながら読む、<a href="julia-potential-hs.html">高校生向けのやさしい解説</a>もあります。</p>
 </div>
 
+<figure class="reader-og"><img src="../assets/ogp/julia-potential.jpg" width="1200" height="630" alt="起業家の漸化式と、ジュリア集合 — 紺色の宇宙に、金色に光るフラクタルの枝と中心へ寄る点の渦、曲がった格子、後置再帰の疑似コードを重ねた、生成 AI（Gemini）で作った絵" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p>起業家の歩みをジュリア集合の式に当てはめる、と聞くと、こじつけに見えるかもしれません。このページを読む効果について、pjdhiro はこう見ています。</p>
@@ -280,7 +281,7 @@
 <text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">意味を決めずに抱えたまま進むところ</text>
 <text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">が重なって見える</text>
 <polyline points="230,66.0 476,66.0 592.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -455,7 +456,7 @@ function 試す(いまの所):
 
 <details class="acc"><summary>詳しく — 探して選ぶより、変えていく（サラスバシーとデュー）</summary>
 
-<p>サラスバシーとデューは、のちに、新しい市場は、ありうる市場の全体を探して選ぶこと（探索と選択）より、手元の現実を変えていくこと（変換）で生まれる、と見ました（2005）。見つけたものから次の木が立つ、という絵は、この変換の見方とも重なって見えます。Love駆動開発でも、pjdhiro は、ほどける・離れる・戻ることを開発に入れ、そのイメージを深さ優先探索で言っています（「<a href="ldd-development.html#ldd-development-when">Love駆動開発：開発をどう見るか</a>」）。</p>
+<p>サラスバシーとデューは、のちに、新しい市場は、ありうる市場の全体を探して選ぶこと（探索と選択）より、手元の現実を変えていくこと（変換）で生まれる、と見ました（2005）。見つけたものから次の木が立つ、という絵は、この変換の見方とも重なって見えます。Love駆動開発でも、pjdhiro は、ほどける・離れる・戻ることを開発に入れ、そのイメージを深さ優先探索で言っています（「<a href="ldd-development.html#ldd-development-when">Love駆動開発：開発という語を、この論につなぐ</a>」）。</p>
 </details>
 
 <p>この三つの木を、過去・今・未来の時間の向きで並べ直すと何が見えるかは、<a href="no-road-ahead.html#nr-search">時間とは：時間の向き - 僕の前に道はない</a>で見ています。</p>
@@ -498,7 +499,7 @@ while 決めた歩数まで:
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>思想や DNA というものは、何でもいいけど、実軸、認知できるものだけを切り取った概念じゃないか？ 波間の渦のように、渦以外の波の存在が抜けているのではないか？ というのが、認知し得ない面。</p>
 </blockquote>
-<p>「波間の渦」の渦と波は、「<a href="../cs/">創造とは</a>」が創造の五つの段（場・波・縁・渦・束）に置く語です。</p>
+<p>「波間の渦」の渦と波は、「<a href="../cs/">創造の探索</a>」が創造の五つの段（場・波・縁・渦・束）に置く語です。</p>
 <p>そう置いたあと、二乗の所で、pjdhiro はこう問いました。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の問い：</strong>z の二乗に当てはまる、現実世界の起業家の行動が見つかるといいんだよね。心理面でも良いので。</p>
@@ -605,7 +606,7 @@ while 決めた歩数まで:
 <p><strong>pjdhiro の見方：</strong>＋の符号しかない物理の概念って、今のところ、それ（重力）が一番有名では？ 確認されていることの中では。</p>
 </blockquote>
 <p>電気の力には、引き合う向きと退け合う向きがありますが、重力のもとになる質量には、知られている限り、符号が一つしかありません。式で符号が一つに当たるのは、<code>c</code> がいつも足され、引かれることが無い所だ、と見ます。<code>c</code> = −1 や −0.8 + 0.16i のように値に − が付いていても、それは引き寄せる向き（左や下）を表すだけで、一歩ごとに、その向きへ同じだけ足されます。</p>
-<p>Love駆動開発で、pjdhiro は、同じ駆動が、成果と呼ばれる向きにも、お金や名誉や権力の向きにも、知識や子孫のようなお金にならないものの向きにもドリフトする、と見ています。どの向きも、善悪でなく、同等の現れと見ます（「<a href="ldd-drivers.html#ldd-drift">Love駆動開発：経営学は、何を駆動源と見てきたか</a>」で引いた見方）。式でも、<code>c</code> の値に、良い値と悪い値はありません。違う <code>c</code> は、違う形を残すだけです。</p>
+<p>Love駆動開発で、pjdhiro は、同じ駆動が、成果と呼ばれる向きにも、お金や名誉や権力の向きにも、知識や子孫のようなお金にならないものの向きにもドリフトする、と見ています。どの向きも、善悪でなく、同等の現れと見ます（「<a href="ldd-drivers.html#ldd-drift">Love駆動開発：経営学の駆動源を、この論につなぐ</a>」で引いた見方）。式でも、<code>c</code> の値に、良い値と悪い値はありません。違う <code>c</code> は、違う形を残すだけです。</p>
 </details>
 
 <p>式の数学そのものは、「Love駆動開発：五つの視点で見る」の章「<a href="ldd-viewpoints.html#ldd-math">数学の視点で見る</a>」で見ています。この置き方を意思決定に当てた仮の案は、「<a href="decision-circle.html">決めることを、円と二つの軸で見る（仮案１）</a>」にあります。</p>
@@ -750,7 +751,7 @@ while 続ける:
 <li>残ると遠ざかる：<code>c</code> を足すくり返しで、外へ出ずに残るのは、関わりが続いて形になること、外へ遠ざかるのは、散って切れること、と当ててみることができます。</li>
 <li>駆動源：境目の形を決めているのは <code>c</code> です。同じ <code>c</code> なら、ほとんどどの値から遡っても、同じ境目に寄ります（<code>c = 0</code> で 0 から遡るときのように、動かない例外があります）。</li>
 <li>場：境目は、遠くへ行きそうで行かない所で、認知されなかった道の散る所です。pjdhiro は 2025 年の記事で、そこを「創造が生まれる土壌」と見ました。</li>
-<li>渦：前へ打った渦は、「<a href="../cs/">創造とは</a>」が五つの段に置く渦かもしれない、と pjdhiro は見ています。第五部では、渦の語を、<code>z</code> の値を打った見た目の形（軌跡の渦）と、五つの段の渦（散逸構造）とに分けて読み直します（第五部の<a href="#jp-sea">海の比喩の段</a>）。</li>
+<li>渦：前へ打った渦は、「<a href="../cs/">創造の探索</a>」が五つの段に置く渦かもしれない、と pjdhiro は見ています。第五部では、渦の語を、<code>z</code> の値を打った見た目の形（軌跡の渦）と、五つの段の渦（散逸構造）とに分けて読み直します（第五部の<a href="#jp-sea">海の比喩の段</a>）。</li>
 </ul>
 <details class="acc"><summary>詳しく — よく見るジュリア集合の絵と、ほかの c（c を選ぶ地図）</summary>
 
@@ -800,7 +801,7 @@ while 続ける:
 <p>この部は、この仮説を述べます。美は、美しさと恐ろしさの入り乱れたところから出るのではないか。その出てくる場は、神や愛の出てくる場と同じで、ジュリア集合のような形をしているのではないか。もしもそうなら、愛で駆動するプロジェクトの場の形も、そこから生まれ、どの大きさでも同じ形が現れるのではないか。そうであれば、美は、起業家を駆るエネルギーに近いのかもしれない。あいだには飛躍があります。</p>
 <details class="acc"><summary>詳しく — この仮説の出どころ（創造の五つの段と、30 の分野）</summary>
 
-<p>pjdhiro は、ジュリア集合を見て、創造の五つの段（場・波・縁・渦・束）の着想を得ました。そのあと「<a href="../cs/">創造とは</a>」で 30 の分野の論を調べる中で、似た構造が、いろいろな分野に見つかってきました。この部の仮説は、その延長にある着想です。</p>
+<p>pjdhiro は、ジュリア集合を見て、創造の五つの段（場・波・縁・渦・束）の着想を得ました。そのあと「<a href="../cs/">創造の探索</a>」で 30 の分野の論を調べる中で、似た構造が、いろいろな分野に見つかってきました。この部の仮説は、その延長にある着想です。</p>
 </details>
 
 </div></details><details class="sec" id="美は恐ろしさの入り乱れたところから出るのか"><summary><h2 class="sec-h2">美は、恐ろしさの入り乱れたところから出るのか</h2></summary><div class="secbody">
@@ -895,7 +896,7 @@ while 続ける:
 <li>偽ディオニュシオス『神名論』第 4 章（5 世紀末〜6 世紀ごろ）：神を善・美・愛の名で呼ぶ。美は、すべてのものを自分のほうへ呼び寄せるので「美」と呼ばれ、すべては美と善への憧れに動かされる（<a href="https://archive.org/details/dionysiusareopag00dion">ロルト訳 1920 の走査</a>。7 節 p.95・10 節 pp.99–102。ギリシア語の原典とは照らしていません）</li>
 <li>プラトン『饗宴』：愛する人たちが目指すのは、美の中で生むこと。美を順に見ていく人は、終わりに突然、美そのものを見る（<a href="http://classics.mit.edu/Plato/symposium.html">ジョウエット訳</a>。ディオティマの話の段）</li>
 <li>エンペドクレス（紀元前 5 世紀）：愛が渦の中心に達したとき、すべてが集まって一つになる（<a href="https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas">バーネットの英訳</a>。断片 35・p.211）</li>
-<li>パース「進化的な愛」（1893）：愛の運動は円く、作ったものを独立へ押し出すことと、調和へ引き寄せることが、一つの衝動の中にある（<a href="../translations/peirce-evolutionary-love-ja.html">原文と対訳</a>。p.177。読み物「<a href="peirce-love-abduction.html#pa-love">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a>」）</li>
+<li>パース「進化的な愛」（1893）：愛の運動は円く、作ったものを独立へ押し出すことと、調和へ引き寄せることが、一つの衝動の中にある（<a href="../translations/peirce-evolutionary-love-ja.html">原文と対訳</a>。p.177。読み物「<a href="peirce-love-abduction.html#pa-love">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ</a>」）</li>
 </ul>
 <p>三つを一つの源に重ねる所、愛と美を生み出すことと結ぶ所、愛を渦や円い動きとして書く所を借ります。その源の形をジュリア集合のようなものに見て、式の渦と重ねるのは、このページの仮説です。どれも本文で照らしました。訳は Claude。</p>
 </details>
@@ -1051,7 +1052,7 @@ while 続ける:
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>北極星よりも渦がいい。渦を巻くのは、中心に何かがあるからかもしれないが、周辺に揺らぎがあるから、という視点が生まれるから。中心にあるのではなく、周囲にあるとしたい。発散と収束のあいだの雲というよりも、渦という方が私に近い。</p>
 </blockquote>
-<p>海の比喩は、pjdhiro の論の基礎にある見方で、pjdhiro はこれを基本の視点にしています。「<a href="../cs/#model-section">創造とは</a>」は、創造を五つの段（場・波・縁・渦・束）で見ています。場は、波が立つ前の、安定した海のような状態です。波は、状況が変わり、差が分かれて向かい合うことです。縁は、異質なものが出会い、ぶつかる境目です。渦は、二つが見分けられるのに、一つであるかのようにまとまることです。束は、新しい形として残る集まりで、それがまた次の場になります。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見えます。順番に進むとも、全部が同時並行だとも言い切れません。</p>
+<p>海の比喩は、pjdhiro の論の基礎にある見方で、pjdhiro はこれを基本の視点にしています。「<a href="../cs/#model-section">創造の探索</a>」は、創造を五つの段（場・波・縁・渦・束）で見ています。場は、波が立つ前の、安定した海のような状態です。波は、状況が変わり、差が分かれて向かい合うことです。縁は、異質なものが出会い、ぶつかる境目です。渦は、二つが見分けられるのに、一つであるかのようにまとまることです。束は、新しい形として残る集まりで、それがまた次の場になります。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見えます。順番に進むとも、全部が同時並行だとも言い切れません。</p>
 <p>この見方で、骨組みを言い直してみます。出発点の雲（宇宙の場）は、海に当たります。一歩ごとに放たれ、円を超えて散るものと残るものに分かれていくのは、波が立ち、差が分かれていくことに当たります。縁（ジュリア集合）は、散る向きと寄る向きがぶつかる境目です。「私」（円の雲）は、海の比喩で言い直すと、縁の揺らぎに巻かれて立つ渦なのかもしれません。カードの「発散と収束のあいだの雲」は、縁に残る点の雲のことで、円の雲のことではありません。渦を巻かせているのは、中心の一点ではなく、周りの揺らぎなのかもしれない、という読みです。式で確かなことは、内側の点が寄っていく所（くり返しても外へ出ない所）の境が、散りも、その一点へ寄りもしない点が集まった縁であることと、寄っていく一点の位置も縁の形も <code>c</code> が決めることです。</p>
 <p>渦の語には、二つの意味が重なります。一つは、第三部の図で見た、前へ打った点が回りながら一点へ寄る、見た目の形です（軌跡の渦）。もう一つは、創造の五つの段の渦で、エネルギーが入っては出ていくあいだに保たれる形です。こちらは、プリゴジンが散逸構造と呼んだものに近い、と pjdhiro は見ています（「<a href="../cs/reader/research-history.html#仮説としての五段階">調査の経緯</a>」）。たとえば、蝋燭の炎は、蝋と空気が入り、熱と光と燃えたあとの気体が出ていくあいだだけ、同じ形で立ち続けます。中身は入れ替わり続け、形だけが保たれます。当初の直感の「体の細胞も水分も、…いろいろなものを入れ替えながら、「私」という一点をギリギリ保つ」は、この炎のような渦に重なって見えます。「私」に当てる渦は、軌跡の渦ではなく、こちらの渦です。</p>
 <p>三つの比喩は、同じ骨組みを、違う向きから照らしています。</p>
@@ -1180,7 +1181,7 @@ while 続ける:
 
 <p>当初の直感の側から読み始めたとき、Claude は、「入れ替わりながら同じ私」を、内側の点が一点の周りを回る渦に当てていました。pjdhiro は、そこに違和感があると言いました。</p>
 <p>式では、内側の点は一点の周りに居続けず、縮んでいきます。一点から 0.25 の所にある点は、10 歩で 0.19、50 歩で 0.05、100 歩で 0.011、200 歩で 0.0005 と、回りながら縮みます。縁の上の点は、一点から 0.3〜1.9 ほどのあいだに在り続け、その一点へは寄りません。ほとんどの点は、そのあいだを不規則に跳び続けます。入れ替わりながら保たれるのは、縁の点のほうです。内側の軌跡の渦は、私でないものが一点へ寄っていく形、と読めそうです。</p>
-<p>第三部では、前へ打った渦を、「<a href="../cs/">創造とは</a>」が五つの段に置く渦かもしれない、と読みました。同じ渦に、二つの読みが並びます。</p>
+<p>第三部では、前へ打った渦を、「<a href="../cs/">創造の探索</a>」が五つの段に置く渦かもしれない、と読みました。同じ渦に、二つの読みが並びます。</p>
 </details>
 
 <details class="acc"><summary>寄り道 — 円の雲と、量子論の似て見える所</summary>
@@ -1639,7 +1640,7 @@ while 続ける:
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
                 <a href="beauty.html">美とは</a> ・
-                <a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいもので読む</a> ・
+                <a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ</a> ・
                 <a href="../index.html#questions">探索ログ</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>

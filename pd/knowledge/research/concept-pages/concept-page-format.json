@@ -407,8 +407,35 @@
       ]
     },
     {
-      "id": "stage-reception",
+      "id": "howto",
       "order": 18,
+      "section": "body",
+      "ja": "やり方（なってしまうことは Falling）",
+      "required": "when",
+      "when": "クラスにメソッドの印（op）があるとき。ほかのページの手順から、この概念のやり方を呼びたいとき",
+      "purpose": "クラスのすること（メソッド）の名を全部並べ、やり方か、やり方のページへの行き先を置く。まだ無ければ工事中。なってしまうことは題を Falling にし、やり方が無いことを示す。ほかのページから小窓で呼ぶやり方は、正本 pjdhiro-howto-lib.json に置き、章には印だけを足す",
+      "rule": [
+        "DESIGN-page-kinds.md §8.5 メソッドの決め方 7（2026-12-28）"
+      ],
+      "detect": {
+        "heading": [
+          "^やり方$",
+          "^Falling$"
+        ],
+        "marker": [
+          "<!--HOWTO-ITEM:"
+        ]
+      },
+      "data": "../pjdhiro-howto-lib/pjdhiro-howto-lib.json",
+      "example": [
+        "kousou",
+        "conflict",
+        "shikan"
+      ]
+    },
+    {
+      "id": "stage-reception",
+      "order": 19,
       "section": "body",
       "ja": "段階によって、どう受け取られうるか",
       "required": "must",
@@ -433,7 +460,7 @@
     },
     {
       "id": "misreadings",
-      "order": 19,
+      "order": 20,
       "section": "body",
       "ja": "受け取り方のずれ・では、どうすればよいのか",
       "required": "when",
@@ -457,7 +484,7 @@
     },
     {
       "id": "fact-vs-metaphor",
-      "order": 20,
+      "order": 21,
       "section": "body",
       "ja": "どこまでが事実で、どこからがたとえか",
       "required": "when",
@@ -472,25 +499,6 @@
       },
       "example": [
         "gravity-well"
-      ]
-    },
-    {
-      "id": "howto",
-      "order": 21,
-      "section": "body",
-      "ja": "やり方（クラスの操作）",
-      "required": "when",
-      "when": "ほかのページの手順から、この概念のやり方を呼びたいとき",
-      "purpose": "概念の性質だけでなく、使い方を一つずつ呼び出せるようにする。中身の正本は pjdhiro-howto-lib.json で、章には印だけを置く",
-      "detect": {
-        "marker": [
-          "<!--HOWTO-ITEM:"
-        ]
-      },
-      "data": "../pjdhiro-howto-lib/pjdhiro-howto-lib.json",
-      "example": [
-        "shikan",
-        "metacognition"
       ]
     },
     {
@@ -517,7 +525,7 @@
       "section": "figure",
       "ja": "図の読み方の畳み",
       "required": "when",
-      "when": "図があるとき。ただし UML の印から描く図は除く（読み方は「このサイトを、UML で読む」のページが一か所で持つ）",
+      "when": "図があるとき。ただし UML の印から描く図は除く（読み方は「このサイトを、UML につなぐ」のページが一か所で持つ）",
       "purpose": "図の読み方・訳・決めたところを、閉じた畳みで添える",
       "rule": [
         "writing.md §5-17"

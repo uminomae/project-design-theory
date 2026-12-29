@@ -197,7 +197,7 @@ pjdhiro 自身の言葉でも、この方針は明言されています——「
 
 ## §4 社会は波の干渉場か — 渦のような成果、時代のような流れ
 
-問いの三段目——「波が干渉し合うようになっている。社会は。だから大きな渦のような成果や、時代のような流れが同時多発的に生まれるのではないか？」——には、実は姉妹調査がすでにあります。宇宙や創造を、海の渦や波間の渦にたとえる pjdhiro の直観を接地した調査（「創造とは」の側の、波と渦についての調べ）です。
+問いの三段目——「波が干渉し合うようになっている。社会は。だから大きな渦のような成果や、時代のような流れが同時多発的に生まれるのではないか？」——には、実は姉妹調査がすでにあります。宇宙や創造を、海の渦や波間の渦にたとえる pjdhiro の直観を接地した調査（「創造の探索」の側の、波と渦についての調べ）です。
 
 その調査の結論の型を、この読み物はそのまま借ります。**主張を実証の厚みで三段に分け、段をまたぐときは明示する**、という型です（ここからは **確からしさのものさし** です。<a href="#2-感情や意思はエネルギーの流れか--100年前に試された道">§2</a> の意味のものさし〔字義／構造類似／比喩〕とは、別のことを測っています）。今回、この確からしさの三段に社会側の調査結果を入れると、驚くほどきれいに埋まりました。
 
@@ -397,6 +397,6 @@ OU 過程が感情にもブラウン運動にも現れるのは、両者に同�
   - [RR-020 感情＝放出エネルギー横断調査](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/two-axis-closure/RR-020-emotion-release-energy-survey.md) — 積→放出の等式対応なし・二段階の構造類似・free energy 同名性
   - [RR-021 精神＝素粒子の構造類似調査](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/two-axis-closure/RR-021-psyche-particle-analogy-survey.md) — E=mc² の二文脈・陽子質量の分解（arXiv:1710.09011）
   - [RR-022 光はどこから現れるか](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/two-axis-closure/RR-022-light-origin-psyche-analogy-survey.md) — 大前提「あくまで構造類似」の確定
-- 姉妹調査（cs/・創造とは）
+- 姉妹調査（cs/・創造の探索）
   - [TH-001 波・渦の存在論](https://github.com/uminomae/project-design-theory/tree/main/cs/evidence/themes/TH-001-wave-vortex-ontology) — 三層分離（実証＝アナログ重力／仮説＝時空・媒質／思想・系譜）・「analogy is not identity」
 - この調査の憲章: [energy-flow-psyche README](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/energy-flow-psyche/README.md)

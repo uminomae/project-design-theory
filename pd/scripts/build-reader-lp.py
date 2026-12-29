@@ -296,7 +296,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 内発的動機の誤解を、欠けの駆動で解く（工事中・アダプタ）。「内発的動機とは」の誤解の章を、言葉を変えずに移した（2026-12-18）
+        # 内発的動機の誤解を、欠けの駆動につなぐ（工事中・アダプタ）。「内発的動機とは」の誤解の章を、言葉を変えずに移した（2026-12-18）
         ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md",
         ROOT / "scripts/reader-intrinsic-motivation-misreadings-template.html",
         ROOT / "reader/intrinsic-motivation-misreadings.html",
@@ -434,7 +434,7 @@ PAGES = [
         "flow",
     ),
     (
-        # ミンツバーグの学派を、駆動源と創造の流れで見るの英語版（2026-12-25・Claude の訳・工事中）
+        # ミンツバーグの学派を、駆動源と創造の流れにつなぐの英語版（2026-12-25・Claude の訳・工事中）
         ROOT / "knowledge/research/mintzberg-schools/READER-mintzberg-schools-en.md",
         ROOT / "scripts/reader-mintzberg-schools-en-template.html",
         ROOT / "reader/mintzberg-schools-en.html",
@@ -902,7 +902,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 境界物の論を、AI と働く場に当てる（アダプタ・工事中・noindex・2026-12-20）
+        # 境界物の論を、AI と働く場につなぐ（アダプタ・工事中・noindex・2026-12-20）
         ROOT / "knowledge/research/boundary-objects-ai/READER-boundary-objects-ai.md",
         ROOT / "scripts/reader-boundary-objects-ai-template.html",
         ROOT / "reader/boundary-objects-ai.html",
@@ -916,7 +916,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 負債の形を、技術・経営・心・理解に当てる（アダプタ・工事中・noindex・2026-12-20）。清算のページの比べる表を移した
+        # 技術・経営・心・理解の負債を、負債の形につなぐ（アダプタ・工事中・noindex・2026-12-20）。清算のページの比べる表を移した
         ROOT / "knowledge/research/debt-shapes/READER-debt-shapes.md",
         ROOT / "scripts/reader-debt-shapes-template.html",
         ROOT / "reader/debt-shapes.html",
@@ -1001,21 +1001,21 @@ PAGES = [
         "flow",
     ),
     (
-        # このサイトを魔導書で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        # このサイトを、魔導書につなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-grimoire.md",
         ROOT / "scripts/reader-site-grimoire-template.html",
         ROOT / "reader/site-grimoire.html",
         "flow",
     ),
     (
-        # このサイトをゲームワールドモデルで読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        # このサイトを、ゲームワールドモデルにつなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-game-world.md",
         ROOT / "scripts/reader-site-game-world-template.html",
         ROOT / "reader/site-game-world.html",
         "flow",
     ),
     (
-        # このサイトを、四つの設計の描き方で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        # このサイトを、四つの設計の描き方につなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-multiview.md",
         ROOT / "scripts/reader-site-multiview-template.html",
         ROOT / "reader/site-multiview.html",
@@ -1064,7 +1064,7 @@ PAGES = [
         "flow",
     ),
     (
-        # プロジェクトデザイン論の枠（工事中・noindex）。HOME の白いカードから分けた部品（2026-12-20）
+        # プロジェクトデザインの枠（工事中・noindex）。HOME の白いカードから分けた部品（2026-12-20）
         ROOT / "knowledge/research/theory-frame/READER-theory-frame.md",
         ROOT / "scripts/reader-theory-frame-template.html",
         ROOT / "reader/theory-frame.html",
@@ -1156,49 +1156,49 @@ PAGES = [
         "flow",
     ),
     (
-        # Essence から引く、このサイトの案内：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Essence から引く、このサイトの目次：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-essence.md",
         ROOT / "scripts/reader-guide-essence-template.html",
         ROOT / "reader/guide-essence.html",
         "flow",
     ),
     (
-        # Disciplined Agile から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Disciplined Agile から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-da.md",
         ROOT / "scripts/reader-guide-da-template.html",
         ROOT / "reader/guide-da.html",
         "flow",
     ),
     (
-        # ICB4 から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # ICB4 から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-icb4.md",
         ROOT / "scripts/reader-guide-icb4-template.html",
         ROOT / "reader/guide-icb4.html",
         "flow",
     ),
     (
-        # Praxis Framework から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # Praxis Framework から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-praxis.md",
         ROOT / "scripts/reader-guide-praxis-template.html",
         ROOT / "reader/guide-praxis.html",
         "flow",
     ),
     (
-        # PM² から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # PM² から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-pm2.md",
         ROOT / "scripts/reader-guide-pm2-template.html",
         ROOT / "reader/guide-pm2.html",
         "flow",
     ),
     (
-        # DS-120 から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # DS-120 から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-ds120.md",
         ROOT / "scripts/reader-guide-ds120-template.html",
         ROOT / "reader/guide-ds120.html",
         "flow",
     ),
     (
-        # 「プロジェクト憲章の作成」から引く、このサイトの案内：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
+        # 「プロジェクト憲章の作成」から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-charter.md",
         ROOT / "scripts/reader-guide-charter-template.html",
         ROOT / "reader/guide-charter.html",
@@ -1325,6 +1325,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 構想のやり方（工事中・やり方）。七つの段の骨組み（2026-12-28）
+        ROOT / "knowledge/research/kousou-guide/READER-kousou-guide.md",
+        ROOT / "scripts/reader-kousou-guide-template.html",
+        ROOT / "reader/kousou-guide.html",
+        "flow",
+    ),
+    (
         # メタデザインを、名前で読み分ける（アダプタ・工事中）。一般の使われ方と、このサイトの「〇〇のメタデザイン」を用語で読み分ける（2026-12-26）
         ROOT / "knowledge/research/metadesign-names/READER-metadesign-names.md",
         ROOT / "scripts/reader-metadesign-names-template.html",
@@ -1412,7 +1419,7 @@ PAGES = [
         "flow",
     ),
     (
-        # いつ止めて、決めて、見直すか。意思決定のやり方の四つの問いを、五つの論に当てる（adapter・工事中・#293・2026-12-25）
+        # 意思決定の五つの論を、止め時の問いにつなぐ。意思決定のやり方の四つの問いを、五つの論に当てる（adapter・工事中・#293・2026-12-25）
         ROOT / "knowledge/research/decision-stopping/READER-decision-stopping.md",
         ROOT / "scripts/reader-decision-stopping-template.html",
         ROOT / "reader/decision-stopping.html",
@@ -1530,28 +1537,28 @@ PAGES = [
         "flow",
     ),
     (
-        # 信頼を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「信頼とは」と人間関係のスキルの定義をつなぐ（2026-12-21）
+        # 信頼を、人間関係のスキルにつなぐ（工事中・アダプタ）。概念ページ「信頼とは」と人間関係のスキルの定義をつなぐ（2026-12-21）
         ROOT / "knowledge/research/trust/READER-trust-interpersonal.md",
         ROOT / "scripts/reader-trust-interpersonal-template.html",
         ROOT / "reader/trust-interpersonal.html",
         "flow",
     ),
     (
-        # 心理的安全性を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「心理的安全性とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
+        # 心理的安全性を、人間関係のスキルにつなぐ（工事中・アダプタ）。概念ページ「心理的安全性とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-interpersonal.md",
         ROOT / "scripts/reader-psychological-safety-interpersonal-template.html",
         ROOT / "reader/psychological-safety-interpersonal.html",
         "flow",
     ),
     (
-        # このサイトは、要件定義のどこに役立つか（工事中・アダプタ）。要件定義の標準と、このサイトのプロジェクトデザインをつなぐ（2026-12-27）
+        # 要件定義の標準を、このサイトにつなぐ（工事中・アダプタ）。要件定義の標準と、このサイトのプロジェクトデザインをつなぐ（2026-12-27）
         ROOT / "knowledge/research/requirements-help/READER-requirements-help.md",
         ROOT / "scripts/reader-requirements-help-template.html",
         ROOT / "reader/requirements-help.html",
         "flow",
     ),
     (
-        # サービス設計12箇条で、このサイトはどこに役立つか（工事中・アダプタ）。外の指針を条ごとにこのサイトへつなぐ（2026-12-27）
+        # サービス設計12箇条を、このサイトにつなぐ（工事中・アダプタ）。外の指針を条ごとにこのサイトへつなぐ（2026-12-27）
         ROOT / "knowledge/research/service-design-12/READER-service-design-12.md",
         ROOT / "scripts/reader-service-design-12-template.html",
         ROOT / "reader/service-design-12.html",
@@ -1593,7 +1600,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 共感を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「共感とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
+        # 共感を、人間関係のスキルにつなぐ（工事中・アダプタ）。概念ページ「共感とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
         ROOT / "knowledge/research/empathy/READER-empathy-interpersonal.md",
         ROOT / "scripts/reader-empathy-interpersonal-template.html",
         ROOT / "reader/empathy-interpersonal.html",
@@ -1911,7 +1918,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 自我の発達段階と性格を、恐れから読む（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
+        # 自我の発達段階と性格を、恐れにつなぐ（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
         # HOME・棚・サイトマップに載せず、ほかのページからもまだ指さない
         ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-personality.md",
         ROOT / "scripts/reader-fear-stages-personality-template.html",
@@ -2111,7 +2118,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 創造の定義と創造の5段階を、名前で読み分ける（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
+        # 創造の定義を、創造の5段階につなぐ（アダプタ・工事中）。一般の創造の定義を行、五段階を列にして照らす（2026-12-24・#288）
         ROOT / "knowledge/research/creation-definition-five-stages/READER-creation-definition-five-stages.md",
         ROOT / "scripts/reader-creation-definition-five-stages-template.html",
         ROOT / "reader/creation-definition-five-stages.html",
@@ -2207,7 +2214,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移の案内（目次・工事中・題は仮）。三枚への入口（2026-12-27）
+        # 心の状態遷移の目次（工事中・題は仮）。三枚への入口（2026-12-27）
         ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide.md",
         ROOT / "scripts/reader-state-loop-guide-template.html",
         ROOT / "reader/state-loop-guide.html",
@@ -2256,7 +2263,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 受容と呼ばれるものを、深さで読み替える（アダプタ・工事中）。死の受容・ACT・諦めなどを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む（2026-12-25・12-26 に組み直し）
+        # 受容と呼ばれるものを、深さのグラデーションにつなぐ（アダプタ・工事中）。死の受容・ACT・諦めなどを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む（2026-12-25・12-26 に組み直し）
         ROOT / "knowledge/research/acceptance-names/READER-acceptance-names.md",
         ROOT / "scripts/reader-acceptance-names-template.html",
         ROOT / "reader/acceptance-names.html",
@@ -2277,7 +2284,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 人の情報処理の語を、意識とはの地図で読む（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
+        # 人の情報処理の語を、意識とはの地図につなぐ（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
         # 名と、情報処理とはと別のページに立てることは pjdhiro が決めた（2026-12-21）。HOME の棚は情報処理とはの子
         ROOT / "knowledge/research/human-information-processing/READER-human-information-processing.md",
         ROOT / "scripts/reader-human-information-processing-template.html",
@@ -2806,7 +2813,8 @@ def fold_sections(html: str) -> str:
                     f'<div class="reader-lens__guide">{m.group(2).strip()}</div></div>')
             body = body[:m.start()] + body[m.end():]
         close_part = "</details>" if part_folded and next_part else ""
-        sum_label = f'<h2 class="sec-h2">{label}</h2>'
+        import uml_visible_marks
+        sum_label = f'<h2 class="sec-h2">{label}</h2>{uml_visible_marks.heading_mark(body)}'
         out.append(
             f'<details class="sec" id="{hid}"{" open" if opened else ""}><summary>'
             f'{sum_label}</summary>'
@@ -3061,6 +3069,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import summary_markup
     body_md, sm_files = summary_markup.expand(body_md)
     date_paths += [str(p) for p in sm_files]
+    # 性質の印を、段落の下と章題の隣に見せる（試し・2026-12-28。印は消さないので、図を描く前に呼ぶ）
+    import uml_visible_marks
+    body_md = uml_visible_marks.expand(body_md, OUT.stem)
     # 頼む文の入った claude.ai を開くボタン <!--ASK-CLAUDE:ファイル | 字--> は、同じフォルダーの .txt から組む（2026-12-28）
     import ask_claude_markup
     body_md, ak_files = ask_claude_markup.expand(body_md, SRC)
@@ -3410,29 +3421,17 @@ def mark_overview_end(page: str) -> str:
     return page[:at] + sep + page[at:]
 
 
-# 題の下の絵（2026-12-27）。head の og:image の絵を、「ざっくりいうと」の後・概要の前に置く。
-# 対象は、概念ページ（台帳 concept-pages.json の concept と、その英語版）と、AI 協働のノート（ai-collab/）。
+# 題の下の絵（2026-12-27・全部の種類に広げたのは 2026-12-28）。head の og:image の絵を、「ざっくりいうと」の後・概要の前に置く。
 # 絵の名がページの名と違うもの（ほかのページの絵を借りているもの）は、別の題が出るので置かない。
 # 決まりの正本は設計書 DESIGN-page-kinds.md §6「題の下の絵」。雛形と正本 MD に手で書かない
-CONCEPT_PAGES_JSON = ROOT / "knowledge/research/concept-pages/concept-pages.json"
 OG_FIGURE_CLASS = "reader-og"
-_CONCEPT_STEMS: "set | None" = None
-
-
-def shows_og_image(out: Path) -> bool:
-    """題の下に絵を置く種類のページか。"""
-    global _CONCEPT_STEMS
-    if out.parent.name == "ai-collab":
-        return True
-    if _CONCEPT_STEMS is None:
-        pages = json.loads(CONCEPT_PAGES_JSON.read_text(encoding="utf-8"))["pages"]
-        _CONCEPT_STEMS = {Path(p["html"]).stem for p in pages if p["type"] == "concept" and p["html"]}
-    return out.parent.name == "reader" and out.stem.removesuffix("-en") in _CONCEPT_STEMS
+OG_OWN_NAME = {"love-driven-dev": "love-driven-dev-dark"}  # 絵の名がページの名と違うが、そのページのために描いた絵
 
 
 def mark_og_image(page: str, out: Path) -> str:
-    """og:image の絵を、「ざっくりいうと」の後・概要の前に一つ置く。絵か枠の無いページは何もしない。"""
-    if f'class="{OG_FIGURE_CLASS}"' in page or not shows_og_image(out):
+    """og:image の絵を、「ざっくりいうと」の後・概要の前に一つ置く。枠が無ければ概要の前、概要も無ければ本文の仕切りの前。
+    自分の絵の無いページと、置く所の無いページは何もしない。"""
+    if f'class="{OG_FIGURE_CLASS}"' in page:
         return page
 
     def og(prop: str) -> str:
@@ -3441,23 +3440,24 @@ def mark_og_image(page: str, out: Path) -> str:
 
     name = og("").rsplit("/", 1)[-1]
     gist = re.search(r'<div class="reader-lead glow-card" id="[^"]+-gist"', page)
-    if not gist or Path(name).stem != out.stem:
+    overview = page.find('<p class="reader-summary__title"', gist.start() if gist else 0)
+    if overview < 0 and not gist:
+        overview = page.find(f'<div class="{OVERVIEW_END_CLASS}"')
+    if not name or Path(name).stem != OG_OWN_NAME.get(out.stem, out.stem) or (overview < 0 and not gist):
         return page
     if not (ROOT / "assets/ogp" / name).is_file() or not all(map(og, (":width", ":height", ":alt"))):
         sys.exit(f"ERROR: og:image の絵か、幅・高さ・alt の meta が無い（{out.name}）")
-    # 枠の終わり。枠のすぐ下に別のページへの案内があるページは、案内の後（概要の見出しの前）に置く
-    depth = 0
-    for m in re.finditer(r"<div\b|</div>", page[gist.start():]):
-        depth += -1 if m.group() == "</div>" else 1
-        if depth == 0:
-            at = gist.start() + m.end()
-            break
-    else:
-        sys.exit(f"ERROR: 「ざっくりいうと」の枠が閉じていない（{out.name}）")
-    overview = page.find('<p class="reader-summary__title"', at)
-    if overview >= 0:
-        at = overview
-    else:
+    # 枠のすぐ下に別のページへの案内があるページは、案内の後（概要の見出しの前）に置く
+    at = overview
+    if at < 0:  # 概要の見出しが無いページは、枠の終わりのすぐ後
+        depth = 0
+        for m in re.finditer(r"<div\b|</div>", page[gist.start():]):
+            depth += -1 if m.group() == "</div>" else 1
+            if depth == 0:
+                at = gist.start() + m.end()
+                break
+        else:
+            sys.exit(f"ERROR: 「ざっくりいうと」の枠が閉じていない（{out.name}）")
         at += len(page[at:]) - len(page[at:].lstrip())
     fig = (f'<figure class="{OG_FIGURE_CLASS}"><img src="../assets/ogp/{name}" width="{og(":width")}"'
            f' height="{og(":height")}" alt="{og(":alt")}" decoding="async"></figure>\n')

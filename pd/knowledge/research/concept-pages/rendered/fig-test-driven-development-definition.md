@@ -5,7 +5,7 @@
 - クラス：「テスト駆動開発」
 - 何の一種か（汎化）：「開発」
 - 性質（属性）：「先に置くもの」「進み方」
-- 操作（やり方）：「LLM と、見て確かめながら作る」
+- メソッド：「LLM と、見て確かめながら作る」
 - 区別するもの：「テストファースト」「ソフトウェアテスト」
 - 制約：「全部のテストが通れば誤りが無い、と読まない」
 - 下位の組（言い方）：「隔たりを操る技法（ベック 2002）」「二つのルール（ベック 2002）」「五つの手順（ベック 2023）」「コーディングを導く（ISTQB）」「このサイトの一旦の定義」
@@ -43,7 +43,7 @@
 <text class="uml-link__name" x="592.9" y="355" font-size="19" text-anchor="start" fill="#0f172a">進み方 = 一つずつ。結果が返ってから、次を決める</text>
 </a>
 <line x1="574.9" y1="380" x2="1105.1" y2="380" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#やり方" aria-label="やり方「LLM と、見て確かめながら作る」の章へ"><title>やり方「LLM と、見て確かめながら作る」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「LLM と、見て確かめながら作る」の章へ"><title>メソッド「LLM と、見て確かめながら作る」の章へ</title>
 <rect class="uml-link__hit" x="580.9" y="387" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="421" font-size="19" text-anchor="start" fill="#0f172a">LLM と、見て確かめながら作る()</text>
 </a>

@@ -1,6 +1,6 @@
 # 自己受容とは
 
-<!--組み立ての決まり：自己受容とはは、標準ライブラリの概念ページ（2026-12-26・工事中）。辞書と研究で自己受容がどう言われてきたかを一つに扱い、このサイトが思い描く自己受容（見かけや頭の中だけでなく、腹に落ちているもの）がそのどこに当たるかを見る。「〇〇な受容」の名付けは、受容と呼ばれるものを、深さで読み替える（acceptance-names）が持つ。自己実現の流れの中での置き所は、自己実現とは（self-realization）が持つ-->
+<!--組み立ての決まり：自己受容とはは、標準ライブラリの概念ページ（2026-12-26・工事中）。辞書と研究で自己受容がどう言われてきたかを一つに扱い、このサイトが思い描く自己受容（見かけや頭の中だけでなく、腹に落ちているもの）がそのどこに当たるかを見る。「〇〇な受容」の名付けは、受容と呼ばれるものを、深さのグラデーションにつなぐ（acceptance-names）が持つ。自己実現の流れの中での置き所は、自己実現とは（self-realization）が持つ-->
 
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、自己受容という概念を解説しています。</p>
@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自己実現とは</span><span class="reader-linkcard__sub">弱さも悪さも不安も受け容れ、守りがほどけ、ありのままの自己が現実に現れる流れを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-realization.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="acceptance-names.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さで読み替える</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">受容と呼ばれるものを、深さのグラデーションにつなぐ</span><span class="reader-linkcard__sub">死の受容、期待外れの受容、ACT の受容、自己受容、諦めを、現実逃避から腹に落ちるまでのグラデーションに合わせて読む。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-names.html</span></span>
 </a>
 </div>
 
@@ -30,6 +30,7 @@
 
 <!--UML:class 自己受容-->
 <!--UML:attr 受け入れるもの | 良い面も悪い面も含めた、ありのままの自分-->
+<!--UML:op 自分を受け容れる | 良い面も悪い面も含めて、ありのままの自分を受け入れる-->
 <!--UML:attr このサイトが思い描くもの | 見かけや頭の中だけでなく、腹に落ちている-->
 <!--UML:attr 不安（成熟した受容として定義するとき） | 出ても、共にいられる-->
 
@@ -75,7 +76,7 @@
 |---|---|---|
 | ロジャーズ（1947） | 自分についての気づきが、都合の悪いものも含めて、一つの自分にまとまること | まとまった自分の像は、前より良く見えることも、悪く見えることもある。どちらでも、前より楽になる |
 | 上田琢哉（1996） | 自分への評価が低い人が、それを認めた上で、「しょうがない」「そういう自分でもよい」と感じること | 自己評価の高さや自尊心の高さとは、同じでない |
-| リフ（2014） | 良い面も悪い面も含めて、自分のいろいろな面を認めること | 心のよい状態の六つの面の一つ |
+| リフ（2014） | 良い面も悪い面も含めて、自分のいろいろな面を認めること | [心のよい状態の六つの面](psychological-well-being.html)の一つ |
 | 中村梓希と篠田直子（2023） | ありのままの自己を受け入れようとする、姿勢や態度、その過程 | 一人の中に、受容と非受容が共にあり、行き来する |
 
 </div>
@@ -185,6 +186,14 @@
 このサイトは、不安と共にいられる所まで含めて定義するときの自己受容を、成熟した受容に入れています（「[リフの自己受容](acceptance-names.html#acn-self)」）。表の当て方は、Claude の読みです。
 <!--UML:assoc 受容 | 自分に向く受容-->
 <!--UML:assoc 自己実現 | 最初の位置に置かれる-->
+
+## やり方
+
+<!--OPEN-->
+
+- **自分を受け容れる**：良い面も悪い面も含めて、ありのままの自分を受け入れる。
+
+どの順で何をするかは、🚧 工事中です。
 
 ## 発達の段階によって、どう受け取られうるか
 

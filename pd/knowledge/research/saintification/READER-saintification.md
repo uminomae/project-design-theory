@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="sf-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いを受けて Claude が、内発的動機・共感・起業家など六つの言葉をつなぎ、意味の変わり方を並べています。</p>
 <p>問い：内発的動機のように、立派で良いものだけを指すようになった言葉は、ほかにもあるのでしょうか。</p>
-<p>今のところの答え：共感・カリスマ・情熱・創造性・起業家にも見つかります。このサイトは、これを「聖人化」と呼びます。</p>
+<p>今のところの答え：共感・カリスマ・情熱・創造性・起業家にも見つかり、このサイトは、この変わり方を「聖人化」と呼びます。</p>
 <p>骨格：内発的動機から始め、六つの言葉を表に並べ、言葉ごとに、もとの意味と、見えなくなることを見ます。</p>
 </div>
 
@@ -26,7 +26,7 @@
 - **いまは**：2023 年には、内発的動機の高い人が道徳的に高いと見られる傾向を、クォンらが「Discerning saints（聖人を見分ける）」という題の論文で報告しました。クォンは大学の誌の談話で、アメリカでは仕事を愛することが道徳的な期待になった、と話しています。
 - **もとの意味に戻すと**：規則を破る面白さも、内発的動機に入ります。
 
-途中の道のりは、「[内発的動機の誤解を、欠けの駆動で解く](intrinsic-motivation-misreadings.html#問い夢中な状態がいつの間にか聖人になったのか)」の年表に並べています。
+途中の道のりは、「[内発的動機の誤解を、欠けの駆動につなぐ](intrinsic-motivation-misreadings.html#問い夢中な状態がいつの間にか聖人になったのか)」の年表に並べています。
 
 ## 一覧 — 聖人化した六つの言葉を、同じ問いで並べる
 
@@ -70,7 +70,7 @@
 - **いまは**：熱意を指す言葉として、企業の売り文句によく出てきます。米国の求人で「情熱」の語が出る割合は、2007 年の 2% から 2019 年の 16% に増えました。心理学のヴァレランらは、好きな活動でも、自尊心が懸かっているとやめられなくなる、強迫的な情熱を書いています。
 - **もとの意味も並べると**：「この熱意は、本人を苦しめていないか」を問えます。
 
-求人の数と二つの情熱は、「[内発的動機の誤解を、欠けの駆動で解く](intrinsic-motivation-misreadings.html)」で扱っています。
+求人の数と二つの情熱は、「[内発的動機の誤解を、欠けの駆動につなぐ](intrinsic-motivation-misreadings.html)」で扱っています。
 
 ## 創造性では
 
@@ -127,7 +127,7 @@
 
 <details><summary>出典</summary>
 
-- 内発的動機：クォンの談話 "[Loving Your Work Is Good. But It's Not a Virtue.](https://business.rice.edu/wisdom/love-for-work-virtue-motivation)", *Rice Business Wisdom*（本文照合済。「In the U.S., loving your work has become a moral expectation.」）。猿の実験と 2023 年の論文の書誌は、「[内発的動機の誤解を、欠けの駆動で解く](intrinsic-motivation-misreadings.html)」の出典にあります。
+- 内発的動機：クォンの談話 "[Loving Your Work Is Good. But It's Not a Virtue.](https://business.rice.edu/wisdom/love-for-work-virtue-motivation)", *Rice Business Wisdom*（本文照合済。「In the U.S., loving your work has become a moral expectation.」）。猿の実験と 2023 年の論文の書誌は、「[内発的動機の誤解を、欠けの駆動につなぐ](intrinsic-motivation-misreadings.html)」の出典にあります。
 - カリスマのもとの意味：Weber, M. (1922). *Wirtschaft und Gesellschaft*（英訳 Henderson & Parsons, 1947, pp.358–363 の[抜粋](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156)で本文照合済。「entirely indifferent for purposes of definition」）
 - カリスマの今の使われ方：Joosse, P., & Lu, Y. (2025). [The concept that went viral: Using machine learning to discover charisma in the wild](https://doi.org/10.1111/1468-4446.13146). *The British Journal of Sociology* 76(1)（本文照合済。6.1.2 節）
 - 創造性のもとの定義：ロジャーズ (1954)、標準の定義、語の来歴の書誌は、「[創造の定義](creation-definition.html)」の出典にあります。
@@ -137,6 +137,6 @@
 - 共感のもとの意味：ティチェナー (1909)・リップス (1903) の書誌と原文は、「[共感とは](empathy.html)」の出典にあります。
 - 共感の今の使われ方：Konrath, S. (2017). [What's the Matter with Empathy?](https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy) *Greater Good Magazine*（本文照合済。「we see empathy as morally good」）
 - 情熱：Trudgill, P. (2024). [The language suffering from excess passion](https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion). *The New European*（本文照合済）
-- デシ、チクセントミハイとラーソン、クォンら、ヴァレランらの論文と、求人の分析の書誌は、「[内発的動機の誤解を、欠けの駆動で解く](intrinsic-motivation-misreadings.html)」の出典にあります。
+- デシ、チクセントミハイとラーソン、クォンら、ヴァレランらの論文と、求人の分析の書誌は、「[内発的動機の誤解を、欠けの駆動につなぐ](intrinsic-motivation-misreadings.html)」の出典にあります。
 
 </details>

@@ -22,6 +22,7 @@ page	good-self-destruction	10010 07060 07010 01010	reader/good-self-destruction.
 page	self-realization	10030 01010	reader/self-realization.html	自己受容と防衛（森田・ACT・ベイサー）・倫理説の自己実現の語
 page	psychological-well-being	10030 10010	reader/psychological-well-being.html	リフの六つの面の出どころ（マズロー・ロジャーズ・ユングほか）・心のよい状態の測りと因子の構造の批判
 page	kousou	10020 07060	reader/kousou.html	構想の語と成人の自我発達（時間と未来の扱い）・事業の構想
+page	kousou-guide	-	reader/kousou-guide.html	やり方のページ（主に扱う小区分は置かない）
 page	mind-state-words	10020	reader/mind-state-words.html	成人の自我発達（段階ごとの不安・おそれ・抑うつの記述を心の状態ごとに並べる）
 page	self-stage-circle	10020	reader/self-stage-circle.html	成人の自我発達（段階ごとの自己の記述を円に置いた試しの図）
 page	design	80010	reader/design.html	デザインの語の来歴と、デザインの研究（ブキャナン 1992 の四つの領域・構想と計画）
@@ -36,7 +37,7 @@ page	executive-functions	10040	reader/executive-functions.html	実行機能と�
 page	intelligence-structure	10020 10040	reader/intelligence-structure.html	知能の因子
 page	unmeasured-abilities	10020 10040	reader/unmeasured-abilities.html	頭の能力の測られていない所（仮説を思いつく力・測る方法が拾ってきた働き）
 page	susumekata	-	reader/susumekata.html	道案内のページ（考える順番で一枚にした入口。中身は呼ぶ先のページの側）
-page	theory-frame	-	reader/theory-frame.html	プロジェクトデザイン論の枠（対象・射程・領域と、やることを見る三つの枠）
+page	theory-frame	-	reader/theory-frame.html	プロジェクトデザインの枠（対象・射程・領域と、やることを見る三つの枠）
 page	unsupported-ability-models	10020 10040	reader/unsupported-ability-models.html	測定で残らなかった分け方
 page	competency-frameworks	-	reader/competency-frameworks.html	測った結果（このサイトを公的な能力の枠組みで測った表）
 page	wef-2027-skills	-	reader/wef-2027-skills.html	道案内（報告のスキルに、このサイトのページを当てた表）
@@ -268,7 +269,7 @@ page	signal	-	reader/signal.html	情報処理が受ける信号を定義する�
 page	emotional-contagion	-	reader/emotional-contagion.html	感情処理の入力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	value	-	reader/value.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	acceptance	-	reader/acceptance.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
-page	state-loop-guide	-	reader/state-loop-guide.html	心の状態遷移の案内（目次。行き先だけなので区分に当てない）
+page	state-loop-guide	-	reader/state-loop-guide.html	心の状態遷移の目次（行き先だけなので区分に当てない）
 page	state-loop	-	reader/state-loop.html	心の状態遷移の概念ページ（自作ライブラリ・下書き。読者に出すと決まってから区分を当てる）
 page	psyche-dynamics	-	reader/psyche-dynamics.html	力動の概念ページ（標準ライブラリ・工事中。読者に出すと決まってから区分を当てる）
 page	psyche-asis-loop	-	reader/psyche-asis-loop.html	心の現状分析手法で見た一つの事例の動きを見せるアダプタ（下書き。読者に出すと決まってから区分を当てる）

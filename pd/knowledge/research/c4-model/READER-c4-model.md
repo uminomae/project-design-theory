@@ -11,7 +11,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="site-c4.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</span><span class="reader-linkcard__sub">このサイトを、LLM エージェントに入れて使うソフトウェアと読み、C4 モデルの図を当てたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトを、C4 モデルにつなぐ</span><span class="reader-linkcard__sub">このサイトを、LLM エージェントに入れて使うソフトウェアと読み、C4 モデルの図を当てたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4.html</span></span>
 </a>
 </div>
 
@@ -25,7 +25,7 @@
 
 <!--UML:class C4 モデル-->
 <!--UML:attr 段の分け方 | system・container・component・code-->
-<!--UML:attr 描き方 | 段ごとに図を描く-->
+<!--UML:op 図を描く | 段ごとに図を描く-->
 <!--UML:attr 記号 | 決まった記号を求めない-->
 <!--UML:individual 設計の図の描き方 | ソフトウェアの設計を図にする方法の一つ-->
 <!--FIGURE:c4-model-definition-->
@@ -98,8 +98,16 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">このサイトを、C4 モデルで読む：何が何に入り、どこで動くか</a>」にあります。</p></div>
-<!--UML:assoc このサイトを、C4 モデルで読む | LLM に入れる repo を描く-->
+<div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">このサイトを、C4 モデルにつなぐ</a>」にあります。</p></div>
+<!--UML:assoc このサイトを、C4 モデルにつなぐ | LLM に入れる repo を描く-->
+
+## やり方
+
+<!--OPEN-->
+
+- **図を描く**：段ごとに図を描く。
+
+どの順で何をするかは、🚧 工事中です。
 
 ## 発達の段階によって、どう受け取られうるか
 
@@ -119,7 +127,7 @@
 
 <!--CP:how-made-->
 
-<div><p>名・作られた目的・部品は、公式のサイト c4model.com の六つのページ（トップ・問いと答え・導入・抽象・図・記号）の本文を開いて照らしました（2026-12-17）。段ごとの定義・図の種類・拡張の考えは、当てはめのページ「このサイトを、C4 モデルで読む」から移し、段ごとの抽象の頁・図ごとの頁・抽象の問いと答えの頁を開いて照らし直しました（2026-12-18）。日本語は Claude の訳です。文責は Claude です。</p></div>
+<div><p>名・作られた目的・部品は、公式のサイト c4model.com の六つのページ（トップ・問いと答え・導入・抽象・図・記号）の本文を開いて照らしました（2026-12-17）。段ごとの定義・図の種類・拡張の考えは、当てはめのページ「このサイトを、C4 モデルにつなぐ」から移し、段ごとの抽象の頁・図ごとの頁・抽象の問いと答えの頁を開いて照らし直しました（2026-12-18）。日本語は Claude の訳です。文責は Claude です。</p></div>
 
 ## 出典
 

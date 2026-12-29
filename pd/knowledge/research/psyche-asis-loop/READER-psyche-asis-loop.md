@@ -122,7 +122,7 @@
 - **一つの事例を、時間をかけて書き表したい：** 「[六つの手順](project-pattern-state.html#pps-steps)」（工事中）へ。Claude に手伝ってもらう[入口](project-pattern-state.html#pps-ask)もあります。
 - **物語の例で、動きを見たい：** 「[二つの物語で、やってみた](project-pattern-state.html#pps-stories)」（工事中）へ。メロスの続きは「[『走れメロス』の例](project-pattern-state.html#pps-melos)」（工事中）にあります。現状と目標・成果の図（As-Is/To-Be 分析）に載せています。
 
-現状分析のほかの手法は「[プロジェクトの現状分析の案内](situation-analysis.html)」で見渡せます。
+現状分析のほかの手法は「[プロジェクトの現状分析の目次](situation-analysis.html)」で見渡せます。
 
 ## 使う前に
 

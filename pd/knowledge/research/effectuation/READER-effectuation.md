@@ -18,7 +18,7 @@
 
 <!--UML:class エフェクチュエーション-->
 <!--UML:attr 出発点 | 手元の手段の組-->
-<!--UML:attr 選ぶもの | その手段で作れる結果-->
+<!--UML:op 手段から選ぶ | 手元の手段を出発点にして、その手段で作れる結果の中から選ぶ-->
 <!--UML:attr 拠る論理 | 予測より、制御-->
 <!--UML:attr 目標 | 願いから、時間とともに生まれる-->
 <!--UML:constraint コーゼーションと、二つに一つと読まない-->
@@ -197,7 +197,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションを実際にやるときの、細かな知識</span><span class="reader-linkcard__sub">実際にやるときに足りなくなる細かな知識と、それがこのサイトのどこにあるかを並べたガイド。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-effectuation.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ldd-drivers.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">経営学の考え方を、何を駆動源と見てきたかで並べた表。エフェクチュエーションは、駆動源を起業家の心に置く考え方の行にある。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：経営学の駆動源を、この論につなぐ</span><span class="reader-linkcard__sub">経営学の考え方を、何を駆動源と見てきたかで並べた表。エフェクチュエーションは、駆動源を起業家の心に置く考え方の行にある。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="julia-potential.html#jp-effectuation">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">起業家の漸化式と、ジュリア集合：補足：木で意思決定を見る、経営学のほかの見方</span><span class="reader-linkcard__sub">エフェクチュエーションの進み方を、木の中を歩きながら進む、入れ子の深さ優先探索として置いた所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/julia-potential.html#jp-effectuation</span></span>
@@ -207,8 +207,16 @@
 </a>
 </div>
 
-<!--UML:assoc Love駆動開発 | 駆動源を起業家の心に置く考え方として、表に並べる-->
-<!--UML:assoc 起業家の漸化式 | 入れ子の深さ優先探索-->
+<!--UML:assoc Love駆動開発 | 駆動源を起業家の心に置く考え方として、表に並べる | エフェクチュエーション.なぜ、それをやるのか()-->
+<!--UML:assoc 起業家の漸化式 | 入れ子の深さ優先探索 | エフェクチュエーション.なぜ、それをやるのか()-->
+## やり方
+
+<!--OPEN-->
+
+- **手段から選ぶ**：手元の手段を出発点にして、その手段で作れる結果の中から選ぶ。
+
+実際にやるときの細かな知識は「[エフェクチュエーションを実際にやるときの、細かな知識](psyche-effectuation.html)」にあります。
+
 ## 発達の段階によって、どう受け取られうるか
 
 <!--CP:stage-reception-->
@@ -239,10 +247,10 @@
 - [意思決定とは](decision-making.html)：決めることが、研究でどう言われてきたかを見る概念ページ
 - [経営学の考え方は、どこまで効くか](management-drivers.html)
 - [経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html)
-- [ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)
+- [ミンツバーグの学派を、駆動源と創造の流れにつなぐ](mintzberg-schools.html)
 - [起業家の漸化式と、ジュリア集合](julia-potential.html)
 - [構想とは](kousou.html)
-- [事業の言葉は、どこで誤解されるか](business-words.html)
+- [Love駆動開発：事業の言葉を、心の言葉につなぐ](business-words.html)
 
 ## 原典と、読む順
 

@@ -1,4 +1,4 @@
-# 創造の定義と創造の5段階を、名前で読み分ける
+# 創造の定義を、創造の5段階につなぐ
 
 正本は `READER-creation-definition-five-stages.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-creation-definition-five-stages-template.html`）→ `pd/reader/creation-definition-five-stages.html`。種類はアダプタ。工事中（noindex）。
 

@@ -1,8 +1,8 @@
 export const dict = {
     ja: {
         page: {
-            documentTitle: '創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか | pjdhiro',
-            title: '創造とは',
+            documentTitle: '創造の探索 — 物事が生まれるとき、どんな構造と過程をたどるのか | pjdhiro',
+            title: '創造の探索',
             sceneFallbackMessage: '3D 背景の初期化に失敗したため、コンテンツ表示のみで継続しています。',
             mainMenuAria: 'メインメニュー',
             toggleMenuAria: 'メニューを切り替え',
@@ -14,7 +14,7 @@ export const dict = {
                 modelSection: '創造を、五つの段に分けて書いています。定義は暫定です。',
                 reportsSection: '30 の分野の記録です。分野ごとに、論を原典で確かめ直しています。',
             },
-            topbarMainTitle: '創造とは',
+            topbarMainTitle: '創造の探索',
             introQuestion: '物事が生まれるとき、どんな構造と過程をたどるのか。',
             introBody: '数学から伝統知まで、30 の分野の論を原典で読み、何と何が対立し、どうぶつかり、どう包まれ、何が残ったかを並べています。似た構造を書いている論を探して並べたので、その多くは、対立やぶつかり合いを経て新しい形が生まれる過程を書いています。新しい形に至らずに終わる形（片方が勝つ・固まる・消える）も、同じ論の中に書かれていました。どの論も一面で、並べていくと、五つの段（場・波・縁・渦・束）の形が少しずつ見えてきます。',
             introReaderBefore: '読み物「',
@@ -31,7 +31,7 @@ export const dict = {
             introFiveStagesLink: '創造の5段階 — 現在の定義',
             introFiveStagesHref: './reader/five-stages.html',
             introFiveStagesAfter: '」、どの創造の話かを名前で読み分けるのは「',
-            introAdapterLink: '創造の定義と創造の5段階を、名前で読み分ける',
+            introAdapterLink: '創造の定義を、創造の5段階につなぐ',
             introAdapterAfter: '」です。一つ目と三つ目は工事中です。',
             topbarLove: 'Love駆動開発',
             topbarLoveAria: 'Love駆動開発と呼びたいもの（読み物）',
@@ -141,8 +141,8 @@ export const dict = {
     },
     en: {
         page: {
-            documentTitle: 'What Is Creation — What structure and process does something follow when it comes into being? | pjdhiro',
-            title: 'What Is Creation',
+            documentTitle: 'Exploring Creation — What structure and process does something follow when it comes into being? | pjdhiro',
+            title: 'Exploring Creation',
             sceneFallbackMessage: 'The 3D background failed to initialize. Content view is still available.',
             mainMenuAria: 'Main menu',
             toggleMenuAria: 'Toggle menu',
@@ -154,7 +154,7 @@ export const dict = {
                 modelSection: 'Creation is described in five stages. The definitions are provisional.',
                 reportsSection: 'These are the records of 30 fields. In each field, the theories are re-checked against their original sources.',
             },
-            topbarMainTitle: 'What Is Creation',
+            topbarMainTitle: 'Exploring Creation',
             introQuestion: 'What structure and process does something follow when it comes into being?',
             introBody: 'From mathematics to traditional knowledge, we read theories from 30 fields in their original sources and set side by side what opposed what, how they collided, how they were held together, and what remained. Because we looked for theories that describe a similar structure, many of those set side by side describe a process in which a new form arises through opposition and collision. Forms that end without reaching a new form (one side wins, things harden, things fade) were also described within the same theories. Each theory is one facet, and as they are set side by side, the shape of five stages (Field, Wave, Edge, Vortex, Bundle) comes into view little by little.',
             introReaderBefore: 'The reader "',

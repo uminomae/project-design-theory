@@ -16,10 +16,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 2336" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="Love駆動開発の操作「開発の言葉を、場から切り離さずに、どう確かめるか」の図。行う人は、使う人。向ける先は、受け取った言葉や数字。確かめる場面は三つ：受け取った言葉を確かめる・何かを形にする・確かめると何が変わり、どこまで効くか。左に、本文が指すページが並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="30" y="174" font-size="17" fill="#64748b">本文が指すページ 39 枚</text>
-<a class="uml-link" href="business-words.html" aria-label="「Love駆動開発：事業の言葉は、どこで誤解されるか」のページへ"><title>「Love駆動開発：事業の言葉は、どこで誤解されるか」のページへ</title>
+<a class="uml-link" href="business-words.html" aria-label="「Love駆動開発：事業の言葉を、心の言葉につなぐ」のページへ"><title>「Love駆動開発：事業の言葉を、心の言葉につなぐ」のページへ</title>
 <rect x="30" y="190" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="210" font-size="13" fill="#0f172a">Love駆動開発：事業の言葉は、</text>
-<text class="uml-link__name" x="40" y="226" font-size="13" fill="#0f172a">どこで誤解されるか</text>
+<text class="uml-link__name" x="40" y="210" font-size="13" fill="#0f172a">Love駆動開発：事業の言葉を、</text>
+<text class="uml-link__name" x="40" y="226" font-size="13" fill="#0f172a">心の言葉につなぐ</text>
 <path transform="translate(310 194) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="development.html" aria-label="「開発とは」のページへ"><title>「開発とは」のページへ</title>
@@ -43,10 +43,10 @@
 <text class="uml-link__name" x="40" y="442" font-size="13" fill="#0f172a">どんな形をしているのか</text>
 <path transform="translate(310 410) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="peirce-love-abduction.html" aria-label="「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」のページへ"><title>「パースの創造的な愛とアブダクションを、Love と呼びたいもので読む」のページへ</title>
+<a class="uml-link" href="peirce-love-abduction.html" aria-label="「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」のページへ"><title>「パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ」のページへ</title>
 <rect x="30" y="460" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text class="uml-link__name" x="40" y="480" font-size="13" fill="#0f172a">パースの創造的な愛とアブダクションを、</text>
-<text class="uml-link__name" x="40" y="496" font-size="13" fill="#0f172a">Love と呼びたいもので読む</text>
+<text class="uml-link__name" x="40" y="496" font-size="13" fill="#0f172a">Love と呼びたいものにつなぐ</text>
 <path transform="translate(310 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="trust.html" aria-label="「信頼とは」のページへ"><title>「信頼とは」のページへ</title>
@@ -119,10 +119,10 @@
 <text class="uml-link__name" x="40" y="1245" font-size="15" fill="#0f172a">Love駆動開発の定義</text>
 <path transform="translate(310 1220) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="ldd-drivers.html" aria-label="「Love駆動開発：経営学は、何を駆動源と見てきたか」のページへ"><title>「Love駆動開発：経営学は、何を駆動源と見てきたか」のページへ</title>
+<a class="uml-link" href="ldd-drivers.html" aria-label="「Love駆動開発：経営学の駆動源を、この論につなぐ」のページへ"><title>「Love駆動開発：経営学の駆動源を、この論につなぐ」のページへ</title>
 <rect x="30" y="1270" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="1290" font-size="13" fill="#0f172a">Love駆動開発：経営学は、</text>
-<text class="uml-link__name" x="40" y="1306" font-size="13" fill="#0f172a">何を駆動源と見てきたか</text>
+<text class="uml-link__name" x="40" y="1290" font-size="13" fill="#0f172a">Love駆動開発：経営学の駆動源を、</text>
+<text class="uml-link__name" x="40" y="1306" font-size="13" fill="#0f172a">この論につなぐ</text>
 <path transform="translate(310 1274) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="ldd-practice.html" aria-label="「Love駆動開発：鍛える・修行する」のページへ"><title>「Love駆動開発：鍛える・修行する」のページへ</title>
@@ -264,7 +264,7 @@
 <path d="M600,1216.5 C490,1216.5 502,2211.0 442,2211.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
 <path d="M600,1216.5 C490,1216.5 502,2265.0 442,2265.0 H330" fill="none" stroke="#64748b" stroke-width="1.4"/>
 <rect x="600" y="1188.5" width="640" height="109" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="ldd-concept.html" aria-label="「Love駆動開発」のページへ"><title>「Love駆動開発」のページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="「Love駆動開発」のページへ"><title>「Love駆動開発」のページへ</title>
 <rect class="uml-link__hit" x="604" y="1191.5" width="632" height="46" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="920.0" y="1224.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(1218 1193.5) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>

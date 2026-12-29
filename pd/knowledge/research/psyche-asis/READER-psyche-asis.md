@@ -15,7 +15,7 @@ SWOT や PESTEL のような、プロジェクトの現状分析のフレーム�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="situation-analysis.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状分析の案内 — 手法を、何を見るかで分けて並べる</span><span class="reader-linkcard__sub">PESTEL・ファイブフォース・7S・As-Is・SWOT・BCG と心の現状分析手法を、見る所ごとに並べる（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状分析の目次 — 手法を、何を見るかで分けて並べる</span><span class="reader-linkcard__sub">PESTEL・ファイブフォース・7S・As-Is・SWOT・BCG と心の現状分析手法を、見る所ごとに並べる（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
 </a>
 </div>
 
@@ -25,7 +25,7 @@ SWOT や PESTEL のような、プロジェクトの現状分析のフレーム�
 
 <p>扱うのは、高尚な能力ではなく、日々の暮らしで使う、人類に普遍の能力です。</p>
 <p>言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つの視点で照らします。<!--出どころ:decisions 2026-12-11--></p>
-<p>三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、目次「<a href="interpersonal-skills.html">人間関係のスキルの案内</a>」からたどれます。<!--出どころ:付箋 i20261212033931rgz--></p>
+<p>三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、目次「<a href="interpersonal-skills.html">人間関係のスキルの目次</a>」からたどれます。<!--出どころ:付箋 i20261212033931rgz--></p>
 <p>プログラミングにたとえるなら、心に湧いたものを止観で「ソレ」と指さしてオブジェクトにし、型・状態・メッセージ・ライブラリのように分けて記述していく、オブジェクト指向で書くのに似たやり方です（<a href="#pa-oo">狙いと注意の章のたとえ</a>）。<!--出どころ:decisions 2026-12-22--></p>
 
 <!--SUMMARY:psyche-asis:embed-->
@@ -55,8 +55,8 @@ SWOT や PESTEL のような、プロジェクトの現状分析のフレーム�
 <!--FIGURE:psyche-asis-uml-->
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
-<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。起業家や経営者、それを支えるコンサルタントが、今の姿（As-Is）とありたい姿（To-Be）を並べて差を見るとき、このやり方は As-Is の側で、SWOT や ファイブフォースのような事業や市場を見るフレームワークに、関わる人と自分の心のいまを見る一つとして足して使えます。To-Be の側では、描いたありたい姿に、見る側の私欲が曇りとして混ざっていないかを確かめるときにも、同じ見方が働くかもしれません（<a href="#pa-caution">狙いと注意の章</a>の、行き過ぎにブレーキを踏むようなとき）。差を埋める段では、関わる人が変化をどう受け止めるかを見て、<a href="#pa-response">分析のあとの対処</a>（受容する・不安とともにあることを支える）へつなぐときにも使えるかもしれません。今の姿とありたい姿を並べる見方そのものは、<a href="situation-analysis.html#今の姿とありたい姿を並べる">プロジェクトの現状分析の案内：今の姿と、ありたい姿を並べる</a>にあります。<!--出どころ:decisions 2026-12-21-->プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、それを実際にやるときに足りなくなる、心を観る知識としてつながります（<a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a>）。<!--出どころ:decisions 2026-12-14-->成人の発達の研究では、キーガンが、親になること・パートナーであること・働くこと・多様になる社会で生きることを、ほとんどの大人が同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。人と関わる場面は、そのどの科目にも出てきます（<a href="comprehension-debt.html#cd-kegan">理解負債の読み物の「キーガンが見た、大人の暮らしの課題」</a>）。<!--出どころ:付箋 i2026121709071619z--></p>
-<p><strong>このサイトの論では：</strong>pjdhiro は、この手法を Love駆動のコミュニケーションと見ています。自己刷新という開発でもあり、他者との組織開発でもあり、創造の縁の段階でもある、と見ています（<a href="love-driven-dev.html">Love駆動開発</a>・<a href="../cs/">創造とは</a>）。<!--出どころ:付箋 i20261212040447hpy-->頭で扱う記号や情報も、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
+<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。起業家や経営者、それを支えるコンサルタントが、今の姿（As-Is）とありたい姿（To-Be）を並べて差を見るとき、このやり方は As-Is の側で、SWOT や ファイブフォースのような事業や市場を見るフレームワークに、関わる人と自分の心のいまを見る一つとして足して使えます。To-Be の側では、描いたありたい姿に、見る側の私欲が曇りとして混ざっていないかを確かめるときにも、同じ見方が働くかもしれません（<a href="#pa-caution">狙いと注意の章</a>の、行き過ぎにブレーキを踏むようなとき）。差を埋める段では、関わる人が変化をどう受け止めるかを見て、<a href="#pa-response">分析のあとの対処</a>（受容する・不安とともにあることを支える）へつなぐときにも使えるかもしれません。今の姿とありたい姿を並べる見方そのものは、<a href="situation-analysis.html#今の姿とありたい姿を並べる">プロジェクトの現状分析の目次：今の姿と、ありたい姿を並べる</a>にあります。<!--出どころ:decisions 2026-12-21-->プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、それを実際にやるときに足りなくなる、心を観る知識としてつながります（<a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a>）。<!--出どころ:decisions 2026-12-14-->成人の発達の研究では、キーガンが、親になること・パートナーであること・働くこと・多様になる社会で生きることを、ほとんどの大人が同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。人と関わる場面は、そのどの科目にも出てきます（<a href="comprehension-debt.html#cd-kegan">理解負債の読み物の「キーガンが見た、大人の暮らしの課題」</a>）。<!--出どころ:付箋 i2026121709071619z--></p>
+<p><strong>このサイトの論では：</strong>pjdhiro は、この手法を Love駆動のコミュニケーションと見ています。自己刷新という開発でもあり、他者との組織開発でもあり、創造の縁の段階でもある、と見ています（<a href="love-driven-dev.html">Love駆動開発</a>・<a href="../cs/">創造の探索</a>）。<!--出どころ:付箋 i20261212040447hpy-->頭で扱う記号や情報も、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">注意</span>
@@ -516,7 +516,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の案内</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の目次</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>
 
@@ -708,7 +708,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 - **Love駆動のコミュニケーション**：上のカードのとおり、記号や情報だけでなく、相手の心理や感情への配慮も含めた、コミュニケーションの核として使います（<a href="ldd-input.html#ldd-communication">Love駆動開発の「コミュニケーションの場面で」</a>）
 - **自己刷新という開発**：Love駆動開発では、テストやデバッグのように確かめて直す行程が、作ったものだけでなく、作る人自身の自己刷新にも向いている、と pjdhiro は見ています。このやり方を鍛えるのも、その行程に当たります（<a href="ldd-concept.html#ldd-debug">Love駆動開発の定義：確かめて直す行程と、自己刷新</a>）<!--出どころ:decisions 2026-12-12-->
 - **他者との組織開発**：自己刷新は、自分の中だけで終わらず、関わる相手にも同時に起きる、と pjdhiro は見ています<!--出どころ:decisions 2026-12-12-->
-- **創造の縁の段階**：二人の関係が親しさや近さを伴うとき、創造の五段階（場・波・縁・渦・束。定義は暫定）でいう縁の段階となり、共感と呼びたい現象が渦として湧く、と pjdhiro は見ています（<a href="../cs/">創造とは</a>）<!--出どころ:decisions 2026-12-12-->
+- **創造の縁の段階**：二人の関係が親しさや近さを伴うとき、創造の五段階（場・波・縁・渦・束。定義は暫定）でいう縁の段階となり、共感と呼びたい現象が渦として湧く、と pjdhiro は見ています（<a href="../cs/">創造の探索</a>）<!--出どころ:decisions 2026-12-12-->
 
 <a id="pa-oo"></a>プログラムを書く人に向けて、たとえるなら、このやり方は、オブジェクト指向で書いていくのに似ています。自分や相手の心に湧いたものを、止観で「ソレ」と指さしてオブジェクトにし、型・状態・メッセージ・ライブラリのように分けて記述していきます。違うのは、書く前のオブジェクトにする所（自分と一体だったものを切り出す所）に、いちばん手間がかかることです。<!--出どころ:decisions 2026-12-22-->
 
@@ -728,7 +728,7 @@ pjdhiro は、このたとえのもとになる体験を、読み物「[ジェ�
 |---|---|
 | 止観で、湧いた思いや感情を「ソレ」と指さし、扱える対象にする | 何でもオブジェクトにして、名前で指して扱う |
 | 五つの見方のどれも、対象にしていく作業。自分も、相手も、性格の型も、対象になる<!--出どころ:発言 2026-12-22--> | 型（クラス）そのものも、オブジェクトとして指して扱える |
-| 「ソレ」と指さして分けたものを、くくるように包むと、概念になる。このサイトでは、重要な概念をクラスにしている（「[このサイトを、UML で読む](site-uml.html)」）<!--出どころ:発言 2026-12-26--> | 似たオブジェクトをまとめて、クラスを作る |
+| 「ソレ」と指さして分けたものを、くくるように包むと、概念になる。このサイトでは、重要な概念をクラスにしている（「[このサイトを、UML につなぐ](site-uml.html)」）<!--出どころ:発言 2026-12-26--> | 似たオブジェクトをまとめて、クラスを作る |
 | 性格は、感情処理のライブラリのメソッドを不断に呼んで出る偏り（<a href="personality.html">性格とは</a>）。ライブラリは、人に共通のものの上に、その人のものが積まれている<!--出どころ:発言 2026-12-22--> | 標準のライブラリの上に自作のライブラリを積むと、同じ呼び出しでも、積み方で出る処理が変わる |
 | 鍛えるときは、自分をデバッグする、リファクタリングする。直せるのは、対象にできた所の一部で、対象にできていないものも、違う形で変わる<!--出どころ:発言 2026-12-22--> | 読めるコードを指して直す |
 
@@ -826,11 +826,11 @@ pjdhiro は、このたとえのもとになる体験を、読み物「[ジェ�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の案内</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で誤解される言葉の目次</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>
 
-<p>上記のほかにも、対処に役立つページがあります。目次「<a href="interpersonal-skills.html">人間関係のスキルの案内</a>」から、たどれます。</p>
+<p>上記のほかにも、対処に役立つページがあります。目次「<a href="interpersonal-skills.html">人間関係のスキルの目次</a>」から、たどれます。</p>
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="what-is-interpersonal-skills.html#is-why">
@@ -891,7 +891,7 @@ AI のプロジェクトの指示の欄（システムの指示）に貼ると�
 | 湧いた感情を受け止めて渡すまでの、構造の順序 | [感情処理のプロセス](emotional-processing-mine.html) |
 | 感情処理という語の定義と、段ごとの解説 | [感情処理とは](emotional-processing.html) |
 | 体で湧く欠けや違和感を駆動源にする考え方 | [欠損駆動思考](../ks/) |
-| あいだを埋める、ほかのページ | ガイド「[人間関係のスキルの案内](interpersonal-skills.html)」 |
+| あいだを埋める、ほかのページ | ガイド「[人間関係のスキルの目次](interpersonal-skills.html)」 |
 
 ## 保持論点
 

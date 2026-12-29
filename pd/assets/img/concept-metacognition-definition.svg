@@ -9,12 +9,12 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="558.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">芯 = 自分の考えや感情を対象として見る</text>
-<text x="558.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">動き = 中から見ていたものが対象になる</text>
-<text x="558.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">効く範囲 = 他者の視点を取ることは段階で成長にも停滞にもなり</text>
-<text x="558.0" y="300" font-size="19" text-anchor="start" fill="#0f172a">うる（pjdhiro の見方）</text>
-<line x1="540.0" y1="314" x2="1140.0" y2="314" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#やり方" aria-label="やり方「気持ちに、名前を付ける」の章へ"><title>やり方「気持ちに、名前を付ける」の章へ</title>
+<text x="558.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">動き = 中から見ていたものが対象になる</text>
+<text x="558.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">効く範囲 = 他者の視点を取ることは段階で成長にも停滞にもなり</text>
+<text x="558.0" y="266" font-size="19" text-anchor="start" fill="#0f172a">うる（pjdhiro の見方）</text>
+<line x1="540.0" y1="280" x2="1140.0" y2="280" stroke="#2e3a6e" stroke-width="2"/>
+<text x="558.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">自分の考えや感情を対象として見る()</text>
+<a class="uml-link" href="#やり方" aria-label="メソッド「気持ちに、名前を付ける」の章へ"><title>メソッド「気持ちに、名前を付ける」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">気持ちに、名前を付ける()</text>
 </a>

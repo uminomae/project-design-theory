@@ -1,4 +1,4 @@
-# 間にある概念の案内
+# 間にある概念の目次
 
 <div class="reader-lead glow-card" id="kmp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が答え、このサイトの重要な概念を集めて、分類しながら考えています。</p>

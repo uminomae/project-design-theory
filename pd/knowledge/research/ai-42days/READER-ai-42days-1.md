@@ -96,13 +96,13 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 <table><tr><th>前提</th><th>サイトの跡</th></tr><tr><td>創造（物質の側）</td><td>「<a href="https://uminomae.github.io/project-design-theory/cs/reader/research-history.html">創造の五段階の調査の経緯</a>」は、五段階の発想のもとに量子の場がある、と書く</td></tr><tr><td>意識（精神の側）</td><td>「<a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a>」は、人は生存と信頼の信号で世界を切り取る、と書く。Love駆動開発の読み物は、心を解釈装置と呼ぶ</td></tr><tr><td>Love（駆動源）</td><td>「<a href="../reader/love-driven-dev.html">Love駆動開発</a>」は、Love と呼びたいものを重力と並べ、一般相対性理論の時空の曲がりと、重力の井戸の絵で描く</td></tr></table>
 
-創造とは の 30 の分野の調べは、まず AI が広く行いました。記録の日付は 2026 年 2〜4 月に集まります。原典を読まずに書いた報告だったので、11 月から一つずつ原典で照合し直しました。
+創造の探索 の 30 の分野の調べは、まず AI が広く行いました。記録の日付は 2026 年 2〜4 月に集まります。原典を読まずに書いた報告だったので、11 月から一つずつ原典で照合し直しました。
 
 ## 1　11 月 7 日：四つのサイトを一つにまとめて始める
 
 <!--OPEN-->
 
-それまで、プロジェクトデザイン論・創造とは・意識とは・欠損駆動思考の四つのサイトが、別々にありました。pjdhiro は 11 月 7 日に、四つを一つの repo にまとめました。一から作り直さず、今の状態を複製して更新する、という方針でした。
+それまで、プロジェクトデザイン論・創造の探索・意識とは・欠損駆動思考の四つのサイトが、別々にありました。pjdhiro は 11 月 7 日に、四つを一つの repo にまとめました。一から作り直さず、今の状態を複製して更新する、という方針でした。
 
 同じ日に、作る計画と、二つの台帳を置きました。見方の台帳は、AI が pjdhiro と同じように判断できるように、判断の基準を書いておく場所です。誤りの型の台帳は、AI がくり返す誤りを、型に分けて書いておく場所です。公開の前に中身を点検する仕組みも、同じ日に入りました。
 
@@ -144,7 +144,7 @@ Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振�
 
 <details><summary>表：誤解を解く説明のページが生まれた日</summary>
 
-<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制を、海の像で読む</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で誤解される言葉の案内</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
+<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制を、海の像につなぐ</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で誤解される言葉の目次</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">Love駆動開発：事業の言葉を、心の言葉につなぐ</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動につなぐ</a></td></tr></table>
 
 </details>
 
@@ -188,7 +188,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 12 月 9 日に、冒頭で見た「プロジェクトデザインのフロー」の図を描きました。
 
-翌日の 12 月 10 日には、「<a href="../reader/situation-analysis.html">プロジェクトの現状分析の案内</a>」のページを、図の語で書き直しました。今の姿（As-Is）を見ることを「現状を分析する」に、目指す姿（To-Be）を描くことを「構想する」に、差を埋めることを「設計する」に当てています。
+翌日の 12 月 10 日には、「<a href="../reader/situation-analysis.html">プロジェクトの現状分析の目次</a>」のページを、図の語で書き直しました。今の姿（As-Is）を見ることを「現状を分析する」に、目指す姿（To-Be）を描くことを「構想する」に、差を埋めることを「設計する」に当てています。
 
 12 月 10〜13 日の 4 日には、「<a href="../reader/psyche-asis.html">心の現状分析手法（私の場合）</a>」のページを 238 回直しました。フローの図で言えば、このページは、「自分」の心の側について「現状を分析する」所に当たります。このページは、2 章で引いた「頭脳による記号処理だけではないことも説明しなければならなかった」の続きでもあります。pjdhiro は、こう話しています。
 
@@ -200,7 +200,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 12 月 14〜17 日には、ページそのものに種類を付けました。種類は、プログラムの部品にたとえています。たとえば、概念ページの種類は、2 章で見た「ライブラリ」です。UML の図では、概念ページの一枚を、一つのクラス（ものの型）として描きます。手順を書くページ（サイトでの種類の名は「やり方」）は、クラスの操作に当たります。
 
-各ページに、UML でどのクラスや操作に当たるかの印を置きました。その印をもとに、「このサイトを、UML で読む」と「このサイトを、C4 モデルで読む」のページで、サイトの組み立てを図にしました。C4 は、システムを大きい所から順に描く図の書き方です。
+各ページに、UML でどのクラスや操作に当たるかの印を置きました。その印をもとに、「このサイトを、UML につなぐ」と「このサイトを、C4 モデルにつなぐ」のページで、サイトの組み立てを図にしました。C4 は、システムを大きい所から順に描く図の書き方です。
 
 UML の語は、git の記録では 12 月 14 日に初めて出ます。けれども、プログラムの語で自分のやり方を書くことは、その前からありました。Love駆動開発の読み物の最初の版（11 月 7 日）は、pjdhiro がそれまでの一年の作業を、自分というアプリのリファクタリングにたとえている、と書いています。名前を付け、関数を切り分け、モジュールにしていくと、構造がはっきりしていった、という話です。同じ版は、pjdhiro が Love駆動開発をテストコードにもたとえている、とも書いています。
 
@@ -230,7 +230,7 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 <ul><li>心の現状分析手法の五つの見方は、順に呼ぶ手順でなく、重ねて使う</li><li>止観（心を静め、ありのままに観ること）のように、同じものが性質にも手順にも出る</li><li>返すのは一つの値でなく、問い・仮説・一歩の三つで、一つに丸めない</li></ul>
 
-翌日の 12 月 18 日には、「<a href="../reader/witness-and-code.html">自己は計算機科学で記述するとどうなるのか</a>」の調べが始まりました。
+翌日の 12 月 18 日には、「<a href="../reader/witness-and-code.html">自己を、計算機科学の言葉につなぐ</a>」の調べが始まりました。
 
 ここで、42 日の全体を見返します。サイトの読み物と原典の訳は、11 月 7 日の 13 本から、12 月 17 日の 198 本になりました。
 
@@ -345,7 +345,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の案内</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方の目次</span><span class="reader-linkcard__sub">プロジェクトデザイン論のサイトを作るプロジェクトで、AI とどう協働してきたかを書いたノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
@@ -355,29 +355,29 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 このページが引いた、サイトのページと記録です。数は、repo の git の記録と、規約・台帳から数えました。
 
-- [プロジェクトデザイン論の案内 — 概論](../reader/susumekata.html)
-- [プロジェクトデザインのフローの案内 — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
+- [プロジェクトデザイン論の目次 — 概論](../reader/susumekata.html)
+- [プロジェクトデザインのフローの目次 — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [ナレッジタイプとは](../reader/knowledge-type.html)
-- [このサイトを、UML で読む：論の概念と、ファイルと使われ方](../reader/site-uml.html)
-- [このサイトを、C4 モデルで読む：何が何に入り、どこで動くか](../reader/site-c4.html)
+- [このサイトを、UML につなぐ](../reader/site-uml.html)
+- [このサイトを、C4 モデルにつなぐ](../reader/site-c4.html)
 - [このサイトの歩み：一つにまとめてからの一か月](site-history.html)
 - [このサイトの歩み：12 月 7 日から](site-history-2.html)
 - [自我の発達段階とは](../reader/developmental-stages.html)
-- [自我の発達段階と心理的防衛機制を、海の像で読む](../reader/stages-defense.html)
+- [自我の発達段階と心理的防衛機制を、海の像につなぐ](../reader/stages-defense.html)
 - [メタ認知とは](../reader/metacognition.html)
-- [心の状態で誤解される言葉の案内](../reader/mind-state-words.html)
+- [心の状態で誤解される言葉の目次](../reader/mind-state-words.html)
 - [知への信頼とは](../reader/knowledge-trust.html)
 - [認知の降伏とは](../reader/cognitive-surrender.html)
 - [信頼とは](../reader/trust.html)
-- [事業の言葉は、どこで誤解されるか](../reader/business-words.html)
-- [内発的動機の誤解を、欠けの駆動で解く](../reader/intrinsic-motivation-misreadings.html)
+- [Love駆動開発：事業の言葉を、心の言葉につなぐ](../reader/business-words.html)
+- [内発的動機の誤解を、欠けの駆動につなぐ](../reader/intrinsic-motivation-misreadings.html)
 - [プロジェクトの進め方をデザインする — どの管理手法を採るか](../reader/method-design.html)
-- [プロジェクトの現状分析の案内 — 手法を、何を見るかで分けて並べる](../reader/situation-analysis.html)
+- [プロジェクトの現状分析の目次 — 手法を、何を見るかで分けて並べる](../reader/situation-analysis.html)
 - [心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例](../reader/psyche-asis.html)
 - [経営学の考え方は、どこまで効くか](../reader/management-drivers.html)
 - [感情処理とは](../reader/emotional-processing.html)
-- [自己は計算機科学で記述するとどうなるのか](../reader/witness-and-code.html)
+- [自己を、計算機科学の言葉につなぐ](../reader/witness-and-code.html)
 - [デザインとは](../reader/design.html)
 - [エフェクチュエーションを実際にやるときの、細かな知識](../reader/psyche-effectuation.html)
 - [プロジェクトデザイン論の repo（git の記録・規約・台帳）](https://github.com/uminomae/project-design-theory)

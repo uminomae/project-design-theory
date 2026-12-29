@@ -1,4 +1,4 @@
-# 受容と呼ばれるものを、深さで読み替える
+# 受容と呼ばれるものを、深さのグラデーションにつなぐ
 
 正本は `READER-acceptance-names.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-acceptance-names-template.html`）→ `pd/reader/acceptance-names.html`。種類はアダプタ。工事中（noindex）。
 

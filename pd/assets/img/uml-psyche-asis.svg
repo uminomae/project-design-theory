@@ -51,9 +51,9 @@
 <text class="uml-link__name" x="40" y="705" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
 <path transform="translate(310 680) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<a class="uml-link" href="mind-state-words.html" aria-label="「心の状態で誤解される言葉の案内」のページへ"><title>「心の状態で誤解される言葉の案内」のページへ</title>
+<a class="uml-link" href="mind-state-words.html" aria-label="「心の状態で誤解される言葉の目次」のページへ"><title>「心の状態で誤解される言葉の目次」のページへ</title>
 <rect x="30" y="730" width="300" height="46" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text class="uml-link__name" x="40" y="759" font-size="15" fill="#0f172a">心の状態で誤解される言葉の案内</text>
+<text class="uml-link__name" x="40" y="759" font-size="15" fill="#0f172a">心の状態で誤解される言葉の目次</text>
 <path transform="translate(310 734) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <a class="uml-link" href="anxiety.html" aria-label="「不安とは」のページへ"><title>「不安とは」のページへ</title>

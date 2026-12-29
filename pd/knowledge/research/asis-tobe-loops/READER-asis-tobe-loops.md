@@ -72,7 +72,7 @@
 
 書いて渡すのは、気づくための手がかりまでです。違和感をいつまで持っておき、いつ見直しに移るかは、状況によって変わり、正解はないと pjdhiro は見ています。<!--出どころ:発言 2026-12-26-->その先は、「[プロジェクトデザインのフロー](design-flow.html)」の輪が受け持ちます。環境へ出したものにフィードバックが返り、それを受けて設計を直し、現状の分析もやり直します。問題が解決するまで、この輪を回します。
 
-見直す時についてほかの論が書いてきたことは、「[いつ止めて、決めて、見直すか](decision-stopping.html)」に並べています。
+見直す時についてほかの論が書いてきたことは、「[意思決定の五つの論を、止め時の問いにつなぐ](decision-stopping.html)」に並べています。
 
 ### 補足：進む順に見ると
 
@@ -106,8 +106,8 @@
 ### 概念定義と関係記述
 
 することは、二つにまとまります。
-<!--UML:attr 概念定義 | それは何か、何を持つか-->
-<!--UML:attr 関係記述 | 二つが、どう関わるか-->
+<!--UML:op 概念を定義する | それは何か、何を持つかを書く-->
+<!--UML:op 関係を記述する | 二つが、どう関わるかを書く-->
 <!--UML:assoc アダプター | 素直につながらない二つの、あいだに置く-->
 
 <div class="tablefit cols-3">
@@ -169,7 +169,8 @@ pjdhiro は、ものごとを言葉で切り取ることを、[創造の5段階]
 
 pjdhiro は、実用では what? と why? で十分で、理由のほかの関係記述まで必要になるのがデザインだ、と見ています。<!--出どころ:発言 2026-12-25-->ほかの関係には、たとえば「〜の一種」や「〜の部分」、アダプターのような翻訳があります。
 
-pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも群盲象を評すような一面だと見ています。<!--出どころ:発言 2026-12-25-->そのうえで、自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。<!--出どころ:発言 2026-12-25-->
+pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも[群盲象を評す](blind-men-elephant.html)ような一面だと見ています。<!--出どころ:発言 2026-12-25-->そのうえで、自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。<!--出どころ:発言 2026-12-25-->
+<!--UML:assoc 群盲象を評す | 同様の手法の見方-->
 
 ### 2（プロジェクトデザインフロー）との違い
 
@@ -232,10 +233,10 @@ HOME の流れの図で、作業の箱は、はじめ「構想する」「設計
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="design-rules.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法の案内</span><span class="reader-linkcard__sub">方法を作るときと、作り直すときに使うものを集めた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインの方法の目次</span><span class="reader-linkcard__sub">方法を作るときと、作り直すときに使うものを集めた目次。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="situation-analysis.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状分析の案内</span><span class="reader-linkcard__sub">As-Is/To-Be 分析を含む、現状を分析する手法の一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状分析の目次</span><span class="reader-linkcard__sub">As-Is/To-Be 分析を含む、現状を分析する手法の一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="method-design.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする</span><span class="reader-linkcard__sub">作るものと並べて、進め方そのものをデザインするやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
@@ -262,6 +263,6 @@ HOME の流れの図で、作業の箱は、はじめ「構想する」「設計
 
 <details><summary>出典</summary>
 
-As-Is/To-Be 分析の来歴の出典は、「[プロジェクトの現状分析の案内](situation-analysis.html#sa-asis-tobe)」にあります。
+As-Is/To-Be 分析の来歴の出典は、「[プロジェクトの現状分析の目次](situation-analysis.html#sa-asis-tobe)」にあります。
 
 </details>
