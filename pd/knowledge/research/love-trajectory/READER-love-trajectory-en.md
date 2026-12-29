@@ -8,9 +8,9 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="ltr-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude gathers pjdhiro's views and follows the year up to autumn 2026 in which “What I Want to Call Love-Driven Development” came into being, through the words of the time and the public traces.</p>
-<p>Question: what was being done in this year?</p>
-<p>Answer for now: while pjdhiro was rewriting their own way of doing projects so that other people could read it, it was the one writing who changed.</p>
-<p>Outline: it starts from why pjdhiro went looking in many fields, goes through the time of giving names up to January 2026 and the times of widening and dividing, cutting back, going outside, and checking and lining up, and arrives at where the one writing had changed.</p>
+<p>Question: what was pjdhiro doing in this year?</p>
+<p>Answer for now: while pjdhiro was rewriting their own way of doing projects so that other people could read it, it was pjdhiro who changed.</p>
+<p>Outline: it starts from why pjdhiro went looking in many fields, goes through the time of giving names up to January 2026 and the times of widening and dividing, cutting back, going outside, and checking and lining up, and arrives at where pjdhiro, who had been doing the rewriting, had changed.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -23,9 +23,9 @@ First, the page looks at why pjdhiro went looking in many fields. It then follow
 
 <p class="reader-epigraph">For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.<br>— pjdhiro (2026-11-03; translated by Claude)</p>
 
-<a id="lt-intro"></a>This page follows the year up to autumn 2026 in which “[What I Want to Call Love-Driven Development](love-driven-dev-en.html)” came into being. pjdhiro was rewriting their own way of doing projects so that other people could read it. As they gave names, divided, cut back and checked, in work that was meant to be analysis, it was the one writing who changed.
+<a id="lt-intro"></a>This page follows the year up to autumn 2026 in which “[What I Want to Call Love-Driven Development](love-driven-dev-en.html)” came into being. pjdhiro was rewriting their own way of doing projects so that other people could read it. As they gave names, divided, cut back and checked, in work that was meant to be analysis, it was pjdhiro who changed.
 
-Each chapter places what pjdhiro said or wrote at the time, and writes briefly what was happening. The “More” folds hold links to the public posts and records of that period. Opening the links in order traces the marks left at the time. The posts and records are in Japanese; their titles are translated here by Claude.
+Each chapter quotes what pjdhiro said or wrote at the time, and briefly describes what was happening. The sections marked “More”, which open when clicked, hold links to the public posts and records of that period. Opening the links in order traces the marks left at the time. The posts and records are in Japanese; their titles are translated here by Claude.
 
 - **Giving names**: names are given to a way of doing things that worked but that only pjdhiro could read (up to January 2026)
 - **Widening, and dividing**: AI becomes the writer and the work spreads; one workshop is divided into several areas (February–March 2026)
@@ -43,7 +43,7 @@ Each chapter places what pjdhiro said or wrote at the time, and writes briefly w
 
 Love-Driven Development is written as pjdhiro's theory from naive personal experience. pjdhiro writes as follows about what lies beneath that name.
 
-<strong>pjdhiro's view (translated by Claude):</strong> Into the name “theory from naive personal experience” I have also put my despair and resignation. That is because I could not rule out something like a brain in a vat. However hard I try to keep a scientific attitude, however objective the things I show, I cannot reach it. Whether I experience, consult, ask, or am taught, I just cannot reach it. I think it is a resignation like Descartes'. If there is meaning in a gorilla writing gorilla studies, perhaps that much I can offer the world. That is something like a last hope.
+<strong>pjdhiro's view (translated by Claude):</strong> Into the name “theory from naive personal experience” I have also put my despair and resignation. That is because I could not rule out something like a brain in a vat. However hard I try to keep a scientific attitude, however hard I try to show something highly objective, I cannot reach it. Whether I experience, consult, ask, or am taught, I just cannot reach it. I think it is a resignation like Descartes'. If there is meaning in a gorilla writing gorilla studies, perhaps that much I can offer the world. That is something like a last hope.
 
 The name Love-Driven Development was given afterward to events encountered again and again. When it came into use is told in the fold “[Where did the term Love-Driven Development come from?](ldd-concept-en.html#ldd-name)” of the concept page “Definition of Love-Driven Development”. The name was there before this year. The year up to autumn 2026 has been a search for what it is that pjdhiro wants to call by that name.
 
@@ -51,15 +51,15 @@ Several explorations overlap in this year. There was also a time when pjdhiro lo
 
 ### Looking for the driving source
 
-Because phenomena similar to the five stages of creation are common across fields, “Exploring Creation” has researched similar things in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains). In the course of looking for the driving source, pjdhiro likened the shape of creation to the sea and its waves ([What shape does creation take?](ldd-creation-en.html)). When they tried to picture what moves things behind it, applying the words nothingness, zero or emptiness only caused more confusion, and they were looking for a shape that could be grasped with the eyes and plain senses.
+Because phenomena similar to the five stages of creation are common across fields, “Exploring Creation” has researched similar things in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains&lang=en). In the course of looking for the driving source, pjdhiro likened the shape of creation to the sea and its waves ([What shape does creation take?](ldd-creation-en.html)). When they tried to picture what moves things behind it, applying the words nothingness, zero or emptiness only caused more confusion, and they were looking for a shape that could be grasped with the eyes and plain senses.
 
 What pjdhiro then asked for was a schematic diagram of the universe with the concept of love placed at its sun-like center. From this request were born the picture of the [gravity well](gravity-well.html) (in Japanese) and the reader “[Isn't love like gravity?](gravity-love-en.html)”.
 
-### From emotion processing to what is not two
+### From emotional processing to what is not two
 
-While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are in the chapter “[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)” of “Training and Practice”.
+While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotional processing of Project Design Theory. Its flow and pjdhiro's practice are in the chapter “[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)” of “Training and Practice”.
 
-In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With “不生不滅 不垢不浄 不増不減” (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the concept page “[What Is the Heart Sutra](heart-sutra.html#hs-pairs)” (in Japanese).
+In that work, pjdhiro met what is not two (nonduality), and the yardsticks of good and bad gradually fell away. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With “不生不滅 不垢不浄 不増不減” (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the concept page “[What Is the Heart Sutra](heart-sutra.html#hs-pairs)” (in Japanese).
 
 The hypothesis “Might there be no good and bad, no rationality?” (in “[Open questions](ldd-love-en.html#ldd-love-good-evil)” of “What I Want to Call Love”) came out of this history.
 
@@ -71,7 +71,7 @@ Sources: *Prajñāpāramitā Heart Sutra*, Xuanzang's translation (Taishō vol. 
 
 </details>
 
-## What was this year doing?
+## What was pjdhiro doing in this year?
 
 <!--OPEN-->
 
@@ -91,7 +91,7 @@ The dialogue is a record that starts from the question “What is project design
 
 <!--OPEN-->
 
-<a id="lt-before"></a>At the start of 2025, pjdhiro wrote a page called “Emotion processing” on their own blog. In explaining a mechanism for processing emotions, they liken themselves to a part of a computer.
+<a id="lt-before"></a>At the start of 2025, pjdhiro wrote a page called “Emotional processing” on their own blog. In explaining a mechanism for processing emotions, they liken themselves to a part of a computer.
 
 <strong>pjdhiro's analogy (translated by Claude):</strong> The image is that I take myself as a function, and by taking in the environment and objects as arguments, the values inside and outside are updated in interaction.
 
@@ -99,7 +99,7 @@ Ideas that would matter later were already there at this time, in short words: s
 
 <details><summary>More — traces up to 2025</summary>
 
-- 2025-01-14: the page “[Emotion processing](https://uminomae.github.io/pjdhiro/emotional-processing/)”
+- 2025-01-14: the page “[Emotional processing](https://uminomae.github.io/pjdhiro/emotional-processing/)”
 - 2025-04-29: the post “[Diary: a 60/40 portfolio for life](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)”, with the sentence “I think there is a hint of the right answer in an uncorrelated direction, like the imaginary axis.”
 - 2025-05-14: “LOVE駆動開発” (LOVE-driven development) appears in the tags of the post “[Divergence: the ‘stance’ of creation — the As-is/To-be framework](https://uminomae.github.io/pjdhiro/20250517AsistobeEuler/)” (on 2026-02-09 the spelling changes to “Love駆動開発”)
 - 2025-06-12 and 06-17: the posts “[Dialogue: ‘trees of the forest’, the Wood Wide Web, and the yin-yang fractal of ‘the blue mountains are constantly walking’](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)” and “[Applying a folk tale to understand the spinor field](https://uminomae.github.io/pjdhiro/20250616baToMinwa/)”. The imaginary axis, orthogonal axes, spinors
@@ -107,7 +107,7 @@ Ideas that would matter later were already there at this time, in short words: s
 
 </details>
 
-## Giving names to one's own way of thinking, and letting AI speak it
+## Giving names to one's own way of thinking, and trying out having AI voice it
 
 <!--OPEN-->
 
@@ -133,7 +133,7 @@ In this month, names such as Kesson-Driven Thinking and My Design Thinking were 
 
 <strong>pjdhiro's noticing (translated by Claude):</strong> Context is just the same as an algorithm: that welled up
 
-From this month, posts whose text is left to AI (Claude) increase, and Codex comes to be used for gathering materials and for review. pjdhiro noticed that preparing the documents AI is made to read (the context) works in the same way as writing a program. While keeping this running, they put together the very way of working that turns together with AI.
+From this month, posts whose text is left to AI (Claude) increase, and Codex comes to be used for gathering materials and for review. pjdhiro noticed that preparing the documents AI is made to read (the context) works in the same way as writing a program. While keeping this running, they gradually put together the very way of carrying out work together with AI.
 
 <details><summary>More — traces of February 2026</summary>
 
@@ -148,11 +148,11 @@ From this month, posts whose text is left to AI (Claude) increase, and Codex com
 
 <!--OPEN-->
 
-<a id="lt-split"></a>In the work that had spread, matters of creation, of *kesson* (lack), of consciousness and of project design were mixed together. In a dialogue in November 2026, pjdhiro looks back on this period as follows.
+<a id="lt-split"></a>In the work that had spread, matters of creation, of lack, of consciousness and of project design were mixed together. In a dialogue in November 2026, pjdhiro looks back on this period as follows.
 
 <strong>pjdhiro's look back (translated by Claude):</strong> It was like a refactoring that cuts the way I have done projects into modules: raising the readability, making the structure simple, making the connections between them clear. That became the division into creation and consciousness. Kesson-Driven Thinking I couldn't write well, and I went this way and that and redrew it. I wanted to describe exactly the same behavior, but I made something completely different. Such were the twists and turns.
 
-One workshop was divided into “[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/)”, “[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)”, “[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)”, “[Project Design Theory](https://uminomae.github.io/project-design-theory/)” and others. Once divided, each area and the way they connect come into view. In March, with pjdhiro confirming the direction and pointing out slips in the procedure along the way, AI carried on for about ten hours from research to publication, and a report that looked for shapes similar to creation in 30 academic domains was published.
+One workshop was divided into “[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en)”, “[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/?lang=en)”, “[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/?lang=en)”, “[Project Design Theory](https://uminomae.github.io/project-design-theory/?lang=en)” and others. Once divided, each area and the way they connect come into view. In March, with pjdhiro confirming the direction and pointing out slips in the procedure along the way, AI carried on for about ten hours from research to publication, and a report that looked for shapes similar to creation in 30 academic domains was published.
 
 <details><summary>More — traces of March 2026</summary>
 
@@ -189,7 +189,7 @@ The records of this period are in a workshop that is not public now. What pjdhir
 
 <strong>pjdhiro's remark (translated by Claude):</strong> Forcing a theory to win is an embarrassing sight
 
-Claims were to be kept to the level of an estimate, “it may be that …”. Of a figure that was mathematically correct, too, pjdhiro said “hard to understand”, and that figure was dropped. What decides in the end whether to take or drop something is pjdhiro's own sense of fit. The readers were rewritten into ordinary sentences like those of a textbook. A way of proceeding was also settled in this month: when the work falls into confusion, write a plan in an Issue, look again at the skeleton, and then line things up anew.
+Claims were to be kept to tentative judgments, on the order of “it may be that …”. Of a figure that was mathematically correct, too, pjdhiro said “hard to understand”, and that figure was dropped. What decides in the end whether to take or drop something is pjdhiro's own sense of fit. The texts of the readers were gradually rewritten into ordinary sentences like those of a textbook. A way of proceeding was also settled in this month: when the work falls into confusion, write a plan in an Issue, look again at the skeleton, and then line things up anew.
 
 <details><summary>More — traces of July 2026</summary>
 
@@ -208,9 +208,9 @@ The dates of the remarks and a summary of what happened remain in this site's ru
 
 <a id="lt-field"></a>In August and September there are no new posts on pjdhiro's blog. When this page was made, Claude asked what pjdhiro had been doing in these two months, and pjdhiro answered as follows.
 
-<strong>pjdhiro's answer (translated by Claude):</strong> I was building an app that has an LLM manage the farm, and, to grasp the terrain of the hill behind the house, I was felling trees with a chainsaw and working out a conception (*kōsō*) for the land.
+<strong>pjdhiro's answer (translated by Claude):</strong> I was building an app that has an LLM manage the farm, and, to grasp the terrain of the hill behind the house, I was felling trees with a chainsaw and working out a vision for the land.
 
-Even while the blog was still, the hands were moving in another place.
+Even while the blog was quiet, pjdhiro was at work in another place.
 
 ## Going to check one's own way of seeing itself
 
@@ -236,7 +236,7 @@ Something pjdhiro had made before is checked against outside materials, and the 
 
 <strong>pjdhiro's restatement (translated by Claude):</strong> It was work that could also be described as: the app called me was a black box, and I coded its behavior and functions in a new language as quality tests.
 
-It is a way of putting it in which something whose inside cannot be seen is written in words, from its behavior and functions. It is the same way of writing as gravity having been written by how the things it moves move (the fold “[Gravity has been written by what it moves](ldd-concept-en.html#ldd-gravity-written)” of the concept page “Definition of Love-Driven Development”). When what was written in this way lined up, the name “Love-Driven Development”, which had been in public posts since 2025, looked fitting as a title for the whole. The name was given after the events.
+It is a way of putting it in which something whose inside cannot be seen is written in words, from its behavior and functions. Gravity, too, has been described in this same way, through how the things it moves behave (the fold “[Gravity has been described by the things it moves](ldd-concept-en.html#ldd-gravity-written)” of the concept page “Definition of Love-Driven Development”). When what was written in this way lined up, the name “Love-Driven Development”, which had been in public posts since 2025, looked fitting as a title for the whole. The name was given after the events.
 
 <details><summary>More — traces of November 2026</summary>
 
@@ -245,7 +245,7 @@ It is a way of putting it in which something whose inside cannot be seen is writ
 
 </details>
 
-## It was meant to be analysis, but the one writing had changed
+## It was meant to be analysis, but pjdhiro had changed
 
 <!--OPEN-->
 
@@ -253,7 +253,7 @@ It is a way of putting it in which something whose inside cannot be seen is writ
 
 <strong>pjdhiro's look back (translated by Claude):</strong> I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.
 
-In work done to make things readable, it was the one writing who changed. What was carried forward by intention and what grew without being intended overlap in the same one year. Love-Driven Development also calls development what changes like this without being intended (“[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)”). This year is one example of it.
+In work done to make things readable, it was pjdhiro who changed. What pjdhiro pursued on purpose and what grew without being intended overlap within the same year. Love-Driven Development also uses the word “development” for things that change like this, without being intended (“[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)”). This year is one example of it.
 
 The work after this, from the merging of four sites into one on 7 November 2026, is followed in “[The history of this site](../ai-collab/site-history.html)” (in Japanese).
 
