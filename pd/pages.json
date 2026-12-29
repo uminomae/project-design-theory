@@ -7909,7 +7909,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -7926,6 +7926,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
     "https://uminomae.github.io/project-design-theory/reader/theory-frame.html"
