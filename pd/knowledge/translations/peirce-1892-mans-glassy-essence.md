@@ -359,51 +359,51 @@
 
 C・S・パース
 
-### 注55
+### 注55　p.1
 
 > I am rejoiced to find, since my last paper was printed, that a philosopher as subtle and profound as Dr. Edmund Montgomery has long been arguing for the same element in the universe. Other world-renowned thinkers, as M. Renouvier and M. Delbœuf, appear to share this opinion.
 
 私の前の論文が印刷されてから、エドマンド・モンゴメリー博士のように鋭く深い哲学者が、宇宙の中に同じ要素があることを長いあいだ論じてきたことを知って、私は喜んでいる。ルヌーヴィエ氏やデルブーフ氏のような、世界に名の知られたほかの思想家も、この意見を共にしているようである。
 訳注：モンゴメリーはアメリカで活動した哲学者で医師のエドマンド・モンゴメリー（Edmund Montgomery）、ルヌーヴィエはフランスの哲学者シャルル・ルヌーヴィエ（Charles Renouvier）、デルブーフはベルギーの心理学者で哲学者のジョゼフ・デルブーフ（Joseph Delbœuf）と思われる。
 
-### 注56
+### 注56　p.3
 
 > By a *vera causa*, in the logic of science, is meant a state of things known to exist in some cases and supposed to exist in other cases, because it would account for observed phenomena.
 
 科学の論理学で *vera causa*（真の原因）とは、ある場合には存在することが知られており、観察された現象を説明するであろうという理由で、ほかの場合にも存在すると仮定される事態（state of things）のことである。
 
-### 注57
+### 注57　p.3
 
 > Wiedemann, *Annalen*, 1887-1889.
 
 ヴィーデマンの『アナーレン（*Annalen*）』、1887–1889 年。
 訳注：ヴィーデマンが編んでいた『物理学・化学年報（Annalen der Physik und Chemie）』を指すと思われる。
 
-### 注58
+### 注58　p.3
 
 > See Maxwell on Spherical Harmonics, in his *Electricity and Magnetism*.
 
 マクスウェルの『電気磁気論（*Electricity and Magnetism*）』の、球面調和関数（Spherical Harmonics）についての所を見よ。
 
-### 注59
+### 注59　p.4
 
 > The word *system* has three peculiar meanings in mathematics. (*A*.) It means an orderly exposition of the truths of astronomy, and hence a theory of the motions of the stars; as the Ptolemaic *system*, the Copernican *system*. This is much like the sense in which we speak of the Calvinistic *system* of theology, the Kantian *system* of philosophy, etc. (*B*.) It means the aggregate of the planets considered as all moving in somewhat the same way, as the solar *system*; and hence any aggregate of particles moving under mutual forces. (*C*.) It means a number of forces acting simultaneously upon a number of particles.
 
 *system*（系）という語には、数学で三つの特別な意味がある。（*A*.）天文学の真理を秩序立てて述べたもの、そこから星の運動の理論を意味する。プトレマイオスの *system*（体系）、コペルニクスの *system* のように。これは、カルヴァン派の神学の *system*、カントの哲学の *system* などと言うときの意味とよく似ている。（*B*.）すべてがいくらか同じように動いているとみなされた惑星の集まりを意味する。太陽 *system*（太陽系）のように。そこから、互いの力のもとで動く粒子の集まりならどれでも意味する。（*C*.）いくつかの粒子に同時に働くいくつかの力を意味する。
 
-### 注60
+### 注60　p.5
 
 > But, in fact, an inspection of these curves is sufficient to show that they are of a higher degree than the third. For they have the line *V* = 0, or some line *V* constant for an asymptote, while for small values of *P*, the values of *d*²*P*/(*dV*)² are positive.
 
 しかし実は、これらの曲線を調べてみれば、それが三次より高い次数のものであることが十分に分かる。というのも、それらは直線 *V* = 0、あるいは *V* が一定のある直線を漸近線にもち、しかも *P* の小さな値では、*d*²*P*/(*dV*)² の値が正だからである。
 
-### 注61
+### 注61　p.8
 
 > Anticipated by Clausius as long ago as 1857; and by Williamson in 1851.
 
 はやくも 1857 年にクラウジウスが、また 1851 年にウィリアムソンが、先取りしていた。
 
-### 注62
+### 注62　p.18
 
 > "Physiologically,…accommodation means the breaking up of a habit. … Psychologically, it means reviving consciousness." Baldwin, *Psychology*, Part III ch. i., § 5.
 

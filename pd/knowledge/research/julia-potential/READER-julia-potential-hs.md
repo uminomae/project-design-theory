@@ -214,6 +214,6 @@ while 続ける:
 
 - もとの読み物：[起業家の漸化式と、ジュリア集合](julia-potential.html)。図と文は Claude がまとめたものです。
 - 自己の研究：Skipper ほか (2026) "The self" as shifting coalitions of brain systems in a continuous configuration space（bioRxiv。専門家の審査を受ける前の論文。[原文](https://doi.org/10.64898/2026.11.12.766263)）。
-- 数学の出典：J. Milnor (1990) "[Dynamics in One Complex Variable: Introductory Lectures](https://arxiv.org/abs/math/9201272)"。
+- 数学の出典：J. Milnor (1990) "[Dynamics in One Complex Variable: Introductory Lectures](https://arxiv.org/abs/math/9201272)"。どの文がどの補題に当たるかは、もとの読み物の、章ごとの出典にあります。
 
 </details>
