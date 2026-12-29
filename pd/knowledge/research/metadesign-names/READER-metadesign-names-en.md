@@ -50,13 +50,13 @@ The terms were made on this site for telling the uses apart, and are not the wor
 
 Two things were adjusted.
 
-The first is that "of X" was added. "Metadesign" alone gets mixed up with the other uses, and does not say what the method is a method for. In place of X goes the name of what is being designed. What this site mainly deals with is "metadesign of projects": not the design method of a project itself, but the method for making that method and making it over again. The contents page "[Designing the Method of Project Design](design-rules.html)" (in Japanese) gathers what is used for this.
+The first is that "of X" was added. "Metadesign" alone gets mixed up with the other uses, and does not say what the method is a method for. In place of X goes the name of what is being designed. What this site mainly deals with is "metadesign of projects": not the design method of a project itself, but the method for making that method and for reworking it. The page "[Project Design Methods: Contents](design-rules.html)" (in Japanese) gathers what is used for this.
 
-The second is that what applied fields have called the "design of a design process" was included in it (Giaccardi, 2005, p. 7). This site uses "design method" in a broad sense. Which face of it comes into view changes with the kind of answer given, and process is one of those faces.
+The second is that what applied fields have called the "design of a design process" was included in it (Giaccardi, 2005, p. 7). This site uses "design method" in a broad sense. Which aspect of it comes into view changes with the kind of answer given, and process is one of those aspects.
 
 <div class="tablefit cols-3 ks-stack">
 
-| Face of a design method | What it answers | Example |
+| Aspect of a design method | What it answers | Example |
 |---|---|---|
 | Process | In what order does it go? | Design flow |
 | Tools | What is used to think with and to make things visible? | Gantt chart |
@@ -64,7 +64,7 @@ The second is that what applied fields have called the "design of a design proce
 
 </div>
 
-These three are not all there are. One method may also have several faces.
+These three are not all there are. One method may also have several aspects.
 
 For a project that puts on an event, there are the following three levels. The example was made by Claude.
 
@@ -72,7 +72,7 @@ For a project that puts on an event, there are the following three levels. The e
 
 | Level | In terms of an event |
 |---|---|
-| 3 Metadesign of the project | How the methods in 2 are made, and how they are made over again |
+| 3 Metadesign of the project | How the methods in 2 are made, and how they are reworked |
 | 2 Design method of the project | The methods used to decide 1, such as a design flow or a Gantt chart |
 | 1 Design of the project | What the event contains, its date, and the order of preparation |
 
@@ -80,13 +80,13 @@ For a project that puts on an event, there are the following three levels. The e
 
 What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asis-tobe-loops.html)" (in Japanese).
 
-"Metadesign of X" is used only for level 3. The similar term "design methodology" can point both to talk about the methods in 2 and to talk about how methods are made in 3, so the word alone does not settle which level is meant. It is too broad for naming the subject of this site, and is used only when speaking of talk about methods as a whole.
+"Metadesign of X" is used only for level 3. The similar term "design methodology" can refer to discussion of the methods in 2 and also to discussion of how methods are made in 3, so the word alone does not settle which level is meant. It is too broad for naming the topic of this site, and is used only as a collective name for discussion of methods.
 
-<a id="mdn-let"></a>The subjects of metadesign are also separated by who does the designing.
+<a id="mdn-let"></a>Topics within metadesign are also separated by who does the designing.
 
 <div class="tablefit cols-3 ks-stack">
 
-| Subject | Who designs | On this site |
+| Topic | Who designs | On this site |
 |---|---|---|
 | The flow of the design flow | Oneself | What is being done while this site is made. It is written out in "[How the Project Design Flow Is Made](asis-tobe-loops.html)" (in Japanese) |
 | How to have AI do it | AI | The whole of the repository that holds this site, from its documents and rules to the mechanisms that put the AI to work (the harness), such as work procedures and automatic checks |
@@ -94,9 +94,9 @@ What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asi
 
 </div>
 
-The first differs from the other two in what one acts on. When designing oneself, one acts on the thing being made. When having others design, one acts on the ones who design. One has to think about what to entrust, what to convey, how far to wait and where to judge, so a person who is good at design is not necessarily good at having others do it. The same holds when entrusting work to someone who reports to you. What one does when entrusting is set out in "[How to Have Others Design](letting-design.html)" (in Japanese; under construction).
+The first differs from the other two in what one acts on. When you do the designing yourself, you work on the thing being made. When you have others design, you work with the ones who design. You have to think about what to entrust, what to convey, how long to wait and at what point to judge, so a person who is good at design is not necessarily good at having others do it. The same holds when entrusting work to someone who reports to you. What one does when entrusting is set out in "[How to Have Others Design](letting-design.html)" (in Japanese; under construction).
 
-The three nest inside one another. Readers too, if they remake the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
+The three nest inside one another. Readers too, if they rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
 
 What the three have in common is the timing of reviewing the method. Having others do it means handing over not only the method but also how to see when that method should be reviewed. The clues are set out in "[When to review the method itself](asis-tobe-loops.html#atl-when)" (in Japanese).
 
@@ -129,7 +129,7 @@ It was not assigned to the three levels. What changes may be not one of the thre
 
 <!--OPEN-->
 
-Claude is responsible for the text of this page. pjdhiro decided the meaning of "metadesign of X", how it is used differently from "design methodology", the division of the subjects of metadesign into three, the use of "design method" in a broad sense, and the reading of "metadesign that shapes human perception" as an uncertainty of AI society. The other terms, the way the uses are divided, the way they are adjusted and the example of the event are Claude's proposals. Whether AI changes human cognition or the brain was not investigated on this page. What the original sources say is written within the range of the texts read for "[What Is Metadesign?](metadesign.html)" (in Japanese). Virilio's use is taken by way of Giaccardi's paper.
+Claude is responsible for the text of this page. pjdhiro decided the meaning of "metadesign of X", how it is used differently from "design methodology", the division of metadesign topics into three, the use of "design method" in a broad sense, and the reading of "metadesign that shapes human perception" as a matter of what is still uncertain about AI society. The other terms, the way the uses are divided, the way they are adjusted and the example of the event are Claude's proposals. Whether AI changes human cognition or the brain was not investigated on this page. What the original sources say is written within the range of the texts read for "[What Is Metadesign?](metadesign.html)" (in Japanese). Virilio's use is taken by way of Giaccardi's paper.
 
 ## Sources
 
