@@ -824,6 +824,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "enneagram-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "a6f38664f7b90f3e888d5cb47620c11d07de0144",
+        "version": "a6f38664f",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "enneagram.html": [
       {
         "kind": "ai",

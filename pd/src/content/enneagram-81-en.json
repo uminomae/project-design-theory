@@ -146,7 +146,7 @@
       "Chases the numbers",
       "Picks the showy jobs",
       "Avoids talk of losing",
-      "Takes others' work",
+      "Claims others' work as their own",
       "Cannot leave the rankings",
       "Ruins it rather than lose"
     ],
@@ -164,7 +164,7 @@
     [
       "Starts without knowing all",
       "Rephrases the question",
-      "Stays until it is clear",
+      "Stays until others understand",
       "Talks only of strong points",
       "Knows but does not tell",
       "Builds a wall of papers",
@@ -175,11 +175,11 @@
     [
       "Decides without precedent",
       "Can voice a worry",
-      "Hands out preparations",
+      "Hands out a list of likely troubles",
       "Looks for precedent",
       "Tests if someone is on their side",
       "Asks for too many checks",
-      "Offers up a colleague",
+      "Lets a colleague take the blame",
       "Goes back to check the lock",
       "Breaks one's own shelter"
     ],
@@ -197,11 +197,11 @@
     [
       "Can leave it to others",
       "Declines briefly",
-      "Says no for the team",
+      "Steps in to say no for others",
       "Speaks first",
       "Holds the deciding seat",
       "Insists all is fine",
-      "Takes away one's place",
+      "Shuts someone out of the group",
       "Keeps hunting for betrayal",
       "Drives allies away"
     ],
@@ -241,7 +241,7 @@
       "Becomes convinced of being unwanted and cuts off the people held dear. Support from others is needed at once."
     ],
     [
-      "Says in front of others what one cannot do. Speaks in the same voice on days without results.",
+      "Can admit in front of others to not being able to do something. Speaks in the same voice on days without results.",
       "Gives an unfamiliar job a try first. If it does not work, changes the method and tries again.",
       "Shows finished work along with the names of those who took part. Asked for the knack, hands over the whole procedure.",
       "Pins the target figure above the desk and checks it each morning. Thinks about progress even on days off.",
@@ -289,7 +289,7 @@
       "Finds one interesting thing even in an unwelcome job. Starts from there.",
       "Offers an idea people want to try when the mood has grown heavy. Sees it through to the end.",
       "Writes something into every empty space at once. Talks about the next appointment during this one.",
-      "Moves on with a joke when talk turns difficult. The other person leaves without having said it.",
+      "Moves on with a joke when talk turns difficult. The other person never gets to say what they wanted to say.",
       "Plans a larger event than before after a disappointment. Will not scale it down even when short of hands.",
       "Goes out and leaves tiresome work to someone else. Does not reply even when people are waiting.",
       "Keeps up plans to meet people even on sleepy days. Opens a screen as soon as it is quiet and no one else is there.",
