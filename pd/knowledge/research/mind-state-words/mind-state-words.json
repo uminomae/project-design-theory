@@ -34,7 +34,7 @@
       "en": "Impulsive",
       "no": "2",
       "summary": "求めがすぐ満たされるかどうかで、世界と人を受け取る段階です。落ち着いて対処する手立てがまだ少なく、周りの支えに頼ります。",
-      "summary_en": "A stage at which the world and other people are taken in by whether one’s wants are met right away. There are still few means of coping calmly, and one relies on support from those around.",
+      "summary_en": "A stage at which one sees the world and other people in terms of whether one’s wants are met right away. There are still few means of coping calmly, and one relies on support from those around.",
       "summary_pages": "pp.21–23"
     },
     {
@@ -98,7 +98,7 @@
       "no": "5/6",
       "short": "構成への気づき",
       "summary": "言葉も理論も自分という像も、人が組み立てたものだと気づき、その組み立ての働きを見る段階です。視野が広がる一方で、分かち合える相手の少なさが寂しさになります。",
-      "summary_en": "A stage at which one notices that words, theories and the image of oneself are all put together by people, and watches that putting-together at work. While the view widens, the small number of people with whom it can be shared becomes a loneliness.",
+      "summary_en": "A stage at which one notices that words, theories and the image of oneself are all put together by people, and watches how that putting-together works. While the view widens, having so few people to share it with brings loneliness.",
       "summary_pages": "pp.73–85"
     },
     {
@@ -109,7 +109,7 @@
       "en": "Unitive",
       "no": "6",
       "summary": "起きていることを、変えようと急がずに見届ける段階です。一人の人であることと、周りとつながっていることが、一緒に感じられます。",
-      "summary_en": "A stage at which one watches what is happening through, without hurrying to change it. Being one person and being connected with what is around are felt together.",
+      "summary_en": "A stage at which one stays watching what is happening, without hurrying to change it. Being one person and being connected with what is around are felt together.",
       "summary_pages": "pp.86–89"
     }
   ],
@@ -192,7 +192,7 @@
       "page": "21",
       "heading": null,
       "label": "衝動をまだ抑えられない",
-      "label_en": "Impulses not yet held in check"
+      "label_en": "Not yet able to hold back impulses"
     },
     {
       "id": "im-control-2",
@@ -262,7 +262,7 @@
       "page": "27",
       "heading": "防衛",
       "label": "人のせいにする・投影",
-      "label_en": "Blame and projection"
+      "label_en": "Blaming others, and projection"
     },
     {
       "id": "conf-main",
@@ -272,7 +272,7 @@
       "page": "34",
       "heading": "主な不安",
       "label": "属せない・追い出される",
-      "label_en": "Being left out"
+      "label_en": "Having no place in the group, or being driven out"
     },
     {
       "id": "conf-main-2",
@@ -282,7 +282,7 @@
       "page": "34",
       "heading": "主な不安",
       "label": "大事な人に認められない",
-      "label_en": "Losing approval"
+      "label_en": "Not being approved of by people who matter"
     },
     {
       "id": "conf-main-3",
@@ -342,7 +342,7 @@
       "page": "40",
       "heading": "主な不安",
       "label": "強い構えで打ち消す",
-      "label_en": "Hiding weakness"
+      "label_en": "Countering fear with a tough stance"
     },
     {
       "id": "ex-def",
@@ -352,7 +352,7 @@
       "page": "39",
       "heading": "防衛",
       "label": "知性化・合理化・言い逃れ",
-      "label_en": "Rationalizing and blaming circumstances"
+      "label_en": "Intellectualization, rationalization, excuses"
     },
     {
       "id": "ach-dep",
@@ -372,7 +372,7 @@
       "page": "50",
       "heading": "おそれ",
       "label": "依存と服従へ引き戻される",
-      "label_en": "Slipping back into dependence"
+      "label_en": "Being drawn back into depending and obeying"
     },
     {
       "id": "ach-fear-2",
@@ -392,7 +392,7 @@
       "page": "49",
       "heading": "防衛",
       "label": "知性化・合理化・影の抑え込み",
-      "label_en": "Rationalizing, keeping the shadow down"
+      "label_en": "Intellectualization, rationalization, keeping the shadow down"
     },
     {
       "id": "pl-box",
@@ -412,7 +412,7 @@
       "page": "58",
       "heading": "段階の記述",
       "label": "自分の中の違う部分",
-      "label_en": "Holding a divided self together"
+      "label_en": "The differing parts within oneself"
     },
     {
       "id": "pl-dep-a",
@@ -422,7 +422,7 @@
       "page": "58",
       "heading": "抑うつ",
       "label": "達成者の競争へ吸い戻される",
-      "label_en": "Back in the race for achievement"
+      "label_en": "Pulled back into the Achiever’s competition"
     },
     {
       "id": "pl-dep-b",
@@ -442,7 +442,7 @@
       "page": "58",
       "heading": "抑うつ",
       "label": "自分の定義を見つけられない",
-      "label_en": "Unable to find one’s own definition"
+      "label_en": "Unable to find a way to define oneself"
     },
     {
       "id": "pl-dep-d",
@@ -462,7 +462,7 @@
       "page": "59",
       "heading": null,
       "label": "誰も先に立って決めなくなる",
-      "label_en": "No one takes the lead"
+      "label_en": "No one steps forward to decide any more"
     },
     {
       "id": "pl-def",
@@ -492,7 +492,7 @@
       "page": "72",
       "heading": "主な不安",
       "label": "可能性を果たせない",
-      "label_en": "Unused potential"
+      "label_en": "Falling short of one’s potential"
     },
     {
       "id": "st-main-2",
@@ -502,7 +502,7 @@
       "page": "72",
       "heading": "主な不安",
       "label": "自分を実現できない",
-      "label_en": "Not realizing oneself"
+      "label_en": "Unable to actualize oneself"
     },
     {
       "id": "st-main-3",
@@ -512,7 +512,7 @@
       "page": "72",
       "heading": "主な不安",
       "label": "普遍的な原理に沿って生きられない",
-      "label_en": "Failing one’s principles"
+      "label_en": "Being unable to live by universal principles"
     },
     {
       "id": "st-main-4",
@@ -532,7 +532,7 @@
       "page": "72",
       "heading": "防衛",
       "label": "抑制・利他・ユーモア",
-      "label_en": "Mature defenses such as humor and altruism"
+      "label_en": "Suppression, altruism, humor"
     },
     {
       "id": "ca-dep",
@@ -582,7 +582,7 @@
       "page": "84",
       "heading": "防衛",
       "label": "昇華・ユーモア・括弧に入れる",
-      "label_en": "Mature defenses such as sublimation"
+      "label_en": "Sublimation, humor, setting things in brackets"
     },
     {
       "id": "tm-sp",
@@ -692,7 +692,7 @@
       "page": "73",
       "heading": null,
       "label": "時間も自我も構成物",
-      "label_en": "Time and the self as constructs too"
+      "label_en": "Time and the ego, too, are constructs"
     },
     {
       "id": "ach-oth-3",
@@ -762,7 +762,7 @@
       "page": "25",
       "heading": null,
       "label": "「いつも私と、その他みんな」",
-      "label_en": "Oneself on one side, everyone else on the other"
+      "label_en": "Always oneself, and then everyone else"
     },
     {
       "id": "sp-oth-2",
@@ -1172,7 +1172,7 @@
       "page": "32",
       "heading": null,
       "label": "規則を問わずに従う",
-      "label_en": "Rules taken as given"
+      "label_en": "Following the rules without questioning them"
     },
     {
       "id": "conf-rules-2",
@@ -1242,7 +1242,7 @@
       "page": "66",
       "heading": null,
       "label": "いくつもの見方を比べてまとめる",
-      "label_en": "Comparing views, then choosing"
+      "label_en": "Weighing several views and bringing them together"
     },
     {
       "id": "ca-rules",
@@ -1252,7 +1252,7 @@
       "page": "80–81",
       "heading": null,
       "label": "良い・悪いを判断する癖",
-      "label_en": "Noticing the habit of judging"
+      "label_en": "The habit of judging good and bad"
     },
     {
       "id": "conf-org",
@@ -1262,7 +1262,7 @@
       "page": "34",
       "heading": null,
       "label": "明確な階層のある組織",
-      "label_en": "Clear ranks and direction"
+      "label_en": "Organizations with clear ranks"
     },
     {
       "id": "ex-org",
@@ -1272,7 +1272,7 @@
       "page": "39",
       "heading": null,
       "label": "専門職の一部がなじむ段階",
-      "label_en": "Where technical professions fit"
+      "label_en": "A stage that suits some professionals"
     },
     {
       "id": "conf-instr",
@@ -1762,7 +1762,7 @@
       "page": "39",
       "heading": null,
       "label": "「私のするとおりにすれば大丈夫」",
-      "label_en": "Confident that all is well if others do as one does"
+      "label_en": "Telling others it will be fine if they do as one does"
     },
     {
       "id": "ach-frame",
@@ -1832,7 +1832,7 @@
       "page": "56",
       "heading": null,
       "label": "何を問題とするかを見定める",
-      "label_en": "Finding out what the problem is"
+      "label_en": "Working out what to treat as the problem"
     },
     {
       "id": "pl-idealist",
@@ -1962,7 +1962,7 @@
       "page": "78",
       "heading": null,
       "label": "地図で描くことの虚しさ",
-      "label_en": "The futility of drawing by map"
+      "label_en": "The futility of describing things with maps"
     },
     {
       "id": "ca-dismantle",
@@ -2032,7 +2032,7 @@
       "page": "88",
       "heading": null,
       "label": "ぶつかり合いを見届ける",
-      "label_en": "Watching conflicts through"
+      "label_en": "Witnessing conflicts"
     },
     {
       "id": "un-names",
@@ -2112,7 +2112,7 @@
       "page": "66",
       "heading": null,
       "label": "知ったうえで決める",
-      "label_en": "Deciding with chosen stakeholders"
+      "label_en": "Deciding with knowledge of the situation"
     },
     {
       "id": "st-lead-3",
@@ -2122,7 +2122,7 @@
       "page": "70–71",
       "heading": null,
       "label": "カリスマを持つ道徳的なリーダー",
-      "label_en": "Charisma and moral vision"
+      "label_en": "A moral leader with charisma"
     },
     {
       "id": "ca-lead",
@@ -2242,7 +2242,7 @@
       "page": "86–87",
       "heading": null,
       "label": "とらわれずに見届ける",
-      "label_en": "Watching without being caught"
+      "label_en": "Watching without getting caught up in it"
     }
   ],
   "readings": [
@@ -11146,7 +11146,7 @@
         "unitive"
       ],
       "note": "この段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的なものだ、と著者は断っています（p.74）。",
-      "note_en": "The author notes that the descriptions of this stage are more provisional than those up to the Strategist, because few people fall in it and they rest on a sentence completion test (p. 74)."
+      "note_en": "The author notes that the descriptions of this stage are more provisional than those up to and including the Strategist, because few people are at this stage and the descriptions rest on a sentence completion test (p. 74)."
     },
     "title_en": "Features of the stages"
   },
