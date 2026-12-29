@@ -108,7 +108,7 @@
                 注記：随時追記中です。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトデザインフローの作り方 <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
+                <h1>プロジェクトデザインフローの作り方 <span class="reader-version" data-reader-version="1.037" title="版。直すたびに 0.001 上がります">ver. 1.037</span></h1>
                 <p class="reader-subtitle">指し示す・つなぐ・名付けるを、くり返す</p>
             </header>
             <article class="reader-article prose-block">
@@ -272,6 +272,8 @@
 <p>pjdhiro は、ものごとを言葉で切り取ることを、<a href="../cs/reader/five-stages.html#渦-vortex">創造の5段階</a>の「渦」に当たると見ています。海の渦は、目では見分けられても、海から切り離して取り出せません。同じように、言葉が指すのは一面で、そのものの全体ではありません。図の箱の「指し示す」は、この意味で使っています。</p>
 <p>つなぎ方には、素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合があります。どちらも、関係記述のうちです。</p>
 <p>二つをくり返して、線が集まる所を手がかりに、しっくりくるものを上に置きます。このサイトではファサードと呼んでいて、手順は「<a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">ファサード.指し示す() → デザインフローの作り方</span></p>
+
 <h3 id="コントラストを強めることと渦中で経験すること">コントラストを強めることと、渦中で経験すること</h3>
 <p><a id="atl-field"></a>指し示すことは、pjdhiro の止観と重なります。pjdhiro は止観で、湧いた思いや感情を、心で指さすように観ています（「<a href="shikan.html#sk-pjdhiro">止観とは</a>」）。自分と一体だったものを「ソレ」と指せるように切り出す所に、いちばん手間がかかります（「<a href="psyche-asis.html#pa-oo">心の現状分析手法</a>」）。</p>
 <p>デザインフローを作るときは、止観と、次の所が違います。</p>
@@ -347,6 +349,8 @@
 <p>ロジカルシンキングの行は、pjdhiro が、初心者に向けて、誤解を恐れずに大づかみに言った定義によります。推論の厳密な分け方は「<a href="reasoning.html">推論とは</a>」にあります。</p>
 <p>pjdhiro は、実用では what? と why? で十分で、理由のほかの関係記述まで必要になるのがデザインだ、と見ています。ほかの関係には、たとえば「〜の一種」や「〜の部分」、アダプターのような翻訳があります。</p>
 <p>pjdhiro は、UML・オブジェクト指向・モジュール化・プロセス思考を、どれも<a href="blind-men-elephant.html">群盲象を評す</a>ような一面だと見ています。そのうえで、自分のやり方で作り、それらを確かめ方の一つとして使いました。どれもが指し示していたのは、概念定義と関係記述だった、というのが、やってみたあとの pjdhiro の結論です。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">同じ見方の手法 → 群盲象を評す</span></p>
+
 <h3 id="2プロジェクトデザインフローとの違い">2（プロジェクトデザインフロー）との違い</h3>
 <p>2（プロジェクトデザインフロー）の形は、一つに決まっていません。流れの図でも、手順書でも、部品どうしの決まりを書いたものでもかまいません。どの形で書いても、要るのは、それが何かと、どう関わるかだからです。その二つを書くのが、3（デザインフローの作り方）です。</p>
 <p>概念定義と関係記述が変わると、できるデザインフローが変わります。たとえば、心の働きを分かって指し示すと、デザインフローに「自分（頭・心・身体）」が入ります。分からないまま指し示すと、作業の箱だけのデザインフローになるかもしれません。これは Claude が置いた例です。</p>
@@ -438,7 +442,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「デザインフローの作り方」</li>
-<li>性質（属性）：「できるための条件」</li>
+<li>性質（属性）：「同じ見方の手法」「できるための条件」</li>
 <li>メソッド：「概念を定義する」「関係を記述する」</li>
 <li>つながり（関連）：「アダプター」「ファサード」「止観」「群盲象を評す」</li>
 <li>区別するもの：「フローで、フローを直すこと」</li>
@@ -451,9 +455,9 @@
 <p class="fig-title"><b>デザインフローの作り方のクラス図</b> <a class="info-i" href="#fig-asis-tobe-loops-definition-props" aria-label="デザインフローの作り方のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-asis-tobe-loops-definition" data-zoom data-zoom-title="デザインフローの作り方のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 653" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「デザインフローの作り方」のクラスがあります。性質は、「できるための条件」（指し示すには、それが何か。つなぐには、二つの細かな理解）です。メソッドは、「概念を定義する」（それは何か、何を持つかを書く）、「関係を記述する」（二つが、どう関わるかを書く）です。つながりの線が、「アダプター」（素直につながらない二つの、あいだに置く）、「ファサード」（指し示す・つなぐ・名付けるをくり返す、手順のほう）、「止観」（心で指さすことが、指し示すことと重なる）、「群盲象を評す」（同様の手法の見方）へ伸びます。区別の線が、「フローで、フローを直すこと」（作り方はそのまま。2.1 の輪）へ伸びます。読み違えを止める二つの制約の注があります：「いつでもコントラストを強めればよい、とは読まない」「順番どおりに、一度で進むとは読まない」。未完成の印が、プロパティの欄（名の無い線 4 本）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1440" height="653" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="355" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 709" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「デザインフローの作り方」のクラスがあります。性質は、「できるための条件」（指し示すには、それが何か。つなぐには、二つの細かな理解）です。メソッドは、「概念を定義する」（それは何か、何を持つかを書く）、「関係を記述する」（二つが、どう関わるかを書く）です。つながりの線が、「アダプター」（素直につながらない二つの、あいだに置く）、「ファサード」（指し示す・つなぐ・名付けるをくり返す、手順のほう）、「止観」（心で指さすことが、指し示すことと重なる）、「群盲象を評す」（同様の手法の見方）へ伸びます。区別の線が、「フローで、フローを直すこと」（作り方はそのまま。2.1 の輪）へ伸びます。読み違えを止める二つの制約の注があります：「いつでもコントラストを強めればよい、とは読まない」「順番どおりに、一度で進むとは読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="709" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="411" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">デザインフローの作り方</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -461,23 +465,27 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="268" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="292" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
-<rect x="541.5" y="429" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="453" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<a class="uml-link" href="#できるための条件" aria-label="性質「できるための条件」の章へ"><title>性質「できるための条件」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">できるための条件 = 指し示すには、それが何か。つなぐには、</text>
-<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">二つの細かな理解</text>
+<rect x="541.5" y="324" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="348" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="485" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="509" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#同様の手法" aria-label="性質「同じ見方の手法」の章へ"><title>性質「同じ見方の手法」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">同じ見方の手法 = 群盲象を評す</text>
 </a>
-<line x1="540.0" y1="304" x2="1140.0" y2="304" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#できるための条件" aria-label="性質「できるための条件」の章へ"><title>性質「できるための条件」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">できるための条件 = 指し示すには、それが何か。つなぐには、</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">二つの細かな理解</text>
+</a>
+<line x1="540.0" y1="360" x2="1140.0" y2="360" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#概念定義と関係記述" aria-label="メソッド「概念を定義する」の章へ"><title>メソッド「概念を定義する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="311" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="345" font-size="19" text-anchor="start" fill="#0f172a">概念を定義する()</text>
+<rect class="uml-link__hit" x="546.0" y="367" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="401" font-size="19" text-anchor="start" fill="#0f172a">概念を定義する()</text>
 </a>
 <a class="uml-link" href="#概念定義と関係記述" aria-label="メソッド「関係を記述する」の章へ"><title>メソッド「関係を記述する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="367" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="401" font-size="19" text-anchor="start" fill="#0f172a">関係を記述する()</text>
+<rect class="uml-link__hit" x="546.0" y="423" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="457" font-size="19" text-anchor="start" fill="#0f172a">関係を記述する()</text>
 </a>
 <a class="uml-link" href="project-pattern-adapter.html" aria-label="アダプターのページへ"><title>アダプターのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -512,10 +520,10 @@
 <text x="125.0" y="409.0" font-size="14" text-anchor="middle" fill="#0f172a">フローで、フローを直すこと</text>
 <text x="256" y="395.0" font-size="12" text-anchor="start" fill="#334155">«区別» 作り方はそのまま。2.1 の輪</text>
 <polyline points="540.0,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 545H1408L1420 557V633H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 545V557H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="579" font-size="17" text-anchor="start" fill="#0f172a">{いつでもコントラストを強めればよい、とは読まない}</text>
-<text x="36" y="611" font-size="17" text-anchor="start" fill="#0f172a">{順番どおりに、一度で進むとは読まない}</text>
-<polyline points="1140.0,445 1432,445 1432,589.0 1420,589.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 601H1408L1420 613V689H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 601V613H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="635" font-size="17" text-anchor="start" fill="#0f172a">{いつでもコントラストを強めればよい、とは読まない}</text>
+<text x="36" y="667" font-size="17" text-anchor="start" fill="#0f172a">{順番どおりに、一度で進むとは読まない}</text>
+<polyline points="1140.0,501 1432,501 1432,645.0 1420,645.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>作り方の要素を、一つのクラスの性質とつながりとして見る（ページの印から描いた図）</figcaption>
 </figure>

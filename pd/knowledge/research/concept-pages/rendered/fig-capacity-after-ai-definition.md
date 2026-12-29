@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「AI の時代に差になるスキル」
 - 性質（属性）：「見る単位」「差になる量」「道具が変わると」「AI が照らすもの」「身体の量」「思考の量」「注意」「心の量」「鍵」
-- つながり（関連）：「心理的防衛機制」「Love駆動開発」「脆弱性から全体を知る手法」「自我の発達段階」「不安」「止観」「生産装置の変化」
+- つながり（関連）：「受容」「心理的防衛機制」「Love駆動開発」「脆弱性から全体を知る手法」「自我の発達段階」「不安」「止観」「生産装置の変化」
 - 制約：「道具の表の行を、歴史の事実と読まない」「自分を守る動きそのものを、悪いものと読まない」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>AI の時代に差になるスキルのクラス図</b> <a class="info-i" href="#fig-capacity-after-ai-definition-props" aria-label="AI の時代に差になるスキルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-capacity-after-ai-definition" data-zoom data-zoom-title="AI の時代に差になるスキルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 952" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="AI の時代に差になるスキルのクラス。性質は、見る単位（身体・思考・心の量）・差になる量（照らされたものを受け止める量）・道具が変わると・AI が照らすもの・身体の量・思考の量・注意（仮説）・心の量・鍵（自分の誤りを受け容れる量）。心理的防衛機制・Love駆動開発・脆弱性から全体を知る手法・自我の発達段階・不安・止観・生産装置の変化へ関連の線。制約は、道具の表の行を歴史の事実と読まない・自分を守る動きそのものを悪いものと読まない。未完成の印が、プロパティの欄（名の無い線 7 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 952" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「AI の時代に差になるスキル」のクラスがあります。性質は、「見る単位」（身体・思考・心の量）、「差になる量」（照らされたものを受け止める量）、「道具が変わると」（道具が量を引き受け、差は何を選ぶかへ移る）、「AI が照らすもの」（確かめないまま正解として通っていたもの）、「身体の量」（その場に身を置く量）、「思考の量」（確かめる量・捨てる量・問う量）、「注意」（考える働きと向く働きにまたがる（仮説））、「心の量」（耐える量・誤りを受け止める量・戻る回数）、「鍵」（自分の誤りを受け容れる量（受容））です。つながりの線が、「受容」（鍵）、「心理的防衛機制」（守りが固いほど、照らされた穴を受け容れにくい）、「Love駆動開発」（プロジェクトを駆動するもの）、「脆弱性から全体を知る手法」（穴を見つける（問う量・確かめる量））、「自我の発達段階」（同じ言葉が、人によって違う意味で受け取られる）、「不安」（守りがはがれるところに湧く感情）、「止観」（心を静めて、小さな変化に気づく（注意））、「生産装置の変化」（同じ変わり目を、作る仕組みの側から見る）へ伸びます。読み違えを止める二つの制約の注があります：「道具の表の行を、歴史の事実と読まない」「自分を守る動きそのものを、悪いものと読まない」。未完成の印が、プロパティの欄（名の無い線 7 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="952" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="654" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">AI の時代に差になるスキル</text>
@@ -59,57 +59,64 @@
 <text class="uml-link__name" x="564.4" y="667" font-size="19" text-anchor="start" fill="#0f172a">鍵 = 自分の誤りを受け容れる量（受容）</text>
 </a>
 <line x1="546.4" y1="728" x2="1133.6" y2="728" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">受容</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="40.0" font-size="13" text-anchor="start" fill="#334155">守りが固いほど、照らされた穴を受け</text>
-<text x="238" y="55.0" font-size="13" text-anchor="start" fill="#334155">容れにくい</text>
+<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">鍵</text>
 <polyline points="230,62.0 476,62.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">プロジェクトを駆動するもの</text>
+<text x="238" y="100.0" font-size="13" text-anchor="start" fill="#334155">守りが固いほど、照らされた穴を受け</text>
+<text x="238" y="115.0" font-size="13" text-anchor="start" fill="#334155">容れにくい</text>
 <polyline points="230,122.0 476,122.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="via-vulnerability.html" aria-label="脆弱性から全体を知る手法のページへ"><title>脆弱性から全体を知る手法のページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="13" text-anchor="middle" fill="#0f172a">脆弱性から全体を知る手法</text>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">穴を見つける（問う量・確かめる量）</text>
+<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">プロジェクトを駆動するもの</text>
 <polyline points="230,182.0 476,182.0 546.4,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
+<a class="uml-link" href="via-vulnerability.html" aria-label="脆弱性から全体を知る手法のページへ"><title>脆弱性から全体を知る手法のページへ</title>
 <rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="13" text-anchor="middle" fill="#0f172a">脆弱性から全体を知る手法</text>
 <path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="220.0" font-size="13" text-anchor="start" fill="#334155">同じ言葉が、人によって違う意味で受</text>
-<text x="238" y="235.0" font-size="13" text-anchor="start" fill="#334155">け取られる</text>
+<text x="238" y="235.0" font-size="13" text-anchor="start" fill="#334155">穴を見つける（問う量・確かめる量）</text>
 <polyline points="230,242.0 476,242.0 546.4,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="anxiety.html" aria-label="不安のページへ"><title>不安のページへ</title>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">守りがはがれるところに湧く感情</text>
+<text x="238" y="280.0" font-size="13" text-anchor="start" fill="#334155">同じ言葉が、人によって違う意味で受</text>
+<text x="238" y="295.0" font-size="13" text-anchor="start" fill="#334155">け取られる</text>
 <polyline points="230,302.0 476,302.0 546.4,302.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
+<a class="uml-link" href="anxiety.html" aria-label="不安のページへ"><title>不安のページへ</title>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
 <path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="355.0" font-size="12" text-anchor="start" fill="#334155">心を静めて、小さな変化に気づく（注意）</text>
+<text x="238" y="355.0" font-size="15" text-anchor="start" fill="#334155">守りがはがれるところに湧く感情</text>
 <polyline points="230,362.0 476,362.0 546.4,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="production-apparatus.html" aria-label="生産装置の変化のページへ"><title>生産装置の変化のページへ</title>
+<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
 <rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">生産装置の変化</text>
+<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
 <path transform="translate(210 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="415.0" font-size="12" text-anchor="start" fill="#334155">同じ変わり目を、作る仕組みの側から見る</text>
+<text x="238" y="415.0" font-size="12" text-anchor="start" fill="#334155">心を静めて、小さな変化に気づく（注意）</text>
 <polyline points="230,422.0 476,422.0 546.4,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="production-apparatus.html" aria-label="生産装置の変化のページへ"><title>生産装置の変化のページへ</title>
+<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">生産装置の変化</text>
+<path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="475.0" font-size="12" text-anchor="start" fill="#334155">同じ変わり目を、作る仕組みの側から見る</text>
+<polyline points="230,482.0 476,482.0 546.4,482.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 844H1408L1420 856V932H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 844V856H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="878" font-size="17" text-anchor="start" fill="#0f172a">{道具の表の行を、歴史の事実と読まない}</text>
 <text x="36" y="910" font-size="17" text-anchor="start" fill="#0f172a">{自分を守る動きそのものを、悪いものと読まない}</text>

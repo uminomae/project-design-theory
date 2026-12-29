@@ -108,7 +108,7 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>会議とは <span class="reader-version" data-reader-version="1.020" title="版。直すたびに 0.001 上がります">ver. 1.020</span></h1>
+                <h1>会議とは <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
                 <p class="reader-subtitle">会議とは、何をする場なのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -128,6 +128,8 @@
 <p>会議は、人が集まり、言葉を交わして、物事を決めたり、分かち合ったりする場です（<a href="#mt-definition">一旦の定義</a>）。話が進むと、参加した人の間に張りつめたものが生まれ、笑いや、ねぎらいでほどけていくことがあります。会議は、組織が感情を処理する場の一つでもある、とこのページは見立てています（<a href="#mt-link">決めることと、感情の動き</a>）。</p>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">並んで動くもの → 感情</span></p>
+
 <details id="fig-meeting-definition-props" data-peek hidden><summary>会議のクラス図のプロパティ</summary>
 
 <ul>
@@ -136,7 +138,7 @@
 <li>クラス：「会議」</li>
 <li>性質（属性）：「並んで動くもの」</li>
 <li>メソッド：「会議する」</li>
-<li>つながり（関連）：「感情処理」</li>
+<li>つながり（関連）：「感情」「感情処理」</li>
 <li>制約：「異議が出ないことを、合意ができたこととは読まない」「意識のたとえの会議室を、人の集まる会議とは読まない」</li>
 <li>下位の組（言い方）：「辞書」「議事の規則（ロバート）」「組織の論（フォレット）」「小集団の研究（ベイルズ）」「会議の研究」「このサイトの一旦の定義」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -172,14 +174,21 @@
 <rect class="uml-link__hit" x="546.0" y="311" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="345" font-size="19" text-anchor="start" fill="#0f172a">会議する()</text>
 </a>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<a class="uml-link" href="emotion.html" aria-label="感情のページへ"><title>感情のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">決めながら、感情も処理する場になる</text>
-<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">ことがある（見立て）</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">並んで動くもの</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">決めながら、感情も処理する場になる</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">ことがある（見立て）</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -249,7 +258,7 @@
 
 
 <p><a id="mt-definition"></a>このページは、会議を一旦、次のように置きます。</p>
-<p><strong>会議は、人が集まり、一つの事柄について言葉を交わして、物事を決めたり、分かち合ったりする場です。その間に、参加した人の感情も動き、張りつめたり、ほどけたりします。</strong></p>
+<p><strong>会議は、人が集まり、一つの事柄について言葉を交わして、物事を決めたり、分かち合ったりする場です。その間に、参加した人の<a href="emotion.html">感情</a>も動き、張りつめたり、ほどけたりします。</strong></p>
 <p>この定義は、Claude が、このあとの章に並べる原典から組みました。集まって言葉を交わすことと、決めることは、辞書から取りました。分かち合うことを足したのは、会議の研究のムロズたちが挙げた目的にならっています。二つめの文は、小集団の研究のベイルズから取りました。</p>
 <p>顔を合わせることは、定義に入れていません。会議の研究のオリエンたちは、離れた場所をつなぐ会議も、会議の形の一つに数えています。</p>
 <p>よい会議の条件も、定義に入れていません。</p>

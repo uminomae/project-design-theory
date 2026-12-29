@@ -16,7 +16,7 @@
 <p class="fig-title"><b>オイラーの式のクラス図</b> <a class="info-i" href="#fig-euler-formula-definition-props" aria-label="オイラーの式のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-euler-formula-definition" data-zoom data-zoom-title="オイラーの式のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 938" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「オイラーの式」。性質は、式（e^iθ = cos θ + i sin θ）・指すもの（半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの、«教科書の事実»）・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ。実例「オイラーの等式」（θ = π・着く点 = −1・1 を足すと = 0）を置き、回転の掛け算・代数学の基本定理・オイラーの等式がたたんだもの・美と線で結び、制約は「e の iθ 乗を「e を iθ 回掛ける」と読まない」。言い方の組は該当無しで、注釈にわけを書いています（中身が一つに決まった等式で、論者によって定義が分かれる語ではない）。未完成の印が、プロパティの欄（名の無い線 4 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 938" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「オイラーの式」。性質は、式（e^iθ = cos θ + i sin θ）・指すもの（半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの、«教科書の事実»）・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ。実例「オイラーの等式」（θ = π・着く点 = −1・1 を足すと = 0）を置き、回転の掛け算・代数学の基本定理・オイラーの等式がたたんだもの・美と線で結び、制約は「e の iθ 乗を「e を iθ 回掛ける」と読まない」。言い方の組は該当無しで、注釈にわけを書いています（中身が一つに決まった等式で、論者によって定義が分かれる語ではない）。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="938" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの式</text>
@@ -27,7 +27,7 @@
 <text x="669.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="584.4" y1="178" x2="1095.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="585.9" y="468" width="508.2" height="34.5" fill="#fff1c2"/>
-<text x="602.4" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<text x="602.4" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
 <rect x="585.9" y="504" width="508.2" height="34.5" fill="#fff1c2"/>
 <text x="602.4" y="528" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#角度を指数に置くオイラーの式" aria-label="性質「式」の章へ"><title>性質「式」の章へ</title>

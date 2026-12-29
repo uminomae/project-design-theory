@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
 - クラス：「サービス設計12箇条」
-- 性質（属性）：「向ける相手」「目指すこと」「妨げになるもの」
+- 性質（属性）：「向ける相手」「目指すこと」「妨げになるもの」「企画のあとに来る仕事」
 - つながり（関連）：「要件定義」
 - 制約：「一から順に片づける手順だと読まない」
 - 下位の組（呼び方）：「ノウハウ」「心構えと視点」
@@ -17,9 +17,9 @@
 <p class="fig-title"><b>サービス設計12箇条のクラス図</b> <a class="info-i" href="#fig-what-is-service-design-12-definition-props" aria-label="サービス設計12箇条のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-what-is-service-design-12-definition" data-zoom data-zoom-title="サービス設計12箇条のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 790" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「サービス設計12箇条」のクラスがあります。性質は、向ける相手（行政サービスを作る各府省）・目指すこと（利用者を中心にした行政サービス）・妨げになるもの（意識の壁）です。下位の組に、呼び方（ノウハウ・心構えと視点）と、組（利用者を知る・中身を考える・変えていく・全体を通す）が並びます。つながりの線が、要件定義へ伸びます。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
-<rect width="1440" height="790" fill="#ffffff"/>
-<rect x="612.9" y="110" width="454.2" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 846" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「サービス設計12箇条」のクラスがあります。性質は、向ける相手（行政サービスを作る各府省）・目指すこと（利用者を中心にした行政サービス）・妨げになるもの（意識の壁）です。下位の組に、呼び方（ノウハウ・心構えと視点）と、組（利用者を知る・中身を考える・変えていく・全体を通す）が並びます。つながりの線が、要件定義へ伸びます。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="846" fill="#ffffff"/>
+<rect x="612.9" y="110" width="454.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">サービス設計12箇条</text>
 <rect x="612.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="687.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,10 +27,10 @@
 <polyline points="687.9,70 687.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M679.9,94.0 L687.9,110 L695.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="614.4" y="356" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
-<rect x="614.4" y="392" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<rect x="614.4" y="412" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="614.4" y="448" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#サービス設計12箇条を一旦どう定義するか" aria-label="性質「向ける相手」の章へ"><title>性質「向ける相手」の章へ</title>
 <rect class="uml-link__hit" x="618.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">向ける相手 = 行政サービスを作る各府省</text>
@@ -43,7 +43,11 @@
 <rect class="uml-link__hit" x="618.9" y="297" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">妨げになるもの = 意識の壁</text>
 </a>
-<line x1="612.9" y1="392" x2="1067.1" y2="392" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#このサイトの中ではどことつながるか" aria-label="性質「企画のあとに来る仕事」の章へ"><title>性質「企画のあとに来る仕事」の章へ</title>
+<rect class="uml-link__hit" x="618.9" y="353" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="630.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">企画のあとに来る仕事 = 要件定義</text>
+</a>
+<line x1="612.9" y1="448" x2="1067.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="requirements-definition.html" aria-label="要件定義のページへ"><title>要件定義のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">要件定義</text>
@@ -61,45 +65,45 @@
 <text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1067.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,464 840.0,444.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,428 L848.0,444.0 L832.0,444.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="456" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 呼び方</text>
-<line x1="705.0" y1="464" x2="975.0" y2="464" stroke="#6d28d9" stroke-width="2"/>
-<line x1="705.0" y1="464" x2="705.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,520 840.0,500.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,484 L848.0,500.0 L832.0,500.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="512" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 呼び方</text>
+<line x1="705.0" y1="520" x2="975.0" y2="520" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="520" x2="705.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#政府の文書はこれを何と呼んでいるか" aria-label="「ノウハウ」の章へ"><title>「ノウハウ」の章へ</title>
-<rect x="585.0" y="498" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="533" font-size="17" text-anchor="middle" fill="#0f172a">ノウハウ</text>
+<rect x="585.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">ノウハウ</text>
 </a>
-<line x1="975.0" y1="464" x2="975.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="520" x2="975.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#政府の文書はこれを何と呼んでいるか" aria-label="「心構えと視点」の章へ"><title>「心構えと視点」の章へ</title>
-<rect x="855.0" y="498" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="533" font-size="17" text-anchor="middle" fill="#0f172a">心構えと視点</text>
+<rect x="855.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">心構えと視点</text>
 </a>
-<polyline points="840,590 1416,590 1416,376 1083.1,376.0" fill="none" stroke="#a16207" stroke-width="2"/><path d="M1067.1,376 L1083.1,368.0 L1083.1,384.0 Z" fill="#ffffff" stroke="#a16207" stroke-width="2"/>
-<text x="852" y="582" font-size="16" text-anchor="start" fill="#a16207">{incomplete, overlapping} 組</text>
-<line x1="435.0" y1="590" x2="1245.0" y2="590" stroke="#a16207" stroke-width="2"/>
-<line x1="435.0" y1="590" x2="435.0" y2="624" stroke="#a16207" stroke-width="2"/>
+<polyline points="840,646 1416,646 1416,432 1083.1,432.0" fill="none" stroke="#a16207" stroke-width="2"/><path d="M1067.1,432 L1083.1,424.0 L1083.1,440.0 Z" fill="#ffffff" stroke="#a16207" stroke-width="2"/>
+<text x="852" y="638" font-size="16" text-anchor="start" fill="#a16207">{incomplete, overlapping} 組</text>
+<line x1="435.0" y1="646" x2="1245.0" y2="646" stroke="#a16207" stroke-width="2"/>
+<line x1="435.0" y1="646" x2="435.0" y2="680" stroke="#a16207" stroke-width="2"/>
 <a class="uml-link" href="#条は四つの組に読める" aria-label="「利用者を知る」の章へ"><title>「利用者を知る」の章へ</title>
-<rect x="315.0" y="624" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="659" font-size="17" text-anchor="middle" fill="#0f172a">利用者を知る</text>
+<rect x="315.0" y="680" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="715" font-size="17" text-anchor="middle" fill="#0f172a">利用者を知る</text>
 </a>
-<line x1="705.0" y1="590" x2="705.0" y2="624" stroke="#a16207" stroke-width="2"/>
+<line x1="705.0" y1="646" x2="705.0" y2="680" stroke="#a16207" stroke-width="2"/>
 <a class="uml-link" href="#条は四つの組に読める" aria-label="「中身を考える」の章へ"><title>「中身を考える」の章へ</title>
-<rect x="585.0" y="624" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="659" font-size="17" text-anchor="middle" fill="#0f172a">中身を考える</text>
+<rect x="585.0" y="680" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="715" font-size="17" text-anchor="middle" fill="#0f172a">中身を考える</text>
 </a>
-<line x1="975.0" y1="590" x2="975.0" y2="624" stroke="#a16207" stroke-width="2"/>
+<line x1="975.0" y1="646" x2="975.0" y2="680" stroke="#a16207" stroke-width="2"/>
 <a class="uml-link" href="#条は四つの組に読める" aria-label="「変えていく」の章へ"><title>「変えていく」の章へ</title>
-<rect x="855.0" y="624" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="659" font-size="17" text-anchor="middle" fill="#0f172a">変えていく</text>
+<rect x="855.0" y="680" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="715" font-size="17" text-anchor="middle" fill="#0f172a">変えていく</text>
 </a>
-<line x1="1245.0" y1="590" x2="1245.0" y2="624" stroke="#a16207" stroke-width="2"/>
+<line x1="1245.0" y1="646" x2="1245.0" y2="680" stroke="#a16207" stroke-width="2"/>
 <a class="uml-link" href="#条は四つの組に読める" aria-label="「全体を通す」の章へ"><title>「全体を通す」の章へ</title>
-<rect x="1125.0" y="624" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1245.0" y="659" font-size="17" text-anchor="middle" fill="#0f172a">全体を通す</text>
+<rect x="1125.0" y="680" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1245.0" y="715" font-size="17" text-anchor="middle" fill="#0f172a">全体を通す</text>
 </a>
-<path class="uml-link__edge" d="M20 714H1408L1420 726V770H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 714V726H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="748" font-size="17" text-anchor="start" fill="#0f172a">{一から順に片づける手順だと読まない}</text>
-<polyline points="1067.1,408 1432,408 1432,742.0 1420,742.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 770H1408L1420 782V826H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 770V782H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="804" font-size="17" text-anchor="start" fill="#0f172a">{一から順に片づける手順だと読まない}</text>
+<polyline points="1067.1,464 1432,464 1432,798.0 1420,798.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>サービス設計12箇条を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

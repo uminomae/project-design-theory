@@ -16,7 +16,7 @@
 <p class="fig-title"><b>欠けのクラス図</b> <a class="info-i" href="#fig-lack-definition-props" aria-label="欠けのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-lack-definition" data-zoom data-zoom-title="欠けのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 552" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」のクラスがあります。性質は、「体感」（虚軸に値があって、認知上は 0 の直観）、「感じやすくなるとき」（考えや心と、体で湧く信号とが別々になるとき）です。つながりの線が、「生存と信頼の信号」（見込みと経験がずれたときに感じられるのかもしれない）、「Love と呼びたいもの」（駆動しているから、受け身で感じてしまうのかもしれない）、「抱持」（すぐに答えを出さず、問いのまま持ち続ける）へ伸びます。区別の線が、「予測とのずれ」（瞬間ごとの脳の働きを説明するために、モデルが置く量）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「一つの文で定めず、面として並べる」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 552" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」のクラスがあります。性質は、「体感」（虚軸に値があって、認知上は 0 の直観）、「感じやすくなるとき」（考えや心と、体で湧く信号とが別々になるとき）です。つながりの線が、「生存と信頼の信号」（見込みと経験がずれたときに感じられるのかもしれない）、「Love と呼びたいもの」（駆動しているから、受け身で感じてしまうのかもしれない）、「抱持」（すぐに答えを出さず、問いのまま持ち続ける）へ伸びます。区別の線が、「予測とのずれ」（瞬間ごとの脳の働きを説明するために、モデルが置く量）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「一つの文で定めず、面として並べる」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="552" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="286" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">欠け</text>
@@ -27,7 +27,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="324" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="348" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<text x="558.0" y="348" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
 <rect x="541.5" y="360" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="384" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#何が合わないのかを言えないまま感じる" aria-label="性質「体感」の章へ"><title>性質「体感」の章へ</title>

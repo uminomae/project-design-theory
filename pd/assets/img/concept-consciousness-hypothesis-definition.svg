@@ -26,28 +26,35 @@
 <text class="uml-link__name" x="649.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">私 = いくつもの候補から、一つが表に出る</text>
 </a>
 <line x1="631.9" y1="392" x2="1048.1" y2="392" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="consciousness.html" aria-label="意識のページへ"><title>意識のページへ</title>
+<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">意識</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">信号が意識に上るまでと、上ったあと</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">上るもの</text>
 <polyline points="230,66.0 476,66.0 631.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
+<a class="uml-link" href="consciousness.html" aria-label="意識のページへ"><title>意識のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">意識</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">相手から受けるもので自己がどう変わ</text>
-<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">るかを、仮説の図で描く</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">信号が意識に上るまでと、上ったあと</text>
 <polyline points="230,150.0 476,150.0 631.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">何で世界を切り取るかの見立て</text>
+<text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">相手から受けるもので自己がどう変わ</text>
+<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">るかを、仮説の図で描く</text>
 <polyline points="230,234.0 476,234.0 631.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">何で世界を切り取るかの見立て</text>
+<polyline points="230,318.0 476,318.0 631.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

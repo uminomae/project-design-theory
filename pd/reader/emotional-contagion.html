@@ -108,7 +108,7 @@
                 注記：まだ途中のページです。🚧 の章は、工事中です。
             </div>
             <header class="reader-hero">
-                <h1>情動伝染とは <span class="reader-version" data-reader-version="1.020" title="版。直すたびに 0.001 上がります">ver. 1.020</span></h1>
+                <h1>情動伝染とは <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
                 <p class="reader-subtitle">感情処理の入力の段：人の感情が、意識の外で移ること</p>
             </header>
             <article class="reader-article prose-block">
@@ -136,6 +136,8 @@
 <p>ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これを感情処理の入力の段に置き、コミュニケーションの最初の入り口と書いています。（<a href="#ec-definition">一旦の定義</a>）</p>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">定義 → 感情</span></p>
+
 <details id="fig-emotional-contagion-definition-props" data-peek hidden><summary>情動伝染のクラス図のプロパティ</summary>
 
 <ul>
@@ -145,7 +147,7 @@
 <li>性質（属性）：「定義」「受けるもの」「渡すもの」</li>
 <li>メソッド：「伝染する」</li>
 <li>この概念を部分に持つもの（集約の全体）：「感情処理」（入力の段）</li>
-<li>つながり（関連）：「共感」</li>
+<li>つながり（関連）：「感情」「共感」</li>
 <li>制約：「厳密な定義を先に決める語と読まない」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
@@ -194,14 +196,21 @@
 </a>
 <text x="256" y="117.0" font-size="15" text-anchor="start" fill="#334155">入力の段として持つ</text>
 <polyline points="254,124.0 476,124.0 546.4,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M230,124.0 L242,116.0 L254,124.0 L242,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
-<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<a class="uml-link" href="emotion.html" aria-label="感情のページへ"><title>感情のページへ</title>
 <rect x="20" y="182.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
+<text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
 <path transform="translate(210 186.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="186.0" font-size="13" text-anchor="start" fill="#334155">情動伝染が研究でどう定義されてきた</text>
-<text x="238" y="201.0" font-size="13" text-anchor="start" fill="#334155">かも、そこで扱う</text>
+<text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">定義</text>
 <polyline points="230,208.0 476,208.0 546.4,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<rect x="20" y="266.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="299.0" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
+<path transform="translate(210 270.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="270.0" font-size="13" text-anchor="start" fill="#334155">情動伝染が研究でどう定義されてきた</text>
+<text x="238" y="285.0" font-size="13" text-anchor="start" fill="#334155">かも、そこで扱う</text>
+<polyline points="230,292.0 476,292.0 546.4,292.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1188.6" y="40" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1303.6" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -256,7 +265,7 @@
 
 
 <p><a id="ec-definition"></a>このページは、情動伝染を、pjdhiro がブログ「感情処理」に書いた文をもとに、一旦次のように置きます。</p>
-<p><strong>情動伝染は、ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。</strong></p>
+<p><strong>情動伝染は、ある人の<a href="emotion.html">感情</a>が、自然に、多くは意識の外で、別の人に移ることです。</strong></p>
 <p>受けるのは、外の環境や人からの感情の刺激です。次の段に渡すのは、自分の中に湧いた感情や、体の反応です。</p>
 <p>pjdhiro は、重要なのは語の厳密な定義でなく、感情のやり取りが実際に起きていると気づくことだ、と書いています。そのうえで、経験の細かな違いを、多くの軸から見てためていき、意思決定や価値判断に使えるようにすることが大事だ、とも書いています。</p>
 </div></details><details class="sec" id="情動伝染はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">情動伝染は、これまでどう言われてきたか</h2></summary><div class="secbody">

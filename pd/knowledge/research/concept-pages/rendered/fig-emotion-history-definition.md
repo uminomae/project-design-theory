@@ -15,7 +15,7 @@
 <p class="fig-title"><b>感情の言われ方のクラス図</b> <a class="info-i" href="#fig-emotion-history-definition-props" aria-label="感情の言われ方のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotion-history-definition" data-zoom data-zoom-title="感情の言われ方のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1028" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「感情の言われ方」。性質は、範囲（心理学と神経科学を中心に、デカルトとダーウィンも含めた 15 の見方）・一語が指すもの（体と脳の状態・感じられる気持ち・言葉の概念）・日本語の呼び名（A 感情・E 感情・F 感情）。下位の組「言い方」にデカルトから武藤と白井までの十五を並べ、感情・意思決定と線で結び、制約は「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1028" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「感情の言われ方」。性質は、範囲（心理学と神経科学を中心に、デカルトとダーウィンも含めた 15 の見方）・一語が指すもの（体と脳の状態・感じられる気持ち・言葉の概念）・日本語の呼び名（A 感情・E 感情・F 感情）。下位の組「言い方」にデカルトから武藤と白井までの十五を並べ、感情・意思決定と線で結び、制約は「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="1028" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情の言われ方</text>
@@ -26,7 +26,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="356" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="558.0" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="392" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">範囲 = 心理学と神経科学を中心に 15 の見方</text>

@@ -15,9 +15,9 @@
 <p class="fig-title"><b>場の量子論のクラス図</b> <a class="info-i" href="#fig-quantum-field-theory-definition-props" aria-label="場の量子論のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-quantum-field-theory-definition" data-zoom data-zoom-title="場の量子論のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 632" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「場の量子論」の Class（もとに置くもの・粒子・扱えるもの）があります。創造の現状分析フレームワーク・創造の形とのつながりの線と、読み違えを止める制約の注があります。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
-<rect width="1440" height="632" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="270" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 704" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「場の量子論」の Class（もとに置くもの・粒子・扱えるもの）があります。創造の現状分析フレームワーク・創造の形とのつながりの線と、読み違えを止める制約の注があります。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="704" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="342" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">場の量子論</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -70,12 +70,12 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 460H1408L1420 472V612H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 460V472H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="494" font-size="17" text-anchor="start" fill="#0f172a">{粒子を、はじめからある小さな玉と読まない}</text>
-<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{真空を、何も無い所と読まない}</text>
-<text x="36" y="558" font-size="17" text-anchor="start" fill="#0f172a">{真空のエネルギーの問いを、解けたと読まない}</text>
-<text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{物理の外の話に重ねるたとえを、物理の主張と読まない}</text>
-<polyline points="1140.0,360 1432,360 1432,536.0 1420,536.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 532H1408L1420 544V684H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 532V544H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{粒子を、はじめからある小さな玉と読まない}</text>
+<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{真空を、何も無い所と読まない}</text>
+<text x="36" y="630" font-size="17" text-anchor="start" fill="#0f172a">{真空のエネルギーの問いを、解けたと読まない}</text>
+<text x="36" y="662" font-size="17" text-anchor="start" fill="#0f172a">{物理の外の話に重ねるたとえを、物理の主張と読まない}</text>
+<polyline points="1140.0,432 1432,432 1432,608.0 1420,608.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>場の量子論を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -10,7 +10,7 @@
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="576.4" y="580" width="527.2" height="34.5" fill="#fff1c2"/>
-<text x="592.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="592.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="576.4" y="616" width="527.2" height="34.5" fill="#fff1c2"/>
 <text x="592.9" y="640" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「住む所」の章へ"><title>性質「住む所」の章へ</title>

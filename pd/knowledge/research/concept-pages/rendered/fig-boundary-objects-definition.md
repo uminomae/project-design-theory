@@ -15,7 +15,7 @@
 <p class="fig-title"><b>境界物のクラス図</b> <a class="info-i" href="#fig-boundary-objects-definition-props" aria-label="境界物のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-boundary-objects-definition" data-zoom data-zoom-title="境界物のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に境界物の箱（住む所・満たすもの・柔らかさ・丈夫さ・形・訳す手立て・生まれ方）があり、左上に知識の境目への関連、下に型の下位（保管庫・理想型・境界の一致・標準の様式）、合意の上に立つものと読まない・意図してそろえるやり方と同じものと読まない、の二つの制約の注が付きます。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 920" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に境界物の箱（住む所・満たすもの・柔らかさ・丈夫さ・形・訳す手立て・生まれ方）があり、左上に知識の境目への関連、下に型の下位（保管庫・理想型・境界の一致・標準の様式）、合意の上に立つものと読まない・意図してそろえるやり方と同じものと読まない、の二つの制約の注が付きます。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="920" fill="#ffffff"/>
 <rect x="574.9" y="110" width="530.2" height="542" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">境界物</text>
@@ -26,7 +26,7 @@
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="576.4" y="580" width="527.2" height="34.5" fill="#fff1c2"/>
-<text x="592.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="592.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="576.4" y="616" width="527.2" height="34.5" fill="#fff1c2"/>
 <text x="592.9" y="640" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「住む所」の章へ"><title>性質「住む所」の章へ</title>

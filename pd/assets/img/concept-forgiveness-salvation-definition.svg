@@ -54,10 +54,10 @@
 <text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1057.6,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,495 840.0,475.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,459 L848.0,475.0 L832.0,475.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="487" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="495" x2="1275.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="495" x2="405.0" y2="529" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,567 840.0,547.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,531 L848.0,547.0 L832.0,547.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="559" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="567" x2="1275.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="567" x2="405.0" y2="601" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#新約には二つの場面がある" aria-label="「新約」の章へ"><title>「新約」の章へ</title>
 <rect x="275.0" y="601" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="405.0" y="636" font-size="17" text-anchor="middle" fill="#0f172a">新約</text>

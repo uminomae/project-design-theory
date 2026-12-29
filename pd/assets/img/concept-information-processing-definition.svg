@@ -59,10 +59,10 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,509 840.0,489.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,473 L848.0,489.0 L832.0,489.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="501" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
-<line x1="705.0" y1="509" x2="975.0" y2="509" stroke="#6d28d9" stroke-width="2"/>
-<line x1="705.0" y1="509" x2="705.0" y2="543" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,581 840.0,561.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,545 L848.0,561.0 L832.0,561.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="573" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
+<line x1="705.0" y1="581" x2="975.0" y2="581" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="581" x2="705.0" y2="615" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「記号情報処理」の章へ"><title>「記号情報処理」の章へ</title>
 <rect x="585.0" y="615" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="705.0" y="650" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>

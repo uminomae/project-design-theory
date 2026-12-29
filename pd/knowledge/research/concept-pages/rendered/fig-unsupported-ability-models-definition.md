@@ -15,7 +15,7 @@
 <p class="fig-title"><b>測定で残らなかった能力の分け方のクラス図</b> <a class="info-i" href="#fig-unsupported-ability-models-definition-props" aria-label="測定で残らなかった能力の分け方のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-unsupported-ability-models-definition" data-zoom data-zoom-title="測定で残らなかった能力の分け方のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="測定で残らなかった能力の分け方のクラス図。下位の分け方は、多重知能・右脳と左脳・学習スタイル。性質は、教室や本でよく聞くこと・測る研究でほとんど裏づけが得られないこと。つながりの線が、知能（多重知能が分けようとしたもの）へ伸びる。制約：誰かの能力を測ったり比べたりするものと読まない。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="測定で残らなかった能力の分け方のクラス図。下位の分け方は、多重知能・右脳と左脳・学習スタイル。性質は、教室や本でよく聞くこと・測る研究でほとんど裏づけが得られないこと。つながりの線が、知能（多重知能が分けようとしたもの）へ伸びる。制約：誰かの能力を測ったり比べたりするものと読まない。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="608" fill="#ffffff"/>
 <rect x="555.9" y="110" width="568.2" height="262" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">測定で残らなかった能力の分け方</text>
@@ -26,7 +26,7 @@
 <text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="557.4" y="300" width="565.2" height="34.5" fill="#fff1c2"/>
-<text x="573.9" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="573.9" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="557.4" y="336" width="565.2" height="34.5" fill="#fff1c2"/>
 <text x="573.9" y="360" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#測定で残らなかった分け方を一旦どう定義するか" aria-label="性質「広まり方」の章へ"><title>性質「広まり方」の章へ</title>

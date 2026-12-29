@@ -17,9 +17,9 @@
 <p class="fig-title"><b>自我の発達段階のクラス図</b> <a class="info-i" href="#fig-developmental-stages-definition-props" aria-label="自我の発達段階のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-developmental-stages-definition" data-zoom data-zoom-title="自我の発達段階のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自我の発達段階」のクラスがあります。性質は、「組み替わるもの」（自分と世界への意味のつけ方）、「見分ける所」（何を対象にでき、何の中から見るか）、「受け取り」（同じ言葉が段階で違って届く）、「視点」（自我の発達・意味づけの構造・防衛・固着と退行）です。下位の組「言い方」に、「クック＝グロイター」「トーバート」「オファロン」が並びます。つながりの線が、「心理的防衛機制」（守り方が段階で違う）、「メタ認知」（自己の対象化が同じ所を指す）へ伸びます。区別の線が、「意味の発達段階」（キーガンと呼び分ける）、「状態」（一時的に移る見る位置）、「リビドーの発達段階」（物差しが違う）へ伸びます。読み違えを止める三つの制約の注があります：「後の段階を、より良い・より幸せと読まない」「人を一つの段階に固定されたものと読まない」「同じ段階なら同じように戻ると読まない」。満たす約束の interface は、「創造の5段階」です。">
-<rect width="1440" height="740" fill="#ffffff"/>
-<rect x="574.9" y="110" width="530.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 784" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自我の発達段階」のクラスがあります。性質は、「組み替わるもの」（自分と世界への意味のつけ方）、「見分ける所」（何を対象にでき、何の中から見るか）、「受け取り」（同じ言葉が段階で違って届く）、「視点」（自我の発達・意味づけの構造・防衛・固着と退行）です。下位の組「言い方」に、「クック＝グロイター」「トーバート」「オファロン」が並びます。つながりの線が、「心理的防衛機制」（守り方が段階で違う）、「メタ認知」（自己の対象化が同じ所を指す）へ伸びます。区別の線が、「意味の発達段階」（キーガンと呼び分ける）、「状態」（一時的に移る見る位置）、「リビドーの発達段階」（物差しが違う）へ伸びます。読み違えを止める三つの制約の注があります：「後の段階を、より良い・より幸せと読まない」「人を一つの段階に固定されたものと読まない」「同じ段階なら同じように戻ると読まない」。満たす約束の interface は、「創造の5段階」です。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="784" fill="#ffffff"/>
+<rect x="574.9" y="110" width="530.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自我の発達段階</text>
 <rect x="574.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="649.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -28,7 +28,7 @@
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="576.4" y="412" width="527.2" height="34.5" fill="#fff1c2"/>
-<text x="592.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="592.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="576.4" y="448" width="527.2" height="34.5" fill="#fff1c2"/>
 <text x="592.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="592.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">組み替わるもの = 自分と世界への意味のつけ方</text>
@@ -71,10 +71,10 @@
 <text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
 <polyline points="1105.1,134 1130,134 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,476 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="570.0" y1="476" x2="1110.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="476" x2="570.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,520 840.0,500.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,484 L848.0,500.0 L832.0,500.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="512" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="570.0" y1="520" x2="1110.0" y2="520" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="520" x2="570.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#呼び名とほかの研究者の分け方" aria-label="「クック＝グロイター」の章へ"><title>「クック＝グロイター」の章へ</title>
 <rect x="450.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="570.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">クック＝グロイター</text>
