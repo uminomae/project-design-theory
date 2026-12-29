@@ -4335,11 +4335,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "For what settings have the methods for proceeding with a project been written, in papers, to be suitable?"
+      "text": "According to the papers, what settings suit each method for proceeding with a project?"
      },
      {
       "label": "Current answer",
-      "text": "Many of the papers that put forward a method, and of the papers that studied one, write the conditions of the settings that suit the method and of those that do not. The conditions include some on the side of the environment, such as how easily requirements change and size, and some on the side of the people, such as the developers' knowledge, skills and experience. In an international survey that asked software development practitioners in 2017 (a paper of 2019), many of the responses analyzed (562 of 732) answer that they are using a combination of several approaches."
+      "text": "Many of the papers that put forward a method, and of the papers that studied one, describe the conditions of the settings that suit the method and of those that do not. The conditions include some on the side of the environment, such as how easily requirements change and how large the team and the product are, and some on the side of the people, such as the developers' knowledge, skills and experience. In an international survey that asked software development practitioners in 2017 (a paper of 2019), many of the responses analyzed (562 of 732) answer that they are using a combination of several approaches."
      }
     ]
    }
@@ -5930,15 +5930,15 @@
     "overview": [
      {
       "label": "This page",
-      "text": "What parts are the pages of this site made of, and how are they put together? This is a contents page leading to pages that draw this in four views. For each view, it says in one sentence what the view is, and leads to a detailed page that applies it to this site and to a page that explains the view itself. The figures and numbers are on the pages that apply the views."
+      "text": "What parts are the pages of this site made of, and how are they put together? This is a contents page leading to pages that show this in figures, in four views. For each view, it says in one sentence what the view is, and leads to a detailed page that applies it to this site and to a page that explains the view itself. The figures and numbers are on the pages that apply the views."
      },
      {
       "label": "How to read",
-      "text": "Each view borrows a way of drawing from software design and reads this site as a different system. By lining up the four views and the three sides of Connecting This Site to Four Ways of Drawing a Design, this page illuminates this site with three axes (that is, shining light from three views far apart from each other, and pointing to the place where the three pull on one another). Whichever view it is read in, it is one face of this site. The practice itself of pointing to a place that cannot be put into words is looked at in “What Is Insight?”."
+      "text": "Each view borrows a way of drawing from software design and reads this site as a different system. By lining up the four views and the three sides of Connecting This Site to Four Ways of Drawing a Design, this page illuminates this site with three axes (that is, shining light from three views far apart from each other, and pointing to the place where the three pull on one another). What each view shows is one face of this site. The practice itself of pointing to a place that cannot be put into words is looked at in “What Is Insight?”."
      },
      {
       "label": "Extra",
-      "text": "“Connecting This Site to a Grimoire” rereads the figures of the four views using pjdhiro's analogy (the grimoire of a “project designer”, an adventurer's job in another world called “the real world”). “Connecting This Site to a Game World Model” rereads the figure of knowledge types using pjdhiro's words “game world model” (the setting materials of this world)."
+      "text": "“Connecting This Site to a Grimoire” rereads the figures of the four views using pjdhiro's analogy (the grimoire of a “project designer”, an adventurer's job in another world called “the real world”). “Connecting This Site to a Game World Model” rereads the figure of knowledge types using pjdhiro's words “game world model” (reference material that sets out what this world is like)."
      },
      {
       "label": "Summary",
@@ -6104,11 +6104,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "When this site is read as the grimoire of a \"project designer\", an adventurer's job, what can the types of pages, and the boxes in the figures of the four views, be called?"
+      "text": "When this site is read as the grimoire of a \"project designer\" (a job for adventurers), what can the types of pages, and the boxes in the figures of the four views, be called?"
      },
      {
       "label": "Current answer",
-      "text": "In pjdhiro's analogy, this repository is the grimoire of a \"project designer\", an adventurer's job in another world called \"the real world\". Read with those names, a library becomes a skill, a method becomes how to use skills, a contents page becomes the contents of the grimoire, and a record becomes the record of an adventure. In the container figure the knowledge base becomes the pages of the grimoire and the reader becomes an adventurer, and the boxes in the UML and DITA figures also have grimoire names that fit them."
+      "text": "In pjdhiro's analogy, this repository is the grimoire of a \"project designer\", which is a job for adventurers in another world called \"the real world\". Read with those names, a library becomes a skill, a how-to page becomes how to use skills, a contents page becomes the contents of the grimoire, and a record becomes the record of an adventure. In the container figure the knowledge base becomes the pages of the grimoire and the reader becomes an adventurer, and the boxes in the UML and DITA figures also have grimoire names that fit them."
      }
     ]
    }
