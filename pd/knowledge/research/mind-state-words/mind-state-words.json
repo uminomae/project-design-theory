@@ -4523,7 +4523,7 @@
       "id": "ms-keikaku-en-achiever",
       "word": "ms-keikaku-en",
       "stage": "achiever",
-      "text": "A plan worked backward from goals and deadlines suits. Write out the conditions under which one believes things can be moved as planned, and check them at the milestones (a list of risks, slack, dates for review)",
+      "text": "A plan worked backward from goals and deadlines suits these members. Write out the conditions under which one believes things can be moved as planned, and check them at the milestones (a list of risks, slack, dates for review)",
       "basis": {
         "items": [
           "tm-ach-2",
@@ -4559,7 +4559,7 @@
       "id": "ms-keikaku-en-construct-aware",
       "word": "ms-keikaku-en",
       "stage": "construct-aware",
-      "text": "Hold the plan as a provisional line, and set the places where results cannot be read as trials whose outcome is not guaranteed",
+      "text": "Hold the plan as a provisional line, and where the result cannot be foreseen, set the work up as a trial whose outcome is not guaranteed",
       "basis": {
         "items": [
           "ca-uncert",
@@ -4907,7 +4907,7 @@
       "id": "ms-furikaeri-en-impulsive",
       "word": "ms-furikaeri-en",
       "stage": "impulsive",
-      "text": "Rather than asking for feelings in words, check together, in a visible form, what could be done and what could not. Also take as they are ways of saying it as the condition of the body (tired, angry)",
+      "text": "Rather than asking for feelings in words, check together, in a visible form, what could be done and what could not. When feelings are put as the state of the body (“I'm tired”, “I'm angry”), accept that way of saying it too",
       "basis": {
         "items": [
           "im-emo-2",
@@ -4966,7 +4966,7 @@
       "id": "ms-furikaeri-en-pluralist",
       "word": "ms-furikaeri-en",
       "stage": "pluralist",
-      "text": "Make it a looking back in which people share feelings and thoughts. At the end, place an exit: decide one thing to change next",
+      "text": "Use the looking back to share feelings and thoughts. At the end, place an exit: decide one thing to change next",
       "basis": {
         "items": [
           "plu-emo-1",
@@ -4978,7 +4978,7 @@
       "id": "ms-furikaeri-en-strategist",
       "word": "ms-furikaeri-en",
       "stage": "strategist",
-      "text": "Make it a looking back that corrects the way of proceeding itself, and set the role of critic as a rule",
+      "text": "Use the looking back to adjust the way of proceeding itself, and make it a rule that someone takes the role of critic",
       "basis": {
         "items": [
           "str-emo-1",
