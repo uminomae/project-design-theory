@@ -8,12 +8,12 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="in-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, explains the concept of "interpretation", which is placed at the output stage of emotional processing.</p>
-<p>Question: on this site, what does the output of emotional processing called interpretation refer to?</p>
+<p>Question: on this site, what does "interpretation" refer to, as one of the outputs of emotional processing?</p>
 <p>Clue so far: it is one of the two terms, interpretation and compassion, that pjdhiro writes as the output of emotional processing.</p>
 <p>Outline: only its place within the flow of emotional processing is given.</p>
 </div>
 
-The flow that has this term as one of its stages is on the following page.
+Where interpretation fits in the flow of emotional processing is on the following page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing-en.html">
@@ -23,7 +23,7 @@ The flow that has this term as one of its stages is on the following page.
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>On this site, what does the output of emotional processing called interpretation refer to?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>On this site, what does "interpretation" refer to, as one of the outputs of emotional processing?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro writes of the output of emotional processing with two terms, interpretation and compassion. Interpretation is one of them. The provisional definition of what it passes on is under construction. (<a href="#in-definition">provisional definition</a>)</p>
@@ -36,7 +36,7 @@ The flow that has this term as one of its stages is on the following page.
 | Item | Content |
 |---|---|
 | This page's definition | 🚧 Under construction |
-| This page's viewpoint | Seen as the output stage of emotional processing |
+| This page's viewpoint | Seen as one of the outputs of emotional processing |
 | Conditions where it works | 🚧 Under construction |
 
 </div>
@@ -61,7 +61,7 @@ The flow that has this term as one of its stages is on the following page.
 
 🚧 Under construction.
 
-## Why was the word interpretation cut out?
+## Why was the word interpretation singled out?
 
 <!--OPEN-->
 
@@ -71,7 +71,7 @@ The flow that has this term as one of its stages is on the following page.
 
 <!--OPEN-->
 
-The word interpretation also appears on the side of symbolic information processing, in the stages of decoding, interpretation and encoding ("[What Is Symbolic Information Processing](symbolic-processing-en.html)"). Whether the two interpretations are the same thing has not been decided yet.
+The word interpretation also appears on the side of symbolic information processing, in the stages of decoding, interpretation and encoding ("[What Is Symbolic Information Processing?](symbolic-processing-en.html)"). Whether the two interpretations are the same thing has not been decided yet.
 
 🚧 The rest is under construction.
 
@@ -85,13 +85,13 @@ The word interpretation also appears on the side of symbolic information process
 
 <!--OPEN-->
 
-<a id="in-site"></a>This site places interpretation at the output stage of emotional processing. Its place within the flow of emotional processing is in the section "[The output, and what cannot be fully processed](emotional-processing-en.html#what-cannot-be-fully-processed)" of "What Is Emotional Processing?".
+<a id="in-site"></a>This site places interpretation at the output stage of emotional processing. Its place within the flow of emotional processing is in the section "[Output, and what cannot be fully processed](emotional-processing-en.html#what-cannot-be-fully-processed)" of "What Is Emotional Processing?".
 
 ## How to do it
 
 <!--OPEN-->
 
-- **Interpret**: pass it on as one of the outputs of emotional processing.
+- **Interpret**: pass on the interpretation, as one of the outputs of emotional processing.
 
 What to do and in what order is 🚧 under construction.
 
