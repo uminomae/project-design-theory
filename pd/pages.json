@@ -5563,7 +5563,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.034",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -5626,7 +5626,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -5933,7 +5933,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
