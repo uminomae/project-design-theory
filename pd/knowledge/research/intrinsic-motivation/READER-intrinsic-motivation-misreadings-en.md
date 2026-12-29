@@ -8,21 +8,21 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="imm-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, answering a question from pjdhiro, looks into the original sources and rereads seven common misreadings of intrinsic motivation through the drive of lack, as it is seen in what pjdhiro wants to call Love-Driven Development.</p>
-<p>Question: where is the term intrinsic motivation misread, and how can the misreadings be untangled?</p>
-<p>Answer for now: it is misread at the point where people take it that there is a separate, ideal motivation. The misreadings come undone when they are reread from pjdhiro's position, which sees that there are the motivations by which people move.</p>
-<p>Outline: the page lines up definitions and ways of telling apart, strips away what was added later, and then untangles the seven misreadings. It goes on to how the term spread as a word of management, to rewards in a company that good people leave, and to the background in psychology, and arrives at the source of the misreadings.</p>
+<p>Question: at what point is the term intrinsic motivation misread, and how can the misreadings be untangled?</p>
+<p>Answer for now: it is misread when people take it that, apart from the motivations people actually have, there is an ideal one. pjdhiro's position is that what there is are the motivations that move people. Reread from that position, the misreadings come undone.</p>
+<p>Outline: the page lines up definitions and ways of telling apart, strips away what was added later, and then untangles the seven misreadings. It goes on to how the term spread as a word of management, to rewards in a company that valued people are leaving, and to the background in psychology, and arrives at the source of the misreadings.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>Intrinsic motivation is a term about the mind that is also used in management settings. Where is this term misread? How can the misreadings be untangled?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Intrinsic motivation is a term about the mind that is also used in management settings. At what point is this term misread? How can the misreadings be untangled?</p>
 
 This page takes up common misreadings of intrinsic motivation one by one. For each, it first looks in the original sources at why the term is taken that way (which part of the theory's definition serves as the footing), and then untangles it in the view of [what pjdhiro wants to call Love-Driven Development](business-words-en.html#ldd-intrinsic).
 
-That view is as follows. People feel in the body, as a lack, the gap between themselves and what they want to call Love, and they are moved by that lack. What is called intrinsic motivation, too, is a name given to one of the vortices that this drive gives rise to. The same drive flows in different directions depending on the person, on the period, and on the strength and leaning of the workings that protect the mind (defense).
+That view is as follows. People feel in the body, as a lack, the gap between themselves and what pjdhiro wants to call Love, and they are moved by that lack. What is called intrinsic motivation, too, is a name given to one of the vortices that this drive gives rise to. The same drive flows in different directions depending on the person, on the period, and on the strength and leaning of the workings that protect the mind (defense).
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Read from this view, many of the misreadings arise where people take it that there is a separate, ideal motivation called intrinsic motivation. It looks that way when one frame at one point in the flow is cut out, and only the direction of growing and learning is picked out of it. pjdhiro sees the entry of a judgment of good and bad at that point as the source of the misreadings. In pjdhiro's position, what there is are the motivations by which people move, and there is no way other than to make use of them.
+Read from this view, many of the misreadings arise where people take it that there is, somewhere apart, an ideal motivation called intrinsic motivation. It looks that way when one frame at one point in the flow is cut out, and only the direction of growing and learning is picked out of it. pjdhiro sees the entry of a judgment of good and bad at that point as the source of the misreadings. In pjdhiro's position, what there is are the motivations that move people, and there is no way other than to make use of them.
 </div>
 
 The definition of intrinsic motivation, and how this site reads it, are on the page "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html)".
@@ -33,10 +33,10 @@ The seven misreadings are lined up by three things: the words of the theory that
 
 | Misreading | Words of the theory that serve as the footing | What is written in the original sources | In the view of Love-Driven Development |
 |---|---|---|---|
-| Misreading 1: Only good movement toward growth is intrinsic motivation | It is written of as an inherent tendency to seek novelty and challenge and to learn, and as a positive potential of human nature | The sentence of the definition says doing something for the satisfactions inherent in the activity. Things done for a separable consequence, such as protecting one's position, are not included. Movement that seeks substitutes for unsatisfied needs is written about on a separate side, as a pathway of defense | There is no separate, ideal motivation; there are the motivations by which people move. Movement toward growth and movement toward self-protection are different directions of the same drive, moved by the same lack |
-| Misreading 2: If someone is happily absorbed, it is intrinsic motivation | Intrinsic motivation is settled by doing something for the satisfaction of the activity itself | Klein writes of manic defense, and Vallerand and colleagues write of obsessive passion. The clue for telling them apart, looking at what comes before and after the activity and at what surrounds it, was picked up by this page from the two theories | Being happily absorbed and throwing oneself into something to protect the mind can overlap within the same drive |
+| Misreading 1: Only good action that leads toward growth is intrinsic motivation | It is written of as an inherent tendency to seek novelty and challenge and to learn, and as a positive potential of human nature | The sentence of the definition says doing something for the satisfactions inherent in the activity. Things done for a separable consequence, such as protecting one's position, are not included. Movement that seeks substitutes for unsatisfied needs is written about on a separate side, as a pathway of defense | There is no separate, ideal motivation; there are the motivations by which people move. Movement toward growth and movement toward self-protection are different directions of the same drive, moved by the same lack |
+| Misreading 2: If someone looks happily absorbed, it is intrinsic motivation | Intrinsic motivation is settled by doing something for the satisfaction of the activity itself | Klein writes of manic defense, and Vallerand and colleagues write of obsessive passion. The clue for telling them apart, looking at what comes before and after the activity and at what surrounds it, was picked up by this page from the two theories | Looking happily absorbed and throwing oneself into something to protect the mind can overlap within the same drive |
 | Misreading 3: If it lasts long it is real; if it ends soon it is fake | It is written of as an "inherent tendency" | The sentence of the definition has no condition about duration or about the state of mood. Drawing a line by duration is a convention of diagnosing illness | A period that lasts and a period that soon ends are both vortices at some point in the same flow |
-| Misreading 4: Doing nothing means having no motivation | The state of having no intention to act is placed separately, as amotivation | Amotivation is the state of having no intention to act. Figure 1 of Ryan and Deci (2000a) and its explanation do not show in which division a motivation that wants not to do something falls | It is not that there is no motivation; the drive is flowing in a direction different from visible activity |
+| Misreading 4: Doing nothing means having no motivation | The state of having no intention to act is placed separately, as amotivation | Amotivation is the state of having no intention to act. Figure 1 of Ryan and Deci (2000a) and its explanation do not show in which division a motivation for not doing something falls | It is not that there is no motivation; the drive is flowing in a direction different from visible activity |
 | Misreading 5: Intrinsic motivation is a personality or quality a person comes with | It is written of as an inherent tendency in human nature | It is within the person and, at the same time, between the person and the activity. Individual differences close to personality are placed under a different name | Not an amount a person comes with, but a vortex that wells up between that person's lack and the activity in front of them |
 | Misreading 6: It is settled as one of two, intrinsic or extrinsic | It is defined as a pair with extrinsic motivation | Ryan and Deci line up the types of extrinsic motivation as a continuum, and Kruglanski and colleagues write that it need not be a dichotomy | Two names given to the flow of a drive moved by the same lack |
 | Misreading 7: It can be drawn out if conditions are arranged from outside | It shows clearly the conditions that strengthen motivation and those that weaken it | The conditions are directed at the activity and its surroundings. The side of defense is written of as a pathway for when needs are thwarted on the spot, or have been in the history up to now | Arranging conditions is touching the direction in which the drive flows. When protection is strong, it may flow in another direction |
@@ -80,7 +80,7 @@ Sources: Ryan, R. M., & Deci, E. L. (2000a). [Intrinsic and extrinsic motivation
 
 - **The fullest human being as Ryan and Deci draw it**: full of curiosity and vitality, moving of their own accord, learning, extending their abilities, and using their talents responsibly
 - **The Achiever stage as Cook-Greuter draws it**: an independent adult who pursues self-chosen interests. Much of Western culture holds this up as the goal, and much of education, the justice system and business takes it as a premise
-- **What spread in management was this line**: it may have spread because it was close to the image of the adult that companies had taken as a premise, this page reads
+- **What spread in management was this line**: in this page's reading, it may have spread because it was close to the image of the adult that companies had taken as a premise
 
 #### Each writer's definition, and how to tell it apart
 
@@ -123,19 +123,19 @@ Intrinsic motivation is by its nature not visible from outside, and it is hard t
 
 Every one of these clues looks at how a certain person is, toward a certain activity, at a certain time. They are not measures for telling whether someone is a person who has intrinsic motivation. This means that the goal of choosing "people with intrinsic motivation" in hiring does not come with a yardstick for confirming it.
 
-### Question: If it cannot be told apart, what else gets in?
+### Question: If it cannot be told apart, what else gets counted as intrinsic motivation?
 
-#### Answer: People who seem to shine while holding down a sense of inferiority, and people in a manic period, can both get in
+#### Answer: People who seem to shine while holding down a sense of inferiority, and people in a manic period, can both be counted
 
 The label tells us neither where the movement came from nor what will happen to the person after this. Looking at what is moving the person now, and at what happens to the person and those around them if it goes on, comes first.
 
 #### People who seem to shine while holding down a sense of inferiority
 
-Psychoanalysis has called the move of seeing another person as larger and higher than they are idealization ("[How do idealization and trust differ?](trust-en.html#how-do-idealization-and-trust-differ)"). Laying oneself over such a person or image is here called identification.
+Psychoanalysis has called the move of seeing another person as larger and higher than they are idealization ("[How do idealization and trust differ?](trust-en.html#how-do-idealization-and-trust-differ)"). Seeing oneself in such a person or image is here called identifying with them.
 
 - **How the person feels it**: if the sense of inferiority is held down, the person may feel only that they like it, enjoy it and are absorbed in it
-- **In the sentence of the definition, it goes outside**: the form of moving in order to keep one's own worth, or to obtain pride, is called introjection and is counted as extrinsic motivation
-- **With the clues, it cannot be put outside**: what the person is holding down does not come out in the answers. People whose own worth hangs on it also sometimes go on. From the side, they look enthusiastic and shining
+- **By the sentence of the definition, it is not intrinsic motivation**: the form of moving in order to keep one's own worth, or to obtain pride, is called introjection and is counted as extrinsic motivation
+- **By the clues, it cannot be ruled out**: what the person is holding down does not come out in the answers. People whose own worth hangs on it also sometimes go on. From the side, they look enthusiastic and shining
 - **Research on passion has a similar form too**: even with an activity one loves, when self-esteem or being accepted by people hangs on it, it becomes an obsessive passion that cannot be stopped, Vallerand and colleagues wrote
 
 #### People whose activity increased in a manic period
@@ -147,14 +147,14 @@ This is not to say that the motivation of people with an illness is fake. It is 
 
 #### What cannot be said yet
 
-No study has confirmed anything about the states that have been called split personality. All that can be said is that the sentence of the definition does not ask whose satisfaction it is, in the sense of which personality and at what time.
+For the states that have been called split personality, there is no study confirming whether the same can be said. All that can be said is that the sentence of the definition does not ask whose satisfaction it is, in the sense of which personality and at what time.
 
 ### Question: How has movement for the sake of one's own worth been told apart?
 
-#### Answer: By asking for reasons, and by comparing before and after a person is recognized
+#### Answer: By asking for reasons, and by comparing what people do after being recognized and after not being recognized
 
-- **Asking for reasons**: Ryan and Connell had children choose their reasons for doing homework and classwork. Reasons close to "Because I will feel bad about myself if I don't do it" are counted as introjection, and "Because it's fun" as intrinsic motivation
-- **Comparing before and after**: in 1991, Ryan and colleagues created, in experiments, people whose own worth was at stake and people who were turned toward the task itself, and compared them
+- **Asking for reasons**: Ryan and Connell asked children about their reasons for doing homework and classwork. Reasons close to "Because I will feel bad about myself if I don't do it" are counted as introjection, and "Because it's fun" as intrinsic motivation
+- **Comparing what follows**: in 1991, Ryan and colleagues set up two groups in experiments, one of people whose own worth was at stake and one of people turned toward the task itself, and compared them
 
 <div class="tablefit cols-3">
 
@@ -166,12 +166,12 @@ No study has confirmed anything about the states that have been called split per
 
 </div>
 
-The shape is that people whose worth is at stake tend to leave once they are recognized, and tend to go on when they are not.
+The shape is that people whose worth is at stake tend to leave the activity once they are recognized, and tend to go on with it when they are not.
 
 #### What cannot be said yet
 
 - It does not serve as a tool for telling individuals apart. These are differences in averages and correlations between groups made in experiments. The authors themselves write that they do not claim to have shown a definitive means
-- People who have not noticed that it is for their own worth can choose "Because it's fun"
+- People who have not noticed that it is for their own worth can still answer "Because it's fun"
 - People who go on being recognized without a break may be the hardest to tell apart, because the time of not being recognized never comes (this page's reading)
 
 #### If it cannot be fully told apart, what does one look at?
@@ -202,7 +202,7 @@ Liking something and wanting to be recognized move together within one person. T
 
 #### Answer: Those who hire, and superiors, decide by looking from outside
 
-- **Those who hire**: from applicants' letters and videos of interviews, they guessed how high the interest in the work was and decided whether to choose the person. What they were reading was the words that had been spoken
+- **Those who hire**: from applicants' letters and videos of interviews, they guessed how high the interest in the work was and decided whether to choose the person. What they were reading was the words the applicants had used
 - **Superiors**: among 117 people at a shoe factory in the United States, the correlation between people's own answers and their superiors' estimates was .27. When divided into high, medium and low, 52 people fell into the same place in both
 
 The evaluation "has intrinsic motivation" comes closer to a record that the person fitted the behavior the viewer holds to be good than to a record of the person's own motivation (this page's reading).
@@ -271,7 +271,7 @@ Whether it is good can be said only once "for what" is attached.
 |---|---|---|
 | The person's own health and satisfaction | In a meta-analysis that divided work motivation into types (124 samples), intrinsic motivation was the most important | Many are relations between answers on questionnaires |
 | Quality of what is done | Intrinsic motivation predicts it better than rewards do | For quantity, rewards predict it better |
-| Work performance, and cooperation beyond one's role | Doing something because one recognizes it as important (identification) has stronger predictive power than intrinsic motivation | Identification is counted as one kind of extrinsic motivation |
+| Work performance, and cooperation beyond one's role | Doing something because one recognizes it as important oneself (called identification in this theory) has stronger predictive power than intrinsic motivation | In the theory, this identification is counted as one kind of extrinsic motivation |
 | Work that is not interesting | It cannot be sustained by intrinsic motivation | This can be said from the definition |
 
 </div>
@@ -304,11 +304,11 @@ On average, it cannot be said that they are less likely to stay. In a meta-analy
 
 Sources: Deci, E. L. (1971). [Effects of externally mediated rewards on intrinsic motivation](https://doi.org/10.1037/h0030644). *Journal of Personality and Social Psychology* 18(1):105–115 (p. 105) / Ryan, Ryan, & Di Domenico (2019), [commentary on Deci 1971](https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf) (full text checked; its introduction of Harlow's 1950 paper and the bibliographic details) / Csikszentmihalyi, M., & Larson, R. (1978). [Intrinsic rewards in school crime](https://files.eric.ed.gov/fulltext/ED155822.pdf). *Theoretical Perspectives on School Crime* 1, Chapter 7 (pp. 253–264) / [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) p. 70 / Van den Broeck, A., Howard, J. L., Van Vaerenbergh, Y., Leroy, H., & Gagné, M. (2021). [Beyond intrinsic and extrinsic motivation](https://doi.org/10.1177/20413866211006173). *Organizational Psychology Review* 11(3):240–273 (full text checked in the [author's manuscript](https://lirias.kuleuven.be/retrieve/a4e314d7-81a1-45e7-aea8-d443d36c6e90) in KU Leuven's institutional repository; pp. 17, 21, 29 of the manuscript) / [Cerasoli, Nicklin, & Ford (2014)](https://doi.org/10.1037/a0035661) (full text checked in the [Wayback record](https://web.archive.org/web/20201021133405/http://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf) of the advance online version that was on the site of the Center for Self-Determination Theory; pp. 8, 16–17 of the advance version) / Rubenstein, A. L., Eberly, M. B., Lee, T. W., & Mitchell, T. R. (2018). [Surveying the forest: A meta-analysis, moderator investigation, and future-oriented discussion of the antecedents of voluntary employee turnover](https://doi.org/10.1111/peps.12226). *Personnel Psychology* 71(1):23–65 (Tables 1 and 2; motivation from within: 17 samples, 5,960 people, with an 80% interval from −.36 to .05) / [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) p. 66
 
-## Misreading 1: Only good movement toward growth is intrinsic motivation
+## Misreading 1: Only good action that leads toward growth is intrinsic motivation
 
 ### Question: Is enjoying a lie told to protect oneself also intrinsic motivation?
 
-#### Answer: Under the theory's definition it goes outside, but people move by that motivation too
+#### Answer: Under the theory's definition it is not, but people are moved by that motivation too
 
 - **Under the definition**: the part about protecting oneself counts as a consequence separable from the activity. It is outside the range of Ryan and Deci's definition
 - **In the workplace**: only the movement of people who learn of their own accord, take on challenges and produce results tends to be called intrinsic motivation. The movement of someone who enjoys self-protective lies is treated as a problem of personality or ethics
@@ -322,7 +322,7 @@ There is footing for it in the words of the theory. Ryan and Deci wrote of intri
 
 #### In the view of Love-Driven Development
 
-Movement toward growth and movement toward self-protection are different directions of the same drive, moved by the same lack. The road on which someone moves out of self-protection, fails, learns from it and grows also stays within the story.
+Movement toward growth and movement toward self-protection are different directions of the same drive, moved by the same lack. The road on which someone acts to protect themselves, fails, learns from it and grows also stays within the story.
 
 <details><summary>More — where interest and protection overlap</summary>
 
@@ -339,7 +339,7 @@ Sources: [Ryan & Deci (2000b)](https://doi.org/10.1037/0003-066X.55.1.68) pp. 70
 
 </details>
 
-## Misreading 2: If someone is happily absorbed, it is intrinsic motivation
+## Misreading 2: If someone looks happily absorbed, it is intrinsic motivation
 
 ### Question: How does it differ from throwing oneself into something to protect the mind?
 
@@ -363,7 +363,7 @@ The definition settles intrinsic motivation by doing something for the satisfact
 
 #### In the view of Love-Driven Development
 
-Being absorbed can be read as one direction in which the drive, moved by lack, has flowed along the strength and leaning of the defenses. Being happily absorbed and throwing oneself into something to protect the mind can overlap within the same drive.
+Being absorbed can be read as one direction in which the drive, moved by lack, has flowed along the strength and leaning of the defenses. Looking happily absorbed and throwing oneself into something to protect the mind can overlap within the same drive.
 
 <details><summary>More — clues that have been used for telling them apart</summary>
 
@@ -411,17 +411,17 @@ Sources: WHO [ICD-11](https://icd.who.int/browse/2024-01/mms/en#76398729) (2024-
 
 ## Misreading 4: Doing nothing means having no motivation
 
-### Question: Is the motivation of not wanting to do anything, of wanting to stay shut in, intrinsic or extrinsic?
+### Question: Is the motivation of wanting to do nothing, or of wanting to stay withdrawn, intrinsic or extrinsic?
 
 #### Answer: Where it is placed changes with the theory, but it is different from having no motivation
 
-- **Ryan and Deci**: amotivation is the state of having no intention to act. Since there is an intention in wishing to stay shut in, it cannot simply be called amotivation (this page's reading)
+- **Ryan and Deci**: amotivation is the state of having no intention to act. Since there is an intention in wishing to stay withdrawn, it cannot simply be called amotivation (this page's reading)
 - **Kruglanski and colleagues**: they give resting because one wants to rest as an example of degrees of being intrinsic
 - **Elliot**: it can be placed as avoidance motivation, moving away and staying away from something unpleasant
 
 #### What cannot be said yet
 
-Ryan and Deci's definition divides the reasons for doing an activity. Within the range that was read, there is no sentence that places the motivation of wishing not to do something as a division (they do touch on psychological withdrawal as a substitute for unsatisfied needs).
+Ryan and Deci's definition divides the reasons for doing an activity. Within the range that was read, there is no sentence that places the motivation for not doing something as a division (they do touch on psychological withdrawal as a substitute for unsatisfied needs).
 
 #### Why is it taken this way?
 
@@ -561,7 +561,7 @@ The review by Gerhart and Fang also writes that writers in management studies sp
 
 ### Question: Did the way of telling it apart spread along with it?
 
-#### Answer: In hiring, it is guessed from the words people say
+#### Answer: In hiring, it is guessed from the words people use
 
 - **Mentioning salary puts one at a disadvantage**: applicants who mentioned an interest in salary or benefits were seen as having low interest in the work itself, and became less likely to be chosen (a study by Derfler-Rozin and Pitesa in which people in charge of hiring and others were shown letters and videos of interviews)
 - **The two interests are not opposites**: in letters written by students, there was no clear inverse relation between how the two interests were written about
@@ -575,7 +575,7 @@ What was told apart in the last example is whether the person asked about salary
 
 - **It is used as a criterion for choosing**: the studies of hiring above show this
 - **"Passion" increased in job postings**: in job postings in the United States, it went from 2% in 2007 to 16% in 2019 (an analysis of more than 200 million postings)
-- **It also increased in books**: the share of English-language books in which "intrinsic motivation" appears roughly tripled from 1965 to 1975, and grew once more from the end of the 1990s to about 2015. The second rise overlaps with the period in which "passionate about" grew
+- **It also increased in books**: the frequency of "intrinsic motivation" in English-language books roughly tripled from 1965 to 1975, and grew once more from the end of the 1990s to about 2015. The second rise overlaps with the period in which "passionate about" grew
 
 #### Where this goal strains
 
@@ -616,9 +616,9 @@ The ties with the stages are inferences. The studies of hiring cited here do not
 
 Sources: [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) pp. 56–58, 60–62 / [Gerhart & Fang (2015)](https://doi.org/10.1146/annurev-orgpsych-032414-111418) pp. 491, 495 / Derfler-Rozin, R., & Pitesa, M. (2020). [Motivation purity bias: Expression of extrinsic motivation undermines perceived intrinsic motivation and engenders bias in selection decisions](https://doi.org/10.5465/amj.2017.0617). *Academy of Management Journal* 63(6):1840–1864 (checked in the [Wayback record](https://web.archive.org/web/20200709055742/https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7491&context=lkcsb_research) of the [author's manuscript in the university's repository](https://ink.library.smu.edu.sg/lkcsb_research/6492); pp. 3, 8–9, 11–14, 23, 39–40 of the manuscript) / Ryan, R. M., & Deci, E. L. (2019). [Research on intrinsic and extrinsic motivation is alive, well, and reshaping 21st-century management approaches](https://doi.org/10.1037/mot0000128). *Motivation Science* 5(4):291–294 (checked in the [authors' manuscript](https://selfdeterminationtheory.org/wp-content/uploads/2019/12/2019_RyanDeci_ResearchOnIMAndEM_PrePrint.pdf) placed at the authors' center) / [Reiss (2005)](https://doi.org/10.1007/BF03392100) p. 3 / Figures for "passion" in job postings: [article of Harvard Business School](https://www.library.hbs.edu/working-knowledge/passion-at-work-is-a-good-thing-but-only-if-bosses-know-how-to-manage-it) (2023; an introduction to research by Jachimowicz and Weisman) / Cerasoli, C. P., Nicklin, J. M., & Ford, M. T. (2014). [Intrinsic motivation and extrinsic incentives jointly predict performance: A 40-year meta-analysis](https://doi.org/10.1037/a0035661). *Psychological Bulletin* 140(4):980–1008 (full text checked in the [Wayback record](https://web.archive.org/web/20201021133405/http://selfdeterminationtheory.org/wp-content/uploads/2017/06/2014_Cerasoli_Intrinsic.pdf) of the advance online version that was on the site of the Center for Self-Determination Theory; pp. 8, 16–17 of the advance version) / [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) pp. 25, 34, 37–38, 41, 45 / Share of the terms in English-language books: [Google Books Ngram Viewer](https://books.google.com/ngrams/graph?content=intrinsic+motivation%2Cpassionate+about&year_start=1950&year_end=2019&corpus=en-2019&smoothing=0) (English 2019 corpus; checked on 2026-12-23)
 
-## In a company that good people leave, what works as a reward?
+## In a company that valued people are leaving, what works as a reward?
 
-### Question: Is it the good people who quit first?
+### Question: Is it the valued people who quit first?
 
 #### Answer: One in three companies that cut staff cites an outflow of talented people
 
@@ -637,13 +637,13 @@ No study has been found that confirmed whether, in large companies in Japan, the
 | Company examined | What was looked at | Result |
 |---|---|---|
 | A merged company; 4,662 and 2,705 people from the two original companies (1998–2000) | Actual departures, including early voluntary retirement | The lower the rating, the more likely people were to have quit |
-| 586 people aged 45 to 55 at one company that called for early retirement (1998) | Applications for early retirement | The lower the rating and the slower the promotion, the more likely people were to have applied |
+| 586 people aged 45 to 55 at one company that called for early retirement (1998) | Applications for early retirement | People with lower ratings, and people slower to rise in job grade, were more likely to have applied |
 | One car sales company | Actual departures | More of the people rated lower than would be predicted from such things as the number of cars sold had quit |
 | 698 people in sales at one pharmaceutical company (2010) | The wish to quit, not actual departure | It was highest for people slightly above average, and lower than that for people with high ratings and people with low ratings alike |
 
 </div>
 
-Mergers and early retirement are special settings. A rating is a mark given by the company. Even if a good person who did not receive a rating matching their work has left, what stays in the record is that a person with a low rating left.
+Mergers and early retirement are special settings. A rating is a mark given by the company. Even if a valuable person who did not receive a rating matching their work has left, what stays in the record is that a person with a low rating left.
 
 </details>
 
@@ -655,7 +655,7 @@ Mergers and early retirement are special settings. A rating is a mark given by t
 - **The people who gather**: they tended to have a higher preference for autonomy and to give less weight to salary (same study)
 - **Company stock**: it was estimated that when the stock held by employees increases by 10%, the share who quit by the following year falls by 0.8 to 0.9 percentage points. On average, 30% were quitting (startups in Finland; a manuscript before peer review)
 
-For a company that offers interesting work in place of salary, intrinsic motivation is probably a convenient term, this page reads.
+In this page's reading, intrinsic motivation is probably a convenient term for a company that offers interesting work in place of salary.
 
 #### What cannot be said yet
 
@@ -733,7 +733,7 @@ Money does not disappear at any stage. What changes is what money looks like a s
 
 <details><summary>Note — the conjectures of this chapter</summary>
 
-The conjecture that the hiring requirement may be about stages, and the conjecture that rewards differ from stage to stage, came out of dialogue with pjdhiro. Claude wrote the sentences of the answers. The table is not for assigning rewards to people. It can be used to ask whether the present rewards have taken a shape that reaches only people at a certain stage.
+The conjecture that the hiring requirement may be about stages, and the conjecture that rewards differ from stage to stage, came out of dialogue with pjdhiro. Claude wrote the sentences of the answers. The table is not for assigning rewards to people. It can be used to ask which stages the present rewards reach, and whom they leave out.
 
 </details>
 
@@ -743,7 +743,7 @@ Sources: Gerhart, B., Boudreau, J. W., & Trevor, C. O. (1995). Voluntary turnove
 
 ### Question: Why do the words of the theory lean toward the positive side?
 
-#### Answer: It can be read as because they were written within the current in which positive psychology was beginning
+#### Answer: One reading is that they were written within the current in which positive psychology was beginning
 
 - **They appeared in the same issue**: of Ryan and Deci's papers of 2000, the one in *American Psychologist* (2000b) is in the same issue as the paper in which Seligman and Csikszentmihalyi called for a positive psychology
 - **What the call said**: psychology since the Second World War has leaned toward dealing with pathology. Hope, wisdom, creativity and courage have been overlooked, or explained as negative impulses that have changed their form
@@ -802,7 +802,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http:/
 ## Held questions
 
 - Of which state, at which stage, is intrinsic motivation as the theory draws it one aspect?
-- Where, in the division of intrinsic and extrinsic, can a motivation that wants not to do something be placed?
+- Where, in the division of intrinsic and extrinsic, can a motivation for not doing something be placed?
 - Does arranging conditions from outside work only when the history of defense is not beyond a certain heaviness?
 
 ## About this page
