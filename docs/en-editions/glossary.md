@@ -102,3 +102,8 @@
 | 〇〇にやらせる方法 | how to have … do it |
 | 人が加われるようにする | that lets people join in |
 | 目次（ページの種類） | contents page |
+| 聖人化 | saintification |
+| 働き | working（「働きの名前」＝the name of a working） |
+| 良し悪し | good or bad |
+| 起業家 | entrepreneur |
+| 発達の段階の記述 | descriptions of developmental stages |

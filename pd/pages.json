@@ -8710,6 +8710,41 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/saintification-en.html",
+   "path": "pd/reader/saintification-en.html",
+   "title": "Saintification: Words That Kept Only Their Good Meaning | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "reference",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
+   ],
+   "adapts": {
+    "hub": "Saintification",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
+     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+     "Charisma (Weber 1922)",
+     "Passion (Trudgill 2024)",
+     "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+     "Entrepreneur (Cantillon 1755)"
+    ],
+    "ground": {
+     "kind": "same-form",
+     "note": "In words for separate things (motivation, emotion, the power that draws people, contrivance, ways of earning), the same way of changing is seen: only the good part of the original meaning is left"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
    "path": "pd/reader/saintification.html",
    "title": "聖人化：良い意味だけが残った言葉を集める | プロジェクトデザイン",
@@ -8719,7 +8754,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "reference",
    "status": "beta",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"

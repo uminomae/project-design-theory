@@ -1508,6 +1508,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 聖人化：良い意味だけが残った言葉を集めるの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/saintification/READER-saintification-en.md",
+        ROOT / "scripts/reader-saintification-en-template.html",
+        ROOT / "reader/saintification-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/analogy/READER-analogy.md",
         ROOT / "scripts/reader-analogy-template.html",
         ROOT / "reader/analogy.html",

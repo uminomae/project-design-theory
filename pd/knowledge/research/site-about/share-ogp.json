@@ -156,6 +156,7 @@
 "requirements-help": ["adapter", "要件定義の標準を、このサイトにつなぐ", "標準ごとに、境目とつなぎ先を見る", 0],
 "rotation-multiplication": ["concept", "回転の掛け算", ["虚軸の上の点", "四元数の掛け算"]],
 "saintification": ["adapter", "聖人化：良い意味だけが残った言葉を集める", "内発的動機・共感・カリスマ・情熱・創造性・起業家", 0],
+"saintification-en": ["adapter", "Saintification: Words That Kept Only Their Good Meaning", "Intrinsic motivation, empathy, charisma, passion, creativity, entrepreneur", 0],
 "self-acceptance": ["concept", "自己受容", ["受け入れるもの", "このサイトが思い描くもの", "不安（成熟した受容として定義するとき）"]],
 "self-other-boundary": ["concept", "自他境界", ["定義", "分けられない状態", "育ち"]],
 "self-realization": ["concept", "自己実現", ["実現するもの", "始まり", "現れ方"]],

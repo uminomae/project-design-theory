@@ -4392,7 +4392,20 @@
      "label": "今の答え",
      "text": "共感・カリスマ・情熱・創造性・起業家に、よく似た変わり方が見つかります。もとは、良し悪しを含まない働きの名前か、良いものも悪いものも含む言葉でした。いまは、どれも良いものとして語られることが多くなっています。 このサイトは、この変わり方を「聖人化」と呼びます。良い意味だけで使うと、同じ力が困ったことにも働く場面が、言葉の外に出てしまいます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Saintification: Words That Kept Only Their Good Meaning",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Intrinsic motivation was a term for the state of doing something because it is interesting. It is sometimes taken to point only to admirable, good motivation. In the same way, are there other words that have kept only the good part of their original meaning?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A very similar way of changing is found in empathy, charisma, passion, creativity and entrepreneur. Originally each was either the name of a working, with no good or bad in it, or a word that held both good and bad. Now all of them are often spoken of as good things. This site calls this way of changing \"saintification\". When a word is used only in its good meaning, the situations in which the same power works toward trouble fall outside the word."
+     }
+    ]
+   }
   },
   "reader/self-acceptance.html": {
    "title": "自己受容とは",
