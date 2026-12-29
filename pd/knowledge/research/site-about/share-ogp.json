@@ -119,7 +119,7 @@
 "management-drivers": ["test", "経営学の考え方は、どこまで効くか", "七つの駆動源を一つずつ — よく効く場面と、正解として広げたときの取り違え", 0],
 "material-checklist": ["test", "教材としての評価チェックシート", "", 0],
 "meeting": ["concept", "会議", ["並んで動くもの"]],
-"metacognition": ["concept", "メタ認知", ["動き"]],
+"metacognition": ["concept", "メタ認知", ["見る対象"]],
 "metadesign": ["concept", "メタデザイン", ["前提", "育て方"]],
 "metadesign-names": ["adapter", "メタデザインを、名前で読み分ける", "AI の時代に、だれが何をデザインするのか", 0],
 "method-conditions": ["test", "プロジェクト手法の適用条件", "手法の論文が書いた、合う場と限界", 0],
