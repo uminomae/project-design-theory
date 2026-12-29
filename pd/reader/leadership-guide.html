@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/leadership-guide.html を直接編集しないでください。
+  正本:   knowledge/research/reader-shelves/READER-leadership-guide.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「リーダーシップの目次」です。モジュールの題と一行の説明を並べただけのページで、本文の主張はありません。一行の説明は、各ページの冒頭から Claude が書きました。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdGuideMap">
+    <meta name="pd-dita-note" content="読む：リーダーシップに関わるページを、知りたいことから選べるように並べ、一行の説明で案内する">
+    <meta name="robots" content="noindex">
+    <title>リーダーシップの目次 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/leadership-guide.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="リーダーシップに関わるページの案内。語を知る、このサイトの言葉につなぐ、能力・行動・現象の三つを見る、やってみる、の段に分けて、行き先だけを並べています。">
+    <meta property="og:title" content="リーダーシップの目次">
+    <meta property="og:description" content="リーダーシップに関わるページの案内。語を知る、このサイトの言葉につなぐ、能力・行動・現象の三つを見る、やってみる、の段に分けて、行き先だけを並べています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/leadership-guide.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/leadership-guide.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「リーダーシップの目次」。二つの群を、分かれる線がつなぐ図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/leadership-guide.png">
+    <meta name="twitter:title" content="リーダーシップの目次">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2026-12-30">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "headline": "リーダーシップの目次",
+          "description": "リーダーシップに関わるページの案内。語を知る、このサイトの言葉につなぐ、能力・行動・現象の三つを見る、やってみる、の段に分けて、行き先だけを並べています。",
+          "keywords": "リーダーシップ, 能力, 行動, 現象, 目次, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/leadership-guide.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/leadership-guide.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-30",
+          "dateModified": "2026-12-30",
+                    "about": [{"@type": "Thing", "name": "リーダーシップの目次"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「リーダーシップの目次」です。リーダーシップに関わるページの案内。語を知る、このサイトの言葉につなぐ、能力・行動・現象の三つを見る、やってみる、の段に分けて、行き先だけを並べています。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>モジュールを並べたページです。並べ方と一行の説明は AI（Claude。モデルの記録はありません）が書いています。</b>最終更新：2026-12-30<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-leadership-guide.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>リーダーシップの目次 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ldg-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、リーダーシップに関わるページを並べ、どこから読むかを案内しています。</p>
+<p>骨格：語の意味と、このサイトでの読み分けを先に置き、一人の能力、人への行動、集まりに起きる現象の順に、関わるページへ進みます。</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/leadership-guide.png" width="1200" height="630" alt="「リーダーシップの目次」。二つの群を、分かれる線がつなぐ図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>「リーダーシップが要る」と言われたとき、自分の力を伸ばす話なのか、人にどう働きかけるかの話なのか、職場やチームの話なのかが、分かれます。知りたいことに合うのは、どのページでしょうか。</p>
+
+<p>どのページをどの段に置くかは、Claude の仮の案です。二つの段にまたがるページもあります。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="語を知る" open><summary><h2 class="sec-h2">語を知る</h2></summary><div class="secbody">
+
+
+<ul>
+<li>言葉の意味を知りたい：<a href="leadership.html">リーダーシップとは</a>（工事中）。言われ方と研究を並べ、一旦の定義を置いています。</li>
+</ul>
+<div class="reader-branch"><b>リーダーシップとは</b><a href="leadership.html#ld-kinds">リーダーシップには、どんな種類があるか</a><span>語が指しているものと、論が目を向けているもので分ける</span></div>
+
+</div></details><details class="sec" id="このサイトの言葉につなぐ" open><summary><h2 class="sec-h2">このサイトの言葉につなぐ</h2></summary><div class="secbody">
+
+
+<ul>
+<li>能力の話なのか、行動の話なのかを言い分けたい：<a href="leadership-names.html">リーダーシップを、能力・行動・現象に読み分ける</a>（工事中）。三つに名前を付け、昔話に当てて違いを見ています。</li>
+</ul>
+<p>下の三つの段は、この読み分けに沿っています。</p>
+</div></details><details class="sec" id="能力を見る--一人の人が持つもの" open><summary><h2 class="sec-h2">能力を見る — 一人の人が持つもの</h2></summary><div class="secbody">
+
+
+<ul>
+<li>同じ言葉が、人によって違って受け取られるわけを知りたい：<a href="developmental-stages.html">自我の発達段階とは</a>（工事中）。率いる人の側では、個人の資源の一つに当たります。</li>
+<li>これから求められるスキルの中での位置を知りたい：<a href="wef-2027-skills.html">2032 年に求められるスキルと、このサイトの読み物</a>（随時更新中）。「リーダーシップと社会的影響力」が、16 のスキルの一つに入っています。</li>
+</ul>
+</div></details><details class="sec" id="行動を見る--人への働きかけ" open><summary><h2 class="sec-h2">行動を見る — 人への働きかけ</h2></summary><div class="secbody">
+
+
+<ul>
+<li>プロジェクトを率いる人が何をするのかを知りたい：<a href="project-management.html">プロジェクトマネジメントとは</a>（工事中）。計画し、任せ、見守り、意欲を引き出す働きが出てきます。</li>
+<li>向かう先を、人と確かめ合いたい：<a href="plan.html">計画とは</a>（工事中）。計画が外れるわけも並べています。</li>
+<li>人との関わり方を広く見たい：<a href="interpersonal-skills.html">人間関係のスキルの目次</a>（工事中）。伝える、合意する、育てるなどの目的からも選べます。</li>
+</ul>
+</div></details><details class="sec" id="現象を見る--人と人のあいだに起きること" open><summary><h2 class="sec-h2">現象を見る — 人と人のあいだに起きること</h2></summary><div class="secbody">
+
+
+<ul>
+<li>その人の力に見えるものに、周りの支えが入っていないかを知りたい：<a href="surrounding-power.html">「個人の能力と思われている周囲の力」とは</a>（工事中）。</li>
+<li>思ったことを言えるチームかどうかを見たい：<a href="psychological-safety.html">心理的安全性とは</a>（工事中）。</li>
+<li>人が人に任せられるのはなぜかを知りたい：<a href="trust.html">信頼とは</a>（工事中）。</li>
+<li>意見がぶつかったときに、何が起きているかを知りたい：<a href="conflict.html">葛藤とは</a>（工事中）。</li>
+<li>周りの人の受け取り方を、環境として見たい：「読み分ける」ページの中に、段があります。</li>
+</ul>
+<div class="reader-branch"><b>リーダーシップを、能力・行動・現象に読み分ける</b><a href="leadership-names.html#ldn-phenomenon">現象としてのリーダーシップ</a><span>周りの人の発達の段階が、環境としてどう関わるか</span></div>
+
+</div></details><details class="sec" id="やってみる" open><summary><h2 class="sec-h2">やってみる</h2></summary><div class="secbody">
+
+
+<p>リーダーシップそのもののやり方のページは、🚧 工事中です。近いやり方は、一つあります。</p>
+<ul>
+<li>人に任せるとき、何を渡せばよいかを知りたい：<a href="letting-design.html">デザインさせる方法</a>（工事中）。任せる所を分けることから、渡し方を直すことまでの、六つの動きです。</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

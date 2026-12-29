@@ -972,6 +972,13 @@ PAGES = [
         "flow",
     ),
     (
+        # リーダーシップの目次（工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/reader-shelves/READER-leadership-guide.md",
+        ROOT / "scripts/reader-leadership-guide-template.html",
+        ROOT / "reader/leadership-guide.html",
+        "flow",
+    ),
+    (
         # リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中・noindex・2026-12-29）
         ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
         ROOT / "scripts/reader-leadership-names-template.html",

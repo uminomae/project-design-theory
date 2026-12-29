@@ -3203,6 +3203,22 @@
     ]
    }
   },
+  "reader/leadership-guide.html": {
+   "title": "リーダーシップの目次",
+   "image": "assets/ogp/leadership-guide.png",
+   "alt": "「リーダーシップの目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "「リーダーシップが要る」と言われたとき、自分の力を伸ばす話なのか、人にどう働きかけるかの話なのか、職場やチームの話なのかが、分かれます。知りたいことに合うのは、どのページでしょうか。"
+    },
+    {
+     "text": "どのページをどの段に置くかは、Claude の仮の案です。二つの段にまたがるページもあります。"
+    }
+   ]
+  },
   "reader/leadership-names.html": {
    "title": "リーダーシップを、能力・行動・現象に読み分ける",
    "image": "assets/ogp/leadership-names.png",
