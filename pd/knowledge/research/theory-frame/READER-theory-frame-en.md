@@ -7,22 +7,22 @@ date: 2026-12-29
 # The Frame of Project Design
 
 <div class="reader-lead glow-card" id="fr-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude, at pjdhiro's request, puts together on one page the frame of how far project design extends.</p>
-<p>Question: what does project design take as its object, how far does it look, and through what frames?</p>
-<p>Answer for now: it takes as its objects the conceiving, designing and carrying out of projects, and the conceiving and designing of the methods for carrying them out and managing them, and looks at them through three frames: principles of action, environmental adaptation and communication.</p>
-<p>Outline: the frame of objects, scope and domain is placed first, followed by the three frames for looking at what we do.</p>
+<p>At pjdhiro's request, Claude puts together on this one page the frame of what project design covers.</p>
+<p>Question: what does project design take as its object, how far does its scope reach, and through what frames does it look?</p>
+<p>Answer for now: its objects are the conceiving, designing and carrying out of projects, and the conceiving and designing of the methods for carrying them out and managing them. It looks at what is done in a project through three frames: principles of action, environmental adaptation and communication.</p>
+<p>Outline: the frame of objects, scope and domain is placed first, followed by the three frames for looking at what is done in a project.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>What does project design take as its object, how far does its scope reach, and which domain does it look at? Through what frames does it look at what we do?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What does project design take as its object, how far does its scope reach, and which domain does it look at? Through what frames does it look at what is done in a project?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The objects are the conceiving, designing and carrying out of projects, and the conceiving and designing of the methods for carrying them out and managing them. The scope is projects of every kind: for-profit, non-profit and private. The domain is communication and environmental adaptation.</p>
-<p>What we do is looked at through three frames: principles of action, environmental adaptation and communication.</p>
+<p>What is done in a project is looked at through three frames: principles of action, environmental adaptation and communication.</p>
 </div>
 
-The movement inside this frame is put together in the figure "The flow of project design" on [HOME](../index.html). The provisional definition of project design, and the terms needed to explain it, are in "[Project Design Theory: Contents](susumekata-en.html)".
+The movement inside this frame is put together in the figure "The flow of project design" on [HOME](../index.html?lang=en#pd-flow-title). The provisional definition of project design, and the terms needed to explain it, are in "[Project Design Theory: Contents](susumekata-en.html)".
 
 ## Objects, scope and domain
 
@@ -37,13 +37,13 @@ The movement inside this frame is put together in the figure "The flow of projec
 
 ### Scope
 
-Projects of every kind are taken into view: for-profit, non-profit and private. It is not only projects with a business purpose. The way of thinking used when extending this to human activities in general, such as research and life, is in the "[introduction to project design](susumekata-en.html#ps-scope)".
+Projects of every kind are taken into view: for-profit, non-profit and private. It is not only projects with a business purpose. How to think when extending this to human activities in general, such as research and life, is in the scope section of the "[introduction to project design](susumekata-en.html#ps-scope)".
 
 ### Domain
 
-Communication (symbolic information processing + emotional processing) and environmental adaptation (management studies and others)
+Communication (symbolic information processing + emotional processing) and environmental adaptation (management studies and other fields)
 
-## Frames for looking at what we do
+## Frames for looking at what is done in a project
 
 <!--OPEN-->
 
@@ -57,11 +57,11 @@ Communication (symbolic information processing + emotional processing) and envir
 
 ### Environmental adaptation
 
-Material conditions are sorted out on the basis of the *PMBOK Guide*, Seventh Edition, and others. This site puts its focus on non-material conditions.
+Material conditions are organized on the basis of the *PMBOK Guide*, Seventh Edition, and other sources. This site puts its focus on non-material conditions.
 
 ### Communication
 
-Symbolic information processing and emotional processing. The page mainly deals with the side of emotion, which is felt through the reactions of the mind.
+Symbolic information processing and emotional processing. The main focus is on emotion, as it is sensed through the reactions of the mind.
 
 ## About this page
 
