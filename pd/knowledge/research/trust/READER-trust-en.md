@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="tr-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude looks into sources and answers a question from pjdhiro, explains the concept of trust, and looks one by one at how it differs from feelings that resemble it.</p>
 <p>Question: what is trust, and how has it been described in each field?</p>
-<p>Answer for now: trust can be provisionally placed as a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where one can be hurt, and expects that they will do no harm.</p>
+<p>Answer for now: trust can be provisionally placed as a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where they could hurt one, and expects that they will do no harm.</p>
 <p>Outline: the page puts a provisional definition first, looks one by one at how each field has described trust, at the history of the word, and at how trust differs from expectation, faith, reassurance, attachment and others, and explores where trust sits among the emotions.</p>
 </div>
 
@@ -20,7 +20,7 @@ date: 2026-12-29
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>When the definitions from each field are lined up, they overlap in three places. First, trust works where there is uncertainty, where one cannot fully make sure how the other person will behave. Second, the person who trusts accepts a position in which the other person can hurt them. Third, trust is written of separately from merely relying (reliance). Theories divide on what has to be added to reliance for it to become trust.</p>
 <p>The differences appear in the following places. Is trust seen as a state of mind, or as behavior that can be measured? Is it trust in one particular person, or trust in institutions and arrangements? Is it something that can be stated by calculation, or something that leaps beyond calculation? Is it acquired in the course of growing up, or fitted to each situation? Where the boundary with <em>anshin</em> (reassurance, assurance) is drawn also differs by theory.</p>
-<p>This page provisionally places trust as follows. Trust is a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where one can be hurt, and still expects that they will act for one's good, or at least so as to do no harm. However, what a person feels as trust can have similar feelings mixed into it, such as expectation, faith, idealization and dependence. How far these can be told apart may differ by person, and by stage of development.</p>
+<p>This page provisionally places trust as follows. Trust is a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where they could hurt one, and still expects that they will act for one's good, or at least so as to do no harm. However, what a person feels as trust can have similar feelings mixed into it, such as expectation, faith, idealization and dependence. How far these can be told apart may differ by person, and by stage of development.</p>
 </div>
 
 <details><summary>Key points — definition, a common misunderstanding, this page's viewpoint, conditions where it works</summary>
@@ -36,7 +36,7 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="tr-definition"></a>This page provisionally places trust as follows. Trust is a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where one can be hurt, and still expects that they will act for one's good, or at least so as to do no harm.
+<a id="tr-definition"></a>This page provisionally places trust as follows. Trust is a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where they could hurt one, and still expects that they will act for one's good, or at least so as to do no harm.
 
 This definition was taken from the places where the theories seen in Part 1 overlap. Accepting a place where the other person can hurt one is common to Baier, Levi and Stoker, Rousseau and colleagues, and others. The expectation that the other person will act for one's good, or at least so as to do no harm, appears in different wordings: optimism about goodwill (Jones), the expectation of encapsulated interests (Hardin), an estimate of probability (Gambetta), and positive expectations (Rousseau and colleagues). Simmel, Gambetta and Luhmann place uncertainty among the conditions of the situations in which trust is needed.
 
@@ -720,7 +720,7 @@ Applying the stages is on hold. There are theories that write of trust as a proc
 
 <!--OPEN-->
 
-- **To trust**: amid uncertainty, to entrust to the other person a place where one can be hurt.
+- **To trust**: amid uncertainty, to entrust to the other person a place where they could hurt one.
 
 What to do in which order is 🚧 under construction.
 
