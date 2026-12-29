@@ -72,7 +72,7 @@ def target(href: str, quote: str = "") -> "tuple[str, str]":
     m = re.search(r'<meta property="og:title" content="([^"]+)"', page)
     if not m:
         raise ValueError(f"枝の行き先に og:title が無い（{href}）")
-    return re.split(r" — |(?<!^Love駆動開発)：", html.unescape(m.group(1)))[0].strip(), chapter(page, anchor).split(" — ")[0]
+    return re.split(r" — |(?<!^Love駆動開発)：", html.unescape(m.group(1)))[0].strip(), re.sub(r"(?<=.{4}) — .*", "", chapter(page, anchor))
 
 
 def parts(mark: str, n: int, what: str) -> "list[str]":
