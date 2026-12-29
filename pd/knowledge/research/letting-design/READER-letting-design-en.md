@@ -9,16 +9,16 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="lt-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, starting from pjdhiro's view, lines up what one does when entrusting design to people or to AI, together with examples from how this site is made.</p>
 <p>Question: when entrusting design to people or to AI, what should be handed over?</p>
-<p>Answer for now: in addition to the aim and the range, hand over clues to when the method should be reviewed, take in what comes back, and correct the way of handing over as well.</p>
+<p>Answer for now: in addition to the aim and the scope of the work, hand over clues to when the method should be reviewed, take in what comes back, and correct the way of handing over as well.</p>
 <p>Outline: after looking at how this differs from designing oneself, the page follows six moves in order and goes on to cautions before use.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>When, instead of designing oneself, one has people who report to one, companions or AI do the design, what should be handed over?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When, instead of doing the design oneself, one has people who report to one, colleagues or AI do it, what should be handed over?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>Separate what is entrusted from what one keeps for oneself, and hand over the aim and the range. Hand over the method at a level of detail that suits the one receiving it. If clues to when the method should be reviewed are handed over too, the other side can notice more often, even when the person who entrusted the work is not always there. Take in what comes back, and correct the way of handing over as well.</p>
+<p>Separate what is entrusted from what one keeps for oneself, and hand over the aim and the scope of the work. Hand over the method at a level of detail that suits the one receiving it. If clues to when the method should be reviewed are handed over too, the other side can notice more things for themselves, even when the person who entrusted the work is not always there. Take in what comes back, and correct the way of handing over as well.</p>
 </div>
 
 ## How does having others design differ from designing?
@@ -41,31 +41,31 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 ### 1. Separate what to entrust from what to keep — do not hand over everything
 
-<a id="lt-1"></a>First, separate the range to entrust from what one keeps for oneself. When this site was made with AI, pjdhiro wrote the core of the theory personally and entrusted the periphery to AI.
+<a id="lt-1"></a>First, separate the work to entrust from what one keeps for oneself. When this site was made with AI, pjdhiro wrote the core of the theory personally and entrusted the periphery to AI.
 
-How easy it was to entrust differed by the kind of work. When the records of 42 days of work were counted, the rate at which the AI's recommendation and pjdhiro's judgment diverged was roughly 15% in carrying things out and 71% in conceiving them ("[42 Days of AI Collaboration, the Approach](../ai-collab/ai-42days-2.html)", in Japanese). This is a single case, so it cannot be said that the rates would be the same in other projects.
+How easy it was to entrust differed by the kind of work. When the records of 42 days of work were counted, the rate at which the AI's recommendation and pjdhiro's judgment diverged was roughly 15% for the work of executing and 71% for the work of conceiving the project ("[42 Days of AI Collaboration, the Approach](../ai-collab/ai-42days-2.html)", in Japanese). This is a single case, so it cannot be said that the rates would be the same in other projects.
 
-### 2. Hand over the aim and the range — what it is for, and how far
+### 2. Hand over the aim and the scope — what it is for, and how far
 
-<a id="lt-2"></a>Next, put the aim and the range into words and hand them over. There are three things: what it is being done for, how far things may be changed, and from what point one wants to be consulted.
+<a id="lt-2"></a>Next, put the aim and the scope into words and hand them over. There are three things: what the work is for, how far the other side may change things, and from what point one wants them to ask first.
 
 On this site, operations that cannot be undone and operations that involve a judgment of value go ahead only after pjdhiro approves them. What can be settled from the rules and the material, AI decides and carries forward.
 
-Even when something is handed over in words, the same thing does not necessarily get across. Even a single word such as "design" or "plan" may sound like different things to different people ("[Project Design Theory: Contents](susumekata.html#ps-words)", in Japanese).
+Even when something is handed over in words, the same thing does not necessarily get across. Even a single word such as "design" or "plan" may sound like different things to different people ("[Project Design Theory: Contents](susumekata-en.html#ps-words)").
 
-### 3. Hand over the method at a level of detail that suits the other side — a procedure, or only a goal?
+### 3. Hand over the method at a level of detail that suits the other side — a written procedure, or only a goal?
 
-<a id="lt-3"></a>How finely the method is handed over changes with who receives it. Someone who prefers clear instructions may be at a loss if told only "You are free to do it your way". Someone who wants to work things out for themselves may feel confined if handed a detailed procedure. An example of putting this together from how the other person seems is in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)".
+<a id="lt-3"></a>How finely the method is handed over changes with who receives it. Someone who prefers clear instructions may be at a loss if told only "You are free to do it your way". Someone who wants to work things out for themselves may feel confined if handed a detailed procedure. An example of putting together a way forward from what one sees of the other person is in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)".
 
 There is also the way of handing something over without fully making it. Fischer and Giaccardi named, as a characteristic of metadesign, deliberately leaving places not fully made so that users can create solutions themselves. When this is done, the makers give up some of their power to decide ("[What Is Metadesign?](metadesign-en.html#md-why)").
 
-When handing things over to AI, it also happens that too much gets written. The rules of this site came to about 760,000 characters as of December 15, 2026, and cutting back became more of a challenge than adding ("[AI Collaboration Status Test](../ai-collab/ai-cherny-12.html#ch-give)", in Japanese).
+When handing things over to AI, it also happens that too much gets written. The rules of this site came to about 760,000 characters as of December 15, 2026, and cutting back became more of a challenge than adding ("[AI Collaboration Status Test](../ai-collab/ai-cherny-12-en.html#ch-give)").
 
 ### 4. Hand over clues for reviewing — when to doubt the method
 
-<a id="lt-4"></a>If only the method is handed over, the other side may go on as they are even when it no longer fits. Then the person who entrusted the work has to be there all the time in the role of the one who sees through it. pjdhiro sees this as the same challenge whether one is entrusting to people or to AI.
+<a id="lt-4"></a>If only the method is handed over, the other side may go on as they are even when it no longer fits. Then the person who entrusted the work has to be there all the time in the role of the one who spots that the method no longer fits. pjdhiro sees this as the same challenge whether one is entrusting to people or to AI.
 
-What can be handed over is clues for noticing. Such things as the same gap appearing again, not finding where to connect something, and a lingering sense that something is off are lined up in "[When to review the method itself](asis-tobe-loops.html#atl-when)" (in Japanese). How long to hold the sense that something is off changes with the situation, so it cannot be handed over with a time fixed in advance.
+What can be handed over is clues for noticing. Such things as the same mismatch appearing again, not finding where to connect something, and a lingering sense that something is off are lined up in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)". How long to hold on to the sense that something is off changes with the situation, so it cannot be handed over with a time fixed in advance.
 
 ### 5. Take in what comes back — look without taking the work back
 
@@ -75,7 +75,7 @@ On this site, pjdhiro reviews what the AI has written, and the places where the 
 
 ### 6. Correct the way of handing over — look at what was handed over, not at the other side
 
-<a id="lt-6"></a>When the same gap appears again and again, do not only say it again to the other side; look at what was handed over. Search for what did not fit: how the range was divided, the words of the aim, the level of detail, or the clues.
+<a id="lt-6"></a>When the same mismatch appears again and again, do not only say it again to the other side; look at what was handed over. Search for what did not fit: how the scope was divided, the words of the aim, the level of detail, or the clues.
 
 On this site, when an error of the same type has occurred more than three times, the rule is not to reword the caution but to propose a mechanism for checking, or a change in the order of work. Once it is corrected, entrust again. This going back and forth has the same shape as the loop in "[The Flow of Project Design](design-flow.html)" (in Japanese).
 
@@ -90,11 +90,11 @@ On this site, when an error of the same type has occurred more than three times,
 | Move | When the other side is right there | When the other side is a reader |
 |---|---|---|
 | 1 Separate what to entrust | The one handing over can decide together with the other side | The reader decides which parts to use |
-| 2 Hand over the aim and the range | It can be checked while talking | What the page is for, and what it is not saying, are written beforehand |
+| 2 Hand over the aim and the scope | It can be checked while talking | What the page is for, and what it is not saying, are written beforehand |
 | 3 Hand over the method | The level of detail can be changed to suit the other side | Since it is not known who will read, a note is added that ways of receiving it will differ |
 | 4 Hand over clues for reviewing | Even if one forgets to hand them over, one can notice from close by | If they are not written, they do not get across |
 | 5 Take in what comes back | The finished thing can be looked at together | Almost nothing comes back |
-| 6 Correct the way of handing over | It can be corrected from the gaps | The writer looks for places likely to be misread and corrects them |
+| 6 Correct the way of handing over | The way of handing over can be corrected from the mismatches that appear | The writer looks for places likely to be misread and corrects them |
 
 </div>
 
@@ -104,7 +104,7 @@ What changes most is the fifth. To the extent that nothing comes back, the clues
 
 <!--OPEN-->
 
-<a id="lt-stages"></a>How entrusting is received may also change with the stage of development of each side, the one who entrusts and the one who is entrusted. It is lined up, row by row, with the statements the conjecture is based on, by the developmental researcher Cook-Greuter. All the features of each stage are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".
+<a id="lt-stages"></a>How entrusting is received may also change with the stage of development of each side, the one who entrusts and the one who is entrusted. The table lines up Claude's conjectures, row by row, with the statements of the developmental researcher Cook-Greuter that they are based on. All the features of each stage are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".
 
 <div id="lt-stages-table" data-peek-title="How &quot;entrusting&quot; is received">
 

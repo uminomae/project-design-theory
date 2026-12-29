@@ -752,7 +752,7 @@
       "page": "25",
       "heading": null,
       "label": "分かれば思うように動かせる",
-      "label_en": "If one understands, one can move things as one likes"
+      "label_en": "If one understands others, one can get them to act as one likes"
     },
     {
       "id": "sp-trust",
@@ -9173,7 +9173,7 @@
       "id": "letting-design-en-self-protective",
       "word": "letting-design-en",
       "stage": "self-protective",
-      "text": "When entrusting, the person may read what the other side wants and try to move them skillfully. When entrusted, they are likely to look first at whether there is something in it for them. If they see a gain, they are likely to be quick to start",
+      "text": "When entrusting, the person may read what the other side wants and try to steer them skillfully. When entrusted, they are likely to look first at whether there is something in it for them. If they see a gain, they are likely to be quick to start",
       "basis": {
         "items": [
           "sp-oth-1",
@@ -9186,7 +9186,7 @@
       "id": "letting-design-en-conformist",
       "word": "letting-design-en",
       "stage": "conformist",
-      "text": "When entrusting, the person is likely to ask for things to be done according to rules and precedent. When entrusted, they find it easy to act if there are clear instructions, and being asked for corrections may sound like being blamed",
+      "text": "When entrusting, the person is likely to ask for things to be done according to rules and precedent. When entrusted, they may find it easier to act if there are clear instructions, and being asked for corrections may sound like being blamed",
       "basis": {
         "items": [
           "conf-instr",
@@ -9199,7 +9199,7 @@
       "id": "letting-design-en-expert",
       "word": "letting-design-en",
       "stage": "expert",
-      "text": "When entrusting, the person is likely to want it done in their own way, and to take it back if it is not. When entrusted, it becomes a place to show their skill, and corrections may sound like criticism of that skill",
+      "text": "When entrusting, the person is likely to want it done in their own way, and to take it back if it is not. When entrusted, it may become a place to show their skill, and corrections may sound like criticism of that skill",
       "basis": {
         "items": [
           "ex-delegate",
@@ -9212,7 +9212,7 @@
       "id": "letting-design-en-achiever",
       "word": "letting-design-en",
       "stage": "achiever",
-      "text": "When entrusting, the person is likely to agree on the goal and leave the method to the other side. For that very reason, they are also likely to think that they foresee things well, and to forget to hand over clues for reviewing",
+      "text": "When entrusting, the person is likely to agree on the goal and leave the method to the other side. With that, they may also think that they foresee things well, and forget to hand over clues for reviewing",
       "basis": {
         "items": [
           "ach-oth-6",
@@ -9225,7 +9225,7 @@
       "id": "letting-design-en-pluralist",
       "word": "letting-design-en",
       "stage": "pluralist",
-      "text": "Both when entrusting and when entrusted, the person may value the process of deciding together. It is also likely to stay vague who decides",
+      "text": "Both when entrusting and when entrusted, the person may value the process of deciding together. It may also stay vague who decides",
       "basis": {
         "items": [
           "pl-process",
@@ -9238,7 +9238,7 @@
       "id": "letting-design-en-strategist",
       "word": "letting-design-en",
       "stage": "strategist",
-      "text": "When entrusting, the person is likely to be able to wait for the other side to find their own way. The wish for them to grow may come first, and it is also likely that a request for instructions right now is overlooked",
+      "text": "When entrusting, the person is likely to be able to wait for the other side to find their own way. The wish for them to grow may come first, and a request for instructions right now may also be overlooked",
       "basis": {
         "items": [
           "st-oth-7",
@@ -9251,7 +9251,7 @@
       "id": "letting-design-en-construct-aware",
       "word": "letting-design-en",
       "stage": "construct-aware",
-      "text": "The person may see things running without them as a sign that the entrusting is complete. The six moves handed over are also likely to look like one set of provisionally drawn lines",
+      "text": "The person may see things running without them as a sign that the entrusting is complete. The six moves handed over are also likely to look like just one of the ways of provisionally drawing lines",
       "basis": {
         "items": [
           "ca-dispensable",
