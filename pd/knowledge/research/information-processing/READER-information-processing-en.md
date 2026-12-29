@@ -8,9 +8,9 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="ip-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, explains the concept of "information processing" in a broad sense, which contains the two aspects of symbolic information processing and emotional processing.</p>
-<p>Question: information processing, as this site uses the term, is receiving what, doing what, and passing on what?</p>
+<p>Question: in information processing, as this site uses the term, what is received, what is done with it, and what is passed on?</p>
 <p>Answer for now: it is receiving a signal, decoding it, changing it into another form and passing it on.</p>
-<p>Outline: the page first places a provisional definition and the frame of the two aspects, looks at how the term has been described in communication engineering and psychology, at its history and at why it was cut out, and goes on to distinctions that are easily mistaken.</p>
+<p>Outline: the page first places a provisional definition and the frame of the two aspects, looks at how the term has been described in communication engineering and psychology, at its history and at why it was singled out, and goes on to distinctions that are easily mistaken.</p>
 </div>
 
 The signals that are received, and the two aspects, are on the following pages.
@@ -29,7 +29,7 @@ The signals that are received, and the two aspects, are on the following pages.
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>Information processing, as this site uses the term, is receiving what, doing what, and passing on what?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>In information processing, as this site uses the term, what is received, what is done with it, and what is passed on?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>This site takes information processing to be receiving a signal, decoding it, changing it into another form and passing it on. Signal is used in a broad sense, and includes neurotransmitters and hormones, the workings of the nerves, and the signals that carry visual and auditory information. Information processing has two aspects, symbolic information processing and emotional processing (<a href="#ip-definition">provisional definition</a>).</p>
@@ -41,8 +41,8 @@ The signals that are received, and the two aspects, are on the following pages.
 
 | Item | Content |
 |---|---|
-| This page's definition | Receiving a signal, decoding it, changing it into another form and passing it on. Signal refers to everything that flows through the body and can be treated like a signal. It has two aspects, symbolic information processing and emotional processing |
-| This page's viewpoint | Looks at it as an overview that contains the two aspects of symbolic information processing and emotional processing. The flow of each stage is looked at on the pages of the two aspects |
+| This page's definition | Receiving a signal, decoding it, changing it into another form and passing it on. Signal refers to everything that flows through the body and can be treated like a signal. Information processing has two aspects, symbolic information processing and emotional processing |
+| This page's viewpoint | Gives an overview of information processing as a whole, which contains the two aspects of symbolic information processing and emotional processing. The stages of each aspect, from input to output, are looked at on the page of that aspect |
 | Conditions where it works | 🚧 Under construction |
 
 </div>
@@ -57,21 +57,21 @@ The signals that are received, and the two aspects, are on the following pages.
 
 **Information processing is receiving a signal, decoding it, changing it into another form and passing it on. On this site, signal is used in a broad sense. Everything that flows through the body and can be treated like a signal is called a signal. This includes neurotransmitters and hormones and the workings of the brain and nerves, and also the signals that carry visual and auditory information. The processing of such signals is what this page calls information processing. When it is called signal processing, the same thing is meant.**
 
-For example, take a situation in which someone listens to people talking in a meeting, makes a memo of the main points, and hands it to a person who was absent (Claude's example). What is received is the signal of the voices that reached the ears. It is decoded as words, changed into short text, and handed to the person who was absent.
+For example, take a situation in which someone listens to people talking in a meeting, writes brief notes of the main points, and hands them to a person who was absent (Claude's example). What is received is the signal of the voices that reached the ears. It is decoded as words, changed into brief written notes, and handed to the person who was absent.
 
 What signal refers to is on the concept page "[What Is a Signal?](signal-en.html#sg-definition)".
 
 Information processing is, however, an ambiguous term. In many settings, beginning with those of communication and IT, it is used to refer to symbolic information processing, described below. On this site too, on meeting the term information processing, one stops for a moment and looks at which it is: information processing in the broad sense, symbolic information processing, or emotional processing.
 
-Information processing in the broad sense has two aspects. When it is seen mainly from the side on which the brain interprets signals as symbols (words, numbers, diagrams), it is called symbolic information processing; when it is seen mainly from the side of information of the mind, it is called emotional processing (the "side mainly looked at" in the figure of the definition on the Japanese page). Each is looked at, all the way from input to output, on the concept pages "[What Is Symbolic Information Processing?](symbolic-processing-en.html)" and "[What Is Emotional Processing?](emotional-processing-en.html)". Not enough is known yet to tell apart in detail which of the two the processing of a given signal belongs to. This site uses the two as a rough frame of classification, and takes it that there will be places that do not fit in the frame and places where the two overlap. Within a person, the two run side by side and rely on each other. Why emotional processing was cut out is in "Why was the term emotional processing singled out?" on the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)".
+Information processing in the broad sense has two aspects. When it is seen mainly from the side on which the brain interprets signals as symbols (words, numbers, diagrams), it is called symbolic information processing; when it is seen mainly from the side of information of the mind, it is called emotional processing (the "side mainly looked at" in the figure of the definition on the Japanese page). Each is looked at, all the way from input to output, on the concept pages "[What Is Symbolic Information Processing?](symbolic-processing-en.html)" and "[What Is Emotional Processing?](emotional-processing-en.html)". Not enough is known yet to tell apart in detail which of the two the processing of a given signal belongs to. This site uses the two as a rough frame of classification, and takes it that there will be places that do not fit in the frame and places where the two overlap. Within a person, the two run side by side and rely on each other. Why emotional processing was singled out is in "Why was the term emotional processing singled out?" on the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)".
 
-In the example of the meeting above, the flow of decoding the talk as words and making it into a memo is on the side of symbolic information processing. In the same meeting, one may also notice the stiffness in a speaker's voice, become worried, and speak to them after it ends. This is on the side of emotional processing.
+In the example of the meeting above, the flow of decoding the talk as words and turning it into notes is on the side of symbolic information processing. In the same meeting, one may also notice the stiffness in a speaker's voice, become worried, and speak to them after it ends. This is on the side of emotional processing.
 
 ## How has information processing been described until now?
 
 <!--OPEN-->
 
-<a id="ip-sayings"></a>The view that treats information as a quantity, sends it and processes it took shape in communication engineering, and passed to the fields of psychology and computers. It has been applied both to the processing of machines and to the processing of people. Here the page looks at two theories, one from communication engineering and one from psychology, and at the name of a learned society in Japan. No term corresponding to "information processing" appears in Shannon's paper. All of these refer to information as the breadth of choice, or to the information that computers handle, and can be read as close to the side that this site calls symbolic information processing (this page's reading). A table that rereads outside terms used to speak of processing on the human side in this site's terms, signal, symbolic information processing and emotional processing, is in "[Connecting the Words of Human Information Processing to the Map of What Is Consciousness](human-information-processing-en.html#hp-map)".
+<a id="ip-sayings"></a>The view that treats information as a quantity, sends it and processes it took shape in communication engineering, and passed to the fields of psychology and computers. It has been applied both to the processing of machines and to the processing of people. Here the page looks at two theories, one from communication engineering and one from psychology, and at the name of a learned society in Japan. No term corresponding to "information processing" appears in Shannon's paper. All of these refer to information as how much choice there is, or to the information that computers handle, and can be read as close to the side that this site calls symbolic information processing (this page's reading). A table that rereads outside terms used to speak of processing on the human side in this site's terms, signal, symbolic information processing and emotional processing, is in "[Connecting the Words of Human Information Processing to the Map of What Is Consciousness](human-information-processing-en.html#hp-map)".
 
 <details class="ps-sub" id="ip-shannon" open data-peek-title="Communication engineering: leaving meaning out, and sending a message changed into a signal (What Is Information Processing?)"><summary>Communication engineering: leaving meaning out, and sending a message changed into a signal</summary>
 
@@ -87,7 +87,7 @@ Shannon drew a communication system in five parts.
 
 In telephony, Shannon writes, the operation of the transmitter is only to change sound pressure into an electrical current proportional to it. In telegraphy, the message is encoded into a sequence of dots, dashes and spaces.
 
-The amount of information that Shannon measured is not an amount of meaning. It is a quantity that measures how much breadth of choice there is when one message is selected from the possible messages. When every message is equally likely to be selected, it is the logarithm of the number of messages. A device with two stable positions, Shannon writes, can store one bit of information.
+The amount of information in Shannon's theory is not an amount of meaning. It is a quantity that measures how much choice there is when one message is selected from the possible messages. When every message is equally likely to be selected, it is the logarithm of the number of messages. A device with two stable positions, Shannon writes, can store one bit of information.
 
 This page's provisional definition, "receiving a signal, decoding it, changing it into another form and passing it on", resembles in form the operations of Shannon's transmitter and receiver. What Shannon drew was a communication system designed by people. It is not a drawing of the processing of signals within the body.
 
@@ -121,7 +121,7 @@ Original text: "In the experiments on absolute judgment, the observer is conside
 
 <details class="ps-sub" id="ip-ipsj" open><summary><em>Jōhō shori</em>, the Japanese term for "information processing": centered on computers and communication</summary>
 
-In Japan, the Information Processing Society of Japan (*Jōhō Shori Gakkai*) was founded on April 22, 1960. The society's present articles of association give as its purpose the promotion of scholarship and technology concerning information processing centered on computers and communication. The Japanese term *jōhō shori* refers, at least in the name and articles of this society, to a field centered on those two.
+In Japan, the Information Processing Society of Japan (*Jōhō Shori Gakkai*) was founded on April 22, 1960. The society's present articles of association give as its purpose to contribute to the development of scholarship, culture and industry by promoting scholarship and technology concerning information processing centered on computers and communication. The Japanese term *jōhō shori* refers, at least in the name and articles of this society, to a field centered on those two.
 
 <details><summary>Sources</summary>
 
@@ -135,9 +135,9 @@ Sources: Information Processing Society of Japan, "[学会紹介](https://www.ip
 
 <!--OPEN-->
 
-<a id="ip-origin"></a>It was the stream of communication engineering that gave the "information" of information processing its meaning as a quantity that can be measured. Shannon names papers by Nyquist and Hartley, which dealt with the speed of telegraphy and the transmission of information, as the basis of the theory. When all the possible messages are equally likely to be selected, Shannon writes, their number, or a quantity that increases with the number, can be used as a measure of information. The most natural of these, Shannon also writes, is the logarithm of the number, as Hartley pointed out. Shannon adds that this definition has to be greatly generalized when the statistics of messages are taken into account. The unit with base 2 is to be called binary digits, or bits for short, and this word, Shannon writes, was suggested by J. W. Tukey.
+<a id="ip-origin"></a>It was the stream of communication engineering that gave the "information" of information processing its meaning as a quantity that can be measured. Shannon names papers by Nyquist and Hartley, which dealt with the speed of telegraphy and the transmission of information, as the basis of the theory. When the possible messages are finite in number and all equally likely to be selected, Shannon writes, that number, or any monotonic function of it, can be used as a measure of information. The most natural of these, Shannon also writes, is the logarithm of the number, as Hartley pointed out. Shannon adds that this definition has to be greatly generalized when the statistics of messages are taken into account. The unit with base 2 is to be called binary digits, or bits for short, and this word, Shannon writes, was suggested by J. W. Tukey.
 
-This measure passed beyond communication as well. Shannon writes that the discrete case, in which a sequence of symbols is sent, applies not only to the theory of communication but also to the theory of computers and to the design of telephone exchanges. In psychology, Miller wrote that the amount of information is exactly the same concept as what psychology had long dealt with under the name of variance, and measured people's judgment and memory with that yardstick. In Japanese, *jōhō shori* became the name of a learned society in 1960. Its present articles give information processing centered on computers and communication as the purpose ([how it has been described until now](#ip-sayings)).
+This measure passed beyond communication as well. Shannon writes that the discrete case, in which a sequence of symbols is sent, applies not only to the theory of communication but also to the theory of computers and to the design of telephone exchanges. In psychology, Miller wrote that the amount of information is exactly the same concept as what psychology had long dealt with under the name of variance, and used that yardstick to read experiments on people's judgment and memory. In Japanese, *jōhō shori* became the name of a learned society in 1960. Its present articles speak of promoting information processing centered on computers and communication ([how it has been described until now](#ip-sayings)).
 
 <details><summary>Note — the first use of the term</summary>
 
@@ -151,21 +151,21 @@ Sources: the bibliographic details and pages of Shannon (1948) and Miller (1956)
 
 </details>
 
-## Why was the term information processing cut out?
+## Why was the term information processing singled out?
 
 <!--OPEN-->
 
-<a id="ip-why"></a>Once there was a yardstick that treats information as a measurable quantity, things with different contents, such as telegraphy, telephony, computers and people's judgment, could be spoken of as one (this page's reading).
+<a id="ip-why"></a>Once there was a yardstick that treats information as a measurable quantity, things with different contents, such as telegraphy, telephony, computers and people's judgment, could be spoken of in common terms (this page's reading).
 
-Shannon begins the paper by writing that the appearance of new methods of modulation (PCM and PPM), which exchange bandwidth for signal-to-noise ratio, had strengthened interest in a general theory of communication. Shannon therefore set aside the meaning of messages and measured only the breadth of choice from the possible messages. By doing so, the dots and dashes of telegraphy, the current of the telephone and the brightness function of television could all be placed in the same diagram of a system. Miller writes that information theory becomes a yardstick for calibrating stimulus materials and measuring the performance of subjects.
+Shannon begins the paper by writing that the appearance of new methods of modulation (PCM and PPM), which exchange bandwidth for signal-to-noise ratio, had strengthened interest in a general theory of communication. Shannon therefore set aside the meaning of messages and measured only how much choice there is among the possible messages. By doing so, the dots and dashes of telegraphy, the current of the telephone and the brightness function of television could all be placed in the same diagram of a system. Miller writes that information theory becomes a yardstick for calibrating stimulus materials and measuring the performance of subjects.
 
 <details><summary>Note — the reading in this chapter</summary>
 
-The reading that things "could be spoken of as one" was put together by Claude from the openings and summaries of the two papers. Why the term "information processing" itself was needed has not yet been checked.
+The reading that things "could be spoken of in common terms" was put together by Claude from the openings and summaries of the two papers. Why the term "information processing" itself was needed has not yet been checked.
 
 </details>
 
-There is a separate reason why this site has placed information processing anew in a broad sense. pjdhiro sees people as processing symbols and emotions at the same time, with each relying on the other. From that view, information processing in the broad sense of processing signals was placed, and symbolic information processing and emotional processing were cut out as its two aspects. How this came about is in "Why was the term emotional processing singled out?" in "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)".
+There is a separate reason why this site has placed information processing anew in a broad sense. pjdhiro sees people as processing symbols and emotions at the same time, with each relying on the other. From that view, information processing in the broad sense of processing signals was placed, and symbolic information processing and emotional processing were singled out as its two aspects. How this came about is in "Why was the term emotional processing singled out?" in "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)".
 
 <details><summary>Sources</summary>
 
@@ -185,7 +185,7 @@ Original text: "The theory provides us with a yardstick for calibrating our stim
 
 In Shannon's system, message and signal are kept apart. The transmitter changes the message into a signal, and the receiver rebuilds the message from the signal. A signal may be a sequence of discrete symbols, like a sequence of dots and dashes, or a continuous function, as in radio and television.
 
-This site takes a signal to be everything that flows through the body and can be treated like a signal, and sees a symbol as what the brain has interpreted from visual and auditory signals ("[What Is a Signal?](signal-en.html#sg-definition)"). In placing signal broadly and seeing symbols as one form of it, this resembles Shannon's distinction in form. In Shannon's discrete system, both the message and the signal are sequences of symbols. In telegraphy, the message is a sequence of letters, and the signal is a sequence of dots, dashes and spaces. Shannon treats languages such as English, too, by the statistics of how likely symbols are to appear. Shannon does not write about the working by which the brain interprets signals as words or numbers.
+This site takes a signal to be everything that flows through the body and can be treated like a signal, and sees a symbol as what the brain has interpreted from visual and auditory signals ("[What Is a Signal?](signal-en.html#sg-definition)"). In placing signal broadly and seeing symbols as one form that signals take when the brain interprets them, this resembles Shannon's distinction in form. In Shannon's discrete system, both the message and the signal are sequences of symbols. In telegraphy, the message is a sequence of letters, and the signal is a sequence of dots, dashes and spaces. Shannon treats languages such as English, too, by the statistics of how likely symbols are to appear. Shannon does not write about the working by which the brain interprets signals as words or numbers.
 
 <details><summary>Sources</summary>
 
@@ -201,7 +201,7 @@ Miller divided the limit on the amount people can deal with at one time into two
 
 In the section on "recoding", Miller writes about the importance of organizing the incoming sequence into chunks. If the span of memory is fixed by the number of chunks, then the larger each chunk is made, the more bits go into it. In Miller's example, a person just beginning to learn radiotelegraphy hears each short and long tone as a separate chunk. In time the person groups sounds into letters and letters into words, and comes to hear whole phrases. Recoding, Miller writes, is an extremely powerful weapon for increasing the amount of information that can be dealt with.
 
-Of the recoding people do all the time, Miller writes, the most common is to translate into a verbal code. When remembering a story or an idea, people restate it "in their own words", put events into words, and remember the words. Miller writes that the verbal recoding people do seems to be something like the lifeblood of the thought processes.
+Of the recoding people do all the time, Miller writes, the most common is to translate into a verbal code. When we want to remember a story or an idea, Miller writes, we usually try to rephrase it "in our own words"; when we want to remember an event, we put it into words and remember the words. Miller writes that the verbal recoding people do seems to be something like the lifeblood of the thought processes.
 
 Read from this site's view, verbal recoding can be read as one of the workings on the side of symbolic information processing. Miller writes of recoding as a device for dealing with the amount of information, and does not write about its relation to the side of emotion.
 
@@ -217,9 +217,9 @@ Original text: "the kind of linguistic recoding that people do seems to me to be
 
 <details class="ps-sub" id="ip-quantity-meaning" open><summary>The amount of information, and meaning</summary>
 
-The amount of information in Shannon and Miller is a quantity that measures breadth of choice, not an amount of meaning. Miller writes that it is the same concept as variance. Shannon leaves the side of meaning out of the engineering problem.
+The amount of information in Shannon and Miller is a quantity that measures how much choice there is, not an amount of meaning. Miller writes that it is the same concept as variance. Shannon leaves the side of meaning out of the engineering problem.
 
-In the flow of symbolic information processing on this site, decoding, interpretation and encoding are lined up, and reading meaning is included ("[What Is Symbolic Information Processing?](symbolic-processing-en.html#sp-definition)"). Even in the same word "information", what is referred to differs between information as a quantity in Shannon and the meaning that symbolic information processing on this site deals with. On meeting the term information processing, one also tells apart, for the moment, whether it is information as a quantity or processing that deals with meaning.
+In the flow of symbolic information processing on this site, decoding, interpretation and encoding are lined up, and reading meaning is included ("[What Is Symbolic Information Processing?](symbolic-processing-en.html#sp-definition)"). Even in the same word "information", what is referred to differs between information as a quantity in Shannon and the meaning that symbolic information processing on this site deals with. On meeting the term information processing, one also stops to see which is meant: information as a quantity, or processing that deals with meaning.
 
 </details>
 
@@ -235,7 +235,7 @@ In the flow of symbolic information processing on this site, decoding, interpret
 
 <a id="ip-site"></a>The section on running side by side with symbolic information processing, on the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-two)", divides communication into symbolic information processing and emotional processing. The left-hand column of the flow chart quoted there corresponds, of this page's two aspects, to the aspect of symbolic information processing. The label "Information processing" in the flow diagram on HOME, and the "information-processing side" in "[Project Design Theory: Contents](susumekata-en.html#information-processing-side)", also refer to information processing in the narrow sense, that is, to the aspect of symbolic information processing. The flow of the left-hand column is in "[What Is Symbolic Information Processing?](symbolic-processing-en.html#sp-definition)".
 
-Patterns of information processing are lined up in the reader "[Design Patterns of Information Processing](information-processing-patterns-en.html)".
+Patterns of information processing are lined up on the page "[Design Patterns of Information Processing](information-processing-patterns-en.html)".
 
 🚧 The rest is under construction
 
@@ -262,7 +262,7 @@ What to do in what order is 🚧 Under construction.
 
 ## About this page
 
-This page's provisional definition and the frame of the two aspects sum up pjdhiro's view. How the term has been described until now, its history, why it was cut out, and the fine points hidden in its shadow were written by Claude after finding the original sources and checking their texts. The words of the originals are placed, with page numbers, in the folds of sources in each chapter. The reading of the originals and their connection with this site's view are written apart, as Claude's reading.
+This page's provisional definition and the frame of the two aspects sum up pjdhiro's view. How the term has been described until now, its history, why it was singled out, and the fine points hidden in its shadow were written by Claude after finding the original sources and checking their texts. The words of the originals are placed, with page numbers, in the folds of sources in each chapter. The reading of the originals and their connection with this site's view are written apart, as Claude's reading.
 
 ## Sources
 
