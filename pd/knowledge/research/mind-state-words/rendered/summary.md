@@ -138,6 +138,41 @@
 
 </details>
 
+<details class="msw-word" data-yomi="かいはつ" data-updated="2026-12-29" data-page="40" data-page-title="開発とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「開発」の受け取られ方<span class="msw-meta">開発とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-development" data-peek-title="「開発」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="development.html">開発とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 開発の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-things">3 力の位置を示す「物」</a>（p.25）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-tm-sp">8 行動の人</a>（pp.24–25）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>開発は、手つかずのものを先に取り、自分のものにすることとして受け取られるのかもしれない</li><li>うまくいかなければ、誰かが邪魔をしたせいに見えるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-tm-conf">12 日々のことをこなす</a>（p.29）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a>（p.31）</li></ul> | 開発は、上から示された仕様と決まりのとおりに、作り上げることとして受け取られるのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul> | <ul class="cell-list"><li>開発は、正しい手順と高い技術で、完成度を上げていくこととして受け取られるのかもしれない</li><li>使う人の思いがけない使い方は、間違いに見えるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li></ul> | <ul class="cell-list"><li>開発は、目標と期限を決め、計画どおりに成果へ届かせることとして受け取られるのかもしれない</li><li>予定に無かったものは、寄り道に見えやすいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-idealist">13 困難を見落とす</a>（p.57）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul> | <ul class="cell-list"><li>開発は、誰のための、誰の目から見た「良くすること」なのかを問うこととして受け取られるのかもしれない</li><li>成果より、共に作る過程のほうに値打ちを見るのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">20 歴史の視野と一生の見通し</a>（pp.62–63）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li></ul> | 開発は、計画して進めることと、思いがけず育つものを、両方とも引き受けることとして受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-sowhat">9 「それで？」</a>（p.78）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | <ul class="cell-list"><li>何かを「良くする」と言うときの物差しそのものが、人の作った線として見えてくるのかもしれない</li><li>作ったそばから、崩して作り直したくなるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | 開発は、人が作り出すというより、長い営みの流れに少し手を添えることとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「開発」という語の受け取られ方を推測したものです。
+
+根拠には、時間の捉え方・統制と不確かさ・自分と他人の見方などの記述を使いました。原典が、開発という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を開発に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="かけ" data-updated="2026-12-29" data-page="36" data-page-title="欠けとは" data-rows="8" data-basis="22"><summary><span class="msw-head">「欠け」の受け取られ方<span class="msw-meta">欠けとは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-lack" data-peek-title="「欠け」の受け取られ方">
@@ -166,6 +201,41 @@
 根拠には、おそれ・自分の見方・統制と不確かさなどの記述を使いました。原典が、欠けという語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
 
 推測の列は、同じ行の根拠を欠けに当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="かち" data-updated="2026-12-29" data-page="44" data-page-title="価値とは" data-rows="8" data-basis="22"><summary><span class="msw-head">「価値」の受け取られ方<span class="msw-meta">価値とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-value" data-peek-title="「価値」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="value.html">価値とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 価値の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-things">3 力の位置を示す「物」</a>（p.25）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul> | <ul class="cell-list"><li>価値は、自分がいま得をするかどうかとして受け取られるのかもしれない</li><li>力の強さを見せる物に、値打ちを感じるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-model">6 上司と同じ車</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-appear">16 服装や話し方で判断する</a>（p.32）</li></ul> | <ul class="cell-list"><li>価値は、みなが良いと認めているかどうかとして受け取られるのかもしれない</li><li>持ち物や見た目の印が、価値の目印になるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>（p.35）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul> | <ul class="cell-list"><li>価値は、出来の良さや正しさの基準に見合うかどうかとして受け取られるのかもしれない</li><li>使う人が喜んでいても、作りが甘ければ認めにくいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-ideal">15 自分の立場が皆に最善</a>（p.42）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>価値は、測って比べられる成果として受け取られるのかもしれない</li><li>数に出ないものは、後回しになりやすいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | 価値は、人や文化ごとに違い、比べて順をつけられないものとして受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-intangible">36 複数の物差しで測る</a>（p.65）</li></ul> | <ul class="cell-list"><li>価値は、いくつもの物差しの釣り合いとして受け取られるのかもしれない</li><li>頼り合う二つの価値を、片方に決めずに扱うのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-1">1 すぐ裁く癖を妨げと感じる</a>（p.81）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-sowhat">9 「それで？」</a>（p.78）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | 価値があると感じる前に、良い・悪いと裁いている自分の癖のほうが、目に入るのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">7 生きるもの全てとつながる</a>（p.89）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li></ul> | 価値は、つけるものでなく、どんなに小さなものにも初めからあるものとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「価値」という語の受け取られ方を推測したものです。
+
+根拠には、規則との関わり方・自分と他人の見方・統制と不確かさなどの記述を使いました。原典が、価値という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を価値に当てた Claude の推測です。原典にこの形の表はありません。
 
 </details>
 
@@ -500,6 +570,41 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた、不安・おそれ・防衛・規則や正しさとの関わりです。推測の列は、研究に書かれたものではありません。根拠の列から、Claude が整理したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="しゅういのちから" data-updated="2026-12-29" data-page="43" data-page-title="「個人の能力と思われている周囲の力」とは" data-rows="8" data-basis="22"><summary><span class="msw-head">「周囲の力」の受け取られ方<span class="msw-meta">「個人の能力と思われている周囲の力」とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-surrounding-power" data-peek-title="「周囲の力」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="surrounding-power.html">「個人の能力と思われている周囲の力」とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 周囲の力の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-things">3 力の位置を示す「物」</a>（p.25）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）</li></ul> | <ul class="cell-list"><li>「周囲の力」と言われると、自分の取り分を減らされるように受け取られるのかもしれない</li><li>うまくいかなかったときだけ、周囲のせいにするのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>（p.30）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-2">11 「受け入れられる」気持ちを言う</a>（p.34）</li></ul> | <ul class="cell-list"><li>「周囲の力」は、口にするべき礼儀として受け取られるのかもしれない</li><li>みなのおかげだと言いながら、一人ひとりが何をしたかは見えにくいのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main">19 自分の特別さを失う</a>（p.40）</li></ul> | <ul class="cell-list"><li>「周囲の力」と言われると、自分の腕を否定されたように受け取られるのかもしれない</li><li>一人で出した成果でないと、値打ちが下がるように感じるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-6">6 本当に人に任せられる</a>（p.48）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | <ul class="cell-list"><li>「周囲の力」は、成果を上げるために整え、使う資源として受け取られるのかもしれない</li><li>それでも、最後に結果を決めるのは自分の努力だと見やすいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-2">3 場面によって違うふるまい</a>（p.57）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 序列を抑圧と見る</a>（p.59）</li></ul> | 「周囲の力」は、育った環境や立場の差が、能力と呼ばれてきたことへの気づきとして受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-3">5 人が育つのを助けたい</a>（p.65）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-stake">37 誰を関わらせるかを選ぶ</a>（p.66）</li></ul> | 「周囲の力」は、自分も周りを支える側だという、互いの関わりとして受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | 個人と周囲のあいだに引いた線のほうが、問いになるのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li></ul> | 自分の力も周囲の力も、同じ一つの営みの中のひとしずくとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「周囲の力」という語の受け取られ方を推測したものです。
+
+根拠には、自分と他人の見方・おそれ・統制と不確かさなどの記述を使いました。原典が、周囲の力という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を周囲の力に当てた Claude の推測です。原典にこの形の表はありません。
 
 </details>
 
@@ -849,6 +954,76 @@
 
 </details>
 
+<details class="msw-word" data-yomi="ただかんじる" data-updated="2026-12-29" data-page="45" data-page-title="ただ感じるとは" data-rows="8" data-basis="22"><summary><span class="msw-head">「ただ感じる」の受け取られ方<span class="msw-meta">ただ感じるとは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-just-feeling" data-peek-title="「ただ感じる」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="just-feeling.html">ただ感じるとは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | ただ感じるの受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-emo-1">6 気持ちを外へ投影する</a>（p.26）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-tm-sp">8 行動の人</a>（pp.24–25）</li></ul> | <ul class="cell-list"><li>ただ感じることは、隙を見せることとして受け取られるのかもしれない</li><li>感じたら、すぐ動くか、相手にぶつけるほうが先に立つのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-2">11 「受け入れられる」気持ちを言う</a>（p.34）</li></ul> | <ul class="cell-list"><li>ただ感じることは、感じてよい気持ちだけを感じることとして受け取られるのかもしれない</li><li>怒りや嫌さが湧くと、感じていないことにするのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-2">11 抑えた気持ちに気づく課題</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）</li></ul> | <ul class="cell-list"><li>ただ感じることは、正しいやり方のある技術として受け取られるのかもしれない</li><li>感じているつもりで、感じたことの説明を考えているのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li></ul> | <ul class="cell-list"><li>ただ感じることは、集中や成果のために役立つ方法として受け取られるのかもしれない</li><li>効き目が見えないと、時間の無駄に思えるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-body-1">12 体と心のつながり</a>（p.57）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 常識と理屈を信頼しにくい</a>（p.55）</li></ul> | ただ感じることは、頭より確かな、ほんとうの自分に触れることとして受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-3">15 苦しい気持ちに耐えやすくなる</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-body-1">17 感覚と感情に感じ入る</a>（p.69）</li></ul> | ただ感じることは、苦しい気持ちもそのまま味わい、そこから知らせを受け取ることとして受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-1">10 考えや気持ちの移ろい</a>（p.80）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li></ul> | 「ただ」と言いながら何かを足している自分に、気づくことのほうへ関心が向くのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | ただ感じることは、特別に取り組むことでなく、とらわれずに見届けている、ふだんのありようとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「ただ感じる」という語の受け取られ方を推測したものです。
+
+根拠には、感情の扱い・守り方・自分の見方などの記述を使いました。原典が、ただ感じるという語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠をただ感じるに当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="ちゅうどう" data-updated="2026-12-29" data-page="41" data-page-title="中動とは" data-rows="8" data-basis="22"><summary><span class="msw-head">「中動」の受け取られ方<span class="msw-meta">中動とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-middle-voice" data-peek-title="「中動」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="middle-voice.html">中動とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 中動の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>「しようとしたのでも、させられたのでもない」は、うまい言い逃れとして受け取られるのかもしれない</li><li>自分が使えば、責めを負わずに済む言い方にもなるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-uncert">19 不確かさは意識に上らない</a>（p.31）</li></ul> | <ul class="cell-list"><li>したのか、されたのかがはっきりしない言い方は、落ち着かないものとして受け取られるのかもしれない</li><li>誰の責任かを、上の人に決めてほしくなるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>中動は、文法の正しい定義を知っているかどうかの話として受け取られるのかもしれない</li><li>論ごとに定め方が違うと聞くと、どれが正しいのかを決めたくなるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | <ul class="cell-list"><li>中動は、自分で選んで進む責任をあいまいにする考えとして受け取られるのかもしれない</li><li>役に立つなら、力みを抜く方法として取り入れるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 常識と理屈を信頼しにくい</a>（p.55）</li></ul> | 中動は、能動か受動かに分けてきた見方の外にある、大切な感覚の名前として受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-2">2 加害者でも被害者でもありうる</a>（p.63）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 中動は、自分が動かしている面と、動かされている面の両方を引き受ける見方として受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-futile">19 地図で描くことの虚しさ</a>（p.78）</li></ul> | <ul class="cell-list"><li>能動と受動に分けるのは言葉の仕組みのほうだ、と受け取られるのかもしれない</li><li>中動という三つめの名前にも、同じ癖を見るのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li></ul> | 中動は、する者とされる者に分かれる前の、起きていることの言い方の一つとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「中動」という語の受け取られ方を推測したものです。
+
+根拠には、統制と不確かさ・規則との関わり方・自分の見方などの記述を使いました。原典が、中動という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を中動に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="でざいん" data-updated="2026-12-29" data-page="6" data-page-title="デザインとは" data-rows="8" data-basis="64"><summary><span class="msw-head">「デザイン」の受け取られ方<span class="msw-meta">デザインとは・8 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-susumekata-design" data-peek-title="「デザイン」の受け取られ方">
@@ -873,6 +1048,41 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの節から、デザインとデザインの仕事のまわりで気持ちが動く理由になりうる記述（何を作るか・誰が決めるか・どこまで先を見るか・人の意見・見た目 など）を拾い、面の名を添えて並べたものです。原典は、デザインの語が段階ごとにどう受け取られるかを書いてはいません。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階を一つの像にまとめず、いくつもの受け取り方を並べています。原典が一部の人に限って書いた記述は、その限りを記述の文に書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="どうさつ" data-updated="2026-12-29" data-page="47" data-page-title="洞察とは" data-rows="8" data-basis="21"><summary><span class="msw-head">「洞察」の受け取られ方<span class="msw-meta">洞察とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-insight" data-peek-title="「洞察」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="insight.html">洞察とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 洞察の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | 洞察は、相手の腹の内を見抜き、先回りする力として受け取られるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a>（p.31）</li></ul> | <ul class="cell-list"><li>洞察は、偉い人や経験のある人が持つものとして受け取られるのかもしれない</li><li>自分が気づいたことは、認めてもらうまで言い出しにくいのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>洞察は、専門の知識で正解を言い当てることとして受け取られるのかもしれない</li><li>根拠を並べられない気づきは、思いつきとして退けやすいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-frame">18 問題の立て方そのもの</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>洞察は、データから成果につながる要点をつかむこととして受け取られるのかもしれない</li><li>役に立てられない気づきは、洞察と呼びにくいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | 洞察は、見る人の立場や体の感覚から出てくる、その人の見え方として受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-creative">24 枠の外で考える</a>（p.69）</li></ul> | <ul class="cell-list"><li>洞察は、いくつもの見方のつながりが、一度に見えてくることとして受け取られるのかもしれない</li><li>見えた自分の側の偏りも、合わせて確かめるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | 洞察は、見えたと思ったものを、そのそばから手放していくこととして受け取られるのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li></ul> | 洞察は、小さなものの中に全体が見えていることとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「洞察」という語の受け取られ方を推測したものです。
+
+根拠には、自分と他人の見方・規則との関わり方・言葉や地図への構えなどの記述を使いました。原典が、洞察という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を洞察に当てた Claude の推測です。原典にこの形の表はありません。
 
 </details>
 
@@ -1141,6 +1351,41 @@
 
 </details>
 
+<details class="msw-word" data-yomi="ほうじ" data-updated="2026-12-29" data-page="42" data-page-title="抱持とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「抱持」の受け取られ方<span class="msw-meta">抱持とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-holding" data-peek-title="「抱持」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="holding.html">抱持とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 抱持の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-tm-sp">8 行動の人</a>（pp.24–25）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-uncert">12 攻撃は深い不確かさから</a>（p.25）</li></ul> | <ul class="cell-list"><li>抱え保つことは、弱みを握られたまま待たされることとして受け取られるのかもしれない</li><li>早くけりをつけるほうが安全だ、と感じるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | <ul class="cell-list"><li>違和感を持ち続けることは、みなと違う自分でいることとして受け取られるのかもしれない</li><li>違和感のほうを、無かったことにしやすいのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-main-3">21 確かさを失う</a>（p.40）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>抱持は、答えが出せないことの言い訳として受け取られるのかもしれない</li><li>理屈で説明をつければ、もう抱えていないと思えるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-fear-2">25 前進と統制を失う</a>（p.50）</li></ul> | <ul class="cell-list"><li>抱持は、決めるべきことの先延ばしとして受け取られるのかもしれない</li><li>いつまでに答えを出すのかを、先に決めたくなるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul> | <ul class="cell-list"><li>抱持は、どの声も消さずに、並べて置いておくこととして受け取られるのかもしれない</li><li>いつまでも決めないことと、見分けにくくなるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-2">38 知ったうえで決める</a>（p.66）</li></ul> | 抱持は、逆向きの二つを同時に見ながら、それでも要る時には決めることとして受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-seeds">14 分からない種をまく</a>（p.84）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 行き渡った分からなさ</a>（p.76）</li></ul> | 抱持は、分かったことにしたがる自分に気づき続けることとして受け取られるのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 抱持は、抱える自分と抱えられる問いに分けずに、起きていることを見届けることとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「抱持」という語の受け取られ方を推測したものです。
+
+根拠には、不確かさへの構え・守り方・感情の扱いなどの記述を使いました。原典が、抱持という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を抱持に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="らぶ" data-updated="2026-12-29" data-page="14" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-29</span></span></summary>
 
 <div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
@@ -1202,6 +1447,41 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述のうち、規則や正しさと、統制と不確かさの記述から、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠から、理解負債という名の付いた問題を人から聞いたときに、それが何として受け取られそうかを、このページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="りきどう" data-updated="2026-12-29" data-page="46" data-page-title="力動とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「力動」の受け取られ方<span class="msw-meta">力動とは・8 段階・最終更新 2026-12-29</span></span></summary>
+
+<div id="msw-word-psyche-dynamics" data-peek-title="「力動」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psyche-dynamics.html">力動とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 力動の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-emo-1">6 気持ちを外へ投影する</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）</li></ul> | <ul class="cell-list"><li>心の中のせめぎ合いと言われても、相手とのせめぎ合いとして受け取られるのかもしれない</li><li>心を読まれると、弱みを握られるように感じるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 講評は批判として受け取る</a>（p.31）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-def">24 投影と取り入れ・否認</a>（pp.33–34）</li></ul> | <ul class="cell-list"><li>逆向きの気持ちがあると言われると、悪い気持ちを持っていると責められたように受け取られるのかもしれない</li><li>無い、と答えて、ほんとうにそう感じるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>力動は、心の仕組みを言い当てる理論として受け取られるのかもしれない</li><li>説明がつくと、自分の中で起きているせめぎ合いは、かえって感じにくくなるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a>（p.45）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-emo-1">9 合わない気持ちを探る</a>（p.44）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | 力動は、原因を突き止めて、止める力を取り除くためのものとして受け取られるのかもしれない |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-2">2 自分の信じることを吟味する</a>（p.55）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-parts">21 自分の中の違う部分</a>（p.58）</li></ul> | <ul class="cell-list"><li>力動は、自分の中にいくつもの声がある、という感覚に合う言葉として受け取られるのかもしれない</li><li>どの声が自分なのか、迷うこともあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>（p.67）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | 力動は、逆向きの気持ちがあるのは自然だ、と見て付き合っていくための見方として受け取られるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-futile">19 地図で描くことの虚しさ</a>（p.78）</li></ul> | 押す力・止める力という分け方も、心を描く地図の一つとして受け取られるのかもしれない |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | せめぎ合いは、収めるべきものでなく、起きては移っていくものとして見届けられるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「力動」という語の受け取られ方を推測したものです。
+
+根拠には、守り方・感情の扱い・自分の見方などの記述を使いました。原典が、力動という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を力動に当てた Claude の推測です。原典にこの形の表はありません。
 
 </details>
 

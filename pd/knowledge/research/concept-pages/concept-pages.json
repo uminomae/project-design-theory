@@ -268,7 +268,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/middle-voice/READER-middle-voice.md",
       "html": "pd/reader/middle-voice.html",
-      "words": [],
+      "words": ["middle-voice"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "no", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
@@ -279,9 +279,8 @@
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "how-made": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
-        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
+        "five-stages": {"value": "no", "note": "章はあるが、当てはめは保留（2026-12-29）"},
+        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }
     },
     {
@@ -655,14 +654,13 @@
       "type": "concept",
       "src": "pd/knowledge/research/holding/READER-holding.md",
       "html": "pd/reader/holding.html",
-      "words": [],
+      "words": ["holding"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"}
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"}
       }
     },
     {
@@ -694,12 +692,10 @@
       "type": "concept",
       "src": "pd/knowledge/research/insight/READER-insight.md",
       "html": "pd/reader/insight.html",
-      "words": [],
+      "words": ["insight"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
-      "override": {
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-18）"}
-      }
+      "override": {}
     },
     {
       "id": "metadesign",
@@ -1236,12 +1232,11 @@
       "type": "concept",
       "src": "pd/knowledge/research/value/READER-value.md",
       "html": "pd/reader/value.html",
-      "words": [],
+      "words": ["value"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
         "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
       }
@@ -1265,12 +1260,10 @@
       "type": "concept",
       "src": "pd/knowledge/research/psyche-dynamics/READER-psyche-dynamics.md",
       "html": "pd/reader/psyche-dynamics.html",
-      "words": [],
+      "words": ["psyche-dynamics"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
-      "override": {
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
-      }
+      "override": {}
     },
     {
       "id": "just-feeling",
@@ -1278,12 +1271,10 @@
       "type": "concept",
       "src": "pd/knowledge/research/just-feeling/READER-just-feeling.md",
       "html": "pd/reader/just-feeling.html",
-      "words": [],
+      "words": ["just-feeling"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
-      "override": {
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-26）"}
-      }
+      "override": {}
     },
     {
       "id": "self-acceptance",
@@ -1333,7 +1324,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/development/READER-development.md",
       "html": "pd/reader/development.html",
-      "words": [],
+      "words": ["development"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "no", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
@@ -1357,7 +1348,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/surrounding-power/READER-surrounding-power.md",
       "html": "pd/reader/surrounding-power.html",
-      "words": [],
+      "words": ["surrounding-power"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
     }

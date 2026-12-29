@@ -18,7 +18,7 @@
 <p class="fig-title"><b>洞察のクラス図</b> <a class="info-i" href="#fig-insight-definition-props" aria-label="洞察のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-insight-definition" data-zoom data-zoom-title="洞察のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「洞察」のクラスがあります。性質は、「指すもの」（言葉にし得ない所）、「前提」（試行錯誤の記憶）です。メソッドは、「洞察する」（言葉にし得ない所を、言い切らず、仮に指し示す）です。下位の組「言い方」に、「ケーラー」「国語辞典」「百科事典」「APA の心理学辞典」「パーリ語の vipassanā」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「創造的思考」（行き詰まりが、見方の変わり目で破られる）、「自我の発達段階」（洞察を重ねても、言葉の中に残る）、「AI 壁打ち」（重ねた面から一点を指す）、「三つの軸で照らす」（遠い三つの面を選んで指す）へ伸びます。区別の線が、「試行錯誤」（全体の構造から解決が現れる）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「言い方が一つにまとまっていると読まない」「試行錯誤の無い所から、洞察だけが現れると読まない」「どうして指せたかまで言えると読まない」「洞察を重ねれば、言葉の外まで届くと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「洞察」のクラスがあります。性質は、「指すもの」（言葉にし得ない所）、「前提」（試行錯誤の記憶）です。メソッドは、「洞察する」（言葉にし得ない所を、言い切らず、仮に指し示す）です。下位の組「言い方」に、「ケーラー」「国語辞典」「百科事典」「APA の心理学辞典」「パーリ語の vipassanā」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「創造的思考」（行き詰まりが、見方の変わり目で破られる）、「自我の発達段階」（洞察を重ねても、言葉の中に残る）、「AI 壁打ち」（重ねた面から一点を指す）、「三つの軸で照らす」（遠い三つの面を選んで指す）へ伸びます。区別の線が、「試行錯誤」（全体の構造から解決が現れる）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「言い方が一つにまとまっていると読まない」「試行錯誤の無い所から、洞察だけが現れると読まない」「どうして指せたかまで言えると読まない」「洞察を重ねれば、言葉の外まで届くと読まない」。">
 <rect width="1440" height="872" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">洞察</text>
@@ -76,10 +76,11 @@
 </a>
 <polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,476 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>

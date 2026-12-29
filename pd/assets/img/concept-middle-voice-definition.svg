@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 440" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 450" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="440" fill="#ffffff"/>
+<rect width="1440" height="450" fill="#ffffff"/>
 <rect x="650.0" y="110" width="380" height="180" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">中動</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -22,32 +22,33 @@
 <polyline points="650.0,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="1030.0,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1030.0,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M1060 170H1408L1420 182V290H1060Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 170V182H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="1076" y="204" font-size="17" text-anchor="start" fill="#0f172a">{能動と受動を混ぜたものと読まない}</text>
-<text x="1076" y="236" font-size="17" text-anchor="start" fill="#0f172a">{主語が消える態と読まない}</text>
-<text x="1076" y="268" font-size="17" text-anchor="start" fill="#0f172a">{意図しないことの印とだけ読まない}</text>
-<polyline points="1030.0,270 1060,230.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,326 840.0,306.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,290 L848.0,306.0 L832.0,306.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="318" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 定め方</text>
-<line x1="435.0" y1="326" x2="1245.0" y2="326" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="326" x2="435.0" y2="360" stroke="#6d28d9" stroke-width="2"/>
-<rect x="315.0" y="360" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="435.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">古い文法</text>
-<line x1="705.0" y1="326" x2="705.0" y2="360" stroke="#6d28d9" stroke-width="2"/>
-<rect x="585.0" y="360" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="705.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">主語の位置</text>
-<line x1="975.0" y1="326" x2="975.0" y2="360" stroke="#6d28d9" stroke-width="2"/>
-<rect x="855.0" y="360" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="975.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">作用を受ける主語</text>
-<line x1="1245.0" y1="326" x2="1245.0" y2="360" stroke="#6d28d9" stroke-width="2"/>
-<rect x="1125.0" y="360" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1245.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">見分けにくさ</text>
+<polyline points="1030.0,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<path class="uml-link__edge" d="M1060 190H1408L1420 202V310H1060Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 190V202H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="1076" y="224" font-size="17" text-anchor="start" fill="#0f172a">{能動と受動を混ぜたものと読まない}</text>
+<text x="1076" y="256" font-size="17" text-anchor="start" fill="#0f172a">{主語が消える態と読まない}</text>
+<text x="1076" y="288" font-size="17" text-anchor="start" fill="#0f172a">{意図しないことの印とだけ読まない}</text>
+<polyline points="1030.0,270 1060,250.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="840,336 840.0,306.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,290 L848.0,306.0 L832.0,306.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="328" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 定め方</text>
+<line x1="435.0" y1="336" x2="1245.0" y2="336" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="336" x2="435.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<rect x="315.0" y="370" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="435.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">古い文法</text>
+<line x1="705.0" y1="336" x2="705.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<rect x="585.0" y="370" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="705.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">主語の位置</text>
+<line x1="975.0" y1="336" x2="975.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<rect x="855.0" y="370" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="975.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">作用を受ける主語</text>
+<line x1="1245.0" y1="336" x2="1245.0" y2="370" stroke="#6d28d9" stroke-width="2"/>
+<rect x="1125.0" y="370" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1245.0" y="405" font-size="17" text-anchor="middle" fill="#0f172a">見分けにくさ</text>
 </svg>
