@@ -30,6 +30,8 @@
 </div>
 
 <!--UML:class 創造-->
+<!--UML:wip プロパティ | 名の無い線 2 本-->
+<!--UML:wip メソッド | 確認待ち-->
 
 <!--FIGURE:creation-definition-definition-->
 

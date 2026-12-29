@@ -26,6 +26,8 @@
 </ul>
 </div>
 <!--UML:class 思考を動かす構えと体力-->
+<!--UML:wip プロパティ | 名の無い線 5 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 
 <!--FIGURE:thinking-dispositions-definition-->
 

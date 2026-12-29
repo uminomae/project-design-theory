@@ -28,6 +28,10 @@
 <polyline points="649.9,70 649.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M641.9,94.0 L649.9,110 L657.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="576.4" y="412" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<rect x="576.4" y="741" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="765" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#要件定義を一旦どう定義するか" aria-label="性質「決めること」の章へ"><title>性質「決めること」の章へ</title>
 <rect class="uml-link__hit" x="580.9" y="185" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">決めること = 作るものが何を満たせばよいか</text>
@@ -44,26 +48,26 @@
 <rect class="uml-link__hit" x="580.9" y="353" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">書くものの区分 = 業務要件・機能要件・非機能要件など</text>
 </a>
-<line x1="574.9" y1="412" x2="1105.1" y2="412" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="574.9" y1="448" x2="1105.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「引き出す」の章へ"><title>メソッド「引き出す」の章へ</title>
-<rect class="uml-link__hit" x="580.9" y="419" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="592.9" y="453" font-size="19" text-anchor="start" fill="#0f172a">引き出す()</text>
+<rect class="uml-link__hit" x="580.9" y="455" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="489" font-size="19" text-anchor="start" fill="#0f172a">引き出す()</text>
 </a>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「分析する」の章へ"><title>メソッド「分析する」の章へ</title>
-<rect class="uml-link__hit" x="580.9" y="475" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="592.9" y="509" font-size="19" text-anchor="start" fill="#0f172a">分析する()</text>
+<rect class="uml-link__hit" x="580.9" y="511" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="545" font-size="19" text-anchor="start" fill="#0f172a">分析する()</text>
 </a>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「書く」の章へ"><title>メソッド「書く」の章へ</title>
-<rect class="uml-link__hit" x="580.9" y="531" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="592.9" y="565" font-size="19" text-anchor="start" fill="#0f172a">書く()</text>
+<rect class="uml-link__hit" x="580.9" y="567" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="601" font-size="19" text-anchor="start" fill="#0f172a">書く()</text>
 </a>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「確かめる」の章へ"><title>メソッド「確かめる」の章へ</title>
-<rect class="uml-link__hit" x="580.9" y="587" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="592.9" y="621" font-size="19" text-anchor="start" fill="#0f172a">確かめる()</text>
+<rect class="uml-link__hit" x="580.9" y="623" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="657" font-size="19" text-anchor="start" fill="#0f172a">確かめる()</text>
 </a>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="メソッド「管理する」の章へ"><title>メソッド「管理する」の章へ</title>
-<rect class="uml-link__hit" x="580.9" y="643" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="592.9" y="677" font-size="19" text-anchor="start" fill="#0f172a">管理する()</text>
+<rect class="uml-link__hit" x="580.9" y="679" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="592.9" y="713" font-size="19" text-anchor="start" fill="#0f172a">管理する()</text>
 </a>
 <a class="uml-link" href="agile.html" aria-label="アジャイルのページへ"><title>アジャイルのページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -119,41 +123,41 @@
 <line x1="12" y1="741" x2="1275.0" y2="741" stroke="#6d28d9" stroke-width="2"/>
 <line x1="405.0" y1="741" x2="405.0" y2="775" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「辞典の説明」の章へ"><title>「辞典の説明」の章へ</title>
-<rect x="275.0" y="775" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="810" font-size="17" text-anchor="middle" fill="#0f172a">辞典の説明</text>
+<rect x="275.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">辞典の説明</text>
 </a>
-<line x1="695.0" y1="741" x2="695.0" y2="775" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="813" x2="695.0" y2="847" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「国際規格（29148）」の章へ"><title>「国際規格（29148）」の章へ</title>
-<rect x="565.0" y="775" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="810" font-size="17" text-anchor="middle" fill="#0f172a">国際規格（29148）</text>
+<rect x="565.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">国際規格（29148）</text>
 </a>
-<line x1="985.0" y1="741" x2="985.0" y2="775" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="813" x2="985.0" y2="847" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「知識体系（SWEBOK など）」の章へ"><title>「知識体系（SWEBOK など）」の章へ</title>
-<rect x="855.0" y="775" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="810" font-size="17" text-anchor="middle" fill="#0f172a">知識体系（SWEBOK など）</text>
+<rect x="855.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">知識体系（SWEBOK など）</text>
 </a>
-<line x1="1275.0" y1="741" x2="1275.0" y2="775" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="813" x2="1275.0" y2="847" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「資格（IREB）」の章へ"><title>「資格（IREB）」の章へ</title>
-<rect x="1145.0" y="775" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="810" font-size="17" text-anchor="middle" fill="#0f172a">資格（IREB）</text>
+<rect x="1145.0" y="847" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="882" font-size="17" text-anchor="middle" fill="#0f172a">資格（IREB）</text>
 </a>
-<line x1="12" y1="841" x2="985.0" y2="841" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="741" x2="12" y2="841" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="841" x2="695.0" y2="875" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="913" x2="985.0" y2="913" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="813" x2="12" y2="913" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="913" x2="695.0" y2="947" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「日本の公的な手引き」の章へ"><title>「日本の公的な手引き」の章へ</title>
-<rect x="565.0" y="875" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="910" font-size="17" text-anchor="middle" fill="#0f172a">日本の公的な手引き</text>
+<rect x="565.0" y="947" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="982" font-size="17" text-anchor="middle" fill="#0f172a">日本の公的な手引き</text>
 </a>
-<line x1="985.0" y1="841" x2="985.0" y2="875" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="913" x2="985.0" y2="947" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#標準に共通する仕事" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="855.0" y="875" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="985.0" y="910" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="855.0" y="947" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="982" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 965H1408L1420 977V1085H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 965V977H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="999" font-size="17" text-anchor="start" fill="#0f172a">{どの標準も同じ範囲を指すと読まない}</text>
-<text x="36" y="1031" font-size="17" text-anchor="start" fill="#0f172a">{機能の一覧を作ることだと読まない}</text>
-<text x="36" y="1063" font-size="17" text-anchor="start" fill="#0f172a">{初めに全部を決めきることだと読まない}</text>
-<polyline points="1105.1,685 1432,685 1432,1025.0 1420,1025.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1037H1408L1420 1049V1157H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1037V1049H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1071" font-size="17" text-anchor="start" fill="#0f172a">{どの標準も同じ範囲を指すと読まない}</text>
+<text x="36" y="1103" font-size="17" text-anchor="start" fill="#0f172a">{機能の一覧を作ることだと読まない}</text>
+<text x="36" y="1135" font-size="17" text-anchor="start" fill="#0f172a">{初めに全部を決めきることだと読まない}</text>
+<polyline points="1105.1,757 1432,757 1432,1097.0 1420,1097.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>要件定義を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

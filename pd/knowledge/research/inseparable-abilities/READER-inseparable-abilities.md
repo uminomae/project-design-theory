@@ -29,6 +29,8 @@
 </ul>
 </div>
 <!--UML:class 思考・心理・身体知が分けられないところ-->
+<!--UML:wip プロパティ | 名の無い線 7 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 見方 | 考えることを頭の中だけに閉じない-->
 
 <!--FIGURE:inseparable-abilities-definition-->

@@ -17,9 +17,9 @@
 <p class="fig-title"><b>負債のクラス図</b> <a class="info-i" href="#fig-debt-definition-props" aria-label="負債のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-debt-definition" data-zoom data-zoom-title="負債のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）、「間にある概念の目次」（会計と金融の間に立つ）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。">
-<rect width="1440" height="680" fill="#ffffff"/>
-<rect x="612.9" y="110" width="454.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）、「間にある概念の目次」（会計と金融の間に立つ）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="752" fill="#ffffff"/>
+<rect x="612.9" y="110" width="454.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">負債</text>
 <rect x="612.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="687.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,6 +27,10 @@
 <polyline points="687.9,70 687.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M679.9,94.0 L687.9,110 L695.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="614.4" y="412" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="614.4" y="448" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#負債を一旦どう定義するか" aria-label="性質「当事者」の章へ"><title>性質「当事者」の章へ</title>
 <rect class="uml-link__hit" x="618.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">当事者 = 貸し手と借り手</text>
@@ -43,6 +47,7 @@
 <rect class="uml-link__hit" x="618.9" y="353" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">取り分 = 貸し手は上限まで、株主は床から上</text>
 </a>
+<line x1="612.9" y1="448" x2="1067.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="comprehension-debt-term.html" aria-label="理解負債のページへ"><title>理解負債のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">理解負債</text>
@@ -72,33 +77,33 @@
 <text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1067.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,448 840.0,428.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,412 L848.0,428.0 L832.0,428.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="440" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="448" x2="1245.0" y2="448" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="448" x2="435.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,520 840.0,500.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,484 L848.0,500.0 L832.0,500.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="512" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="520" x2="1245.0" y2="520" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="520" x2="435.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会計の目と金融の目の間" aria-label="「会計の目」の章へ"><title>「会計の目」の章へ</title>
-<rect x="315.0" y="482" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">会計の目</text>
+<rect x="315.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">会計の目</text>
 </a>
-<line x1="705.0" y1="448" x2="705.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="520" x2="705.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#会計の目と金融の目の間" aria-label="「金融の目」の章へ"><title>「金融の目」の章へ</title>
-<rect x="585.0" y="482" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">金融の目</text>
+<rect x="585.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">金融の目</text>
 </a>
-<line x1="975.0" y1="448" x2="975.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="520" x2="975.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#負債はこれまでどう言われてきたか" aria-label="「ソフトウェアのたとえ」の章へ"><title>「ソフトウェアのたとえ」の章へ</title>
-<rect x="855.0" y="482" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">ソフトウェアのたとえ</text>
+<rect x="855.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">ソフトウェアのたとえ</text>
 </a>
-<line x1="1245.0" y1="448" x2="1245.0" y2="482" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="520" x2="1245.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#負債はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="482" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="554" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 572H1408L1420 584V660H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 572V584H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{貸すと信じるの語のつながりを、同じ形の証と読まない}</text>
-<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{たとえの負債の貸し手を、契約の上の貸し手と読まない}</text>
-<polyline points="1067.1,392 1432,392 1432,616.0 1420,616.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 644H1408L1420 656V732H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 644V656H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{貸すと信じるの語のつながりを、同じ形の証と読まない}</text>
+<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{たとえの負債の貸し手を、契約の上の貸し手と読まない}</text>
+<polyline points="1067.1,464 1432,464 1432,688.0 1420,688.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>負債を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

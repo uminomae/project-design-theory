@@ -18,12 +18,12 @@
 <p class="fig-title"><b>認知の降伏のクラス図</b> <a class="info-i" href="#fig-cognitive-surrender-definition-props" aria-label="認知の降伏のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-cognitive-surrender-definition" data-zoom data-zoom-title="認知の降伏のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 519" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「認知の降伏」のクラスがあります。一般の語「AI への任せ方」の下位に立ちます。性質は、「委ねるもの」（判断と努力と責任）、「自信」（誤りが混じっても高く出る）です。メソッドは、「降伏する」（出力を、確かめずに推論の代わりに受け取る）です。つながりの線が、「メタ認知」（主体と客体の見方を借りる）、「心理的防衛機制」（守りの動きとして読む仮説）、「理解負債」（見えにくいわけの仮説）へ伸びます。区別の線が、「認知のオフロード」（自分の推論は働いたまま）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「人の良し悪しの判定と読まない」。">
-<rect width="1440" height="519" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 591" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「認知の降伏」のクラスがあります。一般の語「AI への任せ方」の下位に立ちます。性質は、「委ねるもの」（判断と努力と責任）、「自信」（誤りが混じっても高く出る）です。メソッドは、「降伏する」（出力を、確かめずに推論の代わりに受け取る）です。つながりの線が、「メタ認知」（主体と客体の見方を借りる）、「心理的防衛機制」（守りの動きとして読む仮説）、「理解負債」（見えにくいわけの仮説）へ伸びます。区別の線が、「認知のオフロード」（自分の推論は働いたまま）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「人の良し悪しの判定と読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="591" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">AI への任せ方</text>
 <text x="982" y="52" font-size="15" text-anchor="start" fill="#334155">一般の語</text>
-<rect x="650.0" y="190" width="380" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="650.0" y="190" width="380" height="331" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">認知の降伏</text>
 <rect x="650.0" y="104" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="121" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -31,6 +31,10 @@
 <polyline points="725.0,150 725.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,174.0 L725.0,190 L733.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="735.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="258" x2="1030.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="651.5" y="380" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="651.5" y="485" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="509" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#認知の降伏を一旦どう定義するか" aria-label="性質「委ねるもの」の章へ"><title>性質「委ねるもの」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="265" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">委ねるもの = 判断と努力と責任</text>
@@ -39,10 +43,10 @@
 <rect class="uml-link__hit" x="656.0" y="321" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">自信 = 誤りが混じっても高く出る</text>
 </a>
-<line x1="650.0" y1="380" x2="1030.0" y2="380" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="650.0" y1="416" x2="1030.0" y2="416" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#認知の降伏を一旦どう定義するか" aria-label="メソッド「降伏する」の章へ"><title>メソッド「降伏する」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="387" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="421" font-size="19" text-anchor="start" fill="#0f172a">降伏する()</text>
+<rect class="uml-link__hit" x="656.0" y="423" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="457" font-size="19" text-anchor="start" fill="#0f172a">降伏する()</text>
 </a>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">帯の下の位置</text>
@@ -84,7 +88,7 @@
 <polyline points="1030.0,214 1130,214 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <path class="uml-link__edge" d="M1060 190H1408L1420 202V246H1060Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 190V202H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="1076" y="224" font-size="17" text-anchor="start" fill="#0f172a">{人の良し悪しの判定と読まない}</text>
-<polyline points="1030.0,429 1060,218.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,501 1060,218.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>認知の降伏を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

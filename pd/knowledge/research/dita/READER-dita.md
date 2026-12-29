@@ -24,6 +24,8 @@
 </div>
 
 <!--UML:class DITA-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 書く形 | XML で書く-->
 <!--UML:attr 単位 | 型を持つ topic-->
 <!--UML:op 束ねて使い回す | map で束ねて使い回す-->

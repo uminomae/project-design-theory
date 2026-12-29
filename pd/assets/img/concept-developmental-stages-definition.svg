@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 784" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="740" fill="#ffffff"/>
-<rect x="574.9" y="110" width="530.2" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="784" fill="#ffffff"/>
+<rect x="574.9" y="110" width="530.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自我の発達段階</text>
 <rect x="574.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="649.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,6 +9,10 @@
 <polyline points="649.9,70 649.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M641.9,94.0 L649.9,110 L657.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="576.4" y="412" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="576.4" y="448" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="592.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">組み替わるもの = 自分と世界への意味のつけ方</text>
 <text x="592.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">見分ける所 = 何を対象にでき、何の中から見るか</text>
 <text x="592.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">受け取り = 同じ言葉が段階で違って届く</text>
@@ -16,6 +20,7 @@
 <rect class="uml-link__hit" x="580.9" y="353" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">視点 = 自我の発達・意味づけの構造・防衛・固着と退行</text>
 </a>
+<line x1="574.9" y1="448" x2="1105.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
@@ -41,7 +46,7 @@
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">リビドーの発達段階</text>
 <text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 物差しが違う</text>
-<polyline points="574.9,398 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="574.9,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -53,22 +58,22 @@
 <line x1="570.0" y1="476" x2="1110.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
 <line x1="570.0" y1="476" x2="570.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#呼び名とほかの研究者の分け方" aria-label="「クック＝グロイター」の章へ"><title>「クック＝グロイター」の章へ</title>
-<rect x="450.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">クック＝グロイター</text>
+<rect x="450.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">クック＝グロイター</text>
 </a>
-<line x1="840.0" y1="476" x2="840.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="520" x2="840.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#呼び名とほかの研究者の分け方" aria-label="「トーバート」の章へ"><title>「トーバート」の章へ</title>
-<rect x="720.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">トーバート</text>
+<rect x="720.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">トーバート</text>
 </a>
-<line x1="1110.0" y1="476" x2="1110.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="520" x2="1110.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#呼び名とほかの研究者の分け方" aria-label="「オファロン」の章へ"><title>「オファロン」の章へ</title>
-<rect x="990.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">オファロン</text>
+<rect x="990.0" y="554" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">オファロン</text>
 </a>
-<path class="uml-link__edge" d="M20 600H1408L1420 612V720H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 600V612H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="634" font-size="17" text-anchor="start" fill="#0f172a">{後の段階を、より良い・より幸せと読まない}</text>
-<text x="36" y="666" font-size="17" text-anchor="start" fill="#0f172a">{人を一つの段階に固定されたものと読まない}</text>
-<text x="36" y="698" font-size="17" text-anchor="start" fill="#0f172a">{同じ段階なら同じように戻ると読まない}</text>
-<polyline points="1105.1,392 1432,392 1432,660.0 1420,660.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 644H1408L1420 656V764H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 644V656H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{後の段階を、より良い・より幸せと読まない}</text>
+<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{人を一つの段階に固定されたものと読まない}</text>
+<text x="36" y="742" font-size="17" text-anchor="start" fill="#0f172a">{同じ段階なら同じように戻ると読まない}</text>
+<polyline points="1105.1,464 1432,464 1432,704.0 1420,704.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

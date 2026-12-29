@@ -24,6 +24,8 @@
 </div>
 
 <!--UML:class C4 モデル-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 段の分け方 | system・container・component・code-->
 <!--UML:op 図を描く | 段ごとに図を描く-->
 <!--UML:attr 記号 | 決まった記号を求めない-->

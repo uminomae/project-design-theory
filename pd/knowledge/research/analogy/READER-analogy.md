@@ -26,6 +26,8 @@
 </ul>
 </div>
 <!--UML:class 類推-->
+<!--UML:wip プロパティ | 名の無い線 4 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 研究での絞り方 | 見た目でなく、ものどうしの関係を重ねる-->
 
 <!--FIGURE:analogy-definition-->

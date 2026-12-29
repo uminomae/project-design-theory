@@ -15,8 +15,8 @@
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:op 名 | 中身-->：操作（メソッド・2026-12-28）。クラスのすること。名は「〜する」。図では、性質の下の段に「名()」と書く。中身は図に書かない。
   中身の無い <!--UML:op 名--> は、やり方の正本 pjdhiro-howto-lib.json の一件（名は JSON と同じ。howto_lib_markup.py が見る）。
-- <!--UML:wip プロパティ | 足りないもの-->・<!--UML:wip メソッド | 足りないもの-->（試し・2026-12-29）：未完成のタグ。クラスのページに、欄ごとに一つまで。
-  このページの図には描かない。出すのは UML全体図の説明の欄（uml_relations.py）と一覧（uml_class_list.py）だけ。
+- <!--UML:wip プロパティ | 足りないもの-->・<!--UML:wip メソッド | 足りないもの-->（2026-12-29）：未完成のタグ。クラスのページに、欄ごとに一つまで。
+  図では、クラスの箱の、その欄の下に黄色の帯で描く。UML全体図の説明の欄（uml_relations.py）と一覧（uml_class_list.py）にも出す。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:part 相手 | 読み-->：全体と部分（集約）。全体の側のページにだけ置く。部分の側の図には、道具がこの印を逆から引いて、
   全体の箱とひし形を描く（wholes()・2026-12-23）。部分の側に関連の印を重ねて置かない。
@@ -147,6 +147,11 @@ def parse(md):
     if m["individual"] and m["general"]:
         raise ValueError("individual と general の印を、同じページに並べない（一つの物は、何かの一種でなく、何かの一つ）")
     return m
+
+
+def wip_note(m):
+    """図の代わりの文（alt）に足す一文。タグが無ければ空"""
+    return "未完成の印が、" + "、".join(f"{k}の欄（{v}）" for k, v in m["wip"]) + "に付いています。" if m["wip"] else ""
 
 
 def wip_fault(m):
@@ -615,8 +620,12 @@ def draw(m, L=None):
     LO = L.get("op", {})
     op_txt = [wrap_text(o + "()", 19, cw - 32) for o, _ in m["op"]]
     op_h = [(56 if LO.get(o) else 34) + LH * (len(t) - 1) for (o, _), t in zip(m["op"], op_txt)]
+    # 未完成のタグ（wip・2026-12-29）：欄の下に、黄色の帯で足りないものを書く
+    wip = {k: wrap_text(f"🚧 未完成：{v}", 17, cw - 32) for k, v in m["wip"]}
+    wip_h = {k: 36 + LH * (len(t) - 1) for k, t in wip.items()}
+    ch += wip_h.get("プロパティ", 0)
     attr_bot = ch
-    ch += 13 + sum(op_h) if m["op"] else 0
+    ch += (13 + sum(op_h) if m["op"] else 0) + wip_h.get("メソッド", 0)
     whole = wholes(m["class"])
     nleft = len(whole) + len(m["part"]) + len(m["assoc"]) + len(m["distinct"])
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
@@ -643,6 +652,15 @@ def draw(m, L=None):
     out.append(line([(px + 75, top - 40), (px + 75, top)], marker="open", dash="6 5"))
     out.append(text(px + 85, top - 16, "«manifest»", 14, anchor="start", fill=MID))
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
+    def wip_band(k, bottom):
+        yb = bottom - wip_h[k]
+        out.append(f'<rect x="{cx - cw / 2 + 1.5}" y="{yb}" width="{cw - 3}" height="{wip_h[k] - 1.5}" fill="#fff1c2"/>')
+        out.extend(text(cx - cw / 2 + 18, yb + 24 + LH * j, t, 17, anchor="start") for j, t in enumerate(wip[k]))
+
+    if "プロパティ" in wip:
+        wip_band("プロパティ", top + attr_bot)
+    if "メソッド" in wip:
+        wip_band("メソッド", top + ch)
     y0 = top + 81
     for i, (a, v, k) in enumerate(attrs):
         ay = y0 + ap // 2
@@ -654,7 +672,7 @@ def draw(m, L=None):
             row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{y0 - 6}" width="{cw - 12}" height="{row_h[i] - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
         y0 += row_h[i]
-    if m["op"]:
+    if m["op"] or "メソッド" in wip:
         oy = top + attr_bot
         out.append(f'<line x1="{cx - cw / 2}" y1="{oy}" x2="{cx + cw / 2}" y2="{oy}" stroke="{NAVY}" stroke-width="2"/>')
         oy += 13

@@ -20,6 +20,8 @@
 </ul>
 </div>
 <!--UML:class 実行機能と作業記憶-->
+<!--UML:wip プロパティ | 確認待ち-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 筋 | 知能検査の因子とは別の筋で分けられてきた頭の働き-->
 
 <!--FIGURE:executive-functions-definition-->

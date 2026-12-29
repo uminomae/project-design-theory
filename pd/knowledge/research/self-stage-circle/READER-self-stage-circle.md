@@ -11,6 +11,8 @@
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>能動（すること）・受動（されること）と、Falling（引かれてなってしまうこと）の違いを、一つの円に置いた試しの図です。下の段階のボタンで、発達の段階ごとの見え方に切り替わります。pjdhiro の図を、Claude が組みました。</p>
 <!--UML:class 自他と認知の円-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 置くもの | 能動・受動・Falling-->
 
 <!--FIGURE:self-stage-circle-definition-->

@@ -21,6 +21,8 @@
 </div>
 
 <!--UML:class 人間関係のスキル-->
+<!--UML:wip プロパティ | 名の無い線 3 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:distinct 人と関わる力 | 同じ所を指すが、中身は全部は一致しない-->
 
 <!--FIGURE:what-is-interpersonal-skills-definition-->

@@ -21,6 +21,8 @@ date: 2026-12-23
 </div>
 
 <!--UML:class 開発-->
+<!--UML:wip プロパティ | 名の無い線 3 本-->
+<!--UML:wip メソッド | 確認待ち-->
 
 <!--FIGURE:development-definition-->
 
