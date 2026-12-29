@@ -53,6 +53,7 @@
 | `unconscious/` | 「無意識とは」（副題「意識に上らずに動いている側」・2026-12-25・工事中・noindex）。正本は `READER-unconscious.md`（`pd/reader/unconscious.html`）。Love駆動開発の第四部の章を分けた概念ページ。フロイト（1915 年）とユング（1917 年）の言い方を並べ、夢の体験と研究を置く |
 | `shadow/` | 「シャドーとは」（副題「意識が見ていない、心のもう一方の側」・2026-12-13・工事中・noindex）。正本は `READER-shadow.md`（`pd/reader/shadow.html`）。ユングの語、影（シャドー）を、パブリックドメインの英訳とクック＝グロイター（2013）で読めたところだけで置く。周りの節にペルソナとアニマ・アニムス |
 | `leadership/` | 「リーダーシップとは」（副題「集団の内から、人に働きかけること」・2026-12-14・工事中・noindex）。正本は `READER-leadership.md`（`pd/reader/leadership.html`）。リーダーシップの語を、権利の切れた本と無料で読める論文で読めたところだけで置く。社会的影響力は、集団や組織の内と外に向く影響で分けて置く。照合の記録は `SOURCES-leadership.md` |
+| `leadership-names/` | 『リーダーシップを、能力・行動・現象に読み分ける』（2026-12-29・アダプタ・題は仮・工事中・noindex）。正本は `READER-leadership-names.md`（`pd/reader/leadership-names.html`）。 |
 | `effectuation/` | 「エフェクチュエーションとは」（副題「手元の手段から始めて、作れる結果を選ぶこと」・2026-12-14・工事中・noindex）。正本は `READER-effectuation.md`（`pd/reader/effectuation.html`）。エフェクチュエーションの語を、サラスバシーと共同研究者の論文で本文を読めたところだけで置く。心の現状分析手法と重ねた読みは `psyche-effectuation/` のノート。照合の記録は `SOURCES-effectuation.md` |
 | `ninja-mind/` | 「忍術の伝書に書かれた、心の持ち方」（副題「萬川集海・正忍記・忍秘伝を、写本で読む」・2026-12-11・工事中・noindex）。正本は `READER-ninja-mind.md`（`pd/reader/ninja-mind.html`）。萬川集海・正忍記・忍秘伝の心の持ち方の条を、写本の画像で読んで書ごとに並べる。翻字の元の調べは、git に入らない手元の置き場（`pd/knowledge/raw/ninja/`） |
 | `site-history/` | 「このサイトの歩み」の二つのページ（2026-12-17・工事中・noindex・日本語だけ）。`READER-site-history.md`（一つにまとめてからの一か月・11-07〜12-06・`pd/ai-collab/site-history.html`）と `READER-site-history-2.md`（12 月 7 日から・更新中・`pd/ai-collab/site-history-2.html`）。出来事と量で短くたどる |

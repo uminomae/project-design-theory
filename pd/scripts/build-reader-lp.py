@@ -972,6 +972,13 @@ PAGES = [
         "flow",
     ),
     (
+        # リーダーシップを、能力・行動・現象に読み分ける（アダプタ・題は仮・工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
+        ROOT / "scripts/reader-leadership-names-template.html",
+        ROOT / "reader/leadership-names.html",
+        "flow",
+    ),
+    (
         # 「素朴なテスト駆動開発」のやり方（やり方・工事中・noindex・2026-12-29）
         ROOT / "knowledge/research/naive-tdd/READER-naive-tdd.md",
         ROOT / "scripts/reader-naive-tdd-template.html",
