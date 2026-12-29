@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="sp-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, explains the concept of "symbolic information processing", the counterpart of emotional processing.</p>
 <p>Question: in symbolic information processing as this site uses the term, what is received, what is done, and what is passed on?</p>
-<p>Answer for now: it is information processing seen mainly from the side of symbols such as words, numbers and figures. It receives a message, decodes it, interprets it, encodes, and passes on a message.</p>
+<p>Answer for now: it is information processing seen mainly in terms of symbols such as words, numbers and diagrams. A message is received, decoded and interpreted; what is to be conveyed is encoded and passed on as a message.</p>
 <p>Outline: the page starts from a provisional definition and from what the term means within this site.</p>
 </div>
 
@@ -17,10 +17,10 @@ Its counterpart, emotional processing, and information processing, which contain
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Emotional Processing?</span><span class="reader-linkcard__sub">Looks at what emotional processing receives, what it does and what it passes on, all the way from input to output.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Emotional Processing?</span><span class="reader-linkcard__sub">Looks, all the way from input to output, at what emotional processing receives, what it does and what it passes on.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="information-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, containing the two aspects.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, taking in both of its aspects, symbolic information processing and emotional processing.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
 </a>
 </div>
 
@@ -29,7 +29,7 @@ Its counterpart, emotional processing, and information processing, which contain
 <p class="reader-lead"><span class="reader-lead__label">Question</span>In symbolic information processing as this site uses the term, what is received, what is done, and what is passed on?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>Symbolic information processing is the aspect of information processing in the broad sense that is seen mainly from the side of symbols such as words, numbers and figures. In pjdhiro's flow chart, the input is a message, the processing is decoding, interpretation and encoding, and the output is a message (<a href="#sp-definition">provisional definition</a>).</p>
+<p>Symbolic information processing is the aspect of information processing in the broad sense that is seen mainly in terms of symbols such as words, numbers and diagrams. In pjdhiro's flow chart, the input is a message, the processing is decoding, interpretation and encoding, and the output is a message (<a href="#sp-definition">provisional definition</a>).</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
@@ -38,9 +38,9 @@ Its counterpart, emotional processing, and information processing, which contain
 
 | Item | Content |
 |---|---|
-| Definition on this page | The aspect of information processing in the broad sense that is seen mainly from the side of symbols (words, numbers, figures). It receives a message, decodes, interprets and encodes, and passes on a message |
+| Definition on this page | The aspect of information processing in the broad sense that is seen mainly in terms of symbols (words, numbers, diagrams). It receives a message, decodes, interprets and encodes, and passes on a message |
 | This page's viewpoint | Seen as a general account from input to output, built in the same way as its counterpart, "What Is Emotional Processing?" |
-| Counterpart | Emotional processing, seen mainly from the side of information of the mind ("[What Is Emotional Processing?](emotional-processing-en.html)"). The two run side by side |
+| Counterpart | Emotional processing, seen mainly in terms of information of the mind ("[What Is Emotional Processing?](emotional-processing-en.html)"). The two run side by side |
 | Conditions where it works | 🚧 Under construction |
 
 </div>
@@ -53,7 +53,7 @@ Its counterpart, emotional processing, and information processing, which contain
 
 <a id="sp-definition"></a>This page provisionally places symbolic information processing as follows.
 
-**Symbolic information processing is the aspect of information processing in the broad sense that is seen mainly from the side of symbols such as words, numbers and figures.**
+**Symbolic information processing is the aspect of information processing in the broad sense that is seen mainly in terms of symbols such as words, numbers and diagrams.**
 
 On this site, following pjdhiro's view, a symbol is pictured as what results when the brain interprets, as a symbol, a signal that conveys visual or auditory information ("[What Is a Signal?](signal-en.html#sg-definition)").
 
@@ -69,11 +69,11 @@ The flow from input to output is in the left column of the flow chart that pjdhi
 
 <a id="sp-sayings"></a>The processing of symbols has been discussed with attention to different places in different fields. Here the page looks at three: research on computers and human intelligence, cognitive science, and research on broadcasting.
 
-**Research on computers and human intelligence: a system that makes and changes arrangements of symbols.** In a paper of 1976, Allen Newell and Herbert Simon defined the physical symbol system. Symbols are physical patterns, and they line up to make symbol structures. The system has processes that create, modify, copy and destroy symbol structures. The two placed this system as something not limited to human symbol systems. On that basis they put forward the hypothesis that the symbolic behavior of humans arises because humans have the characteristics of such a system.
+**Research on computers and human intelligence: a system that makes and changes arrangements of symbols.** In a paper of 1976, Allen Newell and Herbert Simon defined the physical symbol system. Symbols are physical patterns, and instances of them, related in some physical way (one next to another, for example), make up symbol structures. The system has processes that create, modify, copy and destroy symbol structures. The two used the word "symbol" without limiting it to human symbol systems. On that basis they put forward the hypothesis that the symbolic behavior of humans arises because humans have the characteristics of such a system.
 
-**Cognitive science: from an operation on form alone, where does meaning come from?** In a paper of 1990, Stevan Harnad set out a symbol system as one that manipulates arbitrary physical tokens by rules based on their form, not on their meaning. He then asked how the meaning of those tokens can be made to belong to the system itself, without relying on the meanings in the head of the person who reads them. He likens it to trying to learn Chinese from a dictionary that is only in Chinese. As a candidate answer, he raised grounding symbols in representations that are not symbols and that are obtained from the senses.
+**Cognitive science: from an operation on form alone, where does meaning come from?** In a paper of 1990, Stevan Harnad set out a symbol system as one that manipulates arbitrary physical tokens by explicit rules. The manipulation is based on the shape of the tokens, not on their meaning. He then asked how the meaning of those tokens can be made to belong to the system itself, without relying on the meanings in the head of the person who reads them. He likens it to trying to learn Chinese from a dictionary that is only in Chinese. As a candidate answer, he raised grounding symbols in representations that are not symbols and that are obtained from the senses.
 
-**Research on broadcasting: encoding and decoding do not necessarily match.** In a paper of 1973, Stuart Hall looked at television communication at two moments: encoding by the maker and decoding by the receiver. The codes of encoding and decoding may not be perfectly symmetrical. Hall writes that the degrees of understanding and misunderstanding depend on the degree of that symmetry. Hall gives four positions from which receivers decode: the dominant code; the professional code of broadcasters; the "negotiated" code, which acknowledges the dominant definitions while mixing in exceptions for one's own situation; and the oppositional code, which rereads the message in a different frame.
+**Research on broadcasting: encoding and decoding do not necessarily match.** In a paper of 1973, Stuart Hall looked at television communication at two moments: encoding by the maker and decoding by the receiver. The codes of encoding and decoding may not be perfectly symmetrical. Hall writes that the degrees of understanding and misunderstanding depend both on how symmetrical the positions of the maker and the receiver are and on how far their codes are the same. Hall puts forward for discussion four "ideal-type" positions from which receivers decode: the dominant code; the professional code, which broadcasters use when they transmit a message; the "negotiated" code, which acknowledges the dominant definitions while mixing in exceptions for one's own situation; and the oppositional code, with which a viewer who understands the message well decodes it in a wholly contrary way, within a different frame.
 
 The "decoding, interpretation and encoding" of this site's provisional definition is close in wording to Hall's encoding and decoding. What Hall looked at is what goes on between different people, a maker and a receiver. This site's definition looks at one person, from receiving to passing on. As for the connection between symbols and the senses that Harnad asked about, this site pictures it as the brain interpreting visual and auditory signals as symbols.
 
@@ -83,7 +83,7 @@ The "decoding, interpretation and encoding" of this site's provisional definitio
 
 🚧 Under construction
 
-## Why was the term symbolic information processing cut out?
+## Why was the term symbolic information processing singled out?
 
 <!--OPEN-->
 
@@ -105,11 +105,11 @@ The "decoding, interpretation and encoding" of this site's provisional definitio
 
 <!--OPEN-->
 
-<a id="sp-site"></a>pjdhiro sees communication in projects as divided into the aspect of words and information and the aspect of emotion. In pjdhiro's view, conveying and understanding information through words and symbols has been dealt with in detail, mainly in information science and also in logic and sociology. That view is in the chapter on why the term emotional processing was cut out, in "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)". The symbolic information processing of this page corresponds to that aspect of words and information.
+<a id="sp-site"></a>pjdhiro sees communication in projects as divided into the aspect of words and information and the aspect of emotion. In pjdhiro's view, conveying and understanding information through words and symbols has been dealt with in detail, mainly in information science and also in logic and sociology. That view is in the chapter on why the term emotional processing was singled out, in "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)". The symbolic information processing of this page corresponds to that aspect of words and information.
 
 The two run side by side and depend on each other. Its counterpart, emotional processing, is covered by "[What Is Emotional Processing?](emotional-processing-en.html)".
 
-The patterns that appear again and again in symbolic information processing are lined up in the reader "[Design Patterns of Information Processing](information-processing-patterns-en.html)".
+The patterns that appear again and again in symbolic information processing are lined up on the page "[Design Patterns of Information Processing](information-processing-patterns-en.html)".
 
 🚧 The rest is under construction
 
@@ -133,7 +133,7 @@ What to do in what order is 🚧 under construction.
 
 <!--OPEN-->
 
-- Can thinking be placed within the large grouping of symbolic information processing?
+- Can "What Is Thinking?" be placed within the large grouping of symbolic information processing?
 - Where can symbolic information processing and emotional processing be divided, and where can they not?
 
 ## How this page was made
@@ -146,6 +146,6 @@ These are the sources for the chapter "How has symbolic information processing b
 
 - Newell, A., & Simon, H. A. (1976). [Computer science as empirical inquiry: Symbols and search](https://doi.org/10.1145/360018.360022). *Communications of the ACM* 19(3), 113–126. (Checked against the text in a copy of the publisher's PDF. The definition of the physical symbol system, and that it is not limited to human symbol systems, are on p.116; the hypothesis on the symbolic behavior of humans is on p.119)
 - Harnad, S. (1990). [The symbol grounding problem](https://doi.org/10.1016/0167-2789%2890%2990087-6). *Physica D* 42, 335–346. (Checked against the text in [the author's manuscript on arXiv](https://arxiv.org/html/cs/9906002), a version without page numbers. The analogy of the Chinese dictionary and the candidate answer are in the abstract; the account of symbol systems is in the section "What is a symbol system?")
-- Hall, S. (1973). [Encoding and decoding in the television discourse](https://epapers.bham.ac.uk/2962/). Centre for Contemporary Cultural Studies, University of Birmingham. (Checked against the text in the PDF in the University of Birmingham's institutional repository. The symmetry of codes and understanding and misunderstanding are on p.4; the four positions are on pp.16–18)
+- Hall, S. (1973). [Encoding and decoding in the television discourse](https://epapers.bham.ac.uk/2962/). Centre for Contemporary Cultural Studies, University of Birmingham. (Checked against the text in the PDF in the University of Birmingham's institutional repository. That understanding and misunderstanding depend on the symmetry of positions and on the match of codes is on p.4; the four positions are on pp.16–18)
 
 🚧 The sources for the other chapters are under construction

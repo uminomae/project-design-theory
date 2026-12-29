@@ -25,10 +25,10 @@ Its counterpart, symbolic information processing, is defined in the same form. I
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="symbolic-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Symbolic Information Processing?</span><span class="reader-linkcard__sub">Looks at the aspect seen mainly from the side of symbols, all the way from input to output.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Symbolic Information Processing?</span><span class="reader-linkcard__sub">Looks, all the way from input to output, at the aspect seen mainly in terms of symbols.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="information-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, containing the two aspects.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, taking in both of its aspects, symbolic information processing and emotional processing.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
 </a>
 </div>
 
@@ -50,7 +50,7 @@ Its counterpart, symbolic information processing, is defined in the same form. I
 | Definition | A flow of transformation, from the input in which emotion arises to the output (a provisional definition put together from pjdhiro's view and descriptions in research) |
 | Desired emotional processing | The process of noticing, feeling, naming and expressing the emotion that arose on contact with a disturbing event, and settling it to the point where other experiences and behavior are not disrupted |
 | Use on this site | A repeated process of taking in, sorting out and digesting emotion (pjdhiro's view) |
-| Counterpart | Symbolic information processing, seen mainly from the side of words and symbols ("[What Is Symbolic Information Processing](symbolic-processing-en.html)") |
+| Counterpart | Symbolic information processing, seen mainly in terms of words and symbols ("[What Is Symbolic Information Processing](symbolic-processing-en.html)") |
 | Conditions where it works | 🚧 Under construction |
 
 </div>
