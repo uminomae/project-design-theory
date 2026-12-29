@@ -92,7 +92,7 @@ def cross_line_en():
     def part(name, t):
         rs = [r in LIBS for r, tt, _ in x if tt == t]
         return ("Of the {n} pages that are {name}, all are libraries." if all(rs) else "Of the {n} pages that are {name}, {m} are libraries.").format(name=name, n=len(rs), m=sum(rs))
-    return "<p>Number of pages: counted from the marks on the {total} public Japanese pages of this site (leaving out what is outside the kinds, such as redirects). There are {libs} library pages. {part_pdTerm} {part_pdTranslation} The {adapters} adapter pages divide into {types} types in DITA. {inner} pages have sections of another type inside them.</p>".format(
+    return "<p>Number of pages: counted from the marks on the {total} public Japanese pages of this site (leaving out what is outside the kinds, such as redirects). There are {libs} library pages, not counting adapters. {part_pdTerm} {part_pdTranslation} The {adapters} adapter pages divide into {types} types in DITA. {inner} pages have sections of another type inside them.</p>".format(
         total=len(x), libs=sum(r in LIBS for r, _, _ in x), part_pdTerm=part("explanations of terms", "pdTerm"),
         part_pdTranslation=part("translations of original texts", "pdTranslation"),
         adapters=len(ad), types=len(set(ad)), inner=sum(i for *_, i in x))

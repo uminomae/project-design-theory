@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="site-multiview-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, on its own initiative, connects the four views of knowledge types, C4, UML and DITA with pjdhiro's three readings, and reads them side by side.</p>
 <p>Question: when the four views are lined up, what can be seen that one view alone does not show?</p>
-<p>Answer for now: the large number of libraries overlaps, in DITA too, with the large number of explanations of terms and translations; and adapters, seen in DITA, divide into many types.</p>
+<p>Answer for now: many pages are libraries by knowledge type, and in DITA the same leaning shows up as many explanations of terms and translations; the pages that are adapters, seen in DITA, divide into many types.</p>
 <p>Outline: the page lines up the answers of the four views, sets out two things that can be seen and what does not fit, and goes on to pjdhiro's three readings and how the site may be read at each stage.</p>
 </div>
 
@@ -18,10 +18,10 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>When this site is read side by side in four views (knowledge types, C4, UML and DITA), what can be seen that one view alone does not show?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>Two things can be seen when they are lined up. One is an overlap of leanings: the fact that DITA has many explanations of terms and translations of original texts may be the fact that knowledge types have many libraries, seen from the side of the form of the content. The other is a mismatch between the views. Pages that fall under the same adapter in knowledge types divide into a number of types in DITA. Even when the working is the same, the form of the content is not necessarily the same.</p>
+<p>Two things can be seen when they are lined up. One is that the leanings of the two divisions overlap. Divided by DITA, many of this site's pages are explanations of terms or translations of original texts. This may be the same leaning that shows up as many libraries when the pages are divided by knowledge type, seen from the side of the form of the content. The other is a mismatch between the views. Pages that all fall under the one type called adapter in knowledge types divide into a number of types in DITA. Even when the working is the same, the form of the content is not necessarily the same.</p>
 </div>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Do not round them into one: the three sides in the chapter "pjdhiro's three readings" (the side that makes, the side that uses, the side that lives in it) and what can be taken home at each stage are placed as separate views with different leanings. They are lined up this way in order to <a href="three-axes-en.html">illuminate with three axes</a> (shining light from three views far apart from each other, and pointing to the place where the three pull on one another). Do not lean toward any one of them and read the site only as design documents, only as a PM's toolbox, or only as a game analogy. Without pressing them into a single average, use them for reasoning while keeping the tension between them.</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Do not round them into one: the three sides in the chapter "pjdhiro's three readings" (the side that makes the site, the side that uses it, the side that lives in it) and what can be taken home at each stage are placed as separate views with different leanings. They are lined up this way in order to <a href="three-axes-en.html">illuminate with three axes</a> (shining light from three views far apart from each other, and pointing to the place where the three pull on one another). Do not lean toward any one of them and read the site only as design documents, only as a PM's toolbox, or only as a game analogy. Without pressing them into a single average, use them for reasoning while keeping the tension between them.</li></ul></details>
 
 ## What does each of the four views answer?
 
@@ -33,16 +33,16 @@ Each of the four views answered as follows.
 
 | View | On this site |
 |---|---|
-| Knowledge types | Many of the pages are libraries, which write the meaning of terms. Methods, which write steps, are few. |
+| Knowledge types | Many of the pages are libraries, which write the meaning of terms. How-to pages, which write steps, are few. |
 | C4 | The knowledge base, which is the content, is placed in three locations: on the maker's own computer, on GitHub Pages, and in the reader's LLM. |
-| UML | The concepts of the theory can be drawn with one concept as one class. How the site is put together divides into three faces: the files, the ways it is used, and page to page. |
+| UML | The concepts of the theory can be drawn with one concept as one class. How the site is put together divides into three faces: its files, how it is used, and how its pages connect with one another. |
 | DITA | For the content of a single page, the types that explain a term, translate an original text, or raise a question and explore it are many. |
 
 </div>
 
 ### Knowledge types
 
-Pages are divided by comparing them to the parts of a program. What is looked at is what working a page has within the site. How it is applied is in "[Knowledge Types: Comparing Pages to Parts of Code](site-knowledge-type-en.html)".
+Pages are divided by comparing them to the parts of a program. What is looked at is what a page does within the site (its working). How it is applied is in "[Knowledge Types: Comparing Pages to Parts of Code](site-knowledge-type-en.html)".
 
 ### C4
 
@@ -72,11 +72,11 @@ Sources: OMG, "[Unified Modeling Language 2.5.1](https://www.omg.org/spec/UML/2.
 
 <!--OPEN-->
 
-One is the overlap of leanings. Pages that correspond in DITA to explanations of terms and translations of original texts fall under libraries in knowledge types. The fact that these two are many in DITA may be the fact that libraries are many, seen from the side of the form of the content. However, both views divide pages by the same clues: whether a page explains a concept, and whether it is a translation of an original text. It is not that two pieces of evidence, checked separately, have agreed.
+One is the overlap of leanings. Pages that correspond in DITA to explanations of terms and translations of original texts fall under libraries in knowledge types. That these two are many in DITA may be the same thing as libraries being many, seen from the side of the form of the content. However, both views divide pages by the same clues: whether a page explains a concept, and whether it is a translation of an original text. It is not that two pieces of evidence, checked separately, have agreed.
 
-The other is the mismatch between the views. An adapter is brought together as one type by its working, which is to connect outside theories and general terms to this site's angle. Seen in DITA, the same pages divide into a number of types, such as explanations of a concept, guides to this site, and lists. Even when the working of connecting is the same, the form in which the connecting is written differs from page to page.
+The other is the mismatch between the views. Adapters are brought together as one type by what they do: they connect outside theories and general terms to this site's own way of cutting things. Seen in DITA, the same pages divide into a number of types, such as explanations of a concept, guides to this site, and lists. Even when the working of connecting is the same, the form in which the connecting is written differs from page to page.
 
-The same thing happens within a single page. In DITA one main type is chosen, but some pages have sections of another type inside them. The one type applied to a page is that page's main working or form. Its other workings and forms do not appear in the number of pages for each type.
+The same thing happens within a single page. In DITA one main type is chosen, but some pages have sections of another type inside them. The one knowledge type or DITA type given to a page shows that page's main working or main form. Its other workings and forms do not appear in the number of pages for each type.
 
 <!--KIND-CROSS-EN-->
 
@@ -84,7 +84,7 @@ The same thing happens within a single page. In DITA one main type is chosen, bu
 
 <!--OPEN-->
 
-The flow of experience, that is, where people come in and where they go on to a detailed page, does not fit in any of the four views. The working of guiding can be drawn with the contents pages of knowledge types, the entrances with UML, and the parts that move on the screen with C4. The flow itself remains empty.
+The flow of a reader's experience, that is, where people come in and at what point they go on to a more detailed page, does not fit in any of the four views. How readers are guided can be drawn with the contents pages of knowledge types, the entrances with UML, and the parts that move on the screen with C4. The flow itself is still left blank.
 
 The four views all borrow ways of drawing a design, and draw from the side that makes the site. The three readings in the next chapter also include what is seen from the side that uses it and the side that lives in it.
 
@@ -94,13 +94,13 @@ The four views all borrow ways of drawing a design, and draw from the side that 
 
 pjdhiro reads this repository from three directions. The three names are pjdhiro's words, and the explanations are Claude's reading.
 
-- Design documents: a reading from the side that makes (the designer). It draws what parts the system that is this site is made of, and how they connect. The figures of the four views, to which "[Contents: Types of Pages](site-architecture-en.html)" leads, correspond to this.
-- Supplying weapons to project managers: a reading from the side that uses (the project manager). It is a shelf of tools that a reader can pick up in their own project. For example, method pages such as "[People Side of Current State Analysis](psyche-asis-en.html)", "[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)" and "[An AI Sounding Board for Research](../ai-collab/ai-kabeuchi-en.html)" are lined up there.
-- Game world model: a reading from the side that lives in it (everyone). The figure of "[Connecting This Site to a Game World Model](site-game-world-en.html)" corresponds to this. pjdhiro has one more analogy as well. "[Connecting This Site to a Grimoire](site-grimoire-en.html)" calls the same boxes by names from a grimoire (a book of magic).
+- Design documents: a reading from the side that makes the site (the designer). It draws what parts the system that is this site is made of, and how they connect. The figures of the four views, to which "[Contents: Types of Pages](site-architecture-en.html)" leads, correspond to this.
+- Supplying weapons to project managers: a reading from the side that uses the site (the project manager). It is a shelf of tools that a reader can pick up in their own project. For example, how-to pages such as "[People Side of Current State Analysis](psyche-asis-en.html)", "[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)" and "[An AI Sounding Board for Research](../ai-collab/ai-kabeuchi-en.html)" are lined up there.
+- Game world model: a reading from the side that lives in that world (everyone). The figure of "[Connecting This Site to a Game World Model](site-game-world-en.html)" corresponds to this. pjdhiro has one more analogy as well. "[Connecting This Site to a Grimoire](site-grimoire-en.html)" calls the same boxes by names from a grimoire (a book of magic).
 
 Depending on the view, this repository holds the workings of three systems at the same time.
 
-How to read: it does not matter with which reading one takes it home. pjdhiro sees all of them as right answers.<!--出どころ:発言 2026-12-17-->
+How to read: whichever reading you take home with you is fine. pjdhiro sees all of them as right answers.<!--出どころ:発言 2026-12-17-->
 
 This site is also pjdhiro's personal knowledge management. It is still moving, and it contains things that are in the middle of an uncertain exploration. Pages under construction, and tentative readings not yet checked, are lined up on the same shelf.
 
@@ -108,7 +108,7 @@ This site is also pjdhiro's personal knowledge management. It is still moving, a
 
 <!--OPEN-->
 
-This chapter lines up how the four views and the analogies are likely to be read at each stage of development, and what can be used with that reading just as it is. The names of the stages follow the table in "<a href="developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">What Are Developmental Stages?</a>" (in Japanese). The two columns on the right are Claude's conjecture. The reading at any stage can be used just as it is.
+This chapter lines up how the four views and the analogies are likely to be read at each stage of development, and what can be used with that reading just as it is. The names of the stages follow the table in "<a href="developmental-stages-en.html#how-are-the-stages-of-development-generally-divided" data-source-note="stage-names">What Are Developmental Stages?</a>". The two columns on the right are Claude's conjecture. The reading at any stage can be used just as it is.
 
 <div class="tablefit cols-3">
 

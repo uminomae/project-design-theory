@@ -10033,26 +10033,26 @@
         {
           "stage": "self-protective",
           "label": "Self-protective",
-          "reading": "Read in search of which page would bring a gain, and where the shortcut is",
-          "use": "The method pages can be used as a shelf of tools within easy reach"
+          "reading": "Looks for which page would bring a gain, and for where the shortcut is",
+          "use": "The how-to pages can be used as a shelf of tools within easy reach"
         },
         {
           "stage": "conformist",
           "label": "Conformist",
-          "reading": "Takes the way the types of pages are divided as a fixed form. The terms of design, and the two analogies of the [game world model](site-game-world.html) (in Japanese) and the [grimoire](site-grimoire.html) (in Japanese), may also feel out of place",
+          "reading": "Takes the way the types of pages are divided as a fixed form. The terms of design, and the two analogies of the [game world model](site-game-world-en.html) and the [grimoire](site-grimoire-en.html), may also feel out of place",
           "use": "The table of types and the dictionary tables can be used just as they are, as tables of correspondence for finding a page"
         },
         {
           "stage": "expert",
           "label": "Expert",
-          "reading": "Compares with the proper ways of drawing in C4, UML and DITA, and looks at how rough their application to this site is",
+          "reading": "Compares the figures with how C4, UML and DITA are normally drawn, and looks at how rough their application to this site is",
           "use": "The figures are drawn with the terms of design as they are, so they can be checked against the original ways of drawing"
         },
         {
           "stage": "achiever",
           "label": "Achiever",
-          "reading": "Read for what this site is useful for, looking for tools that can be used and their manuals",
-          "use": "Methods, libraries and test code can be used as tools, manuals and checks for one's own project"
+          "reading": "Reads with an eye to what this site is useful for, looking for tools that can be used and their manuals",
+          "use": "How-to pages, libraries and test code can be used as tools, manuals and checks for one's own project"
         },
         {
           "stage": "pluralist",
@@ -10063,14 +10063,14 @@
         {
           "stage": "strategist",
           "label": "Strategist",
-          "reading": "Read for how to combine the four views and the three readings into one design",
+          "reading": "Reads with an eye to how the four views and the three readings can be combined into one design",
           "use": "The correspondences between the figures can be followed, and used as a map of the whole site"
         },
         {
           "stage": "construct-aware",
           "label": "Construct-aware",
-          "reading": "Both the analogies and the figures are read as angles on parts cut out with words",
-          "use": "It becomes material for [illuminating with three axes](three-axes.html) (in Japanese) (shining light from three views far apart from each other, and pointing to the place where the three pull on one another). What cannot be described in words can be pointed to while the tension between the angles is kept"
+          "reading": "Reads both the analogies and the figures as ways of cutting out parts with words",
+          "use": "It becomes material for [illuminating with three axes](three-axes-en.html) (shining light from three views far apart from each other, and pointing to the place where the three pull on one another). What cannot be described in words can be pointed to while the tension between the ways of cutting is kept"
         },
         {
           "stage": "unitive",
