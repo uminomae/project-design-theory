@@ -281,7 +281,10 @@ body.reader-flow.joushiki .reader-article ul.ac-cards { display: block; margin: 
 body.reader-flow.joushiki .reader-article ul.ac-cards > li.ac-item { max-width: none; border-bottom: 1px solid var(--jo-line); }
 body.reader-flow.joushiki .reader-article .ac-card,
 body.reader-flow.joushiki .reader-article a.ac-card {
-    display: block;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.25rem 1.5rem;
+    padding: 1.1rem 0 1.2rem;
     height: auto;
     overflow: visible;
     background: none;
@@ -291,10 +294,13 @@ body.reader-flow.joushiki .reader-article a.ac-card {
 }
 body.reader-flow.joushiki .reader-article a.ac-card:hover { transform: none; box-shadow: none; }
 body.reader-flow.joushiki .reader-article a.ac-card:hover .ac-card__title { color: var(--gold); }
-body.reader-flow.joushiki .ac-card__body { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1.5rem; padding: 1.1rem 0 1.2rem; }
+/* 本文の箱を外して（contents）、題と小さな絵を同じ grid に並べる */
+body.reader-flow.joushiki .ac-card__body { display: contents; }
 body.reader-flow.joushiki .ac-card__body > * { grid-column: 1 / -1; }
+body.reader-flow.joushiki .ac-card__thumb { grid-area: 2 / 2 / span 2; align-self: start; justify-self: end; width: 9.5rem; margin-top: 0.35rem; border: 1px solid var(--jo-line); }
+body.reader-flow.joushiki .ac-card__thumb + .ac-card__body > :is(.ac-card__title, .ac-card__desc) { grid-column: 1; }
 body.reader-flow.joushiki .ac-card__body > .ac-card__cats { grid-area: 1 / 1; }
-body.reader-flow.joushiki .ac-card__body > .ac-card__date { grid-area: 1 / 2; margin: 0; }
+body.reader-flow.joushiki .ac-card__body > .ac-card__date { grid-area: 1 / 2; justify-self: end; margin: 0; }
 body.reader-flow.joushiki .ac-card__cats { gap: 0 1.1em; }
 body.reader-flow.joushiki .ac-card__cat { padding: 0; font-size: 0.78rem; letter-spacing: 0.12em; border: 0; border-radius: 0; }
 body.reader-flow.joushiki .ac-card__title {
@@ -324,6 +330,9 @@ body.reader-flow.joushiki .reader-wrap:has(.ac-shelf) .reader-hero h1 { font-siz
 }
 
 @media (max-width: 640px) {
+    body.reader-flow.joushiki .reader-article a.ac-card { column-gap: 1rem; }
+    body.reader-flow.joushiki .ac-card__thumb { grid-row: 2; width: 6rem; }
+    body.reader-flow.joushiki .ac-card__thumb + .ac-card__body > .ac-card__desc { grid-column: 1 / -1; }
     body.reader-flow.joushiki .reader-article .jo-branch { max-width: 88%; padding-left: 38px; }
     body.reader-flow.joushiki .reader-article .jo-branch::before { width: 24px; }
     body.reader-flow.joushiki .ac-chip { min-height: 44px; }

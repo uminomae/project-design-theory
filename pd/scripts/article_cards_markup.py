@@ -180,8 +180,8 @@ def items(group: str, lang: str, data: dict) -> list[dict]:
             continue
         it = article(group, a[lang])
         it["cats"] = a["categories"]
-        if group == "joushiki":  # 目次には絵を置かない（共有画像は題のくり返しになり、一件が大きくなる・DESIGN-RULES §16a）
-            it["image"] = None
+        if group == "joushiki":  # 題の横の小さな絵。題は文字で出るので、読み上げには出さない（DESIGN-RULES §16a）
+            it["alt"] = ""
         out.append(it)
     # 静的な並びは「更新の新しい順」（JS の既定と同じ。ノートは書き直し続けるため）。
     # 更新は日付だけなので、同じ日なら公開の新しい順、それも同じなら題の順（2026-12-19・同じ日の中が題の順で、新しい順に見えなかった）
