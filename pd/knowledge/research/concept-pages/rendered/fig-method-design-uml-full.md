@@ -4,7 +4,7 @@
 - 始まり：「進め方のデザイン」
 - 読み物：275 枚（うち UML の印を持つもの 236 枚）。届くもの：273 枚（始まりのページを除く）
 - たどる回数ごとの枚数：1 回 32 枚・2 回 177 枚・3 回 64 枚
-- ページどうしのつながり：2398 組。図に描く線は、いちばん近い道だけ
+- ページどうしのつながり：2399 組。図に描く線は、いちばん近い道だけ
 - どこからも辿れないページ：「デザインの言葉の使い分けの目次」
 - 読み取りの出どころ：system の印と、読み物の正本の印・本文のリンク（pd/scripts/uml_system_map.py が組み立てのたびに描き直す）
 
@@ -16,7 +16,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1622 5203" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインから、サイト全体へのつながりを階層にたどった地図。UML の図ではない。左の端に進め方のデザインがあり、二つの操作・操作でない章が指すページ・このページを指すページの四つに分かれる。そこから右へ、リンクをたどる回数ごとに、サイトの読み物が木の形に並ぶ。箱の色はページの種類を表す。どこからも辿れないページは、いちばん下に名が並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながりの地図</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 275 枚のうち、このページからリンクをたどって、273 枚に届く。つながりは全部で 2398 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 275 枚のうち、このページからリンクをたどって、273 枚に届く。つながりは全部で 2399 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
@@ -532,11 +532,6 @@
 <path d="M612,1518.5 C646,1518.5 646,2054.0 680,2054.0" fill="none" stroke="#be123c" stroke-width="1.5"/>
 <rect x="350" y="1503.5" width="262" height="30" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
 <text x="357" y="1524.3" font-size="16" fill="#0f172a" font-weight="bold">状況を見立てる()</text>
-<a class="uml-link" href="middle-voice.html" aria-label="「中動とは」のページへ"><title>「中動とは」のページへ</title>
-<rect x="1340" y="2082.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="2095.7" font-size="13" fill="#0f172a">中動とは</text>
-</a>
-<path d="M1272,2091.0 C1306,2091.0 1306,2091.0 1340,2091.0" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="glossary.html" aria-label="「用語集 - 目次」のページへ"><title>「用語集 - 目次」のページへ</title>
 <rect x="1010" y="2082.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="2095.7" font-size="13" fill="#0f172a">用語集 - 目次</text>
@@ -596,6 +591,11 @@
 <rect x="1010" y="2208.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="2221.7" font-size="13" fill="#0f172a">創造の現状分析フレームワークとは</text>
 </a>
+<a class="uml-link" href="middle-voice.html" aria-label="「中動とは」のページへ"><title>「中動とは」のページへ</title>
+<rect x="1340" y="2229.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
+<text class="uml-link__name" x="1347" y="2242.7" font-size="13" fill="#0f172a">中動とは</text>
+</a>
+<path d="M1272,2238.0 C1306,2238.0 1306,2238.0 1340,2238.0" fill="none" stroke="#1d4ed8" stroke-width="1.5"/>
 <a class="uml-link" href="falling.html" aria-label="「Falling とは」のページへ"><title>「Falling とは」のページへ</title>
 <rect x="1010" y="2229.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="2242.7" font-size="13" fill="#0f172a">Falling とは</text>
