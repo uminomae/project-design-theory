@@ -186,6 +186,11 @@ body.reader-flow.joushiki .jo-dots { display: block; width: 100%; height: auto; 
 body.reader-flow.joushiki .jo-dots path { fill: none; stroke-linecap: round; stroke-width: 5; }
 body.reader-flow.joushiki .jo-dots .jo-dots__rest { stroke: var(--mute); opacity: 0.45; }
 body.reader-flow.joushiki .jo-dots .jo-dots__on { stroke: var(--navy); }
+body.reader-flow.joushiki .jo-well { display: block; width: 100%; height: auto; }
+body.reader-flow.joushiki .jo-well__line { fill: none; stroke: var(--mid); stroke-width: 1; }
+body.reader-flow.joushiki .jo-well__orbit { fill: none; stroke: var(--gold); stroke-width: 0.8; stroke-dasharray: 3 3; }
+body.reader-flow.joushiki .jo-well__center { fill: var(--navy); }
+body.reader-flow.joushiki .jo-well__body { fill: var(--gold); }
 body.reader-flow.joushiki .reader-article .jo-layers { margin: 0; padding: 0; list-style: none; }
 body.reader-flow.joushiki .reader-article .jo-layers li {
     max-width: none;

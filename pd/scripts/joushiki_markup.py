@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """シリーズ「私の常識を疑ってみる」（pd/joushiki/）の部品を、正本 md の印から組む（2026-12-29）。
 
-決まりは docs/rules/joushiki.md、見た目は pd/src/styles/joushiki.css（表は pd/docs/DESIGN-RULES.md §16a）。印は四つ。
+決まりは docs/rules/joushiki.md、見た目は pd/src/styles/joushiki.css（表は pd/docs/DESIGN-RULES.md §16a）。印は五つ。
 
 - <!--JO-ROLE:scene-->：章の役。章の `<!--OPEN-->` の次の行に置く。章題の上に、線のアイコンと言葉が出る。
   scene（場面）・study（研究）・view（見方）・fit（合う場面）・answer（今の答え）
@@ -11,6 +11,7 @@
 - <!--JO-DOTS:156 | 28 | 絵の説明 | 下の一文-->：全体の中の数を、点の数で見せる図。
   同じ全体で二つの組を比べるときは <!--JO-DOTS:100 | 14 | 一つめの札 | 2 | 二つめの札 | 下の一文-->。
 - <!--JO-LAYERS:上 / 中 / 下 | 下の一文-->：重なる層の図。
+- <!--JO-WELL:絵の説明 | 下の一文-->：動かない中心がくぼみをつくり、まわりのものがその形に沿って回る図。
 
 使い方：build-reader-lp.py が、組むときに expand()（pandoc の前）と roles()（章を畳んだあと）を呼ぶ。
         python3 -I pd/scripts/joushiki_markup.py --check … 組んだあとに行き先の文が変わっていないかを見る
@@ -123,9 +124,22 @@ def layers(m: "re.Match") -> str:
     return f'<figure class="jo-figure"><ol class="jo-layers">{rows}</ol><figcaption>{e(cap)}</figcaption></figure>'
 
 
+# くぼみの線。共有画像（share_ogp.py）も、同じ線を大きくして描く
+WELL = "M4 16C92 18 130 34 146 80Q160 106 174 80C190 34 228 18 316 16"
+
+
+def well(m: "re.Match") -> str:
+    alt, cap = parts(m.group(1), 2, "JO-WELL")
+    return (f'<figure class="jo-figure"><svg class="jo-well" viewBox="0 0 320 104" role="img" aria-label="{e(alt)}">'
+            f'<path class="jo-well__line" d="{WELL}"/><ellipse class="jo-well__orbit" cx="160" cy="30" rx="58" ry="9"/>'
+            '<circle class="jo-well__center" cx="160" cy="80" r="9"/>'
+            '<circle class="jo-well__body" cx="102" cy="30" r="4"/><circle class="jo-well__body" cx="196" cy="37" r="4"/></svg>'
+            f"<figcaption>{e(cap)}</figcaption></figure>")
+
+
 def expand(md: str) -> str:
     """pandoc に渡す前の本文で、枝と図の印を部品に替える。"""
-    for name, make in (("BRANCH", branch), ("DOTS", dots), ("LAYERS", layers)):
+    for name, make in (("BRANCH", branch), ("DOTS", dots), ("LAYERS", layers), ("WELL", well)):
         md = re.sub(rf"<!--JO-{name}:(.+?)-->", make, md, flags=re.S)
     return md
 

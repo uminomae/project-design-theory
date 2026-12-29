@@ -21,6 +21,7 @@ from pathlib import Path
 
 PD = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PD / "scripts"))
+import joushiki_markup  # noqa: E402
 import uml_class_marks  # noqa: E402
 
 SITE = "https://uminomae.github.io/project-design-theory/"
@@ -228,8 +229,8 @@ def draw_concept(name: str, attrs: "list[str]") -> str:
     return "".join(out)
 
 
-def draw_joushiki(page: str, title: str, total: int, *ons: int) -> str:
-    """シリーズの名と題の下に、記事の点の図（全体の中の数。二つを比べる図なら左右に）を置く。数や説明の字は入れない。"""
+def draw_joushiki(page: str, title: str, total: "int | str", *ons: int) -> str:
+    """シリーズの名と題の下に、記事の図（くぼみの図か、全体の中の数を見せる点の図。二つを比べる点の図なら左右に）を置く。数や説明の字は入れない。"""
     size, lines = next(((z, x) for z in (78, 70, 62) for x in [fold(title, 1040 / z, False) or fold(title, 1040 / z)] if x), (0, []))
     if not lines:
         sys.exit(f"ERROR: 共有画像の題が二行に収まらない（{page}）：{title}")
@@ -238,12 +239,18 @@ def draw_joushiki(page: str, title: str, total: int, *ons: int) -> str:
     y = 234
     out += [f'<text x="76" y="{y + i * size * 1.25:.0f}" font-size="{size}" fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
     top = y + (len(lines) - 1) * size * 1.25 + 66
+    font = '<g font-family="Hiragino Mincho ProN, Noto Serif JP, serif">'
+    if total == "well":
+        out.append(f'<g transform="translate(250 {top - 34:.0f}) scale(2.2)"><path d="{joushiki_markup.WELL}" fill="none" stroke="{NAVY_SOFT}" stroke-width="1.6"/>'
+                   f'<ellipse cx="160" cy="30" rx="58" ry="9" fill="none" stroke="{GOLD}" stroke-dasharray="3 3"/><circle cx="160" cy="80" r="9" fill="{NAVY}"/>'
+                   f'<circle cx="102" cy="30" r="4" fill="{GOLD}"/><circle cx="196" cy="37" r="4" fill="{GOLD}"/></g>')
+        return f'{font}{"".join(out)}</g>'
     cols = 20 if len(ons) > 1 else 25 if total % 25 == 0 else 26
     rows = -(-total // cols)
     step = min(1040 / (cols * len(ons) + 2 * (len(ons) - 1)), (590 - top) / rows)
     out += [f'<circle cx="{80 + step * (g * (cols + 2) + i % cols + .5):.1f}" cy="{top + step * (i // cols + .5):.1f}" r="{step * .3:.1f}" '
             f'fill="{NAVY if i < on else NAVY_SOFT}"/>' for g, on in enumerate(ons) for i in range(total)]
-    return f'<g font-family="Hiragino Mincho ProN, Noto Serif JP, serif">{"".join(out)}</g>'
+    return f'{font}{"".join(out)}</g>'
 
 
 def svg(page: str, word: list) -> str:
@@ -288,7 +295,9 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
     def text(s: str) -> str:
         return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
     title = re.search(r'<meta property="og:title" content="([^"]*)"', page_html)
-    if '<meta name="pd-joushiki-categories"' in page_html:  # シリーズ「私の常識を疑ってみる」の記事。点の図が無ければ描かない
+    if '<meta name="pd-joushiki-categories"' in page_html:  # シリーズ「私の常識を疑ってみる」の記事。くぼみの図を先に見る。どちらの図も無ければ描かない
+        if title and "<!--JO-WELL:" in md:
+            return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), "well"]
         m = re.search(r"<!--JO-DOTS:\s*(\d+)\s*\|\s*(\d+)\s*\|[^|]*\|(?:\s*(\d+)\s*\|)?", md)
         return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), *(int(x) for x in m.groups() if x)] if m and title else None
     concept = page in {Path(p["html"]).stem for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"] if p["type"] == "concept" and p["html"]}
@@ -328,7 +337,7 @@ def head(page_html: str, md: str, out: Path) -> str:
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
     alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept"
-           else f"題「{word[1]}」と、{word[2]} の点のうち {' と '.join(map(str, word[3:]))} が濃い図" if word[0] == "joushiki" else f"「{word[1]}」。{ALT[word[0]]}")
+           else f"題「{word[1]}」と、動かない中心がつくるくぼみの図" if word[-1] == "well" else f"題「{word[1]}」と、{word[2]} の点のうち {' と '.join(map(str, word[3:]))} が濃い図" if word[0] == "joushiki" else f"「{word[1]}」。{ALT[word[0]]}")
     url = f"{SITE}{DIR}{page}.png"
     tags = "".join(f"    <meta {t}>\n" for t in (
         f'property="og:image" content="{url}"', 'property="og:image:width" content="1200"', 'property="og:image:height" content="630"',
