@@ -1,4 +1,4 @@
-<details id="fig-naive-tdd-uml-props" data-peek hidden><summary>素朴なテスト駆動開発を使うときの図のプロパティ</summary>
+<details id="fig-naive-tdd-uml-props" data-peek hidden><summary>「素朴なテスト駆動開発」を使うときの図のプロパティ</summary>
 
 - 図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの
 - ページの種類（ナレッジタイプ）：やり方（proc）
@@ -12,10 +12,10 @@
 
 </details>
 
-<p class="fig-title"><b>素朴なテスト駆動開発を使うときの図</b> <a class="info-i" href="#fig-naive-tdd-uml-props" aria-label="素朴なテスト駆動開発を使うときの図のプロパティ"></a></p>
+<p class="fig-title"><b>「素朴なテスト駆動開発」を使うときの図</b> <a class="info-i" href="#fig-naive-tdd-uml-props" aria-label="「素朴なテスト駆動開発」を使うときの図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-naive-tdd-uml" data-zoom data-zoom-title="素朴なテスト駆動開発を使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、作る者と判断する者の二人。素朴なテスト駆動開発のクラスの箱の中に、三つの操作を順に行う流れを描いた図。一つ決めると、決めたもの一つが次へ渡る。見て確かめると、判断する者の答えが渡る。分かったことで次を決めると、次に決めることが渡り、決めるものがまだ残っていれば、一つ決めるへ戻る。">
+<figure class="glow-card reader-figure concept-figure" id="fig-naive-tdd-uml" data-zoom data-zoom-title="「素朴なテスト駆動開発」を使うときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、作る者と判断する者の二人。「素朴なテスト駆動開発」のクラスの箱の中に、三つの操作を順に行う流れを描いた図。一つ決めると、決めたもの一つが次へ渡る。見て確かめると、判断する者の答えが渡る。分かったことで次を決めると、次に決めることが渡り、決めるものがまだ残っていれば、一つ決めるへ戻る。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="318" fill="#ffffff" stroke="#334155" stroke-width="2"/>

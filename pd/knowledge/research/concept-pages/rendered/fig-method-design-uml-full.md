@@ -283,9 +283,9 @@
 <rect x="1010" y="1205.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="1218.7" font-size="13" fill="#0f172a">創造の定義</text>
 </a>
-<a class="uml-link" href="project-tdd.html" aria-label="「テスト駆動開発を、素朴なテスト駆動開発につなぐ」のページへ"><title>「テスト駆動開発を、素朴なテスト駆動開発につなぐ」のページへ</title>
+<a class="uml-link" href="project-tdd.html" aria-label="「テスト駆動開発を、「素朴なテスト駆動開発」につなぐ」のページへ"><title>「テスト駆動開発を、「素朴なテスト駆動開発」につなぐ」のページへ</title>
 <rect x="1340" y="1226.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="1238.9" font-size="10.8" fill="#0f172a">テスト駆動開発を、素朴なテスト駆動開発につなぐ</text>
+<text class="uml-link__name" x="1347" y="1238.6" font-size="9.9" fill="#0f172a">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</text>
 </a>
 <path d="M1272,1235.0 C1306,1235.0 1306,1235.0 1340,1235.0" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
 <a class="uml-link" href="test-driven-development.html" aria-label="「テスト駆動開発とは」のページへ"><title>「テスト駆動開発とは」のページへ</title>
@@ -728,9 +728,9 @@
 <rect x="680" y="2481.8" width="262" height="17" rx="4" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="2494.9" font-size="13" fill="#0f172a">AI 協働 42 日の記録</text>
 </a>
-<a class="uml-link" href="naive-tdd.html" aria-label="「素朴なテスト駆動開発のやり方」のページへ"><title>「素朴なテスト駆動開発のやり方」のページへ</title>
+<a class="uml-link" href="naive-tdd.html" aria-label="「「素朴なテスト駆動開発」のやり方」のページへ"><title>「「素朴なテスト駆動開発」のやり方」のページへ</title>
 <rect x="1340" y="2644.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
-<text class="uml-link__name" x="1347" y="2657.7" font-size="13" fill="#0f172a">素朴なテスト駆動開発のやり方</text>
+<text class="uml-link__name" x="1347" y="2657.7" font-size="13" fill="#0f172a">「素朴なテスト駆動開発」のやり方</text>
 </a>
 <path d="M1272,2653.0 C1306,2653.0 1306,2653.0 1340,2653.0" fill="none" stroke="#0f766e" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="project-pattern-facade.html" aria-label="「プロジェクトのデザインパターン：ファサード」のページへ"><title>「プロジェクトのデザインパターン：ファサード」のページへ</title>

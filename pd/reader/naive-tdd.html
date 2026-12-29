@@ -38,12 +38,12 @@
     <meta name="pd-knowledge-type" content="proc">
     <meta name="pd-dita-type" content="pdPractice">
     <meta name="pd-dita-note" content="読む：pdPractice：先に答えを書けないものを作るため、三つの手順（一つ決める・見て確かめる・分かったことで次を決める）を順に進む">
-    <title>素朴なテスト駆動開発のやり方 | Project Design</title>
+    <title>「素朴なテスト駆動開発」のやり方 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/naive-tdd.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="どうなれば合っているかを先に書けないものを、確かめながら作るやり方（工事中）。一つ決める、見て確かめる、分かったことで次を決める、の三つの手順と、作る者・判断する者の二つの役を書き、「推敲」の故事でたどります。">
-    <meta property="og:title" content="素朴なテスト駆動開発のやり方">
+    <meta property="og:title" content="「素朴なテスト駆動開発」のやり方">
     <meta property="og:description" content="どうなれば合っているかを先に書けないものを、確かめながら作るやり方（工事中）。一つ決める、見て確かめる、分かったことで次を決める、の三つの手順と、作る者・判断する者の二つの役を書き、「推敲」の故事でたどります。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/naive-tdd.html">
@@ -51,10 +51,10 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/naive-tdd.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「素朴なテスト駆動開発のやり方」。二つの群を、一本の線が渡る図">
+    <meta property="og:image:alt" content="「「素朴なテスト駆動開発」のやり方」。二つの群を、一本の線が渡る図">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/naive-tdd.png">
-    <meta name="twitter:title" content="素朴なテスト駆動開発のやり方">
+    <meta name="twitter:title" content="「素朴なテスト駆動開発」のやり方">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-29">
     <meta property="article:modified_time" content="2026-12-29">
@@ -70,7 +70,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "素朴なテスト駆動開発のやり方",
+          "headline": "「素朴なテスト駆動開発」のやり方",
           "image": "https://uminomae.github.io/project-design-theory/assets/ogp/naive-tdd.png",
           "description": "どうなれば合っているかを先に書けないものを、確かめながら作るやり方（工事中）。一つ決める、見て確かめる、分かったことで次を決める、の三つの手順と、作る者・判断する者の二つの役を書き、「推敲」の故事でたどります。",
           "keywords": "素朴なテスト駆動開発, テスト駆動開発, 人の判断, 確かめ方, エージェント, プロジェクトデザイン論",
@@ -96,7 +96,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「素朴なテスト駆動開発のやり方」のページです。どうなれば合っているかを先に書けないものを、確かめながら作るやり方（工事中）。一つ決める、見て確かめる、分かったことで次を決める、の三つの手順と、作る者・判断する者の二つの役を書き、「推敲」の故事でたどります。定義と、そう呼ぶわけは「テスト駆動開発を、素朴なテスト駆動開発につなぐ」（project-tdd.html）にあります。例に挙げた作る者・判断する者は代表で、ほかを除く並びではありません。</p>
+        <p>これは『「素朴なテスト駆動開発」のやり方』のページです。どうなれば合っているかを先に書けないものを、確かめながら作るやり方（工事中）。一つ決める、見て確かめる、分かったことで次を決める、の三つの手順と、作る者・判断する者の二つの役を書き、「推敲」の故事でたどります。定義と、そう呼ぶわけは『テスト駆動開発を、「素朴なテスト駆動開発」につなぐ』（project-tdd.html）にあります。例に挙げた作る者・判断する者は代表で、ほかを除く並びではありません。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -109,28 +109,28 @@
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>素朴なテスト駆動開発のやり方 <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
+                <h1>「素朴なテスト駆動開発」のやり方 <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
                 <p class="reader-subtitle">一つ決めて、見て確かめ、次を決める</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="ntd-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の依頼で Claude が、素朴なテスト駆動開発ですることと、だれが行うかを書いています。</p>
+<p>このページは、pjdhiro の依頼で Claude が、「素朴なテスト駆動開発」ですることと、だれが行うかを書いています。</p>
 <p>問い：どうなれば合っているかを先に書けないものは、どう進めて作ればよいのでしょうか。</p>
 <p>今のところの答え：一つ決めて、人が見て確かめ、分かったことで次を決めます。</p>
 <p>骨格：三つの手順を並べ、「推敲」の故事でたどってから、だれが行うかと、どこで使うかを見ます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/naive-tdd.png" width="1200" height="630" alt="「素朴なテスト駆動開発のやり方」。二つの群を、一本の線が渡る図" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/naive-tdd.png" width="1200" height="630" alt="「「素朴なテスト駆動開発」のやり方」。二つの群を、一本の線が渡る図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>詩の一字や、目次の言葉のように、どうなれば合っているかを先に書けないものがあります。何を、どの順ですれば、確かめながら作れるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>始める前に、作る者と、見て判断する者を決めます。作る者が一つ決めるたびに、判断する者が見て、合うか合わないかを答えます。その答えで、同じものを直すか、次の一つへ進むかを決めます。</p>
-<p>素朴なテスト駆動開発の定義と、そう呼ぶわけは「<a href="project-tdd.html#ptd-definition">テスト駆動開発を、素朴なテスト駆動開発につなぐ</a>」にあります。</p>
+<p>「素朴なテスト駆動開発」の定義と、そう呼ぶわけは<a href="project-tdd.html#ptd-definition">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ</a>にあります。</p>
 </div>
 
-<details id="fig-naive-tdd-uml-props" data-peek hidden><summary>素朴なテスト駆動開発を使うときの図のプロパティ</summary>
+<details id="fig-naive-tdd-uml-props" data-peek hidden><summary>「素朴なテスト駆動開発」を使うときの図のプロパティ</summary>
 
 <ul>
 <li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
@@ -145,10 +145,10 @@
 </ul>
 </details>
 
-<p class="fig-title"><b>素朴なテスト駆動開発を使うときの図</b> <a class="info-i" href="#fig-naive-tdd-uml-props" aria-label="素朴なテスト駆動開発を使うときの図のプロパティ"></a></p>
+<p class="fig-title"><b>「素朴なテスト駆動開発」を使うときの図</b> <a class="info-i" href="#fig-naive-tdd-uml-props" aria-label="「素朴なテスト駆動開発」を使うときの図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-naive-tdd-uml" data-zoom data-zoom-title="素朴なテスト駆動開発を使うときの図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、作る者と判断する者の二人。素朴なテスト駆動開発のクラスの箱の中に、三つの操作を順に行う流れを描いた図。一つ決めると、決めたもの一つが次へ渡る。見て確かめると、判断する者の答えが渡る。分かったことで次を決めると、次に決めることが渡り、決めるものがまだ残っていれば、一つ決めるへ戻る。">
+<figure class="glow-card reader-figure concept-figure" id="fig-naive-tdd-uml" data-zoom data-zoom-title="「素朴なテスト駆動開発」を使うときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、作る者と判断する者の二人。「素朴なテスト駆動開発」のクラスの箱の中に、三つの操作を順に行う流れを描いた図。一つ決めると、決めたもの一つが次へ渡る。見て確かめると、判断する者の答えが渡る。分かったことで次を決めると、次に決めることが渡り、決めるものがまだ残っていれば、一つ決めるへ戻る。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <g transform="translate(0 130)">
 <rect x="20" y="16" width="1460" height="318" fill="#ffffff" stroke="#334155" stroke-width="2"/>
