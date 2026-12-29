@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """原典から五段階を独立に判定させる道具（PROTOCOL.md）。送るのは ask の --send だけ。
-  python3 -I source_judgment.py build <組.json> <原典の置き場> <出力の置き場>
+  python3 -I source_judgment.py build <組.json> <原典の置き場> <出力の置き場> [--task 頼む文.md]
   python3 -I source_judgment.py ask <依頼.md> <回答.md> [--send] [--model M] [--effort E]
   python3 -I source_judgment.py check <依頼.md> <回答.md>
 """
@@ -19,9 +19,9 @@ OFF = ["-c", "project_doc_max_bytes=0", "-c", "skills.include_instructions=false
 JUDGE = {"ある", "一部", "無い", "判断できない"}
 
 
-def build(spec, raw, out):
+def build(spec, raw, out, task_file="task-ja.md"):
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
-    task = (HERE / "task-ja.md").read_text()
+    task = (HERE / task_file).read_text()
     for it in json.loads(Path(spec).read_text())["items"]:
         pdf = Path(raw) / it["file"]
         pages = subprocess.run(["pdftotext", str(pdf), "-"], capture_output=True, check=True).stdout.decode("utf-8", "replace").split("\f")
@@ -86,12 +86,18 @@ def check(req, rep):
             t = norm(q["text"]); at = [p for p, x in page.items() if t and t in x]
             ok = "合う" if q["page"] in at else f"頁が違う（{at}）" if at else "本文に見つからない（手で見る）"
             bad += ok != "合う"; print(f"段{k} {j} p.{q['page']} {ok}：{q['text'][:60]}")
+    for n, v in enumerate(d.get("visits", []), 1):   # 第 2 版：降りて見た出来事
+        if set(v["stages"].values()) - JUDGE: bad += 1; print(f"出来事{n} 判定の語が違う：{v['stages']}")
+        for q in v.get("quotes", []):
+            t = norm(q["text"]); at = [p for p, x in page.items() if t and t in x]
+            ok = "合う" if q["page"] in at else f"頁が違う（{at}）" if at else "本文に見つからない（手で見る）"
+            bad += ok != "合う"; print(f"出来事{n} p.{q['page']} {ok}：{q['text'][:60]}")
     print("要確認", bad); return bad
 
 
 a = sys.argv[1:]
 opt = lambda k, v: a[a.index(k) + 1] if k in a else v
-if a[:1] == ["build"] and len(a) == 4: build(*a[1:])
+if a[:1] == ["build"] and len(a) >= 4: build(*a[1:4], opt("--task", "task-ja.md"))
 elif a[:1] == ["ask"] and len(a) >= 3: ask(a[1], a[2], "--send" in a, opt("--model", "gpt-6.2-sol"), opt("--effort", "high"))
 elif a[:1] == ["check"] and len(a) == 3: sys.exit(1 if check(*a[1:]) else 0)
 else: sys.exit(__doc__)
