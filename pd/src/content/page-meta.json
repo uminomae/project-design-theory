@@ -243,6 +243,9 @@
   "reader/development.html": [
    "class"
   ],
+  "reader/developmental-stages-en.html": [
+   "class"
+  ],
   "reader/developmental-stages.html": [
    "class"
   ],
@@ -289,6 +292,9 @@
    "interface"
   ],
   "reader/empathy.html": [
+   "class"
+  ],
+  "reader/enneagram-en.html": [
    "class"
   ],
   "reader/enneagram.html": [
@@ -794,6 +800,9 @@
   ],
   "reader/stage-descriptions.html": [
    "class"
+  ],
+  "reader/stages-defense-en.html": [
+   "interface"
   ],
   "reader/stages-defense.html": [
    "interface"

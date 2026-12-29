@@ -216,7 +216,7 @@ Even while the blog was still, the hands were moving in another place.
 
 <!--OPEN-->
 
-<a id="lt-check"></a>In October, pjdhiro remade a tool they had made with ChatGPT's GPTs in 2025: a tool that estimates the breadth of a person's perspective by the stages of adult development (the [screener](stages-screener.html), in Japanese). When it was checked against the papers, the “developmental trajectory” that the earlier version had used as a mark of stage 6.5 turned out to be, in the papers, a feature of stage 4.5 (the developmental trajectories of oneself and of the other). The trajectory at 6.5 is the flow of the evolution of matter, life and mind. In deciding how to judge people who are in the middle of moving from one stage to another, pjdhiro says this.
+<a id="lt-check"></a>In October, pjdhiro remade a tool they had made with ChatGPT's GPTs in 2025: a tool that estimates the breadth of a person's perspective by the stages of adult development (the [screener](stages-screener-en.html)). When it was checked against the papers, the “developmental trajectory” that the earlier version had used as a mark of stage 6.5 turned out to be, in the papers, a feature of stage 4.5 (the developmental trajectories of oneself and of the other). The trajectory at 6.5 is the flow of the evolution of matter, life and mind. In deciding how to judge people who are in the middle of moving from one stage to another, pjdhiro says this.
 
 <strong>pjdhiro's judgment (translated by Claude):</strong> Delete the judgment of the transition period. It is better to treat it as a gradation and leave the judgment to the person.
 

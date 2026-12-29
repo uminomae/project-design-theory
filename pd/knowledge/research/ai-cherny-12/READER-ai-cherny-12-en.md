@@ -188,7 +188,7 @@ For the check for places left unfixed, what it should find could be decided beca
 
 <!--OPEN-->
 
-<a id="bc-stages"></a>Here is how this way of working may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the reader "<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" hreflang="ja">What are developmental stages?</a>" (in Japanese). The two columns on the right are Claude's inference. The reading at every stage can be used as it is.
+<a id="bc-stages"></a>Here is how this way of working may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the reader "<a href="../reader/developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>". The two columns on the right are Claude's inference. The reading at every stage can be used as it is.
 
 <div class="tablefit cols-3">
 

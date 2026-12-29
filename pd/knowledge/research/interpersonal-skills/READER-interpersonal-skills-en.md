@@ -70,16 +70,16 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): looks at the movements by which the mind protects itself, by what it protects itself from and how it does so.
 - [What Are the Kinds of Fear?](protected-holes.html) (in Japanese): looks at what the mind fears when it goes into protection, as differences in the weak places it tries to protect.
-- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense.html) (in Japanese): looks at how, when the stage differs, what the mind tries to protect and its way of protecting show up differently.
+- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html): looks at how, when the stage differs, what the mind tries to protect and its way of protecting show up differently.
 - [What Is Anxiety?](anxiety.html) (in Japanese): looks at anxiety as something that wells up where protection comes off.
 
 #### The same words come across differently depending on who receives them
 
 <a id="is-words"></a>Lined up here are pages about the stage of development of the person receiving, and about fear.
 
-- [What Are Developmental Stages?](developmental-stages.html) (in Japanese): looks, from the stages of adult development, at why the same words are received by different people in different meanings.
+- [What Are Developmental Stages?](developmental-stages-en.html): looks, from the stages of adult development, at why the same words are received by different people in different meanings.
 - [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese): lines up in tables how words such as empathy, psychological safety and emotion may be received at each stage.
-- [What Is the Enneagram?](enneagram.html) (in Japanese): looks at the nine types, and at the root fear and root wish of each type, by what psychological research has said about them.
+- [What Is the Enneagram?](enneagram-en.html): looks at the nine types, and at the root fear and root wish of each type, by what psychological research has said about them.
 - [Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html) (in Japanese): an exploratory note that tries connecting stages of development and personality types through the word fear.
 
 #### Knowledge is carried on trust in people
@@ -106,10 +106,10 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Conveying: getting words and knowledge across to the other person, and receiving them
 
-- [What Are Developmental Stages?](developmental-stages.html) (in Japanese): thinks about why the same words come across differently from the stage of development of the person receiving them.
+- [What Are Developmental Stages?](developmental-stages-en.html): thinks about why the same words come across differently from the stage of development of the person receiving them.
 - [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese): tables that infer, word by word, how each may be received at each stage.
 - [What Are the Kinds of Fear?](protected-holes.html) (in Japanese): what the person receiving fears when they go into protection.
-- [What Is the Enneagram?](enneagram.html) (in Japanese): the root fear and root wish for each type of person receiving.
+- [What Is the Enneagram?](enneagram-en.html): the root fear and root wish for each type of person receiving.
 - [Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html) (in Japanese): an exploration that tries connecting stages and personality types through the word fear.
 - [What Is Empathy?](empathy.html) (in Japanese): words that have pointed to sensing the other person's mind.
 - The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): words for coming closer to the other person by thinking.
@@ -119,7 +119,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 #### Agreeing: bringing different ideas closer together
 
 - [What Is the Self-Other Boundary?](self-other-boundary.html) (in Japanese): separating one's own emotions and the other person's.
-- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense.html) (in Japanese): that what the mind tries to protect, and its way of protecting, show up differently depending on the stage.
+- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html): that what the mind tries to protect, and its way of protecting, show up differently depending on the stage.
 - [What Is a Meeting?](meeting-en.html): an occasion where deciding and the movement of the participants' emotions proceed side by side (🚧 under construction).
 - [What Is Nemawashi?](nemawashi-en.html): talking with people one by one before the formal decision (🚧 under construction).
 - [What Is Negotiation?](negotiation.html) (in Japanese): talking over and settling wishes and interests that do not match (🚧 under construction).

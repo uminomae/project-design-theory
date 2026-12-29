@@ -79,7 +79,7 @@ function dispose(mesh) {
   mesh.material.dispose();
 }
 
-export function createView(root, svg, radius, stages, data, selectStage) {
+export function createView(root, svg, radius, stages, data, selectStage, t = (s) => s) {
   const canvas = root.querySelector('.ssc__3d-canvas');
   const figure = canvas.parentElement;
   const toggleButton = root.querySelector('.ssc__3d-toggle');
@@ -181,9 +181,9 @@ export function createView(root, svg, radius, stages, data, selectStage) {
     age = Math.max(0, Math.min(endAge, value));
     const shown = Math.floor(age);
     if (range.value !== String(shown)) range.value = shown;
-    if (timeValue.textContent !== shown + '歳') {
-      timeValue.textContent = shown + '歳';
-      range.setAttribute('aria-valuetext', shown + '歳');
+    if (timeValue.textContent !== shown + t('歳')) {
+      timeValue.textContent = shown + t('歳');
+      range.setAttribute('aria-valuetext', shown + t('歳'));
     }
     timeline.setAge(age);
     // 段階のボタンと平面図も、その年齢の点群の中心に近い段階にそろえる。
@@ -194,7 +194,7 @@ export function createView(root, svg, radius, stages, data, selectStage) {
   function stop() {
     if (animation !== null) cancelAnimationFrame(animation);
     animation = previousFrame = null;
-    playButton.textContent = '再生';
+    playButton.textContent = t('再生');
   }
 
   function tick(now) {
@@ -213,7 +213,7 @@ export function createView(root, svg, radius, stages, data, selectStage) {
   function play() {
     revealTimeAxis();
     if (age >= endAge) setAge(0);
-    playButton.textContent = '一時停止';
+    playButton.textContent = t('一時停止');
     animation = requestAnimationFrame(tick);
   }
   playButton.addEventListener('click', () => {
@@ -246,9 +246,9 @@ export function createView(root, svg, radius, stages, data, selectStage) {
     front.hidden = true;
     timeControls.hidden = true;
     toggleButton.disabled = false;
-    toggleButton.textContent = '3Dで見る';
+    toggleButton.textContent = t('3Dで見る');
     toggleButton.setAttribute('aria-pressed', 'false');
-    message(error ? '3Dを表示できないため、元の図を表示しています。' : '');
+    message(error ? t('3Dを表示できないため、元の図を表示しています。') : '');
   }
 
   async function refresh() {
@@ -275,9 +275,9 @@ export function createView(root, svg, radius, stages, data, selectStage) {
     front.hidden = false;
     timeControls.hidden = false;
     toggleButton.disabled = false;
-    toggleButton.textContent = '2Dに戻す';
+    toggleButton.textContent = t('2Dに戻す');
     toggleButton.setAttribute('aria-pressed', 'true');
-    message('ドラッグで裏側まで自由に回転できます。');
+    message(t('ドラッグで裏側まで自由に回転できます。'));
     resize();
     if (playOnOpen) {
       playOnOpen = false;
@@ -291,7 +291,7 @@ export function createView(root, svg, radius, stages, data, selectStage) {
     open = true;
     playOnOpen = true;
     toggleButton.disabled = true;
-    message('3D表示を準備しています。');
+    message(t('3D表示を準備しています。'));
     // ウェブフォントの寸法が確定してから、現在の段階の図を写す。
     const request = ++revision;
     (document.fonts?.ready || Promise.resolve()).then(() => {

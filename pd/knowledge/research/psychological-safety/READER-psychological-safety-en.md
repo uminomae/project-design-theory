@@ -52,7 +52,7 @@ For the side of the person who receives the term, there are descriptions of stag
 
 Each stage's anxiety and fear and its defenses are listed in <a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>. From these and from the descriptions of organizations, the next table infers how "Let's raise psychological safety" tends to sound.
 
-<a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages.html) (in Japanese). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
+<a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages-en.html). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
 
 <!--WORD-TABLE:psychological-safety-en-->
 
@@ -68,7 +68,7 @@ Cook-Greuter writes that, so that the stage names are not read as a ranking in w
 
 People are not fixed at one stage either. Nobody is 100% at one stage, and in the sentence-completion test she uses, a person's responses are said to span at least three stages (p.5). People may also fall back to earlier stages under stress, or because of life circumstances and environment (pp.5, 7).
 
-Stages are written about in more detail in [What Are Stages of Ego Development](developmental-stages.html) (in Japanese).
+Stages are written about in more detail in [What Are Stages of Ego Development](developmental-stages-en.html).
 
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.2, 4, 5, 6, 7, 9–10. Page numbers are those printed in the paper)
 

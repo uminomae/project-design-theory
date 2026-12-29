@@ -1700,7 +1700,20 @@
      "label": "今の答え",
      "text": "成人の発達の研究は、段階を、何を対象として見られ、何の中から見ているかの違いとして書いてきました（オファロン・クック＝グロイター）。自分をどこまで対象として見られるかという点で、段階はメタ認知とはで見ている、自分の考えや感情を対象として見る働きと重なる、と読めます（Claude の読み）。同じ言葉が人によって違って届くわけの一つは、受け取る人のこの段階の違いにありそうです。pjdhiro は、段階を、扱える細部と複雑さが人によって違う情報処理系のようなもので、ゼロの位置や大まかな動きは同じものになりそう、と見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Developmental Stages?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Why is the same word taken in such completely different senses by different people?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Research on adult development has written of stages as differences in what one can look at as an object, and from inside what one is looking (O'Fallon, Cook-Greuter). In how far one can look at oneself as an object, the stages can be read as overlapping with the working looked at in What Is Metacognition (in Japanese), that of looking at one's own thoughts and feelings as objects (Claude's reading). One reason the same word arrives differently from person to person seems to lie in this difference of stage in the person receiving it. pjdhiro sees stages as something like information processing systems in which the detail and complexity that can be handled differ from person to person, while the position of zero and the rough movement seem likely to be the same."
+     }
+    ]
+   }
   },
   "reader/dita.html": {
    "title": "DITA とは",
@@ -1982,7 +1995,20 @@
      "label": "今の答え",
      "text": "エニアグラムは、人の性格を九つの型で描く類型です。どの型にも、根の恐れと根の願いがあり、強みと「囚われ」があります。エニアグラム研究所は、囚われを、自分の本質とのつながりを失った痛みに、感情の面で対処するやり方だと説明しています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もあります。ただし、対応は一対一ではなく、確かめた研究はまだ少ないです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Enneagram?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of typology is the Enneagram, and how does it describe personality?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The Enneagram is a typology that describes people's personality with nine types. Every type has a root fear and a root desire, and has strengths and a \"passion\", something by which one is caught. The Enneagram Institute explains the passion as a way of dealing, on the side of emotion, with the pain of having lost the connection with one's own essence. Riso and Hudson placed nine levels of health within each type. The view that matches the types with the types of personality disorders has existed since the time of Naranjo, and there is also research that examined it with numbers. The match is not one to one, however, and there is still little research that has checked it."
+     }
+    ]
+   }
   },
   "reader/euler-formula.html": {
    "title": "オイラーの式とは",
@@ -5453,7 +5479,32 @@
      "label": "今の答え",
      "text": "まだ答えは出ていません。段階が違うと、同じ種類の穴の現れ方が違うのではないか、というのは Claude の仮の見立てで、確かめていない問いです。この問いと、守りたい穴の種類は、「自我の発達段階と性格を、恐れにつなぐ」で確かめていきます。🚧 工事中です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When the stage of the mind's growth differs, how do what the mind tries to protect, and the way it protects it, appear differently?"
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): If I were to take just one book with me to where a project is under way, I would choose the book that describes, for each type of Riso's Enneagram, the characteristic phenomena at nine levels of health."
+     },
+     {
+      "text": "Riso's Enneagram is a sketch that places nine levels of health within each of the nine types. The view of the levels is given in detail in the chapter \"The nine levels of health within a type\" of What Is the Enneagram?. On why other theories are still being looked for, pjdhiro says the following."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): For me personally, Riso's Enneagram is enough. I have tried it for my own use, and it sits right with me. But it may be different for readers, and I am exploring other theories because I think that doing so may make things clearer, as with the blind men describing the elephant."
+     },
+     {
+      "text": "In order to layer other theories on as well, this page sets as its frame a single image that likens the mind to the sea: the holes one wants to protect, the rocks of defense that protect the holes, and the vortices that arise when the water strikes the rocks."
+     },
+     {
+      "label": "Current answer",
+      "text": "No answer has been reached yet. That the same kind of hole may appear differently when the stage differs is a provisional reading of Claude's, a question that has not been checked. This question, and the kinds of holes one wants to protect, will be checked in \"Reading Ego Development Stages and Personality from Fear\" (in Japanese). 🚧 Under construction."
+     }
+    ]
+   }
   },
   "reader/stages-screener.html": {
    "title": "ものの見方の広さスクリーナー",
@@ -5464,7 +5515,18 @@
     {
      "text": "こんな人に：自分のものの見方を確かめてみたい人／意味や生き方、孤独や死といった実存的な課題に向き合っている人／これまでの見方が通じなくなったと感じている人／非二元性や瞑想・内省に関心がある人"
     }
-   ]
+   ],
+   "en": {
+    "title": "Breadth-of-View Screener",
+    "overview": [
+     {
+      "text": "Standpoint, metacognition and inclusion: from which viewpoint one is looking, what one can see, and how much one includes in what one looks at. This is a screener that checks these three in one's usual way of thinking with 16 questions. In the bands 6.0 and 6.5, it also looks at whether there is a view in which what is limited neither by time nor by boundaries and everyday life are not divided into two. From the five options for each question, choose the one closest to your usual self. It takes about 5 minutes."
+     },
+     {
+      "text": "For people like these: people who want to check their own way of seeing things / people facing existential issues such as meaning, how to live, loneliness or death / people who feel that their way of seeing until now no longer works / people interested in nonduality, meditation or introspection"
+     }
+    ]
+   }
   },
   "reader/state-loop-guide.html": {
    "title": "心の状態遷移の目次",

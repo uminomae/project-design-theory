@@ -14,6 +14,16 @@
   var SCRIPT = document.currentScript;
   var DATA_URL = new URL('../reader/self-stage-circle.json', SCRIPT ? SCRIPT.src : location.href).href;
   var VIEW_3D_URL = new URL('./self-stage-circle-3d.js', SCRIPT ? SCRIPT.src : location.href).href;
+  /* 英語のページ（html の lang が en）では、字を self-stage-circle-en.json の対訳で出す（2026-12-29） */
+  var WORDS_URL = /^en/i.test(document.documentElement.lang) ? new URL('../reader/self-stage-circle-en.json', DATA_URL).href : '';
+  var WORDS = {};
+  function T(s) { return Object.prototype.hasOwnProperty.call(WORDS, s) ? WORDS[s] : s; }
+  function translate(o) {
+    if (typeof o === 'string') return T(o);
+    if (Array.isArray(o)) return o.map(translate);
+    if (o && typeof o === 'object') { var n = {}; Object.keys(o).forEach(function (k) { n[k] = translate(o[k]); }); return n; }
+    return o;
+  }
   var STAGES, RINGS, AROUND, AXES, DEFAULT, TIMELINE, LINKS, C, LEGEND, ACT;
 
   function load(d) {
@@ -71,29 +81,29 @@
   function build(root) {
     var cur = DEFAULT;
     var has3D = root.hasAttribute('data-ssc-3d'), view3D = null;
-    var svg = '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="能動・受動と Falling を自他と認知の円に置いた図"></svg>';
+    var svg = '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="' + T('能動・受動と Falling を自他と認知の円に置いた図') + '"></svg>';
     root.innerHTML =
       '<div class="ssc__bar"><div class="ssc__bar-actions">' + (has3D ?
-        '<button type="button" class="ssc__3d-toggle" aria-pressed="false">3Dで見る</button>' +
-        '<button type="button" class="ssc__3d-front" hidden>正面に戻す</button>' : '') +
-      '<button type="button" class="ssc__zoom" aria-expanded="false">拡大する</button></div>' +
+        '<button type="button" class="ssc__3d-toggle" aria-pressed="false">' + T('3Dで見る') + '</button>' +
+        '<button type="button" class="ssc__3d-front" hidden>' + T('正面に戻す') + '</button>' : '') +
+      '<button type="button" class="ssc__zoom" aria-expanded="false">' + T('拡大する') + '</button></div>' +
       (has3D ?
-        '<div class="ssc__time" role="group" aria-label="時間と点群" hidden>' +
-        '<button type="button" class="ssc__time-play">再生</button>' +
-        '<label class="ssc__time-field"><span>年齢 <span class="ssc__time-value"></span></span>' +
-        '<input class="ssc__time-range" aria-label="年齢" type="range" min="0" step="1"></label></div>' : '') +
+        '<div class="ssc__time" role="group" aria-label="' + T('時間と点群') + '" hidden>' +
+        '<button type="button" class="ssc__time-play">' + T('再生') + '</button>' +
+        '<label class="ssc__time-field"><span>' + T('年齢') + ' <span class="ssc__time-value"></span></span>' +
+        '<input class="ssc__time-range" aria-label="' + T('年齢') + '" type="range" min="0" step="1"></label></div>' : '') +
       '</div>' + (has3D ? '<p class="ssc__3d-status" role="status" hidden></p>' : '') +
       '<div class="ssc__body">' +
       (has3D ? '<div class="ssc__figure">' + svg + '<canvas class="ssc__3d-canvas" hidden tabindex="0" ' +
-        'aria-label="0歳の面から奥へ年齢が進み、段階ごとの区画に点が増える図。再生すると、その年齢の段階に切り替わります。ドラッグまたは矢印キーで回転できます。Homeキーで正面に戻ります。"></canvas></div>' : svg) +
-      '<div class="ssc__stages" role="group" aria-label="段階を選ぶ">' +
-      '<p class="ssc__stages-title">段階（Cook-Greuter の名／もう一つの名）</p></div>' +
+        'aria-label="' + T('0歳の面から奥へ年齢が進み、段階ごとの区画に点が増える図。再生すると、その年齢の段階に切り替わります。ドラッグまたは矢印キーで回転できます。Homeキーで正面に戻ります。') + '"></canvas></div>' : svg) +
+      '<div class="ssc__stages" role="group" aria-label="' + T('段階を選ぶ') + '">' +
+      '<p class="ssc__stages-title">' + T('段階（Cook-Greuter の名／もう一つの名）') + '</p></div>' +
       '</div>';
     var s = root.querySelector('svg'), box = root.querySelector('.ssc__stages');
     var buttons = STAGES.map(function (g) {
       var b = document.createElement('button');
       b.type = 'button';
-      b.textContent = g.stage + '　' + g.name + (g.other ? '／' + g.other : '');
+      b.textContent = g.stage + '　' + g.name + (g.other ? (WORDS_URL ? ' / ' : '／') + g.other : '');
       /* 1〜4 は原典の年齢の目安、4/5〜6 は p.19 の標本での割合を添える（pjdhiro 2026-12-03） */
       if (g.age) {
         var a = document.createElement('span');
@@ -158,9 +168,9 @@
       vt.forEach(function (w, k) { o += tx([-8, -228 - 22 * (vt.length - 1 - k)], w, 'end', 0, 0, B); });
       vb.forEach(function (w, k) { o += tx([-8, 222 + 22 * k], w, 'end', 0, 0, B); });
       var q = P(f), l = P(f, R + 18);
-      o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="' + C.line + '"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start');
+      o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="' + C.line + '"/>' + tx([l[0], l[1] + 5], T('境目 φ'), l[0] < 0 ? 'end' : 'start');
       var q2 = P(y), l2 = P(y, R + 18);
-      o += '<circle cx="' + f1(q2[0]) + '" cy="' + f1(q2[1]) + '" r="7" fill="' + C.line + '"/>' + tx([l2[0], l2[1] + 5], '境目 ψ', l2[0] < 0 ? 'end' : 'start');
+      o += '<circle cx="' + f1(q2[0]) + '" cy="' + f1(q2[1]) + '" r="7" fill="' + C.line + '"/>' + tx([l2[0], l2[1] + 5], T('境目 ψ'), l2[0] < 0 ? 'end' : 'start');
       endLayer();
       startLayer('legend');
       LEGEND.forEach(function (z, i) {
@@ -218,12 +228,12 @@
         if (view3D) { view3D.toggle(); return; }
         toggle3D.disabled = true;
         status3D.hidden = false;
-        status3D.textContent = '3D表示を準備しています。';
+        status3D.textContent = T('3D表示を準備しています。');
         import(VIEW_3D_URL).then(function (module) {
-          view3D = module.createView(root, s, R, STAGES, TIMELINE, selectStage);
+          view3D = module.createView(root, s, R, STAGES, TIMELINE, selectStage, T);
           view3D.toggle();
         }).catch(function () {
-          status3D.textContent = '3Dを表示できないため、元の図を表示しています。';
+          status3D.textContent = T('3Dを表示できないため、元の図を表示しています。');
           toggle3D.disabled = false;
         });
       });
@@ -238,7 +248,7 @@
       if (back) { back.remove(); back = null; }
       if (place) { place.parentNode.insertBefore(root, place); place.remove(); place = null; }
       document.documentElement.style.overflow = '';
-      zoom.textContent = '拡大する'; zoom.setAttribute('aria-expanded', 'false');
+      zoom.textContent = T('拡大する'); zoom.setAttribute('aria-expanded', 'false');
       document.removeEventListener('keydown', onKey);
       zoom.focus();
     }
@@ -255,9 +265,9 @@
       document.body.appendChild(root);
       root.classList.add('is-modal');
       root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true');
-      root.setAttribute('aria-label', '能動・受動と Falling の円（拡大）');
+      root.setAttribute('aria-label', T('能動・受動と Falling の円（拡大）'));
       document.documentElement.style.overflow = 'hidden';
-      zoom.textContent = '閉じる'; zoom.setAttribute('aria-expanded', 'true');
+      zoom.textContent = T('閉じる'); zoom.setAttribute('aria-expanded', 'true');
       document.addEventListener('keydown', onKey);
       root.scrollTop = 0;
       zoom.focus();
@@ -271,14 +281,19 @@
     });
     if (!els.length) return;
     els.forEach(function (el) { el.setAttribute('data-ssc-ready', '1'); });
-    fetch(DATA_URL).then(function (res) {
-      if (!res.ok) throw new Error(res.status);
-      return res.json();
-    }).then(function (d) {
-      load(d);
+    function get(url) {
+      return fetch(url).then(function (res) {
+        if (!res.ok) throw new Error(res.status);
+        return res.json();
+      });
+    }
+    /* 対訳が読めないときは、日本語の字のまま描く */
+    Promise.all([get(DATA_URL), WORDS_URL ? get(WORDS_URL).catch(function () { return { words: {} }; }) : { words: {} }]).then(function (a) {
+      WORDS = a[1].words;
+      load(translate(a[0]));
       els.forEach(build);
     }).catch(function () {
-      els.forEach(function (el) { el.textContent = '図のデータ（self-stage-circle.json）を読めませんでした。'; });
+      els.forEach(function (el) { el.textContent = T('図のデータ（self-stage-circle.json）を読めませんでした。'); });
     });
   }
   /* デザインフローの図の小窓が、あとから置いた図を描かせるときに呼ぶ（pd/src/ui/design-flow.js の FIGURE_PAGES） */

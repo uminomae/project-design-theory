@@ -1,0 +1,663 @@
+{
+  "version": "rev7",
+  "status": "draft",
+  "updated": "2026-12-04",
+  "note": "English of screener-data.json (translated by Claude, 2026-12-29). When the Japanese data changes, change this too.",
+  "sources": {
+    "O": "O'Fallon, T. (2020). States and STAGES: Waking up Developmentally. Integral Review 16(1). https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf",
+    "B": "Barta, K. (2020). Seven Perspectives on the STAGES Developmental Model. Integral Review 16(1). https://integral-review.org/issues/vol_16_no_1_barta_seven_perspectives_on_the_stages_developmental_model.pdf",
+    "V": "Murray, T. & O'Fallon, T. (2020). A Summary of Research on and with the STAGES Developmental Model. Integral Review 16(1). https://integral-review.org/issues/vol_16_no_1_murray_and_ofallon_summary_of_research.pdf",
+    "CG": "Cook-Greuter, S. R. (2013). Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making. Prepublication version. https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf"
+  },
+  "bands": [
+    {
+      "id": "b35",
+      "label": "〜3.5",
+      "name": "up to Achiever",
+      "phrase": "a view of rightness and goals",
+      "points": 0,
+      "perspective": "up to the third-person perspective",
+      "metacognition": "looking back on thoughts and feelings, and on how they relate to one's own actions",
+      "inclusion": "the right way of doing things, expertise, goals, one's own role",
+      "source": "O p.28, CG pp.37–38, 41"
+    },
+    {
+      "id": "b40",
+      "label": "4.0〜4.5",
+      "name": "Pluralist〜Strategist",
+      "phrase": "a view that surveys relationships and systems",
+      "points": 1,
+      "perspective": "the fourth-person perspective",
+      "metacognition": "noticing oneself thinking, and noticing, too, “how the other person sees me”",
+      "inclusion": "multiple viewpoints, contexts, complex systems, the flow of people's growth",
+      "source": "O p.29, B p.78"
+    },
+    {
+      "id": "b50",
+      "label": "5.0〜5.5",
+      "name": "Construct Aware〜Transpersonal",
+      "phrase": "a view that notices how meaning is made",
+      "points": 2,
+      "perspective": "the fifth-person perspective",
+      "metacognition": "seeing that words, boundaries and meanings are made by the mind; noticing awareness itself",
+      "inclusion": "the workings of meaning-making; the absence of time and boundaries is seen, but is not yet connected",
+      "source": "O p.29, O p.32, B p.73"
+    },
+    {
+      "id": "b60",
+      "label": "6.0",
+      "name": "Universal",
+      "phrase": "a view in which the absence of time and boundaries is not separate from everyday life",
+      "points": 3,
+      "perspective": "the sixth-person perspective",
+      "metacognition": "what is limited neither by time nor by boundaries and everyday reality have not become separate",
+      "inclusion": "the absence of time and boundaries and relative reality are integrated, and work on each other",
+      "source": "O p.29, B p.78"
+    },
+    {
+      "id": "b65",
+      "label": "6.5",
+      "name": "Illumined",
+      "phrase": "a view that illuminates all the layers",
+      "points": 4,
+      "perspective": "the sixth-person perspective",
+      "metacognition": "from the very space of witnessing, the layers of body, thought and awareness are seen interpenetrating",
+      "inclusion": "the whole flow of the evolution of matter, life and mind; a slight movement resounds through the whole",
+      "source": "O p.29, B p.79"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "text": "Usually, which is closest to how you feel about values and beliefs?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I want to judge by right standards that are coherent",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "When I judge, I also think about the background of the values that differ by person and culture",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "When I judge, I can see by what kind of meaning-making I am choosing it",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Making the judgments in front of me one by one is not apart from what has no boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "Within a judgment, I see the sensations of the body, the feelings and thoughts, and the very consciousness that is aware of them interpenetrating",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q2",
+      "text": "Usually, which is closest when you look back on what is inside you?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I look back on my thoughts and feelings, and decide on the next action",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I notice that there are many habits and voices within me",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "Even when I am aware of the very consciousness that is aware, I can tell that I am pulled back again into my usual story of myself",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "The movement of daily thoughts and feelings is not separate from the very consciousness that is aware, which has no boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "The layering of body, mind and the very consciousness that is aware of them is seen through, whole",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q3",
+      "text": "Usually, which is closest to how you use words?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I want to define words exactly and use them without wavering",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I use different words to fit the other person and the context",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "While speaking, I can see my own words drawing lines through things",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Dividing things with words, and the absence of boundaries that words cannot divide, have not become separate things",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see the sound of the voices, the meaning of the words, and the very consciousness that is aware of them, the other person's and mine, showing through one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q4",
+      "text": "Usually, which is closest to how you take it when opinions differ?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I find out which is right, and keep to what is reasonable",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I look for a way in which both can stand, from the background of both sides",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "When we differ, I see the other person's meaning-making and mine each creating its own story",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Looking for a concrete point of settlement is not cut off from what is limited neither by time nor by boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "Within the difference, I see the tension in the body, the feelings, the ways of thinking, and the very consciousness that is aware of them, the other person's and mine, intertwining with one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q5",
+      "text": "Usually, which is closest to how you see your relationships with people?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I understand what the other person expects, and fulfill my role",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I am also aware of how the other person sees me",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "While talking with the other person, I see that the line dividing “me” and “the other” is also drawn by my own mind",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "The very consciousness that is aware, the other person's and mine, resonate with each other without being apart from what has no boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see the reactions of the body, the feelings, the thoughts, and the very consciousness that is aware of them, the other person's and mine, flowing into one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q6",
+      "text": "Usually, which is closest when you learn or change something?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I set a goal and learn the right way of doing it",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I change how I relate to people, while also watching how those around me grow",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "I can tell that the more I try to change, the more that wish strengthens my story of myself again",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Changing the way of doing what is in front of me, one thing at a time, is not cut off from what is outside time",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see what is learned by the body, what is felt, what is understood, and the very consciousness that is aware of them, mine and those of the people I learn with, changing one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q7",
+      "text": "Usually, which is closest to how you feel about time?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I make plans based on experience and head toward the goal",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I see my life and other people's lives as a long flow of growth",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "While making plans, I can see that the flow of time itself is being drawn by my own mind",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "A life with deadlines and what is outside time have not become two separate things",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "Within a day of mine, I see the long flow of matter, life and mind, and the very consciousness that is aware of it, interpenetrating",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q8",
+      "text": "Usually, which is closest when you decide things?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I check the purpose and the rules, and choose the best option",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I look at the positions of those involved and at the system, and shape it so that everyone can act",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "I can tell that, even while noticing an assumption of mine, I am still choosing by that same assumption again",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Deciding concretely is not apart from what is limited neither by time nor by boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "When deciding, I see people's bodies, feelings and thoughts, and the very consciousness that is aware of them, moving one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q9",
+      "text": "Usually, which is closest when you grasp the whole of something?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I divide the whole into parts and manage them one by one",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I see the whole, myself included, as a system that is connected and changes",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "When I try to grasp the whole, I see that it is I who decide where to divide it",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Setting my hand to each thing in front of me is, just as it is, also a movement within a whole that has no boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "Within a single event, I see matter, life and mind, and the very consciousness that is aware of them, mirroring one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q10",
+      "text": "Usually, which is closest to how you see the boundary between yourself and what is around you?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I want clear lines between myself and others, and between work and private life",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I redraw the lines to fit the other person and the setting",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "When I draw a line, I can see that my own mind is drawing it",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Drawing the lines that are needed and the absence of boundaries do not collide but are continuous",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see the borders of the body, the feelings, the thoughts, and the very consciousness that is aware of them, seeping into one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q11",
+      "text": "Usually, which is closest to how you live with your emotions?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "When an emotion arises, I think about its cause and put my actions in order",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I see my emotions and the other person's emotions affecting each other",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "Even when I notice an emotion arising, I can tell that I cannot stop it from repeating in the usual pattern",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Tasting the emotions of each day is not cut off from what is limited neither by time nor by boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see emotions moving, mixed into the sensations of the body, into thoughts, and into the very consciousness that is aware of them",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q12",
+      "text": "Usually, which is closest when you cannot see what lies ahead and things are uncertain?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I gather information and try to come up with a certain answer",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I go forward watching the changes, still carrying the uncertainty",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "When I cannot see what lies ahead, I can tell that dividing things into “certain / uncertain” is my own way of seeing",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Today's step, with what lies ahead unseen, is not separate from what is outside time",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "Within an uncertain now, I see the great flow of matter, life and mind, and the very consciousness that is aware of it, woven into one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q13",
+      "text": "Usually, which is closest to how you see your work or role?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I carry out the role I am given, correctly and steadily",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I see my role anew within the system of the organization and of relationships",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "Even when I think I am looking from outside the role, I can tell that I am again trying to protect the self within the role",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Fulfilling the roles of each day is not apart from what has no boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see the movements of the hands, the feelings, the thoughts, and the very consciousness that is aware of them, mine and those of the people I work with, working within one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q14",
+      "text": "Usually, which is closest when you help someone?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I teach the right way of doing it, and help them produce results",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I respect the flow in which the other person grows on their own",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "I can see both the other person's story and the story of myself listening to it, and I ask questions on that basis",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Lending a hand concretely is not apart from the place without boundaries where the very consciousness that is aware, theirs and mine, meet",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see the other person's body, feelings and thoughts, and the very consciousness that is aware in myself as I lend a hand, moving one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q15",
+      "text": "Usually, which is closest when you explain things?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I explain with one reliable theory or body of expertise",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "Since the model that gets through differs with the listener's standpoint, I combine several to explain",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "While explaining, I can see that the model I am using is also no more than one map",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "Using a map as a tool, and the absence of boundaries that no map can contain, have not become separate",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "When explaining, I see the territory, the listener's map and mine, and the very consciousness that is aware of them, illuminating one another",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    },
+    {
+      "id": "Q16",
+      "text": "Usually, which is closest to what you do naturally?",
+      "options": [
+        {
+          "band": "b35",
+          "text": "I accomplish goals accurately and steadily",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b40",
+          "text": "I survey standpoints and systems, myself included",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b50",
+          "text": "I can see my habits of meaning-making right where they are at work",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b60",
+          "text": "I live without dividing everyday life from what is limited neither by time nor by boundaries",
+          "note": "",
+          "example": ""
+        },
+        {
+          "band": "b65",
+          "text": "I see all the layers, the body, the feelings, the thoughts and the very consciousness that is aware of them, interpenetrating, and I see it from within them",
+          "note": "",
+          "example": ""
+        }
+      ],
+      "review": "ok"
+    }
+  ]
+}

@@ -321,7 +321,7 @@ Processed emotion goes out. pjdhiro writes of this output with two terms, interp
 
 What cannot be fully processed accumulates, or leaks out in forms such as projection and acting out.
 
-Projection and acting out are names of what psychology has called defenses (movements that protect the mind from anxiety and pain). The kinds of defense and how they appear to the people around are in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese), and how what looks threatening has been described as differing by stage of ego development is in "[What Are Developmental Stages](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)" (in Japanese).
+Projection and acting out are names of what psychology has called defenses (movements that protect the mind from anxiety and pain). The kinds of defense and how they appear to the people around are in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese), and how what looks threatening has been described as differing by stage of ego development is in "[What Are Developmental Stages](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)".
 
 </details>
 

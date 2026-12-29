@@ -185,13 +185,13 @@ pjdhiro matches events against the 81 situations of Riso's Enneagram. The close 
 
 </div>
 
-<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81-en.json"><noscript><p><a href="enneagram.html#型の中の健全さの九つのレベル">The table of 81 is also on What Is the Enneagram (in Japanese).</a></p></noscript></div>
+<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81-en.json"><noscript><p><a href="enneagram-en.html#the-nine-levels-of-health-within-a-type">The table of 81 is also on What Is the Enneagram.</a></p></noscript></div>
 
 ### As a simpler version — looking at stages of development
 
 Trying Riso's Enneagram in detail takes the book. So, as a simpler version, this page introduces Cook-Greuter's stages of adult development.<!--出どころ:decisions 2026-12-14--> pjdhiro sees that the features of cognition at each stage of development can also look like personality, as ways in which fear appears, so a view that sorts fears by stage is also useful.<!--出どころ:発言 2026-12-10-->
 
-More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages.html#ds-threat) (in Japanese) and [Cook-Greuter's stage descriptions: features of each stage](stage-descriptions-en.html#features-of-the-stages).
+More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages-en.html#ds-threat) and [Cook-Greuter's stage descriptions: features of each stage](stage-descriptions-en.html#features-of-the-stages).
 
 ### Matching stops at clues
 
@@ -222,7 +222,7 @@ Sources: [Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribut
 
 </details>
 
-More: [What Is the Enneagram](enneagram.html) (in Japanese).
+More: [What Is the Enneagram](enneagram-en.html).
 
 ## pjdhiro splits the phenomenon into internal and external factors — holes, pressure, tolerance
 

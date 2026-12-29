@@ -180,7 +180,7 @@ The next table lines up, stage by stage, one pair to a row, the statements of th
 
 <a id="ld-site-people"></a>Views on understanding people and working on them are on the following pages.
 
-- [What Are Developmental Stages](developmental-stages.html) (in Japanese): looks, from the stages of adult development, at why the same words are received by different people in different meanings
+- [What Are Developmental Stages](developmental-stages-en.html): looks, from the stages of adult development, at why the same words are received by different people in different meanings
 - [Contents page for People Side of Current State Analysis](psyche-asis-summary.html) (in Japanese): one case from pjdhiro's practice, which looks at the present state of a person's mind by laying five views over one another (initialize, merge, match, split into factors, look at the dynamics). Within the current state analysis of project design, it is the part that corresponds to interpersonal skills
 - [Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)](self-stage-circle.html) (in Japanese): a trial figure that places on one circle the difference between active (doing), passive (having something done to one) and Falling (being drawn, so that it ends up happening), and switches to how it looks at each stage of development
 - [What Is Intrinsic Motivation?](intrinsic-motivation-en.html): looks, in the original sources, at common misunderstandings of the theory of motivation that wells up from within

@@ -89,6 +89,13 @@ PAGES = [
         "flow",
     ),
     (
+        # ものの見方の広さスクリーナーの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/stages-screener/READER-stages-screener-en.md",
+        ROOT / "scripts/reader-stages-screener-en-template.html",
+        ROOT / "reader/stages-screener-en.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/love-driven-dev/READER-ldd-viewpoints.md",
         ROOT / "scripts/reader-ldd-viewpoints-template.html",
@@ -176,6 +183,13 @@ PAGES = [
         ROOT / "knowledge/research/developmental-stages/READER-developmental-stages.md",
         ROOT / "scripts/reader-developmental-stages-template.html",
         ROOT / "reader/developmental-stages.html",
+        "flow",
+    ),
+    (
+        # 自我の発達段階とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/developmental-stages/READER-developmental-stages-en.md",
+        ROOT / "scripts/reader-developmental-stages-en-template.html",
+        ROOT / "reader/developmental-stages-en.html",
         "flow",
     ),
     (
@@ -1837,6 +1851,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 自我の発達段階と心理的防衛機制を、海の像につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/defense-mechanisms/READER-stages-defense-en.md",
+        ROOT / "scripts/reader-stages-defense-en-template.html",
+        ROOT / "reader/stages-defense-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/personality/READER-personality.md",
         ROOT / "scripts/reader-personality-template.html",
         ROOT / "reader/personality.html",
@@ -2630,6 +2651,13 @@ PAGES = [
         "flow",
     ),
     (
+        # エニアグラムとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/enneagram/READER-enneagram-en.md",
+        ROOT / "scripts/reader-enneagram-en-template.html",
+        ROOT / "reader/enneagram-en.html",
+        "flow",
+    ),
+    (
         # 信頼とは（工事中・骨組みだけ）。信頼が分野ごとにどう定義されてきたかを原典で並べ、輪郭を見る概念ページ（2026-12-11）。
         # 地図と照合の記録は knowledge/research/trust/SURVEY-trust-map-20261211.md。HOME に置くかは決めていない
         ROOT / "knowledge/research/trust/READER-trust.md",
@@ -2649,6 +2677,7 @@ RELEASE_MAPS = {
 # no-JS 用の静的リスト＋埋め込み JSON を差し込み、src/reader-screener.js が対話 UI に置き換える
 SCREENER_DATA = {
     "stages-screener.html": ROOT / "knowledge/research/stages-screener/screener-data.json",
+    "stages-screener-en.html": ROOT / "knowledge/research/stages-screener/screener-data-en.json",   # 日本語の JSON を直したら、ここも直す
 }
 
 
@@ -3204,19 +3233,22 @@ def screener_markup(data_path: Path) -> str:
     data = json.loads(data_path.read_text(encoding="utf-8"))
     bands = {b["id"]: b for b in data["bands"]}
     esc = htmllib.escape
+    en = data_path.stem.endswith("-en")
+    colon, bands_of, name, nojs = ((": ", "The band of each option", "Screener", "Where JavaScript does not run, only the list of questions and options is shown.") if en else
+                                   ("：", "各選択肢の帯", "スクリーナー", "JavaScript が動かない環境では、問いと選択肢の一覧だけを表示しています。"))
     items = []
     for i, q in enumerate(data["questions"], 1):
         opts = "".join(f"<li>{esc(o['text'])}</li>" for o in q["options"])
-        key = "".join(f"<li>{esc(bands[o['band']]['label'])}：{esc(o['text'])}</li>" for o in q["options"])
+        key = "".join(f"<li>{esc(bands[o['band']]['label'])}{colon}{esc(o['text'])}</li>" for o in q["options"])
         items.append(
             f'<li><p class="screener-question">Q{i}. {esc(q["text"])}</p><ul>{opts}</ul>'
-            f'<details><summary>各選択肢の帯</summary><ul>{key}</ul></details></li>'
+            f'<details><summary>{bands_of}</summary><ul>{key}</ul></details></li>'
         )
     # JSON は </script> を閉じさせないよう < をエスケープする
     payload = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     return (
-        '<section class="screener glow-card" data-screener="screener-data" aria-label="スクリーナー">'
-        '<p class="screener-small">JavaScript が動かない環境では、問いと選択肢の一覧だけを表示しています。</p>'
+        f'<section class="screener glow-card" data-screener="screener-data" aria-label="{name}">'
+        f'<p class="screener-small">{nojs}</p>'
         f'<ol class="screener-static">{"".join(items)}</ol></section>'
         f'<script type="application/json" id="screener-data">{payload}</script>'
     )
@@ -3228,6 +3260,8 @@ def claude_prompt(data_path: Path) -> str:
     問い・選択肢・帯・バージョンは毎回 JSON から取る（選択肢を直したときにずれないように）。
     採点の決まりは src/reader-screener.js の score() と同じ。
     """
+    if data_path.stem.endswith("-en"):
+        return claude_prompt_en(data_path)
     data = json.loads(data_path.read_text(encoding="utf-8"))
     bands = data["bands"]
     by_id = {b["id"]: b for b in bands}
@@ -3277,6 +3311,55 @@ def claude_prompt(data_path: Path) -> str:
         for o in q["options"]:
             lines.append(f'- [{by_id[o["band"]]["label"]}] {o["text"]}')
     lines += ["", "準備ができたら、最初の一言と Q1 から始めてください。"]
+    return "\n".join(lines)
+
+
+def claude_prompt_en(data_path: Path) -> str:
+    """claude_prompt の英語。日本語の決まりを直したら、ここも直す（訳は Claude・2026-12-29）。"""
+    data = json.loads(data_path.read_text(encoding="utf-8"))
+    bands = data["bands"]
+    by_id = {b["id"]: b for b in bands}
+    points = ", ".join(f'{b["label"]}={b["points"]}' for b in bands)
+    lines = [
+        f'''You are the facilitator of the “Breadth-of-View Screener” (version {data["version"]}). With 16 questions of five options each, it checks standpoint, metacognition and inclusion: from which viewpoint one is looking, what one can see, and how much one includes in what one looks at. In the innermost bands (6.0 and 6.5), it also looks at whether there is a view in which what is limited neither by time nor by boundaries and everyday life are not divided into two.''',
+        "",
+        '''## How to proceed''',
+        '''- Begin by saying this in a word: “This is not a diagnosis but a rough guide for noticing your usual way of seeing. The facilitator does not record your answers anywhere outside this conversation (whether the conversation itself is saved follows the settings of the Claude you use).”''',
+        '''- Give one question at a time. For each question, shuffle the order of the five options and show them as A to E. Do not say which option belongs to which band until all the questions have been answered.''',
+        '''- The respondent answers with one of A to E, or with “skip”. If they are unsure, only encourage them to choose “what is closest to your usual self, not a temporary experience”, and do not lead them to a particular option.''',
+        '''- If asked about the meaning of words, answer within a range that does not reveal which option belongs to which band.''',
+        '''- If told “I want to go back to the previous question”, go back and have them answer it again.''',
+        "",
+        '''## Scoring (after all the questions)''',
+        f'''- Average the bands of the options chosen as {points}, and take the average ÷ 4 × 100, rounded to the nearest whole number, as the “average score of the bands chosen” (0–100). Do not count skipped questions.''',
+        '''- Count how many times each band was chosen.''',
+        '''- When there are 8 or more answers, take the band with the most as the “current position (for reference)” (if there is a tie, show them side by side). When there are fewer than 8, do not give a position; show the average score and the distribution. When there are 0, give no result.''',
+        '''- Do not make judgments such as “in transition”. The borders between bands are not clearly divided, so show the distribution as a gradation and leave how to read it to the respondent.''',
+        "",
+        '''## How to convey the result''',
+        '''- Show the average score of the bands chosen, the number of answers per band (all of them, from the band with the most to the band with the fewest, so that the gradation can be seen), and the current position (for reference).''',
+        '''- List the option chosen for each question and its band. If asked, show the bands of the other options too.''',
+        '''- Always add: “The numbers do not mean better or worse. Every band is one place on the way to the next way of seeing.”''',
+        '''- This is not a diagnosis or a formal measurement (it does not aim for the same result however many times one answers, or for agreement with the formal measurement of STAGES). Do not state the result as a certainty, and do not use it to judge illness or ability.''',
+        '''- After that, if the respondent wishes, think about the result together.''',
+        "",
+        '''## Bands (summaries of the definitions; do not show them to the respondent while they are answering)''',
+        '''The names and definitions of the bands are borrowed, in summary, from published papers on Terri O'Fallon's STAGES model (Integral Review 16(1), 2020); the typical confusions at each stage, from a table in the same paper; and the supplements to the descriptions of the stages, from Cook-Greuter's theory of ego development (2013).''',
+    ]
+    for b in bands:
+        lines.append(
+            f'''- {b["label"]} {b["name"]} ({b["phrase"]}): Standpoint = {b["perspective"]}. What is seen = {b["metacognition"]}. What is taken in = {b["inclusion"]}.'''
+        )
+    lines += [
+        '''- The view not divided into two: at 6.0, what is limited neither by time nor by boundaries and everyday acts have not become separate (it is not that the two are placed side by side). At 6.5, the layers of body, feelings and thoughts, and the very consciousness that is aware of them, interpenetrate. Neither means that “distinctions vanish and all becomes one”.''',
+        "",
+        '''## Questions and options (the band is in [ ]; do not show it to the respondent)''',
+    ]
+    for i, q in enumerate(data["questions"], 1):
+        lines.append(f'Q{i}. {q["text"]}')
+        for o in q["options"]:
+            lines.append(f'- [{by_id[o["band"]]["label"]}] {o["text"]}')
+    lines += ["", '''When you are ready, begin with the opening word and Q1.''']
     return "\n".join(lines)
 
 
@@ -3559,7 +3642,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         prompt = htmllib.escape(claude_prompt(SCREENER_DATA[OUT.name]))
         html = html.replace(
             "<!--CLAUDE-PROMPT-->",
-            '<div class="prompt-box"><button type="button" class="screener-btn" data-copy="claude-prompt">プロンプトをコピー</button>'
+            '<div class="prompt-box"><button type="button" class="screener-btn" data-copy="claude-prompt">' + ("Copy the prompt" if OUT.name.endswith("-en.html") else "プロンプトをコピー") + '</button>'
             f'<pre id="claude-prompt" class="prompt-text">{prompt}</pre></div>',
             1,
         )

@@ -70,6 +70,7 @@ page	decision-stopping	07060 10040 07010	reader/decision-stopping.html	意思決
 page	decision-stopping-en	-	reader/decision-stopping-en.html	英語版
 page	defense-mechanisms	10030	reader/defense-mechanisms.html	防衛機制
 page	developmental-stages	10020	reader/developmental-stages.html	成人の自我発達
+page	developmental-stages-en	-	reader/developmental-stages-en.html	英語版
 page	draper-intellectual-development-ja	03040 01030 01080	translations/draper-intellectual-development-ja.html	対訳
 page	emerging-abilities	09010 07030	reader/emerging-abilities.html	公的な能力の枠組み
 page	empathy	10010 10030 80030 01010	reader/empathy.html	共感
@@ -202,6 +203,7 @@ page	material-checklist	-	reader/material-checklist.html	評価の物差し（�
 page	site-evaluation	-	reader/site-evaluation.html	測った結果の並び
 page	soft-skills	10020	reader/soft-skills.html	非認知のスキルの呼び名と測り方（性格の測定・労働経済学）
 page	stages-defense	10030 10020	reader/stages-defense.html	段階と防衛
+page	stages-defense-en	-	reader/stages-defense-en.html	英語版
 page	method-design	07060 60050	reader/method-design.html	どの管理手法を採るかの総論（組織の形を環境に合わせる組織論の流れ・プロジェクトの手法の系譜・組み合わせる見方・状況の見立て・経営学の分析の枠組みの使いどころ）
 page	method-frameworks	07060 60050	reader/method-frameworks.html	経営学の分析の枠組み（7S・バランスト・スコアカード・ブルーオーシャン・BCG マトリクス・PESTEL・破壊的な技術・ジョブ理論・エフェクチュエーション）の原典と検証の論文を並べ、プロジェクトの状況の見立ての点検に使う使い方
 page	situation-analysis	07060	reader/situation-analysis.html	現状分析の手法（PESTEL・ファイブフォース・7S・SWOT・プロダクト・ポートフォリオ）を、何を見るかで分けて並べ、SWOT の成り立ちを史料の論文で確かめ、心理の現状分析の一事例へつなぐ
@@ -213,6 +215,7 @@ page	project-management	07060	reader/project-management.html	プロジェクト�
 page	plan	07060	reader/plan.html	計画の語の定義（辞書・ブリタニカ・ミンツバーグ 1994）と、計画が外れるわけ（リッテルとウェバー 1973）、計画どおりに進まないことの記述（サッチマン・ミンツバーグとウォーターズ・ショーン・アジャイル宣言・プロジェクトの研究）
 page	society-stages	08010 10020	reader/society-stages.html	人類や社会の発達段階（社会進化・文明化の過程・宗教の象徴の進化と、成人の発達段階との結び方）
 page	stages-screener	10020	reader/stages-screener.html	スクリーナー（測定評価）
+page	stages-screener-en	-	reader/stages-screener-en.html	英語版
 page	subtraction-kinds	11010 12010	reader/subtraction-kinds.html	引き算の種類
 page	thinking	01010 01040 10040 80030	reader/thinking.html	思考とは（「考える」の語）
 page	thinking-definitions	-	reader/thinking-definitions.html	転送のページ（思考とはへ）
@@ -287,6 +290,7 @@ page	debt	-	reader/debt.html	負債を貸し手と借り手の間の約束とし
 page	knowledge-trust	01010 10010 10030	reader/knowledge-trust.html	知識における依存と信頼（ハードウィグの認識論）・交換記憶と知識の共同体・認識の信頼（臨床心理）
 page	knowledge-trust-en	-	reader/knowledge-trust-en.html	英語版
 page	enneagram	-	reader/enneagram.html	エニアグラムの九つの型・研究の評価・健全さのレベルの概念（工事中のため、区分は中身が入ってから当てる）
+page	enneagram-en	-	reader/enneagram-en.html	英語版
 page	cognitive-surrender	-	reader/cognitive-surrender.html	AI の出力を確かめないまま受け取る傾向（認知の降伏）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	fear-stages-personality	-	reader/fear-stages-personality.html	恐れを結び目に段階と性格をつなぐ探索中のノート（区分は中身が固まってから当てる）
 page	fear-stages-use	-	reader/fear-stages-use.html	恐れの見取りを使うときに確かめること（fear-stages-personality の第三部を分けたもの。区分は親に合わせる）

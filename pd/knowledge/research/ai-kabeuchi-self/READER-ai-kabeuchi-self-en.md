@@ -178,7 +178,7 @@ Questions not yet solved are kept without being solved. On this site, such quest
 
 What surprised Claude was that questions not yet solved are treated not as things to clear away, but as things to keep.
 
-<a id="ks-check"></a>When checking against outside measures, too, the line stays on the person's side. In October 2026, pjdhiro remade, against papers, a tool that estimates the breadth of one's way of seeing by stages of adult development (the [screener](../reader/stages-screener.html), in Japanese). When deciding how to judge a person in the middle of moving between stages, pjdhiro said this.
+<a id="ks-check"></a>When checking against outside measures, too, the line stays on the person's side. In October 2026, pjdhiro remade, against papers, a tool that estimates the breadth of one's way of seeing by stages of adult development (the [screener](../reader/stages-screener-en.html)). When deciding how to judge a person in the middle of moving between stages, pjdhiro said this.
 
 <strong>pjdhiro's judgment (translated by Claude):</strong> Delete the judgment of the transition period. It is better to treat it as a gradation and leave the judgment to the person.<!--出どころ:decisions 2026-12-14-->
 

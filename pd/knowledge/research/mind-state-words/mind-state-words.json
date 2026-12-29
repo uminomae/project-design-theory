@@ -8909,6 +8909,76 @@
         }
       ]
     },
+    "emotion-naming-en": {
+      "about": "emotion-naming の英語版（2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How feelings are put into words",
+          "type": "items",
+          "key": "naming"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "naming": [
+            "sp-emo-2"
+          ],
+          "label": "Self-protective"
+        },
+        {
+          "stage": "conformist",
+          "naming": [
+            "conf-emo-2",
+            "conf-emo-1"
+          ],
+          "label": "Conformist"
+        },
+        {
+          "stage": "expert",
+          "naming": [
+            "exp-emo-1"
+          ],
+          "label": "Expert"
+        },
+        {
+          "stage": "achiever",
+          "naming": [
+            "ach-emo-1",
+            "ach-emo-2"
+          ],
+          "label": "Achiever"
+        },
+        {
+          "stage": "pluralist",
+          "naming": [
+            "plu-emo-2"
+          ],
+          "label": "Pluralist"
+        },
+        {
+          "stage": "strategist",
+          "naming": [
+            "str-emo-1",
+            "str-emo-2"
+          ],
+          "label": "Strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "naming": [
+            "ca-emo-2"
+          ],
+          "label": "Construct-aware / Ego-aware"
+        }
+      ]
+    },
     "method-service-design-12": {
       "about": "サービス設計12箇条の第1条で、「何が必要ですか」と聞かれて「特に無い」と返した人に、段階ごとにどんな気持ちがありうるか。問いと答えは Claude が置いたもの。根拠は原典の記述、右の列は Claude の推測。まとめのページには出さない",
       "page_check": "none",

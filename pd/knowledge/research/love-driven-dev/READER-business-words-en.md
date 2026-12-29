@@ -227,7 +227,7 @@ Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *Americ
 
 </details>
 
-To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages.html) (in Japanese).
+To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages-en.html).
 
 <a id="ldd-negative-capability"></a>
 
