@@ -13,14 +13,14 @@ date: 2026-12-29
 <p>Outline: the page starts from a provisional definition and goes on to the connection with information processing, which processes signals.</p>
 </div>
 
-The side that receives signals and processes them is on the following pages.
+The processing that receives these signals is on the following pages.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="information-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, containing the two aspects.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Information Processing?</span><span class="reader-linkcard__sub">Looks at the processing that receives a signal, decodes it, changes it into another form and passes it on, taking in both of its aspects, symbolic information processing and emotional processing.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="symbolic-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Symbolic Information Processing?</span><span class="reader-linkcard__sub">Looks at the aspect seen mainly from the side of symbols, all the way from input to output.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Symbolic Information Processing?</span><span class="reader-linkcard__sub">Looks, all the way from input to output, at information processing seen mainly from the side of symbols.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="emotional-processing-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Emotional Processing?</span><span class="reader-linkcard__sub">Looks at what emotional processing receives, what it does and what it passes on, all the way from input to output.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-en.html</span></span>
@@ -42,7 +42,7 @@ The side that receives signals and processes them is on the following pages.
 | Item | Content |
 |---|---|
 | Definition on this page | Everything that flows through the body and can be treated like a signal. It includes neurotransmitters, hormones and the workings of the brain and nerves, and also the signals that convey visual and auditory information. A symbol is what results when the brain has interpreted such a signal |
-| This page's viewpoint | Seen from the side of what is received by the processing described in "What Is Information Processing" |
+| This page's viewpoint | Looks at the signal as what information processing receives (the processing itself is in "What Is Information Processing") |
 | Conditions where it works | 🚧 Under construction |
 
 </div>
@@ -57,7 +57,7 @@ The side that receives signals and processes them is on the following pages.
 
 **A signal is everything that flows through the body and can be treated like a signal. Neurotransmitters and hormones, the workings of the brain and nerves, and the signals that convey visual and auditory information are all included.**
 
-pjdhiro does not place symbols (words, numbers, figures) as signals themselves. pjdhiro pictures it as the brain interpreting, as symbols, the signals that convey visual and auditory information.
+pjdhiro does not place symbols (words, numbers, diagrams) as signals themselves. pjdhiro pictures it as the brain interpreting, as symbols, the signals that convey visual and auditory information.
 
 The examples are not limited to those given here. When something that can be treated like a signal is found, it will be added.
 
@@ -67,15 +67,15 @@ The examples are not limited to those given here. When something that can be tre
 
 <a id="sg-sayings"></a>The word signal has been used with attention to different places in different fields. Here the page looks at four uses: communication engineering, the physiology of nerves, communication among living things, and economics. As for hormones, the person who named them called them "messengers", not "signals". Since this site's provisional definition includes them among signals, they are placed after nerves.
 
-**Communication engineering: a form that can be sent over a channel.** In a paper of 1948, Claude Shannon divided a communication system into five parts. The transmitter changes the message one wants to send into a form that can be sent over the channel. That changed form is the signal. The receiver reconstructs the message from the signal. Here the message and the signal are different things. The five parts are in "[What Is Information Processing](information-processing-en.html#ip-shannon)".
+**Communication engineering: a form that can be sent over a channel.** In a paper of 1948, Claude Shannon divided a communication system into five parts. The transmitter changes the message one wants to send into a form that can be sent over the channel. That changed form is the signal. The receiver ordinarily reverses the transmitter's operation and reconstructs the message from the signal. Here the message and the signal are different things. The five parts are in "[What Is Information Processing](information-processing-en.html#ip-shannon)".
 
-**The physiology of nerves: impulses that travel along nerve fibers.** Edgar Adrian opened his Nobel lecture of 1932 by saying that the sense organs respond to changes in the environment and send messages, or signals, to the central nervous system. According to Adrian, a single nerve fiber can convey only a succession of brief impulses. The size of the impulses does not change. What can be changed is only their frequency and their number. In the body, what travels along many fibers works in combination.
+**The physiology of nerves: impulses that travel along nerve fibers.** Edgar Adrian opened his Nobel lecture of 1932 by saying that the sense organs respond to certain changes in the environment and send messages, or signals, to the central nervous system. According to Adrian, a single nerve fiber can convey only a succession of brief impulses. The size of the impulses does not change. What can be changed is only their frequency and their number. In the body, what travels along many fibers works in combination.
 
 **Hormones: chemical messengers carried by the bloodstream.** In lectures of 1905, the physiologist Ernest Starling used the term chemical messengers for substances that speed from cell to cell along the bloodstream and coordinate the activity and growth of different parts of the body. He then proposed calling them "hormones". The name was taken from a Greek word meaning to arouse. Hormones are carried from the organ where they are made to the organ on which they act.
 
-**Communication among living things: acts and forms that evolved so as to move others.** In a review of 2008, Tom Scott-Phillips, a researcher on the evolution of language, defined a signal by three conditions. It affects the behavior of another organism. It evolved because of that effect. And the response on the receiving side has also evolved to be affected by it. What lacks the second is called a cue and what lacks the third is called coercion, and both are told apart from signals. For example, the body size of a predator can be useful news for its prey, but it is an example of a cue, not of a signal. This definition does not include carrying information as a condition.
+**Communication among living things: acts and structures that evolved to influence others.** In a review of 2008, Tom Scott-Phillips, a researcher on the evolution of language, defined a signal by three conditions. It affects the behavior of another organism. It evolved because of that effect. And it is effective because the response on the receiving side has also evolved to be affected by it. What meets the first and the third but not the second is called a cue, what meets the first and the second but not the third is called coercion, and both are told apart from signals. For example, the body size of a predator can be useful news for its prey, but it is an example of a cue, not of a signal. This definition does not include carrying information as a condition.
 
-**Economics: something that keeps passing from the side with more information to the side with less.** In his Nobel lecture of 2001, the economist Michael Spence looks back and says that, in markets where people do not hold the same information, he used the word signal for what continues to carry information from the seller to the buyer. Spence's example is education in the job market. Ability, which the employer cannot see, is conveyed by the applicant through education, which can be seen. Signals are held to be things that people do, that are visible, and that are made with conveying as one of their purposes.
+**Economics: what keeps carrying information from the side with more of it to the side with less.** In his Nobel lecture of 2001, the economist Michael Spence looks back and says that, in markets where people do not hold the same information, he used the word signal for what, in equilibrium, persistently carries information from the seller to the buyer. Spence's example is education in the job market. Ability, which the employer cannot see, is conveyed by the applicant through education, which the model assumes can be seen. Signals are held to be things that people do, that are visible, and that are designed in part to communicate.
 
 This site's provisional definition looks at what flows through the body. Nerve impulses and hormones fall within it. The signals of communication engineering, of communication among living things and of economics pass between a person and machines, other organisms or other people, so they do not fall within it as they are.
 
@@ -122,7 +122,7 @@ This site's provisional definition looks at what flows through the body. Nerve i
 <!--OPEN-->
 
 - Where is the border between what can be treated like a signal and what cannot?
-- From where do things that come from outside the body (light and sound) become signals within the body?
+- At what point do things that come from outside the body (light and sound) become signals within the body?
 - Where is the border between where the brain interprets signals as symbols and where it does not?
 
 ## How this page was made
@@ -137,6 +137,6 @@ These are the sources for the chapter "How has a signal been described until now
 - Adrian, E. D. (1932). [The activity of the nerve fibres](https://www.nobelprize.org/prizes/medicine/1932/adrian/lecture/). Nobel lecture, December 12, 1932. (Checked against the text on the official Nobel Prize site, a version without page numbers)
 - Starling, E. H. (1905). [The Croonian Lectures on the chemical correlation of the functions of the body](https://archive.org/details/b33415638). (Checked against the text on p.6 of the Internet Archive copy. The original text for the origin of the name is "I excite or arouse")
 - Scott-Phillips, T. C. (2008). [Defining biological communication](https://doi.org/10.1111/j.1420-9101.2007.01497.x). *Journal of Evolutionary Biology* 21(2), 387–395. (Checked against the text in a copy of the publisher's PDF. The definitions of signal, cue and coercion are on pp.388–389; that information is not put into the definition is in the abstract on p.387)
-- Spence, M. (2001). [Signaling in retrospect and the informational structure of markets](https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf). Nobel lecture. (Checked against the text in the PDF on the official Nobel Prize site. That he used the word signal, and the account of signals as things that people do and that are visible, are on p.407 and in note 3; the example of the job market is on p.410)
+- Spence, M. (2001). [Signaling in retrospect and the informational structure of markets](https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf). Nobel lecture. (Checked against the text in the PDF on the official Nobel Prize site. That he used the word signal, and the account of signals as things that people do and that are visible, are on p.407 and in note 3; the example of the job market is on pp.410–411)
 
 🚧 The sources for the other chapters are under construction
