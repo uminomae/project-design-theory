@@ -20,6 +20,8 @@
 <p>書いた図は、一つの読みです。いつ移るかは言えず、外から見て、その人の状態を決めることもできません。</p>
 </div>
 <!--UML:operations ステート | 心の動きを書き表す人 | このページ-->
+<!--UML:caller プロジェクトデザイン-->
+<!--UML:caller サイト-->
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="人と、いまの状態を分ける"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-idea.svg" alt="同じ問い「間に合うか」が、メロスに届く。メロスの中には、いまの状態を入れる枠が一つある。枠には、いつも通り・守っている、などの状態のどれかが入る。いつも通りのときは「ゆっくり歩こう」、守っているときは「おくれて行くだろう」と応じる。" width="640" height="470" loading="lazy"><figcaption>人は同じまま、枠に入る状態が入れ替わります。同じ問いへの応じ方が、状態ごとに変わります。</figcaption></figure>
 
