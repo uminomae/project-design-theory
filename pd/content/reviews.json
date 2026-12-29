@@ -2025,6 +2025,15 @@
         "who": "pjdhiro"
       }
     ],
+    "psyche-asis-summary-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "2f35ab3d2cbd9b8fcb8387ddbfc6623cc772942f",
+        "version": "2f35ab3d2",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "psyche-asis-summary.html": [
       {
         "kind": "shikkuri",

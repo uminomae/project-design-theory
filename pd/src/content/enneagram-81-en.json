@@ -125,17 +125,17 @@
       "Dictates the fix",
       "Redoes others' work",
       "Cuts off over one slip",
-      "Keeps erasing one line",
+      "Keeps erasing the same spot",
       "Throws it all away"
     ],
     [
       "At ease with a no",
       "Says a brief word",
       "Steps in where short-handed",
-      "Always the organizer",
+      "Takes on organizing get-togethers",
       "Does it before asked",
       "Hurt when not invited",
-      "Splits friends apart",
+      "Splits people up and makes them choose",
       "Keeps waiting for replies",
       "Cuts every tie at once"
     ],
@@ -148,14 +148,14 @@
       "Avoids talk of losing",
       "Takes others' work",
       "Cannot leave the rankings",
-      "Wrecks what can't be won"
+      "Ruins it rather than lose"
     ],
     [
       "Savors ordinary days",
       "Waits for the right words",
       "Offers another view",
-      "Puts a mark on everything",
-      "Goes quiet to be noticed",
+      "Puts a personal mark on things",
+      "Goes quiet, hoping others will sense why",
       "Refuses the usual",
       "Runs down others' joys",
       "Retraces an old remark",
@@ -177,7 +177,7 @@
       "Can voice a worry",
       "Hands out preparations",
       "Looks for precedent",
-      "Tests who is on side",
+      "Tests if someone is on their side",
       "Asks for too many checks",
       "Offers up a colleague",
       "Goes back to check the lock",
@@ -236,7 +236,7 @@
       "Takes on the snacks and the planning, and is always in the circle. Feels relieved each time one's name is called.",
       "Finishes the other person's task before being asked. The other person has no chance to say no.",
       "Stiffens on hearing of a gathering held without them. From the next day, brings twice as many snacks.",
-      "When someone relies on another person, passes on bad stories about that person. Tries to force a choice between the two.",
+      "When someone turns to another person for help, passes on bad stories about that person. Tries to make them choose: me or that person.",
       "Checks many times a day for a reply. Sends message after message when it is slow to come.",
       "Becomes convinced of being unwanted and cuts off the people held dear. Support from others is needed at once."
     ],
@@ -245,7 +245,7 @@
       "Gives an unfamiliar job a try first. If it does not work, changes the method and tries again.",
       "Shows finished work along with the names of those who took part. Asked for the knack, hands over the whole procedure.",
       "Pins the target figure above the desk and checks it each morning. Thinks about progress even on days off.",
-      "Starts with the work the bosses will see and puts off the rest. Changes which results to mention for each listener.",
+      "Starts with the work the bosses will see and leaves less visible work for later. Changes which results to mention for each listener.",
       "When a loss comes up, brings out the result of another contest. Announces the next big goal without a pause.",
       "Presents what a colleague made as one's own result. Changes the subject when it is pointed out.",
       "Opens the ranking or rating screen again and again. When it drops, goes without sleep to win it back.",
@@ -271,7 +271,7 @@
       "Answers a short question with a thick file. Says to come back after reading it and gives no answer there.",
       "Walks on without helping those who say they do not understand. Drops promised work without a word.",
       "Redoes a correct calculation over and over. Once one thing is checked, looks for the next thing to check.",
-      "Throws out years of notes and tools as useless. Support from others is needed at once."
+      "Throws out the notes and tools built up so far as useless. Support from others is needed at once."
     ],
     [
       "Makes the call and takes it on even with no precedent. When it goes wrong, says so and asks for advice.",
@@ -285,14 +285,14 @@
       "Destroys the people and places relied on before they can be lost. Support from others is needed at once."
     ],
     [
-      "Lets an empty hour pass without filling it. Listens to a painful story without changing the subject.",
+      "Lets time when nothing happens pass without filling it. Listens to a painful story without changing the subject.",
       "Finds one interesting thing even in an unwelcome job. Starts from there.",
       "Offers an idea people want to try when the mood has grown heavy. Sees it through to the end.",
       "Writes something into every empty space at once. Talks about the next appointment during this one.",
       "Moves on with a joke when talk turns difficult. The other person leaves without having said it.",
       "Plans a larger event than before after a disappointment. Will not scale it down even when short of hands.",
       "Goes out and leaves tiresome work to someone else. Does not reply even when people are waiting.",
-      "Keeps meeting people even on sleepless days. Opens a screen the moment it is quiet.",
+      "Keeps up plans to meet people even on sleepy days. Opens a screen as soon as it is quiet and no one else is there.",
       "Lets go of job and home at once to get away from distress. Support from others is needed at once."
     ],
     [
@@ -307,7 +307,7 @@
       "Sends off even the last ally who stayed. Support from others is needed at once."
     ],
     [
-      "Says in one's own words what to eat and what to do. Can stay in the room when opinions split.",
+      "Says in one's own words what one wants, from what to eat to what to do. Can stay in the room when opinions split.",
       "Waits without cutting in until the other person has finished. Is not flustered by a long silence.",
       "Writes out two differing opinions at the same size. Puts one's own beside them.",
       "Searches for a halfway plan when opinions split. Does not say which one seems best, even when asked.",
