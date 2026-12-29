@@ -108,7 +108,7 @@
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトのデザインパターン：ステート <span class="reader-version" data-reader-version="1.023" title="版。直すたびに 0.001 上がります">ver. 1.023</span></h1>
+                <h1>プロジェクトのデザインパターン：ステート <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
                 <p class="reader-subtitle">人と、いまの状態を、分けて書く</p>
             </header>
             <article class="reader-article prose-block">
@@ -253,8 +253,8 @@
 <p>「あの人は怒りっぽい」と書くと、怒らなかった日のことが抜け落ちます。何があると怒り、何があるとほどけるのかも、書く所がありません。</p>
 <p>逆に、起きたことを全部、場面ごとの場合分けで書くと、長くなって追えなくなります。</p>
 <h3 id="ソフトウェアでは状態ごとに分けて書く">ソフトウェアでは、状態ごとに分けて書く</h3>
-<p>ステートのねらいを、大学の授業の資料は、中の状態が変わったときに振る舞いを変えられるようにすること、と説明しています。外からは、別の種類のものに変わったように見えます。例に挙がるのは、通信のつながりです。つながっているときと、閉じているときとで、同じ「開く」「閉じる」への応じ方が違います（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 95 枚目）。</p>
-<p>別の大学の資料は、うれしさを二つ挙げています。長い場合分けが減ることと、状態の移り方が見えるようになることです（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 4 頁）。</p>
+<p>ステートのねらいを、大学の授業の資料は、中の状態が変わったときに振る舞いを変えられるようにすること、と説明しています。外からは、別の種類のものに変わったように見えます。例に挙がるのは、通信のつながりです。つながっているときと、閉じているときとで、同じ「開く」「閉じる」への応じ方が違います（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 95・97 枚目）。</p>
+<p>別の大学の資料は、うれしさを三つ挙げています。直しやすく保てること、長い場合分けが減ること、状態の移り方が見えるようになることです（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 4 頁）。</p>
 <h3 id="心の動きに読み替える">心の動きに、読み替える</h3>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>ソフトウェアのステート</th><th>心の動きでは</th></tr></thead><tbody>
 <tr><td data-label="ソフトウェアのステート">持ち主と、状態を、別々に書く</td><td data-label="心の動きでは">人と、いまの状態を、別々に書く</td></tr>
@@ -292,7 +292,7 @@
 </ul>
 <h3 id="ほかのパターンとどう組めるか">ほかのパターンと、どう組めるか</h3>
 <ul>
-<li><strong>ストラテジー：</strong> 形はよく似ています。ストラテジーは、同じ目当てに届くやり方を差し替えます。ステートでは、状態が次の状態へ移っていきます（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 96 枚目）。やり方を選ぶ話なら前者、応じ方が変わってしまう話なら後者が合います。</li>
+<li><strong>ストラテジー：</strong> 形はよく似ています。ストラテジーは、同じ目当てに届くやり方を差し替えます（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 7 頁）。ステートでは、状態が次の状態へ移っていきます（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 96 枚目）。やり方を選ぶ話なら前者、応じ方が変わってしまう話なら後者が合います。</li>
 <li><strong>アダプター：</strong> 二人の状態が違って言葉がかみ合わないときは、間に対応の表を置けます（「<a href="project-pattern-adapter.html">アダプター</a>」）。</li>
 <li><strong>ファサード：</strong> 図が込み入ってきたら、手前に入口を一つ付けられます（「<a href="project-pattern-facade.html">ファサード</a>」）。</li>
 </ul>
@@ -466,7 +466,7 @@
 <tr><td data-label="場面">川の前で、泣いて願う</td><td data-label="状態">揺れている</td><td data-label="囚われ">中くらい。つらさを、遠ざけていない</td><td data-label="耐性">ぎりぎり。うずくまる</td><td data-label="圧">橋が無い。「あの佳い友達が、私のために死ぬ」</td><td data-label="支え">ゼウスに願うが、川は鎮まらない</td></tr>
 <tr><td data-label="場面">峠の下で、投げ出す</td><td data-label="状態">守っている</td><td data-label="囚われ">強い。「これが、私の定った運命なのかも知れない」</td><td data-label="耐性">尽きる</td><td data-label="圧">日没と、友の命。耐性を超える</td><td data-label="支え">活用していない</td></tr>
 <tr><td data-label="場面">泉のあと、走り出す</td><td data-label="状態">守っている</td><td data-label="囚われ">強いまま。「悪い夢だ。忘れてしまえ」</td><td data-label="耐性">水と眠りで戻る。「私は、信じられている」</td><td data-label="圧">日没が迫る。耐性に収まり、走れている</td><td data-label="支え">湧き水を飲む</td></tr>
-<tr><td data-label="場面">夕日の中を走る</td><td data-label="状態">抱えている</td><td data-label="囚われ">強くは見えない。「間に合わぬは問題でない」</td><td data-label="耐性">体は尽きかける。信じられていることが効く</td><td data-label="圧">もう駄目だと言われる。それでも、走れている</td><td data-label="支え">「信じられているから走るのだ」</td></tr>
+<tr><td data-label="場面">夕日の中を走る</td><td data-label="状態">抱えている</td><td data-label="囚われ">強くは見えない。「間に合う、間に合わぬは問題でないのだ」</td><td data-label="耐性">体は尽きかける。信じられていることが効く</td><td data-label="圧">もう駄目だと言われる。それでも、走れている</td><td data-label="支え">「信じられているから走るのだ」</td></tr>
 <tr><td data-label="場面">刑場で、友に打ち明ける</td><td data-label="状態">→ 変わっている</td><td data-label="囚われ">さらに、ゆるむ。「悪い夢を見た」</td><td data-label="耐性">使い果たしている</td><td data-label="圧">間に合い、解けている</td><td data-label="支え">友に話し、友が受けとめる</td></tr>
 </tbody></table></div></div></div>
 <!--/CORE:メロス-->
@@ -475,7 +475,7 @@
 <p>それぞれの状態を、こう読んだ理由は次のとおりです。</p>
 <ul>
 <li><strong>朝から峠までは、おおむね、いつも通り。</strong> 村を出た所と川の前では揺れますが、つらさを遠ざけてはいません。間に合うと思っていて、「ゆっくり歩こう」と歌いながら歩きます。濁流は泳ぎ切り、山賊も打ち倒します。ただ、耐性は減っていきます。</li>
-<li><strong>峠の下では、守っている。</strong> 「私は不信の徒では無い」と自分をかばい、最後は運命のせいにして投げ出します。裏切り者になる苦しさから、自分を守っている、と読みました。</li>
+<li><strong>峠の下では、守っている。</strong> 「私は不信の徒では無い」と自分をかばい、運命のせいにして、投げ出します。裏切り者になる苦しさから、自分を守っている、と読みました。</li>
 <li><strong>泉のあとは、まだ守っている。</strong> 水と眠りで力は戻り、走れています。それでも、投げ出しかけたことは「悪い夢だ。忘れてしまえ」と遠ざけています。</li>
 <li><strong>夕日の中では、抱えている。</strong> もう駄目だと言われ、「胸の張り裂ける思いで」夕日を見つめながら、走るのをやめません。つらさを遠ざけずに、持ったまま走っています。守りに囚われているようには見えません。ただ、投げ出しかけたことは、まだ誰にも話していません。</li>
 <li><strong>はっきりゆるんだのは、刑場。</strong> 投げ出しかけたことを隠さず、自分から友に話し、友が受けとめます。</li>
@@ -486,7 +486,7 @@
 <tr><td data-label="短い出来事">川に飛び込む</td><td data-label="そこで見た値">圧が耐性に迫るが、泳ぎ切る</td><td data-label="そこでの段">束まで</td><td data-label="持ち帰る値">耐性が減る</td><td data-label="戻って見た、長い流れの段">波のまま</td></tr>
 <tr><td data-label="短い出来事">峠の下で、投げ出す</td><td data-label="そこで見た値">圧が耐性を超え、囚われが強まる</td><td data-label="そこでの段">縁で止まる。「私は不信の徒では無い」と「私は友を欺いた」がぶつかる</td><td data-label="持ち帰る値">囚われが強い。耐性は尽きた</td><td data-label="戻って見た、長い流れの段"><b>縁へ移る</b></td></tr>
 <tr><td data-label="短い出来事">泉の水を飲む</td><td data-label="そこで見た値">耐性が戻る。囚われは強いまま</td><td data-label="そこでの段">束まで。ただし「忘れてしまえ」が残る</td><td data-label="持ち帰る値">耐性が戻る</td><td data-label="戻って見た、長い流れの段">縁のまま</td></tr>
-<tr><td data-label="短い出来事">友の弟子に、もう駄目だと言われる</td><td data-label="そこで見た値">圧は大きいが、囚われは強く見えなくなる</td><td data-label="そこでの段">束まで。「間に合わぬは問題でないのだ」</td><td data-label="持ち帰る値">囚われが中くらいになる</td><td data-label="戻って見た、長い流れの段"><b>渦へ移る</b></td></tr>
+<tr><td data-label="短い出来事">友の弟子に、もう駄目だと言われる</td><td data-label="そこで見た値">圧は大きいが、囚われは強く見えなくなる</td><td data-label="そこでの段">束まで。「間に合う、間に合わぬは問題でないのだ」</td><td data-label="持ち帰る値">囚われが中くらいになる</td><td data-label="戻って見た、長い流れの段"><b>渦へ移る</b></td></tr>
 <tr><td data-label="短い出来事">刑場で、打ち明ける</td><td data-label="そこで見た値">友を支えに、囚われがゆるむ</td><td data-label="そこでの段">束まで。二人で「ひしと抱き合い」</td><td data-label="持ち帰る値">囚われがさらにゆるむ</td><td data-label="戻って見た、長い流れの段"><b>束へ移る</b></td></tr>
 </tbody></table></div></div></div>
 
