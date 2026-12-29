@@ -109,7 +109,7 @@
                 注記：「創造の5段階にあてはめると」「段階によって、どう受け取られるか」の二章と、名前をだれが初めに使ったかは、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">作る前に置いたテストが、次の一歩を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -196,15 +196,17 @@
 <text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">期待どおりに動くかを確かめる</text>
 <polyline points="574.9,204 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1105.1,234 1144,234 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1105.1,214 1130,214 1130,68 1154.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,68 L1154.0,76.0 L1154.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#段階によってどう受け取られるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="120" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1105.1,234 1144,234 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1105.1,214 1130,214 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,485 840.0,465.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,449 L848.0,465.0 L832.0,465.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="477" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="485" x2="1275.0" y2="485" stroke="#6d28d9" stroke-width="2"/>
@@ -384,7 +386,43 @@
 <p>作る前にテストを書くことは、この名前より古くからありました。ラーマンとバシリは、くり返しながら少しずつ作るやり方の歴史をまとめています。くり返すやり方のもとは、1930 年代の品質管理の仕事で、1950 年代の飛行機 X-15 の開発でも使われました。その経験を持つ人の一部が、アメリカの有人宇宙飛行のマーキュリー計画に加わります。1960 年代の初めのこの計画では、ソフトウェアを、半日ほどの短い反復で作っていました。小さく足すたびに、その前にテストを計画して書いていました。</p>
 <p>反対する論も出ました。デイヴィッド・ハイネマイヤー・ハンソンは、2014 年に「TDD is dead. Long live testing.」という記事を書いています。テストを先に書くことは設計を傷めるとして退け、自動のテストは残しています。</p>
 <p>六日後の続きの記事では、代わりに何で決めるかを書いています。テストのしにくさが設計のまずさを指すことはある、と認めたうえで、設計が良くなったかは、前より明快になったかで見ます。テストに設計を導かせるのでなく、設計にテストを導かせる、とも書いています。どの層を厚くテストするかは設計が示す、という意味です。テストは、設計に満足してから足せばよい、という立場です。</p>
-<p>「テスト駆動開発」という名前をだれが初めに使ったかは、🚧 工事中です。</p>
+<p><a id="tdd-name"></a>「テスト駆動開発」という名前を、だれが初めに使ったかは、確かめられませんでした。ネット上の議論の場に残る書き込みを、英語の test-driven という言い方でたどると、次の順で見つかります。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>いつ</th>
+<th>見つかった言い方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="いつ">2000 年 8 月</td>
+<td data-label="見つかった言い方">test driven programming（テスト駆動のプログラミング）と、test driven design（テスト駆動の設計）</td>
+</tr>
+<tr>
+<td data-label="いつ">2001 年 10 月</td>
+<td data-label="見つかった言い方">Test Driven Development（テスト駆動開発）。二人が、別々の場で使っている</td>
+</tr>
+<tr>
+<td data-label="いつ">2002 年 2 月</td>
+<td data-label="見つかった言い方">この名前を付けた、議論のためのグループができる</td>
+</tr>
+<tr>
+<td data-label="いつ">2002 年 11 月</td>
+<td data-label="見つかった言い方">ベックの教科書が、題に使う</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>2001 年の二人は、どちらも名前の説明をせずに使っています。それより前から、知られていた名前なのかもしれません。ベックが名付けたと書いた当時の記録も、見つかりませんでした。先に引いた「再発見」は、やり方の話で、名前の話ではありません。</p>
+<details class="acc"><summary>注 — 調べた範囲</summary>
+
+<p>調べたのは、Usenet（当時の掲示板の網）の一部、プログラマの共同のメモ帳 C2 Wiki の 2002 年の控え、Yahoo! のグループの控え、ベックの教科書の序文と謝辞です。Smalltalk という言語の掲示板と、Yahoo! にあったエクストリーム・プログラミングのグループの書き込みは、読めませんでした。もっと早い例が、そこにあるかもしれません。</p>
+</details>
+
 </div></details><details class="sec" id="なぜテスト駆動開発という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、テスト駆動開発という語が切り出されたのか</h2></summary><div class="secbody">
 
 
@@ -940,7 +978,54 @@
 
 <figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中です。</p>
+<p><a id="tdd-five"></a>テストを一つ置いてから、それが通って次へ移るまでは、「<a href="https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html">創造の5段階</a>」（場・波・縁・渦・束）の過程として読めるかもしれません。電卓に足し算を足す所で、当ててみます。当てたのは Claude です。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>五段階</th>
+<th>テスト駆動開発では</th>
+<th>電卓では</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="五段階">場</td>
+<td data-label="テスト駆動開発では">いま動いているもの。前に置いたテストは、全部通っている</td>
+<td data-label="電卓では">数を入れると、画面に出る</td>
+</tr>
+<tr>
+<td data-label="五段階">波</td>
+<td data-label="テスト駆動開発では">まだ無いものが、一つほしくなる</td>
+<td data-label="電卓では">足し算もしたい</td>
+</tr>
+<tr>
+<td data-label="五段階">縁</td>
+<td data-label="テスト駆動開発では">先に決めた結果と、実際とが、食い違って向かい合う</td>
+<td data-label="電卓では">5 が出てほしいのに、出ない</td>
+</tr>
+<tr>
+<td data-label="五段階">渦</td>
+<td data-label="テスト駆動開発では">決めた結果に合うものが、一つのまとまりとして動き出す</td>
+<td data-label="電卓では">2 と 3 を入れると、5 が出る</td>
+</tr>
+<tr>
+<td data-label="五段階">束</td>
+<td data-label="テスト駆動開発では">前のテストと新しいテストが、そろって通る。それが次の場になる</td>
+<td data-label="電卓では">数も出るし、足し算もできる。次は引き算に進める</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>先にテストを置くことは、この見方では、食い違いを作る前に見えるようにすることに当たります。作っていて行き詰まったときは、いまどこにいるかを見る手がかりになるかもしれません。</p>
+<ul>
+<li><strong>食い違いが見えないとき：</strong>どうなれば合っているかを、まだ決めていないのかもしれません。</li>
+<li><strong>食い違ったまま動かないとき：</strong>一度に決めたことが、大きすぎるのかもしれません。</li>
+<li><strong>前に通ったテストが、また合わなくなったとき：</strong>新しいものが、前からあるものと食い違っています。もう一度、縁にいると読めます。</li>
+</ul>
+<p>段は、順を踏んでいるようにも、同時に起きているようにも見えます。置いたテストが初めから通り、食い違いが出ないこともあります。食い違いが解けず、作るのをやめることもあります。</p>
 </div></details><details class="sec" id="プロジェクトデザインの中でどこにつながるか" open><summary><h2 class="sec-h2">プロジェクトデザインの中で、どこにつながるか</h2></summary><div class="secbody">
 
 
@@ -949,8 +1034,72 @@
 </div></details><details class="sec" id="段階によってどう受け取られるか" open><summary><h2 class="sec-h2">段階によって、どう受け取られるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の目次</a>で見られます。</p>
+<p><a id="tdd-stages"></a>「作る前にテストを書こう」と人から勧められたとき、それが何として受け取られるかは、人の発達の段階によって違うのかもしれません。</p>
+<p>ここからは、このページの推測です。根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
+<div id="tdd-stages-table" data-peek-title="「テスト駆動開発」の受け取られ方">
+
+<div class="tablefit ks-stack cases even">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>「テスト駆動開発」の受け取られ方と例（推測）</th>
+<th>根拠にした原典の記述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote>自己保護</a></td>
+<td data-label="「テスト駆動開発」の受け取られ方と例（推測）">失敗の印が出るたびに、自分が責められる材料が増えるように聞こえるのかもしれない。使うのは、書かないと困ることになるときになりそう。<br>例：「合わない」と出た画面を、人に見られる前に消す</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">目先の得か罰を避けるために守る</a>（p.25）<br><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">知られるほどつけこまれる</a>（p.26）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote>順応</a></td>
+<td data-label="「テスト駆動開発」の受け取られ方と例（推測）">「先にテストを書く」という決まりとして受け取られるのかもしれない。何を確かめるかより、皆と同じ手順で書いていることが安心になりそう。<br>例：「何個書けばいいですか」と先に聞く</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">規則を問わずに従う</a>（p.32）<br><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">はっきりした指示を好む</a>（p.34）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-expert" data-peek-remote>専門家</a></td>
+<td data-label="「テスト駆動開発」の受け取られ方と例（推測）">ただ一つの正しい手順として受け取られ、磨き上げる技になるのかもしれない。順番が違うものを、テスト駆動開発ではないと正すことも起こりそう。<br>例：後からテストを書いた人に、「それはテスト駆動開発ではない」と言う</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">唯一の正しいやり方</a>（pp.37–38）<br><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">手順を磨き、効率を上げる</a>（p.38）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote>達成者</a></td>
+<td data-label="「テスト駆動開発」の受け取られ方と例（推測）">やり直しを減らして、目標に早く着くための道具として受け取られるのかもしれない。効き目を数で確かめ、見合わなければやめそう。<br>例：ひと月試し、不具合の数が減ったかを見る</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">良い結果で報われる</a>（p.45）<br><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">知識と測定と予測で統制する</a>（p.50）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote>多元</a></td>
+<td data-label="「テスト駆動開発」の受け取られ方と例（推測）">何を「合っている」とするかを、誰が決めたのかが気になるのかもしれない。先に答えを決めると、ほかの見方が落ちると感じることもありそう。<br>例：テストを書く前に、「合っているとは、誰にとってか」と話し合う</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">どの見方も等しい</a>（p.53）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">何を問題とするかを見定める</a>（p.56）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote>戦略家</a></td>
+<td data-label="「テスト駆動開発」の受け取られ方と例（推測）">テストで決められる所と、人の判断に任せる所を分けて、場面ごとに選ぶやり方として受け取られるのかもしれない。<br>例：計算の所は先にテストを書き、画面の見た目は人が見て決める</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">いくつもの見方を比べてまとめる</a>（p.66）<br><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">統制できることの限界</a>（p.64）</td>
+</tr>
+<tr>
+<td data-label="段階"><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote>構成への気づき（Construct-aware／Ego-aware）</a></td>
+<td data-label="「テスト駆動開発」の受け取られ方と例（推測）">合う・合わないの線を先に引くこと自体が、人の作った枠として見えるのかもしれない。役に立つと知りながら、その線も問い直しそう。<br>例：全部通ったあとで、「この問いの立て方でよかったか」と話題にする</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">時間も自我も構成物</a>（p.73）<br><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">行き渡った分からなさ</a>（p.76）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「テスト駆動開発」の受け取られ方の表について</summary>
+
+<p>根拠の列は、記述に付けた見出しと、原典の頁です。押すと、その段階の短い要約と見出しの一覧が小窓で開きます。例は、場面を思い描くために Claude が作ったもので、これも推測です。</p>
+<p>根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、規則や正しさ・統制・感情・先の見通しの記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、テスト駆動開発という語の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。例は、作ったものです。推測の列は、同じ行の根拠を「テスト駆動開発」の語に当てた Claude の推測です。一つの段階の中にも、いくつもの受け取り方がありえます。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-test-driven-development">心の状態で誤解される言葉の目次</a>で見られます。</p>
+</div>
+
+<p>同じチームで「テストを先に書く」と決めても、守る決まりとして聞く人と、選べるやり方の一つとして聞く人がいれば、話はすれ違うのかもしれません。</p>
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 
 
@@ -985,6 +1134,8 @@
 <li>和田卓人「<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a>」（2024-03-08）。引いた所：訳者の解説（意味の希薄化、必要だが足りない三つ、呼び名の誤り）</li>
 <li>ISTQB (2024). <em>Certified Tester Foundation Level Syllabus</em> v4.0.1（<a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf">PDF</a>）。引いた所：1.3 節（全部は試せない）、2.1.3 節（テストを先に書く開発、受け入れテスト駆動開発、振る舞い駆動開発。テストが残って、あとの変更を支えること）、4.5.3 節（立場の違う人が先に決めること、手で動かしてもよいこと）</li>
 <li>IEEE Computer Society. <em>Guide to the Software Engineering Body of Knowledge</em> v4.0a（2026）（<a href="https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf">PDF</a>）。引いた所：1 章の受け入れテスト駆動開発の説明、4 章 4.16（テストファースト）、5 章の導入（テストの定義）・1.2.7（テストオラクル）・1.2.8（テストで示せないこと）・2.1.4（受け入れテスト）・2.2.5 と 6.1.2（テスト駆動開発のテスト）</li>
+<li>Usenet の書き込み（Google グループの保存版）。名前の早い例：<a href="https://groups.google.com/g/comp.software.extreme-programming/c/EU7FSxqmnGw/m/IrTqQ5kr6CEJ">test driven programming</a>（2000-08-14）、<a href="https://groups.google.com/g/comp.software.extreme-programming/c/3a14vRk5vsk/m/WMHlyt49PA8J">test driven design</a>（2000-08-23）、<a href="https://groups.google.com/g/comp.object/c/qbPzdu7Qt18/m/kUBFfOC_2Z0J">Peter van Rooijen</a>（2001-10-18）、<a href="https://groups.google.com/g/comp.lang.java.programmer/c/dyE3gKO2pVk/m/o6OjCP0n5VQJ">Dave Astels</a>（2001-10-23）。日付は、日本時間の表示による</li>
+<li>Yahoo! Groups「<a href="http://web.archive.org/web/20020604034649/http://groups.yahoo.com/group/testdrivendevelopment/">testdrivendevelopment</a>」（2002 年 6 月の控え）。引いた所：できた日（2002-02-07）</li>
 <li>Larman, C., &amp; Basili, V. R. (2003). <a href="https://doi.org/10.1109/MC.2003.1204375">Iterative and Incremental Development: A Brief History</a>. <em>Computer</em>, 36(6), 47–56。引いた所：1970 年より前の節</li>
 <li>Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., &amp; Yoo, S. (2015). <a href="https://doi.org/10.1109/TSE.2014.2372785">The Oracle Problem in Software Testing: A Survey</a>. <em>IEEE Transactions on Software Engineering</em>, 41(5), 507–525（<a href="https://earlbarr.com/publications/testoracles.pdf">著者の公開版</a>）。引いた所：1 節・3.1 節（研究の四つの分け方）、6 節の初め（たいていのプログラムに言える基準）、5 節の初め（引き出した基準が移ること）、5.3 節（回帰テスト）</li>
 <li>Feathers, M.「<a href="https://michaelfeathers.silvrback.com/characterization-testing">Characterization Testing</a>」（2016-08-08）。引いた所：今の動きを写し取るテストの書き方、ずるのように思えることと、その値打ち</li>
@@ -1008,6 +1159,7 @@
 <li>Anthropic「<a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a>」（2026-01-09）。引いた所：評価駆動開発の勧め、三種の採点</li>
 <li>Coleman, T.「<a href="https://www.chromatic.com/blog/visual-test-driven-development/">Visual Test Driven Development</a>」（2017-05-04）。引いた所：Visual Testing と Visual TDD の節</li>
 <li>Karac, I., &amp; Turhan, B. (2018). <a href="https://doi.org/10.1109/MS.2018.2801554">What Do We (Really) Know about Test-Driven Development?</a> <em>IEEE Software</em>, 35(4), 81–85。引いた所：p.82（研究のまとめの表）、p.83（間隔と順番の比べ、39 人の研究、自身の実験、12%）、p.84（先に形を考えていたこと、確かな証拠が無いこと）</li>
+<li>Cook-Greuter, S. R. (2013). <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making</a>（著者が公開した刊行前の稿）。引いた所：段階の表に頁を書いた所</li>
 <li>Newcombe, C., Rath, T., Zhang, F., Munteanu, B., Brooker, M., &amp; Deardeuff, M. (2014). Use of Formal Methods at Amazon Web Services. Amazon.com の文書（<a href="https://6826.csail.mit.edu/2019/papers/formal-methods-amazon.pdf">PDF</a>）。引いた所：「First Big Success at Amazon」の節（通り抜けた誤り）、数学の形で設計を書く節</li>
 </ul>
 </div></details>

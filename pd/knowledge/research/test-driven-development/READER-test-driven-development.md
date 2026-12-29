@@ -127,7 +127,26 @@
 
 六日後の続きの記事では、代わりに何で決めるかを書いています。テストのしにくさが設計のまずさを指すことはある、と認めたうえで、設計が良くなったかは、前より明快になったかで見ます。テストに設計を導かせるのでなく、設計にテストを導かせる、とも書いています。どの層を厚くテストするかは設計が示す、という意味です。テストは、設計に満足してから足せばよい、という立場です。
 
-「テスト駆動開発」という名前をだれが初めに使ったかは、🚧 工事中です。
+<a id="tdd-name"></a>「テスト駆動開発」という名前を、だれが初めに使ったかは、確かめられませんでした。ネット上の議論の場に残る書き込みを、英語の test-driven という言い方でたどると、次の順で見つかります。
+
+<div class="tablefit cols-2">
+
+| いつ | 見つかった言い方 |
+|---|---|
+| 2000 年 8 月 | test driven programming（テスト駆動のプログラミング）と、test driven design（テスト駆動の設計） |
+| 2001 年 10 月 | Test Driven Development（テスト駆動開発）。二人が、別々の場で使っている |
+| 2002 年 2 月 | この名前を付けた、議論のためのグループができる |
+| 2002 年 11 月 | ベックの教科書が、題に使う |
+
+</div>
+
+2001 年の二人は、どちらも名前の説明をせずに使っています。それより前から、知られていた名前なのかもしれません。ベックが名付けたと書いた当時の記録も、見つかりませんでした。先に引いた「再発見」は、やり方の話で、名前の話ではありません。
+
+<details><summary>注 — 調べた範囲</summary>
+
+調べたのは、Usenet（当時の掲示板の網）の一部、プログラマの共同のメモ帳 C2 Wiki の 2002 年の控え、Yahoo! のグループの控え、ベックの教科書の序文と謝辞です。Smalltalk という言語の掲示板と、Yahoo! にあったエクストリーム・プログラミングのグループの書き込みは、読めませんでした。もっと早い例が、そこにあるかもしれません。
+
+</details>
 
 ## なぜ、テスト駆動開発という語が切り出されたのか
 
@@ -441,7 +460,27 @@
 <!--CP:five-stages-->
 <!--OPEN-->
 
-🚧 工事中です。
+<a id="tdd-five"></a>テストを一つ置いてから、それが通って次へ移るまでは、「[創造の5段階](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)」（場・波・縁・渦・束）の過程として読めるかもしれません。電卓に足し算を足す所で、当ててみます。当てたのは Claude です。
+
+<div class="tablefit cols-3">
+
+| 五段階 | テスト駆動開発では | 電卓では |
+|---|---|---|
+| 場 | いま動いているもの。前に置いたテストは、全部通っている | 数を入れると、画面に出る |
+| 波 | まだ無いものが、一つほしくなる | 足し算もしたい |
+| 縁 | 先に決めた結果と、実際とが、食い違って向かい合う | 5 が出てほしいのに、出ない |
+| 渦 | 決めた結果に合うものが、一つのまとまりとして動き出す | 2 と 3 を入れると、5 が出る |
+| 束 | 前のテストと新しいテストが、そろって通る。それが次の場になる | 数も出るし、足し算もできる。次は引き算に進める |
+
+</div>
+
+先にテストを置くことは、この見方では、食い違いを作る前に見えるようにすることに当たります。作っていて行き詰まったときは、いまどこにいるかを見る手がかりになるかもしれません。
+
+- <strong>食い違いが見えないとき：</strong>どうなれば合っているかを、まだ決めていないのかもしれません。
+- <strong>食い違ったまま動かないとき：</strong>一度に決めたことが、大きすぎるのかもしれません。
+- <strong>前に通ったテストが、また合わなくなったとき：</strong>新しいものが、前からあるものと食い違っています。もう一度、縁にいると読めます。
+
+段は、順を踏んでいるようにも、同時に起きているようにも見えます。置いたテストが初めから通り、食い違いが出ないこともあります。食い違いが解けず、作るのをやめることもあります。
 
 ## プロジェクトデザインの中で、どこにつながるか
 
@@ -457,7 +496,17 @@
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-🚧 工事中です。
+<a id="tdd-stages"></a>「作る前にテストを書こう」と人から勧められたとき、それが何として受け取られるかは、人の発達の段階によって違うのかもしれません。
+
+ここからは、このページの推測です。根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。
+
+<div id="tdd-stages-table" data-peek-title="「テスト駆動開発」の受け取られ方">
+
+<!--WORD-TABLE:test-driven-development-->
+
+</div>
+
+同じチームで「テストを先に書く」と決めても、守る決まりとして聞く人と、選べるやり方の一つとして聞く人がいれば、話はすれ違うのかもしれません。
 
 ## やり方
 
@@ -505,6 +554,8 @@
 - 和田卓人「[【翻訳】テスト駆動開発の定義](https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck)」（2024-03-08）。引いた所：訳者の解説（意味の希薄化、必要だが足りない三つ、呼び名の誤り）
 - ISTQB (2024). *Certified Tester Foundation Level Syllabus* v4.0.1（[PDF](https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf)）。引いた所：1.3 節（全部は試せない）、2.1.3 節（テストを先に書く開発、受け入れテスト駆動開発、振る舞い駆動開発。テストが残って、あとの変更を支えること）、4.5.3 節（立場の違う人が先に決めること、手で動かしてもよいこと）
 - IEEE Computer Society. *Guide to the Software Engineering Body of Knowledge* v4.0a（2026）（[PDF](https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf)）。引いた所：1 章の受け入れテスト駆動開発の説明、4 章 4.16（テストファースト）、5 章の導入（テストの定義）・1.2.7（テストオラクル）・1.2.8（テストで示せないこと）・2.1.4（受け入れテスト）・2.2.5 と 6.1.2（テスト駆動開発のテスト）
+- Usenet の書き込み（Google グループの保存版）。名前の早い例：[test driven programming](https://groups.google.com/g/comp.software.extreme-programming/c/EU7FSxqmnGw/m/IrTqQ5kr6CEJ)（2000-08-14）、[test driven design](https://groups.google.com/g/comp.software.extreme-programming/c/3a14vRk5vsk/m/WMHlyt49PA8J)（2000-08-23）、[Peter van Rooijen](https://groups.google.com/g/comp.object/c/qbPzdu7Qt18/m/kUBFfOC_2Z0J)（2001-10-18）、[Dave Astels](https://groups.google.com/g/comp.lang.java.programmer/c/dyE3gKO2pVk/m/o6OjCP0n5VQJ)（2001-10-23）。日付は、日本時間の表示による
+- Yahoo! Groups「[testdrivendevelopment](http://web.archive.org/web/20020604034649/http://groups.yahoo.com/group/testdrivendevelopment/)」（2002 年 6 月の控え）。引いた所：できた日（2002-02-07）
 - Larman, C., & Basili, V. R. (2003). [Iterative and Incremental Development: A Brief History](https://doi.org/10.1109/MC.2003.1204375). *Computer*, 36(6), 47–56。引いた所：1970 年より前の節
 - Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., & Yoo, S. (2015). [The Oracle Problem in Software Testing: A Survey](https://doi.org/10.1109/TSE.2014.2372785). *IEEE Transactions on Software Engineering*, 41(5), 507–525（[著者の公開版](https://earlbarr.com/publications/testoracles.pdf)）。引いた所：1 節・3.1 節（研究の四つの分け方）、6 節の初め（たいていのプログラムに言える基準）、5 節の初め（引き出した基準が移ること）、5.3 節（回帰テスト）
 - Feathers, M.「[Characterization Testing](https://michaelfeathers.silvrback.com/characterization-testing)」（2016-08-08）。引いた所：今の動きを写し取るテストの書き方、ずるのように思えることと、その値打ち
@@ -528,4 +579,5 @@
 - Anthropic「[Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)」（2026-01-09）。引いた所：評価駆動開発の勧め、三種の採点
 - Coleman, T.「[Visual Test Driven Development](https://www.chromatic.com/blog/visual-test-driven-development/)」（2017-05-04）。引いた所：Visual Testing と Visual TDD の節
 - Karac, I., & Turhan, B. (2018). [What Do We (Really) Know about Test-Driven Development?](https://doi.org/10.1109/MS.2018.2801554) *IEEE Software*, 35(4), 81–85。引いた所：p.82（研究のまとめの表）、p.83（間隔と順番の比べ、39 人の研究、自身の実験、12%）、p.84（先に形を考えていたこと、確かな証拠が無いこと）
+- Cook-Greuter, S. R. (2013). [Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿）。引いた所：段階の表に頁を書いた所
 - Newcombe, C., Rath, T., Zhang, F., Munteanu, B., Brooker, M., & Deardeuff, M. (2014). Use of Formal Methods at Amazon Web Services. Amazon.com の文書（[PDF](https://6826.csail.mit.edu/2019/papers/formal-methods-amazon.pdf)）。引いた所：「First Big Success at Amazon」の節（通り抜けた誤り）、数学の形で設計を書く節
