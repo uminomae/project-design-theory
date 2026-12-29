@@ -604,7 +604,7 @@
   "reader/acceptance.html": {
    "title": "受容とは",
    "image": "assets/ogp/acceptance.png",
-   "alt": "「受容」のクラスの箱。性質の名は、受け入れるもの・このサイトの一旦の定義・似た面",
+   "alt": "「受容」のクラスの箱。性質の名は、受け入れるもの・このサイトの一旦の定義・似た面・効き。働きの名は、受容する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -655,7 +655,7 @@
   "reader/analogy.html": {
    "title": "類推とは",
    "image": "assets/ogp/analogy.png",
-   "alt": "「類推」のクラスの箱。性質の名は、研究での絞り方・似ている点・系統性",
+   "alt": "「類推」のクラスの箱。性質の名は、研究での絞り方・似ている点・系統性・比べ方の中の位置・思い出しにくさ・答えに使える二つの例を比べる・育ち・仮説が生まれる所。働きの名は、思い出す・対応づける・推測する・一般化する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -679,7 +679,7 @@
   "reader/angle-rotation.html": {
    "title": "角度とは",
    "image": "assets/ogp/angle-rotation.png",
-   "alt": "「角度」のクラスの箱。性質の名は、読み方・凸多角形の外角の和・cos と sin",
+   "alt": "「角度」のクラスの箱。性質の名は、読み方・凸多角形の外角の和・cos と sin・一般角・弧度法・加法定理・古代の言い方・近代の定義の三つの群・ベクトルの角",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -705,7 +705,7 @@
   "reader/anshin.html": {
    "title": "安心とは",
    "image": "assets/ogp/anshin.png",
-   "alt": "「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き",
+   "alt": "「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き。働きの名は、安心する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -768,7 +768,7 @@
   "reader/attention.html": {
    "title": "注意とは",
    "image": "assets/ogp/attention.png",
-   "alt": "「注意」のクラスの箱。性質の名は、一旦の定義・辞書の定義・向き方",
+   "alt": "「注意」のクラスの箱。性質の名は、一旦の定義・辞書の定義・向き方・保ち方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -785,7 +785,7 @@
   "reader/beauty.html": {
    "title": "美とは",
    "image": "assets/ogp/beauty.png",
-   "alt": "「美」のクラスの箱。性質の名は、ありか・脳の働き・考えへの働き",
+   "alt": "「美」のクラスの箱。性質の名は、ありか・脳の働き・考えへの働き・基準・語られ方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -808,7 +808,7 @@
   "reader/blind-men-elephant.html": {
    "title": "群盲象を評すとは",
    "image": "assets/ogp/blind-men-elephant.png",
-   "alt": "「群盲象を評す」のクラスの箱。性質の名は、対象と見方の対応・成り立つ条件",
+   "alt": "「群盲象を評す」のクラスの箱。性質の名は、対象と見方の対応・成り立つ条件。働きの名は、食い違う答えを、並べる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -842,7 +842,7 @@
   "reader/boundary-objects.html": {
    "title": "境界物とは",
    "image": "assets/ogp/boundary-objects.png",
-   "alt": "「境界物」のクラスの箱。性質の名は、住む所・満たすもの・柔らかさ",
+   "alt": "「境界物」のクラスの箱。性質の名は、住む所・満たすもの・柔らかさ・丈夫さ・形・訳す手立て・生まれ方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -939,7 +939,7 @@
   "reader/c4-model.html": {
    "title": "C4 モデルとは",
    "image": "assets/ogp/c4-model.png",
-   "alt": "「C4 モデル」のクラスの箱。性質の名は、段の分け方・記号・狙い",
+   "alt": "「C4 モデル」のクラスの箱。性質の名は、段の分け方・記号・狙い・補う図・勧めること。働きの名は、図を描く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1004,7 +1004,7 @@
   "reader/cognitive-surrender.html": {
    "title": "認知の降伏とは",
    "image": "assets/ogp/cognitive-surrender.png",
-   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・自信",
+   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・自信。働きの名は、降伏する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1021,7 +1021,7 @@
   "reader/compassion.html": {
    "title": "慈悲とは",
    "image": "assets/ogp/compassion.png",
-   "alt": "「慈悲」のクラスの箱。性質の名は、このサイトでの置き所・このサイトで向かう先・このサイトで渡すもの",
+   "alt": "「慈悲」のクラスの箱。性質の名は、このサイトでの置き所・このサイトで向かう先・このサイトで渡すもの。働きの名は、楽を与える・苦を抜く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1080,7 +1080,7 @@
   "reader/comprehension-debt-term.html": {
    "title": "理解負債とは",
    "image": "assets/ogp/comprehension-debt-term.png",
-   "alt": "「理解負債」のクラスの箱。性質の名は、差・早い使い方・AI への当て方",
+   "alt": "「理解負債」のクラスの箱。性質の名は、差・早い使い方・AI への当て方・時間で言う・新しいもの・量で言う",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1118,7 +1118,7 @@
   "reader/conflict.html": {
    "title": "葛藤とは",
    "image": "assets/ogp/conflict.png",
-   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所",
+   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所。働きの名は、葛藤する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1152,7 +1152,7 @@
   "reader/consciousness.html": {
    "title": "意識の定義",
    "image": "assets/ogp/consciousness.png",
-   "alt": "「意識」のクラスの箱。性質の名は、指すもの",
+   "alt": "「意識」のクラスの箱。性質の名は、指すもの。働きの名は、意識を向ける・意識する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1192,7 +1192,7 @@
   "reader/creation-definition.html": {
    "title": "創造の定義",
    "image": "assets/ogp/creation-definition.png",
-   "alt": "「創造」のクラスの箱。性質の名は、新しさに組む条件・辞書の意味",
+   "alt": "「創造」のクラスの箱。性質の名は、新しさに組む条件・辞書の意味。働きの名は、創造する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1306,7 +1306,7 @@
   "reader/creative-thinking.html": {
    "title": "創造的思考とは",
    "image": "assets/ogp/creative-thinking.png",
-   "alt": "「創造的思考」のクラスの箱。性質の名は、向かう先・生まれる過程・仕事のスキル",
+   "alt": "「創造的思考」のクラスの箱。性質の名は、向かう先・生まれる過程・仕事のスキル・二つの思考・四つの段階。働きの名は、考えを生む・考えを確かめる・考えをよくする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1353,7 +1353,7 @@
   "reader/debt.html": {
    "title": "負債とは",
    "image": "assets/ogp/debt.png",
-   "alt": "「負債」のクラスの箱。性質の名は、当事者・約束・線を引く所",
+   "alt": "「負債」のクラスの箱。性質の名は、当事者・約束・線を引く所・取り分",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1404,7 +1404,7 @@
   "reader/decision-making.html": {
    "title": "意思決定とは",
    "image": "assets/ogp/decision-making.png",
-   "alt": "「意思決定」のクラスの箱。性質の名は、一旦の定義・辞書の定義・見る範囲",
+   "alt": "「意思決定」のクラスの箱。性質の名は、一旦の定義・辞書の定義・見る範囲・前の論。働きの名は、意思決定する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1438,7 +1438,7 @@
   "reader/defense-mechanisms.html": {
    "title": "心理的防衛機制とは",
    "image": "assets/ogp/defense-mechanisms.png",
-   "alt": "「心理的防衛機制」のクラスの箱。性質の名は、見え方・守り方の並び・ゆるみ",
+   "alt": "「心理的防衛機制」のクラスの箱。性質の名は、見え方・守り方の並び・ゆるみ。働きの名は、防衛する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1548,7 +1548,7 @@
   "reader/design.html": {
    "title": "デザインとは",
    "image": "assets/ogp/design.png",
-   "alt": "「デザイン」のクラスの箱。性質の名は、向かう先・見た目の形・二つの意味",
+   "alt": "「デザイン」のクラスの箱。性質の名は、向かう先・見た目の形・二つの意味。働きの名は、デザインする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1565,7 +1565,7 @@
   "reader/development.html": {
    "title": "開発とは",
    "image": "assets/ogp/development.png",
-   "alt": "「開発」のクラスの箱。性質の名は、指すもの・辞書の語義",
+   "alt": "「開発」のクラスの箱。性質の名は、指すもの・辞書の語義。働きの名は、開発する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1582,7 +1582,7 @@
   "reader/developmental-stages.html": {
    "title": "自我の発達段階とは",
    "image": "assets/ogp/developmental-stages.png",
-   "alt": "「自我の発達段階」のクラスの箱。性質の名は、組み替わるもの・見分ける所・受け取り",
+   "alt": "「自我の発達段階」のクラスの箱。性質の名は、組み替わるもの・見分ける所・受け取り・視点",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1599,7 +1599,7 @@
   "reader/dita.html": {
    "title": "DITA とは",
    "image": "assets/ogp/dita.png",
-   "alt": "「DITA」のクラスの箱。性質の名は、書く形・単位・出力",
+   "alt": "「DITA」のクラスの箱。性質の名は、書く形・単位・出力・作られた目的・部品。働きの名は、束ねて使い回す・型を派生させる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1616,7 +1616,7 @@
   "reader/effectuation.html": {
    "title": "エフェクチュエーションとは",
    "image": "assets/ogp/effectuation.png",
-   "alt": "「エフェクチュエーション」のクラスの箱。性質の名は、出発点・拠る論理・目標",
+   "alt": "「エフェクチュエーション」のクラスの箱。性質の名は、出発点・拠る論理・目標。働きの名は、手段から選ぶ",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1633,7 +1633,7 @@
   "reader/einstein-rosen-bridge.html": {
    "title": "アインシュタイン＝ローゼン橋とは",
    "image": "assets/ogp/einstein-rosen-bridge.png",
-   "alt": "「アインシュタイン＝ローゼン橋」のクラスの箱。性質の名は、定義・通れるか・1935 年の名",
+   "alt": "「アインシュタイン＝ローゼン橋」のクラスの箱。性質の名は、定義・通れるか・1935 年の名・ER＝EPR",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1650,7 +1650,7 @@
   "reader/emerging-abilities.html": {
    "title": "能力とは：新しく注目されている能力",
    "image": "assets/ogp/emerging-abilities.png",
-   "alt": "「新しく注目されている能力」のクラスの箱。性質の名は、何か・付け直し・組み",
+   "alt": "「新しく注目されている能力」のクラスの箱。性質の名は、何か・付け直し・組み・推論の形の名前・名前の基準",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1700,7 +1700,7 @@
   "reader/emotion.html": {
    "title": "感情とは",
    "image": "assets/ogp/emotion.png",
-   "alt": "「感情」のクラスの箱。性質の名は、関わるもの・種類の起こり・研究の語",
+   "alt": "「感情」のクラスの箱。性質の名は、関わるもの・種類の起こり・研究の語・意識の外・力動",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1721,7 +1721,7 @@
   "reader/emotional-contagion.html": {
    "title": "情動伝染とは",
    "image": "assets/ogp/emotional-contagion.png",
-   "alt": "「情動伝染」のクラスの箱。性質の名は、定義・受けるもの・渡すもの",
+   "alt": "「情動伝染」のクラスの箱。性質の名は、定義・受けるもの・渡すもの。働きの名は、伝染する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1789,7 +1789,7 @@
   "reader/empathy.html": {
    "title": "共感とは",
    "image": "assets/ogp/empathy.png",
-   "alt": "「共感」のクラスの箱。性質の名は、広さ・狭く取ると・広く取ると",
+   "alt": "「共感」のクラスの箱。性質の名は、広さ・狭く取ると・広く取ると・隣に置くもの。働きの名は、共感する・相手の場面に、身を置いて想像する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1824,7 +1824,7 @@
   "reader/enneagram.html": {
    "title": "エニアグラムとは",
    "image": "assets/ogp/enneagram.png",
-   "alt": "「エニアグラム」のクラスの箱。性質の名は、型ごとの中身・囚われ・型の中",
+   "alt": "「エニアグラム」のクラスの箱。性質の名は、型ごとの中身・囚われ・型の中・型ごとの根。働きの名は、性格を描く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1841,7 +1841,7 @@
   "reader/euler-formula.html": {
    "title": "オイラーの式とは",
    "image": "assets/ogp/euler-formula.png",
-   "alt": "「オイラーの式」のクラスの箱。性質の名は、式・指すもの・大きさ 1 の数を掛け続ける",
+   "alt": "「オイラーの式」のクラスの箱。性質の名は、式・指すもの・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1896,7 +1896,7 @@
   "reader/executive-functions.html": {
    "title": "能力とは：実行機能と作業記憶",
    "image": "assets/ogp/executive-functions.png",
-   "alt": "「実行機能と作業記憶」のクラスの箱。性質の名は、筋・実行機能の向き・作業記憶の量",
+   "alt": "「実行機能と作業記憶」のクラスの箱。性質の名は、筋・実行機能の向き・作業記憶の量。働きの名は、切り替える・更新する・抑える",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1920,7 +1920,7 @@
   "reader/falling.html": {
    "title": "Falling とは",
    "image": "assets/ogp/falling.png",
-   "alt": "「Falling」のクラスの箱。性質の名は、本人から・周りから・中身",
+   "alt": "「Falling」のクラスの箱。性質の名は、本人から・周りから・中身・創造の段・渦の前",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1971,7 +1971,7 @@
   "reader/forgiveness-salvation.html": {
    "title": "赦しと救いとは",
    "image": "assets/ogp/forgiveness-salvation.png",
-   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・病の根・罪の置き方",
+   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・病の根・罪の置き方・癒しの時。働きの名は、赦す",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2023,7 +2023,7 @@
   "reader/fundamental-theorem-of-algebra.html": {
    "title": "代数学の基本定理とは",
    "image": "assets/ogp/fundamental-theorem-of-algebra.png",
-   "alt": "「代数学の基本定理」のクラスの箱。性質の名は、言うこと・平面で足りる・数え方",
+   "alt": "「代数学の基本定理」のクラスの箱。性質の名は、言うこと・平面で足りる・数え方・zⁿ = 1 の答え",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2127,7 +2127,7 @@
   "reader/gravity-well.html": {
    "title": "重力の井戸とは",
    "image": "assets/ogp/gravity-well.png",
-   "alt": "「重力の井戸」のクラスの箱。性質の名は、くぼみの深さ・中心は動かない・中心は何もないかに見える",
+   "alt": "「重力の井戸」のクラスの箱。性質の名は、くぼみの深さ・中心は動かない・中心は何もないかに見える・中心は自分から見えない",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2246,7 +2246,7 @@
   "reader/heart-sutra.html": {
    "title": "般若心経とは",
    "image": "assets/ogp/heart-sutra.png",
-   "alt": "「般若心経」のクラスの箱。性質の名は、説くこと・空の中・結び",
+   "alt": "「般若心経」のクラスの箱。性質の名は、説くこと・空の中・結び・形",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2267,7 +2267,7 @@
   "reader/holding.html": {
    "title": "抱持とは",
    "image": "assets/ogp/holding.png",
-   "alt": "「抱持」のクラスの箱。性質の名は、支え",
+   "alt": "「抱持」のクラスの箱。性質の名は、支え。働きの名は、抱持する・分からないことを、分からないまま置く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2313,7 +2313,7 @@
   "reader/hypothesis-thinking.html": {
    "title": "仮説思考とは",
    "image": "assets/ogp/hypothesis-thinking.png",
-   "alt": "「仮説思考」のクラスの箱。性質の名は、駆動源の面",
+   "alt": "「仮説思考」のクラスの箱。性質の名は、駆動源の面。働きの名は、説明を先に立てる・推測を、仮説として置く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2373,7 +2373,7 @@
   "reader/information-processing.html": {
    "title": "情報処理とは",
    "image": "assets/ogp/information-processing.png",
-   "alt": "「情報処理」のクラスの箱。性質の名は、受けるもの・信号の例・別の呼び名",
+   "alt": "「情報処理」のクラスの箱。性質の名は、受けるもの・信号の例・別の呼び名。働きの名は、処理する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2390,7 +2390,7 @@
   "reader/inseparable-abilities.html": {
    "title": "能力とは：思考・心理・身体知が分けられないところ",
    "image": "assets/ogp/inseparable-abilities.png",
-   "alt": "「思考・心理・身体知が分けられないところ」のクラスの箱。性質の名は、見方・暗黙知・測定の側の暗黙知",
+   "alt": "「思考・心理・身体知が分けられないところ」のクラスの箱。性質の名は、見方・暗黙知・測定の側の暗黙知・現場力",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2417,7 +2417,7 @@
   "reader/insight.html": {
    "title": "洞察とは",
    "image": "assets/ogp/insight.png",
-   "alt": "「洞察」のクラスの箱。性質の名は、指すもの・前提",
+   "alt": "「洞察」のクラスの箱。性質の名は、指すもの・前提。働きの名は、洞察する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2504,7 +2504,7 @@
   "reader/interpretation.html": {
    "title": "解釈とは",
    "image": "assets/ogp/interpretation.png",
-   "alt": "「解釈」のクラスの箱。性質の名は、渡すもの",
+   "alt": "「解釈」のクラスの箱。性質の名は、渡すもの。働きの名は、解釈する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2671,7 +2671,7 @@
   "reader/julia-set.html": {
    "title": "ジュリア集合とは",
    "image": "assets/ogp/julia-set.png",
-   "alt": "「ジュリア集合」のクラスの箱。性質の名は、何の集まりか・z² + c のとき・一歩の形（z² + c）",
+   "alt": "「ジュリア集合」のクラスの箱。性質の名は、何の集まりか・z² + c のとき・一歩の形（z² + c）・ひとつながりか粉かを決めるもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2692,7 +2692,7 @@
   "reader/just-feeling.html": {
    "title": "ただ感じるとは",
    "image": "assets/ogp/just-feeling.png",
-   "alt": "「ただ感じる」のクラスの箱。性質の名は、感じるもの・足さないもの・感じている私",
+   "alt": "「ただ感じる」のクラスの箱。性質の名は、感じるもの・足さないもの・感じている私。働きの名は、ただ感じる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2729,7 +2729,7 @@
   "reader/knowledge-boundaries.html": {
    "title": "知識の境目とは",
    "image": "assets/ogp/knowledge-boundaries.png",
-   "alt": "「知識の境目」のクラスの箱。性質の名は、要る共通の知識・当たり方・境目にある違い",
+   "alt": "「知識の境目」のクラスの箱。性質の名は、要る共通の知識・当たり方・境目にある違い・合わない当たり方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2769,7 +2769,7 @@
   "reader/knowledge-trust.html": {
    "title": "知への信頼とは",
    "image": "assets/ogp/knowledge-trust.png",
-   "alt": "「知への信頼」のクラスの箱。性質の名は、伝える側・つなぐもの・二つの面",
+   "alt": "「知への信頼」のクラスの箱。性質の名は、伝える側・つなぐもの・二つの面。働きの名は、伝える人を信じる・知っているつもりのことを、書いてみる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2786,7 +2786,7 @@
   "reader/knowledge-type.html": {
    "title": "ナレッジタイプとは",
    "image": "assets/ogp/knowledge-type.png",
-   "alt": "「ナレッジタイプ」のクラスの箱。性質の名は、たとえ・層 1・層 2",
+   "alt": "「ナレッジタイプ」のクラスの箱。性質の名は、たとえ・層 1・層 2・分ける目・決め方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2820,7 +2820,7 @@
   "reader/kousou.html": {
    "title": "構想とは",
    "image": "assets/ogp/kousou.png",
-   "alt": "「構想」のクラスの箱。性質の名は、向き・湧いてくる像・二つの側",
+   "alt": "「構想」のクラスの箱。性質の名は、向き・湧いてくる像・二つの側・骨組みの中身・計画との前後・見通す期間・担い手・構想するもの・始め方・見積もり方・もたらすもの・関わる先・出どころの面・駆動源・要るかどうか。働きの名は、構想する・湧いてしまう",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3188,7 +3188,7 @@
   "reader/leadership.html": {
    "title": "リーダーシップとは",
    "image": "assets/ogp/leadership.png",
-   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・まとめるもの・働く所",
+   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・まとめるもの・働く所・二つの働き。働きの名は、人に働きかける",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3222,7 +3222,7 @@
   "reader/life-drivers.html": {
    "title": "駆動源とは：人生の駆動源は、何として見られてきたか",
    "image": "assets/ogp/life-drivers.png",
-   "alt": "「人生の駆動源」のクラスの箱。性質の名は、北極星の所・駆動源の名・愛の名",
+   "alt": "「人生の駆動源」のクラスの箱。性質の名は、北極星の所・駆動源の名・愛の名・二つの見方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3383,7 +3383,7 @@
   "reader/love-history.html": {
    "title": "Love とは",
    "image": "assets/ogp/love-history.png",
-   "alt": "「Love」のクラスの箱。性質の名は、対象",
+   "alt": "「Love」のクラスの箱。性質の名は、対象。働きの名は、愛する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3491,7 +3491,7 @@
   "reader/meeting.html": {
    "title": "会議とは",
    "image": "assets/ogp/meeting.png",
-   "alt": "「会議」のクラスの箱。性質の名は、並んで動くもの",
+   "alt": "「会議」のクラスの箱。性質の名は、並んで動くもの。働きの名は、会議する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3508,7 +3508,7 @@
   "reader/metacognition.html": {
    "title": "メタ認知とは",
    "image": "assets/ogp/metacognition.png",
-   "alt": "「メタ認知」のクラスの箱。性質の名は、見る対象",
+   "alt": "「メタ認知」のクラスの箱。性質の名は、見る対象。働きの名は、自分の考えや感情を対象として見る・気持ちに、名前を付ける",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3548,7 +3548,7 @@
   "reader/metadesign.html": {
    "title": "メタデザインとは",
    "image": "assets/ogp/metadesign.png",
-   "alt": "「メタデザイン」のクラスの箱。性質の名は、前提・育て方",
+   "alt": "「メタデザイン」のクラスの箱。性質の名は、前提・育て方。働きの名は、デザインの進め方をデザインする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3779,7 +3779,7 @@
   "reader/negative-capability.html": {
    "title": "ネガティブ・ケイパビリティとは",
    "image": "assets/ogp/negative-capability.png",
-   "alt": "「ネガティブ・ケイパビリティ」のクラスの箱。性質の名は、名づけ・定義・手を伸ばさない",
+   "alt": "「ネガティブ・ケイパビリティ」のクラスの箱。性質の名は、名づけ・定義・手を伸ばさない・つくるもの・持つ人の例",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3796,7 +3796,7 @@
   "reader/negotiation.html": {
    "title": "交渉とは",
    "image": "assets/ogp/negotiation.png",
-   "alt": "「交渉」のクラスの箱。性質の名は、成り立つ条件",
+   "alt": "「交渉」のクラスの箱。性質の名は、成り立つ条件。働きの名は、交渉する・要求の下にある望みを尋ねる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3813,7 +3813,7 @@
   "reader/nemawashi.html": {
    "title": "根回しとは",
    "image": "assets/ogp/nemawashi.png",
-   "alt": "「根回し」のクラスの箱。性質の名は、行う所",
+   "alt": "「根回し」のクラスの箱。性質の名は、行う所。働きの名は、根回しする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3910,7 +3910,7 @@
   "reader/nondual.html": {
    "title": "不二（非二元）とは",
    "image": "assets/ogp/nondual.png",
-   "alt": "「不二（非二元）」のクラスの箱。性質の名は、言い方・二つ・区別",
+   "alt": "「不二（非二元）」のクラスの箱。性質の名は、言い方・二つ・区別・多くの例で・見る側",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3998,7 +3998,7 @@
   "reader/plan.html": {
    "title": "計画とは",
    "image": "assets/ogp/plan.png",
-   "alt": "「計画」のクラスの箱。性質の名は、時・考えるもの・二つの面",
+   "alt": "「計画」のクラスの箱。性質の名は、時・考えるもの・二つの面・外れるわけ・あてにするもの。働きの名は、計画する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4053,7 +4053,7 @@
   "reader/project-management.html": {
    "title": "プロジェクトマネジメントとは",
    "image": "assets/ogp/project-management.png",
-   "alt": "「プロジェクトマネジメント」のクラスの箱。性質の名は、対象・当てるもの・届く先",
+   "alt": "「プロジェクトマネジメント」のクラスの箱。性質の名は、対象・当てるもの・届く先・見ていく面・進め方・進め方の型。働きの名は、マネジメントする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4159,7 +4159,7 @@
   "reader/project.html": {
    "title": "プロジェクトとは",
    "image": "assets/ogp/project.png",
-   "alt": "「プロジェクト」のクラスの箱。性質の名は、独自・一時的・向かう先",
+   "alt": "「プロジェクト」のクラスの箱。性質の名は、独自・一時的・向かう先・不確かさ・成果の幅・見方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4362,7 +4362,7 @@
   "reader/psychological-well-being.html": {
    "title": "心理的ウェルビーイングとは",
    "image": "assets/ogp/psychological-well-being.png",
-   "alt": "「心理的ウェルビーイング」のクラスの箱。性質の名は、面・出どころ・哲学の根",
+   "alt": "「心理的ウェルビーイング」のクラスの箱。性質の名は、面・出どころ・哲学の根・調査での形",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4417,7 +4417,7 @@
   "reader/reasoning.html": {
    "title": "推論とは",
    "image": "assets/ogp/reasoning.png",
-   "alt": "「推論」のクラスの箱。性質の名は、第一の切れ目・広げる側の当て・形",
+   "alt": "「推論」のクラスの箱。性質の名は、第一の切れ目・広げる側の当て・形・類推の席。働きの名は、推論する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4443,7 +4443,7 @@
   "reader/requirements-definition.html": {
    "title": "要件定義とは",
    "image": "assets/ogp/requirements-definition.png",
-   "alt": "「要件定義」のクラスの箱。性質の名は、決めること・入力・出力",
+   "alt": "「要件定義」のクラスの箱。性質の名は、決めること・入力・出力・書くものの区分。働きの名は、引き出す・分析する・書く・確かめる・管理する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4477,7 +4477,7 @@
   "reader/rotation-multiplication.html": {
    "title": "回転の掛け算とは",
    "image": "assets/ogp/rotation-multiplication.png",
-   "alt": "「回転の掛け算」のクラスの箱。性質の名は、虚軸の上の点・四元数の掛け算",
+   "alt": "「回転の掛け算」のクラスの箱。性質の名は、虚軸の上の点・四元数の掛け算。働きの名は、−1 を掛ける・i を掛ける",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4530,7 +4530,7 @@
   "reader/self-acceptance.html": {
    "title": "自己受容とは",
    "image": "assets/ogp/self-acceptance.png",
-   "alt": "「自己受容」のクラスの箱。性質の名は、受け入れるもの・このサイトが思い描くもの・不安（成熟した受容として定義するとき）",
+   "alt": "「自己受容」のクラスの箱。性質の名は、受け入れるもの・このサイトが思い描くもの・不安（成熟した受容として定義するとき）。働きの名は、自分を受け容れる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4547,7 +4547,7 @@
   "reader/self-other-boundary.html": {
    "title": "自他境界とは",
    "image": "assets/ogp/self-other-boundary.png",
-   "alt": "「自他境界」のクラスの箱。性質の名は、定義・分けられない状態・育ち",
+   "alt": "「自他境界」のクラスの箱。性質の名は、定義・分けられない状態・育ち・相手の安心。働きの名は、内と外を分ける・分け合う・自分のものか、相手のものかを分ける",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4568,7 +4568,7 @@
   "reader/self-realization.html": {
    "title": "自己実現とは",
    "image": "assets/ogp/self-realization.png",
-   "alt": "「自己実現」のクラスの箱。性質の名は、実現するもの・始まり・現れ方",
+   "alt": "「自己実現」のクラスの箱。性質の名は、実現するもの・始まり・現れ方。働きの名は、自己を実現する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4666,7 +4666,7 @@
   "reader/shadow.html": {
    "title": "シャドーとは",
    "image": "assets/ogp/shadow.png",
-   "alt": "「シャドー」のクラスの箱。性質の名は、見ている向き・扱いにくさ・ほかの人から",
+   "alt": "「シャドー」のクラスの箱。性質の名は、見ている向き・扱いにくさ・ほかの人から・人の本性の一部・人格の立体",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4853,7 +4853,7 @@
   "reader/shikan.html": {
    "title": "止観とは",
    "image": "assets/ogp/shikan.png",
-   "alt": "「止観」のクラスの箱。性質の名は、修め方・天台の三つ",
+   "alt": "「止観」のクラスの箱。性質の名は、修め方・天台の三つ。働きの名は、心の動きを静める・ありのままに観る・いつもの自分との、ずれに気づく",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5106,7 +5106,7 @@
   "reader/soft-skills.html": {
    "title": "ソフトスキル・非認知能力とは",
    "image": "assets/ogp/soft-skills.png",
-   "alt": "「ソフトスキル・非認知能力」のクラスの箱。性質の名は、指し方・測り方・混ざり方",
+   "alt": "「ソフトスキル・非認知能力」のクラスの箱。性質の名は、指し方・測り方・混ざり方・変わりうるか・テストとの関係",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5197,7 +5197,7 @@
   "reader/state-loop.html": {
    "title": "心の状態遷移とは",
    "image": "assets/ogp/state-loop.png",
-   "alt": "「心の状態遷移」のクラスの箱。性質の名は、状態・見分けるもの・移ること",
+   "alt": "「心の状態遷移」のクラスの箱。性質の名は、状態・見分けるもの・移ること・動かすもの・目印・変わっている・分かれ道・場。働きの名は、遷移する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5231,7 +5231,7 @@
   "reader/subtraction-kinds.html": {
    "title": "引き算とは",
    "image": "assets/ogp/subtraction-kinds.png",
-   "alt": "「引き算」のクラスの箱。性質の名は、ふつうの引き算・引き算の定め方",
+   "alt": "「引き算」のクラスの箱。性質の名は、ふつうの引き算・引き算の定め方。働きの名は、引き算する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5251,7 +5251,7 @@
   "reader/surrounding-power.html": {
    "title": "「個人の能力と思われている周囲の力」とは",
    "image": "assets/ogp/surrounding-power.png",
-   "alt": "「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響",
+   "alt": "「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響・隠れるわけ・形が重なる相手・同じものの、別の見方。働きの名は、発揮を支える・能力があるように見せる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5268,7 +5268,7 @@
   "reader/survival-trust-signals.html": {
    "title": "生存と信頼の信号とは",
    "image": "assets/ogp/survival-trust-signals.png",
-   "alt": "「生存と信頼の信号」のクラスの箱。性質の名は、生存・信頼・働き",
+   "alt": "「生存と信頼の信号」のクラスの箱。性質の名は、生存・信頼・働き・湧く所",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5302,7 +5302,7 @@
   "reader/symbolic-processing.html": {
    "title": "記号情報処理とは",
    "image": "assets/ogp/symbolic-processing.png",
-   "alt": "「記号情報処理」のクラスの箱。性質の名は、主に見る面・入力・出力",
+   "alt": "「記号情報処理」のクラスの箱。性質の名は、主に見る面・入力・出力。働きの名は、解読する・解釈する・符号化する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5349,7 +5349,7 @@
   "reader/test-driven-development.html": {
    "title": "テスト駆動開発とは",
    "image": "assets/ogp/test-driven-development.png",
-   "alt": "「テスト駆動開発」のクラスの箱。性質の名は、駆動源・先に置くもの・進み方",
+   "alt": "「テスト駆動開発」のクラスの箱。性質の名は、駆動源・先に置くもの・進み方・答えのある所。働きの名は、テストを先に置く・テストに合うように作る・書き方を整える・次を決める・LLM と、見て確かめながら作る",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5407,7 +5407,7 @@
   "reader/thinking.html": {
    "title": "思考とは",
    "image": "assets/ogp/thinking.png",
-   "alt": "「思考」のクラスの箱。性質の名は、定義の群・場所の言い方・芯の候補",
+   "alt": "「思考」のクラスの箱。性質の名は、定義の群・場所の言い方・芯の候補・幅。働きの名は、思考する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5488,7 +5488,7 @@
   "reader/three-axes.html": {
    "title": "三つの軸で照らすとは",
    "image": "assets/ogp/three-axes.png",
-   "alt": "「三つの軸で照らす」のクラスの箱。性質の名は、使う所・書かないもの",
+   "alt": "「三つの軸で照らす」のクラスの箱。性質の名は、使う所・書かないもの。働きの名は、三つの見方を選ぶ・釣り合う所を指す",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5505,7 +5505,7 @@
   "reader/time.html": {
    "title": "時間とは",
    "image": "assets/ogp/time.png",
-   "alt": "「時間」のクラスの箱。性質の名は、時刻と時間・今・向き",
+   "alt": "「時間」のクラスの箱。性質の名は、時刻と時間・今・向き・素朴な見方",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5569,7 +5569,7 @@
   "reader/trust.html": {
    "title": "信頼とは",
    "image": "assets/ogp/trust.png",
-   "alt": "「信頼」のクラスの箱。性質の名は、不確かさ・依存との区別",
+   "alt": "「信頼」のクラスの箱。性質の名は、不確かさ・依存との区別。働きの名は、信頼する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5599,7 +5599,7 @@
   "reader/uml.html": {
    "title": "UML とは",
    "image": "assets/ogp/uml.png",
-   "alt": "「UML」のクラスの箱。性質の名は、三つの部分・目的・出どころ",
+   "alt": "「UML」のクラスの箱。性質の名は、三つの部分・目的・出どころ・借りる版・狙い・広げ方。働きの名は、モデルを描く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5810,7 +5810,7 @@
   "reader/what-is-interpersonal-skills.html": {
    "title": "人間関係のスキルとは",
    "image": "assets/ogp/what-is-interpersonal-skills.png",
-   "alt": "「人間関係のスキル」のクラスの箱。性質の名は、やりとりの段・細かな技能・向き",
+   "alt": "「人間関係のスキル」のクラスの箱。性質の名は、やりとりの段・細かな技能・向き。働きの名は、関係と感情処理を扱う・相手の読み方を知ろうとする・相手の判定を受け止める・信頼を育てる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5827,7 +5827,7 @@
   "reader/what-is-project-design.html": {
    "title": "プロジェクトデザインとは",
    "image": "assets/ogp/what-is-project-design.png",
-   "alt": "「プロジェクトデザイン」のクラスの箱。性質の名は、対象",
+   "alt": "「プロジェクトデザイン」のクラスの箱。性質の名は、対象。働きの名は、現状を分析する・構想する・設計する・実行する",
    "w": 1200,
    "h": 630,
    "overview": [
