@@ -3953,6 +3953,27 @@
       "zoom_title": "プロジェクトデザイン論のクラス図"
     },
     {
+      "id": "about-definition",
+      "page": "about",
+      "anchor": "READER-about.md の章「このサイトは何か」の終わり",
+      "purpose": "このサイトを一つのクラスとして、ページの種類を読む四つの見方への線で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-about.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-about-definition.svg",
+      "alt": "中央に「このサイト」のクラスがあります。性質は、「四つの見方」（ナレッジタイプ・C4 モデル・UML・DITA。ページの種類を読むルール）です。つながりの線が、「ナレッジタイプ」（一枚がどんな部品として働くかを見る）、「C4 モデル」（何が何に入り、どこで動くかを見る）、「UML」（論の概念と、そのつながりを見る）、「DITA」（一枚の中身の型と骨組みを見る）へ伸びます。",
+      "caption": "このサイトを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-29",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "このサイトのクラス図"
+    },
+    {
       "id": "theory-frame-definition",
       "page": "theory-frame",
       "anchor": "READER-theory-frame.md の冒頭の「今の答え」のすぐ後",
