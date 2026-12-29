@@ -75,7 +75,7 @@ The result is shown in the following five bands.
 
 ### What one can take as an object, and how far one embraces
 
-What one can take as an object at each stage, from inside what one is looking, and how far one embraces are put together in the figures and tables of [What Are Developmental Stages?](developmental-stages-en.html#stages-can-be-told-apart-by-what-one-can-take-as-an-object-and-from-inside-what-one-is-looking). There is a figure of the layers (concrete, subtle, meta) and the ways of relating (receiving, choosing, seeing both, interpenetrating), and a table that lines up, stage by stage, what “can” and “cannot” be taken as an object. The bands of this screener cover 3.0 to 6.5; for 1.0 to 2.5 only the names and the outline are checked, and 7.0 is not included because there is no data.
+What one can take as an object at each stage, what one still sees the world through, and how far one embraces are put together in the figures and tables of [What Are Developmental Stages?](developmental-stages-en.html#stages-can-be-told-apart-by-what-one-can-take-as-an-object-and-what-one-still-sees-the-world-through). There is a figure of the layers (concrete, subtle, meta) and the ways of relating (receiving, choosing, seeing both, interpenetrating), and a table that lines up, stage by stage, what “can” and “cannot” be taken as an object. The bands of this screener cover 3.0 to 6.5; for 1.0 to 2.5 only the names and the outline are checked, and 7.0 is not included because there is no data.
 
 6.0 and 6.5 are “seeing both” and “interpenetrating” in the meta layer. This screener calls these two forms “a view not divided into two”, and makes it a condition of the options for 6.0 and 6.5.
 

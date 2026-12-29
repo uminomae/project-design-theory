@@ -322,7 +322,7 @@
       "page": "40",
       "heading": "主な不安",
       "label": "群れへ引き戻される",
-      "label_en": "Being absorbed by the crowd"
+      "label_en": "Being drawn back into the mass of others"
     },
     {
       "id": "ex-main-3",
@@ -1452,7 +1452,7 @@
       "page": "34",
       "heading": "感情の扱い",
       "label": "「受け入れられる」気持ちを言う",
-      "label_en": "Speaking of the feelings that are accepted"
+      "label_en": "Voicing simple feelings that count as “acceptable”"
     },
     {
       "id": "ro-trust",
@@ -9630,7 +9630,7 @@
           "key": "fear"
         },
         {
-          "head": "Defense",
+          "head": "Defenses, and ways of dealing with problems",
           "type": "items",
           "key": "defense"
         }

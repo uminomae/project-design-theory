@@ -8,12 +8,12 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="ds-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude answers a question from pjdhiro by looking into the sources, and explains the concept of stages of ego development from research on adult development.</p>
-<p>Question: why is the same word taken in such completely different senses by different people?</p>
-<p>Answer for now: stages have been written of as differences in what one can look at as an object, and one reason words arrive differently seems to lie in the stage of the person receiving them.</p>
+<p>Question: why is the same word taken to mean completely different things by different people?</p>
+<p>Answer for now: research describes the stages as differences in what one can look at as an object, and one reason words arrive differently seems to lie in the stage of the person receiving them.</p>
 <p>Outline: the page starts from how the stages are divided and from their not being a ranking, goes through how feelings are put into words, what can be taken as an object, threat and protection, and fixation and regression, and moves on to how words are received.</p>
 </div>
 
-An example of the same call sounding different from stage to stage is in the table in Part 1 of What Is Psychological Safety.
+An example of one call, "Let's raise psychological safety", sounding different from stage to stage is in the table in Part 1 of What Is Psychological Safety.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psychological-safety-en.html">
@@ -23,10 +23,10 @@ An example of the same call sounding different from stage to stage is in the tab
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>Why is the same word taken in such completely different senses by different people?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Why is the same word taken to mean completely different things by different people?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Research on adult development has written of stages as differences in what one can look at as an object, and from inside what one is looking (O'Fallon, Cook-Greuter). In how far one can look at oneself as an object, the stages can be read as overlapping with the working looked at in <a href="metacognition.html">What Is Metacognition</a> (in Japanese), that of looking at one's own thoughts and feelings as objects (Claude's reading). One reason the same word arrives differently from person to person seems to lie in this difference of stage in the person receiving it. pjdhiro sees stages as something like information processing systems in which the detail and complexity that can be handled differ from person to person, while the position of zero and the rough movement seem likely to be the same.
+Research on adult development has described the stages as differences in what one can look at as an object, and what one still sees the world through (O'Fallon, Cook-Greuter). In how far one can look at oneself as an object, the stages can be read as overlapping with metacognition, the looking at one's own thoughts and feelings as objects that is dealt with in <a href="metacognition.html">What Is Metacognition</a> (in Japanese) (Claude's reading). One reason the same word arrives differently from person to person seems to lie in this difference of stage in the person receiving it. pjdhiro sees stages as something like information processing systems in which the detail and complexity that can be handled differ from person to person, while the position of zero and the rough movement seem likely to be the same.
 </div>
 
 <details><summary>Key points — definition, four viewpoints, common misunderstandings</summary>
@@ -36,7 +36,7 @@ Research on adult development has written of stages as differences in what one c
 | Item | Content |
 |---|---|
 | Definition | Research on adult development has written that the mechanism by which people make meaning of themselves and the world goes on being reorganized after they become adults, and has called each of these a stage. On this site, the stages of ego development written about by Loevinger and Cook-Greuter are called "stages of ego development". The stages of meaning-making written about by Kegan are called by a separate name, "developmental stages of meaning". Cook-Greuter sets Kegan's theory apart as the one closest in intention to the theory of ego development, but dealing mainly with the growth of the mind (2013, p.12) |
-| Four viewpoints | From the viewpoint of ego development, what differs is how finely one can distinguish feelings and put them into words.<br>From the viewpoint of the structure of meaning-making (O'Fallon's STAGES, and Cook-Greuter's descriptions of the stages), what differs is what one can look at as an object, and from inside what one is looking.<br>From the viewpoint of defense, what differs is what looks most threatening, and how one protects the mind.<br>From the viewpoint of fixation and regression, even a person whose stage has advanced sometimes returns to an earlier place under strong pressure.<br>When the four are overlaid, two things come into view: the relation to concepts such as power, feedback, time, love, integrity and truth looks different from stage to stage (Cook-Greuter), and the range in which theories and common sense work changes with the stage |
+| Four viewpoints | From the viewpoint of ego development, what differs is how finely one can distinguish feelings and put them into words.<br>From the viewpoint of the structure of meaning-making (O'Fallon's STAGES, and Cook-Greuter's descriptions of the stages), what differs is what one can look at as an object, and what one still sees the world through.<br>From the viewpoint of defense, what differs is what looks most threatening, and how one protects the mind.<br>From the viewpoint of fixation and regression, even a person whose stage has advanced sometimes returns to an earlier place under strong pressure.<br>When the four are overlaid, two things come into view: the relation to concepts such as power, feedback, time, love, integrity and truth looks different from stage to stage (Cook-Greuter), and the range in which theories and common sense work changes with the stage |
 | Common misunderstandings | That the stages are a ranking of better and worse. Cook-Greuter writes that when stages are called higher or lower, it is hard to avoid higher being taken as better (2013, p.7). Later stages are neither happier nor more adapted (same, pp.3, 17; as something Loevinger had pointed out before) |
 
 </div>
@@ -69,7 +69,7 @@ First, as one of the divisions widely used in research on adult development, the
 
 </div>
 
-The numbers are signs used for convenience to show the order of the stages. The stages whose numbers are joined by a slash (2/3, 3/4, 4/5, 5/6) are what the paper calls stages of "differentiation": one steps away from the frame that had been surrounding one, and takes on a new view. The stages with a single number (3, 4, 5, 6) are stages of "integration", in which one is surrounded by a new frame (p.16).
+The numbers are signs used for convenience to show the order of the stages. The stages whose numbers are joined by a slash (2/3, 3/4, 4/5, 5/6) are what the paper calls stages of "differentiation" or "separation": one steps away from the frame that had been surrounding one, and takes on a new view. The stages with a single number (3, 4, 5, 6) are stages of "integration", in which one is surrounded by a new frame (p.16).
 
 ### The share of adults, and differences by sample
 
@@ -88,9 +88,9 @@ These are the four samples that Cook-Greuter lined up (Table 3 on p.19). The uni
 | Stage (number) | US adults<br>1999, 4,510 people | US managers and supervisors<br>497 people | UK managers and consultants<br>535 people | International, self-selected<br>2000–2007, 3,397 people |
 |---|---|---|---|---|
 | Impulsive and Self-protective (2, 2/3) | 4.3 | 2.2 | 0.4 | 72 for Impulsive through Achiever combined |
-| Conformist (3) | 11.3 | 8.2 | 1.7 | (included in the row above) |
-| Expert (3/4) | 36.5 | 47.8 | 21.1 | (included in the row above) |
-| Achiever (4) | 29.7 | 34.8 | 33.5 | (included in the row above) |
+| Conformist (3) | 11.3 | 8.2 | 1.7 | (included in the 72 above) |
+| Expert (3/4) | 36.5 | 47.8 | 21.1 | (included in the 72 above) |
+| Achiever (4) | 29.7 | 34.8 | 33.5 | (included in the 72 above) |
 | Pluralist (4/5) | 11.3 | 5 | 23.4 | 15.5 |
 | Strategist (5) | 4.9 | 1.4 | 13.5 | 0.9 |
 | Construct-aware (5/6) | 1.5 | under 1 | 5.6 | 3.0 |
@@ -106,9 +106,9 @@ In the original, the Conformist row is written "Conformist (D3; 3)". The column 
 
 In a 2004 paper too, Cook-Greuter gives the distribution of the same 4,510 people, under Torbert's names (Opportunist 4.3% [in the 2013 table, the combined number for Impulsive and Self-protective], Diplomat 11.3%, Expert 36.5%, Achiever 29.7%, Individualist 11.3%, Strategist 4.9%, Alchemist 2.0%). The sample is written to reflect a general adult population gathered from varied occupations, from artists to accountants and from university students to chief executives. The text says that roughly 75–80% of adults in present-day society are at the conventional stages, and that around 10–20% show a postconventional view (pp.278–279, Table I).
 
-In Japan, Sasaki (佐々木正宏) measured the stages of adolescents and young adults with 30 translated items from Loevinger's sentence completion test. In a distribution of 20 people chosen at each age from 370 females (from junior high school students to graduate students and young workers; Tokyo and Saitama Prefecture, 1979–1980), the most common stage at age 15 was conformist, with 7 people, and at age 23 it was conscientious (Achiever), with 7 people (1981, TABLE 7 on p.151). In a distribution of 20 people chosen from each age group from 292 males (Tokyo and Kanagawa Prefecture, 1981), the most common stage at ages 14–19 was conformist, with 8 people, and at ages 22–23 it was self-aware (Expert), with 8 people (Table 4 on p.187). These are distributions of 20 people per single age for the females and per age group for the males, and do not show the shares in the whole adult population.
+In Japan, Sasaki (佐々木正宏) measured the stages of adolescents and young adults with 30 translated items from Loevinger's sentence completion test. In a distribution of 20 people chosen at each age from 370 females (from junior high school students to graduate students and young workers; Tokyo and Saitama Prefecture, 1979–1980), the most common stage at age 15 was conformist, with 7 people, and at age 23 it was conscientious (Achiever), with 7 people (1981, TABLE 7 on p.151). In a distribution of 20 people chosen from each age group from 292 males (Tokyo and Kanagawa Prefecture, 1981), the most common stage at ages 14–19 was conformist, with 8 people, and at ages 22–23 it was self-aware (Loevinger's name for the stage called Self-conscious, or Expert, in the table above), with 8 people (Table 4 on p.187). These are distributions of 20 people per single age for the females and per age group for the males, and do not show the shares in the whole adult population.
 
-There is also a survey that measured children with the same yardstick of stages. Kazuo Ohno gave a remade version of 36 translated items from Loevinger's sentence completion test to pupils of public elementary, junior high and high schools, from the fifth year of elementary school to the third year of high school (1992; given to 834 people, with 799 analyzed after removing those with too few answers), and gives the distribution by school year (1997, Table 2 on p.98). Among elementary school pupils Impulsive is the most common; during junior high school Self-protective increases (17.6 → 45.8%); Conformist, after reaching the twenties in percent in the first and second years of junior high school, falls in the third year; and in high school the self-aware level (Expert) comes to around 30 percent. In the theory, the adult stages dealt with here are placed as the continuation of the same path from childhood. The distributions by school year did not follow individual children over time.
+There is also a survey that measured children with the same yardstick of stages. Kazuo Ohno gave a remade version of 36 translated items from Loevinger's sentence completion test to pupils of public elementary, junior high and high schools, from the fifth year of elementary school to the third year of high school (1992; given to 834 people, with 799 analyzed after removing those with too few answers), and gives the distribution by school year (1997, Table 2 on p.98). Among elementary school pupils Impulsive is the most common; during junior high school Self-protective increases (17.6 → 45.8%); Conformist is between 20 and 30% in the first and second years of junior high school, and falls in the third year; and in high school the self-aware level (Expert) comes to around 30 percent. In the theory, the adult stages dealt with here are placed as the continuation of the same path from childhood. The distributions by school year did not follow individual children over time.
 
 <div class="tablefit cols-6 ks-stack">
 
@@ -147,7 +147,7 @@ Sources: Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego 
 
 🚧 Under construction.
 
-## Why was the term stages of ego development cut out?
+## Why was the term stages of ego development singled out?
 
 <!--OPEN-->
 
@@ -209,19 +209,19 @@ Reading the table from top to bottom, the way feelings are distinguished changes
 
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) (checked in the text. Taking over the theory of ego development p.4; Self-protective p.27, Conformist pp.33–35, Expert pp.39–40, Achiever pp.44, 49, Pluralist pp.56–57, Strategist pp.67, 69, Construct-aware pp.80, 83)
 
-## Stages can be told apart by what one can take as an object, and from inside what one is looking
+## Stages can be told apart by what one can take as an object, and what one still sees the world through
 
 <!--OPEN-->
 
 When considering whether Love-Driven Development could be drawn as a diagram of a mechanism with inputs and outputs, pjdhiro also touched on how that mechanism differs from person to person.
 
-<a id="ds-hard"></a><strong>pjdhiro's view (translated by Claude):</strong> The details and complexity this system can handle differ by stage of development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
+<a id="ds-hard"></a><strong>pjdhiro's view (translated by Claude):</strong> The details and complexity this system can handle differ by stage of ego development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
 
 On the side of research, stages are written about as follows. Cook-Greuter writes that a person's stage influences what the person can notice, and through that also influences what they can put into words, cultivate and move (2013, p.3). It is also written that what changes from stage to stage is not the challenges met in life themselves but the relation to those challenges (p.7).
 
 O'Fallon defines one stage as one viewpoint, and tells stages apart by three questions (2020, p.18). What arises as an object (concrete things such as the body and physical objects, subtle things such as thoughts and feelings, or meta things such as awareness itself)? Does one look from the side of oneself alone, or from the side of what is between people? And where is one among receiving, choosing, seeing both, and interpenetrating?
 
-What one looks from inside at a certain stage, and cannot take as an object, comes to be seen as an object at the next stage. One's own thoughts and values, too, cannot be seen while one is looking from inside them, and come to be seen when they become an object. The "details and complexity" that pjdhiro says can be handled can be read as corresponding to this breadth of what one can take as an object (Claude's reading).
+What one sees the world through at a certain stage, and so cannot take as an object, comes to be seen as an object at the next stage. One's own thoughts and values, too, cannot be seen while one is looking from inside them, and come to be seen when they become an object. The "details and complexity" that pjdhiro says can be handled can be read as corresponding to this breadth of what one can take as an object (Claude's reading).
 
 ### How far does it embrace?
 
@@ -241,11 +241,11 @@ The horizontal way of relating is the depth of embracing. At choosing, one side 
 
 ### What can and cannot be taken as an object
 
-O'Fallon counts stages by which person's viewpoint one can take, first person, second person and so on (the whole-number part of the number; 2020, p.18).
+O'Fallon counts stages by the kind of perspective one can take: first-person, second-person, third-person and so on (the whole-number part of the number; 2020, p.18).
 
 <div class="tablefit cols-3 ks-stack">
 
-| Stage | Can be taken as an object (is seen) | Cannot be taken as an object (one looks from inside it) |
+| Stage | Can be taken as an object (is seen) | Cannot be taken as an object (one sees the world through it) |
 |---|---|---|
 | **1.0** | The things and events in front of one | The wants and impulses of the body |
 | **1.5** | One's own wants. That oneself and others are separate | The yardstick of gain or loss |
@@ -298,7 +298,7 @@ Sources: O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](htt
 
 If fear lay on the side of the other, what is frightening should be frightening to everyone. In 1958 Bowlby, drawing on the observations of Spitz and others, described the growth of the infant this way. A baby about six weeks after birth often smiles on seeing a human face. It smiles even at a mask with little more than two eyes drawn on it. From around six months on, the baby comes to fear and avoid strangers and to turn clearly toward its mother. It can be read that, even though the approaching person is the same, once the baby's responses telling its mother apart from other people become clearly visible, that person turns into something frightening. What looks threatening changes with how far the one looking has grown.
 
-After one becomes an adult too, what looks most threatening differs when the stage differs. Cook-Greuter writes, for each stage, the main anxiety and the defenses often used (moves that protect the mind from anxiety). To these are added the boundary between self and others, the handling of feelings, the time ahead, the relation to rules and rightness, the stance toward control and uncertainty, and the organizations one is drawn to; the descriptions of the original, all lined up stage by stage with their pages, are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>" (the list on the separate page "[Cook-Greuter's Stage Descriptions](stage-descriptions-en.html)").
+After one becomes an adult too, what looks most threatening differs when the stage differs. Cook-Greuter writes, for each stage, the main anxiety and the defenses often used (ways in which the mind protects itself from anxiety). To these are added the boundary between self and others, the handling of feelings, the time ahead, the relation to rules and rightness, the stance toward control and uncertainty, and the organizations one is drawn to; the descriptions of the original, all lined up stage by stage with their pages, are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>" (the list on the separate page "[Cook-Greuter's Stage Descriptions](stage-descriptions-en.html)").
 
 <div id="ds-threat" data-peek-title="Anxiety and defense at each stage">
 
@@ -316,15 +316,15 @@ The descriptions of each stage as a whole can be read in "[Features of the stage
 
 The descriptions in the Construct-aware row of the table are those of the Construct-aware (Ego-aware) stage. For the Unitive stage, the original has no description of a main anxiety or of defenses.
 
-Reading the table from top to bottom, the main anxiety from Conformist to Pluralist points toward losing where one now stands, and at Expert, Achiever and Pluralist also toward being pulled back to an earlier stage. At Self-protective the main anxiety is written as being eliminated, at Strategist as not being able to live by one's potential or one's cherished principles, and at the Construct-aware stage as being understood by hardly anyone. In this view, the differences in what looks threatening and how one protects oneself lie on the side of the details and complexity one can handle, that is, of what one can take as an object and from inside what one is looking (Claude's reading).
+Reading the table from top to bottom, the main anxiety from Conformist to Pluralist points toward losing where one now stands, and at Expert, Achiever and Pluralist also toward being pulled back to an earlier stage. At Self-protective the main anxiety is written as being eliminated, at Strategist as not being able to live by one's potential or one's cherished principles, and at the Construct-aware stage as being understood by hardly anyone. In this view, the differences in what looks threatening and how one protects oneself lie on the side of the details and complexity one can handle, that is, of what one can take as an object and what one still sees the world through (Claude's reading).
 
 Defenses are not written of only as something bad (for the nature of defenses, see "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛は心が自分を守る不随意の動き)", in Japanese). Cook-Greuter writes that the greater the threat feels, the more people may harden their current view (p.9). It is written that, on the whole, the later the stage, the less need there is for defensive moves (p.9). At the same time, it is also written that narcissistic tendencies appear at every stage (p.10). A stage without defenses is not depicted here either.
 
-The page that looks at stages and defenses crossed with each other is [Reading ego development stages and defense mechanisms through the image of the sea](stages-defense-en.html).
+The page that looks at stages and defenses crossed with each other is [Reading ego development stages and defense mechanisms through the image of the sea](stages-defense-en.html) (under construction).
 
 <details><summary>More — the levels of defense, and the organizations one is drawn to</summary>
 
-The names of the defenses in the table (fantasy and projection at the "immature" level, suppression and sublimation at the "mature" level) are Vaillant's names for the levels of defense. Cook-Greuter writes that Vaillant was the first to look at defenses as means of coping, and wrote of the defenses preferred along the path of ego development (p.9). The levels of defense as a whole are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
+The names used for the levels of defense ("immature" for fantasy and projection, "mature" for suppression and sublimation) are Vaillant's. Cook-Greuter writes that Vaillant was the first to look at defenses as means of coping, and wrote of the defenses preferred along the path of ego development (p.9). The levels of defense as a whole are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
 
 For some stages, Cook-Greuter also writes of the organizations people are drawn to. People at the Conformist stage are said to seek acceptance and protection by something large, and to be drawn to organizations with a clear identity and hierarchy, and to the military with its command and control (p.34). Some engineers, bureaucrats and members of various professions are said to fit in with the Expert stage (p.39). These are descriptions of what people are drawn to, and do not confirm that organizations work well in those combinations.
 
@@ -340,9 +340,9 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 <details class="ps-sub" id="when-threatened-one-protects-ones-current-view"><summary>When threatened, one protects one's current view</summary>
 
-**Defense**<br>The mind has moves that protect it from anxiety and pain, and these are called defenses ("[What Are Psychological Defense Mechanisms](defense-mechanisms.html)", in Japanese). Cook-Greuter writes that when their current mechanism of meaning-making is disturbed, people tend to deny what disturbs it, or not to look at it, in order to stay safely within what they know. As examples of psychological defenses, Cook-Greuter gives denial, projection and rationalization. It is also written, on the other hand, that defenses are indispensable for survival and for coping with stress (p.9).
+**Defense**<br>The mind has ways of protecting itself from anxiety and pain, and these are called defenses ("[What Are Psychological Defense Mechanisms](defense-mechanisms.html)", in Japanese). Cook-Greuter writes that when their current mechanism of meaning-making is disturbed, people tend to deny what disturbs it, or not to look at it, in order to stay safely within what they know. As examples of psychological defenses, Cook-Greuter gives denial, projection and rationalization. It is also written, on the other hand, that defenses are indispensable for survival and for coping with stress (p.9).
 
-**Loevinger's text**<br>Loevinger, as cited by Cook-Greuter (from p.4 of the book written with Hy), writes that the ego keeps its stability and coherence by selecting observations that do not fit its current state and shutting them out, and also grants that what is coherent to one person is meaningless words to another (p.9 of Cook-Greuter).
+**Loevinger's text**<br>Loevinger, as cited by Cook-Greuter (from p.4 of the book written with Hy), writes that the ego keeps its stability, its identity and its coherence by selecting observations that do not fit its current state and shutting them out, and also grants that what is coherent to one person is meaningless words to another (p.9 of Cook-Greuter).
 
 </details>
 
@@ -350,7 +350,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 <!--OPEN-->
 
-An adult whose stage should have moved on sometimes returns, under strong pressure, to reactions like those of early childhood. Why is that? This chapter touches on the form in which stages from childhood remain within an adult.
+An adult who would seem to have moved on to a later stage sometimes returns, under strong pressure, to reactions like those of early childhood. Why is that? This chapter touches on the form in which stages from childhood remain within an adult.
 
 ### The analogy of a migrating people
 
@@ -392,7 +392,7 @@ Being pushed back by pressure, and choosing to use the view of an earlier stage,
 
 Apart from the stage, which is one's usual way of seeing, O'Fallon calls the position one looks from, which changes temporarily, a state (2020, p.22).
 
-pjdhiro sees states as moving back and forth regardless of the stage of development. pjdhiro also sees that, even if the stage roughly fits, there are differences from person to person. As one of those differences, pjdhiro sees a difference in the kind of fear, which comes from fixation and is also related to temperament. pjdhiro does not look at it in a frame in which people at the same stage protect themselves in the same way and return in the same way.
+pjdhiro sees states as moving back and forth regardless of the stage of development. pjdhiro also sees that, even if the stage roughly fits, there are differences from person to person. As one of those differences, pjdhiro sees a difference in the kind of fear, arising from fixation, which is itself also related to temperament. pjdhiro does not look at it in a frame in which people at the same stage protect themselves in the same way and return in the same way.
 
 The note that places this view as a hypothesis, that the kind of fear has an effect on differences in how one returns, and sets it beside types of personality and the severity of protection, is "[Reading ego development stages and personality from fear](fear-stages-personality.html)" (in Japanese).
 
@@ -424,7 +424,7 @@ In Part 2 we looked at the stages from four viewpoints. In Part 3 we overlay the
 
 <!--OPEN-->
 
-Let us return to the question at the beginning. Why is the same word taken in such completely different senses by different people?
+Let us return to the question at the beginning. Why is the same word taken to mean completely different things by different people?
 
 Take, for example, the call "Let's raise psychological safety." The table of stages in [What Is Psychological Safety](psychological-safety-en.html#ps-stage-table) is Claude's arrangement of how this call is likely to sound at each stage. At the Conformist stage, it sounds like a call not to leave anyone out and not to make waves. At the Expert stage, it sounds like not having one's expertise or judgment rejected. At the Pluralist stage, the very order from above may sound like an imposition. Because the people talking are using the same word, they tend to think they are pointing to the same thing. But if the meaning of the word differs on the side of the people receiving it, they go on talking past each other even if they show each other dictionary definitions.
 
@@ -471,7 +471,7 @@ Words that could once be clues to a later stage also spread. Cook-Greuter writes
 
 Knowing a word and looking from that stage are also different things. Cook-Greuter writes that knowing about something has little to do with being able to build that understanding into one's way of living, and calls this "aboutism" (merely knowing about something) (p.13). It is also written that a person may pass a test on a complex theory and yet hold that theory while remaining at the Achiever stage (p.43). The more the same word spreads, the more people there may be who receive that word while remaining at their respective stages.
 
-pjdhiro does not see this way of spreading only as someone's mistake. pjdhiro sees the flow in which words born at a later stage spread through explanations that answer the wish to know and the wish to digest them as the one right answer, and in which misunderstanding spreads while the satisfaction remains genuine, as perhaps a stagnation that is necessary for the evolution of the world ("[How the Production Apparatus Changes](production-apparatus.html#pa-flow)", in Japanese). Examples of words of which, in the course of spreading, only the good part of the original meaning was left are lined up in "[Saintification: Words That Kept Only Their Good Meaning](saintification-en.html)".
+pjdhiro does not see this way of spreading only as someone's mistake. Words born at a later stage spread through explanations that satisfy two wishes, the wish to know and the wish to digest what one learns as the one right answer. The satisfaction is genuine, and misunderstanding spreads with it. pjdhiro sees this flow as perhaps a stagnation that is necessary for the evolution of the world ("[How the Production Apparatus Changes](production-apparatus.html#pa-flow)", in Japanese). Examples of words of which, in the course of spreading, only the good part of the original meaning was left are lined up in "[Saintification: Words That Kept Only Their Good Meaning](saintification-en.html)".
 
 ### What lies before words reach someone
 
@@ -485,7 +485,7 @@ On the same page pjdhiro also writes about what has been useful when sharing con
 
 There are also people who joined these two within a single study. It is a study that measured, before and after a course on the Enneagram, the stage of ego development of the adults who took it, and it is looked at in the chapter "[What has research on the Enneagram checked?](enneagram-en.html#what-has-research-on-the-enneagram-checked)" of "What Is the Enneagram".
 
-As seen from the viewpoint of the structure of meaning-making, what one can take as an object differs by stage ("[Stages can be told apart by what one can take as an object, and from inside what one is looking](#stages-can-be-told-apart-by-what-one-can-take-as-an-object-and-from-inside-what-one-is-looking)"). It can be read that it may also happen that what a certain word points to cannot yet be felt as an object from that stage (Claude's reading). Read that way, the differences in the meaning of "right" and "feedback" in the table, too, may be not differences of dictionary definition but differences in from where, and how far, one feels what the word points to.
+As seen from the viewpoint of the structure of meaning-making, what one can take as an object differs by stage ("[Stages can be told apart by what one can take as an object, and what one still sees the world through](#stages-can-be-told-apart-by-what-one-can-take-as-an-object-and-what-one-still-sees-the-world-through)"). It can be read that it may also happen that what a certain word points to cannot yet be felt as an object from that stage (Claude's reading). Read that way, the differences in the meaning of "right" and "feedback" in the table, too, may be not differences of dictionary definition but differences in from where, and how far, one feels what the word points to.
 
 In response to this reading, pjdhiro touches on why that difference is hard to bring up as a topic.
 
@@ -499,15 +499,15 @@ On the side of research on stages too, there are descriptions that touch on this
 
 **A skill, or the whole person?** Cook-Greuter's theory separates adding new skills and knowledge, as a horizontal expansion within the same stage, from moving to another stage, as a vertical transformation (p.7, p.16). On that basis it is written that the theory looks at the whole person (p.12). In this way of writing, stages are not dealt with as something one adds by practice, like a skill. This may be one reason why talk of stages easily sounds like an evaluation of the person as such. On the side of measuring stages, Stein and Heikkinen write that developmental measurement sorts responses to tasks into stages, and that because this measurement affects the shape of people's lives and communities, the quality of the measurement also overlaps with questions of justice (2009, p.7, pp.12–13, p.19).
 
-**The word *shakaijin* (社会人).** The dictionary *Nihon Kokugo Daijiten* gives as the first meaning of *shakaijin* "an individual as a member who makes up society", and as the second "a person who has an occupation and is active in society; said in contrast to students and pupils" (translated by Claude). The word separates students from people who work, but does not express the differences among the people who work. The "Basic Skills for *Shakaijin*" (社会人基礎力) of Japan's Ministry of Economy, Trade and Industry sets out "the basic abilities needed to go on working with diverse people in the workplace and the local community" (translated by Claude) as three abilities and twelve component abilities (2006). A study group in fiscal 2017 redefined them as the abilities for continuing to be active at each stage of life, and added looking back on oneself. The difference in what one can feel appears in neither. No literature has been found, however, that writes that this kept the topic of stages away.
+**The word *shakaijin* (社会人).** The dictionary *Nihon Kokugo Daijiten* gives as the first meaning of *shakaijin* "an individual as a member who makes up society", and as the second "a person who has an occupation and is active in society; said in contrast to students and pupils" (translated by Claude). The word separates students from people who work, but does not express the differences among the people who work. The "Basic Skills for *Shakaijin*" (社会人基礎力) of Japan's Ministry of Economy, Trade and Industry sets out "the basic abilities needed to go on working with diverse people in the workplace and the local community" (translated by Claude) as three abilities and twelve component abilities (2006). A study group in fiscal 2017 redefined them as the abilities for continuing to be active at each stage of life, and added looking back on oneself. The difference in what one can feel appears in neither. Claude has not come across literature, however, that writes that this kept the topic of stages away.
 
-**Seniority and the Confucian order.** The *Mencius* gives "長幼有序" (order between the older and the younger) as one of the five relations between people (Teng Wen Gong I). No literature has been found that connects the current of breaking down this order with the differences in adult development having become hard to talk about.
+**Seniority and the Confucian order.** The *Mencius* gives "長幼有序" (order between the older and the younger) as one of the five relations between people (Teng Wen Gong I). Claude has not come across literature that connects the current of breaking down this order with the differences in adult development having become hard to talk about.
 
 </details>
 
-For pjdhiro, theories of adult development were also words for sharing with people this talking past each other.
+For pjdhiro, theories of adult development also gave words for sharing with others how people talk past each other.
 
-When the texts on this site take up a single word, they apply this view to that word. For the word *kōsō* it is in "[What Is Kōsō (Vision and Conception)](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese); for the call for psychological safety, in the table in Part 1 of "[What Is Psychological Safety](psychological-safety-en.html#ps-stage-table)"; for intrinsic motivation, in "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html)"; and for the words of business, in the chapter "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-words)" of What I Want to Call Love-Driven Development. Other words can be looked up in [How words are misread by state of mind](mind-state-words.html) (in Japanese).
+When the texts on this site take up a single word, they apply this view to that word. For the word *kōsō* it is in "[What Is Kōsō (Vision and Conception)](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese); for the call for psychological safety, in the table in Part 1 of "[What Is Psychological Safety](psychological-safety-en.html#ps-stage-table)"; for intrinsic motivation, in "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html)"; and for the words of business, on the page "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-words)", which belongs to What I Want to Call Love-Driven Development. Other words can be looked up in [How words are misread by state of mind](mind-state-words.html) (in Japanese).
 
 <!--REF:Psychology-->
 
@@ -537,9 +537,9 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 If words are received differently by stage, then theories and common sense written in words do not necessarily work in the same way for everyone either. As examples of things held to be good being right answers with conditions attached, pjdhiro names metacognition and taking others' perspectives ([Arranging the Input](ldd-input-en.html#ldd-use-3)).
 
-<a id="ds-growth"></a><strong>pjdhiro's view (translated by Claude):</strong> For example, metacognition is the objectification of the self, and taking others' perspectives means growth for a certain stage of development, but for people who have already reached that stage it means stagnation. In this way we can pin down the range in which existing theories work.
+<a id="ds-growth"></a><strong>pjdhiro's view (translated by Claude):</strong> For example, metacognition is the objectification of the self, and taking others' perspectives means growth for a certain stage of ego development, but for people who have already reached that stage it means stagnation. In this way we can pin down the range in which existing theories work.
 
-The objectification of the self that pjdhiro speaks of corresponds to the movement seen in the chapter on the structure of meaning-making, in which what one had been looking from inside comes to be seen as an object. Taking others' perspectives, too, is one of the ways in which what one can take as an object widens. In the table of that chapter, at 2.0 how one looks to the other person, and at 4.5 being aware of each other and the projection in this, come to be seen as objects (Claude's reading).
+The objectification of the self that pjdhiro speaks of corresponds to the movement seen in the chapter on the structure of meaning-making, in which what one had been seeing the world through comes to be seen as an object. Taking others' perspectives, too, is one of the ways in which what one can take as an object widens. In the table of that chapter, at 2.0 how one looks to the other person, and at 4.5 being aware of each other and the projection in this, come to be seen as objects (Claude's reading).
 
 In Cook-Greuter's descriptions of the stages too, how others' views are handled appears stage by stage. At the Expert stage, it is a fear that opening to other people's views will mean losing one's present certainty (2013, pp.39–40). At the Pluralist stage, it is written, several viewpoints are in view, and when respect for fairness and for people's voices is too strong, one may become unable to decide for fear of being seen as one-sided (pp.58–59).
 
@@ -558,7 +558,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 - How can stages be measured? What does measurement by the sentence completion test capture, and how far is it reliable? How are the criticisms directed at theories of stages (cultural differences, ways of measuring, being read as a ranking, single-path models) written in the originals?
 - Do the maturity of defenses and the stages line up on a single yardstick?
 - Do organizations have stages too? Are there organizations that fit each stage?
-- How has the view of what one can take as an object, and from inside what one is looking, been written about in other theories of adult development (such as Kegan's developmental stages of meaning)? How do the stages of each researcher correspond when checked against their respective originals?
+- How has the view of what one can take as an object, and what one still sees the world through, been written about in other theories of adult development (such as Kegan's developmental stages of meaning)? How do the stages of each researcher correspond when checked against their respective originals?
 - How are metacognition and meditation related to moving between stages?
 - Are fixation at a stage of libido and slipping back to an earlier stage of the ego two sides of the same movement?
 - How is the view that sees regression as a path to becoming new (Kris's regression in the service of the ego, Balint's benign regression, Jung's regression) written in the originals? (The originals have not yet been consulted.)

@@ -439,6 +439,6 @@ When one learns to divide by a tree, naive time breaks down once. One neither th
 
 <!--OPEN-->
 
-<a id="nr-exit"></a>That the same words or the same figure look different to different people, and to the same person at different times, has been explained by the view through the stages of the mind's growth. What can be seen at each stage, and from inside what one is looking, is gathered in [What Are Developmental Stages?](developmental-stages-en.html). There is also the [Breadth-of-View Screener](stages-screener-en.html), which checks the breadth of one's present way of seeing with 16 questions.
+<a id="nr-exit"></a>That the same words or the same figure look different to different people, and to the same person at different times, has been explained by the view through the stages of the mind's growth. What can be seen at each stage, and what one still sees the world through, is gathered in [What Are Developmental Stages?](developmental-stages-en.html). There is also the [Breadth-of-View Screener](stages-screener-en.html), which checks the breadth of one's present way of seeing with 16 questions.
 
 The two kinds of tree on this page come from Part 1 and Part 3 of [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html). The account that sees the entrepreneur's action as a nested depth-first search, and the account that goes back through the formula and looks at the shape of the Julia set, are there.
