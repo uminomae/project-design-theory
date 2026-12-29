@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Love駆動開発」
-- 性質（属性）：「駆動源」「定義」
+- 性質（属性）：「駆動源」「人が受け取るもの」「信頼や愛の感じの出どころ」「定義」「見る視点」
 - メソッド：「分析する」「対処する」
 - つながり（関連）：「Love」「創造の形」「愛と重力の類似」「心と物理の構造の重なり」「生存と信頼の信号」「欠け」「価値」「無意識」「信頼や愛の感じの発生源」「心理的防衛機制」「自我の発達段階」「信頼」「Love と呼びたいもの」「創造の現状分析フレームワーク」「心の現状分析手法」「感情処理」「意思決定」「構想」「構想」「Love駆動開発を見る五つの視点」
 - 読み取り元：ページに置いた class の印
@@ -124,45 +124,46 @@
 </a>
 <text x="238" y="655.0" font-size="13" text-anchor="start" fill="#334155">何が脅威に見えるかが、段階で変わる</text>
 <polyline points="230,662.0 476,662.0 540.0,662.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
+<a class="uml-link" href="ldd-love.html" aria-label="Love と呼びたいもののページへ"><title>Love と呼びたいもののページへ</title>
 <rect x="20" y="700" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">信頼</text>
+<text class="uml-link__name" x="125.0" y="729.0" font-size="16" text-anchor="middle" fill="#0f172a">Love と呼びたいもの</text>
 <path transform="translate(210 704) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="715.0" font-size="11" text-anchor="start" fill="#334155">Love と呼ばれる感情に似ていると見立てる</text>
+<text x="238" y="715.0" font-size="15" text-anchor="start" fill="#334155">駆動源</text>
 <polyline points="230,722.0 476,722.0 540.0,722.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="ldd-love.html" aria-label="Love と呼びたいもののページへ"><title>Love と呼びたいもののページへ</title>
+<a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
 <rect x="20" y="760" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="789.0" font-size="16" text-anchor="middle" fill="#0f172a">Love と呼びたいもの</text>
+<text class="uml-link__name" x="125.0" y="779.0" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレーム</text>
+<text class="uml-link__name" x="125.0" y="796.0" font-size="14" text-anchor="middle" fill="#0f172a">ワーク</text>
 <path transform="translate(210 764) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="775.0" font-size="15" text-anchor="start" fill="#334155">駆動源</text>
+<text x="238" y="775.0" font-size="15" text-anchor="start" fill="#334155">起きている現象の分析に使う枠</text>
 <polyline points="230,782.0 476,782.0 540.0,782.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="820" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="839.0" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレーム</text>
-<text class="uml-link__name" x="125.0" y="856.0" font-size="14" text-anchor="middle" fill="#0f172a">ワーク</text>
+<text class="uml-link__name" x="125.0" y="849.0" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <path transform="translate(210 824) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="835.0" font-size="15" text-anchor="start" fill="#334155">起きている現象の分析に使う枠</text>
 <polyline points="230,842.0 476,842.0 540.0,807.5" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="880" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="909.0" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text class="uml-link__name" x="125.0" y="909.0" font-size="18" text-anchor="middle" fill="#0f172a">感情処理</text>
 <path transform="translate(210 884) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="895.0" font-size="11" text-anchor="start" fill="#334155">心のいまを見る、pjdhiro の場合のやり方</text>
 <polyline points="230,902.0 476,902.0 540.0,807.5" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="940" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="969.0" font-size="18" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text class="uml-link__name" x="125.0" y="969.0" font-size="18" text-anchor="middle" fill="#0f172a">意思決定</text>
 <path transform="translate(210 944) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="955.0" font-size="12" text-anchor="start" fill="#334155">対処のうち、湧いた感情を受け止める側</text>
 <polyline points="230,962.0 476,962.0 540.0,807.5" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
 <rect x="20" y="1000" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="1029.0" font-size="18" text-anchor="middle" fill="#0f172a">意思決定</text>
+<text class="uml-link__name" x="125.0" y="1019.0" font-size="14" text-anchor="middle" fill="#0f172a">Love駆動開発を見る五つ</text>
+<text class="uml-link__name" x="125.0" y="1036.0" font-size="14" text-anchor="middle" fill="#0f172a">の視点</text>
 <path transform="translate(210 1004) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="1015.0" font-size="14" text-anchor="start" fill="#334155">対処のうち、どうするかを決める側</text>

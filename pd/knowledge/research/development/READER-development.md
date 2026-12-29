@@ -21,7 +21,7 @@ date: 2026-12-23
 </div>
 
 <!--UML:class 開発-->
-<!--UML:wip プロパティ | 名の無い線 3 本-->
+<!--UML:wip プロパティ | 名の無い線 2 本-->
 <!--UML:wip メソッド | 確認待ち-->
 
 <!--FIGURE:development-definition-->
@@ -136,7 +136,8 @@ date: 2026-12-23
 <!--OPEN-->
 
 このサイトでは、Love駆動開発という名前の中でこの語を使っています。そこでの開発は、駆動源に駆動されて進むものです。
-<!--UML:assoc Love駆動開発 | 駆動源に駆動されて進む-->
+<!--UML:attr 進める力 | Love駆動開発という名前の中では、駆動源に駆動されて進む-->
+<!--UML:assoc Love駆動開発 | 駆動源に駆動されて進む | 開発.進める力-->
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development.html">
