@@ -485,7 +485,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml.html"
@@ -565,6 +565,33 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html",
+   "path": "pd/ai-collab/ai-comprehension-debt-en.html",
+   "title": "AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
    "path": "pd/ai-collab/ai-comprehension-debt.html",
    "title": "AI と理解負債：どこで借りて、どこで返すかを、全体で見る | プロジェクトデザイン",
@@ -574,7 +601,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -732,6 +759,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html"
    ]

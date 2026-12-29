@@ -858,6 +858,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI と理解負債：どこで借りて、どこで返すかを、全体で見るの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt-en.md",
+        ROOT / "scripts/reader-ai-comprehension-debt-en-template.html",
+        ROOT / "ai-collab/ai-comprehension-debt-en.html",
+        "flow",
+    ),
+    (
         # エフェクチュエーションを実際にやるときの、細かな知識（ガイド・旧題「何をつくるかと、何を観るか」・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
         ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation.md",
         ROOT / "scripts/reader-psyche-effectuation-template.html",

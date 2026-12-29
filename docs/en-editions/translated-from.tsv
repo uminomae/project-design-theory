@@ -3,6 +3,7 @@
 # 「履歴から」の行は 2026-12-29 に git の履歴から引いた：ページに書いた版か、英語版を足した commit を起点に、日英を同じ commit で直した所まで進めた。その先の英語版だけの直しで日本語版に追いついた分は、拾えていないことがある
 ai-cherny-12	ea9627675038f0059e8eabcf4f22ec7f275cb5e7	1.015	2026-12-29
 ai-collab	72028c05837f8670c2de23133f7face7d564710d	1.034	2026-12-18	履歴から：英語版を足した commitが起点
+ai-comprehension-debt	305f8592125e8280f2a3c790448f93e98a05937c	1.041	2026-12-29
 ai-kabeuchi	6450c3bedd3d364df1ad4f2f74c1e59f988e937a	1.046	2026-12-18	履歴から：英語版を足した commitが起点
 ai-kabeuchi-self	4f5cd0dc425898fcf777694b2c223b46cff0420b	1.029	2026-12-18	履歴から：英語版を足した commitが起点
 business-words	555e04e07ab1c4b7a506f6f95416cfacec9719c2	1.003	2026-12-13	履歴から：英語版を足した commitが起点

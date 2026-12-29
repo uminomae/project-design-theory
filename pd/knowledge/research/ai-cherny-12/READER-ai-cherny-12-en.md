@@ -105,8 +105,8 @@ Source: [How the Claude Code team does code review](https://claude.dev/blog/solv
 This repo calls the gap that opens when understanding does not keep up with what has been made comprehension debt. For the core of the theory, pjdhiro writes it themselves and repays the understanding; the surroundings are left to AI, and work moves on with that understanding still borrowed. The way described in the team's article looks like a form of repaying the understanding of the part that is needed, when it is needed. This is Claude's reading.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-comprehension-debt.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay (in Japanese)</span><span class="reader-linkcard__sub">A note that writes in detail about where comprehension debt is borrowed and where it is repaid.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-comprehension-debt-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay</span><span class="reader-linkcard__sub">A note that writes in detail about where comprehension debt is borrowed and where it is repaid.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html</span></span>
 </a>
 </div>
 
@@ -264,7 +264,7 @@ These are the outside posts and article, and the site's pages and records, that 
 - [Boris Cherny's posts (X, December 24, 2026; the thread of 12 items, and replies)](https://x.com/bcherny/status/2135821781680509089)
 - [Addy Osmani, Morgan Westlee Lunt and Qing Wang, "How the Claude Code team does code review" (claude.dev, October 15, 2026)](https://claude.dev/blog/solving-code-review-at-anthropic/)
 - [How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site](ai-collab-en.html)
-- [AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay](ai-comprehension-debt.html) (in Japanese)
+- [AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay](ai-comprehension-debt-en.html)
 - [Connecting This Site to UML](../reader/site-uml.html) (in Japanese)
 - [The plan for reviewing the rules (the amount of rules, and how errors are counted)](https://github.com/uminomae/project-design-theory/blob/main/docs/rules-rework/PLAN.md) (in Japanese)
 - [The repo of Project Design Theory (git records, rules and checks)](https://github.com/uminomae/project-design-theory)

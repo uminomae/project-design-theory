@@ -183,7 +183,24 @@
      "label": "注意",
      "text": "pjdhiro の実践の一事例です。負債の形での読み直しは、Claude の読みです。引用のカードが pjdhiro の言葉です。本人の見方をまとめた文は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When we team up with AI and make things fast, how should we carry the gap that opens when understanding cannot keep up with the speed of making (comprehension debt)?"
+     },
+     {
+      "label": "Current answer",
+      "text": "With comprehension debt, one looks at the balance of the whole: where to borrow and move ahead, and where to repay. On this site, pjdhiro writes the core of the theory and repays understanding there. The periphery is left to AI, and the work moves ahead with that part still borrowed. The power to repay is increased with rules and mechanisms that guide the AI (a harness). The part that cannot be repaid is marked as under construction, or placed in a layer that only AI reads (such as summaries for machines)."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case from pjdhiro's practice. Rereading it in the form of debt is Claude's reading. The quoted cards are pjdhiro's words. Sentences that summarize pjdhiro's views are worded so that this is clear, and the other sentences are written by Claude."
+     }
+    ]
+   }
   },
   "ai-collab/ai-kabeuchi-self.html": {
    "title": "AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする",

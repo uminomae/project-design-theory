@@ -1004,7 +1004,7 @@ export const TRANSLATIONS = {
     "shelfItem.ai42days3": "<a href=\"./ai-collab/ai-42days-3.html\">42 days of AI collaboration against the design flow: testing the theory on the trail (in Japanese)</a>",
     "shelfItem.ai10x2027": "<a href=\"./ai-collab/ai-10x-2027.html\">AI collaboration status test: a one-person repo with Claude Code against Gil's 2027 forecast (in Japanese)</a>",
     "shelfItem.aiCherny12": "<a href=\"./ai-collab/ai-cherny-12-en.html\" hreflang=\"en\">AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It</a>",
-    "shelfItem.aiComprehensionDebt": "<a href=\"./ai-collab/ai-comprehension-debt.html\">AI and comprehension debt: see as a whole where to borrow and where to repay (in Japanese)</a>",
+    "shelfItem.aiComprehensionDebt": "<a href=\"./ai-collab/ai-comprehension-debt-en.html\" hreflang=\"en\">AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay</a>",
     "shelfItem.loveTrajectory": "A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI",
     "shelfItem.loveTrajectory.href": "./reader/love-trajectory-en.html",
     "shelfItem.businessWords": "<a href=\"./reader/business-words-en.html\" hreflang=\"en\">Love-Driven Development: Where Are the Words of Business Misunderstood?</a>",
