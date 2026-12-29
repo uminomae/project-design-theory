@@ -17,7 +17,7 @@ Where interpretation fits in the flow of emotional processing is on the followin
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Emotional Processing?</span><span class="reader-linkcard__sub">Looks through emotional processing from input to output: what it receives, what it does and what it passes on.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Emotional Processing?</span><span class="reader-linkcard__sub">Looks, all the way from input to output, at what emotional processing receives, what it does and what it passes on.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-en.html</span></span>
 </a>
 </div>
 

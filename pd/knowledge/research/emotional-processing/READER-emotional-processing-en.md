@@ -263,11 +263,11 @@ From here, for each element, what is received, what happens and what is passed o
 
 <details class="ps-sub" id="emotional-contagion" open><summary>Emotional contagion: connecting, taking in, sharing</summary>
 
-Emotional contagion is one person's emotion passing to another person naturally, mostly outside awareness. pjdhiro sees this as the first entrance to communication. What is received is emotional stimuli from the outside environment and from people. What is passed to the next stage is the emotion that has arisen in oneself and the body's reactions. The experience through which pjdhiro arrived at this term is in "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-contagion)".
+Emotional contagion is one person's emotion passing to another person naturally, mostly outside awareness. pjdhiro sees this as, so to speak, the first doorway into communication. This stage receives emotional stimuli from the outside environment and from people. What it passes to the next stage is the emotion that has arisen in oneself and the body's reactions. The experience through which pjdhiro arrived at this term is in "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-contagion)".
 
 <strong>pjdhiro's view (translated by Claude):</strong> What is important is not the strict definition of the term "emotional contagion" itself. What matters first is noticing that an exchange of emotions is actually taking place.
 
-How emotional contagion has been defined in research is in "[Feelings pass over: emotional contagion](empathy.html#気持ちがうつる情動伝染)" (in Japanese) of "What Is Empathy". The content of the term for this stage is in "[What Is Emotional Contagion](emotional-contagion-en.html)".
+How emotional contagion has been defined in research is in "[Feelings passing from person to person: emotional contagion](empathy.html#気持ちがうつる情動伝染)" (in Japanese) of "What Is Empathy". The content of the term for this stage is in "[What Is Emotional Contagion](emotional-contagion-en.html)".
 
 </details>
 

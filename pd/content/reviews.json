@@ -747,6 +747,15 @@
         "base_version": "1.012"
       }
     ],
+    "emotional-contagion-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "emotional-processing-en.html": [
       {
         "kind": "ai",
