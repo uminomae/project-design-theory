@@ -7,6 +7,7 @@
 build-reader-lp.py は、始めに main([]) を呼ぶ。印が変わっていれば作り直し、変わっていなければ何も書かない。
 
 - nodes：クラスを形にするページ。links：正本 md の関連（assoc）の印だけ。ほかの印（一般化・区別・部分・やり方・約束）も、本文のリンクも使わない。
+- box：未完成のタグ（wip）のあるクラスだけに付く。説明の欄に描く箱の、プロパティ（attr）・メソッド（op）・足りないもの（wip）。
 - 向き：印は片方のページに書かれる。どちらに書いてあっても一本の線にまとめ、どちらのページの印かは says に残す。
 - 相手がクラスでない印は、線にしない。
 - 並べ方（層・座標）は入れない。並べ方は src/content/uml-overview.json と src/ui/uml-overview-layout.js が持つ。
@@ -37,7 +38,9 @@ def text():
         a, b = e["from"], e["to"]
         if e["kind"] == "assoc" and e["resolved"] and a != b and a in C and b in C:
             lines.setdefault(tuple(sorted((a, b))), {}).setdefault(a, []).append(e["label"])
-    nodes = [{"name": c, "type": KIND_NAMES[v["knowledgeType"]], "path": url[v["slug"]].removeprefix(SITE)} for c, v in sorted(C.items())]
+    box = {r["class"]["name"]: {"box": {"attr": [[a["name"], a["body"]] for a in r["class"]["attr"]], "op": [o["name"] for o in r["class"].get("op", [])], "wip": r["class"]["wip"]}}
+           for r in m["pages"] if r.get("class", {}).get("wip")}
+    nodes = [{"name": c, "type": KIND_NAMES[v["knowledgeType"]], "path": url[v["slug"]].removeprefix(SITE), **box.get(c, {})} for c, v in sorted(C.items())]
     links = [{"a": a, "b": b, "says": [[p, w] for p, ws in sorted(v.items()) for w in ws]} for (a, b), v in sorted(lines.items())]
     row = lambda xs: "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in xs) + "\n]"
     return f'{{"_about":{json.dumps(ABOUT, ensure_ascii=False)},\n"nodes":{row(nodes)},\n"links":{row(links)}}}\n'

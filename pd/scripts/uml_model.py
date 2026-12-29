@@ -100,6 +100,7 @@ def collect():
                     "individual": [{"to": a, "label": b} for a, b in c["individual"]],
                     "attr": [{"name": a, "body": b, "stereo": t} for a, b, t in c["attr"]],
                     **({"op": [{"name": a, "body": b} for a, b in c["op"]]} if c["op"] else {}),
+                    **({"wip": dict(c["wip"])} if c["wip"] else {}),
                     "part": [{"to": a, "label": b} for a, b in c["part"]],
                     "assoc": [{"to": a, "label": b, **({"ref": dict(c["refs"])[a]} if a in dict(c["refs"]) else {})} for a, b in c["assoc"]],
                     "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],

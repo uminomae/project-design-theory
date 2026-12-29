@@ -15,6 +15,8 @@
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:op 名 | 中身-->：操作（メソッド・2026-12-28）。クラスのすること。名は「〜する」。図では、性質の下の段に「名()」と書く。中身は図に書かない。
   中身の無い <!--UML:op 名--> は、やり方の正本 pjdhiro-howto-lib.json の一件（名は JSON と同じ。howto_lib_markup.py が見る）。
+- <!--UML:wip プロパティ | 足りないもの-->・<!--UML:wip メソッド | 足りないもの-->（試し・2026-12-29）：未完成のタグ。クラスのページに、欄ごとに一つまで。
+  このページの図には描かない。出すのは UML全体図の説明の欄（uml_relations.py）と一覧（uml_class_list.py）だけ。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:part 相手 | 読み-->：全体と部分（集約）。全体の側のページにだけ置く。部分の側の図には、道具がこの印を逆から引いて、
   全体の箱とひし形を描く（wholes()・2026-12-23）。部分の側に関連の印を重ねて置かない。
@@ -55,7 +57,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (1, 2), "assoc": (1, 3), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (1, 2), "wip": (2, 2), "assoc": (1, 3), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3), "sides": (2, 2),
           "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
@@ -63,6 +65,8 @@ FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1
           "flow": (1, 3), "out": (1, 3),  # やり方のページの動き（試し 7）
           "interface": (1, 1), "tests": (1, 2), "results": (2, 2), "instances": (1, 4), "slot": (1, 1), "until": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 NO_GENSET = "該当無し"  # genset の一つ目の欄がこの語なら、並べる言い方が無い。二つ目の欄は、そのわけ
+WIP = ("プロパティ", "メソッド")  # 未完成のタグ（wip）を付ける欄
+UNNAMED = re.compile(r"名の無い線 (\d+) 本")
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
 
 INK = "#0f172a"
@@ -97,7 +101,7 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "op": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
+    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "op": [], "wip": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
     refs = []  # 接続の印（関連の三つ目の欄・§8.5）：（相手, 参照している所の名）。確かめるのは uml_refs.py
     for kind, body in MARK.findall(md):
         if kind not in m or kind not in FIELDS:
@@ -114,6 +118,10 @@ def parse(md):
             m["constraint"].append(parts[0])
         elif kind == "attr":
             m["attr"].append((parts[0], parts[1] if len(parts) > 1 else "", parts[2] if len(parts) > 2 else ""))
+        elif kind == "wip":
+            if parts[0] not in WIP or parts[0] in dict(m["wip"]):
+                raise ValueError(f"<!--UML:wip …--> の一つ目の欄は「{'」か「'.join(WIP)}」で、ページに一つずつ")
+            m["wip"].append((parts[0], parts[1]))
         elif kind == "instance":
             m["instance"].append((parts[0], [x.strip() for x in parts[1].split("・")] if len(parts) > 1 else [], parts[2] if len(parts) > 2 else ""))
         elif kind == "genset" and parts[0] == NO_GENSET:
@@ -139,6 +147,16 @@ def parse(md):
     if m["individual"] and m["general"]:
         raise ValueError("individual と general の印を、同じページに並べない（一つの物は、何かの一種でなく、何かの一つ）")
     return m
+
+
+def wip_fault(m):
+    """未完成のタグに書いた、名の無い線の数の誤り。合っていれば None"""
+    now = len(m["assoc"]) - len(m["refs"])
+    for name, why in m["wip"]:
+        x = UNNAMED.search(why)
+        if x and int(x.group(1)) != now:
+            return f"wip の印（{name}）の「{x.group(0)}」が、今の数 {now} と違う"
+    return None
 
 
 def state(md, cid):
