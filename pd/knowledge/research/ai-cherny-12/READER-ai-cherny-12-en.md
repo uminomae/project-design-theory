@@ -113,8 +113,8 @@ This repo calls the gap that opens when understanding does not keep up with what
 In this repo too, Claude does reviews. There is a weekly review in which Claudes that only read are lined up to look over the whole repo, and reviews are also asked of another company's AI (ChatGPT). As for things that show the whole picture, there is a page that puts the structure of the site into diagrams. There are no videos.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/site-uml.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting This Site to UML (in Japanese)</span><span class="reader-linkcard__sub">A page that shows the kinds of pages and the flow of the theory in diagrams.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/site-uml-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting This Site to UML</span><span class="reader-linkcard__sub">A page that shows the kinds of pages and the flow of the theory in diagrams.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-uml-en.html</span></span>
 </a>
 </div>
 
@@ -265,6 +265,6 @@ These are the outside posts and article, and the site's pages and records, that 
 - [Addy Osmani, Morgan Westlee Lunt and Qing Wang, "How the Claude Code team does code review" (claude.dev, October 15, 2026)](https://claude.dev/blog/solving-code-review-at-anthropic/)
 - [How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site](ai-collab-en.html)
 - [AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay](ai-comprehension-debt-en.html)
-- [Connecting This Site to UML](../reader/site-uml.html) (in Japanese)
+- [Connecting This Site to UML](../reader/site-uml-en.html)
 - [The plan for reviewing the rules (the amount of rules, and how errors are counted)](https://github.com/uminomae/project-design-theory/blob/main/docs/rules-rework/PLAN.md) (in Japanese)
 - [The repo of Project Design Theory (git records, rules and checks)](https://github.com/uminomae/project-design-theory)

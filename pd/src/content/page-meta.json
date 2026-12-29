@@ -141,6 +141,9 @@
   "reader/business-words.html": [
    "interface"
   ],
+  "reader/c4-model-en.html": [
+   "class"
+  ],
   "reader/c4-model.html": [
    "class"
   ],
@@ -237,6 +240,9 @@
   "reader/defense-mechanisms.html": [
    "class"
   ],
+  "reader/design-patterns-en.html": [
+   "class"
+  ],
   "reader/design-patterns.html": [
    "class"
   ],
@@ -250,6 +256,9 @@
    "class"
   ],
   "reader/developmental-stages.html": [
+   "class"
+  ],
+  "reader/dita-en.html": [
    "class"
   ],
   "reader/dita.html": [
@@ -424,6 +433,9 @@
    "class"
   ],
   "reader/knowledge-trust.html": [
+   "class"
+  ],
+  "reader/knowledge-type-en.html": [
    "class"
   ],
   "reader/knowledge-type.html": [
@@ -777,25 +789,49 @@
   "reader/signal.html": [
    "class"
   ],
+  "reader/site-c4-en.html": [
+   "interface"
+  ],
   "reader/site-c4.html": [
+   "interface"
+  ],
+  "reader/site-design-patterns-en.html": [
    "interface"
   ],
   "reader/site-design-patterns.html": [
    "interface"
   ],
+  "reader/site-dita-en.html": [
+   "interface"
+  ],
   "reader/site-dita.html": [
+   "interface"
+  ],
+  "reader/site-game-world-en.html": [
    "interface"
   ],
   "reader/site-game-world.html": [
    "interface"
   ],
+  "reader/site-grimoire-en.html": [
+   "interface"
+  ],
   "reader/site-grimoire.html": [
    "interface"
+  ],
+  "reader/site-knowledge-type-en.html": [
+   "results"
   ],
   "reader/site-knowledge-type.html": [
    "results"
   ],
+  "reader/site-multiview-en.html": [
+   "interface"
+  ],
   "reader/site-multiview.html": [
+   "interface"
+  ],
+  "reader/site-uml-en.html": [
    "interface"
   ],
   "reader/site-uml.html": [
@@ -864,6 +900,9 @@
   "reader/thinking.html": [
    "class"
   ],
+  "reader/three-axes-en.html": [
+   "class"
+  ],
   "reader/three-axes.html": [
    "class"
   ],
@@ -880,6 +919,9 @@
    "interface"
   ],
   "reader/trust.html": [
+   "class"
+  ],
+  "reader/uml-en.html": [
    "class"
   ],
   "reader/uml.html": [

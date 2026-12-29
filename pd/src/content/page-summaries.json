@@ -987,7 +987,20 @@
      "label": "今の答え",
      "text": "Simon Brown が作った、ソフトウェアの設計（アーキテクチャ）を図にする方法です。作りを software system・container・component・code の段に分け、段ごとに図を描きます。決まった記号は求めず、図ごとに題と凡例を付けることなどを勧めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the C4 Model?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the C4 model draw, and what kind of method is it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is a method, made by Simon Brown, for turning the design (architecture) of software into diagrams. It divides how the software is built into the levels software system, container, component and code, and draws a diagram for each level. It does not call for a fixed notation, and recommends, among other things, giving each diagram a title and a key."
+     }
+    ]
+   }
   },
   "reader/capacity-after-ai.html": {
    "title": "AI の時代に、差になるスキルは何か",
@@ -1614,7 +1627,20 @@
      "label": "今の答え",
      "text": "設計をしていると、よく似た問題に何度も出会います。うまくいった解き方を、どんな場面で使えて、使うと何が起きるかと一緒に書き、短い名前を付けたものが、デザインパターンです。 名前があると、長い説明をしなくても、設計の考えを人に伝えられます。この考えは、建物や町の設計で始まり、1987 年にソフトウェアで試され、1994 年の四人の本で広まりました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Design Pattern?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is it that design patterns give a name to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When people design, they meet very similar problems again and again. A design pattern is a way of solving one that went well, written down together with the situations in which it can be used and what happens when it is used, and given a short name. With a name, ideas about design can be conveyed to others without a long explanation. This way of thinking began in the design of buildings and towns, was tried in software in 1987, and spread through a book by four authors in 1994."
+     }
+    ]
+   }
   },
   "reader/design-rules.html": {
    "title": "プロジェクトデザインの方法の目次",
@@ -1743,7 +1769,20 @@
      "label": "今の答え",
      "text": "OASIS が仕様を出している、XML で技術文書を書くための仕組みです。主題ごとにまとまった情報（topic）を、concept・reference・task などの型に分けて書き、map で束ね、使い回します。既にある型から、新しい型を派生させることもできます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is DITA?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of system is DITA, and what does it set down?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is a system for writing technical documents in XML, whose specification is issued by OASIS. Information gathered by subject (a topic) is written divided into types such as concept, reference and task, bundled with a map, and reused. New types can also be derived from existing types."
+     }
+    ]
+   }
   },
   "reader/effectuation.html": {
    "title": "エフェクチュエーションとは",
@@ -3014,7 +3053,20 @@
      "label": "今の答え",
      "text": "一枚のページを、プログラムの部品にたとえて付けた種類です。二つの層で付けます。層 1 は、サイトのどの部分か（説明・設計の文書・本体・道具などの置き場）。層 2 は、その置き場の中で何をするか（目次・やり方・ライブラリ・テストコード などの働き）です。分ける大事な目は手順があるかで、手順を書くやり方のページが、語の意味を書くライブラリのページを呼ぶ、という形を見ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Knowledge Type?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "A knowledge type is a kind that divides what about a page, and how?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is a kind given to one page by comparing it to a part of a program. It is given in two layers. Layer 1 is which part of the site the page is (a place, such as explanation, design documents, main body or tools). Layer 2 is what it does within that place (a working, such as contents page, how-to, library or test code). The important thing to look for in dividing is whether there is a procedure, and what is seen is a form in which a how-to page, which writes a procedure, calls a library page, which writes the meaning of a term."
+     }
+    ]
+   }
   },
   "reader/kousou-guide.html": {
    "title": "構想のやり方",
@@ -5270,7 +5322,28 @@
      "label": "まとめ",
      "text": "「このサイトを、四つの設計の描き方につなぐ」で、四つの見方とたとえを並べると分かることを、まとめます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Types of Pages",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "What parts are the pages of this site made of, and how are they put together? This is a contents page leading to pages that draw this in four views. For each view, it says in one sentence what the view is, and leads to a detailed page that applies it to this site and to a page that explains the view itself. The figures and numbers are on the pages that apply the views."
+     },
+     {
+      "label": "How to read",
+      "text": "Each view borrows a way of drawing from software design and reads this site as a different system. By lining up the four views and the three sides of Connecting This Site to Four Ways of Drawing a Design, this page illuminates this site with three axes (that is, shining light from three views far apart from each other, and pointing to the place where the three pull on one another). Whichever view it is read in, it is one face of this site. The practice itself of pointing to a place that cannot be put into words is looked at in “What Is Insight?”."
+     },
+     {
+      "label": "Extra",
+      "text": "“Connecting This Site to a Grimoire” rereads the figures of the four views using pjdhiro's analogy (the grimoire of a “project designer”, an adventurer's job in another world called “the real world”). “Connecting This Site to a Game World Model” rereads the figure of knowledge types using pjdhiro's words “game world model” (the setting materials of this world)."
+     },
+     {
+      "label": "Summary",
+      "text": "“Connecting This Site to Four Ways of Drawing a Design” sums up what can be seen by lining up the four views and the analogies."
+     }
+    ]
+   }
   },
   "reader/site-c4.html": {
    "title": "このサイトを、C4 モデルにつなぐ",
@@ -5285,9 +5358,22 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 333 枚のうち 328 枚）。そのページだけの部品を持つのは 38 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 403 枚のうち 398 枚）。そのページだけの部品を持つのは 44 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to the C4 Model",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What holds what among the pages of this site, and where do they run?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by type of page (components in C4), and the kinds depend on one another through links. The part that runs in the browser (JavaScript) is held by almost every page, if the shared parts for contents and search are counted too (398 of the 403 public HTML pages counted). 44 pages have parts of their own. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a type of page (chapter \"Rereading: applying the C4 levels to this site\")."
+     }
+    ]
+   }
   },
   "reader/site-design-patterns.html": {
    "title": "このサイトを、デザインパターンにつなぐ",
@@ -5304,7 +5390,20 @@
      "label": "今の答え",
      "text": "デザインパターンは、くり返し出会う設計の問題と、その解き方の組に、名前を付けたものです。ここでは、ガンマたち四人がまとめた 23 のパターンを、このサイトに当てました。 このサイトでは、デザインパターンの話が三つ重なっています。書き手がコンテンツをどう整理するかという、ナレッジマネジメントの話。書き手がページの画面と仕組みを書く、コーディングの話。読者が、このサイトをデザインパターンの本のように引く話です。章も、この三つに分けています。 設計で名を当てているのは、目次の Facade と、一般の概念や外の論をつなぐ Adapter の二つです。ほかは、困りごとを一つずつ解いたあとで見ると、パターンと同じ形になっていたものです。 名前が分かると、このサイトの作りを、ソフトウェアで知られた形を手がかりに読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to Design Patterns",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Where and how are design patterns used on this site?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A design pattern is a pair, a design problem met again and again and the way of solving it, given a name. Here the 23 patterns that Gamma and three co-authors put together were applied to this site. On this site, three kinds of talk about design patterns overlap. One is about knowledge management: how the writer arranges the content. One is about coding: the writer writes the screens and mechanisms of the pages. One is about the reader consulting this site like a book of design patterns. The chapters too are divided into these three. The ones whose names are applied in the design are two: Facade, for contents pages, and Adapter, which connects general concepts and outside theories. The others are ones that turned out to have the same form as a pattern when looked at after troubles had been solved one by one. Once the names are known, how this site is made can be read with forms known in software as a clue."
+     }
+    ]
+   }
   },
   "reader/site-dita.html": {
    "title": "このサイトを、DITA につなぐ",
@@ -5321,7 +5420,20 @@
      "label": "今の答え",
      "text": "語を説明するページ・原典の訳・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 316 枚のうち、語の説明の pdTerm 99 枚・原典の訳の pdTranslation 29 枚・やり方の pdPractice 27 枚、その他は concept 26 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十一の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to DITA",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In what form is the content of each page of this site written?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Many are pages that explain terms, translations of original sources, how-to pages, and the rest (other), which fit none of the types added for this site, are few (of the 316 pages counted by the mark on each page: explanations of terms (pdTerm) 99, translations of original sources (pdTranslation) 29, how-to (pdPractice) 27; other: concept 26, task 1, reference 7). The numerous types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+     }
+    ]
+   }
   },
   "reader/site-evaluation.html": {
    "title": "サイトの評価の目次",
@@ -5354,7 +5466,20 @@
      "label": "今の答え",
      "text": "前の世界の記憶なしに生まれた人が、この世界の仕組みを手探りで知っていくための設定資料として読むと、目次は世界地図、やり方は攻略法、ライブラリは世界の仕様、記録はプレイの記録に当たります。サイトの題材（心や感情の信号処理など）は、その世界の物理法則やステータスの仕様に当たります。このたとえは、世界に住む人が仕様を読む側から見たもので、ページがどう作られ、どこに置かれるかまでは言っていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to a Game World Model",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When this site is read as a game world model (the setting materials of this world), what can the types of pages be called?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Read as setting materials with which someone born without memory of a previous world feels their way toward knowing how this world works, a contents page corresponds to a world map, a method to a walkthrough, a library to the specs of the world, and a record to a play record. The subject matter of the site (such as the signal processing of the mind and the emotions) corresponds to the laws of physics and the status specs of that world. This analogy looks from the side of a person who lives in the world and reads its specs. It does not go as far as saying how the pages are made or where they are placed."
+     }
+    ]
+   }
   },
   "reader/site-grimoire.html": {
    "title": "このサイトを、魔導書につなぐ",
@@ -5371,7 +5496,20 @@
      "label": "今の答え",
      "text": "pjdhiro のたとえで言うと、このリポジトリは、「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書です。その名で読むと、ライブラリはスキル、やり方はスキルの使い方、目次は魔導書の目次、記録は冒険の記録になります。container の図では知識ベースが魔導書の頁に、読み手が冒険者になり、UML と DITA の図の箱にも魔導書の名が当たります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to a Grimoire",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When this site is read as the grimoire of a \"project designer\", an adventurer's job, what can the types of pages, and the boxes in the figures of the four views, be called?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In pjdhiro's analogy, this repository is the grimoire of a \"project designer\", an adventurer's job in another world called \"the real world\". Read with those names, a library becomes a skill, a method becomes how to use skills, a contents page becomes the contents of the grimoire, and a record becomes the record of an adventure. In the container figure the knowledge base becomes the pages of the grimoire and the reader becomes an adventurer, and the boxes in the UML and DITA figures also have grimoire names that fit them."
+     }
+    ]
+   }
   },
   "reader/site-knowledge-type.html": {
    "title": "ナレッジタイプ：ページをコードの部品にたとえる",
@@ -5392,7 +5530,24 @@
      "label": "今の答え",
      "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 297 枚のうち、ライブラリ〔標準・自作・外部〕は 171 枚、それをつなぐアダプタは 34 枚、やり方は 26 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Knowledge Types: Comparing Pages to Parts of Code",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "The kinds into which the public pages are divided, by comparing them to the parts of a program, are called knowledge types. The kinds are given in two layers. Layer 1 is which part of the site a page is (its place). Layer 2 is what it does within that part (its working). They are written at the head of every public page as the HTML marks pd-knowledge-type (layer 2) and pd-knowledge-place (layer 1). The parent page is Contents: Types of Pages."
+     },
+     {
+      "label": "Question",
+      "text": "If pages are parts of a program, which parts are the most numerous?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The numerous ones are libraries, which write the meaning of terms, and how-to pages, which write procedures, are few (counted by the mark on each page, of the 297 public Japanese pages of pd, 171 are libraries [standard, self-made, external], 34 are adapters that connect them, and 26 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 1. Whether the lines between the kinds are drawn rightly has not been checked yet."
+     }
+    ]
+   }
   },
   "reader/site-multiview.html": {
    "title": "このサイトを、四つの設計の描き方につなぐ",
@@ -5409,7 +5564,20 @@
      "label": "今の答え",
      "text": "並べると、二つのことが分かります。一つは偏りの重なりで、DITA で語の説明と原典の訳が多いことは、ナレッジタイプでライブラリが多いことを、中身の形の側から見たものかもしれません。もう一つは、見方どうしの食い違いです。ナレッジタイプで同じアダプタに入るページが、DITA ではいくつもの型に分かれます。働きが同じでも、中身の形は同じとは限りません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to Four Ways of Drawing a Design",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When this site is read side by side in four views (knowledge types, C4, UML and DITA), what can be seen that one view alone does not show?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Two things can be seen when they are lined up. One is an overlap of leanings: the fact that DITA has many explanations of terms and translations of original texts may be the fact that knowledge types have many libraries, seen from the side of the form of the content. The other is a mismatch between the views. Pages that fall under the same adapter in knowledge types divide into a number of types in DITA. Even when the working is the same, the form of the content is not necessarily the same."
+     }
+    ]
+   }
   },
   "reader/site-uml.html": {
    "title": "このサイトを、UML につなぐ",
@@ -5424,9 +5592,22 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 333 枚のうち 325 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 403 枚のうち 395 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting This Site to UML",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "If this site is drawn with UML, what shape do the concepts of the theory, and the mechanism that makes and publishes documents, take?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The concepts of the theory were made into a figure of the definition on each concept page, with one concept as one class. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces. On the face of files, almost every page is a document that people read, made from a master source (395 of the 403 public HTML pages counted). On the face of use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. On the face between pages, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+     }
+    ]
+   }
   },
   "reader/situation-analysis.html": {
    "title": "プロジェクトの現状分析の目次",
@@ -5921,7 +6102,20 @@
      "label": "今の答え",
      "text": "このサイトは、互いに遠い三つの見方を選び、三つが引き合う所として指します。三つの選び方は、因子分析で、いくつもの観測から取り出した少数の因子のうち、互いに無相関な三つを選ぶ形にたとえられます。 このやり方を、人に説明するときにも、LLM に概念を渡すときにも使います。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Illuminating with Three Axes?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How can one point to something that a single word or symbol cannot fully point to, without being dragged along by the word?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site chooses three views that are far from one another, and points to the thing as the place where the three pull on one another. The way of choosing the three can be likened to factor analysis: from the small number of factors extracted from many observations, one chooses three that are uncorrelated with one another. This method is used both when explaining something to people and when handing a concept to an LLM."
+     }
+    ]
+   }
   },
   "reader/time.html": {
    "title": "時間とは",
@@ -6048,7 +6242,20 @@
      "label": "今の答え",
      "text": "Unified Modeling Language の略で、OMG（Object Management Group）が仕様を出している、システムをモデルとして描くための言語です。 仕様は、この言語を三つの部分で決めています。モデルの語とその組み合わせ方（抽象構文）・一つずつの語の意味（意味論）・人が読む記号と図の描き方（記法）です。目的は、ソフトウェアのシステムの分析・設計・実装や、業務の流れを描く道具を、設計する人と開発する人に渡すことです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is UML?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of language is UML, and what does it set down?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Short for Unified Modeling Language, it is a language for drawing systems as models, whose specification is issued by OMG (Object Management Group). The specification sets down this language in three parts: the words of a model and how they are combined (abstract syntax), the meaning of each word (semantics), and the symbols that people read and how diagrams are drawn (notation). Its purpose is to give people who design and develop tools for analyzing, designing and implementing software systems, and for drawing the flow of business."
+     }
+    ]
+   }
   },
   "reader/unconscious.html": {
    "title": "無意識とは",

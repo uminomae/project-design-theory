@@ -7568,6 +7568,98 @@
       "example": "23 に分けた線の引き方を、そのまま話題にする"
     },
     {
+      "id": "design-patterns-en-self-protective",
+      "word": "design-patterns-en",
+      "stage": "self-protective",
+      "text": "It may sound like a word with which those who know the names gain the upper hand on the spot. The person is likely to use it when it brings a gain right in front of them, or when they would be blamed for not using it",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-1"
+        ]
+      },
+      "example": "In a meeting someone brings up the name of a pattern, and the person feels that their not knowing it has been exposed"
+    },
+    {
+      "id": "design-patterns-en-conformist",
+      "word": "design-patterns-en",
+      "stage": "conformist",
+      "text": "It may be received as a rule, “there are 23 correct forms, and one makes things according to them”, and the person may wait for instructions on which to use. That everyone uses them is likely to become the reason for using them",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      },
+      "example": "The person asks first, “Which one should I use in this situation?”"
+    },
+    {
+      "id": "design-patterns-en-expert",
+      "word": "design-patterns-en",
+      "stage": "expert",
+      "text": "It may be received as a skill to be acquired and mastered perfectly. It is also likely that other people's designs are measured by how many patterns they know and whether they are written according to the definition",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3",
+          "ex-auth"
+        ]
+      },
+      "example": "Looking at what someone else wrote, the person says “That is not a Strategy” and corrects the difference from the definition"
+    },
+    {
+      "id": "design-patterns-en-achiever",
+      "word": "design-patterns-en",
+      "stage": "achiever",
+      "text": "It may be received as a tool for making things quickly and so that they are easy to fix. The person is likely to choose what fits the goal and to check the effect by the results",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-result"
+        ]
+      },
+      "example": "The person puts one in at a place that needs many fixes, and looks at whether the work of fixing has gone down"
+    },
+    {
+      "id": "design-patterns-en-pluralist",
+      "word": "design-patterns-en",
+      "stage": "pluralist",
+      "text": "It may be received as one of many ways of seeing. The person is likely to ask first who called what a “problem”, and to find it hard to decide whether the list of 23 is right",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      },
+      "example": "Before opening the list, the person talks it over with others: “For whom is that a problem?”"
+    },
+    {
+      "id": "design-patterns-en-strategist",
+      "word": "design-patterns-en",
+      "stage": "strategist",
+      "text": "It may be received as a word for comparing good points and drawbacks and judging whether something fits the situation. Not using it is also likely to become one of the things that can be chosen",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-design"
+        ]
+      },
+      "example": "The person uses them only in places that change easily, and does not use them in a small program"
+    },
+    {
+      "id": "design-patterns-en-construct-aware",
+      "word": "design-patterns-en",
+      "stage": "construct-aware",
+      "text": "The very act of giving names and marking things off may look like a frame that people made. While knowing that it is useful, the person is likely to question that marking off too",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      },
+      "example": "The person takes up, as a topic in itself, how the lines were drawn that divided them into 23"
+    },
+    {
       "id": "structural-similarity-self-protective",
       "word": "structural-similarity",
       "stage": "self-protective",
@@ -8770,6 +8862,83 @@
           "stage": "unitive",
           "reading": "四つの見方も、たとえも、ほかの段階の読みも、一つの全体の中にあるものとして、見守るように読む。どれか一つを正しいと選ばない",
           "use": "どの読みも、同じ一つのリポジトリの別の顔として、そのまま受け取れる"
+        }
+      ]
+    },
+    "method-site-multiview-en": {
+      "about": "method-site-multiview の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "With so many figures and terms, picks out here and there whatever seems useful right now",
+          "use": "Remembering one figure or term that caught the eye makes an entrance to another page later"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Read in search of which page would bring a gain, and where the shortcut is",
+          "use": "The method pages can be used as a shelf of tools within easy reach"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Takes the way the types of pages are divided as a fixed form. The terms of design, and the two analogies of the [game world model](site-game-world.html) (in Japanese) and the [grimoire](site-grimoire.html) (in Japanese), may also feel out of place",
+          "use": "The table of types and the dictionary tables can be used just as they are, as tables of correspondence for finding a page"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "Compares with the proper ways of drawing in C4, UML and DITA, and looks at how rough their application to this site is",
+          "use": "The figures are drawn with the terms of design as they are, so they can be checked against the original ways of drawing"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Read for what this site is useful for, looking for tools that can be used and their manuals",
+          "use": "Methods, libraries and test code can be used as tools, manuals and checks for one's own project"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "Enjoys lining up the four views and the two analogies as views that all hold equally",
+          "use": "It can be used as an example for seeing that the same repository looks like a different system depending on the side it is seen from"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "Read for how to combine the four views and the three readings into one design",
+          "use": "The correspondences between the figures can be followed, and used as a map of the whole site"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "Both the analogies and the figures are read as angles on parts cut out with words",
+          "use": "It becomes material for [illuminating with three axes](three-axes.html) (in Japanese) (shining light from three views far apart from each other, and pointing to the place where the three pull on one another). What cannot be described in words can be pointed to while the tension between the angles is kept"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "The four views, the analogies and the readings of the other stages are all read, as if watching over them, as things within one whole. No single one is chosen as the right one",
+          "use": "Every reading can be received just as it is, as another face of the same one repository"
         }
       ]
     },
@@ -13420,6 +13589,53 @@
       ],
       "kind": "test",
       "compact": true
+    },
+    {
+      "id": "design-patterns-en",
+      "page": "design-patterns-en",
+      "lang": "en",
+      "term": "\"Design pattern\"",
+      "title": "How \"design pattern\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"design pattern\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column picks out, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on rules and rightness, how other people are seen, feelings, looking ahead, and control, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the term design pattern is received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to the term \"design pattern\". Even within one stage there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "design-patterns-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "design-patterns-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "design-patterns-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "design-patterns-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "design-patterns-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "design-patterns-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "design-patterns-en-construct-aware"
+        }
+      ],
+      "compact": true,
+      "kind": "test"
     },
     {
       "id": "structural-similarity",

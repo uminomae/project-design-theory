@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/site-grimoire-en.html directly.
+  Source: knowledge/research/site-about/READER-site-grimoire-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of site-grimoire.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: site-grimoire.html, "このサイトを、魔導書につなぐ") of "Connecting This Site to a Grimoire". In pjdhiro's analogy, this page reads this repository as the grimoire of a "project designer", an adventurer's job in another world called "the real world". It places the figures from the pages of the four views (knowledge types, containers, UML and DITA) with the names of their boxes replaced, by means of dictionary tables, with names from a grimoire.
+  An analogy laid over the site; it contains no fiction and no magic to be believed in. The analogy of the grimoire is pjdhiro's; the names given to the boxes are Claude's rereading. The figures keep the shapes and numbers of the original figures.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="docs">
+    <meta name="pd-knowledge-authorship" content="claude-own">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdSiteGuide">
+    <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方のページの図（ナレッジタイプ・container・UML・DITA）の箱の名前を、辞書の表で魔導書の名前に置き換えた図と、その辞書を並べる">
+    <meta name="pd-adapts-hub" content="Reading with the names of a grimoire">
+    <meta name="pd-adapts-members" content="The analogy of the grimoire | reader/site-knowledge-type.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
+    <meta name="pd-adapts-ground" content="frame | The names in pjdhiro's analogy of the grimoire are applied to the contents of the types of pages and to the boxes in the figures of C4, UML and DITA">
+    <title>Connecting This Site to a Grimoire | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/site-grimoire.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="In pjdhiro&#x27;s analogy, this page reads this repository as the grimoire of a &quot;project designer&quot;, an adventurer&#x27;s job in another world called &quot;the real world&quot;. It places the figures from the pages of the four views (knowledge types, containers, UML and DITA) with the names of their boxes replaced, by means of dictionary tables, with names from a grimoire.">
+    <meta property="og:title" content="Connecting This Site to a Grimoire">
+    <meta property="og:description" content="In pjdhiro&#x27;s analogy, this page reads this repository as the grimoire of a &quot;project designer&quot;, an adventurer&#x27;s job in another world called &quot;the real world&quot;. It places the figures from the pages of the four views (knowledge types, containers, UML and DITA) with the names of their boxes replaced, by means of dictionary tables, with names from a grimoire.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/site-grimoire-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Connecting This Site to a Grimoire. A part in the middle joining two openings of different shapes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/site-grimoire-en.png">
+    <meta name="twitter:title" content="Connecting This Site to a Grimoire">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Connecting This Site to a Grimoire",
+          "description": "In pjdhiro's analogy, this page reads this repository as the grimoire of a \"project designer\", an adventurer's job in another world called \"the real world\". It places the figures from the pages of the four views (knowledge types, containers, UML and DITA) with the names of their boxes replaced, by means of dictionary tables, with names from a grimoire.",
+          "keywords": "grimoire, analogy, knowledge types, C4, UML, DITA, types of pages, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Contents: Types of Pages"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="site-grimoire.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="site-grimoire-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: site-grimoire.html, "このサイトを、魔導書につなぐ") of "Connecting This Site to a Grimoire". In pjdhiro's analogy, this page reads this repository as the grimoire of a "project designer", an adventurer's job in another world called "the real world". It places the figures from the pages of the four views (knowledge types, containers, UML and DITA) with the names of their boxes replaced, by means of dictionary tables, with names from a grimoire. An analogy laid over the site; it contains no fiction and no magic to be believed in. The analogy of the grimoire is pjdhiro's; the names given to the boxes are Claude's rereading. The figures keep the shapes and numbers of the original figures. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-29<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-grimoire-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still partway through. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="site-grimoire.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Connecting This Site to a Grimoire</h1>
+                <p class="reader-subtitle">Rereading the figures of the four views with names from an adventurer's grimoire</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="site-grimoire-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, on its own initiative, connects pjdhiro's analogy of a grimoire (a book of magic) with the types of pages on this site, and rereads the names of the boxes in the figures as names from a grimoire.</p>
+<p>Question: when this site is read as a grimoire, what can the types of pages and the boxes in the figures be called?</p>
+<p>Answer for now: every box in the figures of the four views has a grimoire name that fits it. A library is a skill, a method is how to use skills, and a contents page is the contents of the grimoire.</p>
+<p>Outline: the page sets out the analogy of the grimoire, and then, for each of the figures (types of pages, containers, UML, DITA), places a figure with the names replaced and its table.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/site-grimoire-en.png" width="1200" height="630" alt="Connecting This Site to a Grimoire. A part in the middle joining two openings of different shapes" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When this site is read as the grimoire of a "project designer", an adventurer's job, what can the types of pages, and the boxes in the figures of the four views, be called?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>In pjdhiro's analogy, this repository is the grimoire of a "project designer", an adventurer's job in another world called "the real world". Read with those names, a library becomes a skill, a method becomes how to use skills, a contents page becomes the contents of the grimoire, and a record becomes the record of an adventure. In the container figure the knowledge base becomes the pages of the grimoire and the reader becomes an adventurer, and the boxes in the UML and DITA figures also have grimoire names that fit them.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="reading-as-a-grimoire" open><summary><h2 class="sec-h2">Reading as a grimoire</h2></summary><div class="secbody">
+
+
+<p>In pjdhiro's analogy, this repository is the grimoire of a project designer, one of the adventurer's jobs in 'another world called "the real world" (with no memory of past lives)', into which pjdhiro was born. In pjdhiro's analogy, this grimoire does not promise victory. Its main effect is resisting debuffs (status ailments).</p>
+<details id="sa-i-gr" data-peek hidden><summary>How to read the grimoire figure</summary>
+
+<p>This figure is the figure of knowledge types in "Knowledge Types: Comparing Pages to Parts of Code", with only the names of the boxes replaced by means of the table below. The shapes, the numbers and the explanatory sentences are the same as in the original figure. To the right of [ ] is the type of page before the replacement. Main body, Outside and Outside the kinds, which are not in the table, keep their original names.</p>
+</details>
+
+<p><b>The grimoire figure</b> <a class="info-i" href="#sa-i-gr" aria-label="About how to read the grimoire figure"></a></p>
+
+<div><figure data-zoom data-zoom-title="The grimoire figure"><svg viewBox="0 0 960 665" role="img" aria-label="The figure of knowledge types with the names of its boxes replaced by their names in the grimoire. Explanation is Tutorial; Design documents is Grimoire plans; Tools is Magic tools; Contents page is Contents of the grimoire; How-to is How to use skills; Library is Skills; Standard is Common skills; Self-made is Unique skills; External is Others' unique skills; Adapter is Skill copy; Test code is Pre-cast check; Record is Adventure record" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;color:inherit;font-family:inherit"><defs><marker id="ahKG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><text x="30" y="34" text-anchor="start" font-size="12" fill="currentColor" font-weight="700">Layer 1　Place: which part of the site</text><rect x="30.0" y="44" width="142" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="101.0" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Tutorial　2</text><text x="101.0" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[readme]　Explanation</text><rect x="181.6" y="44" width="142" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="252.6" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="currentColor">Grimoire plans　19</text><text x="252.6" y="80" text-anchor="middle" font-size="10.2" fill="currentColor" opacity=".75">[docs]　Design documents</text><rect x="333.2" y="44" width="142" height="48" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="404.2" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Main body　246</text><text x="404.2" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[src]　src/</text><rect x="484.8" y="44" width="142" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="555.8" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Originals　29</text><text x="555.8" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[vendor]　vendor/</text><rect x="636.4" y="44" width="142" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="707.4" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Magic tools　1</text><text x="707.4" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[bin]　Tools</text><rect x="788.0" y="44" width="142" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/><text x="859.0" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Outside　43</text><text x="859.0" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[outside]　redirects</text><text x="30" y="130" text-anchor="start" font-size="12" fill="currentColor" font-weight="700">Layer 2　Working: what a page does within its place (the numbers are totals over the pages in every place)</text><rect x="355" y="142" width="250" height="66" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="480.0" y="162" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Contents of the grimoire　39</text><text x="480.0" y="178" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[map]　Contents page</text><text x="480.0" y="194" text-anchor="middle" font-size="11" fill="currentColor">A window that shows the parts together</text><rect x="355" y="248" width="250" height="66" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="480.0" y="268" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">How to use skills　26</text><text x="480.0" y="284" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[proc]　How-to</text><text x="480.0" y="300" text-anchor="middle" font-size="11" fill="currentColor">Steps are written here</text><path d="M480,208 L480,246" fill="none" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahKG)"/><text x="520" y="232" text-anchor="middle" font-size="10" fill="currentColor">guides to</text><path d="M480,314 L480,346" fill="none" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahKG)"/><text x="505" y="334" text-anchor="middle" font-size="10" fill="currentColor">calls</text><rect x="30" y="350" width="900" height="150" rx="10" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/><text x="50" y="370" text-anchor="start" font-size="12" fill="currentColor" font-weight="700">Skills　205 (writes the meaning of terms; does not write steps)</text><rect x="50" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="150.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Common skills　77</text><text x="150.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[std-lib]　Standard</text><text x="150.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">Meaning of general terms</text><rect x="270" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="370.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Unique skills　48</text><text x="370.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[own-lib]　Self-made</text><text x="370.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">Terms, tentative readings</text><text x="370.0" y="453" text-anchor="middle" font-size="11" fill="currentColor">and hypotheses of this site</text><rect x="490" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="590.0" y="405" text-anchor="middle" font-size="12.8" font-weight="700" fill="currentColor">Others' unique skills　46</text><text x="590.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[ext-lib]　External</text><text x="590.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">Translations and copies, and</text><text x="590.0" y="453" text-anchor="middle" font-size="10.3" fill="currentColor">concept pages, of outside theories</text><rect x="710" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="810.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Skill copy　34</text><text x="810.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[adapter]　Adapter</text><text x="810.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">Connects outside theories and</text><text x="810.0" y="453" text-anchor="middle" font-size="10.3" fill="currentColor">general terms to this site's angle</text><rect x="40" y="535" width="250" height="52" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="165.0" y="555" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Pre-cast check　9</text><text x="165.0" y="571" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[test]　Test code</text><rect x="355" y="535" width="250" height="52" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="480.0" y="555" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Adventure record　17</text><text x="480.0" y="571" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[log]　Record</text><rect x="670" y="535" width="250" height="52" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/><text x="795.0" y="555" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Outside the kinds　43</text><text x="795.0" y="571" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[outside]　redirects</text><text x="165" y="603" text-anchor="middle" font-size="10" fill="currentColor">Conditions before use, questions to ask, misreadings</text><text x="480" y="603" text-anchor="middle" font-size="10" fill="currentColor">Logs of experience, work and reading</text><text x="795" y="603" text-anchor="middle" font-size="10" fill="currentColor">Redirects, 404 and so on (paired with Outside in layer 1)</text><text x="480" y="632" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">Counted from the marks in the head of each page: 297 public Japanese pages of pd. Outside the kinds there are 43 more. Other: 1</text><text x="480" y="652" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">To the right of [ ] is the type of page before the replacement</text></svg></figure></div>
+
+<p>This is the table used for the replacement. On the left is the type of page, and in the middle is its name in the grimoire.</p>
+<!-- grimoire-dict:start -->
+
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Type of page</th>
+<th>Name in the grimoire</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Type of page">Explanation</td>
+<td data-label="Name in the grimoire">Tutorial</td>
+<td data-label="What it does">Writes, for someone new, what this site is and how to read it</td>
+</tr>
+<tr>
+<td data-label="Type of page">Design documents</td>
+<td data-label="Name in the grimoire">Grimoire plans</td>
+<td data-label="What it does">Writes how the grimoire is put together, and how it corresponds to outside yardsticks</td>
+</tr>
+<tr>
+<td data-label="Type of page">Tools</td>
+<td data-label="Name in the grimoire">Magic tools</td>
+<td data-label="What it does">Takes input and returns a result</td>
+</tr>
+<tr>
+<td data-label="Type of page">Contents page</td>
+<td data-label="Name in the grimoire">Contents of the grimoire</td>
+<td data-label="What it does">Shows what is where, and guides people to where they are going</td>
+</tr>
+<tr>
+<td data-label="Type of page">How-to</td>
+<td data-label="Name in the grimoire">How to use skills</td>
+<td data-label="What it does">Writes the steps for using skills in combination</td>
+</tr>
+<tr>
+<td data-label="Type of page">Library</td>
+<td data-label="Name in the grimoire">Skills</td>
+<td data-label="What it does">Writes the effect and the limits of a skill (appraisal). Does not write steps</td>
+</tr>
+<tr>
+<td data-label="Type of page">Standard</td>
+<td data-label="Name in the grimoire">Common skills</td>
+<td data-label="What it does">Writes the meaning of general terms</td>
+</tr>
+<tr>
+<td data-label="Type of page">Self-made</td>
+<td data-label="Name in the grimoire">Unique skills</td>
+<td data-label="What it does">Writes the terms, tentative readings and hypotheses that this site has put forward</td>
+</tr>
+<tr>
+<td data-label="Type of page">External</td>
+<td data-label="Name in the grimoire">Others' unique skills</td>
+<td data-label="What it does">Brings in the terms and theories of outside authors (translations and copies, and concept pages for the terms of outside theories)</td>
+</tr>
+<tr>
+<td data-label="Type of page">Adapter</td>
+<td data-label="Name in the grimoire">Skill copy</td>
+<td data-label="What it does">Makes another person's skill one's own through appraisal and mastery (practice, and the number of times it has been used). It cannot be used right away</td>
+</tr>
+<tr>
+<td data-label="Type of page">Test code</td>
+<td data-label="Name in the grimoire">Pre-cast check</td>
+<td data-label="What it does">Checks, before casting, that this magic is not being used wrongly, around the incantation, the spell formula and the casting conditions</td>
+</tr>
+<tr>
+<td data-label="Type of page">Record</td>
+<td data-label="Name in the grimoire">Adventure record</td>
+<td data-label="What it does">Keeps the road that has been walked, and what happened there</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<!-- grimoire-dict:end -->
+
+<details id="sa-i-gr-c4" data-peek hidden><summary>How to read the grimoire container figure</summary>
+
+<p>This figure is the container figure of "Connecting This Site to the C4 Model", with only the names of the boxes, and the words on one of the arrows (Instructs by chat), replaced by means of the table below. The shapes, the numbers and the explanatory sentences are the same as in the original figure. What is inside [ ], and the small letters at the bottom of the boxes, are as in the original figure.</p>
+</details>
+
+<p><b>The grimoire container figure</b> <a class="info-i" href="#sa-i-gr-c4" aria-label="About how to read the grimoire container figure"></a></p>
+
+<div><figure data-zoom data-zoom-title="The grimoire container figure"><svg viewBox="0 0 960 640" role="img" aria-label="The container figure with the names of its boxes replaced by their names in the grimoire. Project Design Theory is The project designer's grimoire; pjdhiro is The grimoire's author; pjdhiro's Claude is The author's familiar; Working setup is Agreements with the familiar; Build-and-check scripts is Grimoire-making tools; Knowledge base is Pages of the grimoire; Browser apps is Magic; Instructs by chat is Chants (chat); Reader is Adventurer; Reader's Claude is The adventurer's familiar" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;color:inherit;font-family:inherit"><defs><marker id="ah2G" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><rect x="180" y="120" width="600" height="330" rx="8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="8 5" opacity=".7"/><text x="190" y="440" font-size="12" fill="currentColor" opacity=".85">The project designer's grimoire [software system]</text><rect x="40" y="20" width="180" height="64" rx="22" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="130.0" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">The grimoire's author</text><text x="130.0" y="56" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[person]</text><text x="130.0" y="73" text-anchor="middle" font-size="11" fill="currentColor">Writes and judges</text><rect x="20" y="200" width="140" height="76" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/><text x="90.0" y="220" text-anchor="middle" font-size="10.3" font-weight="700" fill="currentColor">The author's familiar</text><text x="90.0" y="236" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[software system]</text><text x="90.0" y="253" text-anchor="middle" font-size="11" fill="currentColor">Claude Code</text><rect x="210" y="150" width="250" height="90" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="335.0" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Agreements with the familiar</text><text x="335.0" y="186" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[container: Markdown, Bash]</text><text x="335.0" y="203" text-anchor="middle" font-size="11" fill="currentColor">Documents of rules,</text><text x="335.0" y="218" text-anchor="middle" font-size="11" fill="currentColor">steps, automatic checks</text><rect x="500" y="150" width="250" height="90" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="625.0" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Grimoire-making tools</text><text x="625.0" y="186" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[container: Python, Node, Bash]</text><text x="625.0" y="203" text-anchor="middle" font-size="11" fill="currentColor">Make HTML from md;</text><text x="625.0" y="218" text-anchor="middle" font-size="11" fill="currentColor">inspect before publishing</text><rect x="190" y="320" width="230" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="305.0" y="340" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Pages of the grimoire</text><text x="305.0" y="356" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[container: HTML, Markdown]</text><text x="305.0" y="373" text-anchor="middle" font-size="11" fill="currentColor">The pages themselves (data store)</text><text x="305.0" y="388" text-anchor="middle" font-size="11" fill="currentColor">llms.txt, notes for LLMs</text><rect x="540" y="320" width="220" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="650.0" y="340" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Magic</text><text x="650.0" y="356" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[container: JavaScript]</text><text x="650.0" y="373" text-anchor="middle" font-size="11" fill="currentColor">Contents, search, figures,</text><text x="650.0" y="388" text-anchor="middle" font-size="11" fill="currentColor">screener</text><rect x="780" y="480" width="170" height="64" rx="22" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="865.0" y="500" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Adventurer</text><text x="865.0" y="516" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[person]</text><text x="865.0" y="533" text-anchor="middle" font-size="11" fill="currentColor">Reads; puts into an LLM</text><polyline points="130,84 250,150" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="205" y="105" text-anchor="middle" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">sets the rules</text><polyline points="70,84 70,198" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="76" y="146" text-anchor="start" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">asks for help writing</text><polyline points="160,225 210,205" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="166" y="262" text-anchor="start" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">reads the rules</text><polyline points="110,276 110,370 190,370" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="114" y="330" text-anchor="start" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">writes md</text><polyline points="600,240 380,320" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="540" y="292" text-anchor="start" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">makes and inspects HTML</text><polyline points="540,370 420,370" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="480" y="345" text-anchor="middle" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">reads the content,</text><text x="480" y="358" text-anchor="middle" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">shows contents, figures</text><polyline points="830,480 700,420" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="790" y="455" text-anchor="start" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">uses, searches</text><polyline points="780,520 320,520 320,420" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="560" y="514" text-anchor="middle" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">reads; puts into their own LLM</text><rect x="20" y="470" width="150" height="64" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/><text x="95.0" y="490" text-anchor="middle" font-size="9.3" font-weight="700" fill="currentColor">The adventurer's familiar</text><text x="95.0" y="506" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[software system]</text><text x="95.0" y="523" text-anchor="middle" font-size="11" fill="currentColor">claude.ai and others</text><polyline points="865,544 865,562 95,562 95,536" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><polyline points="170,490 250,490 250,422" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ah2G)"/><text x="176" y="484" text-anchor="start" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">loads</text><text x="420" y="580" text-anchor="start" font-size="11" fill="currentColor" paint-order="stroke" stroke="var(--bg,#fff)" stroke-width="3" stroke-opacity=".0">Chants (chat)</text><text x="20" y="600" font-size="11" font-weight="700" fill="currentColor">Key</text><rect x="20" y="608" width="22" height="14" rx="8" fill="currentColor" fill-opacity=".05" stroke="currentColor"/><text x="48" y="619" font-size="11" fill="currentColor">Person</text><rect x="112" y="608" width="22" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="8 5" opacity=".7"/><text x="140" y="619" font-size="11" fill="currentColor">System boundary</text><rect x="230" y="608" width="22" height="14" rx="3" fill="currentColor" fill-opacity=".05" stroke="currentColor"/><text x="258" y="619" font-size="11" fill="currentColor">Part inside</text><rect x="322" y="608" width="22" height="14" rx="3" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-dasharray="5 3"/><text x="350" y="619" font-size="11" fill="currentColor">Outside</text><line x1="416" y1="615" x2="446" y2="615" stroke="currentColor" marker-end="url(#ah2G)"/><text x="452" y="619" font-size="11" fill="currentColor">One-way relation</text></svg></figure></div>
+
+<p>This is the table used for the replacement.</p>
+<!-- grimoire-dict-c4:start -->
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Original box</th>
+<th>Name in the grimoire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Original box">Project Design Theory</td>
+<td data-label="Name in the grimoire">The project designer's grimoire</td>
+</tr>
+<tr>
+<td data-label="Original box">pjdhiro</td>
+<td data-label="Name in the grimoire">The grimoire's author</td>
+</tr>
+<tr>
+<td data-label="Original box">pjdhiro's Claude</td>
+<td data-label="Name in the grimoire">The author's familiar</td>
+</tr>
+<tr>
+<td data-label="Original box">Working setup</td>
+<td data-label="Name in the grimoire">Agreements with the familiar</td>
+</tr>
+<tr>
+<td data-label="Original box">Build-and-check scripts</td>
+<td data-label="Name in the grimoire">Grimoire-making tools</td>
+</tr>
+<tr>
+<td data-label="Original box">Knowledge base</td>
+<td data-label="Name in the grimoire">Pages of the grimoire</td>
+</tr>
+<tr>
+<td data-label="Original box">Browser apps</td>
+<td data-label="Name in the grimoire">Magic</td>
+</tr>
+<tr>
+<td data-label="Original box">Instructs by chat</td>
+<td data-label="Name in the grimoire">Chants (chat)</td>
+</tr>
+<tr>
+<td data-label="Original box">Reader</td>
+<td data-label="Name in the grimoire">Adventurer</td>
+</tr>
+<tr>
+<td data-label="Original box">Reader's Claude</td>
+<td data-label="Name in the grimoire">The adventurer's familiar</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<!-- grimoire-dict-c4:end -->
+
+<details id="sa-i-gr-uml" data-peek hidden><summary>How to read the grimoire UML figure</summary>
+
+<p>This figure is the UML figure of the concepts of the theory in "Connecting This Site to UML", with only the names of the boxes replaced by means of the table below. The shapes, the numbers and the explanatory sentences are the same as in the original figure. What is inside [ ], and the small letters at the bottom of the boxes, are as in the original figure.</p>
+</details>
+
+<p><b>The grimoire UML figure</b> <a class="info-i" href="#sa-i-gr-uml" aria-label="About how to read the grimoire UML figure"></a></p>
+
+<div><figure data-zoom data-zoom-title="The grimoire UML figure"><svg viewBox="0 0 960 585" role="img" aria-label="The UML figure of the concepts of the theory with the names of its boxes replaced by their names in the grimoire. Standard is Common skills; Self-made is Unique skills; External is Others' unique skills; Concept page is Appraisal page; How-to page is Page on how to use skills; Adapter page is Skill copy page; Test code page is Pre-cast check page; Record page is Adventure record page; Concept is Skill; General term is Skill lineage; Promise is Spell formula; View is School of magic; Constraint is Casting condition; Instance is The form when cast" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;color:inherit;font-family:inherit"><defs><marker id="ucAG" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M1,1 L11,6 L1,11" fill="none" stroke="currentColor" stroke-width="1.2"/></marker><marker id="ucTG" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="var(--bg,#fff)" stroke="currentColor" stroke-width="1"/></marker></defs><rect x="20" y="34" width="130" height="28" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="85" y="53" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">Common skills</text><polyline points="150,48 175,48" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="20" y="68" width="130" height="28" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="85" y="87" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">Unique skills</text><polyline points="150,82 175,82" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="20" y="102" width="130" height="28" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="85" y="121" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">Others' unique skills</text><polyline points="150,116 175,116" fill="none" stroke="currentColor" stroke-width="1.3"/><polyline points="175,48 175,116" fill="none" stroke="currentColor" stroke-width="1.3"/><polyline points="175,71 198,71" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ucTG)"/><rect x="200" y="40" width="200" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="300.0" y="58" text-anchor="middle" font-size="11" fill="currentColor">«artifact»</text><text x="300.0" y="75" text-anchor="middle" font-size="12.7" font-weight="700" fill="currentColor">Appraisal page {abstract}</text><text x="300.0" y="92" text-anchor="middle" font-size="11" opacity=".75" fill="currentColor">Pages with the mark　138</text><rect x="200" y="146" width="200" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="300.0" y="164" text-anchor="middle" font-size="11" fill="currentColor">«artifact»</text><text x="300.0" y="181" text-anchor="middle" font-size="12.7" font-weight="700" fill="currentColor">Page on how to use skills</text><text x="300.0" y="198" text-anchor="middle" font-size="11" opacity=".75" fill="currentColor">Pages with the mark　26</text><rect x="200" y="270" width="200" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="300.0" y="288" text-anchor="middle" font-size="11" fill="currentColor">«artifact»</text><text x="300.0" y="305" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Skill copy page</text><text x="300.0" y="322" text-anchor="middle" font-size="11" opacity=".75" fill="currentColor">Pages with the mark　33</text><rect x="200" y="370" width="200" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="300.0" y="388" text-anchor="middle" font-size="11" fill="currentColor">«artifact»</text><text x="300.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Pre-cast check page</text><text x="300.0" y="422" text-anchor="middle" font-size="11" opacity=".75" fill="currentColor">Pages with the mark　9</text><rect x="200" y="470" width="200" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="300.0" y="488" text-anchor="middle" font-size="11" fill="currentColor">«artifact»</text><text x="300.0" y="505" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Adventure record page</text><text x="300.0" y="522" text-anchor="middle" font-size="11" opacity=".75" fill="currentColor">Pages with the mark　7</text><rect x="520" y="40" width="260" height="170" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="650" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Skill</text><polyline points="520,86 780,86" fill="none" stroke="currentColor" stroke-width="1.3"/><polyline points="520,140 780,140" fill="none" stroke="currentColor" stroke-width="1.3"/><text x="532" y="106" text-anchor="start" font-size="11" fill="currentColor">properties, links</text><text x="532" y="124" text-anchor="start" font-size="11" fill="currentColor">distinctions, constraints</text><text x="532" y="162" text-anchor="start" font-size="11" fill="currentColor">use()</text><text x="532" y="180" text-anchor="start" font-size="11" opacity=".75" fill="currentColor">Operation. Its content:</text><text x="532" y="196" text-anchor="start" font-size="11" opacity=".75" fill="currentColor">Page on how to use skills</text><rect x="810" y="40" width="130" height="50" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="875" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Skill lineage</text><polyline points="780,65 808,65" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ucTG)"/><rect x="520" y="270" width="260" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="650" y="292" text-anchor="middle" font-size="11" fill="currentColor">«interface»</text><text x="650" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Spell formula</text><rect x="810" y="270" width="130" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="875" y="305" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">School of magic</text><polyline points="810,301 782,301" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#ucTG)"/><path d="M520,370 H768 L780,382 V432 H520 Z M768,370 V382 H780" fill="currentColor" fill-opacity=".03" stroke="currentColor" stroke-width="1.2"/><text x="650" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">{Casting condition}</text><polyline points="650,370 650,332" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2 3"/><rect x="520" y="470" width="260" height="62" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="650" y="506" text-anchor="middle" font-size="13" font-weight="700" text-decoration="underline" fill="currentColor">The form when cast : Skill</text><polyline points="400,71 518,71" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#ucAG)"/><text x="459" y="64" text-anchor="middle" font-size="10" fill="currentColor">«manifest»</text><polyline points="400,177 518,177" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#ucAG)"/><text x="459" y="170" text-anchor="middle" font-size="10" fill="currentColor">«manifest»</text><polyline points="400,301 518,301" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#ucAG)"/><text x="459" y="294" text-anchor="middle" font-size="10" fill="currentColor">«manifest»</text><polyline points="400,401 518,401" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#ucAG)"/><text x="459" y="394" text-anchor="middle" font-size="10" fill="currentColor">«manifest»</text><polyline points="400,501 518,501" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#ucAG)"/><text x="459" y="494" text-anchor="middle" font-size="10" fill="currentColor">«manifest»</text><text x="20" y="566" text-anchor="start" font-size="11" font-weight="700" fill="currentColor">Key</text><polyline points="60,562 92,562" fill="none" stroke="currentColor" stroke-width="1.3" marker-end="url(#ucTG)"/><text x="98" y="566" text-anchor="start" font-size="11" fill="currentColor">is a kind of</text><polyline points="160,562 192,562" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#ucTG)"/><text x="198" y="566" text-anchor="start" font-size="11" fill="currentColor">keeps the promise</text><polyline points="290,562 322,562" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#ucAG)"/><text x="328" y="566" text-anchor="start" font-size="11" fill="currentColor">the page gives it form</text><polyline points="440,562 470,562" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="2 3"/><text x="476" y="566" text-anchor="start" font-size="11" fill="currentColor">has a note</text><text x="560" y="566" text-anchor="start" font-size="11" fill="currentColor">underlined name = instance</text></svg></figure></div>
+
+<p>This is the table used for the replacement.</p>
+<!-- grimoire-dict-uml:start -->
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Original box</th>
+<th>Name in the grimoire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Original box">Standard</td>
+<td data-label="Name in the grimoire">Common skills</td>
+</tr>
+<tr>
+<td data-label="Original box">Self-made</td>
+<td data-label="Name in the grimoire">Unique skills</td>
+</tr>
+<tr>
+<td data-label="Original box">External</td>
+<td data-label="Name in the grimoire">Others' unique skills</td>
+</tr>
+<tr>
+<td data-label="Original box">Concept page</td>
+<td data-label="Name in the grimoire">Appraisal page</td>
+</tr>
+<tr>
+<td data-label="Original box">How-to page</td>
+<td data-label="Name in the grimoire">Page on how to use skills</td>
+</tr>
+<tr>
+<td data-label="Original box">Adapter page</td>
+<td data-label="Name in the grimoire">Skill copy page</td>
+</tr>
+<tr>
+<td data-label="Original box">Test code page</td>
+<td data-label="Name in the grimoire">Pre-cast check page</td>
+</tr>
+<tr>
+<td data-label="Original box">Record page</td>
+<td data-label="Name in the grimoire">Adventure record page</td>
+</tr>
+<tr>
+<td data-label="Original box">Concept</td>
+<td data-label="Name in the grimoire">Skill</td>
+</tr>
+<tr>
+<td data-label="Original box">General term</td>
+<td data-label="Name in the grimoire">Skill lineage</td>
+</tr>
+<tr>
+<td data-label="Original box">Promise</td>
+<td data-label="Name in the grimoire">Spell formula</td>
+</tr>
+<tr>
+<td data-label="Original box">View</td>
+<td data-label="Name in the grimoire">School of magic</td>
+</tr>
+<tr>
+<td data-label="Original box">Constraint</td>
+<td data-label="Name in the grimoire">Casting condition</td>
+</tr>
+<tr>
+<td data-label="Original box">Instance</td>
+<td data-label="Name in the grimoire">The form when cast</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<!-- grimoire-dict-uml:end -->
+
+<details id="sa-i-gr-dita" data-peek hidden><summary>How to read the grimoire DITA figure</summary>
+
+<p>This figure is the DITA figure of "Connecting This Site to DITA", with only the names of the boxes replaced by means of the table below. The shapes, the numbers and the explanatory sentences are the same as in the original figure. The names of the types that begin with pd are as in the original figure.</p>
+</details>
+
+<p><b>The grimoire DITA figure</b> <a class="info-i" href="#sa-i-gr-dita" aria-label="About how to read the grimoire DITA figure"></a></p>
+
+<div><figure data-zoom data-zoom-title="The grimoire DITA figure"><svg viewBox="0 0 960 530" role="img" aria-label="The DITA figure with the names of its boxes replaced by their names in the grimoire. map is Contents of the grimoire; concept is Skill (appraisal); task is How to use skills; reference is Skill quick-reference table" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;color:inherit;font-family:inherit"><defs><marker id="ahDG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><rect x="20" y="20" width="222" height="66" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="131" y="40" text-anchor="middle" font-size="12.8" font-weight="700" fill="currentColor">Contents of the grimoire　37</text><text x="131" y="56" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[base type]</text><text x="131" y="72" text-anchor="middle" font-size="11" fill="currentColor">Lines up and bundles</text><rect x="30" y="120" width="110" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="30" y="116" text-anchor="start" font-size="11" fill="currentColor">pdGuideMap　25</text><rect x="30" y="164" width="53" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="30" y="160" text-anchor="start" font-size="11" fill="currentColor">pdSiteGuide　12</text><path d="M131,86 L131,104" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahDG)"/><rect x="254" y="20" width="222" height="66" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="365" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Skill (appraisal)　186</text><text x="365" y="56" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[base type]</text><text x="365" y="72" text-anchor="middle" font-size="11" fill="currentColor">Explains terms and ideas</text><rect x="264" y="120" width="436" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="264" y="116" text-anchor="start" font-size="11" fill="currentColor">pdTerm　99</text><rect x="264" y="164" width="106" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="264" y="160" text-anchor="start" font-size="11" fill="currentColor">pdInquiry　24</text><rect x="264" y="208" width="57" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="264" y="204" text-anchor="start" font-size="11" fill="currentColor">pdRecord　13</text><rect x="264" y="252" width="53" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="264" y="248" text-anchor="start" font-size="11" fill="currentColor">pdSurvey　12</text><rect x="264" y="296" width="35" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="264" y="292" text-anchor="start" font-size="11" fill="currentColor">pdExplainer　8</text><rect x="264" y="340" width="18" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="264" y="336" text-anchor="start" font-size="11" fill="currentColor">glossgroup　4</text><rect x="264" y="384" width="114" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="264" y="380" text-anchor="start" font-size="11" fill="currentColor">Other　26</text><path d="M365,86 L365,104" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahDG)"/><rect x="488" y="20" width="222" height="66" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="599" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">How to use skills　28</text><text x="599" y="56" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[base type]</text><text x="599" y="72" text-anchor="middle" font-size="11" fill="currentColor">Steps</text><rect x="498" y="120" width="119" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="498" y="116" text-anchor="start" font-size="11" fill="currentColor">pdPractice　27</text><rect x="498" y="164" width="4" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="498" y="160" text-anchor="start" font-size="11" fill="currentColor">Other　1</text><path d="M599,86 L599,104" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahDG)"/><rect x="722" y="20" width="222" height="66" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="833" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">Skill quick-reference table　65</text><text x="833" y="56" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[base type]</text><text x="833" y="72" text-anchor="middle" font-size="11" fill="currentColor">Tables and lists to look up</text><rect x="732" y="120" width="128" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="732" y="116" text-anchor="start" font-size="11" fill="currentColor">pdTranslation　29</text><rect x="732" y="164" width="110" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="732" y="160" text-anchor="start" font-size="11" fill="currentColor">pdCatalog　25</text><rect x="732" y="208" width="18" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="732" y="204" text-anchor="start" font-size="11" fill="currentColor">pdFrameworkMap　4</text><rect x="732" y="252" width="31" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/><text x="732" y="248" text-anchor="start" font-size="11" fill="currentColor">Other　7</text><path d="M833,86 L833,104" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahDG)"/><text x="480" y="500" text-anchor="middle" font-size="11" fill="currentColor">The length of a bar is the number of pages. Under each base type are the pd types specialized for this site. Other is what fits none of the added types</text><text x="480" y="516" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">Counted from the marks in the head of each page: 316 public Japanese pages of pd, cs, as, ks and blog</text></svg></figure></div>
+
+<p>This is the table used for the replacement.</p>
+<!-- grimoire-dict-dita:start -->
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Original box</th>
+<th>Name in the grimoire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Original box">map</td>
+<td data-label="Name in the grimoire">Contents of the grimoire</td>
+</tr>
+<tr>
+<td data-label="Original box">concept</td>
+<td data-label="Name in the grimoire">Skill (appraisal)</td>
+</tr>
+<tr>
+<td data-label="Original box">task</td>
+<td data-label="Name in the grimoire">How to use skills</td>
+</tr>
+<tr>
+<td data-label="Original box">reference</td>
+<td data-label="Name in the grimoire">Skill quick-reference table</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<!-- grimoire-dict-dita:end -->
+
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>This page is the extra chapter "Reading as a grimoire", moved from "<a href="site-architecture-en.html">Contents: Types of Pages</a>" without changing its words (2026-12-19). The figures are made by a tool (pd/scripts/build-grimoire-figure.py) from the figures on the pages of the four views. Claude is responsible for the text.</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="site-architecture-en.html">Contents: Types of Pages</a> ・
+                <a href="site-game-world-en.html">Connecting This Site to a Game World Model</a> ・
+                <a href="site-multiview-en.html">Connecting This Site to Four Ways of Drawing a Design</a> ・
+                <a href="site-grimoire.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

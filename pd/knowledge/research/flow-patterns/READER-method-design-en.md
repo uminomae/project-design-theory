@@ -37,7 +37,7 @@ On this page, to design the way of proceeding means to choose, to fit the situat
 
 If the way of doing things looked at from here on is compared to a class in programming and drawn as the operations that one class has, it becomes a figure; the figure is on the Japanese page only. The order from top to bottom there is the order of the chapters of this page. When actually doing it, reading the situation comes first.
 
-The readers of this site are written in <a href="uml.html">UML</a> (in Japanese), as one system whose parts connect to each other. The first figure is an outline version that draws only what connects directly to designing the way of proceeding. The next figure on the Japanese page is the full version, which starts from the same place and follows the connections through the whole site. It is a map of connections and not a UML diagram. The boxes and lines are drawn by machine from marks and links placed in the pages.
+The readers of this site are written in <a href="uml-en.html">UML</a>, as one system whose parts connect to each other. The first figure is an outline version that draws only what connects directly to designing the way of proceeding. The next figure on the Japanese page is the full version, which starts from the same place and follows the connections through the whole site. It is a map of connections and not a UML diagram. The boxes and lines are drawn by machine from marks and links placed in the pages.
 
 ## Designing the way of proceeding, within project design
 

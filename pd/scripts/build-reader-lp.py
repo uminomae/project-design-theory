@@ -1106,6 +1106,13 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、魔導書につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-grimoire-en.md",
+        ROOT / "scripts/reader-site-grimoire-en-template.html",
+        ROOT / "reader/site-grimoire-en.html",
+        "flow",
+    ),
+    (
         # このサイトを、ゲームワールドモデルにつなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-game-world.md",
         ROOT / "scripts/reader-site-game-world-template.html",
@@ -1113,10 +1120,24 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、ゲームワールドモデルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-game-world-en.md",
+        ROOT / "scripts/reader-site-game-world-en-template.html",
+        ROOT / "reader/site-game-world-en.html",
+        "flow",
+    ),
+    (
         # このサイトを、四つの設計の描き方につなぐ（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/site-about/READER-site-multiview.md",
         ROOT / "scripts/reader-site-multiview-template.html",
         ROOT / "reader/site-multiview.html",
+        "flow",
+    ),
+    (
+        # このサイトを、四つの設計の描き方につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-multiview-en.md",
+        ROOT / "scripts/reader-site-multiview-en-template.html",
+        ROOT / "reader/site-multiview-en.html",
         "flow",
     ),
     (
@@ -2080,10 +2101,24 @@ PAGES = [
         "flow",
     ),
     (
+        # ページの種類の目次の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-architecture-en.md",
+        ROOT / "scripts/reader-site-architecture-en-template.html",
+        ROOT / "reader/site-architecture-en.html",
+        "flow",
+    ),
+    (
         # ナレッジタイプ（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
         ROOT / "knowledge/research/site-about/READER-site-knowledge-type.md",
         ROOT / "scripts/reader-site-knowledge-type-template.html",
         ROOT / "reader/site-knowledge-type.html",
+        "flow",
+    ),
+    (
+        # ナレッジタイプ：ページをコードの部品にたとえるの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-knowledge-type-en.md",
+        ROOT / "scripts/reader-site-knowledge-type-en-template.html",
+        ROOT / "reader/site-knowledge-type-en.html",
         "flow",
     ),
     (
@@ -2094,10 +2129,24 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、DITA につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-dita-en.md",
+        ROOT / "scripts/reader-site-dita-en-template.html",
+        ROOT / "reader/site-dita-en.html",
+        "flow",
+    ),
+    (
         # UML で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
         ROOT / "knowledge/research/site-about/READER-site-uml.md",
         ROOT / "scripts/reader-site-uml-template.html",
         ROOT / "reader/site-uml.html",
+        "flow",
+    ),
+    (
+        # このサイトを、UML につなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-uml-en.md",
+        ROOT / "scripts/reader-site-uml-en-template.html",
+        ROOT / "reader/site-uml-en.html",
         "flow",
     ),
     (
@@ -2115,6 +2164,13 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、C4 モデルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-c4-en.md",
+        ROOT / "scripts/reader-site-c4-en-template.html",
+        ROOT / "reader/site-c4-en.html",
+        "flow",
+    ),
+    (
         # デザインパターンを、このサイトに当てる（工事中・2026-12-24。「このサイトのページの種類」の子）
         ROOT / "knowledge/research/site-about/READER-site-design-patterns.md",
         ROOT / "scripts/reader-site-design-patterns-template.html",
@@ -2122,10 +2178,24 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトを、デザインパターンにつなぐの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-site-design-patterns-en.md",
+        ROOT / "scripts/reader-site-design-patterns-en-template.html",
+        ROOT / "reader/site-design-patterns-en.html",
+        "flow",
+    ),
+    (
         # デザインパターンとは（工事中・2026-12-24）。このサイトへの当てはめは site-design-patterns.html
         ROOT / "knowledge/research/design-patterns/READER-design-patterns.md",
         ROOT / "scripts/reader-design-patterns-template.html",
         ROOT / "reader/design-patterns.html",
+        "flow",
+    ),
+    (
+        # デザインパターンとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/design-patterns/READER-design-patterns-en.md",
+        ROOT / "scripts/reader-design-patterns-en-template.html",
+        ROOT / "reader/design-patterns-en.html",
         "flow",
     ),
     (
@@ -2137,11 +2207,25 @@ PAGES = [
         "flow",
     ),
     (
+        # C4 モデルとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/c4-model/READER-c4-model-en.md",
+        ROOT / "scripts/reader-c4-model-en-template.html",
+        ROOT / "reader/c4-model-en.html",
+        "flow",
+    ),
+    (
         # UML とは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
         # site-uml.html、目次は site-architecture.html（2026-12-17）
         ROOT / "knowledge/research/uml/READER-uml.md",
         ROOT / "scripts/reader-uml-template.html",
         ROOT / "reader/uml.html",
+        "flow",
+    ),
+    (
+        # UML とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/uml/READER-uml-en.md",
+        ROOT / "scripts/reader-uml-en-template.html",
+        ROOT / "reader/uml-en.html",
         "flow",
     ),
     (
@@ -2153,11 +2237,25 @@ PAGES = [
         "flow",
     ),
     (
+        # DITA とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/dita/READER-dita-en.md",
+        ROOT / "scripts/reader-dita-en-template.html",
+        ROOT / "reader/dita-en.html",
+        "flow",
+    ),
+    (
         # ナレッジタイプとは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
         # site-knowledge-type.html、目次は site-architecture.html（2026-12-17）
         ROOT / "knowledge/research/knowledge-type/READER-knowledge-type.md",
         ROOT / "scripts/reader-knowledge-type-template.html",
         ROOT / "reader/knowledge-type.html",
+        "flow",
+    ),
+    (
+        # ナレッジタイプとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/knowledge-type/READER-knowledge-type-en.md",
+        ROOT / "scripts/reader-knowledge-type-en-template.html",
+        ROOT / "reader/knowledge-type-en.html",
         "flow",
     ),
     (
@@ -2301,6 +2399,13 @@ PAGES = [
         ROOT / "knowledge/research/three-axes/READER-three-axes.md",
         ROOT / "scripts/reader-three-axes-template.html",
         ROOT / "reader/three-axes.html",
+        "flow",
+    ),
+    (
+        # 三つの軸で照らすとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/three-axes/READER-three-axes-en.md",
+        ROOT / "scripts/reader-three-axes-en-template.html",
+        ROOT / "reader/three-axes-en.html",
         "flow",
     ),
     (
@@ -3525,7 +3630,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 魔導書・ゲームワールドモデルの名前に読み替えた図は、元の図と原稿の辞書から組む（2026-12-23）
     if "<!-- grimoire-figure" in body_md:
         import importlib
-        body_md = importlib.import_module("build-grimoire-figure").expand(body_md)
+        body_md = importlib.import_module("build-grimoire-figure").expand(body_md, OUT.stem.endswith("-en"))
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）

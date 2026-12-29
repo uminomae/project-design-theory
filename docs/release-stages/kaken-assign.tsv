@@ -256,6 +256,7 @@ page	quantum-field-theory	16010	reader/quantum-field-theory.html	場をもとに
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）
 page	holding	-	reader/holding.html	違和感を問いとして抱え保つこと（抱持）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	three-axes	-	reader/three-axes.html	互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	three-axes-en	-	reader/three-axes-en.html	英語版
 page	insight	-	reader/insight.html	洞察という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	insight-en	-	reader/insight-en.html	英語版（区分は日本語版に合わせる）
 page	agile	-	reader/agile.html	アジャイルという語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
@@ -342,20 +343,34 @@ page	ai-kabeuchi-self-en	-	ai-collab/ai-kabeuchi-self-en.html	英語版
 page	shelf-ai-collab	-	ai-collab/shelf-ai-collab.html	「AI 協働のやり方」の記事を束ねるガイド（記事のカードの一覧・カテゴリで絞る）
 page	shelf-ai-collab-en	-	ai-collab/shelf-ai-collab-en.html	英語版
 page	site-architecture	-	reader/site-architecture.html	公開ページの種類と関係の図と表（中身は呼ぶ先のページの側）
+page	site-architecture-en	-	reader/site-architecture-en.html	英語版
 page	site-knowledge-type	-	reader/site-knowledge-type.html	ナレッジタイプ：ページをコードの部品にたとえる（「このサイトのページの種類」の子）
+page	site-knowledge-type-en	-	reader/site-knowledge-type-en.html	英語版
 page	site-dita	-	reader/site-dita.html	このサイトを、DITA で読む：一枚の中身の型（「このサイトのページの種類」の子）
+page	site-dita-en	-	reader/site-dita-en.html	英語版
 page	site-uml	-	reader/site-uml.html	このサイトを、UML で読む：論の概念と、ファイルと使われ方（「このサイトのページの種類」の子）
+page	site-uml-en	-	reader/site-uml-en.html	英語版
 page	uml-overview	-	reader/uml-overview.html	UML全体図（「このサイトを、UML で読む」の子・図だけのページ・並べ方をボタンで選ぶ・工事中）
 page	site-c4	-	reader/site-c4.html	このサイトを、C4 モデルで読む：何が何に入り、どこで動くか（「このサイトのページの種類」の子）
+page	site-c4-en	-	reader/site-c4-en.html	英語版
 page	site-grimoire	-	reader/site-grimoire.html	このサイトを魔導書で読む（「このサイトのページの種類」の子）
+page	site-grimoire-en	-	reader/site-grimoire-en.html	英語版
 page	site-game-world	-	reader/site-game-world.html	このサイトをゲームワールドモデルで読む（「このサイトのページの種類」の子）
+page	site-game-world-en	-	reader/site-game-world-en.html	英語版
 page	site-multiview	-	reader/site-multiview.html	このサイトを、四つの設計の描き方で読む（「このサイトのページの種類」の子）
+page	site-multiview-en	-	reader/site-multiview-en.html	英語版
 page	c4-model	-	reader/c4-model.html	C4 モデルを定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
+page	c4-model-en	-	reader/c4-model-en.html	英語版
 page	uml	-	reader/uml.html	UML を定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
+page	uml-en	-	reader/uml-en.html	英語版
 page	dita	-	reader/dita.html	DITA を定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
+page	dita-en	-	reader/dita-en.html	英語版
 page	site-design-patterns	-	reader/site-design-patterns.html	このサイトで、デザインパターンはどこでどのように使われているか（工事中。「このサイトのページの種類」の子）
+page	site-design-patterns-en	-	reader/site-design-patterns-en.html	英語版
 page	design-patterns	-	reader/design-patterns.html	デザインパターンを定義する概念（工事中。「このサイトのページの種類」の子。区分は中身が入ってから当てる）
+page	design-patterns-en	-	reader/design-patterns-en.html	英語版
 page	knowledge-type	-	reader/knowledge-type.html	ナレッジタイプを定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
+page	knowledge-type-en	-	reader/knowledge-type-en.html	英語版
 page	glossary	-	reader/glossary.html	概念ページの語と一旦の定義の並び（中身は呼ぶ先のページの側）
 page	convergent-pointing	-	reader/convergent-pointing.html	転送のページ（三つの軸で照らすとはへ）
 page	what-is-project-design	07060 80010	reader/what-is-project-design.html	プロジェクトデザインとは（定義・語の使われ方・このサイトの見方）

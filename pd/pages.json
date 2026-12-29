@@ -488,7 +488,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-uml.html"
+    "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html"
    ]
   },
   {
@@ -645,7 +645,7 @@
     "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html"
    ]
   },
@@ -1792,7 +1792,7 @@
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml.html"
+    "https://uminomae.github.io/project-design-theory/reader/uml-en.html"
    ]
   },
   {
@@ -2126,6 +2126,24 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
+   "path": "pd/reader/c4-model-en.html",
+   "title": "What Is the C4 Model? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/c4-model.html",
    "path": "pd/reader/c4-model.html",
    "title": "C4 モデルとは | Project Design",
@@ -2135,7 +2153,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3309,6 +3327,34 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
+   "path": "pd/reader/design-patterns-en.html",
+   "title": "What Is a Design Pattern? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shape-of-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
    "path": "pd/reader/design-patterns.html",
    "title": "デザインパターンとは | Project Design",
@@ -3318,7 +3364,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -3554,6 +3600,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/dita-en.html",
+   "path": "pd/reader/dita-en.html",
+   "title": "What Is DITA? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/site-dita-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/dita.html",
    "path": "pd/reader/dita.html",
    "title": "DITA とは | Project Design",
@@ -3563,7 +3627,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5212,12 +5276,14 @@
    "ditaType": "pdTerm",
    "status": "draft",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
+    "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html"
    ]
   },
   {
@@ -6035,6 +6101,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
+   "path": "pd/reader/knowledge-type-en.html",
+   "title": "What Is a Knowledge Type? | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/dita-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html",
    "path": "pd/reader/knowledge-type.html",
    "title": "ナレッジタイプとは | Project Design",
@@ -6044,7 +6132,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -7217,7 +7305,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
-    "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html"
    ]
   },
@@ -7810,7 +7898,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
     "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
    ]
   },
@@ -10762,6 +10850,36 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+   "path": "pd/reader/site-architecture-en.html",
+   "title": "Contents: Types of Pages | Project Design",
+   "lang": "en",
+   "knowledgeType": "map",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/dita-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-dita-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
    "path": "pd/reader/site-architecture.html",
    "title": "ページの種類の目次 | Project Design",
@@ -10771,7 +10889,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.111",
+   "version": "1.112",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -10795,6 +10913,37 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html",
+   "path": "pd/reader/site-c4-en.html",
+   "title": "Connecting This Site to the C4 Model | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html"
+   ],
+   "adapts": {
+    "hub": "Applying the levels of C4 to this site",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/",
+     "https://uminomae.github.io/project-design-theory/reader/c4-model.html"
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "Reads what holds what and where it runs, by applying the four levels of C4 and the people who use the system to this site"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
    "path": "pd/reader/site-c4.html",
    "title": "このサイトを、C4 モデルにつなぐ | Project Design",
@@ -10804,7 +10953,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -10827,6 +10976,75 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html",
+   "path": "pd/reader/site-design-patterns-en.html",
+   "title": "Connecting This Site to Design Patterns | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-request",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/analogy.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shape-of-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-dita-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-en.html"
+   ],
+   "adapts": {
+    "hub": "Applying design patterns to this site",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/",
+     "https://uminomae.github.io/project-design-theory/reader/design-patterns.html"
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "Reads by applying the names and aims of the design patterns of Gamma and three co-authors to the arrangement of the pages of this site, its programs, and its theory and how-to"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
    "path": "pd/reader/site-design-patterns.html",
    "title": "このサイトを、デザインパターンにつなぐ | Project Design",
@@ -10836,7 +11054,7 @@
    "authorship": "claude-request",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -10899,6 +11117,332 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-dita-en.html",
+   "path": "pd/reader/site-dita-en.html",
+   "title": "Connecting This Site to DITA | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
+    "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
+    "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/agile.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
+    "https://uminomae.github.io/project-design-theory/reader/analogy.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/c4-model.html",
+    "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/compassion.html",
+    "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/conflict.html",
+    "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis.html",
+    "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/development.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/dita-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/dita.html",
+    "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
+    "https://uminomae.github.io/project-design-theory/reader/emerging-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html",
+    "https://uminomae.github.io/project-design-theory/reader/executive-functions.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html",
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+    "https://uminomae.github.io/project-design-theory/reader/good-self-destruction.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
+    "https://uminomae.github.io/project-design-theory/reader/guide-da.html",
+    "https://uminomae.github.io/project-design-theory/reader/guide-ds120.html",
+    "https://uminomae.github.io/project-design-theory/reader/guide-essence.html",
+    "https://uminomae.github.io/project-design-theory/reader/guide-icb4.html",
+    "https://uminomae.github.io/project-design-theory/reader/guide-pm2.html",
+    "https://uminomae.github.io/project-design-theory/reader/guide-praxis.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight.html",
+    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/interpretation.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential-hs.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-set.html",
+    "https://uminomae.github.io/project-design-theory/reader/just-feeling.html",
+    "https://uminomae.github.io/project-design-theory/reader/kaken-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou.html",
+    "https://uminomae.github.io/project-design-theory/reader/lack.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-physics.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
+    "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/looking-closer.html",
+    "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
+    "https://uminomae.github.io/project-design-theory/reader/man.html",
+    "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
+    "https://uminomae.github.io/project-design-theory/reader/meeting.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/middle-voice.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
+    "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
+    "https://uminomae.github.io/project-design-theory/reader/nemawashi.html",
+    "https://uminomae.github.io/project-design-theory/reader/ninja-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
+    "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs.html",
+    "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html",
+    "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/production-apparatus.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-dynamics.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-well-being.html",
+    "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory.html",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
+    "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
+    "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+    "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
+    "https://uminomae.github.io/project-design-theory/reader/shadow.html",
+    "https://uminomae.github.io/project-design-theory/reader/shape-of-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/soft-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
+    "https://uminomae.github.io/project-design-theory/reader/structural-similarity.html",
+    "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html",
+    "https://uminomae.github.io/project-design-theory/reader/surrounding-power.html",
+    "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
+    "https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/theory-frame.html",
+    "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
+    "https://uminomae.github.io/project-design-theory/reader/thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-and-seven.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
+    "https://uminomae.github.io/project-design-theory/reader/time.html",
+    "https://uminomae.github.io/project-design-theory/reader/to-james.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml.html",
+    "https://uminomae.github.io/project-design-theory/reader/unconscious.html",
+    "https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html",
+    "https://uminomae.github.io/project-design-theory/reader/value.html",
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html",
+    "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs.html",
+    "https://uminomae.github.io/project-design-theory/translations/buckle-history-of-civilization-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/carus-onslaught-on-necessity-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/clausius-art-der-bewegung-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/clausius-bewegende-kraft-der-warme-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/darwin-historical-sketch-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/darwin-wallace-1858-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/draper-intellectual-development-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/hamilton-philosophy-of-the-unconditioned-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/helmholtz-erhaltung-der-kraft-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/herapath-mathematical-physics-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/herschel-quetelet-probabilities-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/james-substance-and-shadow-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/kolliker-darwinsche-schopfungstheorie-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/kronig-theorie-der-gase-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/mandeville-grumbling-hive-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/mansel-limits-of-religious-thought-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/maxwell-dynamical-theory-of-gases-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/mill-examination-of-hamilton-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/naegeli-abstammungslehre-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/newcomb-political-economy-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/peirce-glassy-essence-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/peirce-law-of-mind-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/quetelet-lettres-probabilites-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/rankine-mechanical-action-of-heat-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/thomson-heat-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/weismann-significance-of-sexual-reproduction-ja.html",
+    "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
+   ],
+   "adapts": {
+    "hub": "Applying the types of DITA to this site",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/",
+     "https://uminomae.github.io/project-design-theory/reader/dita.html"
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "Reads this site by applying the base types of DITA, and the types added from them, to the form of the content of each public page"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
    "path": "pd/reader/site-dita.html",
    "title": "このサイトを、DITA につなぐ | Project Design",
@@ -10908,7 +11452,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -11246,6 +11790,37 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-game-world-en.html",
+   "path": "pd/reader/site-game-world-en.html",
+   "title": "Connecting This Site to a Game World Model | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html"
+   ],
+   "adapts": {
+    "hub": "Reading with the names of the game world model",
+    "members": [
+     "Game world model",
+     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html"
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "The names of the reading called the game world model (the setting materials of this world) are applied to the contents of the types of pages"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
    "path": "pd/reader/site-game-world.html",
    "title": "このサイトを、ゲームワールドモデルにつなぐ | Project Design",
@@ -11255,7 +11830,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -11278,6 +11853,38 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html",
+   "path": "pd/reader/site-grimoire-en.html",
+   "title": "Connecting This Site to a Grimoire | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "adapts": {
+    "hub": "Reading with the names of a grimoire",
+    "members": [
+     "The analogy of the grimoire",
+     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-dita.html"
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "The names in pjdhiro's analogy of the grimoire are applied to the contents of the types of pages and to the boxes in the figures of C4, UML and DITA"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
    "path": "pd/reader/site-grimoire.html",
    "title": "このサイトを、魔導書につなぐ | Project Design",
@@ -11287,7 +11894,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.047",
+   "version": "1.048",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -11311,6 +11918,27 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html",
+   "path": "pd/reader/site-knowledge-type-en.html",
+   "title": "Knowledge Types: Comparing Pages to Parts of Code | Project Design",
+   "lang": "en",
+   "knowledgeType": "log",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/structural-similarity.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
    "path": "pd/reader/site-knowledge-type.html",
    "title": "ナレッジタイプ：ページをコードの部品にたとえる | Project Design",
@@ -11320,7 +11948,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -11333,6 +11961,51 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html",
+   "path": "pd/reader/site-multiview-en.html",
+   "title": "Connecting This Site to Four Ways of Drawing a Design | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-dita-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
+   ],
+   "adapts": {
+    "hub": "Connecting this site to four ways of drawing a design",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-dita.html"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "The four views of knowledge types, C4, UML and DITA draw this same site from its workings, its places, its connections and the form of its content"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
    "path": "pd/reader/site-multiview.html",
    "title": "このサイトを、四つの設計の描き方につなぐ | Project Design",
@@ -11342,7 +12015,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -11376,6 +12049,143 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html",
+   "path": "pd/reader/site-uml-en.html",
+   "title": "Connecting This Site to UML | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
+    "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-stopping.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+    "https://uminomae.github.io/project-design-theory/reader/human-information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/influences.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/kaken-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou.html",
+    "https://uminomae.github.io/project-design-theory/reader/lack.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-compare.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-input.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
+    "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
+    "https://uminomae.github.io/project-design-theory/reader/man.html",
+    "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html",
+    "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
+    "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
+    "https://uminomae.github.io/project-design-theory/reader/saintification.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+    "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
+    "https://uminomae.github.io/project-design-theory/reader/shadow.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
+    "https://uminomae.github.io/project-design-theory/reader/structural-similarity.html",
+    "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/to-james.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
+    "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
+    "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html"
+   ],
+   "adapts": {
+    "hub": "Applying the standard marks of UML to this site",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/",
+     "https://uminomae.github.io/project-design-theory/reader/uml.html"
+    ],
+    "ground": {
+     "kind": "frame",
+     "note": "Reads by applying the elements and standard marks of UML to the concepts of the theory on this site, and to three faces: files, use, and between pages"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
    "path": "pd/reader/site-uml.html",
    "title": "このサイトを、UML につなぐ | Project Design",
@@ -11385,7 +12195,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.068",
+   "version": "1.069",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -11972,7 +12782,9 @@
    "ditaType": "glossgroup",
    "status": "beta",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
@@ -12027,7 +12839,6 @@
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
@@ -12330,6 +13141,26 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html",
+   "path": "pd/reader/three-axes-en.html",
+   "title": "What Is Illuminating with Three Axes? | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-multiview-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
    "path": "pd/reader/three-axes.html",
    "title": "三つの軸で照らすとは | Project Design",
@@ -12339,7 +13170,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -12531,6 +13362,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/uml-en.html",
+   "path": "pd/reader/uml-en.html",
+   "title": "What Is UML? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/uml-overview.html",
    "path": "pd/reader/uml-overview.html",
    "title": "UML 全体図の目次 | Project Design",
@@ -12712,7 +13561,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.036",
+   "version": "1.037",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
