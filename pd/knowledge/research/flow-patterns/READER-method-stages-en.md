@@ -98,7 +98,7 @@ This does not mean that being at an earlier stage keeps a person from earning. T
 
 This overlap is something seen between the image of people that methods assumed and the descriptions of the stages. It is not a correspondence of the kind “for people at that stage, that method”.
 
-This overlap is a separate thing from chronological order. That ways of making the plan first and ways of trying and correcting ran in parallel from early on is looked at in “<a href="method-design-en.html#in-what-flow-did-the-methods-appear">In what flow did the methods appear?</a>” on the general page.
+This overlap is a separate thing from chronological order. That ways of making the plan first and ways of trying and correcting ran in parallel from early on is looked at in “<a href="method-design-en.html#how-did-the-methods-come-about">How did the methods come about?</a>” on the general page.
 
 The stage of the person who made a method and the stage of the members who use it are separate. This page sees it this way: a method chosen by a person who leads, reading the situation through the way of acting they prefer, may answer the fears of the person who leads and not the fears of the members. This is a reading from what Cynefin writes, that in a setting in which it is not clear which domain one is in, people <a href="method-conditions-en.html#md-cynefin-disorder" data-peek-remote>contend over the interpretation through the way of acting they prefer</a>.
 
