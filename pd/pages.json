@@ -6252,6 +6252,32 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
+   "path": "pd/reader/letting-design-en.html",
+   "title": "How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
    "path": "pd/reader/letting-design.html",
    "title": "デザインさせる方法 — 人や AI に任せるとき、何を渡すか | プロジェクトデザイン",
@@ -6261,7 +6287,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -6879,6 +6905,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html",
+   "path": "pd/reader/metadesign-en.html",
+   "title": "What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html",
    "path": "pd/reader/metadesign-names-en.html",
    "title": "Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | Project Design",
@@ -6895,8 +6944,8 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
-    "https://uminomae.github.io/project-design-theory/reader/metadesign.html"
+    "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html"
    ],
    "adapts": {
     "hub": "Say by name which metadesign is meant",
@@ -6956,7 +7005,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -11906,7 +11955,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
-    "https://uminomae.github.io/project-design-theory/reader/letting-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",

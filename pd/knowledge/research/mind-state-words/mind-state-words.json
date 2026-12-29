@@ -6811,6 +6811,99 @@
       "example": "表がひとりで育ち始めたら、手を離す"
     },
     {
+      "id": "metadesign-en-self-protective",
+      "word": "metadesign-en",
+      "stage": "self-protective",
+      "text": "It may sound like talk about who holds the power to decide. Even if something is handed over with \"You are free to remake it\", the person is likely to be on guard for a hidden motive",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      },
+      "example": "「変えて、あとで責められないか」と先に確かめる"
+    },
+    {
+      "id": "metadesign-en-conformist",
+      "word": "metadesign-en",
+      "stage": "conformist",
+      "text": "The way of proceeding may look like something decided by those above or by the people who made it, and the person may be at a loss when told that they may change it themselves. They are likely to ask instead for clear instructions on how to use it",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-rules"
+        ]
+      },
+      "example": "自由に直せる表を渡されて、「正しい使い方を教えてください」と聞く"
+    },
+    {
+      "id": "metadesign-en-expert",
+      "word": "metadesign-en",
+      "stage": "expert",
+      "text": "It may be received as polishing the correct way of doing things still further. Parts that others have remade may look spoiled, and the person is likely to put them right themselves",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-delegate"
+        ]
+      },
+      "example": "ほかの人が足した欄を、元の形に戻しておく"
+    },
+    {
+      "id": "metadesign-en-achiever",
+      "word": "metadesign-en",
+      "stage": "achiever",
+      "text": "It may be familiar, as reviewing the way of proceeding too for the sake of results. While the person can entrust work to people who go about it differently, they are also likely to think that they can foresee even how it will be used",
+      "basis": {
+        "items": [
+          "ach-frame",
+          "ach-oth-6",
+          "ach-control"
+        ]
+      },
+      "example": "目標だけをそろえて、表の使い方は各自に任せる"
+    },
+    {
+      "id": "metadesign-en-pluralist",
+      "word": "metadesign-en",
+      "stage": "pluralist",
+      "text": "The person may be moved more by everyone joining in the process of making than by the finished thing. In trying to hear every voice equally, it is also likely that no one decides any more",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-text"
+        ]
+      },
+      "example": "欄を足すかどうかを話し合い続けて、表が決まらない"
+    },
+    {
+      "id": "metadesign-en-strategist",
+      "word": "metadesign-en",
+      "stage": "strategist",
+      "text": "It may be received as preparing the environment so that others can find their own way of solving things. Out of wishing them well, the person is also likely to overlook what is asked for by people who do not want to become makers",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-limits",
+          "st-recipient"
+        ]
+      },
+      "example": "使い方の例をいくつか置いて、あとは相手の工夫を待つ"
+    },
+    {
+      "id": "metadesign-en-construct-aware",
+      "word": "metadesign-en",
+      "stage": "construct-aware",
+      "text": "The person may find it rewarding that things go on being remade even without them. The line that divides \"meta\" from \"design\" is also likely to look like something drawn by people",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-dispensable"
+        ]
+      },
+      "example": "表がひとりで育ち始めたら、手を離す"
+    },
+    {
       "id": "letting-design-self-protective",
       "word": "letting-design",
       "stage": "self-protective",
@@ -6893,6 +6986,97 @@
       "word": "letting-design",
       "stage": "construct-aware",
       "text": "自分がいなくても回ることを、任せ終えたしるしと見るのかもしれない。渡した六つの動きも、仮に引いた線の一つとして見えそう",
+      "basis": {
+        "items": [
+          "ca-dispensable",
+          "ca-maps"
+        ]
+      },
+      "example": "手順書を渡しながら、「合わなければ捨ててください」と添える"
+    },
+    {
+      "id": "letting-design-en-self-protective",
+      "word": "letting-design-en",
+      "stage": "self-protective",
+      "text": "When entrusting, the person may read what the other side wants and try to move them skillfully. When entrusted, they are likely to look first at whether there is something in it for them. If they see a gain, they are likely to be quick to start",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-rules"
+        ]
+      },
+      "example": "「それで、私に何の得がありますか」と聞く"
+    },
+    {
+      "id": "letting-design-en-conformist",
+      "word": "letting-design-en",
+      "stage": "conformist",
+      "text": "When entrusting, the person is likely to ask for things to be done according to rules and precedent. When entrusted, they find it easy to act if there are clear instructions, and being asked for corrections may sound like being blamed",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-feedback"
+        ]
+      },
+      "example": "「前と同じ形でよいですか」と確かめる"
+    },
+    {
+      "id": "letting-design-en-expert",
+      "word": "letting-design-en",
+      "stage": "expert",
+      "text": "When entrusting, the person is likely to want it done in their own way, and to take it back if it is not. When entrusted, it becomes a place to show their skill, and corrections may sound like criticism of that skill",
+      "basis": {
+        "items": [
+          "ex-delegate",
+          "ex-crit"
+        ]
+      },
+      "example": "渡した図面を、夜のうちに自分で描き直す"
+    },
+    {
+      "id": "letting-design-en-achiever",
+      "word": "letting-design-en",
+      "stage": "achiever",
+      "text": "When entrusting, the person is likely to agree on the goal and leave the method to the other side. For that very reason, they are also likely to think that they foresee things well, and to forget to hand over clues for reviewing",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control"
+        ]
+      },
+      "example": "目標と期限だけを渡して、途中のずれに後で気づく"
+    },
+    {
+      "id": "letting-design-en-pluralist",
+      "word": "letting-design-en",
+      "stage": "pluralist",
+      "text": "Both when entrusting and when entrusted, the person may value the process of deciding together. It is also likely to stay vague who decides",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-text"
+        ]
+      },
+      "example": "「みんなで決めよう」と言って、決める人がいない"
+    },
+    {
+      "id": "letting-design-en-strategist",
+      "word": "letting-design-en",
+      "stage": "strategist",
+      "text": "When entrusting, the person is likely to be able to wait for the other side to find their own way. The wish for them to grow may come first, and it is also likely that a request for instructions right now is overlooked",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-recipient"
+        ]
+      },
+      "example": "「どうしたいですか」と問い返して、相手が困る"
+    },
+    {
+      "id": "letting-design-en-construct-aware",
+      "word": "letting-design-en",
+      "stage": "construct-aware",
+      "text": "The person may see things running without them as a sign that the entrusting is complete. The six moves handed over are also likely to look like one set of provisionally drawn lines",
       "basis": {
         "items": [
           "ca-dispensable",
@@ -11752,6 +11936,52 @@
       "compact": true
     },
     {
+      "id": "metadesign-en",
+      "page": "metadesign-en",
+      "lang": "en",
+      "term": "\"Metadesign\"",
+      "title": "How \"metadesign\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"metadesign\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on rules and rightness, entrusting work to others, how instructions are taken, and control, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the word metadesign is received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to the word \"metadesign\". The examples are made up, thought of in the setting of the shared list in the chapter above. Even within one stage there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "metadesign-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "metadesign-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "metadesign-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "metadesign-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "metadesign-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "metadesign-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "metadesign-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "letting-design",
       "page": "letting-design",
       "lang": "ja",
@@ -11799,6 +12029,52 @@
       ],
       "kind": "test",
       "compact": true
+    },
+    {
+      "id": "letting-design-en",
+      "page": "letting-design-en",
+      "lang": "en",
+      "term": "\"Entrusting\"",
+      "title": "How \"entrusting\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "What is likely to happen when entrusting and when being entrusted (inference)"
+      },
+      "notes": [
+        "The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on entrusting work to others, how instructions and feedback are taken, and control, and lines them up by number and heading. The headings were given by Claude. Among these, the stages for which the original source has statements about entrusting work to others are the Expert and the Achiever. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to situations of entrusting. The examples are made up. Even within one stage there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "letting-design-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "letting-design-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "letting-design-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "letting-design-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "letting-design-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "letting-design-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "letting-design-en-construct-aware"
+        }
+      ],
+      "kind": "test"
     }
   ]
 }

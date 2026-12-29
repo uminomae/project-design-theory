@@ -188,6 +188,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `decision-circle.html` | `knowledge/research/decision-circle/READER-decision-circle.md`（決めることを、円と二つの軸で見る（仮案１）・2026-12-25・工事中・noindex・#293。もとは意思決定とはの巻末の章。仮の案で、定義は意思決定とはが受け持つ） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `decision-guide.html` | `knowledge/research/decision-guide/READER-decision-guide.md`（意思決定のやり方・2026-12-25・随時更新中・#293。部品のページを六つの動きの順に並べる、やり方のページ。漏れは工事中のまま見せる） | flow（トップと同じ Menu） |
 | `letting-design.html` | `knowledge/research/letting-design/READER-letting-design.md`（デザインさせる方法・2026-12-26・工事中・noindex。人や AI に任せるときの六つの動き） | flow（トップと同じ Menu。**工事中＝noindex**） |
+| `letting-design-en.html` | `knowledge/research/letting-design/READER-letting-design-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `via-vulnerability.html` | `knowledge/research/via-vulnerability/READER-via-vulnerability.md`（脆弱性から、全体を知る・2026-11-17。付箋帳 i20261117110157oae から。壊れやすい所から全体の形を知る手法を、病理から正常を知る論・し損じと錯視・損傷法とミルの差異法で支え、脆弱性を突く力との関係で置き〔NIST〕、主体が脆弱性を切り分けて見る構えと六つの問い、自己とチーム・組織・システムに使うときを見る。補うためでなく知るための手法。調べの記録は `love-driven-dev/SURVEY-self-via-vulnerability-20261117.md`、下書きは同ディレクトリ `DRAFT-knowing-through-vulnerability-20261117.md`） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `empathy.html` | `knowledge/research/empathy/READER-empathy.md`（共感とは・#151。第一部＝「共感」の語の二つの流れ〔sympathy と Einfühlung〕と、広い定義〔Preston と de Waal 2002〕・狭い定義〔de Vignemont と Singer 2006〕、第二部＝情動伝染・模倣・心の理論・同情と思いやり・共感的理解を原典の定義で並べる、第三部＝pjdhiro の現象〔全く同じ状態になってしまう・無意識をコピーしたかのよう〕を、シェーラーの一体感・フロイトの無意識どうしの伝わり・ヒュームの弦の共鳴で置き、終わりに言葉の細かな区別と一旦の定義、第四部＝創造の5段階・このサイトでの言葉の使い分け・発達と段階の受け取られ方・誤解・近くの現象との見分け、第五部＝pjdhiro の場合〔心の現状分析手法へのカード〕。工事中・noindex） |
 | `middle-voice.html` | `knowledge/research/middle-voice/READER-middle-voice.md`（中動とは・2026-11-27。能動でも受動でもない動きがどう言い表されてきたかを、トラクス・バンヴェニスト・ギリシア語の文法書・ケマーの定め方で並べる。調べは `knowledge/research/love-driven-dev/SURVEY-middle-voice-20261110.md`） | flow（トップと同じ Menu。随時更新中（ベータ版）。index する。sitemap.xml・llms.txt に入れた・2026-12-01） |
@@ -249,6 +250,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `ai-cherny-12-en.html` | `knowledge/research/ai-cherny-12/READER-ai-cherny-12-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `ai-comprehension-debt-en.html` | `knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `psyche-asis-summary-en.html` | `knowledge/research/psyche-asis/READER-psyche-asis-summary-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
+| `metadesign-en.html` | `knowledge/research/metadesign/READER-metadesign-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

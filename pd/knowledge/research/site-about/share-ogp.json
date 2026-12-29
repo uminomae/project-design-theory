@@ -103,6 +103,7 @@
 "ldd-practice": ["proc", "Love駆動開発：鍛える・修行する", "心で起きていることを知り、弱さや悪さを受け容れる", 0],
 "leadership": ["concept", "リーダーシップ", ["向かう先", "まとめるもの", "働く所"]],
 "letting-design": ["proc", "デザインさせる方法", "人や AI に任せるとき、何を渡すか", 6],
+"letting-design-en": ["proc", "How to Have Others Design", "What to Hand Over When Entrusting Design to People or AI", 6],
 "listening-mind": ["proc", "話を聞いているあいだ、自分の心をどう保つか", "一つずつ取り出して使える、小さなやり方", 0],
 "looking-closer": ["own-lib", "重力の井戸とは：細かく見ていくと、何が起きるか", "電子を細かく見ていった先の、古典と量子の境目", 0],
 "loss-first": ["proc", "何が失われないかを先に伝える", "相手のおそれに気づく手がかり", 0],

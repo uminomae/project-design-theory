@@ -1388,10 +1388,24 @@ PAGES = [
         "flow",
     ),
     (
+        # メタデザインとはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/metadesign/READER-metadesign-en.md",
+        ROOT / "scripts/reader-metadesign-en-template.html",
+        ROOT / "reader/metadesign-en.html",
+        "flow",
+    ),
+    (
         # デザインさせる方法。人や AI にデザインを任せるときのやり方（proc・工事中・2026-12-26）
         ROOT / "knowledge/research/letting-design/READER-letting-design.md",
         ROOT / "scripts/reader-letting-design-template.html",
         ROOT / "reader/letting-design.html",
+        "flow",
+    ),
+    (
+        # デザインさせる方法の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/letting-design/READER-letting-design-en.md",
+        ROOT / "scripts/reader-letting-design-en-template.html",
+        ROOT / "reader/letting-design-en.html",
         "flow",
     ),
     (

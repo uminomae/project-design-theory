@@ -130,3 +130,5 @@
 | 心の情報 | information of the mind |
 | 心の守り | the mind's protection |
 | 耳の痛い話 | unwelcome truth |
+| デザインさせる | having others design |
+| 任せる・渡す | entrust・hand over |

@@ -55,3 +55,4 @@
 - ai-comprehension-debt：題と章の「理解負債」は comprehension debt。段の数が一つ少ないのは、段階の表を組む印を英語の印に替えたため。共有画像は、日本語版の絵の字を英語にした写し。
 - psyche-asis-summary：題は People Side of Current State Analysis: Contents Page。手法の流れ図は、字が日本語のまま（alt にそう書いた）。英語の図は `psyche-asis` の図を英語にするときに合わせる。
 - asis-tobe-loops：図は `design-flow.js` が英語で描く（日本語の静的な写しは置かず、ひな形で読み込む）。畳みと段が一つずつ少ないのは、図の静的な写しと UML の図を置いていないため。
+- metadesign・letting-design：互いにリンクするので一度に足した。「デザインさせる」＝having others design、「任せる・渡す」＝entrust・hand over。五段階の図と UML の図は、英語版には置いていない。

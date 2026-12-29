@@ -3140,7 +3140,20 @@
      "label": "今の答え",
      "text": "任せる所と自分で持つ所を分け、狙いと範囲を渡します。やり方は、受け取る相手に合わせた細かさで渡します。いつやり方を見直すかの手がかりも渡しておくと、任せた人がいつもその場にいなくても、相手が気づけることが増えます。返ってきたものを受けて、渡し方のほうも直します。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Have Others Design",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When, instead of designing oneself, one has people who report to one, companions or AI do the design, what should be handed over?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Separate what is entrusted from what one keeps for oneself, and hand over the aim and the range. Hand over the method at a level of detail that suits the one receiving it. If clues to when the method should be reviewed are handed over too, the other side can notice more often, even when the person who entrusted the work is not always there. Take in what comes back, and correct the way of handing over as well."
+     }
+    ]
+   }
   },
   "reader/life-drivers.html": {
    "title": "駆動源とは：人生の駆動源は、何として見られてきたか",
@@ -3486,7 +3499,7 @@
       "text": "On this site the word is used in this sense: metadesign of X = the method of designing the design method of X. A design method is whatever answers the question \"How do you design that?\" Design flows and Gantt charts are among them. In other theories, letting people join in the design, and technology going on to shape human perception, are also called metadesign. Each is given a different name here to keep them apart."
      },
      {
-      "text": "The terms were made on this site for telling the uses apart, and are not the words of the people who wrote the theories. They do not settle which use is correct, and one piece of work may fit several of the names. The original uses are explained in \"What Is Metadesign?\" (in Japanese). From here on, the subject is what was adjusted, and how, in order to use them on this site."
+      "text": "The terms were made on this site for telling the uses apart, and are not the words of the people who wrote the theories. They do not settle which use is correct, and one piece of work may fit several of the names. The original uses are explained in \"What Is Metadesign?\". From here on, the subject is what was adjusted, and how, in order to use them on this site."
      }
     ]
    }
@@ -3506,7 +3519,20 @@
      "label": "今の答え",
      "text": "この語は、一つの決まった手法の名にはなっていません。読んだ原典では、おもに二つのことを指しています。一つは、デザインの進め方そのものをデザインすることです。もう一つは、使う人が、使いながら自分で作り変えていける環境をデザインすることです。フィッシャーとジャカルディの 2006 年の論文は、この二つを一つの枠組みの中に置いています。 このサイトと重なるのは、おもに一つめです。二つめの、使う人が作り手になれる環境は、このサイトの「プロジェクトデザインの方法のデザイン」では主題にしていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Metadesign?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What has the word metadesign (also written meta-design) pointed to? Where does it overlap with what this site deals with, \"designing the method of project design\", and where does it differ?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The word has not become the name of one settled method. In the original sources that were read, it mainly points to two things. One is designing the way design itself proceeds. The other is designing an environment that the people who use it can remake for themselves as they use it. The 2006 paper by Fischer and Giaccardi places these two within one framework. What overlaps with this site is mainly the first. The second, an environment in which users can become makers, is not made a subject in this site's \"designing the method of project design\"."
+     }
+    ]
+   }
   },
   "reader/method-conditions.html": {
    "title": "プロジェクト手法の適用条件",
