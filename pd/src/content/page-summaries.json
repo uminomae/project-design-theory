@@ -1921,7 +1921,7 @@
     "overview": [
      {
       "label": "Question",
-      "text": "What does effectuation decide, and how? Where does it differ from starting with a goal?"
+      "text": "What do people decide when they use effectuation, and how? How does this differ from starting with a goal?"
      },
      {
       "label": "Current answer",
@@ -5353,11 +5353,11 @@
      },
      {
       "label": "Question",
-      "text": "Where do particles such as electrons and light come from?"
+      "text": "Where do particles such as electrons and photons (the particles of light) come from?"
      },
      {
       "label": "Current answer",
-      "text": "In quantum field theory, the field comes first, and particles are seen as something derived from the field. Particles appear only after the field has been quantized (Tong's lecture notes, chapter 0). Light (photons) appears from the electromagnetic field, and electrons appear from the electron field. There is one field for each type of fundamental particle that appears in nature (same place)."
+      "text": "In quantum field theory, the field comes first, and particles are seen as something derived from the field. Only when the field is quantized does the concept of a particle emerge (Tong's lecture notes, chapter 0). Photons, the particles of light, appear from the electromagnetic field, and electrons appear from the electron field. There is one field for each type of fundamental particle that appears in nature (same place)."
      }
     ]
    }
