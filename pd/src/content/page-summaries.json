@@ -6002,7 +6002,7 @@
      },
      {
       "label": "Current answer",
-      "text": "A design pattern is a pair, a design problem met again and again and the way of solving it, given a name. Here the 23 patterns that Gamma and three co-authors put together were applied to this site. On this site, three kinds of talk about design patterns overlap. One is about knowledge management: how the writer arranges the content. One is about coding: the writer writes the screens and mechanisms of the pages. One is about the reader consulting this site like a book of design patterns. The chapters too are divided into these three. The ones whose names are applied in the design are two: Facade, for contents pages, and Adapter, which connects general concepts and outside theories. The others are ones that turned out to have the same form as a pattern when looked at after troubles had been solved one by one. Once the names are known, how this site is made can be read with forms known in software as a clue."
+      "text": "A design pattern is a name given to a design problem met again and again, together with the way of solving it. Here the 23 patterns that Gamma and three co-authors put together were compared with how this site is made. Design patterns come up on this site in three ways, which overlap. One is about knowledge management: how the writer arranges the content. One is about coding: the writer writes the screens and mechanisms of the pages. One is about the reader consulting this site like a book of design patterns. The chapters too are divided into these three. Only two were given a pattern's name in the design: Facade, for contents pages, and Adapter, which connects general concepts and outside theories. The others were solutions to troubles, worked out one by one, that turned out afterwards to have the same form as a pattern. Once the names are known, how this site is made can be read with forms known in software as a clue."
      }
     ]
    }
@@ -6028,11 +6028,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "In what form is the content of each page of this site written?"
+      "text": "What kind of content is each page of this site?"
      },
      {
       "label": "Current answer",
-      "text": "Many are pages that explain terms, translations of original sources, how-to pages, and the rest (other), which fit none of the types added for this site, are few (of the 316 pages counted by the mark on each page: explanations of terms (pdTerm) 99, translations of original sources (pdTranslation) 29, how-to (pdPractice) 27; other: concept 26, task 1, reference 7). The numerous types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+      "text": "The three most common kinds are these: pages that explain terms, translations of original sources, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 316 pages counted by the mark on each page: explanations of terms (pdTerm) 99, translations of original sources (pdTranslation) 29, how-to (pdPractice) 27; other: concept 26, task 1, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
      }
     ]
    }
@@ -6775,11 +6775,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "How can one point to something that a single word or symbol cannot fully point to, without being dragged along by the word?"
+      "text": "How can one point to something that a single word or symbol cannot fully point to, without being swayed by the usual meaning of the word?"
      },
      {
       "label": "Current answer",
-      "text": "This site chooses three views that are far from one another, and points to the thing as the place where the three pull on one another. The way of choosing the three can be likened to factor analysis: from the small number of factors extracted from many observations, one chooses three that are uncorrelated with one another. This method is used both when explaining something to people and when handing a concept to an LLM."
+      "text": "This site chooses three perspectives that are far from one another, and points to the thing as the place where the three pull on one another. The way of choosing the three can be likened to factor analysis: from the small number of factors extracted from many observations, one chooses three that are uncorrelated with one another. This method is used both when explaining something to people and when handing a concept to an LLM."
      }
     ]
    }
