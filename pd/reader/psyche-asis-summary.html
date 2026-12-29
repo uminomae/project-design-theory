@@ -11,6 +11,7 @@
     中身はすべて psyche-asis.json に置く（冒頭の一枚の解説への案内と入口は more、図の前の文は story の lead）。md には印だけを置き、文を手で書かない。
     JSON に置けないのは、このテンプレートの題と副題だけ。ここは手で合わせる。
   - まとめのページ（2026-12-12）。解説のページ reader/psyche-asis.html の前段の入口で、再訪したときの簡易参照としても使う。一枚ずつのカードを縦に並べる（スライドの切り替えは置かない）。
+  - 英語版 psyche-asis-summary-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -47,6 +48,8 @@
     <meta name="pd-page-subject" content="pjdhiro-method">
     <title>心の現状分析手法の目次 | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="心の現状分析手法の、入口かつまとめのページ。人の心のいまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・力動で見る）を関数のようにつないで同時に回して見る、pjdhiro の手法の図と表をまとめた。起業家や経営者、それを支えるコンサルタントが As-Is/To-Be 分析で今の姿を見るとき、関わる人と自分の心のいまを見るのに使う、pjdhiro の実践の一事例。詳しくは解説のページへ。">
     <meta property="og:title" content="心の現状分析手法の目次">
@@ -103,6 +106,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="psyche-asis-summary.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="psyche-asis-summary-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -120,7 +127,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis/psyche-asis.json">GitHub の原稿</a>
             </div>
             <header class="reader-hero" id="overview">
-                <h1>心の現状分析手法の目次 <span class="reader-version" data-reader-version="1.044" title="版。直すたびに 0.001 上がります">ver. 1.044</span></h1>
+                <h1>心の現状分析手法の目次 <span class="reader-version" data-reader-version="1.045" title="版。直すたびに 0.001 上がります">ver. 1.045</span></h1>
                 <p class="reader-subtitle">pjdhiro の実践の一事例</p>
             </header>
             <article class="reader-article prose-block">

@@ -2026,6 +2026,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の現状分析手法の目次の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-summary-en.md",
+        ROOT / "scripts/reader-psyche-asis-summary-en-template.html",
+        ROOT / "reader/psyche-asis-summary-en.html",
+        "flow",
+    ),
+    (
         # 英語の短い版（全訳ではない・2026-12-11 pjdhiro の承認）。日本語版に毎回は追いつかない。英訳した日本語版の版はテンプレートに書く
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-en.md",
         ROOT / "scripts/reader-psyche-asis-en-template.html",

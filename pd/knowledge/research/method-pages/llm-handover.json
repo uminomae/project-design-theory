@@ -71,6 +71,16 @@
         "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。"
       ]
     },
+    "psyche-asis-summary-en.html": {
+      "lang": "en",
+      "items": [
+        {
+          "text": "This page is an excerpt of the explanatory page (psyche-asis-en.html). The content and all the notes are in \"Notes for LLMs\" at the top of that page and in its closing section \"[[When an AI uses this page]]\".",
+          "href": "psyche-asis-en.html#pa-ai"
+        },
+        "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as an averaged method or as a procedure that fits everyone. The five views are not steps to go through in order; they are laid over one another."
+      ]
+    },
     "ai-collab.html": {
       "lang": "ja",
       "items": [
