@@ -9,8 +9,8 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="conflict-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, taking up a question from pjdhiro, looks into original sources and explains the concept of conflict (<em>kattō</em>, 葛藤).</p>
 <p>Question: what is conflict, and how are conflict within the mind and opposition between people connected?</p>
-<p>Answer for now: conflict is a state in which movements in opposite directions work at the same time and nothing is settled either way. This page sees it as arising in the same form within the mind and between people, and sees it as possible both for opposition between people to give rise to conflict within the mind and for the reverse to happen.</p>
-<p>Outline: the page first places a provisional definition, looks at how conflict has been described and at the history of the word, and then looks at the connection between the mind and people from three directions.</p>
+<p>Answer for now: conflict is a state in which opposing pulls are at work at the same time and it stays undecided between them. This page sees it as arising in the same form within the mind and between people, and sees it as possible both for opposition between people to give rise to conflict within the mind and for the reverse to happen.</p>
+<p>Outline: the page first places a provisional definition, looks at how conflict has been described and at the history of the word, and then looks from three directions at the connection between conflict within the mind and opposition between people.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,12 +18,12 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>What is conflict, and how are conflict within the mind and opposition between people connected?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>Conflict is a state in which movements in opposite directions work at the same time and nothing is settled either way (<a href="#cf-definition">provisional definition</a>). Conflict within the mind and opposition between people have the same form. A situation that one person sets up can give rise to conflict within another person's mind. This page's reading is that what is not settled within the mind can also come out as opposition with other people (<a href="#cf-link">setting the two side by side</a>).</p>
+<p>Conflict is a state in which opposing pulls are at work at the same time and it stays undecided between them (<a href="#cf-definition">provisional definition</a>). Conflict within the mind and opposition between people have the same form. A situation that one person sets up can give rise to conflict within another person's mind. This page's reading is that what is not settled within the mind can also come out as opposition with other people (<a href="#cf-link">setting the two side by side</a>).</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
 
-- **Definition**: a state in which movements in opposite directions work at the same time and nothing is settled either way (<a href="#cf-definition">provisional definition</a>).
+- **Definition**: a state in which opposing pulls are at work at the same time and it stays undecided between them (<a href="#cf-definition">provisional definition</a>).
 - **This page's viewpoint**: conflict within the mind and opposition between people are written about separately, and at the same time are seen side by side as having the same form.
 - **Conditions where it works**: a difference alone is not called conflict. It is a word for when different things are working in opposite directions in one and the same place.
 
@@ -35,9 +35,9 @@ date: 2026-12-29
 
 <a id="cf-definition"></a>This page provisionally places conflict as follows.
 
-**Conflict is a state in which movements in opposite directions work at the same time and nothing is settled either way. The movements include desires, emotions, opinions and interests. It arises both within one person and between people.**
+**Conflict is a state in which opposing pulls are at work at the same time and it stays undecided between them. The pulls include desires, emotions, opinions and interests. It arises both within one person and between people.**
 
-Claude put this definition together from the original sources lined up in the chapters that follow. That the directions are opposite and that nothing is settled were taken from Lewin in psychology and Freud in psychoanalysis. Placing it both within one person and between people follows the dictionaries and Simmel in sociology.
+Claude put this definition together from the original sources lined up in the chapters that follow. That the pulls are opposed and that it stays undecided were taken from Lewin in psychology and Freud in psychoanalysis. Placing it both within one person and between people follows the dictionaries and Simmel in sociology.
 
 Lewin's "approximately equally strong" is not included in the definition. This is because, between people, even when there is a difference in power, the opposition continues as long as the weaker side has not given way completely.
 
@@ -59,7 +59,7 @@ Whether it is good or bad is not included in the definition either.
 
 **Theory of organizations: a single fact, neither good nor bad.** In a book of 1924, Mary Parker Follett wrote that if we could look at social conflict as neither good nor bad, but simply a fact, our thinking would make great strides. Follett gives four places where things may go after interests have come to face each other: one side submits of its own accord, the two struggle and one side wins, they compromise, or they integrate. Follett separated the last two: compromise only rearranges the material there already is, while integration makes something new.
 
-**Research on teams: the working differs with what the conflict is about.** A review of 2012 divides conflict in teams into three: about relationships, about the content of the work, and about the way of proceeding with the work. The link with performance differed among these three. The detailed results are in "[Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#conflict)".
+**Research on teams: the effect differs with what the conflict is about.** A review of 2012 divides conflict in teams into three: about relationships, about the content of the work, and about the way of proceeding with the work. The link with performance differed among these three. The detailed results are in "[Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#conflict)".
 
 Though what they look at differs, they have in common that things facing in opposite directions are at work without separating from each other.
 
@@ -71,20 +71,20 @@ Though what they look at differs, they have in common that things facing in oppo
 
 When the examples given by *Seisen-ban Nihon Kokugo Daijiten* are lined up by year, the shifts in how the word was used can be seen.
 
-- **A word of Zen**: Dōgen's *Shōbōgenzō* (1231–53) has a passage that speaks of using *kattō* to transmit *kattō* face to face. In the Zen school, *kattō* was used for being caught up in letters and phrases, for words and kōan that are hard to untangle, and for question-and-answer exchanges.
+- **A word of Zen**: Dōgen's *Shōbōgenzō* (1231–53) has a passage that speaks of transmission face to face, by means of *kattō*, to *kattō*. In the Zen school, *kattō* was used for being caught up in letters and phrases, for words and kōan that are hard to untangle, and for question-and-answer exchanges.
 - **An analogy for worldly passions**: the *Taiheiki* (second half of the 14th century) has a usage that speaks of cutting off *kattō*.
 - **Strife between people**: in the translated novel *Karyū shunwa* (1878–79), a tangle coming undone so that people can meet again is described as *kattō* melting away like ice.
 - **Strife within the mind**: Takeo Arishima's *Aru onna* (*A Certain Woman*, 1919) has the phrase "the *kattō* in the lady's mind" (translated by Claude).
 
 What the dictionary gives are early examples that could be confirmed. It does not follow that the usage began in that year. The image of something tangled that does not easily come undone remains in every one of these usages.
 
-## Why was the word conflict cut out?
+## Why was the word conflict singled out?
 
 <!--OPEN-->
 
 <a id="cf-why"></a>People contending with one another and being torn within one's mind both existed before they were given a name. Thinkers of the early 20th century took up conflict because something was missing from the usual way of seeing.
 
-What Simmel tried to correct was the view that society is made only by the working of joining forces, and that strife only destroys it. Simmel writes that a group made only of workings that draw people together cannot exist in experience, and would have neither a living process nor a stable form.
+What Simmel tried to correct was the view that society is made only by people joining forces, and that strife only destroys it. Simmel writes that a group made only of forces that draw people together cannot exist in experience, and would have neither a living process nor a stable form.
 
 Follett saw the ethical connotations attached to the word conflict as getting in the way of clear thinking. Follett gives the example that no one blames the clashes in a chemical reaction.
 
@@ -102,13 +102,13 @@ Lewin divided conflict within one person into three basic types. The examples ar
 - **One thing both attracts and makes one want to avoid it**: the child wants to climb a tree but is afraid.
 - **There are two things one wants to avoid**: the child stands between a task they do not want to do and the punishment they will receive for not doing it.
 
-Between people, the ways of handling conflict also divide. Kilmann and Thomas divided them into five — competing, collaborating, compromising, avoiding and accommodating — on two axes: assertiveness, which tries to carry one's own side through, and cooperativeness, which tries to satisfy the other side.
+Between people, the ways of handling conflict also divide. Kilmann and Thomas divided them into five — competing, collaborating, compromising, avoiding and accommodating — on two axes: assertiveness, which tries to get what one's own side wants, and cooperativeness, which tries to satisfy the other side.
 
 There are also things that are easily mistaken for conflict.
 
 - **There being a difference**: if opinions or tastes merely differ, that is not necessarily conflict. Follett separates the two, holding that even if we wish to get rid of conflict, we cannot get rid of difference.
 - **Conflict as illness**: Freud writes that the conflict that is at the root of neurosis should not be confused with ordinary conflict that takes place on the same ground of the mind. In the former, one side comes into consciousness and the other stays in the unconscious, so the two cannot meet.
-- **Strife that has come into the open**: even without an argument, it does not follow that there is no conflict. Simmel sees a working that keeps a relationship in balance even in opposition that stays within the mind and does not show on the surface.
+- **Strife that has come into the open**: even without an argument, it does not follow that there is no conflict. Simmel sees even opposition that stays within the mind and does not show on the surface as helping to keep a relationship in balance.
 
 ## Setting conflict within the mind beside opposition between people
 
@@ -120,11 +120,11 @@ There are also things that are easily mistaken for conflict.
 
 **From between people to within the mind.** In Lewin's third type, an adult tries to make a child do a task by threatening punishment. The ones who are at odds are the adult and the child. But the child is made to stand between the two, wanting to avoid both the task and the punishment. A situation that one person set up has become conflict within the other person's mind. Lewin also writes that the adult's side ends up blocking the ways of escape so that the child does not flee out of the situation.
 
-**From within the mind to between people.** This direction is Claude's reading. Might part of the opposition between people be read as emotions that could not be fully processed within the mind coming out? This site's "[What Is Emotional Processing](emotional-processing-en.html#what-cannot-be-fully-processed)" sees emotions that cannot be fully processed as leaking out in forms such as projection and acting out. For example, a person who wants to turn down work they were asked to do, but has not been able to, may snap back hard at some other remark by the person who asked. The content of the argument is that remark. What has not been settled may be between the feeling of wanting to refuse and the feeling of not being able to.
+**From within the mind to between people.** This direction is Claude's reading. Might part of the opposition between people be read as emotions that could not be fully processed within the mind coming out? This site's "[What Is Emotional Processing](emotional-processing-en.html#what-cannot-be-fully-processed)" sees emotions that cannot be fully processed as leaking out in forms such as projection and acting out. For example, a person who wants to turn down work they were asked to do, but has not been able to, may snap back hard at some other remark by the person who asked. The content of the argument is that remark. What has not been settled may be the pull between wanting to refuse and feeling unable to.
 
 The third direction alone cannot explain all opposition between people. There is also opposition that arises from interests, or from being at odds over the way of proceeding with work.
 
-Whether the opposition in front of one is people being at odds or something unsettled within someone's mind is hard to tell from outside. If one knows that both are possible, then when one gets stuck trying to resolve only the content of the argument, one can go and look at the other.
+Whether the opposition in front of one is people being at odds or something unsettled within someone's mind is hard to tell from outside. If one knows that both are possible, then when one gets stuck trying to resolve only the content of the argument, one can go and look at the other possibility.
 
 ## Applied to the five stages of creation
 
@@ -146,7 +146,7 @@ Things do not always move from the edge to the vortex. There are other places th
 
 <a id="cf-site"></a>In research on team conflict, the view that conflict raises performance and should be encouraged and the view that it usually does harm have been argued side by side. pjdhiro sees the good and bad of conflict in this way.
 
-<strong>pjdhiro's view (translated by Claude):</strong> Conflict has no good or bad. While giving examples of bad cases, it also has a positive side, exactly as the collision just before creation. Like "a crisis is a chance!" With double binds and cognitive dissonance and so on, people judge an opposition of two things as good or bad by psychological impression, so I feel there is a lot of misunderstanding.
+<strong>pjdhiro's view (translated by Claude):</strong> Conflict has no good or bad. Even as examples of bad cases are given, it also has a positive side, precisely as the collision just before creation. Like "a crisis is a chance!" With double binds and cognitive dissonance and so on, people judge an opposition of two things as good or bad by psychological impression, so I feel there is a lot of misunderstanding.
 
 This site places conflict neither as something that must not happen nor as something that should be brought about. There are cases where it harms how things function, and cases where it comes just before something new is born.
 
@@ -158,7 +158,7 @@ How cognitive dissonance differs from conflict is in the section on conflict in 
 
 <!--OPEN-->
 
-- **Being in conflict**: movements in opposite directions work at the same time, and one stays without settling either way.
+- **Being in conflict**: opposing pulls are at work at the same time, and one stays undecided between them.
 
 This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling-en.html)). There is no how-to for it.
 

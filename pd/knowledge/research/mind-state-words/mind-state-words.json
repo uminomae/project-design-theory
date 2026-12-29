@@ -7303,7 +7303,7 @@
       "id": "conflict-en-self-protective",
       "word": "conflict-en",
       "stage": "self-protective",
-      "text": "Conflict may be received as a struggle for power between enemies and allies. Even being torn within one's own mind may look like something that happened because of someone else",
+      "text": "Conflict may be received as a struggle for power in which others are either friend or enemy. Even being torn within one's own mind may look like someone else's fault",
       "basis": {
         "items": [
           "sp-oth-3",
@@ -7365,7 +7365,7 @@
       "id": "conflict-en-strategist",
       "word": "conflict-en",
       "stage": "strategist",
-      "text": "Conflict may be received as a tension that is always there between two values that depend on each other. The person may not hurry to settle on one side, and may also leave room for the other person's own way of resolving it",
+      "text": "Conflict may be received as a tension that is always there between two values that depend on each other. The person may not hurry to settle on one side, and may also leave it to the other person to resolve it in their own way",
       "basis": {
         "items": [
           "st-design",
@@ -7390,7 +7390,7 @@
       "id": "conflict-en-unitive",
       "word": "conflict-en",
       "stage": "unitive",
-      "text": "Conflict may be witnessed as a part of being, which need not be resolved or cancelled out",
+      "text": "Conflict may be witnessed as a part of being, with no need to resolve it or cancel it out",
       "basis": {
         "items": [
           "un-conflict"
