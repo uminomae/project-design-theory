@@ -120,7 +120,7 @@ def expand(md, ktype=None, here=None):
         # やり方のページの印（uml_practice_marks.py）も、公開の html には出さない
         return UML.sub("", md), []
     figs = None
-    props = {}
+    props, notes = {}, {}
     if "<!--UML:" in md:
         # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）。印の種類ごとの描き方は uml_form_marks.draw_page
         import svg_text_fit
@@ -137,6 +137,9 @@ def expand(md, ktype=None, here=None):
                 (ROOT / f["image"].removeprefix("../")).write_text(svg_text_fit.must_fit(uml_form_marks.draw_page(md, here or f.get("page")), fid), encoding="utf-8")
                 # 図の題と、題の i の小窓に置くプロパティ（2026-12-17）。プロパティは印から作るので、手で書かない
                 props[fid] = uml_form_marks.props(md, ktype)
+                if "<!--UML:wip " in md:  # 未完成のタグは外れていくので、alt の正本には書かず、組むときに足す（2026-12-29）
+                    import uml_class_marks
+                    notes[fid] = uml_class_marks.wip_note(uml_class_marks.parse(md))
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない
     md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
@@ -149,7 +152,7 @@ def expand(md, ktype=None, here=None):
             if fid not in figs:
                 raise KeyError(f"<!--FIGURE:{fid}--> の id が concept-figures.json に無い")
             f = figs[fid]
-            text = figure_md(f)
+            text = figure_md({**f, "alt": f["alt"] + notes[fid]} if f.get("alt") and notes.get(fid) else f)
             if text and f.get("from_uml") and props.get(fid):
                 text = uml_head(f, props[fid]) + text
             return _keep("fig-" + fid, text, used)

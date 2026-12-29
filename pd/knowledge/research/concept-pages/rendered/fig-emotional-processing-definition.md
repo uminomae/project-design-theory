@@ -26,7 +26,7 @@
 <path transform="translate(952 34) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="982" y="52" font-size="15" text-anchor="start" fill="#334155">一般の語</text>
-<rect x="593.9" y="190" width="492.2" height="483" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="593.9" y="190" width="492.2" height="555" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情処理</text>
 <rect x="593.9" y="104" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="668.9" y="121" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -34,6 +34,10 @@
 <polyline points="668.9,150 668.9,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,174.0 L668.9,190 L676.9,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="678.9" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="593.9" y1="258" x2="1086.1" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="595.4" y="380" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="595.4" y="709" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="733" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#入力から出力までに起きること" aria-label="性質「入力」の章へ"><title>性質「入力」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="265" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="299" font-size="19" text-anchor="start" fill="#0f172a">入力 = 出来事に触れる</text>
@@ -42,26 +46,26 @@
 <rect class="uml-link__hit" x="599.9" y="321" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="355" font-size="19" text-anchor="start" fill="#0f172a">処理しきれないもの = 考えや行動の乱れとして残る</text>
 </a>
-<line x1="593.9" y1="380" x2="1086.1" y2="380" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="593.9" y1="416" x2="1086.1" y2="416" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「評価する」の章へ"><title>メソッド「評価する」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="387" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="421" font-size="19" text-anchor="start" fill="#0f172a">評価する()</text>
+<rect class="uml-link__hit" x="599.9" y="423" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="457" font-size="19" text-anchor="start" fill="#0f172a">評価する()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「体験する」の章へ"><title>メソッド「体験する」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="443" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="477" font-size="19" text-anchor="start" fill="#0f172a">体験する()</text>
+<rect class="uml-link__hit" x="599.9" y="479" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="513" font-size="19" text-anchor="start" fill="#0f172a">体験する()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「気づく」の章へ"><title>メソッド「気づく」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="499" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="533" font-size="19" text-anchor="start" fill="#0f172a">気づく()</text>
+<rect class="uml-link__hit" x="599.9" y="535" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="569" font-size="19" text-anchor="start" fill="#0f172a">気づく()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「名づける」の章へ"><title>メソッド「名づける」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="555" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="589" font-size="19" text-anchor="start" fill="#0f172a">名づける()</text>
+<rect class="uml-link__hit" x="599.9" y="591" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="625" font-size="19" text-anchor="start" fill="#0f172a">名づける()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「表す」の章へ"><title>メソッド「表す」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="611" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="645" font-size="19" text-anchor="start" fill="#0f172a">表す()</text>
+<rect class="uml-link__hit" x="599.9" y="647" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="681" font-size="19" text-anchor="start" fill="#0f172a">表す()</text>
 </a>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">信号を処理する広い意味での</text>
@@ -145,15 +149,15 @@
 <path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="655.0" font-size="15" text-anchor="start" fill="#334155">思ったことを言えるか</text>
-<polyline points="230,662.0 476,662.0 593.9,659" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,662.0 476,662.0 593.9,662.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="700" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">感情調整</text>
 <text x="256" y="715.0" font-size="11" text-anchor="start" fill="#334155">«区別» 目的のために、感情に働きかける</text>
-<polyline points="593.9,659 476,722.0 230,722.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,714.0 L230,722.0 L246.0,730.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="593.9,722.0 476,722.0 230,722.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,714.0 L230,722.0 L246.0,730.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="760" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="789.0" font-size="18" text-anchor="middle" fill="#0f172a">感情表出</text>
 <text x="256" y="775.0" font-size="11" text-anchor="start" fill="#334155">«区別» 含むかどうかが、論によって違う</text>
-<polyline points="593.9,659 476,782.0 230,782.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,774.0 L230,782.0 L246.0,790.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="593.9,731 476,782.0 230,782.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,774.0 L230,782.0 L246.0,790.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

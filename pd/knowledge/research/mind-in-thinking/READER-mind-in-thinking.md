@@ -19,6 +19,8 @@
 </div>
 
 <!--UML:class 思考への心理の影響-->
+<!--UML:wip プロパティ | 名の無い線 10 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 
 <!--FIGURE:mind-in-thinking-definition-->
 

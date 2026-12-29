@@ -16,9 +16,9 @@
 <p class="fig-title"><b>無意識のクラス図</b> <a class="info-i" href="#fig-unconscious-definition-props" aria-label="無意識のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-unconscious-definition" data-zoom data-zoom-title="無意識のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 592" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「無意識」のクラスがあります。性質は、「定義」（意識に上らずに動く側）、「中身」（上っていないものと抑圧）、「ユングの分け方」（個人的無意識と集合的無意識）です。下位の組「言い方」に、「フロイト」「ユング」が並びます。つながりの線が、「心理的防衛機制」（意識しないうちに守る）、「シャドー」（気づいていない自分の側）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない」。">
-<rect width="1440" height="592" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 664" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「無意識」のクラスがあります。性質は、「定義」（意識に上らずに動く側）、「中身」（上っていないものと抑圧）、「ユングの分け方」（個人的無意識と集合的無意識）です。下位の組「言い方」に、「フロイト」「ユング」が並びます。つながりの線が、「心理的防衛機制」（意識しないうちに守る）、「シャドー」（気づいていない自分の側）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="664" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">無意識</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -26,6 +26,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="356" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="392" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#無意識を一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 定義 = 意識に上らずに動く側</text>
@@ -38,6 +42,7 @@
 <rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» ユングの分け方 = 個人的無意識と集合的無意識</text>
 </a>
+<line x1="540.0" y1="392" x2="1140.0" y2="392" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
@@ -64,22 +69,22 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,392 840.0,372.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,356 L848.0,372.0 L832.0,372.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="384" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="705.0" y1="392" x2="975.0" y2="392" stroke="#6d28d9" stroke-width="2"/>
-<line x1="705.0" y1="392" x2="705.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,464 840.0,444.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,428 L848.0,444.0 L832.0,444.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="456" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="705.0" y1="464" x2="975.0" y2="464" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="464" x2="705.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#無意識はこれまでどう言われてきたか" aria-label="「フロイト」の章へ"><title>「フロイト」の章へ</title>
-<rect x="585.0" y="426" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">フロイト</text>
+<rect x="585.0" y="498" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="533" font-size="17" text-anchor="middle" fill="#0f172a">フロイト</text>
 </a>
-<line x1="975.0" y1="392" x2="975.0" y2="426" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="464" x2="975.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#無意識はこれまでどう言われてきたか" aria-label="「ユング」の章へ"><title>「ユング」の章へ</title>
-<rect x="855.0" y="426" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="461" font-size="17" text-anchor="middle" fill="#0f172a">ユング</text>
+<rect x="855.0" y="498" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="533" font-size="17" text-anchor="middle" fill="#0f172a">ユング</text>
 </a>
-<path class="uml-link__edge" d="M20 516H1408L1420 528V572H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 516V528H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="550" font-size="17" text-anchor="start" fill="#0f172a">{体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない}</text>
-<polyline points="1140.0,336 1432,336 1432,544.0 1420,544.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 588H1408L1420 600V644H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 588V600H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="622" font-size="17" text-anchor="start" fill="#0f172a">{体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない}</text>
+<polyline points="1140.0,408 1432,408 1432,616.0 1420,616.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>無意識を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

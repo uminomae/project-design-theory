@@ -256,6 +256,8 @@ HOME の流れの図で、作業の箱は、はじめ「構想する」「設計
 <details><summary>作り方の要素を、クラス図で見る</summary>
 
 <!--UML:class デザインフローの作り方-->
+<!--UML:wip プロパティ | 名の無い線 4 本-->
+<!--UML:wip メソッド | 確認待ち-->
 
 <!--FIGURE:asis-tobe-loops-definition-->
 

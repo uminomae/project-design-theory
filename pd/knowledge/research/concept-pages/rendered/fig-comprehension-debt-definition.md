@@ -16,9 +16,9 @@
 <p class="fig-title"><b>理解負債の清算のクラス図</b> <a class="info-i" href="#fig-comprehension-debt-definition-props" aria-label="理解負債の清算のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-comprehension-debt-definition" data-zoom data-zoom-title="理解負債の清算のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 893" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「理解負債の清算」のクラスがあります。性質は、「問い」（積もった理解負債は AI で清算されるか）、「今の答え」（AI で起きるかもしれない）、「当てる範囲」（コードの外の同じ形の差にも）、「過去の埋まり方」（害が出てからの規制や作り直し）、「負う理由」（先へ進みたいから負い、進んだあとに返す約束が残る）、「AI の働き」（古い記録と今の説明を照らす助け）です。メソッドは、「清算する」（負債を返して終えるか、畳んで引き取らせるか、土台ごと替わる）です。下位の組「清算の向き」に、「返して終える」「畳んで引き取らせる」「土台ごと替わる」が並びます。つながりの線が、「理解負債」（新しい差なのか）、「負債」（一旦の定義・会計の目と金融の目の間・今と先の間）、「生産装置の変化」（言葉が解説で広まると、誤解も一緒に広がる）、「Falling」（今ほしいものへ、止められずに向かう）、「Love駆動開発」（負債を負わせているものは、プロジェクトを動かしているものの一つの面）、「認知の降伏」（同じ AI は、取り繕いを増やす側にも働く）、「脆弱性から全体を知る手法」（心のセキュリティホールも負債を抱えている）、「心理的防衛機制」（心は何を守り、何に固着するのか）、「自我の発達段階」（同じ言葉が、段階でどう違って受け取られるのか）へ伸びます。読み違えを止める三つの制約の注があります：「清算が常識の土台まで進むことを、このページの材料で示せたと読まない」「気づかされてから返す、という清算の順を、材料で示せたと読まない」「心の段階と理解負債のつながりを、確かめたことと読まない」。">
-<rect width="1440" height="893" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="483" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 965" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「理解負債の清算」のクラスがあります。性質は、「問い」（積もった理解負債は AI で清算されるか）、「今の答え」（AI で起きるかもしれない）、「当てる範囲」（コードの外の同じ形の差にも）、「過去の埋まり方」（害が出てからの規制や作り直し）、「負う理由」（先へ進みたいから負い、進んだあとに返す約束が残る）、「AI の働き」（古い記録と今の説明を照らす助け）です。メソッドは、「清算する」（負債を返して終えるか、畳んで引き取らせるか、土台ごと替わる）です。下位の組「清算の向き」に、「返して終える」「畳んで引き取らせる」「土台ごと替わる」が並びます。つながりの線が、「理解負債」（新しい差なのか）、「負債」（一旦の定義・会計の目と金融の目の間・今と先の間）、「生産装置の変化」（言葉が解説で広まると、誤解も一緒に広がる）、「Falling」（今ほしいものへ、止められずに向かう）、「Love駆動開発」（負債を負わせているものは、プロジェクトを動かしているものの一つの面）、「認知の降伏」（同じ AI は、取り繕いを増やす側にも働く）、「脆弱性から全体を知る手法」（心のセキュリティホールも負債を抱えている）、「心理的防衛機制」（心は何を守り、何に固着するのか）、「自我の発達段階」（同じ言葉が、段階でどう違って受け取られるのか）へ伸びます。読み違えを止める三つの制約の注があります：「清算が常識の土台まで進むことを、このページの材料で示せたと読まない」「気づかされてから返す、という清算の順を、材料で示せたと読まない」「心の段階と理解負債のつながりを、確かめたことと読まない」。未完成の印が、プロパティの欄（名の無い線 7 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="965" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="555" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">理解負債の清算</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -26,6 +26,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="524" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 7 本</text>
+<rect x="541.5" y="629" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="653" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">問い = 積もった理解負債は AI で清算されるか</text>
 <text x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">今の答え = AI で起きるかもしれない</text>
 <a class="uml-link" href="#コードの外にも同じ形の差はあるのか" aria-label="性質「当てる範囲」の章へ"><title>性質「当てる範囲」の章へ</title>
@@ -44,10 +48,10 @@
 <rect class="uml-link__hit" x="546.0" y="465" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">AI の働き = 古い記録と今の説明を照らす助け</text>
 </a>
-<line x1="540.0" y1="524" x2="1140.0" y2="524" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="540.0" y1="560" x2="1140.0" y2="560" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#清算とは何をすることか" aria-label="メソッド「清算する」の章へ"><title>メソッド「清算する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="531" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="565" font-size="19" text-anchor="start" fill="#0f172a">清算する()</text>
+<rect class="uml-link__hit" x="546.0" y="567" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="601" font-size="19" text-anchor="start" fill="#0f172a">清算する()</text>
 </a>
 <a class="uml-link" href="comprehension-debt-term.html" aria-label="理解負債のページへ"><title>理解負債のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -115,29 +119,29 @@
 <text x="238" y="520.0" font-size="13" text-anchor="start" fill="#334155">同じ言葉が、段階でどう違って受け取</text>
 <text x="238" y="535.0" font-size="13" text-anchor="start" fill="#334155">られるのか</text>
 <polyline points="230,542.0 476,542.0 540.0,542.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,629 840.0,609.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,593 L848.0,609.0 L832.0,609.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="621" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 清算の向き</text>
-<line x1="570.0" y1="629" x2="1110.0" y2="629" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="629" x2="570.0" y2="663" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,701 840.0,681.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,665 L848.0,681.0 L832.0,681.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="693" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 清算の向き</text>
+<line x1="570.0" y1="701" x2="1110.0" y2="701" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="701" x2="570.0" y2="735" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#清算とは何をすることか" aria-label="「返して終える」の章へ"><title>「返して終える」の章へ</title>
-<rect x="450.0" y="663" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="698" font-size="17" text-anchor="middle" fill="#0f172a">返して終える</text>
+<rect x="450.0" y="735" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="770" font-size="17" text-anchor="middle" fill="#0f172a">返して終える</text>
 </a>
-<line x1="840.0" y1="629" x2="840.0" y2="663" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="701" x2="840.0" y2="735" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#清算とは何をすることか" aria-label="「畳んで引き取らせる」の章へ"><title>「畳んで引き取らせる」の章へ</title>
-<rect x="720.0" y="663" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="698" font-size="17" text-anchor="middle" fill="#0f172a">畳んで引き取らせる</text>
+<rect x="720.0" y="735" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="770" font-size="17" text-anchor="middle" fill="#0f172a">畳んで引き取らせる</text>
 </a>
-<line x1="1110.0" y1="629" x2="1110.0" y2="663" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="701" x2="1110.0" y2="735" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#清算とは何をすることか" aria-label="「土台ごと替わる」の章へ"><title>「土台ごと替わる」の章へ</title>
-<rect x="990.0" y="663" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="698" font-size="17" text-anchor="middle" fill="#0f172a">土台ごと替わる</text>
+<rect x="990.0" y="735" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="770" font-size="17" text-anchor="middle" fill="#0f172a">土台ごと替わる</text>
 </a>
-<path class="uml-link__edge" d="M20 753H1408L1420 765V873H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 753V765H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="787" font-size="17" text-anchor="start" fill="#0f172a">{清算が常識の土台まで進むことを、このページの材料で示せたと読まない}</text>
-<text x="36" y="819" font-size="17" text-anchor="start" fill="#0f172a">{気づかされてから返す、という清算の順を、材料で示せたと読まない}</text>
-<text x="36" y="851" font-size="17" text-anchor="start" fill="#0f172a">{心の段階と理解負債のつながりを、確かめたことと読まない}</text>
-<polyline points="1140.0,573 1432,573 1432,813.0 1420,813.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 825H1408L1420 837V945H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 825V837H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="859" font-size="17" text-anchor="start" fill="#0f172a">{清算が常識の土台まで進むことを、このページの材料で示せたと読まない}</text>
+<text x="36" y="891" font-size="17" text-anchor="start" fill="#0f172a">{気づかされてから返す、という清算の順を、材料で示せたと読まない}</text>
+<text x="36" y="923" font-size="17" text-anchor="start" fill="#0f172a">{心の段階と理解負債のつながりを、確かめたことと読まない}</text>
+<polyline points="1140.0,645 1432,645 1432,885.0 1420,885.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>理解負債の清算を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

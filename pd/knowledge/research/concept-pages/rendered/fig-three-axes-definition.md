@@ -27,6 +27,10 @@
 <polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="651.5" y="300" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="651.5" y="461" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="485" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「使う所」の章へ"><title>性質「使う所」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">使う所 = 人への説明・LLM への渡し</text>
@@ -35,14 +39,14 @@
 <rect class="uml-link__hit" x="656.0" y="241" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">書かないもの = 指す所そのもの</text>
 </a>
-<line x1="650.0" y1="300" x2="1030.0" y2="300" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="650.0" y1="336" x2="1030.0" y2="336" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="メソッド「三つの見方を選ぶ」の章へ"><title>メソッド「三つの見方を選ぶ」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="307" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="341" font-size="19" text-anchor="start" fill="#0f172a">三つの見方を選ぶ()</text>
+<rect class="uml-link__hit" x="656.0" y="343" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="377" font-size="19" text-anchor="start" fill="#0f172a">三つの見方を選ぶ()</text>
 </a>
 <a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="メソッド「釣り合う所を指す」の章へ"><title>メソッド「釣り合う所を指す」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="363" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="397" font-size="19" text-anchor="start" fill="#0f172a">釣り合う所を指す()</text>
+<rect class="uml-link__hit" x="656.0" y="399" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="433" font-size="19" text-anchor="start" fill="#0f172a">釣り合う所を指す()</text>
 </a>
 <a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

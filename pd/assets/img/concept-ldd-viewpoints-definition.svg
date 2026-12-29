@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 744" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="744" fill="#ffffff"/>
-<rect x="586.3" y="110" width="507.40000000000003" height="414" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="816" fill="#ffffff"/>
+<rect x="586.3" y="110" width="507.40000000000003" height="486" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発を見る五つの視点</text>
 <rect x="586.3" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="661.3" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,6 +9,10 @@
 <polyline points="661.3,70 661.3,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M653.3,94.0 L661.3,110 L669.3,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="671.3" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="586.3" y1="178" x2="1093.7" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="587.8" y="524" width="504.40000000000003" height="34.5" fill="#fff1c2"/>
+<text x="604.3" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<rect x="587.8" y="560" width="504.40000000000003" height="34.5" fill="#fff1c2"/>
+<text x="604.3" y="584" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="604.3" y="219" font-size="19" text-anchor="start" fill="#0f172a">視点 = 教育・計算機科学・哲学・禅・数学</text>
 <a class="uml-link" href="#教育の視点で見る" aria-label="性質「教育の視点」の章へ"><title>性質「教育の視点」の章へ</title>
 <rect class="uml-link__hit" x="592.3" y="241" width="495.40000000000003" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -30,6 +34,7 @@
 <rect class="uml-link__hit" x="592.3" y="465" width="495.40000000000003" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="604.3" y="499" font-size="19" text-anchor="start" fill="#0f172a">«たとえ» 数学の視点 = ジュリア集合の漸化式を遡る</text>
 </a>
+<line x1="586.3" y1="560" x2="1093.7" y2="560" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
@@ -59,9 +64,9 @@
 <text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">円の半径 1 を、人はどこで知るのか、</text>
 <text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">という問い</text>
 <polyline points="230,318.0 476,318.0 586.3,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 604H1408L1420 616V724H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 604V616H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{AI が、場に何が湧いているかまで変えると読まない}</text>
-<text x="36" y="670" font-size="17" text-anchor="start" fill="#0f172a">{引いた論を、体験が正しいことの証明と読まない}</text>
-<text x="36" y="702" font-size="17" text-anchor="start" fill="#0f172a">{冒頭の問いを、実存主義の問いと同じと読まない}</text>
-<polyline points="1093.7,504 1432,504 1432,664.0 1420,664.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 676H1408L1420 688V796H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 676V688H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{AI が、場に何が湧いているかまで変えると読まない}</text>
+<text x="36" y="742" font-size="17" text-anchor="start" fill="#0f172a">{引いた論を、体験が正しいことの証明と読まない}</text>
+<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{冒頭の問いを、実存主義の問いと同じと読まない}</text>
+<polyline points="1093.7,576 1432,576 1432,736.0 1420,736.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

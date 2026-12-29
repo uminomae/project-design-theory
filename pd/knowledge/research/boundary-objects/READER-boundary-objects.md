@@ -19,6 +19,8 @@
 </div>
 
 <!--UML:class 境界物-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 
 <!--FIGURE:boundary-objects-definition-->
 

@@ -26,6 +26,10 @@
 <polyline points="630.9,70 630.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M622.9,94.0 L630.9,110 L638.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="557.4" y="524" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="573.9" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="557.4" y="560" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="573.9" y="584" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="573.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">独自 = 取り組みや生み出すものが違う</text>
 <text x="573.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">一時的 = 始まりと終わりを区切る</text>
 <text x="573.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">向かう先 = 独自の成果とその先の価値</text>
@@ -41,6 +45,7 @@
 <rect class="uml-link__hit" x="561.9" y="465" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="499" font-size="19" text-anchor="start" fill="#0f172a">見方 = 行う取り組み・一時的に集まる組織・先に立てる計画</text>
 </a>
+<line x1="555.9" y1="560" x2="1124.1" y2="560" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">日々の業務</text>
 <text x="256" y="59.0" font-size="15" text-anchor="start" fill="#334155">«区別» 同じことを繰り返す</text>
@@ -62,39 +67,39 @@
 <line x1="12" y1="560" x2="1275.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
 <line x1="405.0" y1="560" x2="405.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#団体の定義に共通すること" aria-label="「PMI」の章へ"><title>「PMI」の章へ</title>
-<rect x="275.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>
+<rect x="275.0" y="666" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="701" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>
 </a>
-<line x1="695.0" y1="560" x2="695.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="632" x2="695.0" y2="666" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#団体の定義に共通すること" aria-label="「APM」の章へ"><title>「APM」の章へ</title>
-<rect x="565.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">APM</text>
+<rect x="565.0" y="666" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="701" font-size="17" text-anchor="middle" fill="#0f172a">APM</text>
 </a>
-<line x1="985.0" y1="560" x2="985.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="632" x2="985.0" y2="666" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#団体の定義に共通すること" aria-label="「AXELOS」の章へ"><title>「AXELOS」の章へ</title>
-<rect x="855.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">AXELOS</text>
+<rect x="855.0" y="666" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="701" font-size="17" text-anchor="middle" fill="#0f172a">AXELOS</text>
 </a>
-<line x1="1275.0" y1="560" x2="1275.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="632" x2="1275.0" y2="666" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#団体の定義に共通すること" aria-label="「英国政府」の章へ"><title>「英国政府」の章へ</title>
-<rect x="1145.0" y="594" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">英国政府</text>
+<rect x="1145.0" y="666" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="701" font-size="17" text-anchor="middle" fill="#0f172a">英国政府</text>
 </a>
-<line x1="12" y1="660" x2="985.0" y2="660" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="560" x2="12" y2="660" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="660" x2="695.0" y2="694" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="732" x2="985.0" y2="732" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="632" x2="12" y2="732" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="732" x2="695.0" y2="766" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#団体の定義に共通すること" aria-label="「日本語の辞書」の章へ"><title>「日本語の辞書」の章へ</title>
-<rect x="565.0" y="694" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a">日本語の辞書</text>
+<rect x="565.0" y="766" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="801" font-size="17" text-anchor="middle" fill="#0f172a">日本語の辞書</text>
 </a>
-<line x1="985.0" y1="660" x2="985.0" y2="694" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="732" x2="985.0" y2="766" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#団体の定義に共通すること" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="855.0" y="694" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="985.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="855.0" y="766" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="801" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 784H1408L1420 796V840H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 784V796H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="818" font-size="17" text-anchor="start" fill="#0f172a">{一時的を、短いと読まない}</text>
-<polyline points="1124.1,504 1432,504 1432,812.0 1420,812.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 856H1408L1420 868V912H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 856V868H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="890" font-size="17" text-anchor="start" fill="#0f172a">{一時的を、短いと読まない}</text>
+<polyline points="1124.1,576 1432,576 1432,884.0 1420,884.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>プロジェクトを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

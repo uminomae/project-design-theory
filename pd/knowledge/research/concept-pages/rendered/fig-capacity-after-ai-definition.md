@@ -14,9 +14,9 @@
 <p class="fig-title"><b>AI の時代に差になるスキルのクラス図</b> <a class="info-i" href="#fig-capacity-after-ai-definition-props" aria-label="AI の時代に差になるスキルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-capacity-after-ai-definition" data-zoom data-zoom-title="AI の時代に差になるスキルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 880" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="AI の時代に差になるスキルのクラス。性質は、見る単位（身体・思考・心の量）・差になる量（照らされたものを受け止める量）・道具が変わると・AI が照らすもの・身体の量・思考の量・注意（仮説）・心の量・鍵（自分の誤りを受け容れる量）。心理的防衛機制・Love駆動開発・脆弱性から全体を知る手法・自我の発達段階・不安・止観・生産装置の変化へ関連の線。制約は、道具の表の行を歴史の事実と読まない・自分を守る動きそのものを悪いものと読まない。">
-<rect width="1440" height="880" fill="#ffffff"/>
-<rect x="546.4" y="110" width="587.2" height="582" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 952" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="AI の時代に差になるスキルのクラス。性質は、見る単位（身体・思考・心の量）・差になる量（照らされたものを受け止める量）・道具が変わると・AI が照らすもの・身体の量・思考の量・注意（仮説）・心の量・鍵（自分の誤りを受け容れる量）。心理的防衛機制・Love駆動開発・脆弱性から全体を知る手法・自我の発達段階・不安・止観・生産装置の変化へ関連の線。制約は、道具の表の行を歴史の事実と読まない・自分を守る動きそのものを悪いものと読まない。未完成の印が、プロパティの欄（名の無い線 7 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="952" fill="#ffffff"/>
+<rect x="546.4" y="110" width="587.2" height="654" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">AI の時代に差になるスキル</text>
 <rect x="546.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="621.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -24,6 +24,10 @@
 <polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="547.9" y="692" width="584.2" height="34.5" fill="#fff1c2"/>
+<text x="564.4" y="716" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 7 本</text>
+<rect x="547.9" y="728" width="584.2" height="34.5" fill="#fff1c2"/>
+<text x="564.4" y="752" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">見る単位 = 身体・思考・心の量</text>
 <text x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">差になる量 = 照らされたものを受け止める量</text>
 <a class="uml-link" href="#道具はどの量を引き受けてきたか" aria-label="性質「道具が変わると」の章へ"><title>性質「道具が変わると」の章へ</title>
@@ -54,6 +58,7 @@
 <rect class="uml-link__hit" x="552.4" y="633" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="564.4" y="667" font-size="19" text-anchor="start" fill="#0f172a">鍵 = 自分の誤りを受け容れる量（受容）</text>
 </a>
+<line x1="546.4" y1="728" x2="1133.6" y2="728" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
@@ -105,10 +110,10 @@
 </a>
 <text x="238" y="415.0" font-size="12" text-anchor="start" fill="#334155">同じ変わり目を、作る仕組みの側から見る</text>
 <polyline points="230,422.0 476,422.0 546.4,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 772H1408L1420 784V860H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 772V784H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{道具の表の行を、歴史の事実と読まない}</text>
-<text x="36" y="838" font-size="17" text-anchor="start" fill="#0f172a">{自分を守る動きそのものを、悪いものと読まない}</text>
-<polyline points="1133.6,672 1432,672 1432,816.0 1420,816.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 844H1408L1420 856V932H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 844V856H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="878" font-size="17" text-anchor="start" fill="#0f172a">{道具の表の行を、歴史の事実と読まない}</text>
+<text x="36" y="910" font-size="17" text-anchor="start" fill="#0f172a">{自分を守る動きそのものを、悪いものと読まない}</text>
+<polyline points="1133.6,744 1432,744 1432,888.0 1420,888.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>AI の時代に差になるスキルを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

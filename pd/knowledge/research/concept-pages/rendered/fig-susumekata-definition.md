@@ -15,9 +15,9 @@
 <p class="fig-title"><b>プロジェクトデザイン論のクラス図</b> <a class="info-i" href="#fig-susumekata-definition-props" aria-label="プロジェクトデザイン論のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-susumekata-definition" data-zoom data-zoom-title="プロジェクトデザイン論のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 675" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトデザイン論」のクラスがあります。性質は、「射程」（営利・非営利・私的なプロジェクト全般。ビジネス目的だけではない）、「対象」（プロジェクト）です。メソッドは、「プロジェクトをデザインする」（プロジェクトデザインの営み。形と進め方を、構想し、設計し、作り直していく）、「マネジメントする」（プロジェクトマネジメントの営み。知識と技法と人の力を当てて、成果を得る）、「計画する」（行う前に、目指すものと手段や順序を考えておく）、「デザインする」（何をつくり、どう進めるかを、先々まで配慮して決める）です。言い方の組は該当無しで、注釈にわけを書いています（定まったプロジェクトデザイン論は、まだ無いと見ている）。つながりの線が、「プロジェクトデザイン」（論が扱う営み）、「構造類似」（営み一般へ広げて考えるときの手がかり）、「プロジェクト」（構想し、設計し、進めながら作り直していくもの）、「プロジェクトマネジメント」（知識と技法と人の力を当てて、成果を得る営み）、「計画」（行う前に、目指すものと手段や順序を考えておくこと）、「デザイン」（何をつくり、どう進めるかを、先々まで配慮して決める働き）、「記号情報処理」（教科書が詳しく扱ってきた、作業をつなぐ側）、「感情処理」（話しても通じない所がある、もう一つの処理系）、「自我の発達段階」（同じ言葉の受け取られ方が、段階で変わる）へ伸びます。">
-<rect width="1440" height="675" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="451" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 747" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「プロジェクトデザイン論」のクラスがあります。性質は、「射程」（営利・非営利・私的なプロジェクト全般。ビジネス目的だけではない）、「対象」（プロジェクト）です。メソッドは、「プロジェクトをデザインする」（プロジェクトデザインの営み。形と進め方を、構想し、設計し、作り直していく）、「マネジメントする」（プロジェクトマネジメントの営み。知識と技法と人の力を当てて、成果を得る）、「計画する」（行う前に、目指すものと手段や順序を考えておく）、「デザインする」（何をつくり、どう進めるかを、先々まで配慮して決める）です。言い方の組は該当無しで、注釈にわけを書いています（定まったプロジェクトデザイン論は、まだ無いと見ている）。つながりの線が、「プロジェクトデザイン」（論が扱う営み）、「構造類似」（営み一般へ広げて考えるときの手がかり）、「プロジェクト」（構想し、設計し、進めながら作り直していくもの）、「プロジェクトマネジメント」（知識と技法と人の力を当てて、成果を得る営み）、「計画」（行う前に、目指すものと手段や順序を考えておくこと）、「デザイン」（何をつくり、どう進めるかを、先々まで配慮して決める働き）、「記号情報処理」（教科書が詳しく扱ってきた、作業をつなぐ側）、「感情処理」（話しても通じない所がある、もう一つの処理系）、「自我の発達段階」（同じ言葉の受け取られ方が、段階で変わる）へ伸びます。未完成の印が、プロパティの欄（名の無い線 4 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="747" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="523" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトデザイン論</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -25,6 +25,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="324" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="348" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<rect x="541.5" y="597" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="621" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#プロジェクトデザインとは" aria-label="性質「射程」の章へ"><title>性質「射程」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">射程 = 営利・非営利・私的なプロジェクト全般。</text>
@@ -34,22 +38,22 @@
 <rect class="uml-link__hit" x="546.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">対象 = プロジェクト</text>
 </a>
-<line x1="540.0" y1="324" x2="1140.0" y2="324" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="540.0" y1="360" x2="1140.0" y2="360" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#プロジェクトデザインとは" aria-label="メソッド「プロジェクトをデザインする」の章へ"><title>メソッド「プロジェクトをデザインする」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="331" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="365" font-size="19" text-anchor="start" fill="#0f172a">プロジェクトをデザインする()</text>
+<rect class="uml-link__hit" x="546.0" y="367" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="401" font-size="19" text-anchor="start" fill="#0f172a">プロジェクトをデザインする()</text>
 </a>
 <a class="uml-link" href="#プロジェクトマネジメントとは" aria-label="メソッド「マネジメントする」の章へ"><title>メソッド「マネジメントする」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="387" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="421" font-size="19" text-anchor="start" fill="#0f172a">マネジメントする()</text>
+<rect class="uml-link__hit" x="546.0" y="423" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="457" font-size="19" text-anchor="start" fill="#0f172a">マネジメントする()</text>
 </a>
 <a class="uml-link" href="#計画とは" aria-label="メソッド「計画する」の章へ"><title>メソッド「計画する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="443" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="477" font-size="19" text-anchor="start" fill="#0f172a">計画する()</text>
+<rect class="uml-link__hit" x="546.0" y="479" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="513" font-size="19" text-anchor="start" fill="#0f172a">計画する()</text>
 </a>
 <a class="uml-link" href="#デザインとは" aria-label="メソッド「デザインする」の章へ"><title>メソッド「デザインする」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="499" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="533" font-size="19" text-anchor="start" fill="#0f172a">デザインする()</text>
+<rect class="uml-link__hit" x="546.0" y="535" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="569" font-size="19" text-anchor="start" fill="#0f172a">デザインする()</text>
 </a>
 <a class="uml-link" href="what-is-project-design.html" aria-label="プロジェクトデザインのページへ"><title>プロジェクトデザインのページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -117,9 +121,9 @@
 </a>
 <text x="238" y="535.0" font-size="12" text-anchor="start" fill="#334155">同じ言葉の受け取られ方が、段階で変わる</text>
 <polyline points="230,542.0 476,542.0 540.0,542.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,561 840,611" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M410 611H1258L1270 623V655H410Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1258 611V623H1270" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="426" y="637" font-size="16" text-anchor="start" fill="#334155">言い方の組：該当無し（定まったプロジェクトデザイン論は、まだ無いと見ている）</text>
+<polyline points="840,633 840,683" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M410 683H1258L1270 695V727H410Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1258 683V695H1270" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="426" y="709" font-size="16" text-anchor="start" fill="#334155">言い方の組：該当無し（定まったプロジェクトデザイン論は、まだ無いと見ている）</text>
 </svg>
 <figcaption>プロジェクトデザイン論を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

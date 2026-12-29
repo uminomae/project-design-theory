@@ -25,6 +25,8 @@
 </div>
 
 <!--UML:class デザインパターン-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 中身 | 場面・問題・解き方・結果-->
 <!--UML:attr 渡し方 | 短い名前を付ける-->
 <!--FIGURE:design-patterns-definition-->

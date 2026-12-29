@@ -26,6 +26,8 @@
 </div>
 
 <!--UML:class 回転の掛け算-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:genset 掛ける数 | −1・i・四元数-->
 
 <!--FIGURE:rotation-multiplication-definition-->

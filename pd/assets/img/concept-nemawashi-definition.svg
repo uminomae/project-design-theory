@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 681" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 753" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="681" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="203" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="753" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="275" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">根回し</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,14 +9,18 @@
 <polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="651.5" y="244" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="268" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="651.5" y="349" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="373" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#根回しを一旦どう定義するか" aria-label="性質「行う所」の章へ"><title>性質「行う所」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">行う所 = 非公式の場</text>
 </a>
-<line x1="650.0" y1="244" x2="1030.0" y2="244" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="650.0" y1="280" x2="1030.0" y2="280" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#根回しを一旦どう定義するか" aria-label="メソッド「根回しする」の章へ"><title>メソッド「根回しする」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="251" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="285" font-size="19" text-anchor="start" fill="#0f172a">根回しする()</text>
+<rect class="uml-link__hit" x="656.0" y="287" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="321" font-size="19" text-anchor="start" fill="#0f172a">根回しする()</text>
 </a>
 <a class="uml-link" href="meeting.html" aria-label="会議のページへ"><title>会議のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -37,38 +41,38 @@
 <text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1030.0,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,349 840.0,329.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,313 L848.0,329.0 L832.0,329.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="341" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="349" x2="1275.0" y2="349" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="349" x2="405.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,421 840.0,401.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,385 L848.0,401.0 L832.0,401.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="413" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="421" x2="1275.0" y2="421" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="421" x2="405.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#根回しはこれまでどう言われてきたか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="275.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="275.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="695.0" y1="349" x2="695.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="421" x2="695.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#根回しはこれまでどう言われてきたか" aria-label="「政治学」の章へ"><title>「政治学」の章へ</title>
-<rect x="565.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">政治学</text>
+<rect x="565.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">政治学</text>
 </a>
-<line x1="985.0" y1="349" x2="985.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="421" x2="985.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#根回しはこれまでどう言われてきたか" aria-label="「多数決の論」の章へ"><title>「多数決の論」の章へ</title>
-<rect x="855.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">多数決の論</text>
+<rect x="855.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">多数決の論</text>
 </a>
-<line x1="1275.0" y1="349" x2="1275.0" y2="383" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="421" x2="1275.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#根回しはこれまでどう言われてきたか" aria-label="「日本の企業の研究」の章へ"><title>「日本の企業の研究」の章へ</title>
-<rect x="1145.0" y="383" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="418" font-size="17" text-anchor="middle" fill="#0f172a">日本の企業の研究</text>
+<rect x="1145.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">日本の企業の研究</text>
 </a>
-<line x1="12" y1="449" x2="840.0" y2="449" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="349" x2="12" y2="449" stroke="#6d28d9" stroke-width="2"/>
-<line x1="840.0" y1="449" x2="840.0" y2="483" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="521" x2="840.0" y2="521" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="421" x2="12" y2="521" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="521" x2="840.0" y2="555" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#根回しはこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="710.0" y="483" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="840.0" y="518" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="710.0" y="555" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="590" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 573H1408L1420 585V661H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 573V585H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="607" font-size="17" text-anchor="start" fill="#0f172a">{会議の前の雑談を、根回しとは読まない}</text>
-<text x="36" y="639" font-size="17" text-anchor="start" fill="#0f172a">{反対が表に出ないことを、反対が無いこととは読まない}</text>
-<polyline points="1030.0,293 1432,293 1432,617.0 1420,617.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 645H1408L1420 657V733H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 645V657H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="679" font-size="17" text-anchor="start" fill="#0f172a">{会議の前の雑談を、根回しとは読まない}</text>
+<text x="36" y="711" font-size="17" text-anchor="start" fill="#0f172a">{反対が表に出ないことを、反対が無いこととは読まない}</text>
+<polyline points="1030.0,365 1432,365 1432,689.0 1420,689.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

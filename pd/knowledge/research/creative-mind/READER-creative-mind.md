@@ -20,6 +20,8 @@
 </div>
 
 <!--UML:class 創造的心理-->
+<!--UML:wip プロパティ | 名の無い線 7 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 種類 | 入ったり出たりする、心の状態-->
 
 <!--FIGURE:creative-mind-definition-->

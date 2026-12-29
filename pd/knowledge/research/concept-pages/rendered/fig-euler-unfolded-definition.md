@@ -14,9 +14,9 @@
 <p class="fig-title"><b>オイラーの等式がたたんだもののクラス図</b> <a class="info-i" href="#fig-euler-unfolded-definition-props" aria-label="オイラーの等式がたたんだもののクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-euler-unfolded-definition" data-zoom data-zoom-title="オイラーの等式がたたんだもののクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「オイラーの等式がたたんだもの」のクラスがあります。性質は、「定義」（等式の一行が書かずに済ませるもの）、「式の読み方」（e の iθ 乗を掛けると θ 回る）、「等式の見方」（二つの輪が重なる一点を名指す）、「省かれているもの」（一点の後ろの球と、四つの部品）、「e の働き」（船の地図と平面のあいだを訳す数）です。つながりの線が、「美」（数学者が、いちばん美しいと呼んできた式）、「オイラーの式」（円の上を回る点と、等式の五つの数）、「回転の掛け算」（−1 から i へ、回る掛け算）、「起業家の漸化式」（円が真理のように扱われる話（円の雲）につながる）へ伸びます。読み違えを止める四つの制約の注があります：「「回ることが先にある」を、対数と e の歴史の順と読まない」「e を、地球儀の両極そのものや、ステレオ投影そのものと読まない」「0 と ∞ を、同じ場所と読まない」「e を、∞ の逆数と読まない」。">
-<rect width="1440" height="720" fill="#ffffff"/>
-<rect x="593.9" y="110" width="492.2" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 792" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「オイラーの等式がたたんだもの」のクラスがあります。性質は、「定義」（等式の一行が書かずに済ませるもの）、「式の読み方」（e の iθ 乗を掛けると θ 回る）、「等式の見方」（二つの輪が重なる一点を名指す）、「省かれているもの」（一点の後ろの球と、四つの部品）、「e の働き」（船の地図と平面のあいだを訳す数）です。つながりの線が、「美」（数学者が、いちばん美しいと呼んできた式）、「オイラーの式」（円の上を回る点と、等式の五つの数）、「回転の掛け算」（−1 から i へ、回る掛け算）、「起業家の漸化式」（円が真理のように扱われる話（円の雲）につながる）へ伸びます。読み違えを止める四つの制約の注があります：「「回ることが先にある」を、対数と e の歴史の順と読まない」「e を、地球儀の両極そのものや、ステレオ投影そのものと読まない」「0 と ∞ を、同じ場所と読まない」「e を、∞ の逆数と読まない」。未完成の印が、プロパティの欄（名の無い線 4 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="792" fill="#ffffff"/>
+<rect x="593.9" y="110" width="492.2" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの等式がたたんだもの</text>
 <rect x="593.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="668.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -24,6 +24,10 @@
 <polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="595.4" y="468" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<rect x="595.4" y="504" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="528" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 等式の一行が書かずに済ませるもの</text>
 <a class="uml-link" href="#禅の円とオイラーの等式は似ていないか" aria-label="性質「式の読み方」の章へ"><title>性質「式の読み方」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -41,6 +45,7 @@
 <rect class="uml-link__hit" x="599.9" y="409" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="443" font-size="19" text-anchor="start" fill="#0f172a">e の働き = 船の地図と平面のあいだを訳す数</text>
 </a>
+<line x1="593.9" y1="504" x2="1086.1" y2="504" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="beauty.html" aria-label="美のページへ"><title>美のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">美</text>
@@ -70,12 +75,12 @@
 <text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">円が真理のように扱われる話（円の</text>
 <text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">雲）につながる</text>
 <polyline points="230,318.0 476,318.0 593.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 548H1408L1420 560V700H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 548V560H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{「回ることが先にある」を、対数と e の歴史の順と読まない}</text>
-<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{e を、地球儀の両極そのものや、ステレオ投影そのものと読まない}</text>
-<text x="36" y="646" font-size="17" text-anchor="start" fill="#0f172a">{0 と ∞ を、同じ場所と読まない}</text>
-<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{e を、∞ の逆数と読まない}</text>
-<polyline points="1086.1,448 1432,448 1432,624.0 1420,624.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 620H1408L1420 632V772H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 620V632H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="654" font-size="17" text-anchor="start" fill="#0f172a">{「回ることが先にある」を、対数と e の歴史の順と読まない}</text>
+<text x="36" y="686" font-size="17" text-anchor="start" fill="#0f172a">{e を、地球儀の両極そのものや、ステレオ投影そのものと読まない}</text>
+<text x="36" y="718" font-size="17" text-anchor="start" fill="#0f172a">{0 と ∞ を、同じ場所と読まない}</text>
+<text x="36" y="750" font-size="17" text-anchor="start" fill="#0f172a">{e を、∞ の逆数と読まない}</text>
+<polyline points="1086.1,520 1432,520 1432,696.0 1420,696.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>オイラーの等式がたたんだものを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

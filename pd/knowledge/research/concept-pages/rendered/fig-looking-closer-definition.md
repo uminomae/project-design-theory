@@ -15,9 +15,9 @@
 <p class="fig-title"><b>細かく見ていくことのクラス図</b> <a class="info-i" href="#fig-looking-closer-definition-props" aria-label="細かく見ていくことのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-looking-closer-definition" data-zoom data-zoom-title="細かく見ていくことのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 599" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「細かく見ていくこと」のクラスがあります。性質は、「底」（電子に内部の構造が見つかっていない）、「古典と量子の境目」（まわりとの関わりで現れる）です。メソッドは、「細かく見る」（細かく見るほど、当てる光で相手を強く変える）です。つながりの線が、「メタ認知」（使われ方（説明するたとえ））へ伸びます。読み違えを止める四つの制約の注があります：「顕微鏡の例を、不確定性の関係の一般の形の証明と読まない」「原子を、小さな太陽系と読まない」「量子か古典かを、物の種類で決まる二択と読まない」「物理の結果を、心の側の論拠と読まない」。">
-<rect width="1440" height="599" fill="#ffffff"/>
-<rect x="612.9" y="110" width="454.2" height="237" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 671" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「細かく見ていくこと」のクラスがあります。性質は、「底」（電子に内部の構造が見つかっていない）、「古典と量子の境目」（まわりとの関わりで現れる）です。メソッドは、「細かく見る」（細かく見るほど、当てる光で相手を強く変える）です。つながりの線が、「メタ認知」（使われ方（説明するたとえ））へ伸びます。読み違えを止める四つの制約の注があります：「顕微鏡の例を、不確定性の関係の一般の形の証明と読まない」「原子を、小さな太陽系と読まない」「量子か古典かを、物の種類で決まる二択と読まない」「物理の結果を、心の側の論拠と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="671" fill="#ffffff"/>
+<rect x="612.9" y="110" width="454.2" height="309" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">細かく見ていくこと</text>
 <rect x="612.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="687.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -25,6 +25,10 @@
 <polyline points="687.9,70 687.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M679.9,94.0 L687.9,110 L695.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="614.4" y="300" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="614.4" y="383" width="451.2" height="34.5" fill="#fff1c2"/>
+<text x="630.9" y="407" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#分けても底が見つからない" aria-label="性質「底」の章へ"><title>性質「底」の章へ</title>
 <rect class="uml-link__hit" x="618.9" y="185" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">底 = 電子に内部の構造が見つかっていない</text>
@@ -33,8 +37,8 @@
 <rect class="uml-link__hit" x="618.9" y="241" width="442.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="630.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">古典と量子の境目 = まわりとの関わりで現れる</text>
 </a>
-<line x1="612.9" y1="300" x2="1067.1" y2="300" stroke="#2e3a6e" stroke-width="2"/>
-<text x="630.9" y="330" font-size="19" text-anchor="start" fill="#0f172a">細かく見る()</text>
+<line x1="612.9" y1="336" x2="1067.1" y2="336" stroke="#2e3a6e" stroke-width="2"/>
+<text x="630.9" y="366" font-size="19" text-anchor="start" fill="#0f172a">細かく見る()</text>
 <a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
@@ -42,12 +46,12 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">使われ方（説明するたとえ）</text>
 <polyline points="230,66.0 476,66.0 612.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 427H1408L1420 439V579H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 427V439H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="461" font-size="17" text-anchor="start" fill="#0f172a">{顕微鏡の例を、不確定性の関係の一般の形の証明と読まない}</text>
-<text x="36" y="493" font-size="17" text-anchor="start" fill="#0f172a">{原子を、小さな太陽系と読まない}</text>
-<text x="36" y="525" font-size="17" text-anchor="start" fill="#0f172a">{量子か古典かを、物の種類で決まる二択と読まない}</text>
-<text x="36" y="557" font-size="17" text-anchor="start" fill="#0f172a">{物理の結果を、心の側の論拠と読まない}</text>
-<polyline points="1067.1,327 1432,327 1432,503.0 1420,503.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 499H1408L1420 511V651H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 499V511H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="533" font-size="17" text-anchor="start" fill="#0f172a">{顕微鏡の例を、不確定性の関係の一般の形の証明と読まない}</text>
+<text x="36" y="565" font-size="17" text-anchor="start" fill="#0f172a">{原子を、小さな太陽系と読まない}</text>
+<text x="36" y="597" font-size="17" text-anchor="start" fill="#0f172a">{量子か古典かを、物の種類で決まる二択と読まない}</text>
+<text x="36" y="629" font-size="17" text-anchor="start" fill="#0f172a">{物理の結果を、心の側の論拠と読まない}</text>
+<polyline points="1067.1,399 1432,399 1432,575.0 1420,575.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>細かく見ていくことを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

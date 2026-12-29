@@ -18,6 +18,8 @@
 </div>
 
 <!--UML:class 知識の境目-->
+<!--UML:wip プロパティ | 確認待ち-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 
 <!--FIGURE:knowledge-boundaries-definition-->
 

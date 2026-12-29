@@ -22,6 +22,8 @@ date: 2026-12-23
 </div>
 
 <!--UML:class 欠け-->
+<!--UML:wip プロパティ | 名の無い線 3 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 
 <!--FIGURE:lack-definition-->
 

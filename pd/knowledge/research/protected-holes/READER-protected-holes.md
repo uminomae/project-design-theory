@@ -26,6 +26,8 @@
 </div>
 
 <!--UML:class 恐れの種類-->
+<!--UML:wip プロパティ | 名の無い線 2 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--CP:definition-figure-->
 <!--FIGURE:protected-holes-definition-->
 

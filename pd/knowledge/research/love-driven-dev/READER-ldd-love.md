@@ -21,6 +21,8 @@ date: 2026-12-23
 </div>
 
 <!--UML:class Love と呼びたいもの-->
+<!--UML:wip プロパティ | 確認待ち-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 
 <!--FIGURE:ldd-love-definition-->
 
