@@ -7,6 +7,7 @@
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 能力のジャンルの入口。思考とはなどを、ここから呼ぶ（pjdhiro 2026-11-26・#206・stance 1-4）
   - 並べたページの多くが工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 abilities-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>能力の目次 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/abilities.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/abilities.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/abilities-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="能力にまつわるモジュールの並び（能力のジャンルの入口）。頭脳の能力の目次（ガイド。その下に思考とは〔その下に推論とは、さらに類推とは〕・情報処理とは〔その下に情報処理のデザインパターン〕・知能とは・能力とは：実行機能と作業記憶・能力とは：広く知られたが、測定で残らなかった分け方・頭の能力の、まだ測られていない所）、創造的思考とは〔その下に仮説思考とは〕・意思決定とは・共役のベクトルを当てる力（工事中）・ソフトスキル・非認知能力とは・人と関わる力の研究を、人間関係のスキルにつなぐ・人間関係のスキルとは〔その下に人間関係のスキルの目次〕・能力とは：思考を動かす構えと体力・能力とは：思考・心理・身体知が分けられないところ・能力とは：新しく注目されている能力、能力を見るページ（メタ認知とは・AI の時代に、差になるスキルは何か）を並べる。思考は能力の一つで、意思決定と共役のベクトルは心理が入るので能力の下に置く。">
     <meta property="og:title" content="能力の目次">
@@ -86,6 +89,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="abilities.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="abilities-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

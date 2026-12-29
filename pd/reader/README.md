@@ -174,6 +174,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `thinking.html` | `knowledge/research/thinking/READER-thinking.md`（思考とは・副題「「考える」の語は、何を指してきたか。哲学の歴史と心理学の、二十の定義を並べる」・2026-11-25・工事中・noindex。2026-11-27 に道案内をやめ、もとの thinking-definitions の中身を移して、思考とは何かを調べる単体のページにした。ガイド「頭脳の能力の目次」の下。終わりの章から推論とは・類推を指す） |
 | `thinking-definitions.html` | 生成物でない転送のページ（2026-11-27）。thinking.html へハッシュを保って移る。noindex・canonical は thinking.html |
 | `cognitive-abilities.html` | `knowledge/research/cognitive-abilities/READER-cognitive-abilities.md`（頭脳の能力の目次・ガイド・2026-11-25・工事中・noindex。2026-11-27 に、もとの「頭脳の能力は、どう分けられてきたか」の章を子のページへ移し、思考とは・知能とは・実行機能と作業記憶・広く知られたが、測定で残らなかった分け方を一文ずつで指すガイドにした。測られていない所はガイドの終わりの章。2026-12-20 に、思考と知能の扱われ方とともに unmeasured-abilities.html へ移し、章はそこへの一項にした） |
+| `cognitive-abilities-en.html` | `knowledge/research/cognitive-abilities/READER-cognitive-abilities-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `intelligence-structure.html` | `knowledge/research/intelligence-structure/READER-intelligence-structure.md`（知能とは・2026-11-27・工事中・noindex。g・流動性知能と結晶性知能・CHC の章を cognitive-abilities から移した） |
 | `executive-functions.html` | `knowledge/research/executive-functions/READER-executive-functions.md`（実行機能と作業記憶・2026-11-27・工事中・noindex。cognitive-abilities から移した） |
 | `unsupported-ability-models.html` | `knowledge/research/unsupported-ability-models/READER-unsupported-ability-models.md`（広く知られたが、測定で残らなかった分け方・2026-11-27・工事中・noindex。cognitive-abilities から移した） |
@@ -219,6 +220,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `shelf-org.html` | `knowledge/research/reader-shelves/READER-shelf-org.md`（経営学と金融の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「経営学と金融」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-translations.html` | `knowledge/research/reader-shelves/READER-shelf-translations.md`（原典の日本語訳の目次。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `abilities.html` | `knowledge/research/reader-shelves/READER-abilities.md`（能力の目次。能力のジャンルの入口。思考とは・頭脳の能力は、どう分けられてきたか〔テストで測る能力＝一部〕・新しく注目されている能力・#206 の M5・M6〔工事中の名前と問い〕・メタ認知とは・AI の時代に、差になるスキルは何かを、題と答える問い一行で並べる。HOME の「モジュール」の小見出し「能力とは」から張る・pjdhiro 2026-11-26「能力という上位概念の下に思考がありますね」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
+| `abilities-en.html` | `knowledge/research/reader-shelves/READER-abilities-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `man.html` | `knowledge/research/man/READER-man.md`（数学の関数を、man の書き方につなぐ。数学の関数を man ページの形の説明書で並べるガイド。最初の一件は exp(z)。各 man から定義と解説のページへ、そのページからここへ戻す。HOME の「数と回転」と、数と回転の目次から張る・DESIGN-INTENT G4・pjdhiro 2026-11-26「ガイドのような独立ページを作って、そこからリンクさせるのがいいと思うけど」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
 | `boundary-objects-ai.html` | `knowledge/research/boundary-objects-ai/READER-boundary-objects-ai.md`（境界物の論を、AI と働く場につなぐ・アダプタ・2026-12-20・工事中・noindex。博物館・研究機関と企業〔Hummel ほか 2024〕・Wikipedia〔Gauthier & Sawchuk 2018〕・人と AI エージェントのチーム〔Liu 2026〕・このサイトを同じ欄で並べる） |
 | `shape-of-debt.html` | `knowledge/research/shape-of-debt/READER-shape-of-debt.md`（負債の形とは・自作ライブラリ・2026-12-24・工事中・noindex。五つの負債への当てはめは `debt-shapes.html`） | flow |
@@ -266,6 +268,9 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `empathy-interpersonal-en.html` | `knowledge/research/empathy/READER-empathy-interpersonal-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `trust-interpersonal-en.html` | `knowledge/research/trust/READER-trust-interpersonal-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `psychological-safety-interpersonal-en.html` | `knowledge/research/psychological-safety/READER-psychological-safety-interpersonal-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `unmeasured-abilities-en.html` | `knowledge/research/unmeasured-abilities/READER-unmeasured-abilities-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `surrounding-power-en.html` | `knowledge/research/surrounding-power/READER-surrounding-power-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `talent-management-en.html` | `knowledge/research/talent-management/READER-talent-management-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

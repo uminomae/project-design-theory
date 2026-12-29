@@ -5,6 +5,7 @@
 # 創造とは（cs）の 30 分野の行は 2026-11-27 に外した（pjdhiro「創造とは、は調べただけなので外して。」）。外す前の行は commit a1d9dcba のこのファイルにある。
 page	about	-	reader/about.html	このサイトについての道案内（中身は呼ぶ先のページの側）
 page	abilities	-	reader/abilities.html	並びのページ（能力のジャンルの入口）
+page	abilities-en	-	reader/abilities-en.html	英語版
 page	analogy	80030 10040	reader/analogy.html	類推の構造写像・問題解決の転移
 page	angle-rotation	11020 12010 09040	reader/angle-rotation.html	角度・三角関数・学校の数学の順
 page	anshin	01020 01040 10010	reader/anshin.html	達磨安心・語の来歴・山岸の安心と信頼
@@ -36,9 +37,11 @@ page	carus-onslaught-on-necessity-ja	01080 01040 01010	translations/carus-onslau
 page	clausius-art-der-bewegung-ja	01080 13010	translations/clausius-art-der-bewegung-ja.html	対訳・気体の運動論
 page	clausius-bewegende-kraft-der-warme-ja	01080 19020	translations/clausius-bewegende-kraft-der-warme-ja.html	対訳・熱力学
 page	cognitive-abilities	-	reader/cognitive-abilities.html	道案内のページ（頭脳の能力のガイド。中身は呼ぶ先のページの側）
+page	cognitive-abilities-en	-	reader/cognitive-abilities-en.html	英語版
 page	executive-functions	10040	reader/executive-functions.html	実行機能と作業記憶
 page	intelligence-structure	10020 10040	reader/intelligence-structure.html	知能の因子
 page	unmeasured-abilities	10020 10040	reader/unmeasured-abilities.html	頭の能力の測られていない所（仮説を思いつく力・測る方法が拾ってきた働き）
+page	unmeasured-abilities-en	-	reader/unmeasured-abilities-en.html	英語版
 page	susumekata	-	reader/susumekata.html	道案内のページ（考える順番で一枚にした入口。中身は呼ぶ先のページの側）
 page	susumekata-en	-	reader/susumekata-en.html	英語版
 page	theory-frame	-	reader/theory-frame.html	プロジェクトデザインの枠（対象・射程・領域と、やることを見る三つの枠）
@@ -47,6 +50,7 @@ page	competency-frameworks	-	reader/competency-frameworks.html	測った結果�
 page	wef-2027-skills	-	reader/wef-2027-skills.html	道案内（報告のスキルに、このサイトのページを当てた表）
 page	wef-2027-skills-en	-	reader/wef-2027-skills-en.html	英語版
 page	talent-management	-	reader/talent-management.html	道案内（人材管理の四つの働きに、このサイトのページを当てた表）
+page	talent-management-en	-	reader/talent-management-en.html	英語版
 page	complex-plane	-	reader/complex-plane.html	目次のページ（複素数の法則十七）
 page	creative-thinking	10020 09010 01010	reader/creative-thinking.html	PISA の定義・創造性の心理
 page	creative-thinking-en	-	reader/creative-thinking-en.html	英語版（区分は日本語版に合わせる）
@@ -303,6 +307,7 @@ page	self-acceptance	-	reader/self-acceptance.html	自己受容の概念ペー�
 page	just-feeling	-	reader/just-feeling.html	ただ感じるの概念ページ（標準ライブラリ・工事中の下書き。読者に出すと決まってから区分を当てる）
 page	acceptance-names	-	reader/acceptance-names.html	「受容」の一語を、自作の用語で読み分けるアダプタ（工事中・読者に出すと決まってから区分を当てる）
 page	surrounding-power	-	reader/surrounding-power.html	「個人の能力と思われている周囲の力」を定義する概念（工事中。区分は読者に出すと決まってから当てる）
+page	surrounding-power-en	-	reader/surrounding-power-en.html	英語版
 page	interpretation	-	reader/interpretation.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	compassion	-	reader/compassion.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	human-information-processing	-	reader/human-information-processing.html	外の語（認知・情動と感情・神経の信号・内受容）を、信号と情報処理の切り口に読み替えるアダプタ（工事中・読者に出すと決まってから区分を当てる）

@@ -1169,6 +1169,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 頭の能力の、まだ測られていない所の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/unmeasured-abilities/READER-unmeasured-abilities-en.md",
+        ROOT / "scripts/reader-unmeasured-abilities-en-template.html",
+        ROOT / "reader/unmeasured-abilities-en.html",
+        "flow",
+    ),
+    (
         # プロジェクトデザインの枠（工事中・noindex）。HOME の白いカードから分けた部品（2026-12-20）
         ROOT / "knowledge/research/theory-frame/READER-theory-frame.md",
         ROOT / "scripts/reader-theory-frame-template.html",
@@ -1616,6 +1623,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 頭脳の能力の目次の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/cognitive-abilities/READER-cognitive-abilities-en.md",
+        ROOT / "scripts/reader-cognitive-abilities-en-template.html",
+        ROOT / "reader/cognitive-abilities-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/intelligence-structure/READER-intelligence-structure.md",
         ROOT / "scripts/reader-intelligence-structure-template.html",
         ROOT / "reader/intelligence-structure.html",
@@ -1918,6 +1932,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 能力の目次の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-abilities-en.md",
+        ROOT / "scripts/reader-abilities-en-template.html",
+        ROOT / "reader/abilities-en.html",
+        "flow",
+    ),
+    (
         # 人類の man（説明書）を集めるガイド（DESIGN-INTENT G4・pjdhiro 2026-11-26「ガイドのような独立ページを作って、そこからリンクさせるのがいいと思うけど」）
         ROOT / "knowledge/research/man/READER-man.md",
         ROOT / "scripts/reader-man-template.html",
@@ -1950,6 +1971,13 @@ PAGES = [
         ROOT / "knowledge/research/talent-management/READER-talent-management.md",
         ROOT / "scripts/reader-talent-management-template.html",
         ROOT / "reader/talent-management.html",
+        "flow",
+    ),
+    (
+        # 人材管理と、このサイトの読み物の英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/talent-management/READER-talent-management-en.md",
+        ROOT / "scripts/reader-talent-management-en-template.html",
+        ROOT / "reader/talent-management-en.html",
         "flow",
     ),
     (
@@ -2463,6 +2491,13 @@ PAGES = [
         ROOT / "knowledge/research/surrounding-power/READER-surrounding-power.md",
         ROOT / "scripts/reader-surrounding-power-template.html",
         ROOT / "reader/surrounding-power.html",
+        "flow",
+    ),
+    (
+        # 「個人の能力と思われている周囲の力」とはの英語版（2026-12-29・Claude の訳・noindex）
+        ROOT / "knowledge/research/surrounding-power/READER-surrounding-power-en.md",
+        ROOT / "scripts/reader-surrounding-power-en-template.html",
+        ROOT / "reader/surrounding-power-en.html",
         "flow",
     ),
     (

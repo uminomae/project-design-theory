@@ -34,7 +34,7 @@ Over about a hundred years, abilities for relating to people have been studied f
 
 The table in the closing chapter, "[What comes into view when they are lined up](#ia-across)", is the joint between outside research and interpersonal skills. The list of pages that belong to interpersonal skills is in "[Contents: Interpersonal Skills](interpersonal-skills-en.html)".
 
-How the abilities of the head measured by tests have been divided is in "[What has been counted as intellectual ability](cognitive-abilities.html)" (in Japanese). The names that are now beginning to be called abilities on the side of work and education are in "[Abilities newly drawing attention](emerging-abilities.html)" (in Japanese).
+How the abilities of the head measured by tests have been divided is in "[What has been counted as intellectual ability](cognitive-abilities-en.html)". The names that are now beginning to be called abilities on the side of work and education are in "[Abilities newly drawing attention](emerging-abilities.html)" (in Japanese).
 
 ## As one of the intelligences of the head: social intelligence
 

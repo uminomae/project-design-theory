@@ -196,7 +196,11 @@ def check_titles() -> int:
             names = {name, re.split(r"\s+—\s+", name)[0]}
             # Love駆動開発から分けたページは「Love駆動開発：〜」の題で、カードは「〜」の短い名でもよい（2026-12-21）
             names |= {re.sub(r"^(Love駆動開発：|Love-Driven Development: )", "", n) for n in names}
-            if not any(title.startswith(n + sep) and len(title) > len(n + sep) for n in names):
+            # 英語版が無いページへの、英語のページのカードは、訳した題に (in Japanese) を付けていればよい（2026-12-29）
+            to_ja = p.name.endswith("-en.html") and not target.name.endswith("-en.html")
+            if to_ja and ": " in title and title.endswith("(in Japanese)"):
+                pass
+            elif not any(title.startswith(n + sep) and len(title) > len(n + sep) for n in names):
                 bad.append(f"{where}：題「{title}」→「{name}{sep}{head or '章名'}」の形に")
             if not url.endswith("#" + href.split("#", 1)[1]) and not url.endswith("#" + aid):
                 bad.append(f"{where}：URL の行「{url}」→ #{aid} まで書く")

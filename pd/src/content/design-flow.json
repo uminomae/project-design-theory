@@ -59,7 +59,7 @@
     { "x": 190, "y": 60, "s": 11, "href": "reader/shelf-self.html", "ja": "自我の目次↗", "en": "The ego↗" },
     { "x": 306, "xEn": 258, "y": 60, "s": 11, "href": "reader/self-stage-circle.html", "ja": "自我の発達段階と Falling の図↗", "en": "Stages and Falling↗" },
     { "x": 270, "y": 151, "s": 12, "w": 700, "a": "middle", "o": 0.7, "ja": "頭・心・身体（三つが重なって動く）", "en": "Head, heart, and body (the three move overlapping)" },
-    { "x": 270, "y": 132, "s": 10, "a": "middle", "href": "reader/abilities.html", "ja": "能力の目次↗", "en": "Abilities↗" },
+    { "x": 270, "y": 132, "s": 10, "a": "middle", "href": "reader/abilities.html", "hrefEn": "reader/abilities-en.html", "ja": "能力の目次↗", "en": "Abilities↗" },
     { "x": 234, "y": 186, "s": 11, "a": "middle", "o": 0.75, "key": "head", "ja": "頭", "en": "Head" },
     { "x": 306, "y": 186, "s": 11, "a": "middle", "o": 0.75, "key": "heart", "ja": "心", "en": "Heart" },
     { "x": 270, "y": 244, "s": 11, "a": "middle", "o": 0.75, "key": "body", "ja": "身体", "en": "Body" },

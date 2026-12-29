@@ -1,6 +1,7 @@
 # どの日本語版から訳したか（#296）。英語版ごとに一行。列：ページ・日本語の正本 md の blob の番号・その版（ver.）・その日付・メモ
 # 訳した・日本語版に合わせ直したときに python3 scripts/en-editions.py stamp <ページ> で足す（手で書かない）。中身を読むのは git show <blob の番号>
 # 「履歴から」の行は 2026-12-29 に git の履歴から引いた：ページに書いた版か、英語版を足した commit を起点に、日英を同じ commit で直した所まで進めた。その先の英語版だけの直しで日本語版に追いついた分は、拾えていないことがある
+abilities	1ee9b937ed226f3e54cbd2ed852aa328329e9cfe	1.066	2026-12-29
 ai-cherny-12	ea9627675038f0059e8eabcf4f22ec7f275cb5e7	1.015	2026-12-29
 ai-collab	72028c05837f8670c2de23133f7face7d564710d	1.034	2026-12-18	履歴から：英語版を足した commitが起点
 ai-comprehension-debt	305f8592125e8280f2a3c790448f93e98a05937c	1.041	2026-12-29
@@ -8,6 +9,7 @@ ai-kabeuchi	6450c3bedd3d364df1ad4f2f74c1e59f988e937a	1.046	2026-12-18	履歴か�
 ai-kabeuchi-self	4f5cd0dc425898fcf777694b2c223b46cff0420b	1.029	2026-12-18	履歴から：英語版を足した commitが起点
 asis-tobe-loops	9716c543590b4483cb685ae9a2f15c33e8652af7	1.036	2026-12-29
 business-words	555e04e07ab1c4b7a506f6f95416cfacec9719c2	1.003	2026-12-13	履歴から：英語版を足した commitが起点
+cognitive-abilities	25095dc56ade9287a00380df41c43e46f05c767c	1.051	2026-12-29
 conflict	649a1b567fbd3d9dd12353c3747718f5115afd0c	1.017	2026-12-29
 creation-framework	0d6c2ea48936be486a4b46f7727e04f776b7a11e	1.042	2026-12-27	履歴から：英語版を足した commitが起点
 creation-framework-use	d856eebce80c38ca7f7616e456e01b8ee84c0e51	1.034	2026-12-27	履歴から：英語版を足した commitが起点
@@ -55,9 +57,12 @@ rotation-multiplication	81d5f7889748f466fbef20251104a280e752f423	1.040	2026-12-2
 saintification	241b42508cc7e0c52bfffaaf5de021db00f2b91d	1.014	2026-12-29
 shelf-ai-collab	9bf0fd80cf2a2f883e7f941638f8385a22450253	1.003	2026-12-14	履歴から：英語版を足した commitが起点
 stage-descriptions	1cd009b9d77efd8971ca1d22211627aded8bb00f	1.012	2026-12-29
+surrounding-power	041148e710f3d693aa14595fab42ddecf03ff0c7	1.007	2026-12-29
 susumekata	5c0a4f1a75f44a273d24dde7f965c1bf3c9e1515	1.184	2026-12-29
+talent-management	7a185e7d1634ed47735e6b6e90f76f4ac717eed8	1.029	2026-12-29
 three-and-seven	67150e66c8d26fe7399f24ba6c89124120147d2a	1.056	2026-12-26	履歴から：書いてある版 1.054が起点
 trust-interpersonal	95d000bdd66be1b385a12ece7f18a247f6d5b839	1.011	2026-12-29
+unmeasured-abilities	9fda70c21eedfd75fbd2ffe2fa58fba99c759a6c	1.013	2026-12-29
 via-vulnerability	f045b46eb65f8ee5d4cc0997ffa7114fae68d529	1.043	2026-12-29
 vibe-to-code	228b7ce16272147cd0390c2f0a73bd8092c5e337	1.044	2026-12-29
 vulnerability	dbb9229f5e22575156620fc82e1e8c428d87e206	1.018	2026-12-29

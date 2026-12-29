@@ -582,7 +582,22 @@
     {
      "text": "国語辞典の「能力」は、物事を成し遂げることのできる力です。例には「能力を備える」「能力を発揮する」が挙がっています。百科事典の一つは、個人の中に形成されるもの、と説明しています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Abilities",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How far into the mind and the body, besides the head, does what people \"can do\" extend? How much of it is what tests have measured?"
+     },
+     {
+      "text": "This page is a list of modules that have to do with abilities. What has been counted as cognitive ability (the working of \"thinking\", and intelligence, which has been measured as the differences between people in it) is one part of abilities. Among the names of abilities there are also stances of the mind, powers of the body, and abilities for relating to people. Each page can be read on its own. For pages not yet written, only the title and the question are placed here, without a link."
+     },
+     {
+      "text": "In a Japanese dictionary, nōryoku (ability) is the power to be able to accomplish things. Its examples include \"to be equipped with ability\" and \"to show one's ability\" (translated by Claude). One encyclopedia explains it as something formed within the individual."
+     }
+    ]
+   }
   },
   "reader/about.html": {
    "title": "このサイトの目次",
@@ -1004,7 +1019,28 @@
     {
      "text": "思考と知能が、どう並べて扱われてきたかは、「頭の能力の、まだ測られていない所」で見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Cognitive Abilities",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How has what is counted as cognitive ability been divided up until now? Which ways of dividing it have stood the test of time and are trusted today, and what has not yet been measured?"
+     },
+     {
+      "text": "This page is a guide to the pages within \"Contents: Abilities\" that look at what has been counted as cognitive ability. The question of this page arose from the following view of pjdhiro's, in a conversation about how to sort out the abilities of thinking. The answers are written on each of the pages lined up here, by Claude from reading the original sources."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): The classifications used in intelligence tests have been building up trust too. Those also look like they could be a useful reference."
+     },
+     {
+      "text": "Thinking (the working called \"to think\") and intelligence (what has been measured as the differences between people that show in that working) overlap, but they are not the same thing."
+     },
+     {
+      "text": "How thinking and intelligence have been treated side by side is looked at in \"What Has Not Yet Been Measured in Cognitive Abilities\"."
+     }
+    ]
+   }
   },
   "reader/cognitive-surrender.html": {
    "title": "認知の降伏とは",
@@ -5395,7 +5431,20 @@
      "label": "今の答え",
      "text": "よい成果を続けて出す人を見ると、その人に能力がある、と考えたくなります。けれども、その一部は、仲間や職場など、周囲から来ている力なのかもしれません。このサイトでは、それを「個人の能力と思われている周囲の力」と呼びます。長いので、ここから先は「周囲の力」と短く書きます。 本人の力が無い、という話ではありません。どこまでが本人の力で、どこからが周囲の力かは、成果を見ただけでは分けにくい、という話です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Power of the Surroundings Taken for Personal Ability?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of power is \"the power of the surroundings taken for personal ability\"? Is the power of the surroundings not included in what looks like personal ability?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When we see someone who keeps producing good results, we want to think that the person has ability. But part of it may be power coming from the surroundings, such as colleagues and the workplace. This site calls that \"the power of the surroundings taken for personal ability\". Because this is long, from here on it is written in short as \"the power of the surroundings\". This is not to say that the person has no power of their own. It is to say that how far it is the person's own power, and from where it is the power of the surroundings, is hard to divide just by looking at the results."
+     }
+    ]
+   }
   },
   "reader/survival-trust-signals.html": {
    "title": "生存と信頼の信号とは",
@@ -5480,7 +5529,20 @@
      "label": "今の答え",
      "text": "O*NET の定義を四つの働きに分けると、三つに、その働きの芯を主題にした節があります。育てるは「心理的安全性とは」、動機づけるは「内発的動機とは」、仕事を指揮するは「メンバーの自我の発達段階から、進め方をデザインする」です。人を見極めるは、人の力を測るときの歪みや、段階と働きぶりを結んだ研究に触れる節があるだけで、候補にとどまります。 世界経済フォーラムのスキルの表は、人材管理を一つのスキルのまま見て、その全体を主題にする節を探しました。報告がスキルの定義を載せていないためです。そこでは「候補」でした。このページは、O*NET の定義を借りて働きごとに分け、当て直しました。判定の単位が違うので、二つの結果は食い違いません。採用・評価・配置の手順や、人事の制度を説明するページは、見つけた範囲ではありません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Talent Management, and the Readers of This Site",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Where on this site can one read what is useful when identifying the right people, developing them, motivating them and directing their work?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When the O*NET definition is divided into four workings, three of them have a section whose main topic is the core of that working. For developing people it is in \"What Is Psychological Safety\", for motivating people in \"What Is Intrinsic Motivation?\", and for directing work in \"Designing the Way Forward from Members' Developmental Stages\". Identifying the right people stays at Candidate: there are only sections that touch on the distortions that arise when people's abilities are measured, and on research that linked stages with how people perform. The table of the World Economic Forum's skills looked at talent management as one undivided skill, and searched for a section whose main topic is the whole of it, because the report gives no definitions of the skills. There it was \"Candidate\". This page borrowed the O*NET definition, divided it by working and matched again. The unit of judgment differs, so the two results do not contradict each other. Within the range found, there is no page that explains procedures for hiring, evaluation or placement, or personnel systems."
+     }
+    ]
+   }
   },
   "reader/theory-frame.html": {
    "title": "プロジェクトデザインの枠",
@@ -5779,7 +5841,23 @@
     {
      "text": "頭の能力とされてきたものを見るページの並びは、目次「頭脳の能力の目次」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Has Not Yet Been Measured in Cognitive Abilities",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Within the ways of dividing what has been counted as cognitive ability, where is the part that has not yet been measured?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The three pages read the arrangements that divide abilities by the correlations among intelligence test scores (the general factor and CHC) and the line of literature on executive functions and working memory. In none of it is there an ability named the power to come up with a hypothesis. Researchers themselves also write that there are gaps in the classification. The hypothesis made by setting the literature of the three pages side by side is this: methods of measuring have picked up workings that differ from person to person and can be scored, as right or wrong or as a number, in a limited time, so the working of coming up with one hypothesis may not fit that form easily."
+     },
+     {
+      "text": "The list of pages that look at what has been counted as cognitive ability is in \"Contents: Cognitive Abilities\"."
+     }
+    ]
+   }
   },
   "reader/unsupported-ability-models.html": {
    "title": "能力とは：広く知られたが、測定で残らなかった分け方",

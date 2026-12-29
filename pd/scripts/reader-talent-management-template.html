@@ -7,6 +7,7 @@
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 人材管理を O*NET の定義の四つの働きに分け、このサイトのページを当てた案内（2026-12-14。範囲・置き場・題は pjdhiro がボタンで選んだ）
   - 工事中のあいだは noindex。検索に出すかは pjdhiro が決める。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 talent-management-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>人材管理と、このサイトの読み物 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/talent-management.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/talent-management.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/talent-management-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="人材管理を、米国労働省の職業情報 O*NET のスキル「Management of Personnel Resources」の定義にならって、人を見極める・育てる・動機づける・仕事を指揮するの四つの働きに分け、このサイトのページを当てた案内。育てる・動機づける・仕事を指揮するの三つは主題にする節があり（心理的安全性とは、内発的動機とは、メンバーの自我の発達段階から進め方をデザインする ほか）、見極めるは候補にとどまる。働きごとに根拠の一文を添えた。人材管理の全体や、採用・評価・配置の手順を主題にするページは無い。測ったのは範囲で、読むと人材管理がうまくなるかは確かめていない。">
     <meta property="og:title" content="人材管理と、このサイトの読み物">
@@ -86,6 +89,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="talent-management.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="talent-management-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

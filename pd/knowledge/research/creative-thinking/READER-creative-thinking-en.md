@@ -30,7 +30,7 @@ PISA 2022, an international assessment of students, defines creative thinking as
 
 </details>
 
-A guide to the separate pages that look at thinking, reasoning and the abilities of the mind one at a time is in "[What has been counted as the abilities of the brain](cognitive-abilities.html)" (in Japanese). The list of pages on abilities is in "[What Are Abilities?](abilities.html)" (in Japanese).
+A guide to the separate pages that look at thinking, reasoning and the abilities of the mind one at a time is in "[What has been counted as the abilities of the brain](cognitive-abilities-en.html)". The list of pages on abilities is in "[What Are Abilities?](abilities-en.html)".
 
 <!--PART:Part 1|The definition of creative thinking, and the research on it-->
 
