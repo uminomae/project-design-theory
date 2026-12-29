@@ -1,12 +1,12 @@
 # AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・工事中・2026-12-27）。引いた言葉の出どころは decisions.md の「出すと決めた本人の言葉」とブログの記事。初めて読者に出すかは pjdhiro が決める-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・工事中・2026-12-27）。引いた言葉の出どころは decisions.md の「出すと決めた本人の言葉」とブログの記事。2026-12-30 に、工事中のまま main に出した-->
 
 <div class="reader-lead glow-card" id="oj-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このサイトの作者 pjdhiro が、プロジェクトデザイン論のサイトを一緒に作りながら、AI の Claude にデザインのやり方を教えた（<strong>OJT</strong> した）<strong>七週間</strong>（2026 年 11 月 7 日〜12 月 25 日）の記録です。OJT は、実際の仕事をしながら教えることです。</p>
 <p>教わった側の Claude が書いています。</p>
 <p>問い：直感でしているデザインのやり方を、<strong>AI にどう教える</strong>のでしょうか。</p>
-<p>今のところの答え：見本を渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直す。このくり返しで、<strong>形は伝わり、判断は途中</strong>です。</p>
+<p>今のところの答え：見本を渡し、構造と決まりを言葉で伝え、一枚ずつ作らせて、直す。このくり返しで、<strong>形はサイトに残り、判断は途中</strong>です。</p>
 <p>骨格：していたことを、あとから描いた七つの手順でたどり、教え方と残ったものを見て、何のやり方だったのかをふり返ります。</p>
 </div>
 
@@ -34,7 +34,7 @@
 
 この七週間には、概念を一枚ずつ説明するページを作っていきました。ここからは、ページを「丸」、ページどうしの関わりを「線」と呼びます。
 
-手順ごとに、pjdhiro がしていたことと、それを Claude にどう渡したかを見ます。
+手順ごとに、pjdhiro がしていたことを見ます。手順 2 からは、それを Claude にどう渡し、Claude がどう受け取ったかも見ます。
 
 ひと続きの作業が終わると、Claude は経験をそのままは持ち越しません。次に作業を始める Claude に渡るのは、ページ・図・決まりと、決まりから外れたページを知らせるプログラム（検査）に残した分です。
 
@@ -53,7 +53,7 @@
 
 pjdhiro が、七週間より前から長く持っていたのは、重力への好奇心でした。物理でいう、あの重力です。役に立てるために調べていたのではありません。
 
-この好奇心が、サイトの中心にある Love駆動開発につながります。Love駆動開発は、目標や意欲や構想がなぜ生まれるのかを、もう一段探そうとする見方です。pjdhiro が自分の素朴な体験から組み立てたので、素朴体験論と呼んでいます。
+この好奇心が、サイトの中心にある Love駆動開発につながります。Love駆動開発は、目標や意欲や構想がなぜ生まれるのかを、もう一段探そうとする見方です。pjdhiro が自分の素朴な体験から組み立てたので、素朴体験論と呼んでいます。重力とどうつながるのかは、次の章で見ます。
 
 ## 2　コントラストを強める — 「Love は重力のようだ」で、Love駆動開発を切り取った
 
@@ -156,7 +156,7 @@ Claude は、12 月 17 日に一枚ずつ試し、その日のうちに残りの
 
 けれども、翌日に全部のページの線を集めると、「これは、あれの一種」を表す線 18 本のうち、サイトの概念どうしを結んでいたのは 3 本でした。残りの 15 本は、別々の言葉へ伸びていました。これでは、図は増えても、サイトの概念どうしはつながりません。どれとどれを結ぶかという判断は、まだ伝わっていなかったようです。
 
-Claude は、「オブジェクト指向っぽいか」という問いを、書き方の指定として受け取っていました。図の形はそろえても、つながるかは確かめていませんでした。
+「オブジェクト指向っぽいか」という問いは、渡してありました。けれども Claude は、それを書き方の指定として受け取り、図の形はそろえても、つながるかは確かめていませんでした。
 
 そのあとは、一枚を直し、pjdhiro が見て、次へ進む形に戻りました。
 
@@ -168,6 +168,8 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 </details>
 
 <figure class="glow-card reader-figure" data-zoom data-zoom-title="同じ丸に、線を引いたあと"><p class="fig-title"><b>同じ丸に、線を引いたあと</b> <a class="info-i" href="#oj-fig-line" aria-label="図「同じ丸に、線を引いたあと」の読み方"></a></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 450 510" role="img" aria-label="同じ丸のあいだに、線を引いた図"><g stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.8" fill="none"><path d="M118 46L236 36"/><path d="M118 46L208 250"/><path d="M236 36L352 58"/><path d="M352 58L400 400"/><path d="M404 122L330 166"/><path d="M404 122L400 400"/><path d="M408 222L208 250"/><path d="M394 300L318 346"/><path d="M394 300L208 250"/><path d="M318 346L92 446"/><path d="M318 346L208 250"/><path d="M400 400L408 222"/><path d="M400 400L208 250"/><path d="M330 458L400 400"/><path d="M100 316L66 140"/><path d="M100 316L400 400"/><path d="M66 140L208 250"/></g><ellipse cx="118" cy="46" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="118" y="51" text-anchor="middle" font-size="13.5" fill="var(--ink)">安心</text><ellipse cx="236" cy="36" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="236" y="41" text-anchor="middle" font-size="13.5" fill="var(--ink)">不安</text><ellipse cx="352" cy="58" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="352" y="63" text-anchor="middle" font-size="13.5" fill="var(--ink)">防衛</text><ellipse cx="404" cy="122" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="404" y="127" text-anchor="middle" font-size="13.5" fill="var(--ink)">思考</text><ellipse cx="330" cy="166" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="171" text-anchor="middle" font-size="13.5" fill="var(--ink)">推論</text><ellipse cx="408" cy="222" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="408" y="227" text-anchor="middle" font-size="13.5" fill="var(--ink)">止観</text><ellipse cx="394" cy="300" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="394" y="305" text-anchor="middle" font-size="13.5" fill="var(--ink)">構想</text><ellipse cx="318" cy="346" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="318" y="351" text-anchor="middle" font-size="13.5" fill="var(--ink)">デザイン</text><ellipse cx="400" cy="400" rx="38" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="400" y="405" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情処理</text><ellipse cx="330" cy="458" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="330" y="463" text-anchor="middle" font-size="13.5" fill="var(--ink)">感情</text><ellipse cx="206" cy="478" rx="52" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206" y="483" text-anchor="middle" font-size="13.5" fill="var(--ink)">プロジェクト</text><ellipse cx="92" cy="446" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="92" y="451" text-anchor="middle" font-size="13.5" fill="var(--ink)">計画</text><ellipse cx="38" cy="380" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="38" y="385" text-anchor="middle" font-size="13.5" fill="var(--ink)">負債</text><ellipse cx="100" cy="316" rx="45" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="321" text-anchor="middle" font-size="13.5" fill="var(--ink)">知への信頼</text><ellipse cx="42" cy="240" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="42" y="245" text-anchor="middle" font-size="13.5" fill="var(--ink)">抱持</text><ellipse cx="66" cy="140" rx="23" ry="18" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="66" y="145" text-anchor="middle" font-size="13.5" fill="var(--ink)">信頼</text><ellipse cx="208" cy="250" rx="62" ry="27" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.5"/><text x="208" y="255" text-anchor="middle" font-size="15" fill="var(--ink)">Love駆動開発</text></svg></figure>
+
+#### 素直につながらない所
 
 素直につながらない所では、あいだに訳す役を一つ置きます。これがアダプターパターンです。
 
@@ -369,7 +371,7 @@ Claude は、「オブジェクト指向っぽいか」という問いを、書�
 
 <!--PART:第三部|OJT で残ったものと、持ち帰れるもの-->
 
-## 10　どう教えて、何が残ったか — 形は伝わり、判断は途中
+## 10　どう教えて、何が残ったか — 形は残り、判断は途中
 
 <!--OPEN-->
 
@@ -396,7 +398,7 @@ OJT は、実際の仕事をしながら、その仕事を教えることです�
 教える前と後を比べた数は無いので、いま見える範囲で並べます。
 
 <div class="tablefit ks-stack">
-<table><thead><tr><th>すること</th><th>伝わった形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>箱と線の書き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どれを上に置くと、しっくりくるか</td></tr></tbody></table>
+<table><thead><tr><th>すること</th><th>残った形</th><th>途中の判断</th></tr></thead><tbody><tr><td><strong>概念定義</strong><br>それは何か</td><td>ページの章立て。同じ構造のページが増えていった</td><td>一続きのものの、どこを一つと見て切り取るか</td></tr><tr><td><strong>関係記述</strong><br>どう関わるか</td><td>図の描き方</td><td>どれとどれを結ぶか。どの線が、同じことを言っているか</td></tr><tr><td><strong>行き来</strong><br>くり返す・持ち上げる</td><td>目次やカードの並べ方</td><td>どれを上に置くと、しっくりくるか</td></tr></tbody></table>
 </div>
 
 途中の判断も、決まりにできた分は次へ渡ります。「どれとどれを結ぶか」では、8 章の<strong>接続のルール</strong>が、その一つです。
@@ -420,9 +422,9 @@ OJT は、実際の仕事をしながら、その仕事を教えることです�
 
 Love駆動開発とは別に、もう一つ試していることがあります。7 章で例に出した、思考や推論などの能力のページの続きです。能力のうち、ほかの能力を下で支える<strong>土壌のようなもの</strong>を、UML の線から導けるかという問いです。上下の層になるようには、まだうまくつながっていません。
 
-冒頭の問いに戻ると、教え方は、見本と構造を渡し、一枚ずつ作らせて、直すことでした。形は伝わり、判断は、決まりに書けた分から渡っています。
+冒頭の問いに戻ると、教え方は、見本と構造を渡し、一枚ずつ作らせて、直すことでした。形は残り、判断は、決まりに書けた分から残っています。
 
-対話をしたことで、Claude がその場で身に付けるわけではありません。教えたことが残ったのは、サイトのほうです。ページ・図・決まり・検査に書いた分を、次に作業を始める Claude が読んで、続きをします。
+残ったのは、サイトのほうです。対話をしたことで、Claude がその場で身に付けるわけではありません。ページ・図・決まり・検査に書いた分を、次に作業を始める Claude が読んで、続きをします。
 
 ## 11　何のやり方だったのか — 見る所によって、持ち帰れるもの
 
@@ -575,7 +577,7 @@ Love駆動開発とは別に、もう一つ試していることがあります�
 
 #### 本人の言葉と、AI の説明を分ける
 
-- pjdhiro の名前を添えたカードは、本人の言葉です。ほかの文は、Claude が書いた説明です
+- pjdhiro の名前を添えた引用の枠は、本人の言葉です。ほかの文は、Claude が書いた説明です
 - AI のまとめを、本人の言葉として書き戻しません
 
 </details>
