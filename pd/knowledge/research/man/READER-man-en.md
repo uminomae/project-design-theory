@@ -15,7 +15,7 @@ date: 2026-12-29
 
 <p class="reader-summary__title">Overview</p>
 
-At the end of the reader "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)", Claude added what had been unfolded on that page to the manual entry for the function exp. On reading that entry, pjdhiro said this.
+At the end of the page "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)", Claude added what had been unfolded on that page to the manual entry for the function exp. On reading that entry, pjdhiro said this.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I'd like something where you gather descriptions like this and call them up as the man of humankind. It's humor, but wouldn't it be good for an LLM?
 
@@ -33,7 +33,7 @@ When a function is written in the form of a manual entry, default values that ar
 
 <a id="man-howto"></a>Every entry uses the following headings, in this order. Headings that a function does not need are left out, and headings that only that function needs (such as "Period" for exp) are added.
 
-<div class="tablefit">
+<div class="tablefit cols-2">
 
 | Heading | What is written |
 |---|---|
@@ -43,7 +43,7 @@ When a function is written in the form of a manual entry, default values that ar
 | Assumptions (defaults left out) | What is in place without being written in the formula. As long as the function is used only on the plane, nothing goes wrong if it is left unwritten, so ordinary manuals tend not to write it |
 | Examples | The value put in, and the value returned |
 | Where it is used | Situations in which the function has been used |
-| Cautions | Places where it is easily mistaken |
+| Cautions | Points that are easily misread |
 | See also | Functions that are good to look up together |
 | Pages to read in detail | Pages within this site that explain the function |
 
@@ -55,14 +55,14 @@ When a function is written in the form of a manual entry, default values that ar
 
 <a id="man-exp"></a>This is the exponential function for complex numbers. Euler's identity, e<sup>iπ</sup> + 1 = 0, corresponds to the single line saying that when iπ is put into this function, −1 is returned.
 
-This entry takes the form of additions to something that came before. What came before is content written, in separate places, in the longer explanations of mathematical libraries and textbooks (Exp in the Wolfram Language, man exp(3) in C, textbooks of complex analysis and so on). To that was added what was unfolded in the reader "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)". <span class="help-add">The colored lines</span> are the additions.
+This entry takes the form of additions to something that came before. What came before is content written, in separate places, in the longer explanations of mathematical libraries and textbooks (Exp in the Wolfram Language, man exp(3) in C, textbooks of complex analysis and so on). To that was added what was unfolded on the page "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)". <span class="help-add">The colored lines</span> are the additions.
 
 <pre class="help-doc" id="man-exp-doc"><b>exp(z)</b>
   Takes a complex number z and returns e to the power z.
 
   Definition
-    e ≈ 2.71828. For a real number x, e^x is the value that (1 + x/n)^n reaches as n is made larger without end.
-    For a complex number z too, it can be determined as what the same formula, (1 + z/n)^n, leads to.
+    e ≈ 2.71828. For a real number x, e^x is the limit of (1 + x/n)^n as n is made larger without end.
+    For a complex number z too, e^z can be defined as the limit of the same formula, (1 + z/n)^n.
 
   For complex numbers
     If z = a + ib (a and b real), then e^z = e^a (cos b + i sin b).
@@ -100,7 +100,7 @@ This entry takes the form of additions to something that came before. What came 
 <span class="help-add">    e^z is not 0 for any z (because e^z × e^(−z) = 1). The value is always finite.</span>
 
 <span class="help-add">  On a sphere (stereographic projection)</span>
-<span class="help-add">    Place a sphere of radius 1 on the plane at the height of its equator. Map each point of the plane to where the line joining it with the north pole meets the sphere, other than at the north pole. Then</span>
+<span class="help-add">    Take a sphere of radius 1 and a plane that passes through its equator. Map each point of the plane to where the line joining it with the north pole meets the sphere, other than at the north pole. Then</span>
 <span class="help-add">    0 comes to the south pole, and the circle of radius 1 comes to the equator. The one point ∞ added to the plane comes to the north pole.</span>
 <span class="help-add">    Values with a = 0 (the circle of radius 1) go round the equator. As a becomes large without limit in the negative direction (a → −∞), e^z comes closer to 0 (the south pole);</span>
 <span class="help-add">    as a becomes large without limit in the positive direction (a → +∞), it comes closer to ∞ (the north pole). It arrives at neither.</span>
@@ -118,7 +118,7 @@ This entry takes the form of additions to something that came before. What came 
     For complex numbers, (e^z)^w = e^(zw) does not always hold.
     For example, when z = 2πi and w = 1/2, the left side is (e^(2πi))^(1/2) = 1^(1/2),
     and the value ordinarily chosen (the principal value) is 1. The right side is e^(πi) = −1, so they disagree.
-    The complex log in many libraries returns a value for which the number of turns has been fixed as one (the principal value).
+    The complex log in many libraries returns just one of the possible values (the principal value), settling on one choice of how many turns were made.
     The imaginary part of the principal value is greater than −π and at most π.
     In libraries that distinguish signed zeros, coming from the lower side of the negative real axis gives −π.
     log 0 is undefined.
@@ -133,7 +133,7 @@ This entry takes the form of additions to something that came before. What came 
 <p>Pages to read in detail:</p>
 
 - [Euler's formula](euler-formula.html) (in Japanese): explains, in words that can be read with junior high school mathematics, that e<sup>iθ</sup> is the point reached by going a distance θ round the circle of radius 1 (definition and explanation).
-- [What Euler's identity folded up](euler-unfolded-en.html): starting from the question of whether the Zen circle and the unit circle are alike, it takes the unit circle as the base, lines things up again also from the side of quaternions to unfold the identity, and checks the assumptions (the axis of rotation, the order of multiplication, the rotating number that comes back after two turns) and the views on the sphere and on the map. The colored lines of this entry come from here.
+- [What Euler's identity folded up](euler-unfolded-en.html): starting from the question of whether the Zen circle and the unit circle are alike, it starts from the unit circle, then looks at the identity again in terms of quaternions to unfold it, and checks the assumptions (the axis of rotation, the order of multiplication, the rotating number that comes back after two turns) and the views on the sphere and on the map. The colored lines of this entry come from here.
 - [What is an angle?](angle-rotation.html) (in Japanese): a review that reads an angle as an amount of turning.
 - [Reading the Zen circle with high-school math](zen-circle-hs.html) (in Japanese): follows, with high school mathematics only, that the turning is counterclockwise at speed 1 only when the base is e, and the view on the sphere.
 
@@ -184,5 +184,5 @@ console.log("boundary x =", Math.log(Number.MAX_VALUE), Math.exp(709.79));
 <a id="man-todo"></a>The following entries are under construction.
 
 - log(z) (under construction): the inverse function of exp. Values open out by the number of turns made.
-- Repetition of z ↦ z² + c (under construction): the formula that draws Julia sets. The reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential.html)" (in Japanese) uses it.
+- Repetition of z ↦ z² + c (under construction): the formula that draws Julia sets. The page "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html)" uses it.
 - q v q⁻¹ (under construction): the formula that rotates in three dimensions with quaternions.
