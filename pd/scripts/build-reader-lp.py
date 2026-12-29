@@ -2005,6 +2005,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の現状分析手法の目次（工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/reader-shelves/READER-psyche-asis-guide.md",
+        ROOT / "scripts/reader-psyche-asis-guide-template.html",
+        ROOT / "reader/psyche-asis-guide.html",
+        "flow",
+    ),
+    (
         # 英語の短い版（全訳ではない・2026-12-11 pjdhiro の承認）。日本語版に毎回は追いつかない。英訳した日本語版の版はテンプレートに書く
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-en.md",
         ROOT / "scripts/reader-psyche-asis-en-template.html",

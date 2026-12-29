@@ -48,6 +48,7 @@ INNER = {
     "pdSurvey": "物差しを当てて調べた結果を示す",
     "pdSiteGuide": "このサイトを案内する",
     "pdFrameworkMap": "外の枠組みの項目に、このサイトのページを当てる",
+    "pdQuickReference": "図と表で、すぐ引けるようにする",
 }
 
 

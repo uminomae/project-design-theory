@@ -421,6 +421,10 @@
 <rect x="1010" y="1709.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="1722.7" font-size="13" fill="#0f172a">リーダーシップとは</text>
 </a>
+<a class="uml-link" href="leadership-guide.html" aria-label="「リーダーシップの目次」のページへ"><title>「リーダーシップの目次」のページへ</title>
+<rect x="1010" y="1688.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
+<text class="uml-link__name" x="1017" y="1701.7" font-size="13" fill="#0f172a">リーダーシップの目次</text>
+</a>
 <a class="uml-link" href="loss-first.html" aria-label="「何が失われないかを先に伝える」のページへ"><title>「何が失われないかを先に伝える」のページへ</title>
 <rect x="1010" y="1730.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="1743.7" font-size="13" fill="#0f172a">何が失われないかを先に伝える</text>

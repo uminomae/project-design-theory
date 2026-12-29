@@ -4251,6 +4251,22 @@
     }
    ]
   },
+  "reader/psyche-asis-guide.html": {
+   "title": "心の現状分析手法の目次",
+   "image": "assets/ogp/psyche-asis-guide.png",
+   "alt": "「心の現状分析手法の目次」。二つの群を、分かれる線がつなぐ図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "関わる人や自分の、心のいまを見たいとき、早見表、詳しい解説、一つずつの語のうち、どのページから読めばよいのでしょうか。"
+    },
+    {
+     "text": "心の現状分析手法は、人の心のいまの状態を、五つの見方を重ねて見る、pjdhiro のやり方です。どのページをどの段に置くかは、Claude の仮の案です。"
+    }
+   ]
+  },
   "reader/psyche-asis-loop.html": {
    "title": "心の動きを、状態の移り変わりで見る（私の場合）",
    "image": "assets/ogp/psyche-asis-loop.png",

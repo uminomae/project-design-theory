@@ -66,6 +66,11 @@
 <rect x="220.0" y="710" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="380.0" y="745" font-size="18" text-anchor="middle" fill="#0f172a">pdFrameworkMap</text>
 </a>
+<path d="M660.0,738.0 L600.0,738.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#足した型" aria-label="「pdQuickReference」の章へ"><title>「pdQuickReference」の章へ</title>
+<rect x="660.0" y="710" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="745" font-size="18" text-anchor="middle" fill="#0f172a">pdQuickReference</text>
+</a>
 <path d="M590.0,256 L600.0,240 L610.0,256 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="810" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、表の一行ずつ</text>
 </svg>
