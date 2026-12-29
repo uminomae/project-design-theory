@@ -5,7 +5,7 @@
 - クラス：「恐れの種類」
 - 何の一種か（汎化）：「恐れ」
 - 性質（属性）：「型」「レベル」
-- つながり（関連）：「心理的防衛機制」「性格」
+- つながり（関連）：「エニアグラム」「心理的防衛機制」「性格」
 - 区別するもの：「自我の発達段階」
 - 制約：「型を、人の種類と読まない」「レベルを、人の格付けと読まない」「障害の名を、診断と読まない」
 - 下位の組（穴の分け方）：「リソのエニアグラムの型」「パーソナリティ障害の型」「恐れから数え直した穴の種類」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>恐れの種類のクラス図</b> <a class="info-i" href="#fig-protected-holes-definition-props" aria-label="恐れの種類のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-protected-holes-definition" data-zoom data-zoom-title="恐れの種類のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="恐れの種類のクラス図。恐れの種類は、恐れの一種で、守りたい穴のようなものを恐れと呼ぶ。性質は、型（どの穴を守るか）とレベル（守りの重さ。日ごと刻々と動く）。心理的防衛機制（穴に触れると働く）と性格（どの穴を守るかの違い）につながり、自我の発達段階とは別の並びとして区別する。下位の分け方は、リソのエニアグラムの型・パーソナリティ障害の型・恐れから数え直した穴の種類の三つで、網羅も排他もしない。段階の受け取られ方の切り口を実現し、創造の5段階（保留）は注釈に状態を書き、型を人の種類と、レベルを人の格付けと、障害の名を診断と読まない、という制約を持つ。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="恐れの種類のクラス図。恐れの種類は、恐れの一種で、守りたい穴のようなものを恐れと呼ぶ。性質は、型（どの穴を守るか）とレベル（守りの重さ。日ごと刻々と動く）。心理的防衛機制（穴に触れると働く）と性格（どの穴を守るかの違い）につながり、自我の発達段階とは別の並びとして区別する。下位の分け方は、リソのエニアグラムの型・パーソナリティ障害の型・恐れから数え直した穴の種類の三つで、網羅も排他もしない。段階の受け取られ方の切り口を実現し、創造の5段階（保留）は注釈に状態を書き、型を人の種類と、レベルを人の格付けと、障害の名を診断と読まない、という制約を持つ。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="752" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">恐れ</text>
@@ -32,7 +32,7 @@
 <text x="726.4" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="258" x2="1038.6" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="642.9" y="380" width="394.2" height="34.5" fill="#fff1c2"/>
-<text x="659.4" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="659.4" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="642.9" y="416" width="394.2" height="34.5" fill="#fff1c2"/>
 <text x="659.4" y="440" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#恐れの種類を一旦どう定義するか" aria-label="性質「型」の章へ"><title>性質「型」の章へ</title>
@@ -47,27 +47,34 @@
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="138" font-size="16" text-anchor="start" fill="#1d4ed8">守りたい穴のようなものを恐れと呼</text>
 <text x="856" y="158" font-size="16" text-anchor="start" fill="#1d4ed8">ぶ</text>
-<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
+<a class="uml-link" href="enneagram.html" aria-label="エニアグラムのページへ"><title>エニアグラムのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">エニアグラム</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">穴に触れると働く</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">穴の分け方</text>
 <polyline points="230,66.0 476,66.0 641.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="personality.html" aria-label="性格のページへ"><title>性格のページへ</title>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">性格</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">どの穴を守るかの違い</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">穴に触れると働く</text>
 <polyline points="230,150.0 476,150.0 641.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
+<a class="uml-link" href="personality.html" aria-label="性格のページへ"><title>性格のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">性格</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 別の並び</text>
-<polyline points="641.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">どの穴を守るかの違い</text>
+<polyline points="230,234.0 476,234.0 641.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 別の並び</text>
+<polyline points="641.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

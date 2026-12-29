@@ -79,10 +79,10 @@
 <text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1030.0,214 1130,214 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,584 840.0,564.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,548 L848.0,564.0 L832.0,564.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="576" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 層 2 の働き</text>
-<line x1="12" y1="584" x2="1275.0" y2="584" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="584" x2="405.0" y2="618" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,656 840.0,636.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,620 L848.0,636.0 L832.0,636.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="648" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 層 2 の働き</text>
+<line x1="12" y1="656" x2="1275.0" y2="656" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="656" x2="405.0" y2="690" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="「目次」の章へ"><title>「目次」の章へ</title>
 <rect x="275.0" y="690" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="405.0" y="725" font-size="17" text-anchor="middle" fill="#0f172a">目次</text>

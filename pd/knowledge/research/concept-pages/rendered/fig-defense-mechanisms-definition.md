@@ -18,7 +18,7 @@
 <p class="fig-title"><b>心理的防衛機制のクラス図</b> <a class="info-i" href="#fig-defense-mechanisms-definition-props" aria-label="心理的防衛機制のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-defense-mechanisms-definition" data-zoom data-zoom-title="心理的防衛機制のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 877" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心理的防衛機制」のクラスがあります。一般の語「対処の仕組み」の下位に立ちます。性質は、「見え方」（多くは不随意で、本人には見えにくい）、「守り方の並び」（現実を歪める未熟な水準から、成熟した水準まで）、「ゆるみ」（未熟な防衛は、支えや休息でほどけうる）です。メソッドは、「防衛する」（不安や苦痛から心を守る）です。下位の組「防衛の水準」に、「成熟」「神経症的」「未熟」が並びます。つながりの線が、「不安」（防衛と不安の行き来）、「自我の発達段階」（後の段階ほど、成熟した水準）、「性格」（防衛の傾向とも言える）、「感情処理」（処理しきれないものが漏れる）、「心理的安全性」（成熟した防衛の状態と見る）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「防衛を、病気の印と読まない」「防衛を、悪いものとしてだけ読まない」「防衛からいじめの加害への筋を、確かめたものと読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 877" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心理的防衛機制」のクラスがあります。一般の語「対処の仕組み」の下位に立ちます。性質は、「見え方」（多くは不随意で、本人には見えにくい）、「守り方の並び」（現実を歪める未熟な水準から、成熟した水準まで）、「ゆるみ」（未熟な防衛は、支えや休息でほどけうる）です。メソッドは、「防衛する」（不安や苦痛から心を守る）です。下位の組「防衛の水準」に、「成熟」「神経症的」「未熟」が並びます。つながりの線が、「不安」（防衛と不安の行き来）、「自我の発達段階」（後の段階ほど、成熟した水準）、「性格」（防衛の傾向とも言える）、「感情処理」（処理しきれないものが漏れる）、「心理的安全性」（成熟した防衛の状態と見る）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「防衛を、病気の印と読まない」「防衛を、悪いものとしてだけ読まない」「防衛からいじめの加害への筋を、確かめたものと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="877" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">対処の仕組み</text>
@@ -32,7 +32,7 @@
 <text x="625.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="258" x2="1140.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="436" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<text x="558.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="541" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="565" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#防衛機制を一旦どう定義するか" aria-label="性質「見え方」の章へ"><title>性質「見え方」の章へ</title>

@@ -18,9 +18,9 @@
 <p class="fig-title"><b>赦しと救いのクラス図</b> <a class="info-i" href="#fig-forgiveness-salvation-definition-props" aria-label="赦しと救いのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-forgiveness-salvation-definition" data-zoom data-zoom-title="赦しと救いのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 795" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「赦しと救い」のクラスがあります。性質は、「救い」（残る弱りが癒されていく）、「病の根」（自力で保つ・弱さを認めない）、「罪の置き方」（裁く的より、医者の要る病）、「癒しの時」（始まって続き、一度で終わらない）です。メソッドは、「赦す」（罪を相手に負わせずに放つ）です。下位の組「言い方」に、「新約」「アウグスティヌス」「ルター」「キェルケゴール」「パーリ経典とマイモニデス」「『歎異抄』」「ホールとフィンチャム」「新田信也」が並びます。つながりの線が、「Love駆動開発」（弱さの防衛と悪さの防衛）へ伸びます。区別の線が、「和解」（あいだの和解）へ伸びます。読み違えを止める一つの制約の注があります：「謝罪と感謝を、一つの伝統の組と読まない」。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
-<rect width="1440" height="795" fill="#ffffff"/>
-<rect x="622.4" y="110" width="435.2" height="349" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 867" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「赦しと救い」のクラスがあります。性質は、「救い」（残る弱りが癒されていく）、「病の根」（自力で保つ・弱さを認めない）、「罪の置き方」（裁く的より、医者の要る病）、「癒しの時」（始まって続き、一度で終わらない）です。メソッドは、「赦す」（罪を相手に負わせずに放つ）です。下位の組「言い方」に、「新約」「アウグスティヌス」「ルター」「キェルケゴール」「パーリ経典とマイモニデス」「『歎異抄』」「ホールとフィンチャム」「新田信也」が並びます。つながりの線が、「Love駆動開発」（弱さの防衛と悪さの防衛）へ伸びます。区別の線が、「和解」（あいだの和解）へ伸びます。読み違えを止める一つの制約の注があります：「謝罪と感謝を、一つの伝統の組と読まない」。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="867" fill="#ffffff"/>
+<rect x="622.4" y="110" width="435.2" height="421" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">赦しと救い</text>
 <rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -73,10 +73,10 @@
 <text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1057.6,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,495 840.0,475.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,459 L848.0,475.0 L832.0,475.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="487" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="495" x2="1275.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="495" x2="405.0" y2="529" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,567 840.0,547.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,531 L848.0,547.0 L832.0,547.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="559" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="567" x2="1275.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="567" x2="405.0" y2="601" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#新約には二つの場面がある" aria-label="「新約」の章へ"><title>「新約」の章へ</title>
 <rect x="275.0" y="601" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="405.0" y="636" font-size="17" text-anchor="middle" fill="#0f172a">新約</text>

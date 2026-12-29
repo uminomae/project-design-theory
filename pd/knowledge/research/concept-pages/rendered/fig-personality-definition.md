@@ -16,7 +16,7 @@
 <p class="fig-title"><b>性格のクラス図</b> <a class="info-i" href="#fig-personality-definition-props" aria-label="性格のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-personality-definition" data-zoom data-zoom-title="性格のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 696" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「性格」のクラスがあります。性質は、「定義」（持続する特徴と振る舞い）、「働き」（生きることへの適応の仕方）、「形づくるもの」（遺伝・育ち・文化・経験）です。下位の組「言い方」に、「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」が並びます。つながりの線が、「心理的防衛機制」（防衛の傾向とも言える）、「パーソナリティ障害」（型から重さと特性へ）、「エニアグラム」（型で分ける見方の一つ）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 696" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「性格」のクラスがあります。性質は、「定義」（持続する特徴と振る舞い）、「働き」（生きることへの適応の仕方）、「形づくるもの」（遺伝・育ち・文化・経験）です。下位の組「言い方」に、「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」が並びます。つながりの線が、「心理的防衛機制」（防衛の傾向とも言える）、「パーソナリティ障害」（型から重さと特性へ）、「エニアグラム」（型で分ける見方の一つ）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="696" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">性格</text>
@@ -27,7 +27,7 @@
 <text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="642.9" y="356" width="394.2" height="34.5" fill="#fff1c2"/>
-<text x="659.4" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="659.4" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="642.9" y="392" width="394.2" height="34.5" fill="#fff1c2"/>
 <text x="659.4" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>

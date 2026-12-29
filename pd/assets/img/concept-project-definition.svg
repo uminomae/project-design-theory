@@ -45,10 +45,10 @@
 <text class="uml-link__name" x="1299.1" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1124.1,134 1139.1,134 1139.1,148 1163.1,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,148 L1163.1,156.0 L1163.1,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,560 840.0,540.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,524 L848.0,540.0 L832.0,540.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="552" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="560" x2="1275.0" y2="560" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="560" x2="405.0" y2="594" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,632 840.0,612.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,596 L848.0,612.0 L832.0,612.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="624" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="632" x2="1275.0" y2="632" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="632" x2="405.0" y2="666" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#団体の定義に共通すること" aria-label="「PMI」の章へ"><title>「PMI」の章へ</title>
 <rect x="275.0" y="666" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="405.0" y="701" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>

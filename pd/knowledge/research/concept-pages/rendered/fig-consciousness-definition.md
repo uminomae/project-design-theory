@@ -18,9 +18,9 @@
 <p class="fig-title"><b>意識のクラス図</b> <a class="info-i" href="#fig-consciousness-definition-props" aria-label="意識のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-definition" data-zoom data-zoom-title="意識のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）です。メソッドは、「意識を向ける」（止観をやり方にして、自分の考えや感じ、自分の状態を、内から見る）、「意識する」（気づいている（何を指すかは、論ごとに違う））です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）、「止観」（内へ意識を向けるやり方）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。">
-<rect width="1440" height="705" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 777" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「意識」のクラスがあります。性質は、「指すもの」（論ごとに違う）です。メソッドは、「意識を向ける」（止観をやり方にして、自分の考えや感じ、自分の状態を、内から見る）、「意識する」（気づいている（何を指すかは、論ごとに違う））です。下位の組「言い方」に、「感じがあること」「いま上っている中身」「推論や行為に使える状態」「目覚めの度合い」「感情」「自分であるという感じ」「主体が持つ関係」が並びます。つながりの線が、「心と身体の間の仮説」（心と身体の間で起きること）、「生存と信頼の信号」（何で世界を切り取るかの見立て）、「止観」（内へ意識を向けるやり方）へ伸びます。区別の線が、「メタ認知」（自分の状態を見張ること）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「論ごとの「意識」を、同じものと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="777" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="331" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">意識</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -85,10 +85,10 @@
 <text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1030.0,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,405 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="397" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="405" x2="1275.0" y2="405" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="405" x2="405.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,477 840.0,457.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,441 L848.0,457.0 L832.0,457.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="469" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="477" x2="1275.0" y2="477" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="477" x2="405.0" y2="511" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意識はこれまでどう言われてきたか" aria-label="「感じがあること」の章へ"><title>「感じがあること」の章へ</title>
 <rect x="275.0" y="511" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="405.0" y="546" font-size="17" text-anchor="middle" fill="#0f172a">感じがあること</text>

@@ -10,7 +10,7 @@
 <text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="595.4" y="412" width="489.2" height="34.5" fill="#fff1c2"/>
-<text x="611.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<text x="611.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
 <rect x="595.4" y="573" width="489.2" height="34.5" fill="#fff1c2"/>
 <text x="611.9" y="597" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「広さ」の章へ"><title>性質「広さ」の章へ</title>

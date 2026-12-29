@@ -58,10 +58,10 @@
 <text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,214 1155.0,214 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,440 840.0,420.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,404 L848.0,420.0 L832.0,420.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="432" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何を単位に言うか</text>
-<line x1="12" y1="440" x2="1275.0" y2="440" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="440" x2="405.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,512 840.0,492.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,476 L848.0,492.0 L832.0,492.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="504" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何を単位に言うか</text>
+<line x1="12" y1="512" x2="1275.0" y2="512" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="512" x2="405.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#課題の面白さで言うか人が得る満足で言うか" aria-label="「課題の面白さ」の章へ"><title>「課題の面白さ」の章へ</title>
 <rect x="275.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="405.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">課題の面白さ</text>

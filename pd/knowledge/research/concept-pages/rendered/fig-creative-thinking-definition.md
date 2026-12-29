@@ -16,7 +16,7 @@
 <p class="fig-title"><b>創造的思考のクラス図</b> <a class="info-i" href="#fig-creative-thinking-definition-props" aria-label="創造的思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creative-thinking-definition" data-zoom data-zoom-title="創造的思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1055" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造的思考」のクラスがあります。性質は、「向かう先」（新しく、役に立つ考え）、「生まれる過程」（取り組む段と、取り組まない段）、「仕事のスキル」（2032 年の中核スキルの一つ）、「二つの思考」（広げる思考と絞る思考）、「四つの段階」（準備・孵化・ひらめき・検証）です。メソッドは、「考えを生む」（新しく、役に立つ考えへ向かう）、「考えを確かめる」（生んだ考えを評価する）、「考えをよくする」（生んだ考えを直していく）です。下位の組「言い方」に、「ギルフォード」「トーランス」「アマビール」「ボーデン」「心理学辞典」「日本の事典」「世界経済フォーラム」「PISA」が並びます。つながりの線が、「仮説思考」（「生む」段に当たる）、「美」（組み合わせをふるう感覚）、「Love駆動開発」（意図だけで進まない開発と、創造の五段階に並べる見立て）へ伸びます。読み違えを止める三つの制約の注があります：「能力・過程・産物のどれか一つに定義が決まっていると読まない」「思いつく瞬間だけを、創造的思考と読まない」「取り組まない段が、いつも実ると読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1055" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造的思考」のクラスがあります。性質は、「向かう先」（新しく、役に立つ考え）、「生まれる過程」（取り組む段と、取り組まない段）、「仕事のスキル」（2032 年の中核スキルの一つ）、「二つの思考」（広げる思考と絞る思考）、「四つの段階」（準備・孵化・ひらめき・検証）です。メソッドは、「考えを生む」（新しく、役に立つ考えへ向かう）、「考えを確かめる」（生んだ考えを評価する）、「考えをよくする」（生んだ考えを直していく）です。下位の組「言い方」に、「ギルフォード」「トーランス」「アマビール」「ボーデン」「心理学辞典」「日本の事典」「世界経済フォーラム」「PISA」が並びます。つながりの線が、「仮説思考」（「生む」段に当たる）、「美」（組み合わせをふるう感覚）、「Love駆動開発」（意図だけで進まない開発と、創造の五段階に並べる見立て）へ伸びます。読み違えを止める三つの制約の注があります：「能力・過程・産物のどれか一つに定義が決まっていると読まない」「思いつく瞬間だけを、創造的思考と読まない」「取り組まない段が、いつも実ると読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="1055" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="545" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造的思考</text>
@@ -27,7 +27,7 @@
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="614.4" y="468" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<text x="630.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
 <rect x="614.4" y="619" width="451.2" height="34.5" fill="#fff1c2"/>
 <text x="630.9" y="643" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">向かう先 = 新しく、役に立つ考え</text>
