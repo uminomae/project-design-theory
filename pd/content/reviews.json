@@ -3155,6 +3155,15 @@
         "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
+    "uml-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "unmeasured-abilities-en.html": [
       {
         "kind": "ai",
