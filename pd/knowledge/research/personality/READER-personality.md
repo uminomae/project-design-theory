@@ -238,9 +238,11 @@ pjdhiro は、性格を次のように見ています。
 
 - **場**：スクルージは、けちで、人を寄せつけず、貝のように一人です。周りの人も、そういう人だと思っています。長く続いた応じ方が、毎日の土台になっています。
 - **波**：クリスマス・イブの夜に、死んだ仕事仲間の幽霊が現れます。
-- **縁**：昔の自分を見せられます。かつての婚約者は、あなたは世の中を恐れすぎている、と言って去ります。その場面に、今のスクルージが立ち会います。
+- **縁**：昔の自分を見せられます。かつての婚約者は、あなたは世の中を恐れすぎている、と言って去ります。人を遠ざけて自分を守ってきた今のスクルージと、その守り方で失ったものとが、ここで向かい合います。
 - **渦**：まだ来ていない日の、自分の墓の前で、私はもう前の私ではない、と叫びます。前の自分と、これからの自分が、一人の中にいます。
 - **束**：朝になって、スクルージは人を助け、よい友、よい主人になります。それからのスクルージは、クリスマスの祝い方をよく知る人だと言われます。
+
+縁まで行かずに、場へ戻ることもできたのでしょう。初めの幽霊が現れたとき、スクルージは、消化しきれなかった牛肉のかけらかもしれない、と言って、目の前のものを疑っています。
 
 婚約者の言葉をたどると、けちという性格の下に、貧しさを責められることへの恐れが見えてきます。人の性格に困っているときの手がかりは、性格を変えさせることのほかに、その応じ方が何を守ってきたのかを見ることにもあるのかもしれません。
 
@@ -248,7 +250,7 @@ pjdhiro は、性格を次のように見ています。
 
 <details><summary>出典</summary>
 
-出典：Dickens, C. (1843). *A Christmas Carol*（Wikisource の [Stave 1](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_1)・[Stave 2](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_2)・[Stave 4](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_4)・[Stave 5](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_5) で本文を確認。人柄の描写は Stave 1、婚約者の言葉は Stave 2、墓の前は Stave 4、朝からあとは Stave 5）。訳は Claude。
+出典：Dickens, C. (1843). *A Christmas Carol*（Wikisource の [Stave 1](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_1)・[Stave 2](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_2)・[Stave 4](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_4)・[Stave 5](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_5) で本文を確認。人柄の描写と、幽霊を疑う言葉は Stave 1、婚約者の言葉は Stave 2、墓の前は Stave 4、朝からあとは Stave 5）。訳は Claude。
 
 </details>
 

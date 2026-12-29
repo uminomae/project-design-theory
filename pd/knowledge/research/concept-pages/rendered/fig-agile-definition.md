@@ -17,7 +17,7 @@
 <p class="fig-title"><b>アジャイルのクラス図</b> <a class="info-i" href="#fig-agile-definition-props" aria-label="アジャイルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-agile-definition" data-zoom data-zoom-title="アジャイルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アジャイル」のクラスがあります。性質は、「何の名か」（いくつもの開発手法をまとめて呼ぶ名）、「価値の置き方」（計画に従うことより、変化への対応に重く置く）、「根」（くり返して少しずつ作るやり方（反復と増分の開発））です。下位の組「言い方」に、「辞典の一般の語」「百科事典の手法の総称」「宣言の価値」「反復と増分の開発の一つ」「協働の文化」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「竹内と野中の 1986 年の論文」（スクラムの名と組み方の着想のもと）、「進め方のデザイン」（くり返して少しずつ作る側に置く）、「メンバーに合わせた進め方のデザイン」（このサイトで引かれる所）、「プロジェクト手法の適用条件」（手法ごとの合う場を並べる）、「計画」（計画より変化への対応を（宣言））、「プロジェクトマネジメント」（流れの型に反復型を挙げる（APM））へ伸びます。区別の線が、「一つの手法」（いくつもの手法をまとめた名）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「言い方が一つにまとまっていると読まない」「計画を捨てる進め方と読まない」「竹内と野中の論文がソフトウェアの手法を書いたと読まない」「どの案件にも合うと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アジャイル」のクラスがあります。性質は、「何の名か」（いくつもの開発手法をまとめて呼ぶ名）、「価値の置き方」（計画に従うことより、変化への対応に重く置く）、「根」（くり返して少しずつ作るやり方（反復と増分の開発））です。下位の組「言い方」に、「辞典の一般の語」「百科事典の手法の総称」「宣言の価値」「反復と増分の開発の一つ」「協働の文化」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「竹内と野中の 1986 年の論文」（スクラムの名と組み方の着想のもと）、「進め方のデザイン」（くり返して少しずつ作る側に置く）、「メンバーに合わせた進め方のデザイン」（このサイトで引かれる所）、「プロジェクト手法の適用条件」（手法ごとの合う場を並べる）、「計画」（計画より変化への対応を（宣言））、「プロジェクトマネジメント」（流れの型に反復型を挙げる（APM））へ伸びます。区別の線が、「一つの手法」（いくつもの手法をまとめた名）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「言い方が一つにまとまっていると読まない」「計画を捨てる進め方と読まない」「竹内と野中の論文がソフトウェアの手法を書いたと読まない」「どの案件にも合うと読まない」。">
 <rect width="1440" height="872" fill="#ffffff"/>
 <rect x="546.4" y="127.0" width="587.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="171.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">アジャイル</text>
@@ -89,10 +89,11 @@
 </a>
 <polyline points="1133.6,171.0 1162.6,171.0 1162.6,62 1188.6,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1188.6 100H1408.0L1420.0 112V144H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1303.6" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1188.6" y="100" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1303.6" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1303.6" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1133.6,171.0 1162.6,171.0 1162.6,122 1188.6,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1133.6,151.0 1148.6,151.0 1148.6,128 1172.6,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,128 L1172.6,136.0 L1172.6,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,476 840.0,389.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,373.0 L848.0,389.0 L832.0,389.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>

@@ -18,7 +18,7 @@
 <p class="fig-title"><b>重力の井戸のクラス図</b> <a class="info-i" href="#fig-gravity-well-definition-props" aria-label="重力の井戸のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-gravity-well-definition" data-zoom data-zoom-title="重力の井戸のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 932" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「重力の井戸」のクラスがあります。一般の語「模式図」の下位に立ちます。性質は、「くぼみの深さ」（重力ポテンシャル）、「中心は動かない」（周りを回している）、「中心は何もないかに見える」（回すのは場の形）、「中心は自分から見えない」（見ている点は視野に無い）です。つながりの線が、「Love駆動開発」（見えない駆動源を考えるのに借りる）、「愛と重力の類似」（中心の三つの性質を愛に当てる）へ伸びます。区別の線が、「ブラックホール」（ほかの中心）へ伸びます。実例は「図A 重力」「図B 愛」です。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「空間が下へへこんでいると読まない」「太陽が宇宙で静止していると読まない」「太陽の中心が空っぽだと読まない」「Love と重力が同じ法則に従うとは言わない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 932" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「重力の井戸」のクラスがあります。一般の語「模式図」の下位に立ちます。性質は、「くぼみの深さ」（重力ポテンシャル）、「中心は動かない」（周りを回している）、「中心は何もないかに見える」（回すのは場の形）、「中心は自分から見えない」（見ている点は視野に無い）です。つながりの線が、「Love駆動開発」（見えない駆動源を考えるのに借りる）、「愛と重力の類似」（中心の三つの性質を愛に当てる）へ伸びます。区別の線が、「ブラックホール」（ほかの中心）へ伸びます。実例は「図A 重力」「図B 愛」です。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める四つの制約の注があります：「空間が下へへこんでいると読まない」「太陽が宇宙で静止していると読まない」「太陽の中心が空っぽだと読まない」「Love と重力が同じ法則に従うとは言わない」。">
 <rect width="1440" height="932" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">模式図</text>
@@ -70,15 +70,17 @@
 <text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» ほかの中心</text>
 <polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,234 1169.0,234 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,214 1155.0,214 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,234 1169.0,234 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,214 1155.0,214 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <text x="490.0" y="572" font-size="16" text-anchor="start" fill="#334155">実例</text>
 <rect x="490.0" y="586" width="330" height="112" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="655.0" y="618" font-size="19" text-anchor="middle" fill="#0f172a">図A 重力 : 重力の井戸</text>
