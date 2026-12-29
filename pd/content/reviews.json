@@ -2750,6 +2750,15 @@
         "base_version": "1.002"
       }
     ],
+    "via-vulnerability-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "f077cf3cdf2ec406b66fac8720906371fdc04e93",
+        "version": "f077cf3cd",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "via-vulnerability.html": [
       {
         "kind": "ai",
