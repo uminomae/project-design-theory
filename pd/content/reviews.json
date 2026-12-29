@@ -2719,6 +2719,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "talent-management-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "thinking-dispositions.html": [
       {
         "kind": "ai",
