@@ -29,7 +29,7 @@ The list of pages that look at what has been counted as cognitive ability is in 
 
 <a id="um-thinking-intelligence"></a>"[Contents: Cognitive Abilities](cognitive-abilities-en.html#ca-thinking-intelligence)" places thinking and intelligence as overlapping but not the same. This chapter looks at how the two have been treated side by side.
 
-Chapter 7 of *Psychology 2e* (OpenStax), one of the introductory textbooks for universities, treats thinking and intelligence side by side in one chapter. The opening of the chapter asks what intelligence is and how it differs from person to person, and writes that thinking and intelligence are studied in this chapter. The order of the chapter's six sections is looked at in the [chapter on psychology](thinking.html#th-psychology) (in Japanese) of "What Is Thinking".
+Chapter 7 of *Psychology 2e* (OpenStax), one of the introductory textbooks for universities, treats thinking and intelligence side by side in one chapter. The opening of the chapter asks what intelligence is and how it differs from person to person, and writes that thinking and intelligence are studied in this chapter. The order of the chapter's six sections is looked at in the [chapter on psychology](thinking-en.html#th-psychology) of "What Is Thinking".
 
 The psychologists Stanovich and West wrote in an article of 2014 that intelligence, as it is ordinarily measured, leaves out important domains of cognition, that is, domains of thinking itself. They report that the size (absolute value) of the correlations between intelligence and tasks of probabilistic reasoning and scientific reasoning was roughly in the range of .20 to .35, and write that with correlations of this size, large discrepancies can occur between intelligence and rationality.
 

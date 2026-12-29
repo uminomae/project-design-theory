@@ -126,6 +126,9 @@
   "reader/blind-men-elephant.html": [
    "class"
   ],
+  "reader/boundary-objects-ai-en.html": [
+   "interface"
+  ],
   "reader/boundary-objects-ai.html": [
    "interface"
   ],
@@ -164,6 +167,9 @@
   ],
   "reader/competency-frameworks.html": [
    "results"
+  ],
+  "reader/comprehension-debt-term-en.html": [
+   "class"
   ],
   "reader/comprehension-debt-term.html": [
    "class"
@@ -219,6 +225,9 @@
   "reader/creative-thinking.html": [
    "class"
   ],
+  "reader/debt-shapes-en.html": [
+   "interface"
+  ],
   "reader/debt-shapes.html": [
    "interface"
   ],
@@ -249,6 +258,9 @@
   "reader/defense-mechanisms.html": [
    "class"
   ],
+  "reader/design-en.html": [
+   "class"
+  ],
   "reader/design-patterns-en.html": [
    "class"
   ],
@@ -274,6 +286,9 @@
    "class"
   ],
   "reader/dita.html": [
+   "class"
+  ],
+  "reader/effectuation-en.html": [
    "class"
   ],
   "reader/effectuation.html": [
@@ -327,10 +342,16 @@
   "reader/euler-formula.html": [
    "class"
   ],
+  "reader/euler-unfolded-en.html": [
+   "class"
+  ],
   "reader/euler-unfolded.html": [
    "class"
   ],
   "reader/executive-functions.html": [
+   "class"
+  ],
+  "reader/falling-en.html": [
    "class"
   ],
   "reader/falling.html": [
@@ -377,6 +398,9 @@
   ],
   "reader/holding.html": [
    "class"
+  ],
+  "reader/human-information-processing-en.html": [
+   "interface"
   ],
   "reader/human-information-processing.html": [
    "interface"
@@ -447,6 +471,9 @@
   "reader/julia-potential.html": [
    "class"
   ],
+  "reader/julia-set-en.html": [
+   "class"
+  ],
   "reader/julia-set.html": [
    "class"
   ],
@@ -470,6 +497,9 @@
   ],
   "reader/knowledge-type.html": [
    "class"
+  ],
+  "reader/kousou-guide-en.html": [
+   "operations"
   ],
   "reader/kousou-guide.html": [
    "operations"
@@ -573,6 +603,9 @@
   "reader/looking-closer.html": [
    "class"
   ],
+  "reader/loss-first-en.html": [
+   "operations"
+  ],
   "reader/loss-first.html": [
    "operations"
   ],
@@ -590,6 +623,9 @@
   ],
   "reader/love-trajectory.html": [
    "instances"
+  ],
+  "reader/man-en.html": [
+   "interface"
   ],
   "reader/man.html": [
    "interface"
@@ -732,10 +768,16 @@
   "reader/project.html": [
    "class"
   ],
+  "reader/protected-holes-en.html": [
+   "class"
+  ],
   "reader/protected-holes.html": [
    "class"
   ],
   "reader/psyche-asis-en.html": [
+   "operations"
+  ],
+  "reader/psyche-asis-loop-en.html": [
    "operations"
   ],
   "reader/psyche-asis-loop.html": [
@@ -772,6 +814,9 @@
    "class"
   ],
   "reader/psychological-well-being.html": [
+   "class"
+  ],
+  "reader/quantum-field-theory-en.html": [
    "class"
   ],
   "reader/quantum-field-theory.html": [
@@ -825,7 +870,13 @@
   "reader/service12-lib.html": [
    "operations"
   ],
+  "reader/shadow-en.html": [
+   "class"
+  ],
   "reader/shadow.html": [
+   "class"
+  ],
+  "reader/shape-of-debt-en.html": [
    "class"
   ],
   "reader/shape-of-debt.html": [
@@ -912,6 +963,9 @@
   "reader/state-loop.html": [
    "class"
   ],
+  "reader/structural-similarity-en.html": [
+   "class"
+  ],
   "reader/structural-similarity.html": [
    "class"
   ],
@@ -922,6 +976,9 @@
    "class"
   ],
   "reader/surrounding-power.html": [
+   "class"
+  ],
+  "reader/survival-trust-signals-en.html": [
    "class"
   ],
   "reader/survival-trust-signals.html": [
@@ -954,6 +1011,9 @@
   "reader/thinking-dispositions.html": [
    "class"
   ],
+  "reader/thinking-en.html": [
+   "class"
+  ],
   "reader/thinking.html": [
    "class"
   ],
@@ -963,11 +1023,17 @@
   "reader/three-axes.html": [
    "class"
   ],
+  "reader/time-en.html": [
+   "class"
+  ],
   "reader/time.html": [
    "class"
   ],
   "reader/to-james.html": [
    "instances"
+  ],
+  "reader/trust-en.html": [
+   "class"
   ],
   "reader/trust-interpersonal-en.html": [
    "interface"
@@ -982,6 +1048,9 @@
    "class"
   ],
   "reader/uml.html": [
+   "class"
+  ],
+  "reader/unconscious-en.html": [
    "class"
   ],
   "reader/unconscious.html": [
@@ -1043,6 +1112,9 @@
   ],
   "reader/what-is-service-design-12.html": [
    "class"
+  ],
+  "reader/witness-and-code-en.html": [
+   "interface"
   ],
   "reader/witness-and-code.html": [
    "interface"

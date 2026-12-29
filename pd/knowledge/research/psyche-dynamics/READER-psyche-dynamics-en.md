@@ -190,7 +190,7 @@ Applying it is on hold. The place where forces collide looks similar to the edge
 |---|---|
 | [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It looks at psychodynamics with three axes: badness and weakness, defense and control, self and other |
 | [What Are State Transitions of the Mind?](state-loop-en.html) | Looks at how the balance of forces changes and the state shifts |
-| [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop.html) (in Japanese; under construction) | A method that follows, in one situation, how things might move next |
+| [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) | A method that follows, in one situation, how things might move next |
 | [What Is Emotion](emotion.html#emo-drive) (in Japanese) | What pushes an emotion that is just being born into its next movement |
 
 </div>

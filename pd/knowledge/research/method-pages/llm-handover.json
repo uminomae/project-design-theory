@@ -448,6 +448,18 @@
           "href": "#pal-stages"
         }
       ]
+    },
+    "psyche-asis-loop-en.html": {
+      "lang": "en",
+      "items": [
+        "Separate the person's method from Claude's proposal: the five views are pjdhiro's method. The correspondence with the five values, the four steps and the order of seven are Claude's proposals; do not cite them as pjdhiro's procedure.",
+        "Do not use it for diagnosis: the names of the states that come out, and where they may shift, are provisional readings. Do not settle what is in a real person's mind from this page alone.",
+        "Do not decide the five values from the impression of the words: for fear and grip, read the explanations linked in the table before applying them. For a value that is not known, write \"cannot be read\".",
+        {
+          "text": "Do not fold the readings at each stage into one: \"[[How might this way of doing things be read, depending on the stage of development?]]\" is under construction. Until it is written, do not fill it in by conjecture.",
+          "href": "#pal-stages"
+        }
+      ]
     }
   }
 }

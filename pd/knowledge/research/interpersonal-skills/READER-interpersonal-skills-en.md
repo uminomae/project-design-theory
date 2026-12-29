@@ -69,7 +69,7 @@ Lined up here are pages about noticing within oneself, and sensing between onese
 Lined up here are pages about what the mind protects itself from, and how.
 
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): looks at the movements by which the mind protects itself, by what it protects itself from and how it does so.
-- [What Are the Kinds of Fear?](protected-holes.html) (in Japanese): looks at what the mind fears when it goes into protection, as differences in the weak places it tries to protect.
+- [What Are the Kinds of Fear?](protected-holes-en.html): looks at what the mind fears when it goes into protection, as differences in the weak places it tries to protect.
 - [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html): looks at how, when the stage differs, what the mind tries to protect and its way of protecting show up differently.
 - [What Is Anxiety?](anxiety.html) (in Japanese): looks at anxiety as something that wells up where protection comes off.
 
@@ -88,10 +88,10 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Trust and *anshin* can be written about separately, but perhaps cannot be cut apart
 
-- [What Is Trust?](trust.html) (in Japanese): looks at trust as a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where one can be hurt, expecting that they will do no harm.
+- [What Is Trust?](trust-en.html): looks at trust as a stance of the mind in which, amid uncertainty, one entrusts to the other person a place where one can be hurt, expecting that they will do no harm.
 - [What Is *Anshin*?](anshin.html) (in Japanese): looks at how *anshin* (reassurance) becomes both a foothold for loosening protection and a working that hardens it.
 - [What Is Psychological Safety](psychological-safety-en.html): looks at whether people on a team can say what they think, from the viewpoint of anxiety and defense.
-- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust.html#信頼と似た感じはなぜ見分けにくいのか)" of "What Is Trust?" (in Japanese): tell trust apart from similar feelings such as expectation, faith and idealization.
+- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?" (in Japanese): tell trust apart from similar feelings such as expectation, faith and idealization.
 
 </div>
 
@@ -108,7 +108,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 - [What Are Developmental Stages?](developmental-stages-en.html): thinks about why the same words come across differently from the stage of development of the person receiving them.
 - [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese): tables that infer, word by word, how each may be received at each stage.
-- [What Are the Kinds of Fear?](protected-holes.html) (in Japanese): what the person receiving fears when they go into protection.
+- [What Are the Kinds of Fear?](protected-holes-en.html): what the person receiving fears when they go into protection.
 - [What Is the Enneagram?](enneagram-en.html): the root fear and root wish for each type of person receiving.
 - [Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html) (in Japanese): an exploration that tries connecting stages and personality types through the word fear.
 - [What Is Empathy?](empathy.html) (in Japanese): words that have pointed to sensing the other person's mind.
@@ -142,8 +142,8 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols, which runs alongside emotional processing.
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): the movements by which the mind protects itself.
 - [What Is *Anshin*?](anshin.html) (in Japanese): *anshin*, which becomes both a foothold for loosening protection and a working that hardens it.
-- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust.html#信頼と似た感じはなぜ見分けにくいのか)" of "What Is Trust?" (in Japanese): trust, and similar feelings such as expectation, faith and idealization.
-- The chapter "[What outlines do trust and *anshin* show?](trust.html#信頼と安心はどんな輪郭に見えるか)" of "What Is Trust?" (in Japanese), and the chapter "[How do trust and psychological safety differ?](psychological-safety-en.html#how-do-trust-and-psychological-safety-differ)" of "What Is Psychological Safety": where trust, *anshin* and psychological safety can be written about separately.
+- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?" (in Japanese): trust, and similar feelings such as expectation, faith and idealization.
+- The chapter "[What outlines do trust and *anshin* show?](trust-en.html#what-outlines-do-trust-and-reassurance-show)" of "What Is Trust?" (in Japanese), and the chapter "[How do trust and psychological safety differ?](psychological-safety-en.html#how-do-trust-and-psychological-safety-differ)" of "What Is Psychological Safety": where trust, *anshin* and psychological safety can be written about separately.
 
 </div>
 

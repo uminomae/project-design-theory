@@ -131,7 +131,7 @@ On this site, three kinds of talk about design patterns overlap.
 
 - **Arranging content:** This is about knowledge management. The writer uses them to decide the role of a page. A contents page is a Facade, and a page that connects a general concept or an outside theory is an Adapter.
 - **Programs:** This is about coding. The writer assembles pages and makes the screen work. The small pop-up window has the same form as Proxy.
-- **The theory and its methods:** This is about the reader consulting this site like a book of design patterns. The reader reads names such as "[What Is the Shape of Debt?](shape-of-debt.html)" (in Japanese), given to things that come up again and again.
+- **The theory and its methods:** This is about the reader consulting this site like a book of design patterns. The reader reads names such as "[What Is the Shape of Debt?](shape-of-debt-en.html)", given to things that come up again and again.
 
 How to tell the three apart, with actual examples, is in "[Three viewpoints that are easily mixed up](site-design-patterns-en.html#sdp-views)".
 

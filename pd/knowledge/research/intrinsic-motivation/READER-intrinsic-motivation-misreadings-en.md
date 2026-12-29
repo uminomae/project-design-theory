@@ -131,7 +131,7 @@ The label tells us neither where the movement came from nor what will happen to 
 
 #### People who seem to shine while holding down a sense of inferiority
 
-Psychoanalysis has called the move of seeing another person as larger and higher than they are idealization ("[How do idealization and trust differ?](trust.html#理想化と信頼はどう違うのか)", in Japanese). Laying oneself over such a person or image is here called identification.
+Psychoanalysis has called the move of seeing another person as larger and higher than they are idealization ("[How do idealization and trust differ?](trust-en.html#how-do-idealization-and-trust-differ)"). Laying oneself over such a person or image is here called identification.
 
 - **How the person feels it**: if the sense of inferiority is held down, the person may feel only that they like it, enjoy it and are absorbed in it
 - **In the sentence of the definition, it goes outside**: the form of moving in order to keep one's own worth, or to obtain pride, is called introjection and is counted as extrinsic motivation

@@ -89,7 +89,7 @@ What has been said of creation, and the history of the word, are set out in "[De
 - **Now**: in a paper in 2017 Johnsen and Sørensen write that the idea of the entrepreneur as a unique person with special abilities, though it has been criticized, remains widespread in social media and popular culture. Reading the autobiography of a well-known entrepreneur, the two saw it as having become a religious story in which the entrepreneur takes on the role of the rescuer in a crisis.
 - **Back to the original meaning**: "Is this person admirable?" and "What uncertain thing is this person taking on?" can be asked separately. Moving quickly on the opportunity at hand, and making money by using people skillfully, both come back into the story of the entrepreneur.
 
-How ways of seizing opportunities and of dealing with people overlap with the descriptions of developmental stages is looked at in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)". That results harmful to society can also come about is in "[What Is Effectuation?](effectuation.html#ef-dark)" (in Japanese).
+How ways of seizing opportunities and of dealing with people overlap with the descriptions of developmental stages is looked at in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)". That results harmful to society can also come about is in "[What Is Effectuation?](effectuation-en.html#ef-dark)".
 
 ## What comes into view when they are lined up
 

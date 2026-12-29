@@ -56,7 +56,7 @@ The same person is being asked the same thing. It is hard to think that ability 
 <tr><td><b>Grip</b> (level)</td><td>How strongly one is in the grip of that protecting. The stronger it is, the more defensive, reactive and automatic one becomes; the weaker it is, the looser</td><td>Goes up and down from day to day and from moment to moment</td></tr>
 </tbody></table></div></div>
 
-pjdhiro reads the combination of type and level not as a kind of person but as a present state ("[What are the kinds of fear?](protected-holes.html)", in Japanese). This page uses this as its definition of a state of the mind.
+pjdhiro reads the combination of type and level not as a kind of person but as a present state ("[What are the kinds of fear?](protected-holes-en.html)"). This page uses this as its definition of a state of the mind.
 
 <div class="reader-lead" id="sl-definition"><span class="reader-lead__label">Provisional definition</span>
 <p><b>A state of the mind</b> is which fear is showing, and with how strong a grip.</p>
@@ -66,7 +66,7 @@ pjdhiro reads the combination of type and level not as a kind of person but as a
 
 Fear and grip are the core, taken from the method. However, "answering smoothly" and "being at a loss for words" sometimes cannot be told apart by the strength of the grip alone. So the power to hold up (tolerance), the load that falls (pressure), and outside resources such as people and opportunities (support) are looked at together with them.
 
-If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop.html#pal-core)" (in Japanese, under construction), and how the five were decided on is in "[How the properties of a state were decided](project-pattern-state.html#pps-props)" (in Japanese, under construction).
+If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-core)" (in Japanese, under construction), and how the five were decided on is in "[How the properties of a state were decided](project-pattern-state.html#pps-props)" (in Japanese, under construction).
 
 That the mind moves as many forces struggle with one another is called [psychodynamics](psyche-dynamics-en.html). Even while forces are struggling, there are times when the way of responding does not change. The point where the balance changes and even the way of responding changes is what this page calls "shifting". What moves over a short time is mainly the strength of the grip.
 
@@ -74,7 +74,7 @@ When there are two or more things a person wants to protect, the grip, too, is l
 
 There is no need to assign a level number. What is looked at is whether the way of responding in the same situation has become heavier than before.
 
-The sources for this way of writing, with types, levels, and movement from day to day, are in "[What Is the Enneagram](enneagram.html#型の中の健全さの九つのレベル)" and "[What are the kinds of fear?](protected-holes.html)" (both in Japanese).
+The sources for this way of writing, with types, levels, and movement from day to day, are in "[What Is the Enneagram](enneagram.html#型の中の健全さの九つのレベル)" and "[What are the kinds of fear?](protected-holes-en.html)" (both in Japanese).
 
 ### Giving names to states
 
@@ -117,7 +117,7 @@ Protecting is not a bad state. "[What Are Psychological Defense Mechanisms](defe
 
 The name of a state is given to a way of responding that continues within the span that was decided. If the same way of responding is seen at two points apart from each other, it is taken to be continuing. A moment's anger or hesitation does not determine the state over a large span, but it is a clue to what is happening.
 
-The way of deciding a span and looking in order is in "[Looking quickly, on the spot](psyche-asis-loop.html#pal-quick)" (in Japanese, under construction).
+The way of deciding a span and looking in order is in "[Looking quickly, on the spot](psyche-asis-loop-en.html#pal-quick)" (in Japanese, under construction).
 
 Within a short movement, too, a similar shape can sometimes be seen: being shaken, holding, and starting to move again. pjdhiro sees similar shapes as appearing [nested, in large and small spans](creation-framework-en.html#cf-scale). Because the shapes are similar, things of different spans become easy to mistake for one another.
 
@@ -141,7 +141,7 @@ How one person passes through the states is traced, using *Run, Melos!* and *Fri
 
 What is counted under pressure and tolerance is in "[holes, pressure, tolerance](psyche-asis-en.html#pa-load)". The item name support does not appear in the method. It was read as corresponding to what is written there as the power to let the load go outside, and as opportunities for recovery.
 
-There are also things that do not fit fully into the three. An example is moving by [being drawn](falling.html) (in Japanese), as with curiosity or falling in love. It cannot be said for certain to be either pressure or support.
+There are also things that do not fit fully into the three. An example is moving by [being drawn](falling-en.html), as with curiosity or falling in love. It cannot be said for certain to be either pressure or support.
 
 ### The conditions at the fork — a similar shape seen in the theories of three people
 
@@ -219,9 +219,9 @@ The broken lines in the figure are places where Claude has extended to the movem
 <a id="sl-time"></a>The speed of movement differs with what is being looked at.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>What is looked at</th><th>How fast it moves</th><th>Page with more detail</th></tr></thead><tbody>
-<tr><td>Strength of the grip</td><td>Goes up and down from day to day and from moment to moment</td><td><a href="protected-holes.html">What are the kinds of fear?</a> (in Japanese)</td></tr>
+<tr><td>Strength of the grip</td><td>Goes up and down from day to day and from moment to moment</td><td><a href="protected-holes-en.html">What are the kinds of fear?</a></td></tr>
 <tr><td>Stage of ego development</td><td>The level one can ordinarily use stably. It can go forward, and it can also go back</td><td><a href="developmental-stages.html">What Are Developmental Stages</a> (in Japanese)</td></tr>
-<tr><td>Type of personality (kind of fear)</td><td>It is written that the basic type does not change to another</td><td><a href="protected-holes.html">What are the kinds of fear?</a> (in Japanese)</td></tr>
+<tr><td>Type of personality (kind of fear)</td><td>It is written that the basic type does not change to another</td><td><a href="protected-holes-en.html">What are the kinds of fear?</a></td></tr>
 </tbody></table></div></div>
 
 The section "[Stages and states](developmental-stages.html#段階と状態)" (in Japanese) gives the view that states move back and forth regardless of the stage of development. The grip moves even over a short time, but it also seems possible for protecting, or for holding, to continue for many years.
@@ -236,7 +236,7 @@ The section "[Stages and states](developmental-stages.html#段階と状態)" (in
 
 If they are written mixed together, even what one ended up in looks as if it had been done on purpose. So one tries writing "doing" in the upper row and "ending up" in the lower row. Places where one of them stops the other, or sets it moving, may come into view.
 
-They are separated to make them easier to see. Both are happening to the same one person. Even what the person themselves ended up in can look, to those around, like something the person is doing ("[What Is Falling](falling.html)", in Japanese). What cannot be said to be either is placed between the two rows.
+They are separated to make them easier to see. Both are happening to the same one person. Even what the person themselves ended up in can look, to those around, like something the person is doing ("[What Is Falling](falling-en.html)"). What cannot be said to be either is placed between the two rows.
 
 ### Seeing resources behind pressure, tolerance and support
 
@@ -282,8 +282,8 @@ Besides people, things have effects too. It does not seem that things directly d
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Thing</th><th>Where it has an effect</th><th>Clue</th></tr></thead><tbody>
 <tr><td>News that goes against expectations</td><td>Being shaken begins</td><td><a href="psychological-safety-en.html#1995-schein-looks-back-on-lewin">What Is Psychological Safety</a></td></tr>
-<tr><td>Hunger</td><td>One is shaken more, and it sometimes looks like the other person's fault</td><td><a href="survival-trust-signals.html">Signals of Survival and Trust</a> (in Japanese)</td></tr>
-<tr><td>Money for which the amount one can afford to lose was decided in advance</td><td>Even if one misses, one can try the next thing, and one can go on holding</td><td><a href="effectuation.html">Effectuation</a> (in Japanese)</td></tr>
+<tr><td>Hunger</td><td>One is shaken more, and it sometimes looks like the other person's fault</td><td><a href="survival-trust-signals-en.html">Signals of Survival and Trust</a></td></tr>
+<tr><td>Money for which the amount one can afford to lose was decided in advance</td><td>Even if one misses, one can try the next thing, and one can go on holding</td><td><a href="effectuation-en.html">Effectuation</a></td></tr>
 <tr><td>Time to spare</td><td>One can be nearby and give support</td><td><a href="nonaka-complement-en.html">A page that reads Nonaka's theory</a></td></tr>
 <tr><td>An approaching deadline</td><td>There is an explanation that the team closes up and it becomes hard to reopen the discussion</td><td><a href="psychological-safety-en.html#stages-of-psychological-safety">What Is Psychological Safety</a></td></tr>
 <tr><td>Meals and rest</td><td>They work on the side where the protection comes undone</td><td><a href="defense-mechanisms.html">What Are Psychological Defense Mechanisms</a> (in Japanese)</td></tr>
@@ -322,9 +322,9 @@ These are subjects tried against the view. They are only seen as similar; it is 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Subject</th><th>Shaken</th><th>Protecting</th><th>Holding</th><th>Changing (the loosening movement)</th></tr></thead><tbody>
 <tr><td><a href="acceptance-names.html#現実逃避から腹に落ちるまで">Acceptance</a> (in Japanese)</td><td>Feeling frustration and sadness</td><td>Denying it, trying not to see it</td><td>Pointing at it while feeling it</td><td>It has sunk in, down to the gut</td></tr>
 <tr><td><a href="asis-tobe-loops.html#いつ方法のほうを見直すか">Reviewing the way of doing things</a> (in Japanese)</td><td>It does not sit right</td><td>Going on while it does not fit</td><td>Holding the sense that something is off, as a question</td><td>Reviewing the way of doing things and fixing it</td></tr>
-<tr><td><a href="trust.html">When expectations are betrayed</a> (in Japanese)</td><td>Despairing</td><td>Blaming others</td><td>Empty</td><td>Accepting</td></tr>
-<tr><td><a href="debt-shapes.html">A gap that was put off</a> (in Japanese)</td><td>It comes to the surface in a situation where pressure falls</td><td>Putting it off</td><td>Empty</td><td>Taking the trouble to remake it</td></tr>
-<tr><td><a href="falling.html">Falling in love</a> (in Japanese)</td><td>Empty</td><td>Empty</td><td>Empty</td><td>By the time one notices, one is in love</td></tr>
+<tr><td><a href="trust-en.html">When expectations are betrayed</a></td><td>Despairing</td><td>Blaming others</td><td>Empty</td><td>Accepting</td></tr>
+<tr><td><a href="debt-shapes-en.html">A gap that was put off</a></td><td>It comes to the surface in a situation where pressure falls</td><td>Putting it off</td><td>Empty</td><td>Taking the trouble to remake it</td></tr>
+<tr><td><a href="falling-en.html">Falling in love</a></td><td>Empty</td><td>Empty</td><td>Empty</td><td>By the time one notices, one is in love</td></tr>
 </tbody></table></div></div>
 
 ### Points that are easy to mistake
@@ -349,7 +349,7 @@ To try it in a situation of one's own, one can ask the following three questions
 2. Do the people nearby seem able to go on holding while shaken? Do they have enough time and rest?
 3. Among the things that may happen next, which can be checked?
 
-For writing out one case oneself, and for looking at examples that have been written out, "[A design pattern for projects: State](project-pattern-state.html)" (in Japanese, under construction) can be used. For looking at it as a continuation of current state analysis of the mind, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop.html)" (in Japanese, under construction) can be used. For choosing from what is troubling you, there is "[A guide to the pages on states of mind](state-loop-guide.html)" (in Japanese, under construction).
+For writing out one case oneself, and for looking at examples that have been written out, "[A design pattern for projects: State](project-pattern-state.html)" (in Japanese, under construction) can be used. For looking at it as a continuation of current state analysis of the mind, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (in Japanese, under construction) can be used. For choosing from what is troubling you, there is "[A guide to the pages on states of mind](state-loop-guide.html)" (in Japanese, under construction).
 
 The same questions can also be handed over when consulting an AI. In that case, add "Do not settle on one state" and "Do not make up paths that are not written".
 
@@ -359,7 +359,7 @@ The same questions can also be handed over when consulting an AI. In that case, 
 
 - **Making a transition**: the balance of forces changes, and the way of responding becomes different from before.
 
-This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling.html), in Japanese). There is no how-to for it.
+This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling-en.html)). There is no how-to for it.
 
 ## How might it be received, depending on the stage of development?
 

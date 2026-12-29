@@ -24,7 +24,7 @@
 <polyline points="640.4,70 640.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M632.4,94.0 L640.4,110 L648.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="650.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#物理と構造はどこまで似ているか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
+<a class="uml-link" href="#一つの感じの下に見えない層がある" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">問い = 心と物理はどこまで同じ構造か</text>
 </a>

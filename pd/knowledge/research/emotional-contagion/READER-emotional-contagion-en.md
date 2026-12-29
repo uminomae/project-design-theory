@@ -103,7 +103,7 @@ pjdhiro also writes that this process has something in common with projective id
 
 - **Spreading by contagion**: one person's emotion passes to another person, mostly outside awareness.
 
-This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling.html), in Japanese). There is no how-to for it.
+This is not something one does by trying to do it, but something one ends up in without meaning to ([Falling](falling-en.html)). There is no how-to for it.
 
 ## How might it be received, depending on the stage of development?
 

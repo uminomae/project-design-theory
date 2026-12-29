@@ -45,6 +45,7 @@ EN = {
 def english(svg, name):
     if name == "five":
         svg = svg.replace(">守りが<", ">comes<").replace(">ほどける<", ">undone<")
+        svg = re.sub(r'x="434"([^>]*)font-size="17"', r'x="440"\1font-size="16"', svg)  # 英語の字が箱に触れないように
     svg = re.sub(r">([^<>]*[ぁ-んァ-ヶ一-龠][^<>]*)<", lambda m: ">" + EN[m.group(1)] + "<", svg)
     svg = re.sub(r'aria-label="([^"]*)"', lambda m: f'aria-label="{EN[m.group(1)]}"', svg)
     return svg.replace('id="sl-', 'id="sle-').replace("url(#sl-", "url(#sle-")

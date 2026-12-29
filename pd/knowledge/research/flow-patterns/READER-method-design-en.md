@@ -43,7 +43,7 @@ The readers of this site are written in <a href="uml-en.html">UML</a>, as one sy
 
 <!--OPEN-->
 
-When designing a <a href="project.html">project</a> (in Japanese), one decides how to proceed, alongside what to make: how long the units of work are, how far ahead the plan is made, how rules are shown, who decides, and so on. This pattern is called a management method, or a way of proceeding. This page treats <a href="design.html">designing</a> (in Japanese) the way of proceeding as part of <a href="what-is-project-design.html">project design</a> (in Japanese).
+When designing a <a href="project.html">project</a> (in Japanese), one decides how to proceed, alongside what to make: how long the units of work are, how far ahead the plan is made, how rules are shown, who decides, and so on. This pattern is called a management method, or a way of proceeding. This page treats <a href="design-en.html">designing</a> the way of proceeding as part of <a href="what-is-project-design.html">project design</a> (in Japanese).
 
 The line of thought that considers the form of an organization in relation to the environment around it has long existed in organization theory within management studies. For example, in a paper of 1962 Tom Burns explains two ideal types of organization, “mechanistic”, which suits relatively stable situations, and “organic”, which suits unstable ones. Burns had set them up in earlier research with G. M. Stalker (their joint book of 1961), when they studied companies in the fast-changing electronics industry (translation, pp.168–169 and note 1). This page places the question of which management method to take as the same thing asked at the level of a project's way of proceeding.
 

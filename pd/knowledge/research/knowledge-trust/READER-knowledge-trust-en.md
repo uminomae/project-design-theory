@@ -146,14 +146,14 @@ The application is on hold. Whether trust in knowledge can be seen as one proces
 
 <a id="kt-knot"></a>This site has looked at communication between people by dividing it into information processing, which handles symbols, and emotional processing, which handles emotion (see [What Is Emotional Processing?](emotional-processing-en.html#ep-two)). Knowledge is on the side of information processing. But from person to person it is carried on the side of the mind, on trust. This page reads trust in knowledge as being at the place that connects the two that have been divided, while the distinction between them is kept.
 
-pjdhiro sees trust in knowledge as something that leads to the theme of trust running through the readers of this site (see [Signals of Survival and Trust](survival-trust-signals.html#ldd-signals), in Japanese). pjdhiro also sees it as one of the important concepts in between, which connect the head and the heart when project design is integrated. There should be other sides to the connection between the head and the heart as well.
+pjdhiro sees trust in knowledge as something that leads to the theme of trust running through the readers of this site (see [Signals of Survival and Trust](survival-trust-signals-en.html#ldd-signals)). pjdhiro also sees it as one of the important concepts in between, which connect the head and the heart when project design is integrated. There should be other sides to the connection between the head and the heart as well.
 
 Another side is the vertical stacking within one person. "[Looking at it stacked vertically: the layers of the mind and the seven layers of communication](emotional-processing-en.html#ep-layers)" in What Is Emotional Processing? likens the way the layer of thought and words runs on the results of processing signals and emotions beneath it to the seven layers of the OSI reference model of communication. The resemblance goes only as far as this: the side of symbols (knowledge and thought) does not run on its own, apart from the side of the mind. Trust is not placed in any one of those layers; the flow between people and the stacking within one person are looked at separately, as different directions.
 
 How trust in knowledge appears elsewhere on this site is on the following pages.
 
 - The section "[Knowledge is carried on trust in people](what-is-interpersonal-skills-en.html#knowledge-is-carried-on-trust-in-people)" of "What Are Interpersonal Skills?": why abilities for relating to people are needed for knowledge to get across
-- "[Why are feelings that resemble trust hard to tell apart?](trust.html#信頼と似た感じはなぜ見分けにくいのか)" (in Japanese) of "What Is Trust": trust, and feelings that resemble it, such as expectation, faith and idealization
+- "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust": trust, and feelings that resemble it, such as expectation, faith and idealization
 
 ## How to do it
 

@@ -15,11 +15,11 @@ date: 2026-12-29
 
 <p class="reader-summary__title">Overview</p>
 
-<a id="nr-parent"></a>This page is a reader that looks at the direction of time, under the concept page "[What Is Time?](time.html)" (in Japanese).
+<a id="nr-parent"></a>This page is a reader that looks at the direction of time, under the concept page "[What Is Time?](time-en.html)".
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="time.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Time? (in Japanese)</span><span class="reader-linkcard__sub">What does time refer to on this site?</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/time.html</span></span>
+<a class="reader-linkcard glow-link" href="time-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Time?</span><span class="reader-linkcard__sub">What does time refer to on this site?</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/time-en.html</span></span>
 </a>
 </div>
 
@@ -47,7 +47,7 @@ Rereading this poem, pjdhiro saw the following.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Dōtei may perhaps express terror. Really it is a fact without any judgment of good or evil. But there may be a system in people who feel the terror of having no road, as if a cliff edge were right in front of them. As a signal of survival. That there are two, hope and despair, may be a bug of psychology.
 
-"There is no road ahead" is a fact without good or evil. Yet it may reach people in whom the [signal of survival](survival-trust-signals.html#as-signals) (in Japanese) rises strongly as a cliff-like terror, and people in whom it does not rise as the hope of making a road. That the way of taking it splits into two may itself be one of the bugs of psychology. The form of 102 lines, in which the poem first appeared, has both. It writes of the speaker's own road, looked back on, as something that deserves a shudder; it writes, looking ahead, of times when the speaker wonders whether they are going off to the end of a terrible world; and even so, near the end, it urges the speaker to walk, to walk.
+"There is no road ahead" is a fact without good or evil. Yet it may reach people in whom the [signal of survival](survival-trust-signals-en.html#as-signals) rises strongly as a cliff-like terror, and people in whom it does not rise as the hope of making a road. That the way of taking it splits into two may itself be one of the bugs of psychology. The form of 102 lines, in which the poem first appeared, has both. It writes of the speaker's own road, looked back on, as something that deserves a shudder; it writes, looking ahead, of times when the speaker wonders whether they are going off to the end of a terrible world; and even so, near the end, it urges the speaker to walk, to walk.
 
 Then which of the two ways of taking it does the poem itself write? pjdhiro interprets this poem as follows.
 

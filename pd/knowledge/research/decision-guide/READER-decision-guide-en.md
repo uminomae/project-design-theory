@@ -88,7 +88,7 @@ As for how to stop when looking at the other person's mind, "[People Side of Cur
 |---|---|
 | Holding, and what supports it | [What Is Holding (*hōji*)](holding.html) (in Japanese) |
 | A provisional idea that sees the sense that something is off as a notice of the amount that will be thrown away | [Seeing the Act of Deciding with a Circle and Two Axes: Provisional Idea 1](decision-circle-en.html) |
-| The example of a fire commander who decided at once to pull out while unable to say what did not fit | [What Is Lack](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
+| The example of Hamlet, who went to the match with a bad feeling although he stood to lose nothing by the reckoning of gain and loss | [What Is Lack](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
 
 </div>
 

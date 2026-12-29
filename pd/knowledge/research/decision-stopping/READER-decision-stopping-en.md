@@ -69,7 +69,7 @@ If there is time, one runs the first option through in the mind. If it does not 
 
 Effectuation is a theory that describes how expert entrepreneurs decide. Partners are settled not by picking people for their worth but by whether they have actually made a commitment (Sarasvathy and Dew 2005, p.557).
 
-There is also a principle of deciding first how much one can afford to lose. It gives a line for how much may be staked. But that one revisits on reaching the line is not found in the range that was read. For this reason the cell was left empty. More is in "[What Is Effectuation?](effectuation.html#ef-2001)" (in Japanese) and "[The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html#pe-loss)".
+There is also a principle of deciding first how much one can afford to lose. It gives a line for how much may be staked. But that one revisits on reaching the line is not found in the range that was read. For this reason the cell was left empty. More is in "[What Is Effectuation?](effectuation-en.html#ef-2001)" and "[The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html#pe-loss)".
 
 ## In Last Planner
 

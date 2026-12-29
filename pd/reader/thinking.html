@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 thinking-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：pdTerm：台帳に載る。哲学と心理学の二十の定義を章ごとに並べ、「思考を、一旦どう定義するか」で定義を置く。reference：「二十の定義を、七つの群に分けてみる」「場所・道具・働き・場面・性格の五つの視点で並べる」の表と、「発達の段階によって」の表、「原典と、読む順」。内側の topic：reference（群と視点の表・段階の表・原典）">
     <title>思考とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/thinking.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/thinking.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/thinking-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="思考とは何か。「考える」の語は、哲学の歴史と心理学で何を指す言葉として使われてきたか。日本語の古い意味（引き比べて調べる）、プラトン（魂が自分と交わす声の無い対話）、アリストテレス（像の中で考える）、デカルトとジェームズ（意識に起きることのすべて）、カント（表象を一つの意識の中で結ぶこと＝判断）、デューイ（四つの意味と、根拠に照らして確かめる反省的思考）、この 50 年の認知科学（サイモンの探索・ホリオークとモリソンの仮の定義の、知識の表象を系統立てて変えていくこと・APA 心理学辞典）、頭の外の道具と体まで入れて見る研究（クラークとチャルマーズの拡張された心・ウィルソンの身体化された認知）、心理学の教科書（簡単に言えば、認知とは考えること）、カーネマン（速い直観と遅い推論）を、一つに決めずに年表に並べ、二十の定義を三十一の問いで符号化して統計（群平均法の群分けと対応分析）で七つの群に分け、場所・道具・働き・場面・性格の五つの視点で並べ直す独立ページ（工事中）。">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="thinking.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="thinking-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -111,7 +118,7 @@
                 注記：引用の訳は Claude によるもので、人の校閲はしていません。
             </div>
             <header class="reader-hero">
-                <h1>思考とは <span class="reader-version" data-reader-version="1.086" title="版。直すたびに 0.001 上がります">ver. 1.086</span></h1>
+                <h1>思考とは <span class="reader-version" data-reader-version="1.087" title="版。直すたびに 0.001 上がります">ver. 1.087</span></h1>
                 <p class="reader-subtitle">「考える」の語は、何を指してきたか。哲学の歴史と心理学の、二十の定義を並べる</p>
             </header>
             <article class="reader-article prose-block">

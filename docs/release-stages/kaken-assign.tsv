@@ -17,6 +17,7 @@ page	buckle-history-of-civilization-ja	01040 03010	translations/buckle-history-o
 page	business-design-syllabus	07060 09050	reader/business-design-syllabus.html	事業構想の授業
 page	capacity-after-ai	01080	reader/capacity-after-ai.html	道具と人の分担・労働・能力
 page	comprehension-debt-term	60050	reader/comprehension-debt-term.html	理解負債の語の定義と帰属（ソフトウェア開発）
+page	comprehension-debt-term-en	-	reader/comprehension-debt-term-en.html	英語版
 page	comprehension-debt	60050 10020	reader/comprehension-debt.html	理解負債と技術的負債（ソフトウェア開発）・成人の発達（キーガンの隠れたカリキュラム）
 page	production-apparatus	01080 07060	reader/production-apparatus.html	生産装置の変化（電化と印刷の技術史・イノベーションのジレンマ・検索の順位）。言葉の誤解と発達段階は発達段階とはに任せる
 page	ai-society	-	reader/ai-society.html	道案内のページ（AI 社会の入口）
@@ -26,9 +27,11 @@ page	self-realization	10030 01010	reader/self-realization.html	自己受容と�
 page	psychological-well-being	10030 10010	reader/psychological-well-being.html	リフの六つの面の出どころ（マズロー・ロジャーズ・ユングほか）・心のよい状態の測りと因子の構造の批判
 page	kousou	10020 07060	reader/kousou.html	構想の語と成人の自我発達（時間と未来の扱い）・事業の構想
 page	kousou-guide	-	reader/kousou-guide.html	やり方のページ（主に扱う小区分は置かない）
+page	kousou-guide-en	-	reader/kousou-guide-en.html	英語版
 page	mind-state-words	10020	reader/mind-state-words.html	成人の自我発達（段階ごとの不安・おそれ・抑うつの記述を心の状態ごとに並べる）
 page	self-stage-circle	10020	reader/self-stage-circle.html	成人の自我発達（段階ごとの自己の記述を円に置いた試しの図）
 page	design	80010	reader/design.html	デザインの語の来歴と、デザインの研究（ブキャナン 1992 の四つの領域・構想と計画）
+page	design-en	-	reader/design-en.html	英語版
 page	metadesign	80010	reader/metadesign.html	メタデザインの語の使われ方（フィッシャーとジャカルディ 2006・ジャカルディ 2005 のデザインの論）
 page	metadesign-en	-	reader/metadesign-en.html	英語版
 page	metadesign-names	80010	reader/metadesign-names.html	メタデザインの使われ方を、自作の用語で読み分けるアダプタ
@@ -79,6 +82,7 @@ page	emerging-abilities	09010 07030	reader/emerging-abilities.html	公的な能�
 page	empathy	10010 10030 80030 01010	reader/empathy.html	共感
 page	euler-formula	12010	reader/euler-formula.html	複素数
 page	euler-unfolded	12010 11020 01020	reader/euler-unfolded.html	ステレオ投影
+page	euler-unfolded-en	-	reader/euler-unfolded-en.html	英語版
 page	orthogonal-axis-tools	12010 13010	reader/orthogonal-axis-tools.html	直交する軸の道具・自然対数の名の由来
 page	forgiveness-salvation	01030 01020	reader/forgiveness-salvation.html	キリスト教ほかの伝統
 page	fundamental-theorem-of-algebra	11010 12010	reader/fundamental-theorem-of-algebra.html	代数学の基本定理
@@ -160,6 +164,7 @@ page	ai-cherny-12-en	-	ai-collab/ai-cherny-12-en.html	英語版
 page	ai-comprehension-debt	-	ai-collab/ai-comprehension-debt.html	AI 協働のやり方のノート（カテゴリ 全体の進め方・事例）。区分に入らない
 page	ai-comprehension-debt-en	-	ai-collab/ai-comprehension-debt-en.html	英語版
 page	man	12010	reader/man.html	目次（説明書を集めるガイド）。exp(z) の説明書を自分の中身として持つ
+page	man-en	-	reader/man-en.html	英語版
 page	management-drivers	07060	reader/management-drivers.html	経営学
 page	management-drivers-en	-	reader/management-drivers-en.html	英語版
 page	mandeville-grumbling-hive-ja	07010 02020 01040	translations/mandeville-grumbling-hive-ja.html	対訳・経済学史
@@ -210,6 +215,7 @@ page	self-other-boundary	10010 10030	reader/self-other-boundary.html	自他境�
 page	shikan	01020	reader/shikan.html	止観
 page	witness	01020	reader/witness.html	目撃者（sākṣin）の語の来歴と、ウパニシャッド・サーンキヤ・ヴェーダーンタ・ラマナの言い方（印度哲学）
 page	witness-and-code	60010 60050 61030 61050	reader/witness-and-code.html	反射の塔と不動点（ソフトウェア・情報学基礎論）・自己の模型（知能情報学・知能ロボティクス）
+page	witness-and-code-en	-	reader/witness-and-code-en.html	英語版
 page	material-checklist	-	reader/material-checklist.html	評価の物差し（教材としての評価チェックシート。測った結果ではない）
 page	site-evaluation	-	reader/site-evaluation.html	測った結果の並び
 page	soft-skills	10020	reader/soft-skills.html	非認知のスキルの呼び名と測り方（性格の測定・労働経済学）
@@ -232,6 +238,7 @@ page	stages-screener	10020	reader/stages-screener.html	スクリーナー（測�
 page	stages-screener-en	-	reader/stages-screener-en.html	英語版
 page	subtraction-kinds	11010 12010	reader/subtraction-kinds.html	引き算の種類
 page	thinking	01010 01040 10040 80030	reader/thinking.html	思考とは（「考える」の語）
+page	thinking-en	-	reader/thinking-en.html	英語版
 page	thinking-definitions	-	reader/thinking-definitions.html	転送のページ（思考とはへ）
 page	thinking-dispositions	10020 10040	reader/thinking-dispositions.html	考える気質と構え・認知欲求・やり抜く力と成長の構え・努力と容量・睡眠不足とストレスと認知の疲れ（教育心理学・実験心理学・脳科学）
 page	thomson-heat-ja	01080 19020 30030	translations/thomson-heat-ja.html	対訳
@@ -264,10 +271,13 @@ page	consciousness-hypothesis	-	reader/consciousness-hypothesis.html	意識の�
 page	mind-in-thinking	-	reader/mind-in-thinking.html	思考が心理から受ける影響を一枚で見渡す概念（工事中のため、区分は中身が入ってから当てる）
 page	creative-mind	-	reader/creative-mind.html	新しいものが生まれる時の心の状態の概念（工事中のため、区分は中身が入ってから当てる）
 page	survival-trust-signals	-	reader/survival-trust-signals.html	世界の切り取り方を生存と信頼の二つの値で見る概念（工事中のため、区分は中身が入ってから当てる）
+page	survival-trust-signals-en	-	reader/survival-trust-signals-en.html	英語版
 page	lack	-	reader/lack.html	何が足りないのかを言えないまま感じる欠けの概念（工事中のため、区分は中身が入ってから当てる）
 page	lack-en	-	reader/lack-en.html	英語版
 page	julia-set	12020	reader/julia-set.html	複素力学系：ジュリア集合の定義・臨界点・別の式に現れるマンデルブロ集合の写し（Claude の読み・2026-12-22）
+page	julia-set-en	-	reader/julia-set-en.html	英語版
 page	quantum-field-theory	16010	reader/quantum-field-theory.html	場をもとに置き粒子を場の励起として描く枠組み・粒子の数が保たれないこと・スピンと統計（Claude の読み・2026-12-21）
+page	quantum-field-theory-en	-	reader/quantum-field-theory-en.html	英語版
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）
 page	negative-capability-en	-	reader/negative-capability-en.html	英語版
 page	holding	-	reader/holding.html	違和感を問いとして抱え保つこと（抱持）を定義する概念（工事中のため、区分は中身が入ってから当てる）
@@ -285,10 +295,13 @@ page	listening-mind	-	reader/listening-mind.html	やり方のページ（主に�
 page	service12-lib	-	reader/service12-lib.html	やり方のページ（主に扱う小区分は置かない）
 page	what-is-service-design-12	-	reader/what-is-service-design-12.html	サービス設計12箇条を解説する外部ライブラリの概念（工事中のため、区分は中身が決まってから当てる）
 page	shadow	-	reader/shadow.html	ユングの語、影（シャドー）を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	shadow-en	-	reader/shadow-en.html	英語版
 page	unconscious	-	reader/unconscious.html	無意識という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
+page	unconscious-en	-	reader/unconscious-en.html	英語版
 page	leadership	-	reader/leadership.html	リーダーシップの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	leadership-en	-	reader/leadership-en.html	英語版
 page	effectuation	-	reader/effectuation.html	エフェクチュエーションの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	effectuation-en	-	reader/effectuation-en.html	英語版
 page	heart-sutra	-	reader/heart-sutra.html	般若心経の本文と、学派ごとの読み・成り立ちの論争を並べる概念（工事中のため、区分は中身が入ってから当てる）
 page	heart-sutra-en	-	reader/heart-sutra-en.html	英語版
 page	ninja-mind	-	reader/ninja-mind.html	忍術の伝書（萬川集海・正忍記・忍秘伝）の心の持ち方の条を、写本で読んで並べる（工事中のため、区分は中身が入ってから当てる）
@@ -296,7 +309,9 @@ page	ninja-mind-en	-	reader/ninja-mind-en.html	英語版
 page	emotion	10040 10010	reader/emotion.html	感情の語の受け止め方・各説の一覧・発達の段階で変わる感情の扱い・感情の力動（各説の詳説は emotion-history）
 page	emotion-history	10040 10010	reader/emotion-history.html	感情の理論の詳説（デカルト・ダーウィン・ジェームズ＝ランゲ説・ヴント・キャノン・二要因説・基本の感情・評価理論・文化と感情・円環と中核感情・構成された感情・ソマティック・マーカー・内受容の推論）
 page	falling	-	reader/falling.html	Falling に関わるページの道案内（中身は呼ぶ先のページの側）
+page	falling-en	-	reader/falling-en.html	英語版
 page	protected-holes	-	reader/protected-holes.html	守りたい穴（脆弱性）・エニアグラムの型と発達のレベル（叩き台・工事中のため、区分は中身が入ってから当てる）
+page	protected-holes-en	-	reader/protected-holes-en.html	英語版
 page	interpersonal-skills	-	reader/interpersonal-skills.html	人間関係のスキルのガイド（目次。中身は呼ぶ先のページの側）
 page	interpersonal-skills-en	-	reader/interpersonal-skills-en.html	英語版
 page	what-is-interpersonal-skills	10010 10020	reader/what-is-interpersonal-skills.html	人間関係のスキルの言い方と一旦の定義、重要な理由（感情処理・防衛・知への信頼・発達段階による言葉の届き方・信頼と安心）
@@ -324,6 +339,7 @@ page	psyche-asis-summary-en	-	reader/psyche-asis-summary-en.html	英語版
 page	psyche-effectuation	-	reader/psyche-effectuation.html	ノート：エフェクチュエーションと心の現状分析手法を重ねる（区分は心の現状分析手法に合わせる）
 page	psyche-effectuation-en	-	reader/psyche-effectuation-en.html	英語版
 page	time	-	reader/time.html	時間を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
+page	time-en	-	reader/time-en.html	英語版
 page	information-processing	-	reader/information-processing.html	情報処理を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	information-processing-en	-	reader/information-processing-en.html	英語版
 page	signal	-	reader/signal.html	情報処理が受ける信号を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
@@ -339,6 +355,7 @@ page	state-loop-en	-	reader/state-loop-en.html	英語版
 page	psyche-dynamics	-	reader/psyche-dynamics.html	力動の概念ページ（標準ライブラリ・工事中。読者に出すと決まってから区分を当てる）
 page	psyche-dynamics-en	-	reader/psyche-dynamics-en.html	英語版
 page	psyche-asis-loop	-	reader/psyche-asis-loop.html	心の現状分析手法で見た一つの事例の動きを見せるアダプタ（下書き。読者に出すと決まってから区分を当てる）
+page	psyche-asis-loop-en	-	reader/psyche-asis-loop-en.html	英語版
 page	self-acceptance	-	reader/self-acceptance.html	自己受容の概念ページ（標準ライブラリ・工事中。読者に出すと決まってから区分を当てる）
 page	just-feeling	-	reader/just-feeling.html	ただ感じるの概念ページ（標準ライブラリ・工事中の下書き。読者に出すと決まってから区分を当てる）
 page	acceptance-names	-	reader/acceptance-names.html	「受容」の一語を、自作の用語で読み分けるアダプタ（工事中・読者に出すと決まってから区分を当てる）
@@ -349,11 +366,13 @@ page	interpretation-en	-	reader/interpretation-en.html	英語版
 page	compassion	-	reader/compassion.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	compassion-en	-	reader/compassion-en.html	英語版
 page	human-information-processing	-	reader/human-information-processing.html	外の語（認知・情動と感情・神経の信号・内受容）を、信号と情報処理の切り口に読み替えるアダプタ（工事中・読者に出すと決まってから区分を当てる）
+page	human-information-processing-en	-	reader/human-information-processing-en.html	英語版
 page	symbolic-processing	-	reader/symbolic-processing.html	記号の面を主に見た情報処理を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	symbolic-processing-en	-	reader/symbolic-processing-en.html	英語版
 page	information-processing-patterns	-	reader/information-processing-patterns.html	情報処理の型を記号の面から解説する読み物（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	information-processing-patterns-en	-	reader/information-processing-patterns-en.html	英語版
 page	trust	-	reader/trust.html	信頼を分野ごとの言われ方で並べる概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
+page	trust-en	-	reader/trust-en.html	英語版
 page	ai-collab	-	ai-collab/ai-collab.html	AI 協働のやり方の正本（このサイトの書き方。pjdhiro の実践の一事例）。Love駆動開発の巻末から分けた。章は区分の「内容の例」の語を主題にしない（2026-12-14）
 page	ai-collab-en	-	ai-collab/ai-collab-en.html	英語版
 page	ai-kabeuchi	-	ai-collab/ai-kabeuchi.html	AI 協働のやり方の単発の記事（pjdhiro の実践の一事例）。章は区分の「内容の例」の語を主題にしない（2026-12-13）
@@ -397,9 +416,11 @@ page	what-is-project-design	07060 80010	reader/what-is-project-design.html	プ�
 page	project-word-misreadings	07060	reader/project-word-misreadings.html	プロジェクトの語の取り違え（テストコード）
 page	project-word-misreadings-en	-	reader/project-word-misreadings-en.html	英語版
 page	loss-first	10040	reader/loss-first.html	何が失われないかを先に伝える（やり方）
+page	loss-first-en	-	reader/loss-first-en.html	英語版
 page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目（カーライル）
 page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
 page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念（工事中。区分は中身が入ってから当てる）
+page	shape-of-debt-en	-	reader/shape-of-debt-en.html	英語版
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-state	-	reader/project-pattern-state.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が入ってから当てる）
@@ -418,10 +439,13 @@ page	guide-pm2	-	reader/guide-pm2.html	欧州委員会の PM² 概要（2026 年
 page	guide-ds120	-	reader/guide-ds120.html	デジタル庁の標準ガイドライン実践ガイドブック DS-120 の Stepから、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
 page	guide-charter	-	reader/guide-charter.html	総務省の実践ガイド「プロジェクト憲章の作成」のワークから、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
 page	debt-shapes	60050 07060 10020	reader/debt-shapes.html	負債の形を、技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマに当てる
+page	debt-shapes-en	-	reader/debt-shapes-en.html	英語版
 page	boundary-objects-ai	07060 80010	reader/boundary-objects-ai.html	境界物の論を、研究機関・Wikipedia・AI エージェントのチームに当てる
+page	boundary-objects-ai-en	-	reader/boundary-objects-ai-en.html	英語版
 page	stage-descriptions	10020	reader/stage-descriptions.html	成人の自我発達（クック＝グロイターの段階ごとの記述の一覧）
 page	stage-descriptions-en	-	reader/stage-descriptions-en.html	英語版
 page	structural-similarity	01010 80030	reader/structural-similarity.html	同型・形式的な類比・類推との違い（Claude の読み・2026-12-24）
+page	structural-similarity-en	-	reader/structural-similarity-en.html	英語版
 page	blind-men-elephant	01020 01010	reader/blind-men-elephant.html	仏典のたとえの語られ方・見方の並べ方（Claude の読み・2026-12-24）
 page	saintification	10010 01010	reader/saintification.html	内発的動機と、良い意味だけが残った六つの言葉のつなぎ（Claude の読み・2026-12-24）
 page	saintification-en	-	reader/saintification-en.html	英語版

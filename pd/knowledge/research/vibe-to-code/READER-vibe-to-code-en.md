@@ -153,7 +153,7 @@ In pjdhiro's way, the gaps written down are named on the AI's side, as errors in
 
 <strong>pjdhiro's view (translated by Claude):</strong> For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.
 
-("[How do reassurance and dependence differ from trust?](trust.html#ldd-safety)", in Japanese)
+("[How do reassurance and dependence differ from trust?](trust-en.html#ldd-safety)")
 
 ## What can be seen by lining them up?
 
