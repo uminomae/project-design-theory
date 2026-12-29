@@ -35,13 +35,13 @@
     <meta name="pd-dita-type" content="pdInquiry">
     <meta name="pd-dita-note" content="読む：pdInquiry：「1. pjdhiro の問い」から §3〜§6 で仮説を立て、「7. 実証と突き合わせる」で外れと残りを分け「仮説 v2」に組み直す。concept：「2. 回る数 — 虚数、そして四元数」の数学の準備と「4b. 割り算を深掘りする」。reference：「現在のスコアボード」の表。pdRecord：「0. pjdhiro の体験」と「9. この読み物の作り方」。内側の topic：concept（回る数）・reference（スコアボード）・pdRecord（体験と作り方）">
     <meta name="robots" content="noindex">
-    <title>なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | Project Design</title>
+    <title>なぜ 3 と 7 だけが特別なのか — 可除代数‑組織仮説（読み物） | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/three-and-seven.html">
     <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/three-and-seven.html">
     <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/three-and-seven-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="「チームは3がベスト・7が上限」という体感と、生存と信頼の二軸という意識の仮説から、「足し算ではなく掛け算の経営」を本気で問う——その掛け算が回転の掛け算だとしたら？ pjdhiro の問いに、Claude が数の梯子（ℝ→ℂ→ℍ→𝕆）をたどって答えた読み物。検証の現在地を、うまくいかなかった部分も含めて随時更新する。">
-    <meta property="og:title" content="なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説">
+    <meta property="og:title" content="なぜ 3 と 7 だけが特別なのか — 可除代数‑組織仮説">
     <meta property="og:description" content="「足し算ではなく掛け算の経営」——その掛け算が回転の掛け算だとしたら？ 二つの素朴体験からの問いに、Claude が数の梯子をたどって答えた読み物。検証の現在地を随時更新する。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/three-and-seven.html">
@@ -68,7 +68,7 @@
       "@graph": [
         {
           "@type": "ScholarlyArticle",
-          "headline": "なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物）",
+          "headline": "なぜ 3 と 7 だけが特別なのか — 可除代数‑組織仮説（読み物）",
           "description": "「チームは3がベスト・7が上限」という体感と、生存と信頼の二軸という意識の仮説から、「足し算ではなく掛け算の経営」を本気で問う——その掛け算が回転の掛け算だとしたら？ pjdhiro の問いに、Claude が数の梯子（ℝ→ℂ→ℍ→𝕆）をたどって答えた読み物。検証の現在地を、うまくいかなかった部分も含めて随時更新する。",
           "url": "https://uminomae.github.io/project-design-theory/reader/three-and-seven.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/three-and-seven.html",
@@ -133,7 +133,7 @@
             注記：<b>探索中のノートです。</b>このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
         </div>
         <header class="reader-hero">
-            <h1>なぜ 3 と 7 だけが特別なのか <span class="reader-version" data-reader-version="1.060" title="版。直すたびに 0.001 上がります">ver. 1.060</span></h1>
+            <h1>なぜ 3 と 7 だけが特別なのか <span class="reader-version" data-reader-version="1.061" title="版。直すたびに 0.001 上がります">ver. 1.061</span></h1>
             <p class="reader-subtitle">足し算ではなく、回転の掛け算の経営 — チームの 3 と 7 を数学で考える読み物</p>
             <p class="reader-meta">検証の現在地は 7 章・9 章<br>各章は見出しをタップで開閉できます</p>
         </header>
@@ -192,7 +192,7 @@
 </blockquote>
 <p><strong>この読み物は、pjdhiro が Claude に聞いてみたことと、Claude の答えの記録です。</strong> 文は Claude が書いています。pjdhiro 本人の言葉（体験・問い・見方・感想）は「pjdhiro …：」の形で引用します。</p>
 <p>以下では、このまとめを一つずつ確かめていきます。経営でいう「足し算ではなく、掛け算」を<strong>回転の掛け算</strong>として受け取り、数の段階（ℝ→ℂ→ℍ→𝕆）を順にたどります。中心の問いは「なぜ 3 と 7 だけなのか」です。</p>
-<p>もう一つの狙いは、「回転」という一つの見方で、チーム・意識・関係という別々の対象をまとめて眺めてみることです。途中で数学の説明が続きますが、知識そのものが目的ではなく、この見方を使うための準備です。準備が済むと、同じ対象が少し違って見えてきます。</p>
+<p>もう一つの狙いは、「回転」という一つの見方で、チームと、その中の人どうしの関係をまとめて眺めてみることです。途中で数学の説明が続きますが、知識そのものが目的ではなく、この見方を使うための準備です。準備が済むと、同じ対象が少し違って見えてきます。</p>
 <details class="acc">
 <summary><strong>この読み物の読み方（二つの声・ことばの使い方・詳しい構成）</strong></summary>
 
