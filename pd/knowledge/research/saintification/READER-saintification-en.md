@@ -18,7 +18,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>Intrinsic motivation was a term for the state of doing something because it is interesting. It is sometimes taken to point only to admirable, good motivation. In the same way, are there other words that have kept only the good part of their original meaning?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>A very similar way of changing is found in empathy, charisma, passion, creativity and entrepreneur. Originally each was either the name of a working, with no good or bad in it, or a word that held both good and bad. Now all of them are often spoken of as good things.</p>
+<p>A very similar way of changing is found in empathy, charisma, passion, creativity and entrepreneur. Originally each was either the name of a working (something that a mind or a person does), with no good or bad in it, or a word that held both good and bad. Now all of them have come to be spoken of more often as good things.</p>
 <p>This site calls this way of changing "saintification". When a word is used only in its good meaning, the situations in which the same power works toward trouble fall outside the word.</p>
 </div>
 
@@ -27,7 +27,7 @@ date: 2026-12-29
 <a id="sf-motivation"></a>
 
 - **Originally**: intrinsic motivation, as Deci wrote of it in 1971, was doing an activity when there is no apparent reward except the activity itself. No good or bad was attached. In 1978 Csikszentmihalyi and Larson wrote that the state of absorption is neutral for society and can be used both for making and for destroying. They also give the example of pupils who cannot find a challenge in the classroom and find one in breaking the rules.
-- **Now**: in 2023 Kwon and colleagues reported, in a paper titled "Discerning saints", a tendency to see people with high intrinsic motivation as morally high. In a piece in the university's magazine, Kwon says that "In the U.S., loving your work has become a moral expectation."
+- **Now**: in 2023 Kwon and colleagues reported, in a paper titled "Discerning saints", a tendency to see people with high intrinsic motivation as highly moral. In a piece in the university's magazine, Kwon says that "In the U.S., loving your work has become a moral expectation."
 - **Back to the original meaning**: the interest found in breaking rules also belongs to intrinsic motivation.
 
 The road in between is set out in the chronology of "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings.html#問い夢中な状態がいつの間にか聖人になったのか)" (in Japanese).
@@ -40,14 +40,14 @@ The same three questions are put to every word. The table was put together by th
 
 <div class="tablefit ks-stack">
 
-| Word | What did it originally point to? | How did it become a good word? | When only the good meaning is left, what goes out of sight? |
+| Word | What did it originally point to? | How did it come to mean something good? | When only the good meaning is left, what goes out of sight? |
 |---|---|---|---|
-| [Intrinsic motivation](#intrinsic-motivation) | Doing something even though no reward is to be found | It becomes the mark of a morally high person | The times when people are absorbed in breaking rules |
+| [Intrinsic motivation](#intrinsic-motivation) | Doing something for its own sake, even though no reward is to be found | It becomes the mark of a highly moral person | The times when people are absorbed in breaking rules |
 | [Empathy](#empathy) | The working of moving one's own mind into another person or a thing | It becomes a quality of a morally good person | That understanding another's feelings can also be used to manipulate people |
-| [Charisma](#charisma) | Being regarded as having extraordinary powers, so that people follow. Used of heroes and of demagogues alike | It becomes an appeal for raising oneself and doing well | That people follow dangerous figures in the same way |
-| [Passion](#passion) | Suffering. Later, strong emotion, including hatred and anger | It becomes a desirable enthusiasm that throws itself into work | That strong emotion makes people suffer and binds them |
+| [Charisma](#charisma) | Being regarded as having extraordinary powers, so that people follow. Used of heroes and of demagogues alike | It becomes an attractive quality for improving oneself and doing well | That people follow dangerous figures in the same way |
+| [Passion](#passion) | Suffering. Later, strong emotion, including hatred and anger | It becomes a desirable enthusiasm with which people throw themselves into work | That strong emotion makes people suffer and binds them |
 | [Creativity](#creativity) | Bringing forth something new. Good or bad is not made a condition | It is all but settled that it is a good thing | That contriving ways to harm people also takes creativity |
-| [Entrepreneur](#entrepreneur) | A person who lives on uncertain earnings. Beggars and robbers are included | A hero with special powers who rescues people from crisis | That earning by making good use of people, bankruptcy, and small daily trade are all forms the entrepreneur takes |
+| [Entrepreneur](#entrepreneur) | A person who lives on uncertain earnings. Beggars and robbers are included | It becomes a hero with special powers who comes to the rescue in a crisis | That making money by using people skillfully, going bankrupt, and small daily trade are all part of what entrepreneurs do |
 
 </div>
 
@@ -62,7 +62,7 @@ The history of the word is looked at in "[What Is Empathy](empathy.html#em-why-c
 ## Charisma
 
 - **Originally**: the sociologist Weber used charisma to explain how a person is treated as having extraordinary powers and is followed. In his book of 1922 he writes that how those powers would be evaluated from an ethical or other point of view is "entirely indifferent for purposes of definition". He set the berserker, and the man carried away by his own success as a demagogue, in the same row as the heroes and saviors held to be the greatest.
-- **Now**: in a paper in 2025 Joosse and Lu compared how the word is used in Weber's writing, in social science papers and in posts on X. In the original view, both Hitler and Martin Luther King Jr. can be said to have charisma. Charisma in the posts on X was clearly a good thing, tied to raising oneself and to success. The two authors do not dismiss everyday use as mistaken, but treat it as something worth studying.
+- **Now**: in a paper in 2025 Joosse and Lu compared how the word is used in Weber's writing, in social science papers and in posts on X. In the original view, both Hitler and Martin Luther King Jr. can be said to have charisma. Charisma in the posts on X was clearly a good thing, tied to self-improvement and to success. The two authors do not dismiss everyday use as mistaken, but treat it as something worth studying.
 - **Back to the original meaning**: "Why do people follow this person?" can be asked separately from whether the person is admirable.
 
 ## Passion
@@ -85,9 +85,9 @@ What has been said of creation, and the history of the word, are set out in "[De
 
 ## Entrepreneur
 
-- **Originally**: in a book that came out in 1755, Cantillon gave the name *Entrepreneurs* to all people who live on uncertain earnings. Farmers, merchants, tailors, chimney sweeps and water carriers are included. He writes that beggars and robbers belong to this company too. Since they know neither how much will sell nor how long customers will keep coming, he also writes, some of them go bankrupt every day. He notes as well that some will say that entrepreneurs take all they can and try to cheat their customers, but that this is not his subject. What divides people is whether their earnings are fixed; whether they are admirable is not asked. This is one example of the entrepreneur being treated in economic thought, and the very first uses of the word have not been traced.
-- **Now**: in a paper in 2017 Johnsen and Sørensen write that the idea of the entrepreneur as a unique person with special abilities, though it has been criticized, remains widespread in social media and popular culture. Reading the autobiography of a well-known entrepreneur, the two saw it as having become a religious story in which the entrepreneur takes on the role of rescuing people from crisis.
-- **Back to the original meaning**: "Is this person admirable?" and "What uncertain thing is this person taking on?" can be asked separately. Moving quickly on the opportunity at hand, and earning by making good use of people, both come back into the story of the entrepreneur.
+- **Originally**: in a book that came out in 1755, Cantillon gave the name *Entrepreneurs* to all people who live on uncertain earnings. Farmers, merchants, tailors, chimney sweeps and water carriers are included. He writes that beggars and robbers belong to this company too. Since they know neither how much will sell nor how long customers will keep coming, he also writes, some of them go bankrupt almost every day. He notes as well that some will say that entrepreneurs take all they can and try to cheat their customers, but that this is not his subject. What divides people is whether their earnings are fixed; whether they are admirable is not asked. This is one example of the entrepreneur being treated in economic thought, and the very first uses of the word have not been traced.
+- **Now**: in a paper in 2017 Johnsen and Sørensen write that the idea of the entrepreneur as a unique person with special abilities, though it has been criticized, remains widespread in social media and popular culture. Reading the autobiography of a well-known entrepreneur, the two saw it as having become a religious story in which the entrepreneur takes on the role of the rescuer in a crisis.
+- **Back to the original meaning**: "Is this person admirable?" and "What uncertain thing is this person taking on?" can be asked separately. Moving quickly on the opportunity at hand, and making money by using people skillfully, both come back into the story of the entrepreneur.
 
 How ways of seizing opportunities and of dealing with people overlap with the descriptions of developmental stages is looked at in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)". That results harmful to society can also come about is in "[What Is Effectuation?](effectuation.html#ef-dark)" (in Japanese).
 
@@ -106,8 +106,8 @@ Five of the six words point to something inside a person, or to a power that dra
 
 <a id="sf-return"></a>When a word that everyone uses as a good thing comes up in a meeting or an interview, the original meaning becomes usable if the people there ask the following two questions (this is Claude's proposal).
 
-1. **What is an example in which the working of this word turned toward trouble?** If not one example comes to mind, the word may be in use only in its good meaning.
-2. **Is it the working that one wants to call good, or where it is heading?** "Empathy matters" is put again with a distinction: "Is it understanding feelings, or acting for the other person?"
+1. **What is an example in which what this word describes turned toward trouble?** If not one example comes to mind, the word may be in use only in its good meaning.
+2. **Is it what the word describes that one wants to call good, or the end it is turned toward?** "Empathy matters" is put again with a distinction: "Is it understanding feelings, or acting for the other person?"
 
 Using a word in its good meaning, and having ideals, are both fine as they are. If the original meaning is kept beside the good one, both can be used.
 
