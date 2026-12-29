@@ -8,17 +8,17 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="gw-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, has researched the sources and explains what the picture called a gravity well depicts.</p>
-<p>Question: what does the picture of a gravity well depict, and from where is it an analogy?</p>
+<p>Question: what does the picture of a gravity well depict, and where does the analogy begin?</p>
 <p>Answer for now: a gravity well is a schematic picture that draws a gravitational field as the depth of a hollow. The reading that places love at its center is an analogy for thinking about a driving source that cannot be seen.</p>
 <p>Outline: the page starts from what the picture depicts, and goes on to the three properties of the center, black holes, the reason for using it as an analogy, the boundary between fact and analogy, its application to the five stages and to the stages of development, and the places where it is used.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>What does the picture of a gravity well depict? How far is it fact of physics, and from where is it an analogy?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What does the picture of a gravity well depict? How much of it is physical fact, and where does the analogy begin?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-A gravity well is a schematic picture that draws the gravitational field around a mass in three dimensions, as the depth of a hollow (the gravitational potential). Actual space is not sinking downward. The center of the well has three properties: it does not move and yet turns what is around it, it looks as if nothing is there, and it cannot be seen from itself. Gravity, too, has been described through the way the things it moves move, while it itself stays out of direct sight. Love-Driven Development borrows this shape to think about a driving source that cannot be seen. Placing love at the center is an analogy, and whether Love and gravity follow the same law is left at the point before it is checked.
+A gravity well is a schematic picture that draws the gravitational field around a mass in three dimensions, as the depth of a hollow (the gravitational potential). Actual space is not sinking downward. In this picture, the center of the well has three properties: it does not move and yet turns what is around it, it looks as if nothing is there, and it cannot be seen from itself. Gravity, too, has been described through the way the things it moves move, while it itself stays out of direct sight. Love-Driven Development borrows this shape to think about a driving source that cannot be seen. Placing love at the center is an analogy, and whether Love and gravity follow the same law is left open. It has not been checked.
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
@@ -68,7 +68,7 @@ Also, in general relativity, where gravity is weak, hardly changes with time, an
 
 🚧 Under construction.
 
-## Why was the term gravity well cut out?
+## Why was the term gravity well needed?
 
 <!--OPEN-->
 
@@ -82,7 +82,7 @@ Also, in general relativity, where gravity is weak, hardly changes with time, an
 
 1. **It does not move, and yet it turns what is around it.** In the figure, the center never moves once. In the real solar system, too, the paths of what orbits are determined mainly by the initial movement of each and by the shape of the hollow made by the mass at the center. What determines how the surroundings turn is in a place that is not moving.
 2. **It looks as if nothing is there.** No shining Sun is drawn at the center of the figure. There is only one empty ring at the bottom of the hollow. The points around it turn along the shape of the hollow. There is mass at the center, but what turns them is the shape of the field that the mass has made. That is why the center looks as if it were doing nothing.
-3. **It cannot be seen from itself.** Stand at the bottom of the well, and everything around appears to turn with oneself at the center. Yet there is one place that shows up in no direction one faces. It is this very center from which one is now looking. Press "View from the center" in the figure, and both change to the view from the bottom of the well. Whichever way one faces, the center is indicated only by an arrow at the bottom of the screen. In 5.633 of the *Tractatus Logico-Philosophicus* (1921), Wittgenstein wrote that the eye that is seeing does not itself appear within the visual field (as an analogy for saying that the subject that is seeing, the metaphysical subject, is not itself to be found in the world).
+3. **It cannot be seen from itself.** Stand at the bottom of the well, and everything around you appears to turn around you. Yet there is one place you do not see whichever way you face. It is this very center from which you are now looking. Press "View from the center" in the figure, and both change to the view from the bottom of the well. Whichever way you face, the center is indicated only by an arrow at the bottom of the screen. In 5.633 of the *Tractatus Logico-Philosophicus* (1921), Wittgenstein wrote that the eye that is seeing does not itself appear within the visual field (as an analogy for saying that the subject that is seeing, the metaphysical subject, is not itself to be found in the world).
 
 <details><summary>The center has been inferred while remaining unseen</summary>
 
@@ -116,14 +116,14 @@ Sources: [Rubin & Ford (1970)](https://doi.org/10.1086/150317) *ApJ* 159:379 / [
 
 <!--OPEN-->
 
-<a id="gw-blackhole"></a>Besides the Sun, there are other "centers" in physics. A black hole has both places that are similar to the center in the picture of the well and places that are not.
+<a id="gw-blackhole"></a>Besides the Sun, there are other "centers" in physics. A black hole resembles the center in the picture of the well in some respects and differs from it in others.
 
 - **The center itself does not appear in the image.** The Event Horizon Telescope (EHT) made public images of the black hole at the center of the galaxy M87 in 2019, and of the one at the center of our own Milky Way galaxy in 2022. What appears is a bright ring of radio waves given off by the hot gas around it, and the dark shadow inside the ring. The center itself does not appear; it is inferred from the light around it.
 - **From outside, things look as if they stop.** When one watches from outside something falling into a black hole, time appears to run slower for it the closer it gets to the event horizon, and in the end it looks as if it has stopped (the light that arrives grows redder and dimmer, and the image goes out of sight). As long as one is watching from outside, the moment of crossing the horizon cannot be seen.
-- **The center becomes an engine.** From the center of M87, a jet spouting out at close to the speed of light extends over several thousand light-years. In January 2026, from EHT observations, signs of a component thought to be the base of that jet were caught very close to the black hole (about 0.09 light-years as projected on the sky). This is a still provisional detection from observational data of 2021, and the researchers themselves treat its brightness as an upper limit. As for the source of the jet's power, the leading model holds that the energy of the black hole's rotation is drawn out through a magnetic field.
-- **A center that things turn around.** At the center of the Milky Way galaxy, stars go around a heavy point that cannot be seen with the eyes (at the position of the radio source Sagittarius A\*). The 2020 Nobel Prize in Physics was awarded to research that followed those orbits for decades and showed that there is a supermassive compact object at the center (thought to be a black hole).
+- **The center becomes an engine.** From the center of M87, a jet spouting out at close to the speed of light extends over several thousand light-years. In January 2026, from EHT observations, signs of a component thought to be the base of that jet were caught very close to the black hole (about 0.09 light-years as projected on the sky). This is a still provisional detection from observational data of 2021, and the researchers themselves treat its brightness as an upper limit. As for the source of the jet's power, one leading model holds that the energy of the black hole's rotation is drawn out through a magnetic field.
+- **A center that things turn around.** At the center of the Milky Way galaxy, stars go around a heavy point that cannot be seen with the eyes (at the position of the radio source Sagittarius A\*). Half of the 2020 Nobel Prize in Physics went to two researchers, Reinhard Genzel and Andrea Ghez, who followed those orbits for decades and showed that there is a supermassive compact object at the center (thought to be a black hole).
 
-There are also places that differ from the Sun. The Sun, too, rotates, but for the black hole of M87 there are observations indicating that it is rotating, and the jet is thought to get its power from that rotation. In the sense that the rotation itself is a source of power, it is not a center that completely "does not move". Also, the Sun makes up 99.8% of the mass of the solar system. By contrast, the range in which the gravity of the black hole at the center of the Milky Way galaxy dominates its surroundings is, as a rough guide, about six to ten light-years from the center (2 to 3 parsecs). From the way the gas and stars in the outer parts of galaxies turn, there is inferred to be mass that cannot be seen by light (thought to be dark matter).
+A black hole also differs from the Sun. The Sun, too, rotates, but for the black hole of M87 there are observations indicating that it is rotating, and the jet is thought to get its power from that rotation. In the sense that the rotation itself is a source of power, it is not a center that completely "does not move". Also, the Sun makes up 99.8% of the mass of the solar system. By contrast, the range in which the gravity of the black hole at the center of the Milky Way galaxy dominates its surroundings is, as a rough guide, about six to ten light-years from the center (2 to 3 parsecs). From the way the gas and stars in the outer parts of galaxies turn, there is inferred to be mass that cannot be seen by light (thought to be dark matter).
 
 The "center" of elementary particles such as the electron is covered in "[What Is a Gravity Well: What Happens When You Look Ever Closer?](looking-closer-en.html)".
 
@@ -137,7 +137,7 @@ The "center" of elementary particles such as the electron is covered in "[What I
 
 <!--OPEN-->
 
-<a id="gw-why"></a>[Love-Driven Development](love-driven-dev-en.html) would like to call what drives a project Love. It sees this as something that is not limited to romantic love, that draws people and things together and gives rise to connections and ties. Yet it cannot be seen directly.
+<a id="gw-why"></a>[Love-Driven Development](love-driven-dev-en.html) would like to call what drives a project Love. It sees this as something that is not limited to romantic love, that draws people, things and events together and gives rise to connections and bonds. Yet it cannot be seen directly.
 
 Gravity, too, has been described through the way the things it moves move, while it itself stays out of direct sight. The gravity well is a picture that turns that way of describing into a shape that can be seen with the eyes. One sees a center that cannot be seen from the way its surroundings move. Love-Driven Development borrows this shape to think about a driving source that cannot be seen.
 
@@ -151,7 +151,7 @@ Later, setting it beside the gravitational field, pjdhiro put forward the follow
 
 <strong>pjdhiro's hypothesis (translated by Claude):</strong> In a field where waves appear as if made of grains of love, a Love field, the universe and we drift as if drawn by the distortions of the field of Love.
 
-## How far is it fact, and from where is it analogy?
+## How much is fact, and where does the analogy begin?
 
 <!--OPEN-->
 
@@ -163,11 +163,11 @@ Later, setting it beside the gravitational field, pjdhiro put forward the follow
 |---|---|---|
 | A gravitational field arises around a mass. In general relativity it is written as the curvature of spacetime | Textbook fact | General relativity (Einstein, 1915) |
 | A gravitational field is drawn as the depth of a hollow (the gravitational potential) | Textbook fact (a way of drawing) | The gravitational potential of Newtonian mechanics. The three-dimensional hollow is a schematic |
-| The points around it turn faster the closer in they are | Textbook fact | Kepler's laws (when the mass at the center is sufficiently larger than what is around it. In many of the spiral galaxies that have been observed, the speed of turning in the outer parts does not fall as one goes outward) |
+| The points around it turn faster the closer in they are | Textbook fact | Kepler's laws (comparing circular orbits of different sizes, when the mass at the center is sufficiently larger than what is around it. In many of the spiral galaxies that have been observed, the speed of turning in the outer parts does not fall as one goes outward) |
 | The center does not move | Convention of the schematic | The actual Sun, too, moves slightly around the center of mass of the solar system |
 | The center looks as if nothing is there | Convention of the schematic | In the figure, the Sun is not drawn at the center; only an empty ring is placed there. At the actual center there is mass |
-| The center cannot be seen from itself | Logic of viewpoint | The point from which one is looking does not appear within one's own field of view. This is a property that comes not from physics but from how "seeing" is put together. It was written by borrowing the words of Wittgenstein |
-| Love is placed at the center. The depth of the hollow is read as the strength of attraction | Analogy (pjdhiro's way of seeing it) | Whether Love and gravity follow the same law is left at the point before it is checked |
+| The center cannot be seen from itself | Logic of viewpoint | The point from which one is looking does not appear within one's own field of view. This is a property that comes not from physics but from how "seeing" is put together. It draws on Wittgenstein's analogy of the eye and the visual field |
+| Love is placed at the center. The depth of the hollow is read as the strength of attraction | Analogy (pjdhiro's way of seeing it) | Whether Love and gravity follow the same law is left open; it has not been checked |
 
 </div>
 
@@ -183,16 +183,16 @@ How gravity is described differs from theory to theory. There is the view that w
 
 ## Where this analogy appears
 
-<a id="gw-uses"></a>The readers on Love-Driven Development use the gravity well in the following places.
+<a id="gw-uses"></a>The pages on Love-Driven Development use the gravity well in the following places.
 
 - [What comes into view when Love is laid over gravity?](love-driven-dev-en.html#ldd-well): the chapter that likens Love to gravity. The main text is in "[Isn't love like gravity?](gravity-love-en.html)".
-- [Love-Driven Development: What I Want to Call Love — on the picture of the gravity well](ldd-love-en.html#ldd-summary): a table that sets the four explorations on this picture.
+- [Love-Driven Development: What I Want to Call Love — on the picture of the gravity well](ldd-love-en.html#ldd-summary): a table that sets pjdhiro's four explorations on this picture.
 - [The question of the "between" in human, space and time](ldd-love-en.html#ldd-between): is the self that stands in the hollow in the between of person and person?
 - [How far does it resemble physics in structure?](ldd-physics-en.html): the four explorations and the shapes of physics (a page split off from Part 2 of Love-Driven Development).
 
-There is also a reader that began from this picture.
+There is also a page that began from this picture.
 
-- [Isn't love like gravity?](gravity-love-en.html): a reader that sets the three properties of the center beside love ([chapter 3](gravity-love-en.html#gl-love)), also sees it as a distortion of the field, lays the fact that the center cannot be seen from itself over metacognition ([chapter 4](gravity-love-en.html#gl-manager)), and brings this to the question of the role of a manager.
+- [Isn't love like gravity?](gravity-love-en.html): a page that sets the three properties of the center beside love ([chapter 3](gravity-love-en.html#gl-love)), also sees it as a distortion of the field, lays the fact that the center cannot be seen from itself over metacognition ([chapter 4](gravity-love-en.html#gl-manager)), and brings this to the question of the role of a manager.
 
 ## Held questions
 
