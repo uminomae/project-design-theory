@@ -1138,13 +1138,18 @@ svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
 }
 
 /* === リンクカード（repo のメインページへの目立つ導線・ブログカード型） ===
-   サムネイル 1.91:1（OGP と同比率・assets/thumbs/{repo}.jpg）＋タイトル＋サブタイトル。ページ幅で一枚ずつ。
+   サムネイル 1.91:1（OGP と同比率・assets/thumbs/{repo}.jpg）＋タイトル＋サブタイトル。ページ幅で、一枚ずつ。サムネイルは行き先の og:image（scripts/linkcard_thumbs.py が入れる）。
    寸法は Zenn 等の一般的なリンクカードに合わせる：広い幅は横並び・サムネイルは固定幅 200px。640px 以下は、画像を上に幅いっぱいで積む（HOME のカードと同じ）。
    タップ対象なので .glow-link を付ける（DESIGN-RULES §2）。 */
 .reader-linkcards {
     display: grid;
     gap: 0.75rem;
     margin: 1.25rem 0 1.5rem;
+}
+
+/* 字下げの型：左を空けて、本文の段と見分ける（2026-12-30）。ai-collab/ のページには、組むときに scripts/linkcard_thumbs.py が付ける */
+.reader-linkcards--indent {
+    margin-left: clamp(1rem, 5vw, 2.5rem);
 }
 
 .reader-article a.reader-linkcard {

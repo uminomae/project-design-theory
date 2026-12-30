@@ -11144,6 +11144,305 @@
         ]
       },
       "example": "全部通ったあとで、「この問いの立て方でよかったか」と話題にする"
+    },
+    {
+      "id": "shadow-self-protective",
+      "word": "shadow",
+      "stage": "self-protective",
+      "text": "「影がある」と言われることは、弱みを握られることとして受け取られるのかもしれない。相手の影のほうは、つけこむ隙として見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-def",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "shadow-conformist",
+      "word": "shadow",
+      "stage": "conformist",
+      "text": "シャドーは、あってはいけない悪い心として受け取られるのかもしれない。自分たちには無く、よその人たちにあるもの、と感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-def",
+          "conf-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "shadow-expert",
+      "word": "shadow",
+      "stage": "expert",
+      "text": "シャドーは、心理の専門用語として、正しい意味を知っているかを問うものに見えるのかもしれない。自分の影を指されると、理屈で説明して退けやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-crit",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "shadow-achiever",
+      "word": "shadow",
+      "stage": "achiever",
+      "text": "シャドーは、目標の妨げになる弱点として、見つけて直すものに見えるのかもしれない。直しきれない所は、見ないままになりやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-def",
+          "ach-self-1",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "shadow-pluralist",
+      "word": "shadow",
+      "stage": "pluralist",
+      "text": "シャドーは、自分の中にある、違う声の一つとして受け取られるのかもしれない。何を影と呼んで退けるかは、育った文化が決めてきた、という所にも目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "pl-parts",
+          "pl-self-1",
+          "pl-self-2"
+        ]
+      }
+    },
+    {
+      "id": "shadow-strategist",
+      "word": "shadow",
+      "stage": "strategist",
+      "text": "シャドーは、切り離してきた自分の一部として、引き受け直すものに見えるのかもしれない。自分も人を傷つける側になりうる、という見方と結びつくのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "str-emo-1",
+          "str-emo-4"
+        ]
+      }
+    },
+    {
+      "id": "shadow-construct-aware",
+      "word": "shadow",
+      "stage": "construct-aware",
+      "text": "影を引き受けた自分のほうが上だ、と思うこと自体に、影を見るのかもしれない。光と影に分ける線も、心を描く地図の一つに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-shadow",
+          "ca-rules",
+          "ca-maps"
+        ]
+      }
+    },
+    {
+      "id": "shadow-unitive",
+      "word": "shadow",
+      "stage": "unitive",
+      "text": "光と影は、もとは分かれていないものに付けた二つの名として受け取られるのかもしれない。影の側も、変えようとせずに見届けるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-self-2",
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-self-protective",
+      "word": "decision-making",
+      "stage": "self-protective",
+      "text": "意思決定は、だれが力を握っているかの話として受け取られるのかもしれない。いま自分の得になるほうを、早く取ることに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-rules",
+          "sp-things"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-conformist",
+      "word": "decision-making",
+      "stage": "conformist",
+      "text": "意思決定は、上の人や決まりがすることとして受け取られるのかもしれない。自分で決めてと言われると、皆がどうするかを先に知りたくなるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-instr",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-expert",
+      "word": "decision-making",
+      "stage": "expert",
+      "text": "意思決定は、正しい答えを、正しい手順で出すこととして受け取られるのかもしれない。ほかの人の決め方は、根拠の足りない所から目に入るのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-right",
+          "ex-detail"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-achiever",
+      "word": "decision-making",
+      "stage": "achiever",
+      "text": "意思決定は、目標に照らして選択肢を比べ、結果に責任を持つこととして受け取られるのかもしれない。調べて測れば、よい決定に近づけると見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-control-2"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-pluralist",
+      "word": "decision-making",
+      "stage": "pluralist",
+      "text": "意思決定は、だれの声が入っていないかを確かめる場として受け取られるのかもしれない。一つに決めることが、ほかの見方を切り捨てることに感じられ、決めにくくなるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-rules-2",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-strategist",
+      "word": "decision-making",
+      "stage": "strategist",
+      "text": "意思決定は、いくつもの見方を聞いたうえで、限りのある見通しの中で引き受けることとして受け取られるのかもしれない。だれを関わらせるかも、決めることの一つに入るのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-lead-2",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-construct-aware",
+      "word": "decision-making",
+      "stage": "construct-aware",
+      "text": "選択肢の並べ方や、決めたと言う線の引き方も、人が作った枠として見えるのかもしれない。決めたあとも、分からなさは残ると見るのかもしれない",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-uncert",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-unitive",
+      "word": "decision-making",
+      "stage": "unitive",
+      "text": "意思決定は、一人が選ぶことというより、流れの中で起きていくことの一つとして受け取られるのかもしれない。目指すほうはあっても、そこにこだわらないのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-drop"
+        ]
+      }
+    },
+    {
+      "id": "listening-mind-self-protective",
+      "word": "listening-mind",
+      "stage": "self-protective",
+      "text": "相手の本音をつかむためのやり方として読まれるのかもしれない。自分の揺れを見るという所は、隙を見せることに思えて、飛ばされそう",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      },
+      "example": "「で、相手の弱い所はどう分かるんですか」と聞く"
+    },
+    {
+      "id": "listening-mind-conformist",
+      "word": "listening-mind",
+      "stage": "conformist",
+      "text": "感じのよい聞き方の作法として読まれるのかもしれない。いらだちが湧いたと認めることは、よくないことに思えそう",
+      "basis": {
+        "items": [
+          "conf-iskill",
+          "conf-emo-1"
+        ]
+      },
+      "example": "「私は、いらいらなんてしていません」と答える"
+    },
+    {
+      "id": "listening-mind-expert",
+      "word": "listening-mind",
+      "stage": "expert",
+      "text": "正しい聞き方の手順として読まれるのかもしれない。聞きながら、相手の話の間違いを正したくなることも起こりそう",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3"
+        ]
+      },
+      "example": "小さなやり方を全部覚えて、順番どおりに使おうとする"
+    },
+    {
+      "id": "listening-mind-achiever",
+      "word": "listening-mind",
+      "stage": "achiever",
+      "text": "聞き取りの成果を上げる道具として読まれるのかもしれない。自分の内を省みる所にはなじみがあり、早く要点へ進みたくなることも起こりそう",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-self-1",
+          "ach-urgent"
+        ]
+      },
+      "example": "「つまり、ご要望はこの三つですね」とまとめに入る"
+    },
+    {
+      "id": "listening-mind-pluralist",
+      "word": "listening-mind",
+      "stage": "pluralist",
+      "text": "体の感じや気持ちを頼りにする所に、なじみがありそう。寄り添うほうに力が入り、戻るほうが後になることも起こりそう",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "pl-oth-5"
+        ]
+      },
+      "example": "相手の話に長く付き合い、帰り道で重さに気づく"
+    },
+    {
+      "id": "listening-mind-strategist",
+      "word": "listening-mind",
+      "stage": "strategist",
+      "text": "湧いた強い気持ちを、手がかりとして読めそう。相手が育つのを助けたい思いが先に立ち、ただ聞いてほしいという求めを見落とすことも起こりそう",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "st-recipient"
+        ]
+      },
+      "example": "「その経験から、何が見えましたか」と問い、相手が黙る"
+    },
+    {
+      "id": "listening-mind-construct-aware",
+      "word": "listening-mind",
+      "stage": "construct-aware",
+      "text": "自分のものか相手のものかを分ける線も、仮のものとして見えそう。湧いた気持ちの確かさも、問い直すのかもしれない",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-emo-2"
+        ]
+      },
+      "example": "「分からない」に置いたまま、相手のそばにいる"
     }
   ],
   "tables": {
@@ -12348,7 +12647,7 @@
         {
           "stage": "unitive",
           "reading": "教える側と教わる側を分けて置きながら、どちらも同じ一つの営みの現れとして受け取る",
-          "use": "9 章の終わりの問い（身に付けたのは誰なのか）に答えを急がず、やり方が形になっていく様子を見守る見方として使える"
+          "use": "10 章の、教わった側と教えた側のそれぞれに残ったものを、一つのやり方が形になっていく様子として見守る見方に使える"
         }
       ]
     },
@@ -18227,6 +18526,161 @@
         {
           "stage": "construct-aware",
           "reading": "test-driven-development-construct-aware"
+        }
+      ],
+      "kind": "test",
+      "compact": true
+    },
+    {
+      "id": "shadow",
+      "page": "shadow",
+      "lang": "ja",
+      "term": "シャドー",
+      "yomi": "しゃどー",
+      "title": "「シャドー」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "シャドーの受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「シャドー」という語の受け取られ方を推測したものです。",
+        "根拠には、人の見方・守り方・見方の枠などの記述を使いました。原典には、段階の特徴として影の語が出る所がありますが（p.49・p.62・p.67・p.84）、シャドーという語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠をシャドーに当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "shadow-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "shadow-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "shadow-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "shadow-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "shadow-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "shadow-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "shadow-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "shadow-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "decision-making",
+      "page": "decision-making",
+      "lang": "ja",
+      "term": "意思決定",
+      "yomi": "いしけってい",
+      "title": "「意思決定」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "意思決定の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「意思決定」という語の受け取られ方を推測したものです。",
+        "根拠には、規則や正しさ・統制と不確かさ・組織などの記述を使いました。原典が、意思決定という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を意思決定に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "decision-making-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "decision-making-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "decision-making-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "decision-making-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "decision-making-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "decision-making-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "decision-making-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "decision-making-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "listening-mind",
+      "page": "listening-mind",
+      "lang": "ja",
+      "term": "話を聞く",
+      "yomi": "はなしをきく",
+      "title": "「話を聞く」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "話を聞くときと、このやり方を読むときに起こりそうなこと（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人の見方・感情の扱い・規則や正しさの記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、このページのやり方の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を、話を聞く場面に当てた Claude の推測です。例は、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "listening-mind-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "listening-mind-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "listening-mind-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "listening-mind-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "listening-mind-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "listening-mind-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "listening-mind-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ],
       "kind": "test",

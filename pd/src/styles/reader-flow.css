@@ -1057,4 +1057,5 @@ body.reader-flow .reader-article .reader-branch { position: relative; margin: -0
 body.reader-flow .reader-article .reader-branch::before { content: ""; position: absolute; left: 0; top: -6px; width: 28px; height: 36px; border: solid var(--gold); border-width: 0 0 1px 1px; border-bottom-left-radius: 24px; }
 body.reader-flow .reader-article .reader-branch b { display: block; color: var(--mid); font-size: 0.8rem; font-weight: 400; }
 body.reader-flow .reader-article .reader-branch span { display: block; font-size: 0.85rem; }
+body.reader-flow .reader-article .reader-branch span + a { display: inline-block; margin-top: 0.6em; }
 @media (max-width: 600px) { body.reader-flow .reader-article .reader-branch { margin-left: 1.4em; padding-left: 2.2em; } body.reader-flow .reader-article .reader-branch::before { width: 22px; } }

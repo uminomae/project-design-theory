@@ -972,6 +972,20 @@ PAGES = [
         "flow",
     ),
     (
+        # リーダーシップの目次（工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/reader-shelves/READER-leadership-guide.md",
+        ROOT / "scripts/reader-leadership-guide-template.html",
+        ROOT / "reader/leadership-guide.html",
+        "flow",
+    ),
+    (
+        # リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中・noindex・2026-12-29）
+        ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
+        ROOT / "scripts/reader-leadership-names-template.html",
+        ROOT / "reader/leadership-names.html",
+        "flow",
+    ),
+    (
         # 「素朴なテスト駆動開発」のやり方（やり方・工事中・noindex・2026-12-29）
         ROOT / "knowledge/research/naive-tdd/READER-naive-tdd.md",
         ROOT / "scripts/reader-naive-tdd-template.html",
@@ -1988,6 +2002,13 @@ PAGES = [
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-summary.md",
         ROOT / "scripts/reader-psyche-asis-summary-template.html",
         ROOT / "reader/psyche-asis-summary.html",
+        "flow",
+    ),
+    (
+        # 心の現状分析手法の目次（工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/reader-shelves/READER-psyche-asis-guide.md",
+        ROOT / "scripts/reader-psyche-asis-guide-template.html",
+        ROOT / "reader/psyche-asis-guide.html",
         "flow",
     ),
     (

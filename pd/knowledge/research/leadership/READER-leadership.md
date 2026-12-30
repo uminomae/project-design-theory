@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の依頼で Claude が出典を調べ、リーダーシップという概念を解説しています。</p>
 <p>問い：リーダーシップは、何をすることだと言われてきたのでしょうか。</p>
 <p>今のところの答え：読めた原典の多くは、リーダーシップを、率いる人ひとりの力より、率いる人と集団のあいだで働くものとして書いています。</p>
-<p>骨格：一旦の定義を先に置き、これまでの言われ方と語の来歴、研究の調べ方、影響の向きを見て、プロジェクトデザインでの意味と発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、これまでの言われ方、種類の分け方、語の来歴、研究の調べ方、影響の向きを見て、プロジェクトデザインでの意味と発達の段階へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -13,11 +13,12 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>このページが本文を読めた原典では、リーダーシップを、率いる人ひとりの性質としてより、率いる人と集団のあいだで働くものとして書く言い方が目立ちます。フォレットは、率いる人は集団の内からしか率いられず、その力は集団を統合する力だ、と書きました（1918 年）。三隅二不二は、集団の目標の達成に向けて集団を動かす「集団状況的機能」と定め、目標の達成と集団の維持の二つの働きに分けました（1965 年）。</p>
+<p>ただ、リーダーシップという語は、人の資質・組織での地位・人のあいだの過程の、どれを指すかで意味が変わります。その分け方と、論の種類は、章「<a href="#ld-kinds">リーダーシップには、どんな種類があるか</a>」に並べました。</p>
 <p>影響の向きで見ると、ここに並べた原典の多くは、集団や組織の内に向く影響を書いています。外に向く影響の章は、🚧 工事中です。</p>
 </div>
 
 <!--UML:class リーダーシップ-->
-<!--UML:wip プロパティ | 名の無い線 3 本-->
+<!--UML:wip プロパティ | 確認待ち-->
 <!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 向かう先 | 集団が目指すもの-->
 <!--UML:op 人に働きかける | 集団の内から人に働きかける-->
@@ -88,6 +89,89 @@
 
 <!--UML:genset 言い方 | フォレット・三隅・グリーンリーフ・このサイトの一旦の定義 | このサイトの一旦の定義-->
 
+## リーダーシップには、どんな種類があるか
+
+<!--OPEN-->
+
+<a id="ld-kinds"></a>種類の分け方も、一つではありません。ここでは、語が何を指しているかで分けるものと、論が何に目を向けているかで分けるものを並べます。
+
+### 語が、何を指しているかで分ける
+
+<a id="ld-kinds-word"></a>ハートリーとベニントンは、医療のリーダーシップの本で、リーダーシップの考え方を、人・地位・過程の三つに分けました（2010 年、p.15）。ハートリーとアリソンの 2000 年の分け方をもとにしたものです。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 指しているもの | どう定めるか | あわせて書かれていること |
+|---|---|---|
+| 率いる人の資質 | 一人ひとりの性格とふるまいで定める。性格の特性、身に付けた技能と能力が入る（p.16） | 特定の人を理想化し、従う人や、組織と地域の制約を見落としうる（p.17） |
+| 組織での地位 | 組織の中の役割・地位・権限や、専門職としての立場で定める（p.16） | 権限を使うことが、そのままリーダーシップになるとは限らない。地位の外で率いる例も多い（pp.17–18） |
+| 社会の過程 | 「従う人」とのやりとりで定める。影響を与えようとすること、伝えること、共感などに重みを置く（p.16） | 影響は互いに及ぶ。従う人が、率いる人のやり方を形作ることもある（p.19） |
+
+</div>
+
+二人は、三つのどれも理解の役に立つが、一つだけを当てると足りない、と書いています（p.20）。実際のリーダーシップには、三つの要素がいろいろな組み合わせで入りうる、とも書いています（p.23）。
+
+ほかの論にも、近い分け方があります。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 論 | 一つめ | 二つめ |
+|---|---|---|
+| ユール＝ビーン（2006 年、p.655） | 一人ひとりから始める見方。率いる人や従う人の受け取り方・意図・ふるまい・性格を見る | 関係から始める見方。人もリーダーシップも、過程の中で作られると見る |
+| デイほか（2014 年、p.64） | 率いる人の育成。一人の中のことに目を向ける | リーダーシップの育成。何人もの人が関わる過程に目を向ける |
+| マコーリー（2014 年、p.1） | 一人ひとりの管理職と、その能力に重みをかける見方 | 組織の全体が、リーダーシップが起きることにどう関わるかを見る見方 |
+
+</div>
+
+マコーリーは、リーダーシップが起きたかどうかは、方向（何を目指すかの合意）・整合（仕事のかみ合い）・コミットメント（全体の成功を自分の優先にすること）の三つがあるかで見る、と書いています（p.1）。
+
+### 論が、何に目を向けているかで分ける
+
+<a id="ld-kinds-theory"></a>ディンほかは、2000 年から 2012 年に 10 の学術誌に載った 752 本の論文を読み、使われているリーダーシップの論を数えました（2014 年、著者稿 pp.77–78 の表 2）。前からある論と、新しく出てきた論に分けています。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 前からある論 | 入る論の例 | 本数 |
+|---|---|---|
+| 新しいカリスマの論 | 変革型・カリスマ型・取引型 | 294 |
+| 情報の処理の論 | 率いる人と従う人の認知、「リーダーとはこういうもの」という暗黙の像 | 194 |
+| 交換と関係の論 | リーダーと成員の交換（LMX）・関係的リーダーシップ | 156 |
+| 性質と特性の論 | 特性・リーダーシップの技能と能力 | 149 |
+| 多様性と異文化の論 | 多様性・文化をまたぐリーダーシップ | 81 |
+| 従う人を中心に置く論 | フォロワーシップ・リーダーシップのロマンス | 69 |
+| 行動の論 | 参加型・分かち持つリーダーシップ・オハイオ州立大学の行動の研究 | 64 |
+| 状況に合わせる論 | 経路と目標の理論・状況的リーダーシップ | 55 |
+| 力と影響の論 | 力と影響・政治の理論と影響の戦術 | 52 |
+
+</div>
+
+<div class="tablefit cols-3 ks-stack">
+
+| 新しく出てきた論 | 入る論の例 | 本数 |
+|---|---|---|
+| 戦略のリーダーシップ | 経営の上層・公共のリーダーシップ | 182 |
+| チームのリーダーシップ | チームと、決める集団の中のリーダーシップ | 112 |
+| 文脈・複雑さ・システムの論 | 文脈・社会ネットワーク・複雑性 | 110 |
+| リーダーの現れと育成 | リーダーシップの育成・だれがリーダーと見なされるか | 102 |
+| 倫理と道徳の論 | オーセンティック・倫理的・精神的・サーバント | 80 |
+| 創造・革新・変化を導く論 | 創造と革新・組織の変化・組織の学習 | 72 |
+| アイデンティティの論 | 社会的アイデンティティの理論 | 60 |
+| そのほか | 感情・害をなすリーダーシップ・生物学からの見方 | 101 |
+
+</div>
+
+一本の論文がいくつもの論を使うので、本数を足すと 752 を超えます。論の中身を一つずつ見ることは、🚧 工事中です。このページで中身まで見ているのは、フォレット・三隅・グリーンリーフ・ウェーバーなど、ほかの章に書いたものだけです。
+
+### 一人の性質として見る論も、続いている
+
+<a id="ld-kinds-trait"></a>このページの一旦の定義は、リーダーシップを率いる人ひとりの性質として見ません。けれども、性質との結びつきを示す研究もあります。ジャッジほかは、73 の標本から集めた 222 の相関をまとめ、性格の五つの因子とリーダーシップの重相関は .48 だった、と書いています（2002 年、p.765）。
+
+ジャッジほかは、リーダーシップを二つに分けて測りました。一つは、周りの人からリーダーと見られるかどうか、もう一つは、率いる働きがうまくいっているかどうかです。性格との重相関は、見られるかどうかのほうが .53、うまくいっているかのほうが .39 でした（p.772）。
+
+ディンほかの表でも、特性の論を使った 117 本のうち、特性だけを調べたのは 11 本で、残りの 106 本は、ほかの論と合わせて調べていました（2014 年、著者稿 p.13）。
+
+このサイトの中で、能力・行動・現象のどれを指しているかを言い分けるときの名前は、「[リーダーシップを、能力・行動・現象に読み分ける](leadership-names.html)」に置いています。
+
 ## リーダーシップという語は、どこから来たか
 
 <!--CP:origin-->
@@ -121,7 +205,9 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 
 組織は十と少なく、二つの群を比べた検定は、統計で確かめた水準に届いていません。詳しくは「[メンバーの自我の発達段階から、進め方をデザインする](method-stages.html)」で見ています。
 
-<!--UML:assoc 自我の発達段階 | 率いる人の段階と組織の変容-->
+**率いる人の資源**<br>率いる人の自我の発達段階を、このサイトでは、その人が持つ資源の一つと見ます。上の研究は、その資源と、組織に起きた変容の結びつきを調べたものとして読めます。
+<!--UML:attr 率いる人の資源 | 自我の発達段階。技能や自己効力感と並ぶ、個人の資源の一つ-->
+<!--UML:assoc 自我の発達段階 | 率いる人の段階と、組織の変容の結びつき | リーダーシップ.率いる人の資源-->
 <!--UML:constraint 段階と変容の結びつきを、統計で確かめたと読まない-->
 
 組織の側からは、ラルーが、組織は、それを率いる人の発達の段階を超えて進むことはできない、と書いています（2014 年、p.41）。
@@ -181,8 +267,15 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 - [プロジェクトマネジメントとは](project-management.html#進め方はどう選ぶとされているか)：予測型・適応型・組み合わせの型
 - [計画とは](plan.html#計画に従うことより変化への対応)：計画に従うことより、変化への対応
 
-<!--UML:assoc プロジェクトマネジメント | 予測型と適応型-->
-<!--UML:assoc 計画 | 変化への対応-->
+プロジェクトの中で率いる人は、[プロジェクトマネジメント](project-management.html#pm-definition)と[計画](plan.html#pl-definition)の両方を持つ、と見ます。
+
+**マネージャーの働き**<br>プロジェクトマネジメントが、これに当たります。AXELOS の解説の頁は、計画し、任せ、見守り、制御することに、関わる人の意欲を引き出すことを加えて、プロジェクトマネジメントを書いています（[原文](project-management.html)）。意欲を引き出す所は、人に働きかけることと重なります。
+<!--UML:attr マネージャーの働き | プロジェクトマネジメント。計画し、任せ、見守り、人の意欲を引き出す-->
+<!--UML:assoc プロジェクトマネジメント | プロジェクトの中で率いる人が、働きとして持つ | リーダーシップ.マネージャーの働き-->
+
+**マネージャーのツール**<br>計画が、これに当たります。目指すものと、そこへ向かう手段や順序を、行う前に考えて置いておくと、向かう先をほかの人と確かめ合うのに使えます。変化が起きたときは、[計画に従うことより、変化への対応](plan.html#計画に従うことより変化への対応)に価値を置く見方もあります。
+<!--UML:attr マネージャーのツール | 計画。目指すものと、手段や順序-->
+<!--UML:assoc 計画 | 向かう先を確かめ合うのに使う | リーダーシップ.マネージャーのツール-->
 
 ## やり方
 
@@ -200,6 +293,10 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 <a id="ld-stages"></a>同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です。クック＝グロイターも、ほとんどどの概念も、フィードバックから親密さ、権力、精神まで、発達の見方で見られると置き、ある概念が何を意味するかは、それを使う人と、その人とその概念との関わりによる、と書いています（2013 年、p.11）。
 
 ある人の筋の通った話が、別の人には意味の通らない話になる、というロヴィンジャーの言葉も引いています（p.12）。ここでは、その仮説をリーダーシップの語に当ててみます。
+
+**周りの人の状態**<br>受け取る人の自我の発達段階は、周りの人の状態の一つです。率いる人から見れば、働きかけがどう受け取られるかを左右しうる、環境の側にあります。
+<!--UML:attr 周りの人の状態 | 自我の発達段階など。率いる人から見た環境-->
+<!--UML:assoc 自我の発達段階 | 周りの人の段階によって、受け取られ方が違いうる | リーダーシップ.周りの人の状態-->
 
 次の表は、段階ごとに、推測の根拠にした原典の記述（率いる人やリーダーシップの語を使った所と、人への関わり方や決め方の所）と、そこから推測した受け取られ方を、一行に一対で並べたものです。段階の名は、このサイトの「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の呼び方にそろえています。
 
@@ -226,7 +323,7 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 <!--CP:used-where-->
 <!--OPEN-->
 
-<a id="ld-related"></a>リーダーシップの語は、次のページにも出てきます。
+<a id="ld-related"></a>関わるページを、知りたいことから選ぶときは、[リーダーシップの目次](leadership-guide.html)があります。リーダーシップの語は、次のページにも出てきます。
 
 - [ミンツバーグの学派を、駆動源と創造の流れにつなぐ](mintzberg-schools.html)：戦略の形成を、環境・リーダーシップ・組織の三つの力の絡み合いとして追う論文
 - [野中郁次郎の理想を目指すとき、どこに気をつけるか](nonaka-complement.html)：SECI と場とリーダーシップの論文
@@ -246,7 +343,7 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 
 <!--CP:how-made-->
 
-pjdhiro の求めで、リーダーシップの語を一つのページにまとめました（2026-12-14）。ページの芯（定義の言われ方と主な論を、読めたところだけ並べる）、社会的影響力を影響の向きで二つに分けて扱うこと、このサイトの見方をリンクで示すこと、自我の発達の理論・心の現状分析手法・Love駆動開発・能動と受動の円を結ぶことは、pjdhiro が選びました。本文には原典で確かめられることだけを置き、原典の無い Claude の読みは入れていません。書いたのは、権利の切れた本の走査、出版社や大学が無料で置いた論文、本文を照らした記録のある発達の研究の、本文で読めたところだけです。有料の論文と本は使っていません。英文と独文の引用の訳は Claude によります。
+pjdhiro の求めで、リーダーシップの語を一つのページにまとめました（2026-12-14）。ページの芯（定義の言われ方と主な論を、読めたところだけ並べる）、社会的影響力を影響の向きで二つに分けて扱うこと、このサイトの見方をリンクで示すこと、自我の発達の理論・心の現状分析手法・Love駆動開発・能動と受動の円を結ぶことは、pjdhiro が選びました。本文には原典で確かめられることだけを置き、原典の無い Claude の読みは入れていません。書いたのは、権利の切れた本の走査、出版社・大学・研修の機関・著者のサイトに無料で置かれた論文と文書、本文を照らした記録のある発達の研究の、本文で読めたところだけです。無料で読める写しが見つからなかった論文と本は使っていません。種類の章は、2026-12-29 に足しました。英文と独文の引用の訳は Claude によります。
 
 ## 出典
 
@@ -264,3 +361,9 @@ pjdhiro の求めで、リーダーシップの語を一つのページにまと
 - [Rooke & Torbert (1998)](https://web.archive.org/web/20231111075236/https://dlib.bc.edu/islandora/object/bc-ir:100912/datastream/PDF/view) "Organizational Transformation as a Function of CEOs' Developmental Stage", *Organization Development Journal* 16(1), 11–28（本文照合済。ボストン・カレッジの機関リポジトリの写しの Wayback の記録。写しに誌面の頁が刷られている。p.11 の要旨に「the 5 CEOs measuring at the late Strategist stage of development supported 15 progressive organizational transformations」）。
 - Laloux (2014) *Reinventing Organizations*（本文照合済。著者は、自分のサイトの[配布の頁](https://www.reinventingorganizations.com/pay-what-feels-right.html)で本を配っている。読んだのは、著者の電子版の Wayback の記録。著者が写しを人に回さず配布の頁を紹介するよう求めているので、写しには張らない。p.41 に「an organization cannot evolve beyond its leadership's stage of development」）。
 - [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) *Nine Levels of Increasing Embrace in Ego Development*（本文照合済。著者が配っていた刊行前の版の Wayback の記録。序の p.1「Ego Development Theory (EDT for short) and the Leadership Maturity Framework (LMF)」と「Worldwide opportunities to teach EDT and how to do support others’ well-being and growth by skillfully tailoring one’s approach to their level of meaning making」〔do は原文のまま〕、p.11「EDT further postulates that almost any concept can be looked at through a developmental lens from feedback, to intimacy, to power, to spirit.」と「What a particular concept means depends on the user and his or her relationship or view of a given concept.」、p.12「one person’s coherence is another person’s gibberish」（ロヴィンジャーの引用）、p.31「Diplomats expect guidance from above or from those who lead them」、p.39「a clear-minded, pragmatic leadership style」、p.46「take on a leadership position whichever is required」、p.59「“decision paralysis” as no one dares to take a lead role」、p.61「One never knows where one stands with such a leader」、p.64「Both servant and steward leadership are part of one’s care for the larger system and future generations」、p.66「Making informed strategic decisions is part of the Strategist leader’s power」、p.70「Some Autonomous persons become charismatic moral leaders」、p.71「Followers often do not have the wherewithal to see the limitations」、p.83「As leaders, they tend to build their own novel organizations or work alone」）。
+- [Hartley & Benington (2010)](https://www.jstor.org/stable/j.ctt9qgmjk.6) "Leadership concepts", *Leadership for Healthcare*, Policy Press, 13–23（本文照合済。読んだのは、ヴァンダービルト大学医療センターの教員向けのサイトに置かれた[出版社の版の写し](https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf)。写しの権利は未確認。p.15 に「we use a threefold typology of leadership concepts」と「‘person, position and process’」、p.16 に表 2.1、p.20 に「Each has something to contribute to our understanding of leadership but each is deficient if applied in isolation on its own」、p.23 に「leadership may have elements of all three of the concepts of person, position and process in various combinations」）。
+- [Dinh et al. (2014)](https://doi.org/10.1016/j.leaqua.2013.11.005) "Leadership Theory and Research in the New Millennium: Current Theoretical Trends and Changing Perspectives", *The Leadership Quarterly* 25(1), 36–62（本文照合済。読んだのは、ダラム大学の機関リポジトリに置かれた著者稿の [Wayback の記録](https://web.archive.org/web/20240602071139/https://durham-repository.worktribe.com/preview/1437484/11980.pdf)。頁は著者稿の頁。pp.77–78 の表 2 の注に「The total frequency exceeds the number of articles because articles often employ multiple theoretical frameworks」、p.13 に「only in 11 instances were traits solely investigated」）。
+- [Judge et al. (2002)](https://doi.org/10.1037/0021-9010.87.4.765) "Personality and Leadership: A Qualitative and Quantitative Review", *Journal of Applied Psychology* 87(4), 765–780（本文照合済。著者のサイトに置かれた写しの [Wayback の記録](https://web.archive.org/web/20240629132937/http://www.timothy-judge.com/Judge,%20Bono,%20Ilies,%20%26%20Gerhardt.pdf)。p.765 の要旨に「222 correlations from 73 samples」、p.772 に「the strong and significant multiple correlations (R = .53, R = .39, and R = .48 for emergence, effectiveness, and overall, respectively) between the traits and leadership」、p.767 に「leader emergence refers to whether (or to what degree) an individual is viewed as a leader by others」）。
+- [Uhl-Bien (2006)](https://doi.org/10.1016/j.leaqua.2006.10.007) "Relational Leadership Theory: Exploring the Social Processes of Leadership and Organizing", *The Leadership Quarterly* 17(6), 654–676（本文照合済。ネブラスカ大学リンカーン校の機関リポジトリの写しの [Wayback の記録](https://web.archive.org/web/20261031001605/https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1018&context=leadershipfacpub)。p.655 に「an entity perspective because it focuses on individual entities」と「starts with processes and not persons」）。
+- [Day et al. (2014)](https://doi.org/10.1016/j.leaqua.2013.11.004) "Advances in Leader and Leadership Development: A Review of 25 Years of Research and Theory", *The Leadership Quarterly* 25(1), 63–82（本文照合済。読んだのは、カリフォルニア大学ロサンゼルス校のサイトに置かれた[出版社の版の写し](https://harrt.ucla.edu/wp-content/uploads/2016/05/25-Year-Review-of-Leader-Development-Day-et-al.-2014-LQ.pdf)。写しの権利は未確認。p.64 に「Leader development focuses on developing individual leaders」）。
+- [McCauley (2014)](https://www.ccl.org/wp-content/uploads/2016/10/MakingLeadershipHappen.pdf) *Making Leadership Happen*, Center for Creative Leadership（本文照合済。発行元の白書。p.1 に「the only way to know if leadership has happened is to look for the presence of these three outcomes」）。
