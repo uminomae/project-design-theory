@@ -22,6 +22,7 @@
 <!--UML:attr 定義 | 自分と人の感情を区別する-->
 <!--UML:assoc 感情 | 定義 | 自他境界.定義-->
 <!--UML:attr 分けられない状態 | 自他未分離-->
+<!--UML:assoc 心の現状分析手法 | 自他の境を薄くする | 心の現状分析手法.相手に溶け込む()-->
 
 <!--FIGURE:self-other-boundary-definition-->
 

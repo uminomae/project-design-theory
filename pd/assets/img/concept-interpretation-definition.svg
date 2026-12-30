@@ -22,20 +22,13 @@
 <rect class="uml-link__hit" x="656.0" y="287" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="321" font-size="19" text-anchor="start" fill="#0f172a">解釈する()</text>
 </a>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
-<rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="131.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<path transform="translate(210 102.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="256" y="117.0" font-size="15" text-anchor="start" fill="#334155">出力の段として持つ</text>
-<polyline points="254,124.0 476,124.0 650.0,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M230,124.0 L242,116.0 L254,124.0 L242,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
 <a class="uml-link" href="symbolic-processing.html" aria-label="記号情報処理のページへ"><title>記号情報処理のページへ</title>
-<rect x="20" y="182.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
-<path transform="translate(210 186.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">記号の側にも解釈の段がある</text>
-<polyline points="230,208.0 476,208.0 650.0,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">記号の側にも解釈の段がある</text>
+<polyline points="230,66.0 476,66.0 650.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

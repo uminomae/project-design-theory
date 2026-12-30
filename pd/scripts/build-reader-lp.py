@@ -970,7 +970,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・工事中・2026-12-27）。日本語だけ
+        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・随時更新中・2026-12-30）。日本語だけ
         ROOT / "knowledge/research/ai-ojt/READER-ai-ojt.md",
         ROOT / "scripts/reader-ai-ojt-template.html",
         ROOT / "ai-collab/ai-ojt.html",

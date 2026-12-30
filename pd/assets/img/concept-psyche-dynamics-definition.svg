@@ -30,22 +30,29 @@
 <text class="uml-link__name" x="573.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">モデル = 恐れと囚われの状態遷移モデル（一つめ）</text>
 </a>
 <line x1="555.9" y1="448" x2="1124.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="conflict.html" aria-label="葛藤のページへ"><title>葛藤のページへ</title>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">葛藤</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">何のせめぎ合いと見るか</text>
+<text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">心の中の力のせめぎ合いとして見る</text>
 <polyline points="230,66.0 476,66.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="state-loop.html" aria-label="恐れと囚われの状態遷移モデルのページへ"><title>恐れと囚われの状態遷移モデルのページへ</title>
+<a class="uml-link" href="conflict.html" aria-label="葛藤のページへ"><title>葛藤のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">恐れと囚われの状態遷移</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">モデル</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">葛藤</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">力動を、恐れと、守りへの囚われから</text>
-<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">見る一つめのモデル</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">何のせめぎ合いと見るか</text>
 <polyline points="230,150.0 476,150.0 555.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="state-loop.html" aria-label="恐れと囚われの状態遷移モデルのページへ"><title>恐れと囚われの状態遷移モデルのページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="231.0" font-size="14" text-anchor="middle" fill="#0f172a">恐れと囚われの状態遷移</text>
+<text class="uml-link__name" x="125.0" y="248.0" font-size="14" text-anchor="middle" fill="#0f172a">モデル</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">力動を、恐れと、守りへの囚われから</text>
+<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">見る一つめのモデル</text>
+<polyline points="230,234.0 476,234.0 555.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1179.1 40H1408.0L1420.0 52V84H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1299.1" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

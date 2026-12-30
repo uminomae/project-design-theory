@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「共感」
-- 性質（属性）：「広さ」「狭く取ると」「広く取ると」「隣に置くもの」
+- 性質（属性）：「広さ」「狭い意味」「広い意味」「隣に置くもの」
 - メソッド：「共感する」「相手の場面に、身を置いて想像する」
 - つながり（関連）：「自我の発達段階」「自他境界」「心の現状分析手法」
 - 区別するもの：「情動伝染」「視点取得」「思いやり」「投影・転移・逆転移」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>共感のクラス図</b> <a class="info-i" href="#fig-empathy-definition-props" aria-label="共感のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-definition" data-zoom data-zoom-title="共感のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 859" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「共感」のクラスがあります。性質は、「広さ」（広くも狭くも定義されてきた）、「狭く取ると」（同じ形の気持ちで、源を知る）、「広く取ると」（うつることから思いやりまで）、「隣に置くもの」（自己観察・判断・持ちこたえること）です。メソッドは、「共感する」（相手と同じ形の気持ちになり、それが相手から来たと分かっている）、「相手の場面に、身を置いて想像する」です。下位の組「言い方」に、「sympathy」「Einfühlung」「広い共感」「狭い共感」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（段階ごとの自分と他人の境）、「自他境界」（自分と人の感情を分ける）、「心の現状分析手法」（pjdhiro が人と関わる事例）へ伸びます。区別の線が、「情動伝染」（源が相手だと分かっていない）、「視点取得」（自分は感情の状態にない）、「思いやり」（相手のために感じる）、「投影・転移・逆転移」（戻れるか・何に使うか）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 859" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「共感」のクラスがあります。性質は、「広さ」（広くも狭くも定義されてきた）、「狭い意味」（同じ形の気持ちで、源を知る）、「広い意味」（うつることから思いやりまで）、「隣に置くもの」（自己観察・判断・持ちこたえること）です。メソッドは、「共感する」（相手と同じ形の気持ちになり、それが相手から来たと分かっている）、「相手の場面に、身を置いて想像する」です。下位の組「言い方」に、「sympathy」「Einfühlung」「広い共感」「狭い共感」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（段階ごとの自分と他人の境）、「自他境界」（自分と人の感情を分ける）、「心の現状分析手法」（pjdhiro が人と関わる事例）へ伸びます。区別の線が、「情動伝染」（源が相手だと分かっていない）、「視点取得」（自分は感情の状態にない）、「思いやり」（相手のために感じる）、「投影・転移・逆転移」（戻れるか・何に使うか）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="859" fill="#ffffff"/>
 <rect x="593.9" y="110" width="492.2" height="499" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">共感</text>
@@ -35,13 +35,13 @@
 <rect class="uml-link__hit" x="599.9" y="185" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">広さ = 広くも狭くも定義されてきた</text>
 </a>
-<a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「狭く取ると」の章へ"><title>性質「狭く取ると」の章へ</title>
+<a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「狭い意味」の章へ"><title>性質「狭い意味」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="241" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">狭く取ると = 同じ形の気持ちで、源を知る</text>
+<text class="uml-link__name" x="611.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">狭い意味 = 同じ形の気持ちで、源を知る</text>
 </a>
-<a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「広く取ると」の章へ"><title>性質「広く取ると」の章へ</title>
+<a class="uml-link" href="#共感を一旦どう定義するか" aria-label="性質「広い意味」の章へ"><title>性質「広い意味」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="297" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">広く取ると = うつることから思いやりまで</text>
+<text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">広い意味 = うつることから思いやりまで</text>
 </a>
 <a class="uml-link" href="#共感と一緒に名指すもの" aria-label="性質「隣に置くもの」の章へ"><title>性質「隣に置くもの」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="353" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>

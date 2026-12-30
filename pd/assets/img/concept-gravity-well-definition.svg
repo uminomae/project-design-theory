@@ -20,18 +20,18 @@
 <rect class="uml-link__hit" x="546.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» くぼみの深さ = 重力ポテンシャル</text>
 </a>
-<a class="uml-link" href="#中心の三つの性質" aria-label="性質「中心は動かない」の章へ"><title>性質「中心は動かない」の章へ</title>
+<a class="uml-link" href="#中心の三つの性質" aria-label="性質「中心の動き」の章へ"><title>性質「中心の動き」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">«模式図の約束» 中心は動かない = 周りを回している</text>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">«模式図の約束» 中心の動き = 動かず、周りを回している</text>
 </a>
-<a class="uml-link" href="#中心の三つの性質" aria-label="性質「中心は何もないかに見える」の章へ"><title>性質「中心は何もないかに見える」の章へ</title>
+<a class="uml-link" href="#中心の三つの性質" aria-label="性質「中心にあるもの」の章へ"><title>性質「中心にあるもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="377" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">中心は何もないかに見える = 回すのは場の形</text>
+<text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">中心にあるもの = 何もないかに見える。回すのは場の形</text>
 </a>
-<a class="uml-link" href="#中心の三つの性質" aria-label="性質「中心は自分から見えない」の章へ"><title>性質「中心は自分から見えない」の章へ</title>
+<a class="uml-link" href="#中心の三つの性質" aria-label="性質「自分から見た中心」の章へ"><title>性質「自分から見た中心」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="433" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 中心は自分から見えない = 見ている点は視野に無</text>
-<text class="uml-link__name" x="558.0" y="491" font-size="19" text-anchor="start" fill="#0f172a">い</text>
+<text class="uml-link__name" x="558.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 自分から見た中心 = 見えない。見ている点は視野</text>
+<text class="uml-link__name" x="558.0" y="491" font-size="19" text-anchor="start" fill="#0f172a">に無い</text>
 </a>
 <line x1="540.0" y1="552" x2="1140.0" y2="552" stroke="#2e3a6e" stroke-width="2"/>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
