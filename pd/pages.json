@@ -805,7 +805,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdRecord",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -814,6 +814,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html"
