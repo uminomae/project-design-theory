@@ -195,6 +195,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `leadership-guide.html` | `knowledge/research/reader-shelves/READER-leadership-guide.md`（リーダーシップの目次・目次・2026-12-30・工事中・noindex。HOME の「リーダーシップとは」の子） | flow |
 | `psyche-asis-guide.html` | `knowledge/research/reader-shelves/READER-psyche-asis-guide.md`（心の現状分析手法の目次・目次・2026-12-30・工事中・noindex。HOME の「心の現状分析手法（私の場合）」の子） | flow |
 | `leadership-names.html` | `knowledge/research/leadership-names/READER-leadership-names.md`（リーダーシップを、能力・行動・現象に読み分ける・アダプタ・2026-12-29・工事中・noindex。HOME の「リーダーシップとは」の子） | flow |
+| `falling-names.html` | `knowledge/research/falling-names/READER-falling-names.md`（Falling を、「〇〇な Falling」に読み分ける・アダプタ・名は仮・2026-12-30・工事中・noindex。HOME の「Falling とは」の子） | flow |
 | `effectuation.html` | `knowledge/research/effectuation/READER-effectuation.md`（エフェクチュエーションとは・副題「手元の手段から始めて、作れる結果を選ぶこと」・2026-12-14・工事中・noindex。エフェクチュエーションの語を定義する概念ページ。ノート psyche-effectuation.html と互いにリンクする。HOME の棚「経営学と組織」のリーダーシップとはの次。ひな形 `scripts/reader-effectuation-template.html`） |
 | `effectuation-en.html` | `knowledge/research/effectuation/READER-effectuation-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `ninja-mind.html` | `knowledge/research/ninja-mind/READER-ninja-mind.md`（忍術の伝書に書かれた、心の持ち方・副題「萬川集海・正忍記・忍秘伝を、写本で読む」・2026-12-11・工事中・noindex。三つの伝書の心の持ち方の条を、書ごとに翻字・大意・写本のコマへのリンク・読みの印で並べる。心の現状分析手法の四つの「忍術では」の畳みから呼ぶ。HOME・棚には、まだ置かない） |

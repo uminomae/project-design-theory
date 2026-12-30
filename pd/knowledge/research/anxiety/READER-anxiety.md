@@ -18,7 +18,8 @@
 </div>
 <!--UML:class 不安-->
 <!--UML:wip プロパティ | 名の無い線 2 本-->
-<!--UML:wip メソッド | メソッドが無い・確認待ち-->
+<!--UML:wip メソッド | 確認待ち-->
+<!--UML:op 湧く | 守りが揺らぎ、向ける先が定まらないまま湧く-->
 <!--UML:attr 湧く所 | 支えてきたものが揺らぐ所-->
 <!--UML:attr 向ける先 | 定まらない-->
 <!--UML:attr 書かれ方 | 消すより、備えや育ちの側-->
@@ -447,6 +448,14 @@ pjdhiro の見方の一つめ、不安は大事な感情だ、という見方に
 出典：Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)（prepublication version・本文照合済）pp.9, 27, 34, 39–40, 49–50, 53, 58–59, 71–72, 84–85
 
 </details>
+
+## Falling
+
+<!--OPEN-->
+
+- **湧く**：守りが揺らぎ、向ける先が定まらないまま湧く。
+
+ここでは、なってしまう側（[Falling](falling.html)）を書いています。湧いたあとの向き合い方は、「[守りに戻るか、向き合い続けるか](#守りに戻るか向き合い続けるか)」の章にあります。
 
 ## 保持論点
 
