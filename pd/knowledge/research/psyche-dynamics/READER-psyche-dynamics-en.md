@@ -391,15 +391,12 @@ Even in the vortex, the two intentions can still be told apart. Without an inter
 
 <a id="pdy-three"></a>In "People Side of Current State Analysis", the things that move the mind appear across several chapters. They are gathered here along the questions of "[What can psychodynamics be divided by?](#pdy-kinds)" above. The contents are readings of this site, not factors that appear in the theories in the earlier chapters. Claude decided which question each is applied to.
 
+The five factors of pressure, fear, grip, tolerance and support are in the table of the chapter "[Look at the dynamics](psyche-asis-en.html#pa-axes)". The next table covers the others.
+
 <div class="tablefit cols-3">
 
 | What acts as a force | From where, and which way | What moves, and how |
 |---|---|---|
-| Pressure | From outside, onto the mind | Beyond tolerance, one leans toward protecting. When it subsides, one can hold it |
-| Fear (the hole one wants to protect) | Within oneself | Decides what is being protected. Does not move much in a short time |
-| Grip | From within oneself, toward protecting | When it tightens, one is in the state of protecting. When it loosens, one can respond differently from before |
-| Tolerance | Within oneself, taking the load | When it falls, one is easily shaken. When it returns, one holds out |
-| Support | From outside, to tolerance | When it is used, it becomes easier to hold things |
 | Defense | Toward oneself or the other | Gets one through the moment. May later build up or leak out |
 | Control | Toward oneself or the other | Finishes the processing on the spot, without storing it up or pushing it onto others |
 | Fixation | Toward an earlier stage | How strong it is forms one part of tolerance |
@@ -410,9 +407,9 @@ Even in the vortex, the two intentions can still be told apart. Without an inter
 
 </div>
 
-Pressure, tolerance, support and fixation, emotions flowing in from the other, and most of the rest are in the chapters of "[People Side of Current State Analysis](psyche-asis-en.html)". Only what draws one in was added from "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)"; it is looked at in "[What Is Falling?](falling.html)" (in Japanese), the differences in the hole one wants to protect in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)".
+All but one of these are in the chapters of "[People Side of Current State Analysis](psyche-asis-en.html)". What draws one in was added from "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)"; it is looked at in "[What Is Falling?](falling.html)" (in Japanese), the differences in what fear tries to protect in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)".
 
-The chapter on looking at the dynamics lines up three dynamics, according to which of these are used as factors. The two columns on the left are taken from that chapter. The right-hand column is Claude's reading.
+The chapter on looking at the dynamics lines up three dynamics, according to what is used as factors. The two columns on the left are taken from that chapter. The right-hand column is Claude's reading.
 
 <div class="tablefit cols-3">
 
