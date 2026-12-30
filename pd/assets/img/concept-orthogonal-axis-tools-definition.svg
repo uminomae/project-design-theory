@@ -10,7 +10,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="380" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="558.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="416" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="440" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#直交する軸を一旦どう定義するか" aria-label="性質「扱う道具」の章へ"><title>性質「扱う道具」の章へ</title>
@@ -27,20 +27,13 @@
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">0（線形代数）</text>
 </a>
 <line x1="540.0" y1="416" x2="1140.0" y2="416" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
+<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">速さ 1 で回る動き</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">直角を生むもの</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">直角を生むもの</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,488 840.0,468.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,452 L848.0,468.0 L832.0,468.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="480" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 直交の意味</text>
 <line x1="570.0" y1="488" x2="1110.0" y2="488" stroke="#6d28d9" stroke-width="2"/>

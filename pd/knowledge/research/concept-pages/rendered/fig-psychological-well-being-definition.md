@@ -6,7 +6,6 @@
 - 何の一種か（汎化）：「心のよい状態」
 - 性質（属性）：「面」「出どころ」「哲学の根」「調査での形」
 - 部分（集約。部分は、それだけでも成り立つ）：「自己受容」
-- つながり（関連）：「自己実現」
 - 区別するもの：「ヘドニックな幸福」
 - 制約：「理論の名を一つずつ写したと読まない」「自己受容を、ほかの五つの前提と読まない」「六つの得点を、別々に測れると読まない」
 - 読み取り元：ページに置いた class の印
@@ -17,7 +16,7 @@
 <p class="fig-title"><b>心理的ウェルビーイングのクラス図</b> <a class="info-i" href="#fig-psychological-well-being-definition-props" aria-label="心理的ウェルビーイングのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psychological-well-being-definition" data-zoom data-zoom-title="心理的ウェルビーイングのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 808" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に心理的ウェルビーイングの箱（面・出どころ・哲学の根・調査での形）があり、上に一般の語の心のよい状態、横に、六つの面の一つである自己受容への部分の線、自己実現への関連、ヘドニックな幸福との区別、三つの制約の注が付きます。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 808" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心理的ウェルビーイング」のクラスがあります。一般の語「心のよい状態」の下位に立ちます。性質は、「面」（自己受容・他者とのよい関係・自律・環境を扱う力・人生の目的・人としての成長）、「出どころ」（心理学の理論の重なり）、「哲学の根」（アリストテレスのエウダイモニア）、「調査での形」（六つの面の上に一つの因子）です。区別の線が、「ヘドニックな幸福」（幸せと満足を見る）へ伸びます。読み違えを止める三つの制約の注があります：「理論の名を一つずつ写したと読まない」「自己受容を、ほかの五つの前提と読まない」「六つの得点を、別々に測れると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="808" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">心のよい状態</text>
@@ -31,7 +30,7 @@
 <text x="625.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="258" x2="1140.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="516" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="540" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="558.0" y="540" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="552" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="576" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#六つの面はどの理論の重なりから取り出されたのか" aria-label="性質「面」の章へ"><title>性質「面」の章へ</title>
@@ -60,17 +59,10 @@
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">六つの面の一つ</text>
-<a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">自己受容を手がかりにした</text>
-<polyline points="230,150.0 476,150.0 540.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">ヘドニックな幸福</text>
-<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 幸せと満足を見る</text>
-<polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">ヘドニックな幸福</text>
+<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» 幸せと満足を見る</text>
+<polyline points="540.0,204 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 668H1408L1420 680V788H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 668V680H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="702" font-size="17" text-anchor="start" fill="#0f172a">{理論の名を一つずつ写したと読まない}</text>
 <text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{自己受容を、ほかの五つの前提と読まない}</text>

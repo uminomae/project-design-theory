@@ -262,6 +262,58 @@
     border-bottom-color: currentColor;
 }
 
+/* その他の探索：「問いの探索」の下に、題・字・余白を小さくして置く（2026-12-29） */
+.log-others {
+    margin-top: 3.5rem;
+}
+
+.content-section .log-others__title {
+    margin: 0 0 0.75rem;
+    font-size: 1.05rem;
+}
+
+.log-others .section-prose p {
+    font-size: 0.85rem;
+}
+
+.log-others .section-prose,
+.log-others .section-prose p {
+    margin-bottom: 0.5rem;
+}
+
+.log-others .repo-grid {
+    gap: 0;
+    margin-top: 0;
+}
+
+.log-others .repo-card.log-card {
+    gap: 0.1rem;
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+}
+
+.log-others .repo-card.log-card .log-card__q {
+    font-size: 0.88rem;
+}
+
+.log-others .repo-card.log-card .log-card__a {
+    font-size: 0.76rem;
+    line-height: 1.7;
+}
+
+.log-others .log-card__page,
+.log-others .log-card__tag {
+    font-size: 0.72rem;
+}
+
+.log-others .log-more-wrap {
+    margin-top: 1rem;
+}
+
+.log-others .log-more {
+    font-size: 0.82rem;
+}
+
 .explore-modal__list {
     display: grid;
     gap: 1.5rem;

@@ -13,7 +13,7 @@
 <text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="651.5" y="524" width="377" height="34.5" fill="#fff1c2"/>
-<text x="668.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="668.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="651.5" y="629" width="377" height="34.5" fill="#fff1c2"/>
 <text x="668.0" y="653" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「三つの部分」の章へ"><title>性質「三つの部分」の章へ</title>
@@ -54,15 +54,6 @@
 <text x="256" y="44.0" font-size="13" text-anchor="start" fill="#334155">«つながり» 線がルールに合うかを</text>
 <text x="256" y="59.0" font-size="13" text-anchor="start" fill="#334155">確かめる、テストになる</text>
 <polyline points="650.0,124 476,66.0 230,66.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="site-uml.html" aria-label="このサイトを、UML につなぐのページへ"><title>このサイトを、UML につなぐのページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">このサイトを、UML</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">につなぐ</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="256" y="128.0" font-size="13" text-anchor="start" fill="#334155">«つながり» 論の概念と、</text>
-<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">ファイルと使われ方を描く</text>
-<polyline points="650.0,150.0 476,150.0 230,150.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

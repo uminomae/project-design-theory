@@ -6,7 +6,7 @@
 - 何の一種か（汎化）：「性格の類型」
 - 性質（属性）：「型ごとの中身」「囚われ」「型の中」「型ごとの根」
 - メソッド：「性格を描く」
-- つながり（関連）：「心の現状分析手法」「自我の発達段階」「パーソナリティ障害」
+- つながり（関連）：「心の現状分析手法」「自我の発達段階」
 - 制約：「過程の記号と人格の型の体系を、同じものと読まない」「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」
 - 下位の組（言い方）：「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「アレクサンダーとシュニプケ」「このサイトの一旦の定義」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>エニアグラムのクラス図</b> <a class="info-i" href="#fig-enneagram-definition-props" aria-label="エニアグラムのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-enneagram-definition" data-zoom data-zoom-title="エニアグラムのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1065" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「エニアグラム」のクラスがあります。一般の語「性格の類型」の下位に立ちます。性質は、「型ごとの中身」（強みと囚われ）、「囚われ」（痛みに対処するやり方）、「型の中」（健全さの九つのレベル）、「型ごとの根」（根の恐れと根の願い）です。メソッドは、「性格を描く」（性格を九つの型で描く）です。下位の組「言い方」に、「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「アレクサンダーとシュニプケ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心の現状分析手法」（出来事を照らし合わせる軸）、「自我の発達段階」（自我を意味の枠組みと見る）、「パーソナリティ障害」（不健全なときの型が似る）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「過程の記号と人格の型の体系を、同じものと読まない」「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1065" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「エニアグラム」のクラスがあります。一般の語「性格の類型」の下位に立ちます。性質は、「型ごとの中身」（強みと囚われ）、「囚われ」（痛みに対処するやり方）、「型の中」（健全さの九つのレベル）、「型ごとの根」（根の恐れと根の願い）です。メソッドは、「性格を描く」（性格を九つの型で描く）です。下位の組「言い方」に、「グルジエフ」「イチャーソ」「ナランホ」「パーマー」「エニアグラム研究所」「アレクサンダーとシュニプケ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心の現状分析手法」（出来事を照らし合わせる軸）、「自我の発達段階」（自我を意味の枠組みと見る）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「過程の記号と人格の型の体系を、同じものと読まない」「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="1065" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">性格の類型</text>
@@ -32,7 +32,7 @@
 <text x="735.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="258" x2="1030.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="651.5" y="492" width="377" height="34.5" fill="#fff1c2"/>
-<text x="668.0" y="516" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="668.0" y="516" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="651.5" y="597" width="377" height="34.5" fill="#fff1c2"/>
 <text x="668.0" y="621" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#エニアグラムを一旦どう定義するか" aria-label="性質「型ごとの中身」の章へ"><title>性質「型ごとの中身」の章へ</title>
@@ -72,10 +72,6 @@
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">自我を意味の枠組みと見る</text>
 <polyline points="230,150.0 476,150.0 650.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">パーソナリティ障害</text>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">不健全なときの型が似る</text>
-<polyline points="230,234.0 476,234.0 650.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

@@ -6,7 +6,7 @@
 - 何の一つか（実例・モデルの層）：「般若経」
 - 二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない
 - 性質（属性）：「説くこと」「空の中」「結び」「形」
-- つながり（関連）：「不二（非二元）」「大品般若」「止観」「Love駆動開発」
+- つながり（関連）：「不二（非二元）」「Love駆動開発」
 - 制約：「学派の読みのどれかを、正しいと読まない」「空を、何も無いことと読まない」「恐怖が無いを、不安が無いと読まない」
 - 下位の組（空の読み）：「中観」「唯識」「華厳」「禅」「真言」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>般若心経のクラス図</b> <a class="info-i" href="#fig-heart-sutra-definition-props" aria-label="般若心経のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-heart-sutra-definition" data-zoom data-zoom-title="般若心経のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 910" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「般若心経」のクラスがあります。「般若経」の実例として描きます。性質は、「説くこと」（五蘊はみな空）、「空の中」（対が立たない）、「結び」（咒で結ぶ）、「形」（短い小本と、序と結びの付いた大本）です。下位の組「空の読み」に、「中観」「唯識」「華厳」「禅」「真言」が並びます。つながりの線が、「不二（非二元）」（色と空を、二つでないと見る）、「大品般若」（中心の句が重なる）、「止観」（観ることの修行と重なる）、「Love駆動開発」（この論が持っている視点）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「学派の読みのどれかを、正しいと読まない」「空を、何も無いことと読まない」「恐怖が無いを、不安が無いと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 910" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「般若心経」のクラスがあります。「般若経」の実例として描きます。性質は、「説くこと」（五蘊はみな空）、「空の中」（対が立たない）、「結び」（咒で結ぶ）、「形」（短い小本と、序と結びの付いた大本）です。下位の組「空の読み」に、「中観」「唯識」「華厳」「禅」「真言」が並びます。つながりの線が、「不二（非二元）」（色と空を、二つでないと見る）、「Love駆動開発」（この論が持っている視点）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「学派の読みのどれかを、正しいと読まない」「空を、何も無いことと読まない」「恐怖が無いを、不安が無いと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="910" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">般若心経 : 般若経</text>
@@ -32,7 +32,7 @@
 <text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="642.9" y="412" width="394.2" height="34.5" fill="#fff1c2"/>
-<text x="659.4" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="659.4" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="642.9" y="448" width="394.2" height="34.5" fill="#fff1c2"/>
 <text x="659.4" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#般若心経を一旦どう定義するか" aria-label="性質「説くこと」の章へ"><title>性質「説くこと」の章へ</title>
@@ -60,24 +60,13 @@
 </a>
 <text x="256" y="59.0" font-size="11" text-anchor="start" fill="#334155">«つながり» 色と空を、二つでないと見る</text>
 <polyline points="641.4,124 476,66.0 230,66.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">大品般若</text>
-<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«つながり» 中心の句が重なる</text>
-<polyline points="641.4,150.0 476,150.0 230,150.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">止観</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="256" y="227.0" font-size="12" text-anchor="start" fill="#334155">«つながり» 観ることの修行と重なる</text>
-<polyline points="641.4,234.0 476,234.0 230,234.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="311.0" font-size="12" text-anchor="start" fill="#334155">«つながり» この論が持っている視点</text>
-<polyline points="641.4,318.0 476,318.0 230,318.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="256" y="143.0" font-size="12" text-anchor="start" fill="#334155">«つながり» この論が持っている視点</text>
+<polyline points="641.4,150.0 476,150.0 230,150.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

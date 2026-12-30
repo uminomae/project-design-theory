@@ -16,7 +16,7 @@ REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from page_marks import meta, page_is_en  # noqa: E402
-from unlinked_pages import UNLINKED  # noqa: E402
+from unlinked_pages import UNLINKED, is_held  # noqa: E402
 
 # 型の並びと元の型（DESIGN-page-kinds.md §6）。ここに無い型の印があれば止める
 TYPES = (
@@ -84,7 +84,7 @@ def pages():
     )
     out = []
     for rel in r.stdout.decode("utf-8").split("\0"):
-        if not rel or "/scripts/" in rel or not (REPO / rel).exists():
+        if not rel or "/scripts/" in rel or is_held(rel) or not (REPO / rel).exists():
             continue
         s = (REPO / rel).read_text(encoding="utf-8", errors="replace")
         if "pd-dita-type" not in s or (page_is_en(s) and rel.endswith("-en.html")):
@@ -101,7 +101,7 @@ def pages():
 
 def name(rel):
     f = rel[:-5]
-    for p in ("pd/reader/", "pd/ai-collab/", "pd/"):
+    for p in ("pd/reader/", "pd/ai-collab/", "pd/joushiki/", "pd/"):
         if f.startswith(p):
             return f[len(p):]
     return f

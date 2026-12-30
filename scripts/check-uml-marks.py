@@ -54,7 +54,7 @@
    ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
 19. HOME の章「言葉から探す」の文（2026-12-27）：データ（pd/src/content/home-words.json）が今のページと合い、文の無い言葉と、
    ひらがなの読み（pd/src/content/word-readings.json）の無い言葉が無いか。
-20. メソッドの章（§8.5「メソッドの決め方」7・2026-12-28）：op の印のあるページに、章「やり方」か「Falling」（段の並びが
+20. メソッドの章（§8.5「メソッドの決め方」7・2026-12-28）：op の印のあるページに、章「やり方」か「Falling」か「働き」（段の並びが
    そのままやり方のページは「作り方の流れ」）があり、メソッドの名が全部出ているか。
 21. クラス・プロパティ・メソッドの一覧（2026-12-29）：pd/knowledge/research/uml-map/CLASSES.md が今の印と合い、手で直されていないか。
 22. 未完成のタグ（wip・§8.5・2026-12-29）：「名の無い線 N 本」と書いた数が、そのページの三つ目の欄の無い関連の数と合うか。タグの無いクラスに名の無い線があれば、止めずに知らせる。
@@ -188,10 +188,10 @@ def main():
         # メソッドの章（20）
         ops = re.findall(r"<!--UML:op ([^|>]*?) *\|", md)
         if ops:
-            sec = "\n".join(re.findall(r"^## (?:やり方|Falling|作り方の流れ)[^\n]*\n(.*?)(?=^## |\Z)", md, re.M | re.S))
+            sec = "\n".join(re.findall(r"^## (?:やり方|Falling|働き|作り方の流れ)[^\n]*\n(.*?)(?=^## |\Z)", md, re.M | re.S))
             sec = re.sub(r"<!--.*?-->", "", sec, flags=re.S)
             if not sec:
-                errs.append(f"{rel}：メソッドの印（op）があるのに、章「やり方」（なってしまうことは「Falling」）が無い（設計書 §8.5「メソッドの決め方」7）")
+                errs.append(f"{rel}：メソッドの印（op）があるのに、章「やり方」（なってしまうことは「Falling」、環境の側の現象は「働き」）が無い（設計書 §8.5「メソッドの決め方」7）")
             elif gone := [o for o in ops if o not in sec and page not in OPS_ELSEWHERE]:
                 errs.append(f"{rel}：章「やり方」に、メソッドの名が無い：{'・'.join(gone)}")
         # 中身の印（§8.5・2026-12-20）：class の一行だけでは、箱一つと «manifest» の矢の空の図になる。
