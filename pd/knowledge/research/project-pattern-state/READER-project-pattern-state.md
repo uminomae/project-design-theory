@@ -65,7 +65,7 @@
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>書く所</th><th>何を書くか</th><th>心では</th><th>詳しく見るページ</th></tr></thead><tbody>
 <tr><td><b>人</b></td><td>変わりにくいもの</td><td>恐れ（守りたいもの）、育ち、残してきたもの</td><td><a href="protected-holes.html">恐れの種類とは</a>・<a href="developmental-stages.html">自我の発達段階とは</a>・固着（🚧 独立ページは工事中）</td></tr>
-<tr><td><b>いまの状態</b></td><td>入れ替わるもの</td><td>どの恐れが、どのくらいの囚われの強さで出ているか。見分けるときは、耐性・圧・支えも合わせた<a href="#pps-props">五つのプロパティ</a>で見る。名前は、いつも通り（口語なら「フツー」）・揺れている・守っている・抱えている。囚われがゆるんでいく動きは、「変わっている」と矢印に書く</td><td><a href="state-loop.html">心の状態遷移とは</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
+<tr><td><b>いまの状態</b></td><td>入れ替わるもの</td><td>どの恐れが、どのくらいの囚われの強さで出ているか。見分けるときは、耐性・圧・支えも合わせた<a href="#pps-props">五つのプロパティ</a>で見る。名前は、いつも通り（口語なら「フツー」）・揺れている・守っている・抱えている。囚われがゆるんでいく動きは、「変わっている」と矢印に書く</td><td><a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a>・<a href="defense-mechanisms.html">心理的防衛機制とは</a>・<a href="holding.html">抱持とは</a></td></tr>
 <tr><td><b>同じ問い</b></td><td>状態ごとの応じ方を比べる、物差し</td><td>「間に合うか」「続けるか」など、くり返し出てくる問いや出来事</td><td>このページ</td></tr>
 <tr><td><b>応じ方</b></td><td>その状態のときに、言うこと、すること、なってしまうこと</td><td>言葉、手の動き、黙ること、引かれること</td><td><a href="../content/experiments/emotion-sphere.html">感情は何に駆られて動くのか</a></td></tr>
 <tr><td><b>きっかけ</b></td><td>間に変わったもの</td><td>五つのプロパティのうち、値が動いたもの。圧（かかる負荷）・耐性（持ちこたえる力）・支え（外の資源の活用）など。ほかに、引く相手と、気づくこと。引かれることは、間で起きるので、応じ方にも書く。分かれば、それを動かした資源も</td><td><a href="state-loop.html#sl-causes">何が、状態を動かすのか</a></td></tr>
@@ -82,7 +82,7 @@
 
 ### 添えて書くと、見えやすくなるもの
 
-状態には、囚われの強さが含まれます。余裕があれば、あとの二つも添えます。意味は「[心の状態遷移とは](state-loop.html)」（工事中）にまとめています。
+状態には、囚われの強さが含まれます。余裕があれば、あとの二つも添えます。意味は「[恐れと囚われの状態遷移モデルとは](state-loop.html)」（工事中）にまとめています。
 
 - **囚われの強さ：** 同じ「守っている」でも、一言でほどける日と、届きにくい日があります。守りたいものごとに、前より重いか軽いかを書きます（「[囚われの強さ](state-loop.html#sl-weight)」）。
 - **「する」と「なってしまう」：** 応じ方を、自分ですることと、気づくとなっていることの、二つの段に分けます（「[分けて見る](state-loop.html#sl-do-fall)」）。
@@ -102,7 +102,7 @@
 
 <a id="pps-props"></a>「守っている」のような名前だけでは、人によって当て方が違ってきます。そこで、状態を一つのクラスと見て、何が決まればその状態と言えるのかを、プロパティとして先に決めました。クラスは、同じ項目で書けるもののまとまりです。プロパティは、その項目を指します。
 
-芯になるのは、恐れと囚われです。「[心の状態遷移とは](state-loop.html#sl-definition)」（工事中）は、心の状態を、どの恐れが、どのくらいの囚われの強さで出ているか、と定義しています。見分けるときに、耐性・圧・支えも合わせます。
+芯になるのは、恐れと囚われです。「[恐れと囚われの状態遷移モデルとは](state-loop.html#sl-definition)」（工事中）は、心の状態を、どの恐れが、どのくらいの囚われの強さで出ているか、と定義しています。見分けるときに、耐性・圧・支えも合わせます。
 
 pjdhiro と Claude が決めていった中身を、順に並べます。<!--出どころ:発言 2026-12-28-->ほかの題材で状態を書くときも、左の列は使えるかもしれません。
 
@@ -250,7 +250,7 @@ pjdhiro と Claude が決めていった中身を、順に並べます。<!--出
 
 <!--ASK-CLAUDE:ask-state.txt | Claude と、心の状態を読む-->
 
-- **値ごとに、見分け方を渡しています。** 「恐れ」や「囚われ」を言葉の印象で決めないよう、「[恐れの種類とは](protected-holes.html)」「[心理的防衛機制とは](defense-mechanisms.html)」「[心の現状分析手法](psyche-asis.html)」「[心の状態遷移とは](state-loop.html)」の要点を、短くして入れました。
+- **値ごとに、見分け方を渡しています。** 「恐れ」や「囚われ」を言葉の印象で決めないよう、「[恐れの種類とは](protected-holes.html)」「[心理的防衛機制とは](defense-mechanisms.html)」「[心の現状分析手法](psyche-asis.html)」「[恐れと囚われの状態遷移モデルとは](state-loop.html)」の要点を、短くして入れました。
 - **短い出来事と、長く続く流れを分けます。** 決めた時間の幅で続いているかを、はじめに見ます。
 - **返ってくるのは、一つの読みです。** 診断ではありません。しっくり来ない所は、「ここは違う」と返してみてください。
 
@@ -472,7 +472,7 @@ pjdhiro と Claude が決めていった中身を、順に並べます。<!--出
 
 仕事の流れそのものを書くには、別の方法があります（「[心の状態遷移の目次](state-loop-guide.html#プロジェクトの側へ)」）。このやり方が足せそうなのは、同じ工程の中で、人の応じ方が変わる所です。工程が「確認待ち」のままでも、待っている人の状態は動いています。
 
-箱に分けたのは、見えるようにするためです。もとは、一続きの動きです。状態の意味は「[心の状態遷移とは](state-loop.html)」にあります。
+箱に分けたのは、見えるようにするためです。もとは、一続きの動きです。状態の意味は「[恐れと囚われの状態遷移モデルとは](state-loop.html)」にあります。
 
 ## 段階によって、このやり方はどう読まれるか
 
@@ -504,7 +504,7 @@ pjdhiro と Claude が決めていった中身を、順に並べます。<!--出
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わりを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れと囚われの状態遷移モデルとは</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わりを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="psyche-asis-loop.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合）</span><span class="reader-linkcard__sub">心の現状分析手法で見たものを、五つの値で受け取る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>

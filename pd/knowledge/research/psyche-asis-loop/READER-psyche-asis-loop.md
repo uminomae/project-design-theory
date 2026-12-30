@@ -16,7 +16,7 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">人や自分の心のいまを、五つの見方で見る、pjdhiro のやり方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは（工事中）</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わり</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れと囚われの状態遷移モデルとは（工事中）</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わり</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 </div>
 
@@ -142,7 +142,7 @@
 ## 保持論点
 
 - 守りがどこへ向くか（自と他）と、防衛と制御がどう混ざっているかは、五つの値では、まだ受け取れません。どう書き添えればよいのでしょうか。
-- 名前の無い所や、固着と囚われの重なりについての問いは、「[心の状態遷移とは](state-loop.html#保持論点)」（工事中）に置いています。
+- 名前の無い所や、固着と囚われの重なりについての問いは、「[恐れと囚われの状態遷移モデルとは](state-loop.html#保持論点)」（工事中）に置いています。
 
 ## このページについて
 

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 796" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 852" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="796" fill="#ffffff"/>
-<rect x="555.9" y="110" width="568.2" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="852" fill="#ffffff"/>
+<rect x="555.9" y="110" width="568.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">力動</text>
 <rect x="555.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="630.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,10 +9,10 @@
 <polyline points="630.9,70 630.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M622.9,94.0 L630.9,110 L638.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="557.4" y="356" width="565.2" height="34.5" fill="#fff1c2"/>
-<text x="573.9" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="557.4" y="392" width="565.2" height="34.5" fill="#fff1c2"/>
-<text x="573.9" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<rect x="557.4" y="412" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="573.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="557.4" y="448" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="573.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#力動を一旦どう定義するか" aria-label="性質「力」の章へ"><title>性質「力」の章へ</title>
 <rect class="uml-link__hit" x="561.9" y="185" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">力 = 何かへ向かう力と、それを止める力。二つとは限らない</text>
@@ -25,7 +25,11 @@
 <rect class="uml-link__hit" x="561.9" y="297" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">表に出るもの = 気持ち・言葉・ふるまい・言いまちがい</text>
 </a>
-<line x1="555.9" y1="392" x2="1124.1" y2="392" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#このサイトの中で力動は何を指すか" aria-label="性質「モデル」の章へ"><title>性質「モデル」の章へ</title>
+<rect class="uml-link__hit" x="561.9" y="353" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="573.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">モデル = 恐れと囚われの状態遷移モデル（一つめ）</text>
+</a>
+<line x1="555.9" y1="448" x2="1124.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="conflict.html" aria-label="葛藤のページへ"><title>葛藤のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">葛藤</text>
@@ -33,6 +37,15 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">何のせめぎ合いと見るか</text>
 <polyline points="230,66.0 476,66.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="state-loop.html" aria-label="恐れと囚われの状態遷移モデルのページへ"><title>恐れと囚われの状態遷移モデルのページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">恐れと囚われの状態遷移</text>
+<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">モデル</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">力動を、恐れと、守りへの囚われから</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">見る一つめのモデル</text>
+<polyline points="230,150.0 476,150.0 555.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1179.1 40H1408.0L1420.0 52V84H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1299.1" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
@@ -44,38 +57,38 @@
 <text class="uml-link__name" x="1299.1" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1124.1,134 1139.1,134 1139.1,128 1163.1,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,128 L1163.1,136.0 L1163.1,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,464 840.0,444.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,428 L848.0,444.0 L832.0,444.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="456" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何のせめぎ合いと見るか</text>
-<line x1="12" y1="464" x2="1275.0" y2="464" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="464" x2="405.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,520 840.0,500.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,484 L848.0,500.0 L832.0,500.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="512" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何のせめぎ合いと見るか</text>
+<line x1="12" y1="520" x2="1275.0" y2="520" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="520" x2="405.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#力動はこれまでどう言われてきたか" aria-label="「いくつもの傾向（フロイト）」の章へ"><title>「いくつもの傾向（フロイト）」の章へ</title>
-<rect x="275.0" y="498" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="533" font-size="17" text-anchor="middle" fill="#0f172a">いくつもの傾向（フロイト）</text>
+<rect x="275.0" y="554" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">いくつもの傾向（フロイト）</text>
 </a>
-<line x1="695.0" y1="464" x2="695.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="520" x2="695.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#力動はこれまでどう言われてきたか" aria-label="「衝動と守り（A. フロイト）」の章へ"><title>「衝動と守り（A. フロイト）」の章へ</title>
-<rect x="565.0" y="498" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="533" font-size="17" text-anchor="middle" fill="#0f172a">衝動と守り（A. フロイト）</text>
+<rect x="565.0" y="554" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">衝動と守り（A. フロイト）</text>
 </a>
-<line x1="985.0" y1="464" x2="985.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="520" x2="985.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#力動はこれまでどう言われてきたか" aria-label="「変化と釣り合い（ヴァイラント）」の章へ"><title>「変化と釣り合い（ヴァイラント）」の章へ</title>
-<rect x="855.0" y="498" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="533" font-size="16" text-anchor="middle" fill="#0f172a">変化と釣り合い（ヴァイラント）</text>
+<rect x="855.0" y="554" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="589" font-size="16" text-anchor="middle" fill="#0f172a">変化と釣り合い（ヴァイラント）</text>
 </a>
-<line x1="1275.0" y1="464" x2="1275.0" y2="498" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="520" x2="1275.0" y2="554" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#力動はこれまでどう言われてきたか" aria-label="「葛藤と守り（ペリーたち）」の章へ"><title>「葛藤と守り（ペリーたち）」の章へ</title>
-<rect x="1145.0" y="498" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="533" font-size="17" text-anchor="middle" fill="#0f172a">葛藤と守り（ペリーたち）</text>
+<rect x="1145.0" y="554" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="589" font-size="17" text-anchor="middle" fill="#0f172a">葛藤と守り（ペリーたち）</text>
 </a>
-<line x1="12" y1="564" x2="840.0" y2="564" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="464" x2="12" y2="564" stroke="#6d28d9" stroke-width="2"/>
-<line x1="840.0" y1="564" x2="840.0" y2="598" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="620" x2="840.0" y2="620" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="520" x2="12" y2="620" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="620" x2="840.0" y2="654" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#力動はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="710.0" y="598" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="840.0" y="633" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="710.0" y="654" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="840.0" y="689" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 688H1408L1420 700V776H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 688V700H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="722" font-size="17" text-anchor="start" fill="#0f172a">{力を、量って確かめたものと読まない}</text>
-<text x="36" y="754" font-size="17" text-anchor="start" fill="#0f172a">{止める力を、悪い力と読まない}</text>
-<polyline points="1124.1,408 1432,408 1432,732.0 1420,732.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 744H1408L1420 756V832H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 744V756H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="778" font-size="17" text-anchor="start" fill="#0f172a">{力を、量って確かめたものと読まない}</text>
+<text x="36" y="810" font-size="17" text-anchor="start" fill="#0f172a">{止める力を、悪い力と読まない}</text>
+<polyline points="1124.1,464 1432,464 1432,788.0 1420,788.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

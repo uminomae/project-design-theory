@@ -1,60 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1069" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1237" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="1069" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="771" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心の状態遷移</text>
+<rect width="1440" height="1237" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="939" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">恐れと囚われの状態遷移モデル</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
 <text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="740" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="764" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
-<rect x="541.5" y="845" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="869" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<a class="uml-link" href="#状態に名前を付ける" aria-label="性質「状態」の章へ"><title>性質「状態」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">状態 = どの恐れが、どのくらいの囚われの強さで出ているか</text>
+<rect x="541.5" y="796" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="820" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="1013" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="1037" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#心の状態とは--恐れと囚われの強さ" aria-label="性質「心の状態」の章へ"><title>性質「心の状態」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">心の状態 = どの恐れが、どのくらいの囚われの強さで出ている</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">か。耐性・圧・支えも合わせる</text>
 </a>
-<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「見分けるもの」の章へ"><title>性質「見分けるもの」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">見分けるもの = 恐れと囚われを芯に、耐性・圧・支えも合わせる</text>
+<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="性質「状態の名前」の章へ"><title>性質「状態の名前」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="265" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">状態の名前 = いつも通り・揺れている・守っている・抱えている</text>
 </a>
-<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「移ること」の章へ"><title>性質「移ること」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="297" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">移ること = 力の釣り合いが変わり、囚われが強まったりゆるんだ</text>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">りして、前と違う応じ方になる</text>
+<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="性質「移りうる道」の章へ"><title>性質「移りうる道」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">移りうる道 = 揺れる・守る・抱える・変わる・戻る</text>
 </a>
-<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「動かすもの」の章へ"><title>性質「動かすもの」の章へ</title>
+<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="性質「場」の章へ"><title>性質「場」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="377" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">動かすもの = 圧・耐性・支え</text>
-</a>
-<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「目印」の章へ"><title>性質「目印」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="433" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">目印 = いつも通り・揺れている・守っている・抱えている</text>
-</a>
-<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「変わっている」の章へ"><title>性質「変わっている」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="489" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="523" font-size="19" text-anchor="start" fill="#0f172a">変わっている = 囚われがゆるんでいく動き</text>
-</a>
-<a class="uml-link" href="#分かれ道の条件--三人の論に見える似た形" aria-label="性質「分かれ道」の章へ"><title>性質「分かれ道」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="545" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="579" font-size="19" text-anchor="start" fill="#0f172a">分かれ道 = 揺れたあと、抱えるか、守るか</text>
-</a>
-<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="性質「場」の章へ"><title>性質「場」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="601" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="635" font-size="19" text-anchor="start" fill="#0f172a">場 = ほかの人の輪と、時間・お金・体・情報</text>
+<text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">場 = ほかの人の輪と、時間・お金・体・情報</text>
 </a>
 <a class="uml-link" href="#人と人では何が起きているか" aria-label="性質「心の資源」の章へ"><title>性質「心の資源」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="657" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="691" font-size="19" text-anchor="start" fill="#0f172a">心の資源 = 耐性と支え。足りていると、揺れを問いのまま持てる</text>
-<text class="uml-link__name" x="558.0" y="715" font-size="19" text-anchor="start" fill="#0f172a">（抱持）</text>
+<rect class="uml-link__hit" x="546.0" y="433" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">心の資源 = 耐性と支え。足りていると、揺れを問いのまま持てる</text>
+<text class="uml-link__name" x="558.0" y="491" font-size="19" text-anchor="start" fill="#0f172a">（抱持）</text>
 </a>
-<line x1="540.0" y1="776" x2="1140.0" y2="776" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="783" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="817" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
+<a class="uml-link" href="#やり方" aria-label="性質「見られる人」の章へ"><title>性質「見られる人」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="513" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="547" font-size="19" text-anchor="start" fill="#0f172a">見られる人 = だれの心の動きか。一人にしぼる</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="569" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="603" font-size="19" text-anchor="start" fill="#0f172a">問い = その一件の中で、くり返し出てくるもの</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="性質「時間の幅」の章へ"><title>性質「時間の幅」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="625" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="659" font-size="19" text-anchor="start" fill="#0f172a">時間の幅 = 数十分・一日・年のどれで見るか</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="性質「場面の並び」の章へ"><title>性質「場面の並び」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="681" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="715" font-size="19" text-anchor="start" fill="#0f172a">場面の並び = 応じ方が変わった所で区切り、時の順に並べたもの</text>
+</a>
+<a class="uml-link" href="#やり方" aria-label="性質「目標」の章へ"><title>性質「目標」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="737" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="771" font-size="19" text-anchor="start" fill="#0f172a">目標 = そのとき、目指しているもの。途中で変わることもある</text>
+</a>
+<line x1="540.0" y1="832" x2="1140.0" y2="832" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の動きを見る」の章へ"><title>メソッド「心の動きを見る」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="839" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="873" font-size="19" text-anchor="start" fill="#0f172a">心の動きを見る()</text>
+</a>
+<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「心の動きを図に描く」の章へ"><title>メソッド「心の動きを図に描く」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="895" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="929" font-size="19" text-anchor="start" fill="#0f172a">心の動きを図に描く()</text>
+</a>
+<a class="uml-link" href="#恐れと囚われの状態遷移モデルを一旦どう定義するか" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="951" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="985" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
 </a>
 <a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -94,8 +106,8 @@
 <text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 961H1408L1420 973V1049H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 961V973H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="995" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
-<text x="36" y="1027" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
-<polyline points="1140.0,861 1432,861 1432,1005.0 1420,1005.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1129H1408L1420 1141V1217H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1129V1141H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1163" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
+<text x="36" y="1195" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
+<polyline points="1140.0,1029 1432,1029 1432,1173.0 1420,1173.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

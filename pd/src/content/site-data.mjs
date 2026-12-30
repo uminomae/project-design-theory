@@ -683,7 +683,7 @@ export const TRANSLATIONS = {
     "shelfItem.acceptance": "受容とは（🚧 工事中）",
     "shelfItem.selfAcceptance": "自己受容とは（🚧 工事中）",
     "shelfItem.stateLoopGuide": "心の状態遷移の目次（🚧 工事中）",
-    "shelfItem.stateLoop": "心の状態遷移とは（🚧 工事中）",
+    "shelfItem.stateLoop": "恐れと囚われの状態遷移モデルとは（🚧 工事中）",
     "shelfItem.stateLoop.href": "./reader/state-loop.html",
     "shelfItem.psycheAsisLoop": "心の動きを、状態の移り変わりで見る（私の場合）（🚧 工事中）",
     "shelfItem.psycheAsisLoop.href": "./reader/psyche-asis-loop.html",

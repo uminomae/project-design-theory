@@ -3012,14 +3012,14 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移とは（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
+        # 恐れと囚われの状態遷移モデルとは（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
         ROOT / "knowledge/research/state-loop/READER-state-loop.md",
         ROOT / "scripts/reader-state-loop-template.html",
         ROOT / "reader/state-loop.html",
         "flow",
     ),
     (
-        # 心の状態遷移とはの英語版（2026-12-29・Claude の訳・noindex）
+        # 恐れと囚われの状態遷移モデルとはの英語版（2026-12-29・Claude の訳・noindex）
         ROOT / "knowledge/research/state-loop/READER-state-loop-en.md",
         ROOT / "scripts/reader-state-loop-en-template.html",
         ROOT / "reader/state-loop-en.html",
