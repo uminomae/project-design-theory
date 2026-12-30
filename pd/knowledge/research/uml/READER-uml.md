@@ -33,6 +33,7 @@
 <!--UML:attr 三つの部分 | 抽象構文・意味論・記法-->
 <!--UML:attr 目的 | 分析・設計・実装の道具-->
 <!--UML:individual モデルの言語 | システムをモデルとして描く言語の一つ-->
+<!--UML:assoc 素朴なテスト駆動開発 | 線がルールに合うかを確かめる、テストになる | アダプタ:project-tdd-->
 <!--FIGURE:uml-definition-->
 
 <details><summary>要点 — 定義・このページの視点・効く条件</summary>

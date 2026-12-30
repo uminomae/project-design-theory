@@ -14,7 +14,7 @@
 <p class="fig-title"><b>情報処理のデザインパターンのクラス図</b> <a class="info-i" href="#fig-information-processing-patterns-definition-props" aria-label="情報処理のデザインパターンのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-patterns-definition" data-zoom data-zoom-title="情報処理のデザインパターンのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 498" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理のデザインパターン」のクラスがあります。性質は、「定義」（情報を受けて、変えて、渡すやり方に、何度も現れる型）、「対象」（情報処理）、「記号の面からの読み方」（三つを同じ重さで）です。つながりの線が、「記号情報処理」（解読・解釈・符号化の流れ）へ伸びます。区別の線が、「情報処理」（語の定義は、概念ページ「情報処理とは」が受け持つ）へ伸びます。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 498" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理のデザインパターン」のクラスがあります。性質は、「定義」（情報を受けて、変えて、渡すやり方に、何度も現れる型）、「対象」（情報処理。まず、記号情報処理から）、「記号の面からの読み方」（三つを同じ重さで）です。つながりの線が、「記号情報処理」（解読・解釈・符号化の流れ）へ伸びます。区別の線が、「情報処理」（語の定義は、概念ページ「情報処理とは」が受け持つ）へ伸びます。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="498" fill="#ffffff"/>
 <rect x="546.4" y="110" width="587.2" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理のデザインパターン</text>
@@ -25,11 +25,11 @@
 <text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="547.9" y="356" width="584.2" height="34.5" fill="#fff1c2"/>
-<text x="564.4" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="564.4" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="547.9" y="392" width="584.2" height="34.5" fill="#fff1c2"/>
 <text x="564.4" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 情報を受けて、変えて、渡すやり方に、何度も現れる型</text>
-<text x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">対象 = 情報処理</text>
+<text x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">対象 = 情報処理。まず、記号情報処理から</text>
 <a class="uml-link" href="#記号の面から見るとは" aria-label="性質「記号の面からの読み方」の章へ"><title>性質「記号の面からの読み方」の章へ</title>
 <rect class="uml-link__hit" x="552.4" y="297" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="564.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">記号の面からの読み方 = 三つを同じ重さで</text>
