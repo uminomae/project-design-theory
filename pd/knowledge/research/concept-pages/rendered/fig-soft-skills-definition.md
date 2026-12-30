@@ -15,7 +15,7 @@
 <p class="fig-title"><b>ソフトスキル・非認知能力のクラス図</b> <a class="info-i" href="#fig-soft-skills-definition-props" aria-label="ソフトスキル・非認知能力のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-soft-skills-definition" data-zoom data-zoom-title="ソフトスキル・非認知能力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 964" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ソフトスキル・非認知能力」のクラスがあります。性質は、「指し方」（テストで測られないと考えられているもの（残りの側））、「測り方」（質問紙・評定・ふるまいの記録）、「混ざり方」（課題ごとに頭の力・やる気と混ざる）、「人間関係のスキル」（その中の、人と関わる側）、「変わりうるか」（一生のあいだに変わりうる）、「テストとの関係」（点数の中にも入り込む）です。下位の組「言い方」に、「ソフトスキル」「性格の特性」「非認知の能力」「人格のスキル」「社会情動的スキル」が並びます。つながりの線が、「人間関係のスキル」（その中の、人と関わる側）、「新しく注目されている能力」（名前の付け直し）、「性格」（性格の特性は、言い方の一つ）、「頭脳の能力」（認知と無関係なふるまいは稀）、「ビッグファイブ」（質問紙で測る主な分け方）、「能力」（テストで測る力はその一部）へ伸びます。読み違えを止める二つの制約の注があります：「質問紙の答えを、ふるまいより確かと読まない」「ご褒美で上がった出来が続くと読まない」。未完成の印が、プロパティの欄（名の無い線 4 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 964" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ソフトスキル・非認知能力」のクラスがあります。性質は、「指し方」（テストで測られないと考えられているもの（残りの側））、「測り方」（質問紙・評定・ふるまいの記録）、「混ざり方」（課題ごとに頭の力・やる気と混ざる）、「人間関係のスキル」（その中の、人と関わる側）、「変わりうるか」（一生のあいだに変わりうる）、「テストとの関係」（点数の中にも入り込む）です。下位の組「言い方」に、「ソフトスキル」「性格の特性」「非認知の能力」「人格のスキル」「社会情動的スキル」が並びます。つながりの線が、「人間関係のスキル」（その中の、人と関わる側）、「新しく注目されている能力」（名前の付け直し）、「性格」（性格の特性は、言い方の一つ）、「頭脳の能力」（認知と無関係なふるまいは稀）、「ビッグファイブ」（質問紙で測る主な分け方）、「能力」（テストで測る力はその一部）へ伸びます。読み違えを止める二つの制約の注があります：「質問紙の答えを、ふるまいより確かと読まない」「ご褒美で上がった出来が続くと読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="964" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="486" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ソフトスキル・非認知能力</text>
@@ -26,7 +26,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="524" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<text x="558.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
 <rect x="541.5" y="560" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="584" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#ソフトスキル非認知能力を一旦どう定義するか" aria-label="性質「指し方」の章へ"><title>性質「指し方」の章へ</title>

@@ -11,7 +11,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>能動（すること）・受動（されること）と、Falling（引かれてなってしまうこと）の違いを、一つの円に置いた試しの図です。下の段階のボタンで、発達の段階ごとの見え方に切り替わります。pjdhiro の図を、Claude が組みました。</p>
 <!--UML:class 自他と認知の円-->
-<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip プロパティ | 確認待ち-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 置くもの | 能動・受動・Falling-->
 
@@ -86,7 +86,8 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">引かれてなってしまうこと（Falling）を定義するページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
 </a>
 </div>
-<!--UML:assoc 自我の発達段階 | 段階ごとの見え方を、ボタンで切り替える-->
+<!--UML:attr 切り替える段階 | 自我の発達段階-->
+<!--UML:assoc 自我の発達段階 | 段階ごとの見え方を、ボタンで切り替える | 自他と認知の円.切り替える段階-->
 <!--UML:assoc Falling | 円の上から自己へ向かう線 | 自他と認知の円.置くもの-->
 
 段階の記述は、クック＝グロイター（2013 年）から取っています（出典は「図のデータ」の章の終わり）。著者は、5/6 と 6 は当てはまる人が少なく、文章完成法の答えから組み立てたので、自律的（5）までより記述が暫定的だとしています（p.74）。
