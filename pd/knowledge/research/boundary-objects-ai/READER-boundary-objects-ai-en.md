@@ -9,17 +9,17 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="boa-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, has read papers and rereads the theory of boundary objects in terms of settings where people work together with AI.</p>
 <p>Question: when the form of collaboration found in a museum is moved to other settings, what remains and what changes?</p>
-<p>Answer for now: the form of working together through the same thing, while purposes and interpretations stay unaligned, remains. What changes is the feeling and trust at work behind that thing, and where authority is placed.</p>
+<p>Answer for now: in every setting, people can work together through a shared object even while their purposes and interpretations differ. What changes is the feeling and trust at work behind that object, and where authority is placed.</p>
 <p>Outline: starting with the museum, the page lines up five settings in a table with the same columns, checks the content in a chapter for each setting, and finally sums up what can be seen by setting them side by side.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>If the collaboration through boundary objects found in a museum is replaced by research institutions, the internet, or a team with AI, what is the same and what is different?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When the collaboration through boundary objects found in a museum is looked for in other settings (research institutions, the internet, a team with AI), what is the same and what is different?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>In every setting, people in different positions are working while using the same thing, each in their own sense. The specimens of a museum, the arrangements that research institutions and companies built together, the articles of Wikipedia, and the records that AI agents hand over are that thing.</p>
-<p>The differences show in who shapes that thing and in what moves people. In the museum, the passion of a patron and the enjoyment of collectors supported the work. One theory holds that in a group of AI agents these are replaced by the making of context (instructions, records, tools, checks and permissions).</p>
+<p>In every setting, those in different positions work with a shared object, which means something different to each of them. The object is the specimens in the museum, the arrangements that research institutions and companies built together, the articles of Wikipedia, and the records that AI agents hand over.</p>
+<p>The differences show in who shapes that object and in what moves people. In the museum, the passion of a patron and the enjoyment of collectors supported the work. One theory holds that in a group of AI agents these are replaced by the way context is structured (instructions, records, tools, checks and permissions).</p>
 </div>
 
 ## Reading the museum in terms of other settings
@@ -34,17 +34,17 @@ The original paper discusses neither the internet nor AI. The museum row is the 
 
 <!--OPEN-->
 
-The columns of the table are six matters that this page took from the line of thought of the theory of boundary objects and put together. They are not the division used by any of the papers. The columns are the positions that gather, what corresponds to the boundary object, what aligns the form, where authority is placed, the feeling and trust in the background, and the gaps in understanding that remain. The parentheses in each row name say whether the row was filled in from the original paper, from a paper, or from this site's reading. The columns marked under construction are places not yet checked. Press the name of a row to open the chapter on that setting.
+The columns of the table are six matters that this page took from the line of thought of the theory of boundary objects and put together. They are not the division used by any of the papers. The columns are who takes part, what corresponds to the boundary object, what gives it a common form, where authority is placed, the feeling and trust in the background, and the gaps in understanding that remain. The parentheses in each row name say whether the row was filled in from the original paper, from a paper, or from this site's reading. The columns marked under construction are places not yet checked. Press the name of a row to open the chapter on that setting.
 
 <div class="tablefit cols-7 ks-stack">
 
-| Setting | Positions that gather | What corresponds to the boundary object | What aligns the form | Where authority is placed | Feeling and trust | Gaps in understanding that remain |
+| Setting | Who takes part | What corresponds to the boundary object | What gives it a common form | Where authority is placed | Feeling and trust | Gaps in understanding that remain |
 |---|---|---|---|---|---|---|
 | [Museum](#in-the-museum) (original paper; 1907–39) | Director, patron, university administrators, collectors, trappers, researchers | Specimens, field notes, maps, forms | Rules for collecting and recording | The director tried to establish a "centre of authority" | Passion, enjoyment, civic duty | They agree on preserving specimens, but the purpose of preserving differs by position |
 | [Research institutions and companies](#between-research-institutions-and-companies) (paper; Europe in the 2010s) | Large research institutions, cloud companies, small software companies | Shared interfaces, a model for procurement | Scaffolding in which boundary objects support one another | The recombining of small groupings (coalitions) | While things were being made, emotions sometimes ran high and became intense (remark by a representative of the European Space Agency) | Boundary objects are no guarantee that interpretations will align |
 | [Wikipedia](#on-wikipedia) (paper; 2010s) | Researchers, feminists, editors well versed in the rules | Articles | Basic principles and rules (notability, verification) | Rules made by consensus, and the administrators who decide on deletion | 🚧 Under construction | Knowledge at the margins is put aside as "residual" |
 | [Teams of people and AI agents](#in-teams-of-people-and-ai-agents) (paper before peer review; 2026) | People, and agents in roles such as planning, solving and reviewing | Instructions, memory, records, schemas, tools, checks | Roles, instructions, schemas, tool permissions and rules for checking | Work is divided not by social authority but by the handling of context | Motivation, trust and moral responsibility cannot be presupposed | What is lost in handovers and summaries, shifts in meaning, and the burden of checking pile up |
-| [This site](#on-this-site) (this site's reading) | pjdhiro, Claude's sessions, readers, LLMs | Long-form pages, concept pages and their figures | Rules for writing, and the checks run when the pages are built | pjdhiro judges the sense of fit | 🚧 Under construction | As comprehension debt, where to borrow and where to repay is looked at as a whole |
+| [This site](#on-this-site) (this site's reading) | pjdhiro, Claude's sessions, readers, LLMs | Long-form pages, concept pages and their figures | Rules for writing, and the checks run when the pages are built | pjdhiro judges the sense of fit | 🚧 Under construction | Where to take on comprehension debt and where to repay it is weighed across the whole site |
 
 </div>
 
@@ -72,29 +72,29 @@ Sources: Hummel, J. T., Berends, H., & Tuertscher, P. (2025). [From Boundary Obj
 
 To spread research on ageing, Gauthier and Sawchuk created or revised more than 45 Wikipedia articles (Gauthier & Sawchuk 2018, p.144). From that experience they write that an article is a boundary object through which groups with different interests work together (p.138). Those around the articles were researchers in cultural studies, feminists, and editors well versed in Wikipedia's rules (p.141).
 
-What aligns the form is Wikipedia's basic principles and rules. A new article must meet the conditions of notability and verification. The two authors write that these principles both guide and limit the "interpretive flexibility" of the articles. They also write that the principles were made by consensus, but come to stand as rules that are hard to question again (p.143).
+What gives the articles a common form is Wikipedia's basic principles and rules. A new article must meet the conditions of notability and verification. The two authors write that these principles both guide and limit the "interpretive flexibility" of the articles. They also write that the principles were made by consensus, but tend to become rules that are hard to challenge (p.143).
 
-Several of the authors' new articles were put aside as matters at the margins. They call these "residual" objects, set aside by the system (p.144). The discussion of a new article whose deletion has been raised is held open for 7 days, and an administrator then decides the outcome of the consensus (p.155). One of the articles the two created was deleted by an administrator after a week of discussion (p.146). They propose that where tension has turned into a struggle, it is better to speak of interpretive collisions than of interpretive flexibility (p.152).
+Several of the authors' new articles were put aside as matters at the margins. They call these "residual" objects, set aside by the system (p.144). When a new article is proposed for deletion, the discussion is held open for 7 days, and an administrator then determines what the consensus was (p.155). One of the articles the two created was deleted by an administrator after a week of discussion (p.146). They propose that where tension has turned into a struggle, it is better to speak of interpretive collisions than of interpretive flexibility (p.152).
 
 Sources: Gauthier, M., & Sawchuk, K. (2018). [Le partage de quels savoirs ? Les articles Wikipédia comme objets-frontières](https://doi.org/10.4000/ticetsociete.2408). *tic&société*, 12(1), 131–165 (in French; the wording in English here is Claude's translation. Checked in the text; pp.138–155. The version read is the [publisher's version on OpenEdition](https://journals.openedition.org/ticetsociete/2408), and the page numbers are those of the publisher's [PDF](https://journals.openedition.org/ticetsociete/pdf/2408)).
 
 ## In teams of people and AI agents
 
-In a paper that has not yet been peer reviewed, Liu read groups of AI agents, divided into roles such as planning, solving and reviewing, as organizational behavior. Liu writes that the way a group of agents behaves is not supported by motivation, a sense of who one is, trust, or moral responsibility. What supports it is the making of context: instructions, memory, records, schemas, tools, checks and permissions (Liu 2026, p.1).
+In a paper that has not yet been peer reviewed, Liu read groups of AI agents, divided into roles such as planning, solving and reviewing, as organizational behavior. Liu writes that the way a group of agents behaves is not supported by motivation, a sense of who one is, trust, or moral responsibility. What supports it is the way context is structured (context architecture): instructions, memory, records, schemas, tools, checks and permissions (Liu 2026, p.1).
 
-Liu also draws on the theory of boundary objects, writing that a boundary problem arises each time the context of work moves among agents, memory systems, tools and the people who check. These boundaries are not only social but also belong to how things are built (p.4). The organizational behavior of people is rooted in motivation, a sense of who one is, authority and trust. In a group of agents, even an agent in a managing role does not direct attention by social authority, but divides and brings together work through the handling of context. Liu also writes that agreement among agents does not produce legitimacy, and produces text that does not necessarily reflect independent evidence (p.6). Liu then writes that motivation, a sense of who one is, trust and moral responsibility cannot be presupposed in a group of agents (p.16).
+Liu also draws on the theory of boundary objects, writing that a boundary problem arises each time the context of work moves among agents, memory systems, tools and the people who check. These boundaries are not only social but also architectural (p.4). The organizational behavior of people is rooted in motivation, a sense of who one is, authority and trust. In a group of agents, even an agent in a managing role does not use social authority to economize attention, but divides and brings together work through the handling of context. Liu also writes that deliberation among agents does not create legitimacy, and that it creates text that may or may not reflect independent evidence (p.6). Liu then writes that motivation, a sense of who one is, trust and moral responsibility cannot be presupposed in a group of agents (p.16).
 
 Sources: Liu, C. (2026). [The Organizational Behavior of Agentic AI: Collective Intelligence in Human-Agent Workflows](https://arxiv.org/abs/2606.30986). arXiv:2606.30986 (the title is the one registered on arXiv. The title of the PDF that was read (v1) is "The Organizational Behavior of Agentic AI: Context, Boundaries, and Collective Intelligence in Human-Agent Workflows". Before peer review. Checked in the text; pp.1, 4, 6, 8, 16).
 
 ## On this site
 
-From here on is this site's reading. This site, too, is a setting in which those in different positions work through the same thing. pjdhiro, the sessions in which Claude works, the readers, and the LLMs that read this site all use the same long-form pages and concept pages, each for their own purposes.
+From here on is this site's reading. This site, too, is a setting in which those in different positions work through shared objects. pjdhiro, the sessions in which Claude works, the readers, and the LLMs that read this site all use the same long-form pages and concept pages, each for their own purposes.
 
-What aligns the form is the rules for writing and the checks that run every time the pages are built. The figures on the concept pages are drawn from short marks written in the pages. The same mark works as a figure for people, as the source to compare against for the checks, and as a machine-readable summary for LLMs. Because one mark is used in a different sense by each position, it may be doing work close to that of a boundary object.
+What gives the pages a common form is the rules for writing and the checks that run every time the pages are built. The figures on the concept pages are drawn from short marks written in the pages. The same mark works as a figure for people, as the source to compare against for the checks, and as a machine-readable summary for LLMs. Because one mark is used in a different sense by each position, it may be doing work close to that of a boundary object.
 
 Where authority is placed is settled. Whether to adopt a theory, and whether to put a page before readers, is judged by pjdhiro by their sense of fit. Claude's sessions gather materials and make proposals toward that judgment.
 
-Gaps in understanding remain. The understanding of the people who read sometimes does not keep up with the amount Claude has written. This site calls this gap "[comprehension debt](comprehension-debt-term-en.html)". Where to borrow and move ahead, and where to repay, are looked at in the balance of the whole, and what cannot be repaid is marked as under construction or placed in a layer that only AI reads ("[AI and Comprehension Debt](../ai-collab/ai-comprehension-debt-en.html)").
+Gaps in understanding remain. The understanding of the people who read sometimes does not keep up with the amount Claude has written. This site calls this gap "[comprehension debt](comprehension-debt-term-en.html)". Where to borrow (move ahead without the understanding yet) and where to repay are decided by looking at the balance of the whole, and what cannot be repaid is marked as under construction or placed in a layer that only AI reads ("[AI and Comprehension Debt](../ai-collab/ai-comprehension-debt-en.html)").
 
 ## What can be seen side by side
 
@@ -106,7 +106,7 @@ The second is the giving of authority. In the museum, the director tried to esta
 
 The third is comprehension debt. Being able to work while purposes and interpretations stay unaligned also means moving ahead with gaps in understanding left as they are. There may be both a side on which collaboration holds because the gaps remain, and a side on which the gaps pile up and become debt. To the question of "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html)" (in Japanese), boundary objects seem to connect as a means of working together with the gaps left in place.
 
-The fourth is the two axes of symbols and feeling. Boundary objects carry what is on the side of symbols: specimens, articles, records. In the museum, feelings such as passion, enjoyment and duty supported the work behind them. This site sees trust as what carries knowledge, on the side of the mind, when knowledge passes from person to person ("[What Is Trust in Knowledge?](knowledge-trust.html)", in Japanese). Liu's view is that in a group of AI agents trust cannot be presupposed, and the making of context fills its place. In a team in which people and AI are mixed, the work may come to be divided so that boundary objects carry the side of symbols and trust between people carries the side of the mind.
+The fourth is the two axes of symbols and feeling. Boundary objects carry what is on the side of symbols: specimens, articles, records. In the museum, feelings such as passion, enjoyment and duty supported the work behind them. This site sees trust as what carries knowledge, on the side of the mind, when knowledge passes from person to person ("[What Is Trust in Knowledge?](knowledge-trust-en.html)"). Liu's view is that in a group of AI agents trust cannot be presupposed, and the way context is structured fills its place. In a team in which people and AI are mixed, the work may come to be divided so that boundary objects carry the part of knowledge that can be put into symbols, and trust between people carries the part that belongs to the mind.
 
 ## What does not fit
 
@@ -120,7 +120,7 @@ There are things that do not fit into the columns of the table.
 
 <!--OPEN-->
 
-- In a team of people and AI, is trust between people the only thing that carries the side of the mind? Is there something on the side of AI that takes its place?
+- In a team of people and AI, is trust between people the only thing that carries the part of knowledge that belongs to the mind? Is there something on the side of AI that takes its place?
 - When the authority that decides the form of boundary objects moves to the setting of permissions and the rules for checking, who is it that holds the authority?
 - Where is the boundary between moving ahead with gaps in understanding left as they are and piling up comprehension debt?
 
