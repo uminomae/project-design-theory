@@ -5405,7 +5405,7 @@
       "id": "falling-en-self-protective",
       "word": "falling-en",
       "stage": "self-protective",
-      "text": "The expression being drawn, so that it ends up happening, may sound like being manipulated or deceived by others",
+      "text": "The expression \"being drawn in and coming to be so without meaning to\" may sound like being manipulated or deceived by others",
       "basis": {
         "items": [
           "sp-preocc"
@@ -5416,7 +5416,7 @@
       "id": "falling-en-conformist",
       "word": "falling-en",
       "stage": "conformist",
-      "text": "An expression that cannot be divided cleanly, like something that happened to the person themselves and yet looks to those around like something they did, may be hard to grasp. The person may receive being drawn, so that it ends up happening, by sorting it as either good or bad",
+      "text": "An expression that cannot be divided cleanly, like something that happened to the person themselves and yet looks to those around like something they did, may be hard to grasp. The person may receive being drawn in and coming to be so without meaning to by sorting it as either good or bad",
       "basis": {
         "items": [
           "conf-uncert",
@@ -5452,7 +5452,7 @@
       "id": "falling-en-pluralist",
       "word": "falling-en",
       "stage": "pluralist",
-      "text": "It may sound familiar, as a word on the side of being and feeling rather than of doing",
+      "text": "It may sound familiar, as a word on the side of being there and feeling rather than of doing",
       "basis": {
         "items": [
           "plu-emo-1"
@@ -5475,7 +5475,7 @@
       "id": "falling-en-construct-aware",
       "word": "falling-en",
       "stage": "construct-aware",
-      "text": "The person may question even the division into \"Being\" and \"Doing\", and the expression \"ends up happening\" itself, as frames that people made",
+      "text": "The person may question even the division into \"Being\" and \"Doing\", and the expression \"coming to be so\" itself, as frames that people made",
       "basis": {
         "items": [
           "tm-ca"
@@ -13540,14 +13540,14 @@
       "page": "falling-en",
       "lang": "en",
       "term": "\"Falling\"",
-      "title": "How \"Falling\" (being drawn, so that it ends up happening) is received",
+      "title": "How \"Falling\" (being drawn in and coming to be so without meaning to) is received",
       "heads": {
         "basis": "Source statements used as the basis (Cook-Greuter)",
-        "reading": "How \"Falling\" may be received (inference)"
+        "reading": "How \"Falling\" may be received (conjecture)"
       },
       "notes": [
-        "The basis column gives those statements that Cook-Greuter (2013) wrote for each stage (fear, rules and rightness, control and uncertainty, emotion, future time, self and others) from which the inference in the same row was made. The division into facets shown at the head of the statements was made by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people correspond to them and they rest on a sentence completion test (p.74). The inference column is what this page inferred from the basis in the same row. Within one stage, too, there can be a number of ways of receiving it.",
-        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+        "The basis column gives those statements that Cook-Greuter (2013) wrote for each stage (fear, rules and rightness, control and uncertainty, emotion, future time, self and others) from which the conjecture in the same row was made. The division into facets shown at the head of the statements was made by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people correspond to them and they rest on a sentence completion test (p.74). The conjecture column is what this page conjectured from the basis in the same row. Within one stage, too, there can be a number of ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
       ],
       "rows": [
         {

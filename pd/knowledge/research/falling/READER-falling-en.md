@@ -7,7 +7,7 @@ date: 2026-12-29
 # What Is Falling?
 
 <div class="reader-lead glow-card" id="fal-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude puts together pjdhiro's view from the public writing of this site and explains the concept of Falling (being drawn, so that it ends up happening).</p>
+<p>On this page Claude puts together pjdhiro's view from the public writing of this site and explains the concept of Falling (being drawn in and coming to be so without meaning to).</p>
 <p>Question: how does Falling differ from what we do (Doing) and what is happening (Being)?</p>
 <p>Answer for now: in pjdhiro's view, Falling is a movement that joins becoming and being drawn in, and that looks to the person themselves like something happening and to those around like something the person is doing.</p>
 <p>Outline: the page first places a provisional definition, and goes on to how it has been described and the history of the word, the five stages of creation, its meaning within project design, its uses, and the stages of development.</p>
@@ -38,8 +38,8 @@ date: 2026-12-29
 <!--OPEN-->
 
 <div class="reader-lead" id="fal-definition"><span class="reader-lead__label">Provisional definition (pjdhiro's view)</span>
-<p><strong>In terms of how it differs from Being and Doing,</strong> Falling (being drawn, so that it ends up happening) is what feels to the person themselves like something that is happening (Being) and looks to other people like something the person is doing (Doing). It is also as if Being and Doing were joined together. What it consists of is becoming and being drawn in (falling) joined together, and the name is Falling in order to keep the nuance of the latter, being drawn in. Neither the division into Being, Doing and Falling nor the division into becoming and falling is strict; they are angles from which to look at Falling.</p>
-<p><strong>In terms of the stages of creation,</strong> this site writes the process by which things come into being in five stages: field, wave, edge, vortex and bundle ("<a href="../cs/?lang=en">Exploring Creation</a>"; a tentative definition). Falling is the part of these from the field to the vortex. Field, wave and edge look as if they go on without any relation to me. Within that, with neither me nor the field able to be separated, it swirls into a vortex as if drawn in by something.</p>
+<p><strong>In terms of how it differs from Being and Doing,</strong> Falling (being drawn in and coming to be so without meaning to) is what feels to the person themselves like something that is happening (Being) and looks to other people like something the person is doing (Doing). It is also as if Being and Doing were joined together. What it consists of is becoming and being drawn in (falling) joined together, and the name is Falling in order to keep the nuance of the latter, being drawn in. Neither the division into Being, Doing and Falling nor the division into becoming and falling is strict; they are angles from which to look at Falling.</p>
+<p><strong>In terms of the stages of creation,</strong> this site writes the process by which things come into being in five stages: field, wave, edge, vortex and bundle ("<a href="../cs/?lang=en">Exploring Creation</a>"; a tentative definition). Falling is the part of these from the field to the vortex. Field, wave and edge look as if they go on without any relation to me. Within that, with me and the field still not separable, things swirl into a vortex as if drawn in by something.</p>
 </div>
 
 On HOME and in "[What is project design](what-is-project-design.html#三つの視点と二つの順番)" (in Japanese), it is put briefly as "being drawn by something I want to call Love, so that it happens, with me as the place where it happens".
@@ -48,11 +48,11 @@ On HOME and in "[What is project design](what-is-project-design.html#三つの�
 
 <!--OPEN-->
 
-Falling is a word this site gave, so no research on the word can be cited. In everyday Japanese, however, there are a number of expressions that say of something that happens to oneself that one "falls" (*ochiru*, 落ちる).
+Falling is a word this site gave, so no research on the word can be cited. In everyday Japanese, however, there are a number of expressions that use "fall" (*ochiru*, 落ちる) for something that happens to oneself.
 
 The expressions with *ochiru* divide into two by the particle. "*X ni ochiru*" (to fall into X) is to end up in that state. "*X ga ochiru*" (X falls away) is for something that had been attached to come off. pjdhiro sees both as shifting from one state to another.
 
-In *Dejitaru Daijisen* too, these two are divided into separate meanings. Falling into love or into deep sleep is an example of the meaning "to reach a state with a feeling of being drawn in" (translated by Claude), and "the fox falls away" is an example of the meaning in which an illness or a possessing spirit is removed.
+In *Dejitaru Daijisen* too, these two are divided into separate meanings. Falling in love or falling into a deep sleep is an example of the meaning "to reach a state with a feeling of being drawn in" (translated by Claude), and "the fox falls away" is an example of the meaning in which an illness or a possessing spirit is removed.
 
 <div class="tablefit cols-3">
 
@@ -65,15 +65,15 @@ In *Dejitaru Daijisen* too, these two are divided into separate meanings. Fallin
 | *ni ochiru* (fall into) | *Kataru ni ochiru* (語るに落ちる): to fall by talking | While talking, one lets a secret slip |
 | *ga ochiru* (fall away) | *Kitsune ga ochiru* (狐が落ちる): the fox falls away | What had possessed one comes off |
 | *ga ochiru* (fall away) | *Okori ga ochiru* (瘧が落ちる): the fever falls away | One wakes from a state of being engrossed |
-| *ga ochiru* (fall away) | *Me kara uroko ga ochiru* (目から鱗が落ちる): the scales fall from one's eyes | Something sets it off, and suddenly one sees well |
+| *ga ochiru* (fall away) | *Me kara uroko ga ochiru* (目から鱗が落ちる): the scales fall from one's eyes | Something sets it off, and suddenly one sees things clearly |
 
 </div>
 
-The fever falling away has something close to acceptance. "[Reading Kinds of Acceptance by Depth](acceptance-names.html)" (in Japanese) writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has at some point come off, that resembles the fever falling away. The same acceptance, spoken of from the side of what comes off, may be "falls away", and spoken of from the side of where one arrives, may be "falls into the belly" (Claude's reading).
+The fever falling away (*okori ga ochiru*, waking from a state of being engrossed) has something close to acceptance. "[Reading Kinds of Acceptance by Depth](acceptance-names.html)" (in Japanese) writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has left one before one noticed, that resembles the fever falling away. The same acceptance, spoken of from the side of what comes off, may be "falls away", and spoken of from the side of where one arrives, may be "falls into the belly" (Claude's reading).
 
 In English too, the same "fall" is used: to fall in love, and to fall asleep.
 
-All of these happen to the person themselves, and yet it is hard to say that one does them by trying to. Everyday language may have used "fall" to mark out what does not fit easily on one side or the other, doing or having done to one (Claude's reading).
+All of these happen to the person themselves, and yet it is hard to say that one does them by trying to. Everyday language may have used "fall" to mark out what does not fit easily on one side or the other, doing something or having something done to one (Claude's reading).
 
 <details><summary>Note — not every "fall" is Falling</summary>
 
@@ -86,9 +86,9 @@ There are also uses of *ochiru* that speak of missing out or of a drop in degree
 <!--OPEN-->
 
 It is the name of a third way of seeing, set beside what we do (Doing) and what is happening (Being). The reason the name was not made Becoming, in pjdhiro's view, is that the core is the part about being as if drawn in.
-In the Japanese title, *hikarete natte shimau koto* (引かれてなってしまうこと: being drawn, so that it ends up happening), *hikarete* (being drawn) carries the core, and *natte shimau* (ending up so) carries the side of becoming.
+In the Japanese title, *hikarete natte shimau koto* (引かれてなってしまうこと: being drawn in and coming to be so without meaning to), *hikarete* (being drawn in) carries the core, and *natte shimau* (coming to be so without meaning to) carries the side of becoming.
 
-## Why was the word Falling cut out?
+## Why was the word Falling needed?
 
 <!--OPEN-->
 
@@ -130,14 +130,14 @@ Looked at from the angle of Falling, one may be able to notice, for example, the
 
 - **Noticing what one is driven by.** Among the things one thinks one has decided on and is doing oneself, there are sometimes things one has been drawn into and has ended up in. They may be a clue to what drives the project (the driving source).
 - **Not writing off as a mismatch the difference between how it looks to the person and to those around.** When accounts of credit or responsibility do not agree, it may be not that one side is wrong, but that the same thing is being seen from the different angles of the person and of those around.
-- **Looking at how it is felt at one's own stage of development.** Falling happens at every stage of development. In pjdhiro's view, it is easier to feel when one is in a state where dualities (such as self and what is not self, or doing and having done to one) are divided and yet enfolded in one, and at the Unitive stage, where nonduality is felt. When one sees dualities as clearly divided, one may tend to receive it by putting it on one side or the other, active or passive (Claude's reading).
+- **Looking at how it is felt at one's own stage of development.** Falling happens at every stage of development. In pjdhiro's view, it is easier to feel when one is in a state where dualities (such as self and what is not self, or doing something and having something done to one) are divided and yet enfolded in one, and at the Unitive stage, where nonduality is felt. When one sees dualities as clearly divided, one may tend to receive it by putting it on one side or the other, active or passive (Claude's reading).
 
 How it looks at each stage of development can be checked on the following page with a trial figure. With the stage buttons, the range one feels to be oneself (the band of the self) and the line of Being move. The line of Falling comes from the top of the circle at every stage.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-stage-circle.html" hreflang="ja">
 <img class="reader-linkcard__thumb" src="../assets/ogp/self-stage-circle.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial; in Japanese)</span><span class="reader-linkcard__sub">How does being drawn, so that it ends up happening, differ from doing and from having done to one? A figure in which the view switches with the stage buttons</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial; in Japanese)</span><span class="reader-linkcard__sub">How does being drawn in and coming to be so without meaning to differ from doing something and from having something done to one? A figure in which the view switches with the stage buttons</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
 </a>
 </div>
 
@@ -145,9 +145,9 @@ How it looks at each stage of development can be checked on the following page w
 
 <!--OPEN-->
 
-The expression Falling, too, may sound like something different depending on the stage of development of the person receiving it. The inference column of the table is this page's inference. It is lined up in pairs, row by row, with the statements by Cook-Greuter used as the basis.
+The expression Falling, too, may sound like something different depending on the stage of development of the person receiving it. The conjecture column of the table is this page's conjecture. It is lined up in pairs, row by row, with the statements by Cook-Greuter used as the basis.
 
-<div id="fal-stages" data-peek-title="How &quot;Falling&quot; (being drawn, so that it ends up happening) is received">
+<div id="fal-stages" data-peek-title="How &quot;Falling&quot; (being drawn in and coming to be so without meaning to) is received">
 
 <!--WORD-TABLE:falling-en-->
 
@@ -173,7 +173,7 @@ The expression Falling, too, may sound like something different depending on the
 
 ## How this page was made
 
-The definition, the way the name was given, and the states and stages in which Falling is easier to feel are pjdhiro's view. The three uses and the inferences in the table of stages are Claude's proposals, and the table was inferred from the statements in Cook-Greuter (2013). The expressions with *ochiru* were chosen by Claude from Japanese dictionaries, and the view that divides them by *ni* and *ga* is pjdhiro's. The rest was gathered from the public writing of this site.
+The definition, the way the name was given, and the states and stages in which Falling is easier to feel are pjdhiro's view. The three uses and the conjectures in the table of stages are Claude's proposals, and the table was conjectured from the statements in Cook-Greuter (2013). The expressions with *ochiru* were chosen by Claude from Japanese dictionaries, and the view that divides them by *ni* and *ga* is pjdhiro's. The rest was gathered from the public writing of this site.
 
 ## Sources
 
