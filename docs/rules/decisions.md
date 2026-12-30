@@ -720,6 +720,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/ai-ojt/READER-ai-ojt.md`（#oj-ojt） | このように一つ一つのページを…（2026-12-27 に短くしたとき、本文から外した） | 発言 2026-12-17 | 2026-12-26 |
 | `pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md`（概要） | Opus 5.6 で、どこまで…（読点を足した） | 発言 2026-12-30 | 2026-12-30 |
 | `pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md`（うまく言えないけれど、あの場面に似ている） | 目の前の現象とよく似た…（句読点と助詞を足した） | 発言 2026-12-30 | 2026-12-30 |
+| `pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md`（この手法は、プログラムの言葉で書いてある） | メロスを小学生レベル、…（句読点を足した） | 発言 2026-12-30 | 2026-12-30 |
 | `pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md`（この手法は、プログラムの言葉で書いてある） | 昨年末、エンジニア出身の…（句読点を足した） | 発言 2026-12-30 | 2026-12-30 |
 | `pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md`（この手法は、プログラムの言葉で書いてある） | 友人には、計算機に向かって…（句読点を足した） | 発言 2026-12-30 | 2026-12-30 |
 | `pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md`（この手法は、プログラムの言葉で書いてある） | 今、書いてしまっている。… | 発言 2026-12-30 | 2026-12-30 |
