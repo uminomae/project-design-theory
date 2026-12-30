@@ -15,7 +15,7 @@
 <p class="fig-title"><b>場の量子論のクラス図</b> <a class="info-i" href="#fig-quantum-field-theory-definition-props" aria-label="場の量子論のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-quantum-field-theory-definition" data-zoom data-zoom-title="場の量子論のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 704" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「場の量子論」の Class（もとに置くもの・粒子・扱えるもの）があります。創造の現状分析フレームワーク・創造の形とのつながりの線と、読み違えを止める制約の注があります。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 704" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「場の量子論」のクラスがあります。性質は、「もとに置くもの」（場（基本の粒子の種類ごとに一つ））、「粒子」（場を量子化したあとに現れる、場の励起）、「扱えるもの」（粒子の数が決まっていない状態）です。つながりの線が、「創造の現状分析フレームワーク」（五つの語に当てはめるたとえ）、「創造の形」（名前の付き方の話に、場の励起を添える）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める四つの制約の注があります：「粒子を、はじめからある小さな玉と読まない」「真空を、何も無い所と読まない」「真空のエネルギーの問いを、解けたと読まない」「物理の外の話に重ねるたとえを、物理の主張と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="704" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="342" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">場の量子論</text>
@@ -26,7 +26,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="380" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="558.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="416" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="440" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#場の量子論を一旦どう定義するか" aria-label="性質「もとに置くもの」の章へ"><title>性質「もとに置くもの」の章へ</title>

@@ -18,7 +18,7 @@
 <p class="fig-title"><b>ナレッジタイプのクラス図</b> <a class="info-i" href="#fig-knowledge-type-definition-props" aria-label="ナレッジタイプのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-type-definition" data-zoom data-zoom-title="ナレッジタイプのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 988" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にナレッジタイプの箱（たとえ・層 1・層 2・分ける目・決め方）があり、上に一般の語「ページの分け方」、下に層 2 の働きの下位、横に入れ物の名・UML と C4 モデル・DITA との区別と公開前の検査への関連、二つの制約の注が付きます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 988" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ナレッジタイプ」のクラスがあります。一般の語「ページの分け方」の下位に立ちます。性質は、「たとえ」（プログラムの部品）、「層 1」（置き場（説明・本体など））、「層 2」（働き（目次・やり方など））、「分ける目」（手順があるか）、「決め方」（層 1 を先に、次に層 2）です。下位の組「層 2 の働き」に、「目次」「やり方」「ライブラリ」「アダプタ」「テストコード」「記録」が並びます。つながりの線が、「公開前の検査」（印の無いページを止める）へ伸びます。区別の線が、「入れ物の名」（概念ページ・読み物）、「UML」（ファイルを置く所）、「C4 モデル」（ファイルを置く所）、「DITA」（一枚の中身の型と骨組み）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「置き場を、repo の実際のフォルダと読まない」「ページが機械のように実行されると読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="988" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">ページの分け方</text>

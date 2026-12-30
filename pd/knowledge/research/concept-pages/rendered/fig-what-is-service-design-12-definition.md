@@ -17,7 +17,7 @@
 <p class="fig-title"><b>サービス設計12箇条のクラス図</b> <a class="info-i" href="#fig-what-is-service-design-12-definition-props" aria-label="サービス設計12箇条のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-what-is-service-design-12-definition" data-zoom data-zoom-title="サービス設計12箇条のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 846" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「サービス設計12箇条」のクラスがあります。性質は、向ける相手（行政サービスを作る各府省）・目指すこと（利用者を中心にした行政サービス）・妨げになるもの（意識の壁）です。下位の組に、呼び方（ノウハウ・心構えと視点）と、組（利用者を知る・中身を考える・変えていく・全体を通す）が並びます。つながりの線が、要件定義へ伸びます。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 846" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「サービス設計12箇条」のクラスがあります。性質は、「向ける相手」（行政サービスを作る各府省）、「目指すこと」（利用者を中心にした行政サービス）、「妨げになるもの」（意識の壁）、「企画のあとに来る仕事」（要件定義）です。下位の組「呼び方」に、「ノウハウ」「心構えと視点」が並びます。下位の組「組」に、「利用者を知る」「中身を考える」「変えていく」「全体を通す」が並びます。つながりの線が、「要件定義」（12箇条のある企画の章のあとに来る仕事）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「一から順に片づける手順だと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="846" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">サービス設計12箇条</text>

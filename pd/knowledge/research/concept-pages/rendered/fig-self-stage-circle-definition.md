@@ -14,7 +14,7 @@
 <p class="fig-title"><b>自他と認知の円のクラス図</b> <a class="info-i" href="#fig-self-stage-circle-definition-props" aria-label="自他と認知の円のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-stage-circle-definition" data-zoom data-zoom-title="自他と認知の円のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="自他と認知の円のクラス。性質は、置くもの（能動・受動・Falling）・能動と受動（自己の帯のまわりで向きが逆になる一対）・Falling の線（どの段階でも円の上から自己へ向かう）・横の軸・縦の軸。自我の発達段階（段階ごとの見え方をボタンで切り替える）と Falling（円の上から自己へ向かう線）への関連があり、制約は、3D の点群を実際の一人を測ったものと読まない・「自分で眺められるもの」を他者から見られる自分と読まない・段階を上下の優劣と読まない。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自他と認知の円」のクラスがあります。性質は、「置くもの」（能動・受動・Falling）、「能動と受動」（自己の帯のまわりで向きが逆になる一対）、「Falling の線」（円の上から自己へ向かう）、「横の軸」（左が自分、右が自分以外）、「縦の軸」（上が認知しづらく、下がしやすい）です。つながりの線が、「自我の発達段階」（段階ごとの見え方を、ボタンで切り替える）、「Falling」（円の上から自己へ向かう線）へ伸びます。読み違えを止める三つの制約の注があります：「3D の点群を、実際の一人を測ったものと読まない」「「自分で眺められるもの」を、他者から見られる自分と読まない」「段階を、上下の優劣と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="760" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自他と認知の円</text>
