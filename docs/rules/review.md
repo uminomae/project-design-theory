@@ -56,7 +56,13 @@
 
 ## 3. エージェントの分け方
 
-最終レビュー（帯の「最終レビュー」の行に載せる AI のレビュー）は、Claude Fable 5.2（モデル ID は `claude-fable-5-2`。エージェントは `model: "fable"`）で行う。答えたモデルは、記録の `model` で確かめる（2026-12-25）。
+最終レビュー（帯の「最終レビュー」の行に載せる AI のレビュー）は、ChatGPT の GPT-6.2 Astra・GPT-6.2 Sol と、Claude Fable 5.2 の三つのどれかで行う。どれを使うかは、トークンの残りで切り替える（2026-12-30）。どれで受けても、同じ最終レビューとして扱う。ChatGPT への頼み方と、Astra と Sol の使い分けは `docs/tools/chatgpt-review.md`。Fable は、モデル ID が `claude-fable-5-2`、エージェントは `model: "fable"` で、答えたモデルを記録の `model` で確かめる（2026-12-25）。
+
+最終レビューの行と台帳は、三つのどれで受けたときも使う（2026-12-30）。手順は同じ：
+
+1. 指摘を直し、検査を通して commit したあとの版を、頭から巻末まで読んでもらう。commit していない原稿を見せたレビューは、版を指せないので台帳に足さない。
+2. 指摘を確かめて直したら、直しと同じ commit で台帳に足す：`python3 -I pd/scripts/review_log.py add <ページ>.html --ai "<モデルの正式名称>" --commit <見せた commit>`。名前は「ChatGPT（GPT-6.2 Astra）」「ChatGPT（GPT-6.2 Sol）」「Claude Fable 5.2」。工事中のページでは、状態の見直し（`--stage`。`docs/tools/chatgpt-review.md`）もする。
+3. ページを組み直し、帯の行が「まだ受けていません」のままでないかを、出来上がりで見る。
 
 司令塔は Fable（その時の最新）、エージェントはモデルを書かず既定のまま（今は Opus。stance 2-8 の 2026-11-11。② 内容の照合と ⑥ 反証は `effort: "high"`、③・⑤ は `"medium"`）をバックグラウンドで（`docs/cs-review/README.md`「エージェントの分け方」）。モデルや effort を替えるときは、`docs/cs-review/README.md`「エージェントの分け方」の比べ方を通す。モデルの版が替わったら、次の一分野で medium と high を並べて測り直し、測るまでは今の値のまま使う（2026-12-22）。広く探す役は Explore でなく `model: "haiku"` のエージェントに（同じ節・2026-11-10）。司令塔は材料を自分で読み込まず、割り振り・要の点の確かめ直し・規約で答えが出る判断・一覧の仕上げ・develop への取り込みをする。
 
