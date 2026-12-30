@@ -112,7 +112,7 @@
 "intrinsic-motivation": ["concept", "内発的動機", ["活動と目的", "置き場"], []],
 "intrinsic-motivation-misreadings": ["adapter", "内発的動機の誤解を、欠けの駆動につなぐ", "七つの誤解と、その源泉", 0],
 "intrinsic-motivation-misreadings-en": ["adapter", "Misreadings of Intrinsic Motivation, Read Through the Drive of Lack", "Seven misreadings and their source", 0],
-"judgment": ["concept", "判断力", ["一旦の定義", "辞書の定義", "育ち方"], []],
+"judgment": ["concept", "判断力", ["一旦の定義", "辞書の定義", "育ち方"], ["判断する"]],
 "judgment-ai-era": ["map", "AI 時代の判断力", "判断力と、意思決定のやり方と、デザイン方法のデザイン方法", 0],
 "julia-potential-hs": ["own-lib", "起業家の進み方と、ジュリア集合の式", "高校生向けのやさしい解説", 0],
 "julia-set": ["concept", "ジュリア集合", ["何の集まりか", "z² + c のとき", "一歩の形（z² + c）", "ひとつながりか粉かを決めるもの", "形が重なる相手"], []],
