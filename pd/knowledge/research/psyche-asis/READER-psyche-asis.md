@@ -264,6 +264,8 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 ### 自他の境と、共感
 
+溶け込むことを「共感」と呼ぶかどうかは、「共感」をどの広さで使うかで変わります（「[共感は、広くも狭くも定義されてきた](empathy.html#em-width)」）。深く溶け込むことと、自分と相手の境がはっきりしていることの、両方がある共感は、「[溶け込んで、抱持する共感](empathy-holding.html)」と名を付けて、別のページに置いています（工事中）。
+
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-other-boundary.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自他境界とは</span><span class="reader-linkcard__sub">溶け込んだあと、自分の感情と人の感情を分けるときに</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-other-boundary.html</span></span>

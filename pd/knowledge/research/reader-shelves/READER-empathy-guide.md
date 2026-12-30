@@ -25,7 +25,7 @@
 
 - 相手の気持ちに深く入りながら、自分を見失わない共感を知りたい：[共感を、「溶け込んで、抱持する共感」につなぐ](empathy-names.html)（工事中）。似た二つの形と比べています。
 
-<div class="reader-branch"><b>共感を、「溶け込んで、抱持する共感」につなぐ</b><a href="empathy-names.html#emn-definition">「溶け込んで、抱持する共感」を定める</a><span>推し量ること、一体感との違い</span><a href="empathy-names.html#emn-ideal">共感から、理想的な場合を一つ取り出す</a><span>何がそろっている場合か</span><a href="empathy-names.html#emn-lines">六本の線で見る</a><span>いま、どのあたりにいるかを見たいとき</span><a href="empathy-names.html#emn-scene">一つの場面に当てる</a><span>友人の話を聞く場面の例</span></div>
+<div class="reader-branch"><b>共感を、「溶け込んで、抱持する共感」につなぐ</b><a href="empathy-names.html#emn-definition">「溶け込んで、抱持する共感」を定める</a><span>推し量ること、一体感との違い</span><a href="empathy-names.html#emn-others">世の中で言う「共感」と、同じものか</a><span>ほかの人の言う「共感」と、食い違いそうなとき</span><a href="empathy-names.html#emn-ideal">共感から、理想的な場合を一つ取り出す</a><span>何がそろっている場合か</span><a href="empathy-names.html#emn-lines">六本の線で見る</a><span>いま、どのあたりにいるかを見たいとき</span><a href="empathy-names.html#emn-scene">一つの場面に当てる</a><span>友人の話を聞く場面の例</span></div>
 
 - その共感が、何でできているかを知りたい：[「溶け込んで、抱持する共感」とは](empathy-holding.html)（工事中）。「共感」のプロパティごとに、中身を並べています。
 

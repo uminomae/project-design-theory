@@ -50,10 +50,11 @@
 </a>
 <polyline points="874.6,154 904,154 904,62 930,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M930 100H1168L1180 112V144H930Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 100V112H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1055" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="930" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1055" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="874.6,154 904,154 904,122 930,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="874.6,134 890,134 890,128 914.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,128 L914.0,136.0 L914.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 </svg>
 <figcaption>「溶け込んで、抱持する共感」を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
