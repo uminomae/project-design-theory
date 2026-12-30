@@ -597,16 +597,19 @@ def draw_instance_groups(r, L=None):
 def draw_instances(r, L=None):
     """同じ型の、時ごとの姿（左から時の順。手で置いた枠の値を添える）。章が時の順でなければ、印の二つ目の欄の並び"""
     from uml_class_marks import blue, wrap as link
-    W, cols, bw = 1200, 5, 220
     n = len(r["instances"])
+    # 箱の幅は型の名の長さに合わせる（16px の太字）。短い名は 220 のまま（2026-12-30）
+    ems = max(sum(0.55 if ord(c) < 0x2E80 else 1 for c in f"{i + 1} : {r['name']}") for i in range(n))
+    W, bw = 1200, max(220, int(ems * 16) + 20)
+    cols, tw = min(5, (W - 25) // (bw + 15)), (bw - 24) // 14
     L = L or {"items": [None] * n}
     rows = (n + cols - 1) // cols
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
     body = [wrap(h, 13)[:8 if r.get("from_items") else 3] for h, _ in r["instances"]]
-    slots = [[ln for a, v in sl for ln in wrap(f"{a} = {v}", 14)] for _, sl in r["instances"]]
+    slots = [[ln for a, v in sl for ln in wrap(f"{a} = {v}", tw)] for _, sl in r["instances"]]
     top = 50 + 20 * max(len(x) for x in body) + 8
     o = r.get("order")
-    new = bool(o) or bool(r.get("from_items")) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
+    new = bool(o) or bool(r.get("from_items")) or any(len(f"{a} = {v}") > tw for _, sl in r["instances"] for a, v in sl)
     bh = max(120, top + 20 * max((len(x) for x in slots), default=0) + 4) if new else 120
     head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。番号は{o}。橙の「=」は枠の値" if o
             else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。番号は時の順。橙の「=」は枠の値")

@@ -109,8 +109,8 @@ When time has passed and the values have changed, go back to the first step. How
 
 - **You want to give a name to the combination of values:** "[Giving names to states](state-loop-en.html#five-states)" (under construction) shows how to tell apart the states "as usual", "shaken", "protecting" and "holding".
 - **You want to look quickly, on the spot:** "[Looking quickly, on the spot](#pal-quick)" above has seven short steps.
-- **You want to take time and write out one case:** go to "[The six steps](project-pattern-state.html#pps-steps)" (in Japanese; under construction). There is also an [entrance](project-pattern-state.html#pps-ask) (in Japanese) for getting help from Claude.
-- **You want to see the movement in the example of a story:** go to "[Trying it on two stories](project-pattern-state.html#pps-stories)" (in Japanese; under construction). What follows for Melos is in "[The example of *Run, Melos!*](project-pattern-state.html#pps-melos)" (in Japanese; under construction). It is placed on the figure of the current state, the goal and the outcome (As-Is/To-Be analysis).
+- **You want to take time and write out one case:** go to "[The six steps](psyche-asis-loop.html#pal-draw)" (in Japanese; under construction). There is also an [entrance](psyche-asis-loop.html#pal-ask) (in Japanese) for getting help from Claude.
+- **You want to see the movement in the example of a story:** go to "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese; under construction). What follows for Melos is in "[The example of *Run, Melos!*](state-loop-cases.html#slc-melos)" (in Japanese; under construction). It is placed on the figure of the current state, the goal and the outcome (As-Is/To-Be analysis).
 
 Other methods of current state analysis can be looked over in "[Contents: Analyzing the Current State of a Project](situation-analysis.html)" (in Japanese).
 

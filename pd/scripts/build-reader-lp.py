@@ -1196,6 +1196,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 二つの物語で、心の状態の移り変わりを見る（記録・工事中・noindex・題は仮・2026-12-30）
+        ROOT / "knowledge/research/state-loop-cases/READER-state-loop-cases.md",
+        ROOT / "scripts/reader-state-loop-cases-template.html",
+        ROOT / "reader/state-loop-cases.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・題は仮・2026-12-27）
         ROOT / "knowledge/research/project-pattern-state/READER-project-pattern-state.md",
         ROOT / "scripts/reader-project-pattern-state-template.html",

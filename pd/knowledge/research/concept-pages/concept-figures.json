@@ -4476,6 +4476,27 @@
       "zoom_title": "アダプターを使うときの図"
     },
     {
+      "id": "state-loop-cases-uml",
+      "page": "state-loop-cases",
+      "anchor": "READER-state-loop-cases.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と章から、モデルを二つの物語に当てた姿を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-state-loop-cases.md の UML の印と章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-state-loop-cases.svg",
+      "alt": "恐れと囚われの状態遷移モデルを当てた、二つの姿を並べた図。『走れメロス』：見られる人＝メロス、問い＝間に合うか、時間の幅＝一日、目標＝信実を見せる。途中で「もっと大きいもの」に変わる。『葬送のフリーレン』：見られる人＝フリーレン、時間の幅＝年の単位、目標＝人間を知る（まだ途中）。",
+      "caption": "同じモデルを、二つの物語に当てた姿（章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-30",
+      "stale_when": "印・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "モデルを二つの物語に当てた図"
+    },
+    {
       "id": "project-pattern-state-uml",
       "page": "project-pattern-state",
       "anchor": "READER-project-pattern-state.md の UML の印の近く（ページに開いて置く）",

@@ -984,6 +984,9 @@
   "reader/stages-defense.html": [
    "interface"
   ],
+  "reader/state-loop-cases.html": [
+   "instances"
+  ],
   "reader/state-loop-en.html": [
    "class"
   ],

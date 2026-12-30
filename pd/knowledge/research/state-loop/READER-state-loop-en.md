@@ -66,7 +66,7 @@ pjdhiro reads the combination of type and level not as a kind of person but as a
 
 Fear and grip are the core, taken from the method. However, "answering smoothly" and "being at a loss for words" sometimes cannot be told apart by the strength of the grip alone. So the power to hold up (tolerance), the load on the mind (pressure), and outside resources such as people and opportunities (support) are looked at together with them.
 
-If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-core)" (under construction), and how the five were decided on is in "[How the properties of a state were decided](project-pattern-state.html#pps-props)" (in Japanese, under construction).
+If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-core)" (under construction), and how the five were decided on is in "[How the properties of a state were decided](state-loop.html#sl-props)" (in Japanese, under construction).
 
 That the mind moves as many forces struggle with one another is called [psychodynamics](psyche-dynamics-en.html). Even while forces are struggling, there are times when the way of responding does not change. The point where the balance changes and even the way of responding changes is what this page calls "shifting". What moves over a short time is mainly the strength of the grip.
 
@@ -125,7 +125,7 @@ When two people's readings do not agree, too, one may be looking at a remark mad
 
 ### Tracing it in one person
 
-How one person passes through the states is traced, using *Run, Melos!* and *Frieren: Beyond Journey's End* as examples, in "[A design pattern for projects: State](project-pattern-state.html#pps-stories)" (in Japanese, under construction).
+How one person passes through the states is traced, using *Run, Melos!* and *Frieren: Beyond Journey's End* as examples, in "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese, under construction).
 
 ## What moves a state?
 
@@ -299,7 +299,7 @@ Matching the places where they have an effect to the states is this page's readi
 
 On this site, similar movements were written about on separate pages: protecting and anxiety, acceptance, reviewing the way of doing things, and gaps that were put off. They were laid over one another into one. The definition of a state is taken from the way of reading the types and levels of the Enneagram that People Side of Current State Analysis uses.
 
-The way of writing in which the response to the same call changes with the present state is borrowed from the State pattern in program design. How it is borrowed, and the steps for writing it out, are in "[A design pattern for projects: State](project-pattern-state.html)" (in Japanese, under construction).
+The way of writing in which the response to the same call changes with the present state is borrowed from the State pattern in program design. How it is borrowed is in "[State: writing the person and the present state separately](site-design-patterns.html#sdp-state)" (in Japanese).
 
 ## Why was the view called state transitions of the mind needed?
 
@@ -349,7 +349,7 @@ To try it in a situation of one's own, one can ask the following three questions
 2. Do the people nearby seem able to go on holding while shaken? Do they have enough time and rest?
 3. Among the things that may happen next, which can be checked?
 
-For writing out one case oneself, and for looking at examples that have been written out, "[A design pattern for projects: State](project-pattern-state.html)" (in Japanese, under construction) can be used. For looking at it as a continuation of current state analysis of the mind, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For choosing from what is troubling you, there is "[A guide to the pages on states of mind](state-loop-guide.html)" (in Japanese, under construction).
+For writing out one case oneself, "[Six steps for drawing the movement of the mind](psyche-asis-loop.html#pal-draw)" (in Japanese, under construction) can be used. For looking at examples that have been written out, "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese, under construction) can be used. For looking at it as a continuation of current state analysis of the mind, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For choosing from what is troubling you, there is "[A guide to the pages on states of mind](state-loop-guide.html)" (in Japanese, under construction).
 
 The same questions can also be handed over when consulting an AI. In that case, add "Do not settle on one state" and "Do not make up paths that are not written".
 

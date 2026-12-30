@@ -274,7 +274,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `boundary-objects-ai-en.html` | `knowledge/research/boundary-objects-ai/READER-boundary-objects-ai-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shape-of-debt.html` | `knowledge/research/shape-of-debt/READER-shape-of-debt.md`（負債の形とは・自作ライブラリ・2026-12-24・工事中・noindex。五つの負債への当てはめは `debt-shapes.html`） | flow |
 | `shape-of-debt-en.html` | `knowledge/research/shape-of-debt/READER-shape-of-debt-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
-| `state-loop.html` | `knowledge/research/state-loop/READER-state-loop.md`（心の状態遷移とは・自作ライブラリ・2026-12-27・下書き・noindex。図は `scripts/build-state-loop-svg.py`） | flow |
+| `state-loop.html` | `knowledge/research/state-loop/READER-state-loop.md`（恐れと囚われの状態遷移モデルとは・自作ライブラリ・2026-12-27・下書き・noindex。図は `scripts/build-state-loop-svg.py`） | flow |
 | `state-loop-en.html` | `knowledge/research/state-loop/READER-state-loop-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `psyche-asis-loop.html` | `knowledge/research/psyche-asis-loop/READER-psyche-asis-loop.md`（心の動きを、状態の移り変わりで見る（私の場合）・やり方・2026-12-27・下書き・noindex。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `psyche-asis-loop-en.html` | `knowledge/research/psyche-asis-loop/READER-psyche-asis-loop-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
@@ -282,6 +282,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `psyche-dynamics-en.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（心の状態遷移の目次・目次・2026-12-27・工事中・noindex。上の二枚と `project-pattern-state.html` への入口） | flow |
 | `tdd-guide.html` | `knowledge/research/reader-shelves/READER-tdd-guide.md`（プロジェクトデザインのテスト駆動開発の目次・目次・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `state-loop-cases.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases.md`（二つの物語で、心の状態の移り変わりを見る・記録・2026-12-30・工事中・noindex・題は仮。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-state.html` | `knowledge/research/project-pattern-state/READER-project-pattern-state.md`（プロジェクトのデザインパターン：ステート・やり方・2026-12-27・工事中・noindex・題は仮。図は `scripts/build-project-pattern-state-svg.py`） | flow |

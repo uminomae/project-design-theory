@@ -10,7 +10,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent / "pd/knowledge/research"
 PA = "psyche-asis/READER-psyche-asis.md"
-PPS = "project-pattern-state/READER-project-pattern-state.md"
+PAL = "psyche-asis-loop/READER-psyche-asis-loop.md"
 SL = "state-loop/READER-state-loop.md"
 FS = "fear-stages-personality/READER-fear-stages-personality.md"
 FU = "fear-stages-personality/READER-fear-stages-use.md"
@@ -29,7 +29,7 @@ REFS = {
     "支え": [(DM, "心を指差す側と、包み込む側"), (AX, "関係の中の支え"), (HO, "抱えておくことを支えるもの")],
     "状態": [(SL, "状態に、名前を付ける"), (HO, "抱持を、一旦どう定義するか"),
             (AX, "解離のあとの制御と、学ぶ不安")],
-    "段": [(CF, "五つの語と、当てはめるときの見極め"), (PPS, "値と段を、一回ごとに一緒に見る")],
+    "段": [(CF, "五つの語と、当てはめるときの見極め"), (PAL, "値と段を、一回ごとに一緒に見る")],
 }
 SKIP = re.compile(r"^(出典|原典|詳しく|忍術では|臨床では)")
 
