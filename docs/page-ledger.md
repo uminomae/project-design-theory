@@ -54,7 +54,7 @@
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.028 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+25） | 12-29・1.015（+13） | 25 行 |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.011 | = | 随時更新中（ベータ版） | ○ | 1.004・12-25（+7） | - | - | - | 12-29・1.009（+2） | 2 行 |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.050 | = | 随時更新中（ベータ版） | ○ | 1.038・12-25（+12） | - | 1.009・12-13（+41） | 12-22・1.037（+14） | 12-29・1.045（+5） | 1 行 |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.319 | = | 随時更新中（ベータ版） | ○ | 1.283・12-25（+36） | - | 1.214・12-13（+105） | 12-22・1.270（+50） | - | 247 行 |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.320 | 1.319 | 随時更新中（ベータ版） | ○ | 1.283・12-25（+37） | - | 1.214・12-13（+106） | 12-22・1.270（+51） | - | ○ |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.091 | = | 随時更新中（ベータ版） | ○ | 1.079・12-25（+12） | - | - | 12-16・1.038（+54） | 12-29・1.089（+2） | 11 行 |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.086 | = | 随時更新中（ベータ版） | ○ | 1.075・12-25（+11） | - | - | 12-13・1.045（+41） | 12-29・1.084（+2） | 1 行 |
 | `saintification.html` | 聖人化：良い意味だけが残った言葉を集める | 1.014 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.009（+6） | 12-29・1.013（+1） | ○ |
@@ -239,7 +239,7 @@
 | `project.html` | プロジェクトとは | 1.042 | = | 工事中 | × | 1.005・12-12（+37） | - | - | - | 12-29・1.035（+7） | - |
 | `protected-holes.html` | 恐れの種類とは | 1.062 | = | 工事中 | × | 1.050・12-25（+12） | - | - | - | 12-29・1.058（+4） | 5 行 |
 | `psyche-asis-guide.html` | 心の現状分析手法の目次 | 1.003 | = | 工事中 | × | - | - | - | - | - | - |
-| `psyche-asis-loop.html` | 心の動きを、状態の移り変わりで見る（私の場合） | 1.045 | = | 工事中 | × | - | - | 1.022・12-28（+23） | - | - | ○ |
+| `psyche-asis-loop.html` | 心の動きを、状態の移り変わりで見る（私の場合） | 1.046 | 1.045 | 工事中 | × | - | - | 1.022・12-28（+24） | - | - | ○ |
 | `psyche-dynamics.html` | 力動とは | 1.023 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルにつなぐ | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+2） | 3 行 |
 | `psychological-safety.html` | 心理的安全性とは | 1.092 | = | 随時更新中（ベータ版） | × | 1.077・12-23（+15） | 1.028→1.060・12-21（+32） | - | 11-14 | - | 4 行 |
@@ -290,7 +290,7 @@
 | `state-figure.html` | 心の状態遷移を描く | 1.009 | - | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.004 | = | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.018 | 1.017 | 工事中 | × | - | - | - | - | 12-29・1.009（+9） | - |
-| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.042 | = | 工事中 | × | - | - | - | - | - | 1 行 |
+| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.043 | 1.042 | 工事中 | × | - | - | - | - | - | ○ |
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.047 | = | 工事中 | × | 1.008・12-02（+39） | 1.036→1.037・12-22（+10） | - | - | 12-29・1.043（+4） | - |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | 17 行 |
@@ -452,8 +452,8 @@
 | `peirce-love-abduction-en.html` | Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love | = | Under construction | × | - | - | 1.075 | 40 行 |
 | `project-word-misreadings-en.html` | Where Do Project Words Get Misread? | = | Updated over time (beta) | × | - | - | 1.009 | 2 行 |
 | `protected-holes-en.html` | What Are the Kinds of Fear? | = | Under construction | × | - | - | 1.058 | 5 行 |
-| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 | - | 1.209 | 247 行 |
-| `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | = | Under construction | × | - | - | 1.045 | ○ |
+| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 | - | 1.320 | ○ |
+| `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | ≠ | Under construction | × | - | - | 1.046 | ○ |
 | `psyche-asis-summary-en.html` | People Side of Current State Analysis: Contents Page | = | Updated over time (beta) | × | - | - | 1.045 | 1 行 |
 | `psyche-dynamics-en.html` | What Are Psychodynamics? | = | Under construction | × | - | - | 1.023 | ○ |
 | `psyche-effectuation-en.html` | The Fine-Grained Knowledge It Takes to Put Effectuation into Practice | = | Updated over time (beta) | × | - | - | 1.088 | 11 行 |
@@ -478,7 +478,7 @@
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
-| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.040 | 1 行 |
+| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | ≠ | Under construction | × | - | - | 1.043 | ○ |
 | `structural-similarity-en.html` | What Is Structural Similarity? | = | Under construction | × | - | - | 1.016 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.007 | 17 行 |
 | `survival-trust-signals-en.html` | Signals of Survival and Trust | = | Under construction | × | - | - | 1.015 | 24 行 |

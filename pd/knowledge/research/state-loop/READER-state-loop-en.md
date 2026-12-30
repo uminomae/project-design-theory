@@ -70,7 +70,7 @@ Fear and grip are the core, taken from the method. However, "answering smoothly"
 
 If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-core)" (under construction), and how the five were decided on is in "[How the five properties were decided](#sl-props)".
 
-Many forces struggling with one another and moving within the mind is called [psychodynamics](psyche-dynamics-en.html). Even while forces are struggling, there are times when the way of responding does not change. The point where the balance changes and even the way of responding changes is what this page calls "shifting". What moves over a short time is mainly the strength of the grip.
+Movement within the mind or between people, as a number of forces struggle with one another, is called [psychodynamics](psyche-dynamics-en.html). Even while forces are struggling, there are times when the way of responding does not change. The point where the balance changes and even the way of responding changes is what this page calls "shifting". What moves over a short time is mainly the strength of the grip.
 
 When there are two or more things a person wants to protect, the grip, too, is looked at separately for each of them. This is because it seems likely that only one of them may loosen.
 

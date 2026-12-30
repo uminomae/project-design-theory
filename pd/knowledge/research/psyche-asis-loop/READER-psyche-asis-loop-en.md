@@ -13,7 +13,7 @@ date: 2026-12-29
 <p>Outline: the page first shows, in a table, how to write what was seen as the five values, then goes on to four steps for looking at one scene and to seven short steps for when one is in a hurry. It ends with six steps for lining up scenes and drawing one case as a figure, a way to get help from Claude, and the situations that this way of writing does not cover well.</p>
 </div>
 
-The basis is the following two pages. This page is used as a continuation of the method's fifth view, "Look at the dynamics". Dynamics here means the movement that arises as many forces struggle with one another in the mind.
+The basis is the following two pages. This page is used as a continuation of the method's fifth view, "Look at the dynamics". Dynamics here means the movement within the mind or between people as a number of forces struggle with one another.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
