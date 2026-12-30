@@ -1182,6 +1182,13 @@ PAGES = [
         "flow",
     ),
     (
+        # Falling を、「〇〇な Falling」に読み分ける（アダプタ・名は仮・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/falling-names/READER-falling-names.md",
+        ROOT / "scripts/reader-falling-names-template.html",
+        ROOT / "reader/falling-names.html",
+        "flow",
+    ),
+    (
         # 「素朴なテスト駆動開発」のやり方（やり方・工事中・noindex・2026-12-29）
         ROOT / "knowledge/research/naive-tdd/READER-naive-tdd.md",
         ROOT / "scripts/reader-naive-tdd-template.html",

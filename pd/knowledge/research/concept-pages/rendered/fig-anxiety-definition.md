@@ -4,6 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「不安」
 - 性質（属性）：「湧く所」「向ける先」「書かれ方」
+- メソッド：「湧く」
 - つながり（関連）：「解離（新田）」「心理的防衛機制」「心理的安全性」「自我の発達段階」
 - 区別するもの：「恐怖」
 - 制約：「新田の解離を、教科書の解離と読まない」「不安の全部を、大事な感情と読まない」「脱中心化や止観を、防衛を止める手と読まない」
@@ -16,9 +17,9 @@
 <p class="fig-title"><b>不安のクラス図</b> <a class="info-i" href="#fig-anxiety-definition-props" aria-label="不安のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-anxiety-definition" data-zoom data-zoom-title="不安のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「不安」のクラスがあります。性質は、「湧く所」（支えてきたものが揺らぐ所）、「向ける先」（定まらない）、「書かれ方」（消すより、備えや育ちの側）です。下位の組「言い方」に、「新田」「フロイト」「メイ」「キルケゴール」「森田」「ボウルビィ」「脳と行動の研究」が並びます。つながりの線が、「解離（新田）」（不安こそ解離）、「心理的防衛機制」（守りの境目に置かれる）、「心理的安全性」（無い状態は不安の防衛）、「自我の発達段階」（段階で主な不安が違う）へ伸びます。区別の線が、「恐怖」（向ける相手が定まる）へ伸びます。読み違えを止める三つの制約の注があります：「新田の解離を、教科書の解離と読まない」「不安の全部を、大事な感情と読まない」「脱中心化や止観を、防衛を止める手と読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「不安」のクラスがあります。性質は、「湧く所」（支えてきたものが揺らぐ所）、「向ける先」（定まらない）、「書かれ方」（消すより、備えや育ちの側）です。下位の組「言い方」に、「新田」「フロイト」「メイ」「キルケゴール」「森田」「ボウルビィ」「脳と行動の研究」が並びます。つながりの線が、「解離（新田）」（不安こそ解離）、「心理的防衛機制」（守りの境目に置かれる）、「心理的安全性」（無い状態は不安の防衛）、「自我の発達段階」（段階で主な不安が違う）へ伸びます。区別の線が、「恐怖」（向ける相手が定まる）へ伸びます。読み違えを止める三つの制約の注があります：「新田の解離を、教科書の解離と読まない」「不安の全部を、大事な感情と読まない」「脱中心化や止観を、防衛を止める手と読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="840" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="252" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="650.0" y="110" width="380" height="299" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">不安</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -28,12 +29,13 @@
 <line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="651.5" y="290" width="377" height="34.5" fill="#fff1c2"/>
 <text x="668.0" y="314" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
-<rect x="651.5" y="326" width="377" height="34.5" fill="#fff1c2"/>
-<text x="668.0" y="350" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<rect x="651.5" y="373" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="397" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="668.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">湧く所 = 支えてきたものが揺らぐ所</text>
 <text x="668.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">向ける先 = 定まらない</text>
 <text x="668.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">書かれ方 = 消すより、備えや育ちの側</text>
 <line x1="650.0" y1="326" x2="1030.0" y2="326" stroke="#2e3a6e" stroke-width="2"/>
+<text x="668.0" y="356" font-size="19" text-anchor="start" fill="#0f172a">湧く()</text>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">解離（新田）</text>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">不安こそ解離</text>
@@ -62,8 +64,8 @@
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">恐怖</text>
 <text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 向ける相手が定まる</text>
-<polyline points="650.0,348 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,476 840.0,378.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,362 L848.0,378.0 L832.0,378.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="650.0,395 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="840,476 840.0,425.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,409 L848.0,425.0 L832.0,425.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
 <line x1="405.0" y1="476" x2="405.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
@@ -107,7 +109,7 @@
 <text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{新田の解離を、教科書の解離と読まない}</text>
 <text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{不安の全部を、大事な感情と読まない}</text>
 <text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{脱中心化や止観を、防衛を止める手と読まない}</text>
-<polyline points="1030.0,342 1432,342 1432,760.0 1420,760.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1030.0,389 1432,389 1432,760.0 1420,760.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>不安を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
