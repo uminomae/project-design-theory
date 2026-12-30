@@ -7424,7 +7424,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -10355,7 +10355,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -10371,6 +10371,7 @@
     "https://uminomae.github.io/project-design-theory/reader/agile.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -15758,7 +15759,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -15773,6 +15774,7 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/lack.html",

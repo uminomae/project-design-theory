@@ -109,7 +109,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-management/READER-project-management.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトマネジメントとは <span class="reader-version" data-reader-version="1.044" title="版。直すたびに 0.001 上がります">ver. 1.044</span></h1>
+                <h1>プロジェクトマネジメントとは <span class="reader-version" data-reader-version="1.045" title="版。直すたびに 0.001 上がります">ver. 1.045</span></h1>
                 <p class="reader-subtitle">体系を当てることか、人を動かす力か</p>
             </header>
             <article class="reader-article prose-block">
@@ -136,10 +136,12 @@
 専門の団体と方法論の持ち主の定義（PMI・APM・AXELOS と、PMAJ が広める P2M）を並べると、届く先は、どれも、プロジェクトの要求や目的を満たすことです。合意した条件の中で、と書くのは APM です。
 
 <p>分かれるのは、何を当てるかです。知識・技能・道具・技法やプロセス・方法を当てると書く定義と、計画し、任せ、見守り、関わる人の意欲を引き出す働きや、チームを組んで成果を得る実践の能力を書く定義があります。</p>
-<p>進め方は一つに決まっておらず、プロジェクトに合わせて選び、仕立てるものだ、と PMI・APM・AXELOS は書いています。このページは、それを受けて、プロジェクトマネジメントを次のように一旦定義します。</p>
+<p>進め方は一つに決まっておらず、<a href="project.html">プロジェクト</a>に合わせて選び、仕立てるものだ、と PMI・APM・AXELOS は書いています。このページは、それを受けて、プロジェクトマネジメントを次のように一旦定義します。</p>
 </div>
 
 <p class="reader-lead" id="pm-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">対象 → プロジェクト</span></p>
 
 <details id="fig-project-management-definition-props" data-peek hidden><summary>プロジェクトマネジメントのクラス図のプロパティ</summary>
 
@@ -149,7 +151,7 @@
 <li>クラス：「プロジェクトマネジメント」</li>
 <li>性質（属性）：「対象」「当てるもの」「届く先」「見ていく面」「進め方」「進め方の型」</li>
 <li>メソッド：「マネジメントする」</li>
-<li>つながり（関連）：「プロジェクトデザイン論」</li>
+<li>つながり（関連）：「プロジェクト」「プロジェクトデザイン論」</li>
 <li>区別するもの：「日々のマネジメント」</li>
 <li>制約：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」</li>
 <li>下位の組（言い方）：「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」</li>
@@ -176,7 +178,7 @@
 <text x="558.0" y="572" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="631" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="655" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = 期限のある取り組み</text>
+<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = プロジェクト（期限のある取り組み）</text>
 <text x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">当てるもの = 知識と技法と人の力</text>
 <text x="558.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">届く先 = 合意した目的と条件のもとの成果</text>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="性質「見ていく面」の章へ"><title>性質「見ていく面」の章へ</title>
@@ -194,17 +196,25 @@
 </a>
 <line x1="540.0" y1="584" x2="1140.0" y2="584" stroke="#2e3a6e" stroke-width="2"/>
 <text x="558.0" y="614" font-size="19" text-anchor="start" fill="#0f172a">マネジメントする()</text>
-<a class="uml-link" href="susumekata.html" aria-label="プロジェクトデザイン論のページへ"><title>プロジェクトデザイン論のページへ</title>
+<a class="uml-link" href="project.html" aria-label="プロジェクトのページへ"><title>プロジェクトのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトデザイン論</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">プロジェクト</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">全体の中の語の置き場</text>
+<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">知識と技法と人の力を当てる、</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">期限のある取り組み</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="susumekata.html" aria-label="プロジェクトデザイン論のページへ"><title>プロジェクトデザイン論のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">日々のマネジメント</text>
-<text x="256" y="143.0" font-size="14" text-anchor="start" fill="#334155">«区別» 成果物と期間が限られる</text>
-<polyline points="540.0,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトデザイン論</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">全体の中の語の置き場</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">日々のマネジメント</text>
+<text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 成果物と期間が限られる</text>
+<polyline points="540.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

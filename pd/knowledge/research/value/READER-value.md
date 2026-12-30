@@ -22,13 +22,14 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトで、感情処理の段として価値と呼ぶものは、何を指すのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから感じ取るものです。pjdhiro は、価値を多くの次元の釣り合いとして見て、感情処理の処理の段に置いています。（<a href="#va-definition">一旦の定義</a>）</p>
+<p>自分と人の、いろいろな<a href="emotion.html">感情</a>や、善悪・好き嫌いのような込み入った心の動きから感じ取るものです。pjdhiro は、価値を多くの次元の釣り合いとして見て、感情処理の処理の段に置いています。（<a href="#va-definition">一旦の定義</a>）</p>
 </div>
 
 <!--UML:class 価値-->
 <!--UML:wip プロパティ | 名の無い線 1 本-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 感じ取る元 | 自分と人の感情や、善悪・好き嫌いのような込み入った心の動き-->
+<!--UML:assoc 感情 | 自分と人の、いろいろな感情から感じ取る | 価値.感じ取る元-->
 <!--UML:attr 形 | 多くの次元の釣り合い（レーダーチャートのように） | たとえ-->
 
 <!--FIGURE:value-definition-->
