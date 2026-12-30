@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1084" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1156" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="1084" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="606" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="1156" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="678" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">角度</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,6 +9,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="716" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="740" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="541.5" y="752" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="776" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#角度を一旦どう定義するか" aria-label="性質「読み方」の章へ"><title>性質「読み方」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">読み方 = どれだけ回ったかの量</text>
@@ -46,6 +50,7 @@
 <rect class="uml-link__hit" x="546.0" y="657" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="691" font-size="19" text-anchor="start" fill="#0f172a">ベクトルの角 = 内積から arccos で決める（0 から π まで）</text>
 </a>
+<line x1="540.0" y1="752" x2="1140.0" y2="752" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
@@ -78,48 +83,48 @@
 </a>
 <text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">角度と回転の言い方で読める</text>
 <polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,752 840.0,732.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,716 L848.0,732.0 L832.0,732.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="744" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 角度の顔</text>
-<line x1="12" y1="752" x2="1275.0" y2="752" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="752" x2="405.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,824 840.0,804.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,788 L848.0,804.0 L832.0,804.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="816" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 角度の顔</text>
+<line x1="12" y1="824" x2="1275.0" y2="824" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="824" x2="405.0" y2="858" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「回転の大きさ」の章へ"><title>「回転の大きさ」の章へ</title>
-<rect x="275.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">回転の大きさ</text>
+<rect x="275.0" y="858" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="893" font-size="17" text-anchor="middle" fill="#0f172a">回転の大きさ</text>
 </a>
-<line x1="695.0" y1="752" x2="695.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="824" x2="695.0" y2="858" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「図形の角」の章へ"><title>「図形の角」の章へ</title>
-<rect x="565.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">図形の角</text>
+<rect x="565.0" y="858" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="893" font-size="17" text-anchor="middle" fill="#0f172a">図形の角</text>
 </a>
-<line x1="985.0" y1="752" x2="985.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="824" x2="985.0" y2="858" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#三角比は回した棒の先の横と縦" aria-label="「三角比」の章へ"><title>「三角比」の章へ</title>
-<rect x="855.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">三角比</text>
+<rect x="855.0" y="858" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="893" font-size="17" text-anchor="middle" fill="#0f172a">三角比</text>
 </a>
-<line x1="1275.0" y1="752" x2="1275.0" y2="786" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="824" x2="1275.0" y2="858" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#三角関数は回り続ける棒の先の横と縦が描く波" aria-label="「三角関数」の章へ"><title>「三角関数」の章へ</title>
-<rect x="1145.0" y="786" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="821" font-size="17" text-anchor="middle" fill="#0f172a">三角関数</text>
+<rect x="1145.0" y="858" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="893" font-size="17" text-anchor="middle" fill="#0f172a">三角関数</text>
 </a>
-<line x1="12" y1="852" x2="1130.0" y2="852" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="752" x2="12" y2="852" stroke="#6d28d9" stroke-width="2"/>
-<line x1="550.0" y1="852" x2="550.0" y2="886" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="924" x2="1130.0" y2="924" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="824" x2="12" y2="924" stroke="#6d28d9" stroke-width="2"/>
+<line x1="550.0" y1="924" x2="550.0" y2="958" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#弧度法は回った量を道のりで測ること" aria-label="「弧度法」の章へ"><title>「弧度法」の章へ</title>
-<rect x="420.0" y="886" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="550.0" y="921" font-size="17" text-anchor="middle" fill="#0f172a">弧度法</text>
+<rect x="420.0" y="958" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="550.0" y="993" font-size="17" text-anchor="middle" fill="#0f172a">弧度法</text>
 </a>
-<line x1="840.0" y1="852" x2="840.0" y2="886" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="924" x2="840.0" y2="958" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「複素数の掛け算」の章へ"><title>「複素数の掛け算」の章へ</title>
-<rect x="710.0" y="886" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="921" font-size="17" text-anchor="middle" fill="#0f172a">複素数の掛け算</text>
+<rect x="710.0" y="958" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="993" font-size="17" text-anchor="middle" fill="#0f172a">複素数の掛け算</text>
 </a>
-<line x1="1130.0" y1="852" x2="1130.0" y2="886" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1130.0" y1="924" x2="1130.0" y2="958" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#習った順とこのページの順" aria-label="「e^iθ」の章へ"><title>「e^iθ」の章へ</title>
-<rect x="1000.0" y="886" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1130.0" y="921" font-size="17" text-anchor="middle" fill="#0f172a">e^iθ</text>
+<rect x="1000.0" y="958" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1130.0" y="993" font-size="17" text-anchor="middle" fill="#0f172a">e^iθ</text>
 </a>
-<path class="uml-link__edge" d="M20 976H1408L1420 988V1064H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 976V988H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="1010" font-size="17" text-anchor="start" fill="#0f172a">{顔ごとに別のものと読まない}</text>
-<text x="36" y="1042" font-size="17" text-anchor="start" fill="#0f172a">{一つの定義だけを角度の全体と読まない}</text>
-<polyline points="1140.0,696 1432,696 1432,1020.0 1420,1020.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1048H1408L1420 1060V1136H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1048V1060H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1082" font-size="17" text-anchor="start" fill="#0f172a">{顔ごとに別のものと読まない}</text>
+<text x="36" y="1114" font-size="17" text-anchor="start" fill="#0f172a">{一つの定義だけを角度の全体と読まない}</text>
+<polyline points="1140.0,768 1432,768 1432,1092.0 1420,1092.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

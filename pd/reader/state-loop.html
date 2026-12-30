@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 state-loop-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>心の状態遷移とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-loop.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/state-loop.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/state-loop-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="心の状態を、どの恐れが、どのくらいの囚われの強さで出ているか、と定め、耐性・圧・支えも合わせて見分けます。力の釣り合いが変わって状態が移ることと、揺れる・守る・抱える・変わる道と、そばにいる人の状態や時間・お金・体の効き方を書いています。">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-loop.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「心の状態遷移」のクラスの箱。性質の名は、状態・見分けるもの・移ること">
+    <meta property="og:image:alt" content="「心の状態遷移」のクラスの箱。性質の名は、状態・見分けるもの・移ること・動かすもの・目印・変わっている・分かれ道・場・心の資源。働きの名は、遷移する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-loop.png">
     <meta name="twitter:title" content="心の状態遷移とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "心の状態遷移", "url": "https://uminomae.github.io/project-design-theory/reader/state-loop.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-27",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "心の状態遷移"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="state-loop.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="state-loop-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/state-loop/READER-state-loop.md">GitHub の原稿</a><br>
                 注記：下書きです。状態の名前の付け方と、題材への当てはめは、まだ見直しの途中です。
             </div>
             <header class="reader-hero">
-                <h1>心の状態遷移とは <span class="reader-version" data-reader-version="1.027" title="版。直すたびに 0.001 上がります">ver. 1.027</span></h1>
+                <h1>心の状態遷移とは <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
                 <p class="reader-subtitle">揺れて、守り、抱えて、変わるまで</p>
             </header>
             <article class="reader-article prose-block">
@@ -119,7 +126,7 @@
 <p>骨格：心の状態を定め、何が状態を動かすのか、どんな道で移るのかを見てから、人と人、一人と集団、時間やお金へ広げます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/state-loop.png" width="1200" height="630" alt="「心の状態遷移」のクラスの箱。性質の名は、状態・見分けるもの・移ること" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/state-loop.png" width="1200" height="630" alt="「心の状態遷移」のクラスの箱。性質の名は、状態・見分けるもの・移ること・動かすもの・目印・変わっている・分かれ道・場・心の資源。働きの名は、遷移する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>同じ人でも、同じことに開くときと閉じるときがあります。そのとき、何が変わっているのでしょうか。</p>
@@ -136,7 +143,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「心の状態遷移」</li>
-<li>性質（属性）：「状態」「見分けるもの」「移ること」「動かすもの」「目印」「変わっている」「分かれ道」「場」</li>
+<li>性質（属性）：「状態」「見分けるもの」「移ること」「動かすもの」「目印」「変わっている」「分かれ道」「場」「心の資源」</li>
 <li>メソッド：「遷移する」</li>
 <li>つながり（関連）：「共感」「抱持」「心理的防衛機制」</li>
 <li>区別するもの：「創造の5段階」</li>
@@ -150,9 +157,9 @@
 <p class="fig-title"><b>心の状態遷移のクラス図</b> <a class="info-i" href="#fig-state-loop-definition-props" aria-label="心の状態遷移のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-state-loop-definition" data-zoom data-zoom-title="心の状態遷移のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 917" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「見分けるもの」（恐れと囚われを芯に、耐性・圧・支えも合わせる）、「移ること」（力の釣り合いが変わり、囚われが強まったりゆるんだりして、前と違う応じ方になる）、「動かすもの」（圧・耐性・支え）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっている」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の輪と、時間・お金・体・情報）です。メソッドは、「遷移する」（力の釣り合いが変わり、囚われが強まったりゆるんだりして、前と違う応じ方になる）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。">
-<rect width="1440" height="917" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="619" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1069" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「見分けるもの」（恐れと囚われを芯に、耐性・圧・支えも合わせる）、「移ること」（力の釣り合いが変わり、囚われが強まったりゆるんだりして、前と違う応じ方になる）、「動かすもの」（圧・耐性・支え）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっている」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の輪と、時間・お金・体・情報）、「心の資源」（耐性と支え。足りていると、揺れを問いのまま持てる（抱持））です。メソッドは、「遷移する」（力の釣り合いが変わり、囚われが強まったりゆるんだりして、前と違う応じ方になる）です。つながりの線が、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="1069" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="771" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心の状態遷移</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -160,6 +167,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="740" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="764" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="845" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="869" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#状態に名前を付ける" aria-label="性質「状態」の章へ"><title>性質「状態」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">状態 = どの恐れが、どのくらいの囚われの強さで出ているか</text>
@@ -193,10 +204,15 @@
 <rect class="uml-link__hit" x="546.0" y="601" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="635" font-size="19" text-anchor="start" fill="#0f172a">場 = ほかの人の輪と、時間・お金・体・情報</text>
 </a>
-<line x1="540.0" y1="660" x2="1140.0" y2="660" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#人と人では何が起きているか" aria-label="性質「心の資源」の章へ"><title>性質「心の資源」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="657" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="691" font-size="19" text-anchor="start" fill="#0f172a">心の資源 = 耐性と支え。足りていると、揺れを問いのまま持てる</text>
+<text class="uml-link__name" x="558.0" y="715" font-size="19" text-anchor="start" fill="#0f172a">（抱持）</text>
+</a>
+<line x1="540.0" y1="776" x2="1140.0" y2="776" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#心の状態遷移を一旦どう定義するか" aria-label="メソッド「遷移する」の章へ"><title>メソッド「遷移する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="667" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="701" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
+<rect class="uml-link__hit" x="546.0" y="783" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="817" font-size="19" text-anchor="start" fill="#0f172a">遷移する()</text>
 </a>
 <a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -236,10 +252,10 @@
 <text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 809H1408L1420 821V897H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 809V821H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="843" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
-<text x="36" y="875" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
-<polyline points="1140.0,709 1432,709 1432,853.0 1420,853.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 961H1408L1420 973V1049H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 961V973H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="995" font-size="17" text-anchor="start" fill="#0f172a">{人の状態を言い当てる表と読まない}</text>
+<text x="36" y="1027" font-size="17" text-anchor="start" fill="#0f172a">{守りを悪い状態と読まない}</text>
+<polyline points="1140.0,861 1432,861 1432,1005.0 1420,1005.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>心の状態遷移を、一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -444,6 +460,8 @@
 <p>相手の揺れが、こちらに移ります。こちらが抱えていられれば、相手の支えになります。守りに回って急がせると、相手には圧になります。</p>
 <p>そう見ると、場は、人を外から囲む入れ物だけではなくなります。ここでは、一人の状態が移り変わり、また戻ってくるまでを、輪と呼びます。<strong>場は、ほかの人の輪でできています。</strong></p>
 <p>相手に変わってほしいとき、先に見る所も変わります。相手を動かす前に、自分がいま、揺れを抱えていられるかを見ます。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">心の資源 → 抱持</span></p>
+
 <h3 id="一人と集団">一人と集団</h3>
 <p>チームや組織にも、状態の名前を当ててみます。</p>
 <ul>

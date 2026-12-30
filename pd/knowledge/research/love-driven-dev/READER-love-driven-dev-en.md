@@ -85,7 +85,7 @@ Just as everyday "liking" divides into kinds, the words that have been translate
 
 Moreover, Love in the sources has not been written only as a feeling directed at people. What it is written as is not one thing: a movement of the mind, a mind or practice to be cultivated, a desire seeking what is lacking, a relationship, a principle or force that moves the world, God itself. What it is directed at also differs from source to source: from one particular person to all living beings and God. Some sources also explained the makeup of the world by love. Nor has it been written only as something good; it has also been written as the root of suffering and the seed of deeds deserving punishment. Modern dictionaries, too, line up affection for family, romantic love, religious uses and more under one word, which shows that the single word Love has been applied to a very broad range.
 
-Who called what Love, and when, is gathered in detail, from the full text of the sources, on the separate page "[What is Love?](love-history.html)" (in Japanese; under construction), in the order of the Buddhist stream, the stream of Western philosophy, and modern dictionaries, psychology and neuroscience. pjdhiro thinks that what is closest, for now, to what pjdhiro wants to call Love is what is in Peirce's "[evolution by creative love](peirce-love-abduction.html)" (in Japanese).
+Who called what Love, and when, is gathered in detail, from the full text of the sources, on the separate page "[What is Love?](love-history.html)" (in Japanese; under construction), in the order of the Buddhist stream, the stream of Western philosophy, and modern dictionaries, psychology and neuroscience. pjdhiro thinks that what is closest, for now, to what pjdhiro wants to call Love is what is in Peirce's "[evolution by creative love](peirce-love-abduction-en.html)".
 
 <details><summary>More — words, ways of writing, objects, good and bad, dictionaries</summary>
 
@@ -103,7 +103,7 @@ What is lined up here is what people other than pjdhiro wrote as Love, and what 
 | A mind or practice to be cultivated | A mind extended without limit to all living beings (the *Metta Sutta*). A mind that gives happiness and removes suffering (*Dà zhìdù lùn*). A practice that comes out as words (Dōgen's loving speech). A commandment (the New Testament) |
 | A desire seeking what is lacking | Socrates' dialogue in Plato's *Symposium* |
 | A relationship | Friendship wishing each other good, with each knowing it of the other (Aristotle). The child's tie to the mother figure (what Bowlby asked how it forms) |
-| A principle or force that moves the world | The working that gathers the four roots into one (Empedocles). The love that moves the sun and the other stars (Dante). A mode of evolution (Peirce; the separate page "[Peirce's creative love, and abduction](peirce-love-abduction.html)" (in Japanese)) |
+| A principle or force that moves the world | The working that gathers the four roots into one (Empedocles). The love that moves the sun and the other stars (Dante). A mode of evolution (Peirce; the separate page "[Peirce's creative love, and abduction](peirce-love-abduction-en.html)") |
 | A weight | The weight that carries oneself (Augustine) |
 | God itself | "God is love" (the First Epistle of John) |
 | A combination of components | The three of intimacy, passion and decision/commitment (Sternberg) |
@@ -193,7 +193,7 @@ This analogy also has places where it does not fit. Under gravity, every thing f
 
 Here, gravity is seen as a gravitational field. A gravitational field arises around a mass. General relativity writes it as the curvature of spacetime. In Newtonian mechanics, the gravitational field around a mass can be drawn as the depth of a hollow (the gravitational potential).
 
-The picture that makes this hollow three-dimensional is the gravity well. What the picture depicts, and how far it is fact of physics and where it becomes an analogy, are gathered in [What is a gravity well?](gravity-well.html) (in Japanese).
+The picture that makes this hollow three-dimensional is the gravity well. What the picture depicts, and how far it is fact of physics and where it becomes an analogy, are gathered in [What is a gravity well?](gravity-well-en.html).
 
 What this reader borrows from gravity is the shape in which a force that draws things can also be written as a distortion of a field. It is borrowed to look side by side at Love's two faces: the force one feels drawn by, and the character of a field.
 
@@ -209,7 +209,7 @@ First, what pjdhiro was looking for.
 
 <strong>pjdhiro's background (translated by Claude):</strong> As the energy that goes field → wave → edge → vortex until it swirls into a vortex, I am looking for a driving engine like a void, a center that is zero and does nothing, like gravity or love.
 
-In the figure of the gravity well, the center never moves once ([three properties of the center](gravity-well.html#gw-center), in Japanese). Even so, every orbit in the figure follows the hollow this unmoving place has made. And, as seen in the main text, from the bottom of the well that very center does not show up.
+In the figure of the gravity well, the center never moves once ([three properties of the center](gravity-well-en.html#gw-center)). Even so, every orbit in the figure follows the hollow this unmoving place has made. And, as seen in the main text, from the bottom of the well that very center does not show up.
 
 If the center cannot be seen from oneself, seeing it means dividing the self that is looking.
 
@@ -329,7 +329,7 @@ When irritation or anxiety wells up, people look for the person or event that ca
 
 The same direction has been measured within the home, too. For three weeks, 107 married couples measured their blood glucose every night before going to bed and stuck pins into a doll standing in for their spouse, according to how angry they were that day; the lower the blood glucose on a night, the more pins they stuck in. What differed was not the partner but the state of the body; part of the source of the irritation seems to have been hunger, a signal from inside the body. Whom a signal from inside the body is about, and what kind of feeling it is, are read on the spot, and can also be misread.
 
-As something pjdhiro wants to check through neurophenomenology, pjdhiro poses the following question about how those signals are tied between the body and consciousness. "Objects of metacognition" and "holding" in the question are words used as the axes that divide stages on the prerequisite page "[What are developmental stages?](developmental-stages.html#どこまでを包容しているか)" (in Japanese): what one can see as an object, and how much one can hold without dividing it off.
+As something pjdhiro wants to check through neurophenomenology, pjdhiro poses the following question about how those signals are tied between the body and consciousness. "Objects of metacognition" and "holding" in the question are words used as the axes that divide stages on the prerequisite page "[What are developmental stages?](developmental-stages-en.html#how-far-does-it-embrace)": what one can see as an object, and how much one can hold without dividing it off.
 
 <a id="ldd-body"></a><strong>pjdhiro's question (translated by Claude):</strong> What are the signals that tie the body and consciousness, with respect to the objects of metacognition and to holding them? This is very important, tangled up with the mystery of where mind and body connect.
 
@@ -571,7 +571,7 @@ pjdhiro wrote about the relation between how such movements come out and persona
 
 Psychoanalysis has called the mind's moves to protect itself from anxiety and pain defense mechanisms (each defense mechanism is gathered on the separate page "[What are psychological defense mechanisms?](defense-mechanisms.html)", in Japanese; under construction). Vaillant renamed these moves involuntary coping mechanisms and wrote that, like fever, they are not a sign of illness but a coping response. Which move comes out cannot be chosen, and is not visible to the person using it. Vaillant arranged defenses into levels and also placed that arrangement on a continuum of the maturity of personality. The difference between despairing, blaming others and accepting after an expectation is betrayed can also be read as a difference in how defense comes out. The fox that called the grapes sour can also be read not as having chosen an excuse, but as having been protected by such a move from the disappointment of not reaching them.
 
-What psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified) is gathered on the separate page "[What is personality?](personality.html)", and how the Enneagram types and personality disorders resemble each other on "[What is the Enneagram?](enneagram.html)" (both in Japanese; under construction).
+What psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified) is gathered on the separate page "[What is personality?](personality.html)", and how the Enneagram types and personality disorders resemble each other on "[What is the Enneagram?](enneagram-en.html)" (both in Japanese; under construction).
 
 <details><summary>Sources</summary>
 
@@ -660,7 +660,7 @@ When considering whether Love-Driven Development could be drawn as a diagram of 
 
 <a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong> The details and complexity this system can handle differ by stage of development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
 
-Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages.html), in Japanese; a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
+Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages-en.html); a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
 
 As an overview, Cook-Greuter writes that defenses include those that come from the reflexes of flight, fight and freeze against bodily threats, and mental ones such as denial, projection and rationalization, and that both are indispensable for survival and for coping with stress. When the meaning-making mechanism is disturbed, people deny or do not pay attention in order to stay safely within what they know, and the greater the threat feels, the more they may harden their current view. It is written that, in general, the later the stage, the less need there is for defensive moves, but also that maladaptation and pathology can occur at any period.
 
@@ -674,7 +674,7 @@ The table below sums up that description stage by stage. The names of the stages
 
 Reading the table from top to bottom, the main anxiety from Conformist to Pluralist points toward losing where one now stands, and at Expert, Achiever and Pluralist also toward being pulled back to an earlier stage. At Self-protective the main anxiety is written as being eliminated, at Strategist as not being able to live by one's potential or one's cherished principles, and at Construct-aware as being understood by hardly anyone. In this view, the differences in what looks threatening and how one protects oneself lie on the side of the details and complexity one can handle, that is, of what one can take as an object and what one sees from within. Cook-Greuter writes that the relation to concepts such as love also looks different from stage to stage, and it can be read that what this reader wants to call Love may also be received as different things depending on the reader's stage.
 
-The descriptions of each stage, and how they correspond to the bands of the breadth-of-perspective screener, are in [Part 2 of the separate page "What are developmental stages?"](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる) (in Japanese).
+The descriptions of each stage, and how they correspond to the bands of the breadth-of-perspective screener, are in [Part 2 of the separate page "What are developmental stages?"](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage).
 
 <details><summary>Sources</summary>
 
@@ -722,7 +722,7 @@ Some research has found that how far similar feelings can be told apart differs 
 
 </div>
 
-Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. The descriptions of each stage are also in [Part 2 of the separate page "What are developmental stages?"](developmental-stages.html#感情の言い表し方が段階で変わる) (in Japanese). And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in whether they rated the words for feelings on the same side, pleasant or unpleasant, at different intensities, or lumped them together at similar intensities (Barrett et al., 2001). However, research measuring whether trust itself can be told apart from similar feelings has not yet been found.
+Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. The descriptions of each stage are also in [Part 2 of the separate page "What are developmental stages?"](developmental-stages-en.html#how-feelings-are-put-into-words-changes-with-the-stage). And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in whether they rated the words for feelings on the same side, pleasant or unpleasant, at different intensities, or lumped them together at similar intensities (Barrett et al., 2001). However, research measuring whether trust itself can be told apart from similar feelings has not yet been found.
 
 When thinking about the flow of Part 4, pjdhiro said this about what is difficult in this part.
 
@@ -962,7 +962,7 @@ Klein also writes that as the infant grows, the loved and hated aspects come to 
 
 This page does not settle on one difference between idealization and trust. Set beside idealization, one aspect of trust comes into view. The working notes of "What Is Consciousness" take, as one of the axes for looking at trust, the side that sees only good outcomes and the side that holds good and bad together. On this axis, idealization is on the former side. Which side trust is on is not yet decided, since what trust is is still being searched for.
 
-Cases, from any field, in which the move of choosing and pursuing only the good side brings about the opposite result are gathered in "[The self-destruction of the 'good'](good-self-destruction.html)" (in Japanese).
+Cases, from any field, in which the move of choosing and pursuing only the good side brings about the opposite result are gathered in "[The self-destruction of the 'good'](good-self-destruction-en.html)".
 
 <details><summary>Sources</summary>
 
@@ -1304,13 +1304,13 @@ Lining up where the theories are alike and where they differ gives the following
 - Different: whether it has a good destination. Peirce's love has the direction of making the hateful lovely. pjdhiro asks, "Isn't it that there is no good and evil, no rationality?" ([What is still not known](#ldd-open)).
 - Different: whether it is discussed as a cosmology. Peirce discusses love as a mode of evolution working in the universe. This reader starts from pjdhiro's experience, and looks at whether its structure is similar to physics and theories.
 
-The key sentences of Peirce's original text and the details of this comparison are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-similar)" (in Japanese).
+The key sentences of Peirce's original text and the details of this comparison are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction-en.html#pa-similar)".
 
 <details><summary>Sources</summary>
 
 <!--REF:Philosophy-->
 
-Sources: C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200. The three modes of evolution (tychasm, anancasm, agapasm), the sentence that makes the first two degenerate forms of agapasm, and the sentence that the movement of love is circular were checked against the text in [the original issue of The Monist vol. 3 no. 2 (Internet Archive)](https://archive.org/details/sim_monist_1893-01_3_2) and in the reprint, [*Chance, Love, and Logic*, edited by Cohen (1923, public domain)](https://archive.org/details/chanceloveandlog00peiruoft). The passages and pages on direct effort, the attraction before possessing, and the love that does not have hatred as its contrary are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-love)" (in Japanese). The page that sets a full Japanese translation beside the original is "[Reading Peirce's 'Evolutionary Love' in Japanese](../translations/peirce-evolutionary-love-ja.html)" (the translation is by Claude and has not yet been reviewed by a person).
+Sources: C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200. The three modes of evolution (tychasm, anancasm, agapasm), the sentence that makes the first two degenerate forms of agapasm, and the sentence that the movement of love is circular were checked against the text in [the original issue of The Monist vol. 3 no. 2 (Internet Archive)](https://archive.org/details/sim_monist_1893-01_3_2) and in the reprint, [*Chance, Love, and Logic*, edited by Cohen (1923, public domain)](https://archive.org/details/chanceloveandlog00peiruoft). The passages and pages on direct effort, the attraction before possessing, and the love that does not have hatred as its contrary are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction-en.html#pa-love)". The page that sets a full Japanese translation beside the original is "[Reading Peirce's 'Evolutionary Love' in Japanese](../translations/peirce-evolutionary-love-ja.html)" (the translation is by Claude and has not yet been reviewed by a person).
 
 </details>
 
@@ -1327,7 +1327,7 @@ These are the places to read the paper by Peirce touched on in this chapter your
 
 </div>
 
-Japanese papers and translations, and an order for reading other papers, are listed at the end of the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-reading)" (in Japanese).
+Japanese papers and translations, and an order for reading other papers, are listed at the end of the separate page "[Peirce's creative love and abduction](peirce-love-abduction-en.html#pa-reading)".
 
 </details>
 
@@ -1360,7 +1360,7 @@ At the average levels, this sense of lack begins to turn from creating toward ot
 
 In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.166–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
 
-It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is the Enneagram?](enneagram.html)" (in Japanese).
+It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is the Enneagram?](enneagram-en.html)".
 
 </details>
 
@@ -1457,10 +1457,10 @@ Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivas
 
 <details><summary>More — how development, projects and creation are generally placed</summary>
 
-<a id="ldd-development-nested"></a>The current definitions of project and plan are as follows (translated by Claude). The details are in "[An Introduction to Project Design](susumekata.html#ps-definitions)" (in Japanese).
+<a id="ldd-development-nested"></a>The current definitions of project and plan are as follows (translated by Claude). The details are in "[Project Design Theory: Contents](susumekata-en.html#ps-definitions)".
 
-- [Project](susumekata.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
-- [Plan](susumekata.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
+- [Project](susumekata-en.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
+- [Plan](susumekata-en.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
 
 Creation, in the dictionary, is "making something new for the first time by one's own ideas or skills" and "God making the universe and all things" (translated by Claude).
 
@@ -1470,7 +1470,7 @@ The three are sometimes placed as if nested. In a product development project, f
 
 <!--REF:Words and dictionaries-->
 
-Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [An Introduction to Project Design](susumekata.html#ps-definitions) (in Japanese).
+Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [Project Design Theory: Contents](susumekata-en.html#ps-definitions).
 
 </details>
 
@@ -1807,9 +1807,9 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 |---|---|
 | The drive that moves projects and people, and a way of seeing it | This page |
 | The present state of a person's mind | [People Side of Current State Analysis](psyche-asis-en.html) |
-| Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability.html) (in Japanese) |
+| Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability-en.html) |
 | The technique of calming the observer's mind | [What is shikan](shikan.html) (in Japanese) |
-| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing-en.html) |
 | The definition of Love-Driven Development, how it differs from the names of methods, and where the name came from (chapters of Parts 1, 7 and 8, moved out) | [Definition of Love-Driven Development](ldd-concept-en.html) |
 | What what I want to call Love is and is not, what aspects it has, and how it connects to the driving source of projects (chapters of Part 6, moved out) | [What I Want to Call Love](ldd-love-en.html) |
 | A way of checking the words and numbers one has received, its effects, and the situations where it is useful (chapters of Parts 7 and 8, moved out) | [Arranging the Input](ldd-input-en.html) |
@@ -1833,7 +1833,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 - <span id="term-overlap">**Overlap of circles**</span>: a way of writing that shows what cannot be put into words by piling up the phenomena and words around it. If each exploration or word is seen as a circle, the overlap common to all the circles (the AND of a Venn diagram) shows where what I want to call Love is. It is the same shape as the ring of light in the image of a black hole showing where the center is ([first appearance](ldd-concept-en.html#ldd-overlap)).
 - <span id="term-finger">**The finger pointing at the moon**</span>: the Buddhist parable that the finger pointing at the moon is not the moon itself. Out of the concern that the more clearly something is expressed the more it is misunderstood one-sidedly, the words and hypotheses on this page are placed not as what I want to call Love itself but as fingers pointing at it ([first appearance](ldd-concept-en.html#ldd-finger)).
 - <span id="term-four">**The four explorations**</span>: "Exploring Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](ldd-concept-en.html#ldd-four)).
-- <span id="term-well">**Gravity well**</span>: a picture of a gravitational field drawn as a mortar-shaped hollow around a mass (the depth of the gravitational potential). In the picture, the center does not move, looks as if nothing is there, and cannot be seen from oneself. For more, see [What is a gravity well?](gravity-well.html) (in Japanese) ([first appearance](#ldd-well)).
+- <span id="term-well">**Gravity well**</span>: a picture of a gravitational field drawn as a mortar-shaped hollow around a mass (the depth of the gravitational potential). In the picture, the center does not move, looks as if nothing is there, and cannot be seen from oneself. For more, see [What is a gravity well?](gravity-well-en.html) ([first appearance](#ldd-well)).
 - <span id="term-five">**Field → wave → edge → vortex → bundle**</span>: the five stages of creation set out in "Exploring Creation". A field appears, waves rise, different things meet at an edge, bind as a vortex, and become a new form as a bundle ([first appearance](ldd-creation-en.html#ldd-vortex)).
 - <span id="term-field">**Field**</span>: what spreads beneath, where a vortex swirls. Both the field of the five stages of creation and the field of physics are called by the same word. This is not to say they are the same thing, but to borrow a similar shape from the field of physics and look through it ([first appearance](ldd-creation-en.html#ldd-field)).
 - <span id="term-vortex">**Vortices between the waves**</span>: the image that what can be cut out with words and symbols is the world of the size people have been able to perceive, the vortices seen between the waves of the sea. Vortices are continuous with waves, and waves with the sea ([first appearance](ldd-creation-en.html#ldd-field)).
@@ -1877,7 +1877,7 @@ Because phenomena similar to the five stages of creation are common across field
 
 <strong>pjdhiro's request (translated by Claude):</strong> A schematic diagram of the universe that draws gravity in 3D as a distortion in the z direction. What if, at its sun-like center, there were the concept of love? That the place that does not move is the driving engine. A place that is nothingness, zero, where seeing itself is hard to see from itself. Draw that.
 
-From this request were born the picture of the [gravity well](gravity-well.html) (in Japanese) and the reader "[Isn't love like gravity?](gravity-love-en.html)".
+From this request were born the picture of the [gravity well](gravity-well-en.html) and the reader "[Isn't love like gravity?](gravity-love-en.html)".
 
 </details>
 
@@ -1885,7 +1885,7 @@ From this request were born the picture of the [gravity well](gravity-well.html)
 
 While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are looked at in the Part 8 chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)".
 
-In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the separate page "[What Is the Heart Sutra?](heart-sutra.html#hs-pairs)" (in Japanese; under construction).
+In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. How the sutra has been read is gathered on the separate page "[What Is the Heart Sutra?](heart-sutra-en.html#hs-pairs)".
 
 <details><summary>Sources</summary>
 
@@ -1909,7 +1909,7 @@ Writing something whose inside cannot be seen from its behavior. It is the same 
 
 The modules split out separated into Exploring Creation, What Is Consciousness and Kesson-Driven Thinking. Kesson-Driven Thinking was hard to write and was redrawn many times. Trying to write the same behavior as the original, something different from the original came out: such were the twists and turns. In a dialogue on 3 November 2026, the separated roles lined up on one line as the order of one process.
 
-How this year was traveled is laid out in another reader, "[A year of making the app called me readable](love-trajectory.html)" (in Japanese), with pjdhiro's words for each chapter and links to the public posts and records of the time.
+How this year was traveled is laid out in another reader, "[A year of making the app called me readable](love-trajectory-en.html)", with pjdhiro's words for each chapter and links to the public posts and records of the time.
 
 </details>
 
@@ -1944,20 +1944,20 @@ How this year was traveled is laid out in another reader, "[A year of making the
 ### Readers opened from this reader
 
 - [Theories and books that influenced pjdhiro](influences-en.html): lines up the theories and books that have influenced pjdhiro (psychology, management, philosophy, literature), with short explanations and pjdhiro's words, to be narrowed down by field or word (under construction).
-- [What is a gravity well?](gravity-well.html) (in Japanese): an explanation of the picture this page uses as an analogy.
-- [Breadth-of-perspective screener](stages-screener.html) (in Japanese): a tool for trying out the work of dividing oneself yourself.
+- [What is a gravity well?](gravity-well-en.html): an explanation of the picture this page uses as an analogy.
+- [Breadth-of-perspective screener](stages-screener-en.html): a tool for trying out the work of dividing oneself yourself.
 - [How far do the ideas of management studies work?](management-drivers-en.html): looks at each way of thinking in the Part 1 table, by the situations where it works well and the misreadings likely when it is spread as the right answer.
 - [Mintzberg's schools, seen through driving sources and the flow of creation](mintzberg-schools-en.html): looks at the ten schools of strategy formation by what they see as the driving source and through the flow of the five stages of creation.
 - [What Is Psychological Safety](psychological-safety-en.html): looks at what the words psychological safety point to from two viewpoints, defense against anxiety and stages of development.
 - [What is the multiplication of rotations?](rotation-multiplication-en.html): prerequisite knowledge on the imaginary axis and the multiplication of rotation.
 - [What are psychological defense mechanisms?](defense-mechanisms.html) (in Japanese): looks at the mind's moves to protect itself, by what it protects against and how.
 - [What is personality?](personality.html) (in Japanese): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
-- [What are developmental stages?](developmental-stages.html) (in Japanese): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
+- [What are developmental stages?](developmental-stages-en.html): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
 - [What is anshin?](anshin.html) (in Japanese): follows the word *anshin* (reassurance) in the order of its history.
-- [Peirce's creative love, and abduction](peirce-love-abduction.html) (in Japanese): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
+- [Peirce's creative love, and abduction](peirce-love-abduction-en.html): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
 - [What is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
 - [What is intrinsic motivation?](intrinsic-motivation-en.html): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.
-- [A year of making the app called me readable](love-trajectory.html) (in Japanese): follows pjdhiro's year until what I want to call Love-Driven Development came into being.
+- [A year of making the app called me readable](love-trajectory-en.html): follows pjdhiro's year until what I want to call Love-Driven Development came into being.
 
 ### Project Design Theory
 

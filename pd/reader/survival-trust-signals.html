@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 survival-trust-signals-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>生存と信頼の信号とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="人は、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの値を見込んで、世界を切り取っているのかもしれない、という pjdhiro の見立てを置く概念ページ（工事中）。二つは分けて書くが、取り違えられ、入り込み合っている。">
@@ -51,13 +54,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/survival-trust-signals.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「生存と信頼の信号」のクラスの箱。性質の名は、生存・信頼・働き">
+    <meta property="og:image:alt" content="「生存と信頼の信号」のクラスの箱。性質の名は、生存・信頼・働き・湧く所">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/survival-trust-signals.png">
     <meta name="twitter:title" content="生存と信頼の信号とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-22">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "生存と信頼の信号", "url": "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-22",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "生存と信頼の信号"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="survival-trust-signals.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="survival-trust-signals-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -102,14 +109,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/survival-trust-signals/READER-survival-trust-signals.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページです。語の来歴や段階の受け取られ方などの章は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>生存と信頼の信号とは <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>生存と信頼の信号とは <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
                 <p class="reader-subtitle">人は、何で世界を切り取っているのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -120,7 +127,7 @@
 <p>骨格：受け取る側が切り取り方を決めることから始め、二つの入り込み合い、記号に乗りきらない値、体の内側から湧く信号、役立て方、まだ分からないことへ進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/survival-trust-signals.png" width="1200" height="630" alt="「生存と信頼の信号」のクラスの箱。性質の名は、生存・信頼・働き" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/survival-trust-signals.png" width="1200" height="630" alt="「生存と信頼の信号」のクラスの箱。性質の名は、生存・信頼・働き・湧く所" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>人は、何で世界を切り取っているのでしょうか。</p>
@@ -149,9 +156,9 @@
 <p class="fig-title"><b>生存と信頼の信号のクラス図</b> <a class="info-i" href="#fig-survival-trust-signals-definition-props" aria-label="生存と信頼の信号のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-survival-trust-signals-definition" data-zoom data-zoom-title="生存と信頼の信号のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（「意識とは」が追う仮説の一つ）、「心と身体の間の仮説」（心と身体の間で起きること）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。">
-<rect width="1440" height="568" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="302" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生存と信頼の信号」のクラスがあります。性質は、「生存」（生き延びられるかどうか）、「信頼」（つながっていられるかどうか）、「働き」（受け取ったものから、何を大事なものとして拾うかを選ぶ）、「湧く所」（体の内側の状態を受け取る感覚に置く）です。つながりの線が、「信号」（広い意味の語）、「意識」（「意識とは」が追う仮説の一つ）、「心と身体の間の仮説」（心と身体の間で起きること）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「二つに分けて書くが、二つを切り離されたものと読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="640" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">生存と信頼の信号</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -159,6 +166,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="412" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="541.5" y="448" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#生存と信頼の信号を一旦どう定義するか" aria-label="性質「生存」の章へ"><title>性質「生存」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">生存 = 生き延びられるかどうか</text>
@@ -175,6 +186,7 @@
 <rect class="uml-link__hit" x="546.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 湧く所 = 体の内側の状態を受け取る感覚に置く</text>
 </a>
+<line x1="540.0" y1="448" x2="1140.0" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
@@ -197,18 +209,20 @@
 <text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">心と身体の間で起きること</text>
 <polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 492H1408L1420 504V548H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 492V504H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{二つに分けて書くが、二つを切り離されたものと読まない}</text>
-<polyline points="1140.0,392 1432,392 1432,520.0 1420,520.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 564H1408L1420 576V620H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 564V576H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{二つに分けて書くが、二つを切り離されたものと読まない}</text>
+<polyline points="1140.0,464 1432,464 1432,592.0 1420,592.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>生存と信頼の信号を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -317,9 +331,14 @@
 
 
 <p><a id="ldd-body"></a>記号の上に出どころの見えない違和感は、どこから来るのでしょうか。</p>
-<p>苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。2019 年の論文に、こんな実験があります。大学生の半分は五時間以上食べずに、残りの半分は一時間以内に食事をしてから、研究室に来ました。単調な課題の途中で、画面がパソコンの故障を装って止まります。入ってきた実験者は「何をしたの？　どのキーを押したの？」と尋ね、課題は初めからやり直しだと告げます。実験者の振る舞いは、誰に対しても同じです。それでも、空腹で来た学生は、先に自分の気持ちに目を向ける課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に気持ちに目を向けていた学生では、空腹による差は出ませんでした。</p>
-<p>家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。違っていたのは相手でなく体の状態で、苛立ちの出どころの一部は、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。</p>
-<p><a href="https://uminomae.github.io/project-design-theory/as/">「意識とは」</a>は、作業の枠組み（意識を四つの層に分けて書く見立て）で、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。心拍や呼吸、内臓の具合を受け取るこの感覚は、内受容感覚と呼ばれます。脳は、瞬間ごとに体の状態を先に予測し、届いた信号でその予測を直していく、と考える研究があり、この見方では、信号として目立つのは予測とのずれです。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。違和感の出どころが記号の上に見当たらないのは、このためかもしれません。<a href="ldd-love.html">Love と呼びたいもの</a>を、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。</p>
+<p>苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。2019 年の論文に、こんな実験があります。大学生の半分は五時間以上食べずに、残りの半分は一時間以内に食事をしてから、研究室に来ました。単調な課題の途中で、画面がパソコンの故障を装って止まります。</p>
+<p>入ってきた実験者は「何をしたの？　どのキーを押したの？」と尋ね、課題は初めからやり直しだと告げます。実験者の振る舞いは、誰に対しても同じです。</p>
+<p>それでも、空腹で来た学生は、先に自分の気持ちに目を向ける課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に気持ちに目を向けていた学生では、空腹による差は出ませんでした。</p>
+<p>家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。</p>
+<p>違っていたのは相手でなく体の状態で、苛立ちの出どころの一部は、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。</p>
+<p><a href="https://uminomae.github.io/project-design-theory/as/">「意識とは」</a>は、作業の枠組み（意識を四つの層に分けて書く見立て）で、信号の出どころを、体が自分の内側の状態を受け取る感覚に置いています。心拍や呼吸、内臓の具合を受け取るこの感覚は、内受容感覚と呼ばれます。</p>
+<p>脳は、瞬間ごとに体の状態を先に予測し、届いた信号でその予測を直していく、と考える研究があり、この見方では、信号として目立つのは予測とのずれです。体の内側の感覚は、言葉になる前に、快いか不快か、落ち着いているか高ぶっているか、くらいのぼんやりした感じとして届きます。</p>
+<p>違和感の出どころが記号の上に見当たらないのは、このためかもしれません。<a href="ldd-love.html">Love と呼びたいもの</a>を、言葉や数値の上に探しても見つけにくいのも、同じわけなのかもしれません。</p>
 <p>その信号が、体と意識のあいだでどう結ばれているのかを、pjdhiro は神経現象学で確かめたいところとして、保持論点の「<a href="#as-open">身体と意識を結ぶ信号</a>」の問いを置いています。</p>
 <details class="acc"><summary>詳しく — 信号は、予測とのずれとして目立つ</summary>
 
@@ -365,7 +384,22 @@
 
 <figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中です。</p>
+<p><a id="st-five"></a>Claude の見立て：生存と信頼の信号は、創造の5段階の「縁」に当たる、と読めるのではないか。縁は、異質なものが出会い、ぶつかる境目です。生き延びられるかと、つながっていられるかの二つが、一つの出来事の上でぶつかります。芥川龍之介の「蜘蛛の糸」で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：地獄の底の血の池で、カンダタがほかの罪人と一緒に、浮いたり沈んだりしています。</li>
+<li><strong>波</strong>：暗い空から、銀色の蜘蛛の糸が一すじ、垂れてきます。ここから抜け出せる、と手を打って喜び、のぼり始めます。</li>
+<li><strong>縁</strong>：途中で下を見ると、数限りない罪人たちが、同じ糸をのぼってきます。自分が助かるかどうかと、一緒にのぼってくる人たちが、細い糸の上でぶつかります。</li>
+<li><strong>渦</strong>：この話では、起きません。カンダタは、驚きと恐ろしさで、しばらく口を開けたまま、目ばかり動かしています。そのあと、この糸は自分のものだ、下りろ、とわめきます。二つのうちの片方が、押しのけられます。</li>
+<li><strong>束</strong>：新しい形は残りません。わめいた途端に糸が切れ、もとの池へ落ちます。</li>
+</ul>
+<p>縁で終わって、場へ戻る話として読めます。自分が助かることと、一緒にのぼる人たちとが、どちらも消えずに一つの動きになっていれば、それが渦だったのでしょう。</p>
+<p>糸が細いのを見て恐れるのは、無理もないことです。カンダタの頭にあったのは、糸の重みのことでした。人が増えるほど自分が危うくなると感じたときの手がかりは、危うさを測ることのほかに、いま一緒にいる人が、重みとしてだけ見えていないかを確かめることにもあるのかもしれません。</p>
+<p>黙っていれば助かったのかは、書かれていません。小説は、カンダタの心を無慈悲と書いていて、生存と信頼という言葉では書いていません。二つの信号のぶつかりとして読んだのは Claude です。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：芥川龍之介「蜘蛛の糸」（1918）（<a href="https://www.aozora.gr.jp/cards/000879/files/92_14545.html">青空文庫</a>で本文を確認。血の池からのぼって落ちるまでは「二」、無慈悲な心という記述は「三」）。</p>
+</details>
+
 </div></details><details class="sec" id="このサイトの中で生存と信頼の信号は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、生存と信頼の信号は何を指すか</h2></summary><div class="secbody">
 
 
@@ -374,8 +408,72 @@
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の目次</a>で見られます。</p>
+<p>生存と信頼の信号という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。表は、「生き延びることと、人とつながることは、別の信号だ」と聞いたときに、どう聞こえうるかを推測しています。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>生存と信頼の信号の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-trust">2 「いつも私と、その他みんな」</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a>（p.27）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）"><ul class="cell-list"><li>大事なのは生き延びることで、つながりは、そのために使えるかどうかとして受け取られるのかもしれない</li><li>人を信じることは、つけこまれる危うさに見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>（p.30）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-3">23 受け入れられている私を失う</a>（p.34）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）"><ul class="cell-list"><li>つながっていることが、そのまま生き延びることとして受け取られるのかもしれない</li><li>二つを分けて考えること自体が、ぴんと来ないのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-solo">9 一人で成果を出したい</a>（p.38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-4">10 弱みを見せない</a>（p.40）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）"><ul class="cell-list"><li>二つの信号は、根拠のある分け方かどうかを、先に問われるのかもしれない</li><li>つながりを求める気持ちは、一人で立てない弱さのように見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）"><ul class="cell-list"><li>二つの信号は、仕事の成果と人間関係の釣り合いの話として受け取られるのかもしれない</li><li>どちらも、努力と工夫で手に入れられると見やすいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-5">8 共感し、受け容れる力が増す</a>（p.60）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-idealist">13 困難を見落とす</a>（p.57）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 常識と理屈を信頼しにくい</a>（p.55）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）"><ul class="cell-list"><li>信頼の信号は、これまで軽く見られてきた、大事な声として受け取られるのかもしれない</li><li>お金や安全の心配のほうを、言い出しにくくなるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-2">38 知ったうえで決める</a>（p.66）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）"><ul class="cell-list"><li>二つの信号は、頼り合い、ときに引き合うものとして受け取られるのかもしれない</li><li>どちらが鳴っているのかを確かめてから、決めるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）"><ul class="cell-list"><li>二つに分けたのは見る側だ、と気づくのかもしれない</li><li>信号だと感じたものが、いつもの癖だったのではないかと問い直すのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">7 生きるもの全てとつながる</a>（p.89）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li></ul></td>
+<td data-label="生存と信頼の信号の受け取られ方（推測）">自分が生きることと、ほかの生きるものとつながっていることは、分かれていないものとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「生存と信頼の信号」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「生存と信頼の信号」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、おそれ・自分と他人の見方・統制と不確かさなどの記述を使いました。原典が、生存と信頼の信号という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を生存と信頼の信号に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-survival-trust-signals">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="仮説が外れるのはどんなときか" open><summary><h2 class="sec-h2">仮説が外れるのは、どんなときか</h2></summary><div class="secbody">
 
 
@@ -394,7 +492,7 @@
 <p>出典：<a href="https://doi.org/10.1038/nrn3524">Grupe &amp; Nitschke (2013)</a> "Uncertainty and anticipation in anxiety", <em>Nature Reviews Neuroscience</em> 14:488（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4276319/">PMC の著者稿</a>）。</p>
 </details>
 
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>本文の章は、「<a href="../as/">意識とは</a>」の公開の文を移し、読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の第三部の章から、足りなかった段を足したものです。研究の出典は、Claude が原典の本文を読んで確かめました。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>
@@ -409,9 +507,13 @@
 </ul>
 </details>
 
+<details class="acc"><summary>出典</summary>
+
 
 
 <p>出典：<a href="https://doi.org/10.1016/j.tics.2013.09.007">Seth (2013)</a> "Interoceptive inference, emotion, and the embodied self", <em>Trends in Cognitive Sciences</em> 17:565（<a href="http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf">サセックス大学の機関リポジトリにある誌面の PDF</a> で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／<a href="https://doi.org/10.1037/emo0000422">MacCormack &amp; Lindquist (2019)</a> "Feeling hangry? When hunger is conceptualized as emotion", <em>Emotion</em> 19(2):301（<a href="https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf">著者のサイトに置かれた Online First 版の PDF</a> で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔空腹の操作を確かめられた参加者の主分析で、気持ちに目を向けなかった空腹の組の、強い不快の自己評定の平均が高い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／<a href="https://doi.org/10.1073/pnas.1400619111">Bushman, DeWall, Pond &amp; Hanus (2014)</a> "Low glucose relates to greater aggression in married couples", <em>PNAS</em> 111(17):6254（米国国立医学図書館の PMC にある <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/">PMC4035998</a> で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／<a href="https://doi.org/10.1038/nrn3950">Barrett &amp; Simmons (2015)</a> "Interoceptive predictions in the brain", <em>Nature Reviews Neuroscience</em> 16:419（米国国立医学図書館の PMC にある著者稿 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/">PMC4731102</a> で本文照合済。誌面の頁番号が無い稿）／<a href="https://doi.org/10.1093/scan/nsw154">Barrett (2017)</a> "The theory of constructed emotion: an active inference account of interoception and categorization", <em>Social Cognitive and Affective Neuroscience</em> 12(1):1–23（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/">PMC5390700</a> の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／<a href="https://doi.org/10.1111/j.1469-8986.2008.00666.x">Khalsa ら (2008)</a> "Interoceptive awareness in experienced meditators", <em>Psychophysiology</em> 45(4):671（米国国立医学図書館の PMC にある著者稿 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/">PMC2637372</a> で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／<a href="https://doi.org/10.1016/j.biopsycho.2014.11.004">Garfinkel ら (2015)</a> "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", <em>Biological Psychology</em> 104:65（<a href="http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf">サセックス大学の機関リポジトリにある誌面の PDF</a>（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。</p>
+</details>
+
 
 </div></details>
             </article>

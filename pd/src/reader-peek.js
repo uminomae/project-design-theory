@@ -80,10 +80,18 @@
   /* 小窓の下の帯：ページの中の段なら「この章へ移る」、ほかのページのものなら参照元（2026-12-28）。
      参照元を押すと、そのページの概要を小窓で重ねて開く。ページへ移るボタンは、その概要の小窓にある（src/ui/page-summary.js） */
   var goBtn = dlg.querySelector('.peek__go'), srcEl = dlg.querySelector('.peek__src'), srcLink = srcEl.querySelector('a');
-  function setSource(href, name) {
+  /* more のとき：参照元の代わりに、写した中身の続き（data-peek-more。もとにした見方など）を、同じ小窓で開くリンクを出す（2026-12-29） */
+  function setSource(href, name, more) {
     srcLink.textContent = href ? name : '';
+    srcEl.firstChild.textContent = more ? '' : T.src;
+    srcLink.removeAttribute('data-peek-remote');
+    srcLink.removeAttribute('data-peek-page');
     if (href) srcLink.setAttribute('href', href); else srcLink.removeAttribute('href');
-    if (href) markPages(srcEl);
+    if (more) {
+      srcLink.setAttribute('data-peek-remote', '');
+      srcLink.classList.add('peek-link');
+      srcLink.setAttribute('aria-haspopup', 'dialog');
+    } else if (href) markPages(srcEl);
     srcEl.hidden = !href;
     goBtn.hidden = !!href;
     footEl.hidden = !href && !leadTarget;
@@ -140,7 +148,7 @@
     if (!dlg.open) trail = [];
     else if (moved) trail = [];
     else {
-      var s = { title: titleEl.textContent, key: peekKey, lead: leadTarget, src: srcLink.getAttribute('href'), name: srcLink.textContent, top: bodyEl.scrollTop, frag: document.createDocumentFragment() };
+      var s = { title: titleEl.textContent, key: peekKey, lead: leadTarget, src: srcLink.getAttribute('href'), name: srcLink.textContent, more: srcLink.hasAttribute('data-peek-remote'), top: bodyEl.scrollTop, frag: document.createDocumentFragment() };
       while (bodyEl.firstChild) s.frag.appendChild(bodyEl.firstChild);
       trail.push(s);
     }
@@ -153,7 +161,7 @@
     setKey(s.key);
     titleEl.textContent = s.title;
     leadTarget = s.lead;
-    setSource(s.src, s.name);
+    setSource(s.src, s.name, s.more);
     bodyEl.innerHTML = '';
     bodyEl.appendChild(s.frag);
     bodyEl.scrollTop = s.top;
@@ -207,7 +215,7 @@
     var title, nodes = [];
     if (el.tagName === 'DETAILS') {
       var sum = el.querySelector(':scope > summary');
-      title = sum ? sum.textContent.replace(/^詳しく\s*[—–-]\s*/, '') : '';
+      title = el.hasAttribute('data-peek-more') && el.getAttribute('data-peek-title') || (sum ? sum.textContent : '').replace(/^詳しく\s*[—–-]\s*/, '');
       Array.prototype.forEach.call(el.children, function (c) { if (c !== sum) nodes.push(c); });
     } else {
       /* 見出しの題は data-peek-title があればそれを使う（仮定・仮説の小窓に「このページの仮説」を付ける・2026-12-13） */
@@ -261,6 +269,8 @@
       bodyEl.appendChild(k);
     });
     markPages(bodyEl);
+    var next = el.getAttribute('data-peek-more') && document.getElementById(el.getAttribute('data-peek-more').slice(1));
+    if (next) setSource(location.pathname.split('/').pop() + '#' + next.id, next.querySelector('summary').textContent.trim(), true);
     opener = a;
     if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
     document.documentElement.classList.add('peek-open');
@@ -371,6 +381,8 @@
       if (to && to.hasAttribute('data-peek')) { x.setAttribute('data-peek-remote', ''); x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); }
       x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
     });
+    /* もとから小窓で開く印のあるリンクにも、小窓の見た目を付ける。無いと、ページを移るリンクに見える（2026-12-29） */
+    Array.prototype.forEach.call(k.querySelectorAll('a[data-peek-remote]'), function (x) { x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); });
   }
 
   function pageTitle(doc) {
@@ -446,6 +458,14 @@
           sib = sib.nextElementSibling;
         }
         if (!titleEl.textContent) titleEl.textContent = el.textContent.trim();
+      } else if (el.tagName === 'A' && !el.textContent.trim() && el.parentElement.tagName === 'P') {
+        /* 跳び先が段落の頭の印（中身の無い <a id>）なら、その段落から次の見出しの手前までを写す。題は、それを含む章の題（2026-12-29） */
+        var pg = el.parentElement, inSec = pg.closest('details'), sm = inSec && inSec.querySelector(':scope > summary');
+        k = document.createElement('div');
+        for (; pg && !/^H[1-6]$/.test(pg.tagName) && !pg.classList.contains('sec'); pg = pg.nextElementSibling) {
+          if (!pg.classList.contains('reader-listening')) k.appendChild(document.importNode(pg, true));
+        }
+        if (!titleEl.textContent && sm) titleEl.textContent = sm.textContent.trim();
       } else k = document.importNode(el, true);
       /* data-peek-mark="<id>"：写した中の、その id の所に印を付け、開いたらそこまで送る。
          周りも読めるよう、指した所を含む一段上を開き、読む人が番号で探せるようにする（2026-12-11・段階の特徴の記述） */
@@ -458,9 +478,10 @@
       /* 畳み（段階の特徴の段階ごとなど）を小窓で開いたときは、開いて見せる（2026-12-11・まとめのページの根拠の列） */
       if (k.tagName === 'DETAILS') k.open = true;
       /* 本文に出さない説明（hidden の <details>。図の読み方など）は、畳みの枠と題を外して中身だけを見せる。題は小窓の頭にある（2026-12-25） */
+      var more = el.getAttribute('data-peek-more');
       /* 題を渡されていない畳みは、畳みの題を小窓の題にし、同じく中身だけを見せる（小さなやり方の呼び出し・2026-12-28） */
-      var bare = k.tagName === 'DETAILS' && !titleEl.textContent && k.querySelector(':scope > summary');
-      if (bare) titleEl.textContent = bare.textContent.trim().replace(/^詳しく\s*[—–-]\s*/, '');
+      var bare = k.tagName === 'DETAILS' && (!titleEl.textContent || more !== null) && k.querySelector(':scope > summary');
+      if (bare && !titleEl.textContent) titleEl.textContent = bare.textContent.trim().replace(/^詳しく\s*[—–-]\s*/, '');
       if (k.tagName === 'DETAILS' && titleEl.textContent && (el.hidden || bare)) {
         var plain = document.createElement('div');
         Array.prototype.slice.call(k.children).forEach(function (c) { if (c.tagName !== 'SUMMARY') plain.appendChild(c); });
@@ -470,7 +491,10 @@
       bodyEl.appendChild(k);
       fillLooks(bodyEl, a);
       markPages(bodyEl);
-      if (url.pathname !== location.pathname) setSource(url.pathname.split('/').pop(), pageTitle(doc));
+      /* data-peek-more="#id"：やり方の小窓からは、ページの概要でなく、そのやり方の続き（もとにした見方）を開く。空なら何も出さない（2026-12-29） */
+      var moreEl = more && doc.getElementById(more.slice(1));
+      if (moreEl) setSource(url.pathname.split('/').pop() + more, moreEl.querySelector('summary').textContent.trim(), true);
+      else if (more === null && url.pathname !== location.pathname) setSource(url.pathname.split('/').pop(), pageTitle(doc));
       opener = from;
       if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
       document.documentElement.classList.add('peek-open');
@@ -673,6 +697,9 @@
   function open(fig, btn) {
     var src = Array.prototype.filter.call(fig.querySelectorAll('img'), function (x) { return own(x); })[0] || null;
     var svgs = Array.prototype.filter.call(fig.querySelectorAll('svg'), function (x) { return own(x); });
+    /* 幅ごとに描き分けた図（.fig-wide と .fig-narrow）は、いま見えているほうだけを写す（2026-12-30） */
+    var seen = Array.prototype.filter.call(svgs, function (x) { return getComputedStyle(x).display !== 'none'; });
+    if (seen.length) svgs = seen;
     var svg = svgs[0] || null;
     if (!src && !svg) return;
     /* img と SVG の両方があれば、先に置かれたほうを開く */

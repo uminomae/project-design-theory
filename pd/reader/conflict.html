@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 conflict-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdTerm：葛藤という一般の語の概念ページ">
     <title>葛藤とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/conflict.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/conflict.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/conflict-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="葛藤とは何で、心の中の葛藤と、人と人の対立は、どうつながるのでしょうか。言われ方と語の来歴から一旦の定義を置き、二つのつながりを三つの向きから見ます">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/conflict.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「葛藤」のクラスの箱。性質の名は、定義・起きる所">
+    <meta property="og:image:alt" content="「葛藤」のクラスの箱。性質の名は、定義・起きる所・行き先。働きの名は、葛藤する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/conflict.png">
     <meta name="twitter:title" content="葛藤とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-20">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "葛藤", "url": "https://uminomae.github.io/project-design-theory/reader/conflict.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-20",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "葛藤"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="conflict.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="conflict-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/conflict/READER-conflict.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>葛藤とは <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
+                <h1>葛藤とは <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
                 <p class="reader-subtitle">心の中の葛藤と、人と人の対立は、どうつながるのか</p>
             </header>
             <article class="reader-article prose-block">
@@ -119,7 +126,7 @@
 <p>骨格：一旦の定義を先に置き、言われ方と語の来歴を見てから、心の中と人の間のつながりを三つの向きから見ます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/conflict.png" width="1200" height="630" alt="「葛藤」のクラスの箱。性質の名は、定義・起きる所" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/conflict.png" width="1200" height="630" alt="「葛藤」のクラスの箱。性質の名は、定義・起きる所・行き先。働きの名は、葛藤する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>葛藤とは何で、心の中の葛藤と、人と人の対立は、どうつながるのでしょうか。</p>
@@ -134,7 +141,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「葛藤」</li>
-<li>性質（属性）：「定義」「起きる所」</li>
+<li>性質（属性）：「定義」「起きる所」「行き先」</li>
 <li>メソッド：「葛藤する」</li>
 <li>つながり（関連）：「感情処理」</li>
 <li>制約：「違いがあるだけで、葛藤とは読まない」「葛藤そのものを、良いとも悪いとも読まない」</li>
@@ -148,9 +155,9 @@
 <p class="fig-title"><b>葛藤のクラス図</b> <a class="info-i" href="#fig-conflict-definition-props" aria-label="葛藤のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-conflict-definition" data-zoom data-zoom-title="葛藤のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 737" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「葛藤」のクラスがあります。性質は、「定義」（逆を向く動きが同時に働いて、どちらにも決まらない）、「起きる所」（一人の中・人と人の間）です。メソッドは、「葛藤する」（逆を向く動きが同時に働いて、どちらにも決まらずにいる）です。下位の組「言い方」に、「辞書」「心理学（レヴィン）」「精神分析（フロイト）」「社会学（ジンメル）」「組織の論（フォレット）」「チームの研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「感情処理」（処理しきれない感情が、対立として表に出ることがある（見立て））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「違いがあるだけで、葛藤とは読まない」「葛藤そのものを、良いとも悪いとも読まない」。">
-<rect width="1440" height="737" fill="#ffffff"/>
-<rect x="555.9" y="110" width="568.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 865" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「葛藤」のクラスがあります。性質は、「定義」（逆を向く動きが同時に働いて、どちらにも決まらない）、「起きる所」（一人の中・人と人の間）、「行き先」（交渉。言葉のやりとりへ渡す）です。メソッドは、「葛藤する」（逆を向く動きが同時に働いて、どちらにも決まらずにいる）です。下位の組「言い方」に、「辞書」「心理学（レヴィン）」「精神分析（フロイト）」「社会学（ジンメル）」「組織の論（フォレット）」「チームの研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「感情処理」（処理しきれない感情が、対立として表に出ることがある（見立て））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「違いがあるだけで、葛藤とは読まない」「葛藤そのものを、良いとも悪いとも読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="865" fill="#ffffff"/>
+<rect x="555.9" y="110" width="568.2" height="387" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">葛藤</text>
 <rect x="555.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="630.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -158,6 +165,10 @@
 <polyline points="630.9,70 630.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M622.9,94.0 L630.9,110 L638.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="557.4" y="356" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="573.9" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="557.4" y="461" width="565.2" height="34.5" fill="#fff1c2"/>
+<text x="573.9" y="485" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#葛藤を一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="561.9" y="185" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 逆を向く動きが同時に働いて、どちらにも決まらない</text>
@@ -166,10 +177,14 @@
 <rect class="uml-link__hit" x="561.9" y="241" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">起きる所 = 一人の中・人と人の間</text>
 </a>
-<line x1="555.9" y1="300" x2="1124.1" y2="300" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="性質「行き先」の章へ"><title>性質「行き先」の章へ</title>
+<rect class="uml-link__hit" x="561.9" y="297" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="573.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">行き先 = 交渉。言葉のやりとりへ渡す</text>
+</a>
+<line x1="555.9" y1="392" x2="1124.1" y2="392" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#葛藤を一旦どう定義するか" aria-label="メソッド「葛藤する」の章へ"><title>メソッド「葛藤する」の章へ</title>
-<rect class="uml-link__hit" x="561.9" y="307" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="573.9" y="341" font-size="19" text-anchor="start" fill="#0f172a">葛藤する()</text>
+<rect class="uml-link__hit" x="561.9" y="399" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="573.9" y="433" font-size="19" text-anchor="start" fill="#0f172a">葛藤する()</text>
 </a>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -191,50 +206,50 @@
 <text class="uml-link__name" x="1299.1" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1124.1,134 1139.1,134 1139.1,148 1163.1,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1179.1,148 L1163.1,156.0 L1163.1,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,405 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="397" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="405" x2="1275.0" y2="405" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="405" x2="405.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,533 840.0,513.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,497 L848.0,513.0 L832.0,513.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="525" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="533" x2="1275.0" y2="533" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="533" x2="405.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#葛藤はこれまでどう言われてきたか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="275.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="275.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="695.0" y1="405" x2="695.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="533" x2="695.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#葛藤はこれまでどう言われてきたか" aria-label="「心理学（レヴィン）」の章へ"><title>「心理学（レヴィン）」の章へ</title>
-<rect x="565.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">心理学（レヴィン）</text>
+<rect x="565.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">心理学（レヴィン）</text>
 </a>
-<line x1="985.0" y1="405" x2="985.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="533" x2="985.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#葛藤はこれまでどう言われてきたか" aria-label="「精神分析（フロイト）」の章へ"><title>「精神分析（フロイト）」の章へ</title>
-<rect x="855.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">精神分析（フロイト）</text>
+<rect x="855.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">精神分析（フロイト）</text>
 </a>
-<line x1="1275.0" y1="405" x2="1275.0" y2="439" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="533" x2="1275.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#葛藤はこれまでどう言われてきたか" aria-label="「社会学（ジンメル）」の章へ"><title>「社会学（ジンメル）」の章へ</title>
-<rect x="1145.0" y="439" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="474" font-size="17" text-anchor="middle" fill="#0f172a">社会学（ジンメル）</text>
+<rect x="1145.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">社会学（ジンメル）</text>
 </a>
-<line x1="12" y1="505" x2="1130.0" y2="505" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="405" x2="12" y2="505" stroke="#6d28d9" stroke-width="2"/>
-<line x1="550.0" y1="505" x2="550.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="633" x2="1130.0" y2="633" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="533" x2="12" y2="633" stroke="#6d28d9" stroke-width="2"/>
+<line x1="550.0" y1="633" x2="550.0" y2="667" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#葛藤はこれまでどう言われてきたか" aria-label="「組織の論（フォレット）」の章へ"><title>「組織の論（フォレット）」の章へ</title>
-<rect x="420.0" y="539" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="550.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a">組織の論（フォレット）</text>
+<rect x="420.0" y="667" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="550.0" y="702" font-size="17" text-anchor="middle" fill="#0f172a">組織の論（フォレット）</text>
 </a>
-<line x1="840.0" y1="505" x2="840.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="633" x2="840.0" y2="667" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#葛藤はこれまでどう言われてきたか" aria-label="「チームの研究」の章へ"><title>「チームの研究」の章へ</title>
-<rect x="710.0" y="539" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a">チームの研究</text>
+<rect x="710.0" y="667" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="702" font-size="17" text-anchor="middle" fill="#0f172a">チームの研究</text>
 </a>
-<line x1="1130.0" y1="505" x2="1130.0" y2="539" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1130.0" y1="633" x2="1130.0" y2="667" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#葛藤はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1000.0" y="539" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1130.0" y="574" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1000.0" y="667" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1130.0" y="702" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 629H1408L1420 641V717H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 629V641H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="663" font-size="17" text-anchor="start" fill="#0f172a">{違いがあるだけで、葛藤とは読まない}</text>
-<text x="36" y="695" font-size="17" text-anchor="start" fill="#0f172a">{葛藤そのものを、良いとも悪いとも読まない}</text>
-<polyline points="1124.1,349 1432,349 1432,673.0 1420,673.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 757H1408L1420 769V845H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 757V769H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="791" font-size="17" text-anchor="start" fill="#0f172a">{違いがあるだけで、葛藤とは読まない}</text>
+<text x="36" y="823" font-size="17" text-anchor="start" fill="#0f172a">{葛藤そのものを、良いとも悪いとも読まない}</text>
+<polyline points="1124.1,477 1432,477 1432,801.0 1420,801.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>葛藤を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -331,6 +346,7 @@
 <li><strong>束</strong>：たとえば、先に小さく出して確かめる、という進め方が残ります。それが、二人の次の場になります。</li>
 </ul>
 <p>縁から渦へ進むとは限りません。一方が押し切る、黙って引く、間を取って終える、という行き先もあります。フォレットの言う妥協は、二つの願いを少しずつ削って並べ替えることなので、ここでは渦と分けて見ています。</p>
+<p>食い違いを、言葉のやりとりへ渡す行き先もあります（Claude の見立て）。「<a href="negotiation.html">交渉とは</a>」にまとめています。</p>
 </div></details><details class="sec" id="このサイトの中で葛藤は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、葛藤は何を指すか</h2></summary><div class="secbody">
 
 
@@ -385,12 +401,12 @@
 </tr>
 <tr>
 <td data-label="段階">多元</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 行き過ぎると、誰も先に立って決めなくなる</a>（p.59）</li></ul></td>
 <td data-label="葛藤の受け取られ方（推測）"><ul class="cell-list"><li>葛藤は、違いが表に現れたものとして、それ自体に関心が向くのかもしれない</li><li>どの声にも場を作るうちに、誰も決められなくなることもあるのかもしれない</li></ul></td>
 </tr>
 <tr>
 <td data-label="段階">戦略家</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">24 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">25 逆説と解けない問いを抱える</a>（p.71）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-oth-7">12 相手の自律を認める</a>（p.71）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul></td>
 <td data-label="葛藤の受け取られ方（推測）"><ul class="cell-list"><li>葛藤は、頼り合う二つの価値の間にいつもある張りとして受け取られるのかもしれない</li><li>急いで片方に決めず、相手なりの解き方にも任せるのかもしれない</li></ul></td>
 </tr>
 <tr>
@@ -400,7 +416,7 @@
 </tr>
 <tr>
 <td data-label="段階">ユニティブ</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">14 ぶつかり合いを見届ける</a>（p.88）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul></td>
 <td data-label="葛藤の受け取られ方（推測）">葛藤は、解いたり打ち消したりしなくてもよい、在ることの一部として見届けられるのかもしれない</td>
 </tr>
 </tbody>

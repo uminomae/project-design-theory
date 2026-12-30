@@ -62,7 +62,7 @@ Love駆動開発は、プロジェクト（事業・人生・家族・社会を�
 | 心理的安全性とは | 防衛の成熟としての心理的安全性 | `pd/reader/psychological-safety.html` |
 | 不安とは | 不安の定義の並び | `pd/reader/anxiety.html` |
 | 共感とは | 共感と近い現象の区別 | `pd/reader/empathy.html` |
-| メタ認知とは | 自己の対象化と他者視点取得の区別 | `pd/reader/metacognition.html` |
+| メタ認知とは | 自分の考えや感情を対象として見ることの定義 | `pd/reader/metacognition.html` |
 | 脆弱性から、全体を知る | 弱い所から全体を知る手法 | `pd/reader/via-vulnerability.html` |
 | 起業家の漸化式と、ジュリア集合 | 駆動源の数学的なたとえ（仮説） | `pd/reader/julia-potential.html` |
 

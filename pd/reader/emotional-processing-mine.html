@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中＝noindex。概念ページ「感情処理とは」とは別の、やり方のページ（#282・2026-12-23）
+  - 英語版 emotional-processing-mine-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="robots" content="noindex">
     <title>感情処理のプロセス | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="湧いた感情を受け止めて渡すまでを、構造の順序として見ます。入力（整える、気づく、相手から受け取る）、処理（分けて知る、受け容れて抱える、消化する）、出力（渡す、溜まる・漏れる）の三つの枠に分け、止観のような行動が、構造のどこに当たるかを別に見ます。流れは pjdhiro の論です。消化と渡すことには、工事中の所があります。">
     <meta property="og:title" content="感情処理のプロセス">
@@ -99,6 +102,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="emotional-processing-mine.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="emotional-processing-mine-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -117,7 +124,7 @@
                 注記：消化することと渡すことの一部と、段階ごとの読まれ方の章は、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>感情処理のプロセス <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>感情処理のプロセス <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">湧いた感情を受け止めて渡すまでを、構造で見る</p>
             </header>
             <article class="reader-article prose-block">

@@ -24,6 +24,8 @@
 </ul>
 </div>
 <!--UML:class 理解負債の清算-->
+<!--UML:wip プロパティ | 名の無い線 6 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 問い | 積もった理解負債は AI で清算されるか-->
 <!--UML:attr 今の答え | AI で起きるかもしれない-->
 
@@ -232,7 +234,7 @@
 | 蒸気・新聞・電信・電話 | 西部の小さな町の卸の値下げまで、一時間もしないうちに国じゅうに知られる（ビアード 1881） | 神経質（nervousness）が急に増えたいちばんの原因は、蒸気の力・定期の新聞・電信・科学・女性の知的な活動を持つ近代の文明だ。神経が仕事と心労に耐える力は、それに向けられる求めほどには増えなかった。とくにこの四半世紀、電信と鉄道に押されて、頭を使う仕事の仕方と刺激が、平均の脳の発達をはるかに越えて増えた（ビアード 1881） |
 | 所有と経営の分かれ | 所有と経営が分かれ、株を売り買いする市場が育つ（ケインズ 1936） | 経営せず、会社の事情にとくに通じていない人の持ち分が増え、株を持つ人や買おうとしている人の値付けの中にある、本当の知識が、大きく減った（ケインズ 1936） |
 | 研究の記録 | 研究の山が積み上がり、人の経験の総和が、とてつもない速さで広がる（ブッシュ 1945） | 出版は、記録を本当に使う力をはるかに越えて広がった。調べる人は、何千人もの結論をつかむ時間もない。その迷路をたどる手段は、帆船の時代のままだ（ブッシュ 1945） |
-| 情報の豊かさ | 情報 | 情報の豊かさは、注意の貧しさを生む（サイモン。参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)） |
+| 情報の豊かさ | 情報 | 情報の豊かさは、注意の貧しさを生む（サイモン。参考：[注意とは](attention.html#at-scarce)） |
 | 検索 | インターネットの大きなデータベースを探し、ときに書き足すこと。図書館で何日もかかった調べものが、数分で済む（カー 2008） | 本や長い記事に浸ることが難しくなり、二、三ページで集中がそれはじめる。ネットは、集中し、じっくり考える力を削っているようだ（カーが自分のこととして書く。カー 2008） |
 | AI | 生成されるコード | チームが理解できるより速くコードを作ると、理解負債が生まれる（ゴーマン 2025） |
 
@@ -572,10 +574,10 @@ pjdhiro は、負債を負わせているのが何かという問いは、プロ
 
 参考：「[負債とは](debt.html)」の「[保持論点](debt.html#db-views)」にある pjdhiro の見方・「[Falling とは](falling.html)」・「[Love駆動開発：Love と呼びたいもの](ldd-love.html)」の「[それが、プロジェクトの駆動源である](ldd-love.html#ldd-conclusion)」
 <!--UML:assoc Falling | 今ほしいものへ、止められずに向かう-->
-<!--UML:assoc Love駆動開発 | 負債を負わせているものは、プロジェクトを動かしているものの一つの面-->
+<!--UML:assoc Love駆動開発 | 負債を負わせているものは、プロジェクトを動かしているものの一つの面 | 理解負債の清算.負う理由-->
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>人は、先へ進みたいから負債を負います。進んだあとに、返す約束が残ります。</p>
-<!--UML:attr 負う理由 | 先へ進みたいから負い、進んだあとに返す約束が残る-->
+<!--UML:attr 負う理由 | 先へ進みたいから負い、進んだあとに返す約束が残る。何が負わせているのかは、Love駆動開発の問い（プロジェクトを動かしているのは何か）の一つの面-->
 
 ## 負った差は、心に何を起こすのか
 
@@ -1132,7 +1134,7 @@ Anthropic が自社のエンジニアと研究者を調べた報告は、監督�
 
 <details><summary>出典</summary>
 
-出典：『パイドロス』275d–276a は、ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、章「[社会が変わるたびに、同じ形の差は書かれてきたか](#cd-eras)」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
+出典：『パイドロス』275d–276a は、ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、章「[社会が変わるたびに、同じ形の差は書かれてきたか](#cd-eras)」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、[注意とは](attention.html#出典)の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
 
 </details>
 

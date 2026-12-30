@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-26 に noindex を外し、随時更新中にした（pjdhiro の判定）
+  - 英語版 saintification-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="pd-adapts-ground" content="same-form | 動機・感情・人を引きつける力・工夫・稼ぎ方という別々のものを指す言葉に、もとの意味から良い所だけが残る変わり方が重なって見える">
     <title>聖人化：良い意味だけが残った言葉を集める | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/saintification.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/saintification.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/saintification-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="聖人化とは、このサイトの言葉で、もとの意味から良い所だけが残ることです。内発的動機や起業家は、もとは何を指していたのか。共感・カリスマ・情熱・創造性と合わせて六つの言葉を、もとの意味と、見えなくなることで並べます">
     <meta property="og:title" content="聖人化：良い意味だけが残った言葉を集める">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="saintification.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="saintification-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -111,7 +118,7 @@
                 注記：随時追記中です。
             </div>
             <header class="reader-hero">
-                <h1>聖人化：良い意味だけが残った言葉を集める <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>聖人化：良い意味だけが残った言葉を集める <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">内発的動機・共感・カリスマ・情熱・創造性・起業家</p>
             </header>
             <article class="reader-article prose-block">

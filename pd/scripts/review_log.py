@@ -24,6 +24,9 @@ version は commit の時点の版（reader_version.py の数え方）で、chec
   python3 pd/scripts/review_log.py add <ページ.html> --ai-diff "ChatGPT（GPT-6.2 Astra）" --base SHA --commit SHA
   python3 pd/scripts/review_log.py show <ページ.html>     生成される最終レビューの行を出す
   python3 pd/scripts/review_log.py relink [--dry-run]     載せ直しで変わった commit の番号を、今の番号に付け替える
+  （工事中のページに --ai・--ai-diff を足すときは --stage が要る：ask＝工事中を外してよいかを、締めの報告で pjdhiro に聞く／
+    keep＝外せない理由があり、--stage-why に書く。状態の見直しを忘れたまま終わらないため・2026-12-30。
+    モデルの名は正式名称で書く。meta の gpt-6.2-astra の形は止める）
   （add と relink のあとは cd pd && python3 scripts/build-reader-lp.py で生成し直す）
 """
 from __future__ import annotations
@@ -302,10 +305,33 @@ def relink(dry_run: bool = False) -> int:
     return 1 if left or (dry_run and changed) else 0
 
 
+def is_draft(name: str) -> bool:
+    """今のページの状態の印（pd-page-status）が工事中（draft）か。"""
+    out = reader_version.output_path(name)
+    return out.is_file() and '<meta name="pd-page-status" content="draft">' in out.read_text(encoding="utf-8")
+
+
+def stage_error(model: str | None, draft: bool, stage: str | None, why: str | None) -> str | None:
+    """AI のレビューを足す前に、モデルの名と、工事中のページの状態の決めを確かめる（2026-12-30）。足りなければ、その説明を返す。"""
+    if model and re.search(r"gpt-[0-9.]+-[a-z]", model):
+        return f"モデルの名は正式名称で書く（{model} でなく、ChatGPT（GPT-6.2 Astra）の形。docs/rules/writing.md §6-8 の 2）"
+    if draft and not stage:
+        return ("このページの状態は工事中のまま。レビューの直しを入れたら、状態も見直す（docs/rules/writing.md §6-7）。\n"
+                "  --stage ask                      工事中を外してよいかを、締めの報告で pjdhiro に聞く\n"
+                '  --stage keep --stage-why "理由"  まだ外せない。理由を締めの報告に書く')
+    if draft and stage == "keep" and not why:
+        return "--stage keep には --stage-why（まだ外せない理由）が要る"
+    return None
+
+
 def add(name: str, kind: str, commit: str, day: str, model: str | None, who: str | None, note: str | None,
-        base: str | None = None) -> None:
+        base: str | None = None, stage: str | None = None, why: str | None = None) -> None:
     if name not in reader_version.pages():
         sys.exit(f"ERROR: {name} は版を付けるページに無い（build-reader-lp.py の PAGES を見る）")
+    draft = kind != "shikkuri" and is_draft(name)
+    problem = stage_error(model, draft, stage, why)
+    if problem:
+        sys.exit(f"ERROR: {problem}")
     sha = _git("rev-parse", "--verify", f"{commit}^{{commit}}")
     row = {"kind": kind, "date": day, "commit": sha, "version": reader_version.version(name, sha)}
     if kind == "ai-diff":
@@ -323,6 +349,9 @@ def add(name: str, kind: str, commit: str, day: str, model: str | None, who: str
     data["pages"].setdefault(name, []).append(row)
     save(data)
     print(f"台帳に足した：{name} {kind} {day} ver. {row['version']}（{sha[:8]}）")
+    if draft:
+        print("締めの報告に書く：" + ("工事中を外してよいかを、このページを名指しして pjdhiro に聞く" if stage == "ask"
+                                else f"状態は工事中のまま。理由：{why}"))
     print("生成し直す：cd pd && python3 scripts/build-reader-lp.py")
 
 
@@ -340,6 +369,8 @@ def main() -> None:
     a.add_argument("--date", default=date.today().isoformat())
     a.add_argument("--who", default="pjdhiro")  # 人の名で、repo ではない。old-repo-refs: ok
     a.add_argument("--note")
+    a.add_argument("--stage", choices=("ask", "keep"), help="工事中のページに AI のレビューを足すときに要る。ask＝外してよいかを聞く・keep＝まだ外せない")
+    a.add_argument("--stage-why", help="--stage keep の理由")
     s = sub.add_parser("show", help="生成される最終レビューの行を出す")
     s.add_argument("page")
     r = sub.add_parser("relink", help="載せ直しで変わった commit の番号を、今の番号に付け替える")
@@ -347,7 +378,7 @@ def main() -> None:
     args = ap.parse_args()
     if args.cmd == "add":
         kind = "ai" if args.ai else "ai-diff" if args.ai_diff else "shikkuri"
-        add(args.page, kind, args.commit, args.date, args.ai or args.ai_diff, args.who, args.note, args.base)
+        add(args.page, kind, args.commit, args.date, args.ai or args.ai_diff, args.who, args.note, args.base, args.stage, args.stage_why)
     elif args.cmd == "relink":
         sys.exit(relink(args.dry_run))
     else:

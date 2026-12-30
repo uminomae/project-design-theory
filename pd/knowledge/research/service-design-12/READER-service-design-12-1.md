@@ -64,9 +64,9 @@
 | 手順 | 使うやり方 |
 |---|---|
 | [1　自分の側に気づき、利用者の側に立つ](#sd1-1) | <!--HOWTO:shikan.notice--><br><!--HOWTO:metacognition.name--><br><!--S12:guess--><br><!--HOWTO:empathy.imagine|利用者の場面に、身を置いて想像する--> |
-| [2　知っていることと、推測を分ける](#sd1-2) | [手引きの二つの問い](#sd1-w-face)<br><!--S12:source--><br><!--HOWTO:blind-men-elephant.lineup--> |
-| [3　まだ入れていない利用者を足す](#sd1-3) | [利用者に数える人](#sd1-w-users)<br>[見に行く先と、調べ方の資料](#sd1-w-go)<br><!--S12:missing--> |
-| [4　ほかにありうることも並べて、見に行く](#sd1-4) | <!--HOWTO:hypothesis-thinking.place--><br><!--S12:widen--><br>[見に行く先と、調べ方の資料](#sd1-w-go)<br><!--HOWTO:negotiation.under--><br><!--HOWTO:self-other-boundary.whose--><br>[「特に無い」のわけ](#sd1-stages)<br><a href="listening-mind.html#lm-ease" data-peek-remote>守らなくてよい所をつくる</a><br><!--HOWTO:holding.unknown--><br><a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a><br><!--S12:revise--> |
+| [2　知っていることと、推測を分ける](#sd1-2) | [手引きの二つの問いに、それぞれ答える](#sd1-w-face)<br><!--S12:source--><br><!--HOWTO:blind-men-elephant.lineup--> |
+| [3　まだ入れていない利用者を足す](#sd1-3) | [手引きが挙げている人と、見比べる](#sd1-w-users)<br>[手元のマニュアルや記録で、ほかの利用者を探す](#sd1-w-find)<br><!--S12:missing--> |
+| [4　ほかにありうることも並べて、見に行く](#sd1-4) | <!--HOWTO:hypothesis-thinking.place--><br><!--S12:widen--><br>[現場、本人、記録を見に行く](#sd1-w-go)<br><!--S12:split--><br><!--HOWTO:negotiation.under--><br><!--HOWTO:self-other-boundary.whose--><br>[「特に無い」のわけ](#sd1-stages)<br><a href="listening-mind.html#lm-ease" data-peek-remote>守らなくてよい所をつくる</a><br><!--HOWTO:holding.unknown--><br><a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a><br><!--S12:revise--> |
 | [5　課題に名前を付けて、確かめてもらう](#sd1-5) | <!--S12:name--><br><!--S12:whom--> |
 
 </div>
@@ -94,7 +94,7 @@
 
 - 利用者の種類と人数：DS-120 [PDF p.139–141](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=139)
 - 人物像（ペルソナ）の作り方：DS-120 [PDF p.142–143](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=142)
-- インタビューとアンケートの進め方：英国政府や総務省統計局の資料（[見に行く先と、調べ方の資料](#sd1-w-go)に並べました）
+- インタビューとアンケートの進め方：英国政府や総務省統計局の資料（[調べ方の資料](#sd1-w-go-basis)に並べました）
 - 個人情報：個人情報保護委員会「[法令・ガイドライン等](https://www.ppc.go.jp/personalinfo/legal/)」
 
 ## 手順
@@ -107,7 +107,7 @@
 
 <!--FIGURE:service-design-12-1-uml-->
 
-<a id="sd1-steps"></a>1 から順に進めます。行を押すと、やり方が小窓で開きます。
+<a id="sd1-steps"></a>番号は、おおよその順です。行き来しながら進めてかまいません。行を押すと、やり方が小窓で開きます。
 
 ### 1　自分の側に気づき、利用者の側に立つ
 
@@ -159,7 +159,7 @@
 #### すること
 
 1. [2 で顔が浮かんだ人を、手引きが挙げている人と見比べる](#sd1-w-users)
-2. [手元のマニュアルや記録で、ほかの利用者を探す](#sd1-w-go)（現場へは 4 で行きます）
+2. [手元のマニュアルや記録で、ほかの利用者を探す](#sd1-w-find)（現場へは 4 で行きます）
 3. <!--S12:missing|足した人に、「まだ聞いていない」と書く-->
 
 #### 手に残るもの
@@ -181,7 +181,8 @@
 
 #### 見に行く
 
-3. [現場、本人、記録を見に行き、書き留める](#sd1-w-go)（3 で「まだ聞いていない」と書いた人にも会います）
+3. [現場、本人、記録を見に行く](#sd1-w-go)（3 で「まだ聞いていない」と書いた人にも会います）
+4. <!--S12:split-->
 
 #### 話を聞いていて、こうなったら
 
@@ -190,13 +191,13 @@
 - <!--HOWTO:negotiation.under|要求が出たら、その下にある望みを尋ねる-->
 - <!--HOWTO:self-other-boundary.whose|ふだんと違う気持ちが湧いたら、だれのものかを分ける-->
 - [「特に無い」と返ってきたら、ほかにありうるわけを表で探す](#sd1-stages)
-- <a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、話さなくてもよいと伝える</a>
-- <!--HOWTO:holding.unknown|何が問題か分からなくなったら、分からないまま置く-->
+- <a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、急がずに聞き返し、話さなくてもよいと伝える</a>
+- <!--HOWTO:holding.unknown|何が問題か分からなくなったら、分からないまま置く-->（書き留めに「？」を付けます）
 
 #### 戻ったあとにすること
 
-4. <a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a>
-5. <!--S12:revise|見聞きしたことに合わせて、一覧を書き直す-->
+5. <a href="listening-mind.html#lm-pull" data-peek-remote>うれしく聞いた話と、早く済ませたかった話を比べる</a>
+6. <!--S12:revise|見聞きしたことに合わせて、一覧を書き直す-->
 
 #### 手に残るもの
 
@@ -214,7 +215,7 @@
 #### すること
 
 1. <!--S12:name|4 の書き留めをつないで、課題に仮の名前を付ける-->
-2. <!--S12:whom|別の名前も付けて、直すものの違いを見る-->
+2. <!--S12:whom|別の名前も付けて、直すものを比べる-->
 3. 利用者と、利用者に直に接している人に見せて、実際と違う所を直してもらう
 
 #### 手に残るもの
@@ -308,7 +309,7 @@ Claude が作った例です。「書き方が分からない」と名付ける�
 
 「何が必要ですか」と聞かれて「特に無い」と返すわけを、ありうるものとして並べた表です。右の列だけを読んで、すぐに「これだろう」と思ったもののほかに、ありうるわけを探します。相手がどの段階の人かを決めるためには、使いません。
 
-行は、[自我の発達段階](developmental-stages.html#同じ言葉が段階で違って受け取られる)ごとに分けてあります。段階の上下は、優劣ではありません。右の列は、原典の段階の記述からの Claude の推測です。
+行は、<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote>自我の発達段階</a>ごとに分けてあります。段階の上下は、優劣ではありません。右の列は、原典の段階の記述からの Claude の推測です。
 
 <div class="tablefit ks-stack">
 
@@ -324,18 +325,26 @@ Claude が作った例です。「書き方が分からない」と名付ける�
 
 <a id="sd1-words"></a>手引き（DS-120）が挙げている、問い、利用者の種類、見に行く先です。
 
-<details class="ps-sub" id="sd1-w-face" data-peek><summary>手引きの二つの問い</summary>
+<details class="ps-sub" id="sd1-w-face" data-peek data-peek-more="#sd1-w-face-basis"><summary>手引きの二つの問いに、それぞれ答える</summary>
+
+作る側の人が、次の二つにそれぞれ答えて、比べます。
 
 1. 担当している業務の利用者の顔が、何人浮かぶか
 2. そのうちの一人のことを、どこまで知っているか
 
-手引きは、読む人に問いかけています（DS-120 PDF p.138）。このページでは、作る側の人がそれぞれ答えて、比べます。
+**手に残るもの**<br>一人ずつの答えと、答えの違う所。
 
 </details>
 
-<details class="ps-sub" id="sd1-w-users" data-peek><summary>利用者に数える人</summary>
+<details class="ps-sub" id="sd1-w-face-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：手引きの二つの問いに、それぞれ答える"><summary>もとにした見方</summary>
 
-本人が直に使う場合のほかに、次の人がいないかを見ます。手引きが挙げている人と、種類の分け方です（DS-120 PDF p.138–141）。
+手引きが、読む人に問いかけているものです（DS-120 PDF p.138）。作る側の人がそれぞれ答えて比べるのは、Claude の案です。
+
+</details>
+
+<details class="ps-sub" id="sd1-w-users" data-peek data-peek-more="#sd1-w-users-basis"><summary>手引きが挙げている人と、見比べる</summary>
+
+次の人が一覧にいるかを見ます。いなければ足します。
 
 <div class="tablefit ks-stack">
 
@@ -350,24 +359,49 @@ Claude が作った例です。「書き方が分からない」と名付ける�
 
 </div>
 
-「自分からは声を上げない人」は、手引きがニーズの調べ方の所で触れている人です。
+**手に残るもの**<br>人を足した、利用者の一覧。
 
 </details>
 
-<details class="ps-sub" id="sd1-w-go" data-peek><summary>見に行く先と、調べ方の資料</summary>
+<details class="ps-sub" id="sd1-w-users-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：手引きが挙げている人と、見比べる"><summary>もとにした見方</summary>
 
-**見に行く先**
+手引きが挙げている人と、種類の分け方です（DS-120 PDF p.138–141）。「自分からは声を上げない人」は、手引きがニーズの調べ方の所で触れている人です。
 
-- いまのサービスを使っている現場を、観察する
-- 業務のマニュアルや手順書を見る
-- 業務のデータや、システムの記録を分析する
-- 利用者に、インタビューやアンケートをする
+</details>
 
-手引きが、どんな利用者がいるかをつかむ方法として挙げているものです（DS-120 PDF p.140）。手順 3 では、手元で見られる二つ目と三つ目を使います。手順 4 では、四つとも使えます。
+<details class="ps-sub" id="sd1-w-find" data-peek data-peek-more="#sd1-w-find-basis"><summary>手元のマニュアルや記録で、ほかの利用者を探す</summary>
 
-手引きは、人物像を作るために集める情報として、ウェブの検索、公開されている調査のデータも挙げています（PDF p.142）。
+1. 業務のマニュアルや手順書から、書類を出す人、受け取る人、処理する人を書き出します。
+2. 業務のデータやシステムの記録から、だれが使っているかを書き出します。
+3. まだ一覧にいない人を足します。
 
-**調べ方の資料**（調べ方は、次の資料に任せます）
+**手に残るもの**<br>人を足した、利用者の一覧。
+
+</details>
+
+<details class="ps-sub" id="sd1-w-find-basis" data-peek data-peek-more="" data-peek-title="もとにした見方：手元のマニュアルや記録で、ほかの利用者を探す"><summary>もとにした見方</summary>
+
+手引きが、どんな利用者がいるかをつかむ方法として挙げている中の、手元でできる二つです（DS-120 PDF p.140）。だれを書き出すかは、Claude の案です。
+
+</details>
+
+<details class="ps-sub" id="sd1-w-go" data-peek data-peek-more="#sd1-w-go-basis"><summary>現場、本人、記録を見に行く</summary>
+
+次の中から、推測を確かめられそうな所へ行きます。
+
+- 現場：いまのサービスが使われている様子を、観察します。
+- 本人：インタビューやアンケートをします。
+- 記録：業務のデータや、システムの記録を見ます。マニュアルや手順書も見ます。
+
+**手に残るもの**<br>見聞きしたこと。
+
+</details>
+
+<details class="ps-sub" id="sd1-w-go-basis" data-peek data-peek-more="" data-peek-title="調べ方の資料"><summary>調べ方の資料</summary>
+
+見に行く先は、手引きが、どんな利用者がいるかをつかむ方法として挙げているものです（DS-120 PDF p.140）。手引きは、人物像を作るために集める情報として、ウェブの検索、公開されている調査のデータも挙げています（同 p.142）。
+
+調べ方は、次の資料に任せます。
 
 - インタビュー：英国政府（英語）の[進め方](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)と[協力者の集め方](https://www.gov.uk/service-manual/user-research/find-user-research-participants)
 - アンケートの人数：総務省統計局「[標本誤差の計算](https://www.stat.go.jp/dstart/point/seminar/02/2-1-3.html)」

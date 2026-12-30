@@ -1,0 +1,142 @@
+---
+title: "What Is Development?"
+status: English edition of READER-development.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+date: 2026-12-29
+---
+
+# What Is Development?
+
+<div class="reader-lead glow-card" id="dev-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, explains how the Japanese word <em>kaihatsu</em> (開発), translated here as "development", has been described in dictionaries and research.</p>
+<p>Question: what does the word <em>kaihatsu</em>, development, point to?</p>
+<p>Answer for now: many of the dictionary senses are acts in which people change something intentionally. There is also an old usage in which a person is guided by another and their understanding is opened, and research that looks at what took shape without being intended.</p>
+<p>Outline: the page first places this site's provisional definition as one way of putting it, then looks at how dictionaries describe the word and at its history, at research on strategy, and at how development relates to projects and creation.</p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>The development of land, the development of products, the development of abilities. What does this one word, "development" (<em>kaihatsu</em>), point to?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>In many of the senses that Japanese dictionaries list for <em>kaihatsu</em>, it is people who act, intentionally changing land, resources or products. There is also a sense of things opening up and beginning. This site reads the word so that development includes what people carry forward intentionally, what grows without being intended, and what changes.</p>
+</div>
+
+## How can development be provisionally defined?
+
+<!--OPEN-->
+
+This site reads development as including what people carry forward intentionally, what grows without being intended, and what changes. This is one of many ways of putting it.
+
+Carrying things forward intentionally is included both in the dictionary's "development" and in this definition. The difference is whether one sees the intentional part as the whole of development, or as the one part of the whole that people have been able to single out.
+
+## How has development been described until now?
+
+<!--OPEN-->
+
+In Japanese dictionaries, *kaihatsu* (development) means clearing forest or wasteland to make fields, making use of natural resources to start industries, devising new technologies or products and putting them to practical use, and drawing out wisdom or abilities. In the senses listed here, it is written as an act in which people intentionally change land, resources or products, or draw out what someone has in them. One of these dictionaries, the *Seisenban Nihon kokugo daijiten*, also lists a sense of things opening up and beginning.
+
+🚧 How the word is described in each area, such as software development, economic development and human resource development, is under construction.
+
+## Where did the word *kaihatsu*, development, come from?
+
+<!--OPEN-->
+
+Older usages keep a different direction too. In older times the characters 開発 were also read *kaihotsu* (the same dictionary sees *kaihatsu* as having become the usual reading from around Meiji 10, that is, around 1877). The *Shōbōgenzō* has an example in which a practitioner, through the monastery cook, is 「開発せられて大悟せり」 ("was opened and guided, and came to a great awakening"; translated by Claude). In this usage, the person is the one whose understanding is opened and guided by another. An encyclopedia also writes that English develop corresponds to *kaihatsu* (development) as a transitive verb and to *hatten* (growth) as an intransitive verb.
+
+## Why was the word development needed?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Does development include what was not intended?
+
+<!--OPEN-->
+
+Many of the dictionary senses are acts that people carry out intentionally. How, then, has what took shape without being intended been seen?
+
+### Intended strategy, and strategy realized without being intended
+
+<a id="dev-strategy"></a>The view that looks at both what is carried forward intentionally and what takes shape without intention also exists in research on strategy. In a 1983 chapter, Mintzberg and Waters gave four definitions of strategy. Two of them are strategy as a plan set out in advance, and strategy as a pattern seen in a stream of an organization's decisions or actions. Strategy as pattern, they write, is a definition concerned not with intention but with what was realized, that is, with what actually happened in the organization.
+
+Combining these two definitions, they drew three strategies in one diagram: strategy intended and realized as intended; strategy intended but not realized; and strategy realized as a pattern although that pattern was never specifically intended (emergent strategy).
+
+What they followed were the strategies of organizations such as companies, newspapers, universities and government agencies.
+
+## How does development relate to projects and creation?
+
+<!--OPEN-->
+
+<a id="dev-relation"></a>The current definitions of project and plan are as follows. The details are in "[Project Design Theory: Contents](susumekata-en.html#ps-definitions)".
+
+- [Project](susumekata-en.html#ps-project): an undertaking carried out between a set beginning and end, toward a unique outcome and the value beyond it. It is also seen as a way of organizing in which people come together temporarily for that purpose, and as a plan made in advance.
+- [Plan](susumekata-en.html#ps-plan): thinking ahead, before acting, about what one aims for, by what means to get there and in what order; it is also the content of that thinking. A procedure formalized into steps is seen as one form of plan.
+
+Creation, in the dictionary, is "making something new for the first time by one's own ideas, skills and so on" and "God making the universe and all things" (translated by Claude).
+
+Project, development and creation are sometimes placed as if nested one inside another. In a product development project, for example, a project is the frame of a plan with a beginning, an end and a goal. Development is the act of putting something new to practical use within it, and creation is bringing something new into being for the first time. In this placement, each is spoken of as the act of someone who intends it (a person, or God).
+
+## Fine points hidden in the shadow of development
+
+<!--OPEN-->
+
+Because many of the dictionary senses describe acts carried out intentionally, what grows without being intended is easily hidden in the shadow of the word development. That a beginning and an end come into view only afterward, what one ends up doing unconsciously, and how to deal with what has not yet happened are looked at in "[Places that tend to spill out of the sequence](ldd-development-en.html#ldd-development-shadow)".
+
+## Applied to the five stages of creation
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## What does development refer to within this site?
+
+<!--OPEN-->
+
+This site uses the word within the name Love-Driven Development. Development there is something that moves along driven by a driving source.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-development-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: How It Sees Development</span><span class="reader-linkcard__sub">Is business development really something that can be intended, controlled and done consciously? pjdhiro's view, and a table of the breadth of development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development-en.html</span></span>
+</a>
+</div>
+
+## How to do it
+
+<!--OPEN-->
+
+- **Developing**: intentionally changing land, resources or products.
+
+What to do, and in what order, is 🚧 under construction.
+
+## How might it be received, depending on the stage of ego development?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Held questions
+
+<!--OPEN-->
+
+- How far should what took shape without being intended be called development?
+
+## How this page was made
+
+<!--OPEN-->
+
+The Japanese original of this page was made by moving passages from the chapter "What does development point to?" of the reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", namely those on the dictionary, the history of the word, research on strategy and neighboring words, and rearranging them in the order of the parts of a concept page.
+
+## Sources
+
+<!--REF:Words and dictionaries-->
+
+Sources: [*Seisenban Nihon kokugo daijiten*, "開発 (kaihatsu)"](https://kotobank.jp/word/%E9%96%8B%E7%99%BA) senses 1–6 and supplementary note, and the usage example of "開発 (kaihotsu)" (*Shōbōgenzō*); the sense of things opening up and beginning is sense 2, and the reading from around Meiji 10 is in the supplementary note / [*Dejitaru Daijisen*, "開発"](https://kotobank.jp/word/%E9%96%8B%E7%99%BA) senses 1–3 and supplementary explanation / [*Nihon daihyakka zensho (Nipponica)*, "開発"](https://kotobank.jp/word/%E9%96%8B%E7%99%BA), the passage on develop (all checked against the text on Kotobank, 2026-11-10; in Japanese).
+
+<!--REF:Management studies and entrepreneurship research-->
+
+Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83 (text checked against [a scan of the book on the author's site](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf); the four definitions p.59, the diagram and definitions of the three strategies p.60, the organizations studied p.61).
+
+<!--REF:Words and dictionaries-->
+
+Sources: *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10; in Japanese). The originals behind the definitions of project and plan are in the sources of "[What Is a Project?](project.html)" (in Japanese) and "[What Is a Plan?](plan.html)" (in Japanese).

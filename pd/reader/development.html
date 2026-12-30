@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 開発という一般の語の概念ページ（標準ライブラリ）として立てた（2026-12-23）。Love駆動開発での見方は reader/ldd-development.html（アダプタ）
+  - 英語版 development-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>開発とは | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/development.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/development.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/development-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="開発という語を定義する概念ページ（工事中）。国語辞典の語義、古い読み「かいほつ」の用例、意図した戦略と創発的戦略を分けた研究から、開発がこれまで何として言われてきたかを並べ、プロジェクト・計画・創造との関係と、このサイトの一旦の定義を置く。">
     <meta property="og:title" content="開発とは">
@@ -51,7 +54,7 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/development.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「開発」のクラスの箱。性質の名は、指すもの・辞書の語義">
+    <meta property="og:image:alt" content="「開発」のクラスの箱。性質の名は、指すもの・辞書の語義・進める力。働きの名は、開発する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/development.png">
     <meta name="twitter:title" content="開発とは">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="development.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="development-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 注記：分野ごとの言われ方・語が切り出されたわけ・創造の5段階・段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>開発とは <span class="reader-version" data-reader-version="1.012" title="版。直すたびに 0.001 上がります">ver. 1.012</span></h1>
+                <h1>開発とは <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
                 <p class="reader-subtitle">開発という語は、どう言われてきたか</p>
             </header>
             <article class="reader-article prose-block">
@@ -121,7 +128,7 @@
 <p>骨格：このサイトの一旦の定義を、言われ方の一つとして先に置き、辞書での言われ方と来歴、戦略の研究、プロジェクトや創造との関係を見ます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/development.png" width="1200" height="630" alt="「開発」のクラスの箱。性質の名は、指すもの・辞書の語義" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/development.png" width="1200" height="630" alt="「開発」のクラスの箱。性質の名は、指すもの・辞書の語義・進める力。働きの名は、開発する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>土地の開発、製品の開発、能力の開発。同じ「開発」という語は、何を指しているのでしょうか。</p>
@@ -136,7 +143,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「開発」</li>
-<li>性質（属性）：「指すもの」「辞書の語義」</li>
+<li>性質（属性）：「指すもの」「辞書の語義」「進める力」</li>
 <li>メソッド：「開発する」</li>
 <li>つながり（関連）：「プロジェクト」「創造」「Love駆動開発」</li>
 <li>制約：「開発を、意図して進める部分だけと読まない」</li>
@@ -150,9 +157,9 @@
 <p class="fig-title"><b>開発のクラス図</b> <a class="info-i" href="#fig-development-definition-props" aria-label="開発のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-development-definition" data-zoom data-zoom-title="開発のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 653" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「開発」のクラスがあります。性質は、「指すもの」（意図して進めるものも、意図しないまま育つものも、変わっていくものも）、「辞書の語義」（人が土地や資源や製品を変えていく行為。物事が開き始まる意味もある）です。メソッドは、「開発する」（土地や資源や製品を、意図して変えていく）です。下位の組「言い方」に、「辞書の開発」「戦略の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクト」（始まりと終わりを区切って行う取り組み）、「創造」（新しいものを初めて生み出すこと）、「Love駆動開発」（駆動源に駆動されて進む）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「開発を、意図して進める部分だけと読まない」。">
-<rect width="1440" height="653" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="307" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 805" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「開発」のクラスがあります。性質は、「指すもの」（意図して進めるものも、意図しないまま育つものも、変わっていくものも）、「辞書の語義」（人が土地や資源や製品を変えていく行為。物事が開き始まる意味もある）、「進める力」（Love駆動開発という名前の中では、駆動源に駆動されて進む）です。メソッドは、「開発する」（土地や資源や製品を、意図して変えていく）です。下位の組「言い方」に、「辞書の開発」「戦略の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクト」（始まりと終わりを区切って行う取り組み）、「創造」（新しいものを初めて生み出すこと）、「Love駆動開発」（駆動源に駆動されて進む）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「開発を、意図して進める部分だけと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="805" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="459" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">開発</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -160,6 +167,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="428" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="452" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="533" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="557" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#開発を一旦どう定義するか" aria-label="性質「指すもの」の章へ"><title>性質「指すもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 指すもの = 意図して進めるものも、</text>
@@ -170,10 +181,15 @@
 <text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 辞書の語義 = 人が土地や資源や製品を変えてい</text>
 <text class="uml-link__name" x="558.0" y="323" font-size="19" text-anchor="start" fill="#0f172a">く行為。物事が開き始まる意味もある</text>
 </a>
-<line x1="540.0" y1="348" x2="1140.0" y2="348" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#このサイトの中で開発は何を指すか" aria-label="性質「進める力」の章へ"><title>性質「進める力」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="345" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">進める力 = Love駆動開発という名前の中では、</text>
+<text class="uml-link__name" x="558.0" y="403" font-size="19" text-anchor="start" fill="#0f172a">駆動源に駆動されて進む</text>
+</a>
+<line x1="540.0" y1="464" x2="1140.0" y2="464" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#開発はこれまでどう言われてきたか" aria-label="メソッド「開発する」の章へ"><title>メソッド「開発する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="355" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="389" font-size="19" text-anchor="start" fill="#0f172a">開発する()</text>
+<rect class="uml-link__hit" x="546.0" y="471" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="505" font-size="19" text-anchor="start" fill="#0f172a">開発する()</text>
 </a>
 <a class="uml-link" href="project.html" aria-label="プロジェクトのページへ"><title>プロジェクトのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -197,36 +213,38 @@
 <text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">駆動源に駆動されて進む</text>
 <polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,453 840.0,433.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,417 L848.0,433.0 L832.0,433.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="445" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="570.0" y1="453" x2="1110.0" y2="453" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="453" x2="570.0" y2="487" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,605 840.0,585.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,569 L848.0,585.0 L832.0,585.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="597" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="570.0" y1="605" x2="1110.0" y2="605" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="605" x2="570.0" y2="639" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意図した戦略と意図されないまま実現した戦略" aria-label="「辞書の開発」の章へ"><title>「辞書の開発」の章へ</title>
-<rect x="450.0" y="487" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="522" font-size="17" text-anchor="middle" fill="#0f172a">辞書の開発</text>
+<rect x="450.0" y="639" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="674" font-size="17" text-anchor="middle" fill="#0f172a">辞書の開発</text>
 </a>
-<line x1="840.0" y1="453" x2="840.0" y2="487" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="605" x2="840.0" y2="639" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意図した戦略と意図されないまま実現した戦略" aria-label="「戦略の研究」の章へ"><title>「戦略の研究」の章へ</title>
-<rect x="720.0" y="487" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="522" font-size="17" text-anchor="middle" fill="#0f172a">戦略の研究</text>
+<rect x="720.0" y="639" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="674" font-size="17" text-anchor="middle" fill="#0f172a">戦略の研究</text>
 </a>
-<line x1="1110.0" y1="453" x2="1110.0" y2="487" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="605" x2="1110.0" y2="639" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#意図した戦略と意図されないまま実現した戦略" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="990.0" y="487" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1110.0" y="522" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="990.0" y="639" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1110.0" y="674" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 577H1408L1420 589V633H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 577V589H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="611" font-size="17" text-anchor="start" fill="#0f172a">{開発を、意図して進める部分だけと読まない}</text>
-<polyline points="1140.0,397 1432,397 1432,605.0 1420,605.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 729H1408L1420 741V785H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 729V741H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="763" font-size="17" text-anchor="start" fill="#0f172a">{開発を、意図して進める部分だけと読まない}</text>
+<polyline points="1140.0,549 1432,549 1432,757.0 1420,757.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>開発を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -245,7 +263,8 @@
 </div></details><details class="sec" id="開発という語はどこから来たか" open><summary><h2 class="sec-h2">開発という語は、どこから来たか</h2></summary><div class="secbody">
 
 
-<p>古い使い方には、別の向きも残っています。古くは「かいほつ」とも読まれ（同じ辞書は、明治十年前後から「かいはつ」が普通になったと見ています）、『正法眼蔵』には、修行者が典座に「開発せられて大悟せり」という用例があります。人が開き導かれる側に立つ使い方です。英語の develop も、他動詞では開発、自動詞では発展を意味する、と百科事典は書いています。</p>
+<p>古い使い方には、別の向きも残っています。古くは「かいほつ」とも読まれ（同じ辞書は、明治十年前後から「かいはつ」が普通になったと見ています）、『正法眼蔵』には、修行者が典座に「開発せられて大悟せり」という用例があります。人が開き導かれる側に立つ使い方です。</p>
+<p>英語の develop も、他動詞では開発、自動詞では発展を意味する、と百科事典は書いています。</p>
 </div></details><details class="sec" id="なぜ開発という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、開発という語が切り出されたのか</h2></summary><div class="secbody">
 
 
@@ -255,7 +274,8 @@
 
 <p>辞書の語義の多くは、意図して進める行為です。では、意図していなかったのに形をとったものは、どう見られてきたのでしょうか。</p>
 <h3 id="意図した戦略と意図されないまま実現した戦略">意図した戦略と、意図されないまま実現した戦略</h3>
-<p><a id="dev-strategy"></a>意図して進めるものと、意図しないまま形をとるものの両方を見る見方は、戦略の研究にもあります。ミンツバーグとウォーターズは、1983 年の章で、戦略の定義を四つ挙げました。そのうちの二つが、先に立てる計画としての戦略と、組織の決定や行動の流れに見られるパターンとしての戦略です。パターンとしての戦略は、意図に関わる定義ではなく、実現したこと、つまり組織で実際に起きたことに関わる定義だ、と二人は書いています。</p>
+<p><a id="dev-strategy"></a>意図して進めるものと、意図しないまま形をとるものの両方を見る見方は、戦略の研究にもあります。ミンツバーグとウォーターズは、1983 年の章で、戦略の定義を四つ挙げました。</p>
+<p>そのうちの二つが、先に立てる計画としての戦略と、組織の決定や行動の流れに見られるパターンとしての戦略です。パターンとしての戦略は、意図に関わる定義ではなく、実現したこと、つまり組織で実際に起きたことに関わる定義だ、と二人は書いています。</p>
 <p>二人は、この二つの定義を組み合わせて、三つの戦略を一枚の図に描きました。意図して、そのとおりに実現した戦略。意図したけれど、実現しなかった戦略。とくに意図されないまま、パターンとして実現した戦略（創発的戦略）です。</p>
 <p>二人が追ったのは、会社、新聞社、大学、政府の機関のような組織の戦略です。</p>
 </div></details><details class="sec" id="開発はプロジェクトや創造とどういう関係か" open><summary><h2 class="sec-h2">開発は、プロジェクトや創造と、どういう関係か</h2></summary><div class="secbody">
@@ -281,11 +301,28 @@
 
 <figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>🚧 工事中です。</p>
+<p><a id="dev-five"></a>Claude の見立て：開発は、創造の5段階を一回りして、渦を束へ育てていく過程として読めるのではないか。意図しないところから始まった例として、フレミングがノーベル講演で語ったペニシリンの話で、仮に当ててみます。</p>
+<ul>
+<li><strong>場</strong>：フレミングは、カビとも抗菌の薬とも関わりのない、細菌の研究をしています。</li>
+<li><strong>波</strong>：1928 年、ブドウ球菌を育てていた皿に、カビが入り込みます。</li>
+<li><strong>縁</strong>：カビの周りだけ、菌が透き通って溶けています。育てていた菌と、入り込んだカビがぶつかった跡です。</li>
+<li><strong>渦</strong>：フレミングは、この見慣れない様子を見過ごさず、カビを取り出して育て、菌を抑える物質が出ていることを確かめます。</li>
+<li><strong>束</strong>：1929 年の論文が、ほかの人の仕事の出発点になります。のちにチェーンとフローリーたちが、同じカビの株を手に入れ、物質を濃く取り出します。</li>
+</ul>
+<p>フレミングは、文献をよく調べて考えた末に始めた、と言えば事実に反する、と話しています。偶然の観察から始まった、というのです。</p>
+<p>自分の手柄は、その観察を放っておかず、細菌の研究者として追いかけたことだけだ、とも言います。計画に無いことが起きたときの手がかりは、予定へ急いで戻ることのほかに、それを一つ取り分けて、育ててみることにもあるのかもしれません。</p>
+<p>取り分けたものが、いつも束まで育つわけではありません。フレミングも、物質が壊れやすく、濃くすることも安定させることもできなかった、と話しています。また、初めから意図して進める開発は、この当て方と違う道のりをたどるのでしょう。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Fleming, A. (1945). <em>Penicillin</em>. Nobel Lecture, December 11, 1945（<a href="https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf">ノーベル財団の PDF</a> の本文で確認。偶然の観察から始まったことと、手柄についての言葉は 1 頁め、カビの混入と菌が溶けた様子は 2 頁め、チェーンとフローリーが株を手に入れて濃くしたことは 10 頁め、濃くできなかったことは 11 頁め。頁は PDF の順）。訳は Claude。</p>
+</details>
+
 </div></details><details class="sec" id="このサイトの中で開発は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、開発は何を指すか</h2></summary><div class="secbody">
 
 
 <p>このサイトでは、Love駆動開発という名前の中でこの語を使っています。そこでの開発は、駆動源に駆動されて進むものです。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">進める力 → Love駆動開発</span></p>
+
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/ldd-development.png" alt="" width="1200" height="630" loading="lazy">
@@ -303,19 +340,85 @@
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の目次</a>で見られます。</p>
+<p>開発という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「開発を進めよう」という同じ一言が、早い者勝ちの競争にも、決まった手順にも、人と育てていく過程にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>開発の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-things">3 力の位置を示す「物」</a>（p.25）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-tm-sp">8 行動の人</a>（pp.24–25）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）"><ul class="cell-list"><li>開発は、手つかずのものを先に取り、自分のものにすることとして受け取られるのかもしれない</li><li>うまくいかなければ、誰かが邪魔をしたせいに見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-tm-conf">12 日々のことをこなす</a>（p.29）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 はっきりした指示を好む</a>（p.34）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a>（p.31）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）">開発は、上から示された仕様と決まりのとおりに、作り上げることとして受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）"><ul class="cell-list"><li>開発は、正しい手順と高い技術で、完成度を上げていくこととして受け取られるのかもしれない</li><li>使う人の思いがけない使い方は、間違いに見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）"><ul class="cell-list"><li>開発は、目標と期限を決め、計画どおりに成果へ届かせることとして受け取られるのかもしれない</li><li>予定に無かったものは、寄り道に見えやすいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-idealist">13 困難を見落とす</a>（p.57）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）"><ul class="cell-list"><li>開発は、誰のための、誰の目から見た「良くすること」なのかを問うこととして受け取られるのかもしれない</li><li>成果より、共に作る過程のほうに値打ちを見るのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-history">20 歴史の視野と一生の見通し</a>（pp.62–63）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）">開発は、計画して進めることと、思いがけず育つものを、両方とも引き受けることとして受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-sowhat">9 「それで？」</a>（p.78）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）"><ul class="cell-list"><li>何かを「良くする」と言うときの物差しそのものが、人の作った線として見えてくるのかもしれない</li><li>作ったそばから、崩して作り直したくなるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul></td>
+<td data-label="開発の受け取られ方（推測）">開発は、人が作り出すというより、長い営みの流れに少し手を添えることとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「開発」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「開発」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、時間の捉え方・統制と不確かさ・自分と他人の見方などの記述を使いました。原典が、開発という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を開発に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-development">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
 <ul>
 <li>意図していなかったのに形をとったものを、どこまで開発と呼ぶのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方" open><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
 
 <p>このページは、読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の章「開発とは、何を指すか」のうち、辞書・来歴・戦略の研究・隣の語の段を移して、概念ページの部品の順に組み直したものです。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
 <!--REF:言葉と辞書-->
 
 <p>出典：<a href="https://kotobank.jp/word/%E9%96%8B%E7%99%BA">精選版 日本国語大辞典「開発（かいはつ）」</a>①〜⑥と補注・「開発（かいほつ）」の用例（正法眼蔵）。物事が開き始まる語義は②、明治十年前後からの読みは補注／<a href="https://kotobank.jp/word/%E9%96%8B%E7%99%BA">デジタル大辞泉「開発」</a>①〜③と補説／<a href="https://kotobank.jp/word/%E9%96%8B%E7%99%BA">日本大百科全書（ニッポニカ）「開発」</a>の develop の段（どれもコトバンクの本文で照合済・2026-11-10）。</p>
@@ -325,6 +428,7 @@
 <!--REF:言葉と辞書-->
 
 <p>出典：デジタル大辞泉・精選版 日本国語大辞典<a href="https://kotobank.jp/word/%E5%89%B5%E9%80%A0">「創造」</a>（コトバンクの本文で照合済・2026-11-10）。プロジェクトと計画の定義の原典は、「<a href="project.html">プロジェクトとは</a>」と「<a href="plan.html">計画とは</a>」の出典。</p>
+</details>
 </div></details>
             </article>
             <footer class="reader-footer">

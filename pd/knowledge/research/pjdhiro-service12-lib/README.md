@@ -4,7 +4,7 @@
 
 | もの | 役 |
 |---|---|
-| `pjdhiro-service12-lib.json` | 正本。一件に、名前・呼ぶとき・すること・手に残るもの・もとにした見方 |
+| `pjdhiro-service12-lib.json` | 正本。一件に、名前・呼ぶとき・すること・手に残るもの・もとにした見方。小窓に出るのは、することと手に残るものだけ |
 | `READER-service12-lib.md` | 解説のページ `pd/reader/service12-lib.html` の原稿。中身は印で差し込む |
 | `pd/scripts/service12_lib_markup.py` | 組む道具。印の書き方は、この頭に書いてある |
 

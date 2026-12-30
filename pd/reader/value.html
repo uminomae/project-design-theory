@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 value-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（多くが工事中）。台帳に載る">
     <title>価値とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/value.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/value.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/value-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="pjdhiro が感情処理の処理の段に置く、価値の概念ページ（工事中）。自分と人のいろいろな感情や、善悪・好き嫌いのような込み入った心の動きから感じ取るもので、レーダーチャートのように、多くの次元の釣り合いとしてある、と見る。価値は、受け取る人の意識で、その前段の信号によって生まれる、とも見る。">
@@ -56,7 +59,7 @@
     <meta name="twitter:title" content="価値とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-21">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "価値", "url": "https://uminomae.github.io/project-design-theory/reader/value.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-21",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "価値"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="value.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="value-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/value/READER-value.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。🚧 の章は、工事中です。
             </div>
             <header class="reader-hero">
-                <h1>価値とは <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
+                <h1>価値とは <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
                 <p class="reader-subtitle">感情処理の処理の段：込み入った心の動きから感じ取るもの</p>
             </header>
             <article class="reader-article prose-block">
@@ -154,9 +161,9 @@
 <p class="fig-title"><b>価値のクラス図</b> <a class="info-i" href="#fig-value-definition-props" aria-label="価値のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-value-definition" data-zoom data-zoom-title="価値のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 474" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「価値」のクラスがあります。性質は、「感じ取る元」（自分と人の感情や、善悪・好き嫌いのような込み入った心の動き）、「形」（多くの次元の釣り合い（レーダーチャートのように））、「生まれる所」（受け取る人の意識）です。つながりの線が、「Love と呼びたいもの」（構造が似ているのかもしれない）、「情動伝染」（価値の判断に効く）へ伸びます。満たす約束の interface は、「創造の5段階」です。段階の受け取られ方（工事中）は、注釈に状態を書いています。">
-<rect width="1440" height="474" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="294" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 546" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「価値」のクラスがあります。性質は、「感じ取る元」（自分と人の感情や、善悪・好き嫌いのような込み入った心の動き）、「形」（多くの次元の釣り合い（レーダーチャートのように））、「生まれる所」（受け取る人の意識）です。つながりの線が、「Love と呼びたいもの」（構造が似ているのかもしれない）、「情動伝染」（価値の判断に効く）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="546" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="366" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">価値</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -164,6 +171,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="440" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="464" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#価値を一旦どう定義するか" aria-label="性質「感じ取る元」の章へ"><title>性質「感じ取る元」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">感じ取る元 = 自分と人の感情や、善悪・好き嫌いのような込み入</text>
@@ -178,6 +189,7 @@
 <rect class="uml-link__hit" x="546.0" y="345" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 生まれる所 = 受け取る人の意識</text>
 </a>
+<line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="131.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
@@ -206,10 +218,11 @@
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 120H1408.0L1420.0 132V164H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 120V132H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="148" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,142 1195.0,142" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 </svg>
 <figcaption>価値を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -286,7 +299,10 @@
 
 <figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の5段階の図。図の題は「創造の五段階：構造とプロセス（Five Stages of Creation）」。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造の探索</a></figcaption></figure>
 
-<p>価値は曖昧な言葉で、性質の違うものが一つの語に混ざっています。<a href="https://uminomae.github.io/project-design-theory/cs/">「創造の探索」</a>が置く創造の過程、場 → 波 → 縁 → 渦 → 束 を、受け取る側に当てはめて、前の章の曲でたどってみます。曲は、聞く人と出会う縁の段で、信号が湧くきっかけになります。胸に刺さっているのは、湧いたいくつもの信号を、意識がひとまとまりの大事なものとして受け取っている渦の段で、価値を感じている状態です。「名曲だ」という評判や売れた数は、言葉や数になった束です。曲は変わらず、聞く人の場が、失恋で変わりました。同じ曲との出会いから、前とは違う渦が巻いたことになります。こう見ると、作り手が込めることと、聞く人の意識で感じることは、一続きの動きと読めます。ふだん「価値」と言うときは、縁のきっかけ、渦の状態、言葉や評価や価格になった束が一つの語に重なっていて、どこで何が起きているのかが見えにくくなっています。</p>
+<p>価値は曖昧な言葉で、性質の違うものが一つの語に混ざっています。<a href="https://uminomae.github.io/project-design-theory/cs/">「創造の探索」</a>が置く創造の過程、場 → 波 → 縁 → 渦 → 束 を、受け取る側に当てはめて、前の章の曲でたどってみます。</p>
+<p>曲は、聞く人と出会う縁の段で、信号が湧くきっかけになります。胸に刺さっているのは、湧いたいくつもの信号を、意識がひとまとまりの大事なものとして受け取っている渦の段で、価値を感じている状態です。</p>
+<p>「名曲だ」という評判や売れた数は、言葉や数になった束です。曲は変わらず、聞く人の場が、失恋で変わりました。同じ曲との出会いから、前とは違う渦が巻いたことになります。</p>
+<p>こう見ると、作り手が込めることと、聞く人の意識で感じることは、一続きの動きと読めます。ふだん「価値」と言うときは、縁のきっかけ、渦の状態、言葉や評価や価格になった束が一つの語に重なっていて、どこで何が起きているのかが見えにくくなっています。</p>
 <details class="acc"><summary>詳しく — 受け取る側の、五つの段</summary>
 
 <p>作り手が商品に価値を込めることも、実際に起きています。込めることと、顧客の意識で感じることがどうつながるかを見るために、「価値」という言葉を分けておきます。「創造は、どんな形をしているのか」のページの畳み「<a href="ldd-creation.html#ldd-vortex">言葉は、波間に見えた渦の名前</a>」で見た、<a href="https://uminomae.github.io/project-design-theory/cs/">「創造の探索」</a>が置く創造の過程、場 → 波 → 縁 → 渦 → 束 を、受け取る側に当てはめてみると、たとえば次のように分けられます。</p>
@@ -318,8 +334,72 @@
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の目次</a>で見られます。</p>
+<p>価値という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「それに価値はあるのか」という同じ一言が、自分の得になるかにも、皆が認めるかにも、誰にとってかにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>価値の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-things">3 力の位置を示す「物」</a>（p.25）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）"><ul class="cell-list"><li>価値は、自分がいま得をするかどうかとして受け取られるのかもしれない</li><li>力の強さを見せる物に、値打ちを感じるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-model">6 上司と同じ車</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-appear">16 服装や話し方で判断する</a>（p.32）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）"><ul class="cell-list"><li>価値は、みなが良いと認めているかどうかとして受け取られるのかもしれない</li><li>持ち物や見た目の印が、価値の目印になるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>（p.35）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）"><ul class="cell-list"><li>価値は、出来の良さや正しさの基準に見合うかどうかとして受け取られるのかもしれない</li><li>使う人が喜んでいても、作りが甘ければ認めにくいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-ideal">15 自分の立場が皆に最善</a>（p.42）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）"><ul class="cell-list"><li>価値は、測って比べられる成果として受け取られるのかもしれない</li><li>数に出ないものは、後回しになりやすいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）">価値は、人や文化ごとに違い、比べて順をつけられないものとして受け取られるのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-intangible">36 複数の物差しで測る</a>（p.65）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）"><ul class="cell-list"><li>価値は、いくつもの物差しの釣り合いとして受け取られるのかもしれない</li><li>頼り合う二つの価値を、片方に決めずに扱うのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-oth-1">1 すぐ裁く癖を妨げと感じる</a>（p.81）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-sowhat">9 「それで？」</a>（p.78）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）">価値があると感じる前に、良い・悪いと裁いている自分の癖のほうが、目に入るのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-3">7 生きるもの全てとつながる</a>（p.89）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li></ul></td>
+<td data-label="価値の受け取られ方（推測）">価値は、つけるものでなく、どんなに小さなものにも初めからあるものとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「価値」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「価値」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、規則との関わり方・自分と他人の見方・統制と不確かさなどの記述を使いました。原典が、価値という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を価値に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-value">心の状態で誤解される言葉の目次</a>で見られます。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -328,7 +408,7 @@
 <li>作り手の側にも同じ五つの段があるとすると、二つの渦は、縁でどう出会うのか。</li>
 <li>価値を定義し、評価するのは、誰が、何によってか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>このページは、pjdhiro のブログの「感情処理」のページ（2025-01-14）の価値の段と、そこから参考に挙げられた 2023 年の英語の記事から、Claude がまとめました。章「価値は、受け取る人の意識で生まれる」と創造の5段階の章は、読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の第三部の章を移したものです。ブログの「価値」のページは、作成中です。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <ul>

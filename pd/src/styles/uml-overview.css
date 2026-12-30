@@ -52,6 +52,13 @@
 .pr.is-ready .pr-info li { margin: 0; padding: 8px 0; border-top: 1px solid var(--glass-border-soft); }
 .pr.is-ready .pr-info li p { margin: 2px 0 0; }
 .pr-go { font: inherit; font-weight: 700; min-height: 36px; padding: 2px 10px; text-align: left; color: var(--navy); border: 1px solid var(--glass-border-faint); border-radius: 8px; background: var(--white); cursor: pointer; }
+.uo-class { margin: 8px 0 12px; border: 1.5px solid var(--pr-ink); background: var(--pr-bg); } /* 未完成のタグのあるクラスの箱（2026-12-29） */
+.uo-class > * + * { border-top: 1.5px solid var(--pr-ink); }
+.uo-class > div { padding: 6px 10px 0; }
+.pr.is-ready .uo-class p { margin: 0 0 6px; line-height: 1.5; }
+.pr.is-ready .uo-class .uo-class__name { margin: 0; padding: 6px 10px; font-weight: 700; text-align: center; }
+.uo-class__part { display: block; color: var(--pr-sub); font-size: 0.8rem; font-weight: 400; }
+.pr.is-ready .uo-class .uo-class__wip { margin: 6px -10px 0; padding: 4px 10px; background: #fff1c2; }
 .pr-outside { margin: 12px 0; }
 .pr-outside > summary { min-height: 44px; padding: 10px 0; font-weight: 700; cursor: pointer; }
 .pr-names { columns: 3 220px; }
@@ -131,3 +138,6 @@ html:has(dialog.uml-overview-dialog[open]) { overflow: hidden; }
 @container (min-width: 860px) { .pr.is-ready .hw-tag { display: none; } }
 .hw .hw-info a { color: var(--navy); text-decoration: underline; text-underline-offset: 0.2em; }
 .pr.is-ready .hw-more { margin-top: 14px; }
+/* 読み物の本文への埋め込み（src/ui/uml-overview-embed.js）：三次元の図と、選んだ言葉の一行だけ */
+.pr.is-ready .uo-embed__tag { min-height: 44px; margin: 8px 0 0; }
+.uo-embed__tag a { color: var(--navy); text-decoration: underline; text-underline-offset: 0.2em; }
