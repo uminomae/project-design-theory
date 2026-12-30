@@ -89,6 +89,8 @@ def collect():
                "url": mp.get("url"), "title": (mp.get("title") or "").split(" | ")[0] or None,
                "knowledgeType": mp.get("knowledgeType"), "form": []}
         try:
+            if from_ := uml_class_marks.callers(md):
+                rec["callers"] = from_
             if "<!--UML:class " in md or "<!--UML:define " in md:
                 c = uml_class_marks.parse(md)
                 # define：ほかのページが形にするクラスの、定義の中身を書くページ（設計書 §8.5・試し・2026-12-28）

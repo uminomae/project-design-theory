@@ -10,7 +10,7 @@
 <text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="633.4" y="300" width="413.2" height="34.5" fill="#fff1c2"/>
-<text x="649.9" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="649.9" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="633.4" y="405" width="413.2" height="34.5" fill="#fff1c2"/>
 <text x="649.9" y="429" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#なぜメタデザインという語が切り出されたのか" aria-label="性質「前提」の章へ"><title>性質「前提」の章へ</title>
@@ -22,9 +22,9 @@
 <text class="uml-link__name" x="649.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">育て方 = 種まき・育ち・まき直し</text>
 </a>
 <line x1="631.9" y1="336" x2="1048.1" y2="336" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="メソッド「デザインの進め方をデザインする」の章へ"><title>メソッド「デザインの進め方をデザインする」の章へ</title>
+<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="メソッド「メタデザインのフローをやる」の章へ"><title>メソッド「メタデザインのフローをやる」の章へ</title>
 <rect class="uml-link__hit" x="637.9" y="343" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="649.9" y="377" font-size="19" text-anchor="start" fill="#0f172a">デザインの進め方をデザインする()</text>
+<text class="uml-link__name" x="649.9" y="377" font-size="19" text-anchor="start" fill="#0f172a">メタデザインのフローをやる()</text>
 </a>
 <a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

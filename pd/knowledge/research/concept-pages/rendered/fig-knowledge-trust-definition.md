@@ -18,7 +18,7 @@
 <p class="fig-title"><b>知への信頼のクラス図</b> <a class="info-i" href="#fig-knowledge-trust-definition-props" aria-label="知への信頼のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-trust-definition" data-zoom data-zoom-title="知への信頼のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 821" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」のクラスがあります。一般の語「信頼」の下位に立ちます。性質は、「伝える側」（その信頼に値する）、「つなぐもの」（情報処理と感情処理）、「二つの面」（支えになる面と、見えにくい面）です。メソッドは、「伝える人を信じる」（知識を受け取る側が、伝える人を信じる）です。つながりの線が、「交換記憶」（知識の置き場を覚え合う）、「感情処理」（情報処理と感情処理の分け方）、「人間関係のスキル」（知識の伝わりに要る力）へ伸びます。区別の線が、「認識の信頼」（同じ概念として扱わない）、「頼ること」（量の話と、相手への構え）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 821" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」のクラスがあります。一般の語「信頼」の下位に立ちます。性質は、「伝える側」（その信頼に値する）、「つなぐもの」（情報処理と感情処理）、「二つの面」（支えになる面と、見えにくい面）です。メソッドは、「伝える人を信じる」（知識を受け取る側が、伝える人を信じる）、「知っているつもりのことを、書いてみる」です。つながりの線が、「交換記憶」（知識の置き場を覚え合う）、「感情処理」（情報処理と感情処理の分け方）、「人間関係のスキル」（知識の伝わりに要る力）へ伸びます。区別の線が、「認識の信頼」（同じ概念として扱わない）、「頼ること」（量の話と、相手への構え）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="821" fill="#ffffff"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>

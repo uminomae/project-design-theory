@@ -148,10 +148,10 @@ def main():
                 bad = True
         page = uml_pages.slug_of(p)
         if "<!--UML:operations " in md:
-            # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
+            # やり方のページ：印は operations の一行と、呼び出し元の印（caller）だけ。章と表から操作と線を読む
             if bad:
                 continue
-            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink )", md):
+            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink |caller )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
             others[page] = (rel, md)

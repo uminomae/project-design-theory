@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「起業家の漸化式」
 - 性質（属性）：「z」「z²」「c」
-- つながり（関連）：「抱持」「Love駆動開発」「決めることの円（仮案１）」
+- つながり（関連）：「抱持」「Love駆動開発」「Love と呼びたいもの」「決めることの円（仮案１）」
 - 制約：「c の値に、良い値と悪い値があると読まない」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>起業家の漸化式のクラス図</b> <a class="info-i" href="#fig-julia-potential-definition-props" aria-label="起業家の漸化式のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-julia-potential-definition" data-zoom data-zoom-title="起業家の漸化式のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 584" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「起業家の漸化式」のクラスがあります。性質は、「z」（起業家の脳内の自己（仮に置く））、「z²」（脳内で起きる自己と自己の掛け算（仮に置く））、「c」（Love と呼びたいものの重力（仮に置く））です。つながりの線が、「抱持」（意味を決めずに抱えたまま進むところが重なって見える）、「Love駆動開発」（その Love と呼びたいものを、漸化式の c に置いた）、「決めることの円（仮案１）」（この置き方を意思決定に当てた仮の案）へ伸びます。読み違えを止める一つの制約の注があります：「c の値に、良い値と悪い値があると読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 584" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「起業家の漸化式」のクラスがあります。性質は、「z」（起業家の脳内の自己（仮に置く））、「z²」（脳内で起きる自己と自己の掛け算（仮に置く））、「c」（Love と呼びたいものの重力（仮に置く））です。つながりの線が、「抱持」（意味を決めずに抱えたまま進むところが重なって見える）、「Love駆動開発」（その Love と呼びたいものを、漸化式の c に置いた）、「Love と呼びたいもの」（その重力を、漸化式の c に置いた）、「決めることの円（仮案１）」（この置き方を意思決定に当てた仮の案）へ伸びます。読み違えを止める一つの制約の注があります：「c の値に、良い値と悪い値があると読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="584" fill="#ffffff"/>
 <rect x="592.0" y="110" width="496.0" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">起業家の漸化式</text>
@@ -54,13 +54,20 @@
 <text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">その Love と呼びたいものを、</text>
 <text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">漸化式の c に置いた</text>
 <polyline points="230,150.0 476,150.0 592.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="decision-circle.html" aria-label="決めることの円（仮案１）のページへ"><title>決めることの円（仮案１）のページへ</title>
+<a class="uml-link" href="ldd-love.html" aria-label="Love と呼びたいもののページへ"><title>Love と呼びたいもののページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="13" text-anchor="middle" fill="#0f172a">決めることの円（仮案１）</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="16" text-anchor="middle" fill="#0f172a">Love と呼びたいもの</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">この置き方を意思決定に当てた仮の案</text>
+<text x="238" y="227.0" font-size="14" text-anchor="start" fill="#334155">その重力を、漸化式の c に置いた</text>
 <polyline points="230,234.0 476,234.0 592.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="decision-circle.html" aria-label="決めることの円（仮案１）のページへ"><title>決めることの円（仮案１）のページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="13" text-anchor="middle" fill="#0f172a">決めることの円（仮案１）</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">この置き方を意思決定に当てた仮の案</text>
+<polyline points="230,318.0 476,318.0 592.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 508H1408L1420 520V564H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 508V520H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="542" font-size="17" text-anchor="start" fill="#0f172a">{c の値に、良い値と悪い値があると読まない}</text>
 <polyline points="1088.0,408 1432,408 1432,536.0 1420,536.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>

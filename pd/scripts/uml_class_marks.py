@@ -17,6 +17,9 @@
   中身の無い <!--UML:op 名--> は、やり方の正本 pjdhiro-howto-lib.json の一件（名は JSON と同じ。howto_lib_markup.py が見る）。
 - <!--UML:wip プロパティ | 足りないもの-->・<!--UML:wip メソッド | 足りないもの-->（2026-12-29）：未完成のタグ。クラスのページに、欄ごとに一つまで。
   図では、クラスの箱の、その欄の下に黄色の帯で描く。UML全体図の説明の欄（uml_relations.py）と一覧（uml_class_list.py）にも出す。
+- <!--UML:caller サイト-->・<!--UML:caller プロジェクトデザイン-->（2026-12-30）：どちらの側から呼び出せるクラスか。両方なら二行置く。
+  印の無いクラスは、プロジェクトデザインの側。ai-collab/ と joushiki/ のページは、ディレクトリごとサイトの側なので置かない。
+  クラス図には描かない。UML全体図で、選んだ側から呼び出せるクラスだけを見せるのに使う（uml_relations.py）。やり方のページにも置ける。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:part 相手 | 読み-->：全体と部分（集約）。全体の側のページにだけ置く。部分の側の図には、道具がこの印を逆から引いて、
   全体の箱とひし形を描く（wholes()・2026-12-23）。部分の側に関連の印を重ねて置かない。
@@ -57,7 +60,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (1, 2), "wip": (2, 2), "assoc": (1, 3), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "op": (1, 2), "wip": (2, 2), "caller": (1, 1), "assoc": (1, 3), "distinct": (1, 2),
           "part": (1, 2),  # 全体と部分（試し 8・§8.5）
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3), "sides": (2, 2),
           "operations": (1, 5), "on": (1, 2),  # やり方のページの印（§8.6。二つ目の欄と on は試し 6・三つ目の欄は試し 9・四つ目の欄は試し 10・五つ目の欄は試し 13）
@@ -66,6 +69,8 @@ FIELDS = {"class": (1, 1), "define": (1, 1), "general": (1, 2), "individual": (1
           "interface": (1, 1), "tests": (1, 2), "results": (2, 2), "instances": (1, 4), "slot": (1, 1), "until": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 NO_GENSET = "該当無し"  # genset の一つ目の欄がこの語なら、並べる言い方が無い。二つ目の欄は、そのわけ
 WIP = ("プロパティ", "メソッド")  # 未完成のタグ（wip）を付ける欄
+CALLERS = ("プロジェクトデザイン", "サイト")  # 呼び出し元の印（caller）に書ける名
+CALLER = re.compile(r"<!--UML:caller (.*?)-->")
 UNNAMED = re.compile(r"名の無い線 (\d+) 本")
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
 
@@ -99,14 +104,24 @@ def check_near(md):
         raise ValueError("UML の印の形が決まりと違う（<!--UML:種類 中身-->・種類は小文字・欄は半角の | で区切る）：" + "・".join(near))
 
 
+def callers(md):
+    """呼び出し元の印（caller）。概念ページと、やり方のページの両方で使う。並びは CALLERS の順"""
+    got = [x.strip() for x in CALLER.findall(md)]
+    if len(set(got)) != len(got) or set(got) - set(CALLERS):
+        raise ValueError(f"<!--UML:caller …--> に書けるのは「{'」と「'.join(CALLERS)}」で、ページに一つずつ")
+    return [x for x in CALLERS if x in got]
+
+
 def parse(md):
     check_near(md)
-    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "op": [], "wip": [], "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
-    named = {}
+    m = {"class": None, "define": False, "general": [], "individual": [], "attr": [], "op": [], "wip": [], "caller": callers(md), "part": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "genset_none": None, "instance": [], "sides": []}
     refs = []  # 接続の印（関連の三つ目の欄・§8.5）：（相手, 参照している所の名）。確かめるのは uml_refs.py
+    named = {}
     for kind, body in MARK.findall(md):
         if kind not in m or kind not in FIELDS:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
+        if kind == "caller":
+            continue  # callers() が読む
         parts = [x.strip() for x in body.split("|")]
         lo = FIELDS[kind][0]
         if len(parts) < lo or not all(parts[:lo]):

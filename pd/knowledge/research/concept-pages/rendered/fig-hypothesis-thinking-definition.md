@@ -18,7 +18,7 @@
 <p class="fig-title"><b>仮説思考のクラス図</b> <a class="info-i" href="#fig-hypothesis-thinking-definition-props" aria-label="仮説思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-hypothesis-thinking-definition" data-zoom data-zoom-title="仮説思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 833" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）、「推測を、仮説として置く」です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）、「Love駆動開発」（駆動源を Love と見る見立て）へ伸びます。区別の線が、「創る人の駆動源」（創る人を動かす）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 833" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「仮説思考」のクラスがあります。性質は、「創造の中の段」（創造的思考の「生む」段）、「駆動源の面」（論ごとに違う七つの面）です。メソッドは、「説明を先に立てる」（まだ確かめていない説明を手がかりにして、考え進める）、「推測を、仮説として置く」です。下位の組「言い方」に、「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」が並びます。つながりの線が、「創造的思考」（「生む」段に当たる）、「Love駆動開発」（駆動源を Love と見る見立て）へ伸びます。区別の線が、「創る人の駆動源」（創る人を動かす）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="833" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="387" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">仮説思考</text>

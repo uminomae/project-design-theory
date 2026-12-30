@@ -16,7 +16,7 @@
 <p class="fig-title"><b>判断力のクラス図</b> <a class="info-i" href="#fig-judgment-definition-props" aria-label="判断力のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-judgment-definition" data-zoom data-zoom-title="判断力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="判断力のクラス図。一旦の定義は、意思決定とデザインをする力。辞書の定義、育ち方、意思決定・デザイン・信号・価値・メタ認知との関わりを並べる。言い方の組は、辞書・カント・心理学の辞典・このサイトの一旦の定義未完成の印が、プロパティの欄（名の無い線 5 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「判断力」のクラスがあります。性質は、「一旦の定義」（意思決定とデザインをする力）、「辞書の定義」（物事を正しく認識し、評価する能力）、「育ち方」（教わるより、例で練習する（カント））です。下位の組「言い方」に、「辞書」「カント」「心理学の辞典」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「意思決定」（選ぶ側から見た、同じ働き）、「デザイン」（作る側から見た、同じ働き。判断の連続）、「信号」（判断の、いちばん手前）、「価値」（何で選ぶか）、「メタ認知」（自分の見方に気づく）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「「判断力が大切だ」と言えば、何をするかが分かる、とは読まない」「確かだと感じることを、正しいことのしるしと読まない」「カントの判断力の全体を言い換えたものと読まない」。未完成の印が、プロパティの欄（名の無い線 5 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="752" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="342" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">判断力</text>

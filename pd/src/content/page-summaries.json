@@ -285,7 +285,7 @@
    }
   },
   "ai-collab/ai-ojt.html": {
-   "title": "AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ",
+   "title": "AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ",
    "image": "assets/ogp/ai-ojt.png",
    "alt": "題「AI に OJT」と、橙の丸から始まる一本の橙の線が、青い五つの丸を順に通って「入口」の箱へ着く図",
    "w": 1200,
@@ -301,7 +301,13 @@
     },
     {
      "label": "注意",
-     "text": "一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文と、出来事の並べ方は Claude によります。"
+     "text": "一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文と、出来事の並べ方、見方ごとの言い直しは Claude によります。"
+    },
+    {
+     "text": "この記事は、Love駆動開発のページが生まれて、サイトの入口になるまでを、作業の流れに沿って追います。下の地図では、左の列が作業の場面、右の列が、その場面を書くときに足していく見方です。"
+    },
+    {
+     "text": "教えたやり方は、七つの手順です。次の二枚は、同じ手順を描いています。左は、だれが行い、何に向け、どのページにつながるか。右は、どの順に進み、どこへ戻るか（メタデザインフロー）。いまは眺めるだけでかまいません。9 章で説明します。"
     }
    ]
   },
@@ -623,7 +629,7 @@
   "reader/about.html": {
    "title": "このサイトについて - 目次",
    "image": "assets/ogp/about.png",
-   "alt": "「このサイトについて - 目次」。二つの群を、分かれる線がつなぐ図",
+   "alt": "「このサイトについて - 目次」。等高線の一か所を、拡大して見る図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1151,7 +1157,7 @@
   "reader/cognitive-surrender.html": {
    "title": "認知の降伏とは",
    "image": "assets/ogp/cognitive-surrender.png",
-   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・自信。働きの名は、降伏する",
+   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・自信・見えにくいわけ。働きの名は、降伏する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1294,7 +1300,7 @@
   "reader/conflict.html": {
    "title": "葛藤とは",
    "image": "assets/ogp/conflict.png",
-   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所。働きの名は、葛藤する",
+   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所・行き先。働きの名は、葛藤する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1759,7 +1765,7 @@
   "reader/design-patterns.html": {
    "title": "デザインパターンとは",
    "image": "assets/ogp/design-patterns.png",
-   "alt": "「デザインパターン」のクラスの箱。性質の名は、中身・渡し方・出どころ",
+   "alt": "「デザインパターン」のクラスの箱。性質の名は、中身・渡し方・種類・出どころ",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2437,7 +2443,7 @@
   "reader/forgiveness-salvation.html": {
    "title": "赦しと救いとは",
    "image": "assets/ogp/forgiveness-salvation.png",
-   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・病の根・罪の置き方・癒しの時。働きの名は、赦す",
+   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・健全な処理・病の根・罪の置き方・癒しの時。働きの名は、赦す",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3026,7 +3032,7 @@
   "reader/intelligence-structure.html": {
    "title": "知能とは",
    "image": "assets/ogp/intelligence-structure.png",
-   "alt": "「知能」のクラスの箱。性質の名は、いまの整理",
+   "alt": "「知能」のクラスの箱。性質の名は、いまの整理・推論に当たる所",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3238,7 +3244,7 @@
     },
     {
      "label": "今の答え",
-     "text": "まだ答えはありません。今は、三つのページを並べています。どこからでも読めます。"
+     "text": "三つは、同じ仕事を違う所から見たもの、と並べられそうです。判断力は、決めるときにもデザインするときにも働く力です。意思決定のやり方は、その力を使って、一つのことを決める手順です。いつもの手順では合わないことが続いたら、手順のほうを作り直します。それが、デザイン方法のデザイン方法です。"
     }
    ]
   },
@@ -4445,7 +4451,7 @@
   "reader/metadesign.html": {
    "title": "メタデザインとは",
    "image": "assets/ogp/metadesign.png",
-   "alt": "「メタデザイン」のクラスの箱。性質の名は、前提・育て方。働きの名は、デザインの進め方をデザインする",
+   "alt": "「メタデザイン」のクラスの箱。性質の名は、前提・育て方。働きの名は、メタデザインのフローをやる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5878,7 +5884,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ユングの英訳（1923 年・1928 年）では、シャドー（影）は、意識が見ていない側の心を指して使われています。ユングは、影を人の本性の一部と見て、説明して片づけると人格が形を失う、とも書きました。 成人の発達の研究では、クック＝グロイターが、影を抑え込むことを守りの一つに挙げる段階と、影を自分のものとして認め始める段階を書いています（2013 年）。"
+     "text": "ユングの英訳（1923 年・1928 年）では、シャドー（影）は、意識が見ていない側の心を指して使われています。ユングは、影を人の本性の一部と見て、説明して片づけると人格が形を失う、とも書きました。 成人の発達の研究では、クック＝グロイターが、影を抑え込むことを守りの一つに挙げる段階と、影を自分のものとして認め始める段階を書いています（2013 年）。 このサイトでは、シャドーを、創造の5段階の「波」、つまり場の揺らぎに当たるものとして使います。"
     },
     {
      "text": "見ている向き → 意識"
@@ -6361,7 +6367,7 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 309 枚のうち、ライブラリ〔標準・自作・外部〕は 174 枚、それをつなぐアダプタは 36 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 309 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 36 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ],
    "en": {
@@ -6377,7 +6383,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 309 public Japanese pages of pd, the project design part of this site: 174 are libraries [standard, self-made, external], 36 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 1. Whether the lines between the kinds are drawn rightly has not been checked yet."
+      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 309 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 36 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 1. Whether the lines between the kinds are drawn rightly has not been checked yet."
      }
     ]
    }
@@ -6911,7 +6917,7 @@
   "reader/thinking-dispositions.html": {
    "title": "能力とは：思考を動かす構えと体力",
    "image": "assets/ogp/thinking-dispositions.png",
-   "alt": "「思考を動かす構えと体力」のクラスの箱。性質の名は、定義・駆動源",
+   "alt": "「思考を動かす構えと体力」のクラスの箱。性質の名は、定義・考えの受け取り方に入り込むもの・駆動源",
    "w": 1200,
    "h": 630,
    "overview": [

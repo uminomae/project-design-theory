@@ -2,7 +2,7 @@
 // 並べ方は ../content/uml-overview.json（手で直す）。クラスと関連の線は page-relations.json（UML の印から自動で作る）。
 // views の一つが「並べ替える」ボタン一つになる。並べ方の計算は uml-overview-layout.js、三次元と点の形は uml-overview-parts.js の部品を使う。
 import { KINDS, KIND, load, el, svg, button, pageLink, shape, drawBall } from './uml-overview-parts.js';
-import { arrange, rows, settle, BOX } from './uml-overview-layout.js';
+import { arrange, rows, settle, limit, narrow, BOX } from './uml-overview-layout.js';
 
 const LINES = [['関連', 'rel', '関連（ページの UML の印）'], ['要る', 'need', '要る（試し。矢の先が、要るもの）'], ['助け', 'help', '助け（試し。矢の先が、助けるもの）']];
 const OPEN_AGAIN = 600; // 選んだ直後の続けた押しでは、ページを開かない（ミリ秒）
@@ -273,26 +273,49 @@ export function prepare() {
   return ready;
 }
 
+/* だれの見方で見るか。クラスの側の印（UML:caller）の名と、ボタンの字。空は全部 */
+const SIDES = [['プロジェクトデザイン', 'プロジェクトデザインから見る'], ['サイト', 'このサイトと AI 協働から見る'], ['', '両方を見る']];
+
 /** 並べ方のボタンと図の一組。画面に置いてから start を呼ぶ */
-function whole(base, d) {
+function whole(all, d) {
+  const marked = all.nodes.some((n) => n.from); // 印が一つも無いうちは、見方のボタンを出さない
+  let base = all, side = '';
   const root = el('div', 'pr is-ready'), stage = el('div', '');
   const buttons = d.views.map((v) => button('', v.button, () => open(v)));
-  let now = null;
+  let now = null, shown = null;
+  /** 見方を替える。使えない並べ方のボタンは押せなくし、いまの並べ方が使えなければ、使えるものへ移る */
+  function face(key) {
+    side = key;
+    base = limit(all, side);
+    d.views.forEach((v, i) => { buttons[i].disabled = !narrow(v, base); });
+    faces.forEach((b, i) => b.setAttribute('aria-pressed', SIDES[i][0] === side));
+  }
+  const usable = (v) => (v && narrow(v, base) ? v : d.views.find((x) => narrow(x, base)));
+  const faces = SIDES.map(([key, text]) => button('', text, () => { face(key); open(usable(shown)); }));
   function open(v, first) {
     d.views.forEach((x, i) => buttons[i].setAttribute('aria-pressed', x === v));
-    const next = build(v, base, first ?? now?.chosen(), now?.three);
+    const next = build(narrow(v, base), base, first ?? now?.chosen(), now?.three);
+    shown = v;
     now?.leave(); // 前の図が見ていたキーを放す
     stage.replaceChildren(next);
     now = next;
     next.start();
-    const b = buttons[d.views.indexOf(v)];
-    group.scrollLeft = b.offsetLeft - group.offsetLeft - 24; // 狭い画面では横に送る列なので、選んだボタンを見える所へ
+    [[group, buttons[d.views.indexOf(v)]], [who, faces[SIDES.findIndex(([key]) => key === side)]]].forEach(([row, b]) => { row.scrollLeft = b.offsetLeft - row.offsetLeft - 24; }); // 狭い画面では横に送る列なので、選んだボタンを見える所へ
   }
   const group = el('div', 'pr-tools uo-views', ...buttons);
   group.setAttribute('role', 'group');
   group.setAttribute('aria-label', '並べ方');
-  root.append(group, stage);
-  return { root, leave: () => now?.leave(), start: (id, first) => open(d.views.find((v) => v.id === id) || d.views[0], first || '') };
+  const who = el('div', 'pr-tools uo-views', ...faces);
+  who.setAttribute('role', 'group');
+  who.setAttribute('aria-label', 'だれの見方で見るか');
+  root.append(...(marked ? [who] : []), group, stage);
+  /* from は、始めの見方。無ければプロジェクトデザインから。選んだ言葉がその見方に無いときも、全部を見せる */
+  const start = (id, first, from) => {
+    face(!marked ? '' : SIDES.some(([key]) => key === from) ? from : SIDES[0][0]);
+    if (first && !base.nodes.some((n) => n.name === first)) face('');
+    open(usable(d.views.find((v) => v.id === id) || d.views[0]), first || '');
+  };
+  return { root, leave: () => now?.leave(), start };
 }
 
 /** 図だけのページ：静的な一覧を、図に置き換える */
@@ -300,7 +323,7 @@ async function mountPage(place) {
   const [base, d] = await prepare();
   const ask = new URLSearchParams(location.search), fig = whole(base, d);
   place.replaceWith(fig.root);
-  fig.start(ask.get('view'), ask.get('select'));
+  fig.start(ask.get('view'), ask.get('select'), ask.get('from'));
 }
 
 let dialog = null, opener = null;
