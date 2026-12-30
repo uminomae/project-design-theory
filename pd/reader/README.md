@@ -375,7 +375,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 
 ## このページが何で、どう育てるか
 
-`three-and-seven.html` は **可除代数‑意識/組織仮説の万人向け公開解説ページ**（North Star）。
+`three-and-seven.html` は **可除代数‑組織仮説の万人向け公開解説ページ**（North Star）。
 ゴール・骨格・執筆ルール・検証プロセス・残タスクの正本は
 **[`knowledge/research/two-axis-closure/README.md`](../knowledge/research/two-axis-closure/README.md)**（着工前に必読）。
 

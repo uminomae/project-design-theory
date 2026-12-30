@@ -91,14 +91,14 @@
 | `blind-men-elephant.html` | 群盲象を評すとは | 1.017 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+1） | - |
 | `boundary-objects-ai.html` | 境界物の論を、AI と働く場につなぐ | 1.021 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+2） | 42 行 |
 | `boundary-objects.html` | 境界物とは | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.021（+3） | - |
-| `breath-filter.html` | 聞こえていなかった呼吸の音 | 1.036 | = | 随時更新中（ベータ版） | × | 1.011・12-02（+25） | 1.011→1.035・12-21（+1） | - | - | - | - |
+| `breath-filter.html` | 聞こえていなかった呼吸の音 | 1.037 | 1.036 | 随時更新中（ベータ版） | × | 1.011・12-02（+26） | 1.011→1.035・12-21（+2） | - | - | - | - |
 | `business-design-syllabus.html` | Love駆動開発を、事業構想の授業につなぐ | 1.076 | = | 工事中 | × | 1.027・12-04（+49） | 1.027→1.041・12-14（+35） | - | - | 12-29・1.076 | - |
 | `c4-model.html` | C4 モデルとは | 1.042 | = | 工事中 | × | - | - | - | - | 12-29・1.034（+8） | 6 行 |
 | `capacity-after-ai.html` | AI の時代に、差になるスキルは何か | 1.055 | = | 工事中 | × | 1.009・12-02（+46） | - | - | - | - | - |
 | `cognitive-abilities.html` | 頭脳の能力の目次 | 1.053 | = | 工事中 | × | 1.046・12-25（+7） | - | - | - | 12-29・1.051（+2） | 1 行 |
 | `cognitive-surrender.html` | 認知の降伏とは | 1.051 | = | 工事中 | × | 1.010・12-13（+41） | - | - | - | 12-29・1.042（+9） | - |
 | `compassion.html` | 慈悲とは | 1.026 | = | 工事中 | × | - | - | - | - | 12-29・1.023（+3） | 14 行 |
-| `competency-frameworks.html` | 公的な能力の枠組みで測った、このサイトの範囲 | 1.100 | = | 工事中 | × | 1.085・12-25（+15） | - | - | - | - | - |
+| `competency-frameworks.html` | 公的な能力の枠組みで測った、このサイトの範囲 | 1.101 | 1.100 | 工事中 | × | 1.085・12-25（+16） | - | - | - | - | - |
 | `complex-plane.html` | 複素平面の目次 | 1.067 | = | 工事中 | × | 1.061・12-25（+6） | 1.026→1.037・12-14（+30） | - | - | 12-29・1.067 | - |
 | `comprehension-debt-term.html` | 理解負債とは | 1.077 | = | 工事中 | × | 1.058・12-25（+19） | - | - | - | 12-29・1.070（+7） | 36 行 |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.286 | = | 工事中 | × | 1.014・12-02（+272） | - | 1.263・12-23（+23） | - | 12-30・1.278（+8） | - |
@@ -155,7 +155,7 @@
 | `guide-icb4.html` | ICB4 から引く、このサイトの目次 — IPMA の能力の要素ごとに、読むページを並べる | 1.005 | = | 工事中 | × | - | - | - | - | 12-29・1.005 | - |
 | `guide-pm2.html` | PM² から引く、このサイトの目次 — 欧州委員会の PM² 概要の節ごとに、読むページを並べる | 1.005 | = | 工事中 | × | - | - | - | - | 12-29・1.005 | - |
 | `guide-praxis.html` | Praxis Framework から引く、このサイトの目次 — 人に関わる項目ごとに、読むページを並べる | 1.005 | = | 工事中 | × | - | - | - | - | 12-29・1.005 | - |
-| `guides-mind.html` | プロジェクトのガイドは、心の側をどこまで書いているか | 1.003 | = | 工事中 | × | - | - | - | - | - | - |
+| `guides-mind.html` | プロジェクトのガイドは、心の側をどこまで書いているか | 1.004 | 1.003 | 工事中 | × | - | - | - | - | - | - |
 | `heart-sutra.html` | 般若心経とは | 1.047 | = | 工事中 | × | 1.006・12-14（+41） | - | - | - | 12-29・1.039（+8） | 7 行 |
 | `holding-guide.html` | 抱持の目次 | 1.003 | 1.002 | 工事中 | × | - | - | - | - | - | - |
 | `holding-names.html` | 抱持を、「〇〇の抱持」につなぐ | 1.003 | = | 工事中 | × | - | - | - | - | - | - |
@@ -175,7 +175,7 @@
 | `intrinsic-motivation.html` | 内発的動機とは | 1.076 | = | 工事中 | × | 1.064・12-23（+12） | 1.016→1.053・12-21（+23） | - | - | 12-29・1.073（+3） | 26 行 |
 | `judgment-ai-era.html` | AI 時代の判断力 | 1.002 | = | 工事中 | × | - | - | - | - | - | - |
 | `judgment.html` | 判断力とは | 1.010 | = | 工事中 | × | - | - | - | - | - | - |
-| `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.028 | = | 工事中 | × | 1.004・12-02（+24） | 1.004→1.027・12-21（+1） | - | - | - | - |
+| `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.029 | 1.028 | 工事中 | × | 1.004・12-02（+25） | 1.004→1.027・12-21（+2） | - | - | - | - |
 | `julia-potential.html` | 起業家の漸化式と、ジュリア集合 | 1.228 | = | 工事中 | × | 1.177・12-14（+51） | - | - | - | 12-29・1.219（+9） | 97 行 |
 | `julia-set.html` | ジュリア集合とは | 1.028 | = | 工事中 | × | 1.014・12-25（+14） | - | - | - | 12-29・1.023（+5） | 15 行 |
 | `just-feeling.html` | ただ感じるとは | 1.019 | = | 工事中 | × | - | - | - | - | 12-29・1.014（+5） | - |
@@ -204,12 +204,12 @@
 | `love-history.html` | Love とは | 1.070 | = | 工事中 | × | 1.056・12-25（+14） | - | - | - | 12-30・1.068（+2） | - |
 | `man.html` | 数学の関数を、man の書き方につなぐ | 1.047 | = | 工事中 | × | 1.009・12-04（+38） | 1.009→1.037・12-21（+10） | - | - | 12-29・1.045（+2） | 2 行 |
 | `management-drivers.html` | 経営学の考え方は、どこまで効くか | 1.042 | = | 工事中 | × | 1.012・12-04（+30） | 1.012→1.036・12-21（+6） | - | - | 12-29・1.042 | 3 行 |
-| `material-checklist.html` | 教材としての評価チェックシート | 1.030 | = | 工事中 | × | 1.003・12-04（+27） | 1.003→1.025・12-21（+5） | - | - | - | - |
+| `material-checklist.html` | 教材としての評価チェックシート | 1.031 | 1.030 | 工事中 | × | 1.003・12-04（+28） | 1.003→1.025・12-21（+6） | - | - | - | - |
 | `meeting.html` | 会議とは | 1.024 | = | 工事中 | × | - | - | - | - | 12-30・1.019（+5） | 1 行 |
 | `metacognition.html` | メタ認知とは | 1.066 | = | 随時更新中（ベータ版） | × | 1.010・12-03（+56） | 1.010→1.041・12-21（+25） | - | 11-22・1.004（+62） | - | - |
-| `method-conditions.html` | プロジェクト手法の適用条件 | 1.039 | = | 工事中 | × | 1.014・12-10（+25） | 1.014→1.035・12-21（+4） | - | - | - | ○ |
+| `method-conditions.html` | プロジェクト手法の適用条件 | 1.040 | 1.039 | 工事中 | × | 1.014・12-10（+26） | 1.014→1.035・12-21（+5） | - | - | - | 3 行 |
 | `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.052 | = | 工事中 | × | 1.008・12-10（+44） | 1.008→1.035・12-21（+17） | - | - | 12-29・1.050（+2） | 12 行 |
-| `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.027 | = | 工事中 | × | 1.003・12-10（+24） | 1.003→1.026・12-21（+1） | - | - | - | - |
+| `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.028 | 1.027 | 工事中 | × | 1.003・12-10（+25） | 1.003→1.026・12-21（+2） | - | - | - | - |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.062 | = | 工事中 | × | 1.023・12-12（+39） | 1.023→1.047・12-21（+15） | - | - | 12-30・1.056（+6） | 19 行 |
 | `middle-voice.html` | 中動とは | 1.046 | = | 工事中 | × | 1.018・12-13（+28） | - | - | 12-01・1.006（+40） | 12-29・1.041（+5） | - |
 | `mind-in-thinking.html` | 思考は心理の影響を受けるのか | 1.033 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+4） | - |
@@ -219,9 +219,9 @@
 | `negative-capability.html` | ネガティブ・ケイパビリティとは | 1.050 | = | 工事中 | × | 1.002・12-03（+48） | 1.002→1.033・12-21（+17） | - | - | 12-30・1.045（+5） | 10 行 |
 | `negotiation.html` | 交渉とは | 1.021 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+2） | - |
 | `nemawashi.html` | 根回しとは | 1.022 | = | 工事中 | × | - | - | - | - | 12-29・1.018（+4） | 1 行 |
-| `ninja-mind.html` | 忍術の伝書に書かれた、心の持ち方 | 1.025 | = | 工事中 | × | 1.007・12-14（+18） | - | - | - | - | ○ |
-| `no-road-ahead.html` | 時間とは：時間の向き - 僕の前に道はない | 1.064 | = | 工事中 | × | 1.021・12-04（+43） | 1.021→1.031・12-14（+33） | - | - | - | 1 行 |
-| `nonaka-complement-hs.html` | やさしく読む 野中の知識創造 | 1.036 | = | 工事中 | × | 1.005・12-03（+31） | 1.005→1.033・12-21（+3） | - | - | - | - |
+| `ninja-mind.html` | 忍術の伝書に書かれた、心の持ち方 | 1.026 | 1.025 | 工事中 | × | 1.007・12-14（+19） | - | - | - | - | 10 行 |
+| `no-road-ahead.html` | 時間とは：時間の向き - 僕の前に道はない | 1.065 | 1.064 | 工事中 | × | 1.021・12-04（+44） | 1.021→1.031・12-14（+34） | - | - | - | 5 行 |
+| `nonaka-complement-hs.html` | やさしく読む 野中の知識創造 | 1.037 | 1.036 | 工事中 | × | 1.005・12-03（+32） | 1.005→1.033・12-21（+4） | - | - | - | - |
 | `nonaka-complement.html` | 野中郁次郎の理想を目指すとき、どこに気をつけるか | 1.080 | = | 工事中 | × | 1.023・12-03（+57） | 1.023→1.039・12-14（+41） | - | - | 12-30・1.077（+3） | 59 行 |
 | `nondual.html` | 不二（非二元）とは | 1.079 | = | 工事中 | × | 1.062・12-25（+17） | - | - | - | 12-29・1.075（+4） | - |
 | `orthogonal-axis-tools.html` | 直交する軸とは | 1.048 | = | 工事中 | × | 1.005・12-01（+43） | 1.035→1.036・12-22（+12） | - | - | 12-29・1.044（+4） | - |
@@ -243,7 +243,7 @@
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルにつなぐ | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+2） | 3 行 |
 | `psychological-safety.html` | 心理的安全性とは | 1.092 | = | 随時更新中（ベータ版） | × | 1.077・12-23（+15） | 1.028→1.060・12-21（+32） | - | 11-14 | - | 4 行 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.048 | = | 工事中 | × | 1.004・12-03（+44） | - | - | - | 12-28・1.043（+5） | - |
-| `quantum-field-theory.html` | 場の量子論とは | 1.024 | = | 工事中 | × | - | - | - | - | - | 1 行 |
+| `quantum-field-theory.html` | 場の量子論とは | 1.025 | 1.024 | 工事中 | × | - | - | - | - | - | 9 行 |
 | `reasoning.html` | 推論とは | 1.069 | = | 工事中 | × | 1.020・12-02（+49） | 1.020→1.050・12-21（+19） | - | - | 12-29・1.066（+3） | - |
 | `requirements-definition.html` | 要件定義とは | 1.019 | = | 工事中 | × | - | - | - | - | 12-29・1.014（+5） | - |
 | `requirements-help.html` | 要件定義の標準を、このサイトにつなぐ | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.014 | - |
@@ -276,7 +276,7 @@
 | `site-evaluation.html` | サイトの評価の目次 | 1.043 | = | 工事中 | × | 1.037・12-25（+6） | - | - | - | 12-29・1.043 | - |
 | `site-game-world.html` | このサイトを、ゲームワールドモデルにつなぐ | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+2） | 2 行 |
 | `site-grimoire.html` | このサイトを、魔導書につなぐ | 1.048 | = | 工事中 | × | - | - | - | - | 12-29・1.047（+1） | ○ |
-| `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.017 | = | 工事中 | × | - | - | - | - | - | - |
+| `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.018 | 1.017 | 工事中 | × | - | - | - | - | - | - |
 | `site-history.html` | このサイトの歩み：一つにまとめてからの一か月 | 1.020 | = | 工事中 | × | - | - | - | - | - | - |
 | `site-knowledge-type.html` | ナレッジタイプ：ページをコードの部品にたとえる | 1.035 | = | 工事中 | × | - | - | - | - | 12-29・1.033（+2） | ○ |
 | `site-multiview.html` | このサイトを、四つの設計の描き方につなぐ | 1.022 | = | 工事中 | × | - | - | - | - | 12-29・1.021（+1） | ○ |
@@ -285,7 +285,7 @@
 | `society-stages.html` | 自我の発達段階とは：人類や社会に、発達段階はあるのか | 1.041 | = | 工事中 | × | 1.006・12-05（+35） | 1.006→1.033・12-21（+8） | - | - | 12-29・1.038（+3） | - |
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.049 | = | 工事中 | × | 1.003・12-02（+46） | 1.003→1.034・12-21（+15） | - | - | 12-29・1.044（+5） | - |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像につなぐ | 1.060 | = | 工事中 | × | 1.030・12-14（+30） | - | - | - | 12-29・1.058（+2） | 2 行 |
-| `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.042 | = | 工事中 | × | 1.011・12-04（+31） | 1.011→1.037・12-21（+5） | - | - | - | ○ |
+| `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.043 | 1.042 | 工事中 | × | 1.011・12-04（+32） | 1.011→1.037・12-21（+6） | - | - | - | 4 行 |
 | `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.004 | - | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.017 | 1.009 | 工事中 | × | - | - | - | - | 12-29・1.009（+8） | - |
 | `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.042 | 1.032 | 工事中 | × | - | - | - | - | - | 1 行 |
@@ -300,10 +300,10 @@
 | `theory-frame.html` | プロジェクトデザインの枠 | 1.016 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+4） | 2 行 |
 | `thinking-dispositions.html` | 能力とは：思考を動かす構えと体力 | 1.046 | = | 工事中 | × | 1.004・12-02（+42） | 1.004→1.034・12-21（+12） | - | - | 12-29・1.042（+4） | - |
 | `thinking.html` | 思考とは | 1.093 | = | 工事中 | × | 1.072・12-21（+21） | - | - | - | 12-29・1.087（+6） | 58 行 |
-| `three-and-seven.html` | なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | 1.060 | = | 工事中 | × | 1.019・12-01（+41） | 1.019→1.033・12-14（+27） | - | - | - | 3 行 |
+| `three-and-seven.html` | なぜ 3 と 7 だけが特別なのか — 可除代数‑組織仮説（読み物） | 1.061 | 1.060 | 工事中 | × | 1.019・12-01（+42） | 1.019→1.033・12-14（+28） | - | - | - | 39 行 |
 | `three-axes.html` | 三つの軸で照らすとは | 1.034 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+5） | 12 行 |
 | `time.html` | 時間とは | 1.030 | = | 工事中 | × | - | - | - | - | 12-29・1.025（+5） | 11 行 |
-| `to-james.html` | ジェームズに辿り着くまで | 1.045 | = | 随時更新中（ベータ版） | × | 1.015・12-02（+30） | 1.015→1.026・12-14（+19） | - | - | - | - |
+| `to-james.html` | ジェームズに辿り着くまで | 1.046 | 1.045 | 随時更新中（ベータ版） | × | 1.015・12-02（+31） | 1.015→1.026・12-14（+20） | - | - | - | - |
 | `trust-interpersonal.html` | 信頼を、人間関係のスキルにつなぐ | 1.013 | = | 工事中 | × | - | - | - | - | 12-29・1.011（+2） | 1 行 |
 | `trust.html` | 信頼とは | 1.080 | = | 工事中 | × | 1.039・12-21（+41） | - | - | - | 12-30・1.074（+6） | 87 行 |
 | `uml-overview.html` | UML 全体図 - 目次 | 1.009 | = | 工事中 | × | - | - | - | - | 12-29・1.009 | - |
@@ -313,46 +313,46 @@
 | `unsupported-ability-models.html` | 能力とは：広く知られたが、測定で残らなかった分け方 | 1.040 | = | 工事中 | × | 1.002・12-02（+38） | 1.002→1.026・12-21（+14） | - | - | 12-29・1.037（+3） | - |
 | `value.html` | 価値とは | 1.025 | = | 工事中 | × | - | - | - | - | 12-29・1.021（+4） | 6 行 |
 | `via-vulnerability.html` | 脆弱性から、全体を知る | 1.051 | = | 工事中 | × | 1.037・12-25（+14） | - | - | - | 12-29・1.043（+8） | 6 行 |
-| `vulnerability-questions.html` | 脆弱性を見つめる問いと、使う先 | 1.014 | = | 工事中 | × | - | - | - | - | - | ○ |
+| `vulnerability-questions.html` | 脆弱性を見つめる問いと、使う先 | 1.015 | 1.014 | 工事中 | × | - | - | - | - | - | 4 行 |
 | `vulnerability.html` | 脆弱性とは | 1.025 | = | 工事中 | × | - | - | - | - | 12-29・1.021（+4） | 5 行 |
 | `what-is-service-design-12.html` | サービス設計12箇条とは | 1.017 | = | 工事中 | × | - | - | - | - | 12-29・1.013（+4） | - |
 | `what-to-use-when.html` | 困りごとから引く目次 — やり方と見方のページを、場面ごとに並べる | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.014 | - |
 | `witness-and-code.html` | 自己を、計算機科学の言葉につなぐ | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+2） | 8 行 |
 | `witness.html` | 目撃者とは | 1.038 | = | 工事中 | × | - | - | - | - | - | - |
-| `zen-circle-hs.html` | 禅の円を、高校の数学で読む | 1.054 | = | 工事中 | × | 1.020・12-01（+34） | 1.020→1.032・12-14（+22） | - | - | - | - |
+| `zen-circle-hs.html` | 禅の円を、高校の数学で読む | 1.055 | 1.054 | 工事中 | × | 1.020・12-01（+35） | 1.020→1.032・12-14（+23） | - | - | - | - |
 
 ## 原典の訳
 
 | ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO | 形式 | 英語 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `buckle-history-of-civilization-ja.html` | バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `carus-onslaught-on-necessity-ja.html` | ケーラス「パース氏の必然論への猛攻」を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `clausius-art-der-bewegung-ja.html` | クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
+| `buckle-history-of-civilization-ja.html` | バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
+| `carus-onslaught-on-necessity-ja.html` | ケーラス「パース氏の必然論への猛攻」を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
+| `clausius-art-der-bewegung-ja.html` | クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
 | `clausius-bewegende-kraft-der-warme-ja.html` | クラウジウス「熱の動力について」（1850）を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `darwin-historical-sketch-ja.html` | ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
-| `darwin-wallace-1858-ja.html` | ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `draper-intellectual-development-ja.html` | ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
+| `darwin-historical-sketch-ja.html` | ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む | 1.031 | 1.030 | 随時更新中（ベータ版） | × | 1.009・12-14（+22） | - | - | - | - | - |
+| `darwin-wallace-1858-ja.html` | ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
+| `draper-intellectual-development-ja.html` | ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
 | `hamilton-philosophy-of-the-unconditioned-ja.html` | ハミルトン「無条件者の哲学について」（1829）を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
 | `helmholtz-erhaltung-der-kraft-ja.html` | ヘルムホルツ『力の保存について』（1847）を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `herapath-mathematical-physics-ja.html` | ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.010・12-14（+21） | - | - | - | - | - |
+| `herapath-mathematical-physics-ja.html` | ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む | 1.032 | 1.031 | 随時更新中（ベータ版） | × | 1.010・12-14（+22） | - | - | - | - | - |
 | `herschel-quetelet-probabilities-ja.html` | ハーシェル「ケトレーの確率論」（1850）を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.011・12-14（+21） | - | - | - | - | - |
 | `james-substance-and-shadow-ja.html` | ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `kolliker-darwinsche-schopfungstheorie-ja.html` | ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.010・12-14（+20） | - | - | - | - | - |
-| `kronig-theorie-der-gase-ja.html` | クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.012・12-14（+20） | - | - | - | - | - |
-| `mandeville-grumbling-hive-ja.html` | マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.010・12-14（+21） | - | - | - | - | - |
-| `mansel-limits-of-religious-thought-ja.html` | マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.010・12-14（+20） | - | - | - | - | - |
-| `maxwell-dynamical-theory-of-gases-ja.html` | マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `mill-examination-of-hamilton-ja.html` | ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
-| `naegeli-abstammungslehre-ja.html` | ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `newcomb-political-economy-ja.html` | ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+20） | - | - | - | - | - |
-| `peirce-evolutionary-love-ja.html` | パース「進化的な愛」を、日本語で読む | 1.061 | = | 随時更新中（ベータ版） | × | 1.039・12-14（+22） | - | - | - | - | - |
-| `peirce-glassy-essence-ja.html` | パース「人間のガラスのような本質」を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
-| `peirce-law-of-mind-ja.html` | パース「心の法則」を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.011・12-14（+21） | - | - | - | - | - |
+| `kolliker-darwinsche-schopfungstheorie-ja.html` | ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む | 1.031 | 1.030 | 随時更新中（ベータ版） | × | 1.010・12-14（+21） | - | - | - | - | - |
+| `kronig-theorie-der-gase-ja.html` | クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む | 1.033 | 1.032 | 随時更新中（ベータ版） | × | 1.012・12-14（+21） | - | - | - | - | - |
+| `mandeville-grumbling-hive-ja.html` | マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む | 1.032 | 1.031 | 随時更新中（ベータ版） | × | 1.010・12-14（+22） | - | - | - | - | - |
+| `mansel-limits-of-religious-thought-ja.html` | マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む | 1.031 | 1.030 | 随時更新中（ベータ版） | × | 1.010・12-14（+21） | - | - | - | - | - |
+| `maxwell-dynamical-theory-of-gases-ja.html` | マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
+| `mill-examination-of-hamilton-ja.html` | ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む | 1.031 | 1.030 | 随時更新中（ベータ版） | × | 1.009・12-14（+22） | - | - | - | - | - |
+| `naegeli-abstammungslehre-ja.html` | ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
+| `newcomb-political-economy-ja.html` | ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
+| `peirce-evolutionary-love-ja.html` | パース「進化的な愛」を、日本語で読む | 1.062 | 1.061 | 随時更新中（ベータ版） | × | 1.039・12-14（+23） | - | - | - | - | - |
+| `peirce-glassy-essence-ja.html` | パース「人間のガラスのような本質」を、日本語で読む | 1.031 | 1.030 | 随時更新中（ベータ版） | × | 1.009・12-14（+22） | - | - | - | - | - |
+| `peirce-law-of-mind-ja.html` | パース「心の法則」を、日本語で読む | 1.033 | 1.032 | 随時更新中（ベータ版） | × | 1.011・12-14（+22） | - | - | - | - | - |
 | `quetelet-lettres-probabilites-ja.html` | ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.009・12-14（+21） | - | - | - | - | - |
 | `rankine-mechanical-action-of-heat-ja.html` | ランキン「熱の力学的作用について」（1850）を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.010・12-14（+22） | - | - | - | - | - |
 | `thomson-heat-ja.html` | トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.028・12-21（+4） | - | - | - | - | - |
-| `weismann-significance-of-sexual-reproduction-ja.html` | ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む | 1.033 | = | 随時更新中（ベータ版） | × | 1.012・12-14（+21） | - | - | - | - | - |
-| `william-james-self-ja.html` | ウィリアム・ジェームズの「I と Me」を、原典で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.008・12-14（+22） | - | - | - | - | - |
+| `weismann-significance-of-sexual-reproduction-ja.html` | ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む | 1.034 | 1.033 | 随時更新中（ベータ版） | × | 1.012・12-14（+22） | - | - | - | - | - |
+| `william-james-self-ja.html` | ウィリアム・ジェームズの「I と Me」を、原典で読む | 1.031 | 1.030 | 随時更新中（ベータ版） | × | 1.008・12-14（+23） | - | - | - | - | - |
 
 ## 英語版
 
@@ -438,14 +438,14 @@
 | `meeting-en.html` | What Is a Meeting? | = | Under construction | × | - | - | 1.020 | 1 行 |
 | `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | = | Updated over time (beta) | × | - | - | 1.015 | 25 行 |
 | `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | = | Updated over time (beta) | × | - | - | 1.010 | 1 行 |
-| `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | ○ |
+| `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | 3 行 |
 | `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 12 行 |
 | `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | = | Under construction | × | - | - | 1.056 | 19 行 |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.042 | 63 行 |
 | `negative-capability-en.html` | What Is Negative Capability? | = | Under construction | × | - | - | 1.042 | 10 行 |
 | `nemawashi-en.html` | What Is Nemawashi? | = | Under construction | × | - | - | 1.018 | 1 行 |
-| `ninja-mind-en.html` | How to Hold One's Mind, as Written in the Books of the Ninja Arts | = | Under construction | × | - | - | 1.025 | ○ |
-| `no-road-ahead-en.html` | What Is Time?: The Direction of Time — There Is No Road Ahead of Me | = | Under construction | × | - | - | 1.060 | 1 行 |
+| `ninja-mind-en.html` | How to Hold One's Mind, as Written in the Books of the Ninja Arts | = | Under construction | × | - | - | 1.025 | 10 行 |
+| `no-road-ahead-en.html` | What Is Time?: The Direction of Time — There Is No Road Ahead of Me | = | Under construction | × | - | - | 1.060 | 5 行 |
 | `nonaka-complement-en.html` | Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For | = | Under construction | × | - | - | 1.077 | 59 行 |
 | `peirce-love-abduction-en.html` | Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love | = | Under construction | × | - | - | 1.075 | 40 行 |
 | `project-word-misreadings-en.html` | Where Do Project Words Get Misread? | = | Updated over time (beta) | × | - | - | 1.009 | 2 行 |
@@ -457,7 +457,7 @@
 | `psyche-effectuation-en.html` | The Fine-Grained Knowledge It Takes to Put Effectuation into Practice | = | Updated over time (beta) | × | - | - | 1.088 | 11 行 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 | - | 1.082 | 4 行 |
 | `psychological-safety-interpersonal-en.html` | Reading Psychological Safety Through the Four Stages of Interpersonal Skills | = | Under construction | × | - | - | 1.012 | 3 行 |
-| `quantum-field-theory-en.html` | What Is Quantum Field Theory? | = | Under construction | × | - | - | 1.017 | 1 行 |
+| `quantum-field-theory-en.html` | What Is Quantum Field Theory? | = | Under construction | × | - | - | 1.017 | 9 行 |
 | `reading-directions-en.html` | Notes from Claude to LLMs | = | Updated over time (beta) | × | - | - | 1.084 | 1 行 |
 | `rotation-multiplication-en.html` | What Is the Multiplication of Rotations? | = | Under construction | × | - | - | 1.040 | 27 行 |
 | `saintification-en.html` | Saintification: Words That Kept Only Their Good Meaning | = | Updated over time (beta) | × | - | - | 1.014 | ○ |
@@ -475,7 +475,7 @@
 | `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.069 | 4 行 |
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
-| `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | ○ |
+| `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
 | `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | ≠ | Under construction | × | - | - | 1.040 | 1 行 |
 | `structural-similarity-en.html` | What Is Structural Similarity? | = | Under construction | × | - | - | 1.016 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.007 | 17 行 |
@@ -485,7 +485,7 @@
 | `talent-management-en.html` | Talent Management, and the Readers of This Site | = | Under construction | × | - | - | 1.029 | 2 行 |
 | `theory-frame-en.html` | The Frame of Project Design | = | Under construction | × | - | - | 1.013 | 2 行 |
 | `thinking-en.html` | What Is Thinking? | = | Under construction | × | - | - | 1.087 | 58 行 |
-| `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | = | Under construction | × | - | - | 1.056 | 3 行 |
+| `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | = | Under construction | × | - | - | 1.056 | 39 行 |
 | `three-axes-en.html` | What Is Illuminating with Three Axes? | = | Under construction | × | - | - | 1.028 | 12 行 |
 | `time-en.html` | What Is Time? | = | Under construction | × | - | - | 1.024 | 11 行 |
 | `trust-en.html` | What Is Trust | ≠ | Under construction | × | - | - | 1.074 | 87 行 |
@@ -497,7 +497,7 @@
 | `via-vulnerability-en.html` | Knowing the Whole from Its Vulnerabilities | = | Under construction | × | - | - | 1.043 | 6 行 |
 | `vibe-to-code-en.html` | pjdhiro's Way, Set Beside Vibe to Code | = | Updated over time (beta) | × | - | - | 1.044 | 10 行 |
 | `vulnerability-en.html` | What Is Vulnerability | = | Under construction | × | - | - | 1.018 | 5 行 |
-| `vulnerability-questions-en.html` | Questions for Looking at Vulnerability, and Where to Use Them | = | Under construction | × | - | - | 1.014 | ○ |
+| `vulnerability-questions-en.html` | Questions for Looking at Vulnerability, and Where to Use Them | = | Under construction | × | - | - | 1.014 | 4 行 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | = | Updated over time (beta) | ○ | 12-28 | - | 1.003 | 220 行 |
 | `what-is-interpersonal-skills-en.html` | What Are Interpersonal Skills? | = | Updated over time (beta) | × | - | - | 1.040 | 21 行 |
 | `witness-and-code-en.html` | Connecting the Self to the Language of Computer Science | = | Under construction | × | - | - | 1.016 | 8 行 |

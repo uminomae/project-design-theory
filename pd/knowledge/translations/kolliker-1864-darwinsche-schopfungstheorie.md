@@ -1,7 +1,7 @@
 # Ueber die Darwin'sche Schöpfungstheorie（1864）— 原文（独語）と日本語訳
 
 - 原典：A. Kölliker, "Ueber die Darwin'sche Schöpfungstheorie. Ein am 13. Febr. 1864 in der phys. med. Gesellschaft von Würzburg gehaltener Vortrag", *Zeitschrift für wissenschaftliche Zoologie* 14 (1864), pp.174–186。著者はスイス生まれの解剖学者・発生学者（Albert Kölliker・1817–1905）で、ヴュルツブルク大学の解剖学と生理学の教授。同じ年に Leipzig の W. Engelmann から別刷り（「Abdruck aus der Zeitschrift für wissenschaftliche Zoologie XIV. Band」）が出た。
-- 訳した範囲：全文（題・本文 62 段・脚注 3）。パースが「進化的な愛」（1893）の ¶21 で「Kölliker makes one form generate another after a certain maturation has been accomplished」と書く。
+- 訳した範囲：全文（題を含めて 62 段・脚注 3）。パースが「進化的な愛」（1893）の ¶21 で「Kölliker makes one form generate another after a certain maturation has been accomplished」と書く。
 - 原文：誌面の走査（[Internet Archive `zeitschriftfurwi1418unse`](https://archive.org/details/zeitschriftfurwi1418unse)。Natural History Museum Library, London の本。パブリックドメイン）に合わせた（2026-11-18・#175）。文字起こしが無いので、IA の OCR を下敷きに、読む役（Claude のサブエージェント）が全 13 頁の画像と照らして起こした。頁と画像の対応は p = n − 25（p.174 が `page/n199`、p.186 が `n211`。`n213` は折り込みの図版が重なった p.186 の撮り直し）。OCR の崩れと、頁の左端の欠け（p.175・177・179・181・183・185）は画像から起こした。
 - 別刷り（[Internet Archive `berdiedarwinsch00klgoog`](https://archive.org/details/berdiedarwinsch00klgoog)。p = n − 5）とも照らした。組みは同じでなく、字の違い（beachtenswerth／beachtungswerth、uud／und、Entwickelung／Entwicklung、Punct／Punkt、Sind die／Sind sie、rohen／rothen）は、二つの OCR を語ごとに突き合わせて拾い、両方の画像で確かめ、その段の訳注に書いた。一行ずつ全部を照らしたのではないので、拾いきれていない違いがありうる。原文は誌面に合わせた。
 - 直したのは次のとおり。綴りは誌面のとおり（Thier・Punct・ss など当時の綴り）。誌面の誤植（p.176 の uud）は直さずに置き、訳注に書いた。字間を空けた強調（隔字体）は `*…*` で示した。人名などの斜体には印を付けていない。誌面の脚注は頁ごとに 1) から振られているので、通しの注1〜注3 にした。p.178 と p.183 の終わりの区切りの横線は、次の段の訳注に書いた。
@@ -23,7 +23,7 @@
 > Nicht leicht hat im Gebiete der Naturwissenschaften in neuerer Zeit ein Werk mehr Aufsehen gemacht als Darwin's Buch »On the origin of species, London 1860« und wurde von allen Seiten das Grossartige der Leistungen dieses Forschers anerkannt und der Werth seiner Untersuchungen als ein bleibender bezeichnet. — Die bisherigen Aeusserungen über Darwin's Arbeit, die übrigens meist als mehr weniger aphoristische zu bezeichnen sind, haben nun aber noch keineswegs zu einer Einigung der Ansichten geführt und ist es daher wohl nichts weniger als überflüssig, eine sorgfältige Prüfung derselben vorzunehmen. Sollte auch bei einer solchen Untersuchung, wie es bei der Schwierigkeit des Gegenstandes mehr als wahrscheinlich ist, das Wahre noch nicht herauskommen, so wird dieselbe doch gewiss, wenn sie nur unbefangen angestellt wird, den Zwiespalt der Ansichten läutern helfen und der richtigen Erkenntniss näher führen.
 
 自然科学の領域で近ごろ、ダーウィンの本『種の起源』（On the origin of species, London 1860）ほど評判を呼んだ著作はそうそう無く、この研究者の業績の壮大さはあらゆる方面から認められ、その研究の価値は永く残るものと評された。—— ところが、ダーウィンの仕事についてのこれまでの発言は、そもそも多かれ少なかれ断片的なものと言うべきものが大半であるが、見解の一致にはまだまったく至っていない。それゆえ、それを念入りに吟味することは、決して余計なことではないだろう。そのような検討によっても、事柄の難しさからしてきわめてありそうなことだが、真なるものがまだ出てこないとしても、その検討は、偏りなく行われさえすれば、見解の対立を澄ませ、正しい認識に近づける助けにはきっとなるだろう。
-訳注：「London 1860」は誌面のとおり。『種の起源』の初版は 1859 年 11 月に London の Murray から出た。
+訳注：「London 1860」は誌面のとおり。『種の起源』の初版は 1859 年 11 月に London の Murray から出た。1860 年は第 2 版の年に当たる（¶26 の訳注を見よ）。
 
 ### ¶3　p.174–175
 
@@ -178,7 +178,7 @@
 
 ここまでは、主にダーウィンの立てた説の欠点ばかりを話してきた。しかし認めなければならないのは、ダーウィンが、生物の創造という非常に重要な問いに、*経験*に即して近づく試みを初めて行い、そして*発生上の*（genetisch）契機を先に立てることによって、すなわち生き物の最初の発生を、一連の発展の行為（Entwicklungsact）から流れ出たものとして描こうとすることによって、いずれにせよ、この問いを解くことのできる唯一の正しい道に踏み入った、ということである。生物がはじめから出来上がった存在として発生したという考え —— それはたしかに大多数の人々の見方にかない、多くの民族の伝承の中でわれわれに伝わってきたものだが ——、すなわち、あらゆる個々の生き物の最初の発生に神が直接はたらいたという考えを、哲学と自然研究は退ける。それによって、すでにダーウィンが示したように、神の力と偉大さへの信仰をいささかも損なうことはない。というのもダーウィンは、親しい神学者の見解を引いてこう言うからである。神の偉大さについてのわれわれの考えは、神が一つ、あるいはごく少数の [p.179] 形を創造し、それらが発展によってほかの形を生み出す能力を持っていた、と考えても、あらゆる生き物の創造のたびに神の直接のはたらきが必要だった、と信じるのと同じく高貴で崇高である、と。この見方は、正当にもさらに広げて、神の創造の働きは単に発展する力のある世界をつくったのだ、と想定しても、神の偉大さの観念は本質的には変わらない、と言うことができる。
 訳注：誌面ではこの段の前に短い横線があり、ダーウィン説への異論を数える部分（¶5〜¶25）と、ここからの部分を分けている。
-訳注：「親しい神学者」の見解は、『種の起源』第 2 版（1860）の終章で、ダーウィンが「名高い著者で聖職者」の手紙として引いた言葉に当たる（その人がチャールズ・キングズリーであることは、ダーウィンの書簡で知られる）。ケリカーは版を挙げていない。
+訳注：「親しい神学者」の見解は、『種の起源』第 2 版（1860）の終章で、ダーウィンが「名高い著者で聖職者」の手紙として引いた言葉に当たる（その人がチャールズ・キングズリーであることは、ダーウィンの書簡で知られる）。ケリカーはここでは版を挙げていないが、¶2 で挙げる「London 1860」は、第 2 版の年に当たる。
 
 ### ¶27　p.179
 
@@ -399,7 +399,7 @@ B. 自然全体を支配する発展の法則（Entwicklungsgesetz）の作用�
 
 > 3. Treten sofort auch die Zeugungsverhältnisse in ein anderes Licht. Einmal stört es dann nicht mehr, dass Varietäten sich nur fruchtbar begatten. Zweitens wird es aber auch begreiflich, dass Species sich z. Th. fruchtbar paaren, z. Th. nicht, was *nach vielen Thatsachen doch nicht bezweifelt werden kann.* Wenn Species beim Schöpfungsacte Species liefern, so werden sich dieselben doch auch fruchtbar paaren können, auf der andern Seite wird es aber auch verständlich sein, wenn dieses Vermögen später aufhört.
 
-3. 生殖の関係もすぐに別の光のもとに現れる。第一に、変種が交配して子ができるだけだということが、もう妨げにならない。第二に、種が一部は交配して子をなし、一部はなさないことも理解できるようになる。これは、*多くの事実からして疑うことのできない*ことである。種が創造の働きのときに種を生むのなら、それらは交配して子をなすこともできるだろうし、他方で、その能力が後になって失われることも理解できるだろう。
+3. 生殖の関係もすぐに別の光のもとに現れる。第一に、変種どうしの交配では子ができるものしか知られていない、ということが、もう妨げにならない。第二に、種が一部は交配して子をなし、一部はなさないことも理解できるようになる。これは、*多くの事実からして疑うことのできない*ことである。種が創造の働きのときに種を生むのなら、それらは交配して子をなすこともできるだろうし、他方で、その能力が後になって失われることも理解できるだろう。
 
 ### ¶60　p.185
 

@@ -263,6 +263,8 @@
 
 一つの社会の取引を行うのに必要な通貨の量（volume of currency）というものは決まっておらず、決まっているのは通貨の量と物価の水準との関係だけである、ということ（V. 30）。
 
+訳注：参照は誌面のとおり "(V. 30)"。前後の項の参照は第 IV 編を指しているが、どちらが正しいかは確かめていない。
+
 ### ¶42　p.541
 
 > In consequence, that a scarcity in the monetary flow can be remedied by a fall in prices as well as by an increase in that flow; but that this particular remedy is incomplete and unsatisfactory, because all prices cannot thus adapt themselves (IV. 40);

@@ -1,7 +1,7 @@
 # The Principles of Psychology（1890）第 10 章「The Consciousness of Self」の鍵の文 — 原文と日本語訳
 
 - 原典：William James, *The Principles of Psychology*, vol.1, New York: Henry Holt and Company, 1890, 第 10 章「The Consciousness of Self」pp.291–401。著者はウィリアム・ジェームズ（1842–1910）。`james-1863-substance-and-shadow.md` の著者ヘンリー・ジェイムズ（父）とは別の人。
-- 訳した範囲：第 10 章から、Me（経験的自己）・I（純粋自我）と同一性の感じ・自己の変容・章のまとめの鍵の文 15 か所。読む順のリンク集「ウィリアム・ジェームズを原典で読む」のために Claude が選んだ所だけで、章のほかの所は訳していない（`docs/rules/sources.md` §11 の 5）。選び方は、調べの記録 `../research/william-james/README.md` の §2 に合わせた。
+- 訳した範囲：第 10 章から、Me（経験的自己）・I（純粋自我）と同一性の感じ・自己の変容・章のまとめの鍵の文 17 か所。読む順のリンク集「ウィリアム・ジェームズの「I と Me」を、原典で読む」のために Claude が選んだ所だけで、章のほかの所は訳していない（`docs/rules/sources.md` §11 の 5）。選び方は、調べの記録 `../research/william-james/README.md` の §2 に合わせた。
 - 原文：York 大学の Christopher D. Green が置く古典の全文（[Classics in the History of Psychology の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)。頁の印つき）から取り、頁は、その頁の印と、Internet Archive のトロント大の走査（[`theprinciplesofp01jameuoft`](https://archive.org/details/theprinciplesofp01jameuoft)。NOT_IN_COPYRIGHT）の OCR の柱の頁とで突き合わせた（2026-11-24・#189）。頁は 1890 年の Holt 版の頁。
 - 直したのは次のとおり。写しの斜体の前後に入る空き（「me ,」など）をふつうの形にした。斜体は写していない。CAN の大文字は写しのまま。段の途中で頁が変わる所は `[p.N]`。
 - **訳は Claude（AI）によるもの。** 2026-11-24 に訳した。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（ウィリアム・ジェームズ：表）でそろえた。`訳注：` の行は Claude の注。
@@ -33,7 +33,7 @@
 
 流れの全体が、外のどんなものよりもずっと強く自己と同じと見られるとしても、流れのある部分は、残りから取り出されて、まったく格別の度合いで自己と同じと見られる。その部分は、誰にとっても、主観の生活の全体がつくる円の中の、いちばん内側の中心のようなもの、城砦の中の聖所のようなものとして感じられる。
 
-訳注：精神の自己（spiritual self）の中の、さらに内側の「自己の中の自己（Self of selves）」の段。このあとジェームズは、自分を内省すると、その中身は主に頭や喉のあたりの細かな動きの集まりだ、と書く（p.301）。
+訳注：精神の自己（spiritual self）の中の、さらに内側の「自己の中の自己（Self of selves）」の段。このあとジェームズは、自分を内省すると、少なくとも自分一人については、その中身は主に頭や、頭と喉のあいだの細かな動きの集まりだと分かる、と書く（p.301）。それが全部だとは言わない、とも断っている。
 
 ### 文5　p.310–311
 
