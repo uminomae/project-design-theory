@@ -20,7 +20,7 @@
 
 V.
 
-自然選択の理論における有性生殖の意義
+自然選択の理論における有性生殖の意味
 
 1886 年
 
@@ -32,7 +32,7 @@ V.
 >
 > Preface.
 
-有性生殖の意義（以下略）
+有性生殖の意味（以下略）
 
 序文
 
@@ -76,7 +76,7 @@ A. W.
 >
 > Contents.
 
-有性生殖の意義（以下略）
+有性生殖の意味（以下略）
 
 目次
 
@@ -156,7 +156,7 @@ A. W.
 
 10\. 獲得形質は伝えられない 267
 
-11\. ネーゲリとアレクシス・ジョルダン（Alexis Jordan）の実験 269
+11\. ネーゲリとアレクシ・ジョルダン（Alexis Jordan）の実験 269
 
 12\. 生殖質はきわめて変わりにくい 271
 
@@ -168,7 +168,7 @@ A. W.
 
 16\. 有性生殖は組み合わせをもたらす 279
 
-17\. 有性生殖を若返り（rejuvenescence）の過程とする、E. ファン・ベネーデン（E. van Beneden）と V. ヘンゼン（V. Hensen）の理論 282
+17\. 有性生殖を若返り（rejuvenescence）の過程とする、E. ヴァン・ベネーデン（E. van Beneden）と V. ヘンゼン（V. Hensen）の理論 282
 
 18\. そのような見方への理論上の反論 283
 
@@ -234,7 +234,7 @@ VI. W. K. ブルックス（W. K. Brooks）の遺伝の理論 326
 
 V.
 
-自然選択の理論における有性生殖の意義
+自然選択の理論における有性生殖の意味
 
 訳注：本文の初めの頁に置かれた題。誌面は全部が大文字。
 
@@ -618,7 +618,7 @@ V.
 
 > Again, assuming the existence of a number of individuals which differ from one another by a few hereditary individual characters, [p.276] it follows that no individual of the second generation can be identical with any other. They must all differ, not only actually but also potentially, for their differences exist at the very beginning of development, and do not solely depend upon the accidental conditions under which they live. Moreover, no one of the descendants can be identical with any of the ancestors, for each of the former unites within itself the hereditary tendencies of two parents, and its organism is therefore, as it were, a compromise between two developmental tendencies. Similarly in the third generation, the hereditary tendencies of two individuals of the second generation enter into combination. But since the germ-plasm of the latter is not simple, but composed of two individually distinct kinds of germ-plasm, it follows that an individual of the third generation is a compromise between four different hereditary tendencies. In the fourth generation, eight; in the fifth, sixteen; in the sixth, thirty-two different hereditary tendencies must come together, and each of them will make itself more or less felt in some part of the future organism. Thus by the sixth generation a large number of varied combinations of ancestral individual characters will appear, combinations which have never existed before and which can never exist again.
 
-さらに、遺伝する個体の形質のいくつかによって互いに異なる、多くの個体があると仮定すると、[p.276] 第二世代のどの個体も、他のどの個体とも同一ではありえないことになる。それらはみな、実際に異なるだけでなく、潜在的にも異なるはずである。その差は発生（development）のまさに始まりにあり、それらが生きる偶然の条件だけによるのではないからである。そのうえ、子孫のどれ一つとして、祖先のどれとも同一ではありえない。子孫はそれぞれ、二つの親の遺伝の傾向（hereditary tendencies）を自らのうちに合わせており、したがってその体（organism）は、いわば二つの発生の傾向のあいだの折り合い（compromise）だからである。同じように第三世代では、第二世代の二つの個体の遺伝の傾向が組み合わさる。しかし、第二世代の生殖質（germ-plasm）は単一ではなく、個体として異なる二種類の生殖質からなっているので、第三世代の個体は四つの異なる遺伝の傾向のあいだの折り合いということになる。第四世代では八つ、第五世代では十六、第六世代では三十二の異なる遺伝の傾向が集まらなければならず、そのそれぞれが、将来の体のどこかの部分に多かれ少なかれ現れてくる。こうして第六世代までには、祖先の個体の形質の、多くのさまざまな組み合わせが現れることになる。それは、かつて一度も存在したことがなく、二度と存在しえない組み合わせである。
+さらに、遺伝する個体の形質のいくつかによって互いに異なる、いくつかの個体があると仮定すると、[p.276] 第二世代のどの個体も、他のどの個体とも同一ではありえないことになる。それらはみな、実際に異なるだけでなく、潜在的にも異なるはずである。その差は発生（development）のまさに始まりにあり、それらが生きる偶然の条件だけによるのではないからである。そのうえ、子孫のどれ一つとして、祖先のどれとも同一ではありえない。子孫はそれぞれ、二つの親の遺伝の傾向（hereditary tendencies）を自らのうちに合わせており、したがってその体（organism）は、いわば二つの発生の傾向のあいだの折り合い（compromise）だからである。同じように第三世代では、第二世代の二つの個体の遺伝の傾向が組み合わさる。しかし、第二世代の生殖質（germ-plasm）は単一ではなく、個体として異なる二種類の生殖質からなっているので、第三世代の個体は四つの異なる遺伝の傾向のあいだの折り合いということになる。第四世代では八つ、第五世代では十六、第六世代では三十二の異なる遺伝の傾向が集まらなければならず、そのそれぞれが、将来の体のどこかの部分に多かれ少なかれ現れてくる。こうして第六世代までには、祖先の個体の形質の、多くのさまざまな組み合わせが現れることになる。それは、かつて一度も存在したことがなく、二度と存在しえない組み合わせである。
 
 ### ¶74　p.276
 
@@ -986,7 +986,7 @@ V.
 
 > C. Nägeli, ‘Mechanisch-physiologische Theorie der Abstammungslehre.’ München u. Leipzig, 1884.
 
-C. ネーゲリ（C. Nägeli）『由来の理論の機械論的・生理学的理論（Mechanisch-physiologische Theorie der Abstammungslehre）』ミュンヘンおよびライプツィヒ、1884 年。
+C. ネーゲリ（C. Nägeli）『由来論の機械論的・生理学的理論（Mechanisch-physiologische Theorie der Abstammungslehre）』ミュンヘンおよびライプツィヒ、1884 年。
 
 ### 注2　p.259
 

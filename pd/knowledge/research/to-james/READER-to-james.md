@@ -1,7 +1,7 @@
 # ジェームズに辿り着くまで
 
 <div class="reader-lead glow-card" id="tj-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、起きがけに I と me の違いを体で感じた pjdhiro の体験に、Claude が短く答え、のちに読んだジェームズの文と並べた記録です。</p>
+<p>このページは、起きがけに I と me の違いを体で感じた pjdhiro の体験を順に書き留め、のちに読んだジェームズの文を足場として並べた記録です。</p>
 <p>問い：I と me の区別は、体では、どう感じられるのか。</p>
 <p>今のところの答え：自分は I と me の合成で生きていて、温かさは I が生み、me の側は I から見て乾いていた、というのが今の体感です。</p>
 <p>骨格：文法だと思っていた頃から始め、指さすような「ソレ」と止観を経て、起きがけの乾いた呼吸音から、I と me の合成で生きている気づきへ進みます。</p>
@@ -35,7 +35,7 @@ I と me の区別は、体では、どう感じられるのか。
 
 <!--UML:slot ジェームズ = 批判だけ-->
 
-ジェームズのプラグマティズムは、読み物 Love駆動開発の章「[確かめは、実践の中で起こる](ldd-viewpoints.html#ldd-pragmatism)」でも引いています。I と me を書いた『心理学原理』（1890）と、その短縮版（1892）は、体験のあとで読みました。
+ジェームズのプラグマティズムは、読み物「Love駆動開発：五つの視点で見る」の章「[確かめは、実践の中で起こる](ldd-viewpoints.html#ldd-pragmatism)」でも引いています。I と me を書いた『心理学原理』（1890）と、その短縮版（1892）は、体験のあとで読みました。
 
 ## 文法だと思っていた
 
@@ -45,7 +45,7 @@ I と me の区別は、体では、どう感じられるのか。
 
 <!--UML:slot I と me = 文法-->
 
-英語の I は主語に立つ形（主格）で、me は動詞や前置詞の目的語に立つ形（目的格）です。ジェームズは、1892 年の『心理学 短縮版』で、この二つの語を、自己の二つの面の名に使いました。自己の全体は、知るものと知られるもの、主体と対象の二重になっているので、短く、一方を Me、もう一方を I と呼ぶ、と書いています（[p.176](../translations/william-james-self-ja.html#bp1)）。知る側が I で、知られる側が Me です。
+英語の I は主語に立つ形（主格）で、me は動詞や前置詞の目的語に立つ形（目的格）です。ジェームズは、『心理学原理』（1890）でもこの二つの語を使い、1892 年の『心理学 短縮版』の章の頭で、自己の二つの面の名として置きました。自己の全体は、知るものと知られるもの、主体と対象の二重になっているので、短く、一方を Me、もう一方を I と呼ぶ、と書いています（[p.176](../translations/william-james-self-ja.html#bp1)）。知る側が I で、知られる側が Me です。
 
 <details><summary>出典 — ジェームズ『心理学 短縮版』</summary>
 
@@ -191,7 +191,7 @@ James, W. (1904). Does 'Consciousness' Exist? *Journal of Philosophy, Psychology
 
 <details><summary>出典 — ジェームズ『心理学原理』第 10 章の温かさと親しさ</summary>
 
-James (1890) 第 10 章 pp.331・333・337–339・400–401（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「Each thought, out of a multitude of other thoughts of which it may think, is able to distinguish those which belong to its own Ego from those which do not. The former have a warmth and intimacy about them of which the latter are completely devoid, being merely conceived, in a cold and foreign fashion」（p.331）。「The character of 'warmth,' then, in the present self, reduces itself to either of two things, — something in the feeling which we have of the thought itself, as thinking, or else the feeling of the body's actual existence at the moment, — or finally to both.」（p.333）。「The 'owner' symbolizes here that 'section' of consciousness, or pulse of thought … and the 'brand' symbolizes the characters of warmth and continuity」（p.337）。「It is a Thought, at each moment different from that of the last moment, but appropriative of the latter」（p.401）。短縮版 p.176「I call these 'discriminated aspects,' and not separate things, because the identity of I with me, even in the very act of their discrimination, is perhaps the most ineradicable dictum of common-sense」。訳は Claude。
+James (1890) 第 10 章 pp.331・333–335・337–339・400–401（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「Each thought, out of a multitude of other thoughts of which it may think, is able to distinguish those which belong to its own Ego from those which do not. The former have a warmth and intimacy about them of which the latter are completely devoid, being merely conceived, in a cold and foreign fashion」（p.331）。「The character of 'warmth,' then, in the present self, reduces itself to either of two things, — something in the feeling which we have of the thought itself, as thinking, or else the feeling of the body's actual existence at the moment, — or finally to both.」（p.333）。「The 'owner' symbolizes here that 'section' of consciousness, or pulse of thought … and the 'brand' symbolizes the characters of warmth and continuity」（p.337）。「It is a Thought, at each moment different from that of the last moment, but appropriative of the latter」（p.401）。短縮版 p.176「I call these 'discriminated aspects,' and not separate things, because the identity of I with me, even in the very act of their discrimination, is perhaps the most ineradicable dictum of common-sense」。訳は Claude。
 
 </details>
 

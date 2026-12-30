@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="mf-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が論文を調べ、経営学の分析の枠組みに、原典と効き目を確かめた論文を当てて、進め方を組むときの使い方の案を置いています。</p>
 <p>問い：プロジェクトの状況を見立てるとき、経営学の分析の枠組みは、いつ・どう使えばよいのでしょうか。</p>
-<p>今のところの答え：効き目を実験で確かめたのは一本で、BCG マトリクスを示された組の 64% が利益の低い案を選んだため、枠組みは見落としの点検に使う案を置きます。</p>
+<p>今のところの答え：効き目を実験で確かめたのは一本で、BCG マトリクスを示された組の 64%（説明の無い組は 45%）が利益の低い案を選んだため、枠組みは見落としの点検に使う案を置きます。</p>
 <p>骨格：枠組みが何を見るかを原典で確かめ、使うと良くなるのかを論文で見て、進め方を組むときの使い方を置き、保持論点へ進みます。</p>
 </div>
 
@@ -41,14 +41,14 @@
 
 <!--OPEN-->
 
-枠組みの原典を開くと、どれも、状況のどこに目を向けるかを定めています。このページで照らした三つの原典は、組織の中、業績の測り方、市場の空間（今ある市場と、まだ無い市場）を、それぞれ項目に分けて見せます。
+枠組みの原典を開くと、どれも、状況のどこに目を向けるかを定めています。このページで照らした、提唱者が書いた三つの論文は、組織の中、業績の測り方、市場の空間（今ある市場と、まだ無い市場）を、それぞれ項目に分けて見せます。
 
 <div id="mf-7s" data-peek-title="7S（ウォーターマンたち、1980 年）">
 <p><b>7S</b>：ウォーターマンたちは、効果のある組織の変化は、構造・戦略・システム・スタイル・スキル・スタッフ・上位の目標の七つの関係にかかっている、と見ました。七つの頭文字をそろえたのは、覚えやすくするためだと書いています（1980 年、p.17）。</p>
 </div>
 
 <div id="mf-bsc" data-peek-title="バランスト・スコアカード（キャプランとノートン、1996 年）">
-<p><b>バランスト・スコアカード</b>：キャプランとノートンは、業績を、財務・顧客・社内の業務のプロセス・学習と成長の四つの視点で測り、今の業績と、先の業績を動かすものの両方を見る、としました（1996 年、p.53）。四つの視点は、短い先と長い先の目標、結果とそれを動かすもの、客観的で硬い指標と主観的で柔らかい指標の、釣り合いを取るためだと書いています（p.56）。</p>
+<p><b>バランスト・スコアカード</b>：キャプランとノートンは、業績を、財務・顧客・社内の業務の手順・学習と成長の四つの視点で測り、今の業績と、先の業績を動かすものの両方を見る、としました（提唱者があとで戦略と結び直した 1996 年の論文、p.53）。四つの視点は、短い先と長い先の目標、結果とそれを動かすもの、客観的で硬い指標と主観的で柔らかい指標の、釣り合いを取るためだと書いています（p.56）。</p>
 </div>
 
 <div id="mf-bos" data-peek-title="ブルーオーシャン（キムとモボルニュ、2005 年）">
@@ -97,7 +97,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Armstrong and Brodie (1994)](https://doi.org/10.1016/0167-8116(94)90035-3)「Effects of portfolio planning methods on decision making: Experimental results」*International Journal of Research in Marketing* 11(1), pp.73–84（[ペンシルベニア大学のリポジトリにある著者の版](https://repository.upenn.edu/marketing_papers/15)の本文で確認。p.73 の要旨、著者版の p.7 の表 1・p.11）／[Andersen (2026)](https://doi.org/10.1016/j.futures.2026.103914)「The PESTEL framework and its variants for analysing the strategic environment: Evolution, limitations and adoption in energy policy research」*Futures* 184, 103914（[デンマーク工科大学のリポジトリにある掲載版](https://backend.orbit.dtu.dk/ws/portalfiles/portal/469073909/1-s2.0-S0016328726001564-main.pdf)の本文で確認。p.3・p.5）／[Sood and Tellis (2011)](https://doi.org/10.1287/mksc.1100.0617)「Demystifying disruption: A new model for understanding and predicting disruptive technologies」*Marketing Science* 30(2), pp.339–354（[著者テリスのサイトにある写し](https://gtellis.net/wp-content/uploads/2020/09/demystifying-disruption-new-schema-model-findings.pdf)の本文で確認。p.339 の要旨）／[Lucassen ほか (2018)](https://doi.org/10.1007/978-3-319-77243-1_14)「Jobs-to-be-Done oriented requirements engineering: A method for defining job stories」*REFSQ 2018*, LNCS 10753, pp.227–243（[ユトレヒト大学のリポジトリにある版](https://research-portal.uu.nl/ws/files/55518395/Lucassen2018_Chapter_Jobs_to_be_DoneOrientedRequire.pdf)の本文で確認。p.240）／[Read, Song and Smit (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.005)「A meta-analytic review of effectuation and venture performance」*Journal of Business Venturing* 24(6), pp.573–587（[理論の提唱者たちの研究の集まりのサイトにある誌面の版](https://effectuation.org/hubfs/Journal%20Articles/2017/05/A-meta-analytic-review-of-effectuation-and-venture-performance.pdf)の本文で確認。p.573 の要旨）
+出典：[Armstrong and Brodie (1994)](https://doi.org/10.1016/0167-8116(94)90035-3)「Effects of portfolio planning methods on decision making: Experimental results」*International Journal of Research in Marketing* 11(1), pp.73–84（[ペンシルベニア大学のリポジトリにある著者の版](https://repository.upenn.edu/marketing_papers/15)の本文で確認。p.73 の要旨、著者版の p.7 の表 1・表 2・p.11）／[Andersen (2026)](https://doi.org/10.1016/j.futures.2026.103914)「The PESTEL framework and its variants for analysing the strategic environment: Evolution, limitations and adoption in energy policy research」*Futures* 184, 103914（[デンマーク工科大学のリポジトリにある掲載版](https://backend.orbit.dtu.dk/ws/portalfiles/portal/469073909/1-s2.0-S0016328726001564-main.pdf)の本文で確認。p.3・p.5・p.12）／[Sood and Tellis (2011)](https://doi.org/10.1287/mksc.1100.0617)「Demystifying disruption: A new model for understanding and predicting disruptive technologies」*Marketing Science* 30(2), pp.339–354（[著者テリスのサイトにある写し](https://gtellis.net/wp-content/uploads/2020/09/demystifying-disruption-new-schema-model-findings.pdf)の本文で確認。p.339 の要旨・p.342）／[Lucassen ほか (2018)](https://doi.org/10.1007/978-3-319-77243-1_14)「Jobs-to-be-Done oriented requirements engineering: A method for defining job stories」*REFSQ 2018*, LNCS 10753, pp.227–243（[ユトレヒト大学のリポジトリにある版](https://research-portal.uu.nl/ws/files/55518395/Lucassen2018_Chapter_Jobs_to_be_DoneOrientedRequire.pdf)の本文で確認。p.240）／[Read, Song and Smit (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.005)「A meta-analytic review of effectuation and venture performance」*Journal of Business Venturing* 24(6), pp.573–587（[理論の提唱者たちの研究の集まりのサイトにある誌面の版](https://effectuation.org/hubfs/Journal%20Articles/2017/05/A-meta-analytic-review-of-effectuation-and-venture-performance.pdf)の本文で確認。p.573 の要旨）
 
 </details>
 

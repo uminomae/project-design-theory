@@ -428,6 +428,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | Urzeugung | 自然発生 | |
 | Varietät / Rasse / Sippe | 変種／品種／類 | Sippe は初出で原語を添える |
 | organisirte Substanz / Organisation | 体制化された物質／体制 | |
+| mechanisch / mechanistisch / Mechanik | 力学的・機械論的・機械的／力学 | 形容詞は文に合わせて訳し分ける。題と、題を受ける所は「機械論的」 |
 | Entropie / Verwandlungsinhalt / Constanz (Erhaltung) der Energie | エントロピー／変換の内容／エネルギー保存 | どちらも「エネルギー保存」とし、原語を添えて分ける |
 | perpetuum mobile / perpetuum variabile | 永久機関／永久変化体 | 後者は仮の訳 |
 
