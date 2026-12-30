@@ -3,10 +3,10 @@
 <!--分類「AI 協働のやり方」のノート（カテゴリ ログ・2026-12-30・工事中）。読者はプロジェクト管理者と経営者。いま現実にどこまでやれるかを、心の現状分析手法を主に、ほかの使い方を脇に置いて書く。未来の予想は書かない。本人の言葉は decisions.md の「出すと決めた本人の言葉」の行。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="au-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の問いに Claude が実際に試して答え、プロジェクト管理者や経営者が AI をどう使えるかを紹介しています。</p>
-<p>問い：いまの AI に、管理や経営の仕事を、どこまで任せられるでしょうか。</p>
-<p>今のところの答え：似た物語の場面を貼るだけで、人の心のいまを読む手がかりと、確かめる問いまでは出せそうです。</p>
-<p>骨格：うまく言えない現場を、物語の場面に置きかえるやり方から始め、『山月記』で試して使いどころを見てから、その仕組みと作り方、ほかの使い方、任せられる境目へ進みます。</p>
+<p>このページは、pjdhiro の問いに Claude が実際に書いて試して答え、管理者や経営者の仕事でどう使えそうかを紹介しています。</p>
+<p>問い：自分を一つのアプリと見たとき、中で動く判断のしかたを、いまの AI は、プログラムの部品で書けるでしょうか。</p>
+<p>今のところの答え：物語の人物の心が、どんな状態からどんな状態へ移るかを判定するところまで、書けました。</p>
+<p>骨格：書けると何ができるかを、現場を物語に置きかえるやり方で先に見せ、『山月記』で試して使いどころを見てから、その仕組みと作り方、ほかの使い方、任せられる境目を見て、問いに戻ります。</p>
 </div>
 
 <figure class="glow-card reader-figure" id="au-flow" data-zoom data-zoom-title="うまく言えない現場を、物語に置きかえて、問いにして持ち帰る"><p class="fig-title"><b>うまく言えない現場を、物語に置きかえて、問いにして持ち帰る</b></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 400 416" role="img" aria-label="左の列が現場、右の列が物語。現場の「目の前の様子（うまく言えない）」から、1 思い出す、で右の「似た物語の場面（『山月記』の告白など）」へ移る。2 貼る、で下の「AI が心を読む（恐れ・囚われ・圧など）」へ進み、「確かめる問い（何が気がかりか、など）」が返る。3 見比べる、で左の現場へ戻り、「本人に聞く（決めるのは人）」に着く。左の列の途中には、現場のことは AI に渡さない、とある。人がすることは赤、AI がすることは紺で描いてある。"><defs><marker id="au-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs><text x="87" y="20" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">現場</text><text x="313" y="20" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">物語</text><path d="M200 128V290" stroke="var(--mid)" stroke-width="1.4" stroke-dasharray="5 5"/><rect x="8" y="34" width="158" height="68" rx="9" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.7"/><text x="87" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="var(--coral)">目の前の様子</text><text x="87" y="86" text-anchor="middle" font-size="14" fill="var(--ink)">うまく言えない</text><rect x="234" y="34" width="158" height="68" rx="9" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.7"/><text x="313" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="var(--coral)">似た物語の場面</text><text x="313" y="86" text-anchor="middle" font-size="14" fill="var(--ink)">『山月記』の告白など</text><rect x="234" y="170" width="158" height="68" rx="9" fill="color-mix(in srgb, var(--navy) 8%, var(--white))" stroke="var(--navy)" stroke-width="1.7"/><text x="313" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="var(--navy)">AI が心を読む</text><text x="313" y="222" text-anchor="middle" font-size="14" fill="var(--ink)">恐れ・囚われ・圧など</text><rect x="234" y="306" width="158" height="68" rx="9" fill="color-mix(in srgb, var(--navy) 8%, var(--white))" stroke="var(--navy)" stroke-width="1.7"/><text x="313" y="336" text-anchor="middle" font-size="16" font-weight="700" fill="var(--navy)">確かめる問い</text><text x="313" y="358" text-anchor="middle" font-size="14" fill="var(--ink)">何が気がかりか、など</text><rect x="8" y="306" width="158" height="68" rx="9" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.7"/><text x="87" y="336" text-anchor="middle" font-size="16" font-weight="700" fill="var(--coral)">本人に聞く</text><text x="87" y="358" text-anchor="middle" font-size="14" fill="var(--ink)">決めるのは人</text><path d="M168 68H231" fill="none" stroke="var(--ink)" stroke-width="1.8" marker-end="url(#au-arrow)"/><text x="199" y="43" text-anchor="middle" font-size="14" font-weight="400" fill="var(--ink)">1</text><text x="199" y="60" text-anchor="middle" font-size="14" font-weight="400" fill="var(--ink)">思い出す</text><path d="M313 104V167" fill="none" stroke="var(--ink)" stroke-width="1.8" marker-end="url(#au-arrow)"/><text x="323" y="140" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">2　貼る</text><path d="M313 240V303" fill="none" stroke="var(--ink)" stroke-width="1.8" marker-end="url(#au-arrow)"/><text x="323" y="276" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">返ってくる</text><path d="M232 340H169" fill="none" stroke="var(--ink)" stroke-width="1.8" marker-end="url(#au-arrow)"/><text x="200" y="315" text-anchor="middle" font-size="14" font-weight="400" fill="var(--ink)">3</text><text x="200" y="332" text-anchor="middle" font-size="14" font-weight="400" fill="var(--ink)">見比べる</text><text x="87" y="200" text-anchor="middle" font-size="14" font-weight="400" fill="var(--ink)">現場のことは、</text><text x="87" y="220" text-anchor="middle" font-size="14" font-weight="400" fill="var(--ink)">AI に渡さない</text><rect x="100" y="394" width="14" height="14" rx="3" fill="color-mix(in srgb, var(--coral) 8%, var(--white))" stroke="var(--coral)" stroke-width="1.7"/><text x="120" y="406" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">人がすること</text><rect x="220" y="394" width="14" height="14" rx="3" fill="color-mix(in srgb, var(--navy) 8%, var(--white))" stroke="var(--navy)" stroke-width="1.7"/><text x="240" y="406" text-anchor="start" font-size="14" font-weight="400" fill="var(--ink)">AI がすること</text></svg></figure>
@@ -14,17 +14,17 @@
 <p class="reader-summary__title">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
-プロジェクト管理者や経営者は、いまの AI を、仕事のどこに使えるのか。どこから先は、自分で持つことになるのか。
+自分を一つのアプリのように見ると、中では、何かを見て、受けとめ、決めるしくみが動いています。その判断のしかたを、いまの AI は、取り出して書けるのか。書けたら、仕事の何に使えるのか。
 </div>
 
-<strong>pjdhiro の問い：</strong>Opus 5.6 で、どこまでやれるのか？<!--出どころ:発言 2026-12-30-->
+<strong>pjdhiro の問い：</strong>Opus 5.6 は、私というアプリの判断のシステムを、オブジェクト指向で書けるのか？<!--出どころ:発言 2026-12-31-->
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>目の前で起きていることを、うまく言葉にできなくても、「あの場面に似ている」とは言えることがあります。その場面を AI に貼ると、恐れや圧の手がかりと、本人に確かめる問いが返ってきます。現場のことは、AI に渡しません。</p>
-<p>読んで並べ、問いの候補を出すのは AI。場面を選び、見比べて決めるのは人。この分け方なら、管理や経営の仕事でも、いまから使えそうです。</p>
+<p>人の心や振る舞いを描いた物語から、その人の心の状態の移り変わりを判定するところまでできました。オブジェクト指向は、ものごとを、性質とできることを持つ部品に分けて書くやり方です。pjdhiro が人の心を見るときの見方を、この部品に分けて書き、『走れメロス』と『葬送のフリーレン』の場面で動かしました。</p>
+<p>書いてあるので、使うときは貼るだけです。目の前のことをうまく言葉にできなくても、「あの場面に似ている」と思う物語を AI に貼ると、恐れや圧の手がかりと、本人に確かめる問いが返ってきます。場面を選び、見比べて決めるのは人です。</p>
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>『山月記』の、終わりに近い一節に触れます。pjdhiro の名前を添えた引用が本人の言葉で、ほかの文は Claude が書いています。試した条件と結果は、巻末の「試しのデータ」にまとめました。</p>
+<p class="reader-lead"><span class="reader-lead__label">注意</span>『山月記』の終わりに近い一節と、『走れメロス』の結末に触れます。pjdhiro の名前を添えた引用が本人の言葉で、ほかの文は Claude が書いています。試した条件と結果は、巻末の「試しのデータ」にまとめました。</p>
 
 ## うまく言えないけれど、あの場面に似ている
 
@@ -126,9 +126,9 @@ https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html
 
 <!--OPEN-->
 
-物語を貼るだけで済むのは、どう見るかのほうを、先に書いてあるからです。もとになるのは「心の現状分析手法」という、pjdhiro のやり方です。書き始めたのは、思いがけない流れからでした。
+物語を貼るだけで済むのは、どう見るかのほうを、先に書いてあるからです。もとになるのは「心の現状分析手法」という、pjdhiro のやり方です。人の心を見るとき、頭の中で何をどの順に見ているか。その判断のしかたを、部品に分けて書いてあります。
 
-プログラムの直しを記録することを、コミットと呼びます。GitHub では、コミットした日のマスに緑の色が付きます。
+書き始めたのは、思いがけない流れからでした。はじまりは、コミットの話です。プログラムの直しを記録することを、コミットと呼び、GitHub では、コミットした日のマスに緑の色が付きます。
 
 <strong>pjdhiro の振り返り：</strong>昨年末、エンジニア出身の CEO の git コミットが明るい黄緑になったという画像が、タイムラインでよく見られた。私は 1 年遅れで。<!--出どころ:発言 2026-12-30-->
 
@@ -178,6 +178,14 @@ https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html
 
 pjdhiro の言うレベルは、どの年代に親しまれている物語か、です。『走れメロス』は、小学生でも知っているくらいの物語。『葬送のフリーレン』は、いまの大人も見ている物語です。
 
+メロスでは、「間に合うか」という同じ問いへの応じ方が、場面ごとに変わります。それを手がかりに、Claude が状態の移り変わりを判定しました。
+
+<div class="tablefit ks-stack">
+<table><thead><tr><th>場面</th><th>原文の言葉</th><th>心の状態</th></tr></thead><tbody><tr><td>歌って歩く</td><td>「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td>いつも通り</td></tr><tr><td>川の前で、泣いて願う</td><td>「王城に行き着くことが出来なかったら、あの佳い友達が、私のために死ぬのです」</td><td>揺れている</td></tr><tr><td>峠の下で、投げ出す</td><td>「私は、おくれて行くだろう」</td><td>守っている</td></tr><tr><td>泉のあと、走り出す</td><td>「日没までには、まだ間がある」</td><td>守っている</td></tr><tr><td>夕日の中を走る</td><td>「いや、まだ陽は沈まぬ」</td><td>抱えている</td></tr><tr><td>刑場で、友に打ち明ける</td><td>「途中で一度、悪い夢を見た」</td><td>変わっている</td></tr></tbody></table>
+</div>
+
+泉のあとは、力が戻って走り出しています。それでも、投げ出しかけたことは「忘れてしまえ」と遠ざけたままなので、まだ「守っている」です。元気に見えても、中は変わっていないことがあります。
+
 二つの物語は、時間の幅も、気持ちの出方も違います。
 
 <div class="tablefit ks-stack">
@@ -189,6 +197,9 @@ pjdhiro の言うレベルは、どの年代に親しまれている物語か、
 職場の人の心も、本人が言葉にしてくれるとは限りません。気持ちを言葉にする人物と、言葉にしない人物の両方を通してあることが、現場に似た場面を読むときの足場になりそうです。
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/project-pattern-state.html#pps-melos">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ステート：『走れメロス』</span><span class="reader-linkcard__sub">場面ごとの読みと、そう読んだ理由。状態の移り変わりの図つき。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-state.html#pps-melos</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="../reader/naive-tdd.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">「素朴なテスト駆動開発」のやり方</span><span class="reader-linkcard__sub">一つ決めて、見て確かめ、次を決める、三つの手順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/naive-tdd.html</span></span>
 </a>
@@ -231,7 +242,15 @@ pjdhiro の言うレベルは、どの年代に親しまれている物語か、
 
 数字の合計は、AI が誤ることもあるので、表計算で確かめます。人の心のほうには、答え合わせの表がありません。確かめる道は、本人と話すことです。
 
-似た場面を一つ貼り、返ってきた問いを一つだけ持って、その人に会いに行く。いまの AI の現実的な使いどころは、その手前の支度にありそうです。
+## 判断のしかたは、書けるのか
+
+<!--OPEN-->
+
+冒頭の問いに戻ります。pjdhiro が頭の中でしていた見方は、五つの部品に分けて書けました。物語に当てると、人物の心が「守っている」から「抱えている」へ、と移っていくところまで判定できました。
+
+書いてあるので、ほかの人も AI も、同じ順にたどれます。書いたあとも、最後に決めるところは人に残ります。
+
+まずは、似た場面を一つ貼り、返ってきた問いを一つだけ持って、その人に会いに行く。いまの AI の現実的な使いどころは、その手前の支度にありそうです。
 
 ## この使い方が働く条件
 
