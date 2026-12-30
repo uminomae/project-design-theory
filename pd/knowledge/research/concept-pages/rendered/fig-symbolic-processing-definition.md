@@ -17,7 +17,7 @@
 <p class="fig-title"><b>記号情報処理のクラス図</b> <a class="info-i" href="#fig-symbolic-processing-definition-props" aria-label="記号情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-symbolic-processing-definition" data-zoom data-zoom-title="記号情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 839" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「記号情報処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「主に見る面」（記号（言葉・数・図））、「入力」（メッセージ）、「出力」（メッセージ）です。メソッドは、「解読する」（メッセージの記号を読み解く）、「解釈する」（読み解いた記号の意味を受け取る）、「符号化する」（伝えることを、メッセージの記号にする）です。下位の組「分野ごとの言い方」に、「計算機と人の知能の研究」「認知科学」「放送の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「情報処理のデザインパターン」（型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 839" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「記号情報処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「主に見る面」（記号（言葉・数・図））、「入力」（メッセージ）、「出力」（メッセージ）です。メソッドは、「解読する」（メッセージの記号を読み解く）、「解釈する」（読み解いた記号の意味を受け取る）、「符号化する」（伝えることを、メッセージの記号にする）です。下位の組「分野ごとの言い方」に、「計算機と人の知能の研究」「認知科学」「放送の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「情報処理のデザインパターン」（型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="839" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -34,7 +34,7 @@
 <text x="735.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="258" x2="1030.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="651.5" y="436" width="377" height="34.5" fill="#fff1c2"/>
-<text x="668.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="668.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="651.5" y="653" width="377" height="34.5" fill="#fff1c2"/>
 <text x="668.0" y="677" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#記号情報処理を一旦どう定義するか入力から出力まで" aria-label="性質「主に見る面」の章へ"><title>性質「主に見る面」の章へ</title>
@@ -70,7 +70,7 @@
 <text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">型を並べる</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">何度も現れる型を並べる</text>
 <polyline points="230,66.0 476,66.0 650.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>

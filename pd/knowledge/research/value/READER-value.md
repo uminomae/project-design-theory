@@ -68,6 +68,7 @@ pjdhiro は、この価値は、レーダーチャートのように、多くの
 
 <a id="ldd-value"></a><strong>pjdhiro の見方：</strong>価値は顧客の意識で生まれる。その前段の信号によって。
 <!--UML:attr 生まれる所 | 受け取る人の意識 | 視点の論理-->
+<!--UML:assoc 意識 | 受け取る人の意識で生まれる | 価値.生まれる所-->
 
 価値も、[Love と呼びたいもの](ldd-love.html)と構造が似ていて、言葉にしづらい信号のまとまりなのかもしれません。
 
@@ -136,7 +137,7 @@ pjdhiro は、2023 年の英語の記事で、価値の判断が、情動伝染�
 
 波は、分かれることです。同じ場の中に差が生まれることで、顧客と製品が、求める側と差し出す側として向かい合います。
 
-縁で湧く信号は、「[生存と信頼の信号とは](survival-trust-signals.html)」で見る、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)が置く二つの方向の信号です。体の層で湧き、意識がそれを受け取ります。
+縁で湧く信号は、「[生存と信頼の信号とは](survival-trust-signals.html)」で見る、[「意識とは」](https://uminomae.github.io/project-design-theory/as/)が置く二つの方向の信号です。体の層で湧き、[意識](consciousness.html)がそれを受け取ります。
 
 渦について言えば、価値は、「[欠けとは](lack.html#lk-imaginary)」で見る虚軸の値も含めて、たくさんの軸があり、形容詞と同じくらいの数の軸の総合なのかもしれません。
 

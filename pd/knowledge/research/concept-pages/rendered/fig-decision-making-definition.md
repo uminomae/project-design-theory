@@ -5,7 +5,7 @@
 - クラス：「意思決定」
 - 性質（属性）：「一旦の定義」「辞書の定義」「見る範囲」「前の論」
 - メソッド：「意思決定する」
-- つながり（関連）：「エフェクチュエーション」「抱持」「Love駆動開発」
+- つながり（関連）：「エフェクチュエーション」「抱持」
 - 区別するもの：「問題解決」「意味づけ」
 - 制約：「語の指す範囲を、一つに決まると読まない」「最善の決め方があると読まない」「三つの模型を、排し合うものと読まない」「後の論が、前の論を消したと読まない」
 - 下位の組（面）：「選ぶ」「探して止める」「捉えて見積もる」「見分けて試す」「体と感情に支えられる」「組織から出てくる」「選ぶ前と外」
@@ -58,7 +58,7 @@
 <text class="uml-link__name" x="125.0" y="73.0" font-size="14" text-anchor="middle" fill="#0f172a">エフェクチュエーション</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">サイモンから着想を得た論</text>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">手元の手段から始めて選ぶ、決め方の一つ</text>
 <polyline points="230,66.0 476,66.0 641.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -67,21 +67,14 @@
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">決めずに、問いのまま持つ</text>
 <polyline points="230,150.0 476,150.0 641.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="227.0" font-size="14" text-anchor="start" fill="#334155">渡された考えを使うかを決める場面</text>
-<polyline points="230,234.0 476,234.0 641.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">問題解決</text>
+<text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 課題・目標・行為の設計</text>
+<polyline points="641.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">問題解決</text>
-<text x="256" y="311.0" font-size="14" text-anchor="start" fill="#334155">«区別» 課題・目標・行為の設計</text>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">意味づけ</text>
+<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 混乱を減らす問い</text>
 <polyline points="641.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">意味づけ</text>
-<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 混乱を減らす問い</text>
-<polyline points="641.4,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

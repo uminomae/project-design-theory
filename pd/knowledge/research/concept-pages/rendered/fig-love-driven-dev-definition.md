@@ -3,9 +3,9 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Love駆動開発」
-- 性質（属性）：「見る形」「駆動源のたとえ」「形が重なる相手」「持っている視点」「実行者」「場」「駆動源」「人が受け取るもの」「信頼や愛の感じの出どころ」「定義」「見る視点」
+- 性質（属性）：「見る形」「駆動源のたとえ」「形が重なる相手」「持っている視点」「実行者」「場」「駆動源」「人の意識」「信頼や愛の感じの出どころ」「定義」「見る視点」
 - メソッド：「分析する」「対処する」
-- つながり（関連）：「Love」「創造の形」「愛と重力の類似」「心と物理の構造の重なり」「生存と信頼の信号」「欠け」「価値」「無意識」「信頼や愛の感じの発生源」「心理的防衛機制」「自我の発達段階」「Love と呼びたいもの」「創造の現状分析フレームワーク」「心の現状分析手法」「感情処理」「意思決定」「構想」「構想」「Love駆動開発を見る五つの視点」
+- つながり（関連）：「Love」「創造の形」「愛と重力の類似」「心と物理の構造の重なり」「意識」「欠け」「価値」「無意識」「信頼や愛の感じの発生源」「心理的防衛機制」「自我の発達段階」「Love と呼びたいもの」「創造の現状分析フレームワーク」「心の現状分析手法」「感情処理」「意思決定」「構想」「構想」「Love駆動開発を見る五つの視点」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -41,9 +41,9 @@
 <rect class="uml-link__hit" x="546.0" y="551.5" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="585.5" font-size="19" text-anchor="start" fill="#0f172a">駆動源 = Love と呼びたいもの。仮の名に Love を借りる</text>
 </a>
-<a class="uml-link" href="#人は生存と信頼の信号で世界を切り取る" aria-label="性質「人が受け取るもの」の章へ"><title>性質「人が受け取るもの」の章へ</title>
+<a class="uml-link" href="#人は生存と信頼の信号で世界を切り取る" aria-label="性質「人の意識」の章へ"><title>性質「人の意識」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="607.5" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="641.5" font-size="19" text-anchor="start" fill="#0f172a">人が受け取るもの = 生存と信頼の信号</text>
+<text class="uml-link__name" x="558.0" y="641.5" font-size="19" text-anchor="start" fill="#0f172a">人の意識 = 意識。生存と信頼の、二つの方向の信号を受け取る</text>
 </a>
 <a class="uml-link" href="#信頼や愛の感じはどこから来るのか" aria-label="性質「信頼や愛の感じの出どころ」の章へ"><title>性質「信頼や愛の感じの出どころ」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="663.5" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -98,13 +98,13 @@
 <text x="238" y="220.0" font-size="13" text-anchor="start" fill="#334155">心で感じることと物理の形が、</text>
 <text x="238" y="235.0" font-size="13" text-anchor="start" fill="#334155">どこまで同じ構造か</text>
 <polyline points="230,242.0 476,242.0 540.0,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
+<a class="uml-link" href="consciousness.html" aria-label="意識のページへ"><title>意識のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">意識</text>
 <path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="280.0" font-size="13" text-anchor="start" fill="#334155">人が世界から大事なものとして拾う、</text>
-<text x="238" y="295.0" font-size="13" text-anchor="start" fill="#334155">二つの方向</text>
+<text x="238" y="280.0" font-size="13" text-anchor="start" fill="#334155">人が世界から大事なものとして拾う</text>
+<text x="238" y="295.0" font-size="13" text-anchor="start" fill="#334155">所。二つの信号を受け取る</text>
 <polyline points="230,302.0 476,302.0 540.0,302.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
