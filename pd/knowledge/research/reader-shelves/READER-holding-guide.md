@@ -23,7 +23,11 @@
 
 どれも「抱持を、「〇〇の抱持」につなぐ」（工事中）の中の章です。
 
-<div class="reader-branch"><b>抱持を、「〇〇の抱持」につなぐ</b><a href="holding-names.html#hon-iwakan">違和感の抱持</a><span>何かが合わない気がするとき</span><a href="holding-names.html#hon-wakaranasa">わからなさの抱持</a><span>何が問題かも分からないとき</span><a href="holding-names.html#hon-jita">自他の抱持</a><span>自分のものか、相手のものか、決まらないとき</span><a href="holding-names.html#hon-kanjou">湧いた感情の抱持</a><span>すぐに言い返したくなるとき</span></div>
+<div class="reader-branch"><b>抱持を、「〇〇の抱持」につなぐ</b><a href="holding-names.html#hon-iwakan">「違和感の抱持」</a><span>何かが合わない気がするとき</span><a href="holding-names.html#hon-wakaranasa">「わからなさの抱持」</a><span>何が問題かも分からないとき</span><a href="holding-names.html#hon-jita">「自他の抱持」</a><span>自分のものか、相手のものか、決まらないとき</span><a href="holding-names.html#hon-kanjou">「湧いた感情の抱持」</a><span>すぐに言い返したくなるとき</span></div>
+
+- どの考え方や場面につながる抱持かで選ぶ：同じページに、場合ごとの表があります。
+
+<div class="reader-branch"><b>抱持を、「〇〇の抱持」につなぐ</b><a href="holding-names.html#hon-kesson">欠損駆動思考の場合</a><span>気になることを、問いのまま持つ</span><a href="holding-names.html#hon-empathy">共感の場合</a><span>話を聞いて、感情や分からなさが湧く</span><a href="holding-names.html#hon-stance">外からも、自分でも、見分けにくい</a><span>黙っている人は、抱えているのか</span></div>
 
 - 一人では持っていられない：同じページの、支えの章を見ます。
 
