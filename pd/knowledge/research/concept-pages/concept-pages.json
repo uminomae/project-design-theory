@@ -1659,8 +1659,9 @@
       "html": "pd/reader/state-loop.html",
       "words": [],
       "figure_now": "yes",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "yes", "five-stages": "no", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
+        "five-stages": {"value": "na", "note": "モデルの使い方の中身を持つページで、創造の5段階の章はなじまないので、章を置かない（2026-12-30 に決めた）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-27）"}
       }
     },

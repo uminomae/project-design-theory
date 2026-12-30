@@ -53,7 +53,7 @@ The same person is being asked the same thing. It is hard to think that ability 
 <a id="sl-weight"></a>"[People Side of Current State Analysis](psyche-asis-en.html)" matches events against types of personality and levels of state. The two look at different things.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>What is looked at</th><th>What it distinguishes</th><th>How easily it moves</th></tr></thead><tbody>
-<tr><td><b>Fear</b> (type)</td><td>Which weak spot the mind is unconsciously trying to protect</td><td>Does not change easily</td></tr>
+<tr><td><b>Fear</b> (type)</td><td>Which weak spot the mind is unconsciously trying to protect (not only weakness; it also includes what one feels to be bad in oneself)</td><td>Does not change easily</td></tr>
 <tr><td><b>Grip</b> (level)</td><td>How strongly one is caught up in that protecting. The stronger the grip, the more defensive, reactive and automatic one becomes; the weaker it is, the looser one's way of responding</td><td>Goes up and down from day to day and from moment to moment</td></tr>
 </tbody></table></div></div>
 
@@ -171,20 +171,22 @@ This page sees the side of these conditions as mainly where the people around ca
 
 <!--OPEN-->
 
-<a id="sl-paths"></a>When the conditions change, what path does a state take? Five paths are taken from the explanations within this site. Being shaken has two rows, because it has two starting points.
+<a id="sl-paths"></a>When the conditions change, what path does a state take? Five paths are taken from the explanations within this site. Being shaken has two rows, because it has two starting points. Two direct paths, seen when the model was applied to stories, have been added as well.
 
 <div><div class="tablefit cols-4 ks-stack"><table><thead><tr><th>Path</th><th>From where</th><th>What changes</th><th>To where</th></tr></thead><tbody>
 <tr><td><b>Being shaken</b></td><td>As usual</td><td>The pressure presses close to the limit of tolerance</td><td>Shaken</td></tr>
 <tr><td><b>Being shaken</b> (the returning side)</td><td>Protecting</td><td>The protection begins to come undone</td><td>Shaken</td></tr>
 <tr><td><b>Protecting</b></td><td>Shaken</td><td>The pressure goes beyond tolerance, and the grip tightens</td><td>Protecting</td></tr>
 <tr><td><b>Holding</b></td><td>Shaken</td><td>The continuing pressure comes within tolerance, for example by making use of support</td><td>Holding</td></tr>
+<tr><td><b>Holding</b> (directly)</td><td>Protecting</td><td>The grip no longer looks strong. The continuing pressure comes within tolerance</td><td>Holding</td></tr>
 <tr><td><b>Changing</b></td><td>Holding</td><td>The grip goes on loosening</td><td>As usual</td></tr>
+<tr><td>(No name yet)</td><td>Shaken</td><td>The pressure decreases, or tolerance has room again</td><td>As usual</td></tr>
 <tr><td><b>Going back</b></td><td>Holding; or as usual, after the grip has loosened</td><td>The person comes under strong pressure, and the grip tightens again</td><td>Protecting</td></tr>
 </tbody></table></div></div>
 
 All of these are paths by which a state "may shift"; it is not said that it always shifts this way. The [figure of the named states](state-loop.html#五つの状態) (in Japanese) does not draw the path that goes back to protecting from "as usual" after the grip has loosened.
 
-When the model was applied to stories, ways of shifting that are not in this table were seen as well: from protecting straight to holding, and from being shaken straight back to "as usual" ("[Following the changes of the mind in two stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
+The two that were added are the path from protecting straight to holding, and the path from being shaken straight back to "as usual". Both were seen in the one day of Melos ("[Following the changes of the mind in two stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
 
 ### Being shaken
 
@@ -196,7 +198,7 @@ When the pressure goes beyond tolerance, the grip tightens and one tends to go i
 
 ### Holding
 
-This is the place where one can stay shaken without going back to protecting. Not knowing, and discomfort, are [held as questions](holding.html) (in Japanese). An environment and relationships that give support make it easier to hold. Even with little of them, one can sometimes go on holding. pjdhiro sees spirituality, too, as something that gives support. Among the five values, spirituality goes into tolerance, because it is an ability of the individual.
+This is the place where one can stay shaken without going back to protecting. Not knowing, and discomfort, are [held as questions](holding.html) (in Japanese). An environment and relationships that give support make it easier to hold. Even with little of them, one can sometimes go on holding. pjdhiro sees spirituality, too, as something that helps. Among the five values, spirituality goes into tolerance, because it is an ability of the individual.
 
 ### Changing — the grip loosens
 
@@ -383,12 +385,6 @@ These are subjects tried against the view. They are only seen as similar; it is 
 - **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html#謝っているように見えて守っているとき)", in Japanese).
 - **Holding is not always good.** If the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
 - **Tolerance is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions.html) (in Japanese).
-
-## Applied to the five stages of creation
-
-<!--OPEN-->
-
-Applying it is on hold. Even though the number five is the same, the two are different ways of cutting. The five stages of creation (field, wave, edge, vortex, bundle) look both as if they went step by step and as if they were happening at the same time, so they are not drawn as transitions between states. An attempt at looking at the values of the state and the stages side by side in one story is in "[Going down to a short event, and coming back](state-loop-cases.html#slc-melos-walk)" (in Japanese, under construction).
 
 ## Where can the fear-and-grip state transition model be used within this site?
 

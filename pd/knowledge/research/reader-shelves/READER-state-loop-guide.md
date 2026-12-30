@@ -43,12 +43,12 @@
 - 揺れている所：[不安とは](anxiety.html)
 - 守っている所：[心理的防衛機制とは](defense-mechanisms.html)
 - 抱えている所：[抱持とは](holding.html)
-- 変わっている所（囚われが、ゆるんでいく動き）：[受容とは](acceptance.html)
+- 変わっている所（「囚われ」が、ゆるんでいく動き）：[受容とは](acceptance.html)
 - 気づくとなっていること：[Falling とは](falling.html)
 - 何を守ろうとしているか：[恐れの種類とは](protected-holes.html)・[エニアグラムとは](enneagram.html)
 - 年の単位で変わるもの：[自我の発達段階とは](developmental-stages.html)
 
-<div class="reader-branch"><b>心理的防衛機制とは</b><a href="defense-mechanisms.html#防衛はゆるむことがある">防衛は、ゆるむことがある</a><span>囚われがゆるんでいく動きを、二つの側から見る</span></div>
+<div class="reader-branch"><b>心理的防衛機制とは</b><a href="defense-mechanisms.html#防衛はゆるむことがある">防衛は、ゆるむことがある</a><span>「囚われ」がゆるんでいく動きを、二つの側から見る</span></div>
 
 ## もとになった見方
 
