@@ -970,7 +970,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・工事中・2026-12-27）。日本語だけ
+        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・随時更新中・2026-12-30）。日本語だけ
         ROOT / "knowledge/research/ai-ojt/READER-ai-ojt.md",
         ROOT / "scripts/reader-ai-ojt-template.html",
         ROOT / "ai-collab/ai-ojt.html",
@@ -1179,6 +1179,13 @@ PAGES = [
         ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
         ROOT / "scripts/reader-leadership-names-template.html",
         ROOT / "reader/leadership-names.html",
+        "flow",
+    ),
+    (
+        # Falling を、「〇〇な Falling」に読み分ける（アダプタ・名は仮・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/falling-names/READER-falling-names.md",
+        ROOT / "scripts/reader-falling-names-template.html",
+        ROOT / "reader/falling-names.html",
         "flow",
     ),
     (

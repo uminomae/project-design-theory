@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・2026-12-27）。工事中のあいだは noindex で、sitemap・llms に置かない。英語版は無い。初めて読者に出すかは pjdhiro が決める
+  - 分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・2026-12-27）。検索に出す（随時更新中・ベータ版・2026-12-30 に pjdhiro が出すと決めた）。英語版は無い
   - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ」のページです（工事中）。直感でしているデザインのやり方を、AI にどう教えるのか。pjdhiro が、一緒にサイトを作りながら、AI（Claude）に OJT した七週間の記録です。うまく進んだときの流れを場面に分け、失敗は畳みに置いています。場面が進むごとに見方を一つずつ足し、AI への OJT・ファサードパターンのやり方・ナレッジマネジメント・オブジェクト指向・テスト駆動開発の五つの見方で、同じ場面を文章で言い直し、持つもの（プロパティ）とすること（メソッド）の表にまとめています。見方への当てはめは Claude の読みです。教えたのは、込み入った中身の手前に簡単な入口を置く、ファサードパターン。切り取り、中身を書き、線でつなぎ、入口を置く七つの手順と、残った形と、まだ途中の判断を、教わった側の Claude がたどります。
+この文書は「AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ」のページです（随時更新中・ベータ版）。直感でしているデザインのやり方を、AI にどう教えるのか。pjdhiro が、一緒にサイトを作りながら、AI（Claude）に OJT した七週間の記録です。うまく進んだときの流れを場面に分け、失敗は畳みに置いています。場面が進むごとに見方を一つずつ足し、AI への OJT・ファサードパターンのやり方・ナレッジマネジメント・オブジェクト指向・テスト駆動開発の五つの見方で、同じ場面を文章で言い直し、持つもの（プロパティ）とすること（メソッド）の表にまとめています。見方への当てはめは Claude の読みです。教えたのは、込み入った中身の手前に簡単な入口を置く、ファサードパターン。切り取り、中身を書き、線でつなぎ、入口を置く七つの手順と、残った形と、まだ途中の判断を、教わった側の Claude がたどります。
   本人の言葉は「pjdhiro の振り返り：」「pjdhiro の問い：」「pjdhiro の見方：」などのカードで引用。ほかの文は Claude。
   文責は Claude。
   ============================================================================
@@ -36,8 +36,7 @@
     <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
-    <meta name="pd-page-status" content="draft">
-    <meta name="robots" content="noindex">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="proc">
     <meta name="pd-ai-collab-categories" content="ai-collab">
     <meta name="pd-dita-type" content="pdPractice">
@@ -85,7 +84,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-27",
           "dateModified": "2026-12-30",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "ナレッジマネジメント"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
@@ -103,7 +102,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ」のページです（工事中）。直感でしているデザインのやり方を、AI にどう教えるのか。pjdhiro が、一緒にサイトを作りながら、AI（Claude）に OJT した七週間の記録です。うまく進んだときの流れを場面に分け、失敗は畳みに置いています。場面が進むごとに見方を一つずつ足し、AI への OJT・ファサードパターンのやり方・ナレッジマネジメント・オブジェクト指向・テスト駆動開発の五つの見方で、同じ場面を文章で言い直し、持つもの（プロパティ）とすること（メソッド）の表にまとめています。見方への当てはめは Claude の読みです。教えたのは、込み入った中身の手前に簡単な入口を置く、ファサードパターン。切り取り、中身を書き、線でつなぎ、入口を置く七つの手順と、残った形と、まだ途中の判断を、教わった側の Claude がたどります。</p>
+        <p>これは「AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ」のページです（随時更新中・ベータ版）。直感でしているデザインのやり方を、AI にどう教えるのか。pjdhiro が、一緒にサイトを作りながら、AI（Claude）に OJT した七週間の記録です。うまく進んだときの流れを場面に分け、失敗は畳みに置いています。場面が進むごとに見方を一つずつ足し、AI への OJT・ファサードパターンのやり方・ナレッジマネジメント・オブジェクト指向・テスト駆動開発の五つの見方で、同じ場面を文章で言い直し、持つもの（プロパティ）とすること（メソッド）の表にまとめています。見方への当てはめは Claude の読みです。教えたのは、込み入った中身の手前に簡単な入口を置く、ファサードパターン。切り取り、中身を書き、線でつなぎ、入口を置く七つの手順と、残った形と、まだ途中の判断を、教わった側の Claude がたどります。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -111,11 +110,11 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：Claude Fable 5.2・2026-12-30・<a href="https://github.com/uminomae/project-design-theory/blob/0a696fea8f4061d78b3c689df15dc19f9ba86750/pd/knowledge/research/ai-ojt/READER-ai-ojt.md">ver. 1.058</a>。そのあとに更新があります。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-ojt/READER-ai-ojt.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ <span class="reader-version" data-reader-version="1.059" title="版。直すたびに 0.001 上がります">ver. 1.059</span></h1>
+                <h1>AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ <span class="reader-version" data-reader-version="1.060" title="版。直すたびに 0.001 上がります">ver. 1.060</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：デザイン方法のデザイン方法（メタデザイン）の、一つの事例</p>
             </header>
             <article class="reader-article prose-block">
