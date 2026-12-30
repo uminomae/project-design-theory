@@ -2146,6 +2146,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 共感の目次（目次・工事中・noindex・2026-12-30・#301）
+        ROOT / "knowledge/research/reader-shelves/READER-empathy-guide.md",
+        ROOT / "scripts/reader-empathy-guide-template.html",
+        ROOT / "reader/empathy-guide.html",
+        "flow",
+    ),
+    (
         # 共感を、人間関係のスキルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
         ROOT / "knowledge/research/empathy/READER-empathy-interpersonal-en.md",
         ROOT / "scripts/reader-empathy-interpersonal-en-template.html",
