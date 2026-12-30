@@ -39,7 +39,7 @@
 "creative-thinking": ["concept", "創造的思考", ["向かう先", "生まれる過程", "仕事のスキル"]],
 "debt": ["concept", "負債", ["当事者", "約束", "線を引く所"]],
 "debt-shapes": ["adapter", "技術・経営・心・理解の負債を、負債の形につなぐ", "理解負債と似た差を、同じ項目で並べる", 0],
-"debt-shapes-en": ["adapter", "The Shape of Debt Across Code, Management, Mind and Comprehension", "Lining up gaps that resemble comprehension debt in the same columns", 0],
+"debt-shapes-en": ["adapter", "The Shape of Debt Across Code, Management, Mind and Comprehension", "Comparing gaps that resemble comprehension debt in the same columns", 0],
 "decision-circle": ["own-lib", "決めることを、円と二つの軸で見る（仮案１）", "違和感を、捨てることになる量の知らせと置いてみる", 0],
 "decision-circle-en": ["own-lib", "Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1)", "Supposing that the sense that something is off tells us the amount that will be thrown away", 0],
 "decision-guide": ["proc", "意思決定のやり方", "決める前から決めたあとまでの、六つの動き", 6],
@@ -238,7 +238,7 @@
 "subtraction-kinds": ["concept", "引き算", ["ふつうの引き算", "引き算の定め方"]],
 "surrounding-power": ["concept", "個人の能力と思われている周囲の力", ["出どころ", "思われている能力", "見え方への影響"]],
 "survival-trust-signals": ["concept", "生存と信頼の信号", ["生存", "信頼", "働き"]],
-"survival-trust-signals-en": ["own-lib", "Signals of Survival and Trust", "What do people cut out the world with?", 0],
+"survival-trust-signals-en": ["own-lib", "Signals of Survival and Trust", "What do people cut the world with?", 0],
 "susumekata": ["map", "プロジェクトデザイン論の目次", "概論", 0],
 "symbolic-processing": ["concept", "記号情報処理", ["主に見る面", "入力", "出力"]],
 "talent-management": ["log", "人材管理と、このサイトの読み物", "", 0],
@@ -270,6 +270,6 @@
 "what-to-use-when": ["map", "困りごとから引く、このサイトの目次", "やり方と見方のページを、場面ごとに並べる", 0],
 "witness": ["concept", "目撃者", ["見るもの", "見られないこと", "見られるものとの関係"]],
 "witness-and-code": ["adapter", "自己を、計算機科学の言葉につなぐ", "見る働きの置き場所と、見ることを見るのは何かの止め方で、計算の論を並べる", 0],
-"witness-and-code-en": ["adapter", "Connecting the Self to the Language of Computer Science", "Accounts from computing, lined up by where they place the working of seeing and how they stop the question of what sees the seeing", 0],
+"witness-and-code-en": ["adapter", "Connecting the Self to the Language of Computer Science", "Accounts from computing, compared by where they place the act of seeing and where they stop the regress that begins when one asks what sees the seeing", 0],
 "zen-circle-hs": ["own-lib", "禅の円を、高校の数学で読む", "e が円で大活躍するわけを、地球儀で探す", 0]
 }

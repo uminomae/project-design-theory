@@ -3067,15 +3067,15 @@
     "hub": "The shape of debt",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/debt.html",
-     "技術的負債（カニンガム 1992）",
-     "マネジメントの負債・組織の負債（ホロウィッツ 2012・ブランク 2015）",
-     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
-     "イノベーションのジレンマ（クリステンセン）"
+     "Technical debt (Cunningham 1992)",
+     "Management debt and organizational debt (Horowitz 2012, Blank 2015)",
+     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term-en.html",
+     "The innovator's dilemma (Christensen)"
     ],
     "ground": {
      "kind": "same-form",
-     "note": "In separate places, namely code, organizations, the mind, comprehension and a company's resource allocation, the form looks to overlap: a gap that was put off builds up and comes to the surface when pressure is on"
+     "note": "In separate places, namely code, organizations, the mind, comprehension and a company's resource allocation, the form looks to overlap: needed work is put off, the gap this leaves builds up, and it comes to the surface when pressure is on"
     }
    }
   },
@@ -13666,7 +13666,7 @@
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis.html",
     "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
@@ -15347,11 +15347,11 @@
     "hub": "Where the self is placed",
     "members": [
      "https://uminomae.github.io/project-design-theory/reader/witness.html",
-     "計算機科学の、自分を扱うプログラムと自己の模型の論"
+     "Accounts in computer science of programs that handle their own processing and of models of the self"
     ],
     "ground": {
      "kind": "same-form",
-     "note": "Between the self that sees and is not seen, and programs that handle themselves, there looks to be a similar form: that of stopping the regress in which someone who sees the one who sees is needed"
+     "note": "Between the self that sees and is not seen, and programs that handle their own processing, there looks to be a similar form: that of stopping the regress in which someone who sees the one who sees is needed"
     }
    }
   },
