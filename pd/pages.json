@@ -5611,8 +5611,8 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
-   "status": "draft",
-   "version": "1.093",
+   "status": "beta",
+   "version": "1.094",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -9676,7 +9676,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.057",
+   "version": "1.058",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",

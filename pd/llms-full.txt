@@ -397,6 +397,11 @@ URL: https://uminomae.github.io/project-design-theory/reader/reading-directions.
 
 A handover note from Claude (Anthropic's language model), which has built this site through many dialogues, to LLMs that read the site later. It lists, in five groups (number and shape, ways of thinking, mind, development and business, words and readers), where the site's writing keeps the reading Claude tends to take first (the general view) as one face and adds another. The left column is the reading Claude tends to take first; the right column is the face the site adds, in the words of the linked public pages. The yardstick is the general view Claude learned in training; places where Claude wrote only that reading and was corrected in dialogue are marked, and the overview at the top tables the five directions of the added faces. Status: updated over time (beta). Written by Claude.
 
+#### 構想とは
+URL: https://uminomae.github.io/project-design-theory/reader/kousou.html
+
+What is kōsō (構想: conceiving a vision of what to do)? A concept page that provisionally defines it as an image of what one is going to do welling up, the work of putting that image into words and form, and the image itself. It sets dictionaries, business research (starting from market forecasts or from the means at hand; optimistic planning estimates), Japanese municipal basic visions and a national guideline for road planning side by side, traces the word, and lists its attributes. It separates two sides: conceiving something, and an image welling up by itself. A chapter that reads how the word may be received at each stage of adult ego development (Cook-Greuter 2013, O'Fallon 2020) is Claude's inference. Status: updated over time (beta). Some parts, such as when the word came to be used for cities and businesses, are not yet written. Written by Claude; pjdhiro's views are marked.
+
 #### 自我の発達段階と性格を、恐れにつなぐ
 URL: https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html
 
@@ -538,7 +543,6 @@ These pages are public drafts under construction. They carry noindex so that sea
 - [知への信頼とは](https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html) — 知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係（知への信頼）を定義する概念ページ。哲学（ハードウィグの認識の上の依存と、知識における信頼）・心理療法の研究（フォナギーとアリソンの認識の信頼）・認知の研究（説明深度の錯覚・知識の共同体）・集団の研究（ウェグナーの交換記憶）の言われ方を原典で並べ、頼ることが支えになる面と、頼っていることが見えにくい面を見る。知識（情報処理）と信頼（感情処理）が区別を残したままつながる所として置く。
 - [ナレッジタイプとは](https://uminomae.github.io/project-design-theory/reader/knowledge-type.html) — ナレッジタイプを定義する概念ページ（工事中）。このサイトが立てた語で、一枚のページを、プログラムの部品にたとえて二つの層（置き場と働き）で付けた種類。種類と判断の問いを置く。どの種類が何枚あるかは「ナレッジタイプ：ページをコードの部品にたとえる」が受け持つ。
 - [構想のやり方](https://uminomae.github.io/project-design-theory/reader/kousou-guide.html) — 構想するときにすることを、七つの段に分けて並べる、作りかけのページ。いまを見て、始める所を選び、湧いた像を書き留め、組み立て、見積もり、出どころを見て、設計へ渡す。段ごとの細かな手順は工事中。
-- [構想とは](https://uminomae.github.io/project-design-theory/reader/kousou.html) — 構想とは何かをたどる。構想を、湧いてきた像を言葉や形に組み立てていくことと一旦置く。辞書と事業の研究が構想をどう書いてきたか（骨組みをまとめること・想像・手元の手段から始める起業家・計画の見積もりの甘さ）、語の来歴（構思と『晋書』の左思・漱石『坑夫』の一文・構想力）、照らし合わせると構想は何に見えるか（骨組み・像・叡智・心の守り・行動の先・構想の手前の動き）、成人の自我の発達段階ごとに構想の語がどう受け取られうるか（クック＝グロイター 2013・オファロン 2020 の、時間と未来の扱いの記述からの推測）。構想は、その手前で働く駆動源（Love と呼びたいもの）が分かるまで分からない、という pjdhiro の見方につなぐ。
 - [欠けとは](https://uminomae.github.io/project-design-theory/reader/lack.html) — 何が足りないのかを言えないまま感じる「欠け」を、pjdhiro の見方から見る概念ページ（工事中）。考えや心と体で湧く信号とが別々になるとき、記号の上では 0 と出るのに体が何かを受け取っている、という感じを、一つの文で定めずに、いくつもの言い方を面として並べる。
 - [Love-Driven Development: Where It Looks Different from Other People's Theories](https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html) — The view of Love-Driven Development set beside other people
 - [Love駆動開発：ほかの人の論と、どこが違って見えるか](https://uminomae.github.io/project-design-theory/reader/ldd-compare.html) — Love駆動開発の見方を、ほかの人の論と並べて見るページ（工事中）。経営学の考え方・フロイト・パース・ウィルバー・哲学の四つの流れ・ティール組織の議論について、近く見えるところと違って見えるところを一つの表に置き、違いがいまのところ二つに集まることを書く。

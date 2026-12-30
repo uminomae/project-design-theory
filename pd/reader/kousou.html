@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 随時更新中のページ（2026-12-30 に工事中から移した）。検索の対象の外なので noindex（data-scope="search-out"）。llms.txt・llms-full.txt の読み物の節に入れてある
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「構想とは」のページです（工事中）。構想とは何かをたどる。構想を、湧いてきた像を言葉や形に組み立てていくことと一旦置く。辞書と事業の研究が構想をどう書いてきたか（骨組みをまとめること・想像・手元の手段から始める起業家・計画の見積もりの甘さ・着想と計画のあいだに置く事業構想の定義・行政の基本構想）、語の来歴（構思と『晋書』の左思・漱石『坑夫』の一文・構想力）、照らし合わせると構想は何に見えるか（骨組み・像・叡智・心の守り・行動の先・構想の手前の動き）、成人の自我の発達段階ごとに構想の語がどう受け取られうるか（クック＝グロイター 2013・オファロン 2020 の、時間と未来の扱いの記述からの推測）。構想には、しようとしてする「構想する」と、なってしまう「湧いてしまう」の二つの働きがある。構想は、その手前で働く駆動源（Love と呼びたいもの）が分かるまで分からない、という pjdhiro の見方につなぐ。
+  この文書は「構想とは」のページです（随時更新中・ベータ版）。構想とは何かをたどる。構想を、湧いてきた像を言葉や形に組み立てていくことと一旦置く。辞書と事業の研究が構想をどう書いてきたか（骨組みをまとめること・想像・手元の手段から始める起業家・計画の見積もりの甘さ・着想と計画のあいだに置く事業構想の定義・行政の基本構想）、語の来歴（構思と『晋書』の左思・漱石『坑夫』の一文・構想力）、照らし合わせると構想は何に見えるか（骨組み・像・叡智・心の守り・行動の先・構想の手前の動き）、成人の自我の発達段階ごとに構想の語がどう受け取られうるか（クック＝グロイター 2013・オファロン 2020 の、時間と未来の扱いの記述からの推測）。構想には、しようとしてする「構想する」と、なってしまう「湧いてしまう」の二つの働きがある。構想は、その手前で働く駆動源（Love と呼びたいもの）が分かるまで分からない、という pjdhiro の見方につなぐ。
   辞書・事典・漢籍・漱石・事業の研究・発達の研究は Claude が原典の本文から書いた要約で、各章の「出典：」行に頁を添えている。一旦の定義は辞書の言葉から Claude がまとめたもの。自我の発達段階ごとの読みは、研究の記述から Claude が推測したもので、研究者が構想について書いたものではない。
   pjdhiro 本人の言葉は「pjdhiro の見方：」「pjdhiro の体験：」で引用。
   文責は Claude。
@@ -35,11 +35,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="std-lib">
     <meta name="pd-dita-type" content="pdTerm">
     <meta name="pd-dita-note" content="機械：一つだけ：「これまでどう言われてきたか」「どこから来たか」「一旦どう定義するか」「照らし合わせると」「自我の発達段階ごとに」の概念ページの順">
-    <meta name="robots" content="noindex">
+    <meta name="robots" content="noindex" data-scope="search-out">
     <title>構想とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/kousou.html">
     <link rel="icon" href="../favicon.ico">
@@ -80,7 +80,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-11-28",
           "dateModified": "2026-12-30",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "構想"}, {"@type": "Thing", "name": "自我の発達段階"}, {"@type": "Thing", "name": "駆動源"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
@@ -98,20 +98,20 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「構想とは」のページです（工事中）。構想とは何かをたどる。構想を、湧いてきた像を言葉や形に組み立てていくことと一旦置く。辞書と事業の研究が構想をどう書いてきたか（骨組みをまとめること・想像・手元の手段から始める起業家・計画の見積もりの甘さ・着想と計画のあいだに置く事業構想の定義・行政の基本構想）、語の来歴（構思と『晋書』の左思・漱石『坑夫』の一文・構想力）、照らし合わせると構想は何に見えるか（骨組み・像・叡智・心の守り・行動の先・構想の手前の動き）、成人の自我の発達段階ごとに構想の語がどう受け取られうるか（クック＝グロイター 2013・オファロン 2020 の、時間と未来の扱いの記述からの推測）。構想には、しようとしてする「構想する」と、なってしまう「湧いてしまう」の二つの働きがある。構想は、その手前で働く駆動源（Love と呼びたいもの）が分かるまで分からない、という pjdhiro の見方につなぐ。</p>
+        <p>これは「構想とは」のページです（随時更新中・ベータ版）。構想とは何かをたどる。構想を、湧いてきた像を言葉や形に組み立てていくことと一旦置く。辞書と事業の研究が構想をどう書いてきたか（骨組みをまとめること・想像・手元の手段から始める起業家・計画の見積もりの甘さ・着想と計画のあいだに置く事業構想の定義・行政の基本構想）、語の来歴（構思と『晋書』の左思・漱石『坑夫』の一文・構想力）、照らし合わせると構想は何に見えるか（骨組み・像・叡智・心の守り・行動の先・構想の手前の動き）、成人の自我の発達段階ごとに構想の語がどう受け取られうるか（クック＝グロイター 2013・オファロン 2020 の、時間と未来の扱いの記述からの推測）。構想には、しようとしてする「構想する」と、なってしまう「湧いてしまう」の二つの働きがある。構想は、その手前で働く駆動源（Love と呼びたいもの）が分かるまで分からない、という pjdhiro の見方につなぐ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
-                最終レビュー：ChatGPT（gpt-6.2-astra）・2026-12-30・<a href="https://github.com/uminomae/project-design-theory/blob/c1f3c48d693fafcb5a34d7ff332257a363424638/pd/knowledge/research/kousou/READER-kousou.md">ver. 1.091</a>。そのあとに更新があります。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-30・<a href="https://github.com/uminomae/project-design-theory/blob/c1f3c48d693fafcb5a34d7ff332257a363424638/pd/knowledge/research/kousou/READER-kousou.md">ver. 1.091</a>。そのあとに更新があります。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/kousou/READER-kousou.md">GitHub の原稿</a><br>
-                注記：まだ中途半端なページで、作品のほかに都市や事業についても構想の語が使われてきた道筋は工事中です。
+                注記：随時追記中です。都市や事業について、構想の語がいつから使われてきたかは、まだ書いていません。
             </div>
             <header class="reader-hero">
-                <h1>構想とは <span class="reader-version" data-reader-version="1.093" title="版。直すたびに 0.001 上がります">ver. 1.093</span></h1>
+                <h1>構想とは <span class="reader-version" data-reader-version="1.094" title="版。直すたびに 0.001 上がります">ver. 1.094</span></h1>
                 <p class="reader-subtitle">これまでの言われ方と、自我の発達段階ごとの読みを照らし合わせる</p>
             </header>
             <article class="reader-article prose-block">
