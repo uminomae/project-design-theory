@@ -57,7 +57,7 @@
     <meta name="twitter:title" content="テスト駆動開発とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "テスト駆動開発", "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-28",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "テスト駆動開発"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -102,14 +102,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
-                最終レビュー：Claude Fable 5.2・2026-12-28・<a href="https://github.com/uminomae/project-design-theory/blob/4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">ver. 1.009</a>。<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
+                最終レビュー：Claude Fable 5.2・2026-12-28・<a href="https://github.com/uminomae/project-design-theory/blob/4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">ver. 1.009</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/test-driven-development/READER-test-driven-development.md">GitHub の原稿</a><br>
                 注記：「創造の5段階にあてはめると」「段階によって、どう受け取られるか」の二章と、名前をだれが初めに使ったかは、まだ工事中です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>テスト駆動開発とは <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
                 <p class="reader-subtitle">作る前に置いたテストが、次の一歩を決める</p>
             </header>
             <article class="reader-article prose-block">
@@ -637,6 +637,13 @@
 </div>
 
 <p>「テストか」の列は、このページの「<a href="#tdd-test">テストとは</a>」の定義に当てたものです。期待する結果を先に決めて、作っている間に突き合わせられる、上の二つがテストに当たります。四つ目は、予想を先に書けても、作っている間には答えが返りません。</p>
+<p><a id="tdd-ab"></a>四つ目のうち、数週間で数に表れる所なら、早めに確かめるやり方もあります。A/B テストです。使う人を無作為に二組に分け、片方にはいまの画面を、もう片方には新しい画面を見せます。登録を終えた人の割合など、同じ物差しで二つを比べます。</p>
+<p>コハヴィほかの 2009 年の論文には、次のことが書かれています。テスト駆動開発という語は、出てきません。</p>
+<ul>
+<li><strong>先に決めること：</strong>何を物差しにするかを、試す前に関係者でそろえます。また来てくれた回数のような、長い目での目標につながるものも入れます。</li>
+<li><strong>試す期間：</strong>ふつう数週間です。</li>
+<li><strong>分かること：</strong>どちらがどれだけ良いかまでです。わけは分かりません。</li>
+</ul>
 <p>一つの画面にも、四つが混ざっています。画面や使い心地を作る仕事では、下の二つを、作ったあとで見ることになります。</p>
 <p>使い勝手の評価でも、人に残る所があると言われています。アイボリーとハーストは 2001 年に、使い勝手の評価を自動にする方法を広く調べました。自動の評価は、人による評価を補うもので、代わりにはならないとしています。使う人の満足のような主観の測り方は、自動の方法では予測しにくい、とも書いています。</p>
 <p>仕事の種類によっても違います。リッテルとウェバーは 1973 年に、街づくりや政策の計画の問題を、科学者や技術者が主に向き合ってきた問題と比べました。</p>
@@ -706,12 +713,12 @@
 </details>
 
 <h3 id="論を同じ項目で比べる">論を、同じ項目で比べる</h3>
-<p><a id="tdd-compare"></a>ここまでに見た論に、いくつかを足して、十六の論を同じ項目で並べました。表は下の畳みにあります。</p>
+<p><a id="tdd-compare"></a>ここまでに見た論に、いくつかを足して、十七の論を同じ項目で並べました。表は下の畳みにあります。</p>
 <ul>
 <li><strong>種類の分かれ目：</strong>「何と比べるか」と「いつ決まるか」に表れます。分け方は「<a href="#tdd-axis">種類を、何で分けるか</a>」で見ます。</li>
 <li><strong>設計を何が導くか：</strong>設計が要らないと書いている論は、見つけた範囲ではありませんでした。違うのは、テストと人のどちらに重きを置くかです。</li>
 </ul>
-<details class="acc"><summary>表 — 十六の論を、同じ項目で比べる</summary>
+<details class="acc"><summary>表 — 十七の論を、同じ項目で比べる</summary>
 
 <p>「何と比べるか」と「いつ決まるか」の列を縦に見ると、種類の分かれ目が見えます。終わりの列には、設計を何が導くと書いているかを並べます。ここでの設計は、プログラムの使い方と、中の作りを決めることです。</p>
 <div class="tablefit ks-stack">
@@ -849,6 +856,14 @@
 <td data-label="設計は、何が導くか">先に試して、考えが合うかを確かめる</td>
 </tr>
 <tr>
+<td data-label="論">A/B テスト（コハヴィほか、2009）</td>
+<td data-label="何と比べて、合うかを見るか">いまの版と新しい版を、同じ物差しで比べる</td>
+<td data-label="それは、いつ決まるか">何を物差しにするかは、試す前。どちらが良いかは、試したあと</td>
+<td data-label="見分けるのは">使った人の行動を数え、差があるかを統計で見る</td>
+<td data-label="何を確かめるか">新しい版が、いまの版より良いか</td>
+<td data-label="設計は、何が導くか">プログラムの設計のことは、書いていない。試した結果を、製品の計画を決める大きな材料にする</td>
+</tr>
+<tr>
 <td data-label="論">ハンソンの二つの記事（2014）</td>
 <td data-label="何と比べて、合うかを見るか">設計が、前より明快になったか</td>
 <td data-label="それは、いつ決まるか">書いていない。テストは、設計に満足してから足す</td>
@@ -983,6 +998,7 @@
 </div>
 
 <p>三つ目の組には、答えがまだ無いものと、答えを先に書くとは言っていないものが、両方入っています。REPL 駆動の設計は、後のほうです。</p>
+<p>A/B テストは、一つの組に入りません。割合がどれだけ上がれば採るかは、先に書けます。作り直しても前と変わらないことを確かめるなら、比べる答えは、いまの版にあります。どんな画面にすれば割合が上がるかは、使ってもらうまで分かりません。何を確かめるかで、三つにまたがります。</p>
 <p>ハンソンは、テスト駆動開発を退ける側の論です。それでもこの組に入れたのは、設計の良し悪しを、前より明快になったかで見ているからです。見るのは人だと、Claude は読みました。あとから足すテストのほうは、この組には入りません。</p>
 <p>一つだけ、どこにも入らない論があります。ベックの広い言い方で、答えがどこにあるかを決めていません。</p>
 <p>読んだ範囲では、ベックの広い言い方を除くと、テスト駆動開発を名乗る論は、どれも「書いてある」に入りました。答えを先に書かない REPL 駆動の設計を、マーティンは、テスト駆動開発と別のものとして比べています。ショアは、試しに作って探ることを、テスト駆動開発の前に置いています。フェザーズの記事も、写し取るテストをテスト駆動開発とは呼んでいません。コスケラの教科書の紹介文も、画面の見た目を目で見ることを、テスト駆動開発で作る所と分けています。</p>
@@ -1207,6 +1223,7 @@
 <li>Anthropic「<a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a>」（2026-01-09）。引いた所：評価駆動開発の勧め、三種の採点</li>
 <li>Coleman, T.「<a href="https://www.chromatic.com/blog/visual-test-driven-development/">Visual Test Driven Development</a>」（2017-05-04）。引いた所：Visual Testing と Visual TDD の節</li>
 <li>Karac, I., &amp; Turhan, B. (2018). <a href="https://doi.org/10.1109/MS.2018.2801554">What Do We (Really) Know about Test-Driven Development?</a> <em>IEEE Software</em>, 35(4), 81–85。引いた所：p.82（研究のまとめの表）、p.83（間隔と順番の比べ、39 人の研究、自身の実験、12%）、p.84（先に形を考えていたこと、確かな証拠が無いこと）</li>
+<li>Kohavi, R., Longbotham, R., Sommerfield, D., &amp; Henne, R. M. (2009). <a href="https://doi.org/10.1007/s10618-008-0114-1">Controlled Experiments on the Web: Survey and Practical Guide</a>. <em>Data Mining and Knowledge Discovery</em>, 18, 140–181。引いた所：1 節（二組に分けて比べること）、3.1 節（物差しの選び方）、3.5.3 節（作り直しても変わらないことを確かめる使い方）、3.6 節（わけは分からないこと、試す期間）、6.3 節（物差しを先にそろえること、差が出ないとき、差が出ても採らないとき、結果を計画に使うこと）</li>
 <li>Cook-Greuter, S. R. (2013). <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making</a>（著者が公開した刊行前の稿）。引いた所：段階の表に頁を書いた所</li>
 <li>Newcombe, C., Rath, T., Zhang, F., Munteanu, B., Brooker, M., &amp; Deardeuff, M. (2014). Use of Formal Methods at Amazon Web Services. Amazon.com の文書（<a href="https://6826.csail.mit.edu/2019/papers/formal-methods-amazon.pdf">PDF</a>）。引いた所：「First Big Success at Amazon」の節（通り抜けた誤り）、数学の形で設計を書く節</li>
 </ul>
