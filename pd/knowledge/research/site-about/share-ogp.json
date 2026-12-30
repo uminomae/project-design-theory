@@ -66,6 +66,8 @@
 "emotional-processing-mine": ["proc", "感情処理のプロセス", "湧いた感情を受け止めて渡すまでを、構造で見る", 0],
 "empathy": ["concept", "共感", ["広さ", "狭い意味", "広い意味", "隣に置くもの", "受け取るもの", "同じになるもの", "自他境界", "起こり方", "通り道", "育ち", "同じか、違うか", "向き"], ["共感する", "相手の場面に、身を置いて想像する"]],
 "empathy-guide": ["map", "共感の目次", "", 0],
+"empathy-holding": ["concept", "溶け込んで、抱持する共感", ["受け取るもの", "同じになるもの", "自他境界", "隣に置くもの"], []],
+"empathy-holding-howto": ["proc", "「溶け込んで、抱持する共感」のやり方", "五つの条件ごとに、いまある小さなやり方を使う", 0],
 "empathy-interpersonal": ["adapter", "共感を、人間関係のスキルにつなぐ", "概念ページ「共感とは」を、四つの段につなぐ", 0],
 "empathy-interpersonal-en": ["adapter", "Reading Empathy Through the Four Stages of Interpersonal Skills", "Connecting the concept page \"What Is Empathy\" with four stages", 0],
 "empathy-names": ["adapter", "共感を、「溶け込んで、抱持する共感」につなぐ", "深く溶け込みながら、自分と相手の境もはっきりしている", 0],

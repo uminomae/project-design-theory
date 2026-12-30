@@ -1,6 +1,6 @@
 # 共感の目次
 
-<!-- 工事中（2026-12-30・足場・#301）。目次（ファサード）。自分では論じず、行き先だけを持つ。中身は empathy（クラス）・empathy-names（アダプタ）が持つ。近くの語とのつながりは、一つに決めずに並べる。やり方のページは、まだ無い。章へのリンクは reader-branch で一段下げ、上にページの題を出す -->
+<!-- 工事中（2026-12-30・足場・#301）。目次（ファサード）。自分では論じず、行き先だけを持つ。中身は empathy（クラス）・empathy-names（アダプタ）・empathy-holding（取り出した共感のクラス）・empathy-holding-howto（やり方）が持つ。近くの語とのつながりは、一つに決めずに並べる。章へのリンクは reader-branch で一段下げ、上にページの題を出す -->
 
 <div class="reader-lead glow-card" id="emg-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、共感を扱うページを並べ、どこから読むかを案内しています。</p>
@@ -27,6 +27,10 @@
 
 <div class="reader-branch"><b>共感を、「溶け込んで、抱持する共感」につなぐ</b><a href="empathy-names.html#emn-definition">「溶け込んで、抱持する共感」を定める</a><span>推し量ること、一体感との違い</span><a href="empathy-names.html#emn-ideal">共感から、理想的な場合を一つ取り出す</a><span>何がそろっている場合か</span><a href="empathy-names.html#emn-lines">六本の線で見る</a><span>いま、どのあたりにいるかを見たいとき</span><a href="empathy-names.html#emn-scene">一つの場面に当てる</a><span>友人の話を聞く場面の例</span></div>
 
+- その共感が、何でできているかを知りたい：[「溶け込んで、抱持する共感」とは](empathy-holding.html)（工事中）。「共感」のプロパティごとに、中身を並べています。
+
+<div class="reader-branch"><b>「溶け込んで、抱持する共感」とは</b><a href="empathy-holding.html#emh-definition">一旦の定義</a><span>この言葉が何を指すかを、短く知りたいとき</span><a href="empathy-holding.html#emh-properties">「共感」のプロパティごとに、中身を見る</a><span>何が決まっていて、何がまだかを見たいとき</span></div>
+
 - 人との関わりのどこで共感が働くかを知りたい：[共感を、人間関係のスキルにつなぐ](empathy-interpersonal.html)（工事中）。
 
 ## 共感の近くにある語
@@ -45,7 +49,7 @@
 
 <!--OPEN-->
 
-🚧 「溶け込んで、抱持する共感」のやり方のページは、まだありません。近い手順が、次の二つのページにあります。
+- いまできることを、条件から選ぶ：[「溶け込んで、抱持する共感」のやり方](empathy-holding-howto.html)（工事中）。まとめた手順は、まだありません。
 
 - 話を聞きながら、自分の心を保つ：[話を聞いているあいだ、自分の心をどう保つか](listening-mind.html)（工事中）
 - 相手の心のいまを見る、pjdhiro のやり方を読む：

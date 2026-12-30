@@ -1115,6 +1115,48 @@
       "zoom_title": "抱持を読み分ける名前の図"
     },
     {
+      "id": "empathy-holding-definition",
+      "page": "empathy-holding",
+      "anchor": "READER-empathy-holding.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "「溶け込んで、抱持する共感」で、「共感」のどのプロパティに何が入るかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-empathy-holding.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-empathy-holding-definition.svg",
+      "alt": "中央に「溶け込んで、抱持する共感」のクラスがあります。性質は、「受け取るもの」（相手から移ってきた感情）、「同じになるもの」（相手と同じ形の感情）、「自他境界」（深く融けている。見分けも、はっきりしている）、「隣に置くもの」（止観・メタ認知・抱持と、過去の経験）です。プロパティとメソッドの欄に、未完成のタグが付いています。創造の5段階と、段階の受け取られ方は、工事中です。",
+      "caption": "「溶け込んで、抱持する共感」を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-31",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "「溶け込んで、抱持する共感」のクラス図"
+    },
+    {
+      "id": "empathy-holding-howto-uml",
+      "page": "empathy-holding-howto",
+      "anchor": "READER-empathy-holding-howto.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-empathy-holding-howto.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-empathy-holding-howto.svg",
+      "alt": "「溶け込んで、抱持する共感」のクラスに、操作が一つある図。「溶け込んで、抱持する共感をする」に五つの条件が並び、やり方を書いたページ（心の現状分析手法）と、考え方を書いたページ（情動伝染・自他境界・メタ認知・止観・抱持）へ線がつながる。",
+      "caption": "五つの条件と、頼るやり方・考え方のページ（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-31",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "「溶け込んで、抱持する共感」をするときの図"
+    },
+    {
       "id": "empathy-names-uml",
       "page": "empathy-names",
       "anchor": "READER-empathy-names.md の UML の印の近く（段 6・ページに開いて置く）",
