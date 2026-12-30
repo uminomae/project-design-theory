@@ -4939,7 +4939,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.099",
+   "version": "1.100",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -10572,7 +10572,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
@@ -10735,7 +10735,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -12550,7 +12550,7 @@
    "authorship": "claude-request",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -14102,12 +14102,13 @@
    "authorship": "claude-request",
    "ditaType": "pdRecord",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
@@ -14131,6 +14132,7 @@
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/conflict-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -14154,6 +14156,7 @@
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html"
@@ -14169,7 +14172,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
@@ -14206,7 +14209,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.037",
+   "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -14214,11 +14217,10 @@
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html",
+    "https://uminomae.github.io/project-design-theory/reader/conflict.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",

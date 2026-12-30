@@ -1363,7 +1363,7 @@ export const TRANSLATIONS = {
     "shelfItem.psycheAsisLoop": "Seeing Movements of the Mind as State Transitions: My Way",
     "shelfItem.psycheAsisLoop.href": "./reader/psyche-asis-loop-en.html",
     "shelfItem.stateLoopCases": "Following the changes of the mind in two stories (Japanese, 🚧 under construction)",
-    "shelfItem.acceptanceNames": "Reading Kinds of Acceptance by Depth (🚧 under construction, in Japanese)",
+    "shelfItem.acceptanceNames": "Connecting What Is Called Acceptance to a Gradient of Depth (🚧 under construction, in Japanese)",
     "shelfItem.interpretation": "What Is Interpretation?",
     "shelfItem.interpretation.href": "./reader/interpretation-en.html",
     "shelfItem.compassion": "What Is Compassion?",
