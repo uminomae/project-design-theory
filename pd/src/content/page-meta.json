@@ -408,6 +408,9 @@
   "reader/heart-sutra.html": [
    "class"
   ],
+  "reader/holding-names.html": [
+   "interface"
+  ],
   "reader/holding.html": [
    "class"
   ],

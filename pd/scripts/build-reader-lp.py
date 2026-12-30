@@ -2778,6 +2778,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 抱持を、「〇〇の抱持」につなぐ（アダプタ・名は仮・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/holding-names/READER-holding-names.md",
+        ROOT / "scripts/reader-holding-names-template.html",
+        ROOT / "reader/holding-names.html",
+        "flow",
+    ),
+    (
+        # 抱持の目次（目次・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/reader-shelves/READER-holding-guide.md",
+        ROOT / "scripts/reader-holding-guide-template.html",
+        ROOT / "reader/holding-guide.html",
+        "flow",
+    ),
+    (
         # シャドーとは（工事中）。ユングの影（シャドー）の語を、パブリックドメインの英訳（1923・1928）と
         # クック＝グロイター（2013）で読めたところだけ置く概念ページ。アニマ・アニムスとアダマスを周りの節に置く（2026-12-13）
         ROOT / "knowledge/research/shadow/READER-shadow.md",
