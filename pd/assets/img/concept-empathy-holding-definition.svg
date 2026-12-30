@@ -12,7 +12,7 @@
 <rect x="326.9" y="412" width="546.2" height="34.5" fill="#fff1c2"/>
 <text x="343.4" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：起こり方・通り道・育ちが、まだ決まっていない</text>
 <rect x="326.9" y="448" width="546.2" height="34.5" fill="#fff1c2"/>
-<text x="343.4" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：どうあるべきかを、まだ決めていない</text>
+<text x="343.4" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：手順の案がある。確認待ち</text>
 <a class="uml-link" href="#共感のプロパティごとに中身を見る" aria-label="性質「受け取るもの」の章へ"><title>性質「受け取るもの」の章へ</title>
 <rect class="uml-link__hit" x="331.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="343.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">受け取るもの = 相手から移ってきた感情</text>

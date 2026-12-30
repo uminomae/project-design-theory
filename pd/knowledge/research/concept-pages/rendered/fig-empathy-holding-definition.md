@@ -13,7 +13,7 @@
 <p class="fig-title"><b>「溶け込んで、抱持する共感」のクラス図</b> <a class="info-i" href="#fig-empathy-holding-definition-props" aria-label="「溶け込んで、抱持する共感」のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-holding-definition" data-zoom data-zoom-title="「溶け込んで、抱持する共感」のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「溶け込んで、抱持する共感」のクラスがあります。性質は、「受け取るもの」（相手から移ってきた感情）、「同じになるもの」（相手と同じ形の感情）、「自他境界」（深く融けている。見分けも、はっきりしている）、「隣に置くもの」（止観・メタ認知・抱持と、過去の経験）です。プロパティとメソッドの欄に、未完成のタグが付いています。創造の5段階と、段階の受け取られ方は、工事中です。未完成の印が、プロパティの欄（起こり方・通り道・育ちが、まだ決まっていない）、メソッドの欄（どうあるべきかを、まだ決めていない）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 554" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「溶け込んで、抱持する共感」のクラスがあります。性質は、「受け取るもの」（相手から移ってきた感情）、「同じになるもの」（相手と同じ形の感情）、「自他境界」（深く融けている。見分けも、はっきりしている）、「隣に置くもの」（止観・メタ認知・抱持と、過去の経験）です。プロパティとメソッドの欄に、未完成のタグが付いています。創造の5段階と、段階の受け取られ方は、工事中です。未完成の印が、プロパティの欄（起こり方・通り道・育ちが、まだ決まっていない）、メソッドの欄（手順の案がある。確認待ち）に付いています。">
 <rect width="1200" height="554" fill="#ffffff"/>
 <rect x="325.4" y="110" width="549.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">溶け込んで、抱持する共感</text>
@@ -26,7 +26,7 @@
 <rect x="326.9" y="412" width="546.2" height="34.5" fill="#fff1c2"/>
 <text x="343.4" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：起こり方・通り道・育ちが、まだ決まっていない</text>
 <rect x="326.9" y="448" width="546.2" height="34.5" fill="#fff1c2"/>
-<text x="343.4" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：どうあるべきかを、まだ決めていない</text>
+<text x="343.4" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：手順の案がある。確認待ち</text>
 <a class="uml-link" href="#共感のプロパティごとに中身を見る" aria-label="性質「受け取るもの」の章へ"><title>性質「受け取るもの」の章へ</title>
 <rect class="uml-link__hit" x="331.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="343.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">受け取るもの = 相手から移ってきた感情</text>
