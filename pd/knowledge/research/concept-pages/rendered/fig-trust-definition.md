@@ -40,7 +40,7 @@
 <rect class="uml-link__hit" x="590.4" y="241" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">依存との区別 = ただ頼ることとは分けて書かれる</text>
 </a>
-<a class="uml-link" href="#信頼を一旦どう定義するか" aria-label="性質「知への信頼」の章へ"><title>性質「知への信頼」の章へ</title>
+<a class="uml-link" href="#知識の研究では多くの分野で信頼しない者は知ることができないとされた" aria-label="性質「知への信頼」の章へ"><title>性質「知への信頼」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="297" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">知への信頼 = 知識が伝わるときの信頼</text>
 </a>
