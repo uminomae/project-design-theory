@@ -205,7 +205,7 @@ I. 熱と仕事の等価の原則から出てくる帰結
 
 > Wenn irgend ein Körper sein Volumen verändert, so wird dabei im Allgemeinen mechanische Arbeit erzeugt oder verbraucht. Es ist aber in den meisten Fällen nicht möglich, diese genau zu bestimmen, weil zugleich mit der *äusseren* Arbeit auch gewöhnlich noch eine unbekannte *innere* stattfindet. Um diese Schwierigkeit zu vermeiden, hat *Carnot* das schon oben erwähnte sinnreiche Verfahren angewandt, dass er den Körper nach einander verschiedene Veränderungen durchmachen lässt, die so angeordnet sind, dass er zuletzt wieder genau in seinen ursprünglichen Zustand zurückkommt. Dann muss, wenn bei einigen der Veränderungen *innere* Arbeit geleistet wurde, diese bei den anderen gerade wieder aufgehoben seyn, und man ist sicher, dass die *äussere* Arbeit, die etwa bei den Veränderungen übrig bleibt, auch die ganze überhaupt hervorgebrachte Arbeit ist. *Clapeyron* hat dieses Verfahren sehr anschaulich graphisch dargestellt, und dieser Darstellung wollen wir zunächst für die permanenten Gase folgen, jedoch mit einer geringen Aenderung, die durch unseren Grundsatz bedingt wird.
 
-ある物体が体積を変えると、一般にそのとき力学的な仕事が生み出されるか、消費される。しかし多くの場合、それを正確に定めることはできない。*外部の*仕事と同時に、ふつうは知られていない*内部の*仕事も起きているからである。この難しさを避けるため、カルノーは、すでに上で触れた巧みな方法を用いた。物体にいくつもの変化を次々に通らせ、その変化を、物体が最後にはちょうどもとの状態に戻るように組んでおくのである。そうすれば、いくつかの変化で*内部の*仕事がなされたとしても、それはほかの変化でちょうど打ち消されているはずである。そして、変化のあとに残る*外部の*仕事が、生み出された仕事の全部だと確かに言える。クラペイロンはこの方法をたいへん見やすく図に表した。われわれもまず永久気体について、この表し方に従う。ただし、われわれの原則から来る小さな変更を加える。
+ある物体が体積を変えると、一般にそのとき力学的な仕事が生み出されるか、消費される。しかしたいていの場合、それを正確に定めることはできない。*外部の*仕事と同時に、ふつうは知られていない*内部の*仕事も起きているからである。この難しさを避けるため、カルノーは、すでに上で触れた巧みな方法を用いた。物体にいくつもの変化を次々に通らせ、その変化を、物体が最後にはちょうどもとの状態に戻るように組んでおくのである。そうすれば、いくつかの変化で*内部の*仕事がなされたとしても、それはほかの変化でちょうど打ち消されているはずである。そして、変化のあとに残る*外部の*仕事が、生み出された仕事の全部だと確かに言える。クラペイロンはこの方法をたいへん見やすく図に表した。われわれもまず永久気体について、この表し方に従う。ただし、われわれの原則から来る小さな変更を加える。
 
 訳注：「われわれの原則」は、熱によって仕事が生じるとき、生み出された仕事に比例する熱が消費される、という第 I 部の頭で立てた原則（今の第一法則に当たる）。
 
@@ -577,7 +577,7 @@ I. 熱と仕事の等価の原則から出てくる帰結
 
 > Dieses Resultat ist freilich der vorher erwähnten gewöhnlichen Vorstellung gerade entgegengesetzt, doch glaube ich nicht, dass irgend eine experimentelle Erfahrung dagegen spricht. Vielmehr steht es mit dem von *Pambour* beobachteten Verhalten des Dampfes besser in Einklang, als jene Vorstellung. Dieser fand nämlich [注9], dass der Dampf, welcher nach verrichteter Arbeit aus einer Locomotive tritt, stets die Temperatur besitzt, zu welcher die gleichzeitig beobachtete Spannkraft als Maximum gehört. Daraus folgt, dass <i>h</i> entweder = 0 ist, wie man es damals annahm, weil diess mit dem so schon für wahrscheinlich gehaltenen *Watt*'schen Gesetze übereinstimmte, oder dass <i>h</i> *negativ* ist. Wäre nämlich <i>h</i> *positiv*, so müsste die Temperatur des Dampfes bei der Ausströmung, im Vergleiche zu seiner Spannkraft, zu hoch seyn, und das hätte *Pambour* nicht entgehen können. Ist dagegen der vorherigen Angabe gemäss <i>h</i> *negativ*, so kann dadurch nicht eine zu niedrige Temperatur entstehen, sondern es muss nur ein Theil des Dampfes tropfbar flüssig werden, um den übrigen Dampf in der gehörigen Temperatur zu erhalten. Dieser Theil braucht aber nicht gross zu seyn, da eine geringe Menge Dampf beim Niederschlagen eine verhältnissmässig grosse Wärmemenge frei macht, und das entstandene Wasser wird daher wahrscheinlich mechanisch von dem übrigen Dampfe mit fortgeführt, und konnte bei jenen Versuchen um so [p.392] eher unbeachtet bleiben, als man, wenn man es bemerkte, glauben konnte, es sey schon aus dem Dampfkessel als Wasser mechanisch mit fortgerissen.
 
-この結果は、たしかに、先に述べた普通の考えとちょうど反対である。しかし、実験で知られたことのうちに、これに反するものがあるとは私は思わない。むしろ、この結果は、パンブールが観察した蒸気のふるまいと、あの考えよりもよく合う。パンブールは [注9]、仕事をしたあとで機関車から出てくる蒸気が、いつも、同じときに観察された張力が最大の張力となる温度をもつことを見いだした。そこから、<i>h</i> = 0 であるか、それとも <i>h</i> は*負*であるか、のどちらかが出る。前者は当時そう仮定されていた。もともと確からしいとされていたワットの法則に合ったからである。というのも、もし <i>h</i> が*正*なら、流れ出るときの蒸気の温度は、その張力に比べて高すぎるはずで、パンブールがそれを見逃したはずはない。逆に、先に述べたとおり <i>h</i> が*負*なら、それで温度が低すぎることにはならない。ただ、残りの蒸気をしかるべき温度に保つために、蒸気の一部が滴になる液体にならなければならないだけである。だがこの部分は大きくなくてよい。少しの蒸気でも、凝結するときに比較的大きな熱量を放つからである。そうしてできた水は、たぶん残りの蒸気に機械的に運ばれていく。そしてあの実験では、 [p.392] なおさら気づかれずに済みえた。気づいたとしても、それはすでにボイラーから水のまま機械的に引きずられてきたのだ、と思えたからである。
+この結果は、たしかに、先に述べた普通の考えとちょうど反対である。しかし、実験で知られたことのうちに、これに反するものがあるとは私は思わない。むしろ、この結果は、パンブールが観察した蒸気のふるまいと、あの考えよりもよく合う。パンブールは [注9]、仕事をしたあとで機関車から出てくる蒸気が、いつも、同じときに観察された張力が最大の張力となる温度をもつことを見いだした。そこから、<i>h</i> = 0 であるか、それとも <i>h</i> は*負*であるか、のどちらかが出る。前者は当時そう仮定されていた。もともと確からしいとされていたワットの法則に合ったからである。このどちらかになるのは、もし <i>h</i> が*正*なら、流れ出るときの蒸気の温度は、その張力に比べて高すぎるはずで、パンブールがそれを見逃したはずはないからである。逆に、先に述べたとおり <i>h</i> が*負*なら、それで温度が低すぎることにはならない。ただ、残りの蒸気をしかるべき温度に保つために、蒸気の一部が滴になる液体にならなければならないだけである。だがこの部分は大きくなくてよい。少しの蒸気でも、凝結するときに比較的大きな熱量を放つからである。そうしてできた水は、たぶん残りの蒸気に機械的に運ばれていく。そしてあの実験では、 [p.392] なおさら気づかれずに済みえた。気づいたとしても、それはすでにボイラーから水のまま機械的に引きずられてきたのだ、と思えたからである。
 
 訳注：パンブール（François-Marie Guyonneau de Pambour）は蒸気機関車の試験で知られるフランスの技術者。「同じときに観察された張力が最大の張力となる温度」とは、今の言い方で、蒸気の圧力に対応する飽和温度。tropfbar flüssig（滴をなす液体）は、気体に対して液体を言う当時の言い方。
 
@@ -823,7 +823,7 @@ II. カルノーの原則から、前に述べたことと結びつけて導か�
 
 > Der letzte Theil dieser Annahme, nämlich dass die Quantität der Wärme unverringert bleibe, widerspricht unserem früheren Grundsatze, und muss daher, wenn wir diesen festhalten wollen, verworfen werden. Der erste Theil dagegen kann seinem Hauptinhalte nach fortbestehen. Denn wenn wir auch eines eigenthümlichen Aequivalentes [p.501] für die erzeugte Arbeit nicht mehr bedürfen, nachdem wir als solches einen wirklichen *Verbrauch* von Wärme angenommen haben, so bleibt es doch möglich, dass jener Uebergang *gleichzeitig* mit dem Verbrauche stattfinde, und ebenfalls zur Arbeit in einer bestimmten Relation stehe. Es kommt also darauf an, zu untersuchen, ob diese Annahme ausser der Möglichkeit auch eine hinlängliche Wahrscheinlichkeit für sich habe.
 
-この仮定の後ろの部分、すなわち熱の量が減らないままだという部分は、われわれの前の原則と矛盾する。だから、前の原則を保とうとするなら、捨てなければならない。これに対して前の部分は、その主な内容のとおりに残ることができる。なぜなら、われわれは生み出された仕事の当量として、熱の現実の*消費*をすでに仮定したので、 [p.501] それとは別の特有の当量はもう要らない。それでも、あの移行が消費と*同時に*起こり、それもまた仕事と一定の関係に立つ、ということはありうるからである。そこで、この仮定が、ありうるというだけでなく、十分な確からしさも持つかどうかを調べることが問題になる。
+この仮定の後ろの部分、すなわち熱の量が減らないままだという部分は、われわれの前の原則と矛盾する。だから、前の原則を保とうとするなら、捨てなければならない。これに対して前の部分は、その主な内容については、残ることができる。なぜなら、われわれは生み出された仕事の当量として、熱の現実の*消費*をすでに仮定したので、 [p.501] それとは別の特有の当量はもう要らない。それでも、あの移行が消費と*同時に*起こり、それもまた仕事と一定の関係に立つ、ということはありうるからである。そこで、この仮定が、ありうるというだけでなく、十分な確からしさも持つかどうかを調べることが問題になる。
 
 訳注：「前の原則」は第 I 節で立てた、熱と仕事の等価の原則（今の第一法則に当たる）。
 
@@ -1759,7 +1759,7 @@ S. カルノー『火の動力、およびこの力を発生させるのに適�
 
 > *Journ. de l'école polytechnique T. XIX.* (1834) und Pogg. Ann. Bd. LIX.
 
-『理工科学校雑誌』第 XIX 巻（1834 年）、およびポッゲンドルフの『年報』第 LIX 巻。
+『理工科学校雑誌』第 XIX 巻（1834 年）、および『ポッゲンドルフ年報』第 LIX 巻。
 
 訳注：クラペイロン（Émile Clapeyron, 1799–1864）の「熱の動力についての論文」（Mémoire sur la puissance motrice de la chaleur）。二次資料（[英語版 Wikipedia の Clapeyron の項](https://en.wikipedia.org/wiki/%C3%89mile_Clapeyron)と、[DSB の Clapeyron の項](https://mathshistory.st-andrews.ac.uk/DSB/Clapeyron.pdf)）では『理工科学校雑誌』第 23 冊・第 XIV 巻（1834）、153–190 頁とされる。誌面の「T. XIX」は XIV の誤りと見られるが、原誌の巻は見ていないので、誌面のまま置く。『年報』第 LIX 巻（1843）は独訳で、[ヘルムホルツ『力の保存について』](helmholtz-erhaltung-der-kraft-ja.html)の注1 も同じ巻（446 頁・566 頁）を引く。
 
@@ -1767,7 +1767,7 @@ S. カルノー『火の動力、およびこの力を発生させるのに適�
 
 > Ueber die Wärme und Elasticität der Gase und Dämpfe; von C. *Holzmann*. Mannheim 1845; auch *Pogg. Ann.* Bd. 72<i>a</i>.
 
-『気体と蒸気の熱と弾性について』C. ホルツマン、マンハイム、1845 年。ポッゲンドルフの『年報』第 72<i>a</i> 巻にも。
+『気体と蒸気の熱と弾性について』C. ホルツマン、マンハイム、1845 年。『ポッゲンドルフ年報』第 72<i>a</i> 巻にも。
 
 訳注：注では Holzmann、本文では Holtzmann と綴りが違う。本人の綴りは Holtzmann なので、注の Holzmann は誤植と見て直さずに置く。「Bd. 72<i>a</i>」は誌面のまま（<i>a</i> は斜体）。『年報』の補巻（Ergänzungsband）を指すと推測するが、確かめていない。
 
@@ -1823,7 +1823,7 @@ S. カルノー『火の動力、およびこの力を発生させるのに適�
 
 > *Ann. de chim. et de phys. XLI.* und *Pogg. Ann. XVI.*
 
-『化学・物理学年報』第 41 巻、およびポッゲンドルフの『年報』第 16 巻。
+『化学・物理学年報』第 41 巻、および『ポッゲンドルフ年報』第 16 巻。
 
 訳注：デュロンの気体の比熱の論文（Annales de chimie et de physique 41, 1829）とその独訳。
 
@@ -1865,7 +1865,7 @@ S. カルノー『火の動力、およびこの力を発生させるのに適�
 
 > A. a. O. *Mém. IX* auch Pogg. Ann. Bd. 78.
 
-同上、第 9 論文。ポッゲンドルフの『年報』第 78 巻にも載る。
+同上、第 9 論文。『ポッゲンドルフ年報』第 78 巻にも載る。
 
 ### 注16　p.510
 
