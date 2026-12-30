@@ -3012,7 +3012,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移の目次（工事中・題は仮）。三枚への入口（2026-12-27）
+        # 恐れと囚われの状態遷移モデルの目次（工事中・題は仮）。三枚への入口（2026-12-27）
         ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide.md",
         ROOT / "scripts/reader-state-loop-guide-template.html",
         ROOT / "reader/state-loop-guide.html",

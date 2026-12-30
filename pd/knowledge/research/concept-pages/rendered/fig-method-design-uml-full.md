@@ -4,7 +4,7 @@
 - 始まり：「進め方のデザイン」
 - 読み物：283 枚（うち UML の印を持つもの 242 枚）。届くもの：281 枚（始まりのページを除く）
 - たどる回数ごとの枚数：1 回 32 枚・2 回 185 枚・3 回 64 枚
-- ページどうしのつながり：2516 組。図に描く線は、いちばん近い道だけ
+- ページどうしのつながり：2517 組。図に描く線は、いちばん近い道だけ
 - どこからも辿れないページ：「デザインの言葉の使い分けの目次」
 - 読み取りの出どころ：system の印と、読み物の正本の印・本文のリンク（pd/scripts/uml_system_map.py が組み立てのたびに描き直す）
 
@@ -16,7 +16,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="uml-system" viewBox="0 0 1622 5392" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="進め方のデザインから、サイト全体へのつながりを階層にたどった地図。UML の図ではない。左の端に進め方のデザインがあり、二つの操作・操作でない章が指すページ・このページを指すページの四つに分かれる。そこから右へ、リンクをたどる回数ごとに、サイトの読み物が木の形に並ぶ。箱の色はページの種類を表す。どこからも辿れないページは、いちばん下に名が並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="20" y="40.0" font-size="28" font-weight="bold" fill="#0f172a">「進め方のデザイン」から、サイト全体へのつながりの地図</text>
-<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 283 枚のうち、このページからリンクをたどって、281 枚に届く。つながりは全部で 2516 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
+<text x="20" y="74.0" font-size="17" fill="#334155">このサイトの読み物 283 枚のうち、このページからリンクをたどって、281 枚に届く。つながりは全部で 2517 組あり、線はいちばん近い道だけを描いている。UML の図ではない。</text>
 <rect x="20" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="44" y="108.0" font-size="14" fill="#334155">標準ライブラリ</text>
 <rect x="166.0" y="96" width="18" height="14" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
@@ -150,9 +150,9 @@
 <rect x="1010" y="685.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#be123c" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="698.7" font-size="13" fill="#0f172a">Claude から LLM への申し送り</text>
 </a>
-<a class="uml-link" href="state-loop-guide.html" aria-label="「心の状態遷移の目次」のページへ"><title>「心の状態遷移の目次」のページへ</title>
+<a class="uml-link" href="state-loop-guide.html" aria-label="「恐れと囚われの状態遷移モデルの目次」のページへ"><title>「恐れと囚われの状態遷移モデルの目次」のページへ</title>
 <rect x="1010" y="706.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="719.7" font-size="13" fill="#0f172a">心の状態遷移の目次</text>
+<text class="uml-link__name" x="1017" y="719.7" font-size="13" fill="#0f172a">恐れと囚われの状態遷移モデルの目次</text>
 </a>
 <path d="M942,547.0 C976,547.0 976,379.0 1010,379.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
 <path d="M942,547.0 C976,547.0 976,463.0 1010,463.0" fill="none" stroke="#b45309" stroke-width="1.5"/>
@@ -517,9 +517,9 @@
 <rect x="1010" y="2150.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="2162.7" font-size="10.3" fill="#0f172a">自我の発達段階と心理的防衛機制を、海の像につなぐ</text>
 </a>
-<a class="uml-link" href="state-loop.html" aria-label="「心の状態遷移とは」のページへ"><title>「心の状態遷移とは」のページへ</title>
+<a class="uml-link" href="state-loop.html" aria-label="「恐れと囚われの状態遷移モデルとは」のページへ"><title>「恐れと囚われの状態遷移モデルとは」のページへ</title>
 <rect x="1010" y="2171.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.1"/>
-<text class="uml-link__name" x="1017" y="2184.7" font-size="13" fill="#0f172a">心の状態遷移とは</text>
+<text class="uml-link__name" x="1017" y="2184.7" font-size="13" fill="#0f172a">恐れと囚われの状態遷移モデルとは</text>
 </a>
 <a class="uml-link" href="thinking-dispositions.html" aria-label="「能力とは：思考を動かす構えと体力」のページへ"><title>「能力とは：思考を動かす構えと体力」のページへ</title>
 <rect x="1010" y="2192.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>

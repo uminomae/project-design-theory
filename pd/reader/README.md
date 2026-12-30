@@ -280,7 +280,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `psyche-asis-loop-en.html` | `knowledge/research/psyche-asis-loop/READER-psyche-asis-loop-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `psyche-dynamics.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics.md`（力動とは・標準ライブラリ・2026-12-28・工事中・noindex） | flow |
 | `psyche-dynamics-en.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
-| `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（心の状態遷移の目次・目次・2026-12-27・工事中・noindex） | flow |
+| `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（恐れと囚われの状態遷移モデルの目次・目次・2026-12-27・工事中・noindex） | flow |
 | `tdd-guide.html` | `knowledge/research/reader-shelves/READER-tdd-guide.md`（プロジェクトデザインのテスト駆動開発の目次・目次・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `state-loop-cases.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases.md`（二つの物語で、心の状態の移り変わりを見る・記録・2026-12-30・工事中・noindex・題は仮。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |

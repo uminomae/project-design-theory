@@ -109,7 +109,7 @@ He also writes that defenses are dynamic and can be reversed.
 
 <details><summary>More — assessing defenses by level (Di Giuseppe and Perry)</summary>
 
-<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic processes that mediate the response to emotional conflicts and to internal or external stress. They describe a way of assessing defenses with a hierarchy of seven levels, which Vaillant had proposed and Perry had made usable for assessment (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)" (in Japanese).
+<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic processes that mediate the response to emotional [conflicts](conflict-en.html) and to internal or external stress. They describe a way of assessing defenses with a hierarchy of seven levels, which Vaillant had proposed and Perry had made usable for assessment (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)" (in Japanese).
 
 </details>
 
@@ -155,8 +155,8 @@ If one looks only at the force that tries to get well, one cannot understand the
 
 | Similar word | How it differs | More |
 |---|---|---|
-| State of mind | How things are now. Psychodynamics are how the forces at work at that time interact | [What Are State Transitions of the Mind?](state-loop-en.html) (under construction) |
-| State transition of the mind | The balance of forces changes, and the person comes to respond in a way different from before. There are also times when forces are struggling and yet the way of responding does not change | [What Are State Transitions of the Mind?](state-loop-en.html) (under construction) |
+| State of mind | The condition of the mind at each time. Psychodynamics are the interaction of the forces at work behind it | — |
+| A state of mind shifting | Changing from one state to another. There are also times when forces are struggling and yet the state does not change | As one model: [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) |
 | Psychological defense mechanism | The movement on the protecting side within psychodynamics | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
 | Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion](emotion.html) (in Japanese) |
 
@@ -188,14 +188,22 @@ Applying it is on hold. The place where forces collide looks similar to the edge
 
 | Page | Its place there |
 |---|---|
-| [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It looks at psychodynamics with three axes: evil and weakness, defense and control, self and other |
-| [What Are State Transitions of the Mind?](state-loop-en.html) (under construction) | Looks at how the balance of forces changes and the state shifts |
+| [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It divides psychodynamics into factors and looks at them in combination. It lines up three dynamics: the grip of protecting, the means of protecting, and the two signals |
+| [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) | One model that looks at psychodynamics from fear and from the grip of protecting. It looks at how the balance of forces changes and the state shifts |
 | [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) (under construction) | A method that follows, in one situation, how things might move next |
 | [What Is Emotion](emotion.html#emo-drive) (in Japanese) | What pushes an emotion that is just being born into its next movement |
 
 </div>
 
 The starting point of the three axes is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and says that anxiety is itself dissociation. pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
+
+<a id="pdy-model"></a>The first model that puts psychodynamics into a form with values and paths is the next page. It is not the whole of the ways of looking at psychodynamics, and there are no other models yet.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="state-loop-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is the Fear-and-Grip State Transition Model? (under construction)</span><span class="reader-linkcard__sub">Looks at what shifts a state of the mind, and by what paths</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop-en.html</span></span>
+</a>
+</div>
 
 ## How might it be received, depending on the stage of development?
 

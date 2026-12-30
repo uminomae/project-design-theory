@@ -129,6 +129,8 @@
 | 記号情報処理 | symbolic information processing |
 | 心の情報 | information of the mind |
 | 心の守り | the mind's protection |
+| 恐れと囚われの状態遷移モデル | the fear-and-grip state transition model |
+| 囚われ（守りへの） | grip（the grip of protecting） |
 | 耳の痛い話 | unwelcome truth |
 | デザインさせる | having others design |
 | 任せる・渡す | entrust・hand over |
