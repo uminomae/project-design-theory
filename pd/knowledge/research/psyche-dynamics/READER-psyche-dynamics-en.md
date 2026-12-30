@@ -92,6 +92,12 @@ What these have in common is that they see what appears on the surface as the re
 
 <a id="pdy-freud"></a>At the end of a lecture dealing with slips of the tongue and forgetting, Freud states the aim of his psychology. He does not want only to describe and classify what appears. He wants to grasp it as signs of an interplay of forces in the mind. The forces may work together, and they may also work against each other. What he is seeking, he says, is a dynamic conception of mental phenomena (p.48 of the English translation).
 
+<a id="pdy-slips"></a>How does a slip of the tongue come about? Freud held that it arises when two intentions interfere with each other (p.41). One is the intention to say something, and the other is the intention that interferes with it (pp.42–43). His example is a president who should declare a meeting open but declares it closed. Freud reads this as the wish to have it closed coming out in words (p.43).
+
+The interfering side has been suppressed to some degree beforehand (pp.46–47). A slip is a compromise between the two. Each intention succeeds in part and fails in part (p.47).
+
+The interfering feeling may also be aroused by something one meets. When one reads something undesired, a wish to reject it arises, and one may misread it as its opposite, he says (p.52). He also notes that not all everyday mistakes can be explained in this way (p.41).
+
 In another lecture he states that the mind is a place where opposing tendencies contend. Even when a certain tendency is found to be there, it does not follow that its opposite is absent. There is room for both, he says (p.57).
 
 In a later lecture he also stated that the dynamic conception alone is not enough. A view of quantity is needed too, that is, of how strong the forces are (pp.325–326).
@@ -352,15 +358,15 @@ Let us go back to being silent after "What happened with that matter?". The forc
 
 <!--OPEN-->
 
-<a id="pdy-five"></a>How do psychodynamics come about? Descriptions from the theories in the earlier chapters are applied here to the "[five stages of creation](../cs/reader/five-stages-en.html)". Applying them to the five is Claude's proposal.
+<a id="pdy-five"></a>How do psychodynamics come about? Freud's [explanation of slips of the tongue](#pdy-slips) (English translation of 1920) is applied here to the "[five stages of creation](../cs/reader/five-stages-en.html)". Extending it from slips of the tongue to how psychodynamics come about is Claude's reading.
 
-- **Field**: the mind, and what lies between people. Freud saw the mind as a place where opposing tendencies contend (1920, p. 57).
-- **Wave**: a number of tendencies directed toward aims begin to move (Freud 1920, p. 48).
-- **Edge**: a tendency meets an opposing tendency, or a defense that stops it (Freud 1920, p. 57; Anna Freud, pp. 73–74).
+- **Field**: the mind, and what lies between people. Freud saw the mind as a place where opposing tendencies contend (p. 57).
+- **Wave**: on meeting something, a feeling that had not stood out until then is aroused. It begins to diverge from what one is about to do (p. 52).
+- **Edge**: the intention to do something and the intention that interferes with it interfere with each other (pp. 42–43).
 - **Vortex**: psychodynamics, the movement within the mind or between people as a number of forces struggle with one another.
-- **Bundle**: it remains on the surface as slips of the tongue or forgetting (Freud 1920, p. 48).
+- **Bundle**: it remains on the surface as slips of the tongue or forgetting, in a form in which each intention succeeds in part and fails in part (p. 47).
 
-Even in the vortex, the force that drives and the force that holds back can still be told apart. The descriptions given with page numbers are all about one person's mind. Whether they apply in the same way between people has not yet been checked.
+Even in the vortex, the two intentions can still be told apart. Without an interfering intention there is no collision. On this point Freud distinguishes acts such as idle fidgeting from slips (p. 42). The descriptions given with page numbers are all about one person's mind. Whether they apply in the same way between people has not yet been checked.
 
 ## What do psychodynamics refer to within this site?
 
@@ -453,7 +459,7 @@ This page was written by Claude at pjdhiro's request (2026-12-28). The definitio
 
 ## Sources
 
-- Freud, S. (1920). [*A General Introduction to Psychoanalysis*](https://archive.org/details/generalintroduct00freuiala) (authorized translation, with a preface by G. Stanley Hall). New York: Boni and Liveright. (Checked in the text of the English translation. pp.48, 57, 114, 253, 295–296, 325–326)
+- Freud, S. (1920). [*A General Introduction to Psychoanalysis*](https://archive.org/details/generalintroduct00freuiala) (authorized translation, with a preface by G. Stanley Hall). New York: Boni and Liveright. (Checked in the text of the English translation. pp.41–43, 46–48, 52, 57, 114, 253, 295–296, 325–326)
 - Freud, S. (1915). The Unconscious. English translation supervised by Riviere (1925), [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press. (Checked in the text of the English translation. p.114)
 - Freud, S. (1923). *Das Ich und das Es*; English translation by Riviere (1927), [*The Ego and the Id*](https://archive.org/details/freud-1927-id). London: Hogarth Press. (Checked in the text of the English translation. pp.82–83)
 - Freud, S. (1915). Instincts and their Vicissitudes; Repression. English translation supervised by Riviere (1925), [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press. (Checked in the text of the English translation. pp. 65–66, 69–70, 78; p. 86, respectively)
