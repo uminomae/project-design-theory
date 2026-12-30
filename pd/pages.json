@@ -6,7 +6,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/",
    "path": "pd/index.html",
-   "title": "プロジェクトデザイン — 進め方そのものを構想し、設計する探索ノートと素朴体験論 | pjdhiro",
+   "title": "プロジェクトデザイン — 進め方そのものを、どう設計するか | pjdhiro",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
@@ -767,7 +767,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.059",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
@@ -6459,7 +6459,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
