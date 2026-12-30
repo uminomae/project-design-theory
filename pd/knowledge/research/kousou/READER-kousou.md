@@ -103,17 +103,21 @@ pjdhiro は、デザインや構想の成果について、自分が作ろうと
 
 <!--UML:attr 見通す期間 | 市の基本構想の例では、10 年-->
 
+構想の段階で、どこまで細かく決めるかを書いた指針もあります。国土交通省の道路計画のガイドラインは、計画の前に「構想段階」を置きます。そこで決めるのは、起点と終点や、道が通るおおよその帯ほどの細かさまでです。地域の利害の調整のように、次の計画段階で話し合うことは後に残します。論点が混ざって、議論が混乱するのを避けるためです。案を比べるときは、対策をしない案も含めます。
+
+<!--UML:attr 具体化の度合い | いま何を決め、何を後に残すか。道路の計画の例では、起点と終点や、おおよその通り道まで-->
+
 小説の構想は、ふつう一人の書き手が練ります。横手市の条例では、市長が総合計画を策定し、市民が広く参画し、基本構想は議会の議決を経ます。
 
 <!--UML:attr 担い手 | 一人のことも、市長・市民・議会のように大勢のことも-->
 
-ここまでの用例を並べると、構想するものは、小説、事業、都市、市のまちづくりと、幅があります。
+ここまでの用例を並べると、構想するものは、小説、事業、都市、市のまちづくり、道路と、幅があります。
 
-<!--UML:attr 構想するもの | 小説・事業・都市・市のまちづくり-->
+<!--UML:attr 構想するもの | 小説・事業・都市・市のまちづくり・道路-->
 
 <details><summary>出典</summary>
 
-出典：『デジタル大辞泉』「構想」、『精選版 日本国語大辞典』「構想」（[コトバンクの「構想」の頁](https://kotobank.jp/word/%E6%A7%8B%E6%83%B3-496247)で本文を確認）／[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) *Journal of Business Venturing* 24(4):287–309（[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文を確認。pp.287–288・293・296–299）／Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）／松本祐一（2022）「[多摩大学における事業構想論の位置づけ①](https://tama.repo.nii.ac.jp/record/1253/files/202102500357.pdf)」『経営情報研究』26（本文で確認。宮城大学事業構想学研究会 2003 年と東英弥 2013 年の定義は、この研究ノートの 3-2 節の引用による）／横手市（2024）「[第３次横手市総合計画策定の基本方針および今後のスケジュール等について](https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/011/632/01s3.pdf)」（本文で確認。自治基本条例第 11 条と、第２次計画の基本構想の頁と、計画の構成及び計画期間）
+出典：『デジタル大辞泉』「構想」、『精選版 日本国語大辞典』「構想」（[コトバンクの「構想」の頁](https://kotobank.jp/word/%E6%A7%8B%E6%83%B3-496247)で本文を確認）／[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) *Journal of Business Venturing* 24(4):287–309（[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文を確認。pp.287–288・293・296–299）／Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）／松本祐一（2022）「[多摩大学における事業構想論の位置づけ①](https://tama.repo.nii.ac.jp/record/1253/files/202102500357.pdf)」『経営情報研究』26（本文で確認。宮城大学事業構想学研究会 2003 年と東英弥 2013 年の定義は、この研究ノートの 3-2 節の引用による）／横手市（2024）「[第３次横手市総合計画策定の基本方針および今後のスケジュール等について](https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/011/632/01s3.pdf)」（本文で確認。自治基本条例第 11 条と、第２次計画の基本構想の頁と、計画の構成及び計画期間）／国土交通省「[構想段階における市民参画型道路計画プロセスのガイドライン](https://www.mlit.go.jp/road/pi/2guide/chapter3.html)」（本文で確認。1 節、2 節の解説キ、3 節の解説ア）
 
 </details>
 
@@ -299,12 +303,13 @@ pjdhiro は、構想がどこから、なぜ、どのように湧くのかは、
 
 構想するときに、構想の性質を全部使うとは限りません。次の中から、することに合わせて選びます。
 
-- **辞書や研究で言われてきた性質**：向き・二つの側・骨組みの中身・構想するもの・担い手・見通す期間・計画との前後・始め方・見積もり方・もたらすもの
+- **辞書や研究で言われてきた性質**：向き・二つの側・骨組みの中身・構想するもの・担い手・見通す期間・具体化の度合い・計画との前後・始め方・見積もり方・もたらすもの
 - **このサイトの見方で足した性質**：湧いてくる像・関わる先・出どころの面・駆動源・要るかどうか
 
 一つめの組にも、このページが範囲を広げて当てたものがあります。
 
 - **向き**：辞書が書いているのは、これからすることです。起きるかもしれないことへの構えは、pjdhiro の見方から足しました。<!--出どころ:発言 2026-11-11-->
+- **具体化の度合い**：道路の計画の指針が、構想の段階で決める細かさを書いた所から取り、Claude が名を付けました。
 - **始め方**：新しい事業の課題で、判断のよりどころを比べた研究から取りました。
 - **見積もり方**：時間や費用などの予測についての研究から取りました。
 - **もたらすもの**：構想力についての事典の記述を、構想にも当てました。
