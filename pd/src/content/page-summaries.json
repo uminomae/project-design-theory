@@ -2249,27 +2249,27 @@
     "title": "What Euler's Identity Folded Up",
     "overview": [
      {
-      "text": "The beginning is pjdhiro's feeling that the Zen circle and Euler's identity look alike. From the surprise that e comes out in that circle, the page goes on to look for why e works so much in the world of the unit circle. The foothold for the search is pjdhiro's view that places the side of the quaternions as the base, and sees the plane and the number line as levels below it."
+      "text": "The beginning is pjdhiro's feeling that the Zen circle and Euler's identity look alike. From the surprise that e comes out in that circle, the page goes on to look for why e works so much in the world of the unit circle. The foothold for the search is pjdhiro's view that takes the quaternions as the foundation, and sees the plane and the number line as levels below it."
      },
      {
       "label": "Question",
-      "text": "Are the Zen circle and the unit circle not alike? And why does e, a number of growth, come out, when the formula goes half a turn round the unit circle?"
+      "text": "Might the Zen circle and the unit circle be alike? And why does e, a number of growth, come out, when the formula goes half a turn round the unit circle?"
      },
      {
       "label": "Current answer",
-      "text": "Only when the base is e does the θ in the exponent become, just as it is, the distance turned counterclockwise. In pjdhiro's view, which takes as the base not the plane but the side of the numbers that turn three-dimensional space (the quaternions), one goes down the levels of the same projection (stereographic projection). Then 0 and ∞ come to look like the two poles of a globe, Euler's identity like one of the points (−1) where the equator and the ring of the number line overlap, and e like a number that translates between a ship's chart and the plane."
+      "text": "Only when the base is e is the θ in eiθ itself the distance gone counterclockwise along the unit circle. In pjdhiro's view, which takes as the foundation not the plane but the numbers that turn three-dimensional space (the quaternions), one goes down the levels of the same projection (stereographic projection). Then 0 and ∞ come to look like the two poles of a globe, Euler's identity like one of the points (−1) where the equator and the ring of the number line overlap, and e like a number that translates between a ship's chart and the plane."
      },
      {
-      "text": "“What … folded up” in the title points to what the one line of Euler's identity gets by without writing (on this page, “what is left out”). The body does not use the word “fold”, and gives one word to each thing the mathematics does. The formal terms of mathematics are set beside them only in this table and where they first appear in the body; after that, this page's own words are used."
+      "text": "“What … folded up” in the title points to what the one line of Euler's identity leaves unwritten (on this page, “what is left out”). The body does not use the word “fold”, and gives one word to each thing the mathematics does. The formal terms of mathematics are set beside them only in this table and where they first appear in the body; after that, this page's own words are used."
      },
      {
       "text": "Squaring and √ are written just as “doubling the angle” and “halving the angle”. “Fold” and “drop a dimension” in pjdhiro's words are left as they are, and the text before or after says again which of these actions is meant. These two have no formal terms; they are words of pjdhiro's view."
      },
      {
-      "text": "Every chapter writes the view (pjdhiro's hypothesis, and how this page places things) first, and what happens in mathematics after it. The heads of paragraphs carry the marks View and In mathematics. The folds marked “More” are paragraphs of mathematics. Historical facts checked against the original sources are also written in the “In mathematics” paragraphs."
+      "text": "Every chapter writes the view (pjdhiro's hypothesis, and how this page places things) first, and what happens in mathematics after it. The heads of paragraphs carry the marks View and In mathematics. The fold-out sections marked “More” are paragraphs of mathematics. Historical facts checked against the original sources are also written in the “In mathematics” paragraphs."
      },
      {
-      "text": "The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in folds and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “What is an angle?” (in Japanese)."
+      "text": "The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “What is an angle?” (in Japanese)."
      }
     ]
    }
@@ -6427,7 +6427,7 @@
     "overview": [
      {
       "label": "Question",
-      "text": "In many places this site writes that \"the structures are similar\". There are already words for analogy, ruisui and anarojī, so why call it by a separate name? What is similar, and how far does the claim not go?"
+      "text": "In many places this site writes that \"the structures are similar\". There are already words for analogy, ruisui and anarojī, so why call it by a separate name? What is similar, and what does the claim not say?"
      },
      {
       "label": "Current answer",

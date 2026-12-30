@@ -65,7 +65,7 @@
 "enneagram": ["concept", "エニアグラム", ["型ごとの中身", "囚われ", "型の中"]],
 "euler-formula": ["concept", "オイラーの式", ["式", "指すもの", "大きさ 1 の数を掛け続ける"]],
 "euler-unfolded": ["own-lib", "オイラーの等式が、たたんだもの", "禅の円と、単位円は似ていないか", 0],
-"euler-unfolded-en": ["own-lib", "What Euler's Identity Folded Up", "Are the Zen circle and the unit circle not alike?", 0],
+"euler-unfolded-en": ["own-lib", "What Euler's Identity Folded Up", "Might the Zen circle and the unit circle be alike?", 0],
 "falling": ["concept", "Falling", ["本人から", "周りから", "中身"]],
 "fear-stages-personality": ["adapter", "自我の発達段階と性格を、恐れにつなぐ", "", 0],
 "fear-stages-use": ["test", "恐れの見取りを、使うときに確かめること", "", 0],

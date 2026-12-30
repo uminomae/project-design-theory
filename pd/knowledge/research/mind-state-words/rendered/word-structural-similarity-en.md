@@ -1,6 +1,6 @@
 <div class="tablefit ks-stack">
 
-| Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How "structural similarity" may be received (inference) |
+| Stage | Source statements used as the basis (Cook-Greuter) (short headings and pages) | How "structural similarity" may be received (conjecture) |
 |---|---|---|
 | Self-protective | Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Being dominated, manipulated, deceived (p.27) | It may be received warily, as perhaps an argument for talking one into something. If a use that brings an immediate gain can be seen, it may be something one can borrow |
 | Conformist | Rules and rightness: Following the rules without questioning them (p.32). Control and uncertainty: Perplexed by difference and diversity (p.32) | "Similar" may be received as "the same", and the person may want to know whether it is right or wrong. They may be puzzled by being told that there are both places that are alike and places that differ |
@@ -15,10 +15,10 @@
 
 <details><summary>More — about the table of How "structural similarity" is received</summary>
 
-The basis column picks out, from the explanations Cook-Greuter (2013) gives for each stage, the statements on rules and correctness, on how people are seen, and on control and uncertainty, and lines them up with numbers and headings. The headings were added by Claude. The original source does not write about how the term "structural similarity" is received. The inference column is Claude's inference, applying the basis in the same row to a situation in which someone says, "These two are similar in structure." Even within one stage there can be several ways of receiving it.
+The basis column picks out, from the explanations Cook-Greuter (2013) gives for each stage, the statements on rules and correctness, on how people are seen, and on control and uncertainty, and lines them up with short headings and pages. The headings were added by Claude. The original source does not write about how the term "structural similarity" is received. The conjecture column is Claude's conjecture, applying the basis in the same row to a situation in which someone says, "These two are similar in structure." Even within one stage there can be several ways of receiving it.
 
 No row is placed for the Impulsive stage, because no statement that could be tied to this term could be chosen for it. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
 
 </details>
