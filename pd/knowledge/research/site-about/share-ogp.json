@@ -197,7 +197,7 @@
 "psyche-asis-guide": ["map", "心の現状分析手法の目次", "", 0],
 "psyche-asis-loop": ["proc", "心の動きを、状態の移り変わりで見る（私の場合）", "手法で見た心のいまから、次に移りうる先を考える", 0],
 "psyche-asis-loop-en": ["proc", "Seeing Movements of the Mind as State Transitions: My Way", "Thinking, from the present state of the mind as seen with pjdhiro's method, about where it may shift next", 0],
-"psyche-dynamics": ["concept", "力動", ["力", "関わり方", "表に出るもの", "起きる所", "向かわせるもの", "不安", "守り", "モデル"], []],
+"psyche-dynamics": ["concept", "力動", ["関わり方", "表に出るもの", "起きる所", "力の出どころ", "力の働き", "力の向き", "力の強さ", "移る向き", "向かわせるもの", "不安", "守り", "モデル"], []],
 "psyche-effectuation": ["proc", "エフェクチュエーションを実際にやるときの、細かな知識", "エフェクチュエーションの原則ごとに、実際にやるときに足りなくなる知識と、その在りかを並べる", 0],
 "psyche-effectuation-en": ["proc", "The Fine-Grained Knowledge It Takes to Put Effectuation into Practice", "For each principle of effectuation, the knowledge you turn out to lack when you actually do it, and where to find it", 0],
 "psychological-safety": ["concept", "心理的安全性", ["防衛の成熟の度合い", "定義", "守られるもの", "水準"], []],

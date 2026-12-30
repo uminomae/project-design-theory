@@ -352,7 +352,15 @@ Let us go back to being silent after "What happened with that matter?". The forc
 
 <!--OPEN-->
 
-Applying it is on hold. The place where forces collide looks similar to the edge in the "[five stages of creation](../cs/reader/five-stages-en.html)", but the struggle seems likely to go on in the other stages as well.
+<a id="pdy-five"></a>How do psychodynamics come about? Descriptions from the theories in the earlier chapters are applied here to the "[five stages of creation](../cs/reader/five-stages-en.html)". Applying them to the five is Claude's proposal.
+
+- **Field**: the mind, and what lies between people. Freud saw the mind as a place where opposing tendencies contend (1920, p. 57).
+- **Wave**: a number of tendencies directed toward aims begin to move (Freud 1920, p. 48).
+- **Edge**: a tendency meets an opposing tendency, or a defense that stops it (Freud 1920, p. 57; Anna Freud, pp. 73–74).
+- **Vortex**: psychodynamics, the movement within the mind or between people as a number of forces struggle with one another.
+- **Bundle**: it remains on the surface as slips of the tongue or forgetting (Freud 1920, p. 48).
+
+Even in the vortex, the force that drives and the force that holds back can still be told apart. The descriptions given with page numbers are all about one person's mind. Whether they apply in the same way between people has not yet been checked.
 
 ## What do psychodynamics refer to within this site?
 
