@@ -14,6 +14,7 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>ユングの英訳（1923 年・1928 年）では、シャドー（影）は、意識が見ていない側の心を指して使われています。ユングは、影を人の本性の一部と見て、説明して片づけると人格が形を失う、とも書きました。</p>
 <p>成人の発達の研究では、クック＝グロイターが、影を抑え込むことを守りの一つに挙げる段階と、影を自分のものとして認め始める段階を書いています（2013 年）。</p>
+<p>このサイトでは、シャドーを、創造の5段階の「波」、つまり場の揺らぎに当たるものとして使います。</p>
 </div>
 
 <!--UML:class シャドー-->
@@ -68,6 +69,23 @@
 <!--UML:attr 人格の立体 | 説明して片づけると、人格は形を失う-->
 
 成人の発達の研究では、クック＝グロイターが、段階ごとの記述の中で影の語を使っています（2013 年）。
+
+### ユングのあとの説明
+
+<a id="sh-after-jung"></a>ユングのあとの書き手は、影に何が入るかと、影がどう動くかを、もう少し細かく書いています。このページが本文を読めたのは、次の二つです。
+
+<div class="tablefit cols-3">
+
+| 書き手 | 影に入るもの | 影の動き |
+|---|---|---|
+| ペリー（英国の分析心理学会の解説） | 育つ中で、受け入れられないとされて、抑え込んだもの。悪い面だけでなく、使われていない力や、好意の気持ちも入る | たいてい、ほかの人の姿に映って見える。ほかの人の嫌な所が、自分の中で手を焼いている所だったと気づくことがある |
+| ボスカルジョン（2024 年の論文） | 個人的無意識。抑え込みたいものが入っている | 人と影の関わり方は三つ。影に乗っ取られる。ほかの人に映す。影と向き合い、より深い無意識への通り道にする |
+
+</div>
+
+ボスカルジョンの三つは、ユングの論をまとめ直したものです。この論文は、ユングの影の論に、植民地主義の偏りが入っていることを批判し、別の見方を探しています。
+
+「影に入るもの」の列を見ると、シャドーは[無意識](unconscious.html)の中にあるものです。「影の動き」の列を見ると、無意識の働きの一つとも言えそうです。このページは、片方に決めず、両方の言い方を残します。
 
 ## シャドーという語は、どこから来たか
 
@@ -130,7 +148,21 @@
 <!--CP:five-stages-->
 <!--OPEN-->
 
-当てはめは、保留にしています。シャドーを、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。
+<a id="sh-five"></a>pjdhiro は、シャドーが、創造の5段階の揺らぎの所に当たると見ています。揺らぎは、「波」の段です。場の中に差が生まれ、揺れとして立ち上がります。<!--出どころ:発言 2026-12-30-->
+
+無意識が場だとすると、シャドーは、そこに立つ波です。自分だと思っている姿と、そこから外したものとの間に、差が生まれています。本人は、その差にまだ気づいていません。
+
+波の前後の段は、[ペリーの説明](#sh-after-jung)をもとに、Claude が仮に当てました。
+
+- **場**：[無意識](unconscious.html#un-five)。意識に上らずに動いている側です。
+- **波**：シャドー。育つ中で抑え込んだものが、自分だと思っている姿との差になって、揺れています。
+- **縁**：ほかの人の嫌な所が、くり返し目につきます。「自分とは違う」と思う相手の中で、自分の外したものに出会います。
+- **渦**：嫌っていた所が、自分の中でも手を焼いている所だったと気づきます。自分の一部として引き受け始めます。
+- **束**：自分を受け容れ、何が自分のもので、何が相手のものかを分けて見られるようになります。
+
+たとえば、強く言うのはわがままだ、と思っている人がいるとします。その人は、言い返せないまま、腹を立てています。ペリーは、このとき、強く言う力も、腹立ちも、影の一部だと書いています。だれかの強い物言いがひどく気に障るなら、そこに、使っていない自分の力が映っているのかもしれません。
+
+気に障るだけで終わり、渦まで進まないこともあります。五つは、順に進むようにも、同時に起きているようにも見えます。
 
 ## このサイトの中で、シャドーは何を指すか
 
@@ -140,6 +172,7 @@
 <a id="sh-in-site"></a>このサイトでは、シャドーや影の語を、次の所で使っています。
 
 - [起業家の漸化式と、ジュリア集合](julia-potential.html#jp-shadow)：自己を二つの重なりと見る探った読みの中で、自我と、気づいていない側として
+- [無意識とは](unconscious.html#un-in-site)：無意識の中にあるもの、また、無意識の働きの一つとして
 - [自己実現とは](self-realization.html#sr-accept)：弱さも悪さも受け容れる、という見方の論拠の一つとして、ユングの「影にも満ちている」の段を
 - [心の状態で誤解される言葉の目次](mind-state-words.html)：クック＝グロイターの段階ごとの記述の中の、影の抑え込みとして
 
@@ -180,13 +213,12 @@
 - ユングが後の著作『アイオーン』（1951 年）の章「影」などでまとめて書いたシャドーの説明は、英訳（1923 年・1928 年）の言い方と、どこが同じで、どこが違うか。
 - ドイツ語の原文で、ユングがいつから影（Schatten）の語をこの意味で使ったか。
 - ユングは、シャドーとアニマ・アニムスの関係を、どう書いたか。
-- シャドーを、創造の五つの段の一つの過程として見られるか。
 
 ## このページについて
 
 <!--CP:how-made-->
 
-pjdhiro の求めで、シャドーの語を一つのページにまとめました（2026-12-13）。ページの範囲（ユングの語を芯に、そのあとの発達の研究での扱いまで）と、アニマ・アニムスを周りの節に置く形は、pjdhiro が選びました。書いたのは、パブリックドメインの英訳と、著者が配っていた論文の本文で読めたところだけです。ユングの英訳の引用の訳は Claude によります。
+pjdhiro の求めで、シャドーの語を一つのページにまとめました（2026-12-13）。ページの範囲（ユングの語を芯に、そのあとの発達の研究での扱いまで）と、アニマ・アニムスを周りの節に置く形は、pjdhiro が選びました。書いたのは、パブリックドメインの英訳、著者が配っていた論文、公開されている解説と論文の、本文で読めたところだけです。ユングのあとの説明と、創造の5段階の当てはめは、2026-12-30 に足しました。ユングの英訳の引用の訳は Claude によります。
 
 ## 出典
 
@@ -196,3 +228,5 @@ pjdhiro の求めで、シャドーの語を一つのページにまとめまし
 - [Jung (1928)](https://archive.org/details/dli.ministry.24254) *Two Essays on Analytical Psychology*, tr. H. G. & C. F. Baynes（本文照合済。英訳の初版で、米国ではパブリックドメイン。Internet Archive にあるインドの公的機関 Digital Library of India の走査で読んだ。訳者の序文 p.v に、もとの論文が 1920 年の論文集に別の題で入っていたこと。pp.23–24 に「this shadow side of the mind, being withdrawn from conscious scrutiny, cannot be dealt with by the patient」〔フロイトの見方を紹介する段〕。p.143 に「human nature is not constituted wholly of light, but also abounds in shadows」と「forgetting that they are not unique in having a shadow side」。第 II 部の章「Anima and Animus」の pp.210–211 に「he becomes inwardly a woman, the anima, because the anima is the opposite function to the persona」、p.227 に「The animus also, like the anima, is a kind of jealous lover」、p.231 に「the autonomous complex of the anima (and the animus) is a psychological function which has only usurped personality」。p.266 に「To explain them as meaningless robs the personality of its corresponding shadow, and with this it also loses form. The 'living form' needs deep shadows in order to appear plastic」）。
 - Jung (1917) "The Psychology of the Unconscious Processes", tr. Hecht, in Long (ed.) *Collected Papers on Analytical Psychology*, 2nd ed.（1920 年の刷り）第 14 章（本文照合済（訳）。写しは [Project Gutenberg #48225](https://www.gutenberg.org/ebooks/48225)。米国でパブリックドメイン。第 2 節「The Sexual Theory」に「these only arise when we cannot see the other side of our character」と「this dark side of the soul does not come within the purview of consciousness」）。
 - [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) *Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*（本文照合済。著者が配っていた刊行前の版で、読んだのは、著者のサイト cook-greuter.com にあった版の Wayback の記録。p.49 に「Chief defenses: Intellectualization, rationalization, suppression of shadow」、p.62 に「beginning to own shadow」、p.67 に「The shadow side of the self can be acknowledged to a greater degree」、p.84 に「as a basic shadow in change agents at earlier stages」）。
+- [Perry "The Shadow"](https://www.thesap.org.uk/articles-on-jungian-psychology-2/about-analysis-and-therapy/the-shadow/)（本文照合済。英国の分析心理学会 The Society of Analytical Psychology のサイトの解説。「All that is unacceptable is suppressed and repressed and becomes part of our shadow」。影に出会うのは「Almost always in projection」。強く言う力と腹立ちの例は節「The shadow's potential」、自分を受け容れることは節「Assimilating the shadow」）。
+- [Boscaljon (2024)](https://www.mdpi.com/2077-1444/15/12/1553) "Seeing Jung's Shadow in a New Light: Decolonizing the Undisciplined Depths", *Religions* 15(12), 1553（該当する段を本文照合済。「The Shadow is the personal unconscious that contains what people wish to repress」「three ways people relate to the Shadow: possession, projection, and passage」）。
