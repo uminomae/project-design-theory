@@ -42,7 +42,7 @@
 <rect class="uml-link__hit" x="561.9" y="297" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">表に出るもの = 気持ち・言葉・ふるまい・言いまちがい</text>
 </a>
-<a class="uml-link" href="#このサイトの中で力動は何を指すか" aria-label="性質「モデル」の章へ"><title>性質「モデル」の章へ</title>
+<a class="uml-link" href="#一つめのモデル" aria-label="性質「モデル」の章へ"><title>性質「モデル」の章へ</title>
 <rect class="uml-link__hit" x="561.9" y="353" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">モデル = 恐れと囚われの状態遷移モデル（一つめ）</text>
 </a>
