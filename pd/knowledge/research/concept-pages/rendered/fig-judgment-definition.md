@@ -101,7 +101,7 @@
 <text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,621 840.0,601.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,585 L848.0,601.0 L832.0,601.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="613" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="435.0" y1="621" x2="1245.0" y2="621" stroke="#6d28d9" stroke-width="2"/>
