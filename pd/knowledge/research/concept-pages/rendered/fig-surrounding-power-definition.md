@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「個人の能力と思われている周囲の力」
 - 性質（属性）：「出どころ」「思われている能力」「見え方への影響」「隠れるわけ」「形が重なる相手」「同じものの、別の見方」
-- メソッド：「発揮を支える」「能力があるように見せる」
+- メソッド：「成果を押し上げる」「見かけを大きくする」
 - つながり（関連）：「リーダーシップ」「心理的安全性」「心の状態遷移」
 - 区別するもの：「能力」
 - 制約：「環境がすべてだ、と読まない」
@@ -60,13 +60,13 @@
 <text class="uml-link__name" x="558.0" y="595" font-size="19" text-anchor="start" fill="#0f172a">心の状態遷移は、いまの状態とまわりの場として見る</text>
 </a>
 <line x1="540.0" y1="656" x2="1140.0" y2="656" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「発揮を支える」の章へ"><title>メソッド「発揮を支える」の章へ</title>
+<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「成果を押し上げる」の章へ"><title>メソッド「成果を押し上げる」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="663" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="697" font-size="19" text-anchor="start" fill="#0f172a">発揮を支える()</text>
+<text class="uml-link__name" x="558.0" y="697" font-size="19" text-anchor="start" fill="#0f172a">成果を押し上げる()</text>
 </a>
-<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「能力があるように見せる」の章へ"><title>メソッド「能力があるように見せる」の章へ</title>
+<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「見かけを大きくする」の章へ"><title>メソッド「見かけを大きくする」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="719" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="753" font-size="19" text-anchor="start" fill="#0f172a">能力があるように見せる()</text>
+<text class="uml-link__name" x="558.0" y="753" font-size="19" text-anchor="start" fill="#0f172a">見かけを大きくする()</text>
 </a>
 <a class="uml-link" href="leadership.html" aria-label="リーダーシップのページへ"><title>リーダーシップのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
