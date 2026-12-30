@@ -71,7 +71,7 @@
 
 | 論 <a class="info-i" href="#pdy-checked" aria-label="どこまで確かめたかについて"></a> | 何がせめぎ合うのか | 何のために見たか |
 |---|---|---|
-| [フロイト](#pdy-freud)（講義。英訳 1920） | 目的へ向かう、いくつもの傾向 | 言いまちがいや夢や症状を、書き写すだけでなく、わけから捉える |
+| [フロイト](#pdy-freud)（講義。英訳 1920） | 目的へ向かう、いくつもの傾向 | 言いまちがいなどの誤りを、書き写すだけでなく、わけから捉える |
 | [フロイト](#pdy-freud)（『自我とエス』1923） | 自我と、それを脅かす三つのもの（外の世界・欲動・自分を責める厳しさ） | 自我が、何と何の間に立たされているかを見る |
 | [レヴィン](#pdy-lewin)（英訳 1935） | 押し進める力と、押しとどめる力 | 人がその場で、どちらへ動くかを考える |
 | [アンナ・フロイト](#pdy-afreud)（1936） | 本能の衝動と、自我を守る動き。相反する衝動どうし | 自我が、何から、どう身を守るかを分ける |
@@ -122,6 +122,8 @@
 <a id="pdy-lewin"></a>レヴィンは、力を三つの性質で定めました。向き、強さ、かかる所（作用点）です。力には、引きつけるものや遠ざけるものに向けて人を動かす「押し進める力」と、障壁にあたる「押しとどめる力」がある、と分けています（1935 年の論文集 81 頁）。例は、子どもの場面です。力が逆を向いて釣り合うときの三つの型は「[葛藤とは](conflict.html#cf-details)」にあります。
 
 のちに、同じ見方を集団にも当てました。工場の仕事の速さは、押し進める力と、押しとどめる力で決まる。速くするには、報酬や圧力で押す力を強めるか、押しとどめている力を弱めるか、の二通りがある、といいます（1948 年の論文集 138 頁）。
+
+<a id="pdy-factory"></a>同じ章には、縫製工場で、現場の監督と機械の修理係がぶつかった話が載っています。長くくすぶり、ときどき燃え上がっては、そのつど取り繕われてきた対立でした（125 頁）。きっかけは、修理を断られた、と作業者の一人が監督に伝えたことです。修理係は、あとで直すと言っただけだ、と怒りました（127〜128 頁）。監督は、うそを認めれば、作業者たちの前で面目を失います。修理係にとっては、名誉と、監督と対等な立場が脅かされることでした（128 頁）。
 
 </details>
 
@@ -267,7 +269,7 @@
 
 | 移る向き | 何が、そうさせるか | どこに書かれているか |
 |---|---|---|
-| 守りへ入る | 内からの求めを危ないと受け取り、自我が小さな不快の合図を出す | フロイト（1926・22 頁） |
+| 守りへ入る | 欲動の動きに逆らう自我が、不快の合図を出す。内からの危険も、外からの危険と同じやり方で防ぐ | フロイト（1926・22〜23 頁） |
 | 前の段へ戻る | 外で大きな困難に出会う。前の段に残したもの（固着）が多いほど、戻りやすい | フロイト（1920・295〜296 頁） |
 | まとまる側へ進む | 良い経験が重なり、不安が和らぎ、人への信頼が増す。憎しみが愛で和らぐ | クライン（1940・320 頁） |
 | 行き来する | 良い相手と悪い相手を一つにまとめる一歩ごとに、また分ける動きが起きる | クライン（1935・308 頁） |
@@ -283,7 +285,7 @@
 
 同じ所へ移るのにも、二つの道があります。押す力を足す道と、止める力を減らす道です。着いた所が同じでも、足した場合は張りつめた度合いが高く、減らした場合は低くなる、とレヴィンは見ました（1947・26 頁）。書かれているのは工場の仕事の速さの話で、心の中に当てるのは、このページの読みです。
 
-守りがゆるむきっかけは「[防衛は、ゆるむことがある](defense-mechanisms.html#防衛はゆるむことがある)」に、大人が前の段へ戻ることは「[自我の発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)」にあります。
+守りがゆるむきっかけは「[防衛は、ゆるむことがある](defense-mechanisms.html#防衛はゆるむことがある)」に、大人が前の段へ戻ることは「[自我の発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)」にあります。ただし、フロイトの言う「前の段」は、性の欲動（リビドー）が育つ段階のことです。「自我の発達段階」とは、物差しが違います。
 
 ### 因子は何で、どのページにつながるか
 
@@ -298,7 +300,7 @@
 | 守り | 黙る。話をそらす | 「[心理的防衛機制](defense-mechanisms.html)」 |
 | 向かい合い方 | 言いたいのに、言えない | 「[葛藤](conflict.html)」 |
 | 気づいていない側 | なぜ黙ったのか、自分でも分からない | 「[無意識](unconscious.html)」 |
-| 前の段へ戻ること | 叱られた子どものように、縮こまる | 「[自我の発達段階](developmental-stages.html)」 |
+| 前の段へ戻ること | 叱られた子どものように、縮こまる | 「[自我の発達段階](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)」の、固着と退行 |
 
 </div>
 
@@ -399,7 +401,7 @@
 - **渦**：「力動」。心の中や人と人の間で、いくつもの力がせめぎ合って動くことです。
 - **束**：言いまちがいや物忘れとして、表に残ります。どちらの意図も、いくらか通り、いくらか通らない形です（47 頁）。
 
-渦になっても、二つの意図は、見分けられるまま残ります。妨げる意図が無ければ、ぶつかりは起きません。フロイトは、手すさびのような行いを、その点で言いまちがいと分けています（42 頁）。頁を添えた記述は、どれも一人の心の中の話です。人と人の間にも同じように当たるかは、まだ確かめていません。
+渦になっても、二つの意図は、見分けられるまま残ります。妨げる意図が無ければ、ぶつかりは起きません。フロイトは、手すさびのような行いを、その点で言いまちがいと分けています（42 頁）。頁を添えた記述は、どれも一人の心の中の話です。人と人の間のぶつかりは、レヴィンが載せた[工場の二人の話](#pdy-factory)で見られます。それが、ここの波から束までと同じ順で起きるかは、まだ確かめていません。
 
 ## このサイトの中で、力動は何を指すか
 
@@ -507,12 +509,12 @@
 - Freud, S. (1915). The Unconscious. 英訳は Riviere 監修 (1925) [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press.（英訳の本文で確認。p.114）
 - Freud, S. (1923). *Das Ich und das Es*、英訳 Riviere (1927) [*The Ego and the Id*](https://archive.org/details/freud-1927-id). London: Hogarth Press.（英訳の本文で確認。pp.82–83）
 - Freud, S. (1915). Instincts and their Vicissitudes; Repression. 英訳は Riviere 監修 (1925) [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press.（英訳の本文で確認。順に pp.65–66, 69–70, 78／p.86）
-- Freud, S. (1926). *Hemmung, Symptom und Angst*、英訳 A. Strachey (1936) [*Inhibitions, Symptoms and Anxiety*](https://archive.org/details/in.ernet.dli.2015.218590). London: Hogarth Press.（英訳の本文で確認。p.22）
+- Freud, S. (1926). *Hemmung, Symptom und Angst*、英訳 A. Strachey (1936) [*Inhibitions, Symptoms and Anxiety*](https://archive.org/details/in.ernet.dli.2015.218590). London: Hogarth Press.（英訳の本文で確認。pp.22–23）
 - Klein, M. (1935). A Contribution to the Psychogenesis of Manic-Depressive States／(1940). Mourning and its Relation to Manic-Depressive States. どちらも *Contributions to Psycho-Analysis 1921–1945*. London: Hogarth Press（1948）に再録。（再録の本文で確認。p.308／pp.316, 320）
 - Horney, K. (1945). [*Our Inner Conflicts: A Constructive Theory of Neurosis*](https://openlibrary.org/works/OL16045338W). New York: W. W. Norton.（公開されている写しの本文で確認。pp.42–44）
 - Lewin, K. (1947). [Frontiers in Group Dynamics](https://doi.org/10.1177/001872674700100103). *Human Relations*, 1(1), 5–41.（本文で確認。pp.16, 26, 28）
 - Lewin, K. (1935). [*A Dynamic Theory of Personality: Selected Papers*](https://archive.org/details/in.ernet.dli.2015.205983). Adams & Zener 訳. New York: McGraw-Hill.（英訳の本文で確認。p.81）
-- Lewin, K. (1948). [*Resolving Social Conflicts*](https://archive.org/details/in.ernet.dli.2015.197012). New York: Harper.（「The Solution of a Chronic Conflict in Industry」の章の本文で確認。p.138）
+- Lewin, K. (1948). [*Resolving Social Conflicts*](https://archive.org/details/in.ernet.dli.2015.197012). New York: Harper.（「The Solution of a Chronic Conflict in Industry」の章の本文で確認。pp.125, 127–128, 138）
 - Freud, A. (1936). *Das Ich und die Abwehrmechanismen*、英訳 Baines (1937) [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego).（英訳の本文で確認。pp.45, 47, 58–63, 73–74）
 - Vaillant, G. E. (2011). [Involuntary coping mechanisms: a psychodynamic perspective](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant). *Dialogues in Clinical Neuroscience*, 13(3), 366–370.（[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の本文で確認）
 - Di Giuseppe, M., & Perry, J. C. (2021). [The Hierarchy of Defense Mechanisms](https://doi.org/10.3389/fpsyg.2021.718440). *Frontiers in Psychology*, 12, 718440.（本文で確認。pp.2, 4）

@@ -65,7 +65,7 @@ If one looks only at the silence, it seems as if nothing is happening. Seen in t
 
 | Theory <a class="info-i" href="#pdy-checked" aria-label="About how far this was checked"></a> | What struggles with what | What the authors were trying to do |
 |---|---|---|
-| [Freud](#pdy-freud) (lectures; English translation 1920) | A number of tendencies directed toward aims | To grasp slips of the tongue, dreams and symptoms from the reasons behind them, not only to describe them |
+| [Freud](#pdy-freud) (lectures; English translation 1920) | A number of tendencies directed toward aims | To grasp errors such as slips of the tongue from the reasons behind them, not only to describe them |
 | [Freud](#pdy-freud) (*The Ego and the Id*, 1923) | The ego with the three things that threaten it (the outside world, the drives, and severity toward oneself) | To see what the ego is caught between |
 | [Lewin](#pdy-lewin) (English translation 1935) | Driving forces with restraining forces | To think about which way a person will move in a given situation |
 | [Anna Freud](#pdy-afreud) (1936) | Instinctual impulses with the movements that protect the ego. Also, opposing impulses with each other | To tell apart what the ego protects itself from, and how |
@@ -113,6 +113,8 @@ In *The Ego and the Id* of 1923, he wrote of the ego as serving three masters an
 <a id="pdy-lewin"></a>Lewin defined a force by three properties: direction, strength, and point of application. He divides forces into driving forces, which move a person toward things that attract or away from things that repel, and restraining forces, which correspond to barriers (p.81 of the 1935 collection of papers). His examples are situations of children. The three types in which opposing forces balance are in "[What Is Conflict?](conflict-en.html#cf-details)".
 
 Later he applied the same view to groups. The speed of work in a factory is determined by driving forces and restraining forces. To raise it, he says, there are two ways: to strengthen the pushing forces with rewards or pressure, or to weaken the forces that hold it back (p.138 of the 1948 collection of papers).
+
+<a id="pdy-factory"></a>The same chapter tells of a collision between a supervisor and a repair mechanic in a sewing factory. The conflict had long been smoldering; it flared up from time to time and was patched up each time (p.125). It began when one of the operators told the supervisor that the mechanic had refused to do a repair. The mechanic was angry, saying he had only said he would do it later (pp.127–128). For the supervisor, admitting to a lie would mean losing face in front of the operators. For the mechanic, his honor and his standing as the supervisor's equal were threatened (p.128).
 
 </details>
 
@@ -251,7 +253,7 @@ For example, suppose someone was angry with a manager, could not say so, and lat
 
 | Direction of the shift | What makes it happen | Where it is written |
 |---|---|---|
-| Into defense | The ego takes a demand from within as dangerous and gives a small signal of unpleasure | Freud (1926, p. 22) |
+| Into defense | The ego, opposing a movement of the drives, gives a signal of unpleasure. It wards off dangers from within in the same way as dangers from outside | Freud (1926, pp. 22–23) |
 | Back to an earlier stage | One meets great difficulty outside. The more that was left at earlier stages (fixation), the easier it is to go back | Freud (1920, pp. 295–296) |
 | Forward, toward bringing things together | Good experiences build up, anxiety eases, and trust in people grows. Hatred is softened by love | Klein (1940, p. 320) |
 | To and fro | Each step toward uniting the good and the bad other is followed by a renewed splitting | Klein (1935, p. 308) |
@@ -264,7 +266,7 @@ Going back is not described only as failure. Klein writes that, in young childre
 
 There are two ways of shifting to the same place: adding to the driving forces, and reducing the restraining ones. Lewin held that, even when the place reached is the same, tension is relatively high in the first case and relatively low in the second (1947, p. 26). He was writing about the pace of work in a factory; applying it to the mind is this page's reading.
 
-What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages.html)" (in Japanese).
+What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages.html)" (in Japanese). The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
 
 ### What are the factors, and which page does each lead to?
 
@@ -366,7 +368,7 @@ Let us go back to being silent after "What happened with that matter?". The forc
 - **Vortex**: psychodynamics, the movement within the mind or between people as a number of forces struggle with one another.
 - **Bundle**: it remains on the surface as slips of the tongue or forgetting, in a form in which each intention succeeds in part and fails in part (p. 47).
 
-Even in the vortex, the two intentions can still be told apart. Without an interfering intention there is no collision. On this point Freud distinguishes acts such as idle fidgeting from slips (p. 42). The descriptions given with page numbers are all about one person's mind. Whether they apply in the same way between people has not yet been checked.
+Even in the vortex, the two intentions can still be told apart. Without an interfering intention there is no collision. On this point Freud distinguishes acts such as idle fidgeting from slips (p. 42). The descriptions given with page numbers are all about one person's mind. A collision between people can be seen in the [story of two people in a factory](#pdy-factory) that Lewin includes. Whether it takes place in the same order as the wave to the bundle here has not yet been checked.
 
 ## What do psychodynamics refer to within this site?
 
@@ -463,12 +465,12 @@ This page was written by Claude at pjdhiro's request (2026-12-28). The definitio
 - Freud, S. (1915). The Unconscious. English translation supervised by Riviere (1925), [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press. (Checked in the text of the English translation. p.114)
 - Freud, S. (1923). *Das Ich und das Es*; English translation by Riviere (1927), [*The Ego and the Id*](https://archive.org/details/freud-1927-id). London: Hogarth Press. (Checked in the text of the English translation. pp.82–83)
 - Freud, S. (1915). Instincts and their Vicissitudes; Repression. English translation supervised by Riviere (1925), [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press. (Checked in the text of the English translation. pp. 65–66, 69–70, 78; p. 86, respectively)
-- Freud, S. (1926). *Hemmung, Symptom und Angst*; English translation by A. Strachey (1936), [*Inhibitions, Symptoms and Anxiety*](https://archive.org/details/in.ernet.dli.2015.218590). London: Hogarth Press. (Checked in the text of the English translation. p. 22)
+- Freud, S. (1926). *Hemmung, Symptom und Angst*; English translation by A. Strachey (1936), [*Inhibitions, Symptoms and Anxiety*](https://archive.org/details/in.ernet.dli.2015.218590). London: Hogarth Press. (Checked in the text of the English translation. pp. 22–23)
 - Klein, M. (1935). A Contribution to the Psychogenesis of Manic-Depressive States; (1940). Mourning and its Relation to Manic-Depressive States. Both reprinted in *Contributions to Psycho-Analysis 1921–1945*. London: Hogarth Press (1948). (Checked in the text of the reprint. p. 308; pp. 316, 320)
 - Horney, K. (1945). [*Our Inner Conflicts: A Constructive Theory of Neurosis*](https://openlibrary.org/works/OL16045338W). New York: W. W. Norton. (Checked in the text of a publicly available copy. pp. 42–44)
 - Lewin, K. (1947). [Frontiers in Group Dynamics](https://doi.org/10.1177/001872674700100103). *Human Relations*, 1(1), 5–41. (Checked in the text. pp. 16, 26, 28)
 - Lewin, K. (1935). [*A Dynamic Theory of Personality: Selected Papers*](https://archive.org/details/in.ernet.dli.2015.205983). Trans. Adams & Zener. New York: McGraw-Hill. (Checked in the text of the English translation. p.81)
-- Lewin, K. (1948). [*Resolving Social Conflicts*](https://archive.org/details/in.ernet.dli.2015.197012). New York: Harper. (Checked in the text of the chapter "The Solution of a Chronic Conflict in Industry". p.138)
+- Lewin, K. (1948). [*Resolving Social Conflicts*](https://archive.org/details/in.ernet.dli.2015.197012). New York: Harper. (Checked in the text of the chapter "The Solution of a Chronic Conflict in Industry". pp.125, 127–128, 138)
 - Freud, A. (1936). *Das Ich und die Abwehrmechanismen*; English translation by Baines (1937), [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego). (Checked in the text of the English translation. pp.45, 47, 58–63, 73–74)
 - Vaillant, G. E. (2011). [Involuntary coping mechanisms: a psychodynamic perspective](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant). *Dialogues in Clinical Neuroscience*, 13(3), 366–370. (Checked in the text at [PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/))
 - Di Giuseppe, M., & Perry, J. C. (2021). [The Hierarchy of Defense Mechanisms](https://doi.org/10.3389/fpsyg.2021.718440). *Frontiers in Psychology*, 12, 718440. (Checked in the text. pp.2, 4)
