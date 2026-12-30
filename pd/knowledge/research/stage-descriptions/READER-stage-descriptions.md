@@ -12,7 +12,7 @@
 成人の発達の研究者クック＝グロイターは、2013 年の論文で、自我の発達の段階ごとに、その段階の人が何を感じ、何をおそれ、どう振る舞いやすいかを書いています。このページは、段階ごとの特徴を Claude の文で短くまとめ、どの話が論文のどの頁にあるかを、番号と短い見出しで案内します。論文の文や訳は載せていないので、中身は原典の頁で読めます。達成者の先の時間の一つだけは、オファロンの 2020 年の論文の頁です。「心の状態で誤解される言葉の目次」の言葉の表は、この番号で根拠を指しています。
 
 <!--UML:class クック＝グロイターの段階の記述-->
-<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip プロパティ | 確認待ち-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
 
 <!--FIGURE:stage-descriptions-definition-->
@@ -34,7 +34,6 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、自他と認知の円に置く（試し）</span><span class="reader-linkcard__sub">段階を移すと、自分の何を眺められ、何の中から見ているかが円の上で動く。語の縮めと角度は Claude の仮</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
 </a>
 </div>
-<!--UML:assoc 自他と認知の円 | 同じ記述から四つを取り、試しの図で動かす-->
 
 <details><summary>出典と読み方</summary>
 

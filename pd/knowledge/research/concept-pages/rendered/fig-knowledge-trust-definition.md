@@ -6,7 +6,7 @@
 - 何の一種か（汎化）：「信頼」
 - 性質（属性）：「伝える側」「つなぐもの」「二つの面」
 - メソッド：「伝える人を信じる」「知っているつもりのことを、書いてみる」
-- つながり（関連）：「交換記憶」「感情処理」「人間関係のスキル」
+- つながり（関連）：「感情処理」「人間関係のスキル」
 - 区別するもの：「認識の信頼」「頼ること」
 - 制約：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>知への信頼のクラス図</b> <a class="info-i" href="#fig-knowledge-trust-definition-props" aria-label="知への信頼のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-trust-definition" data-zoom data-zoom-title="知への信頼のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 821" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」のクラスがあります。一般の語「信頼」の下位に立ちます。性質は、「伝える側」（その信頼に値する）、「つなぐもの」（情報処理と感情処理）、「二つの面」（支えになる面と、見えにくい面）です。メソッドは、「伝える人を信じる」（知識を受け取る側が、伝える人を信じる）です。つながりの線が、「交換記憶」（知識の置き場を覚え合う）、「感情処理」（情報処理と感情処理の分け方）、「人間関係のスキル」（知識の伝わりに要る力）へ伸びます。区別の線が、「認識の信頼」（同じ概念として扱わない）、「頼ること」（量の話と、相手への構え）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 821" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」のクラスがあります。一般の語「信頼」の下位に立ちます。性質は、「伝える側」（その信頼に値する）、「つなぐもの」（情報処理と感情処理）、「二つの面」（支えになる面と、見えにくい面）です。メソッドは、「伝える人を信じる」（知識を受け取る側が、伝える人を信じる）、「知っているつもりのことを、書いてみる」です。つながりの線が、「感情処理」（情報処理と感情処理の分け方）、「人間関係のスキル」（知識の伝わりに要る力）へ伸びます。区別の線が、「認識の信頼」（同じ概念として扱わない）、「頼ること」（量の話と、相手への構え）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="821" fill="#ffffff"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -35,7 +35,7 @@
 <text x="716.9" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="631.9" y1="258" x2="1048.1" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="633.4" y="436" width="413.2" height="34.5" fill="#fff1c2"/>
-<text x="649.9" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="649.9" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="633.4" y="597" width="413.2" height="34.5" fill="#fff1c2"/>
 <text x="649.9" y="621" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#知への信頼を一旦どう定義するか" aria-label="性質「伝える側」の章へ"><title>性質「伝える側」の章へ</title>
@@ -61,32 +61,28 @@
 </a>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">知識の伝わりに働く信頼</text>
-<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">交換記憶</text>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">知識の置き場を覚え合う</text>
-<polyline points="230,66.0 476,66.0 631.9,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">情報処理と感情処理の分け方</text>
+<polyline points="230,66.0 476,66.0 631.9,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="what-is-interpersonal-skills.html" aria-label="人間関係のスキルのページへ"><title>人間関係のスキルのページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">人間関係のスキル</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">情報処理と感情処理の分け方</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">知識の伝わりに要る力</text>
 <polyline points="230,150.0 476,150.0 631.9,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="what-is-interpersonal-skills.html" aria-label="人間関係のスキルのページへ"><title>人間関係のスキルのページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">人間関係のスキル</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">知識の伝わりに要る力</text>
-<polyline points="230,234.0 476,234.0 631.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">認識の信頼</text>
+<text x="256" y="227.0" font-size="14" text-anchor="start" fill="#334155">«区別» 同じ概念として扱わない</text>
+<polyline points="631.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">認識の信頼</text>
-<text x="256" y="311.0" font-size="14" text-anchor="start" fill="#334155">«区別» 同じ概念として扱わない</text>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">頼ること</text>
+<text x="256" y="311.0" font-size="14" text-anchor="start" fill="#334155">«区別» 量の話と、相手への構え</text>
 <polyline points="631.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">頼ること</text>
-<text x="256" y="395.0" font-size="14" text-anchor="start" fill="#334155">«区別» 量の話と、相手への構え</text>
-<polyline points="631.9,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

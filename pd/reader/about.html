@@ -35,7 +35,7 @@
     <meta name="pd-knowledge-place" content="readme">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-page-status" content="draft">
-    <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-knowledge-type" content="own-lib">
     <meta name="pd-dita-type" content="pdSiteGuide">
     <meta name="pd-dita-note" content="読む：pdSiteGuide：「このサイトは何か」「論ができあがる途中での使い方」「どう作っているか」「読む前に」「AI に読ませて使う」がサイトそのものを説明する。pdGuideMap：「全体を見渡す」が HOME やフローのページへ案内する。内側の topic：「全体を見渡す」を内側の pdGuideMap">
     <meta name="robots" content="noindex">
@@ -51,7 +51,7 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/about.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「このサイトについて - 目次」。二つの群を、分かれる線がつなぐ図">
+    <meta property="og:image:alt" content="「このサイトについて - 目次」。等高線の一か所を、拡大して見る図">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/about.png">
     <meta name="twitter:title" content="このサイトについて - 目次">
@@ -107,7 +107,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-about.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトについて - 目次 <span class="reader-version" data-reader-version="1.065" title="版。直すたびに 0.001 上がります">ver. 1.065</span></h1>
+                <h1>このサイトについて - 目次 <span class="reader-version" data-reader-version="1.066" title="版。直すたびに 0.001 上がります">ver. 1.066</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="abt-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -115,7 +115,7 @@
 <p>骨格：このサイトは何かと、作っている pjdhiro についてから始め、途中での使い方・作り方・読む前の注意を見て、外の物差しで測った結果と、AI に読ませて使う入口へと進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/about.png" width="1200" height="630" alt="「このサイトについて - 目次」。二つの群を、分かれる線がつなぐ図" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/about.png" width="1200" height="630" alt="「このサイトについて - 目次」。等高線の一か所を、拡大して見る図" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトが何を書いているサイトか、どこから読むとよいかの道案内です。このサイトが何か・作っている pjdhiro はどんな人か・途中でどう使えるか・どう作っているかと、読む前の注意、このサイトを外の物差しで測った結果、AI に読ませて使う入口と、お問い合わせの入口を、ここにまとめています。</p>
@@ -139,6 +139,83 @@
 <p>ゴリラの意識を AI が翻訳できる世界なら、ゴリラ学は、かなりの箇所でゴリラが書いた方が良い面もあると思います。このサイトは、私の素朴な体験を、その一つの事例として置いています。</p>
 </blockquote>
 <p>計画の立て方や問題解決の進め方のように、調べればすぐ読める知識は、後回しにしています。読者にとって、手に入りやすいからです。書いているのは、そうした知識を、どの場面で、何を手がかりに、どう当てたかです。このサイトに無いことは、要らないという意味ではありません。</p>
+<p>このサイトのページの種類は、四つの見方で読んでいます。<a href="knowledge-type.html">ナレッジタイプ</a>・<a href="c4-model.html">C4 モデル</a>・<a href="uml.html">UML</a>・<a href="dita.html">DITA</a> です。見方ごとの当てはめは「<a href="site-architecture.html">ページの種類の目次</a>」から読めます。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">四つの見方 → ナレッジタイプ</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">四つの見方 → C4 モデル</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">四つの見方 → UML</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">四つの見方 → DITA</span></p>
+
+<details id="fig-about-definition-props" data-peek hidden><summary>このサイトのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「このサイト」</li>
+<li>性質（属性）：「四つの見方」</li>
+<li>つながり（関連）：「ナレッジタイプ」「C4 モデル」「UML」「DITA」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>このサイトのクラス図</b> <a class="info-i" href="#fig-about-definition-props" aria-label="このサイトのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-about-definition" data-zoom data-zoom-title="このサイトのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 426" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「このサイト」のクラスがあります。性質は、「四つの見方」（ナレッジタイプ・C4 モデル・UML・DITA。ページの種類を読むルール）です。つながりの線が、「ナレッジタイプ」（一枚がどんな部品として働くかを見る）、「C4 モデル」（何が何に入り、どこで動くかを見る）、「UML」（論の概念と、そのつながりを見る）、「DITA」（一枚の中身の型と骨組みを見る）へ伸びます。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="426" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="230" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">このサイト</text>
+<rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="615.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="268" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="292" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="304" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="328" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<a class="uml-link" href="#このサイトは何か" aria-label="性質「四つの見方」の章へ"><title>性質「四つの見方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">四つの見方 = ナレッジタイプ・C4 モデル・UML・DITA。</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">ページの種類を読むルール</text>
+</a>
+<line x1="540.0" y1="304" x2="1140.0" y2="304" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="knowledge-type.html" aria-label="ナレッジタイプのページへ"><title>ナレッジタイプのページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">ナレッジタイプ</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">一枚がどんな部品として働くかを見る</text>
+<polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="c4-model.html" aria-label="C4 モデルのページへ"><title>C4 モデルのページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">C4 モデル</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="14" text-anchor="start" fill="#334155">何が何に入り、どこで動くかを見る</text>
+<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="uml.html" aria-label="UMLのページへ"><title>UMLのページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">UML</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">論の概念と、そのつながりを見る</text>
+<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="dita.html" aria-label="DITAのページへ"><title>DITAのページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">DITA</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">一枚の中身の型と骨組みを見る</text>
+<polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+</svg>
+<figcaption>このサイトを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
 </div></details><details class="sec" id="pjdhiro-について" open><summary><h2 class="sec-h2">pjdhiro について</h2></summary><div class="secbody">
 
 
@@ -236,6 +313,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>

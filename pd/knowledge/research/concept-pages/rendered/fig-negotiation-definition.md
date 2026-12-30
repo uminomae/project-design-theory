@@ -17,7 +17,7 @@
 <p class="fig-title"><b>交渉のクラス図</b> <a class="info-i" href="#fig-negotiation-definition-props" aria-label="交渉のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-negotiation-definition" data-zoom data-zoom-title="交渉のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 809" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「交渉」のクラスがあります。性質は、「成り立つ条件」（どちらも、一人だけでは決められない）です。メソッドは、「交渉する」（食い違う望みや利害を、話し合って取り決める）、「要求の下にある望みを尋ねる」です。下位の組「言い方」に、「辞書」「外交の手引き（カリエール）」「経済学（ナッシュ）」「組織の論（フォレット）」「社会心理学」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「葛藤」（食い違いを、言葉のやりとりに移す（見立て））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「出された要求を、相手の望みそのものとは読まない」「怒りを見せれば得をする、とは読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 809" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「交渉」のクラスがあります。性質は、「成り立つ条件」（どちらも、一人だけでは決められない）です。メソッドは、「交渉する」（食い違う望みや利害を、話し合って取り決める）、「要求の下にある望みを尋ねる」です。下位の組「言い方」に、「辞書」「外交の手引き（カリエール）」「経済学（ナッシュ）」「組織の論（フォレット）」「社会心理学」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「葛藤」（食い違いを、言葉のやりとりに移す（見立て））へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「出された要求を、相手の望みそのものとは読まない」「怒りを見せれば得をする、とは読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="809" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="331" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">交渉</text>
@@ -28,7 +28,7 @@
 <text x="669.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="584.4" y1="178" x2="1095.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="585.9" y="244" width="508.2" height="34.5" fill="#fff1c2"/>
-<text x="602.4" y="268" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="602.4" y="268" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="585.9" y="405" width="508.2" height="34.5" fill="#fff1c2"/>
 <text x="602.4" y="429" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#交渉を一旦どう定義するか" aria-label="性質「成り立つ条件」の章へ"><title>性質「成り立つ条件」の章へ</title>

@@ -285,7 +285,7 @@
    }
   },
   "ai-collab/ai-ojt.html": {
-   "title": "AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ",
+   "title": "AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ",
    "image": "assets/ogp/ai-ojt.png",
    "alt": "題「AI に OJT」と、橙の丸から始まる一本の橙の線が、青い五つの丸を順に通って「入口」の箱へ着く図",
    "w": 1200,
@@ -301,7 +301,13 @@
     },
     {
      "label": "注意",
-     "text": "一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文と、出来事の並べ方は Claude によります。"
+     "text": "一つのサイトの一事例です。pjdhiro の名前を添えた引用の枠が本人の言葉で、地の文と、出来事の並べ方、見方ごとの言い直しは Claude によります。"
+    },
+    {
+     "text": "この記事は、Love駆動開発のページが生まれて、サイトの入口になるまでを、作業の流れに沿って追います。下の地図では、左の列が作業の場面、右の列が、その場面を書くときに足していく見方です。"
+    },
+    {
+     "text": "教えたやり方は、七つの手順です。次の左の図は、その手順を、だれが行い、何に向け、どのページにつながるかで描いています。右の図は、作る途中でずれに気づいたとき、どう直して進んだかです。いまは眺めるだけでかまいません。手順の名前と、輪の直し方は、9 章で説明します。"
     }
    ]
   },
@@ -575,6 +581,42 @@
    ],
    "from": "description"
   },
+  "joushiki/good-intentions.html": {
+   "title": "私は、良くしようとして、壊していないか",
+   "overview": [
+    {
+     "text": "良くしようとしてしたことが、かえって壊してしまうことがあるのでしょうか。良かれと思ってしたことが裏目に出るとき、何が起きているのかを、苗を引っぱって枯らした人の話と、アレルギーの試験からたどります。"
+    }
+   ],
+   "from": "description"
+  },
+  "joushiki/shelf-joushiki.html": {
+   "title": "「私の常識を疑ってみる」の目次",
+   "overview": [
+    {
+     "text": "当たり前だと思っていることは、本当にそうなっているのでしょうか。考えて決めているのか、のような一つの問いから見直すシリーズの目次です。問いを言葉やカテゴリで探せて、どの記事からも、答えの出所になったページへたどれます。"
+    }
+   ],
+   "from": "description"
+  },
+  "joushiki/think-and-decide.html": {
+   "title": "私は、考えて決めているのか",
+   "overview": [
+    {
+     "text": "大事なことは、考えて決めているのでしょうか。決めた瞬間に、考えていた覚えが無いことがあります。わけの分からないまま家を出ろと命じた消防の隊長と、決めているとは感じていなかった指揮官たちの話から、直感で決めるときに何が働いているのかをたどります。"
+    }
+   ],
+   "from": "description"
+  },
+  "joushiki/who-moves-first.html": {
+   "title": "私が動くから、周りは動くのか",
+   "overview": [
+    {
+     "text": "自分が先に動けば、周りもついてくるのでしょうか。自分が動けば周りも動く、と思えるときに何が起きているのかを、夕日に命じた王様と、星に残った花の話からたどります。"
+    }
+   ],
+   "from": "description"
+  },
   "ks/": {
    "title": "欠損駆動思考",
    "image": "ks/assets/ogp/ks.jpg",
@@ -643,7 +685,7 @@
   "reader/about.html": {
    "title": "このサイトについて - 目次",
    "image": "assets/ogp/about.png",
-   "alt": "「このサイトについて - 目次」。二つの群を、分かれる線がつなぐ図",
+   "alt": "「このサイトについて - 目次」。等高線の一か所を、拡大して見る図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -673,7 +715,7 @@
   "reader/acceptance.html": {
    "title": "受容とは",
    "image": "assets/ogp/acceptance.png",
-   "alt": "「受容」のクラスの箱。性質の名は、受け入れるもの・このサイトの一旦の定義・似た面・効き。働きの名は、受容する",
+   "alt": "「受容」のクラスの箱。性質の名は、受け入れるもの・このサイトの一旦の定義・似た面・効き・深さ・受け入れる人。働きの名は、受容する・腹に落ちる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -693,7 +735,7 @@
   "reader/agile.html": {
    "title": "アジャイルとは",
    "image": "assets/ogp/agile.png",
-   "alt": "「アジャイル」のクラスの箱。性質の名は、何の名か・価値の置き方・根",
+   "alt": "「アジャイル」のクラスの箱。性質の名は、名が指す範囲・価値の置き方・根",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -740,7 +782,7 @@
   "reader/analogy.html": {
    "title": "類推とは",
    "image": "assets/ogp/analogy.png",
-   "alt": "「類推」のクラスの箱。性質の名は、研究での絞り方・似ている点・系統性・比べ方の中の位置・思い出しにくさ・答えに使える二つの例を比べる・育ち・仮説が生まれる所・構造が似ているもの。働きの名は、思い出す・対応づける・推測する・一般化する",
+   "alt": "「類推」のクラスの箱。性質の名は、研究での絞り方・似ている点・系統性・比べ方の中の位置・思い出しにくさ・育ち・仮説が生まれる所・構造が似ているもの。働きの名は、思い出す・対応づける・推測する・一般化する・二つの例を比べる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -790,7 +832,7 @@
   "reader/anshin.html": {
    "title": "安心とは",
    "image": "assets/ogp/anshin.png",
-   "alt": "「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き。働きの名は、安心する",
+   "alt": "「安心」のクラスの箱。性質の名は、日常の意味・支えるもの・二つの向き。働きの名は、心を安んじる・安心する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -813,7 +855,7 @@
   "reader/anxiety.html": {
    "title": "不安とは",
    "image": "assets/ogp/anxiety.png",
-   "alt": "「不安」のクラスの箱。性質の名は、湧く所・向ける先・書かれ方",
+   "alt": "「不安」のクラスの箱。性質の名は、湧く所・向ける先・書かれ方。働きの名は、湧く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1171,7 +1213,7 @@
   "reader/cognitive-surrender.html": {
    "title": "認知の降伏とは",
    "image": "assets/ogp/cognitive-surrender.png",
-   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・自信。働きの名は、降伏する",
+   "alt": "「認知の降伏」のクラスの箱。性質の名は、委ねるもの・自信・見えにくいわけ。働きの名は、降伏する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1263,7 +1305,7 @@
   "reader/comprehension-debt-term.html": {
    "title": "理解負債とは",
    "image": "assets/ogp/comprehension-debt-term.png",
-   "alt": "「理解負債」のクラスの箱。性質の名は、差・早い使い方・AI への当て方・時間で言う・新しいもの・量で言う",
+   "alt": "「理解負債」のクラスの箱。性質の名は、差・早い使い方・AI への当て方・時間での言い方・新しいもの・量での言い方。働きの名は、借りる・返す・手当てする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1314,7 +1356,7 @@
   "reader/conflict.html": {
    "title": "葛藤とは",
    "image": "assets/ogp/conflict.png",
-   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所。働きの名は、葛藤する",
+   "alt": "「葛藤」のクラスの箱。性質の名は、定義・起きる所・行き先。働きの名は、葛藤する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1344,7 +1386,7 @@
   "reader/consciousness-hypothesis.html": {
    "title": "心と身体の間の仮説",
    "image": "assets/ogp/consciousness-hypothesis.png",
-   "alt": "「心と身体の間の仮説」のクラスの箱。性質の名は、上るもの・形・私",
+   "alt": "「心と身体の間の仮説」のクラスの箱。性質の名は、上るもの・形・私・上る先",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1364,7 +1406,7 @@
   "reader/consciousness.html": {
    "title": "意識の定義",
    "image": "assets/ogp/consciousness.png",
-   "alt": "「意識」のクラスの箱。性質の名は、指すもの。働きの名は、意識を向ける・意識する",
+   "alt": "「意識」のクラスの箱。性質の名は、指すもの・意識の入り口・受け取る信号。働きの名は、意識を向ける・意識する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1423,7 +1465,7 @@
   "reader/creation-definition.html": {
    "title": "創造の定義",
    "image": "assets/ogp/creation-definition.png",
-   "alt": "「創造」のクラスの箱。性質の名は、新しさに組む条件・辞書の意味。働きの名は、創造する",
+   "alt": "「創造」のクラスの箱。性質の名は、新しさに組む条件・辞書の意味。働きの名は、創造する・立ち上がる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1533,7 +1575,7 @@
   "reader/creative-mind.html": {
    "title": "創造的心理とは",
    "image": "assets/ogp/creative-mind.png",
-   "alt": "「創造的心理」のクラスの箱。性質の名は、種類・支えになるもの・心の資源",
+   "alt": "「創造的心理」のクラスの箱。性質の名は、種類・羨望という守り・考えの側・支えになるもの・心の資源",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1550,7 +1592,7 @@
   "reader/creative-thinking.html": {
    "title": "創造的思考とは",
    "image": "assets/ogp/creative-thinking.png",
-   "alt": "「創造的思考」のクラスの箱。性質の名は、向かう先・生まれる過程・仕事のスキル・二つの思考・四つの段階。働きの名は、考えを生む・考えを確かめる・考えをよくする",
+   "alt": "「創造的思考」のクラスの箱。性質の名は、向かう先・生まれる過程・推論・類推・仕事のスキル・二つの思考・考えを選ぶ感覚・四つの段階。働きの名は、考えを生む・考えを確かめる・考えをよくする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1734,7 +1776,7 @@
   "reader/defense-mechanisms.html": {
    "title": "心理的防衛機制とは",
    "image": "assets/ogp/defense-mechanisms.png",
-   "alt": "「心理的防衛機制」のクラスの箱。性質の名は、見え方・守り方の並び・ゆるみ。働きの名は、防衛する",
+   "alt": "「心理的防衛機制」のクラスの箱。性質の名は、見え方・守り方の並び・たとえ・ゆるみ。働きの名は、防衛する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1779,7 +1821,7 @@
   "reader/design-patterns.html": {
    "title": "デザインパターンとは",
    "image": "assets/ogp/design-patterns.png",
-   "alt": "「デザインパターン」のクラスの箱。性質の名は、中身・渡し方・出どころ",
+   "alt": "「デザインパターン」のクラスの箱。性質の名は、中身・渡し方・種類・出どころ。働きの名は、当てはめる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1790,6 +1832,15 @@
     {
      "label": "今の答え",
      "text": "設計をしていると、よく似た問題に何度も出会います。うまくいった解き方を、どんな場面で使えて、使うと何が起きるかと一緒に書き、短い名前を付けたものが、デザインパターンです。 名前があると、長い説明をしなくても、設計の考えを人に伝えられます。この考えは、建物や町の設計で始まり、1987 年にソフトウェアで試され、1994 年の四人の本で広まりました。"
+    },
+    {
+     "text": "当てはめる() → ファサード"
+    },
+    {
+     "text": "当てはめる() → アダプター"
+    },
+    {
+     "text": "当てはめる() → ステート"
     }
    ],
    "en": {
@@ -1857,7 +1908,7 @@
   "reader/design.html": {
    "title": "デザインとは",
    "image": "assets/ogp/design.png",
-   "alt": "「デザイン」のクラスの箱。性質の名は、向かう先・見た目の形・二つの意味。働きの名は、デザインする",
+   "alt": "「デザイン」のクラスの箱。性質の名は、向かう先・要件定義・見た目の形・二つの意味。働きの名は、デザインする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1867,7 +1918,10 @@
     },
     {
      "label": "今の答え",
-     "text": "見た目の形は、デザインの一面です。辞書には、デザインの意味として、意匠と計画の両方が見えます。世界大百科事典は、この二つを design の意味として挙げています。語の来歴をたどると、ラテン語の designare（印を付けて区切る・指し示す）と、心に抱いた考えが目に見える形に表れたものとしてのイタリア語の disegno に行き着きます。デザインの研究も、デザインを、まだ無いものを構想し、計画する働きとして論じてきました。このページは、デザインを、形や設計の大元にある働き、つまり、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、と一旦置きます。プロジェクトデザインの「デザイン」も、この意味で使っています。"
+     "text": "見た目の形だけではありません。辞書には、デザインの意味として、意匠と計画の両方が見えます。世界大百科事典は、この二つを design の意味として挙げています。語の来歴をたどると、ラテン語の designare（印を付けて区切る・指し示す）と、心に抱いた考えが目に見える形に表れたものとしてのイタリア語の disegno に行き着きます。デザインの研究も、デザインを、まだ無いものを構想し、計画する働きとして論じてきました。このページは、デザインを、意匠と計画の両方を含めて、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、またその案、と一旦置きます。このサイトが扱うのは、このうちプロジェクトのデザインで、意匠は扱いません。"
+    },
+    {
+     "text": "要件定義 → 要件定義"
     }
    ],
    "en": {
@@ -1887,7 +1941,7 @@
   "reader/development.html": {
    "title": "開発とは",
    "image": "assets/ogp/development.png",
-   "alt": "「開発」のクラスの箱。性質の名は、指すもの・辞書の語義・進める力。働きの名は、開発する",
+   "alt": "「開発」のクラスの箱。性質の名は、テスト駆動開発・指すもの・辞書の語義・進める力。働きの名は、開発する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1898,6 +1952,9 @@
     {
      "label": "今の答え",
      "text": "国語辞典が挙げる語義の多くでは、人が主語に立ち、土地や資源や製品を意図して変えていきます。物事が開き始まる、という語義もあります。このサイトは、意図して進めるものも、意図しないまま育つものも、変わっていくものも、開発に入れて読みます。"
+    },
+    {
+     "text": "テスト駆動開発 → テスト駆動開発"
     }
    ],
    "en": {
@@ -1928,6 +1985,9 @@
     {
      "label": "今の答え",
      "text": "成人の発達の研究は、段階を、何を対象として見られ、何の中から見ているかの違いとして書いてきました（オファロン・クック＝グロイター）。自分をどこまで対象として見られるかという点で、段階はメタ認知とはで見ている、自分の考えや感情を対象として見る働きと重なる、と読めます（Claude の読み）。同じ言葉が人によって違って届くわけの一つは、受け取る人のこの段階の違いにありそうです。pjdhiro は、段階を、扱える細部と複雑さが人によって違う情報処理系のようなもので、ゼロの位置や大まかな動きは同じものになりそう、と見ています。"
+    },
+    {
+     "text": "心の現状分析手法.出来事を、性格と発達に照らし合わせる() → 自我の発達段階"
     }
    ],
    "en": {
@@ -2024,7 +2084,7 @@
   "reader/emerging-abilities.html": {
    "title": "能力とは：新しく注目されている能力",
    "image": "assets/ogp/emerging-abilities.png",
-   "alt": "「新しく注目されている能力」のクラスの箱。性質の名は、何か・付け直し・組み・推論の形の名前・名前の基準",
+   "alt": "「新しく注目されている能力」のクラスの箱。性質の名は、取り上げた範囲・注目されている名前・付け直し・組み・推論の形の名前・名前の基準",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2169,6 +2229,15 @@
     {
      "label": "今の答え",
      "text": "感情処理は、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち、ほかの体験や行動が妨げられない所まで収めていくものを、このページでは、望まれる感情処理と呼び分けます。心理学の研究では、この過程の全体を指すことも、感情を理解しようとする働きのような一部を指すこともあります。 このサイトでは、pjdhiro の整理に沿って、人から移ってくる感情を受け取る所から、解釈と慈悲を渡す所までを指して使います（このサイトでの使い方）。"
+    },
+    {
+     "text": "抱えるもの → 不安"
+    },
+    {
+     "text": "受け容れて、抱える（包摂）() → 抱持"
+    },
+    {
+     "text": "消化する() → 赦しと救い"
     }
    ],
    "en": {
@@ -2218,7 +2287,7 @@
   "reader/empathy.html": {
    "title": "共感とは",
    "image": "assets/ogp/empathy.png",
-   "alt": "「共感」のクラスの箱。性質の名は、広さ・狭く取ると・広く取ると・隣に置くもの。働きの名は、共感する・相手の場面に、身を置いて想像する",
+   "alt": "「共感」のクラスの箱。性質の名は、広さ・狭い意味・広い意味・隣に置くもの。働きの名は、共感する・相手の場面に、身を置いて想像する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2264,6 +2333,9 @@
     {
      "label": "今の答え",
      "text": "エニアグラムは、人の性格を九つの型で描く類型です。どの型にも、根の恐れと根の願いがあり、強みと「囚われ」があります。エニアグラム研究所は、囚われを、自分の本質とのつながりを失った痛みに、感情の面で対処するやり方だと説明しています。リソとハドソンは、型の中に健全さの九つのレベルを置きました。パーソナリティ障害の型と対応させる見方はナランホのころからあり、数で調べた研究もあります。ただし、対応は一対一ではなく、確かめた研究はまだ少ないです。"
+    },
+    {
+     "text": "心の現状分析手法.出来事を、性格と発達に照らし合わせる() → エニアグラム"
     }
    ],
    "en": {
@@ -2283,7 +2355,7 @@
   "reader/euler-formula.html": {
    "title": "オイラーの式とは",
    "image": "assets/ogp/euler-formula.png",
-   "alt": "「オイラーの式」のクラスの箱。性質の名は、式・指すもの・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ",
+   "alt": "「オイラーの式」のクラスの箱。性質の名は、式・指すもの・掛け続けた結果・回る点の影・e のときだけ",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2390,10 +2462,27 @@
     }
    ]
   },
+  "reader/falling-names.html": {
+   "title": "Falling を、「〇〇な Falling」に読み分ける",
+   "image": "assets/ogp/falling-names.png",
+   "alt": "「Falling を、「〇〇な Falling」に読み分ける」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "「恋に落ちた」「つい怒ってしまった」「気づくと眠っていた」。どれも、なってしまったこととして語られます。けれども、だれにとってもそうなのか、言い方がそうなっているだけなのか、気づけば変えられるのかは、文だけでは分かりません。どの Falling の話かを、どう言い分ければよいのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "このサイトでは、厳密な Falling・becoming と類似の Falling・意識化で能動にもなる Falling の三つに、仮に分けます。分ける軸は、だれにとって Falling なのか、です。 あとの二つは、ページの本文や原典に書いてあることから付けられます。初めの一つは、書いてある言葉からは決められないので、人が判定するまで空けておきます。 三つは、もれなく重なりなく分けたものではありません。Falling という語の定義は「Falling とは」にあります。"
+    }
+   ]
+  },
   "reader/falling.html": {
    "title": "Falling とは",
    "image": "assets/ogp/falling.png",
-   "alt": "「Falling」のクラスの箱。性質の名は、本人から・周りから・中身・創造の段・渦の前",
+   "alt": "「Falling」のクラスの箱。性質の名は、本人から・周りから・中身・創造の段・だれにとって・渦の前",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2457,7 +2546,7 @@
   "reader/forgiveness-salvation.html": {
    "title": "赦しと救いとは",
    "image": "assets/ogp/forgiveness-salvation.png",
-   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・病の根・罪の置き方・癒しの時。働きの名は、赦す",
+   "alt": "「赦しと救い」のクラスの箱。性質の名は、救い・健全な処理・病の根・罪の置き方・癒しの時。働きの名は、赦す",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2528,7 +2617,7 @@
   "reader/fundamental-theorem-of-algebra.html": {
    "title": "代数学の基本定理とは",
    "image": "assets/ogp/fundamental-theorem-of-algebra.png",
-   "alt": "「代数学の基本定理」のクラスの箱。性質の名は、言うこと・平面で足りる・数え方・zⁿ = 1 の答え",
+   "alt": "「代数学の基本定理」のクラスの箱。性質の名は、言うこと・要る数の範囲・数え方・zⁿ = 1 の答え",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2645,7 +2734,7 @@
   "reader/gravity-well.html": {
    "title": "重力の井戸とは",
    "image": "assets/ogp/gravity-well.png",
-   "alt": "「重力の井戸」のクラスの箱。性質の名は、くぼみの深さ・中心は動かない・中心は何もないかに見える・中心は自分から見えない",
+   "alt": "「重力の井戸」のクラスの箱。性質の名は、くぼみの深さ・中心の動き・中心にあるもの・自分から見た中心",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2812,20 +2901,50 @@
     ]
    }
   },
-  "reader/holding.html": {
-   "title": "抱持とは",
-   "image": "assets/ogp/holding.png",
-   "alt": "「抱持」のクラスの箱。性質の名は、支え。働きの名は、抱持する・分からないことを、分からないまま置く",
+  "reader/holding-guide.html": {
+   "title": "抱持の目次",
+   "image": "assets/ogp/holding-guide.png",
+   "alt": "「抱持の目次」。二つの群を、分かれる線がつなぐ図",
    "w": 1200,
    "h": 630,
    "overview": [
     {
      "label": "問い",
-     "text": "違和感やわからなさを、すぐに答えにせず持ち続けるとは、どういうことで、何がそれを支えるのでしょうか。"
+     "text": "すぐに答えが出ないことや、片づかない気持ちを、しばらく持っておきたいとき、どのページから読めばよいのでしょうか。"
+    }
+   ]
+  },
+  "reader/holding-names.html": {
+   "title": "抱持を、「〇〇の抱持」につなぐ",
+   "image": "assets/ogp/holding-names.png",
+   "alt": "「抱持を、「〇〇の抱持」につなぐ」。形の違う二つの口を、間の部品がつなぐ図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "抱持は、いだき持つことです。会議の案に引っかかりが残ることも、友だちの話を聞いて胸が重くなることも、「抱えている」と言えます。この二つは、同じことをしているのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "抱持は、違和感を、反射的に処理せず、問いとして抱え保つことです。二軸のまま同時に見ることと、識別できないまま包容することの、少なくとも二つの場合があります。 抱持には支えになる環境や関係が要り、精神性も支えになる、と pjdhiro は見ています。"
+     "text": "すぐに片づけずに持ち続ける所は、同じです。抱えているものが違います。会議では違和感を、友だちの話では、だれのものか決まらない感じを抱えています。 このサイトでは、抱えるもので「〇〇の抱持」と呼び分けることにします。名は仮で、これから直します。文の一部なのか名前なのかが分かるように、しばらくのあいだ、名前には「」を付けます。"
+    }
+   ]
+  },
+  "reader/holding.html": {
+   "title": "抱持とは",
+   "image": "assets/ogp/holding.png",
+   "alt": "「抱持」のクラスの箱。性質の名は、抱える人・抱えるもの・抱え方・支え。働きの名は、抱持する・分からないことを、分からないまま置く",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "赤ちゃんを抱くことと、悔しさを抱えていることは、同じ「抱」の字で書きます。抱持という語は、何を、どうすることを指すのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "辞書では、抱持は、いだき持つことです。用例は、人の体を抱える場面です。 心理学には、赤ちゃんを抱える環境や、湧いた感情を持ちこたえることを書いた論があります。読んだ範囲では、それを「抱持」と呼んではいません。このサイトでの呼び分けは、抱持を、「〇〇の抱持」につなぐで見ます。"
     }
    ]
   },
@@ -2959,7 +3078,7 @@
   "reader/information-processing.html": {
    "title": "情報処理とは",
    "image": "assets/ogp/information-processing.png",
-   "alt": "「情報処理」のクラスの箱。性質の名は、受けるもの・信号の例・別の呼び名。働きの名は、処理する",
+   "alt": "「情報処理」のクラスの箱。性質の名は、流れるもの・信号の例・別の呼び名。働きの名は、処理する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -2970,6 +3089,12 @@
     {
      "label": "今の答え",
      "text": "このサイトでは、情報処理を、信号を受けて、解き、ほかの形に変えて渡すことと置きます。信号は広い意味で使い、神経伝達物質やホルモン、神経の働き、視覚や聴覚の情報を伝える信号も含みます。情報処理には、記号情報処理と感情処理の二つの側面があります（一旦の定義）。"
+    },
+    {
+     "text": "主に見る面 → 感情処理"
+    },
+    {
+     "text": "主に見る面 → 記号情報処理"
     }
    ],
    "en": {
@@ -3010,13 +3135,16 @@
     },
     {
      "text": "「考える」ことを、紙やノートのような頭の外の道具まで広げて見る論（拡張された心）と、身体化された認知の六つの見方の総説は、「思考とは」にあります。"
+    },
+    {
+     "text": "見方 → 思考"
     }
    ]
   },
   "reader/insight.html": {
    "title": "洞察とは",
    "image": "assets/ogp/insight.png",
-   "alt": "「洞察」のクラスの箱。性質の名は、指すもの・前提・起きる所。働きの名は、洞察する",
+   "alt": "「洞察」のクラスの箱。性質の名は、指すもの・前提・起きる所。働きの名は、洞察する・見えてくる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3046,7 +3174,7 @@
   "reader/intelligence-structure.html": {
    "title": "知能とは",
    "image": "assets/ogp/intelligence-structure.png",
-   "alt": "「知能」のクラスの箱。性質の名は、いまの整理",
+   "alt": "「知能」のクラスの箱。性質の名は、いまの整理・推論に当たる所",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3218,7 +3346,7 @@
   "reader/intrinsic-motivation.html": {
    "title": "内発的動機とは",
    "image": "assets/ogp/intrinsic-motivation.png",
-   "alt": "「内発的動機」のクラスの箱。性質の名は、活動と目的・置き場",
+   "alt": "「内発的動機」のクラスの箱。性質の名は、活動と目的・置き場・向きに関わるもの。働きの名は、湧く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3258,14 +3386,14 @@
     },
     {
      "label": "今の答え",
-     "text": "まだ答えはありません。今は、三つのページを並べています。どこからでも読めます。"
+     "text": "三つは、同じ仕事を違う所から見たもの、と並べられそうです。判断力は、決めるときにもデザインするときにも働く力です。意思決定のやり方は、その力を使って、一つのことを決める手順です。いつもの手順では合わないことが続いたら、手順のほうを作り直します。それが、デザイン方法のデザイン方法です。"
     }
    ]
   },
   "reader/judgment.html": {
    "title": "判断力とは",
    "image": "assets/ogp/judgment.png",
-   "alt": "「判断力」のクラスの箱。性質の名は、一旦の定義・辞書の定義・育ち方",
+   "alt": "「判断力」のクラスの箱。性質の名は、一旦の定義・辞書の定義・現状分析力・育ち方。働きの名は、判断する・判断してしまう",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3275,7 +3403,13 @@
     },
     {
      "label": "今の答え",
-     "text": "辞書は、判断力を、物事を正しく認識し、評価する能力だと書いています。何ができればその能力があるのかまでは、この説明からは分かりません。pjdhiro は、判断力を、意思決定とデザインの別の言い方だと見ています。そう置くと、判断力は、することに開けます。問いを置く、選べるものを作る、選ぶ、止める、外れたら戻る、といったことです。することなら、やってみせることも、例で練習することもできます。"
+     "text": "辞書は、判断力を、物事を正しく認識し、評価する能力だと書いています。何ができればその能力があるのかまでは、この説明からは分かりません。pjdhiro は、判断力を、意思決定とデザインの別の言い方だと見ています。そう置くと、判断力は、することに開けます。目の前の事例を見分ける、選ぶ、選べるものを作る、の三つです（三つに分けたのは、Claude の整理です）。することなら、やってみせることも、例で練習することもできます。"
+    },
+    {
+     "text": "現状分析力 → 心の現状分析手法"
+    },
+    {
+     "text": "現状分析力 → 創造の現状分析フレームワーク"
     }
    ]
   },
@@ -3369,7 +3503,7 @@
   "reader/julia-set.html": {
    "title": "ジュリア集合とは",
    "image": "assets/ogp/julia-set.png",
-   "alt": "「ジュリア集合」のクラスの箱。性質の名は、何の集まりか・z² + c のとき・一歩の形（z² + c）・ひとつながりか粉かを決めるもの・形が重なる相手",
+   "alt": "「ジュリア集合」のクラスの箱。性質の名は、集まる点・z² + c のとき・一歩の形（z² + c）・ひとつながりか粉かを決めるもの・形が重なる相手",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3588,13 +3722,16 @@
     {
      "label": "今の答え",
      "text": "構想は、湧いてくるもので、海の渦にたとえたくなるものだ、と pjdhiro は見ています。湧いたものを言葉や形に組み立てると、人に話せる構想になります。このページは、構想をひとまず「これからすることの像が湧いてきて、それを言葉や形に組み立てていくこと、またその像」と置きます。同じ構想の語でも、聞く人ごとに、違う面を指しているのかもしれません。成人の発達の段階の論は、先の時間の扱い方が段階で違うと書いていて、構想の語も、ある人には向かう先の道筋として、別の人には人が組み立てた物語として届くのかもしれません。構想がどこから、なぜ湧くのかは、その手前で働く駆動源（このサイトでは「Love と呼びたいもの」）が分かるまで分からないのではないか、とも pjdhiro は見ています。"
+    },
+    {
+     "text": "始め方 → エフェクチュエーション"
     }
    ]
   },
   "reader/lack.html": {
    "title": "欠けとは",
    "image": "assets/ogp/lack.png",
-   "alt": "「欠け」のクラスの箱。性質の名は、体感・感じやすくなるとき",
+   "alt": "「欠け」のクラスの箱。性質の名は、体感・感じやすくなるとき・ずれるもの。働きの名は、感じてしまう",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -3991,7 +4128,7 @@
   "reader/leadership.html": {
    "title": "リーダーシップとは",
    "image": "assets/ogp/leadership.png",
-   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・まとめるもの・働く所・二つの働き・率いる人の資源・マネージャーの働き・マネージャーのツール・周りの人の状態。働きの名は、人に働きかける",
+   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・まとめるもの・働く所・二つの働き・率いる人の資源・マネージャーの働き・マネージャーのツール・周りの人の状態。働きの名は、人に働きかける・リーダーになってしまう",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4238,7 +4375,7 @@
   "reader/love-history.html": {
    "title": "Love とは",
    "image": "assets/ogp/love-history.png",
-   "alt": "「Love」のクラスの箱。性質の名は、対象。働きの名は、愛する",
+   "alt": "「Love」のクラスの箱。性質の名は、対象。働きの名は、愛する・愛してしまう",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4409,7 +4546,7 @@
   "reader/metacognition.html": {
    "title": "メタ認知とは",
    "image": "assets/ogp/metacognition.png",
-   "alt": "「メタ認知」のクラスの箱。性質の名は、見る対象。働きの名は、自分の考えや感情を対象として見る・気持ちに、名前を付ける",
+   "alt": "「メタ認知」のクラスの箱。性質の名は、どこまでできるか・見る対象。働きの名は、自分の考えや感情を対象として見る・気持ちに、名前を付ける",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4465,7 +4602,7 @@
   "reader/metadesign.html": {
    "title": "メタデザインとは",
    "image": "assets/ogp/metadesign.png",
-   "alt": "「メタデザイン」のクラスの箱。性質の名は、前提・育て方。働きの名は、デザインの進め方をデザインする",
+   "alt": "「メタデザイン」のクラスの箱。性質の名は、実行者・前提・育て方。働きの名は、メタデザインのフローをやる・デザインさせる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4625,7 +4762,7 @@
   "reader/mind-in-thinking.html": {
    "title": "思考は心理の影響を受けるのか",
    "image": "assets/ogp/mind-in-thinking.png",
-   "alt": "「思考への心理の影響」のクラスの箱。性質の名は、変わるもの",
+   "alt": "「思考への心理の影響」のクラスの箱。性質の名は、変わるもの・影響を受けるもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4748,7 +4885,7 @@
   "reader/negative-capability.html": {
    "title": "ネガティブ・ケイパビリティとは",
    "image": "assets/ogp/negative-capability.png",
-   "alt": "「ネガティブ・ケイパビリティ」のクラスの箱。性質の名は、名づけ・定義・手を伸ばさない・つくるもの・持つ人の例",
+   "alt": "「ネガティブ・ケイパビリティ」のクラスの箱。性質の名は、名づけ・定義・しないこと・つくるもの・持つ人の例",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5064,6 +5201,9 @@
     {
      "label": "今の答え",
      "text": "アメリカ心理学会の心理学辞典は、性格を、その人に特有の、生きることへの適応の仕方をなす、持続する特徴と振る舞いのまとまりと定義しています。人を型に分ける見方と、いくつかの特性の強さで測る見方が並んでいます。パーソナリティ障害の分け方も、型で並べる分類から、重さと特性を組み合わせて描く分類へ動いています。新しい分類にも、型の一部は残っています。"
+    },
+    {
+     "text": "心の現状分析手法.出来事を、性格と発達に照らし合わせる() → 性格"
     }
    ]
   },
@@ -5085,6 +5225,9 @@
     {
      "label": "一旦の定義",
      "text": "計画とは、行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。段階に分けて形式化した手続きは、計画の一つの形と見ます。"
+    },
+    {
+     "text": "計画する() → 意思決定"
     }
    ]
   },
@@ -5125,7 +5268,7 @@
   "reader/project-management.html": {
    "title": "プロジェクトマネジメントとは",
    "image": "assets/ogp/project-management.png",
-   "alt": "「プロジェクトマネジメント」のクラスの箱。性質の名は、対象・当てるもの・届く先・見ていく面・進め方・進め方の型。働きの名は、マネジメントする",
+   "alt": "「プロジェクトマネジメント」のクラスの箱。性質の名は、対象・当てるもの・届く先・アジャイル・要件定義・見ていく面・進め方・進め方の型。働きの名は、マネジメントする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5421,6 +5564,9 @@
     {
      "label": "今の答え",
      "text": "言いたい気持ちが消えたとは限りません。言おうとする力と、止めようとする力が、同時に働いているのかもしれません。このように、いくつもの力のせめぎ合いとして心を見るとき、その動きを力動と呼びます（一旦の定義）。 力動で見ると、「黙る人だ」と名付けて終わらずに、何が押し、何が止めているのかを問えます。力は目に見えないので、見えてくるのは推測です（読むときに気をつけること）。"
+    },
+    {
+     "text": "心の現状分析手法.力動で見る() → 力動"
     }
    ],
    "en": {
@@ -5508,7 +5654,7 @@
   "reader/psychological-safety.html": {
    "title": "心理的安全性とは",
    "image": "assets/ogp/psychological-safety.png",
-   "alt": "「心理的安全性」のクラスの箱。性質の名は、定義・守られるもの・水準",
+   "alt": "「心理的安全性」のクラスの箱。性質の名は、防衛の成熟の度合い・定義・守られるもの・水準",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5782,6 +5928,9 @@
      "text": "定義 → 感情"
     },
     {
+     "text": "心の現状分析手法.相手に溶け込む() → 自他境界"
+    },
+    {
      "label": "注意",
      "text": "「自他境界」「心理的境界」は、このページでは pjdhiro の言葉として使います。心理学で一つに決まった用語ではありません。研究の語（自他の区別など）は、近い所を書いた別の語として並べます。英語で書かれた pjdhiro の文の訳と、図の読みは Claude によります。"
     }
@@ -5888,7 +6037,7 @@
   "reader/shadow.html": {
    "title": "シャドーとは",
    "image": "assets/ogp/shadow.png",
-   "alt": "「シャドー」のクラスの箱。性質の名は、見ている向き・扱いにくさ・ほかの人から・人の本性の一部・人格の立体",
+   "alt": "「シャドー」のクラスの箱。性質の名は、見ている向き・扱いにくさ・ほかの人から・創造の5段階で当たる段・人の本性の一部・人格の立体",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5898,10 +6047,13 @@
     },
     {
      "label": "今の答え",
-     "text": "ユングの英訳（1923 年・1928 年）では、シャドー（影）は、意識が見ていない側の心を指して使われています。ユングは、影を人の本性の一部と見て、説明して片づけると人格が形を失う、とも書きました。 成人の発達の研究では、クック＝グロイターが、影を抑え込むことを守りの一つに挙げる段階と、影を自分のものとして認め始める段階を書いています（2013 年）。"
+     "text": "ユングの英訳（1923 年・1928 年）では、シャドー（影）は、意識が見ていない側の心を指して使われています。ユングは、影を人の本性の一部と見て、説明して片づけると人格が形を失う、とも書きました。 成人の発達の研究では、クック＝グロイターが、影を抑え込むことを守りの一つに挙げる段階と、影を自分のものとして認め始める段階を書いています（2013 年）。 このサイトでは、シャドーを、創造の5段階の「波」、つまり場の揺らぎに当たるものとして使います。"
     },
     {
      "text": "見ている向き → 意識"
+    },
+    {
+     "text": "創造の5段階で当たる段 → 創造の5段階"
     }
    ],
    "en": {
@@ -6011,7 +6163,7 @@
      "text": "このページは、数の見方と、重力のような物理の描き方を扱うモジュールの並びです。多くは、ほかの読み物を読むための前提知識や、複素平面の入口です。重力のページは、読み物「愛は、重力に似ていないか」と「Love駆動開発と呼びたいもの」から呼んでいます。"
     },
     {
-     "text": "数から問いを立てて仮説を探す読み物（なぜ 3 と 7 だけが特別なのか・オイラーの等式が、たたんだもの・代数学の基本定理から、構造の類似を考える）は、HOME の探索ログに並べています。"
+     "text": "数から問いを立てて仮説を探す読み物（なぜ 3 と 7 だけが特別なのか・オイラーの等式が、たたんだもの・代数学の基本定理から、構造の類似を考える）は、HOME のその他の探索に並べています。"
     }
    ]
   },
@@ -6030,7 +6182,7 @@
      "text": "このページは、プロジェクトの語の定義と、経営学と金融の見方を扱うモジュールの並びです。一つずつ、単独で読めます。"
     },
     {
-     "text": "チームの大きさを数で見る読み物（なぜ 3 と 7 だけが特別なのか）は、HOME の探索ログに並べています。"
+     "text": "チームの大きさを数で見る読み物（なぜ 3 と 7 だけが特別なのか）は、HOME のその他の探索に並べています。"
     }
    ]
   },
@@ -6119,6 +6271,9 @@
     {
      "label": "今の答え",
      "text": "止は心の動きを静めること、観はものごとをありのままに観ることで、経典は二つを一組にして、離さずに修めるものとして説いてきました。天台の智顗は、594 年の講義『摩訶止観』で、これを修行の全体を貫く道としてまとめました。禅宗は別の宗ですが、静めることと観ることを分けない、という同じ形の言い方を持っています。pjdhiro の止観は、心を静かな海面のようにそろえ、そこに湧いた思いや、認知した音や映像を、心で指さすように見に行く作業です。"
+    },
+    {
+     "text": "心の現状分析手法.見る側の心を初期化する() → 止観"
     }
    ]
   },
@@ -6211,7 +6366,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 460 枚のうち 455 枚）。そのページだけの部品を持つのは 50 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 467 枚のうち 462 枚）。そのページだけの部品を持つのは 51 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6223,7 +6378,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (455 of the 460 public HTML pages counted). 50 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (462 of the 467 public HTML pages counted). 51 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
      }
     ]
    }
@@ -6271,7 +6426,7 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・やり方のページ・原典の訳が多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 329 枚のうち、語の説明の pdTerm 102 枚・やり方の pdPractice 30 枚・原典の訳の pdTranslation 29 枚、その他は concept 28 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・案内の目次・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 336 枚のうち、語の説明の pdTerm 102 枚・案内の目次の pdGuideMap 30 枚・やり方の pdPractice 30 枚、その他は concept 30 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6283,7 +6438,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The three most common kinds are these: pages that explain terms, how-to pages, translations of original sources. The rest (other), which fit none of the types added for this site, are few. Of the 329 pages counted by the mark on each page: explanations of terms (pdTerm) 102, how-to (pdPractice) 30, translations of original sources (pdTranslation) 29; other: concept 28, task 1, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 336 pages counted by the mark on each page: explanations of terms (pdTerm) 102, contents pages that guide (pdGuideMap) 30, how-to (pdPractice) 30; other: concept 30, task 1, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
      }
     ]
    }
@@ -6381,7 +6536,7 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 310 枚のうち、ライブラリ〔標準・自作・外部〕は 174 枚、それをつなぐアダプタは 36 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 1 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 317 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 38 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 4 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ],
    "en": {
@@ -6397,7 +6552,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 310 public Japanese pages of pd, the project design part of this site: 174 are libraries [standard, self-made, external], 36 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 1. Whether the lines between the kinds are drawn rightly has not been checked yet."
+      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 317 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 38 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 4. Whether the lines between the kinds are drawn rightly has not been checked yet."
      }
     ]
    }
@@ -6445,7 +6600,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 460 枚のうち 452 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 467 枚のうち 459 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6457,7 +6612,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (452 of the 460 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (459 of the 467 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -6499,7 +6654,7 @@
   "reader/soft-skills.html": {
    "title": "ソフトスキル・非認知能力とは",
    "image": "assets/ogp/soft-skills.png",
-   "alt": "「ソフトスキル・非認知能力」のクラスの箱。性質の名は、指し方・測り方・混ざり方・変わりうるか・テストとの関係",
+   "alt": "「ソフトスキル・非認知能力」のクラスの箱。性質の名は、指し方・測り方・混ざり方・人間関係のスキル・変わりうるか・テストとの関係",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6518,11 +6673,17 @@
      "text": "テストで測る頭の能力の外にあるものには、ソフトスキル・性格の特性・非認知のスキル・人格（キャラクター）・社会情動的スキルなど、多くの名前が付いてきました。中でも広く使われる「非認知」は、知能検査や学力テストで測られないと考えられているもの、という残りの側から指す名前です。名前を使ってきた研究者の中からも、人のふるまいで認知と無関係なものはほとんど無いので、この呼び名は混乱を生む、という声が出ています。測り方の芯は、本人が自分を答える質問紙と、まわりの人の評定でした。そこに、学校の出欠や成績のような、ふるまいの記録を使う道が加わりました。測ろうとすると、どの測り方も何かの課題をこなした結果で、多くの課題には、頭の能力と、それ以外の力と、やる気が、課題ごとに違う度合いで入る、という問題に行き着きます。知能検査の点数も、やる気やご褒美で動きます。テストで測る頭の能力が一部だというだけでなく、そのテストの点数の中にも、テストの外のものが入り込んでいるように見えます。 「非認知」は、テストで測らないもの、という呼び名：名前の付き方と、その呼び名への疑いです。 何で測ってきたか：質問紙と評定、課題、ふるまいの記録です。 測るときに起きること：物差しのずれ・取り繕い・原因と結果の向きです。 頭のテストも、頭だけを測っていない：知能検査の点数に入り込むものです。 「サブセット」の見方へ：pjdhiro の見方への答えです。"
     },
     {
+     "text": "人間関係のスキル → 人間関係のスキル"
+    },
+    {
      "label": "注意",
      "text": "このページは、研究者がこれらの力をどう呼び、どう測ってきたかを並べるもので、誰かの力を測ったり、どの力が大事かを決めたりするものではありません。英文の訳は Claude です。"
     },
     {
      "text": "いま何が能力として呼ばれ始めたか、なぜ今かは「能力とは：新しく注目されている能力」が、仕事・教育・計算機の側の原典で並べています。そこで名前の付け直しとして並べた名前の、付き方と測り方を、以下の章で順にたどります。"
+    },
+    {
+     "text": "新しく注目されている能力.付け直し → ソフトスキル・非認知能力"
     }
    ]
   },
@@ -6634,7 +6795,7 @@
   "reader/state-loop.html": {
    "title": "心の状態遷移とは",
    "image": "assets/ogp/state-loop.png",
-   "alt": "「心の状態遷移」のクラスの箱。性質の名は、状態・見分けるもの・移ること・動かすもの・目印・変わっている・分かれ道・場・心の資源。働きの名は、遷移する",
+   "alt": "「心の状態遷移」のクラスの箱。性質の名は、状態・恐れ・囚われ・耐性・圧・支え・移ること・目印・変わっていく動き・分かれ道・場・守っている状態・心の資源。働きの名は、遷移する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6645,6 +6806,12 @@
     {
      "label": "今の答え",
      "text": "何を恐れているかは、短い間には変わりにくいと見ます。変わるのは、守りへの囚われの強さです。強まると守りに入り、ゆるむと応じ方が広がります。 揺れたあと、支えがあれば抱えていられます。足りなければ、守りに向かいます。支えの一部は、そばにいる人が、いまどの状態にいるかから来ます。 次に何が起きるかを言い当てるものではありません。移りうる道と、まだ分からない所を、一緒に見渡すためのものです。"
+    },
+    {
+     "text": "ステート.間を書く() → 心の状態遷移"
+    },
+    {
+     "text": "心の動きを見る.受け取る() → 心の状態遷移"
     }
    ],
    "en": {
@@ -6717,7 +6884,7 @@
   "reader/surrounding-power.html": {
    "title": "「個人の能力と思われている周囲の力」とは",
    "image": "assets/ogp/surrounding-power.png",
-   "alt": "「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響・隠れるわけ・形が重なる相手・同じものの、別の見方。働きの名は、発揮を支える・能力があるように見せる",
+   "alt": "「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響・隠れるわけ・形が重なる相手・同じものの、別の見方。働きの名は、成果を押し上げる・見かけを大きくする",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6779,11 +6946,11 @@
    "overview": [
     {
      "label": "問い",
-     "text": "プロジェクトデザインとは何で、学問のどこに位置づけられるのでしょうか。"
+     "text": "プロジェクトデザイン論は、どこから読めばよく、どこに何があるのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。経営学・経営工学・デザイン学の間に立つ、と見ています。教科書は、語の定義と、入力と処理と出力をつないで作業を組む情報処理を、充実して扱ってきた、と pjdhiro は見ています。けれども、言葉は、定義をそろえてもすれ違うことがあります。人には、もう一つ、感情の処理系がある、とも pjdhiro は見ています。人は、失いたくないものを守る形で言葉を受け取るのかもしれません。"
+     "text": "はじめに、下の表で五つの語の定義をそろえます。次に、定義をそろえても言葉がすれ違うわけを見ます。どこに何があるかは、ガイドの表に並べています。プロジェクトデザインが何で、学問のどこにあるかは「プロジェクトデザインとは」に書いています。 教科書は、語の定義と、入力と処理と出力をつないで作業を組む情報処理を、充実して扱ってきた、と pjdhiro は見ています。けれども、言葉は、定義をそろえてもすれ違うことがあります。人には、もう一つ、感情の処理系がある、とも pjdhiro は見ています。人は、失いたくないものを守る形で言葉を受け取るのかもしれません。"
     },
     {
      "label": "一旦の定義",
@@ -6931,7 +7098,7 @@
   "reader/thinking-dispositions.html": {
    "title": "能力とは：思考を動かす構えと体力",
    "image": "assets/ogp/thinking-dispositions.png",
-   "alt": "「思考を動かす構えと体力」のクラスの箱。性質の名は、定義・駆動源",
+   "alt": "「思考を動かす構えと体力」のクラスの箱。性質の名は、定義・考えの受け取り方に入り込むもの・駆動源",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6955,7 +7122,7 @@
   "reader/thinking.html": {
    "title": "思考とは",
    "image": "assets/ogp/thinking.png",
-   "alt": "「思考」のクラスの箱。性質の名は、定義の群・場所の言い方・芯の候補・幅。働きの名は、思考する",
+   "alt": "「思考」のクラスの箱。性質の名は、定義の群・場所の言い方・推論・類推・仮説思考・芯の候補・幅。働きの名は、思考する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6966,6 +7133,12 @@
     {
      "label": "今の答え",
      "text": "一つのものを指してきたわけではありません。二十の定義（デューイの四つの意味やカーネマンの二つの系を、別に数えたもの）を、答えの似たものどうしでまとめると、このページの分け方では七つの群になりました。どれも考える働きの一つの面に触れている、とこのページは読みます。定義の中身を数えると、時代をまたいでいちばん多く出たのは、判断することでした。二十の定義を年の順に並べると（下の年表は、同じ人の定義を一行にまとめて十五行にしています）、考える場所の言い方は、古代は魂、近代の哲学は意識、1900 年ごろからは頭と脳が目立ち、この 50 年には体と頭の外も出てきます。"
+    },
+    {
+     "text": "類推 → 類推"
+    },
+    {
+     "text": "仮説思考 → 仮説思考"
     }
    ],
    "en": {
@@ -7172,7 +7345,7 @@
   "reader/trust.html": {
    "title": "信頼とは",
    "image": "assets/ogp/trust.png",
-   "alt": "「信頼」のクラスの箱。性質の名は、不確かさ・依存との区別。働きの名は、信頼する",
+   "alt": "「信頼」のクラスの箱。性質の名は、不確かさ・依存との区別・知への信頼。働きの名は、信頼する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -7226,6 +7399,9 @@
     {
      "label": "今の答え",
      "text": "Unified Modeling Language の略で、OMG（Object Management Group）が仕様を出している、システムをモデルとして描くための言語です。 仕様は、この言語を三つの部分で決めています。モデルの語とその組み合わせ方（抽象構文）・一つずつの語の意味（意味論）・人が読む記号と図の描き方（記法）です。目的は、ソフトウェアのシステムの分析・設計・実装や、業務の流れを描く道具を、設計する人と開発する人に渡すことです。"
+    },
+    {
+     "text": "アダプタ「決めて、確かめて、次を決める」 → 素朴なテスト駆動開発"
     }
    ],
    "en": {
@@ -7245,7 +7421,7 @@
   "reader/unconscious.html": {
    "title": "無意識とは",
    "image": "assets/ogp/unconscious.png",
-   "alt": "「無意識」のクラスの箱。性質の名は、定義・中身・ユングの分け方",
+   "alt": "「無意識」のクラスの箱。性質の名は、定義・中身・ユングの分け方・気づいていない自分の側・意識に上らずに起きるもの",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -7478,7 +7654,7 @@
   "reader/vulnerability.html": {
    "title": "脆弱性とは",
    "image": "assets/ogp/vulnerability.png",
-   "alt": "「脆弱性」のクラスの箱。性質の名は、決まり方・突かれ方",
+   "alt": "「脆弱性」のクラスの箱。性質の名は、決まり方・突かれ方。働きの名は、見つめる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -7576,7 +7752,7 @@
   "reader/what-is-project-design.html": {
    "title": "プロジェクトデザインとは",
    "image": "assets/ogp/what-is-project-design.png",
-   "alt": "「プロジェクトデザイン」のクラスの箱。性質の名は、対象。働きの名は、現状を分析する・構想する・設計する・実行する",
+   "alt": "「プロジェクトデザイン」のクラスの箱。性質の名は、対象・見る視点。働きの名は、現状を分析する・構想する・設計する・実行する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -7596,7 +7772,7 @@
   "reader/what-is-service-design-12.html": {
    "title": "サービス設計12箇条とは",
    "image": "assets/ogp/what-is-service-design-12.png",
-   "alt": "「サービス設計12箇条」のクラスの箱。性質の名は、向ける相手・目指すこと・妨げになるもの・企画のあとに来る仕事",
+   "alt": "「サービス設計12箇条」のクラスの箱。性質の名は、向ける相手・目指すこと・妨げになるもの・企画のあとに来る仕事。働きの名は、実際にやる",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -7607,6 +7783,9 @@
     {
      "label": "今の答え",
      "text": "行政サービスを利用者の側から作り直すために、政府が各府省に向けて示した十二の条です。今は、デジタル庁の標準ガイドライン（DS-100）に、心構えと視点として載っています。各条は向かう先を短く示し、進め方は別の手引きが受け持ちます。"
+    },
+    {
+     "text": "実際にやる() → 12箇条の小さなやり方"
     }
    ]
   },

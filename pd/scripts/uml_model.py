@@ -49,7 +49,7 @@ def page_meta():
     d = json.loads((PD / "pages.json").read_text(encoding="utf-8"))
     out = {}
     for p in d["pages"]:
-        m = re.fullmatch(r"pd/(?:reader|ai-collab)/([a-z0-9-]+)\.html", p.get("path", ""))
+        m = re.fullmatch(r"pd/(?:reader|ai-collab|joushiki)/([a-z0-9-]+)\.html", p.get("path", ""))
         if m:
             out[m.group(1)] = p
     at = {html: k for k, (_, html) in uml_pages.SPECIAL.items()}
@@ -89,6 +89,8 @@ def collect():
                "url": mp.get("url"), "title": (mp.get("title") or "").split(" | ")[0] or None,
                "knowledgeType": mp.get("knowledgeType"), "form": []}
         try:
+            if from_ := uml_class_marks.callers(md):
+                rec["callers"] = from_
             if "<!--UML:class " in md or "<!--UML:define " in md:
                 c = uml_class_marks.parse(md)
                 # define：ほかのページが形にするクラスの、定義の中身を書くページ（設計書 §8.5・試し・2026-12-28）
@@ -191,7 +193,7 @@ def collect():
         # アダプタの束ねる約束と、つなぐもの（head の印）。公開のページはその名に、クラスを形にするページならクラスの名に寄せる
         for ad in [r["adapts"]] if r.get("adapts") else []:
             for mem in ad["members"]:
-                ms = re.fullmatch(re.escape(BASE) + r"(?:reader|ai-collab)/([a-z0-9-]+)\.html", mem)
+                ms = re.fullmatch(re.escape(BASE) + r"(?:reader|ai-collab|joushiki)/([a-z0-9-]+)\.html", mem)
                 to = mem
                 if ms and ms.group(1) in by_slug and "class" in by_slug[ms.group(1)]:
                     to = by_slug[ms.group(1)]["class"]["name"]

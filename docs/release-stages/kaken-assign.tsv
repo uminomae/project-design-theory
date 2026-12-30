@@ -282,7 +282,9 @@ page	quantum-field-theory	16010	reader/quantum-field-theory.html	場をもとに
 page	quantum-field-theory-en	-	reader/quantum-field-theory-en.html	英語版
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）
 page	negative-capability-en	-	reader/negative-capability-en.html	英語版
-page	holding	-	reader/holding.html	違和感を問いとして抱え保つこと（抱持）を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	holding	-	reader/holding.html	抱持（いだき持つこと）という語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	holding-names	-	reader/holding-names.html	抱持を、「〇〇の抱持」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
+page	holding-guide	-	reader/holding-guide.html	抱持の目次（行き先だけなので区分に当てない）
 page	three-axes	-	reader/three-axes.html	互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	three-axes-en	-	reader/three-axes-en.html	英語版
 page	insight	-	reader/insight.html	洞察という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
@@ -435,6 +437,7 @@ page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェク
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
 page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目次（行き先だけなので区分に当てない）
 page	leadership-names	-	reader/leadership-names.html	リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
+page	falling-names	-	reader/falling-names.html	Falling を、「〇〇な Falling」に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	naive-tdd	-	reader/naive-tdd.html	「素朴なテスト駆動開発」のやり方（やり方・工事中。区分は中身が決まってから当てる）
 page	project-pattern-state	-	reader/project-pattern-state.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が入ってから当てる）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）

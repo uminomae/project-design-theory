@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HOME = "pd/index.html"
-PAGE = re.compile(r"^(?:\./|\.\./)*((?:reader|ai-collab)/)?([\w-]+\.html)(?:[?#].*)?$")
+PAGE = re.compile(r"^(?:\./|\.\./)*((?:reader|ai-collab|joushiki)/)?([\w-]+\.html)(?:[?#].*)?$")
 MAP = re.compile(r'<meta name="pd-knowledge-type" content="map"')
 
 
@@ -47,7 +47,7 @@ class Shelf(HTMLParser):
         elif tag == "li" and self.lists:
             self.lists[-1] = None
         elif tag == "a":
-            m = re.match(r"\./((?:reader|ai-collab)/[\w-]+\.html)", a.get("href") or "")
+            m = re.match(r"\./((?:reader|ai-collab|joushiki)/[\w-]+\.html)", a.get("href") or "")
             if not m:
                 return
             if self.in_title:

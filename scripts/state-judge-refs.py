@@ -17,7 +17,7 @@ FU = "fear-stages-personality/READER-fear-stages-use.md"
 EN = "enneagram/READER-enneagram.md"
 DM = "defense-mechanisms/READER-defense-mechanisms.md"
 AX = "anxiety/READER-anxiety.md"
-HO = "holding/READER-holding.md"
+HN = "holding-names/READER-holding-names.md"
 CF = "creation-framework/READER-creation-framework.md"
 # 値 → (ページ, 見出しの始まり)。見出しから、同じ深さの次の見出しの手前までを出す
 REFS = {
@@ -26,8 +26,8 @@ REFS = {
     "囚われ": [(EN, "型の中の、健全さの九つのレベル"), (FU, "使うときの手がかり"), (DM, "防衛の種類と水準")],
     "耐性": [(PA, "耐性に重なるもの")],
     "圧": [(PA, "穴・圧・耐性"), (PA, "推測する")],
-    "支え": [(DM, "心を指差す側と、包み込む側"), (AX, "関係の中の支え"), (HO, "抱えておくことを支えるもの")],
-    "状態": [(SL, "状態に、名前を付ける"), (HO, "抱持を、一旦どう定義するか"),
+    "支え": [(DM, "心を指差す側と、包み込む側"), (AX, "関係の中の支え"), (HN, "抱えておくことを支えるもの")],
+    "状態": [(SL, "状態に、名前を付ける"), (HN, "「〇〇の抱持」を定める"),
             (AX, "解離のあとの制御と、学ぶ不安")],
     "段": [(CF, "五つの語と、当てはめるときの見極め"), (PPS, "値と段を、一回ごとに一緒に見る")],
 }

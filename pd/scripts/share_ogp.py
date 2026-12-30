@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """読み物の共有画像（og:image・1200×630）を、ページの種類ごとの決まった形で描く（2026-12-28）。
 
-決まりの正本は docs/rules/writing.md §6 の 9。形は六つ：概念ページはクラスの箱、map は分かれる線、やり方は番号のある一本の線、
+決まりの正本は docs/rules/writing.md §6 の 9。シリーズ「私の常識を疑ってみる」は、題と、その記事の図（docs/rules/joushiki.md 6）。
+形は六つ：概念ページはクラスの箱、map は分かれる線、やり方は番号のある一本の線、
 アダプタは間の部品、テストは確かめる項目の並び、読み物の自作ライブラリは一か所の拡大、記録は足あと。ai-collab/ のノートは、ここでなく docs/rules/ai-collab.md §4-1。
 build-reader-lp.py が、ページを組むたびに head() を呼ぶ。雛形に og:image が書いてあるページは、専用の画像を持つものとして触らない。
 画像に入れる字は、UML の印（概念ページ）か、題・副題・手順の数（ほか）から取る。字が変わったときだけ描き直す（rsvg-convert が要る）。
@@ -20,6 +21,7 @@ from pathlib import Path
 
 PD = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PD / "scripts"))
+import joushiki_markup  # noqa: E402
 import uml_class_marks  # noqa: E402
 
 SITE = "https://uminomae.github.io/project-design-theory/"
@@ -261,10 +263,36 @@ def draw_concept(name: str, attrs: "list[str]", ops: "list[str]") -> str:
     return "".join(out)
 
 
+def draw_joushiki(page: str, title: str, total: "int | str", *ons: int) -> str:
+    """シリーズの名と題の下に、記事の図（くぼみの図か、全体の中の数を見せる点の図。二つを比べる点の図なら左右に）を置く。数や説明の字は入れない。"""
+    size, lines = next(((z, x) for z in (78, 70, 62) for x in [fold(title, 1040 / z, False) or fold(title, 1040 / z)] if x), (0, []))
+    if not lines:
+        sys.exit(f"ERROR: 共有画像の題が二行に収まらない（{page}）：{title}")
+    out = [f'<text x="80" y="104" font-size="30" letter-spacing="5" fill="{GOLD}">私の常識を疑ってみる</text>',
+           line("M80 134H1120", GOLD_SOFT, 2)]
+    y = 234
+    out += [f'<text x="76" y="{y + i * size * 1.25:.0f}" font-size="{size}" fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
+    top = y + (len(lines) - 1) * size * 1.25 + 66
+    font = '<g font-family="Hiragino Mincho ProN, Noto Serif JP, serif">'
+    if total == "well":
+        out.append(f'<g transform="translate(250 {top - 34:.0f}) scale(2.2)"><path d="{joushiki_markup.WELL}" fill="none" stroke="{NAVY_SOFT}" stroke-width="1.6"/>'
+                   f'<ellipse cx="160" cy="30" rx="58" ry="9" fill="none" stroke="{GOLD}" stroke-dasharray="3 3"/><circle cx="160" cy="80" r="9" fill="{NAVY}"/>'
+                   f'<circle cx="102" cy="30" r="4" fill="{GOLD}"/><circle cx="196" cy="37" r="4" fill="{GOLD}"/></g>')
+        return f'{font}{"".join(out)}</g>'
+    cols = 20 if len(ons) > 1 else 25 if total % 25 == 0 else 26
+    rows = -(-total // cols)
+    step = min(1040 / (cols * len(ons) + 2 * (len(ons) - 1)), (590 - top) / rows)
+    out += [f'<circle cx="{80 + step * (g * (cols + 2) + i % cols + .5):.1f}" cy="{top + step * (i // cols + .5):.1f}" r="{step * .3:.1f}" '
+            f'fill="{NAVY if i < on else NAVY_SOFT}"/>' for g, on in enumerate(ons) for i in range(total)]
+    return f'{font}{"".join(out)}</g>'
+
+
 def svg(page: str, word: list) -> str:
     kind, *rest = word
     if kind == "concept":
         face, body = WHITE, draw_concept(*rest)
+    elif kind == "joushiki":
+        face, body = WHITE, draw_joushiki(page, *rest)
     else:
         title, sub, steps = rest
         face = {"map": GOLD_FACE, "proc": CORAL_FACE, "adapter": GREY_FACE, "test": GREEN_FACE, "own-lib": TEAL_FACE, "log": VIOLET_FACE}[kind]
@@ -302,6 +330,11 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
     def text(s: str) -> str:
         return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
     title = re.search(r'<meta property="og:title" content="([^"]*)"', page_html)
+    if '<meta name="pd-joushiki-categories"' in page_html:  # シリーズ「私の常識を疑ってみる」の記事。くぼみの図を先に見る。どちらの図も無ければ描かない
+        if title and "<!--JO-WELL:" in md:
+            return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), "well"]
+        m = re.search(r"<!--JO-DOTS:\s*(\d+)\s*\|\s*(\d+)\s*\|[^|]*\|(?:\s*(\d+)\s*\|)?", md)
+        return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), *(int(x) for x in m.groups() if x)] if m and title else None
     concept = page in {Path(p["html"]).stem for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"] if p["type"] == "concept" and p["html"]}
     if english and title and re.match(r"(What (Is|Are)|Definition of)\b", title.group(1), re.I):
         return None  # 概念ページの箱は UML の印から描く。印は日本語版だけにある
@@ -327,7 +360,7 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
 
 def head(page_html: str, md: str, out: Path) -> str:
     """専用の画像の無いページなら、画像を今の字にそろえ、head に共有画像の印を入れて返す。"""
-    if out.parent.name != "reader" or '<meta property="og:image"' in page_html:
+    if out.parent.name not in ("reader", "joushiki") or '<meta property="og:image"' in page_html:
         return page_html
     page, word = out.stem, word_of(page_html, md, out.stem)
     if not word:
@@ -338,7 +371,9 @@ def head(page_html: str, md: str, out: Path) -> str:
         known[page] = word
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
-    if word[0] == "concept":
+    if word[0] == "joushiki":
+        alt = f"題「{word[1]}」と、動かない中心がつくるくぼみの図" if word[-1] == "well" else f"題「{word[1]}」と、{word[2]} の点のうち {' と '.join(map(str, word[3:]))} が濃い図"
+    elif word[0] == "concept":
         alt = f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" + (f"。働きの名は、{'・'.join(word[3])}" if word[3] else "")
     elif '<html lang="en"' in page_html:
         alt = f"{word[1]}. {ALT_EN[word[0]]}"

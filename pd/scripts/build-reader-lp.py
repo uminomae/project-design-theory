@@ -970,7 +970,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・工事中・2026-12-27）。日本語だけ
+        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・随時更新中・2026-12-30）。日本語だけ
         ROOT / "knowledge/research/ai-ojt/READER-ai-ojt.md",
         ROOT / "scripts/reader-ai-ojt-template.html",
         ROOT / "ai-collab/ai-ojt.html",
@@ -1186,6 +1186,13 @@ PAGES = [
         ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
         ROOT / "scripts/reader-leadership-names-template.html",
         ROOT / "reader/leadership-names.html",
+        "flow",
+    ),
+    (
+        # Falling を、「〇〇な Falling」に読み分ける（アダプタ・名は仮・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/falling-names/READER-falling-names.md",
+        ROOT / "scripts/reader-falling-names-template.html",
+        ROOT / "reader/falling-names.html",
         "flow",
     ),
     (
@@ -2778,6 +2785,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 抱持を、「〇〇の抱持」につなぐ（アダプタ・名は仮・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/holding-names/READER-holding-names.md",
+        ROOT / "scripts/reader-holding-names-template.html",
+        ROOT / "reader/holding-names.html",
+        "flow",
+    ),
+    (
+        # 抱持の目次（目次・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/reader-shelves/READER-holding-guide.md",
+        ROOT / "scripts/reader-holding-guide-template.html",
+        ROOT / "reader/holding-guide.html",
+        "flow",
+    ),
+    (
         # シャドーとは（工事中）。ユングの影（シャドー）の語を、パブリックドメインの英訳（1923・1928）と
         # クック＝グロイター（2013）で読めたところだけ置く概念ページ。アニマ・アニムスとアダマスを周りの節に置く（2026-12-13）
         ROOT / "knowledge/research/shadow/READER-shadow.md",
@@ -3195,6 +3216,32 @@ PAGES = [
         ROOT / "knowledge/research/trust/READER-trust-en.md",
         ROOT / "scripts/reader-trust-en-template.html",
         ROOT / "reader/trust-en.html",
+        "flow",
+    ),
+    # シリーズ「私の常識を疑ってみる」（docs/rules/joushiki.md・2026-12-29）。目次のカードは記事の HTML から組むので、記事を先に作る。
+    # 枝は行き先のページ（reader/）の文と照らすので、reader/ のページより後に置く
+    (
+        ROOT / "knowledge/research/joushiki/READER-think-and-decide.md",
+        ROOT / "scripts/reader-think-and-decide-template.html",
+        ROOT / "joushiki/think-and-decide.html",
+        "flow",
+    ),
+    (
+        ROOT / "knowledge/research/joushiki/READER-good-intentions.md",
+        ROOT / "scripts/reader-good-intentions-template.html",
+        ROOT / "joushiki/good-intentions.html",
+        "flow",
+    ),
+    (
+        ROOT / "knowledge/research/joushiki/READER-who-moves-first.md",
+        ROOT / "scripts/reader-who-moves-first-template.html",
+        ROOT / "joushiki/who-moves-first.html",
+        "flow",
+    ),
+    (
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-joushiki.md",
+        ROOT / "scripts/reader-shelf-joushiki-template.html",
+        ROOT / "joushiki/shelf-joushiki.html",
         "flow",
     ),
 ]
@@ -4059,6 +4106,11 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
             cwd=ROOT, capture_output=True, text=True, check=True,
         ).stdout.strip() or "unknown"
 
+    # 「私の常識を疑ってみる」の枝と図（scripts/joushiki_markup.py・2026-12-29）
+    import joushiki_markup
+    if OUT.parent.name == "joushiki":
+        body_md = joushiki_markup.expand(body_md)
+
     # GFM → HTML（インライン SVG は raw HTML としてそのまま通る）
     html = subprocess.run(
         ["pandoc", "-f", "gfm", "-t", "html", "--wrap=none"],
@@ -4155,7 +4207,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         html = html.replace("<details>", '<details class="acc">')
         # 章の出典を巻末の参照の一覧に集めてから、h2 章を garage 型の details.sec に畳む（目次は src/reader-flow.js が生成）
         html = collect_refs(html)
-        html = fold_sections(html)
+        html = joushiki_markup.roles(fold_sections(html))
         if "<!--TOC-->" in html:
             sys.exit(f"ERROR: flow style page must not contain <!--TOC--> marker ({SRC.name})")
     else:
@@ -4182,8 +4234,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = TPL.read_text(encoding="utf-8")
     check_double_draft(page, TPL.name)
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
-    page = mark_overview(page, STYLE)
-    page = mark_overview_end(page)
+    if OUT.parent.name != "joushiki":  # 導入から本文へ一続きに読むので、概要の行も区切りも置かない（docs/rules/joushiki.md）
+        page = mark_overview(page, STYLE)
+        page = mark_overview_end(page)
     # 専用の画像を持たないページの共有画像は、種類ごとの形で描いて head に入れる（scripts/share_ogp.py・2026-12-28）
     import share_ogp
     page = share_ogp.head(page, SRC.read_text(encoding="utf-8"), OUT)
@@ -4414,7 +4467,7 @@ HANDOVER_TEXT = {
 # 並びの案内（2026-12-16）。
 # 棚（READER-shelf-*.md）の箇条に載るページに、その棚へ戻るリンクと、同じ棚の前後のページへのリンクを置く。
 # DITA の map の入れ子から生まれる parent・previous・next のリンクに当たる。棚の箇条の順が並びの順。
-# ノート集の棚（<!--ARTICLE-CARDS--> の棚）は、箇条の代わりに ai-collab-articles.json の articles の順を読む（2026-12-24）。
+# カードの棚（<!--ARTICLE-CARDS--> の棚）は、箇条の代わりに <組>-articles.json の articles の順を読む（2026-12-24）。
 # 棚の箇条の行の頭のリンク（「- [題](x.html)」）だけを数え、文の中のリンクは数えない。置き場は本文（article）の後・footer の前
 SHELF_DIR = ROOT / "knowledge/research/reader-shelves"
 TRAIL_TEXT = {
@@ -4445,8 +4498,9 @@ def shelves() -> list:
                 seen.add(path)
                 items.append((re.sub(r"[*_`]", "", m.group(1)), path))
             if "<!--ARTICLE-CARDS-->" in text:
-                lang = "en" if md.stem.endswith("-en") else "ja"
-                for art in json.loads((SHELF_DIR / "ai-collab-articles.json").read_text(encoding="utf-8"))["articles"]:
+                import article_cards_markup
+                group, lang = article_cards_markup.SHELVES[shelf_html.name]
+                for art in json.loads(article_cards_markup.data_path(group).read_text(encoding="utf-8"))["articles"]:
                     path = shelf_html.parent / art[lang] if lang in art else None
                     if path and path.exists():
                         # 題は og:title から取る（h1 には版の数が入る）。副題（「 — 」の後）は付けない

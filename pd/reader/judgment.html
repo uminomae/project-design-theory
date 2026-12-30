@@ -52,7 +52,7 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/judgment.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「判断力」のクラスの箱。性質の名は、一旦の定義・辞書の定義・育ち方">
+    <meta property="og:image:alt" content="「判断力」のクラスの箱。性質の名は、一旦の定義・辞書の定義・現状分析力・育ち方。働きの名は、判断する・判断してしまう">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/judgment.png">
     <meta name="twitter:title" content="判断力とは">
@@ -110,7 +110,7 @@
                 注記：まだ途中のページです。🚧 の章は、工事中です。
             </div>
             <header class="reader-hero">
-                <h1>判断力とは <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
+                <h1>判断力とは <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
                 <p class="reader-subtitle">意思決定とデザインをする力</p>
             </header>
             <article class="reader-article prose-block">
@@ -121,14 +121,18 @@
 <p>骨格：これまでの言われ方と、語が要ったわけを見て、一旦の定義を置き、することに開いてから、このサイトのどこに書いてあるかへ進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/judgment.png" width="1200" height="630" alt="「判断力」のクラスの箱。性質の名は、一旦の定義・辞書の定義・育ち方" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/judgment.png" width="1200" height="630" alt="「判断力」のクラスの箱。性質の名は、一旦の定義・辞書の定義・現状分析力・育ち方。働きの名は、判断する・判断してしまう" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>「これからは判断力だ」と言われたとき、何をすればよいのでしょうか。判断力とは、何をする力なのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>辞書は、判断力を、物事を正しく認識し、評価する能力だと書いています。何ができればその能力があるのかまでは、この説明からは分かりません。pjdhiro は、判断力を、意思決定とデザインの別の言い方だと見ています。そう置くと、判断力は、することに開けます。問いを置く、選べるものを作る、選ぶ、止める、外れたら戻る、といったことです。することなら、やってみせることも、例で練習することもできます。</p>
+<p>辞書は、判断力を、物事を正しく認識し、評価する能力だと書いています。何ができればその能力があるのかまでは、この説明からは分かりません。pjdhiro は、判断力を、意思決定とデザインの別の言い方だと見ています。そう置くと、判断力は、することに開けます。目の前の事例を見分ける、選ぶ、選べるものを作る、の三つです（三つに分けたのは、Claude の整理です）。することなら、やってみせることも、例で練習することもできます。</p>
 </div>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">現状分析力 → 心の現状分析手法</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">現状分析力 → 創造の現状分析フレームワーク</span></p>
 
 <details id="fig-judgment-definition-props" data-peek hidden><summary>判断力のクラス図のプロパティ</summary>
 
@@ -136,8 +140,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「判断力」</li>
-<li>性質（属性）：「一旦の定義」「辞書の定義」「育ち方」</li>
-<li>つながり（関連）：「意思決定」「デザイン」「信号」「価値」「メタ認知」</li>
+<li>性質（属性）：「一旦の定義」「辞書の定義」「現状分析力」「育ち方」</li>
+<li>メソッド：「判断する」「判断してしまう」</li>
+<li>つながり（関連）：「心の現状分析手法」「創造の現状分析フレームワーク」「意思決定」「デザイン」「価値」</li>
 <li>制約：「「判断力が大切だ」と言えば、何をするかが分かる、とは読まない」「確かだと感じることを、正しいことのしるしと読まない」「カントの判断力の全体を言い換えたものと読まない」</li>
 <li>下位の組（言い方）：「辞書」「カント」「心理学の辞典」「このサイトの一旦の定義」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -149,9 +154,9 @@
 <p class="fig-title"><b>判断力のクラス図</b> <a class="info-i" href="#fig-judgment-definition-props" aria-label="判断力のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-judgment-definition" data-zoom data-zoom-title="判断力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="判断力のクラス図。一旦の定義は、意思決定とデザインをする力。辞書の定義、育ち方、意思決定・デザイン・信号・価値・メタ認知との関わりを並べる。言い方の組は、辞書・カント・心理学の辞典・このサイトの一旦の定義未完成の印が、プロパティの欄（名の無い線 5 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
-<rect width="1440" height="752" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="342" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 885" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「判断力」のクラスがあります。性質は、「一旦の定義」（意思決定とデザインをする力）、「辞書の定義」（物事を正しく認識し、評価する能力）、「現状分析力」（現状分析をする力（心の現状分析手法・創造の現状分析フレームワーク））、「育ち方」（教えられず、例と実際の仕事で練習する（カント））です。メソッドは、「判断する」（目の前の事例を見分ける。価値に当てて、一つに決める（意思決定）。選べるものが無ければ、作る（デザイン）。決めたことを返す）、「判断してしまう」（決めようとするより先に、良い・悪い、美しいなどと見ている）です。下位の組「言い方」に、「辞書」「カント」「心理学の辞典」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心の現状分析手法」（人の心のいまを見る）、「創造の現状分析フレームワーク」（物事が生まれる動きのいまを見る）、「意思決定」（選ぶ側から見た、同じ働き）、「デザイン」（作る側から見た、同じ働き。判断の連続）、「価値」（何で選ぶか）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「「判断力が大切だ」と言えば、何をするかが分かる、とは読まない」「確かだと感じることを、正しいことのしるしと読まない」「カントの判断力の全体を言い換えたものと読まない」。">
+<rect width="1440" height="885" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="475" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">判断力</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -159,10 +164,6 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="541.5" y="380" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 5 本</text>
-<rect x="541.5" y="416" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="440" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="性質「一旦の定義」の章へ"><title>性質「一旦の定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">一旦の定義 = 意思決定とデザインをする力</text>
@@ -172,45 +173,59 @@
 <text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 辞書の定義 = 物事を正しく認識し、</text>
 <text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">評価する能力</text>
 </a>
-<a class="uml-link" href="#なぜ判断力という語が切り出されたのか" aria-label="性質「育ち方」の章へ"><title>性質「育ち方」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="321" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">育ち方 = 教わるより、例で練習する（カント）</text>
+<a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="性質「現状分析力」の章へ"><title>性質「現状分析力」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="321" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">現状分析力 = 現状分析をする力（心の現状分析手法・</text>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">創造の現状分析フレームワーク）</text>
 </a>
-<line x1="540.0" y1="416" x2="1140.0" y2="416" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
+<a class="uml-link" href="#なぜ判断力という語が切り出されたのか" aria-label="性質「育ち方」の章へ"><title>性質「育ち方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="401" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">育ち方 = 教えられず、例と実際の仕事で練習する（カント）</text>
+</a>
+<line x1="540.0" y1="460" x2="1140.0" y2="460" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="メソッド「判断する」の章へ"><title>メソッド「判断する」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="467" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="501" font-size="19" text-anchor="start" fill="#0f172a">判断する()</text>
+</a>
+<a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="メソッド「判断してしまう」の章へ"><title>メソッド「判断してしまう」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="523" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="557" font-size="19" text-anchor="start" fill="#0f172a">判断してしまう()</text>
+</a>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">選ぶ側から見た、同じ働き</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">人の心のいまを見る</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="design.html" aria-label="デザインのページへ"><title>デザインのページへ</title>
+<a class="uml-link" href="creation-framework.html" aria-label="創造の現状分析フレームワークのページへ"><title>創造の現状分析フレームワークのページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
+<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">創造の現状分析フレーム</text>
+<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ワーク</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">作る側から見た、同じ働き。判断の連続</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">物事が生まれる動きのいまを見る</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">判断の、いちばん手前</text>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">選ぶ側から見た、同じ働き</text>
 <polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
+<a class="uml-link" href="design.html" aria-label="デザインのページへ"><title>デザインのページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">価値</text>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
 <path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">何で選ぶか</text>
+<text x="238" y="311.0" font-size="12" text-anchor="start" fill="#334155">作る側から見た、同じ働き。判断の連続</text>
 <polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
+<a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">価値</text>
 <path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="395.0" font-size="15" text-anchor="start" fill="#334155">自分の見方に気づく</text>
+<text x="238" y="395.0" font-size="15" text-anchor="start" fill="#334155">何で選ぶか</text>
 <polyline points="230,402.0 476,402.0 540.0,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
@@ -222,34 +237,34 @@
 <text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
 </a>
 <polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,488 840.0,468.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,452 L848.0,468.0 L832.0,468.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="480" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="488" x2="1245.0" y2="488" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="488" x2="435.0" y2="522" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,621 840.0,601.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,585 L848.0,601.0 L832.0,601.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="613" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="621" x2="1245.0" y2="621" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="621" x2="435.0" y2="655" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#判断力はこれまでどう言われてきたか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="315.0" y="522" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="557" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="315.0" y="655" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="690" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="705.0" y1="488" x2="705.0" y2="522" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="621" x2="705.0" y2="655" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#判断力はこれまでどう言われてきたか" aria-label="「カント」の章へ"><title>「カント」の章へ</title>
-<rect x="585.0" y="522" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="557" font-size="17" text-anchor="middle" fill="#0f172a">カント</text>
+<rect x="585.0" y="655" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="690" font-size="17" text-anchor="middle" fill="#0f172a">カント</text>
 </a>
-<line x1="975.0" y1="488" x2="975.0" y2="522" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="621" x2="975.0" y2="655" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#判断力はこれまでどう言われてきたか" aria-label="「心理学の辞典」の章へ"><title>「心理学の辞典」の章へ</title>
-<rect x="855.0" y="522" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="557" font-size="17" text-anchor="middle" fill="#0f172a">心理学の辞典</text>
+<rect x="855.0" y="655" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="690" font-size="17" text-anchor="middle" fill="#0f172a">心理学の辞典</text>
 </a>
-<line x1="1245.0" y1="488" x2="1245.0" y2="522" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="621" x2="1245.0" y2="655" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#判断力はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="522" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="557" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="655" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="690" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 612H1408L1420 624V732H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 612V624H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="646" font-size="17" text-anchor="start" fill="#0f172a">{「判断力が大切だ」と言えば、何をするかが分かる、とは読まない}</text>
-<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{確かだと感じることを、正しいことのしるしと読まない}</text>
-<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{カントの判断力の全体を言い換えたものと読まない}</text>
-<polyline points="1140.0,432 1432,432 1432,672.0 1420,672.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 745H1408L1420 757V865H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 745V757H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="779" font-size="17" text-anchor="start" fill="#0f172a">{「判断力が大切だ」と言えば、何をするかが分かる、とは読まない}</text>
+<text x="36" y="811" font-size="17" text-anchor="start" fill="#0f172a">{確かだと感じることを、正しいことのしるしと読まない}</text>
+<text x="36" y="843" font-size="17" text-anchor="start" fill="#0f172a">{カントの判断力の全体を言い換えたものと読まない}</text>
+<polyline points="1140.0,565 1432,565 1432,805.0 1420,805.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>判断力を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -290,21 +305,22 @@
 
 <p><a id="jd-sayings"></a>三つの言い方を並べます。</p>
 <p><strong>辞書：正しく認識し、評価する能力。</strong> 『デジタル大辞泉』は、判断力を「物事を正しく認識し、評価する能力」とします。もとの「判断」のほうは、『精選版 日本国語大辞典』に詳しい説明があります。物事が今どうであるのか、今後どうなるのか、どうあるべきなのか、どうすべきなのかを、直感的あるいは論理的に考え、決めることです。今を見ることから、これからすることまでが、一つの語に入っています。</p>
-<p><strong>カント：個々の事例を、普遍の下で考える力。</strong> 哲学者のイマヌエル・カントは、1790 年の『判断力批判』の序論で、判断力（Urteilskraft）を、特殊なものを、普遍的なものの下に含まれているものとして考える能力だとしました。規則や法則が先にあり、目の前の事例をそれに当てるときの判断力を、規定的と呼びます。事例だけがあって、当てる普遍をこれから見つけるときの判断力を、反省的と呼びます。</p>
+<p><strong>カント：個々の事例を、普遍の下で考える力。</strong> 哲学者のイマヌエル・カントは、1790 年の『判断力批判』の序論で、判断力（Urteilskraft）を、特殊なものを、普遍的なものの下に含まれているものとして考える能力だとしました。規則が先にあって事例を当てるときも、事例が先にあって規則を探すときも、判断力が働きます。</p>
 <p><strong>心理学の辞典：見分け、結論を引き、評価する力。</strong> アメリカ心理学会の辞典は、judgment を、関係を見分け、証拠から結論を引き、出来事や人を批判的に評価する力とします。</p>
-<p>どれも、見分けて評価する力として書いています。どうすべきかを決める所までを言葉にしているのは、『日本国語大辞典』の「判断」の説明です。</p>
+<p>三つに共通するのは、目の前のものを見分けることだ、と読めます。どうすべきかを決める所までを言葉にしているのは、『日本国語大辞典』の「判断」の説明です。</p>
 </div></details><details class="sec" id="判断力という語はどこから来たか" open><summary><h2 class="sec-h2">判断力という語は、どこから来たか</h2></summary><div class="secbody">
 
 
-<p>「判断」は古くからある語です。『精選版 日本国語大辞典』が挙げるいちばん古い例は 988 年の文書で、法に基づいて判定するという意味でした。「判断力」の例は、山田美妙の小説『武蔵野』（1887 年）です。強い想像力が、判断力をも殺した、という文で使われています。同じ辞典は、カントの Urteilskraft の訳語としての用法も、別の意味に立てています。</p>
-<p>英語の judgment も、裁判で裁くことから始まりました。語源の辞典によれば、13 世紀の半ばに、裁判の意味と、決定をする能力の意味の両方があります。物事を見分ける力（discernment）の意味は、1530 年代からです。</p>
+<p>「判断」は古くからある語です。『精選版 日本国語大辞典』が挙げるいちばん古い例は 988 年の文書で、法に基づいて判定するという意味でした。「判断力」の例は、山田美妙の小説『武蔵野』（1887 年）です。「中々強い想像力が一入跋扈を極めて判断力をも殺いた」という文です。同じ辞典は、カントの Urteilskraft の訳語としての用法も、別の意味に立てています。</p>
+<p>英語の judgment にも、裁判の意味があります。語源の辞典によれば、13 世紀の半ばには、裁判の意味と、決定をする能力の意味の両方がありました。物事を見分ける力（discernment）の意味は、1530 年代からです。</p>
 </div></details><details class="sec" id="なぜ判断力という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、判断力という語が切り出されたのか</h2></summary><div class="secbody">
 
 
-<p><a id="jd-why"></a>規則を知っているだけでは、足りないことがあるからです。</p>
-<p>カントは 1781 年の『純粋理性批判』で、医者・裁判官・政治家の例を挙げました。みごとな規則をいくつも頭に入れていて、人に教えられるほどの人でも、それを当てる所でつまずくことがあります。目の前の事例が、その規則に当たるのかどうかを見分けられないからです。</p>
-<p>では、当て方の規則も教えればよいのでしょうか。その規則を当てるのにも、また判断力が要ります。カントはここから、判断力は「教えられず、ただ練習されることだけを求める」特別な才能だと書きました。続けて、例の大きな効用は、判断力を鋭くすることだ、とも書いています。</p>
-<p>規則の側に書ききれないものが残り、それを指す名前が要った、と読めます（このページの読み）。ただし、名前が付いても、残ったものの中身が分かったわけではありません。「判断力が大切だ」とだけ言うと、何をすればよいのかは空いたままになります。</p>
+<p><a id="jd-why"></a>規則を知っているだけでは足りないことがあるから、と読めます。カントの議論を手がかりにした、このページの読みです。</p>
+<p>カントは 1781 年の『純粋理性批判』で、医者・裁判官・政治家の例を挙げました。みごとな規則をいくつも頭に入れていて、人に教えられるほどの人でも、それを当てる所でつまずくことがあります。カントは、わけを二つ並べています。一つは、生まれつきの判断力が足りず、目の前の事例がその規則に当たるのかを見分けられないことです。もう一つは、例と実際の仕事で、十分に練習していないことです。</p>
+<p>では、当て方の規則も教えればよいのでしょうか。その規則を当てるのにも、また判断力が要ります。カントはここから、判断力は「教えられず、ただ練習されることだけを求める」特別な才能だと書きました。例の大きな効用は、判断力を鋭くすることだ、とも書いています。</p>
+<p>ただし、カントは例を手放しで勧めてはいません。例は、規則を広く見通そうとする努力を、しばしば弱めると言います。生まれつきの判断力の不足は、学校では埋められない、とも書いています。</p>
+<p>規則の側に書ききれないものが残り、それを指す名前が要ったのでしょう。それでも、名前が付いただけで、残ったものの中身が分かるわけではありません。「判断力が大切だ」とだけ言うと、何をすればよいのかは空いたままになります。</p>
 <details class="acc"><summary>詳しく — カントの原文</summary>
 
 <div class="tablefit cols-2">
@@ -333,7 +349,8 @@
 </table></div>
 </div>
 
-<p>カントは同じ段で、例には、規則を普遍的に見通す努力を弱める面もある、と書いています。生まれつきの判断力が欠けていれば、学校では埋められない、とも書いています。</p>
+<p>『判断力批判』は、規則や法則が先にあり、事例をそれに当てるときの判断力を規定的、事例だけがあって、当てる普遍をこれから見つけるときの判断力を反省的と呼び分けています。</p>
+<p>『純粋理性批判』は、例を、判断力の歩行器（Gängelwagen）にもたとえています（1781 年版 p.134）。</p>
 </details>
 
 </div></details><details class="sec" id="判断力の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">判断力の陰に隠れる細かな事柄</h2></summary><div class="secbody">
@@ -351,63 +368,99 @@
 <p><a id="jd-definition"></a>このページは、判断力を、pjdhiro の見方をもとに、次のように一旦置きます。</p>
 <p><strong>判断力とは、意思決定とデザインをする力です。</strong></p>
 <p>意思決定は、取りうる行為の一つを選ぶことです（「<a href="decision-making.html#dm-definition">意思決定とは</a>」）。このサイトのデザインは、まだ無いものを発想し、構想し、先々まで多くの面から配慮して決めていく働きです（「<a href="design.html">デザインとは</a>」）。二つに分けて書きますが、別々に進むものではありません。pjdhiro は、デザインを、判断の連続だと見ています。デザインの中では、何度も決めています。決めるときには、選べるものを作っています。</p>
-<p>この定義は、カントの判断力の全体を言い換えたものではありません。カントは、美しいと感じることや、自然を目的に合ったものとして見ることも、判断力の働きとして論じています。</p>
-</div></details><details class="sec" id="判断力をすることに開く" open><summary><h2 class="sec-h2">判断力を、することに開く</h2></summary><div class="secbody">
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">判断する() → 意思決定</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">判断する() → デザイン</span></p>
+
+<p>この定義は、カントの判断力の全体を言い換えたものではありません。『精選版 日本国語大辞典』は、カントの判断力に、美しいものや、自然が目的に合っていることを判定する能力も含めて説明しています。</p>
+<p>この定義に収まりにくいものもあります。美しいと感じて、それだけで終わるとき、評価はしていても、することは選んでいません。このサイトがこう置くのは、「何をすればよいのか」という冒頭の問いに答えるためです。</p>
+</div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 
 
-<p><a id="jd-do"></a>能力の名前のままでは、明日することが決まりません。意思決定とデザインの側から、することに開くと、次のようになります。</p>
+<p><a id="jd-do"></a>能力の名前のままでは、明日することが決まりません。そこで、判断力を、することに開きます。</p>
+<ul>
+<li><strong>判断する</strong>：目の前の事例を見分ける。価値に当てて、することを一つに決める。選べるものが無ければ、作る。決めたことを、次の動きに渡す。</li>
+</ul>
+<p>一つに決める所は意思決定で、選べるものを作る所はデザインです。見分けることは、選ぶときにも、作るときにも要ります。何に当てて選ぶかが、価値です（「<a href="value.html">価値とは</a>」）。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">判断する() → 価値</span></p>
+
+<p>カントが挙げた医者で見てみます。医者は、病気の規則をよく知っています。それでも、目の前の人がその規則に当たるのかは、規則の中には書かれていません。ここから先は、Claude が続けた例です。</p>
+<ol type="1">
+<li><strong>見分ける</strong>：目の前の人の様子を見て、知っている規則のどれに当たるか、前に診た人とどこが違うかを見ます。</li>
+<li><strong>選ぶ</strong>：考えられる手当てを、その人が大切にしていることにも当てて、一つに決めます。</li>
+<li><strong>作る</strong>：合う手当てが見当たらなければ、何が起きているのかを問い直し、その人に合うものを考えます。</li>
+</ol>
+<p>三つは、行き来します。選びながら作り、作りながら選ぶことも多くあります。</p>
+<p>判断は、決めたことを渡すところで一区切りです。そのあとは、受け取った側が動きます。医者なら、決めた手当てをして、経過を見ます。経過が見込みと違えば、もう一度、判断することになります。どこが違ったかは、次の人を診るときの例になります。</p>
+<p>判断する中ですることと、判断のあとですることを、詳しいページと並べます。</p>
 <div class="tablefit cols-3">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
+<th>どこで</th>
 <th>すること</th>
-<th>どういうことか</th>
-<th>詳しいやり方</th>
+<th>詳しいページ</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="すること">そろえて、気づく</td>
-<td data-label="どういうことか">心をいつもの状態にそろえ、波が立ったことに気づき、自分のものか、人から来たものかを分ける</td>
-<td data-label="詳しいやり方"><a href="decision-guide.html#dg-1">意思決定の手順書の 1</a></td>
+<td data-label="どこで">見分ける</td>
+<td data-label="すること">知っている規則や前に出会った例と、目の前の事例を比べ、同じ所と違う所を見る</td>
+<td data-label="詳しいページ">🚧 工事中（見分け方の手順）</td>
 </tr>
 <tr>
-<td data-label="すること">問いを置き、置き直す</td>
-<td data-label="どういうことか">何を決めようとしているのかを言葉にする。ずれが残るときは、一つ手前の問いから見直す</td>
-<td data-label="詳しいやり方"><a href="asis-tobe-loops.html#三段の見分け方">三段の見分け方</a></td>
+<td data-label="どこで">見分ける</td>
+<td data-label="すること">見る前に心をそろえ、湧いた気持ちが自分のものか、人から来たものかを分ける</td>
+<td data-label="詳しいページ"><a href="decision-guide.html#dg-1">意思決定のやり方の 1</a></td>
 </tr>
 <tr>
-<td data-label="すること">選べるものを作る</td>
-<td data-label="どういうことか">それは何かを指し示し、ほかとどう関わるかを線で結ぶ。無かった選択肢が見えてくる</td>
-<td data-label="詳しいやり方"><a href="asis-tobe-loops.html#概念定義と関係記述">概念定義と関係記述</a></td>
+<td data-label="どこで">選ぶ</td>
+<td data-label="すること">一つの物差しだけでなく、いくつもの軸の価値に当てる</td>
+<td data-label="詳しいページ"><a href="decision-guide.html#dg-3">意思決定のやり方の 3</a></td>
 </tr>
 <tr>
-<td data-label="すること">価値に当てる</td>
-<td data-label="どういうことか">一つの物差しだけでなく、いくつもの軸で感じ取る</td>
-<td data-label="詳しいやり方"><a href="decision-guide.html#dg-3">意思決定の手順書の 3</a></td>
+<td data-label="どこで">選ぶ</td>
+<td data-label="すること">違和感が残るときは、すぐに答えにせず、持っておく</td>
+<td data-label="詳しいページ"><a href="holding.html">抱持とは</a></td>
 </tr>
 <tr>
-<td data-label="すること">決めずに、持っておく</td>
-<td data-label="どういうことか">違和感が残るときは、すぐに答えにしない</td>
-<td data-label="詳しいやり方"><a href="holding.html">抱持とは</a></td>
+<td data-label="どこで">選ぶ</td>
+<td data-label="すること">一つの行為に決める</td>
+<td data-label="詳しいページ"><a href="decision-guide.html#dg-5">意思決定のやり方の 5</a></td>
 </tr>
 <tr>
-<td data-label="すること">止めて、決める</td>
-<td data-label="どういうことか">どこまで見たら十分かを決め、一つを選ぶ</td>
-<td data-label="詳しいやり方"><a href="decision-stopping.html">いつ止めて、決めて、見直すか</a></td>
+<td data-label="どこで">作る</td>
+<td data-label="すること">まだ無いものを発想し、選べる形にする</td>
+<td data-label="詳しいページ"><a href="design.html">デザインとは</a></td>
 </tr>
 <tr>
-<td data-label="すること">動いて、戻る</td>
-<td data-label="どういうことか">外れたことを、次の決定に使う</td>
-<td data-label="詳しいやり方"><a href="decision-guide.html#dg-6">意思決定の手順書の 6</a></td>
+<td data-label="どこで">作る（方法そのものを作るとき）</td>
+<td data-label="すること">それは何かを指し示し、ほかとどう関わるかを書く</td>
+<td data-label="詳しいページ"><a href="asis-tobe-loops.html#概念定義と関係記述">概念定義と関係記述</a></td>
+</tr>
+<tr>
+<td data-label="どこで">判断のあと</td>
+<td data-label="すること">外れたことを、次の決定に使う</td>
+<td data-label="詳しいページ"><a href="decision-guide.html#dg-6">意思決定のやり方の 6</a></td>
+</tr>
+<tr>
+<td data-label="どこで">判断のあと</td>
+<td data-label="すること">直してもずれが残るなら、作り方のほうを見直す</td>
+<td data-label="詳しいページ"><a href="asis-tobe-loops.html#三段の見分け方">三段の見分け方</a></td>
 </tr>
 </tbody>
 </table></div>
 </div>
 
-<p>並べ方は、Claude の整理です。上から順に一度で終わるものではなく、重なり、行き来します。</p>
-<p>カントの言うように、判断力が例で鋭くなるのだとすると、うまくいった決定だけでなく、どこで違うと気づき、何を直したかも、練習の例になります。この見方では、判断を人に渡すとは、規則を渡すことに加えて、例と直しを一緒に見ることになります。</p>
+<p>カントの言うように、判断力が例で鋭くなるのだとすると、うまくいった決定だけでなく、どこで違うと気づき、何を直したかも、練習の例になります。この見方では、判断を人に渡すとは、規則を渡すことに加えて、例と直しを一緒に見ることになります。ただし、例を重ねれば必ず育つとは限りません。手がかりが当てになる環境かどうかにもよります（<a href="#jd-shadow">当てになるかどうか</a>）。</p>
+</div></details><details class="sec" id="falling" open><summary><h2 class="sec-h2">Falling</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>判断してしまう</strong>：決めようとするより先に、良い・悪い、美しいなどと見ている。</li>
+</ul>
+<p>ここでは、なってしまう側（<a href="falling.html">Falling</a>）を書いています。することの側は、上の「やり方」に分けています。二つがどう関わるかは、<a href="#保持論点">保持論点</a>に置いています。</p>
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
 
@@ -443,12 +496,14 @@
 
 
 <ul>
+<li><strong>価値判断</strong>：価値判断は、判断力のどこで起きるのか。することを決める所だけなのか、もっと手前の、何に注意が向くかの所から始まっているのか。「<a href="../as/">意識とは</a>」で追っている仮説と、隣り合う問いです。pjdhiro の仮説の図には、入口の重みづけから、決める直前の優先順位まで、「価値」が何度も出てきます（<a href="consciousness-hypothesis.html#ch-intent">心と身体の間の仮説の図 4 と図 5</a>）。判断力と、意識の仮説とをつなぐページは、🚧 工事中です。</li>
+<li><strong>判断するのか、判断してしまうのか</strong>：美しい景色を見て「美しい」と感じるとき、判断しているのか、判断してしまっているのか。pjdhiro は、判断を意識の働きの一部と見て、能動の側と、なってしまう側（<a href="falling.html">Falling</a>）の両方に置けるのではないか、と考えています。二つは並んで進み、ときに同期する、という見立てです。「恋をする」と「恋に落ちる」についての問い（「<a href="falling-names.html#保持論点">Falling を、「〇〇な Falling」に読み分ける</a>」）と、同じ形をしています。</li>
 <li>決め手になる「しっくりくる」という感じは、何に応じて湧くのか。</li>
 <li>判断のやり方は、例を通して、どこまで人や AI に渡せるのか。</li>
 <li>結果がなかなか返ってこない仕事や、一度きりの仕事では、何を手がかりに練習できるのか。</li>
 </ul>
 </div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
-<p>このページは、pjdhiro の見方をもとに、Claude が書きました。カントの二つの文は、ドイツ語の原文で当たる段を読みました。本の全体は読んでいません。辞書は、公開の頁で確かめました。全米科学アカデミーの報告、サイモン、カーネマンとクラインは、「<a href="decision-making.html">意思決定とは</a>」の調べで本文を確かめたものです。訳は Claude のものです。</p>
+<p>このページは、pjdhiro の見方をもとに、Claude が書きました。カントの二つの本は、ドイツ語の原文で当たる段を読みました。本の全体は読んでいません。辞書は、公開の頁で確かめました。全米科学アカデミーの報告、サイモン、カーネマンとクラインは、「<a href="decision-making.html">意思決定とは</a>」の調べで本文を確かめたものです。訳は Claude のものです。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>
 

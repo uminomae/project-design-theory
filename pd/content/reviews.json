@@ -107,6 +107,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "ai-ojt.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "0a696fea8f4061d78b3c689df15dc19f9ba86750",
+        "version": "1.058",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "ai-society.html": [
       {
         "kind": "ai",

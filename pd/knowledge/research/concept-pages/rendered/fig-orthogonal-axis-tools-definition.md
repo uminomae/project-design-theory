@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「直交する軸」
 - 性質（属性）：「扱う道具」「直角を生むもの」「直交の定義」
-- つながり（関連）：「オイラーの式」「回転の掛け算」
+- つながり（関連）：「回転の掛け算」
 - 制約：「位置と運動量の対を、直交と読まない（シンプレクティックの対）」「ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）」
 - 下位の組（直交の意味）：「ふつう（ユークリッド）の直交」「時間と空間（ミンコフスキー）の直交」「関数どうしの直交」
 - 読み取り元：ページに置いた class の印
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>直交する軸のクラス図</b> <a class="info-i" href="#fig-orthogonal-axis-tools-definition-props" aria-label="直交する軸のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-orthogonal-axis-tools-definition" data-zoom data-zoom-title="直交する軸のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「直交する軸」のクラスがあります。性質は、「扱う道具」（虚軸のほかにも、いくつもある）、「直交の定義」（隣り合う角が等しい（ユークリッド）・内積が 0（線形代数））です。下位の組「直交の意味」に、「ふつう（ユークリッド）の直交」「時間と空間（ミンコフスキー）の直交」「関数どうしの直交」が並びます。つながりの線が、「オイラーの式」（速さ 1 で回る動き）、「回転の掛け算」（直角を生むもの）へ伸びます。読み違えを止める二つの制約の注があります：「位置と運動量の対を、直交と読まない（シンプレクティックの対）」「ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「直交する軸」のクラスがあります。性質は、「扱う道具」（虚軸のほかにも、いくつもある）、「直角を生むもの」（回転の掛け算）、「直交の定義」（隣り合う角が等しい（ユークリッド）・内積が 0（線形代数））です。下位の組「直交の意味」に、「ふつう（ユークリッド）の直交」「時間と空間（ミンコフスキー）の直交」「関数どうしの直交」が並びます。つながりの線が、「回転の掛け算」（直角を生むもの）へ伸びます。読み違えを止める二つの制約の注があります：「位置と運動量の対を、直交と読まない（シンプレクティックの対）」「ミンコフスキーの直交を、教科書の内積の直交と同じものと読まない（自分自身と直交する 0 でないベクトルがある）」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="720" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="342" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">直交する軸</text>
@@ -26,7 +26,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="380" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="558.0" y="404" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="416" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="440" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#直交する軸を一旦どう定義するか" aria-label="性質「扱う道具」の章へ"><title>性質「扱う道具」の章へ</title>
@@ -43,20 +43,13 @@
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">0（線形代数）</text>
 </a>
 <line x1="540.0" y1="416" x2="1140.0" y2="416" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
+<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">速さ 1 で回る動き</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">直角を生むもの</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">直角を生むもの</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,488 840.0,468.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,452 L848.0,468.0 L832.0,468.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="480" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 直交の意味</text>
 <line x1="570.0" y1="488" x2="1110.0" y2="488" stroke="#6d28d9" stroke-width="2"/>

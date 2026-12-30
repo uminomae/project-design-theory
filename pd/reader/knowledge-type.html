@@ -59,7 +59,7 @@
     <meta name="twitter:title" content="ナレッジタイプとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -80,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "ナレッジタイプ", "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "ナレッジタイプ"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -108,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/knowledge-type/READER-knowledge-type.md">GitHub の原稿</a><br>
                 注記：まだ部品の一部が工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>ナレッジタイプとは <span class="reader-version" data-reader-version="1.032" title="版。直すたびに 0.001 上がります">ver. 1.032</span></h1>
+                <h1>ナレッジタイプとは <span class="reader-version" data-reader-version="1.033" title="版。直すたびに 0.001 上がります">ver. 1.033</span></h1>
                 <p class="reader-subtitle">ページを、プログラムの部品にたとえて分けた種類</p>
             </header>
             <article class="reader-article prose-block">
@@ -151,7 +151,6 @@
 <li>クラス：「ナレッジタイプ」</li>
 <li>何の一種か（汎化）：「ページの分け方」</li>
 <li>性質（属性）：「たとえ」「層 1」「層 2」「分ける目」「決め方」</li>
-<li>つながり（関連）：「公開前の検査」</li>
 <li>区別するもの：「入れ物の名」「UML」「C4 モデル」「DITA」</li>
 <li>制約：「置き場を、repo の実際のフォルダと読まない」「ページが機械のように実行されると読まない」</li>
 <li>下位の組（層 2 の働き）：「目次」「やり方」「ライブラリ」「アダプタ」「テストコード」「記録」</li>
@@ -164,7 +163,7 @@
 <p class="fig-title"><b>ナレッジタイプのクラス図</b> <a class="info-i" href="#fig-knowledge-type-definition-props" aria-label="ナレッジタイプのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-type-definition" data-zoom data-zoom-title="ナレッジタイプのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 988" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にナレッジタイプの箱（たとえ・層 1・層 2・分ける目・決め方）があり、上に一般の語「ページの分け方」、下に層 2 の働きの下位、横に入れ物の名・UML と C4 モデル・DITA との区別と公開前の検査への関連、二つの制約の注が付きます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 988" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ナレッジタイプ」のクラスがあります。一般の語「ページの分け方」の下位に立ちます。性質は、「たとえ」（プログラムの部品）、「層 1」（置き場（説明・本体など））、「層 2」（働き（目次・やり方など））、「分ける目」（手順があるか）、「決め方」（層 1 を先に、次に層 2）です。下位の組「層 2 の働き」に、「目次」「やり方」「ライブラリ」「アダプタ」「テストコード」「記録」が並びます。区別の線が、「入れ物の名」（概念ページ・読み物）、「UML」（ファイルを置く所）、「C4 モデル」（ファイルを置く所）、「DITA」（一枚の中身の型と骨組み）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「置き場を、repo の実際のフォルダと読まない」「ページが機械のように実行されると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="988" fill="#ffffff"/>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">ページの分け方</text>
@@ -178,7 +177,7 @@
 <text x="735.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="258" x2="1030.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="651.5" y="548" width="377" height="34.5" fill="#fff1c2"/>
-<text x="668.0" y="572" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="668.0" y="572" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="651.5" y="584" width="377" height="34.5" fill="#fff1c2"/>
 <text x="668.0" y="608" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="性質「たとえ」の章へ"><title>性質「たとえ」の章へ</title>
@@ -205,34 +204,30 @@
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">管理のための一つのフィルター</text>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">公開前の検査</text>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">印の無いページを止める</text>
-<polyline points="230,66.0 476,66.0 650.0,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">入れ物の名</text>
-<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» 概念ページ・読み物</text>
-<polyline points="650.0,204 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">入れ物の名</text>
+<text x="256" y="59.0" font-size="15" text-anchor="start" fill="#334155">«区別» 概念ページ・読み物</text>
+<polyline points="650.0,204 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="uml.html" aria-label="UMLのページへ"><title>UMLのページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">UML</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="256" y="143.0" font-size="15" text-anchor="start" fill="#334155">«区別» ファイルを置く所</text>
+<polyline points="650.0,204 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<a class="uml-link" href="c4-model.html" aria-label="C4 モデルのページへ"><title>C4 モデルのページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">UML</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">C4 モデル</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» ファイルを置く所</text>
 <polyline points="650.0,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="c4-model.html" aria-label="C4 モデルのページへ"><title>C4 モデルのページへ</title>
+<a class="uml-link" href="dita.html" aria-label="DITAのページへ"><title>DITAのページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">C4 モデル</text>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">DITA</text>
 <path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» ファイルを置く所</text>
+<text x="256" y="311.0" font-size="14" text-anchor="start" fill="#334155">«区別» 一枚の中身の型と骨組み</text>
 <polyline points="650.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<a class="uml-link" href="dita.html" aria-label="DITAのページへ"><title>DITAのページへ</title>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">DITA</text>
-<path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="256" y="395.0" font-size="14" text-anchor="start" fill="#334155">«区別» 一枚の中身の型と骨組み</text>
-<polyline points="650.0,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

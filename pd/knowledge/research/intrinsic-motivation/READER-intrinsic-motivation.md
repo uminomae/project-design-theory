@@ -18,8 +18,9 @@
 </div>
 
 <!--UML:class 内発的動機-->
-<!--UML:wip プロパティ | 名の無い線 1 本-->
-<!--UML:wip メソッド | メソッドが無い・確認待ち-->
+<!--UML:wip プロパティ | 確認待ち-->
+<!--UML:wip メソッド | 確認待ち-->
+<!--UML:op 湧く | 活動そのものに向かう動きが、欠けに動かされて湧く-->
 <!--UML:general 欠けに動かされる駆動 | その駆動が生む渦の一つ-->
 <!--UML:attr 活動と目的 | 切り離せる結果のためでなく、活動そのものに向かう-->
 <!--UML:attr 置き場 | 人の中と、人と活動の間-->
@@ -280,7 +281,8 @@
 
 <a id="im-site"></a>このサイトでは、内発的動機は、Love駆動開発の見方の中で、欠けに動かされる駆動の一つの現れとして扱われています。
 
-<!--UML:assoc 心理的防衛機制 | 駆動がどの向きへ流れるかに関わる-->
+<!--UML:attr 向きに関わるもの | 心理的防衛機制の強さと傾き | 視点の論理-->
+<!--UML:assoc 心理的防衛機制 | 駆動がどの向きへ流れるかに関わる | 内発的動機.向きに関わるもの-->
 
 同じ駆動が、どの向きへ流れるかは、人によって違う、と pjdhiro は見ています。成果と呼ばれる向きへ向かうのは人に共通として、そのうえで、お金や名誉や権力の向きへドリフトする人も、知識のようなお金にならないものに引き寄せられる人もいて、それを善悪でなく、それぞれの現れとして等しく扱いたい、という見方です（[起業家の心に足した視点](ldd-drivers.html#ldd-drift)）。
 
@@ -294,6 +296,14 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">内発的動機の誤解を、欠けの駆動につなぐ</span><span class="reader-linkcard__sub">七つのよくある誤解を、足場になる理論の言葉・原典に書かれていること・Love駆動開発の見方の三つで並べて解く。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html</span></span>
 </a>
 </div>
+
+## Falling
+
+<!--OPEN-->
+
+- **湧く**：活動そのものに向かう動きが、欠けに動かされて湧く。
+
+ここでは、なってしまう側（[Falling](falling.html)）を書いています。湧くもとを欠けと見るのは、このサイトの見方です。「[内発的動機の誤解を、欠けの駆動につなぐ](intrinsic-motivation-misreadings.html)」で、ほかの受け取り方と並べています。
 
 ## 発達の段階によって、どう受け取られうるか
 

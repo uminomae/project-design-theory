@@ -116,7 +116,7 @@ def _note_shape(p: Path, text: str) -> list[str]:
 
 
 def check() -> int:
-    pages = sorted(PD.glob("reader/*.html")) + sorted(PD.glob("ai-collab/*.html")) + [PD / "index.html"] + sorted(PD.glob("content/**/*.html"))
+    pages = sorted(PD.glob("reader/*.html")) + sorted(PD.glob("ai-collab/*.html")) + sorted(PD.glob("joushiki/*.html")) + [PD / "index.html"] + sorted(PD.glob("content/**/*.html"))
     bad = []
     for p in pages:
         text = p.read_text(encoding="utf-8")
@@ -198,7 +198,7 @@ def _anchor_heading(text: str, aid: str) -> str | None:
 
 
 def check_titles() -> int:
-    pages = sorted(PD.glob("reader/*.html")) + sorted(PD.glob("ai-collab/*.html")) + [PD / "index.html"] + sorted(PD.glob("content/**/*.html"))
+    pages = sorted(PD.glob("reader/*.html")) + sorted(PD.glob("ai-collab/*.html")) + sorted(PD.glob("joushiki/*.html")) + [PD / "index.html"] + sorted(PD.glob("content/**/*.html"))
     # cs・as・ks は git に入っているものだけ（手元だけの素材の HTML は見ない）
     listed = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--", "cs/*.html", "as/*.html", "ks/*.html"],
                             capture_output=True, text=True).stdout.split()

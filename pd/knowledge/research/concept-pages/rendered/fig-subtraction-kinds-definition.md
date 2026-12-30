@@ -5,7 +5,7 @@
 - クラス：「引き算」
 - 性質（属性）：「ふつうの引き算」「引き算の定め方」
 - メソッド：「引き算する」
-- つながり（関連）：「角度」「回転の掛け算」
+- つながり（関連）：「角度」
 - 制約：「数の差が 0 なら、何も違わないと読まない」「同じ記号「−」を、同じ決め方の引き算と読まない」
 - 下位の組（ほかの形）：「二乗した姿の差と根」「角度と 720 度」「微分」「大きさの差と差の大きさ」「符号付きの面積」「位相のずれ」「道」「交換子」「集合の差」
 - 読み取り元：ページに置いた class の印
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>引き算のクラス図</b> <a class="info-i" href="#fig-subtraction-kinds-definition-props" aria-label="引き算のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-subtraction-kinds-definition" data-zoom data-zoom-title="引き算のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 957" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「引き算」のクラスがあります。性質は、「ふつうの引き算」（差は一つの数）、「引き算の定め方」（取り去った残りの等しさ（ユークリッドの共通概念）・加法の逆（算数）・足すと 0 になるものを足す（線形代数）・一方にあり他方に無いもの（集合））です。メソッドは、「引き算する」（二つの数の差をとる）です。下位の組「ほかの形」に、「二乗した姿の差と根」「角度と 720 度」「微分」「大きさの差と差の大きさ」「符号付きの面積」「位相のずれ」「道」「交換子」「集合の差」が並びます。つながりの線が、「回転の掛け算」（虚軸と i を先に読む）へ伸びます。読み違えを止める二つの制約の注があります：「数の差が 0 なら、何も違わないと読まない」「同じ記号「−」を、同じ決め方の引き算と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 957" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「引き算」のクラスがあります。性質は、「ふつうの引き算」（差は一つの数）、「引き算の定め方」（取り去った残りの等しさ（ユークリッドの共通概念）・加法の逆（算数）・足すと 0 になるものを足す（線形代数）・一方にあり他方に無いもの（集合））です。メソッドは、「引き算する」（二つの数の差をとる）です。下位の組「ほかの形」に、「二乗した姿の差と根」「角度と 720 度」「微分」「大きさの差と差の大きさ」「符号付きの面積」「位相のずれ」「道」「交換子」「集合の差」が並びます。つながりの線が、「角度」（ほかの形）へ伸びます。読み違えを止める二つの制約の注があります：「数の差が 0 なら、何も違わないと読まない」「同じ記号「−」を、同じ決め方の引き算と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="957" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="379" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">引き算</text>
@@ -27,7 +27,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="348" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="372" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="558.0" y="372" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="453" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="477" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#引き算を一旦どう定義するか" aria-label="性質「ふつうの引き算」の章へ"><title>性質「ふつうの引き算」の章へ</title>
@@ -52,13 +52,6 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">ほかの形</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">虚軸と i を先に読む</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,525 840.0,505.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,489 L848.0,505.0 L832.0,505.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="517" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} ほかの形</text>
 <line x1="12" y1="525" x2="1275.0" y2="525" stroke="#6d28d9" stroke-width="2"/>
