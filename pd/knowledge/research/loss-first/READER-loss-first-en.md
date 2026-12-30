@@ -37,7 +37,7 @@ Then how? That is what this site deals with. The next chapter gives the clues.
 
 <!--OPEN-->
 
-<div class="uml-ops">
+<div class="tablefit ks-stack uml-ops">
 
 | Clue | Pages that describe how to do it | Pages that describe how to think about it |
 |---|---|---|
