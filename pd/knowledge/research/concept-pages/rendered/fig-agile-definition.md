@@ -89,17 +89,16 @@
 <text x="256" y="415.0" font-size="12" text-anchor="start" fill="#334155">«区別» いくつもの手法をまとめた名</text>
 <polyline points="546.4,414 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<rect x="1188.6" y="40" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1303.6" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1303.6" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path class="uml-link__edge" d="M1188.6 40H1408.0L1420.0 52V84H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text class="uml-link__name" x="1303.6" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="1133.6,134 1148.6,134 1148.6,68 1172.6,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,68 L1172.6,76.0 L1172.6,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1133.6,154 1162.6,154 1162.6,62 1188.6,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<rect x="1188.6" y="120" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1303.6" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text class="uml-link__name" x="1303.6" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<rect x="1188.6" y="100" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1303.6" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1303.6" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1133.6,134 1148.6,134 1148.6,148 1172.6,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,148 L1172.6,156.0 L1172.6,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="1133.6,134 1148.6,134 1148.6,128 1172.6,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,128 L1172.6,136.0 L1172.6,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <polyline points="840,476 840.0,444.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,428 L848.0,444.0 L832.0,444.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>

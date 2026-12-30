@@ -2,24 +2,28 @@
 
 概念ページの章「創造の5段階にあてはめると」を、一枚ずつ見た判定。物差しは、渦の段がその概念になっていて、場・波・縁が、その概念の生まれるもとを書いているか。判定は Claude の見立てで、しっくり感は判定していない（2026-12-30）。
 
-「直した」は、章を書き直して枝に入れたもの。しっくり来るかは、まだ判定されていない。
+まとめて書き直した 49 枚は、確かめが追いつかないので、書き直す前に戻した（うち「信頼とは」は、そのあと工事中にした）。これからは一枚ずつ直し、一枚ごとに判定を受ける。
 
 対象は 84 枚（印 `<!--CP:five-stages-->` を持つ正本を数えた）。
 
 | 判定 | 枚数 |
 |---|---|
-| 直した | 42 |
-| 直した（別の読みを添えた） | 10 |
+| 戻した | 48 |
+| 一枚ずつ直している | 3 |
 | なっている | 8 |
 | 残す | 5 |
-| 工事中にした | 10 |
+| 工事中にした | 11 |
 | 迷う | 4 |
 | 待ち | 2 |
 | 触らない | 3 |
 
-## 直した
+手順とずれの表は `docs/rules/five-stages-fill.md` にある。
 
-| ページ | わけ |
+## 戻した
+
+まとめて書き直した章を、書き直す前の文に戻したもの。一枚ずつ見て決める。右の列は、書き直しの案の要点で、いまの章の中身ではない。案の文は git の履歴（`56160bfa4`）にある。
+
+| ページ | 案の要点 |
 |---|---|
 | 受容とは（`acceptance`） | 芥子の種の話を外した。縁は、起きた現実と、嫌だと感じる気持ち |
 | 安心とは（`anshin`） | 達磨と慧可の話の割り振りを外した（本文の章には残る）。禅の安心は工事中 |
@@ -59,25 +63,26 @@
 | 負債の形とは（`shape-of-debt`） | 縁は、先へ進みたい思いと、要るはずの手間 |
 | 「個人の能力と思われている周囲の力」とは（`surrounding-power`） | 縁は、その人の力と、周りの支えや役 |
 | 思考とは（`thinking`） | 縁は、引き比べられる二つの物事。定義の芯の候補に限って書いた |
-| 信頼とは（`trust`） | 縁は、預けたい思いと、確かめきれないこと |
 | 脆弱性とは（`vulnerability`） | 縁は、全体の中のある所と、そこを突く力 |
 | 心理的防衛機制とは（`defense-mechanisms`） | 縁は、受け入れがたい苦痛と、自分を保とうとする働き |
 | 心理的安全性とは（`psychological-safety`） | 縁は、言ってみたい・学んでみたい思いと、自分を失う不安 |
-
-## 直した（別の読みを添えた）
-
-| ページ | わけ |
-|---|---|
 | 葛藤とは（`conflict`） | 締切の二人の例を外した。渦と読み、縁とも読めると添えた |
 | 情動伝染とは（`emotional-contagion`） | 『走れメロス』を外した。前は波、今は渦と読んでいる |
 | 赦しと救いとは（`forgiveness-salvation`） | 『レ・ミゼラブル』を外した。赦しと救いで渦が二つになる |
 | 重力の井戸とは（`gravity-well`） | 海王星の発見を外した。絵の見え方を渦と読み、くぼみは場とも読めると添えた |
 | ネガティブ・ケイパビリティとは（`negative-capability`） | キーツの手紙の割り振りを外した。縁に留まることとも読めると添えた |
+| 認知の降伏とは（`cognitive-surrender`） | 自分の推論の側が消えるので、渦と呼んでよいかは工事中とした |
+| 目撃者とは（`witness`） | 見る側があると気づかれるまでを書いた。見る者そのものは、はじめからあるとする伝統がある |
+
+## 一枚ずつ直している
+
+戻さずに、別の枝で一枚ずつ直しているもの。
+
+| ページ | わけ |
+|---|---|
 | 性格とは（`personality`） | 『クリスマス・キャロル』を外した。束とも読めると添えた |
 | 無意識とは（`unconscious`） | スティーヴンソンの夢を外した。渦は「無意識が在ると気づくこと」で、もとの側は場とも読めると添えた |
-| 認知の降伏とは（`cognitive-surrender`） | 自分の推論の側が消えるので、渦と呼んでよいかは工事中とした |
 | 力動とは（`psyche-dynamics`） | 力が出会う所だけを見れば縁とも読めると添えた |
-| 目撃者とは（`witness`） | 見る側があると気づかれるまでを書いた。見る者そのものは、はじめからあるとする伝統がある |
 
 ## なっている
 
@@ -116,6 +121,7 @@
 | 中動とは（`middle-voice`） | 言葉の形の名で、語が切り出されたわけも工事中 |
 | 解釈とは（`interpretation`） | 定義が工事中 |
 | エニアグラムとは（`enneagram`） | 図と語の持ち出され方が言い手ごとに違い、一つの生まれ方にまとまらない |
+| 信頼とは（`trust`） | 信頼が生まれる所の記述は論ごとにあるが、その前に何が揺れるかの論拠が見つかっていない。難しいので、いまは工事中 |
 
 ## 迷う
 
@@ -143,7 +149,7 @@
 
 ## 外した話
 
-章から外した物語・実験・例。前の文は git の履歴にある。
+書き直しの案で、章から外した物語・実験・例。戻したページでは、いまも章に入っている。
 
 - 慈悲とは：『新約聖書』ルカによる福音書の、サマリア人のたとえ
 - 信号とは：オットー・レーヴィが、カエルの心臓で確かめた実験
@@ -172,6 +178,6 @@
 
 ## 英語版が前のままのページ
 
-日本語の章だけを直した。英語版は、前の章のまま。
+日本語の章だけを変えた。英語版は、前の章のまま。戻したページは、もとの対のとおりなので入れていない。
 
-`beauty-en`・`compassion-en`・`comprehension-debt-term-en`・`development-en`・`developmental-stages-en`・`emotional-processing-en`・`information-processing-en`・`meeting-en`・`metadesign-en`・`nemawashi-en`・`signal-en`・`structural-similarity-en`・`survival-trust-signals-en`・`symbolic-processing-en`・`agile-en`・`design-patterns-en`・`design-en`・`effectuation-en`・`insight-en`・`intrinsic-motivation-en`・`knowledge-trust-en`・`leadership-en`・`shape-of-debt-en`・`surrounding-power-en`・`thinking-en`・`trust-en`・`vulnerability-en`・`conflict-en`・`emotional-contagion-en`・`gravity-well-en`・`negative-capability-en`・`unconscious-en`・`psyche-dynamics-en`・`c4-model-en`・`dita-en`・`uml-en`・`knowledge-type-en`・`three-axes-en`・`time-en`・`interpretation-en`・`enneagram-en`
+`unconscious-en`・`psyche-dynamics-en`・`c4-model-en`・`dita-en`・`uml-en`・`knowledge-type-en`・`three-axes-en`・`time-en`・`interpretation-en`・`enneagram-en`・`trust-en`
