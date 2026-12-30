@@ -286,7 +286,7 @@ pjdhiro の言うレベルは、どの年代に親しまれている物語か、
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-ojt.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ</span><span class="reader-linkcard__sub">六つの手順の前に「分かる」を置き、七週間の作業をたどったノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ</span><span class="reader-linkcard__sub">六つの手順の前に「分かる」を置き、七週間の作業をたどったノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html</span></span>
 </a>
 </div>
 
