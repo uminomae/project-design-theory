@@ -5,7 +5,6 @@
 - クラス：「安心」
 - 性質（属性）：「日常の意味」「支えるもの」「二つの向き」
 - メソッド：「心を安んじる」「安心する」
-- つながり（関連）：「不安」「心理的安全性」
 - 区別するもの：「安堵」「安全」「信頼」
 - 制約：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」
 - 下位の組（言い方）：「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」
@@ -18,7 +17,7 @@
 <p class="fig-title"><b>安心のクラス図</b> <a class="info-i" href="#fig-anshin-definition-props" aria-label="安心のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-anshin-definition" data-zoom data-zoom-title="安心のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 811" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「安心」のクラスがあります。性質は、「日常の意味」（気がかりが無く落ち着く）、「支えるもの」（出典ごとに違う）、「二つの向き」（向き合う足場にも、守りにも）です。メソッドは、「安心する」（気がかりが無くなり、落ち着く）です。下位の組「言い方」に、「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」が並びます。つながりの線が、「不安」（守りの働き）、「心理的安全性」（心を守るしくみ）へ伸びます。区別の線が、「安堵」（瞬間でなく、続く落ち着き）、「安全」（外の状態と、人の側の判断）、「信頼」（つながり方が違う）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 811" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「安心」のクラスがあります。性質は、「日常の意味」（気がかりが無く落ち着く）、「支えるもの」（出典ごとに違う）、「二つの向き」（向き合う足場にも、守りにも）です。メソッドは、「心を安んじる」（求めることをやめ、移り変わりに任せて、心を安んじる）、「安心する」（気がかりが無くなり、落ち着く）です。下位の組「言い方」に、「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」が並びます。区別の線が、「安堵」（瞬間でなく、続く落ち着き）、「安全」（外の状態と、人の側の判断）、「信頼」（つながり方が違う）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="811" fill="#ffffff"/>
 <rect x="631.9" y="110" width="416.2" height="333" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">安心</text>
@@ -29,7 +28,7 @@
 <text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="633.4" y="290" width="413.2" height="34.5" fill="#fff1c2"/>
-<text x="649.9" y="314" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="649.9" y="314" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="633.4" y="407" width="413.2" height="34.5" fill="#fff1c2"/>
 <text x="649.9" y="431" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="649.9" y="208" font-size="19" text-anchor="start" fill="#0f172a">日常の意味 = 気がかりが無く落ち着く</text>
@@ -38,35 +37,21 @@
 <line x1="631.9" y1="326" x2="1048.1" y2="326" stroke="#2e3a6e" stroke-width="2"/>
 <text x="649.9" y="356" font-size="19" text-anchor="start" fill="#0f172a">心を安んじる()</text>
 <text x="649.9" y="390" font-size="19" text-anchor="start" fill="#0f172a">安心する()</text>
-<a class="uml-link" href="anxiety.html" aria-label="不安のページへ"><title>不安のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">不安</text>
-<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">守りの働き</text>
-<polyline points="230,66.0 476,66.0 631.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="psychological-safety.html" aria-label="心理的安全性のページへ"><title>心理的安全性のページへ</title>
+<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">安堵</text>
+<text x="256" y="59.0" font-size="13" text-anchor="start" fill="#334155">«区別» 瞬間でなく、続く落ち着き</text>
+<polyline points="631.9,124 476,66.0 230,66.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,58.0 L230,66.0 L246.0,74.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">心理的安全性</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">心を守るしくみ</text>
-<polyline points="230,150.0 476,150.0 631.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">安堵</text>
-<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» 瞬間でなく、続く落ち着き</text>
-<polyline points="631.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">安全</text>
-<text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">«区別» 外の状態と、人の側の判断</text>
-<polyline points="631.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">安全</text>
+<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">«区別» 外の状態と、人の側の判断</text>
+<polyline points="631.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
-<path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» つながり方が違う</text>
-<polyline points="631.9,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» つながり方が違う</text>
+<polyline points="631.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

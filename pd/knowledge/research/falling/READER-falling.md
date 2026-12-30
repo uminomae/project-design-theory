@@ -14,7 +14,7 @@
 <p class="reader-lead"><span class="reader-lead__label">今の答え</span>このサイトを作っている pjdhiro は、こう見ています。Falling は、物事が生まれるときの創造の段（場・波・縁・渦・束）のうち、場から渦までのことです。プロジェクトを動かしているもの（駆動源）は、Falling の側にあるのではないか、とも pjdhiro は見ています。Falling は、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えます。中身は、なること（becoming）と、引き寄せられること（falling）を併せたものです。</p>
 
 <!--UML:class Falling-->
-<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip プロパティ | 確認待ち-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 本人から | 起きていること（Being）に感じられる-->
 <!--UML:attr 周りから | していること（Doing）に見える-->
@@ -145,7 +145,6 @@ Falling は、場から立ち上がって渦を巻くまでの一続きを指し
 このサイトは、プロジェクトを Falling・Being・Doing の三つの向きから見ます。三つは分類の名前ではなく、見る向きです（「[Claude から LLM への申し送り](reading-directions.html#rd-thinking)」）。
 HOME の図の凡例にある Being・状態・資源と Doing・振る舞い・変化は図の部品の見方で、このページの Being・Doing は、同じ動きを本人と周りのどちらから見るかの見方です。駆動源を Falling の側に見る見方は、HOME の Falling の節に書かれています。
 <!--UML:general 見る向き | Doing・Being と並ぶ、三つ目の向き-->
-<!--UML:assoc Love駆動開発 | 駆動源を Falling の側に見る-->
 
 ## Falling の見方は、何に使えるか
 

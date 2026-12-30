@@ -10,7 +10,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="876" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="900" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 5 本</text>
+<text x="558.0" y="900" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="912" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="936" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">先頭に置く力 = 判断力</text>
@@ -102,35 +102,6 @@
 </a>
 <text x="238" y="415.0" font-size="13" text-anchor="start" fill="#334155">穴を見つける（問う量・確かめる量）</text>
 <polyline points="230,422.0 476,422.0 540.0,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="460.0" font-size="13" text-anchor="start" fill="#334155">同じ言葉が、人によって違う意味で受</text>
-<text x="238" y="475.0" font-size="13" text-anchor="start" fill="#334155">け取られる</text>
-<polyline points="230,482.0 476,482.0 540.0,482.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="anxiety.html" aria-label="不安のページへ"><title>不安のページへ</title>
-<rect x="20" y="520" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="549.0" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
-<path transform="translate(210 524) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="535.0" font-size="15" text-anchor="start" fill="#334155">守りがはがれるところに湧く感情</text>
-<polyline points="230,542.0 476,542.0 540.0,542.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
-<rect x="20" y="580" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
-<path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="595.0" font-size="12" text-anchor="start" fill="#334155">心を静めて、小さな変化に気づく（注意）</text>
-<polyline points="230,602.0 476,602.0 540.0,602.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="production-apparatus.html" aria-label="生産装置の変化のページへ"><title>生産装置の変化のページへ</title>
-<rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">生産装置の変化</text>
-<path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="655.0" font-size="12" text-anchor="start" fill="#334155">同じ変わり目を、作る仕組みの側から見る</text>
-<polyline points="230,662.0 476,662.0 540.0,662.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 1028H1408L1420 1040V1116H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1028V1040H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="1062" font-size="17" text-anchor="start" fill="#0f172a">{道具の表の行を、歴史の事実と読まない}</text>
 <text x="36" y="1094" font-size="17" text-anchor="start" fill="#0f172a">{自分を守る動きそのものを、悪いものと読まない}</text>

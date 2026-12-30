@@ -5,7 +5,7 @@
 - クラス：「創造的思考」
 - 性質（属性）：「向かう先」「生まれる過程」「推論」「類推」「仕事のスキル」「二つの思考」「考えを選ぶ感覚」「四つの段階」
 - メソッド：「考えを生む」「考えを確かめる」「考えをよくする」
-- つながり（関連）：「仮説思考」「美」「Love駆動開発」
+- つながり（関連）：「仮説思考」「美」
 - 制約：「能力・過程・産物のどれか一つに定義が決まっていると読まない」「思いつく瞬間だけを、創造的思考と読まない」「取り組まない段が、いつも実ると読まない」
 - 下位の組（言い方）：「ギルフォード」「トーランス」「アマビール」「ボーデン」「心理学辞典」「日本の事典」「世界経済フォーラム」「PISA」
 - 読み取り元：ページに置いた class の印
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>創造的思考のクラス図</b> <a class="info-i" href="#fig-creative-thinking-definition-props" aria-label="創造的思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-creative-thinking-definition" data-zoom data-zoom-title="創造的思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1223" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造的思考」のクラスがあります。性質は、「向かう先」（新しく、役に立つ考え）、「生まれる過程」（取り組む段と、取り組まない段）、「推論」（考えを生み、確かめるときに使う）、「類推」（離れたものを重ねて、考えを生む）、「仕事のスキル」（2032 年の中核スキルの一つ）、「二つの思考」（広げる思考と絞る思考）、「考えを選ぶ感覚」（美の感覚（ポアンカレの仮説））、「四つの段階」（準備・孵化・ひらめき・検証）です。メソッドは、「考えを生む」（新しく、役に立つ考えへ向かう）、「考えを確かめる」（生んだ考えを評価する）、「考えをよくする」（生んだ考えを直していく）です。下位の組「言い方」に、「ギルフォード」「トーランス」「アマビール」「ボーデン」「心理学辞典」「日本の事典」「世界経済フォーラム」「PISA」が並びます。つながりの線が、「仮説思考」（「生む」段に当たる）、「美」（組み合わせをふるう感覚）、「Love駆動開発」（意図だけで進まない開発と、創造の五段階に並べる見立て）へ伸びます。読み違えを止める三つの制約の注があります：「能力・過程・産物のどれか一つに定義が決まっていると読まない」「思いつく瞬間だけを、創造的思考と読まない」「取り組まない段が、いつも実ると読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1223" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「創造的思考」のクラスがあります。性質は、「向かう先」（新しく、役に立つ考え）、「生まれる過程」（取り組む段と、取り組まない段）、「推論」（考えを生み、確かめるときに使う）、「類推」（離れたものを重ねて、考えを生む）、「仕事のスキル」（2032 年の中核スキルの一つ）、「二つの思考」（広げる思考と絞る思考）、「考えを選ぶ感覚」（美の感覚（ポアンカレの仮説））、「四つの段階」（準備・孵化・ひらめき・検証）です。メソッドは、「考えを生む」（新しく、役に立つ考えへ向かう）、「考えを確かめる」（生んだ考えを評価する）、「考えをよくする」（生んだ考えを直していく）です。下位の組「言い方」に、「ギルフォード」「トーランス」「アマビール」「ボーデン」「心理学辞典」「日本の事典」「世界経済フォーラム」「PISA」が並びます。つながりの線が、「仮説思考」（「生む」段に当たる）、「美」（組み合わせをふるう感覚）へ伸びます。読み違えを止める三つの制約の注があります：「能力・過程・産物のどれか一つに定義が決まっていると読まない」「思いつく瞬間だけを、創造的思考と読まない」「取り組まない段が、いつも実ると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="1223" fill="#ffffff"/>
 <rect x="603.4" y="110" width="473.2" height="713" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造的思考</text>
@@ -27,7 +27,7 @@
 <text x="688.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="603.4" y1="178" x2="1076.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="604.9" y="636" width="470.2" height="34.5" fill="#fff1c2"/>
-<text x="621.4" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="621.4" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="604.9" y="787" width="470.2" height="34.5" fill="#fff1c2"/>
 <text x="621.4" y="811" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="621.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">向かう先 = 新しく、役に立つ考え</text>
@@ -68,14 +68,6 @@
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">組み合わせをふるう感覚</text>
 <polyline points="230,150.0 476,150.0 603.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">意図だけで進まない開発と、</text>
-<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">創造の五段階に並べる見立て</text>
-<polyline points="230,234.0 476,234.0 603.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,859 840.0,839.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,823 L848.0,839.0 L832.0,839.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="851" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="859" x2="1275.0" y2="859" stroke="#6d28d9" stroke-width="2"/>

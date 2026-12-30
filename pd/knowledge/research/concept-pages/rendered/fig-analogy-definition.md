@@ -5,7 +5,7 @@
 - クラス：「類推」
 - 性質（属性）：「研究での絞り方」「似ている点」「系統性」「比べ方の中の位置」「思い出しにくさ」「育ち」「仮説が生まれる所」「構造が似ているもの」
 - メソッド：「思い出す」「対応づける」「推測する」「一般化する」「二つの例を比べる」
-- つながり（関連）：「知能」「構造類似」「推論」「仮説思考」「創造的思考」
+- つながり（関連）：「構造類似」「推論」「創造的思考」
 - 制約：「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」
 - 下位の組（見方）：「構造写像の論」「多重の制約の論」「知覚の側からの見方」
 - 読み取り元：ページに置いた class の印
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>類推のクラス図</b> <a class="info-i" href="#fig-analogy-definition-props" aria-label="類推のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-analogy-definition" data-zoom data-zoom-title="類推のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1269" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「類推」のクラスがあります。性質は、「研究での絞り方」（見た目でなく、ものどうしの関係を重ねる）、「似ている点」（観察できる特徴のことも、構造のこともある）、「系統性」（高い次元の関係でつながった系ほど写されやすい）、「比べ方の中の位置」（主に関係が重なる）、「思い出しにくさ」（離れた領域の例は自分から出にくい）、「育ち」（関係の似かたを見ることが、年齢とともに強まる）、「仮説が生まれる所」（重ねて出た推測が候補になる所）、「構造が似ているもの」（構造類似）です。メソッドは、「思い出す」（場面を手がかりに、記憶の中から似た例を取り出す）、「対応づける」（もとの例と、先の場面を重ねる）、「推測する」（対応と、もとの例の構造を手がかりに、先について見当をつける）、「一般化する」（共通の構造を取り出す）、「二つの例を比べる」（共通の構造が取り出されることがある）です。下位の組「見方」に、「構造写像の論」「多重の制約の論」「知覚の側からの見方」が並びます。つながりの線が、「知能」（知能検査の類推の問題と、流動性知能への結びつき）、「構造類似」（類推・アナロジーのうち、構造が似ているもの）、「推論」（類推を、推論の形の一つとしてその下に置く）、「仮説思考」（仮説を立てる思考）、「創造的思考」（新しい考えを生み、確かめ、よくしていく力の全体）へ伸びます。読み違えを止める二つの制約の注があります：「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1269" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「類推」のクラスがあります。性質は、「研究での絞り方」（見た目でなく、ものどうしの関係を重ねる）、「似ている点」（観察できる特徴のことも、構造のこともある）、「系統性」（高い次元の関係でつながった系ほど写されやすい）、「比べ方の中の位置」（主に関係が重なる）、「思い出しにくさ」（離れた領域の例は自分から出にくい）、「育ち」（関係の似かたを見ることが、年齢とともに強まる）、「仮説が生まれる所」（重ねて出た推測が候補になる所）、「構造が似ているもの」（構造類似）です。メソッドは、「思い出す」（場面を手がかりに、記憶の中から似た例を取り出す）、「対応づける」（もとの例と、先の場面を重ねる）、「推測する」（対応と、もとの例の構造を手がかりに、先について見当をつける）、「一般化する」（共通の構造を取り出す）、「二つの例を比べる」（共通の構造が取り出されることがある）です。下位の組「見方」に、「構造写像の論」「多重の制約の論」「知覚の側からの見方」が並びます。つながりの線が、「構造類似」（類推・アナロジーのうち、構造が似ているもの）、「推論」（類推を、推論の形の一つとしてその下に置く）、「創造的思考」（新しい考えを生み、確かめ、よくしていく力の全体）へ伸びます。読み違えを止める二つの制約の注があります：「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="1269" fill="#ffffff"/>
 <rect x="555.9" y="110" width="568.2" height="891" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">類推</text>
@@ -27,7 +27,7 @@
 <text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="557.4" y="636" width="565.2" height="34.5" fill="#fff1c2"/>
-<text x="573.9" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="573.9" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="557.4" y="965" width="565.2" height="34.5" fill="#fff1c2"/>
 <text x="573.9" y="989" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#類推を一旦どう定義するか" aria-label="性質「研究での絞り方」の章へ"><title>性質「研究での絞り方」の章へ</title>
@@ -83,43 +83,28 @@
 <rect class="uml-link__hit" x="561.9" y="903" width="556.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="573.9" y="937" font-size="19" text-anchor="start" fill="#0f172a">二つの例を比べる()</text>
 </a>
-<a class="uml-link" href="intelligence-structure.html" aria-label="知能のページへ"><title>知能のページへ</title>
+<a class="uml-link" href="structural-similarity.html" aria-label="構造類似のページへ"><title>構造類似のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">知能</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">構造類似</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">知能検査の類推の問題と、</text>
-<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">流動性知能への結びつき</text>
+<text x="238" y="59.0" font-size="11" text-anchor="start" fill="#334155">類推・アナロジーのうち、構造が似ているもの</text>
 <polyline points="230,66.0 476,66.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="structural-similarity.html" aria-label="構造類似のページへ"><title>構造類似のページへ</title>
+<a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">構造類似</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">類推・アナロジーのうち、構造が似ているもの</text>
+<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">類推を、推論の形の一つとしてその下に置く</text>
 <polyline points="230,150.0 476,150.0 555.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
+<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="11" text-anchor="start" fill="#334155">類推を、推論の形の一つとしてその下に置く</text>
+<text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">新しい考えを生み、確かめ、</text>
+<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">よくしていく力の全体</text>
 <polyline points="230,234.0 476,234.0 555.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="hypothesis-thinking.html" aria-label="仮説思考のページへ"><title>仮説思考のページへ</title>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">仮説思考</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">仮説を立てる思考</text>
-<polyline points="230,318.0 476,318.0 555.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="creative-thinking.html" aria-label="創造的思考のページへ"><title>創造的思考のページへ</title>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
-<path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">新しい考えを生み、確かめ、</text>
-<text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">よくしていく力の全体</text>
-<polyline points="230,402.0 476,402.0 555.9,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,1037 840.0,1017.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,1001 L848.0,1017.0 L832.0,1017.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="1029" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 見方</text>
 <line x1="570.0" y1="1037" x2="1110.0" y2="1037" stroke="#6d28d9" stroke-width="2"/>

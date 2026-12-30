@@ -10,7 +10,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="436" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="558.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="519" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="543" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">情報の生産の製品 = 言葉。材料のように規格にできない。</text>
@@ -23,29 +23,13 @@
 </a>
 <line x1="540.0" y1="472" x2="1140.0" y2="472" stroke="#2e3a6e" stroke-width="2"/>
 <text x="558.0" y="502" font-size="19" text-anchor="start" fill="#0f172a">変化する()</text>
-<a class="uml-link" href="society-stages.html" aria-label="社会の段階のページへ"><title>社会の段階のページへ</title>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">社会の段階</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">生産の様式の移り変わりを、</text>
-<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">社会の段階の区切りとして並べた論</text>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">同じ言葉が、段階で違って受け取られる</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">同じ言葉が、段階で違って受け取られる</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="capacity-after-ai.html" aria-label="AI の時代に差になるスキルのページへ"><title>AI の時代に差になるスキルのページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="12" text-anchor="middle" fill="#0f172a">AI の時代に差になるスキル</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="214.0" font-size="11" text-anchor="start" fill="#334155">誤解されてきたものが AI で見えるようにな</text>
-<text x="238" y="227.0" font-size="11" text-anchor="start" fill="#334155">ることを、人の側から見る</text>
-<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 635H1408L1420 647V755H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 635V647H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="669" font-size="17" text-anchor="start" fill="#0f172a">{三つの目のどれか一つを、正しい見方と読まない}</text>
 <text x="36" y="701" font-size="17" text-anchor="start" fill="#0f172a">{解説のサービスが、誰かを騙していると読まない}</text>

@@ -16,7 +16,7 @@
 <text x="669.4" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="584.4" y1="258" x2="1095.6" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="585.9" y="604" width="508.2" height="34.5" fill="#fff1c2"/>
-<text x="602.4" y="628" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="602.4" y="628" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="585.9" y="821" width="508.2" height="34.5" fill="#fff1c2"/>
 <text x="602.4" y="845" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#理解負債を一旦どう定義するか" aria-label="性質「差」の章へ"><title>性質「差」の章へ</title>
@@ -58,21 +58,17 @@
 </a>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">語が借りている「負債」</text>
-<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">システムの理論</text>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">ナウア 1985 の一つの面</text>
-<polyline points="230,66.0 476,66.0 584.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="comprehension-debt.html" aria-label="理解負債の清算のページへ"><title>理解負債の清算のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">理解負債の清算</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">理解負債の清算</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">ソフトウェアの外の同じ差</text>
-<polyline points="230,150.0 476,150.0 584.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">認知の負債</text>
-<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» チームの共有の理解の削れ</text>
-<polyline points="584.4,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">ソフトウェアの外の同じ差</text>
+<polyline points="230,66.0 476,66.0 584.4,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">認知の負債</text>
+<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">«区別» チームの共有の理解の削れ</text>
+<polyline points="584.4,204 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
