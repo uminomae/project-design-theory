@@ -29,7 +29,7 @@
 "competency-frameworks": ["log", "公的な能力の枠組みで測った、このサイトの範囲", "", 0],
 "complex-plane": ["map", "複素平面の目次", "複素数が関わる、十七の法則", 0],
 "comprehension-debt": ["own-lib", "昔から積もった理解負債は、AI で清算されるのか", "なぜ、負債を負ってまで進むのか", 0],
-"comprehension-debt-term": ["concept", "理解負債", ["差", "早い使い方", "AI への当て方", "時間で言う", "新しいもの", "量で言う"], []],
+"comprehension-debt-term": ["concept", "理解負債", ["差", "早い使い方", "AI への当て方", "時間で言う", "新しいもの", "量で言う"], ["借りる", "返す"]],
 "conflict": ["concept", "葛藤", ["定義", "起きる所", "行き先"], ["葛藤する"]],
 "consciousness": ["concept", "意識", ["指すもの"], ["意識を向ける", "意識する"]],
 "consciousness-hypothesis": ["concept", "心と身体の間の仮説", ["上るもの", "形", "私"], []],

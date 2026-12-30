@@ -46,7 +46,7 @@
 <rect class="uml-link__hit" x="546.0" y="367" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="401" font-size="19" text-anchor="start" fill="#0f172a">創造する()</text>
 </a>
-<a class="uml-link" href="#創造という語はどこから来たか" aria-label="メソッド「立ち上がる」の章へ"><title>メソッド「立ち上がる」の章へ</title>
+<a class="uml-link" href="#このサイトの中で創造は何を指すか" aria-label="メソッド「立ち上がる」の章へ"><title>メソッド「立ち上がる」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="423" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="457" font-size="19" text-anchor="start" fill="#0f172a">立ち上がる()</text>
 </a>
