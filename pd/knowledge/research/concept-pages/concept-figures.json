@@ -2922,6 +2922,27 @@
       "zoom_title": "論の主張を 42 日の跡に当てる図"
     },
     {
+      "id": "ai-use-2months-uml",
+      "page": "ai-use-2months",
+      "anchor": "READER-ai-use-2months.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-use-2months.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-use-2months.svg",
+      "alt": "判断の仕方を記述する四つの試みを、問いの順に並べた図。概念どうし、デザイン方法のデザインの過程、心の状態の遷移、論としての階層の四つ。",
+      "caption": "四つの試み（章の見出しから描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-30",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "判断の仕方を記述する、四つの試みの図"
+    },
+    {
       "id": "ai-42days-1-uml",
       "page": "ai-42days-1",
       "anchor": "READER-ai-42days-1.md の UML の印の近く（ページに開いて置く）",

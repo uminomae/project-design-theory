@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="34" font-size="15" text-anchor="middle" fill="#64748b">名前に下線：実例（同じ型「判断の仕方を記述する試み」の姿）。分野ごとに組にし、番号は問いの並び</text>
+<a class="uml-link" href="#四つの記述できるか" aria-label="「四つの「記述できるか？」」の章へ"><title>「四つの「記述できるか？」」の章へ</title>
+<rect class="uml-link__hit" x="20" y="46" width="220" height="38" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="24" y="74" font-size="15" text-anchor="start" fill="#334155" font-weight="bold">四つの「記述できるか？」（4）</text>
+</a>
+<a class="uml-link" href="#概念どうしをuml-で" aria-label="「概念どうしを、UML で」の章へ"><title>「概念どうしを、UML で」の章へ</title>
+<rect x="20" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text class="uml-link__name" x="130.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">1 : 判断の仕方を記述する試み</text>
+<text x="130.0" y="134" font-size="13" text-anchor="middle" fill="#475569">概念どうしを、UML で</text>
+</a>
+<a class="uml-link" href="#デザイン方法のデザインの過程を" aria-label="「デザイン方法のデザインの過程を」の章へ"><title>「デザイン方法のデザインの過程を」の章へ</title>
+<rect x="255" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text class="uml-link__name" x="365.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">2 : 判断の仕方を記述する試み</text>
+<text x="365.0" y="134" font-size="13" text-anchor="middle" fill="#475569">デザイン方法のデザインの過程を</text>
+</a>
+<a class="uml-link" href="#心の状態の遷移を" aria-label="「心の状態の遷移を」の章へ"><title>「心の状態の遷移を」の章へ</title>
+<rect x="490" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text class="uml-link__name" x="600.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">3 : 判断の仕方を記述する試み</text>
+<text class="uml-link__name" x="600.0" y="134" font-size="13" text-anchor="middle" fill="#475569">心の状態の遷移を</text>
+</a>
+<a class="uml-link" href="#論としての階層を" aria-label="「論としての階層を」の章へ"><title>「論としての階層を」の章へ</title>
+<rect x="725" y="86" width="220" height="124" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
+<text class="uml-link__name" x="835.0" y="110" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold" text-decoration="underline">4 : 判断の仕方を記述する試み</text>
+<text class="uml-link__name" x="835.0" y="134" font-size="13" text-anchor="middle" fill="#475569">論としての階層を</text>
+</a>
+</svg>

@@ -977,6 +977,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI の活用（分類「AI 協働のやり方」のノート・カテゴリ ログ・工事中・2026-12-30）。日本語だけ
+        ROOT / "knowledge/research/ai-use-2months/READER-ai-use-2months.md",
+        ROOT / "scripts/reader-ai-use-2months-template.html",
+        ROOT / "ai-collab/ai-use-2months.html",
+        "flow",
+    ),
+    (
         # AI 協働状況のテスト（分類「AI 協働のやり方」のノート・カテゴリ テスト・随時更新中・2026-12-19。12-20 に検索に出した）。日本語だけ
         ROOT / "knowledge/research/ai-10x-2027/READER-ai-10x-2027.md",
         ROOT / "scripts/reader-ai-10x-2027-template.html",
