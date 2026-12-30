@@ -697,6 +697,9 @@
   function open(fig, btn) {
     var src = Array.prototype.filter.call(fig.querySelectorAll('img'), function (x) { return own(x); })[0] || null;
     var svgs = Array.prototype.filter.call(fig.querySelectorAll('svg'), function (x) { return own(x); });
+    /* 幅ごとに描き分けた図（.fig-wide と .fig-narrow）は、いま見えているほうだけを写す（2026-12-30） */
+    var seen = Array.prototype.filter.call(svgs, function (x) { return getComputedStyle(x).display !== 'none'; });
+    if (seen.length) svgs = seen;
     var svg = svgs[0] || null;
     if (!src && !svg) return;
     /* img と SVG の両方があれば、先に置かれたほうを開く */

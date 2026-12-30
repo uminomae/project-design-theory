@@ -14,7 +14,7 @@
 <p class="fig-title"><b>心の現状分析手法を、一つのクラスとして描いた図</b> <a class="info-i" href="#fig-psyche-asis-uml-props" aria-label="心の現状分析手法を、一つのクラスとして描いた図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-uml" data-zoom data-zoom-title="心の現状分析手法を、一つのクラスとして描いた図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 986" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="心の現状分析手法を一つのクラスとして描いた図。行う人は、分析する人。操作は五つで、便宜上、順に番号を付ける。1 見る側の心を初期化する（向ける先は、見る側の心）、2 相手に溶け込む（相手）、3 出来事を性格と発達に照らし合わせる（発言や行動などの出来事）、4 現象を内部要因と外部要因に分ける（現象）、5 力動で見る（心の動き）。左に、それぞれの章が案内するページが並ぶ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 986" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="心の現状分析手法を一つのクラスとして描いた図。行う人は、分析する人。操作は五つで、番号はおおよその順番。1 見る側の心を初期化する（向ける先は、見る側の心）、2 相手に溶け込む（相手）、3 出来事を性格と発達に照らし合わせる（発言や行動などの出来事）、4 現象を内部要因と外部要因に分ける（現象）、5 力動で見る（心の動き）。左に、それぞれの章が案内するページが並ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="30" y="174" font-size="17" fill="#64748b">各章が案内するページ 14 枚</text>
 <a class="uml-link" href="metacognition.html" aria-label="「メタ認知とは」のページへ"><title>「メタ認知とは」のページへ</title>

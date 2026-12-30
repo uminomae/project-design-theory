@@ -37,6 +37,8 @@ VIOLET, VIOLET_SOFT, VIOLET_FACE = "#6a5488", "#cfc3e0", "#f5f1fa"
 ALT = {"map": "二つの群を、分かれる線がつなぐ図", "proc": "二つの群を、一本の線が渡る図", "adapter": "形の違う二つの口を、間の部品がつなぐ図",
        "test": "確かめる項目が、一本の線に並ぶ図", "own-lib": "等高線の一か所を、拡大して見る図",
        "log": "二つの群を、足あとが渡っていく図"}
+ALT_EN = {"map": "Two groups joined by branching lines", "proc": "A single line crossing two groups", "adapter": "A part in the middle joining two openings of different shapes",
+          "test": "Items to check, lined up on one line", "own-lib": "One spot of a contour map, seen enlarged", "log": "Footprints crossing two groups"}
 em, esc = uml_class_marks.ems, html.escape
 # 字体（2026-12-29）。読む字（題・副題・概念名・性質の名・働きの名）は明朝、札の字（番号・脚）はゴシック。サイトの --serif-jp と --sans の使い分けに合わせる。
 # サイトの Noto Serif JP は手元の Mac に無いので、ヒラギノ明朝で描く。題は、幅 240px のカードでも横の線が消えない W6 にする
@@ -74,7 +76,7 @@ def fold(s: str, room: float, split: bool = True) -> "list[str] | None":
 def heading(page: str, title: str, sub: str, face: str) -> "tuple[str, float, float]":
     """左上の題と副題と脚。戻り値は、絵・字の下の端・字の右の端。"""
     # 語の途中で折るより、字を小さくするほうを先に選ぶ
-    for size, split in [(z, False) for z in (64, 58, 52, 46, 40)] + [(z, True) for z in (64, 58, 52, 46, 40)]:
+    for size, split in [(z, False) for z in (64, 58, 52, 46, 40)] + [(z, True) for z in (64, 58, 52, 46, 40)] + [(z, False) for z in (36, 32)]:  # 36・32 は、英語の長い題だけ
         lines = fold(title, 1040 / size, split)
         if lines:
             break
@@ -293,13 +295,16 @@ def words() -> dict:
 
 def word_of(page_html: str, md: str, page: str) -> "list | None":
     """画像に入れる字。[種類, …]。対象でないページは None。"""
-    if '<html lang="ja"' not in page_html:
+    english = '<html lang="en"' in page_html
+    if not english and '<html lang="ja"' not in page_html:
         return None
 
     def text(s: str) -> str:
         return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
     title = re.search(r'<meta property="og:title" content="([^"]*)"', page_html)
     concept = page in {Path(p["html"]).stem for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"] if p["type"] == "concept" and p["html"]}
+    if english and title and re.match(r"(What (Is|Are)|Definition of)\b", title.group(1), re.I):
+        return None  # 概念ページの箱は UML の印から描く。印は日本語版だけにある
     # 台帳では読み物でも、標準ライブラリで題が「〇〇とは」「〇〇の定義」のページは、同じ箱にする
     if concept or (title and re.search(r"とは$|の定義$", title.group(1)) and '<meta name="pd-knowledge-type" content="std-lib">' in page_html):
         m = uml_class_marks.parse(md)
@@ -333,7 +338,12 @@ def head(page_html: str, md: str, out: Path) -> str:
         known[page] = word
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
-    alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" + (f"。働きの名は、{'・'.join(word[3])}" if word[3] else "") if word[0] == "concept" else f"「{word[1]}」。{ALT[word[0]]}")
+    if word[0] == "concept":
+        alt = f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" + (f"。働きの名は、{'・'.join(word[3])}" if word[3] else "")
+    elif '<html lang="en"' in page_html:
+        alt = f"{word[1]}. {ALT_EN[word[0]]}"
+    else:
+        alt = f"「{word[1]}」。{ALT[word[0]]}"
     url = f"{SITE}{DIR}{page}.png"
     tags = "".join(f"    <meta {t}>\n" for t in (
         f'property="og:image" content="{url}"', 'property="og:image:width" content="1200"', 'property="og:image:height" content="630"',

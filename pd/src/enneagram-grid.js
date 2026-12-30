@@ -18,7 +18,7 @@
   var EN = /^en/i.test(document.documentElement.lang || '');
   var SP = EN ? ' ' : '　';
   var L = EN ? {
-    fail: 'Could not load the table of 81. Open it on What Is the Enneagram (in Japanese)',
+    fail: 'Could not load the table of 81. Open it on What Is the Enneagram',
     legendTitle: 'How to read the table',
     legend: [
       ['Type', 'Nine. Choose one with the buttons above (in full screen they sit side by side)'],
@@ -69,7 +69,7 @@
     if (window.console) console.error(e);
     root.textContent = '';
     var a = document.createElement('a');
-    a.href = 'enneagram.html#型の中の健全さの九つのレベル';
+    a.href = EN ? 'enneagram-en.html#the-nine-levels-of-health-within-a-type' : 'enneagram.html#型の中の健全さの九つのレベル';
     a.textContent = L.fail;
     root.appendChild(a);
   });

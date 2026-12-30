@@ -1,6 +1,15 @@
 {
   "about": "読み物のレビューの台帳。どのページの、どの版を、誰がレビューしたか。頭の注意書きの最終レビューの行はここから生成する（pd/scripts/review_log.py・付箋 i20261210041149jmj・2026-12-10）",
   "pages": {
+    "abilities-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "abilities.html": [
       {
         "kind": "ai",
@@ -17,6 +26,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "agile-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "e3454e4bbc8f26d3668d5af4d0e570a019623f19",
+        "version": "e3454e4bb",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "ai-10x-2027.html": [
       {
         "kind": "ai",
@@ -24,6 +42,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.041",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "ai-cherny-12-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "05d4c72a771662baecdde75c8f6d7ff4e94f2053",
+        "version": "05d4c72a7",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "ai-cherny-12.html": [
@@ -42,6 +69,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.042",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "ai-comprehension-debt-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "e4c1b4750d716e39cc05598e3dd4937582bb17bd",
+        "version": "e4c1b4750",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "ai-comprehension-debt.html": [
@@ -169,6 +205,24 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "asis-tobe-loops-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "1f9351ac5ba45f1c143ded960d61f51400039d65",
+        "version": "1f9351ac5",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "beauty-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "beauty.html": [
       {
         "kind": "ai",
@@ -185,6 +239,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "base_version": "1.006"
+      }
+    ],
+    "boundary-objects-ai-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "breath-filter.html": [
@@ -241,6 +304,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "c4-model-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "capacity-after-ai.html": [
       {
         "kind": "ai",
@@ -277,6 +349,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "cognitive-abilities-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "cognitive-abilities.html": [
       {
         "kind": "ai",
@@ -300,6 +381,15 @@
         "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
         "version": "1.010",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "compassion-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "competency-frameworks.html": [
@@ -343,6 +433,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "comprehension-debt-term-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "comprehension-debt-term.html": [
       {
         "kind": "ai",
@@ -373,6 +472,33 @@
         "commit": "49a22f2bfabdd14f3ecf50f2e3e36fbddfd99ce7",
         "version": "1.263",
         "who": "pjdhiro"
+      }
+    ],
+    "conflict-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "creation-definition-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "creation-definition-five-stages-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "creation-framework-en.html": [
@@ -494,6 +620,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "debt-shapes-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "debt.html": [
       {
         "kind": "ai",
@@ -501,6 +636,24 @@
         "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
         "version": "1.021",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "decision-circle-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "8c16c917818aab95eefae796fd66766168c8b78a",
+        "version": "8c16c9178",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "decision-guide-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "5fc37764ad8da848b795e6317ece361f25cd2279",
+        "version": "5fc37764a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "decision-making.html": [
@@ -519,6 +672,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "base_version": "1.009"
+      }
+    ],
+    "decision-stopping-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "8c16c917818aab95eefae796fd66766168c8b78a",
+        "version": "8c16c9178",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "defense-mechanisms.html": [
@@ -546,6 +708,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "design-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "design-flow.html": [
       {
         "kind": "ai",
@@ -553,6 +724,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.026",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "design-patterns-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "design.html": [
@@ -571,6 +751,24 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "development-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "developmental-stages-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "a6f38664f7b90f3e888d5cb47620c11d07de0144",
+        "version": "a6f38664f",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "developmental-stages.html": [
       {
         "kind": "ai",
@@ -587,6 +785,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "dita-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "draper-intellectual-development-ja.html": [
       {
         "kind": "ai",
@@ -594,6 +801,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.009",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "effectuation-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "einstein-rosen-bridge.html": [
@@ -657,6 +873,33 @@
         "base_version": "1.012"
       }
     ],
+    "emotional-contagion-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "emotional-processing-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "emotional-processing-mine-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "emotional-processing.html": [
       {
         "kind": "ai",
@@ -673,6 +916,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "empathy-interpersonal-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "empathy.html": [
       {
         "kind": "ai",
@@ -687,6 +939,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.035",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "enneagram-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "a6f38664f7b90f3e888d5cb47620c11d07de0144",
+        "version": "a6f38664f",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "enneagram.html": [
@@ -721,6 +982,15 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "base_version": "1.012"
+      }
+    ],
+    "euler-unfolded-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "euler-unfolded.html": [
@@ -759,6 +1029,15 @@
         "base_version": "1.002"
       }
     ],
+    "falling-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "falling.html": [
       {
         "kind": "ai",
@@ -793,6 +1072,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "base_version": "1.004"
+      }
+    ],
+    "fundamental-theorem-of-algebra-analogy-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "fundamental-theorem-of-algebra-analogy.html": [
@@ -831,6 +1119,15 @@
         "base_version": "1.005"
       }
     ],
+    "good-self-destruction-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "good-self-destruction.html": [
       {
         "kind": "ai",
@@ -847,6 +1144,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "base_version": "1.004"
+      }
+    ],
+    "gravity-well-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "gravity-well.html": [
@@ -881,6 +1187,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.009",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "heart-sutra-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "heart-sutra.html": [
@@ -933,6 +1248,33 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.030",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "human-information-processing-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "information-processing-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "information-processing-patterns-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "information-processing-patterns.html": [
@@ -1001,6 +1343,15 @@
         "base_version": "1.002"
       }
     ],
+    "interpersonal-abilities-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "interpersonal-abilities.html": [
       {
         "kind": "ai",
@@ -1017,6 +1368,15 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "base_version": "1.004"
+      }
+    ],
+    "interpersonal-skills-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "interpersonal-skills.html": [
@@ -1042,6 +1402,24 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.062",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "interpretation-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "intrinsic-motivation-misreadings-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "intrinsic-motivation-misreadings.html": [
@@ -1094,6 +1472,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "julia-potential-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "julia-potential-hs.html": [
       {
         "kind": "ai",
@@ -1133,6 +1520,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.177",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "julia-set-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "julia-set.html": [
@@ -1183,6 +1579,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "knowledge-trust-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "knowledge-trust.html": [
       {
         "kind": "ai",
@@ -1192,6 +1597,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "knowledge-type-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "kolliker-darwinsche-schopfungstheorie-ja.html": [
       {
         "kind": "ai",
@@ -1199,6 +1613,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.010",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "kousou-guide-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "kousou.html": [
@@ -1215,6 +1638,13 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.042",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "c1f3c48d693fafcb5a34d7ff332257a363424638",
+        "version": "1.091",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "kronig-theorie-der-gase-ja.html": [
@@ -1224,6 +1654,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.012",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "lack-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "5fc37764ad8da848b795e6317ece361f25cd2279",
+        "version": "5fc37764a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "ldd-concept.html": [
@@ -1278,6 +1717,24 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "leadership-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "letting-design-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "life-drivers.html": [
       {
         "kind": "ai",
@@ -1302,6 +1759,15 @@
         "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
+    "looking-closer-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "looking-closer.html": [
       {
         "kind": "ai",
@@ -1318,6 +1784,15 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "793557989180cf30ca0a80af15d0ae80d4716678",
         "base_version": "1.003"
+      }
+    ],
+    "loss-first-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "love-driven-dev-en.html": [
@@ -1392,6 +1867,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "love-trajectory-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "love-trajectory.html": [
       {
         "kind": "ai",
@@ -1408,6 +1892,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "793557989180cf30ca0a80af15d0ae80d4716678",
         "base_version": "1.006"
+      }
+    ],
+    "man-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "man.html": [
@@ -1491,6 +1984,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "meeting-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "metacognition.html": [
       {
         "kind": "ai",
@@ -1509,6 +2011,33 @@
         "base_version": "1.010"
       }
     ],
+    "metadesign-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "metadesign-names-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "method-conditions-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "e3454e4bbc8f26d3668d5af4d0e570a019623f19",
+        "version": "e3454e4bb",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "method-conditions.html": [
       {
         "kind": "ai",
@@ -1525,6 +2054,15 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "base_version": "1.014"
+      }
+    ],
+    "method-design-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "e3454e4bbc8f26d3668d5af4d0e570a019623f19",
+        "version": "e3454e4bb",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "method-design.html": [
@@ -1561,6 +2099,15 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "base_version": "1.003"
+      }
+    ],
+    "method-stages-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "e3454e4bbc8f26d3668d5af4d0e570a019623f19",
+        "version": "e3454e4bb",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "method-stages.html": [
@@ -1651,6 +2198,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "negative-capability-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "negative-capability.html": [
       {
         "kind": "ai",
@@ -1669,6 +2225,15 @@
         "base_version": "1.002"
       }
     ],
+    "nemawashi-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "newcomb-political-economy-ja.html": [
       {
         "kind": "ai",
@@ -1676,6 +2241,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.009",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "ninja-mind-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "ninja-mind.html": [
@@ -1694,6 +2268,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "no-road-ahead-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "no-road-ahead.html": [
       {
         "kind": "ai",
@@ -1710,6 +2293,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "base_version": "1.021"
+      }
+    ],
+    "nonaka-complement-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "5fc37764ad8da848b795e6317ece361f25cd2279",
+        "version": "5fc37764a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "nonaka-complement-hs.html": [
@@ -1819,6 +2411,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "peirce-love-abduction-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "peirce-love-abduction.html": [
       {
         "kind": "ai",
@@ -1919,6 +2520,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "project-word-misreadings-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "eaa6c267240944d65087a85e47eae7abf892c96a",
+        "version": "eaa6c2672",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "project-tdd.html": [
       {
         "kind": "ai",
@@ -1969,6 +2579,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "protected-holes-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "protected-holes.html": [
       {
         "kind": "ai",
@@ -1985,6 +2604,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "psyche-asis-loop-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "psyche-asis-loop.html": [
       {
         "kind": "shikkuri",
@@ -1992,6 +2620,15 @@
         "commit": "ab286c05dcbead2cc11a61b1c0ce9ff03d838d63",
         "version": "1.022",
         "who": "pjdhiro"
+      }
+    ],
+    "psyche-asis-summary-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "2f35ab3d2cbd9b8fcb8387ddbfc6623cc772942f",
+        "version": "2f35ab3d2",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "psyche-asis-summary.html": [
@@ -2068,6 +2705,24 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "psyche-dynamics-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "psyche-effectuation-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "psyche-effectuation.html": [
       {
         "kind": "ai",
@@ -2090,6 +2745,15 @@
         "date": "2026-12-23",
         "commit": "79c115bcb21082e48f9cba21be3da4d8f6239313",
         "version": "1.077 (ja)",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "psychological-safety-interpersonal-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
@@ -2134,6 +2798,15 @@
         "version": "1.004"
       }
     ],
+    "quantum-field-theory-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "quetelet-lettres-probabilites-ja.html": [
       {
         "kind": "ai",
@@ -2150,6 +2823,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.010",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "reading-directions-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "reading-directions.html": [
@@ -2204,6 +2886,15 @@
         "base_version": "1.007"
       }
     ],
+    "saintification-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "self-other-boundary.html": [
       {
         "kind": "ai",
@@ -2252,6 +2943,24 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.047",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "shadow-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "shape-of-debt-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "shelf-ai-collab.html": [
@@ -2351,6 +3060,51 @@
         "base_version": "1.003"
       }
     ],
+    "signal-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-architecture-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-c4-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-design-patterns-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-dita-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "site-evaluation.html": [
       {
         "kind": "ai",
@@ -2365,6 +3119,51 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.037",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "site-game-world-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-grimoire-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-knowledge-type-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-multiview-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "site-uml-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "situation-analysis.html": [
@@ -2412,6 +3211,15 @@
         "base_version": "1.003"
       }
     ],
+    "stage-descriptions-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "stage-descriptions.html": [
       {
         "kind": "ai",
@@ -2419,6 +3227,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.007",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "stages-defense-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "a6f38664f7b90f3e888d5cb47620c11d07de0144",
+        "version": "a6f38664f",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "stages-defense.html": [
@@ -2437,6 +3254,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "stages-screener-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "a6f38664f7b90f3e888d5cb47620c11d07de0144",
+        "version": "a6f38664f",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "stages-screener.html": [
       {
         "kind": "ai",
@@ -2453,6 +3279,24 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "base_version": "1.011"
+      }
+    ],
+    "state-loop-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "structural-similarity-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "subtraction-kinds.html": [
@@ -2483,6 +3327,33 @@
         "note": "「どう定義されてきたか」の章だけ"
       }
     ],
+    "surrounding-power-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "survival-trust-signals-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "susumekata-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "f57126ba0f8f4f1ed619fbdb14c34446b685a209",
+        "version": "f57126ba0",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "susumekata.html": [
       {
         "kind": "ai",
@@ -2497,6 +3368,33 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.166",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "symbolic-processing-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "talent-management-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "theory-frame-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "test-driven-development.html": [
@@ -2538,6 +3436,15 @@
         "model": "ChatGPT（GPT-6.2 Sol）",
         "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "base_version": "1.004"
+      }
+    ],
+    "thinking-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "thinking.html": [
@@ -2599,6 +3506,24 @@
         "base_version": "1.019"
       }
     ],
+    "three-axes-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "time-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "to-james.html": [
       {
         "kind": "ai",
@@ -2617,6 +3542,24 @@
         "base_version": "1.015"
       }
     ],
+    "trust-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "5fc37764ad8da848b795e6317ece361f25cd2279",
+        "version": "5fc37764a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "trust-interpersonal-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "trust.html": [
       {
         "kind": "ai",
@@ -2632,6 +3575,33 @@
         "version": "1.039",
         "model": "ChatGPT（GPT-6.2 Sol）",
         "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
+      }
+    ],
+    "uml-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "feda8abf48fe0eb483eed7965d130e8d1c427dd7",
+        "version": "feda8abf4",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "unconscious-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "unmeasured-abilities-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "c59782029989a87deeca3f3358c887a8d96d6477",
+        "version": "c59782029",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "unsupported-ability-models.html": [
@@ -2652,6 +3622,24 @@
         "base_version": "1.002"
       }
     ],
+    "value-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "65967ab051275cacb830b7c2136e2c3419860b16",
+        "version": "65967ab05",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "via-vulnerability-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "f077cf3cdf2ec406b66fac8720906371fdc04e93",
+        "version": "f077cf3cd",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "via-vulnerability.html": [
       {
         "kind": "ai",
@@ -2666,6 +3654,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.037",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "vibe-to-code-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "58f380e8a2703a783e9f66d3361f40b96fd33121",
+        "version": "58f380e8a",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "vibe-to-code.html": [
@@ -2684,6 +3681,24 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "vulnerability-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "f077cf3cdf2ec406b66fac8720906371fdc04e93",
+        "version": "f077cf3cd",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "vulnerability-questions-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "f077cf3cdf2ec406b66fac8720906371fdc04e93",
+        "version": "f077cf3cd",
+        "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
     "weismann-significance-of-sexual-reproduction-ja.html": [
       {
         "kind": "ai",
@@ -2691,6 +3706,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.012",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "what-is-interpersonal-skills-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "bda670058a62fd35405919aa9309a622cabcce01",
+        "version": "bda670058",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "what-is-interpersonal-skills.html": [
@@ -2718,6 +3742,15 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.008",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "witness-and-code-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "d51e29264ba3f7ba0370f6ac38d4a7ec502944d3",
+        "version": "d51e29264",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "zen-circle-hs.html": [

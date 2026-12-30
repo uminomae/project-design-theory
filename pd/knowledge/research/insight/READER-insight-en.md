@@ -102,7 +102,7 @@ The first sense in the Japanese dictionaries (seeing through) was in use before 
 - **Learning and insight are different**: The *Sekai Daihyakka Jiten* writes that complex learning cannot do without the process of insight, but that learning itself differs from insight. It also writes that insight is a kind of leaping process of understanding that presupposes memories of past trial and error. It does not say that insight alone appears where there has been no trial and error.
 - **How one got there may stay unsaid**: The APA dictionary writes that the means by which a solution is discerned in insight may not become clear, even when one thinks hard about it afterwards. Being able to say where one pointed and being able to say how one could point there are different.
 - **Impasse, and the turn of a way of seeing**: Experimental research on problems that need insight proposes that an impasse is broken when the way of seeing the problem changes. The content is on "[What Is Creative Thinking?](creative-thinking-en.html)".
-- **Piled-up insight still stays within words**: Cook-Greuter writes of the view at one stage of ego development (Construct-aware) that, within the meaning-making of reasoning through words and symbols, however much abstraction and insight one piles up, one is always cut off from the nondual (p. 76). She goes on that people at this stage see truth through understanding by representation as always partial and bound to a viewpoint. The content is on "[自我の発達段階とは](developmental-stages.html)" (in Japanese).
+- **Piled-up insight still stays within words**: Cook-Greuter writes of the view at one stage of ego development (Construct-aware) that, within the meaning-making of reasoning through words and symbols, however much abstraction and insight one piles up, one is always cut off from the nondual (p. 76). She goes on that people at this stage see truth through understanding by representation as always partial and bound to a viewpoint. The content is on "[自我の発達段階とは](developmental-stages-en.html)".
 
 🚧 Other fine points are under construction.
 
@@ -119,7 +119,7 @@ Applying it is on hold. Whether insight can be seen as a process in one of the f
 <a id="is-in-site"></a>This site uses the word insight in the following places.
 
 - [An AI sounding board for research](../ai-collab/ai-kabeuchi-en.html#kb-insight): when theories and AI answers are layered as sides, places sometimes come out where one can point and ask whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight.
-- [三つの軸で照らすとは](three-axes.html) (What is illuminating with three axes; in Japanese): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when trying whether insight can be prompted.
+- [三つの軸で照らすとは](three-axes-en.html) (What is illuminating with three axes; in Japanese): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when trying whether insight can be prompted.
 
 ## How it may be received at different stages of development
 

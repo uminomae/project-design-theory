@@ -197,7 +197,7 @@ If only the upward direction is seen as the driving source, the movement of the 
 
 <a id="ldd-four"></a>Over this year, pjdhiro has continued "[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/)", "[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)" and "[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)", and the reader "[Isn't love like gravity?](gravity-love-en.html)". Each is an exploration that has described, from a different side, how the things being moved move. It is the same way of writing as the way gravity has been described by how the things it moves move (the fold below, "gravity has been described by the things it moves"). These are called the **four explorations**.
 
-Placed side by side, the things the four explorations have described do not fit into any single one of these. The driving source is close to the principle of why things are born and move. [The gravity well](gravity-well.html) (in Japanese; a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. [Field → wave → edge → vortex → bundle](ldd-creation-en.html#ldd-vortex) (the five stages of creation set out in "Exploring Creation") is close to a process, of how things proceed. [The work of dividing oneself](love-driven-dev-en.html#ldd-shikan) (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.
+Placed side by side, the things the four explorations have described do not fit into any single one of these. The driving source is close to the principle of why things are born and move. [The gravity well](gravity-well-en.html) (in Japanese; a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. [Field → wave → edge → vortex → bundle](ldd-creation-en.html#ldd-vortex) (the five stages of creation set out in "Exploring Creation") is close to a process, of how things proceed. [The work of dividing oneself](love-driven-dev-en.html#ldd-shikan) (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.
 
 They can be read as the same single thing seen from different sides: explorations that have touched, from different sides, something invisible that moves before a vision, and that keeps moving beneath it after it is put into words.
 
@@ -291,7 +291,7 @@ The view of Love-Driven Development also has a shape close to growth rings. A vo
 
 On this site, the reader "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)" follows Love-Driven Development part by part.
 
-Where the driving source enters the flow of a project is drawn in the box at the top of the figure "[The flow of project design](susumekata.html#ps-flow)" (in Japanese).
+Where the driving source enters the flow of a project is drawn in the box at the top of the figure "[The flow of project design](susumekata-en.html#ps-flow)".
 
 From the viewpoints of education, computer science, philosophy, Zen and mathematics, it is seen in "[Love-Driven Development: Seen from five viewpoints](ldd-viewpoints-en.html)".
 

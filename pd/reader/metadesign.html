@@ -6,7 +6,8 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-26 に noindex を外し、随時更新中にした（pjdhiro の判定）
-  - 英語版は無い（2026-12-26）
+  - 英語版は metadesign-en.html（2026-12-29）
+  - 英語版 metadesign-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/metadesign.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/metadesign.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/metadesign-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。">
     <meta property="og:title" content="メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="metadesign.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="metadesign-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -111,7 +118,7 @@
                 注記：随時追記中です。用語と定義は、一旦置いたものです。
             </div>
             <header class="reader-hero">
-                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.023" title="版。直すたびに 0.001 上がります">ver. 1.023</span></h1>
+                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
                 <p class="reader-subtitle">デザインの進め方や環境を、デザインする</p>
             </header>
             <article class="reader-article prose-block">
@@ -565,7 +572,7 @@
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote>多元</a></td>
 <td data-label="「メタデザイン」の受け取られ方と例（推測）">できた物より、みんなが作る過程に加わることのほうに、心が動くのかもしれない。全員の声を等しく聞こうとして、だれも決めなくなることも起こりそう。<br>例：欄を足すかどうかを話し合い続けて、表が決まらない</td>
-<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">成果から過程と関係へ</a>（p.57）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">誰も先に立って決めなくなる</a>（p.59）</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">成果から過程と関係へ</a>（p.57）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">行き過ぎると、誰も先に立って決めなくなる</a>（p.59）</td>
 </tr>
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote>戦略家</a></td>

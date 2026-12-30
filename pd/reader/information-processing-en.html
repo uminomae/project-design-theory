@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/information-processing-en.html directly.
+  Source: knowledge/research/information-processing/READER-information-processing-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of information-processing.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: information-processing.html, "情報処理とは") of "What Is Information Processing?". The concept page for this site's use of information processing in a broad sense, as the processing of the signals that flow through the body (under construction, in part). It contains, as a rough frame, the two aspects of symbolic information processing and emotional processing. The term information processing is ambiguous, and in many cases refers to symbolic information processing.
+  This page defines information processing in the broad sense that contains the two aspects. The chapters on the five stages of creation and on the stages of development are under construction. The signals it receives are in signal-en.html, the two aspects in symbolic-processing-en.html and emotional-processing-en.html, and its design patterns in information-processing-patterns-en.html. Shannon's diagram is of a communication system designed by people, not of signals within the body, and Miller does not write about how recoding relates to emotion; the connections with this site's view are Claude's reading.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（一部が工事中）。台帳に載る">
+    <title>What Is Information Processing? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/information-processing-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/information-processing.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/information-processing-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="The concept page for this site&#x27;s use of information processing in a broad sense, as the processing of the signals that flow through the body (under construction, in part). It contains, as a rough frame, the two aspects of symbolic information processing and emotional processing. The term information processing is ambiguous, and in many cases refers to symbolic information processing.">
+    <meta property="og:title" content="What Is Information Processing?">
+    <meta property="og:description" content="The concept page for this site&#x27;s use of information processing in a broad sense, as the processing of the signals that flow through the body (under construction, in part). It contains, as a rough frame, the two aspects of symbolic information processing and emotional processing. The term information processing is ambiguous, and in many cases refers to symbolic information processing.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/information-processing-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is Information Processing?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-29">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Information Processing?",
+          "description": "The concept page for this site's use of information processing in a broad sense, as the processing of the signals that flow through the body (under construction, in part). It contains, as a rough frame, the two aspects of symbolic information processing and emotional processing. The term information processing is ambiguous, and in many cases refers to symbolic information processing.",
+          "keywords": "information processing, signal, symbolic information processing, emotional processing, signal processing, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Information processing", "url": "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-29",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "information processing"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="information-processing.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="information-processing-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: information-processing.html, "情報処理とは") of "What Is Information Processing?". The concept page for this site's use of information processing in a broad sense, as the processing of the signals that flow through the body (under construction, in part). It contains, as a rough frame, the two aspects of symbolic information processing and emotional processing. The term information processing is ambiguous, and in many cases refers to symbolic information processing. This page defines information processing in the broad sense that contains the two aspects. The chapters on the five stages of creation and on the stages of development are under construction. The signals it receives are in signal-en.html, the two aspects in symbolic-processing-en.html and emotional-processing-en.html, and its design patterns in information-processing-patterns-en.html. Shannon's diagram is of a communication system designed by people, not of signals within the body, and Miller does not write about how recoding relates to emotion; the connections with this site's view are Claude's reading. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-29<br>
+                Last review: ChatGPT (GPT-6.2 Sol), 2026-12-29, of this English version <a href="https://github.com/uminomae/project-design-theory/blob/65967ab051275cacb830b7c2136e2c3419860b16/pd/knowledge/research/information-processing/READER-information-processing-en.md">ver. 65967ab05</a>. There have been updates since.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing/READER-information-processing-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still in progress. Parts of the chapters on the five stages of creation, on use within this site and on the stages of development are under construction. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="information-processing.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Information Processing?</h1>
+                <p class="reader-subtitle">The processing of signals, with symbolic information processing and emotional processing as its aspects</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ip-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, explains the concept of "information processing" in a broad sense, which contains the two aspects of symbolic information processing and emotional processing.</p>
+<p>Question: in information processing, as this site uses the term, what is received, what is done with it, and what is passed on?</p>
+<p>Answer for now: it is receiving a signal, decoding it, changing it into another form and passing it on.</p>
+<p>Outline: the page first places a provisional definition and the frame of the two aspects, looks at how the term has been described in communication engineering and psychology, at its history and at why it was singled out, and goes on to distinctions that are easily mistaken.</p>
+</div>
+
+<p>The signals that are received, and the two aspects, are on the following pages.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="signal-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is a Signal?</span><span class="reader-linkcard__sub">On this site, everything that flows through the body and can be treated like a signal is called a signal.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/signal-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="symbolic-processing-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Symbolic Information Processing?</span><span class="reader-linkcard__sub">Looks, all the way from input to output, at the aspect seen mainly in terms of symbols.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="emotional-processing-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Emotional Processing?</span><span class="reader-linkcard__sub">Looks, all the way from input to output, at what emotional processing receives, what it does and what it passes on.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing-en.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>In information processing, as this site uses the term, what is received, what is done with it, and what is passed on?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>This site takes information processing to be receiving a signal, decoding it, changing it into another form and passing it on. Signal is used in a broad sense, and includes neurotransmitters and hormones, the workings of the nerves, and the signals that carry visual and auditory information. Information processing has two aspects, symbolic information processing and emotional processing (<a href="#ip-definition">provisional definition</a>).</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">This page's definition</td>
+<td data-label="Content">Receiving a signal, decoding it, changing it into another form and passing it on. Signal refers to everything that flows through the body and can be treated like a signal. Information processing has two aspects, symbolic information processing and emotional processing</td>
+</tr>
+<tr>
+<td data-label="Item">This page's viewpoint</td>
+<td data-label="Content">Gives an overview of information processing as a whole, which contains the two aspects of symbolic information processing and emotional processing. The stages of each aspect, from input to output, are looked at on the page of that aspect</td>
+</tr>
+<tr>
+<td data-label="Item">Conditions where it works</td>
+<td data-label="Content">🚧 Under construction</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-information-processing-be-provisionally-defined" open><summary><h2 class="sec-h2">How can information processing be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p><a id="ip-definition"></a>This page provisionally places information processing as follows.</p>
+<p><strong>Information processing is receiving a signal, decoding it, changing it into another form and passing it on. On this site, signal is used in a broad sense. Everything that flows through the body and can be treated like a signal is called a signal. This includes neurotransmitters and hormones and the workings of the brain and nerves, and also the signals that carry visual and auditory information. The processing of such signals is what this page calls information processing. When it is called signal processing, the same thing is meant.</strong></p>
+<p>For example, take a situation in which someone listens to people talking in a meeting, writes brief notes of the main points, and hands them to a person who was absent (Claude's example). What is received is the signal of the voices that reached the ears. It is decoded as words, changed into brief written notes, and handed to the person who was absent.</p>
+<p>What signal refers to is on the concept page "<a href="signal-en.html#sg-definition">What Is a Signal?</a>".</p>
+<p>Information processing is, however, an ambiguous term. In many settings, beginning with those of communication and IT, it is used to refer to symbolic information processing, described below. On this site too, on meeting the term information processing, one stops for a moment and looks at which it is: information processing in the broad sense, symbolic information processing, or emotional processing.</p>
+<p>Information processing in the broad sense has two aspects. When it is seen mainly in terms of how the brain interprets signals as symbols (words, numbers, diagrams), it is called symbolic information processing; when it is seen mainly in terms of information of the mind, it is called emotional processing (the "side mainly looked at" in the figure of the definition on the Japanese page). Each is looked at, all the way from input to output, on the concept pages "<a href="symbolic-processing-en.html">What Is Symbolic Information Processing?</a>" and "<a href="emotional-processing-en.html">What Is Emotional Processing?</a>". Not enough is known yet to tell apart in detail which of the two the processing of a given signal belongs to. This site uses the two as a rough frame of classification, and takes it that there will be places that do not fit in the frame and places where the two overlap. Within a person, the two run side by side and rely on each other. Why emotional processing was singled out is in "Why was the term emotional processing singled out?" on the concept page "<a href="emotional-processing-en.html#ep-why">What Is Emotional Processing?</a>".</p>
+<p>In the example of the meeting above, the flow of decoding the talk as words and turning it into notes is on the side of symbolic information processing. In the same meeting, one may also notice the stiffness in a speaker's voice, become worried, and speak to them after it ends. This is on the side of emotional processing.</p>
+</div></details><details class="sec" id="how-has-information-processing-been-described-until-now" open><summary><h2 class="sec-h2">How has information processing been described until now?</h2></summary><div class="secbody">
+
+
+<p><a id="ip-sayings"></a>The view that treats information as a quantity, sends it and processes it took shape in communication engineering, and passed to the fields of psychology and computers. It has been applied both to the processing of machines and to the processing of people. Here the page looks at two theories, one from communication engineering and one from psychology, and at the name of a learned society in Japan. No term corresponding to "information processing" appears in Shannon's paper. All of these refer to information as how much choice there is, or to the information that computers handle, and can be read as close to the side that this site calls symbolic information processing (this page's reading). A table that rereads outside terms used to speak of processing on the human side in this site's terms, signal, symbolic information processing and emotional processing, is in "<a href="human-information-processing-en.html#hp-map">Connecting the Words of Human Information Processing to the Map of What Is Consciousness</a>".</p>
+<details class="ps-sub" id="ip-shannon" open data-peek-title="Communication engineering: leaving meaning out, and sending a message changed into a signal (What Is Information Processing?)"><summary>Communication engineering: leaving meaning out, and sending a message changed into a signal</summary>
+
+<p>Claude Shannon wrote, in a paper of 1948, that the fundamental problem of communication is to reproduce at one point, exactly or approximately, a message selected at another point. Messages often have meaning, but the side of meaning, Shannon writes, has no bearing on the engineering problem. What matters is that the message is one selected from a set of possible messages.</p>
+<p>Shannon drew a communication system in five parts.</p>
+<ol type="1">
+<li>The information source makes the message to be sent.</li>
+<li>The transmitter performs some operation on the message and changes it into a signal that can be sent over the channel.</li>
+<li>The channel is the medium that carries the signal from the transmitter to the receiver.</li>
+<li>The receiver ordinarily performs the inverse of the transmitter's operation and rebuilds the message from the signal.</li>
+<li>The destination is the person or thing for whom the message is meant.</li>
+</ol>
+<p>In telephony, Shannon writes, the operation of the transmitter is only to change sound pressure into an electrical current proportional to it. In telegraphy, the message is encoded into a sequence of dots, dashes and spaces.</p>
+<p>The amount of information in Shannon's theory is not an amount of meaning. It is a quantity that measures how much choice there is when one message is selected from the possible messages. When every message is equally likely to be selected, it is the logarithm of the number of messages. A device with two stable positions, Shannon writes, can store one bit of information.</p>
+<p>This page's provisional definition, "receiving a signal, decoding it, changing it into another form and passing it on", resembles in form the operations of Shannon's transmitter and receiver. What Shannon drew was a communication system designed by people. It is not a drawing of the processing of signals within the body.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Shannon, C. E. (<a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">1948</a>) A Mathematical Theory of Communication. <em>Bell System Technical Journal</em> 27(3), 379–423; 27(4), 623–656 (checked against the text in a <a href="https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf">copy on the site of the Harvard University mathematics department</a>. It is a reprint with corrections, and page numbers are those of the copy. The fundamental problem of communication, and the side of meaning having no bearing on the engineering problem, are on p.1; the term bit and Tukey's suggestion, and a device with two stable positions storing one bit, are also on p.1; figure 1 and the five parts, and the operation of the telephone transmitter, are on p.2; the distinction between discrete and continuous systems is on p.3; new methods of modulation having strengthened interest in a general theory, and naming the papers of Nyquist and Hartley as the basis, are on p.1; the discrete case applying also to the design of computers and telephone exchanges is on p.3)</p>
+<p>Original text: "These semantic aspects of communication are irrelevant to the engineering problem." (Shannon 1948, p.1)</p>
+</details>
+
+</details>
+
+<details class="ps-sub" id="ip-miller" open data-peek-title="Psychology: seeing a person as a communication channel (What Is Information Processing?)"><summary>Psychology: seeing a person as a communication channel</summary>
+
+<p>George Miller of Harvard University put limits on our capacity for processing information in the subtitle of a 1956 paper in a psychology journal. Miller writes that the experiments on absolute judgment, dealt with in the first half of the paper, would not have been done if information theory had not appeared in psychology, and reads their results with the concepts of information theory.</p>
+<p>In experiments on absolute judgment (receiving one stimulus and answering where on a scale it falls), Miller writes, the person observing is considered to be one communication channel. The amount of information in the stimuli is the input, the amount of information in the answers is the output, and the overlap between them is the amount of information transmitted. One bit of information, Miller writes, is the amount of information needed to decide on one of two equally likely alternatives.</p>
+<p>In the summary of the paper, Miller writes that the span of absolute judgment and the span of immediate memory impose severe limitations on the amount of information that people can receive, process and remember.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Miller, G. A. (<a href="https://doi.org/10.1037/h0043158">1956</a>) The magical number seven, plus or minus two: Some limits on our capacity for processing information. <em>Psychological Review</em> 63(2), 81–97 (checked against the text on the <a href="http://psychclassics.yorku.ca/Miller/">page of "Classics in the History of Psychology", edited by C. D. Green of York University</a>, which marks the pages of the journal. The experiments not having been done without information theory, and the amount of information being the same concept as variance, are on p.81; considering the person observing to be a communication channel is on p.82; the definition of one bit is on p.83; absolute judgment being limited by the amount of information and immediate memory by the number of items, and the distinction between bits and chunks, are on p.92; making chunks larger to increase the bits inside, and the example of radiotelegraphy, are on p.93; recoding into a verbal code, and recoding being a powerful weapon for increasing the amount of information that can be dealt with, are on p.95; the limit, in the summary, on the amount that can be received, processed and remembered, and verbal recoding being the lifeblood of the thought processes, are on p.95; information theory becoming a yardstick for calibrating stimuli and measuring performance is on p.96)</p>
+<p>Original text: "In the experiments on absolute judgment, the observer is considered to be a communication channel." (Miller 1956, p.82)</p>
+</details>
+
+</details>
+
+<details class="ps-sub" id="ip-ipsj" open><summary><em>Jōhō shori</em>, the Japanese term for "information processing": centered on computers and communication</summary>
+
+<p>In Japan, the Information Processing Society of Japan (<em>Jōhō Shori Gakkai</em>) was founded on April 22, 1960. The society's present articles of association give as its purpose to contribute to the development of scholarship, culture and industry by promoting scholarship and technology concerning information processing centered on computers and communication. The Japanese term <em>jōhō shori</em> refers, at least in the name and articles of this society, to a field centered on those two.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: Information Processing Society of Japan, "<a href="https://www.ipsj.or.jp/annai/aboutipsj/gakkai-shokai.html">学会紹介</a>" (About the society, in Japanese) (checked on the society's public page: the date of founding, and the sentence of purpose in the articles of association)</p>
+</details>
+
+</details>
+
+</div></details><details class="sec" id="where-did-the-term-information-processing-come-from" open><summary><h2 class="sec-h2">Where did the term information processing come from?</h2></summary><div class="secbody">
+
+
+<p><a id="ip-origin"></a>It was the stream of communication engineering that gave the "information" of information processing its meaning as a quantity that can be measured. Shannon names papers by Nyquist and Hartley, which dealt with the speed of telegraphy and the transmission of information, as the basis of the theory. When the possible messages are finite in number and all equally likely to be selected, Shannon writes, that number, or any monotonic function of it, can be used as a measure of information. The most natural of these, Shannon also writes, is the logarithm of the number, as Hartley pointed out. Shannon adds that this definition has to be greatly generalized when the statistics of messages are taken into account. The unit with base 2 is to be called binary digits, or bits for short, and this word, Shannon writes, was suggested by J. W. Tukey.</p>
+<p>This measure passed beyond communication as well. Shannon writes that the discrete case, in which a sequence of symbols is sent, applies not only to the theory of communication but also to the theory of computers and to the design of telephone exchanges. In psychology, Miller wrote that the amount of information is exactly the same concept as what psychology had long dealt with under the name of variance, and used that yardstick to read experiments on people's judgment and memory. In Japanese, <em>jōhō shori</em> became the name of a learned society in 1960. Its present articles speak of promoting information processing centered on computers and communication (<a href="#ip-sayings">how it has been described until now</a>).</p>
+<details class="acc"><summary>Note — the first use of the term</summary>
+
+<p>When, and in whose writing, the combined term "information processing" (<em>jōhō shori</em>) was first used has not yet been checked in original sources. This chapter is written within the range of the two theories that could be checked and the name of the society.</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: the bibliographic details and pages of Shannon (1948) and Miller (1956) are in the sources in the folds of "<a href="#ip-sayings">How it has been described until now</a>". Naming Nyquist and Hartley as the basis, and the term bit, are in Shannon p.1; the application to computers and telephone exchanges is on p.3; the amount of information and variance are in Miller p.81.</p>
+</details>
+
+</div></details><details class="sec" id="why-was-the-term-information-processing-singled-out" open><summary><h2 class="sec-h2">Why was the term information processing singled out?</h2></summary><div class="secbody">
+
+
+<p><a id="ip-why"></a>Once there was a yardstick that treats information as a measurable quantity, things with different contents, such as telegraphy, telephony, computers and people's judgment, could be spoken of in common terms (this page's reading).</p>
+<p>Shannon begins the paper by writing that the appearance of new methods of modulation (PCM and PPM), which exchange bandwidth for signal-to-noise ratio, had strengthened interest in a general theory of communication. Shannon therefore set aside the meaning of messages and measured only how much choice there is among the possible messages. By doing so, the dots and dashes of telegraphy, the current of the telephone and the brightness function of television could all be placed in the same diagram of a system. Miller writes that information theory becomes a yardstick for calibrating stimulus materials and measuring the performance of subjects.</p>
+<details class="acc"><summary>Note — the reading in this chapter</summary>
+
+<p>The reading that things "could be spoken of in common terms" was put together by Claude from the openings and summaries of the two papers. Why the term "information processing" itself was needed has not yet been checked.</p>
+</details>
+
+<p>There is a separate reason why this site has placed information processing anew in a broad sense. pjdhiro sees people as processing symbols and emotions at the same time, with each relying on the other. From that view, information processing in the broad sense of processing signals was placed, and symbolic information processing and emotional processing were singled out as its two aspects. How this came about is in "Why was the term emotional processing singled out?" in "<a href="emotional-processing-en.html#ep-why">What Is Emotional Processing?</a>".</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: the methods of modulation and the interest in a general theory are in Shannon (1948) p.1, the distinction between discrete, continuous and mixed systems on p.3, and the sentence on the yardstick in Miller (1956) p.96. The bibliographic details are in the sources in the folds of "<a href="#ip-sayings">How it has been described until now</a>".</p>
+<p>Original text: "The theory provides us with a yardstick for calibrating our stimulus materials and for measuring the performance of our subjects." (Miller 1956, p.96)</p>
+</details>
+
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-information-processing" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of information processing</h2></summary><div class="secbody">
+
+
+<p><a id="ip-shadow"></a>Under the one term information processing there are several distinctions that are easily mistaken. Three that could be checked in original sources are placed here.</p>
+<details class="ps-sub" id="ip-message-signal" open><summary>Message and signal: different forms of the same thing</summary>
+
+<p>In Shannon's system, message and signal are kept apart. The transmitter changes the message into a signal, and the receiver rebuilds the message from the signal. A signal may be a sequence of discrete symbols, like a sequence of dots and dashes, or a continuous function, as in radio and television.</p>
+<p>This site takes a signal to be everything that flows through the body and can be treated like a signal, and sees a symbol as what the brain has interpreted from visual and auditory signals ("<a href="signal-en.html#sg-definition">What Is a Signal?</a>"). In placing signal broadly and seeing symbols as one form that signals take when the brain interprets them, this resembles Shannon's distinction in form. In Shannon's discrete system, both the message and the signal are sequences of symbols. In telegraphy, the message is a sequence of letters, and the signal is a sequence of dots, dashes and spaces. Shannon treats languages such as English, too, by the statistics of how likely symbols are to appear. Shannon does not write about the working by which the brain interprets signals as words or numbers.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: the transmitter and the receiver are in Shannon (1948) p.2, the distinction between discrete and continuous systems on p.3, and the examples of the letters of telegraphy and of English are in the section of Part 1 that describes the discrete information source. The bibliographic details are in the sources in the folds of "<a href="#ip-sayings">How it has been described until now</a>".</p>
+</details>
+
+</details>
+
+<details class="ps-sub" id="ip-bits-chunks" open><summary>Bits and chunks: a limit on amount, and a limit on the number of chunks</summary>
+
+<p>Miller divided the limit on the amount people can deal with at one time into two. Absolute judgment is limited by the amount of information. Immediate memory is limited by the number of items. Miller writes of having fallen into the custom of speaking separately of bits of information and chunks of information. Miller also writes that the span of immediate memory seems to depend hardly at all on the number of bits per chunk, at least over the range examined so far.</p>
+<p>In the section on "recoding", Miller writes about the importance of organizing the incoming sequence into chunks. If the span of memory is fixed by the number of chunks, then the larger each chunk is made, the more bits go into it. In Miller's example, a person just beginning to learn radiotelegraphy hears each short and long tone as a separate chunk. In time the person groups sounds into letters and letters into words, and comes to hear whole phrases. Recoding, Miller writes, is an extremely powerful weapon for increasing the amount of information that can be dealt with.</p>
+<p>Of the recoding people do all the time, Miller writes, the most common is to translate into a verbal code. When we want to remember a story or an idea, Miller writes, we usually try to rephrase it "in our own words"; when we want to remember an event, we put it into words and remember the words. Miller writes that the verbal recoding people do seems to be something like the lifeblood of the thought processes.</p>
+<p>Read from this site's view, verbal recoding can be read as one of the workings on the side of symbolic information processing. Miller writes of recoding as a device for dealing with the amount of information, and does not write about its relation to the side of emotion.</p>
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: the distinction between bits and chunks is in Miller (1956) p.92; the span of memory hardly depending on the number of bits, organizing the incoming sequence into chunks, making chunks larger to increase the bits, and the example of radiotelegraphy are on p.93; recoding being a powerful weapon, recoding into a verbal code, and the lifeblood of the thought processes are on p.95. The bibliographic details are in the sources in the folds of "<a href="#ip-sayings">How it has been described until now</a>".</p>
+<p>Original text: "the kind of linguistic recoding that people do seems to me to be the very lifeblood of the thought processes." (Miller 1956, p.95)</p>
+</details>
+
+</details>
+
+<details class="ps-sub" id="ip-quantity-meaning" open><summary>The amount of information, and meaning</summary>
+
+<p>The amount of information in Shannon and Miller is a quantity that measures how much choice there is, not an amount of meaning. Miller writes that it is the same concept as variance. Shannon leaves the side of meaning out of the engineering problem.</p>
+<p>In the flow of symbolic information processing on this site, decoding, interpretation and encoding are lined up, and reading meaning is included ("<a href="symbolic-processing-en.html#sp-definition">What Is Symbolic Information Processing?</a>"). Even in the same word "information", what is referred to differs between information as a quantity in Shannon and the meaning that symbolic information processing on this site deals with. On meeting the term information processing, one also stops to see which is meant: information as a quantity, or processing that deals with meaning.</p>
+</details>
+
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction</p>
+</div></details><details class="sec" id="what-does-information-processing-refer-to-within-this-site" open><summary><h2 class="sec-h2">What does information processing refer to within this site?</h2></summary><div class="secbody">
+
+
+<p><a id="ip-site"></a>The section on running side by side with symbolic information processing, on the concept page "<a href="emotional-processing-en.html#ep-two">What Is Emotional Processing?</a>", divides communication into symbolic information processing and emotional processing. The left-hand column of the flow chart quoted there corresponds, of this page's two aspects, to the aspect of symbolic information processing. The label "Information processing" in the flow diagram on HOME, and the "information-processing side" in "<a href="susumekata-en.html#information-processing-side">Project Design Theory: Contents</a>", also refer to information processing in the narrow sense, that is, to the aspect of symbolic information processing. The flow of the left-hand column is in "<a href="symbolic-processing-en.html#sp-definition">What Is Symbolic Information Processing?</a>".</p>
+<p>Patterns of information processing are lined up on the page "<a href="information-processing-patterns-en.html">Design Patterns of Information Processing</a>".</p>
+<p>🚧 The rest is under construction</p>
+</div></details><details class="sec" id="how-to-do-it" open><summary><h2 class="sec-h2">How to do it</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>Processing</strong>: decode a signal, change it into another form and pass it on.</li>
+</ul>
+<p>What to do in what order is 🚧 Under construction.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction</p>
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>Where can symbolic information processing and emotional processing be divided, and where can they not?</li>
+<li>Does thinking belong within the large grouping of information processing?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+<p>This page's provisional definition and the frame of the two aspects sum up pjdhiro's view. How the term has been described until now, its history, why it was singled out, and the fine points hidden in its shadow were written by Claude after finding the original sources and checking their texts. The words of the originals are placed, with page numbers, in the folds of sources in each chapter. The reading of the originals and their connection with this site's view are written apart, as Claude's reading.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<p>The sources are in the "Sources" folds of each chapter.</p>
+<ul>
+<li>Shannon, C. E. (<a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">1948</a>) A Mathematical Theory of Communication. <em>Bell System Technical Journal</em> 27(3), 379–423; 27(4), 623–656 (checked against the text in a <a href="https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf">copy on the site of the Harvard University mathematics department</a>. It is a reprint with corrections, and page numbers are those of the copy. The fundamental problem of communication, and the side of meaning having no bearing on the engineering problem, are on p.1; the term bit and Tukey's suggestion, and a device with two stable positions storing one bit, are also on p.1; figure 1 and the five parts, and the operation of the telephone transmitter, are on p.2; the distinction between discrete and continuous systems is on p.3; new methods of modulation having strengthened interest in a general theory, and naming the papers of Nyquist and Hartley as the basis, are on p.1; the discrete case applying also to the design of computers and telephone exchanges is on p.3)</li>
+<li>Miller, G. A. (<a href="https://doi.org/10.1037/h0043158">1956</a>) The magical number seven, plus or minus two: Some limits on our capacity for processing information. <em>Psychological Review</em> 63(2), 81–97 (checked against the text on the <a href="http://psychclassics.yorku.ca/Miller/">page of "Classics in the History of Psychology", edited by C. D. Green of York University</a>, which marks the pages of the journal. The experiments not having been done without information theory, and the amount of information being the same concept as variance, are on p.81; considering the person observing to be a communication channel is on p.82; the definition of one bit is on p.83; absolute judgment being limited by the amount of information and immediate memory by the number of items, and the distinction between bits and chunks, are on p.92; making chunks larger to increase the bits inside, and the example of radiotelegraphy, are on p.93; recoding into a verbal code, and recoding being a powerful weapon for increasing the amount of information that can be dealt with, are on p.95; the limit, in the summary, on the amount that can be received, processed and remembered, and verbal recoding being the lifeblood of the thought processes, are on p.95; information theory becoming a yardstick for calibrating stimuli and measuring performance is on p.96)</li>
+<li>Information Processing Society of Japan, "<a href="https://www.ipsj.or.jp/annai/aboutipsj/gakkai-shokai.html">学会紹介</a>" (About the society, in Japanese) (checked on the society's public page: the date of founding, and the sentence of purpose in the articles of association)</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="signal-en.html">What Is a Signal?</a> ・
+                <a href="symbolic-processing-en.html">What Is Symbolic Information Processing?</a> ・
+                <a href="emotional-processing-en.html">What Is Emotional Processing?</a> ・
+                <a href="information-processing-patterns-en.html">Design Patterns of Information Processing</a> ・
+                <a href="information-processing.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

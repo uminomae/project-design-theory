@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 shadow-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：台帳に載る。言われ方・語の来し方・近くの像（ペルソナ・アニマ）・一旦の定義が語の説明。「発達の段階によって、どう受け取られうるか」の段階×原典の表。内側の topic：reference（段階の表）">
     <title>シャドーとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/shadow.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/shadow.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/shadow-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="ユングの語、影（シャドー）を定義する概念ページ。パブリックドメインの英訳（1923年・1928年）と、成人の発達の研究（クック＝グロイター、2013年）と、ユングのあとの解説と論文で、本文を読めたところだけを置く。創造の5段階では、波（揺らぎ）に当てる。近くに置かれる像として、ペルソナとアニマ・アニムスを節に置く。">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="shadow.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="shadow-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：まだ中途半端なページです。語が切り出された文脈と、陰に隠れる細かな事柄は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>シャドーとは <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
+                <h1>シャドーとは <span class="reader-version" data-reader-version="1.037" title="版。直すたびに 0.001 上がります">ver. 1.037</span></h1>
                 <p class="reader-subtitle">意識が見ていない、心のもう一方の側</p>
             </header>
             <article class="reader-article prose-block">

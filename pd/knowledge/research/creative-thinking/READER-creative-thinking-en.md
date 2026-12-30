@@ -30,7 +30,7 @@ PISA 2022, an international assessment of students, defines creative thinking as
 
 </details>
 
-A guide to the separate pages that look at thinking, reasoning and the abilities of the mind one at a time is in "[What has been counted as the abilities of the brain](cognitive-abilities.html)" (in Japanese). The list of pages on abilities is in "[What Are Abilities?](abilities.html)" (in Japanese).
+A guide to the separate pages that look at thinking, reasoning and the abilities of the mind one at a time is in "[What has been counted as the abilities of the brain](cognitive-abilities-en.html)". The list of pages on abilities is in "[What Are Abilities?](abilities-en.html)".
 
 <!--PART:Part 1|The definition of creative thinking, and the research on it-->
 
@@ -140,7 +140,7 @@ Sources: OECD (2023) "PISA 2022 Creative Thinking assessment" (slides from a NEQ
 
 Poincaré saw such sudden ideas as a sign of long unconscious work that had gone before. And he writes that unconscious work bears fruit only when conscious work comes before it and after it. His view is that efforts which bore no fruit for days, and which seemed to be entirely on the wrong road, had set the unconscious machine in motion.
 
-Poincaré also writes that discovery consists in not making useless combinations, and that it is discernment, selection. He puts forward the hypothesis that, of the combinations the unconscious makes, the only ones that rise into consciousness are those that touch a special sense of beauty known to mathematicians. Poincaré himself notes that this is only a hypothesis. How the sense of beauty has been written about elsewhere is gathered in "[What Is Beauty?](beauty.html#bt-sieve)" (in Japanese).
+Poincaré also writes that discovery consists in not making useless combinations, and that it is discernment, selection. He puts forward the hypothesis that, of the combinations the unconscious makes, the only ones that rise into consciousness are those that touch a special sense of beauty known to mathematicians. Poincaré himself notes that this is only a hypothesis. How the sense of beauty has been written about elsewhere is gathered in "[What Is Beauty?](beauty-en.html#bt-sieve)".
 
 The English political scientist Graham Wallas, in his 1926 book *The Art of Thought*, drew on the words of the physicist Helmholtz and on Poincaré's account and gave names to four stages in the process by which a new idea is formed: "preparation", in which the problem is investigated in all directions; "incubation", in which you are not consciously thinking about the problem; "illumination", which takes together the appearance of the happy idea and the mental events just before it and at the same time; and "verification", in which the idea is tested and put into shape. He then writes that, in the everyday stream of thought, the four stages overlap one another across different problems.
 
@@ -167,7 +167,7 @@ The stage while you are not working on it does not always bear fruit. Poincaré,
 
 The insight research is Knoblich et al. (1999). The paper opens with "Experience is both a help and a hindrance", and sets up the hypothesis that an impasse is broken by a change in how the problem is seen. It notes that it is not claiming that loosening the constraints on a solution to widen the options is something done on purpose, and proposes that it is one of the mind's responses to a run of failures (pp.1534–1535). This paper is read in the psychology record of "Exploring Creation".
 
-Riso and Hudson write that, on the healthy side of the same type, inspiration can be sustained only by continuing to go beyond self-consciousness within the act of creating itself. Their way of putting it is that stepping back from the moment of creation to reflect loses the lack of self-consciousness that inspiration needs (pp.144–145). The descriptions of Enneagram types are descriptions from a book that portrays personality types, not experimental research. What kind of typology the Enneagram is is gathered in "[What Is the Enneagram?](enneagram.html)" (in Japanese).
+Riso and Hudson write that, on the healthy side of the same type, inspiration can be sustained only by continuing to go beyond self-consciousness within the act of creating itself. Their way of putting it is that stepping back from the moment of creation to reflect loses the lack of self-consciousness that inspiration needs (pp.144–145). The descriptions of Enneagram types are descriptions from a book that portrays personality types, not experimental research. What kind of typology the Enneagram is is gathered in "[What Is the Enneagram?](enneagram-en.html)".
 
 </details>
 

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 knowledge-trust-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：「これまでどう言われてきたか」〜「一旦どう定義するか」「発達の段階によって」の概念ページの順">
     <title>知への信頼とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係（知への信頼）を定義する概念ページ。哲学（ハードウィグの認識の上の依存と、知識における信頼）・心理療法の研究（フォナギーとアリソンの認識の信頼）・認知の研究（説明深度の錯覚・知識の共同体）・集団の研究（ウェグナーの交換記憶）の言われ方を原典で並べ、頼ることが支えになる面と、頼っていることが見えにくい面を見る。知識（情報処理）と信頼（感情処理）が区別を残したままつながる所として置く。">
@@ -87,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="knowledge-trust.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="knowledge-trust-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

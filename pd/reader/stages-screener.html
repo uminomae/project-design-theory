@@ -17,6 +17,7 @@
   - 採点: 選んだ帯を 0〜4 点として平均し 0〜100 に換算。帯ごとの分布（グラデーション・最多の帯を参考の位置。移行期の判定はしない）
   - 何を借り何を判断したか: 帯の定義は STAGES の論文、段階の記述の補いは Cook-Greuter (2013)、段階ごとの典型的な取り違えは O'Fallon の論文の表、各選択肢がどの帯に当たるかは、このページの判断。求める正確性は内容の妥当性まで
   - 状態: ページ上部の最終更新日とバージョン（screener-data.json の version）で示す（公開前は noindex）
+  - 英語版 stages-screener-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <html lang="ja">
 <head>
@@ -43,6 +44,8 @@
     <meta name="robots" content="noindex">
     <title>ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/stages-screener.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/stages-screener.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="視座・メタ認知・インクルーシブ（包摂）——ものの見方の広さを16問×5択で見る簡易スクリーナー。6.0・6.5 の帯では時間や境界に限られないものと日常とが二つに分かれていない見方も見る。帯の定義と段階ごとの典型的な取り違えは O'Fallon の STAGES モデル、段階の記述の補いは Cook-Greuter の自我発達理論の公開論文から借り、選択肢と帯の対応は、このページの判断。診断ではなく、ゲームのような目安。">
     <meta property="og:title" content="ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる">
@@ -96,6 +99,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="stages-screener.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="stages-screener-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="webgl-container" aria-hidden="true"></div>
@@ -111,7 +118,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/stages-screener/READER-stages-screener.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>ものの見方の広さスクリーナー <span class="reader-version" data-reader-version="1.041" title="版。直すたびに 0.001 上がります">ver. 1.041</span></h1>
+                <h1>ものの見方の広さスクリーナー <span class="reader-version" data-reader-version="1.042" title="版。直すたびに 0.001 上がります">ver. 1.042</span></h1>
                 <p class="reader-subtitle">視座・メタ認知・インクルーシブ（包摂）を、16問×5択で確かめる</p>
                 <p class="reader-meta">バージョン: rev7<br>各章は見出しをタップで開閉できます</p>
             </header>

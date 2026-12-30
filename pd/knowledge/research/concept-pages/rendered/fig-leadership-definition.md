@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「リーダーシップ」
 - 性質（属性）：「向かう先」「まとめるもの」「働く所」「二つの働き」「率いる人の資源」「マネージャーの働き」「マネージャーのツール」「周りの人の状態」
-- メソッド：「人に働きかける」「そろっていく」
+- メソッド：「人に働きかける」
 - つながり（関連）：「自我の発達段階」「プロジェクトマネジメント」「計画」「自我の発達段階」
 - 区別するもの：「社会的影響力」「権力・支配」
 - 制約：「率いる人ひとりの性質と読まない」「段階と変容の結びつきを、統計で確かめたと読まない」
@@ -18,9 +18,9 @@
 <p class="fig-title"><b>リーダーシップのクラス図</b> <a class="info-i" href="#fig-leadership-definition-props" aria-label="リーダーシップのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-leadership-definition" data-zoom data-zoom-title="リーダーシップのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1149" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「リーダーシップ」のクラスがあります。性質は、「向かう先」（集団が目指すもの）、「まとめるもの」（人の動きと関わり）、「働く所」（率いる人と集団のあいだ）、「二つの働き」（目標の達成（P）と集団の維持（M））、「率いる人の資源」（自我の発達段階。技能や自己効力感と並ぶ、個人の資源の一つ）、「マネージャーの働き」（プロジェクトマネジメント。計画し、任せ、見守り、人の意欲を引き出す）、「マネージャーのツール」（計画。目指すものと、手段や順序）、「周りの人の状態」（自我の発達段階など。率いる人から見た環境）です。メソッドは、「人に働きかける」（集団の内から人に働きかける）です。下位の組「言い方」に、「フォレット」「三隅」「グリーンリーフ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（率いる人の段階と、組織の変容の結びつき）、「プロジェクトマネジメント」（プロジェクトの中で率いる人が、働きとして持つ）、「計画」（向かう先を確かめ合うのに使う）、「自我の発達段階」（周りの人の段階によって、受け取られ方が違いうる）へ伸びます。区別の線が、「社会的影響力」（一つの項目に並ぶ）、「権力・支配」（支配せず、表して導く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「率いる人ひとりの性質と読まない」「段階と変容の結びつきを、統計で確かめたと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1440" height="1149" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="771" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1093" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「リーダーシップ」のクラスがあります。性質は、「向かう先」（集団が目指すもの）、「まとめるもの」（人の動きと関わり）、「働く所」（率いる人と集団のあいだ）、「二つの働き」（目標の達成（P）と集団の維持（M））、「率いる人の資源」（自我の発達段階。技能や自己効力感と並ぶ、個人の資源の一つ）、「マネージャーの働き」（プロジェクトマネジメント。計画し、任せ、見守り、人の意欲を引き出す）、「マネージャーのツール」（計画。目指すものと、手段や順序）、「周りの人の状態」（自我の発達段階など。率いる人から見た環境）です。メソッドは、「人に働きかける」（集団の内から人に働きかける）です。下位の組「言い方」に、「フォレット」「三隅」「グリーンリーフ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「自我の発達段階」（率いる人の段階と、組織の変容の結びつき）、「プロジェクトマネジメント」（プロジェクトの中で率いる人が、働きとして持つ）、「計画」（向かう先を確かめ合うのに使う）、「自我の発達段階」（周りの人の段階によって、受け取られ方が違いうる）へ伸びます。区別の線が、「社会的影響力」（一つの項目に並ぶ）、「権力・支配」（支配せず、表して導く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「率いる人ひとりの性質と読まない」「段階と変容の結びつきを、統計で確かめたと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="1093" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="715" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">リーダーシップ</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -30,8 +30,8 @@
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="684" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="708" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="541.5" y="845" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="869" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="789" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="813" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#リーダーシップを一旦どう定義するか" aria-label="性質「向かう先」の章へ"><title>性質「向かう先」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">向かう先 = 集団が目指すもの</text>
@@ -70,10 +70,6 @@
 <a class="uml-link" href="#リーダーシップを一旦どう定義するか" aria-label="メソッド「人に働きかける」の章へ"><title>メソッド「人に働きかける」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="727" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="761" font-size="19" text-anchor="start" fill="#0f172a">人に働きかける()</text>
-</a>
-<a class="uml-link" href="#リーダーシップを一旦どう定義するか" aria-label="メソッド「そろっていく」の章へ"><title>メソッド「そろっていく」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="783" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="817" font-size="19" text-anchor="start" fill="#0f172a">そろっていく()</text>
 </a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -124,33 +120,33 @@
 <text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,917 840.0,897.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,881 L848.0,897.0 L832.0,897.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="909" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="917" x2="1245.0" y2="917" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="917" x2="435.0" y2="951" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,861 840.0,841.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,825 L848.0,841.0 L832.0,841.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="853" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="861" x2="1245.0" y2="861" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="861" x2="435.0" y2="895" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#リーダーシップはこれまでどう言われてきたか" aria-label="「フォレット」の章へ"><title>「フォレット」の章へ</title>
-<rect x="315.0" y="951" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="986" font-size="17" text-anchor="middle" fill="#0f172a">フォレット</text>
+<rect x="315.0" y="895" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="930" font-size="17" text-anchor="middle" fill="#0f172a">フォレット</text>
 </a>
-<line x1="705.0" y1="917" x2="705.0" y2="951" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="861" x2="705.0" y2="895" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#リーダーシップはこれまでどう言われてきたか" aria-label="「三隅」の章へ"><title>「三隅」の章へ</title>
-<rect x="585.0" y="951" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="986" font-size="17" text-anchor="middle" fill="#0f172a">三隅</text>
+<rect x="585.0" y="895" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="930" font-size="17" text-anchor="middle" fill="#0f172a">三隅</text>
 </a>
-<line x1="975.0" y1="917" x2="975.0" y2="951" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="861" x2="975.0" y2="895" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#リーダーシップはこれまでどう言われてきたか" aria-label="「グリーンリーフ」の章へ"><title>「グリーンリーフ」の章へ</title>
-<rect x="855.0" y="951" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="986" font-size="17" text-anchor="middle" fill="#0f172a">グリーンリーフ</text>
+<rect x="855.0" y="895" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="930" font-size="17" text-anchor="middle" fill="#0f172a">グリーンリーフ</text>
 </a>
-<line x1="1245.0" y1="917" x2="1245.0" y2="951" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="861" x2="1245.0" y2="895" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#リーダーシップはこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="951" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="986" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="895" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="930" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 1041H1408L1420 1053V1129H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1041V1053H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="1075" font-size="17" text-anchor="start" fill="#0f172a">{率いる人ひとりの性質と読まない}</text>
-<text x="36" y="1107" font-size="17" text-anchor="start" fill="#0f172a">{段階と変容の結びつきを、統計で確かめたと読まない}</text>
-<polyline points="1140.0,861 1432,861 1432,1085.0 1420,1085.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 985H1408L1420 997V1073H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 985V997H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1019" font-size="17" text-anchor="start" fill="#0f172a">{率いる人ひとりの性質と読まない}</text>
+<text x="36" y="1051" font-size="17" text-anchor="start" fill="#0f172a">{段階と変容の結びつきを、統計で確かめたと読まない}</text>
+<polyline points="1140.0,805 1432,805 1432,1029.0 1420,1029.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>リーダーシップを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
