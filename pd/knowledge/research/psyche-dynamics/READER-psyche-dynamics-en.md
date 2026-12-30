@@ -1,6 +1,6 @@
 ---
 title: "What Are Psychodynamics?"
-status: English edition of READER-psyche-dynamics.md, translated by Claude (2026-12-29, brought up to date on 2026-12-30) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-psyche-dynamics.md, translated by Claude (2026-12-29, brought up to date on 2026-12-31) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -9,8 +9,8 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="pdy-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, looks into sources and explains the concept of psychodynamics (<em>rikidō</em>, 力動).</p>
 <p>Question: what are psychodynamics, and what comes into view when the mind is seen in terms of them?</p>
-<p>Answer for now: psychodynamics are the movement within the mind as a number of forces struggle with one another.</p>
-<p>Outline: the page starts from a provisional definition, looks at how psychodynamics have been described until now, divides them by three questions, and sets out in a table which page each factor leads to. It then goes on to how the term differs from similar words and how it is used within this site.</p>
+<p>Answer for now: psychodynamics are the movement within the mind or between people as a number of forces struggle with one another.</p>
+<p>Outline: the page starts from a provisional definition, looks at how psychodynamics have been described until now, divides them by five questions, and sets out in a table which page each factor leads to. It then goes on to how the term differs from similar words and how it is used within this site.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -20,7 +20,7 @@ date: 2026-12-29
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The wish to say it has not necessarily gone. A force trying to say it and a force trying to stop it may be at work at the same time. When the mind is seen in this way, as a struggle among a number of forces, that movement is called psychodynamics (<a href="#pdy-definition">provisional definition</a>).</p>
 <p>Seen in terms of psychodynamics, one does not stop at the label "a person who goes silent", but can ask what is pushing and what is holding back. Forces cannot be seen with the eye, so what comes into view is conjecture (<a href="#pdy-limits">cautions when reading</a>).</p>
-<p>Psychodynamics can be divided by three questions: what struggles with what, where the struggle takes place, and what is looked at in each force. Factors such as wishes, anxiety and defenses can be looked at in detail on their own pages (<a href="#pdy-kinds">what psychodynamics can be divided by</a>).</p>
+<p>Psychodynamics can be divided by five questions. What struggles with what, and where? What kind of force is each one? How does its direction change? Which way do things shift after the struggle (<a href="#pdy-kinds">what psychodynamics can be divided by</a>)? Factors such as wishes, anxiety and defenses can be looked at in detail on their own pages (<a href="#pdy-factors">the factors and their pages</a>).</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
@@ -29,7 +29,7 @@ date: 2026-12-29
 
 | Item | Content |
 |---|---|
-| Definition on this page | Psychodynamics are the movement within the mind as a number of forces struggle with one another. |
+| Definition on this page | Psychodynamics are the movement within the mind or between people as a number of forces struggle with one another. |
 | This page's viewpoint | Before putting a name to what can be seen on the surface, looking at what forces there are and which way they push |
 | Conditions where it works | 🚧 Under construction |
 
@@ -43,7 +43,7 @@ date: 2026-12-29
 
 <a id="pdy-definition"></a>This page provisionally defines psychodynamics as follows.
 
-**Psychodynamics are the movement within the mind as a number of forces struggle with one another.**
+**Psychodynamics are the movement within the mind or between people as a number of forces struggle with one another.**
 
 For example, suppose that in a meeting you are asked, "What happened with that matter?", and you are stuck for words.
 
@@ -81,7 +81,7 @@ What these have in common is that they see what appears on the surface as the re
 
 <details id="pdy-checked" data-peek hidden><summary>How far this was checked</summary>
 
-- For Freud, Lewin and Anna Freud, the relevant pages were read in English translations or English-language books that are publicly available.
+- For Freud, Lewin, Anna Freud, Klein and Horney, the relevant pages were read in publicly available English translations or English-language books and papers.
 - Vaillant, and Di Giuseppe and Perry, were read in the text of publicly available papers. These two papers write mainly about defenses rather than about psychodynamics themselves.
 - For Malan's books, the OPD-2 manual, and Bion's book on groups, no freely readable text was found. They were read instead through research papers that use them.
 - The column "What struggles with what" was summed up briefly by Claude on the basis of the texts.
@@ -161,19 +161,104 @@ There are seven themes: individuation versus dependency, submission versus contr
 
 <!--OPEN-->
 
-<a id="pdy-kinds"></a>The theories in the previous chapter look at the same thing from different places. The differences are easier to see when they are divided by three questions. The kinds are taken from the theories; dividing them by three questions is Claude's arrangement.
+<a id="pdy-kinds"></a>The theories in the previous chapter look at the same thing from different places. The differences are easier to see when they are divided by five questions. The kinds are taken from the theories; dividing them by five questions is Claude's arrangement.
 
-<div class="tablefit cols-3">
+<div class="tablefit cols-2">
 
-| Question that divides | Kinds that appear in the theories | Main theories |
-|---|---|---|
-| What struggles with what? | Feelings, and the anxiety and defenses that block them.<br>The ego, and the outside world, the drives, and severity toward oneself.<br>Opposing wishes with each other.<br>Sudden change, and the work of keeping balance | Malan, Freud, Anna Freud, OPD-2, Vaillant |
-| Where does the struggle take place? | Within one person's mind.<br>Between people.<br>Within a group or an organization | Many of the theories; Malan's triangle of person; Lewin and systems psychodynamics |
-| What is looked at in each force? | Direction, strength, point of application.<br>Whether it drives or restrains | Lewin; Freud (strength) |
+| Question that divides | Kinds that appear in the theories |
+|---|---|
+| 1. What struggles with what? | Opposing wishes with each other.<br>The ego with the outside world, the drives, and severity toward oneself.<br>Feelings with the anxiety and defenses that block them.<br>Sudden change with the work of keeping balance |
+| 2. Where does the struggle take place? | Within one person's mind.<br>Between people.<br>Within a group or an organization |
+| 3. [What kind of force is each one?](#pdy-force) | Where it comes from. What it does. Which way it points. How strong it is |
+| 4. [How does the direction of a force change?](#pdy-turn) | From the other person to oneself. From doing to having it done. From inside to outside. Out of consciousness. Back to an earlier stage, and so on |
+| 5. [Which way do things shift after the struggle?](#pdy-move) | Forward. Back. To and fro. Staying in balance. Changing places |
 
 </div>
 
-The three can be applied to the same situation, one on top of another. The table is not for settling on a single kind. A struggle that began between people may also go on within one person's mind.
+The kinds for questions 1 and 2 are taken from the theories in the table of the previous chapter. Questions 3 to 5 are looked at one by one below.
+
+The five can be applied to the same situation, one on top of another. The table is not for settling on a single kind. A struggle that began between people may also go on within one person's mind.
+
+### What kind of force is each one?
+
+<a id="pdy-force"></a>Two "forces that hold back" may call for different kinds of help: being afraid of how a manager will look at you, and blaming yourself. The theories have divided forces in four respects.
+
+<div class="tablefit cols-3">
+
+| What is looked at in a force | Kinds | Who wrote it |
+|---|---|---|
+| Where it comes from | Drives and wishes within oneself.<br>The outside world.<br>The side that watches and blames oneself | Freud (1923, pp. 82–83), Anna Freud (pp. 58–63) |
+| What it does | Drives forward.<br>Restrains | Lewin (1935, p. 81) |
+| Which way it points | Toward what attracts; away from what repels.<br>Toward people; against people; away from people | Lewin (1935, p. 81), Horney (1945, pp. 42–43) |
+| How strong it is | Seen as a quantity. The same force leads to different results depending on its strength | Freud (1915, pp. 65–66; 1920, pp. 325–326) |
+
+</div>
+
+A restraining force does not produce movement by itself. It only opposes driving forces (Lewin 1947, p. 28). Even where nothing seems to be happening, a restraining force comes into view because there is a force that drives.
+
+Horney's three directions describe how a child relates to people in unsettling surroundings. She writes that all three are always present in one person, and that one of them tends to stand out (p. 43).
+
+In the scene of falling silent in the meeting, "wanting to answer honestly" is a driving force that comes from within and points toward people. "Not wanting to be blamed" can be read as coming from outside, or as coming from the side that blames oneself.
+
+<details><summary>More — four terms for describing a drive (Freud)</summary>
+
+In his 1915 paper "Instincts and their Vicissitudes", Freud describes a drive with four terms (pp. 65–66 of the English translation).
+
+- **Impetus**: the amount of force that sets things in motion
+- **Aim**: satisfaction. There can be several ways of reaching it
+- **Object**: the person or thing through which satisfaction is reached. The most variable of the four
+- **Source**: the place in the body where the drive arises
+
+The object can change any number of times. When a drive is attached so closely to one object that it no longer moves, he calls this fixation.
+
+</details>
+
+### How does the direction of a force change?
+
+<a id="pdy-turn"></a>A force that has been stopped does not necessarily disappear. It may change direction and go on in another form. Lined up by what changes, the ways are as follows.
+
+<div class="tablefit cols-3">
+
+| What changes | How it changes | Where it is written |
+|---|---|---|
+| The one it is directed at | What was directed at another turns toward oneself | Freud (1915, p. 70) |
+| Doing it or having it done | From the one who looks to the one who is looked at | Freud (1915, pp. 69–70) |
+| The content of the feeling | Love changes into hate | Freud (1915, p. 70) |
+| Inside or outside | What is pleasant is taken in, and what is painful is thrust outside | Freud (1915, p. 78) |
+| Whether one can be aware of it | It is rejected from consciousness and kept away (repression) | Freud (1915, p. 86) |
+| The aim | It turns to activities far from the original way of being satisfied (sublimation) | Freud (1915, p. 69) |
+| The stage of growth | What had moved ahead goes back to an earlier stage (regression) | Freud (1920, pp. 295–296) |
+
+</div>
+
+Freud writes that such changes in the drives can also be regarded as modes of defense against them (1915, p. 69). Taking this up, Anna Freud listed ten methods of defense: regression, repression, reaction-formation, isolation, undoing, projection, introjection, turning against the self, reversal, and sublimation (or displacement of aims) (p. 47).
+
+The ways in which a force changes direction are thus also kinds of defense. The present way of dividing them is in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese).
+
+For example, suppose someone was angry with a manager, could not say so, and later blames themselves. The one the anger is directed at may have changed from the manager to oneself.
+
+### Which way do things shift after the struggle?
+
+<a id="pdy-move"></a>A struggle does not always stay in the same place. The following, taken from the theories, shows which way things shift and what makes them do so.
+
+<div class="tablefit cols-3">
+
+| Direction of the shift | What makes it happen | Where it is written |
+|---|---|---|
+| Into defense | The ego takes a demand from within as dangerous and gives a small signal of unpleasure | Freud (1926, p. 22) |
+| Back to an earlier stage | One meets great difficulty outside. The more that was left at earlier stages (fixation), the easier it is to go back | Freud (1920, pp. 295–296) |
+| Forward, toward bringing things together | Good experiences build up, anxiety eases, and trust in people grows. Hatred is softened by love | Klein (1940, p. 320) |
+| To and fro | Each step toward uniting the good and the bad other is followed by a renewed splitting | Klein (1935, p. 308) |
+| Staying in balance | Forces in opposite directions become equally strong | Lewin (1947, p. 16) |
+| Changing places | Falling in love or a crushing experience brings a hidden direction to the surface | Horney (1945, p. 44) |
+
+</div>
+
+Going back is not described only as failure. Klein writes that, in young children, swinging between low feelings and feelings of being able to do anything is an essential part of normal development (p. 316).
+
+There are two ways of shifting to the same place: adding to the driving forces, and reducing the restraining ones. Lewin held that, even when the place reached is the same, tension is relatively high in the first case and relatively low in the second (1947, p. 26). He was writing about the pace of work in a factory; applying it to the mind is this page's reading.
+
+What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages.html)" (in Japanese).
 
 ### What are the factors, and which page does each lead to?
 
@@ -183,13 +268,12 @@ The three can be applied to the same situation, one on top of another. The table
 
 | Factor | In the scene of the meeting | Page with more detail |
 |---|---|---|
-| Wishes and emotions | Wanting to answer honestly. Wanting to get help soon | [Emotion](emotion.html) (in Japanese) |
+| What moves one toward something (wishes and emotions) | Wanting to answer honestly. Wanting to get help soon | [Emotion](emotion.html) (in Japanese) |
 | Anxiety | If the delay becomes known, I may be blamed | [Anxiety](anxiety.html) (in Japanese) |
 | Defenses | Falling silent. Changing the subject | [Psychological defense mechanisms](defense-mechanisms.html) (in Japanese) |
 | How they face each other | Wanting to say it, yet unable to | [Conflict](conflict-en.html) |
 | The side one is not aware of | Not knowing oneself why one fell silent | [The unconscious](unconscious-en.html) |
-| Where it takes place | Within oneself. Between oneself and the one who asked. In the meeting as a whole | — |
-| Direction, strength and point of application of the forces | Which is stronger, the side that would say it or the side that stops it, and by how much | — |
+| Going back to an earlier stage | Shrinking like a child who has been scolded | [The stages of ego development](developmental-stages.html) (in Japanese) |
 
 </div>
 
@@ -287,21 +371,42 @@ Applying it is on hold. The place where forces collide looks similar to the edge
 
 </div>
 
-### Where do the three dynamics fall in the classification?
+### Which forces are said to move the mind, and which way?
 
-<a id="pdy-three"></a>The first of these pages lines up three dynamics. Applied to "[What can psychodynamics be divided by?](#pdy-kinds)" above, they can be read as follows. The two columns on the left are taken from "People Side of Current State Analysis". The right-hand column is Claude's reading.
+<a id="pdy-three"></a>In "People Side of Current State Analysis", the things that move the mind appear across several chapters. They are gathered here along the questions of "[What can psychodynamics be divided by?](#pdy-kinds)" above. The contents are readings of this site, not factors that appear in the theories in the earlier chapters. Claude decided which question each is applied to.
 
 <div class="tablefit cols-3">
 
-| Three dynamics | Factors used | Applied to the classification from the theories |
+| What acts as a force | From where, and which way | What moves, and how |
 |---|---|---|
-| The grip of protecting | Fear, pressure, tolerance, support, grip | Close to the struggle between anxiety and defenses. Tolerance and support are on the side that holds the struggle |
-| The means of protecting | Evil and weakness, defense and control, self and other | Looks at the direction of protecting. "Self and other" is close to the direction of a force |
-| The two signals | The survival signal, the trust signal | Resembles opposing wishes with each other, but both work at the same time |
+| Pressure | From outside, onto the mind | Beyond tolerance, one leans toward protecting. When it subsides, one can hold it |
+| Fear (the hole one wants to protect) | Within oneself | Decides what is being protected. Does not move much in a short time |
+| Grip | From within oneself, toward protecting | When it tightens, one is in the state of protecting. When it loosens, one can respond differently from before |
+| Tolerance | Within oneself, taking the load | When it falls, one is easily shaken. When it returns, one holds out |
+| Support | From outside, to tolerance | When it is used, it becomes easier to hold things |
+| Defense | Toward oneself or the other | Gets one through the moment. May later build up or leak out |
+| Control | Toward oneself or the other | Finishes the processing on the spot, without storing it up or pushing it onto others |
+| Fixation | Toward an earlier stage | How strong it is forms one part of tolerance |
+| Transference | Toward the other | An emotional energy like being in love enters into defense |
+| Emotions flowing in from the other | From the other, to oneself | They well up when one blends in. One returns and separates them from one's own |
+| The survival signal and the trust signal | From inside the body | The two work at the same time and are mistaken for each other |
+| What draws one in | One is drawn toward something outside | Before one notices, it has already become so |
 
 </div>
 
-Differences in the weak place one wants to protect can be seen in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)". Both are readings of this site, not factors that appear in the theories in the earlier chapters.
+Pressure, tolerance, support and fixation, emotions flowing in from the other, and most of the rest are in the chapters of "[People Side of Current State Analysis](psyche-asis-en.html)". Only what draws one in was added from "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)"; it is looked at in "[What Is Falling?](falling.html)" (in Japanese), the differences in the hole one wants to protect in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)".
+
+The chapter on looking at the dynamics lines up three dynamics, according to which of these are used as factors. The two columns on the left are taken from that chapter. The right-hand column is Claude's reading.
+
+<div class="tablefit cols-3">
+
+| Three dynamics | Factors used | Which of the five questions it looks at |
+|---|---|---|
+| The grip of protecting | Fear, pressure, tolerance, support, grip | Question 5, which way things shift. As the grip tightens or loosens, the state shifts |
+| The means of protecting | Evil and weakness, defense and control, self and other | Question 4, how the direction changes: toward oneself, or toward the other |
+| The two signals | The survival signal, the trust signal | Question 1, what with what. The two do not always oppose each other; they work at the same time |
+
+</div>
 
 ### Where do they come from?
 
@@ -310,6 +415,8 @@ The means of protecting are looked at with three axes: evil and weakness, defens
 ### The first model
 
 <a id="pdy-model"></a>The next page is the first model on this site that puts psychodynamics into a form with values and paths. It does not cover every way of looking at psychodynamics.
+
+In this model the paths have names: shaken, protecting, holding, changing and returning. They resemble the directions in "[Which way do things shift after the struggle?](#pdy-move)" above, but the way the paths are set is this site's own.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="state-loop-en.html">
@@ -329,20 +436,26 @@ The means of protecting are looked at with three axes: evil and weakness, defens
 
 - How many forces is it best to tell apart when looking at the mind?
 - When the struggle goes on and yet the person feels nothing, what can serve as a clue?
-- The definition on this page says "within the mind". May it be widened to struggles between people and within groups?
+- How far can struggles between people and struggles within one person's mind be written in the same language of forces?
+- Where can a change in the direction of a force be told apart from a shift in the state of the mind?
 
 ## How this page was made
 
-This page was written by Claude at pjdhiro's request (2026-12-28). The definition is matched to the explanation in the chapter on looking at the dynamics in "People Side of Current State Analysis". The example of the meeting and the differences from similar words are Claude's proposals. The three questions that divide psychodynamics and the table of factors were added on 2026-12-30.
+This page was written by Claude at pjdhiro's request (2026-12-28). The definition started from the explanation in the chapter on looking at the dynamics in "People Side of Current State Analysis". The example of the meeting and the differences from similar words are Claude's proposals. The questions that divide psychodynamics and the table of factors were added on 2026-12-30; on the following day the kinds of force, the ways their direction changes and the directions of the shift were added, making five questions. The definition was also widened to include what happens between people.
 
 ## Sources
 
-- Freud, S. (1920). [*A General Introduction to Psychoanalysis*](https://archive.org/details/generalintroduct00freuiala) (authorized translation, with a preface by G. Stanley Hall). New York: Boni and Liveright. (Checked in the text of the English translation. pp.48, 57, 114, 253, 325–326)
+- Freud, S. (1920). [*A General Introduction to Psychoanalysis*](https://archive.org/details/generalintroduct00freuiala) (authorized translation, with a preface by G. Stanley Hall). New York: Boni and Liveright. (Checked in the text of the English translation. pp.48, 57, 114, 253, 295–296, 325–326)
 - Freud, S. (1915). The Unconscious. English translation supervised by Riviere (1925), [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press. (Checked in the text of the English translation. p.114)
 - Freud, S. (1923). *Das Ich und das Es*; English translation by Riviere (1927), [*The Ego and the Id*](https://archive.org/details/freud-1927-id). London: Hogarth Press. (Checked in the text of the English translation. pp.82–83)
+- Freud, S. (1915). Instincts and their Vicissitudes; Repression. English translation supervised by Riviere (1925), [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press. (Checked in the text of the English translation. pp. 65–66, 69–70, 78; p. 86, respectively)
+- Freud, S. (1926). *Hemmung, Symptom und Angst*; English translation by A. Strachey (1936), [*Inhibitions, Symptoms and Anxiety*](https://archive.org/details/in.ernet.dli.2015.218590). London: Hogarth Press. (Checked in the text of the English translation. p. 22)
+- Klein, M. (1935). A Contribution to the Psychogenesis of Manic-Depressive States; (1940). Mourning and its Relation to Manic-Depressive States. Both reprinted in *Contributions to Psycho-Analysis 1921–1945*. London: Hogarth Press (1948). (Checked in the text of the reprint. p. 308; pp. 316, 320)
+- Horney, K. (1945). [*Our Inner Conflicts: A Constructive Theory of Neurosis*](https://openlibrary.org/works/OL16045338W). New York: W. W. Norton. (Checked in the text of a publicly available copy. pp. 42–44)
+- Lewin, K. (1947). [Frontiers in Group Dynamics](https://doi.org/10.1177/001872674700100103). *Human Relations*, 1(1), 5–41. (Checked in the text. pp. 16, 26, 28)
 - Lewin, K. (1935). [*A Dynamic Theory of Personality: Selected Papers*](https://archive.org/details/in.ernet.dli.2015.205983). Trans. Adams & Zener. New York: McGraw-Hill. (Checked in the text of the English translation. p.81)
 - Lewin, K. (1948). [*Resolving Social Conflicts*](https://archive.org/details/in.ernet.dli.2015.197012). New York: Harper. (Checked in the text of the chapter "The Solution of a Chronic Conflict in Industry". p.138)
-- Freud, A. (1936). *Das Ich und die Abwehrmechanismen*; English translation by Baines (1937), [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego). (Checked in the text of the English translation. pp.45, 73–74)
+- Freud, A. (1936). *Das Ich und die Abwehrmechanismen*; English translation by Baines (1937), [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego). (Checked in the text of the English translation. pp.45, 47, 58–63, 73–74)
 - Vaillant, G. E. (2011). [Involuntary coping mechanisms: a psychodynamic perspective](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant). *Dialogues in Clinical Neuroscience*, 13(3), 366–370. (Checked in the text at [PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/))
 - Di Giuseppe, M., & Perry, J. C. (2021). [The Hierarchy of Defense Mechanisms](https://doi.org/10.3389/fpsyg.2021.718440). *Frontiers in Psychology*, 12, 718440. (Checked in the text. pp.2, 4)
 - Johansson, R., Björklund, M., Hornborg, C., et al. (2013). [Affect-focused psychodynamic psychotherapy for depression and anxiety through the Internet](https://doi.org/10.7717/peerj.102). *PeerJ*, 1, e102. (Checked in the text at [PMC3709106](https://pmc.ncbi.nlm.nih.gov/articles/PMC3709106/). Introduction and Figure 2. Malan's triangles are as summed up in this paper)
