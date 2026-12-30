@@ -326,6 +326,7 @@ page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェク
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
 page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目次（行き先だけなので区分に当てない）
 page	leadership-names	-	reader/leadership-names.html	リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
+page	falling-names	-	reader/falling-names.html	Falling を、「〇〇な Falling」に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	naive-tdd	-	reader/naive-tdd.html	「素朴なテスト駆動開発」のやり方（やり方・工事中。区分は中身が決まってから当てる）
 page	project-pattern-state	-	reader/project-pattern-state.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が入ってから当てる）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
