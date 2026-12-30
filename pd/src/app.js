@@ -6,6 +6,7 @@ import { loadRandomShader } from './bootstrap/shaders.js';
 import { KNOWLEDGE_ENTRIES, MENU_ITEMS, SHADER_PATHS, TRANSLATIONS } from './content/site-data.mjs';
 import { getSearchParams } from './lib/query-state.js';
 import { bindFigureReadings } from './ui/figure-reading.js';
+import { keepHashLanding } from './ui/hash-landing.js';
 import { createHomeToc } from './ui/home-toc.js';
 import { bindHomeWords } from './ui/home-words-entry.js';
 import { createHeroGallery } from './ui/hero-gallery.js';
@@ -21,6 +22,7 @@ import { createSiteFind } from './ui/site-find.js';
 // 背景の読み込み中にも、スクロールに合わせてスライダーを止める。
 bindHomeScroll(createHeroGallery(document.querySelector('[data-hero-gallery]')));
 runHeroIntro();
+keepHashLanding();
 
 try {
     await loadRandomShader(SHADER_PATHS, import.meta.url);

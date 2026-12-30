@@ -315,7 +315,7 @@ pjdhiro 指示（2026-07-14、energy-flow READER の対話で確立）:
 | 草稿バナー | cs `.draft-banner` | 同名クラス。左ボーダーは `--gold` |
 | 章アコーディオン | garage `details.sec`（見出しタップで開閉・＋/−） | build script `fold_sections()` が h2 章を自動で畳む。id は h2 のものを details に移す（既存アンカー互換） |
 | 本文中の畳みカード | garage `details.acc` | MD の `<details>` に build が `.acc` を付与 |
-| 目次 | garage TOC（PC=**右**常設サイドバー〔本文の右に 242px 空くとき〕 / モバイル=右下「☰ 目次」＋右ドロワー・スクロール連動ハイライト・主/サブタイトル分解） | `src/reader-flow.js` がクライアント側で生成。目次タップで章を開いてスクロール。形は `src/styles/toc.css` 一か所で、HOME（`src/ui/home-toc.js`）と全部の読み物が共用する |
+| 目次 | garage TOC（PC=**右**常設サイドバー〔本文の右に 242px 空くとき〕 / モバイル=右下「☰ 目次」＋右ドロワー・スクロール連動ハイライト・主/サブタイトル分解） | `src/reader-flow.js` がクライアント側で生成。目次タップで章を開いてスクロール。形は `src/styles/toc.css` 一か所で、HOME（`src/ui/home-toc.js`）と全部の読み物が共用する。章へのリンク（`#…`）で開いたときは、読者が動かすまで `src/ui/hash-landing.js` が章に着け直す（棚を畳むと上の高さが変わるため・2026-12-31） |
 
 目次の置き場（pjdhiro 2026-11-26・付箋 i202611261132104un「目次を右に配置したい」「うまく配置できたらデザインシステムを変更し、同じデザインを採用しているページに反映したい」）:
 
