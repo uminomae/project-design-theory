@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
 - クラス：「ジュリア集合」
-- 性質（属性）：「何の集まりか」「z² + c のとき」「一歩の形（z² + c）」「ひとつながりか粉かを決めるもの」「形が重なる相手」
+- 性質（属性）：「集まる点」「z² + c のとき」「一歩の形（z² + c）」「ひとつながりか粉かを決めるもの」「形が重なる相手」
 - つながり（関連）：「創造の現状分析フレームワーク」「起業家の漸化式」
 - 制約：「写しを、合同な形と読まない（ゆがんだ写し）」「どんな式の地図にも現れる、と読まない（族と円板の条件がある）」「数学の外の話に重ねるたとえを、数学の主張と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>ジュリア集合のクラス図</b> <a class="info-i" href="#fig-julia-set-definition-props" aria-label="ジュリア集合のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-julia-set-definition" data-zoom data-zoom-title="ジュリア集合のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 880" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ジュリア集合」の Class（何の集まりか・z² + c のとき・一歩の形・ひとつながりか粉かを決めるもの）があります。創造の現状分析フレームワーク・起業家の漸化式とのつながりの線と、読み違えを止める制約の注があります。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 880" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ジュリア集合」のクラスがあります。性質は、「集まる点」（くり返したとき、まわりのふるまいが荒れる点）、「z² + c のとき」（くり返しても遠くへ行かない点の集まりの縁）、「一歩の形（z² + c）」（二つの点を一つへ送る、二対一の折り返し）、「ひとつながりか粉かを決めるもの」（臨界点（二つが一つに重なる点）の行方）、「形が重なる相手」（起業家の漸化式・創造の現状分析フレームワーク）です。つながりの線が、「創造の現状分析フレームワーク」（五つの語に当てはめるたとえ）、「起業家の漸化式」（起業家の歩みを、式のくり返しに当てて読む）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「写しを、合同な形と読まない（ゆがんだ写し）」「どんな式の地図にも現れる、と読まない（族と円板の条件がある）」「数学の外の話に重ねるたとえを、数学の主張と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="880" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="550" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ジュリア集合</text>
@@ -29,10 +29,10 @@
 <text x="558.0" y="612" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="624" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="648" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
-<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「何の集まりか」の章へ"><title>性質「何の集まりか」の章へ</title>
+<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「集まる点」の章へ"><title>性質「集まる点」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 何の集まりか = くり返したとき、</text>
-<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">まわりのふるまいが荒れる点</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 集まる点 = くり返したとき、まわりのふるまい</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">が荒れる点</text>
 </a>
 <a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「z² + c のとき」の章へ"><title>性質「z² + c のとき」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>

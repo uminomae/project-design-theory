@@ -80,6 +80,7 @@ page	developmental-stages-en	-	reader/developmental-stages-en.html	英語版
 page	draper-intellectual-development-ja	03040 01030 01080	translations/draper-intellectual-development-ja.html	対訳
 page	emerging-abilities	09010 07030	reader/emerging-abilities.html	公的な能力の枠組み
 page	empathy	10010 10030 80030 01010	reader/empathy.html	共感
+page	empathy-names	-	reader/empathy-names.html	共感を、「溶け込んで、抱持する共感」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
 page	euler-formula	12010	reader/euler-formula.html	複素数
 page	euler-unfolded	12010 11020 01020	reader/euler-unfolded.html	ステレオ投影
 page	euler-unfolded-en	-	reader/euler-unfolded-en.html	英語版
@@ -281,7 +282,9 @@ page	quantum-field-theory	16010	reader/quantum-field-theory.html	場をもとに
 page	quantum-field-theory-en	-	reader/quantum-field-theory-en.html	英語版
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）
 page	negative-capability-en	-	reader/negative-capability-en.html	英語版
-page	holding	-	reader/holding.html	違和感を問いとして抱え保つこと（抱持）を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	holding	-	reader/holding.html	抱持（いだき持つこと）という語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	holding-names	-	reader/holding-names.html	抱持を、「〇〇の抱持」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
+page	holding-guide	-	reader/holding-guide.html	抱持の目次（行き先だけなので区分に当てない）
 page	three-axes	-	reader/three-axes.html	互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	three-axes-en	-	reader/three-axes-en.html	英語版
 page	insight	-	reader/insight.html	洞察という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）

@@ -107,6 +107,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "ai-ojt.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "0a696fea8f4061d78b3c689df15dc19f9ba86750",
+        "version": "1.058",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "ai-society.html": [
       {
         "kind": "ai",
@@ -2520,15 +2529,6 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
-    "project-word-misreadings-en.html": [
-      {
-        "kind": "ai",
-        "date": "2026-12-29",
-        "commit": "eaa6c267240944d65087a85e47eae7abf892c96a",
-        "version": "eaa6c2672",
-        "model": "ChatGPT (GPT-6.2 Sol)"
-      }
-    ],
     "project-tdd.html": [
       {
         "kind": "ai",
@@ -2550,6 +2550,15 @@
         "commit": "4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74",
         "version": "1.012",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "project-word-misreadings-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-29",
+        "commit": "eaa6c267240944d65087a85e47eae7abf892c96a",
+        "version": "eaa6c2672",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "project-word-misreadings.html": [
@@ -3388,15 +3397,6 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
-    "theory-frame-en.html": [
-      {
-        "kind": "ai",
-        "date": "2026-12-30",
-        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
-        "version": "2db8a01f6",
-        "model": "ChatGPT (GPT-6.2 Sol)"
-      }
-    ],
     "test-driven-development.html": [
       {
         "kind": "ai",
@@ -3418,6 +3418,15 @@
         "commit": "4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74",
         "version": "1.009",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "theory-frame-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-30",
+        "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
+        "version": "2db8a01f6",
+        "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
     "thinking-dispositions.html": [

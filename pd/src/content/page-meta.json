@@ -339,6 +339,9 @@
   "reader/empathy-interpersonal.html": [
    "interface"
   ],
+  "reader/empathy-names.html": [
+   "interface"
+  ],
   "reader/empathy.html": [
    "class"
   ],
@@ -407,6 +410,9 @@
   ],
   "reader/heart-sutra.html": [
    "class"
+  ],
+  "reader/holding-names.html": [
+   "interface"
   ],
   "reader/holding.html": [
    "class"

@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「代数学の基本定理」
-- 性質（属性）：「言うこと」「平面で足りる」「数え方」「zⁿ = 1 の答え」
+- 性質（属性）：「言うこと」「要る数の範囲」「数え方」「zⁿ = 1 の答え」
 - つながり（関連）：「回転の掛け算」「代数学の基本定理の当てはめ」「オイラーの式」
 - 制約：「答えの求め方を言うと読まない」
 - 言い方の組：該当無し（言うことが一つに決まった定理で、論者によって定義が分かれる語ではない）
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>代数学の基本定理のクラス図</b> <a class="info-i" href="#fig-fundamental-theorem-of-algebra-definition-props" aria-label="代数学の基本定理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-fundamental-theorem-of-algebra-definition" data-zoom data-zoom-title="代数学の基本定理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 876" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「代数学の基本定理」のクラスがあります。性質は、「言うこと」（n 次方程式は n 個の答え）、「平面で足りる」（外の数は要らない）、「数え方」（重なった答えも数える）、「zⁿ = 1 の答え」（円を n 等分する n 個の点。オイラーの式で書ける）です。言い方の組は該当無しで、注釈にわけを書いています（言うことが一つに決まった定理で、論者によって定義が分かれる語ではない）。つながりの線が、「回転の掛け算」（i を掛けると 90 度回ることを、数直線から一歩ずつ説明する）、「代数学の基本定理の当てはめ」（登場人物を、人の意識やプロジェクトの駆動源に仮に当てて考える）、「オイラーの式」（円の上を同じ角度ずつ回る点を、指数の形で書く式）へ伸びます。実例は「x² + 1 = 0」「x² − 2x + 1 = 0」「x³ − 1 = 0」です。読み違えを止める一つの制約の注があります：「答えの求め方を言うと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 876" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「代数学の基本定理」のクラスがあります。性質は、「言うこと」（n 次方程式は n 個の答え）、「要る数の範囲」（平面で足り、外の数は要らない）、「数え方」（重なった答えも数える）、「zⁿ = 1 の答え」（円を n 等分する n 個の点。オイラーの式で書ける）です。言い方の組は該当無しで、注釈にわけを書いています（言うことが一つに決まった定理で、論者によって定義が分かれる語ではない）。つながりの線が、「回転の掛け算」（i を掛けると 90 度回ることを、数直線から一歩ずつ説明する）、「代数学の基本定理の当てはめ」（登場人物を、人の意識やプロジェクトの駆動源に仮に当てて考える）、「オイラーの式」（円の上を同じ角度ずつ回る点を、指数の形で書く式）へ伸びます。実例は「x² + 1 = 0」「x² − 2x + 1 = 0」「x³ − 1 = 0」です。読み違えを止める一つの制約の注があります：「答えの求め方を言うと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="876" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="398" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">代数学の基本定理</text>
@@ -34,9 +34,9 @@
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 言うこと = n 次方程式は n 個の答え</text>
 </a>
-<a class="uml-link" href="#代数学の基本定理を一旦どう定義するか" aria-label="性質「平面で足りる」の章へ"><title>性質「平面で足りる」の章へ</title>
+<a class="uml-link" href="#代数学の基本定理を一旦どう定義するか" aria-label="性質「要る数の範囲」の章へ"><title>性質「要る数の範囲」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 平面で足りる = 外の数は要らない</text>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 要る数の範囲 = 平面で足り、外の数は要らない</text>
 </a>
 <a class="uml-link" href="#答えの数は次数と同じ" aria-label="性質「数え方」の章へ"><title>性質「数え方」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
