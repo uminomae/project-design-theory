@@ -69,6 +69,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/joushiki/good-intentions.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/joushiki/shelf-joushiki.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/joushiki/think-and-decide.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/joushiki/who-moves-first.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
@@ -1190,7 +1210,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/ldd-input.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1350,7 +1370,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/method-design.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

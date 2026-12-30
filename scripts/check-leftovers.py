@@ -17,9 +17,9 @@ import re
 import subprocess
 import sys
 
-PAGES = ["pd/reader/*.html", "pd/ai-collab/*.html", "pd/index.html"]
+PAGES = ["pd/reader/*.html", "pd/ai-collab/*.html", "pd/joushiki/*.html", "pd/index.html"]
 # 前の言い方を探す所：サイトに出るものと、その正本・ひな形。調べの記録と、週に作り直す wiki は見ない
-WHERE = ["pd/index.html", "pd/reader", "pd/ai-collab", "pd/translations", "pd/content", "pd/src/content",
+WHERE = ["pd/index.html", "pd/reader", "pd/ai-collab", "pd/joushiki", "pd/translations", "pd/content", "pd/src/content",
          "pd/llms.txt", "pd/llms-full.txt", "pd/knowledge/research/**/READER-*.md", "pd/knowledge/research/**/*.html",
          "pd/knowledge/research/**/*.json", "cs/index.html", "as/index.html", "ks/index.html", "cs/src", "as/src",
          "ks/src", "README.md", "docs/site-intros.md",

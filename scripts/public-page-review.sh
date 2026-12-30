@@ -24,7 +24,7 @@ stamp="$gitdir/PUBLIC_PAGE_REVIEWED"
 public_files() {
   git diff --cached --name-only --diff-filter=ACMRD -z \
     | tr '\0' '\n' \
-    | grep -E '^(pd/(index\.html|404\.html|src/|content/|assets/|reader/|ai-collab/|translations/|wiki/|robots\.txt|llms\.txt|llms-full\.txt|sitemap\.xml)|pd/knowledge/research/[^/]+/READER-[^/]*\.md$|as/|ks/|cs/|blog/)' \
+    | grep -E '^(pd/(index\.html|404\.html|src/|content/|assets/|reader/|ai-collab/|joushiki/|translations/|wiki/|robots\.txt|llms\.txt|llms-full\.txt|sitemap\.xml)|pd/knowledge/research/[^/]+/READER-[^/]*\.md$|as/|ks/|cs/|blog/)' \
     | grep -v -E '(^|/)(scripts|tests|node_modules)/|^pd/wiki/(log\.md|health/)|\.test\.[a-z]+$|(^|/)package(-lock)?\.json$'
 }
 
@@ -67,10 +67,10 @@ echo
 echo "## 見る所（docs/rules/page-review/ の、当たる見出しだけ）"
 echo "  always.md  §1 機械・§2 載せてはいけないもの：毎回"
 has() { printf '%s\n' "$files" | grep -q -E "$1"; }
-if has '^pd/(reader|ai-collab|translations)/|READER-.*\.md$|^pd/wiki/|\.md$|\.html$'; then echo "  content.md §3 中身：文を書いた・直したとき"; fi
+if has '^pd/(reader|ai-collab|joushiki|translations)/|READER-.*\.md$|^pd/wiki/|\.md$|\.html$'; then echo "  content.md §3 中身：文を書いた・直したとき"; fi
 if has '\.html$|\.md$|\.pdf$'; then echo "  links.md   §4 リンクと行き先"; fi
 if has '\.(html|css|js|mjs|glsl|frag|vert)$|/src/'; then echo "  screen.md  §5 画面（その worktree の確かめ用サーバーを PC とスマートフォンの幅で開く）"; fi
-if has '^pd/(index\.html|reader/|ai-collab/|translations/|llms|sitemap)|index\.html$'; then echo "  outside.md §6 ページの外側（meta・要約・noindex・日付・LLM に伝えることが入っているか）"; fi
+if has '^pd/(index\.html|reader/|ai-collab/|joushiki/|translations/|llms|sitemap)|index\.html$'; then echo "  outside.md §6 ページの外側（meta・要約・noindex・日付・LLM に伝えることが入っているか）"; fi
 echo
 # 直し残し（題・章題・中身を直したのに、LLM 向けの所やほかのページが前のまま）。知らせるだけで止めない
 left="$(python3 -I "$(dirname "$0")/check-leftovers.py")"
