@@ -1,0 +1,28 @@
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 受容の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>受容は、負けを認めることのように受け取られるのかもしれない</li><li>起きた悪いことは誰かのせいに見え、受け入れれば、つけこまれると感じられるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）</li></ul> | <ul class="cell-list"><li>受容は、波風を立てずに、決まったことに従うこととして受け取られるのかもしれない</li><li>嫌だと感じる気持ちは抑えられ、本人にも、もう受け容れたように感じられるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-2">11 抑えた気持ちに気づく課題</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-def">23 知性化・合理化・言い逃れ</a>（p.39）</li></ul> | <ul class="cell-list"><li>受容は、わけが分かって納得することとして受け取られるのかもしれない</li><li>理屈で説明がつくと、残っている悔しさには気づきにくいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-society">19 社会は統制でき、良くできる</a>（p.47）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 理想を果たせなかった罪悪感</a>（p.50）</li></ul> | <ul class="cell-list"><li>受容は、できることが残っているのに諦めることのように受け取られるのかもしれない</li><li>受け容れるとしても、次へ進むために早く済ませたいことになり、済まない自分を責めるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-5">8 共感し、受け容れる力が増す</a>（p.60）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | <ul class="cell-list"><li>受容は、いま感じていることを、裁かずにそのまま感じることとして受け取られるのかもしれない</li><li>どの人の感じ方も受け容れようとして、自分の嫌だという気持ちを言い出しにくくなることもあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-3">15 苦しい気持ちに耐えやすくなる</a>（p.68）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-4">19 ありのままの全部の受け容れは、まだ途中</a>（p.70）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）</li></ul> | <ul class="cell-list"><li>受容は、思いどおりにできないことがあると知ったうえで、良い面も困った面も引き受けることとして受け取られるのかもしれない</li><li>その分、受け容れられる自分になることが、また一つの目標になるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>「受け容れた」と言ったそばから、そう決めたがる自分の癖に気づくのかもしれない</li><li>受け容れたかどうかを決めずに、気持ちの行き来を見届けることのほうへ、関心が向くのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-2">3 自分も、変えようとせずに受け容れる</a>（pp.87–88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | 受容は、これからすることではなく、起きていることを、解いたり打ち消したりせずに見届けている、いまのありようとして受け取られるのかもしれない |
+
+</div>
+
+<details><summary>詳しく — 「受容」の受け取られ方の表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「受容」という語の受け取られ方を推測したものです。
+
+戦略家とユニティブの行は、受け容れることをじかに述べた記述も根拠にしています。戦略家の段階について、原典は、ありのままをすべて受け容れることは、まだこの段階の構えの一部ではない、と断っています（p.70）。ほかの行には、感情の扱い・守り方・規則との関わり方などの記述を使いました。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を受容に当てた Claude の推測です。原典にこの形の表はありません。
+
+段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。
+
+段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。
+
+</details>

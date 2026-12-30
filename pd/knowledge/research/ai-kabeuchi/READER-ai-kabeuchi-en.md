@@ -259,7 +259,13 @@ What follows is Claude's reading of this site's material: the conditions for thi
 
 <!--OPEN-->
 
-<a id="kb-ai"></a>This page can also be given to an AI to use. For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. What the AI should keep to when it does is drawn from the main text and listed in the fold below.
+<a id="kb-ai"></a>This page can also be given to an AI to use. <a class="info-i" href="#kb-ai-howto" aria-label="About having an AI read this page"></a>
+
+<details id="kb-ai-howto" data-peek hidden><summary>Having an AI read this page</summary>
+
+For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. What the AI should keep to when it does is drawn from the main text and listed in the fold below.
+
+</details>
 
 <details><summary>What the AI should keep to</summary>
 

@@ -17,6 +17,6 @@ The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (20
 
 The original source does not write about how the term "intrinsic motivation" is received at each stage.
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages?</a>”, in Japanese). The table is not for judging people, or the people who wrote the theories, either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people, or the people who wrote the theories, either.
 
 </details>

@@ -1,0 +1,28 @@
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 信号の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>（p.25）・<a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-tm-sp">8 行動の人</a>（pp.24–25）</li></ul> | <ul class="cell-list"><li>体の信号は、弱みとして相手に見られてはいけないものとして受け取られるのかもしれない</li><li>相手の出す信号のほうは、つけ入る隙として読むのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main">21 属せない・追い出される</a>（p.34）</li></ul> | <ul class="cell-list"><li>体の信号は、みなと同じようにできなくなる困りごととして受け取られるのかもしれない</li><li>つらさに気づいても、打ち消して周りに合わせるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>信号は、仕組みを正しく説明できる、体の働きとして受け取られるのかもしれない</li><li>数値に出ない不調は、気のせいにしやすいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>信号は、目標に向けて体を整えるための知らせとして受け取られるのかもしれない</li><li>締め切りが近いと、後回しにしやすいのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-body-1">12 体と心のつながり</a>（p.57）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 常識と理屈を信頼しにくい</a>（p.55）</li></ul> | 信号は、頭より先に体が知っている、大事な声として受け取られるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-body-1">17 感覚と感情に感じ入る</a>（p.69）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-lead-2">38 知ったうえで決める</a>（p.66）</li></ul> | <ul class="cell-list"><li>信号は、いま何が起きているかの手がかりとして受け取られるのかもしれない</li><li>そのまま従うのでも、抑え込むのでもなく、意味を確かめてから動くのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-body-1">11 体の状態も知の源</a>（p.81）・<a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li></ul> | <ul class="cell-list"><li>信号に意味を付けている自分のほうにも、目が向くのかもしれない</li><li>確かだと感じた読みも、問い直すのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）・<a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-oth-1">2 開いた境</a>（p.87）</li></ul> | 信号は、自分のものか外のものかを分ける前の、起きては移る動きとして受け取られるのかもしれない |
+
+</div>
+
+<details><summary>詳しく — 「信号」の受け取られ方の表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「信号」という語の受け取られ方を推測したものです。
+
+根拠には、感情の扱い・感情の見方・統制と不確かさなどの記述を使いました。原典が、信号という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を信号に当てた Claude の推測です。原典にこの形の表はありません。
+
+段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。
+
+段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。
+
+</details>

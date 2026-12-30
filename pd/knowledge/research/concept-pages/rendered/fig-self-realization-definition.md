@@ -17,9 +17,9 @@
 <p class="fig-title"><b>自己実現のクラス図</b> <a class="info-i" href="#fig-self-realization-definition-props" aria-label="自己実現のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-realization-definition" data-zoom data-zoom-title="自己実現のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己実現」のクラスがあります。性質は、「実現するもの」（いまある自己）、「始まり」（弱さも悪さも不安も受け容れる）、「現れ方」（守りを外した自己が現れる）です。メソッドは、「自己を実現する」（生き物が、自分の本性を現実にする（ゴールドスタイン））です。下位の組「言い方」に、「倫理学」「ゴールドスタイン」「ユング」「マズロー」が並びます。つながりの線が、「信頼」（自己受容を最初の位置に置く）、「自我の発達段階」（段階で語の読みが違って見える）、「心理的防衛機制」（ほどけていく守りの働き）、「不安」（不安と共にいられる）へ伸びます。区別の線が、「自尊感情」（自分を高く評価すること）へ伸びます。読み違えを止める三つの制約の注があります：「辞書の二つの意味の一方を、誤りと読まない」「良い面だけを受け容れることと読まない」「守りを責めて外すことと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「自己実現」のクラスがあります。性質は、「実現するもの」（いまある自己）、「始まり」（弱さも悪さも不安も受け容れる）、「現れ方」（守りを外した自己が現れる）です。メソッドは、「自己を実現する」（生き物が、自分の本性を現実にする（ゴールドスタイン））です。下位の組「言い方」に、「倫理学」「ゴールドスタイン」「ユング」「マズロー」が並びます。つながりの線が、「信頼」（自己受容を最初の位置に置く）、「自我の発達段階」（段階で語の読みが違って見える）、「心理的防衛機制」（ほどけていく守りの働き）、「不安」（不安と共にいられる）へ伸びます。区別の線が、「自尊感情」（自分を高く評価すること）へ伸びます。読み違えを止める三つの制約の注があります：「辞書の二つの意味の一方を、誤りと読まない」「良い面だけを受け容れることと読まない」「守りを責めて外すことと読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="740" fill="#ffffff"/>
-<rect x="641.4" y="110" width="397.2" height="227" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="641.4" y="110" width="397.2" height="299" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自己実現</text>
 <rect x="641.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="716.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,11 +27,15 @@
 <polyline points="716.4,70 716.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M708.4,94.0 L716.4,110 L724.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="642.9" y="290" width="394.2" height="34.5" fill="#fff1c2"/>
+<text x="659.4" y="314" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="642.9" y="373" width="394.2" height="34.5" fill="#fff1c2"/>
+<text x="659.4" y="397" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="659.4" y="208" font-size="19" text-anchor="start" fill="#0f172a">実現するもの = いまある自己</text>
 <text x="659.4" y="242" font-size="19" text-anchor="start" fill="#0f172a">始まり = 弱さも悪さも不安も受け容れる</text>
 <text x="659.4" y="276" font-size="19" text-anchor="start" fill="#0f172a">現れ方 = 守りを外した自己が現れる</text>
-<line x1="641.4" y1="290" x2="1038.6" y2="290" stroke="#2e3a6e" stroke-width="2"/>
-<text x="659.4" y="320" font-size="19" text-anchor="start" fill="#0f172a">自己を実現する()</text>
+<line x1="641.4" y1="326" x2="1038.6" y2="326" stroke="#2e3a6e" stroke-width="2"/>
+<text x="659.4" y="356" font-size="19" text-anchor="start" fill="#0f172a">自己を実現する()</text>
 <a class="uml-link" href="trust.html" aria-label="信頼のページへ"><title>信頼のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
@@ -63,8 +67,8 @@
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">自尊感情</text>
 <text x="256" y="395.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分を高く評価すること</text>
-<polyline points="641.4,323 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<polyline points="840,476 840.0,353.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,337 L848.0,353.0 L832.0,353.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="641.4,395 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="840,476 840.0,425.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,409 L848.0,425.0 L832.0,425.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="435.0" y1="476" x2="1245.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
 <line x1="435.0" y1="476" x2="435.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
@@ -91,7 +95,7 @@
 <text x="36" y="634" font-size="17" text-anchor="start" fill="#0f172a">{辞書の二つの意味の一方を、誤りと読まない}</text>
 <text x="36" y="666" font-size="17" text-anchor="start" fill="#0f172a">{良い面だけを受け容れることと読まない}</text>
 <text x="36" y="698" font-size="17" text-anchor="start" fill="#0f172a">{守りを責めて外すことと読まない}</text>
-<polyline points="1038.6,317 1432,317 1432,660.0 1420,660.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1038.6,389 1432,389 1432,660.0 1420,660.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>自己実現を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

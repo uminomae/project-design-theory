@@ -16,9 +16,9 @@
 <p class="fig-title"><b>欠けのクラス図</b> <a class="info-i" href="#fig-lack-definition-props" aria-label="欠けのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-lack-definition" data-zoom data-zoom-title="欠けのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 512" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」のクラスがあります。性質は、「体感」（虚軸に値があって、認知上は 0 の直観）、「感じやすくなるとき」（考えや心と、体で湧く信号とが別々になるとき）です。つながりの線が、「生存と信頼の信号」（見込みと経験がずれたときに感じられるのかもしれない）、「Love と呼びたいもの」（駆動しているから、受け身で感じてしまうのかもしれない）、「抱持」（すぐに答えを出さず、問いのまま持ち続ける）へ伸びます。区別の線が、「予測とのずれ」（瞬間ごとの脳の働きを説明するために、モデルが置く量）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「一つの文で定めず、面として並べる」。">
-<rect width="1440" height="512" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="214" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 552" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「欠け」のクラスがあります。性質は、「体感」（虚軸に値があって、認知上は 0 の直観）、「感じやすくなるとき」（考えや心と、体で湧く信号とが別々になるとき）です。つながりの線が、「生存と信頼の信号」（見込みと経験がずれたときに感じられるのかもしれない）、「Love と呼びたいもの」（駆動しているから、受け身で感じてしまうのかもしれない）、「抱持」（すぐに答えを出さず、問いのまま持ち続ける）へ伸びます。区別の線が、「予測とのずれ」（瞬間ごとの脳の働きを説明するために、モデルが置く量）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「一つの文で定めず、面として並べる」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="552" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="286" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">欠け</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -26,6 +26,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="324" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="348" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<rect x="541.5" y="360" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="384" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#何が合わないのかを言えないまま感じる" aria-label="性質「体感」の章へ"><title>性質「体感」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«たとえ» 体感 = 虚軸に値があって、認知上は 0 の直観</text>
@@ -35,6 +39,7 @@
 <text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 感じやすくなるとき = 考えや心と、</text>
 <text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">体で湧く信号とが別々になるとき</text>
 </a>
+<line x1="540.0" y1="360" x2="1140.0" y2="360" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
@@ -62,20 +67,22 @@
 <text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">予測とのずれ</text>
 <text x="256" y="296.0" font-size="13" text-anchor="start" fill="#334155">«区別» 瞬間ごとの脳の働きを説明</text>
 <text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">するために、モデルが置く量</text>
-<polyline points="540.0,310 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="540.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 40H1408.0L1420.0 52V84H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
+<rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,62 1195.0,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,68 1179.0,68.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,68 L1179.0,76.0 L1179.0,60.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1195.0 100H1408.0L1420.0 112V144H1195.0Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 100V112H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1307.0" y="128" font-size="13" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1195.0" y="120" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1307.0" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1140.0,154 1169.0,154 1169.0,122 1195.0,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 436H1408L1420 448V492H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 436V448H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{一つの文で定めず、面として並べる}</text>
-<polyline points="1140.0,304 1432,304 1432,464.0 1420,464.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 476H1408L1420 488V532H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 476V488H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="510" font-size="17" text-anchor="start" fill="#0f172a">{一つの文で定めず、面として並べる}</text>
+<polyline points="1140.0,376 1432,376 1432,504.0 1420,504.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>欠けを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

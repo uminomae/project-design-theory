@@ -81,7 +81,7 @@ The original sources of the methods also write what they were made to prevent. C
 
 <!--OPEN-->
 
-Here, for the first time, the page brings in the stages of ego development. Research on adult development has described, as stages, how adults rebuild, a number of times, the way they put together how they see things (“<a href="developmental-stages.html" data-peek-remote>What Are Developmental Stages?</a>” (in Japanese)). This page uses the descriptions that Susanne Cook-Greuter wrote for each stage. It is written that people are not fixed at one stage, that a person's answers on the test spread over at least three stages, and that under stress people may return to an earlier stage (2013, pp.5, 7). Higher and lower stages are not better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>The stages are not a ranking of better and worse</a>” (in Japanese)).
+Here, for the first time, the page brings in the stages of ego development. Research on adult development has described, as stages, how adults rebuild, a number of times, the way they put together how they see things (“<a href="developmental-stages-en.html" data-peek-remote>What Are Developmental Stages?</a>”). This page uses the descriptions that Susanne Cook-Greuter wrote for each stage. It is written that people are not fixed at one stage, that a person's answers on the test spread over at least three stages, and that under stress people may return to an earlier stage (2013, pp.5, 7). Higher and lower stages are not better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>The stages are not a ranking of better and worse</a>”).
 
 ### The image of people for each method, and the descriptions of the stages
 
@@ -215,7 +215,7 @@ On looking back, the history of iteration has <a href="method-conditions-en.html
 
 <!--WORD-TABLE:ms-furikaeri-en-->
 
-The Unitive stage is not included in the tables, because it is hard to imagine it making up the majority of the members. Cook-Greuter writes that people at this stage create no undue tension around reaching goals and allow direct and powerful action where it is needed, while especially to people at the Expert and Achiever stages they may appear aloof and not sufficiently involved in the goals and pursuits that people value (2013, p.88). From this description, this page reads the following. It may be better not to measure members' involvement only by the amount of attachment to goals or the amount they speak in <a href="meeting.html">meetings</a> (in Japanese).
+The Unitive stage is not included in the tables, because it is hard to imagine it making up the majority of the members. Cook-Greuter writes that people at this stage create no undue tension around reaching goals and allow direct and powerful action where it is needed, while especially to people at the Expert and Achiever stages they may appear aloof and not sufficiently involved in the goals and pursuits that people value (2013, p.88). From this description, this page reads the following. It may be better not to measure members' involvement only by the amount of attachment to goals or the amount they speak in <a href="meeting-en.html">meetings</a>.
 
 <details><summary>Sources</summary>
 

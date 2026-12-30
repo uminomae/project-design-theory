@@ -16,6 +16,6 @@
 
 The basis column briefly lines up the statements Cook-Greuter (2013) wrote for each stage about ways of relating to people, fear and ways of dealing with things. The inference column is Claude's inference, from the basis in the same row, of how a person is likely to handle the gap on noticing that they do not fully understand what they are using. The table on “debt” in “What Is Debt?” infers which side comes into view first on hearing the word debt, and is based mainly on other statements in the same source. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
 
 </details>

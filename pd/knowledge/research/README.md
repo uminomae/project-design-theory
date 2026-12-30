@@ -53,6 +53,7 @@
 | `unconscious/` | 「無意識とは」（副題「意識に上らずに動いている側」・2026-12-25・工事中・noindex）。正本は `READER-unconscious.md`（`pd/reader/unconscious.html`）。Love駆動開発の第四部の章を分けた概念ページ。フロイト（1915 年）とユング（1917 年）の言い方を並べ、夢の体験と研究を置く |
 | `shadow/` | 「シャドーとは」（副題「意識が見ていない、心のもう一方の側」・2026-12-13・工事中・noindex）。正本は `READER-shadow.md`（`pd/reader/shadow.html`）。ユングの語、影（シャドー）を、パブリックドメインの英訳とクック＝グロイター（2013）で読めたところだけで置く。周りの節にペルソナとアニマ・アニムス |
 | `leadership/` | 「リーダーシップとは」（副題「集団の内から、人に働きかけること」・2026-12-14・工事中・noindex）。正本は `READER-leadership.md`（`pd/reader/leadership.html`）。リーダーシップの語を、権利の切れた本と無料で読める論文で読めたところだけで置く。社会的影響力は、集団や組織の内と外に向く影響で分けて置く。照合の記録は `SOURCES-leadership.md` |
+| `leadership-names/` | 『リーダーシップを、能力・行動・現象に読み分ける』（2026-12-29・アダプタ・工事中・noindex）。正本は `READER-leadership-names.md`（`pd/reader/leadership-names.html`）。 |
 | `effectuation/` | 「エフェクチュエーションとは」（副題「手元の手段から始めて、作れる結果を選ぶこと」・2026-12-14・工事中・noindex）。正本は `READER-effectuation.md`（`pd/reader/effectuation.html`）。エフェクチュエーションの語を、サラスバシーと共同研究者の論文で本文を読めたところだけで置く。心の現状分析手法と重ねた読みは `psyche-effectuation/` のノート。照合の記録は `SOURCES-effectuation.md` |
 | `ninja-mind/` | 「忍術の伝書に書かれた、心の持ち方」（副題「萬川集海・正忍記・忍秘伝を、写本で読む」・2026-12-11・工事中・noindex）。正本は `READER-ninja-mind.md`（`pd/reader/ninja-mind.html`）。萬川集海・正忍記・忍秘伝の心の持ち方の条を、写本の画像で読んで書ごとに並べる。翻字の元の調べは、git に入らない手元の置き場（`pd/knowledge/raw/ninja/`） |
 | `site-history/` | 「このサイトの歩み」の二つのページ（2026-12-17・工事中・noindex・日本語だけ）。`READER-site-history.md`（一つにまとめてからの一か月・11-07〜12-06・`pd/ai-collab/site-history.html`）と `READER-site-history-2.md`（12 月 7 日から・更新中・`pd/ai-collab/site-history-2.html`）。出来事と量で短くたどる |
@@ -62,6 +63,7 @@
 | `lack/` | 「欠けとは」（2026-12-23・工事中・noindex・#277）。正本は `READER-lack.md`（`pd/reader/lack.html`）。Love駆動開発の第三部の章「信号と考えがずれると、欠けを感じる」と第五部の畳みを移した自作ライブラリの概念ページ。欠損の定義の正本は `ks/knowledge/schema/core-definitions.md` |
 | `agile/` | 「アジャイルとは」（副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex）。正本は `READER-agile.md`（`pd/reader/agile.html`）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯をたどる。原典の写しは本体の `.cache/raw/agile/`（git の外） |
 | `requirements-definition/` | 「要件定義とは」（副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex）。正本は `READER-requirements-definition.md`（`pd/reader/requirements-definition.html`）。世間の標準を同じ項目で並べる標準ライブラリの概念ページ。 |
+| `test-driven-development/` | 「テスト駆動開発とは」（2026-12-28・工事中・noindex）。正本は `READER-test-driven-development.md`（`pd/reader/test-driven-development.html`）。その文脈でのテストの定義も持つ標準ライブラリの概念ページ。 |
 | `requirements-help/` | 「要件定義の標準を、このサイトにつなぐ」（2026-12-27・アダプタ・工事中・noindex）。正本は `READER-requirements-help.md`（`pd/reader/requirements-help.html`）。標準の中身は `requirements-definition/` が持つ。 |
 | `service-design-12/` | サービス設計12箇条の三枚（2026-12-28 に分けた・工事中・noindex）：概念ページ「サービス設計12箇条とは」、アダプタ「サービス設計12箇条を、このサイトにつなぐ」、やり方「サービス設計12箇条の第1条を、実際にやる」。正本と分け方は同じ置き場の `README.md`。DS-120 の Step ごとの目次は `similar-guides/` が持つ。 |
 | `kousou-guide/` | 「構想のやり方」（2026-12-28・やり方・工事中・noindex）。正本は `READER-kousou-guide.md`（`pd/reader/kousou-guide.html`）。概念ページ「構想とは」のメソッド「構想する」の手順を持つ。 |
@@ -91,7 +93,7 @@
 | `via-vulnerability/` | 「脆弱性から、全体を知る」。正本 `READER-via-vulnerability.md`、一般化の下書き `DRAFT-knowing-through-vulnerability-20261117.md`。照合の記録は `love-driven-dev/SURVEY-self-via-vulnerability-20261117.md` |
 | `empathy/` | 「共感とは」（#151）。正本 `READER-empathy.md`、読んだ原典と照合の状態・本文の「共感」の使い分けの一覧は `README.md`、原典ごとの照合は `SURVEY-01-classics.md`・`SURVEY-02-psychology.md` |
 | `vibe-to-code/` | Sato「Vibe to Code」（Jxiv 5731・2026。生成 AI と対話してデザインの意図を言葉にする過程を、熟練のデザイナー 5 人で観た探索的な質的研究）を読んだ記録。読み物の正本は `READER-vibe-to-code.md`（`pd/reader/vibe-to-code.html`・「Vibe to Code と並べて見る、pjdhiro のやり方」・工事中・noindex・リンク元は未定）。書誌・照合の状態・方法と見つけたことの頁つきの控えは `README.md` |
-| `capacity-after-ai/` | 読み物「AI の時代に、差になるスキルは何か」（`pd/reader/capacity-after-ai.html`・副題「身体・思考・心の量と、道具の歴史から」・2026-11-25・工事中・noindex）の正本 `READER-capacity-after-ai.md`。道具が引き受けた量と差が移った先の歴史、AI で照らされる取り繕い、身体・思考・心の量、鍵は受容、このサイトが手伝えること。リンク元はトップの「AIに読ませる」の窓の D の節 |
+| `capacity-after-ai/` | 読み物「AI の時代に、差になるスキルは何か」（`pd/reader/capacity-after-ai.html`・副題「判断力と、それを支える七つの力」・2026-11-25・工事中・noindex）の正本 `READER-capacity-after-ai.md`。道具が引き受けた量と差が移った先の歴史、AI で照らされる取り繕い、身体・思考・心の量、鍵は受容、このサイトが手伝えること。リンク元はトップの「AIに読ませる」の窓の D の節 |
 | `peer-learning/` | ピア・ラーニング（教育）とペアプログラミングの原典の照合（付箋帳 i20261117142315hkb・Love駆動開発に置く前の調べ）。`SURVEY-peer-learning-pairprog-20261118.md` |
 | `defense-mechanisms/` | 「心理的防衛機制とは」。正本 `READER-defense-mechanisms.md`。照合の記録は `psychological-safety/SURVEY-07-defense-maturity.md`（防衛の水準・パーソナリティ障害・職場のいじめ）と `SURVEY-09-personality-integration.md`（人格の重さと型を並べる論） |
 | `subtraction-kinds/` | 「いろんな引き算」（欠損駆動思考の章「「私は引き算をしていた。数直線の外で。」」の前提知識）。正本 `READER-subtraction-kinds.md` |
@@ -102,6 +104,8 @@
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
+| `project-tdd/` | 『テスト駆動開発を、「素朴なテスト駆動開発」につなぐ』（2026-12-28・アダプタ・題は仮・工事中・noindex）。正本は `READER-project-tdd.md`（`pd/reader/project-tdd.html`）。 |
+| `naive-tdd/` | 『「素朴なテスト駆動開発」のやり方』（2026-12-29・やり方・工事中・noindex）。ほかのやり方から呼び出すための小さなページ。正本は `READER-naive-tdd.md`（`pd/reader/naive-tdd.html`）。 |
 | `project-pattern-state/` | 「プロジェクトのデザインパターン：ステート」（2026-12-27・やり方・工事中・noindex・題は仮）。正本は `READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`）。四枚の役目の分け方と、独立ページに分けるものの一覧は `README.md` |
 | `creation-framework-patterns/` | 「創造の現状分析フレームワークの使い方：情報のデザインパターン」（2026-12-26・題は仮・やり方・工事中・noindex・ほかのページからリンクしない）。正本は `READER-creation-framework-patterns.md`（`pd/reader/creation-framework-patterns.html`）。縁（何と何がぶつかっているか）から GoF の 23 のパターンを引く |
 | `asis-tobe-loops/` | 「プロジェクトデザインフローの作り方」（はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」・2026-12-24・自作ライブラリ・随時更新中）。正本は `READER-asis-tobe-loops.md`（`pd/reader/asis-tobe-loops.html`）。As-Is/To-Be 分析そのものの説明と来歴は `flow-patterns/READER-situation-analysis.md` |

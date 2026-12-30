@@ -2522,6 +2522,29 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "project-tdd.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "dc1479d7b9a0c6e1b9b495aeae0d9c3a745b9f0b",
+        "version": "1.007",
+        "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "39e9b2e55e9c9e7f56b4de29435485f2678e4cfe",
+        "version": "1.008",
+        "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74",
+        "version": "1.012",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "project-word-misreadings.html": [
       {
         "kind": "ai",
@@ -3365,6 +3388,29 @@
         "commit": "2db8a01f6e1626ef091c21ca394f4071ce164225",
         "version": "2db8a01f6",
         "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "test-driven-development.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "dc1479d7b9a0c6e1b9b495aeae0d9c3a745b9f0b",
+        "version": "1.005",
+        "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "39e9b2e55e9c9e7f56b4de29435485f2678e4cfe",
+        "version": "1.006",
+        "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-28",
+        "commit": "4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74",
+        "version": "1.009",
+        "model": "Claude Fable 5.2"
       }
     ],
     "thinking-dispositions.html": [

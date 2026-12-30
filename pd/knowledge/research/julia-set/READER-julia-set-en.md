@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="js-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, has read original sources such as Milnor's lecture notes, and explains what a Julia set is and why similar shapes also appear in the parameter planes of other formulas (the planes on which a number in the formula is chosen).</p>
 <p>Question: what decides the shape of a Julia set?</p>
-<p>Answer for now: with the formula <code>z → z² + c</code>, the shape is decided by the point 0, at which two points overlap into one. If 0 does not go off to infinity however many times the formula is applied, the shape is in one connected piece; if it does, the shape breaks up into dust.</p>
+<p>Answer for now: with the formula <code>z → z² + c</code>, where the point 0, at which two points overlap into one, goes under repetition decides whether the shape is in one connected piece or breaks up into dust. If 0 does not go off to infinity however many times the formula is applied, the shape is in one connected piece; if it does, the shape breaks up into dust.</p>
 <p>Outline: the page first sets down a provisional definition, then looks at how the Julia set has been described and named and why the term was needed, checks among the fine points the two-to-one fold and the shapes that appear in other formulas, and goes on to the five stages of creation and how the Julia set is used within this site.</p>
 </div>
 

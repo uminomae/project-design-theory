@@ -76,7 +76,7 @@ pjdhiro sees that when what people think and what goes on in their minds come ap
 
 ["Kesson-Driven Thinking"](https://uminomae.github.io/project-design-theory/ks/?lang=en) calls this lack *kesson* (a lack or deficit). It does not fix kesson in one sentence, but lines up pjdhiro's ways of putting it, each showing one aspect of kesson. The analogy in the previous chapter is one of them; others include "Among the things perceived on the real axis, something that was defined as zero because it was zero and treated as meaningless or valueless actually had meaning on the imaginary axis. I think something like that is kesson" and "Feeling a sense of something being off, or of lack. Error is one of those." (translated by Claude). Kesson is also something noticed when what happens differs from what one predicted.
 
-A lack may be felt when the signals of survival and trust that one expects differ from what one experiences. It may be that, because what pjdhiro wants to call Love is what drives, people come to feel this lack without meaning to.
+A lack may be felt when the signals of survival and trust that one expects differ from what one experiences. It may be that, because what pjdhiro wants to call Love is at work as the driving force, people come to feel this lack without meaning to.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/ks/?lang=en">

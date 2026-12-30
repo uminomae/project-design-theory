@@ -7,6 +7,7 @@
 | `READER-what-is-service-design-12.md` | `pd/reader/what-is-service-design-12.html` | 外部ライブラリ（概念ページ） | 12箇条とは何か |
 | `READER-service-design-12.md` | `pd/reader/service-design-12.html` | アダプタ | 条を、このサイトの言葉ではどう読むか |
 | `READER-service-design-12-1.md` | `pd/reader/service-design-12-1.html` | やり方 | 第1条を、どうやるか |
+| `READER-service-design-12-2.md` | `pd/reader/service-design-12-2.html` | やり方 | 第2条を、どうやるか |
 
 - 第1条が終わってから、第2条に取りかかる。いま第1条を作っていることを、四枚の帯の注記に書く。第2条を始めたら、注記を直す（2026-12-28）。
 - 第2条〜第12条の表は、アダプタの終わりの章に作りかけとして置く。手順と例がそろった条から、一枚のやり方のページにする。種類は中身を見て決める。

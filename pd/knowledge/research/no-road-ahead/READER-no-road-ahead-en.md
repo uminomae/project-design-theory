@@ -129,7 +129,7 @@ Laying the way Japanese clocks are made over the view in which one does not move
 
 <a id="nr-search"></a>On top of time that is like one line, how do people decide and move on? pjdhiro recommends seeing it in the shape of a tree.
 
-<strong>pjdhiro's view (translated by Claude):</strong> The sense of space-time is hard to express. By looking at a tree in order to see objectively, one first finds out what one is leaving vague, and what one is living without being able to tell apart.
+<strong>pjdhiro's view (translated by Claude):</strong> The sense of space-time is hard to express. By looking at a tree in order to see objectively, one first finds out what one goes through life leaving vague, and what one goes through life unable to tell apart.
 
 Theories of decision-making have drawn the form of deciding and moving on as a tree of forks. The figure below is a copy of the figure in the chapter "Supplement: other views in management studies that see decision-making as a tree" of [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-others). The details of which theory was placed at which position are there.
 
@@ -184,7 +184,7 @@ Simon's maze in ② (only a few moves ahead are visible, and one stops when a go
 
 <strong>pjdhiro's view (translated by Claude):</strong> Exhaustive search and DFS (depth-first search) are similar things, but the inverse map of the Julia set is an entirely different tree.
 
-With the formula that draws the Julia set, `z → z² + c`, one step forward settles the value as one. Going one stage back in reverse, there are two numbers that give the same value when squared (2 and −2 both become 4 when squared), so there are two possible previous values (when the squared value is 0 there is only one, because 0 is the only number that becomes 0 when squared). Going back one more stage gives four possibilities, and going back k stages gives 2 to the power k, counting overlaps. It is a tree that is settled going forward and splits going backward. The figure below is a copy of the figure "The tree of going back" in [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-btree). In the figure, one number `c` is added to the formula so that a shape can be seen. What that number corresponds to is not dealt with on this page.
+With the formula that draws the Julia set, `z → z² + c`, one step forward gives a single, definite value. Going one stage back in reverse, there are two numbers that give the same value when squared (2 and −2 both become 4 when squared), so there are two possible previous values (when the squared value is 0 there is only one, because 0 is the only number that becomes 0 when squared). Going back one more stage gives four possibilities, and going back k stages gives 2 to the power k, counting overlaps. It is a tree that is settled going forward and splits going backward. The figure below is a copy of the figure "The tree of going back" in [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-btree). In the figure, one number `c` is added to the formula so that a shape can be seen. What that number corresponds to is not dealt with on this page.
 
 <figure class="glow-card reader-figure jp-fig" id="jp-btree">
 <p class="jp-fig__title">The tree of going back: from the one red point, each stage splits into two, +√ and −√</p>

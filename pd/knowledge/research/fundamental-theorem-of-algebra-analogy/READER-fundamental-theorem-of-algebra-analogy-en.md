@@ -110,7 +110,7 @@ That there are two square roots happens on the number line as well. There are tw
 
 <!--OPEN-->
 
-<a id="fa-return"></a>Let us take the places where the application holds back to the driving source of a project. All of these are hypotheses.
+<a id="fa-return"></a>Let us bring back to the driving source of a project the places where the application holds. All of these are hypotheses.
 
 When one asks "what am I driven by?" and searches for the answer only on the side that can be cognized, it may come out that there is no answer, or only one may be found. In that case, it may be not that there is no driving source, but that one axis to search along is missing.
 

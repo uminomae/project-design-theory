@@ -81,6 +81,9 @@
   "ai-collab/ai-kabeuchi.html": [
    "operations"
   ],
+  "ai-collab/ai-ojt.html": [
+   "operations"
+  ],
   "ai-collab/site-history-2.html": [
    "instances"
   ],
@@ -115,6 +118,9 @@
    "class"
   ],
   "reader/asis-tobe-loops.html": [
+   "class"
+  ],
+  "reader/attention.html": [
    "class"
   ],
   "reader/beauty-en.html": [
@@ -462,6 +468,9 @@
   "reader/intrinsic-motivation.html": [
    "class"
   ],
+  "reader/judgment.html": [
+   "class"
+  ],
   "reader/julia-potential-en.html": [
    "class"
   ],
@@ -582,6 +591,9 @@
   "reader/leadership-en.html": [
    "class"
   ],
+  "reader/leadership-names.html": [
+   "interface"
+  ],
   "reader/leadership.html": [
    "class"
   ],
@@ -696,6 +708,9 @@
   "reader/mintzberg-schools.html": [
    "interface"
   ],
+  "reader/naive-tdd.html": [
+   "operations"
+  ],
   "reader/negative-capability-en.html": [
    "class"
   ],
@@ -758,6 +773,9 @@
   ],
   "reader/project-pattern-state.html": [
    "operations"
+  ],
+  "reader/project-tdd.html": [
+   "interface"
   ],
   "reader/project-word-misreadings-en.html": [
    "tests"
@@ -862,6 +880,9 @@
    "class"
   ],
   "reader/service-design-12-1.html": [
+   "operations"
+  ],
+  "reader/service-design-12-2.html": [
    "operations"
   ],
   "reader/service-design-12.html": [
@@ -1001,6 +1022,9 @@
   ],
   "reader/talent-management.html": [
    "results"
+  ],
+  "reader/test-driven-development.html": [
+   "class"
   ],
   "reader/theory-frame-en.html": [
    "class"

@@ -54,13 +54,13 @@ Claude put together the main points of "Evolutionary Love", and where it is clos
 This page connects Peirce's two theories as ways of cutting into what pjdhiro wants to call Love. The same four questions are put, in the same order, to three things: Peirce's creative love, Peirce's abduction, and Love-Driven Development.
 
 1. Does straining bring growth?
-2. Are people drawn before it takes form?
+2. Are people drawn to something before it takes form?
 3. How does it embrace what is opposed?
 4. Where does it place lack?
 
 <div class="tablefit ks-stack">
 
-| View | Does straining bring growth? | Are people drawn before it takes form? | How does it embrace what is opposed? | Where does it place lack? |
+| View | Does straining bring growth? | Are people drawn to something before it takes form? | How does it embrace what is opposed? | Where does it place lack? |
 |---|---|---|---|---|
 | Peirce's creative love | Direct endeavor can achieve almost nothing | People are drawn to ideas before they possess them | It does not have hatred as its contrary, and holds evolution by chance and by necessity too to be degenerate forms of evolution by love | On the side of the one love goes toward (what God loves is what lacks love) |
 | Peirce's abduction | In play that has no purpose (musement), one arrives at the hypothesis of God's reality. The first stage of inquiry also includes toiling in the dark | From a surprising fact, one goes back to a hypothesis that explains it. Hypotheses are spontaneous conjectures of instinctive reason | Not written | Not written |

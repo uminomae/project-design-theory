@@ -125,9 +125,9 @@ function try(current_place):
   return gather(current_place, experience)                # coming back, as if picking up the threads
 ```
 
-The possible moves are taken from the means at hand. What was tried, misses included, is held as experience. If the result is neither a miss nor a find, `try` is applied once more to the result that came out, and that branch is followed deeper. When something is found, the next `try` begins on a different tree with changed conditions. Because the single form (structure) called “try” is applied again and again, one wants to write it as a function that calls itself (recursion).
+The possible moves are taken from the means at hand. What was tried, misses included, is held as experience. If the result is neither a miss nor something found, `try` is applied once more to the result that came out, and that branch is followed deeper. When something is found, the next `try` begins on a different tree with changed conditions. Because the single form (structure) called “try” is applied again and again, one wants to write it as a function that calls itself (recursion).
 
-Because this is post-order recursion, `gather` on the last line runs only after every `try` sent ahead has come back. The misses, and what was found on a different tree, are carried forward without deciding their meaning on the spot; on the way back they are gathered into one, as if picking up the threads of foreshadowing. It is a way of writing in which connections that could not be seen on the way ahead come into view when one returns from the far side. On a miss, go back to the next branch; on a find, go on to the next tree; and each time you return, gather it up again. Continuing this without stopping is “never tiring of it”.
+Because this is post-order recursion, `gather` on the last line runs only after every `try` sent ahead has come back. The misses, and what was found on a different tree, are carried forward without deciding their meaning on the spot; on the way back they are gathered into one, as if picking up the threads of foreshadowing. It is a way of writing in which connections that could not be seen on the way ahead come into view when one returns from the far side. On a miss, go back to the next branch; when you find something, go on to the next tree; and each time you return, gather it up again. Continuing this without stopping is “never tiring of it”.
 
 <details><summary>More — keeping hold without hurrying to an answer (holding)</summary>
 
@@ -431,7 +431,7 @@ In Love-Driven Development, pjdhiro sees the same drive as drifting in the direc
 
 </details>
 
-The mathematics of the formula itself is seen in the chapter “[Seen from mathematics](ldd-viewpoints-en.html#ldd-math)” of “Love-Driven Development: Seen from five viewpoints”. A provisional idea that applies this placement to decision-making is in “[Seeing the act of deciding with a circle and two axes (Provisional Idea 1)](decision-circle.html)” (in Japanese).
+The mathematics of the formula itself is seen in the chapter “[Seen from mathematics](ldd-viewpoints-en.html#ldd-math)” of “Love-Driven Development: Seen from five viewpoints”. A provisional idea that applies this placement to decision-making is in “[Seeing the Act of Deciding with a Circle and Two Axes: Provisional Idea 1](decision-circle-en.html)”.
 
 ## Seeing the formula one step at a time, with numbers on the plane
 
@@ -481,7 +481,7 @@ Part 3 looks at this question, and at the question in the overview ([Isn't somet
 
 <a id="jp-back"></a>One step of the formula can also be reversed by one stage (the rule that reverses one step is called the inverse map here; because there are two answers, in mathematics they are called the two branches of the inverse map). After subtracting `c`, take the square root (`√`). Just as there are two numbers that give 4 when squared, 2 and −2, there are two square roots, plus and minus.
 
-When the entrepreneur's recurrence relation 2 is extended in the direction of following it backward, it becomes a formula that gives the self one before from the current self.
+When the entrepreneur's recurrence relation 2 is extended in the direction of following it backward, it becomes a formula that gives the previous self from the current self.
 
 ```
 # The entrepreneur's recurrence relation 2, followed backward (the inverse map)
@@ -1113,7 +1113,7 @@ pjdhiro was holding, as undecided, whether the edge is “the field itself, or s
 
 <strong>pjdhiro's view (translated by Claude):</strong> The inverse map is the place that gives birth to z. There is another, the original field. This is a point that tends to get confused.
 
-The field face of the edge is the place where the `z` one before is born when one goes back (the inverse map), the place that gives birth to `z`. The original field corresponds to the cloud of starting points (the field of the universe; in the analogy of the sea, the sea).
+The field face of the edge is the place where the previous `z` is born when one goes back (the inverse map), the place that gives birth to `z`. The original field corresponds to the cloud of starting points (the field of the universe; in the analogy of the sea, the sea).
 
 Right beside every point of the edge, too, there are points that close in on the one point. The “I” on the edge never goes to the one point, and yet wherever it is, a path that connects to the one point leads out from right beside it. Do “cannot be reached and yet attracts” and “connected like an umbilical cord” not both take this form?
 

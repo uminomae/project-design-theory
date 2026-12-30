@@ -463,65 +463,67 @@ A stage at which one looks over differing views, compares and chooses, and tries
 
 - **Feelings**
     - <span class="sf-item" id="sf-str-emo-1"><span class="sf-no">14</span>Ambivalent feelings are natural (p.67)</span>
-    - <span class="sf-item" id="sf-str-emo-2"><span class="sf-no">15</span>Strong feelings as clues (p.69)</span>
-    - <span class="sf-item" id="sf-str-body-1"><span class="sf-no">16</span>Attuned to sensations and emotions (p.69)</span>
-    - <span class="sf-item" id="sf-str-trust-emo"><span class="sf-no">17</span>Having certainty once more (p.69)</span>
+    - <span class="sf-item" id="sf-str-emo-3"><span class="sf-no">15</span>Painful feelings become easier to bear (p.68)</span>
+    - <span class="sf-item" id="sf-str-emo-2"><span class="sf-no">16</span>Strong feelings as clues (p.69)</span>
+    - <span class="sf-item" id="sf-str-body-1"><span class="sf-no">17</span>Attuned to sensations and emotions (p.69)</span>
+    - <span class="sf-item" id="sf-str-trust-emo"><span class="sf-no">18</span>Having certainty once more (p.69)</span>
+    - <span class="sf-item" id="sf-str-emo-4"><span class="sf-no">19</span>Accepting everything as it is: still under way (p.70)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-time" data-peek-title="Strategist › Time">
 
 - **Time**
-    - <span class="sf-item" id="sf-st-history"><span class="sf-no">18</span>A view of history and an outlook over a lifetime (pp.62–63)</span>
-    - <span class="sf-item" id="sf-tm-st"><span class="sf-no">19</span>Moved by a larger purpose (p.64)</span>
-    - <span class="sf-item" id="sf-st-wise"><span class="sf-no">20</span>Deciding wisely across ages and regions (p.70)</span>
+    - <span class="sf-item" id="sf-st-history"><span class="sf-no">20</span>A view of history and an outlook over a lifetime (pp.62–63)</span>
+    - <span class="sf-item" id="sf-tm-st"><span class="sf-no">21</span>Moved by a larger purpose (p.64)</span>
+    - <span class="sf-item" id="sf-st-wise"><span class="sf-no">22</span>Deciding wisely across ages and regions (p.70)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-rules" data-peek-title="Strategist › Rules and rightness">
 
 - **Rules and rightness**
-    - <span class="sf-item" id="sf-st-rules"><span class="sf-no">21</span>Weighing several views and bringing them together (p.66)</span>
-    - <span class="sf-item" id="sf-st-creative"><span class="sf-no">22</span>Thinking outside the frame (p.69)</span>
+    - <span class="sf-item" id="sf-st-rules"><span class="sf-no">23</span>Weighing several views and bringing them together (p.66)</span>
+    - <span class="sf-item" id="sf-st-creative"><span class="sf-no">24</span>Thinking outside the frame (p.69)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-control" data-peek-title="Strategist › Control and uncertainty">
 
 - **Control and uncertainty**
-    - <span class="sf-item" id="sf-st-limits"><span class="sf-no">23</span>The limits of what can be controlled (p.64)</span>
-    - <span class="sf-item" id="sf-st-design"><span class="sf-no">24</span>Two values that depend on each other (pp.66–67)</span>
-    - <span class="sf-item" id="sf-st-paradox"><span class="sf-no">25</span>Holding paradoxes and questions that cannot be solved (p.71)</span>
+    - <span class="sf-item" id="sf-st-limits"><span class="sf-no">25</span>The limits of what can be controlled (p.64)</span>
+    - <span class="sf-item" id="sf-st-design"><span class="sf-no">26</span>Two values that depend on each other (pp.66–67)</span>
+    - <span class="sf-item" id="sf-st-paradox"><span class="sf-no">27</span>Holding paradoxes and questions that cannot be solved (p.71)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-fear" data-peek-title="Strategist › Anxiety and fear">
 
 - **Anxiety and fear**
-    - <span class="sf-item" id="sf-st-dep"><span class="sf-no">26</span>Possibilities left unfulfilled (p.71)</span>
-    - <span class="sf-item" id="sf-st-loved"><span class="sf-no">27</span>No longer being needed (p.71)</span>
-    - <span class="sf-item" id="sf-st-main"><span class="sf-no">28</span>Falling short of one’s potential (p.72)</span>
-    - <span class="sf-item" id="sf-st-main-2"><span class="sf-no">29</span>Unable to actualize oneself (p.72)</span>
-    - <span class="sf-item" id="sf-st-main-3"><span class="sf-no">30</span>Being unable to live by universal principles (p.72)</span>
-    - <span class="sf-item" id="sf-st-main-4"><span class="sf-no">31</span>Losing courage (p.72)</span>
+    - <span class="sf-item" id="sf-st-dep"><span class="sf-no">28</span>Possibilities left unfulfilled (p.71)</span>
+    - <span class="sf-item" id="sf-st-loved"><span class="sf-no">29</span>No longer being needed (p.71)</span>
+    - <span class="sf-item" id="sf-st-main"><span class="sf-no">30</span>Falling short of one’s potential (p.72)</span>
+    - <span class="sf-item" id="sf-st-main-2"><span class="sf-no">31</span>Unable to actualize oneself (p.72)</span>
+    - <span class="sf-item" id="sf-st-main-3"><span class="sf-no">32</span>Being unable to live by universal principles (p.72)</span>
+    - <span class="sf-item" id="sf-st-main-4"><span class="sf-no">33</span>Losing courage (p.72)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-defense" data-peek-title="Strategist › Defenses">
 
 - **Defenses**
-    - <span class="sf-item" id="sf-st-def"><span class="sf-no">32</span>Suppression, altruism, humor (p.72)</span>
+    - <span class="sf-item" id="sf-st-def"><span class="sf-no">34</span>Suppression, altruism, humor (p.72)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-org" data-peek-title="Strategist › Organizations">
 
 - **Organizations**
-    - <span class="sf-item" id="sf-st-lead"><span class="sf-no">33</span>Leading as service and stewardship (p.64)</span>
-    - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">34</span>Measuring by more than one yardstick (p.65)</span>
-    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">35</span>Choosing whom to involve (p.66)</span>
-    - <span class="sf-item" id="sf-st-lead-2"><span class="sf-no">36</span>Deciding with knowledge of the situation (p.66)</span>
-    - <span class="sf-item" id="sf-st-lead-3"><span class="sf-no">37</span>A moral leader with charisma (pp.70–71)</span>
+    - <span class="sf-item" id="sf-st-lead"><span class="sf-no">35</span>Leading as service and stewardship (p.64)</span>
+    - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">36</span>Measuring by more than one yardstick (p.65)</span>
+    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">37</span>Choosing whom to involve (p.66)</span>
+    - <span class="sf-item" id="sf-st-lead-2"><span class="sf-no">38</span>Deciding with knowledge of the situation (p.66)</span>
+    - <span class="sf-item" id="sf-st-lead-3"><span class="sf-no">39</span>A moral leader with charisma (pp.70–71)</span>
 
 </div>
 
@@ -622,42 +624,43 @@ The author notes that the descriptions of this stage are more provisional than t
 - **Self and others**
     - <span class="sf-item" id="sf-un-self-1"><span class="sf-no">1</span>Watching without getting caught up in it (pp.86–87)</span>
     - <span class="sf-item" id="sf-un-oth-1"><span class="sf-no">2</span>Open boundaries (p.87)</span>
-    - <span class="sf-item" id="sf-un-oth-2"><span class="sf-no">3</span>Close relationships that ask for nothing (p.88)</span>
-    - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">4</span>Appearing aloof (p.88)</span>
-    - <span class="sf-item" id="sf-un-catalyst"><span class="sf-no">5</span>A catalyst in people’s lives (p.88)</span>
-    - <span class="sf-item" id="sf-un-oth-3"><span class="sf-no">6</span>Connected with all living things (p.89)</span>
-    - <span class="sf-item" id="sf-un-lifework"><span class="sf-no">7</span>One’s irreplaceable life work (p.89)</span>
+    - <span class="sf-item" id="sf-un-self-2"><span class="sf-no">3</span>Accepting oneself, too, without trying to change (pp.87–88)</span>
+    - <span class="sf-item" id="sf-un-oth-2"><span class="sf-no">4</span>Close relationships that ask for nothing (p.88)</span>
+    - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">5</span>Appearing aloof (p.88)</span>
+    - <span class="sf-item" id="sf-un-catalyst"><span class="sf-no">6</span>A catalyst in people’s lives (p.88)</span>
+    - <span class="sf-item" id="sf-un-oth-3"><span class="sf-no">7</span>Connected with all living things (p.89)</span>
+    - <span class="sf-item" id="sf-un-lifework"><span class="sf-no">8</span>One’s irreplaceable life work (p.89)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-emotion" data-peek-title="Unitive › Feelings">
 
 - **Feelings**
-    - <span class="sf-item" id="sf-uni-emo-2"><span class="sf-no">8</span>Making boundaries where there are none (p.88)</span>
-    - <span class="sf-item" id="sf-un-drop"><span class="sf-no">9</span>A drop in the pool of life’s workings (p.88)</span>
+    - <span class="sf-item" id="sf-uni-emo-2"><span class="sf-no">9</span>Making boundaries where there are none (p.88)</span>
+    - <span class="sf-item" id="sf-un-drop"><span class="sf-no">10</span>A drop in the pool of life’s workings (p.88)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-time" data-peek-title="Unitive › Time">
 
 - **Time**
-    - <span class="sf-item" id="sf-un-grain"><span class="sf-no">10</span>Seeing a world in a grain of sand (p.87)</span>
-    - <span class="sf-item" id="sf-un-time"><span class="sf-no">11</span>A moment that holds past and future (p.89)</span>
+    - <span class="sf-item" id="sf-un-grain"><span class="sf-no">11</span>Seeing a world in a grain of sand (p.87)</span>
+    - <span class="sf-item" id="sf-un-time"><span class="sf-no">12</span>A moment that holds past and future (p.89)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-rules" data-peek-title="Unitive › Rules and rightness">
 
 - **Rules and rightness**
-    - <span class="sf-item" id="sf-un-names"><span class="sf-no">12</span>No distinctions at the source (p.88)</span>
+    - <span class="sf-item" id="sf-un-names"><span class="sf-no">13</span>No distinctions at the source (p.88)</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-control" data-peek-title="Unitive › Control and uncertainty">
 
 - **Control and uncertainty**
-    - <span class="sf-item" id="sf-un-goal"><span class="sf-no">13</span>Not attached to goals (p.88)</span>
-    - <span class="sf-item" id="sf-un-conflict"><span class="sf-no">14</span>Witnessing conflicts (p.88)</span>
+    - <span class="sf-item" id="sf-un-goal"><span class="sf-no">14</span>Not attached to goals (p.88)</span>
+    - <span class="sf-item" id="sf-un-conflict"><span class="sf-no">15</span>Witnessing conflicts (p.88)</span>
 
 </div>
 

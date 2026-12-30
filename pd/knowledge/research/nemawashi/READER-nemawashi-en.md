@@ -79,13 +79,13 @@ The *Britannica International Encyclopaedia, Micropaedia* explains that, from th
 
 The *Britannica International Encyclopaedia, Micropaedia* gives the way villages decided things as the background of this practice. In Japanese villages unanimity was the principle, and a conflict of opinions was held to endanger the village's existence. For a decision to take the form of everyone agreeing together, opinions need to be brought into line before that. The way villages decided things is also touched on in "[What is a meeting?](meeting-en.html#mt-why)".
 
-There are other words for similar movements. The same encyclopedia compares nemawashi with lobbying directed at legislators in the United States. Its explanation is that, while lobbying extends to trying to influence public opinion, nemawashi has more the character of adjusting interests among the parties concerned.
+There are other words for similar moves. The same encyclopedia compares nemawashi with lobbying directed at legislators in the United States. Its explanation is that, while lobbying extends to trying to influence public opinion, nemawashi has more the character of adjusting interests among the parties concerned.
 
 ## Fine points hidden in the shadow of nemawashi
 
 <!--OPEN-->
 
-<a id="nw-details"></a>Beneath the one word nemawashi there are several different movements. Otake divides nemawashi into three by the time at which it is done.
+<a id="nw-details"></a>Beneath the one word nemawashi there are several different moves. Otake divides nemawashi into three by the time at which it is done.
 
 - **Before it becomes a dispute**: before the issue becomes public, one talks with the people involved.
 - **After the opposition has become clear**: a discussion that cannot be settled in a public setting is moved to an informal one.

@@ -16,6 +16,6 @@
 
 The basis column shows those of the statements Cook-Greuter (2013) wrote for each stage, on rules and rightness and on control and uncertainty, that were the source of the inference in the same row. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). The inference column is this page's inference, from the basis in the same row, of how a person may take it when someone tells them about a problem called comprehension debt. Within one stage, too, there can be a number of ways of receiving it.
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
 
 </details>

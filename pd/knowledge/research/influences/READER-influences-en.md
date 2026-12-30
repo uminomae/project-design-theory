@@ -8,7 +8,7 @@ date: 2026-12-26
 
 <div class="reader-lead glow-card" id="inf-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, lines up in one place the theories and books that have influenced pjdhiro, with short explanations and pjdhiro's words.</p>
-<p>Outline: The page starts from psychology and goes on to management, philosophy and literature. It can be narrowed down by field, by word, and by whether there are words of pjdhiro's.</p>
+<p>Outline: The page starts from psychology and goes on to management, philosophy and literature, and it can be narrowed down by field, by word, and by whether there are words of pjdhiro's.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -105,7 +105,7 @@ Sources: [Seligman & Csikszentmihalyi (2000)](https://doi.org/10.1037/0003-066X.
 
 ### Henry Mintzberg and others — *Strategy Safari* (1st edition)
 
-Mintzberg lined up the theories of how strategy is made in ten schools. The book places the poem of the blind men and the elephant at its beginning, and compares strategy formation to the elephant and those who discuss it to the people who cannot see. Each school is looked at in detail in [Reading Mintzberg's schools through driving sources and the flow of creation](mintzberg-schools.html) (in Japanese).
+Mintzberg lined up the theories of how strategy is made in ten schools. The book places the poem of the blind men and the elephant at its beginning, and compares strategy formation to the elephant and those who discuss it to the people who cannot see. Each school is looked at in detail in [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html).
 
 🚧 pjdhiro's impression is under construction.
 

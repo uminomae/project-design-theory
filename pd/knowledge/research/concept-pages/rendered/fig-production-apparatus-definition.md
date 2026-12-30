@@ -15,9 +15,9 @@
 <p class="fig-title"><b>生産装置の変化のクラス図</b> <a class="info-i" href="#fig-production-apparatus-definition-props" aria-label="生産装置の変化のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-production-apparatus-definition" data-zoom data-zoom-title="生産装置の変化のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 679" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生産装置の変化」のクラスがあります。性質は、「情報の生産の製品」（言葉。材料のように規格にできない）、「束の見立て」（進化に必要な停滞）、「仮説」（AI でジレンマのようなことが起きる）、「生産装置」（作り、確かめ、届ける仕組みの全体）です。メソッドは、「変化する」（新しい装置を、しばらく古いやり方で使いながら入れ替わる）です。つながりの線が、「社会の段階」（生産の様式の移り変わりを、社会の段階の区切りとして並べた論）、「自我の発達段階」（同じ言葉が、段階で違って受け取られる）、「AI の時代に差になるスキル」（誤解されてきたものが AI で見えるようになることを、人の側から見る）へ伸びます。読み違えを止める三つの制約の注があります：「三つの目のどれか一つを、正しい見方と読まない」「解説のサービスが、誰かを騙していると読まない」「AI の章の見立てを、確かめた結論と読まない」。">
-<rect width="1440" height="679" fill="#ffffff"/>
-<rect x="574.9" y="110" width="530.2" height="349" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 751" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「生産装置の変化」のクラスがあります。性質は、「情報の生産の製品」（言葉。材料のように規格にできない）、「束の見立て」（進化に必要な停滞）、「仮説」（AI でジレンマのようなことが起きる）、「生産装置」（作り、確かめ、届ける仕組みの全体）です。メソッドは、「変化する」（新しい装置を、しばらく古いやり方で使いながら入れ替わる）です。つながりの線が、「社会の段階」（生産の様式の移り変わりを、社会の段階の区切りとして並べた論）、「自我の発達段階」（同じ言葉が、段階で違って受け取られる）、「AI の時代に差になるスキル」（誤解されてきたものが AI で見えるようになることを、人の側から見る）へ伸びます。読み違えを止める三つの制約の注があります：「三つの目のどれか一つを、正しい見方と読まない」「解説のサービスが、誰かを騙していると読まない」「AI の章の見立てを、確かめた結論と読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="751" fill="#ffffff"/>
+<rect x="574.9" y="110" width="530.2" height="421" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">生産装置の変化</text>
 <rect x="574.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="649.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -25,6 +25,10 @@
 <polyline points="649.9,70 649.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M641.9,94.0 L649.9,110 L657.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="576.4" y="412" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="576.4" y="495" width="527.2" height="34.5" fill="#fff1c2"/>
+<text x="592.9" y="519" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="592.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">情報の生産の製品 = 言葉。材料のように規格にできない</text>
 <text x="592.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">束の見立て = 進化に必要な停滞</text>
 <text x="592.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">仮説 = AI でジレンマのようなことが起きる</text>
@@ -32,8 +36,8 @@
 <rect class="uml-link__hit" x="580.9" y="353" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">生産装置 = 作り、確かめ、届ける仕組みの全体</text>
 </a>
-<line x1="574.9" y1="412" x2="1105.1" y2="412" stroke="#2e3a6e" stroke-width="2"/>
-<text x="592.9" y="442" font-size="19" text-anchor="start" fill="#0f172a">変化する()</text>
+<line x1="574.9" y1="448" x2="1105.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
+<text x="592.9" y="478" font-size="19" text-anchor="start" fill="#0f172a">変化する()</text>
 <a class="uml-link" href="society-stages.html" aria-label="社会の段階のページへ"><title>社会の段階のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">社会の段階</text>
@@ -57,11 +61,11 @@
 <text x="238" y="214.0" font-size="11" text-anchor="start" fill="#334155">誤解されてきたものが AI で見えるようにな</text>
 <text x="238" y="227.0" font-size="11" text-anchor="start" fill="#334155">ることを、人の側から見る</text>
 <polyline points="230,234.0 476,234.0 574.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 539H1408L1420 551V659H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 539V551H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="573" font-size="17" text-anchor="start" fill="#0f172a">{三つの目のどれか一つを、正しい見方と読まない}</text>
-<text x="36" y="605" font-size="17" text-anchor="start" fill="#0f172a">{解説のサービスが、誰かを騙していると読まない}</text>
-<text x="36" y="637" font-size="17" text-anchor="start" fill="#0f172a">{AI の章の見立てを、確かめた結論と読まない}</text>
-<polyline points="1105.1,439 1432,439 1432,599.0 1420,599.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 611H1408L1420 623V731H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 611V623H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="645" font-size="17" text-anchor="start" fill="#0f172a">{三つの目のどれか一つを、正しい見方と読まない}</text>
+<text x="36" y="677" font-size="17" text-anchor="start" fill="#0f172a">{解説のサービスが、誰かを騙していると読まない}</text>
+<text x="36" y="709" font-size="17" text-anchor="start" fill="#0f172a">{AI の章の見立てを、確かめた結論と読まない}</text>
+<polyline points="1105.1,511 1432,511 1432,671.0 1420,671.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>生産装置の変化を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

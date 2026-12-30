@@ -18,6 +18,6 @@ The basis column shows the headings given to the statements and the pages of the
 
 The basis column takes, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on rules and rightness, entrusting work to others, how instructions are taken, and control, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the word metadesign is received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to the word "metadesign". The examples are made up, thought of in the setting of the shared table in the chapter above. Even within one stage there can be many ways of receiving it.
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
 
 </details>

@@ -7,7 +7,7 @@ date: 2026-12-29
 # Signals of Survival and Trust
 
 <div class="reader-lead glow-card" id="st-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude has put together pjdhiro's view, and explains, from two signals, what people cut the world with, that is, by what they choose what to pick up as important.</p>
+<p>On this page Claude has put together pjdhiro's view, and explains, from two signals, what people cut the world with, that is, what guides their choice of what to pick up as important.</p>
 <p>Question: what do people cut the world with?</p>
 <p>Answer for now: they may be cutting it by anticipating two values: whether they can stay alive (survival) and whether they can stay connected (trust).</p>
 <p>Outline: the page starts from the point that how the world is cut depends on the receiver, and goes on to how the two are woven into each other, the values that do not fit on symbols, the signals that well up from inside the body, how this view can be of use, and what is not yet known.</p>

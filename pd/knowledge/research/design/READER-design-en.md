@@ -48,7 +48,7 @@ Putting together the dictionaries, the history of the word and the research look
 
 The three, coming up with ideas, conceiving, and care for the future along many axes, are also terms that pjdhiro gave for the work at the source of design. Making these three the frame of the definition was this page's choice.
 
-The work and the resulting proposal are left together in one sentence. That is because the dictionary lines up thinking out a design or pattern and that design itself in one sense of the word. In this definition, visible form corresponds to one side of the proposal, in which the work of deciding has come to the surface.
+The work and the resulting proposal are left together in one sentence. That is because the dictionary lines up thinking out a motif or pattern and that motif or pattern itself in one sense of the word. In this definition, visible form corresponds to one side of the proposal, in which the work of deciding has come to the surface.
 
 ## How has design been described until now?
 

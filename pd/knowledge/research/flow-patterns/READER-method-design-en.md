@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="mg-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, has looked into papers on methods and writes about how a person who designs projects can choose and put together a way of proceeding to fit the situation.</p>
 <p>Question: how should a project's way of proceeding (its management method) be chosen and put together?</p>
-<p>Answer for now: read the situation from both the environment and the people, choose and combine methods for each part of the work, and adjust the combination while proceeding.</p>
+<p>Answer for now: read the situation from both the environment and the people, combine methods for each part of the way of proceeding, and adjust the combination while proceeding.</p>
 <p>Outline: the page gets to know the candidates through the lineage of methods and the view of combining them, reads the situation from the sides of the environment, the form of production, the people, agreement and measurement, and goes on to where frameworks of analysis are useful.</p>
 </div>
 

@@ -322,7 +322,7 @@ Sources: Spielman, Jenkins & Lovett (2020) *Psychology 2e*, OpenStax (CC BY-NC-S
 <figcaption>A dendrogram of the twenty definitions. The further left the position where the lines join, the more alike the answers of the two definitions. The colors are the seven groups.</figcaption>
 </figure>
 
-Among the groups, some divide firmly and others do not. When the questions were chosen again and the calculation repeated, the definitions of the group of the body and outside the head fell into the same group in 86% of the runs on average, while the group of checking beliefs against their grounds stayed at 36%. One reason may be that Dewey's second sense (picturing what has not been directly seen), which is in this group, answered to almost none of the questions. This page had not placed a question that corresponds to this sense.
+Among the groups, some divide firmly and others do not. When the questions were chosen again and the calculation repeated, the definitions of the group of the body and outside the head fell into the same group in 86% of the runs on average, while the group of checking beliefs against their grounds stayed at 36%. One reason may be that Dewey's second sense (picturing what has not been directly seen), which is in this group, matched almost none of the questions. This page had not placed a question that corresponds to this sense.
 
 Axes that divide the definitions were also looked for. When three axes were taken out in order of size, they explained 37% of the variation. Here only what comes at the two ends of the axes is looked at. The two ends of the three axes were as follows.
 

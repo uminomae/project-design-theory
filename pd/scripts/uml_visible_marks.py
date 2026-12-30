@@ -9,6 +9,8 @@
 import html
 import re
 
+import uml_refs
+
 PAGES = {"boundary-objects"}  # 当てるページ。見た目が決まるまで、一枚ずつ足す
 
 RUN = re.compile(r"(?:^<!--UML:.*?-->[ \t]*\n?)+", re.M)
@@ -42,6 +44,10 @@ def joints(text, me):
     for body in JOINT.findall(text):
         parts = [html.escape(x.strip(), quote=False) for x in body.split("|")]
         if len(parts) > 2:
+            if parts[2].startswith(uml_refs.ADAPTER):
+                name = html.escape(uml_refs.adapter_name(parts[2].removeprefix(uml_refs.ADAPTER).strip()), quote=False)
+                out.append((f"アダプタ「{name}」", parts[0]))
+                continue
             mine = parts[2].startswith(me + ".")
             out.append((parts[2].removeprefix(me + "."), parts[0] if mine else me))
     return out

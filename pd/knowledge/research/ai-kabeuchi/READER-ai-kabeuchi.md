@@ -40,7 +40,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <!--UML:operations AI 壁打ちでの調べもの | pjdhiro | このページ | | 本文のリンク-->
 
-<!--UML:nolink デザイン・信頼・思考・時間 | 論文が調べた作業の名・答えの当てになる度合い・発散思考という段の名・時間に追われる場面で、概念ページの語の使い方と違う-->
+<!--UML:nolink デザイン・信頼・思考・時間・注意 | 枠の題としての注意書き・論文が調べた作業の名・答えの当てになる度合い・発散思考という段の名・時間に追われる場面で、概念ページの語の使い方と違う-->
 
 <!--FIGURE:ai-kabeuchi-uml-->
 
@@ -283,7 +283,13 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 <!--OPEN-->
 
-<a id="kb-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、調べものの壁打ちの相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+<a id="kb-ai"></a>このページは、AI に読ませて使うこともできます。<a class="info-i" href="#kb-ai-howto" aria-label="AI に読ませる使い方について"></a>
+
+<details id="kb-ai-howto" data-peek hidden><summary>AI に読ませる使い方</summary>
+
+たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、調べものの壁打ちの相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+
+</details>
 
 <details><summary>AI に守ってほしいこと</summary>
 
@@ -330,7 +336,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/about.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトの目次</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて - 目次</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
 </a>
 </div>
 

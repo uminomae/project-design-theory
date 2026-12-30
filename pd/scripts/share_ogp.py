@@ -40,6 +40,11 @@ ALT = {"map": "二つの群を、分かれる線がつなぐ図", "proc": "二�
 ALT_EN = {"map": "Two groups joined by branching lines", "proc": "A single line crossing two groups", "adapter": "A part in the middle joining two openings of different shapes",
           "test": "Items to check, lined up on one line", "own-lib": "One spot of a contour map, seen enlarged", "log": "Footprints crossing two groups"}
 em, esc = uml_class_marks.ems, html.escape
+# 字体（2026-12-29）。読む字（題・副題・概念名・性質の名・働きの名）は明朝、札の字（番号・脚）はゴシック。サイトの --serif-jp と --sans の使い分けに合わせる。
+# サイトの Noto Serif JP は手元の Mac に無いので、ヒラギノ明朝で描く。題は、幅 240px のカードでも横の線が消えない W6 にする
+TITLE = 'font-family="Hiragino Mincho ProN" font-weight="600"'
+READ = 'font-family="Hiragino Mincho ProN" font-weight="300"'
+LABEL = 'font-family="Hiragino Sans" font-weight="300"'
 
 
 # ---- 字 ----
@@ -83,14 +88,14 @@ def heading(page: str, title: str, sub: str, face: str) -> "tuple[str, float, fl
         if subs:
             break
     y = 132 if len(lines) == 1 else 112
-    out = [f'<text x="80" y="{y + i * size * 1.2:.0f}" font-size="{size}" font-weight="700" fill="{INK}">{esc(s)}</text>'
+    out = [f'<text x="80" y="{y + i * size * 1.2:.0f}" font-size="{size}" {TITLE} fill="{INK}">{esc(s)}</text>'
            for i, s in enumerate(lines)]
     y += (len(lines) - 1) * size * 1.2
     if subs:
         y += 54
-        out += [f'<text x="82" y="{y + i * small * 1.4:.0f}" font-size="{small}" fill="{MUTE}">{esc(s)}</text>' for i, s in enumerate(subs)]
+        out += [f'<text x="82" y="{y + i * small * 1.4:.0f}" font-size="{small}" {READ} fill="{MUTE}">{esc(s)}</text>' for i, s in enumerate(subs)]
         y += (len(subs) - 1) * small * 1.4
-    out.append(f'<text x="82" y="595" font-size="22" fill="{MUTE}">Project Design - pjdhiro</text>')
+    out.append(f'<text x="82" y="595" font-size="22" {LABEL} fill="{MUTE}">Project Design - pjdhiro</text>')
     right = max([80 + em(s) * size for s in lines] + [82 + em(s) * small for s in subs])
     # 字の縁に地の色を敷き、等高線と重なっても読めるようにする
     return (f'<g stroke="{face}" stroke-width="9" stroke-linejoin="round" paint-order="stroke">{"".join(out)}</g>', y, right)
@@ -107,16 +112,16 @@ def hills(color: str, cx: float, cy: float, sizes: "list[int]", turn: float, wid
             a = u * math.pi / 45
             w = 1 + 0.10 * math.sin(3 * a + turn) + 0.05 * math.sin(2 * a + turn * 2)
             pts.append(f"{cx + r * wide * w * math.cos(a):.1f} {cy + r * w * math.sin(a):.1f}")
-        out.append(f'<path d="M{"L".join(pts)}Z" fill="{WHITE}" fill-opacity=".5" stroke="{color}" stroke-width="3"/>')
+        out.append(f'<path d="M{"L".join(pts)}Z" fill="{WHITE}" fill-opacity=".5" stroke="{color}" stroke-width="2"/>')
     return "".join(out)
 
 
-def line(d: str, color: str, width: int) -> str:
+def line(d: str, color: str, width: float) -> str:
     return f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}"/>'
 
 
 def dot(x: float, y: float, r: int, color: str) -> str:
-    return f'<circle cx="{x:.1f}" cy="{y}" r="{r}" fill="{WHITE}" stroke="{color}" stroke-width="6"/>'
+    return f'<circle cx="{x:.1f}" cy="{y}" r="{r}" fill="{WHITE}" stroke="{color}" stroke-width="4"/>'
 
 
 def draw_map(bottom: float, right: float) -> str:
@@ -127,7 +132,7 @@ def draw_map(bottom: float, right: float) -> str:
         return round(top + (v - 200) * (520 - top) / 320, 1)
     out = [hills(GOLD_SOFT, 300, 430, [210, 165, 120, 75, 34], .6, 1.35),
            hills(GOLD_SOFT, 890, 300 + (top - 200) / 2, [330, 275, 220, 165, 110, 55], 2.1, 1.2)]
-    out += [line(d, GOLD, 6) for d in (
+    out += [line(d, GOLD, 4) for d in (
         f"M-20 {y(470)}H200C330 {y(470)} 330 {y(380)} 460 {y(380)}H560C700 {y(380)} 690 {y(200)} 830 {y(200)}H1220",
         f"M330 {y(420)}C430 {y(480)} 480 {y(520)} 600 {y(520)}H1220", f"M930 {y(200)}V{y(520)}",
         f"M700 {y(290)}H930C1010 {y(290)} 1010 {y(370)} 1090 {y(370)}H1220")]
@@ -149,22 +154,22 @@ def draw_proc(bottom: float, steps: int) -> str:
     pts = [tuple((1 - u) ** 3 * p[0][i] + 3 * (1 - u) ** 2 * u * p[1][i] + 3 * (1 - u) * u * u * p[2][i] + u ** 3 * p[3][i] for i in (0, 1))
            for p in WAY for u in (j / 100 for j in range(100))]
     out = [hills(CORAL_SOFT, 90, 500, [230, 185, 140, 95, 50], .6, 1.25), hills(CORAL_SOFT, 1110, 350, [300, 250, 200, 150, 100, 50], 2.1, 1.05),
-           line(f"M-20 {y(500)}H130" + "".join(f"L{a:.1f} {y(b)}" for a, b in pts) + f"L1220 {y(400)}", CORAL, 7)]
+           line(f"M-20 {y(500)}H130" + "".join(f"L{a:.1f} {y(b)}" for a, b in pts) + f"L1220 {y(400)}", CORAL, 4.5)]
     n = steps or 6
     for i in range(n):
         x, v = min(pts, key=lambda q: abs(q[0] - (130 + i * 910 / (n - 1))))
         out.append(dot(x, y(v), 36 if steps else 16, CORAL))
         if steps:
-            out.append(f'<text x="{x:.1f}" y="{y(v) + 14}" text-anchor="middle" font-size="40" fill="{INK}">{i + 1}</text>')
+            out.append(f'<text x="{x:.1f}" y="{y(v) + 14}" text-anchor="middle" font-size="40" {LABEL} fill="{INK}">{i + 1}</text>')
     return "".join(out)
 
 
 def draw_adapter() -> str:
     """形の違う二つの口（紺・金茶）を、間の部品がつなぐ。"""
-    part = 'stroke-width="7" stroke-linejoin="round"'
+    part = 'stroke-width="4.5" stroke-linejoin="round"'
     return "".join([
         hills(NAVY_SOFT, 210, 440, [230, 185, 140, 95, 50], .6, 1.25), hills(GOLD_SOFT, 1000, 420, [250, 205, 160, 115, 70, 30], 2.1, 1.1),
-        line("M-20 430H420", NAVY, 9), line("M800 430H1220", GOLD, 9),
+        line("M-20 430H420", NAVY, 6), line("M800 430H1220", GOLD, 6),
         f'<path d="M420 360h50v35a35 35 0 0 1 0 70v35h-50z" fill="{WHITE}" stroke="{NAVY}" {part}/>',
         f'<path d="M800 360h-50v40h-40v60h40v40h50z" fill="{WHITE}" stroke="{GOLD}" {part}/>',
         f'<path d="M530 360h150v40h-34v60h34v40H530v-35a35 35 0 0 0 0-70z" fill="{INK}" stroke="{INK}" {part}/>'])
@@ -176,11 +181,11 @@ def two_hills(color: str) -> str:
 
 def draw_test() -> str:
     """確かめる項目が、線に並ぶ。最後の一つは、まだ確かめていない。"""
-    out = [two_hills(GREEN_SOFT), line("M-20 430H1220", GREEN, 6)]
+    out = [two_hills(GREEN_SOFT), line("M-20 430H1220", GREEN, 4)]
     for x in (250, 480, 710, 940):
-        out.append(f'<rect x="{x - 48}" y="382" width="96" height="96" rx="8" fill="{WHITE}" stroke="{GREEN}" stroke-width="7"/>')
+        out.append(f'<rect x="{x - 48}" y="382" width="96" height="96" rx="8" fill="{WHITE}" stroke="{GREEN}" stroke-width="4.5"/>')
         if x < 940:
-            out.append(f'<path d="M{x - 24} 431l17 18 32-38" fill="none" stroke="{GREEN}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>')
+            out.append(f'<path d="M{x - 24} 431l17 18 32-38" fill="none" stroke="{GREEN}" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>')
     return "".join(out)
 
 
@@ -190,8 +195,8 @@ def draw_reading() -> str:
     return "".join([
         two_hills(TEAL_SOFT), f'<clipPath id="lens"><circle {ring}/></clipPath><circle {ring} fill="{WHITE}"/>',
         f'<g clip-path="url(#lens)">{hills(TEAL, 730, 420, [330, 270, 215, 165, 115, 70, 30], 2.1, 1.1)}</g>',
-        f'<circle {ring} fill="none" stroke="{TEAL}" stroke-width="8"/>',
-        f'<path d="M816 511l86 80" stroke="{TEAL}" stroke-width="16" stroke-linecap="round"/>'])
+        f'<circle {ring} fill="none" stroke="{TEAL}" stroke-width="5"/>',
+        f'<path d="M816 511l86 80" stroke="{TEAL}" stroke-width="10.5" stroke-linecap="round"/>'])
 
 
 def draw_log() -> str:
@@ -205,22 +210,54 @@ def draw_log() -> str:
     return "".join(out)
 
 
-def draw_concept(name: str, attrs: "list[str]") -> str:
-    """クラスの箱。上の段に概念名、下の段に性質の名。"""
-    x, y, w, h, head, room = 130, 45, 940, 505, 220, 850
+def grid(names: "list[str]", wide: float, high: float, top: float) -> "tuple[float, int]":
+    """名の並びを、幅 wide・高さ high の欄に列で収める。いちばん大きい字と、そのときの列の数（同じなら少ない列）。"""
+    best = (0.0, 1)
+    for cols in (1, 2, 3):
+        rows = math.ceil(len(names) / cols)
+        size = min(top, high / rows / 1.5, (wide / cols - (24 if cols > 1 else 0)) / max(map(em, names)))
+        if size > best[0] + .5:
+            best = (size, cols)
+    return best
+
+
+def cells(names: "list[str]", x: float, y: float, wide: float, high: float, top: float) -> str:
+    """欄の中に、上から下・左から右の順で名を書く。"""
+    size, cols = grid(names, wide, high, top)
+    rows = math.ceil(len(names) / cols)
+    step = high / rows
+    return "".join(f'<text x="{x + i // rows * wide / cols:.0f}" y="{y + (i % rows + .5) * step + size * .36:.0f}" '
+                   f'font-size="{size:.0f}" {READ} fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(names))
+
+
+def draw_concept(name: str, attrs: "list[str]", ops: "list[str]") -> str:
+    """クラスの箱。上の段に概念名、中の段に性質の名の全部、下の段に働きの名の全部（働きが無ければ二段）。"""
+    x, y, w, h, room, pad = 130, 45, 940, 505, 850, 14
+    acts = [f"{s}()" for s in ops]
+
+    def split(head: int) -> "tuple[float, int]":
+        """性質と働きの欄の分け方。戻り値は、小さいほうの字の大きさと、働きの欄の高さ。"""
+        body = h - head
+        if not acts:
+            return grid(attrs, room, body - pad * 2, 52)[0], 0
+        return max((min(grid(attrs, room, body - b - pad * 2, 52)[0], grid(acts, room, b - pad * 2, 46)[0]), -b) for b in range(80, 241, 10))
+    # 名が多いクラスは、概念名の段を低くして、性質と働きの字を読める大きさに保つ
+    head = next((v for v in (220, 170) if split(v)[0] >= 40), 123)
+    foot = abs(split(head)[1])
     lines = [name]
     cuts = [i + 1 for i, c in enumerate(name[:-1]) if c == "・"]
     if em(name) > 14 and cuts:
         i = min(cuts, key=lambda c: abs(em(name[:c]) - em(name[c:])))
         lines = [name[:i], name[i:]]
-    size = min([130 if len(lines) == 1 else 76] + [room / em(s) for s in lines])
-    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{NAVY_FACE}" stroke="{NAVY}" stroke-width="5"/>',
-           line(f"M{x} {y + head}H{x + w}", NAVY, 5)]
+    size = min([head * (.59 if len(lines) == 1 else .345)] + [room / em(s) for s in lines])
+    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{NAVY_FACE}" stroke="{NAVY}" stroke-width="3"/>',
+           line(f"M{x} {y + head}H{x + w}", NAVY, 3)]
     out += [f'<text x="600" y="{y + head / 2 + (i - (len(lines) - 1) / 2) * size * 1.2 + size * .36:.0f}" text-anchor="middle" '
-            f'font-size="{size:.0f}" font-weight="600" fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
-    out += [f'<text x="{x + 45}" y="{y + head + 78 + i * 82}" font-size="{min(52, room / em(s)):.0f}" fill="{NAVY}">{esc(s)}</text>'
-            for i, s in enumerate(attrs)]
-    out.append(f'<text x="600" y="600" text-anchor="middle" font-size="22" fill="{MUTE}">Project Design - pjdhiro</text>')
+            f'font-size="{size:.0f}" {TITLE} fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
+    out.append(cells(attrs, x + 45, y + head + pad, room, h - head - foot - pad * 2, 52))
+    if acts:
+        out += [line(f"M{x} {y + h - foot}H{x + w}", NAVY, 3), cells(acts, x + 45, y + h - foot + pad, room, foot - pad * 2, 46)]
+    out.append(f'<text x="600" y="600" text-anchor="middle" font-size="22" {LABEL} fill="{MUTE}">Project Design - pjdhiro</text>')
     return "".join(out)
 
 
@@ -271,8 +308,8 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
     # 台帳では読み物でも、標準ライブラリで題が「〇〇とは」「〇〇の定義」のページは、同じ箱にする
     if concept or (title and re.search(r"とは$|の定義$", title.group(1)) and '<meta name="pd-knowledge-type" content="std-lib">' in page_html):
         m = uml_class_marks.parse(md)
-        attrs = [a[0] for a in m["attr"][:3]]
-        return ["concept", m["class"], attrs] if m["class"] and attrs else None  # 定義の箱が工事中なら、まだ描かない
+        attrs = [a[0] for a in m["attr"]]
+        return ["concept", m["class"], attrs, [o[0] for o in m["op"]]] if m["class"] and attrs else None  # 定義の箱が工事中なら、まだ描かない
     kind = re.search(r'<meta name="pd-knowledge-type" content="(map|proc|adapter|test|own-lib|log)">', page_html)
     if not kind or not title:
         return None
@@ -301,8 +338,12 @@ def head(page_html: str, md: str, out: Path) -> str:
         known[page] = word
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
-    alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept" else 
-           f"{word[1]}. {ALT_EN[word[0]]}" if '<html lang="en"' in page_html else f"「{word[1]}」。{ALT[word[0]]}")
+    if word[0] == "concept":
+        alt = f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" + (f"。働きの名は、{'・'.join(word[3])}" if word[3] else "")
+    elif '<html lang="en"' in page_html:
+        alt = f"{word[1]}. {ALT_EN[word[0]]}"
+    else:
+        alt = f"「{word[1]}」。{ALT[word[0]]}"
     url = f"{SITE}{DIR}{page}.png"
     tags = "".join(f"    <meta {t}>\n" for t in (
         f'property="og:image" content="{url}"', 'property="og:image:width" content="1200"', 'property="og:image:height" content="630"',

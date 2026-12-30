@@ -16,6 +16,6 @@
 
 The basis column lines up, with the name of the facet, statements from Cook-Greuter's (2013) descriptions of each stage: those that use the words leader or leadership (the facet is "Organizations"), and those about how people relate to others and decide that are close to leading. The description of the Self-protective stage (pp.24–27) does not contain the words leader or leadership, so only how people relate to others is included. The inference column is Claude's inference, from the basis in the same row, of how the word leadership may be received. It is not something a researcher wrote about how the word "leadership" is received. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fit them and because they rest on a sentence completion test (p.74).
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
 
 </details>

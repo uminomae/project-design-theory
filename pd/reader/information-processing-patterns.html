@@ -59,7 +59,7 @@
     <meta name="twitter:title" content="情報処理のデザインパターン">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-10">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +79,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-10",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "情報処理のデザインパターン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -107,14 +107,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">ver. 1.021</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">GitHub の原稿</a><br>
                 注記：まだ骨組みだけのページです。章立ては仮で、中身は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>情報処理のデザインパターン <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
+                <h1>情報処理のデザインパターン <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
                 <p class="reader-subtitle">記号の面から、処理の型を並べる</p>
             </header>
             <article class="reader-article prose-block">
@@ -159,9 +159,9 @@
 <p class="fig-title"><b>情報処理のデザインパターンのクラス図</b> <a class="info-i" href="#fig-information-processing-patterns-definition-props" aria-label="情報処理のデザインパターンのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-patterns-definition" data-zoom data-zoom-title="情報処理のデザインパターンのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理のデザインパターン」のクラスがあります。性質は、「定義」（情報を受けて、変えて、渡すやり方に、何度も現れる型）、「記号の面からの読み方」（三つを同じ重さで）です。つながりの線が、「記号情報処理」（解読・解釈・符号化の流れ）へ伸びます。区別の線が、「情報処理」（語の定義は、概念ページ「情報処理とは」が受け持つ）へ伸びます。">
-<rect width="1440" height="370" fill="#ffffff"/>
-<rect x="546.4" y="110" width="587.2" height="190" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 442" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理のデザインパターン」のクラスがあります。性質は、「定義」（情報を受けて、変えて、渡すやり方に、何度も現れる型）、「記号の面からの読み方」（三つを同じ重さで）です。つながりの線が、「記号情報処理」（解読・解釈・符号化の流れ）へ伸びます。区別の線が、「情報処理」（語の定義は、概念ページ「情報処理とは」が受け持つ）へ伸びます。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="442" fill="#ffffff"/>
+<rect x="546.4" y="110" width="587.2" height="262" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理のデザインパターン</text>
 <rect x="546.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="621.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -169,11 +169,16 @@
 <polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="547.9" y="300" width="584.2" height="34.5" fill="#fff1c2"/>
+<text x="564.4" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="547.9" y="336" width="584.2" height="34.5" fill="#fff1c2"/>
+<text x="564.4" y="360" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 情報を受けて、変えて、渡すやり方に、何度も現れる型</text>
 <a class="uml-link" href="#記号の面から見るとは" aria-label="性質「記号の面からの読み方」の章へ"><title>性質「記号の面からの読み方」の章へ</title>
 <rect class="uml-link__hit" x="552.4" y="241" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">記号の面からの読み方 = 三つを同じ重さで</text>
 </a>
+<line x1="546.4" y1="336" x2="1133.6" y2="336" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="symbolic-processing.html" aria-label="記号情報処理のページへ"><title>記号情報処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
@@ -251,7 +256,7 @@
 <li>三つの読み方は、同じ型を指しているのか、別の型を指しているのか。</li>
 <li>型の数と分け方は、どこで決まるのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>🚧 工事中</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <p>🚧 工事中</p>

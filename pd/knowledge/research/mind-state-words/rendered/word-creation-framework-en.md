@@ -17,6 +17,6 @@
 
 The basis column is chosen from the statements in Cook-Greuter (2013) for each stage, those on rules and rightness and on control and uncertainty. The inference column is Claude's inference, from the basis in the same row, of what a frame for looking at things might be received as when it is handed over by someone else. The author did not write about how frameworks are received. Within one stage, too, there can be several ways of receiving it. There is no row for the Impulsive stage, because no statement could be chosen that connects to receiving a framework. She writes that the descriptions of the last two stages (Construct-aware and Unitive) are more tentative than those up to Strategist, because few people score there and the descriptions rest on sentence completion tests (p.74).
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What are developmental stages?</a>”, in Japanese). The table is not for judging people either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
 
 </details>

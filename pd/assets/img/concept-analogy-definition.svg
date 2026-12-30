@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1165" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1293" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="1165" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="787" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="1293" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="915" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">類推</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,7 +9,14 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">研究での絞り方 = 見た目でなく、ものどうしの関係を重ねる</text>
+<rect x="541.5" y="716" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="740" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="541.5" y="989" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="1013" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#類推を一旦どう定義するか" aria-label="性質「研究での絞り方」の章へ"><title>性質「研究での絞り方」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">研究での絞り方 = 見た目でなく、ものどうしの関係を重ねる</text>
+</a>
 <a class="uml-link" href="#類推アナロジーは何を指してきた語か" aria-label="性質「似ている点」の章へ"><title>性質「似ている点」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">似ている点 = 観察できる特徴のことも、構造のこともある</text>
@@ -39,22 +46,26 @@
 <rect class="uml-link__hit" x="546.0" y="601" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="635" font-size="19" text-anchor="start" fill="#0f172a">仮説が生まれる所 = 重ねて出た推測が候補になる所</text>
 </a>
-<line x1="540.0" y1="660" x2="1140.0" y2="660" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#重ねる働きは考えることのどこにでも入り込む" aria-label="性質「構造が似ているもの」の章へ"><title>性質「構造が似ているもの」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="657" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="691" font-size="19" text-anchor="start" fill="#0f172a">構造が似ているもの = 構造類似</text>
+</a>
+<line x1="540.0" y1="752" x2="1140.0" y2="752" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#離れた例は思い出されにくい" aria-label="メソッド「思い出す」の章へ"><title>メソッド「思い出す」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="667" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="701" font-size="19" text-anchor="start" fill="#0f172a">思い出す()</text>
+<rect class="uml-link__hit" x="546.0" y="759" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="793" font-size="19" text-anchor="start" fill="#0f172a">思い出す()</text>
 </a>
 <a class="uml-link" href="#離れた例は思い出されにくい" aria-label="メソッド「対応づける」の章へ"><title>メソッド「対応づける」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="723" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="757" font-size="19" text-anchor="start" fill="#0f172a">対応づける()</text>
+<rect class="uml-link__hit" x="546.0" y="815" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="849" font-size="19" text-anchor="start" fill="#0f172a">対応づける()</text>
 </a>
 <a class="uml-link" href="#離れた例は思い出されにくい" aria-label="メソッド「推測する」の章へ"><title>メソッド「推測する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="779" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="813" font-size="19" text-anchor="start" fill="#0f172a">推測する()</text>
+<rect class="uml-link__hit" x="546.0" y="871" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="905" font-size="19" text-anchor="start" fill="#0f172a">推測する()</text>
 </a>
 <a class="uml-link" href="#離れた例は思い出されにくい" aria-label="メソッド「一般化する」の章へ"><title>メソッド「一般化する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="835" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="869" font-size="19" text-anchor="start" fill="#0f172a">一般化する()</text>
+<rect class="uml-link__hit" x="546.0" y="927" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="961" font-size="19" text-anchor="start" fill="#0f172a">一般化する()</text>
 </a>
 <a class="uml-link" href="intelligence-structure.html" aria-label="知能のページへ"><title>知能のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -93,26 +104,26 @@
 <text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">新しい考えを生み、確かめ、</text>
 <text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">よくしていく力の全体</text>
 <polyline points="230,402.0 476,402.0 540.0,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,933 840.0,913.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,897 L848.0,913.0 L832.0,913.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="925" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 見方</text>
-<line x1="570.0" y1="933" x2="1110.0" y2="933" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="933" x2="570.0" y2="967" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,1061 840.0,1041.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,1025 L848.0,1041.0 L832.0,1041.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="1053" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 見方</text>
+<line x1="570.0" y1="1061" x2="1110.0" y2="1061" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="1061" x2="570.0" y2="1095" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を重ねるかは構造だけでは決まらない" aria-label="「構造写像の論」の章へ"><title>「構造写像の論」の章へ</title>
-<rect x="450.0" y="967" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="1002" font-size="17" text-anchor="middle" fill="#0f172a">構造写像の論</text>
+<rect x="450.0" y="1095" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="1130" font-size="17" text-anchor="middle" fill="#0f172a">構造写像の論</text>
 </a>
-<line x1="840.0" y1="933" x2="840.0" y2="967" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="1061" x2="840.0" y2="1095" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を重ねるかは構造だけでは決まらない" aria-label="「多重の制約の論」の章へ"><title>「多重の制約の論」の章へ</title>
-<rect x="720.0" y="967" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="1002" font-size="17" text-anchor="middle" fill="#0f172a">多重の制約の論</text>
+<rect x="720.0" y="1095" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="1130" font-size="17" text-anchor="middle" fill="#0f172a">多重の制約の論</text>
 </a>
-<line x1="1110.0" y1="933" x2="1110.0" y2="967" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="1061" x2="1110.0" y2="1095" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#何を重ねるかは構造だけでは決まらない" aria-label="「知覚の側からの見方」の章へ"><title>「知覚の側からの見方」の章へ</title>
-<rect x="990.0" y="967" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="1002" font-size="17" text-anchor="middle" fill="#0f172a">知覚の側からの見方</text>
+<rect x="990.0" y="1095" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="1130" font-size="17" text-anchor="middle" fill="#0f172a">知覚の側からの見方</text>
 </a>
-<path class="uml-link__edge" d="M20 1057H1408L1420 1069V1145H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1057V1069H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="1091" font-size="17" text-anchor="start" fill="#0f172a">{類推と文字どおりの似かたを、二つに分かれるものと読まない}</text>
-<text x="36" y="1123" font-size="17" text-anchor="start" fill="#0f172a">{候補の推論を、確かめる前から正しいと読まない}</text>
-<polyline points="1140.0,877 1432,877 1432,1101.0 1420,1101.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 1185H1408L1420 1197V1273H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 1185V1197H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="1219" font-size="17" text-anchor="start" fill="#0f172a">{類推と文字どおりの似かたを、二つに分かれるものと読まない}</text>
+<text x="36" y="1251" font-size="17" text-anchor="start" fill="#0f172a">{候補の推論を、確かめる前から正しいと読まない}</text>
+<polyline points="1140.0,1005 1432,1005 1432,1229.0 1420,1229.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

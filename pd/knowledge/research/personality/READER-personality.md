@@ -19,6 +19,8 @@ pjdhiro は、性格を次のように見ています。
 アメリカ心理学会の心理学辞典は、性格を、その人に特有の、生きることへの適応の仕方をなす、持続する特徴と振る舞いのまとまりと定義しています。人を型に分ける見方と、いくつかの特性の強さで測る見方が並んでいます。パーソナリティ障害の分け方も、型で並べる分類から、重さと特性を組み合わせて描く分類へ動いています。新しい分類にも、型の一部は残っています。
 </div>
 <!--UML:class 性格-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 定義 | 持続する特徴と振る舞い-->
 <!--UML:attr 働き | 生きることへの適応の仕方-->
 
@@ -46,15 +48,61 @@ pjdhiro は、性格を次のように見ています。
 <!--CP:definition-->
 <!--OPEN-->
 
-アメリカ心理学会の心理学辞典は、性格（パーソナリティ）を、その人に特有の、生きることへの適応の仕方をなす、持続する特徴と振る舞いのまとまりと定義しています。同じ項は、そこに主な特性・興味・欲求・価値・自己の像・能力・感情のパターンが含まれる、と書いています。性格は、遺伝や体質、育ち、身近な人や集団との同一化、文化の価値や役割、大きな経験や関わりなど、多くのものから形づくられる、動きのある全体と見られています。理論によって構造や発達の説明は違いますが、性格が振る舞いを決めるものの一つだという点では一致している、ともあります。
+アメリカ心理学会の心理学辞典は、性格（パーソナリティ）を、その人に特有の、生きることへの適応の仕方をなす、持続する特徴と振る舞いのまとまりと定義しています。同じ項は、そこに主な特性・興味・欲求・価値・自己の像・能力・感情のパターンが含まれる、と書いています。
+
+性格は、遺伝や体質、育ち、身近な人や集団との同一化、文化の価値や役割、大きな経験や関わりなど、多くのものから形づくられる、動きのある全体と見られています。理論によって構造や発達の説明は違いますが、性格が振る舞いを決めるものの一つだという点では一致している、ともあります。
 <!--UML:attr 形づくるもの | 遺伝・育ち・文化・経験-->
 
 辞典の定義の「持続する」の中に、pjdhiro の見方の「同じような状況で同じパターンの処理がされているように見える」という面を見つけられます（このページの読み）。防衛と性格の関わりは、[心理的防衛機制とは](defense-mechanisms.html#性格は防衛の傾向とも言える)の「性格は、防衛の傾向とも言える」の章で見ています。
-<!--UML:assoc 心理的防衛機制 | 防衛の傾向とも言える-->
+<!--UML:assoc 心理的防衛機制 | 防衛の傾向とも言える | アダプタ:fear-stages-personality-->
 
 <details><summary>出典</summary>
 
 出典：American Psychological Association, *APA Dictionary of Psychology*, "personality"（[dictionary.apa.org/personality](https://dictionary.apa.org/personality)。項の本文で確認）／概要の pjdhiro の見方＝pjdhiro「用語: その他」の「性格」の項（[uminomae.github.io/pjdhiro/word-other/](https://uminomae.github.io/pjdhiro/word-other/)）
+
+</details>
+
+## 型で分けるか、特性の強さで測るか
+
+<!--CP:sayings-->
+<!--OPEN-->
+
+性格を描く見方の一つは、人を型に分ける見方です。もう一つは、いくつかの特性の次元で、人の違いを描く見方です。
+
+特性の見方の一つが、ビッグファイブです。アメリカ心理学会の心理学辞典によると、性格の個人差のおもな次元を、外向性・神経症傾向・協調性・誠実性・経験への開放性の五つとします（呼び名は研究者によって少し違います）。五因子モデルも、同じ五つの次元を使います。
+
+辞典は、二つの違いを次のように書いています。ビッグファイブは五つを振る舞いの記述と見て、五因子モデルは五つを、原因として働く心の実体と見ます。二つはよく混同される、とも書いています。
+
+型で分ける見方の例は、エニアグラムです（下の「[型で分ける見方の例：エニアグラム](#型で分ける見方の例エニアグラム)」）。
+
+<details><summary>出典</summary>
+
+出典：American Psychological Association, *APA Dictionary of Psychology*, "Big Five personality model"（[dictionary.apa.org/big-five-personality-model](https://dictionary.apa.org/big-five-personality-model)）・"five-factor personality model (FFM)"（[dictionary.apa.org/five-factor-personality-model](https://dictionary.apa.org/five-factor-personality-model)）。どちらも項の本文で確認
+
+</details>
+
+## パーソナリティ障害の分類も、型から、重さと特性を組み合わせる分け方へ
+
+<!--OPEN-->
+
+アメリカ精神医学会の診断の手引き DSM-5 は、パーソナリティ障害を十の型に分けて並べています。DSM-5 は、それとは別に、代わりの案のモデルも載せました。このモデルは、自分の働きと対人の働きの中等度以上の障害と、一つ以上の病的な特性を組み合わせて、障害を描きます。このモデルにも、六つの型が残されています。
+
+世界保健機関の ICD-11 は、型で分ける分類をやめました。自分と対人の働きの障害を中心に、感情・考え・振る舞いへの現れや、苦しさと暮らしへの支障もあわせて見て、重さ（軽度・中等度・重度）で分類します。
+
+診断の閾値に届かない「パーソナリティの困難」は、障害とは別に記せます。目立つ特性の領域（否定的感情・離隔・非社会性・脱抑制・制縛）は、一つ以上を添えられます。境界性の型だけは、治療の手がかりとして、境界性パターンの指定として残されています。
+<!--UML:assoc パーソナリティ障害 | 型から重さと特性へ-->
+
+型の分類と特性の見方をつなぐ研究もあります。サミュエルとワイディガーのメタ分析は、DSM-IV-TR の型のパーソナリティ障害を、五因子モデルの特性の、適応しにくい偏りとして読めるか、を調べました。
+
+各障害の特性の形は、おおむね理論の予想どおりでした。たとえば、境界性パーソナリティ障害は、神経症傾向の六つの下位の特性のすべてと正の関係がありました（0.20 を超える相関を数えた目安で）。
+
+一方で、目立つ例外もあり、予想どおりの結果にも、測る道具によるものがありました。たとえば、強迫性パーソナリティ障害は、誠実性の下位の特性と正の関係がありましたが、この結果は、障害を MCMI-III か SNAP で測った研究にほぼ限られていた、と著者たちは書いています。
+
+人格の重さの水準の上に型を並べる、精神分析の流れの見方は、[心理的防衛機制とは](defense-mechanisms.html#重さの水準とその上に並ぶ型)の「重さの水準と、その上に並ぶ型」の章で見ています。
+
+<details><summary>出典</summary>
+
+出典：DSM-5 の十の型＝[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301) *The American Journal of Psychiatry Residents' Journal* 15(3):2–5（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。p.4）／DSM-5 の代わりの案のモデル＝[Clarkin, Caligor & Sowislo (2020)](https://doi.org/10.1159/000508353) *Psychopathology* 53(3–4):141–148（[PMC7949219](https://pmc.ncbi.nlm.nih.gov/articles/PMC7949219/) の本文で確認。節「General Criteria for the Diagnosis of Personality Disorder」の基準 A・B、節「Dimensional Approach versus Categorical Approach」の六つの型、節「Definition of Personality Disorder」の中等度の障害）／ICD-11＝[Bach et al. (2022)](https://doi.org/10.1186/s40479-022-00182-0) *Borderline Personality Disorder and Emotion Dysregulation* 9:12（[PMC8973542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973542/) の本文で確認。ICD-11 の模型を述べた節）／[Samuel & Widiger (2008)](https://doi.org/10.1016/j.cpr.2008.07.002) *Clinical Psychology Review* 28(8):1326–1342（[PMC2614445](https://pmc.ncbi.nlm.nih.gov/articles/PMC2614445/) の本文で確認。要旨・結果の節「Independent Effect Size Calculations」・考察の節「Instrumentation」・結論。境界性の目安は Table 3 の説明）
 
 </details>
 
@@ -71,42 +119,6 @@ pjdhiro は、性格を次のように見ています。
 <!--OPEN-->
 
 🚧 工事中
-
-## 型で分けるか、特性の強さで測るか
-
-<!--CP:sayings-->
-<!--OPEN-->
-
-性格を描く見方の一つは、人を型に分ける見方です。もう一つは、いくつかの特性の次元で、人の違いを描く見方です。
-
-特性の見方の一つが、ビッグファイブです。アメリカ心理学会の心理学辞典によると、性格の個人差のおもな次元を、外向性・神経症傾向・協調性・誠実性・経験への開放性の五つとします（呼び名は研究者によって少し違います）。五因子モデルも、同じ五つの次元を使います。辞典は、二つの違いを次のように書いています。ビッグファイブは五つを振る舞いの記述と見て、五因子モデルは五つを、原因として働く心の実体と見ます。二つはよく混同される、とも書いています。
-
-型で分ける見方の例は、エニアグラムです（下の「[型で分ける見方の例：エニアグラム](#型で分ける見方の例エニアグラム)」）。
-
-<details><summary>出典</summary>
-
-出典：American Psychological Association, *APA Dictionary of Psychology*, "Big Five personality model"（[dictionary.apa.org/big-five-personality-model](https://dictionary.apa.org/big-five-personality-model)）・"five-factor personality model (FFM)"（[dictionary.apa.org/five-factor-personality-model](https://dictionary.apa.org/five-factor-personality-model)）。どちらも項の本文で確認
-
-</details>
-
-## パーソナリティ障害の分類も、型から、重さと特性を組み合わせる分け方へ
-
-<!--OPEN-->
-
-アメリカ精神医学会の診断の手引き DSM-5 は、パーソナリティ障害を十の型に分けて並べています。DSM-5 は、それとは別に、代わりの案のモデルも載せました。このモデルは、自分の働きと対人の働きの中等度以上の障害と、一つ以上の病的な特性を組み合わせて、障害を描きます。このモデルにも、六つの型が残されています。
-
-世界保健機関の ICD-11 は、型で分ける分類をやめました。自分と対人の働きの障害を中心に、感情・考え・振る舞いへの現れや、苦しさと暮らしへの支障もあわせて見て、重さ（軽度・中等度・重度）で分類します。診断の閾値に届かない「パーソナリティの困難」は、障害とは別に記せます。目立つ特性の領域（否定的感情・離隔・非社会性・脱抑制・制縛）は、一つ以上を添えられます。境界性の型だけは、治療の手がかりとして、境界性パターンの指定として残されています。
-<!--UML:assoc パーソナリティ障害 | 型から重さと特性へ-->
-
-型の分類と特性の見方をつなぐ研究もあります。サミュエルとワイディガーのメタ分析は、DSM-IV-TR の型のパーソナリティ障害を、五因子モデルの特性の、適応しにくい偏りとして読めるか、を調べました。各障害の特性の形は、おおむね理論の予想どおりでした。たとえば、境界性パーソナリティ障害は、神経症傾向の六つの下位の特性のすべてと正の関係がありました（0.20 を超える相関を数えた目安で）。一方で、目立つ例外もあり、予想どおりの結果にも、測る道具によるものがありました。たとえば、強迫性パーソナリティ障害は、誠実性の下位の特性と正の関係がありましたが、この結果は、障害を MCMI-III か SNAP で測った研究にほぼ限られていた、と著者たちは書いています。
-
-人格の重さの水準の上に型を並べる、精神分析の流れの見方は、[心理的防衛機制とは](defense-mechanisms.html#重さの水準とその上に並ぶ型)の「重さの水準と、その上に並ぶ型」の章で見ています。
-
-<details><summary>出典</summary>
-
-出典：DSM-5 の十の型＝[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301) *The American Journal of Psychiatry Residents' Journal* 15(3):2–5（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。p.4）／DSM-5 の代わりの案のモデル＝[Clarkin, Caligor & Sowislo (2020)](https://doi.org/10.1159/000508353) *Psychopathology* 53(3–4):141–148（[PMC7949219](https://pmc.ncbi.nlm.nih.gov/articles/PMC7949219/) の本文で確認。節「General Criteria for the Diagnosis of Personality Disorder」の基準 A・B、節「Dimensional Approach versus Categorical Approach」の六つの型、節「Definition of Personality Disorder」の中等度の障害）／ICD-11＝[Bach et al. (2022)](https://doi.org/10.1186/s40479-022-00182-0) *Borderline Personality Disorder and Emotion Dysregulation* 9:12（[PMC8973542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973542/) の本文で確認。ICD-11 の模型を述べた節）／[Samuel & Widiger (2008)](https://doi.org/10.1016/j.cpr.2008.07.002) *Clinical Psychology Review* 28(8):1326–1342（[PMC2614445](https://pmc.ncbi.nlm.nih.gov/articles/PMC2614445/) の本文で確認。要旨・結果の節「Independent Effect Size Calculations」・考察の節「Instrumentation」・結論。境界性の目安は Table 3 の説明）
-
-</details>
 
 ## 恐れと、それへの備えから、性格を分ける見方
 
@@ -234,7 +246,25 @@ pjdhiro は、性格を次のように見ています。
 <!--CP:five-stages-->
 <!--OPEN-->
 
-🚧 工事中
+<a id="pn-five"></a>Claude の見立て：性格は、創造の5段階の「束」に当たる、と読めるのではないか。束は、渦が残した形で、次の出来事の場になります。長く続いてきた応じ方が、次に何が起きても同じ形で働く、という見方です。ディケンズの小説『クリスマス・キャロル』のスクルージで、仮に当ててみます。
+
+- **場**：スクルージは、けちで、人を寄せつけず、貝のように一人です。周りの人も、そういう人だと思っています。長く続いた応じ方が、毎日の土台になっています。
+- **波**：クリスマス・イブの夜に、死んだ仕事仲間の幽霊が現れます。
+- **縁**：昔の自分を見せられます。かつての婚約者は、あなたは世の中を恐れすぎている、と言って去ります。人を遠ざけて自分を守ってきた今のスクルージと、その守り方で失ったものとが、ここで向かい合います。
+- **渦**：まだ来ていない日の、自分の墓の前で、私はもう前の私ではない、と叫びます。前の自分と、これからの自分が、一人の中にいます。
+- **束**：朝になって、スクルージは人を助け、よい友、よい主人になります。それからのスクルージは、クリスマスの祝い方をよく知る人だと言われます。
+
+縁まで行かずに、場へ戻ることもできたのでしょう。初めの幽霊が現れたとき、スクルージは、消化しきれなかった牛肉のかけらかもしれない、と言って、目の前のものを疑っています。
+
+婚約者の言葉をたどると、けちという性格の下に、貧しさを責められることへの恐れが見えてきます。人の性格に困っているときの手がかりは、性格を変えさせることのほかに、その応じ方が何を守ってきたのかを見ることにもあるのかもしれません。
+
+一晩で人が変わるのは、小説だからです。このページで見た定義では、性格は持続するもので、変わるとしても、もっと長くかかるのでしょう。守ってきたものがある、という読みも、婚約者の言葉から Claude が読んだものです。
+
+<details><summary>出典</summary>
+
+出典：Dickens, C. (1843). *A Christmas Carol*（Wikisource の [Stave 1](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_1)・[Stave 2](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_2)・[Stave 4](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_4)・[Stave 5](https://en.wikisource.org/wiki/A_Christmas_Carol_(Dickens,_1843)/Stave_5) で本文を確認。人柄の描写と、幽霊を疑う言葉は Stave 1、婚約者の言葉は Stave 2、墓の前は Stave 4、朝からあとは Stave 5）。訳は Claude。
+
+</details>
 
 ## このサイトの中で、性格は何を指すか
 
@@ -248,7 +278,9 @@ pjdhiro は、性格を次のように見ています。
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-🚧 工事中
+性格という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「そういう性格だから」という同じ一言が、言い訳にも、決めつけにも、理解の入口にも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。
+
+<!--WORD-TABLE:personality-->
 
 <!--PART:巻末-->
 
@@ -258,7 +290,7 @@ pjdhiro は、性格を次のように見ています。
 
 - 家や職場、相手の年齢で性格の印象が違うことを、型の見方は、どう扱えるのか。
 
-## このページの作り方
+## このページについて
 
 <!--CP:how-made-->
 

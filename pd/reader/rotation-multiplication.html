@@ -54,13 +54,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/rotation-multiplication.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「回転の掛け算」のクラスの箱。性質の名は、虚軸の上の点・四元数の掛け算">
+    <meta property="og:image:alt" content="「回転の掛け算」のクラスの箱。性質の名は、虚軸の上の点・四元数の掛け算。働きの名は、−1 を掛ける・i を掛ける">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/rotation-multiplication.png">
     <meta name="twitter:title" content="回転の掛け算とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-05">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,9 +78,10 @@
           "keywords": "回転の掛け算, 虚数, 虚軸, 複素数, 複素平面, コサイン, 四元数, 三次元の回転, 前提知識, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "回転の掛け算", "url": "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-05",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "複素数"}, {"@type": "Thing", "name": "虚数単位"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -108,14 +109,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-01・<a href="https://github.com/uminomae/project-design-theory/blob/f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1/pd/knowledge/research/rotation-multiplication/READER-rotation-multiplication.md">ver. 1.007</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/f85f986ae9d1...13860dd2c62a">ver. 1.007→1.018 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/rotation-multiplication/READER-rotation-multiplication.md">GitHub の原稿</a><br>
                 注記：このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
             </div>
             <header class="reader-hero">
-                <h1>回転の掛け算とは <span class="reader-version" data-reader-version="1.041" title="版。直すたびに 0.001 上がります">ver. 1.041</span></h1>
+                <h1>回転の掛け算とは <span class="reader-version" data-reader-version="1.042" title="版。直すたびに 0.001 上がります">ver. 1.042</span></h1>
                 <p class="reader-subtitle">虚軸を読むための前提知識</p>
             </header>
             <article class="reader-article prose-block">
@@ -126,7 +127,7 @@
 <p>骨格：−1 を掛けて向きが反対になる所から始め、i、虚軸、直角の軸の値が 0 と出ることへと進み、四元数で立体を回す所までを見ます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/rotation-multiplication.png" width="1200" height="630" alt="「回転の掛け算」のクラスの箱。性質の名は、虚軸の上の点・四元数の掛け算" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/rotation-multiplication.png" width="1200" height="630" alt="「回転の掛け算」のクラスの箱。性質の名は、虚軸の上の点・四元数の掛け算。働きの名は、−1 を掛ける・i を掛ける" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>数に掛け算をすることは、どういう意味で回転なのでしょうか。</p>
@@ -180,9 +181,9 @@
 <p class="fig-title"><b>回転の掛け算のクラス図</b> <a class="info-i" href="#fig-rotation-multiplication-definition-props" aria-label="回転の掛け算のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-rotation-multiplication-definition" data-zoom data-zoom-title="回転の掛け算のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 661" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「回転の掛け算」のクラスがあります。性質は、「虚軸の上の点」（実軸の上で測ると 0）、「四元数の掛け算」（掛ける順序で答えが変わる）です。メソッドは、「−1 を掛ける」（180 度回し、向きを反対にする）、「i を掛ける」（90 度回す）です。下位の組「掛ける数」に、「−1」「i」「四元数」が並びます。つながりの線が、「角度」（回した棒の先の横と縦）へ伸びます。読み違えを止める一つの制約の注があります：「立体で i を一回掛けることを、平面のように 90 度回ることと読まない」。">
-<rect width="1440" height="661" fill="#ffffff"/>
-<rect x="622.4" y="110" width="435.2" height="315" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 733" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「回転の掛け算」のクラスがあります。性質は、「虚軸の上の点」（実軸の上で測ると 0）、「四元数の掛け算」（掛ける順序で答えが変わる）です。メソッドは、「−1 を掛ける」（180 度回し、向きを反対にする）、「i を掛ける」（90 度回す）です。下位の組「掛ける数」に、「−1」「i」「四元数」が並びます。つながりの線が、「角度」（回した棒の先の横と縦）へ伸びます。読み違えを止める一つの制約の注があります：「立体で i を一回掛けることを、平面のように 90 度回ることと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="733" fill="#ffffff"/>
+<rect x="622.4" y="110" width="435.2" height="387" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">回転の掛け算</text>
 <rect x="622.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="697.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -190,6 +191,10 @@
 <polyline points="697.4,70 697.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M689.4,94.0 L697.4,110 L705.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="707.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="622.4" y1="178" x2="1057.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="623.9" y="300" width="432.2" height="34.5" fill="#fff1c2"/>
+<text x="640.4" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="623.9" y="461" width="432.2" height="34.5" fill="#fff1c2"/>
+<text x="640.4" y="485" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#直角の軸の値はもとの軸の上では-0" aria-label="性質「虚軸の上の点」の章へ"><title>性質「虚軸の上の点」の章へ</title>
 <rect class="uml-link__hit" x="628.4" y="185" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="640.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">虚軸の上の点 = 実軸の上で測ると 0</text>
@@ -198,14 +203,14 @@
 <rect class="uml-link__hit" x="628.4" y="241" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="640.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">四元数の掛け算 = 掛ける順序で答えが変わる</text>
 </a>
-<line x1="622.4" y1="300" x2="1057.6" y2="300" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="622.4" y1="336" x2="1057.6" y2="336" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#1-を掛けると向きが反対になる" aria-label="メソッド「−1 を掛ける」の章へ"><title>メソッド「−1 を掛ける」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="307" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="341" font-size="19" text-anchor="start" fill="#0f172a">−1 を掛ける()</text>
+<rect class="uml-link__hit" x="628.4" y="343" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="377" font-size="19" text-anchor="start" fill="#0f172a">−1 を掛ける()</text>
 </a>
 <a class="uml-link" href="#2-回掛けると-1-になる数i" aria-label="メソッド「i を掛ける」の章へ"><title>メソッド「i を掛ける」の章へ</title>
-<rect class="uml-link__hit" x="628.4" y="363" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="640.4" y="397" font-size="19" text-anchor="start" fill="#0f172a">i を掛ける()</text>
+<rect class="uml-link__hit" x="628.4" y="399" width="423.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="640.4" y="433" font-size="19" text-anchor="start" fill="#0f172a">i を掛ける()</text>
 </a>
 <a class="uml-link" href="angle-rotation.html" aria-label="角度のページへ"><title>角度のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -214,34 +219,43 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">回した棒の先の横と縦</text>
 <polyline points="230,66.0 476,66.0 622.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,461 840.0,441.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,425 L848.0,441.0 L832.0,441.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="453" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 掛ける数</text>
-<line x1="570.0" y1="461" x2="1110.0" y2="461" stroke="#6d28d9" stroke-width="2"/>
-<line x1="570.0" y1="461" x2="570.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,533 840.0,513.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,497 L848.0,513.0 L832.0,513.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="525" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 掛ける数</text>
+<line x1="570.0" y1="533" x2="1110.0" y2="533" stroke="#6d28d9" stroke-width="2"/>
+<line x1="570.0" y1="533" x2="570.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#1-を掛けると向きが反対になる" aria-label="「−1」の章へ"><title>「−1」の章へ</title>
-<rect x="450.0" y="495" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="570.0" y="530" font-size="17" text-anchor="middle" fill="#0f172a">−1</text>
+<rect x="450.0" y="567" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="570.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">−1</text>
 </a>
-<line x1="840.0" y1="461" x2="840.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="533" x2="840.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#ijk-と四元数" aria-label="「i」の章へ"><title>「i」の章へ</title>
-<rect x="720.0" y="495" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="530" font-size="17" text-anchor="middle" fill="#0f172a">i</text>
+<rect x="720.0" y="567" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">i</text>
 </a>
-<line x1="1110.0" y1="461" x2="1110.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1110.0" y1="533" x2="1110.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#立体を回す--四元数" aria-label="「四元数」の章へ"><title>「四元数」の章へ</title>
-<rect x="990.0" y="495" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1110.0" y="530" font-size="17" text-anchor="middle" fill="#0f172a">四元数</text>
+<rect x="990.0" y="567" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1110.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">四元数</text>
 </a>
-<path class="uml-link__edge" d="M20 585H1408L1420 597V641H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 585V597H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="619" font-size="17" text-anchor="start" fill="#0f172a">{立体で i を一回掛けることを、平面のように 90 度回ることと読まない}</text>
-<polyline points="1057.6,405 1432,405 1432,613.0 1420,613.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 657H1408L1420 669V713H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 657V669H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="691" font-size="17" text-anchor="start" fill="#0f172a">{立体で i を一回掛けることを、平面のように 90 度回ることと読まない}</text>
+<polyline points="1057.6,477 1432,477 1432,685.0 1420,685.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>回転の掛け算を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
 
 <p>ほかの読み物に、「虚軸」や「i を掛けると 90 度回る」という言葉が出てきます。このページでは、掛け算を回転として見る見方を、数直線から順に説明します。数学 III の知識は要りません。</p>
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<p>🚧 工事中です。</p>
+</details>
+
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="1-を掛けると向きが反対になる" open><summary><h2 class="sec-h2">−1 を掛けると、向きが反対になる</h2></summary><div class="secbody">
+<details class="sec" id="回転の掛け算を一旦どう定義するか" open><summary><h2 class="sec-h2">回転の掛け算を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="1-を掛けると向きが反対になる" open><summary><h2 class="sec-h2">−1 を掛けると、向きが反対になる</h2></summary><div class="secbody">
 
 
 <p>3 に −1 を掛けると −3 になります。数直線の上では、0 からの距離は 3 のままで、向きだけが反対になります。</p>
@@ -280,7 +294,8 @@
 </div>
 
 <h3 id="斜めの矢印はcos-で測る">斜めの矢印は、cos で測る</h3>
-<p>矢印を起こすと、長さは同じでも、実軸の上で測った値は小さくなります。この値は、長さ × cos（角度）で求まります。cos（コサイン）は、斜めの矢印から実軸へまっすぐ下ろしたとき、実軸の上に残る長さの割合です。cos 90 度 = 0 なので、真上に立つ矢印は実軸の上では 0 です。cos と sin を、回した棒の先の横と縦として読み直すおさらいは、「<a href="angle-rotation.html#ar-ratio">角度とは</a>」の章「三角比は、回した棒の先の横と縦」にあります。</p>
+<p>矢印を起こすと、長さは同じでも、実軸の上で測った値は小さくなります。この値は、長さ × cos（角度）で求まります。cos（コサイン）は、斜めの矢印から実軸へまっすぐ下ろしたとき、実軸の上に残る長さの割合です。</p>
+<p>cos 90 度 = 0 なので、真上に立つ矢印は実軸の上では 0 です。cos と sin を、回した棒の先の横と縦として読み直すおさらいは、「<a href="angle-rotation.html#ar-ratio">角度とは</a>」の章「三角比は、回した棒の先の横と縦」にあります。</p>
 <h3 id="地図の上の山の高さと似ている">地図の上の、山の高さと似ている</h3>
 <p>地図の上で山の高さを測るのと似ています。高さは、地図の平面と直角に立つ向きです。山はあっても、地図が高さの向きを持っていないので、まっすぐ上に登った分は、地図の上では 0 と出ます。</p>
 <div class="microworld glow-card" data-microworld="map-mountain" role="group" aria-label="対話：地図と山">
@@ -312,6 +327,26 @@
 <p>i × j と j × i の答え（k と −k）は、立体の回転としては同じ回転に当たります。四元数は、符号を変えても同じ回転を表すからです。順序で行き先が変わるのは、本の例のような回転です。</p>
 </details>
 
+</div></details><details class="sec" id="回転の掛け算はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">回転の掛け算は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="回転の掛け算という語はどこから来たか" open><summary><h2 class="sec-h2">回転の掛け算という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="なぜ回転の掛け算という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、回転の掛け算という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="回転の掛け算の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">回転の掛け算の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="プロジェクトデザインの中で回転の掛け算は何を指すか" open><summary><h2 class="sec-h2">プロジェクトデザインの中で、回転の掛け算は何を指すか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 
 
@@ -320,6 +355,10 @@
 <li><strong>i を掛ける</strong>：90 度回す。</li>
 </ul>
 <p>どの順で何をするかは、🚧 工事中です。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
 </div></details><details class="sec" id="このページの言葉が出てくる読み物"><summary><h2 class="sec-h2">このページの言葉が出てくる読み物</h2></summary><div class="secbody">
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
@@ -331,6 +370,15 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">なぜ 3 と 7 だけが特別なのか</span><span class="reader-linkcard__sub">実数・複素数・四元数の回り方の違いを使って、人数の話を見ています。</span><span class="reader-linkcard__url">project-design-theory/reader/three-and-seven.html</span></span>
 </a>
 </div>
+
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
 </div></details>
             </article>
             <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-number.html">数と回転の目次</a><a class="reader-trail__prev" rel="prev" href="complex-plane.html">← 前へ：複素平面の目次</a><a class="reader-trail__next" rel="next" href="angle-rotation.html">次へ：角度とは →</a></p></nav>

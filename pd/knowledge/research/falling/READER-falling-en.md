@@ -157,7 +157,7 @@ The expression Falling, too, may sound like something different depending on the
 
 <!--OPEN-->
 
-- Is the difference between Falling and Doing the difference between "still looking from inside it, and ending up so" and "choosing and doing it, once something that can be handled has been made"?
+- Is the difference between Falling and Doing the difference between "still looking from inside it, and coming to be so without meaning to" and "choosing and doing it, once something that can be handled has been made"?
 - What is the "something I want to call Love" toward which one is drawn?
 
 ## Related

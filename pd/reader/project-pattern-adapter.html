@@ -56,7 +56,7 @@
     <meta name="twitter:title" content="プロジェクトのデザインパターン：アダプター">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "アダプター"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -101,21 +101,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトのデザインパターン：アダプター <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
+                <h1>プロジェクトのデザインパターン：アダプター <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
                 <p class="reader-subtitle">どちらも書き換えずに、つなぐ</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="ppa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が書き、ソフトウェアのデザインパターンの一つ、アダプターを、プロジェクトの進め方を設計する方法として使うやり方を書いています。</p>
 <p>問い：言葉や見方の違う人や知識を、どちらも書き換えずにつなぐには、何を設計すればよいのでしょうか。</p>
-<p>今のところの答え：両側が、同じものを違う所から見ているのか、別々のものに同じ形があるのかを見分けます。そのうえで、間に対応の表を置き、小さく確かめます。</p>
+<p>今のところの答え：両側が、同じものを違う所から見ているのか、別々のものに同じ形があるのかを見分けたうえで、間に対応の表を置き、小さく確かめます。</p>
 <p>骨格：なぜ間に置くのかと、何が両側をつなぐのかから始め、五つの手順、一つの例、実際にあった博物館の例、アダプターでは足りない場面を見て、段階ごとの読まれ方で終えます。</p>
 </div>
 
@@ -329,7 +329,8 @@
 
 
 <p><a id="ppa-museum"></a>20 世紀の初め、カリフォルニア大学バークレー校の脊椎動物学博物館では、生物学者が、素人の採集家に標本を集めてもらっていました。採集家の中には、生物学の理論を知らない人もいました。</p>
-<p>館長のグリネルは、標本の集め方、札の書き方、野外の記録の付け方を細かく決めました。採集家が動物を得たときに書き込む、決まった形の用紙もありました。理論は、そろえていません。それでも、素人が集めた情報は、専門家が分析に使えるものになりました。この事例を調べたスターとグリーズマーは、そろえたのは「何を」「なぜ」でなく「どうやって」だった、と書いています（1989 年、pp.406–407, 411）。</p>
+<p>館長のグリネルは、標本の集め方、札の書き方、野外の記録の付け方を細かく決めました。採集家が動物を得たときに書き込む、決まった形の用紙もありました。理論は、そろえていません。</p>
+<p>それでも、素人が集めた情報は、専門家が分析に使えるものになりました。この事例を調べたスターとグリーズマーは、そろえたのは「何を」「なぜ」でなく「どうやって」だった、と書いています（1989 年、pp.406–407, 411）。</p>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>アダプターの役</th><th>博物館では</th></tr></thead><tbody>
 <tr><td data-label="アダプターの役">使う側</td><td data-label="博物館では">分析に使える情報がほしい生物学者</td></tr>
 <tr><td data-label="アダプターの役">渡す側</td><td data-label="博物館では">野外で動物を捕まえる採集家</td></tr>

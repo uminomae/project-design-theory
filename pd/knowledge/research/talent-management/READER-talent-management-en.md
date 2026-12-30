@@ -7,7 +7,7 @@ date: 2026-12-29
 # Talent Management, and the Readers of This Site
 
 <div class="reader-lead glow-card" id="tm-gist"><span class="reader-lead__label">In short</span>
-<p>On this page Claude divides talent management into four functions, using the definition in O*NET, from the U.S. Department of Labor, matches pages of this site to each function, and checks where each can be read about.</p>
+<p>On this page Claude, on its own initiative, divides talent management into four functions, using the definition in O*NET, from the U.S. Department of Labor, matches pages of this site to each function, and checks where each can be read about.</p>
 <p>Question: where on this site can one read what is useful for talent management?</p>
 <p>Answer for now: developing people, motivating them and directing their work each have a section whose main topic is that function. For identifying the right people, there are only sections on related matters.</p>
 <p>Outline: the page divides talent management into four functions, sets out the measure for judging a match, lines up the matching pages for each function, and goes on to what comes into view when they are lined up and to what has not been measured yet.</p>
@@ -88,7 +88,7 @@ Leadership is, in the report, a separate skill from talent management. In O*NET 
 
 When several pages were matched to one function, the strongest judgment was taken as the judgment for that function.
 
-The depth of treatment was also sorted into two. **Explanation** means the section only explains. **Questions and tasks** means the section has questions that readers check by using the function. All four this time were Explanation.
+The depth of treatment was also sorted into two. **Explanation** means the section only explains. **Questions and tasks** means the section has questions with which readers check themselves by using the function. All four this time were Explanation.
 
 The matching is Claude's reading. The evidence is one sentence from the text of the matched page.
 

@@ -8,6 +8,7 @@
 
 - fill(page, out_path)：build-reader-lp.py が書き出す前に呼ぶ。行き先に og:image があれば、
   カードの絵をそれに替える（絵が無ければ足す）。行き先に og:image が無ければ触らない。
+  行き先は、pd/ の中のページのほか、cs・as・ks・blog のページと、自分のサイトの絶対 URL も引く（2026-12-30）。
 - python3 -I pd/scripts/linkcard_thumbs.py --check：pd/ の公開ページの全カードを見て、
   行き先の og:image と絵が違うカードを挙げ、一つでもあれば 1 で終わる（check.sh が呼ぶ）。
 - python3 -I pd/scripts/linkcard_thumbs.py --check-titles：ページの中の章・節（href の #アンカー）を指す
@@ -28,7 +29,21 @@ from pathlib import Path
 PD = Path(__file__).resolve().parents[1]
 SITE = "https://uminomae.github.io/project-design-theory/"
 
-CARD = re.compile(r'(<a class="reader-linkcard[^"]*" href=")([^"]+)(">)(.*?)(</a>)', re.S)
+CARD = re.compile(r'(<a class="reader-linkcard[^"]*"[^>]*? href=")([^"]+)("[^>]*>)(.*?)(</a>)', re.S)
+# pd/ の外に置いて、サイトではトップの下に出す所（公開では /cs/・/blog/ など）
+OUTSIDE = ("cs", "as", "ks", "blog")
+# カードを字下げの型で並べるディレクトリ（2026-12-30・docs/rules/ai-collab.md §1）
+INDENT_DIR = "ai-collab"
+INDENT = "reader-linkcards reader-linkcards--indent"
+
+
+def _file(public: Path) -> Path:
+    """サイトの中の位置（PD を根とみなす）から、repo の中のファイルを引く。"""
+    try:
+        rel = public.relative_to(PD)
+    except ValueError:
+        return public
+    return PD.parent / rel if rel.parts and rel.parts[0] in OUTSIDE else public
 THUMB = re.compile(r'<img class="reader-linkcard__thumb"[^>]*>\n?')
 OG = re.compile(r'<meta property="og:image" content="([^"]+)"')
 OG_W = re.compile(r'<meta property="og:image:width" content="(\d+)"')
@@ -36,12 +51,15 @@ OG_H = re.compile(r'<meta property="og:image:height" content="(\d+)"')
 
 
 def _target(out_path: Path, href: str) -> Path | None:
+    if href.startswith(SITE):
+        # 自分のサイトを絶対 URL で書いたカードも、行き先のファイルを引く
+        href = os.path.relpath(PD / href[len(SITE):], out_path.parent)
     if re.match(r"^[a-z]+:", href) or href.startswith("//"):
         return None
     path = href.split("#", 1)[0].split("?", 1)[0]
     if not path:
         return None
-    t = (out_path.parent / path).resolve()
+    t = _file(Path(os.path.normpath(out_path.parent / path)))
     if t.is_dir():
         t = t / "index.html"
     return t if t.suffix == ".html" and t.exists() else None
@@ -53,7 +71,7 @@ def _og(target: Path):
     if not m or not m.group(1).startswith(SITE):
         return None
     img = PD / m.group(1)[len(SITE):]
-    if not img.exists():
+    if not _file(img).exists():
         return None
     w = OG_W.search(text)
     h = OG_H.search(text)
@@ -78,7 +96,23 @@ def fill(page: str, out_path: Path) -> str:
         body = body.lstrip("\n")
         return m.group(1) + m.group(2) + m.group(3) + "\n" + _tag(out_path, og) + body + m.group(5)
 
+    if out_path.parent.name == INDENT_DIR:
+        page = page.replace('class="reader-linkcards"', f'class="{INDENT}"')
     return CARD.sub(repl, page)
+
+
+def _note_shape(p: Path, text: str) -> list[str]:
+    """ai-collab/ のカードの形（docs/rules/ai-collab.md §1）：字下げの包み・題・説明・URL の行。"""
+    if p.parent.name != INDENT_DIR:
+        return []
+    bad = []
+    if 'class="reader-linkcards"' in text:
+        bad.append(f"{p.relative_to(PD)}：カードの包みに字下げの型（reader-linkcards--indent）が無い")
+    for m in CARD.finditer(text):
+        lost = [k for k in ("title", "sub", "url") if f"reader-linkcard__{k}" not in m.group(4)]
+        if lost:
+            bad.append(f"{p.relative_to(PD)} → {m.group(2)}：カードに {'・'.join(lost)} が無い")
+    return bad
 
 
 def check() -> int:
@@ -86,6 +120,7 @@ def check() -> int:
     bad = []
     for p in pages:
         text = p.read_text(encoding="utf-8")
+        bad += _note_shape(p, text)
         for m in CARD.finditer(text):
             target = _target(p.resolve(), m.group(2))
             og = _og(target) if target else None
@@ -192,6 +227,9 @@ def check_titles() -> int:
             title = _plain(TITLE.search(m.group(4)).group(1))
             url = _plain(URL.search(m.group(4)).group(1))
             sep = ": " if p.name.endswith("-en.html") else "："
+            # 英語のページから日本語のページを指すカードは、題を英訳して「(in Japanese)」を添える。形と URL の行だけを見る（2026-12-30）
+            if p.name.endswith("-en.html") and title.endswith("(in Japanese)") and sep in title:
+                name = title.split(sep, 1)[0]
             # 題に副題（「 — 」の後ろ）を足したページは、副題の前の短い名でもよい（2026-12-16・ks・as の題）
             names = {name, re.split(r"\s+—\s+", name)[0]}
             # Love駆動開発から分けたページは「Love駆動開発：〜」の題で、カードは「〜」の短い名でもよい（2026-12-21）

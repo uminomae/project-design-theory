@@ -204,7 +204,7 @@ Even after the grip has loosened, under strong pressure one sometimes goes back 
 
 <details><summary>More — there are other paths too (the figure of the whole)</summary>
 
-Being shaken is not only painful. Drawn by curiosity, one sometimes goes toward being shaken of one's own accord. After being shaken, one sometimes laughs and it comes undone. And sometimes, as when falling in love, by the time one notices, one has already changed.
+Being shaken is not only painful. Drawn by curiosity, one sometimes goes toward being shaken of one's own accord. After being shaken, one sometimes laughs and the tension eases. And sometimes, as when falling in love, by the time one notices, one has already changed.
 
 <!--FIGURE:state-loop-whole-en-->
 
@@ -268,7 +268,7 @@ When one wants the other person to change, where to look first changes too. Befo
 
 Let us try applying the names of the states to teams and organizations as well.
 
-- **Shaken:** in a meeting, something tense arises. Sometimes it [comes undone](meeting-en.html) with laughter.
+- **Shaken:** in a meeting, tension arises. Sometimes it [eases](meeting-en.html) with laughter.
 - **Protecting:** rules and behavior that avoid awkwardness continue. The management scholar Argyris writes of this as [organizational defenses](psychological-safety-en.html#that-it-means-being-kind-with-no-rigor). Finding the causes and reducing them is hindered as well.
 - **Changing:** the present level comes undone, and there is a shift to [a new level](psychological-safety-en.html#1947-lewins-three-steps-of-change).
 

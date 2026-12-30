@@ -241,7 +241,7 @@ It is a way of putting it in which something whose inside cannot be seen is writ
 <details><summary>More — traces of November 2026</summary>
 
 - 2026-11-01: the reader “[Isn't love like gravity?](gravity-love-en.html)”
-- 2026-11-03: the dialogues “Where in the study of project design is Love-Driven Development?” (the analogy of refactoring and the restatement above) and “Pointing at non-duality from the driving source of love and gravity” (the epigraph at the beginning). The records of the dialogues are kept at hand and are not public
+- 2026-11-03: the dialogues “Where in the study of project design is Love-Driven Development?” (the analogy of refactoring and the restatement above) and “Pointing at nonduality from the driving source of love and gravity” (the epigraph at the beginning). The records of the dialogues are kept at hand and are not public
 
 </details>
 

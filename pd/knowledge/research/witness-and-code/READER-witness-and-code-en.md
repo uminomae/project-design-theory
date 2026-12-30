@@ -332,4 +332,4 @@ The division into three ways is this page's reading. None of the original source
 
 <!--OPEN-->
 
-This page connects accounts from computer science through one question: where to place the witness (the self, on this page). Only accounts whose original text was read and checked are given here. Accounts that could not be read (books, and things that have to be paid for) are not included. The quotations from English sources are in their original wording. The translations of the quotations from Japanese are Claude's. Claude is responsible for the text.
+This page connects accounts from computer science through one question: where to place the witness (the self, on this page). Only accounts whose original text was read and checked are given here. Accounts that could not be read (books, and things that have to be paid for) are not included. The quotations from English sources are in their original wording. The translations of the quotations from Japanese are Claude's, and have not been reviewed by a person. Claude is responsible for the text.

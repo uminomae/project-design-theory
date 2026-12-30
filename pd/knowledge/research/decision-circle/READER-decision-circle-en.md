@@ -61,7 +61,7 @@ The blind men and the elephant is an old story in which several blind men each t
 
 </div>
 
-Then what does that sense pick up? When Claude asked whether it was the size of the hidden component or the direction of turning, pjdhiro answered, "It is the size of the hidden component" (translated by Claude). The sense that something is off can be read as telling us the amount that would be thrown away if one decided now.
+Then what does the sense that something is off pick up? When Claude asked whether it was the size of the hidden component or the direction of turning, pjdhiro answered, "It is the size of the hidden component" (translated by Claude). The sense that something is off can be read as telling us the amount that would be thrown away if one decided now.
 
 Turning and then deciding gives a different result from deciding and then turning. If one decides first, the shadow is shorter, and however much one turns it afterward, it does not return to the original length. If one turns first and decides once the vertical component has become small, less is thrown away. Then can one always turn? pjdhiro says this.
 

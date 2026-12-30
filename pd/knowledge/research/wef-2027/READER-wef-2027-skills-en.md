@@ -161,7 +161,7 @@ For each skill, one sentence, or part of one, is quoted from the text of the mat
 
 **Motivation and self-awareness** (Yes · explanation)
 
-- Yes: [What is metacognition?](metacognition.html#メタ認知は自分の中にあるものを対象にすること) (in Japanese) "What pjdhiro calls making the self an object, developmental research has written in the words subject and object."
+- Yes: [What is metacognition?](metacognition.html#メタ認知は自分の中にあるものを対象にすること) (in Japanese) "Developmental research, as this page reads it, has written of a movement close to what pjdhiro calls making the self an object in the words subject and object."
 - Yes: [What is intrinsic motivation?](intrinsic-motivation-en.html#events-from-outside-both-weaken-and-strengthen-it) "The research began from the finding that extrinsic rewards can undermine intrinsic motivation"
 - Yes: [What is emotion?](emotion.html#自分の感情をどこまで対象として見られるか--発達の段階) (in Japanese) "Whether one can see one's own emotions as an object, a little apart from oneself (making the self an object, a working also called metacognition), is one of these."
 - Yes: [What I want to call Love-Driven Development β](love-driven-dev-en.html#how-does-one-train-it-how-does-one-practice) "Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought."
@@ -190,7 +190,7 @@ The differences between the report's rankings and this site's view are on other 
 
 - "[Newly noticed abilities](emerging-abilities.html#ea-wef)" (in Japanese): reads this report's growing and declining skills side by side with the names given in other research.
 - "[Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-skills2030)": the six skills where the zone of core skills in 2032 overlaps with the chapters of Love-Driven Development.
-- "[Which skills make the difference in the age of AI?](capacity-after-ai.html)" (in Japanese): looks at what makes the difference after AI, through the amounts of body, thinking and mind.
+- "[Which skills make the difference in the age of AI?](capacity-after-ai.html)" (in Japanese): names judgment and seven abilities that support it, drawing an analogy from the history of tools.
 - "[The scope of this site, measured by public competency frameworks](competency-frameworks.html)" (in Japanese): matches pages of this site to the items of 11 frameworks, such as Japan's Fundamental Competencies for Working Persons and the OECD's social and emotional skills.
 
 </details>

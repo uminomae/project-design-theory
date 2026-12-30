@@ -211,6 +211,10 @@
      "description": "元の型：reference"
     },
     {
+     "const": "pdQuickReference",
+     "description": "元の型：reference"
+    },
+    {
      "const": "reference",
      "description": "DITA 1.3 の元の型（どの足した型にも当たらない残り）"
     }

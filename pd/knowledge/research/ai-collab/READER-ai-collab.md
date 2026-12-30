@@ -27,7 +27,7 @@
 
 <!--UML:operations AI協働の進め方 | pjdhiro、Claude | このページ | 順なし | 本文のリンク-->
 
-<!--UML:nolink 思考・推論 | 発散思考という段の名と、モデルの出力の評で、概念ページの語の使い方と違う-->
+<!--UML:nolink 思考・推論・注意 | 枠の題としての注意書き・発散思考という段の名と、モデルの出力の評で、概念ページの語の使い方と違う-->
 
 <!--FIGURE:ai-collab-uml-->
 
@@ -99,7 +99,13 @@ Claude は間違えることがあります。それでも今は、考えを広�
 
 <!--OPEN-->
 
-<a id="ac-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、このサイトの読み物を Claude や ChatGPT に渡して読ませるとき、誰の言葉で、どう書かれたものかを先に知らせるために使います。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+<a id="ac-ai"></a>このページは、AI に読ませて使うこともできます。<a class="info-i" href="#ac-ai-howto" aria-label="AI に読ませる使い方について"></a>
+
+<details id="ac-ai-howto" data-peek hidden><summary>AI に読ませる使い方</summary>
+
+たとえば、このサイトの読み物を Claude や ChatGPT に渡して読ませるとき、誰の言葉で、どう書かれたものかを先に知らせるために使います。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+
+</details>
 
 <details><summary>AI に守ってほしいこと</summary>
 

@@ -8,7 +8,7 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="pal-gist"><span class="reader-lead__label">In short</span>
 <p>This page gives steps for thinking about where the present state of a mind, as seen with pjdhiro's method for analyzing the current state of the mind, may move next. "My way" means pjdhiro's case; the steps were put together by Claude as a proposal.</p>
-<p>Question: when something changes, how does the present state of the mind move?</p>
+<p>Question: which changes move the present state of the mind, and how does it move?</p>
 <p>Answer for now: write what was seen with the method as five values, fear, grip, tolerance, pressure and support, and look at whether tolerance and support are enough for the pressure. Choosing one value that may change makes it possible to think about where the state may shift next.</p>
 <p>Outline: the page first shows, in a table, how to write what was seen as the five values, then goes through four steps with one scene from <i>Run, Melos!</i>. After that comes a list of seven short steps for when one is in a hurry.</p>
 </div>
@@ -26,7 +26,7 @@ The basis is the following two pages. This page is used as a continuation of the
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>Analyzing the current state of the mind shows its present state. Then, when something changes, how does that state move?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Analyzing the current state of the mind shows its present state. Then, which changes move that state, and how does it move?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The method for analyzing the current state of the mind looks at the mind as it is at a certain time. If what was seen is written down as five values, it becomes possible to think about where the state may move next if one of those values changes.</p>

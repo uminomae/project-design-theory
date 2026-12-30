@@ -463,65 +463,67 @@
 
 - **感情**
     - <span class="sf-item" id="sf-str-emo-1"><span class="sf-no">14</span>両価的な気持ちは自然（p.67）</span>
-    - <span class="sf-item" id="sf-str-emo-2"><span class="sf-no">15</span>強い気持ちは手がかり（p.69）</span>
-    - <span class="sf-item" id="sf-str-body-1"><span class="sf-no">16</span>感覚と感情に感じ入る（p.69）</span>
-    - <span class="sf-item" id="sf-str-trust-emo"><span class="sf-no">17</span>ふたたび確かさを持つ（p.69）</span>
+    - <span class="sf-item" id="sf-str-emo-3"><span class="sf-no">15</span>苦しい気持ちに耐えやすくなる（p.68）</span>
+    - <span class="sf-item" id="sf-str-emo-2"><span class="sf-no">16</span>強い気持ちは手がかり（p.69）</span>
+    - <span class="sf-item" id="sf-str-body-1"><span class="sf-no">17</span>感覚と感情に感じ入る（p.69）</span>
+    - <span class="sf-item" id="sf-str-trust-emo"><span class="sf-no">18</span>ふたたび確かさを持つ（p.69）</span>
+    - <span class="sf-item" id="sf-str-emo-4"><span class="sf-no">19</span>ありのままの全部の受け容れは、まだ途中（p.70）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-time" data-peek-title="戦略家 › 先の時間">
 
 - **先の時間**
-    - <span class="sf-item" id="sf-st-history"><span class="sf-no">18</span>歴史の視野と一生の見通し（pp.62–63）</span>
-    - <span class="sf-item" id="sf-tm-st"><span class="sf-no">19</span>大きな目的に動かされる（p.64）</span>
-    - <span class="sf-item" id="sf-st-wise"><span class="sf-no">20</span>時代と地域を越えて賢く決める（p.70）</span>
+    - <span class="sf-item" id="sf-st-history"><span class="sf-no">20</span>歴史の視野と一生の見通し（pp.62–63）</span>
+    - <span class="sf-item" id="sf-tm-st"><span class="sf-no">21</span>大きな目的に動かされる（p.64）</span>
+    - <span class="sf-item" id="sf-st-wise"><span class="sf-no">22</span>時代と地域を越えて賢く決める（p.70）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-rules" data-peek-title="戦略家 › 規則や正しさ">
 
 - **規則や正しさ**
-    - <span class="sf-item" id="sf-st-rules"><span class="sf-no">21</span>いくつもの見方を比べてまとめる（p.66）</span>
-    - <span class="sf-item" id="sf-st-creative"><span class="sf-no">22</span>枠の外で考える（p.69）</span>
+    - <span class="sf-item" id="sf-st-rules"><span class="sf-no">23</span>いくつもの見方を比べてまとめる（p.66）</span>
+    - <span class="sf-item" id="sf-st-creative"><span class="sf-no">24</span>枠の外で考える（p.69）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-control" data-peek-title="戦略家 › 統制と不確かさ">
 
 - **統制と不確かさ**
-    - <span class="sf-item" id="sf-st-limits"><span class="sf-no">23</span>統制できることの限界（p.64）</span>
-    - <span class="sf-item" id="sf-st-design"><span class="sf-no">24</span>頼り合う二つの価値（pp.66–67）</span>
-    - <span class="sf-item" id="sf-st-paradox"><span class="sf-no">25</span>逆説と解けない問いを抱える（p.71）</span>
+    - <span class="sf-item" id="sf-st-limits"><span class="sf-no">25</span>統制できることの限界（p.64）</span>
+    - <span class="sf-item" id="sf-st-design"><span class="sf-no">26</span>頼り合う二つの価値（pp.66–67）</span>
+    - <span class="sf-item" id="sf-st-paradox"><span class="sf-no">27</span>逆説と解けない問いを抱える（p.71）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-fear" data-peek-title="戦略家 › 不安・おそれ">
 
 - **不安・おそれ**
-    - <span class="sf-item" id="sf-st-dep"><span class="sf-no">26</span>可能性を果たせていない（p.71）</span>
-    - <span class="sf-item" id="sf-st-loved"><span class="sf-no">27</span>もう必要とされない（p.71）</span>
-    - <span class="sf-item" id="sf-st-main"><span class="sf-no">28</span>可能性を果たせない（p.72）</span>
-    - <span class="sf-item" id="sf-st-main-2"><span class="sf-no">29</span>自分を実現できない（p.72）</span>
-    - <span class="sf-item" id="sf-st-main-3"><span class="sf-no">30</span>普遍的な原理に沿って生きられない（p.72）</span>
-    - <span class="sf-item" id="sf-st-main-4"><span class="sf-no">31</span>勇気を失う（p.72）</span>
+    - <span class="sf-item" id="sf-st-dep"><span class="sf-no">28</span>可能性を果たせていない（p.71）</span>
+    - <span class="sf-item" id="sf-st-loved"><span class="sf-no">29</span>もう必要とされない（p.71）</span>
+    - <span class="sf-item" id="sf-st-main"><span class="sf-no">30</span>可能性を果たせない（p.72）</span>
+    - <span class="sf-item" id="sf-st-main-2"><span class="sf-no">31</span>自分を実現できない（p.72）</span>
+    - <span class="sf-item" id="sf-st-main-3"><span class="sf-no">32</span>普遍的な原理に沿って生きられない（p.72）</span>
+    - <span class="sf-item" id="sf-st-main-4"><span class="sf-no">33</span>勇気を失う（p.72）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-defense" data-peek-title="戦略家 › 防衛">
 
 - **防衛**
-    - <span class="sf-item" id="sf-st-def"><span class="sf-no">32</span>抑制・利他・ユーモア（p.72）</span>
+    - <span class="sf-item" id="sf-st-def"><span class="sf-no">34</span>抑制・利他・ユーモア（p.72）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-strategist-org" data-peek-title="戦略家 › 組織">
 
 - **組織**
-    - <span class="sf-item" id="sf-st-lead"><span class="sf-no">33</span>仕える・預かるリーダーシップ（p.64）</span>
-    - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">34</span>複数の物差しで測る（p.65）</span>
-    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">35</span>誰を関わらせるかを選ぶ（p.66）</span>
-    - <span class="sf-item" id="sf-st-lead-2"><span class="sf-no">36</span>知ったうえで決める（p.66）</span>
-    - <span class="sf-item" id="sf-st-lead-3"><span class="sf-no">37</span>カリスマを持つ道徳的なリーダー（pp.70–71）</span>
+    - <span class="sf-item" id="sf-st-lead"><span class="sf-no">35</span>仕える・預かるリーダーシップ（p.64）</span>
+    - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">36</span>複数の物差しで測る（p.65）</span>
+    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">37</span>誰を関わらせるかを選ぶ（p.66）</span>
+    - <span class="sf-item" id="sf-st-lead-2"><span class="sf-no">38</span>知ったうえで決める（p.66）</span>
+    - <span class="sf-item" id="sf-st-lead-3"><span class="sf-no">39</span>カリスマを持つ道徳的なリーダー（pp.70–71）</span>
 
 </div>
 
@@ -622,42 +624,43 @@
 - **自分と他人**
     - <span class="sf-item" id="sf-un-self-1"><span class="sf-no">1</span>とらわれずに見届ける（pp.86–87）</span>
     - <span class="sf-item" id="sf-un-oth-1"><span class="sf-no">2</span>開いた境（p.87）</span>
-    - <span class="sf-item" id="sf-un-oth-2"><span class="sf-no">3</span>求めない濃い関係（p.88）</span>
-    - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">4</span>超然として見える（p.88）</span>
-    - <span class="sf-item" id="sf-un-catalyst"><span class="sf-no">5</span>人の生の触媒（p.88）</span>
-    - <span class="sf-item" id="sf-un-oth-3"><span class="sf-no">6</span>生きるもの全てとつながる（p.89）</span>
-    - <span class="sf-item" id="sf-un-lifework"><span class="sf-no">7</span>かけがえのない一生の仕事（p.89）</span>
+    - <span class="sf-item" id="sf-un-self-2"><span class="sf-no">3</span>自分も、変えようとせずに受け容れる（pp.87–88）</span>
+    - <span class="sf-item" id="sf-un-oth-2"><span class="sf-no">4</span>求めない濃い関係（p.88）</span>
+    - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">5</span>超然として見える（p.88）</span>
+    - <span class="sf-item" id="sf-un-catalyst"><span class="sf-no">6</span>人の生の触媒（p.88）</span>
+    - <span class="sf-item" id="sf-un-oth-3"><span class="sf-no">7</span>生きるもの全てとつながる（p.89）</span>
+    - <span class="sf-item" id="sf-un-lifework"><span class="sf-no">8</span>かけがえのない一生の仕事（p.89）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-emotion" data-peek-title="ユニティブ › 感情">
 
 - **感情**
-    - <span class="sf-item" id="sf-uni-emo-2"><span class="sf-no">8</span>境の無い所に境を作る（p.88）</span>
-    - <span class="sf-item" id="sf-un-drop"><span class="sf-no">9</span>営みの池の一滴（p.88）</span>
+    - <span class="sf-item" id="sf-uni-emo-2"><span class="sf-no">9</span>境の無い所に境を作る（p.88）</span>
+    - <span class="sf-item" id="sf-un-drop"><span class="sf-no">10</span>営みの池の一滴（p.88）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-time" data-peek-title="ユニティブ › 先の時間">
 
 - **先の時間**
-    - <span class="sf-item" id="sf-un-grain"><span class="sf-no">10</span>一粒の砂に世界を見る（p.87）</span>
-    - <span class="sf-item" id="sf-un-time"><span class="sf-no">11</span>過去と未来を含む瞬間（p.89）</span>
+    - <span class="sf-item" id="sf-un-grain"><span class="sf-no">11</span>一粒の砂に世界を見る（p.87）</span>
+    - <span class="sf-item" id="sf-un-time"><span class="sf-no">12</span>過去と未来を含む瞬間（p.89）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-rules" data-peek-title="ユニティブ › 規則や正しさ">
 
 - **規則や正しさ**
-    - <span class="sf-item" id="sf-un-names"><span class="sf-no">12</span>源に区別は無い（p.88）</span>
+    - <span class="sf-item" id="sf-un-names"><span class="sf-no">13</span>源に区別は無い（p.88）</span>
 
 </div>
 
 <div class="sf-aspect" id="sf-unitive-control" data-peek-title="ユニティブ › 統制と不確かさ">
 
 - **統制と不確かさ**
-    - <span class="sf-item" id="sf-un-goal"><span class="sf-no">13</span>目標に執着しない（p.88）</span>
-    - <span class="sf-item" id="sf-un-conflict"><span class="sf-no">14</span>ぶつかり合いを見届ける（p.88）</span>
+    - <span class="sf-item" id="sf-un-goal"><span class="sf-no">14</span>目標に執着しない（p.88）</span>
+    - <span class="sf-item" id="sf-un-conflict"><span class="sf-no">15</span>ぶつかり合いを見届ける（p.88）</span>
 
 </div>
 

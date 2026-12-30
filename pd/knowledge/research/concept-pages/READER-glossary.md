@@ -1,6 +1,6 @@
 <!-- 生成物：pd/scripts/build-glossary.py が概念ページから作る。手で直さない -->
 
-# 用語の目次
+# 用語集 - 目次
 
 <div class="reader-lead glow-card" id="gl-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、このサイトで「〇〇とは」と題して定義している語を集めて並べ、語ごとに一旦の定義を置いています。</p>
@@ -11,7 +11,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトの概念ページで定義している語を、一つの並びにしたページです。語ごとに、概念ページの「一旦の定義」を置きます。定義がページの頭にある語は、その一文目を引きます。定義が章にある語は、その章へのリンクを置きます。くわしい定義と、その語がこれまでどう言われてきたかは、それぞれの概念ページにあります。</p>
 
-いまは 92 語のうち 66 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。
+いまは 116 語のうち 73 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。
 
 ## 語と、一旦の定義
 
@@ -29,7 +29,7 @@
 - **[Falling](falling.html)**：Being・Doing との違いで言うと、Falling（引かれてなってしまうこと）は、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えることです。
 - **[ソフトスキル・非認知能力](soft-skills.html)**：🚧 一旦の定義は工事中
 - **[ネガティブ・ケイパビリティ](negative-capability.html)**：🚧 一旦の定義は工事中
-- **[メタ認知](metacognition.html)**：🚧 一旦の定義は工事中
+- **[メタ認知](metacognition.html)**：一旦の定義は、章「[メタ認知は、自分の中にあるものを対象にすること](metacognition.html#メタ認知は自分の中にあるものを対象にすること)」にあります。
 - **[不二（非二元）](nondual.html)**：🚧 一旦の定義は工事中
 - **[不安](anxiety.html)**：🚧 一旦の定義は工事中
 - **[中動](middle-voice.html)**：🚧 一旦の定義は工事中
@@ -40,7 +40,7 @@
 - **[心理的ウェルビーイング](psychological-well-being.html)**：🚧 一旦の定義は工事中
 - **[心理的防衛機制](defense-mechanisms.html)**：🚧 一旦の定義は工事中
 - **[思考](thinking.html)**：一旦の定義は、章「[思考を、一旦どう定義するか](thinking.html#思考を一旦どう定義するか)」にあります。
-- **[性格](personality.html)**：🚧 一旦の定義は工事中
+- **[性格](personality.html)**：一旦の定義は、章「[性格は、持続する特徴と振る舞いのまとまり](personality.html#性格は持続する特徴と振る舞いのまとまり)」にあります。
 - **[意思決定](decision-making.html)**：意思決定とは、取りうる行為のうちの一つを、人や組織が選ぶこと。
 - **[感情処理](emotional-processing.html)**：一旦の定義は、章「[感情処理を、一旦どう定義するか：入力から出力まで](emotional-processing.html#感情処理を一旦どう定義するか入力から出力まで)」にあります。
 - **[推論](reasoning.html)**：🚧 一旦の定義は工事中
@@ -60,9 +60,12 @@
 - **[創造の現状分析フレームワーク](creation-framework.html)**：創造の現状分析フレームワークとは、分析を目的として、場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組みです。
 - **[洞察](insight.html)**：一旦の定義は、章「[洞察を、一旦どう定義するか](insight.html#洞察を一旦どう定義するか)」にあります。
 - **[メタデザイン](metadesign.html)**：一旦の定義は、章「[メタデザインを、一旦どう定義するか](metadesign.html#メタデザインを一旦どう定義するか)」にあります。
+- **[注意](attention.html)**：一旦の定義は、章「[注意を、一旦どう定義するか](attention.html#注意を一旦どう定義するか)」にあります。
+- **[判断力](judgment.html)**：一旦の定義は、章「[判断力を、一旦どう定義するか](judgment.html#判断力を一旦どう定義するか)」にあります。
 - **[無意識](unconscious.html)**：一旦の定義は、章「[無意識を、一旦どう定義するか](unconscious.html#無意識を一旦どう定義するか)」にあります。
 - **[アジャイル](agile.html)**：一旦の定義は、章「[アジャイルを、一旦どう定義するか](agile.html#アジャイルを一旦どう定義するか)」にあります。
 - **[要件定義](requirements-definition.html)**：一旦の定義は、章「[要件定義を、一旦どう定義するか](requirements-definition.html#要件定義を一旦どう定義するか)」にあります。
+- **[テスト駆動開発](test-driven-development.html)**：一旦の定義は、章「[テスト駆動開発を、一旦どう定義するか](test-driven-development.html#テスト駆動開発を一旦どう定義するか)」にあります。
 - **[サービス設計12箇条](what-is-service-design-12.html)**：一旦の定義は、章「[サービス設計12箇条を、一旦どう定義するか](what-is-service-design-12.html#サービス設計12箇条を一旦どう定義するか)」にあります。
 - **[シャドー](shadow.html)**：一旦の定義は、章「[シャドーを、一旦どう定義するか](shadow.html#シャドーを一旦どう定義するか)」にあります。
 - **[リーダーシップ](leadership.html)**：一旦の定義は、章「[リーダーシップを、一旦どう定義するか](leadership.html#リーダーシップを一旦どう定義するか)」にあります。
@@ -81,6 +84,27 @@
 - **[エニアグラム](enneagram.html)**：一旦の定義は、章「[エニアグラムを、一旦どう定義するか](enneagram.html#エニアグラムを一旦どう定義するか)」にあります。
 - **[時間](time.html)**：🚧 一旦の定義は工事中
 - **[C4 モデル](c4-model.html)**：一旦の定義は、章「[C4 モデルを、一旦どう定義するか](c4-model.html#c4-モデルを一旦どう定義するか)」にあります。
+- **[類推](analogy.html)**：🚧 一旦の定義は工事中
+- **[角度](angle-rotation.html)**：🚧 一旦の定義は工事中
+- **[境界物](boundary-objects.html)**：一旦の定義は、章「[境界物とは、どんな物か](boundary-objects.html#境界物とはどんな物か)」にあります。
+- **[アインシュタイン＝ローゼン橋](einstein-rosen-bridge.html)**：🚧 一旦の定義は工事中
+- **[新しく注目されている能力](emerging-abilities.html)**：🚧 一旦の定義は工事中
+- **[感情の言われ方](emotion-history.html)**：🚧 一旦の定義は工事中
+- **[オイラーの式](euler-formula.html)**：🚧 一旦の定義は工事中
+- **[実行機能と作業記憶](executive-functions.html)**：🚧 一旦の定義は工事中
+- **[代数学の基本定理](fundamental-theorem-of-algebra.html)**：🚧 一旦の定義は工事中
+- **[思考・心理・身体知が分けられない能力](inseparable-abilities.html)**：🚧 一旦の定義は工事中
+- **[知能](intelligence-structure.html)**：🚧 一旦の定義は工事中
+- **[知識の境目](knowledge-boundaries.html)**：🚧 一旦の定義は工事中
+- **[人生の駆動源](life-drivers.html)**：🚧 一旦の定義は工事中
+- **[Love](love-history.html)**：🚧 一旦の定義は工事中
+- **[直交する軸](orthogonal-axis-tools.html)**：🚧 一旦の定義は工事中
+- **[回転の掛け算](rotation-multiplication.html)**：🚧 一旦の定義は工事中
+- **[社会の発達段階](society-stages.html)**：🚧 一旦の定義は工事中
+- **[引き算](subtraction-kinds.html)**：🚧 一旦の定義は工事中
+- **[思考を動かす構えと体力](thinking-dispositions.html)**：🚧 一旦の定義は工事中
+- **[測定で残らなかった能力の分け方](unsupported-ability-models.html)**：🚧 一旦の定義は工事中
+- **[プロジェクトデザイン](what-is-project-design.html)**：プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。
 - **[UML](uml.html)**：一旦の定義は、章「[UML を、一旦どう定義するか](uml.html#uml-を一旦どう定義するか)」にあります。
 - **[DITA](dita.html)**：一旦の定義は、章「[DITA を、一旦どう定義するか](dita.html#dita-を一旦どう定義するか)」にあります。
 - **[負債の形](shape-of-debt.html)**：負債の形は、先へ進むために後に回した差が積もり、圧のかかる場面で表に出る、という成り行きです。

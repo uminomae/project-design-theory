@@ -21,6 +21,6 @@ The term does not appear in the descriptions of the Self-protective, Expert, Ach
 
 The inference column is Claude's inference, applying the basis in the same row to interpersonal skills. The original source has no table of this form.
 
-The order of the stages is not a ranking of better and worse (“<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either.
+The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.
 
 </details>
