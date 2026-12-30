@@ -970,7 +970,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・工事中・2026-12-27）。日本語だけ
+        # AI に OJT（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・随時更新中・2026-12-30）。日本語だけ
         ROOT / "knowledge/research/ai-ojt/READER-ai-ojt.md",
         ROOT / "scripts/reader-ai-ojt-template.html",
         ROOT / "ai-collab/ai-ojt.html",
@@ -2775,6 +2775,20 @@ PAGES = [
         ROOT / "knowledge/research/holding/READER-holding.md",
         ROOT / "scripts/reader-holding-template.html",
         ROOT / "reader/holding.html",
+        "flow",
+    ),
+    (
+        # 抱持を、「〇〇の抱持」につなぐ（アダプタ・名は仮・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/holding-names/READER-holding-names.md",
+        ROOT / "scripts/reader-holding-names-template.html",
+        ROOT / "reader/holding-names.html",
+        "flow",
+    ),
+    (
+        # 抱持の目次（目次・工事中・noindex・2026-12-30）
+        ROOT / "knowledge/research/reader-shelves/READER-holding-guide.md",
+        ROOT / "scripts/reader-holding-guide-template.html",
+        ROOT / "reader/holding-guide.html",
         "flow",
     ),
     (

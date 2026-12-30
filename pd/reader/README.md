@@ -182,7 +182,9 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `looking-closer-en.html` | `knowledge/research/looking-closer/READER-looking-closer-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `negative-capability.html` | `knowledge/research/negative-capability/READER-negative-capability.md`（ネガティブ・ケイパビリティとは・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の末尾の表の下の段から切り出し、キーツの手紙を Colvin 編 1891 で照らしたモジュール。ビオンは本文が読めないので載せていない） | flow |
 | `negative-capability-en.html` | `knowledge/research/negative-capability/READER-negative-capability-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
-| `holding.html` | `knowledge/research/holding/READER-holding.md`（抱持とは・副題「違和感を、問いのまま持ち続けること」・2026-12-11・工事中・noindex。違和感を問いとして抱え保つこと〔欠損駆動思考の言葉〕を定義する概念ページ。欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた。心の現状分析手法の耐性の章の畳み「このrepoでは」から呼ぶ） |
+| `holding.html` | `knowledge/research/holding/READER-holding.md`（抱持とは・標準ライブラリ・2026-12-11、2026-12-30 に一般の語のページへ書き直し・工事中・noindex） | flow |
+| `holding-names.html` | `knowledge/research/holding-names/READER-holding-names.md`（抱持を、「〇〇の抱持」につなぐ・アダプタ・名は仮・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
+| `holding-guide.html` | `knowledge/research/reader-shelves/READER-holding-guide.md`（抱持の目次・目次・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
 | `attention.html` | `knowledge/research/attention/READER-attention.md`（注意とは・副題「意識の入り口で、何が起きているのか」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。「AI の時代に、差になるスキルは何か」の注意の節から分けて広げた。ひな形 `scripts/reader-attention-template.html`） |
 | `judgment.html` | `knowledge/research/judgment/READER-judgment.md`（判断力とは・副題「意思決定とデザインをする力」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。ひな形 `scripts/reader-judgment-template.html`） |
 | `judgment-ai-era.html` | `knowledge/research/judgment-ai-era/READER-judgment-ai-era.md`（AI 時代の判断力・2026-12-26・工事中・noindex・枠だけ。目次。ひな形 `scripts/reader-judgment-ai-era-template.html`） |

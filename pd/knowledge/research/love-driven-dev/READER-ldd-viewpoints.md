@@ -550,7 +550,7 @@ Bryan Van Norden, "Wang Yangming", *Stanford Encyclopedia of Philosophy*, 2014�
 このうち般若心経について、pjdhiro は次のように見ています。
 
 <strong>pjdhiro の見方：</strong>般若心経はこの論と最も近いとも思う。般若心経解説ですか？と聞かれたら、その影響は否定できませんね。
-<!--UML:assoc 般若心経 | この論と最も近い-->
+<!--UML:assoc 般若心経 | この論が持っている視点-->
 
 🚧 工事中：禅の教えを知識として整理し、この読み物の見方と並べるところは、原典を確かめてから書きます。
 

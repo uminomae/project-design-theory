@@ -13,7 +13,7 @@
 <text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="642.9" y="412" width="394.2" height="34.5" fill="#fff1c2"/>
-<text x="659.4" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<text x="659.4" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
 <rect x="642.9" y="448" width="394.2" height="34.5" fill="#fff1c2"/>
 <text x="659.4" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#般若心経を一旦どう定義するか" aria-label="性質「説くこと」の章へ"><title>性質「説くこと」の章へ</title>
@@ -57,7 +57,7 @@
 <text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="256" y="311.0" font-size="12" text-anchor="start" fill="#334155">«つながり» この論と最も近いと見る</text>
+<text x="256" y="311.0" font-size="12" text-anchor="start" fill="#334155">«つながり» この論が持っている視点</text>
 <polyline points="641.4,318.0 476,318.0 230,318.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
