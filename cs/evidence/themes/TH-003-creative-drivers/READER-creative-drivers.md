@@ -34,7 +34,7 @@ page:
   noindex: true
   banner: |-
     <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
-    最終レビュー：まだ受けていません。<br>
+    最終レビュー：Claude Fable 5.2・2026-12-31・<a href="https://github.com/uminomae/project-design-theory/blob/6422565c92d14850ed50eab01d79c50d6beb6849/cs/evidence/themes/TH-003-creative-drivers/READER-creative-drivers.md">その時の原稿</a>。そのあとに更新があります。<br>
     <!--STATUS--><br>
     <!--SOURCE--><br>
     注記：心理の面は、ウィニコットとリソとハドソンの二つの論に、逆転移と共感の論（ハイマン・ロジャーズ・デセティとジャクソン）を並べたところです。

@@ -7,10 +7,10 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>スコットランドの哲学者ウィリアム・ハミルトン卿（Sir William Hamilton）が 1829 年に *Edinburgh Review* に書いた論文「Philosophy of the Unconditioned（無条件者の哲学について）」の全文を、段ごとに日本語に訳したページです。ハミルトンは、フランスの哲学者ヴィクトル・クザン（Victor Cousin）の講義録を取り上げ、人は無条件者（the Unconditioned）を理性によって直に知ることができる、というクザンの説を調べます。そして、無条件者は認識できず、考えることもできない、思考は条件づけられたもの（the Conditioned）にしか届かない、と答えます。のちにマンセルがこの原理を神学に当てはめ（1858）、ミルがそれを批判しました（1865）。パースは「進化的な愛」（1893）で、ダーウィンの『種の起源』を迎えた時代の空気を描く段に、「マンセル主席司祭の無分別な弁護が、ウィリアム・ハミルトン卿に縛られた従僕たちの間に反乱を引き起こし、ミルの唯名論はそれに応じて得をしていた」と書きました。その従僕たちが仕えた、ハミルトンの哲学の元の論文を読むためのページです。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>スコットランドの哲学者ウィリアム・ハミルトン卿（Sir William Hamilton）が 1829 年に <i>Edinburgh Review</i> に書いた論文「Philosophy of the Unconditioned（無条件者の哲学について）」の全文を、段ごとに日本語に訳したページです。ハミルトンは、フランスの哲学者ヴィクトル・クザン（Victor Cousin）の講義録を取り上げ、人は無条件者（the Unconditioned）を理性によって直に知ることができる、というクザンの説を調べます。そして、無条件者は認識できず、考えることもできない、思考は条件づけられたもの（the Conditioned）にしか届かない、と答えます。のちにマンセルがこの原理を神学に当てはめ（1858）、ミルがそれを批判しました（1865）。パースは「進化的な愛」（1893）で、ダーウィンの『種の起源』を迎えた時代の空気を描く段に、「マンセル主席司祭の無分別な弁護が、ウィリアム・ハミルトン卿に縛られた従僕たちの間に反乱を引き起こし、ミルの唯名論はそれに応じて得をしていた」と書きました。その従僕たちが仕えた、ハミルトンの哲学の元の論文を読むためのページです。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
-原典は Sir William Hamilton, "Philosophy of the Unconditioned; in reference to Cousin's Doctrine of the Infinito-Absolute", *Edinburgh Review* 50, No. xcix（1829 年 10 月）, pp.194–221 です。原文は、ハミルトン自身が 1852 年に編んだ論集 <i>Discussions on Philosophy and Literature, Education and University Reform</i>（London: Longman, Brown, Green and Longmans, 1852）に再録された版（pp.1–37）を、その走査（<a href="https://archive.org/details/discussionsonph00hami">Internet Archive</a>。Library of Congress）の OCR の文字から起こし、三十七頁を画像と照らしたものを載せています。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありうるので、引用や論拠には原文を使ってください。
+原典は Sir William Hamilton, "Philosophy of the Unconditioned; in reference to Cousin's Doctrine of the Infinito-Absolute", <i>Edinburgh Review</i> 50, No. xcix（1829 年 10 月）, pp.194–221 です。原文は、ハミルトン自身が 1852 年に編んだ論集 <i>Discussions on Philosophy and Literature, Education and University Reform</i>（London: Longman, Brown, Green and Longmans, 1852）に再録された版（pp.1–37）を、その走査（<a href="https://archive.org/details/discussionsonph00hami">Internet Archive</a>。Library of Congress）の OCR の文字から起こし、三十七頁を画像と照らしたものを載せています。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありうるので、引用や論拠には原文を使ってください。
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">読み方</span>
