@@ -414,7 +414,7 @@ A stage at which one notices that one’s accustomed view is one of many, and at
     - <span class="sf-item" id="sf-pl-dep-b"><span class="sf-no">23</span>A life of routine work (p.58)</span>
     - <span class="sf-item" id="sf-pl-dep-c"><span class="sf-no">24</span>Unable to find a way to define oneself (p.58)</span>
     - <span class="sf-item" id="sf-pl-dep-d"><span class="sf-no">25</span>The troubles of growing beyond convention (p.58)</span>
-    - <span class="sf-item" id="sf-pl-text"><span class="sf-no">26</span>No one steps forward to decide any more (p.59)</span>
+    - <span class="sf-item" id="sf-pl-text"><span class="sf-no">26</span>Taken too far, no one steps forward to decide any more (p.59)</span>
 
 </div>
 

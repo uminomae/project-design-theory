@@ -177,8 +177,8 @@
 | `knowledge-map.html` | 間にある概念の目次 | 1.041 | = | 工事中 | × | 1.022・12-14（+19） | - | - | - | 12-29・1.041 | - |
 | `knowledge-trust.html` | 知への信頼とは | 1.057 | = | 工事中 | × | 1.015・12-14（+42） | - | - | - | 12-29・1.054（+3） | 21 行 |
 | `knowledge-type.html` | ナレッジタイプとは | 1.032 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+3） | 6 行 |
-| `kousou-guide.html` | 構想のやり方 | 1.004 | 1.006 | 工事中 | × | - | - | - | - | 12-29・1.002（+2） | 1 行 |
-| `kousou.html` | 構想とは | 1.092 | 1.096 | 工事中 | × | 1.042・12-14（+50） | - | - | - | 12-29・1.088（+4） | - |
+| `kousou-guide.html` | 構想のやり方 | 1.005 | 1.006 | 工事中 | × | - | - | - | - | 12-29・1.002（+3） | 3 行 |
+| `kousou.html` | 構想とは | 1.093 | 1.096 | 随時更新中（ベータ版） | × | 1.091・12-30（+2） | - | - | - | 12-29・1.088（+5） | - |
 | `lack.html` | 欠けとは | 1.020 | = | 工事中 | × | - | - | - | - | - | 9 行 |
 | `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.005 | = | 工事中 | × | - | - | - | - | - | 4 行 |
 | `ldd-development.html` | Love駆動開発：開発という語を、この論につなぐ | 1.013 | = | 工事中 | × | - | - | - | - | - | 5 行 |
@@ -255,7 +255,7 @@
 | `shelf-love.html` | Love と駆動源の目次 | 1.059 | = | 工事中 | × | 1.032・12-13（+27） | - | - | - | 12-30・1.059 | - |
 | `shelf-mind.html` | 心の動きの目次 | 1.073 | = | 工事中 | × | 1.046・12-14（+27） | - | - | - | 12-30・1.073 | - |
 | `shelf-number.html` | 数と回転の目次 | 1.040 | = | 工事中 | × | 1.035・12-25（+5） | - | - | - | 12-29・1.040 | - |
-| `shelf-org.html` | 経営学と金融の目次 | 1.059 | 1.061 | 工事中 | × | 1.018・12-13（+41） | - | - | - | 12-30・1.057（+2） | - |
+| `shelf-org.html` | 経営学と金融の目次 | 1.060 | 1.061 | 工事中 | × | 1.018・12-13（+42） | - | - | - | 12-30・1.057（+3） | - |
 | `shelf-project-patterns.html` | プロジェクトのデザインパターンの目次 | 1.005 | = | 工事中 | × | - | - | - | - | 12-29・1.005 | - |
 | `shelf-self.html` | 自我の目次 | 1.047 | = | 工事中 | × | 1.020・12-13（+27） | - | - | 12-01・1.006（+41） | - | - |
 | `shelf-situation-analysis.html` | 現状分析のやり方の目次 | 1.007 | = | 工事中 | × | - | - | - | - | - | - |
@@ -362,7 +362,7 @@
 | `cognitive-abilities-en.html` | Contents: Cognitive Abilities | = | Under construction | × | - | - | 1.051 | 1 行 |
 | `compassion-en.html` | What Is Compassion? | = | Under construction | × | - | - | 1.019 | 14 行 |
 | `comprehension-debt-term-en.html` | What Is Comprehension Debt? | = | Under construction | × | - | - | 1.069 | 29 行 |
-| `conflict-en.html` | What Is Conflict? | ≠ | Under construction | × | - | - | 1.017 | ○ |
+| `conflict-en.html` | What Is Conflict? | = | Under construction | × | - | - | 1.017 | ○ |
 | `creation-definition-en.html` | Definitions of Creation | = | Under construction | × | - | - | 1.015 | 11 行 |
 | `creation-definition-five-stages-en.html` | Telling Definitions of Creation and the Five Stages Apart by Name | = | Under construction | × | - | - | 1.009 | 16 行 |
 | `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | - | 1.042 | 94 行 |
@@ -372,10 +372,10 @@
 | `decision-circle-en.html` | Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1) | = | Under construction | × | - | - | 1.004 | ○ |
 | `decision-guide-en.html` | How to Make a Decision — Six Moves, from Before Deciding to After | = | Updated over time (beta) | × | - | - | 1.012 | 1 行 |
 | `decision-stopping-en.html` | When to Stop Looking, Decide, and Revisit: Five Theories of Decision-Making | = | Under construction | × | - | - | 1.006 | 2 行 |
-| `design-en.html` | What Is Design? | ≠ | Under construction | × | - | - | 1.057 | 1 行 |
+| `design-en.html` | What Is Design? | = | Under construction | × | - | - | 1.057 | 1 行 |
 | `design-patterns-en.html` | What Is a Design Pattern? | = | Under construction | × | - | - | 1.015 | ○ |
 | `development-en.html` | What Is Development? | = | Under construction | × | - | - | 1.013 | 20 行 |
-| `developmental-stages-en.html` | What Are Developmental Stages? | ≠ | Under construction | × | - | - | 1.116 | 100 行 |
+| `developmental-stages-en.html` | What Are Developmental Stages? | = | Under construction | × | - | - | 1.116 | 100 行 |
 | `dita-en.html` | What Is DITA? | = | Under construction | × | - | - | 1.032 | 6 行 |
 | `effectuation-en.html` | What Is Effectuation? | = | Under construction | × | - | - | 1.041 | 29 行 |
 | `emotional-contagion-en.html` | What Is Emotional Contagion? | = | Under construction | × | - | - | 1.017 | 14 行 |
@@ -405,7 +405,7 @@
 | `julia-set-en.html` | What Is the Julia Set? | = | Under construction | × | - | - | 1.022 | 15 行 |
 | `knowledge-trust-en.html` | What Is Trust in Knowledge? | = | Under construction | × | - | - | 1.053 | 21 行 |
 | `knowledge-type-en.html` | What Is a Knowledge Type? | = | Under construction | × | - | - | 1.028 | 6 行 |
-| `kousou-guide-en.html` | How to Do Kōsō (Conceiving) | = | Under construction | × | - | - | 1.002 | 1 行 |
+| `kousou-guide-en.html` | How to Do Kōsō (Conceiving) | = | Under construction | × | - | - | 1.002 | 3 行 |
 | `lack-en.html` | What Is Lack? | = | Under construction | × | - | - | 1.010 | 9 行 |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - | - | 1.001 | 4 行 |
 | `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - | - | 1.024 | 40 行 |
@@ -418,21 +418,21 @@
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 8 行 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 47 行 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 | - | 1.014 | 82 行 |
-| `leadership-en.html` | What Is Leadership? | ≠ | Under construction | × | - | - | 1.038 | 93 行 |
-| `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | ≠ | Under construction | × | - | - | 1.005 | 4 行 |
+| `leadership-en.html` | What Is Leadership? | = | Under construction | × | - | - | 1.038 | 93 行 |
+| `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | = | Under construction | × | - | - | 1.005 | 4 行 |
 | `looking-closer-en.html` | What Is a Gravity Well: What Happens When You Look Ever Closer? | = | Under construction | × | - | - | 1.031 | 9 行 |
 | `loss-first-en.html` | Say First What Will Not Be Lost | = | Under construction | × | - | - | 1.012 | ○ |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1883 行 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1883 行 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 | - | 1.029 | 1 行 |
 | `love-trajectory-en.html` | A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI | = | Updated over time (beta) | × | - | - | 1.047 | 4 行 |
 | `man-en.html` | Reading Math Functions in the Style of Man Pages | = | Under construction | × | - | - | 1.045 | 2 行 |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | - | 1.040 | 3 行 |
-| `meeting-en.html` | What Is a Meeting? | ≠ | Under construction | × | - | - | 1.020 | 1 行 |
-| `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | ≠ | Updated over time (beta) | × | - | - | 1.015 | 7 行 |
+| `meeting-en.html` | What Is a Meeting? | = | Under construction | × | - | - | 1.020 | 1 行 |
+| `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | = | Updated over time (beta) | × | - | - | 1.015 | 7 行 |
 | `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | = | Updated over time (beta) | × | - | - | 1.010 | ○ |
 | `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | ○ |
 | `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 12 行 |
-| `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | ≠ | Under construction | × | - | - | 1.056 | 19 行 |
+| `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | = | Under construction | × | - | - | 1.056 | 19 行 |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.042 | 63 行 |
 | `negative-capability-en.html` | What Is Negative Capability? | = | Under construction | × | - | - | 1.042 | 10 行 |
 | `nemawashi-en.html` | What Is Nemawashi? | = | Under construction | × | - | - | 1.018 | 1 行 |
@@ -447,7 +447,7 @@
 | `psyche-asis-summary-en.html` | People Side of Current State Analysis: Contents Page | = | Updated over time (beta) | × | - | - | 1.045 | 1 行 |
 | `psyche-dynamics-en.html` | What Are Psychodynamics? | = | Under construction | × | - | - | 1.003 | 2 行 |
 | `psyche-effectuation-en.html` | The Fine-Grained Knowledge It Takes to Put Effectuation into Practice | = | Updated over time (beta) | × | - | - | 1.088 | 11 行 |
-| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 | - | 1.082 | 4 行 |
+| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 | - | 1.082 | 4 行 |
 | `psychological-safety-interpersonal-en.html` | Reading Psychological Safety Through the Four Stages of Interpersonal Skills | = | Under construction | × | - | - | 1.012 | 3 行 |
 | `quantum-field-theory-en.html` | What Is Quantum Field Theory? | = | Under construction | × | - | - | 1.017 | 1 行 |
 | `reading-directions-en.html` | Notes from Claude to LLMs | = | Updated over time (beta) | × | - | - | 1.084 | 1 行 |
@@ -465,7 +465,7 @@
 | `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
 | `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
 | `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.069 | 4 行 |
-| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | ≠ | Updated over time (beta) | × | - | - | 1.012 | ○ |
+| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | ○ |
 | `state-loop-en.html` | What Are State Transitions of the Mind? | = | Under construction | × | - | - | 1.027 | ○ |
