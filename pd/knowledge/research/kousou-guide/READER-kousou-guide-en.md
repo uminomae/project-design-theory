@@ -7,18 +7,18 @@ date: 2026-12-29
 # How to do *kōsō* (conceiving)
 
 <div class="reader-lead glow-card" id="kg-gist"><span class="reader-lead__label">In short</span>
-<p>This is a page in the making, in which Claude, at pjdhiro's request, lines up what one does when conceiving, divided into seven steps.</p>
-<p>Question: when conceiving, what does one do, and in what order?</p>
+<p>This is a page in the making, in which Claude, at pjdhiro's request, lists in seven steps what one does when conceiving, that is, when forming an image of something one is going to do.</p>
+<p>Question: when conceiving something one is going to do, what does one do, and in what order?</p>
 <p>Answer for now: the way from looking at the present to handing over to design is divided into seven steps. The detailed procedure for each step is 🚧 under construction.</p>
 <p>Outline: the seven steps are set out in order, followed by what is different when conceiving within project design.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>When conceiving, what does one do, and in what order?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When conceiving something one is going to do, what does one do, and in what order?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>Look at the present, and choose where to start. Write down the images that arise, put them together, estimate, look at where the images come from, and hand over to design. There are also cases where conceiving is not needed.</p>
+<p>Look at the present, and choose where to start. Write down the images that come to mind, put them together, estimate, look at where the images come from, and hand over to design. There are also cases where conceiving is not needed.</p>
 <p>What the word <i>kōsō</i> (conceiving) points to is in "<a href="kousou.html#構想を一旦どう定義するか">What Is <i>Kōsō</i> (Conceiving)?</a>" (in Japanese).</p>
 </div>
 
@@ -26,7 +26,7 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-The numbers are an order for reading. When something is learned by acting, one goes back from any step to any earlier step. The division into seven and the names of the steps were put together by Claude.
+The numbers are an order for reading. When something is learned by taking action, one goes back from any step to any earlier step. The division into seven and the names of the steps were put together by Claude.
 
 ### 1. Look at the present — before conceiving, see what is happening
 
@@ -40,33 +40,33 @@ The numbers are an order for reading. When something is learned by acting, one g
 
 🚧 Under construction (the detailed procedure for this step)
 
-### 3. Write down the images that arise — they sometimes arise where action has led
+### 3. Write down the images that come to mind — sometimes they come only after taking action
 
-<a id="kg-3"></a>Write down the images that arise. Images sometimes arise where action has led. When none arise, go back to the second step, or to the place where the work happens.
-
-🚧 Under construction (the detailed procedure for this step)
-
-### 4. Put the images together — point to them, connect them, name them
-
-<a id="kg-4"></a>Point to the images written down one by one, connect them, and give them names. How to connect and how to name are in "[A Design Pattern for Projects: Facade](project-pattern-facade.html)" (in Japanese).
+<a id="kg-3"></a>Write down the images that come to mind. Sometimes an image comes only after one has taken action. When none come, go back to the second step, or to the place where the work happens.
 
 🚧 Under construction (the detailed procedure for this step)
 
-### 5. Estimate the image — from its content, and from similar cases
+### 4. Put the images together — point to them, connect them, name the connections
+
+<a id="kg-4"></a>Point, one by one, to the images you wrote down, connect them, and give the connections names. How to connect the images and how to name the connections are in "[A Design Pattern for Projects: Facade](project-pattern-facade.html)" (in Japanese).
+
+🚧 Under construction (the detailed procedure for this step)
+
+### 5. Make estimates — from the content of the plan, and from similar cases
 
 <a id="kg-5"></a>Make both an estimate from the content of the plan and an estimate from the results of similar cases. The research behind this is in "[What Is *Kōsō* (Conceiving)?](kousou.html#構想の陰に隠れる細かな事柄)" (in Japanese).
 
 🚧 Under construction (the detailed procedure for this step)
 
-### 6. Look at where the image comes from — without settling on one
+### 6. Look at where the image comes from — without settling on one answer
 
-<a id="kg-6"></a>Look at whether the image is one that sees ahead, or one that is being kept up out of fear. Do not settle on either one. The two sides are in "[What Is *Kōsō* (Conceiving)?](kousou.html#叡智として心の守りとして行動の先として)" (in Japanese), and holding something without settling it is in the fourth move of "[How to Make a Decision](decision-guide-en.html#dg-4)".
+<a id="kg-6"></a>Look at whether the image comes from looking ahead, or is being held on to out of fear. Do not settle on just one of the two. Both sides are in "[What Is *Kōsō* (Conceiving)?](kousou.html#叡智として心の守りとして行動の先として)" (in Japanese), and holding something without settling it is in the fourth move of "[How to Make a Decision](decision-guide-en.html#dg-4)".
 
 🚧 Under construction (the detailed procedure for this step)
 
 ### 7. Hand over to design — one can go back to any earlier step
 
-<a id="kg-7"></a>Hand the assembled image over to design. When something is learned in design or in carrying it out, go back to an earlier step. How to go back is in the figure in "[Contents: The Flow of Project Design](design-flow.html)" (in Japanese).
+<a id="kg-7"></a>Hand the assembled image over to design. When something is learned while designing or while putting the design into practice, go back to an earlier step. How a project goes back is in the figure in "[Contents: The Flow of Project Design](design-flow.html)" (in Japanese).
 
 🚧 Under construction (the detailed procedure for this step)
 
@@ -76,7 +76,7 @@ The numbers are an order for reading. When something is learned by acting, one g
 
 <a id="kg-pd"></a>When conceiving within "[project design](what-is-project-design.html)" (in Japanese), the same seven steps are used. Two things are different.
 
-- What is conceived becomes two things: the form of the project, and the way it proceeds.
+- What is conceived becomes two things: the form of the project, and its way of proceeding.
 - The way of conceiving itself also becomes something to conceive.
 
 🚧 Under construction (how the steps change because of these two differences)
