@@ -5394,11 +5394,11 @@
    "adapts": {
     "hub": "the way of cutting that unfolds from What Is Consciousness",
     "members": [
-     "https://uminomae.github.io/project-design-theory/reader/signal.html",
-     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing.html",
-     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
-     "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
-     "認知、情動と感情、情動調整、神経伝達・内分泌、免疫の働き、神経の符号化、内受容感覚の外の語"
+     "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
+     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html",
+     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
+     "Terms used outside this site: cognition, emotion and feeling, emotion regulation, neurotransmission and the endocrine system, the workings of the immune system, neural coding, interoception"
     ],
     "ground": {
      "kind": "same-object",
@@ -14186,7 +14186,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html"
+    "https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html"
    ]
   },
   {
