@@ -429,6 +429,7 @@ page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目
 page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
 page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念（工事中。区分は中身が入ってから当てる）
 page	shape-of-debt-en	-	reader/shape-of-debt-en.html	英語版
+page	project-pattern-state-howto	-	reader/project-pattern-state-howto.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が決まってから当てる）
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）

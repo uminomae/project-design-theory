@@ -1504,6 +1504,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/project-tdd.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>

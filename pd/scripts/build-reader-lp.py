@@ -1147,6 +1147,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・2026-12-30。対象は心に限らない）
+        ROOT / "knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md",
+        ROOT / "scripts/reader-project-pattern-state-howto-template.html",
+        ROOT / "reader/project-pattern-state-howto.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：アダプター（やり方・工事中・noindex・2026-12-24）
         ROOT / "knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md",
         ROOT / "scripts/reader-project-pattern-adapter-template.html",

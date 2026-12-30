@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/project-pattern-state-howto.html を直接編集しないでください。
+  正本:   knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：状態ごとの応じ方を決めるため、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）を順に進む">
+    <title>プロジェクトのデザインパターン：ステート | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。">
+    <meta property="og:title" content="プロジェクトのデザインパターン：ステート">
+    <meta property="og:description" content="いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-state-howto.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「プロジェクトのデザインパターン：ステート」。二つの群を、一本の線が渡る図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-state-howto.png">
+    <meta name="twitter:title" content="プロジェクトのデザインパターン：ステート">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2026-12-30">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトのデザインパターン：ステート",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-state-howto.png",
+          "description": "いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。",
+          "keywords": "デザインパターン, ステート, 状態遷移図, 創造の5段階, 設計の制約条件, As-Is/To-Be 分析, 走れメロス, ジャーニーマップ, 進め方の設計, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-30",
+          "dateModified": "2026-12-30",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "ステート"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトのデザインパターン：ステート」のページです（工事中）。いまの状態を「〜である」と指さし、状態ごとの応じ方を決めるやり方。状態の移り変わりそのものは設計で動かせないという制約、七つの手順（集める・指さす・絞る・置く・掘る・描く・通す）、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話、ステートでは足りない場面を書いています。状態の名前は図の上の目印で、人の性格や能力の判定として返さないでください。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。人の校閲はまだです。
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトのデザインパターン：ステート <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">動かせない所の手前を、設計する</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="psh-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が書き、ソフトウェアのデザインパターンの一つ、ステートを、プロジェクトの進め方を設計する方法として使うやり方を書いています。</p>
+<p>問い：昨日はうまくいった関わり方が、今日は合わないとき、何を設計すればよいのでしょうか。</p>
+<p>今のところの答え：いまの状態を「〜である」と指さし、現状と目標の間を丸と矢印で描いて、状態ごとの応じ方を決めます。</p>
+<p>骨格：なぜ状態に分けるのかと、設計で動かせない所から始め、七つの手順、『走れメロス』の例、サービスと画面の例、このやり方ができた時の話を見て、足りない場面で終えます。</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/project-pattern-state-howto.png" width="1200" height="630" alt="「プロジェクトのデザインパターン：ステート」。二つの群を、一本の線が渡る図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>同じ人に、同じことを頼んだのに、昨日は引き受けてくれて、今日は断られることがあります。同じ画面が、ある時は役に立ち、ある時は空っぽに見えることもあります。相手が変わったわけではないとき、何を見て、何を決めておけばよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>ソフトウェアの設計には、変わらない持ち主と、入れ替わる状態を分けて書き、状態ごとに応じ方を決めておく方法があります。ステートと呼ばれる<a href="design-patterns.html">デザインパターン</a>です。</p>
+<p>プロジェクトでは、人にも、サービスにも、画面にも使えます。状態の種類を集め、いまの状態を指さします。次に、今の姿とありたい姿の間を、資源と機会で掘り、状態の移り方を図に描きます。</p>
+<p>土台に置くのは、<a href="creation-framework.html">創造の5段階</a>です。どんなものも、場・波・縁・渦・束と移りながら生まれてくる、と見る枠です。対象を一つに決めて細かくすると、その対象のための状態のモデルになります。</p>
+<p>設計には、動かせない所があります。状態の移り変わりそのものです。設計できるのは、移る手前に何を置くかと、移ったあとにどう応じるかです。</p>
+</div>
+
+<details id="fig-project-pattern-state-howto-uml-props" data-peek hidden><summary>ステートを使うときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラスの箱の中に、操作を順に行う流れ（アクティビティ図）を描いたもの</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「ステート」</li>
+<li>操作：「1. 集める」「2. 指さす」「3. 絞る」「4. 置く」「5. 掘る」「6. 描く」「7. 通す」</li>
+<li>クラスを形にするページ：このページ（概念ページは無い）</li>
+<li>行う人：「プロジェクトをデザインする人」</li>
+<li>順に渡すもの：「状態の種類の一覧」→「いまの状態の一文」→「持ち主と、状態のプロパティ」→「現状と目標を置いた図」→「ギャップを埋めるものの一覧」→「状態遷移図」→「直した図」。一巡：応じ方が、また合わなくなった</li>
+<li>脇に置くもの：「応じ方」（図の横に置く）</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>ステートを使うときの図</b> <a class="info-i" href="#fig-project-pattern-state-howto-uml-props" aria-label="ステートを使うときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-project-pattern-state-howto-uml" data-zoom data-zoom-title="ステートを使うときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="行う人は、プロジェクトをデザインする人。ステートのクラスの箱の中に、七つの操作を順に行う流れを描いた図。集めると、状態の種類の一覧が次へ渡る。指さすと、いまの状態の一文が渡る。絞ると、持ち主と、状態のプロパティが渡る。置くと、現状と目標を置いた図が渡る。掘ると、ギャップを埋めるものの一覧が渡る。描くと、状態遷移図が渡り、応じ方は図の横に置く。通すと、直した図になる。応じ方がまた合わなくなったら、一巡する。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(0 130)">
+<rect x="20" y="16" width="1460" height="448" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="50" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">ステート</text>
+<line x1="20" y1="68" x2="1480" y2="68" stroke="#334155" stroke-width="2"/>
+<circle cx="68" cy="236" r="13" fill="#0f172a"/>
+<path d="M81.0,236 H113.0 M104.0,230 L113.0,236 L104.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M115.0,236 L132.0,219 L149.0,236 L132.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<path d="M149.0,236 H173.0 M164.0,230 L173.0,236 L164.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#1-集める--状態の種類を並べる" aria-label="「1. 集める」の章へ"><title>「1. 集める」の章へ</title>
+<rect x="175.0" y="190.0" width="68.1" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="209.1" y="220.5" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text class="uml-link__name" x="209.1" y="236.1" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">集める()</text>
+<text x="209.1" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M243.1,236 H267.1 M258.1,230 L267.1,236 L258.1,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="269.1" y="204.0" width="44.3" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="291.3" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a">状態</text>
+<text x="291.3" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a">の種</text>
+<text x="291.3" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a">類の一覧</text>
+<path d="M313.4,236 H337.4 M328.4,230 L337.4,236 L328.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#2-指さす--であると書く" aria-label="「2. 指さす」の章へ"><title>「2. 指さす」の章へ</title>
+<rect x="339.4" y="190.0" width="68.1" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="373.5" y="220.5" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text class="uml-link__name" x="373.5" y="236.1" font-size="12" text-anchor="middle" fill="#0f172a" font-weight="bold">指さす()</text>
+<text x="373.5" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M407.6,236 H431.6 M422.6,230 L431.6,236 L422.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="433.6" y="204.0" width="44.3" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="455.7" y="225.7" font-size="11" text-anchor="middle" fill="#0f172a">いま</text>
+<text x="455.7" y="240.0" font-size="11" text-anchor="middle" fill="#0f172a">の状</text>
+<text x="455.7" y="254.3" font-size="11" text-anchor="middle" fill="#0f172a">態の一文</text>
+<path d="M477.9,236 H501.9 M492.9,230 L501.9,236 L492.9,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#3-絞る--何で決まるかを少しだけ選ぶ" aria-label="「3. 絞る」の章へ"><title>「3. 絞る」の章へ</title>
+<rect x="503.9" y="190.0" width="68.1" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="537.9" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="537.9" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">絞る()</text>
+<text x="537.9" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M572.0,236 H596.0 M587.0,230 L596.0,236 L587.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="598.0" y="204.0" width="44.3" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="620.1" y="204.2" font-size="11" text-anchor="middle" fill="#0f172a">持ち</text>
+<text x="620.1" y="218.5" font-size="11" text-anchor="middle" fill="#0f172a">主</text>
+<text x="620.1" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">と、</text>
+<text x="620.1" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">状態</text>
+<text x="620.1" y="261.4" font-size="11" text-anchor="middle" fill="#0f172a">のプ</text>
+<text x="620.1" y="275.7" font-size="11" text-anchor="middle" fill="#0f172a">ロパティ</text>
+<path d="M642.3,236 H666.3 M657.3,230 L666.3,236 L657.3,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#4-置く--今の姿とありたい姿" aria-label="「4. 置く」の章へ"><title>「4. 置く」の章へ</title>
+<rect x="668.3" y="190.0" width="68.1" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="702.4" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="702.4" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">置く()</text>
+<text x="702.4" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M736.4,236 H760.4 M751.4,230 L760.4,236 L751.4,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="762.4" y="204.0" width="44.3" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="784.6" y="218.5" font-size="11" text-anchor="middle" fill="#0f172a">現状</text>
+<text x="784.6" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">と目</text>
+<text x="784.6" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">標を</text>
+<text x="784.6" y="261.4" font-size="11" text-anchor="middle" fill="#0f172a">置いた図</text>
+<path d="M806.7,236 H830.7 M821.7,230 L830.7,236 L821.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#5-掘る--間を埋める資源と機会" aria-label="「5. 掘る」の章へ"><title>「5. 掘る」の章へ</title>
+<rect x="832.7" y="190.0" width="68.1" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="866.8" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text class="uml-link__name" x="866.8" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">掘る()</text>
+<text x="866.8" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M900.9,236 H924.9 M915.9,230 L924.9,236 L915.9,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="926.9" y="204.0" width="44.3" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="949.0" y="204.2" font-size="11" text-anchor="middle" fill="#0f172a">ギャ</text>
+<text x="949.0" y="218.5" font-size="11" text-anchor="middle" fill="#0f172a">ップ</text>
+<text x="949.0" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">を埋</text>
+<text x="949.0" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">める</text>
+<text x="949.0" y="261.4" font-size="11" text-anchor="middle" fill="#0f172a">もの</text>
+<text x="949.0" y="275.7" font-size="11" text-anchor="middle" fill="#0f172a">の一覧</text>
+<path d="M971.1,236 H995.1 M986.1,230 L995.1,236 L986.1,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#6-描く--丸と矢印状態ごとの応じ方" aria-label="「6. 描く」の章へ"><title>「6. 描く」の章へ</title>
+<rect x="997.1" y="190.0" width="68.1" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="1031.2" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">6.</text>
+<text class="uml-link__name" x="1031.2" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">描く()</text>
+<text x="1031.2" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M1031.2,282.0 V328.0 M1025.2,318.0 L1031.2,328.0 L1037.2,318.0" fill="none" stroke="#334155" stroke-width="2"/><rect x="987.1" y="330.0" width="88.1" height="72" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1031.2" y="358.5" font-size="18" text-anchor="middle" fill="#0f172a">応じ方</text>
+<text x="1031.2" y="376.4" font-size="16" text-anchor="middle" fill="#64748b">図の横に</text>
+<text x="1031.2" y="397.2" font-size="16" text-anchor="middle" fill="#64748b">置く</text>
+<path d="M1065.3,236 H1089.3 M1080.3,230 L1089.3,236 L1080.3,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1091.3" y="204.0" width="44.3" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1113.4" y="232.8" font-size="11" text-anchor="middle" fill="#0f172a">状態</text>
+<text x="1113.4" y="247.1" font-size="11" text-anchor="middle" fill="#0f172a">遷移図</text>
+<path d="M1135.6,236 H1159.6 M1150.6,230 L1159.6,236 L1150.6,242" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#7-通す--一つの話で確かめる" aria-label="「7. 通す」の章へ"><title>「7. 通す」の章へ</title>
+<rect x="1161.6" y="190.0" width="68.1" height="92" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
+<text class="uml-link__name" x="1195.6" y="219.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">7.</text>
+<text class="uml-link__name" x="1195.6" y="240.2" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">通す()</text>
+<text x="1195.6" y="265.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
+</a>
+<path d="M1229.7,236 H1253.7 M1244.7,230 L1253.7,236 L1244.7,242" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="1255.7" y="204.0" width="44.3" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+<text x="1277.9" y="231.9" font-size="14" text-anchor="middle" fill="#0f172a">直し</text>
+<text x="1277.9" y="250.1" font-size="14" text-anchor="middle" fill="#0f172a">た図</text>
+<path d="M1300.0,236 H1324.0 M1315.0,230 L1324.0,236 L1315.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M1326.0,236 L1343.0,219 L1360.0,236 L1343.0,253 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/><text x="1362.0" y="224" font-size="16" fill="#334155">[else]</text>
+<path d="M1360.0,236 H1411.0 M1402.0,230 L1411.0,236 L1402.0,242" fill="none" stroke="#334155" stroke-width="2"/>
+<circle cx="1428.0" cy="236" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="1428.0" cy="236" r="9" fill="#0f172a"/>
+<path d="M1343.0,219 V122 H132.0 V217 M126.0,206 L132.0,217 L138.0,206" fill="none" stroke="#c2410c" stroke-width="2"/><text x="737.5" y="110" font-size="18" text-anchor="middle" fill="#c2410c">[応じ方が、また合わなくなった]</text>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="2.2"><circle cx="750.0" cy="24" r="11"/><path d="M750.0,35 V64 M730.0,46 H770.0 M750.0,64 L735.0,86 M750.0,64 L765.0,86"/></g>
+<text x="750.0" y="110" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">プロジェクトをデザインする人</text>
+<path d="M750.0,120 V144 M744.0,133 L750.0,144 L756.0,133" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+<text x="764.0" y="139.0" font-size="15" fill="#0f766e">行う</text>
+</svg>
+<figcaption>七つの手順で、何が次へ渡り、何を脇に残すか（印と章から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="なぜ状態に分けるのか" open><summary><h2 class="sec-h2">なぜ、状態に分けるのか</h2></summary><div class="secbody">
+
+
+<p>応じ方が変わったとき、まず思いつくのは、相手の性格や能力のせいにすることです。「気まぐれな人だ」と決めると、次に何をすればよいかは出てきません。</p>
+<h3 id="変わらないものと入れ替わるものを分ける">変わらないものと、入れ替わるものを分ける</h3>
+<p><a id="psh-why"></a>ステートのねらいは、中の状態が変わったときに、振る舞いを変えられるようにすることです。外からは、別の種類のものに変わったように見えます（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 95 枚目）。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>ソフトウェアのステート</th><th>プロジェクトでは</th></tr></thead><tbody>
+<tr><td data-label="ソフトウェアのステート">持ち主と、状態を、別々に書く</td><td data-label="プロジェクトでは">人・サービス・画面と、そのいまの状態を、別々に書く</td></tr>
+<tr><td data-label="ソフトウェアのステート">同じ呼びかけに、状態ごとに違う応じ方をする</td><td data-label="プロジェクトでは">同じ頼みや操作に、状態ごとに違う応じ方が返ってくる</td></tr>
+<tr><td data-label="ソフトウェアのステート">次の状態への移り方を、はっきり書く</td><td data-label="プロジェクトでは">何が変わると移るのかを書く。分からない所は空けておく</td></tr>
+<tr><td data-label="ソフトウェアのステート">書いたとおりに移る</td><td data-label="プロジェクトでは">条件をそろえても、移らないことがある</td></tr>
+</tbody></table></div></div></div>
+
+<p>分けておくと、「この人は断る人だ」が「この人は、いま余裕が無い」に変わります。余裕が戻る条件を探す、という次の一手が見えてきます。</p>
+<h3 id="創造の5段階がいちばん広い状態遷移">創造の5段階が、いちばん広い状態遷移</h3>
+<p><a id="psh-base"></a>状態は、対象ごとに違います。そこで、どの対象にも使える、いちばん広い見方から始めます。</p>
+<p>pjdhiro は、創造の5段階を、万物の状態の移り変わりと見ています。単語も、物質も、感情も、宇宙も、どう誕生するかを、同じ五つの語で見ます。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>広さ</th><th>対象</th><th>状態を見分ける言葉</th></tr></thead><tbody>
+<tr><td data-label="広さ">いちばん広い</td><td data-label="対象">すべてのもの</td><td data-label="状態を見分ける言葉">場・波・縁・渦・束</td></tr>
+<tr><td data-label="広さ">一段、細かい</td><td data-label="対象">人の心</td><td data-label="状態を見分ける言葉">恐れや、囚われの強さなど</td></tr>
+<tr><td data-label="広さ">一段、細かい</td><td data-label="対象">画面</td><td data-label="状態を見分ける言葉">中身の量や、通信の結果など</td></tr>
+</tbody></table></div></div></div>
+
+<p>広い見方は何にでも当たる分だけ、目の前の二つを見分けるには粗すぎることがあります。そのときに、対象に合う言葉を足します。</p>
+<p>ステートと違う所もあります。ステートでは、ある時の状態は一つです。創造の5段階は、順に進むようにも、同時に起きているようにも見えます。図に描けるのは、順に進むように見える側だけです。</p>
+</div></details><details class="sec" id="設計の制約条件--移り変わりそのものは動かせない" open><summary><h2 class="sec-h2">設計の制約条件 — 移り変わりそのものは、動かせない</h2></summary><div class="secbody">
+
+
+<p><a id="psh-constraint"></a>波と波の間に、渦ができることがあります。水を集めることも、流れをせき止めることもできます。手でかき回せば、似た渦もできます。けれども、波の間に生まれてくる渦を、いつ、どこで起こすかは決められません。</p>
+<p>pjdhiro は、状態の移り変わりをこの渦のようなものと見て、どれだけ設計しても動かせないとしています。人の心だけでなく、すべてのものの設計にかかる制約条件です。</p>
+<h3 id="制約でありリソースでもある">制約であり、リソースでもある</h3>
+<p>pjdhiro にとって、この制約は、数学の定理や物理の法則のようなものです。プロジェクトデザインにとっては、制約であると同時に、リソースでもあります。</p>
+<p>たとえば、水が低い所へ流れることは変えられません。それでも、流れる先に水車を置けば、粉をひけます。変えられないと分かっているから、当てにできます。状態の移り変わりも、起こせなくても、起きたときに受け取れるように場所を空けておくことはできます。</p>
+<details class="acc"><summary>注 — たとえの限り</summary>
+
+<p>水車は、Claude のたとえです。法則に似ているのは、設計する人の都合では変えられない所です。いつ移るかを計算できる、と言っているのではありません。</p>
+</details>
+
+<h3 id="動かせない所まで降りて折り返す">動かせない所まで降りて、折り返す</h3>
+<p><a id="psh-turn"></a>動かせないなら、設計に意味は無いのでしょうか。pjdhiro は、動かせない所を、行き止まりでなく折り返し地点と見ます。</p>
+<ol type="1">
+<li><strong>降りる</strong>：移ってほしい状態の手前に、何があるとよいかを考えて置く。さらにその手前にも置く。後で効くかどうかは、置くときには分からない。</li>
+<li><strong>折り返す</strong>：これ以上は操作できない、という所に着く。ここが、状態の移り変わり。</li>
+<li><strong>戻る</strong>：移ったあとの状態を見て、置いておいたものを、後に置いたものから順に受け取り直す。物語の伏線が、あとで回収されるのに似ている。</li>
+</ol>
+<p>プログラムにも、似た形があります。自分の中で自分を呼び、やり残しを積み重ねながら降りていき、底に着いたら、積んだ順の逆に片付けながら戻る書き方です。再帰と呼ばれます。違うのは底です。プログラムの底は、書く人が決めます。設計の底は、動かせない所として出会います。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>どこ</th><th>設計できるか</th><th>すること</th></tr></thead><tbody>
+<tr><td data-label="どこ">移る手前</td><td data-label="設計できるか">できる</td><td data-label="すること">資源と機会を置く</td></tr>
+<tr><td data-label="どこ">移り変わり</td><td data-label="設計できるか">できない</td><td data-label="すること">待つ。移ったかどうかを見る</td></tr>
+<tr><td data-label="どこ">移ったあと</td><td data-label="設計できるか">できる</td><td data-label="すること">いまの状態に合わせて応じる。置いたものを受け取り直す</td></tr>
+</tbody></table></div></div></div>
+
+<p>作ったとおりに切り替わる画面は、外れた例に見えます。切り替えは、たしかに設計できます。それでも、見た人の迷いが解けるかどうかは、画面の側では決められません。</p>
+</div></details><details class="sec" id="手順" open><summary><h2 class="sec-h2">手順</h2></summary><div class="secbody">
+
+
+<p><a id="psh-steps"></a>手順を行うのは、プロジェクトをデザインする人です。番号は、おおよその順番です。重なることも、戻ることもあります。</p>
+<h3 id="始める前に要るもの">始める前に、要るもの</h3>
+<p>状態を指さすには、次の四つが助けになります。足りないものは、借りたり、人と一緒に補ったりできます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>要るもの</th>
+<th>無いときは</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="要るもの"><strong>読書と経験</strong>：状態の種類を知っていること</td>
+<td data-label="無いときは">似た題材の本や、詳しい人の話から借りる</td>
+</tr>
+<tr>
+<td data-label="要るもの"><strong>現状分析の手法</strong>：いまを見る枠</td>
+<td data-label="無いときは">「<a href="creation-framework.html">創造の現状分析フレームワーク</a>」は、どの対象にも使える。人の心を細かく見るなら「<a href="psyche-asis.html">心の現状分析手法</a>」</td>
+</tr>
+<tr>
+<td data-label="要るもの"><strong>オブジェクト指向の見方</strong>：もの（クラス）と、その性質（プロパティ）と、動き（メソッド）に分けること</td>
+<td data-label="無いときは">「何が・どんなで・どう動くか」の三つを、別々の欄に書く</td>
+</tr>
+<tr>
+<td data-label="要るもの"><strong>自己の対象化</strong>：自分の見方も、外から眺めること</td>
+<td data-label="無いときは">「<a href="shikan.html">止観とは</a>」を手がかりにする。一人で難しければ、ほかの人と一緒に見る</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h3 id="1-集める--状態の種類を並べる">1　集める — 状態の種類を並べる</h3>
+<p>まず、対象を一つ決めます。次に、場・波・縁・渦・束のどれに見えるかを、大まかに見ます。それから、本・経験・記録を手がかりに、その対象がとる状態を並べ、使えるものを残します。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>材料が無いまま、作る側の思いつきで埋めていないか。</li>
+<li>その状態を、実際に見たことのある人がいるか。</li>
+</ul>
+<h3 id="2-指さす--であると書く">2　指さす — 「〜である」と書く</h3>
+<p>いまの状態を、「〜は、〜である」の文で書きます。状態は、していることや、起きた出来事とは別に書きます。「走っている」は動作、「追い詰められている」は状態です。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>動作や出来事を、状態の名前にしていないか。</li>
+<li>その人や物の、変わらない性質のように書いていないか。</li>
+</ul>
+<h3 id="3-絞る--何で決まるかを少しだけ選ぶ">3　絞る — 何で決まるかを、少しだけ選ぶ</h3>
+<p>状態の違いを作っているものを、少しだけ選びます。これが、状態のプロパティです。変わりにくいものは、持ち主の側に書きます。</p>
+<p>いったん決めたら、しばらく動かしません。合わない場面のたびに足し引きすると、何を確かめているのかが分からなくなります。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>選んだものだけで、集めた状態を見分けられるか。</li>
+<li>合わない場面に出会うたびに、足したり引いたりしていないか。</li>
+</ul>
+<h3 id="4-置く--今の姿とありたい姿">4　置く — 今の姿と、ありたい姿</h3>
+<p>今の姿（As-Is）と、ありたい姿（To-Be）の二つの時点に、それぞれの状態を置きます。間は、かかる時間と、二つの差（ギャップ）で表します。目標は、途中で変わることがあります。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>見ている時間の幅は、どれくらいか。一瞬と、一日と、何年かを混ぜていないか。</li>
+<li>ありたい姿は、だれにとってのものか。</li>
+</ul>
+<h3 id="5-掘る--間を埋める資源と機会">5　掘る — 間を埋める、資源と機会</h3>
+<p>二つの時点の間を、内と外に分けて見ます。内には、力や時間などの資源があります。外には、助けになる人や、偶然の出来事などの機会があります。負担や妨げになるものも、同じように挙げます。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>使えるのに、まだ使っていないものは何か。</li>
+<li>「移らせる」ことまで、設計に入れていないか。入っていたら、その手前に置けるものへ書き直す。</li>
+</ul>
+<h3 id="6-描く--丸と矢印状態ごとの応じ方">6　描く — 丸と矢印、状態ごとの応じ方</h3>
+<p>状態を丸で描き、移り方を矢印で結んで、矢印に名前を付けます。描き方は「<a href="project-pattern-facade.html#ppf-steps">プロジェクトのデザインパターン：ファサード</a>」の、丸と線の付け方と同じです。</p>
+<p>図ができたら、同じ頼みや操作を一つ選びます。状態ごとに、何が返ってきそうか、こちらはどう応じるかを書き添えます。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>矢印は、「どこから・何が変わって・どこへ」と読めるか。</li>
+<li>応じ方が同じ状態は、一つにまとめられないか。</li>
+</ul>
+<h3 id="7-通す--一つの話で確かめる">7　通す — 一つの話で確かめる</h3>
+<p>よく知っている話や、実際の一件を選び、始めから終わりまで図の上でたどります。合わない所が見つかったら、次の順に見直します。</p>
+<ol type="1">
+<li>もとの材料と、状態の名前のつなぎ</li>
+<li>時間の幅</li>
+<li>二つの状態の、間にいないか</li>
+<li>状態のプロパティ</li>
+</ol>
+<p>プロパティを最後に見るのは、ここを替えると、図の全部を見直すことになるからです。</p>
+<p>確かめる問いは、次の二つです。</p>
+<ul>
+<li>都合のよい場面だけを、選んでいないか。</li>
+<li>図に描けなかったことを、描けなかったと書き残したか。</li>
+</ul>
+</div></details><details class="sec" id="事例--走れメロス" open><summary><h2 class="sec-h2">事例 — 『走れメロス』</h2></summary><div class="secbody">
+
+
+<p><a id="psh-melos"></a>太宰治の小説の、一日の話です。結末まで触れます。</p>
+<p>メロスは、人を信じられない王に捕まり、処刑されることになりました。妹の結婚式を挙げるために三日の猶予をもらい、友を身代わりに置いていきます。三日目の日没までに戻らなければ、友が殺されます。</p>
+<p>式を済ませた朝、メロスは余裕をもって村を出ます。ところが、川の橋は流され、山賊に襲われ、峠を下りた所で力が尽きます。もうどうでもいい、と一度は投げ出します。まどろみから覚めて水を飲むと、また走り出し、日没の間際に刑場へ着きます。メロスは友に、一度はあきらめたことを打ち明けます。</p>
+<h3 id="手順の順に当ててみる">手順の順に、当ててみる</h3>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>手順</th><th>この話では</th></tr></thead><tbody>
+<tr><td data-label="手順">1　集める</td><td data-label="この話では">心の現状分析手法が使う、81 の状況から選ぶ</td></tr>
+<tr><td data-label="手順">2　指さす</td><td data-label="この話では">峠の下のメロスは、「守っている」。自分をかばい、つらさを遠ざけている</td></tr>
+<tr><td data-label="手順">3　絞る</td><td data-label="この話では">持ち主は、メロスという人。状態は、恐れ・囚われ・耐性・圧・支えの五つで見る</td></tr>
+<tr><td data-label="手順">4　置く</td><td data-label="この話では">今の姿は、歌って歩く朝。ありたい姿は、王に信実を見せること。時間の幅は、一日</td></tr>
+<tr><td data-label="手順">5　掘る</td><td data-label="この話では">助けは、眠りと、水の一口と、信じられていること。負担は、迫る日没と、友の命</td></tr>
+<tr><td data-label="手順">6　描く</td><td data-label="この話では">下の図と表</td></tr>
+<tr><td data-label="手順">7　通す</td><td data-label="この話では">結末までたどると、力が戻ることと、囚われがゆるむことは、別々に起きていた</td></tr>
+</tbody></table></div></div></div>
+
+<p>3 の五つは「<a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a>」（工事中）で決めたものです。心を見るときの一つのモデルで、ほかの対象では、別のものを選びます。</p>
+<figure class="glow-card reader-figure" id="psh-melos-fig" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#psh-melos-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」から「もっと大きいもの」へ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」から「もっと大きいもの」へ変わる。" width="430" height="1186" loading="lazy"><figcaption>左下が今の姿、右上がありたい姿。間を、丸と矢印でたどります。</figcaption></figure>
+
+<details id="psh-melos-reading" data-peek hidden><summary>この図の読み方</summary>
+
+<ul>
+<li>丸は、その時の状態です。</li>
+<li>まっすぐな矢印は、自分から働きかけた動きです。破線の矢印は、気づくとなっていた動きです。</li>
+<li>右上の破線の丸は、はじめの目標です。走っているうちに、目標も変わりました。</li>
+<li>横の長さは、時間の長さを表していません。当てはめは Claude の読みで、測った値ではありません。</li>
+</ul>
+</details>
+
+<p>くり返し出てくる問い「間に合うか」への応じ方を、状態ごとに並べます。右の列は、もし隣に走る仲間がいたら、と Claude が考えた応じ方です。物語にはありません。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>いまの状態</th><th>「間に合うか」への応じ方（原文）</th><th>隣にいる人の、応じ方</th></tr></thead><tbody>
+<tr><td data-label="いまの状態">いつも通り（朝の道）</td><td data-label="「間に合うか」への応じ方（原文）">「そんなに急ぐ必要も無い。ゆっくり歩こう」</td><td data-label="隣にいる人の、応じ方">残りの道のりと時間を、一緒に確かめる</td></tr>
+<tr><td data-label="いまの状態">守っている（峠の下）</td><td data-label="「間に合うか」への応じ方（原文）">「私は、おくれて行くだろう」</td><td data-label="隣にいる人の、応じ方">責めずに、水と休みを渡す</td></tr>
+<tr><td data-label="いまの状態">抱えている（夕日の中）</td><td data-label="「間に合うか」への応じ方（原文）">「いや、まだ陽は沈まぬ」</td><td data-label="隣にいる人の、応じ方">止めずに、並んで走る</td></tr>
+</tbody></table></div></div></div>
+
+<p>同じ「がんばれ」でも、朝なら届き、峠の下では重荷になるかもしれません。応じ方を状態ごとに分けて書くのは、このためです。</p>
+<h3 id="動かせない所と折り返し">動かせない所と、折り返し</h3>
+<p>峠の下で、メロスは自分から立ち直ったのではありません。まどろみ、水を飲むと、希望が生まれていました。だれも、その瞬間を作っていません。</p>
+<p>手前に置かれていたものは、ありました。友が身代わりを引き受け、待っていることです。走り出したメロスは、「私は、信じられている」とそれを受け取り直します。はじめに置かれた約束が、折り返したあとで効いた、と読めます。</p>
+<h3 id="この話に無いこと">この話に、無いこと</h3>
+<ul>
+<li><strong>一人の、一日の話です。</strong> 何年もかけた変わり方は、「<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>」（工事中）の、もう一つの物語にあります。</li>
+<li><strong>移り方を、だれも設計していません。</strong> 物語の中のことを、あとから図にしたものです。</li>
+</ul>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>太宰治『走れメロス』（<a href="https://www.aozora.gr.jp/cards/000035/files/1567_14913.html">青空文庫</a>）</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="事例--サービスと画面" open><summary><h2 class="sec-h2">事例 — サービスと、画面</h2></summary><div class="secbody">
+
+
+<p><a id="psh-ux"></a>心のほかの対象にも、同じ手順を当ててみます。サービスデザインのジャーニーマップと、画面の設計で使われる五つの状態です。</p>
+<ul>
+<li><strong>ジャーニーマップ</strong>：使う人の目標と行動を時間の順に並べ、考えと感情を書き足して、一つの物語にした図です。はじめに、だれの、どんな場面かを決めます（<a href="https://www.nngroup.com/articles/customer-journey-mapping/">ニールセン・ノーマン・グループの解説</a>）。</li>
+<li><strong>五つの画面</strong>：デザイナーのハーフは、一つの画面には、理想・空・エラー・一部だけ・読み込み中の、五つまでの状態があると書いています。どの画面でも、この五つを考えるように勧めています（<a href="https://www.oreilly.com/content/mechanics-interface-design">The mechanics of interface design</a>）。</li>
+</ul>
+<p>どちらも、ステートパターンの例として書かれたものではありません。手順に当てたのは、Claude の読みです。</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>手順</th><th>サービス：初めて習い事を探す人</th><th>画面：買い物の記録の一覧</th></tr></thead><tbody>
+<tr><td data-label="手順">1　集める</td><td data-label="サービス：初めて習い事を探す人">探した人に話を聞き、その時々の考えと気持ちを集める</td><td data-label="画面：買い物の記録の一覧">五つの状態を、そのまま借りる</td></tr>
+<tr><td data-label="手順">2　指さす</td><td data-label="サービス：初めて習い事を探す人">「この人は、二つの教室で迷っている」</td><td data-label="画面：買い物の記録の一覧">「この一覧は、空である」</td></tr>
+<tr><td data-label="手順">3　絞る</td><td data-label="サービス：初めて習い事を探す人">持ち主は、代表の人物像（ペルソナ）。状態は、分かっていることと、不安の大きさで見る</td><td data-label="画面：買い物の記録の一覧">持ち主は、一覧の画面。状態は、中身の量と、通信の結果で見る</td></tr>
+<tr><td data-label="手順">4　置く</td><td data-label="サービス：初めて習い事を探す人">知る前から、通い続けるまで</td><td data-label="画面：買い物の記録の一覧">初めて開いた時から、記録がそろうまで</td></tr>
+<tr><td data-label="手順">5　掘る</td><td data-label="サービス：初めて習い事を探す人">体験の日、通っている人の声、電話の窓口</td><td data-label="画面：買い物の記録の一覧">見本、短い案内、やり直しのボタン</td></tr>
+<tr><td data-label="手順">6　描く</td><td data-label="サービス：初めて習い事を探す人">段ごとに、だれがどう声をかけるかを書き添える</td><td data-label="画面：買い物の記録の一覧">状態ごとの画面と、移るきっかけの操作を描く</td></tr>
+<tr><td data-label="手順">7　通す</td><td data-label="サービス：初めて習い事を探す人">一人に、申し込みまで通して使ってもらう</td><td data-label="画面：買い物の記録の一覧">五つの画面を、順に出してみる</td></tr>
+</tbody></table></div></div></div>
+
+<p>習い事と買い物の記録は、Claude が作った例です。</p>
+<p>二つを比べると、<a href="#psh-constraint">動かせない所</a>の現れ方が違います。画面の切り替えは作れますが、記録を付け続けたくなるかは作れません。迷っている人は、案内を渡しても、そのとおりには移りません。矢印は、起こせることとしてでなく、起こりうることとして描きます。</p>
+</div></details><details class="sec" id="このやり方ができた時の話" open><summary><h2 class="sec-h2">このやり方が、できた時の話</h2></summary><div class="secbody">
+
+
+<p><a id="psh-made"></a>七つの手順は、先に決めて使ったものではありません。「<a href="state-loop.html">恐れと囚われの状態遷移モデル</a>」（工事中）を pjdhiro と Claude が作った時の流れを、あとから整理したものです。</p>
+<p>実際の順は、手順の番号とは違いました。</p>
+<ul>
+<li><strong>種類は、先に手元にありました。</strong> pjdhiro は、読書で知識を集め、使えるものを経験で選んでいました。性格の型と、発達の段階です。Claude との対話で、これが恐れと囚われの二つに絞られました。</li>
+<li><strong>名前が、プロパティより先に出ました。</strong> 「揺れている」「守っている」という名前があり、何で決まるかは、あとから五つに決まりました。</li>
+<li><strong>一度、増やしすぎました。</strong> 状態を動かすものは、七つまで増えました。合わない場面のたびに足していたからです。五つで止めてから、物語の図が描けるようになりました。</li>
+<li><strong>ずれに気づいたのは、ほかの人の目でした。</strong> 次へ進むきっかけの多くは、「違う」という指摘でした。</li>
+</ul>
+<p>手順の 3 で「決めたら、しばらく動かさない」、7 で「プロパティを最後に見る」としたのは、この時のつまずきからです。五つがどう決まったかは「<a href="state-loop.html#sl-props">五つのプロパティを、どう決めたか</a>」にあります。</p>
+<p>一つのモデルを作った時の話なので、ほかの対象でも同じ所でつまずくとは限りません。</p>
+</div></details><details class="sec" id="ステートでは足りない場面" open><summary><h2 class="sec-h2">ステートでは足りない場面</h2></summary><div class="secbody">
+
+
+<p><a id="psh-limits"></a>状態に分けると、かえって手間が増えることがあります。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>場面</th>
+<th>どうするか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="場面">状態が二つか三つで、めったに変わらない</td>
+<td data-label="どうするか">図は要らない。ソフトウェアでも、<a href="https://refactoring.guru/design-patterns/state">やりすぎになりうる</a>とされる。応じ方を、一行ずつ書けば足りる</td>
+</tr>
+<tr>
+<td data-label="場面">状態が、いくつも重なって見える</td>
+<td data-label="どうするか">一つに決めず、どの二つの間にいるかを書く</td>
+</tr>
+<tr>
+<td data-label="場面">やり方を選びたいだけで、相手の状態は変わっていない</td>
+<td data-label="どうするか">ストラテジーのほうが合う。違いは「<a href="site-design-patterns.html#sdp-state">このサイトを、デザインパターンにつなぐ</a>」にある</td>
+</tr>
+<tr>
+<td data-label="場面">言葉や見方が合わない</td>
+<td data-label="どうするか"><a href="project-pattern-adapter.html">アダプター</a>で、間に対応の表を置く</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>人に使うときは、状態の名前を、その人への評価にしないことも大切です。名前は、図の上の目印です。「あなたは守っている」と本人に告げると、かえって守りを固めさせるかもしれません。</p>
+</div></details><details class="sec" id="どこで使うか" open><summary><h2 class="sec-h2">どこで使うか</h2></summary><div class="secbody">
+
+
+<p><a id="psh-where"></a>人の心を対象にするときは、次のページに、もっと細かい手順と例があります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-loop.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis-loop.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合）（工事中）</span><span class="reader-linkcard__sub">心の状態を五つの値で受け取り、図に描く手順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="creation-framework-use.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/creation-framework-use.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワーク（やり方）</span><span class="reader-linkcard__sub">どの対象にも使える、いちばん広い見方の使い方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html</span></span>
+</a>
+</div>
+
+<p>デザインの進め方の中では、創造の現状分析で動きを大きく見たあと、関わる人や物の状態を細かく見る所で使います。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>状態の種類は、いくつまで増やしてよいのでしょうか。</li>
+<li>五つの語のように、順に進むようにも同時に起きるようにも見えるものを、一枚の図にどう描けばよいのでしょうか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-30）。文責は Claude です。</p>
+<ul>
+<li><strong>pjdhiro が示したもの</strong>：創造の5段階を、万物の状態の移り変わりと見ること。移り変わりそのものは動かせず、そこが折り返し地点になること。種類を集める・状態を指さす・二つの時点に置く・資源と機会で掘る・図に描く、という流れ。始める前に要る四つ。</li>
+<li><strong>Claude の案</strong>：降りる・折り返す・戻るの三つに分けた書き方と、再帰との比べ方、七つの手順への分け方、状態ごとの応じ方を書き添えること、確かめる問い、サービスと画面の例、手順への当てはめ。</li>
+</ul>
+<p>この手順を、実際のプロジェクトで始めから使った記録は、まだありません。デザインパターンの来歴は「<a href="design-patterns.html">デザインパターンとは</a>」にあります。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Hurff, S. (2016). <a href="https://www.oreilly.com/content/mechanics-interface-design">The mechanics of interface design</a>. O'Reilly.</li>
+<li>Kaplan, K. (2016). <a href="https://www.nngroup.com/articles/customer-journey-mapping/">When and How to Create Customer Journey Maps</a>. Nielsen Norman Group.</li>
+<li>Refactoring.Guru. <a href="https://refactoring.guru/design-patterns/state">State</a>.</li>
+<li>17-214, Carnegie Mellon University (2022). <a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">Design Patterns Tour</a>. 授業の資料。</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-project-patterns.html">プロジェクトのデザインパターンの目次</a><a class="reader-trail__prev" rel="prev" href="project-pattern-facade.html">← 前へ：プロジェクトのデザインパターン：ファサード</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="design-patterns.html">デザインパターンとは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
