@@ -2529,6 +2529,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "project-pattern-state-howto.html": [
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-30",
+        "commit": "d20eca1f348bfd59c1d491c8444ea9c64cb0c211",
+        "version": "1.001",
+        "who": "pjdhiro"
+      }
+    ],
     "project-tdd.html": [
       {
         "kind": "ai",

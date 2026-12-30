@@ -227,6 +227,7 @@
 | `project-management.html` | プロジェクトマネジメントとは | 1.043 | = | 工事中 | × | 1.003・12-12（+40） | - | - | - | 12-28・1.037（+6） | - |
 | `project-pattern-adapter.html` | プロジェクトのデザインパターン：アダプター | 1.013 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+1） | - |
 | `project-pattern-facade.html` | プロジェクトのデザインパターン：ファサード | 1.026 | = | 工事中 | × | - | - | - | - | - | - |
+| `project-pattern-state-howto.html` | プロジェクトのデザインパターン：ステート | 1.002 | - | 工事中 | × | - | - | 1.001・12-30（+1） | - | - | - |
 | `project-tdd.html` | テスト駆動開発を、「素朴なテスト駆動開発」につなぐ | 1.024 | = | 工事中 | × | 1.012・12-28（+12） | - | - | - | - | - |
 | `project.html` | プロジェクトとは | 1.042 | = | 工事中 | × | 1.005・12-12（+37） | - | - | - | 12-29・1.035（+7） | - |
 | `protected-holes.html` | 恐れの種類とは | 1.062 | = | 工事中 | × | 1.050・12-25（+12） | - | - | - | 12-29・1.058（+4） | 5 行 |
@@ -256,7 +257,7 @@
 | `shelf-mind.html` | 心の動きの目次 | 1.074 | 1.073 | 工事中 | × | 1.046・12-14（+28） | - | - | - | 12-30・1.073（+1） | - |
 | `shelf-number.html` | 数と回転の目次 | 1.040 | = | 工事中 | × | 1.035・12-25（+5） | - | - | - | 12-29・1.040 | - |
 | `shelf-org.html` | 経営学と金融の目次 | 1.061 | = | 工事中 | × | 1.018・12-13（+43） | - | - | - | 12-30・1.057（+4） | - |
-| `shelf-project-patterns.html` | プロジェクトのデザインパターンの目次 | 1.006 | 1.005 | 工事中 | × | - | - | - | - | 12-29・1.005（+1） | - |
+| `shelf-project-patterns.html` | プロジェクトのデザインパターンの目次 | 1.007 | 1.005 | 工事中 | × | - | - | - | - | 12-29・1.005（+2） | - |
 | `shelf-self.html` | 自我の目次 | 1.047 | = | 工事中 | × | 1.020・12-13（+27） | - | - | 12-01・1.006（+41） | - | - |
 | `shelf-situation-analysis.html` | 現状分析のやり方の目次 | 1.007 | = | 工事中 | × | - | - | - | - | - | - |
 | `shelf-translations.html` | 原典の日本語訳の目次 | 1.053 | = | 工事中 | × | 1.033・12-14（+20） | - | - | - | 12-29・1.053 | - |
@@ -464,7 +465,7 @@
 | `site-game-world-en.html` | Connecting This Site to a Game World Model | ≠ | Under construction | × | - | - | 1.016 | 2 行 |
 | `site-grimoire-en.html` | Connecting This Site to a Grimoire | ≠ | Under construction | × | - | - | 1.048 | ○ |
 | `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | ≠ | Under construction | × | - | - | 1.033 | ○ |
-| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
+| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | ≠ | Under construction | × | - | - | 1.022 | ○ |
 | `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.069 | 4 行 |
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |

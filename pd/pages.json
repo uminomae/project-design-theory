@@ -10273,10 +10273,10 @@
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
-   "authorship": "claude-request",
+   "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
