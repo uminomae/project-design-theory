@@ -131,6 +131,8 @@
 | 心の守り | the mind's protection |
 | 恐れと囚われの状態遷移モデル | the fear-and-grip state transition model |
 | 囚われ（守りへの） | grip（the grip of protecting） |
+| 心理資源 | psychological resources |
+| なってしまう（「する」と対にするとき） | ending up |
 | 耳の痛い話 | unwelcome truth |
 | デザインさせる | having others design |
 | 任せる・渡す | entrust・hand over |

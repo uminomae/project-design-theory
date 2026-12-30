@@ -354,10 +354,11 @@ The words of software are read as follows.
 <tr><td>It responds to the same call in a different way for each state</td><td>The person responds to the same question or event in a different way in each state</td></tr>
 <tr><td>It looks as if it had changed into another kind of thing</td><td>It looks as if they were a different person</td></tr>
 <tr><td>The way of moving to the next state is written explicitly</td><td>What changed for it to shift is written. Places that are not known are left empty</td></tr>
+<tr><td>There is one state at any given time</td><td>One may be between two states. Which one is closer is written</td></tr>
 <tr><td>What shifts it is the program that was written</td><td>Even if the person decides, and even if the people around give an order, it does not shift accordingly. It may come about when the conditions around the person, or of the body, have changed</td></tr>
 </tbody></table></div></div>
 
-The last row is where the two differ most. A program shifts as decided. The mind sometimes does not shift even when the conditions are met. In software, either the owner or the state may decide the next state (<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">material from the University of Pretoria</a>, pp. 5–6). For the mind, it cannot be placed wholly on either side; it is seen as arising between the person and the environment.
+The last row is where the two differ most. A program shifts as decided. The mind sometimes does not shift even when the conditions are met. In software, either the owner or the state may decide the next state (<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">material from the University of Pretoria</a>, pp. 5–6). For the mind, it cannot be placed wholly on either side; it is supposed here to arise between the person and the environment.
 
 Strategy, whose shape is very similar, swaps ways of doing something that reach the same aim (<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">material from the University of Pretoria</a>, p. 7). In State, one state shifts to the next (<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">material from Carnegie Mellon University</a>, slide 96). Strategy fits when the talk is about choosing a way of doing something, and State fits when the way of responding has come to change.
 

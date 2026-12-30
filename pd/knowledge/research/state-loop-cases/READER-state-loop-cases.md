@@ -14,7 +14,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>同じ人が、同じ問いに、朝と夕方で違う応じ方をすることがあります。物語の中で、その間に何が変わったのかを追うと、何が見えるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>「<a href="state-loop.html">恐れと囚われの状態遷移モデル</a>」（工事中）は、心の動きを、恐れと、守りへの囚われの強さから見る、一つのモデルです。二つの物語に当てると、どの場面も、五つの値と、状態の名前で書けました。</p>
+<p>「<a href="state-loop.html">恐れと囚われの状態遷移モデル</a>」（工事中）は、心の動きを、恐れと、守りへの囚われの強さから見る、一つのモデルです。二つの物語に当てると、どの場面も、五つの値と、状態の名前で書けました。ただ、モデルの道の表に無い移り方も見えました。メロスは、守っている所から、じかに抱えている所へ移っています。</p>
 <p>囚われがゆるむ動きは、メロスでは友に打ち明けた所、フリーレンでは人に尋ねた所に見えました。二件からの読みなので、どの心にも当てはまるとは言えません。</p>
 </div>
 
@@ -27,7 +27,7 @@
 <a id="slc-stories"></a>二つの物語を、同じ列で並べます。五つの値（恐れ・囚われ・耐性・圧・支え）で受け取った心の動きを、現状と目標・成果の差を見る As-Is/To-Be 分析の図に載せたものです。このあと、一つずつたどります。
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>事例</th><th>現状（As-Is）</th><th>目標・成果（To-Be）</th><th>能動</th><th>Falling（なってしまう）</th><th>恐れ</th><th>囚われがゆるんだ所</th></tr></thead><tbody>
-<tr><td>『走れメロス』</td><td>朝の道を、歌って歩く</td><td>信実を見せる。途中で「もっと大きいもの」に変わる</td><td>泳ぐ、走る、打ち明ける</td><td>力が尽きる、希望が生れる</td><td>裏切り者になりうる自分を、守れないこと</td><td>友に打ち明け、友が受けとめた所</td></tr>
+<tr><td>『走れメロス』</td><td>朝の道を、歌って歩く</td><td>信実を見せる。途中でもっと大きいものに変わる</td><td>泳ぐ、走る、打ち明ける</td><td>力が尽きる、希望が生れる</td><td>裏切り者になりうる自分を、守れないこと</td><td>友に打ち明け、友が受けとめた所</td></tr>
 <tr><td>『葬送のフリーレン』</td><td>旅を終えて、いつも通りでいる</td><td>人間を知る（まだ途中）</td><td>旅に出る、わけを尋ねる</td><td>揺れる、抱えていられる</td><td>悲しい自分を、守れないこと（候補）</td><td>尋ねたことに、解釈が返ってきた所</td></tr>
 </tbody></table></div></div>
 
@@ -44,7 +44,7 @@
 <!--UML:slot 見られる人 = メロス-->
 <!--UML:slot 問い = 間に合うか-->
 <!--UML:slot 時間の幅 = 一日-->
-<!--UML:slot 目標 = 信実を見せる。途中で「もっと大きいもの」に変わる-->
+<!--UML:slot 目標 = 信実を見せる。途中でもっと大きいものに変わる-->
 
 <a id="slc-melos"></a>太宰治の小説の、一人の一日の話です。はじめに筋を置き、次に、同じ問いへの応じ方を並べます。それから図にし、五つの値で場面を読みます。結末まで触れます。
 
@@ -73,7 +73,7 @@
 
 ### 図に載せる
 
-<figure class="glow-card reader-figure" id="slc-two" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#slc-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」から「もっと大きいもの」へ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」から「もっと大きいもの」へ変わる。" width="430" height="1186" loading="lazy"><figcaption>目標は、途中で変わっています。太い破線の矢印が、囚われのゆるんだ所です。着いた先の状態は、物語からは読めないので、空けています。</figcaption></figure>
+<figure class="glow-card reader-figure" id="slc-two" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#slc-two-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="430" height="1186" loading="lazy"><figcaption>目標は、途中で変わっています。太い破線の矢印が、囚われのゆるんだ所です。着いた先の状態は、物語からは読めないので、空けています。</figcaption></figure>
 
 <details id="slc-two-reading" data-peek hidden><summary>この図の読み方</summary>
 
@@ -112,7 +112,8 @@
 - **朝から峠までは、おおむね、いつも通り。** 村を出た所と川の前では揺れますが、つらさを遠ざけてはいません。間に合うと思っていて、「ゆっくり歩こう」と歌いながら歩きます。濁流は泳ぎ切り、山賊も打ち倒します。ただ、耐性は減っていきます。
 - **峠の下では、守っている。** 「私は不信の徒では無い」と自分をかばい、運命のせいにして、投げ出します。裏切り者になる苦しさから、自分を守っている、と読みました。
 - **泉のあとは、まだ守っている。** 水と眠りで力は戻り、走れています。それでも、投げ出しかけたことは「悪い夢だ。忘れてしまえ」と遠ざけています。
-- **夕日の中では、抱えている。** 守っている所から、じかに移っています。「[状態の名前と、その間の道](state-loop.html#五つの状態)」の表には無い移り方です。間に揺れがあったかは、本文からは読めません。もう駄目だと言われ、「胸の張り裂ける思いで」夕日を見つめながら、走るのをやめません。つらさを遠ざけずに、持ったまま走っています。守りに囚われているようには見えません。ただ、投げ出しかけたことは、まだ誰にも話していません。このあと原文は、「メロスの頭は、からっぽだ」「わけのわからぬ大きな力にひきずられて走った」と書きます。抱えていることと、引かれていることが、重なっているとも読めます。
+- **夕日の中では、抱えている。** 守っている所から、じかに移っています。「[どんな道で、移るのか](state-loop.html#sl-paths)」の表には無い移り方です。間に揺れがあったかは、本文からは読めません。もう駄目だと言われ、「胸の張り裂ける思いで」夕日を見つめながら、走るのをやめません。つらさを遠ざけずに、持ったまま走っています。守りに囚われているようには見えません。ただ、投げ出しかけたことは、まだ誰にも話していません。
+- **同じ夕日の中で、引かれてもいます。** このあと原文は、「メロスの頭は、からっぽだ」「わけのわからぬ大きな力にひきずられて走った」と書きます。抱えていることと、引かれていることが、重なっているとも読めます。
 - **ゆるむ動きが見えるのは、刑場。** 投げ出しかけたことを隠さず、自分から友に話し、友が受けとめます。物語はこの場面で終わるので、どこまでゆるんだかは読めません。
 
 ### 短い出来事へ降りて、戻る
@@ -123,7 +124,7 @@
 <tr><td>川に飛び込む</td><td>圧が耐性に迫るが、泳ぎ切る</td><td>束まで</td><td>耐性が減る</td><td>波のまま</td></tr>
 <tr><td>峠の下で、投げ出す</td><td>圧が耐性を超え、囚われが強まる</td><td>縁で止まる。「私は不信の徒では無い」と「私は友を欺いた」がぶつかる</td><td>囚われが強い。耐性は尽きた</td><td><b>縁へ移る</b></td></tr>
 <tr><td>泉の水を飲む</td><td>耐性が戻る。囚われは強いまま</td><td>束まで。ただし「忘れてしまえ」が残る</td><td>耐性が戻る</td><td>縁のまま</td></tr>
-<tr><td>友の弟子に、もう駄目だと言われる</td><td>圧は大きいが、囚われは強く見えなくなる</td><td>束まで。「間に合う、間に合わぬは問題でないのだ」</td><td>囚われが中くらいになる</td><td><b>渦へ移る</b></td></tr>
+<tr><td>友の弟子に、もう駄目だと言われる</td><td>圧は大きいが、囚われは強く見えなくなる</td><td>束まで。「間に合う、間に合わぬは問題でないのだ」</td><td>囚われが強く見えなくなる</td><td><b>渦へ移る</b></td></tr>
 <tr><td>刑場で、打ち明ける</td><td>友を支えに、囚われがゆるむ</td><td>束まで。二人で「ひしと抱き合い」</td><td>囚われがさらにゆるむ</td><td><b>束へ移る</b></td></tr>
 </tbody></table></div></div>
 
@@ -224,10 +225,10 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れと囚われの状態遷移モデルとは</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わりを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れと囚われの状態遷移モデルとは（工事中）</span><span class="reader-linkcard__sub">どの恐れが、どのくらいの囚われの強さで出ているか。その移り変わりを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="psyche-asis-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合）</span><span class="reader-linkcard__sub">五つの値を受け取る手順と、一件を図に描く手順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合）（工事中）</span><span class="reader-linkcard__sub">五つの値を受け取る手順と、一件を図に描く手順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html</span></span>
 </a>
 </div>
 
@@ -235,7 +236,7 @@
 
 <!--OPEN-->
 
-このページは、pjdhiro の依頼で、Claude が書きました（2026-12-28。2026-12-30 に、一枚のページに分けました）。二つの物語への当てはめと、As-Is/To-Be 分析とのつなぎ方は、Claude の案です。短い出来事へ降りて戻りながら、値と段を一緒に見る見方は、pjdhiro の見方をもとにしました。<!--出どころ:発言 2026-12-28-->『葬送のフリーレン』の例の、意識と無意識の読み方、抱えている所と変わっている所の分け方、解釈と受容の読み方は、pjdhiro の見方をもとにしました。『走れメロス』は、原文を読んで引きました。『葬送のフリーレン』の場面は、アニメの紹介記事で確かめたもので、原作は読んでいません。文責は Claude です。
+このページは、pjdhiro の依頼で、Claude が書きました（2026-12-28）。二つの物語への当てはめと、As-Is/To-Be 分析とのつなぎ方は、Claude の案です。短い出来事へ降りて戻りながら、値と段を一緒に見る見方は、pjdhiro の見方をもとにしました。<!--出どころ:発言 2026-12-28-->『葬送のフリーレン』の例の、意識と無意識の読み方、抱えている所と変わっている所の分け方、解釈と受容の読み方は、pjdhiro の見方をもとにしました。『走れメロス』は、原文を読んで引きました。『葬送のフリーレン』の場面は、アニメの紹介記事で確かめたもので、原作は読んでいません。文責は Claude です。
 
 <details id="slc-sources"><summary>出典</summary>
 

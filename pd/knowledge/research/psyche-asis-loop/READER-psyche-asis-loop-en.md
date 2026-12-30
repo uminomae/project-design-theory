@@ -7,7 +7,7 @@ date: 2026-12-29
 # Seeing movements of the mind as state transitions: my way
 
 <div class="reader-lead glow-card" id="pal-gist"><span class="reader-lead__label">In short</span>
-<p>This page gives steps for thinking about where the present state of a mind, as seen with pjdhiro's method for analyzing the current state of the mind, may move next. "My way" means pjdhiro's case; the steps were put together by Claude as a proposal.</p>
+<p>This page gives steps for thinking about where the present state of a mind, as seen with pjdhiro's method for analyzing the current state of the mind, may move next. The steps were put together by Claude as a proposal.</p>
 <p>Question: which changes move the present state of the mind, and how does it move?</p>
 <p>Answer for now: write what was seen with the method as five values, fear, grip, tolerance, pressure and support, and look at whether tolerance and support are enough for the pressure. Choosing one value that may change makes it possible to think about where the state may shift next.</p>
 <p>Outline: the page first shows, in a table, how to write what was seen as the five values, then goes on to four steps for looking at one scene and to seven short steps for when one is in a hurry. It ends with six steps for lining up scenes and drawing one case as a figure, a way to get help from Claude, and the situations that this way of writing does not cover well.</p>
@@ -31,24 +31,24 @@ The basis is the following two pages. This page is used as a continuation of the
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The method for analyzing the current state of the mind looks at the mind as it is at a certain time. If what was seen is written down as five values, it becomes possible to think about where the state may move next if one of those values changes.</p>
 <p>When the pressure goes beyond tolerance, a person goes more easily into protecting themselves. If they stay strongly caught up in protecting themselves (the grip of protecting), they sometimes go on doing so even when tolerance comes back. When the pressure stays within tolerance and the person can go on holding what is there, painful as it is, the grip sometimes begins to loosen.</p>
-<p>This way of seeing was drawn from two stories, <i>Run, Melos!</i> and <i>Frieren: Beyond Journey's End</i>, and it cannot say when the state will move.</p>
+<p>This is a way of seeing that Claude put together from the method for analyzing the current state of the mind and from the pages on protecting and holding, and then tried on stories. It cannot say when the state will move.</p>
 </div>
 
 ## Writing what the method shows as five properties
 
 <!--OPEN-->
 
-<a id="pal-core"></a>**This is a version that puts speed first. It is not perfect, and it is updated from time to time.** Judgments in the field are made in seconds. Fine detail is seldom needed, and there are many situations where speed works better than precision. So, for practitioners and for people using it for the first time, it is written with only five. Writing out the properties and the dynamics of the mind in detail, for experienced designers, will also continue.
-
-The method, "[People Side of Current State Analysis](psyche-asis-en.html)", has five views. What was seen there is written as the following five.
+<a id="pal-core"></a>The method, "[People Side of Current State Analysis](psyche-asis-en.html)", has five views. What was seen there is written as the following five.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Property</th><th>What to look at</th><th>Where in the method to look</th></tr></thead><tbody>
-<tr><td><b>Fear</b> (resource of the mind; inside)</td><td>Which weak or bad spot the person fears being unable to protect</td><td><a href="psyche-asis-en.html#pa-81">Match</a> (type) and <a href="psyche-asis-en.html#pa-load">Split into factors</a> (holes)</td></tr>
-<tr><td><b>Grip</b> (resource of the mind; inside)</td><td>How strongly the person is caught up in that protecting</td><td><a href="psyche-asis-en.html#pa-81">Match</a> (level)</td></tr>
-<tr><td><b>Tolerance</b> (resource of the mind; inside)</td><td>How far the person can hold up</td><td><a href="psyche-asis-en.html#pa-load">Split into factors</a> (tolerance). Whether the boundary between self and other can be kept, whether outside help can be made use of, spirituality, and the people and experiences that remain in the mind are also included</td></tr>
+<tr><td><b>Fear</b> (psychological resource; inside)</td><td>Which weak or bad spot the person fears being unable to protect</td><td><a href="psyche-asis-en.html#pa-81">Match</a> (type) and <a href="psyche-asis-en.html#pa-load">Split into factors</a> (holes)</td></tr>
+<tr><td><b>Grip</b> (psychological resource; inside)</td><td>How strongly the person is caught up in that protecting</td><td><a href="psyche-asis-en.html#pa-81">Match</a> (level)</td></tr>
+<tr><td><b>Tolerance</b> (psychological resource; inside)</td><td>How far the person can hold up</td><td><a href="psyche-asis-en.html#pa-load">Split into factors</a> (tolerance). Whether the boundary between self and other can be kept, whether outside help can be made use of, spirituality, and the people and experiences that remain in the mind are also included</td></tr>
 <tr><td><b>Pressure</b> (external environment; outside)</td><td>The load that falls on the mind from the environment</td><td><a href="psyche-asis-en.html#pa-load">Split into factors</a> (pressure)</td></tr>
 <tr><td><b>Support</b> (external environment; outside)</td><td>External resources such as people and opportunities. Making use of them helps tolerance</td><td><a href="psyche-asis-en.html#pa-axes">Look at the dynamics</a> (support). In Split into factors, it is written about within tolerance, for example as "opportunities for recovery"</td></tr>
 </tbody></table></div></div>
+
+**This is a version that puts speed first. It is not perfect, and it is updated from time to time.** Judgments in the field are made in seconds. Fine detail is seldom needed, and there are many situations where speed works better than precision. So, for practitioners and for people using it for the first time, it is written with only five. Writing out the properties and the dynamics of the mind in detail, for experienced designers, will also continue.
 
 Tolerance and support are names for the same event seen from inside and from outside. If there was a friend, the person was able to talk, and it made them feel better, write both "there was a friend" and "they were able to talk" ("[What moves a state?](state-loop-en.html#sl-both-sides)", under construction).
 
@@ -87,13 +87,13 @@ Think about where the state may shift when the chosen value changes. Look also a
 
 **In the scene of Melos:** if the grip stays strong, the protecting may continue even once he is able to run. If the pressure stays within tolerance and he can go on holding what is there, painful as it is, the grip may begin to loosen.
 
-When time has passed and the values have changed, go back to the first step. How the actual story moved can be followed in the story examples in the chapter "Where to go after this".
+When time has passed and the values have changed, go back to the first step. How the actual story moved can be followed in "[*Run, Melos!*](state-loop-cases.html#slc-melos)" (in Japanese; under construction).
 
 ## Looking quickly, on the spot
 
 <!--OPEN-->
 
-<a id="pal-quick"></a>The four steps go through one scene with an example. When one is in a hurry, the following short order is enough. To look quickly on the spot, proceed in this order.
+<a id="pal-quick"></a>The four steps go through one scene with an example. When one is in a hurry, the following short order is enough.
 
 1. Before looking, check whether you yourself are shaken or protecting.
 2. Decide the span of time over which to look. If the event in front of you is much shorter than that span, do not give it a name; just remember the value that moved.
@@ -112,12 +112,12 @@ When time has passed and the values have changed, go back to the first step. How
 There are six places to write. The content of each is left to the detailed pages.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Place to write</th><th>What to write</th><th>For the mind</th><th>Where to look in detail</th></tr></thead><tbody>
-<tr><td><b>Person</b></td><td>What does not change easily</td><td>Fear (what they want to protect), how they grew up, what they have left behind</td><td><a href="protected-holes-en.html">What are the kinds of fear?</a>, <a href="developmental-stages-en.html">What are developmental stages?</a>, fixation (🚧 its own page is under construction)</td></tr>
-<tr><td><b>Present state</b></td><td>What is swapped</td><td>Which fear is showing, and how strong the grip is. To tell states apart, look with the <a href="#pal-core">five properties</a>, which add tolerance, pressure and support. The names are as usual (in casual Japanese, <i>futsū</i>), shaken, protecting, and holding. The movement in which the grip goes on loosening is written on an arrow as "changing"</td><td><a href="state-loop-en.html">What Is the Fear-and-Grip State Transition Model?</a>, <a href="defense-mechanisms.html">What Are Psychological Defense Mechanisms</a> (in Japanese), <a href="holding.html">What Is Holding</a> (in Japanese)</td></tr>
+<tr><td><b>Person</b></td><td>What does not change easily</td><td>What fears they have (what they want to protect), how far they have developed, what remains from earlier stages</td><td><a href="protected-holes-en.html">What are the kinds of fear?</a>, <a href="developmental-stages-en.html">What are developmental stages?</a>, fixation (🚧 its own page is under construction)</td></tr>
+<tr><td><b>Present state</b></td><td>What is swapped</td><td>Which of those fears is showing, and how strong the grip is. To tell states apart, look with the <a href="#pal-core">five properties</a>, which add tolerance, pressure and support. The names are as usual (in casual Japanese, <i>futsū</i>), shaken, protecting, and holding. The movement in which the grip goes on loosening is written on an arrow as "changing"</td><td><a href="state-loop-en.html">What Is the Fear-and-Grip State Transition Model?</a>, <a href="defense-mechanisms.html">What Are Psychological Defense Mechanisms</a> (in Japanese), <a href="holding.html">What Is Holding</a> (in Japanese)</td></tr>
 <tr><td><b>Same question</b></td><td>The measure for comparing the ways of responding in each state</td><td>A question or event that comes up again and again, such as "Will I be in time?" or "Shall I go on?"</td><td>Step 2 of the <a href="#pal-draw">six steps</a></td></tr>
-<tr><td><b>Way of responding</b></td><td>What the person says, does, or finds themselves doing in that state</td><td>Words, movements of the hands, falling silent, being drawn</td><td><a href="../content/experiments/emotion-sphere.html">What drives emotions to move</a></td></tr>
+<tr><td><b>Way of responding</b></td><td>What the person says, does, or finds themselves doing in that state</td><td>Words, movements of the hands, falling silent, being drawn</td><td><a href="../content/experiments/emotion-sphere.html">What drives emotions to move</a> (in Japanese)</td></tr>
 <tr><td><b>Trigger</b></td><td>What changed in between</td><td>Among the five properties, the one whose value moved: pressure (the load on the mind), tolerance (the power to hold up), support (making use of outside resources) and so on. Besides these, what draws the person, and noticing. Being drawn arises in between, so it is written under the way of responding as well. If it is known, also the resource that moved it</td><td><a href="state-loop-en.html#sl-causes">What moves a state?</a></td></tr>
-<tr><td><b>Where it may shift</b></td><td>The states it may go to from there</td><td>Do not settle on one; two or more</td><td><a href="state-loop-en.html#five-states">The names of the states, and the paths between them</a></td></tr>
+<tr><td><b>Where it may shift</b></td><td>The states it may go to from there</td><td>Do not settle on one; two or more</td><td><a href="state-loop-en.html#sl-paths">By what paths does it shift?</a></td></tr>
 </tbody></table></div></div>
 
 Let us suppose that shifting arises between the person and the environment. Even if the river has carried the bridge away, one can cross if one has a body that can swim. At the same river, if one is worn out, one stops. So on the arrows of the figure, do not write "who shifted it"; write "what changed".
@@ -127,7 +127,7 @@ Let us suppose that shifting arises between the person and the environment. Even
 A state includes the strength of the grip. If there is room, add the other two as well. Their meanings are gathered in "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)" (under construction).
 
 - **The strength of the grip:** even when someone is "protecting" in the same way, there are days when it comes undone with one word and days when words hardly reach. For each thing the person wants to protect, write whether it is heavier or lighter than before ("[the strength of the grip](state-loop-en.html#sl-weight)").
-- **"Doing" and "finding oneself doing":** divide the way of responding into two rows, what one does oneself and what one notices has come about ("[Look at them separately](state-loop-en.html#sl-do-fall)").
+- **"Doing" and "ending up":** divide the way of responding into two rows, what one does oneself and what one notices has come about ("[Look at them separately](state-loop-en.html#sl-do-fall)").
 - **Resources:** behind the trigger, add which of people, things, money, time and information had an effect ("[Look at the resources](state-loop-en.html#sl-resources)").
 
 ## Six steps for drawing the movement of the mind
@@ -167,7 +167,7 @@ There are two questions to check.
 
 ### 4. Write what is in between — what changed
 
-At the places where you drew a line, write what changed in between. Look at which of pressure, tolerance, support and what the person wants to protect changed, whether something drew them, and whether they noticed something. If you know the resource that moved it, add it. Leave the arrows you do not know empty. How to look at the values is in the "[table of the five values](#pal-core)" above.
+At the places where you drew a line, write what changed in between. Look at which of pressure, tolerance and support changed, whether the fear that is showing was replaced by another, whether something drew them, and whether they noticed something. If you know the resource that moved it, add it. Leave the arrows you do not know empty. How to look at the values is in the "[table of the five values](#pal-core)" above.
 
 There are two questions to check.
 
@@ -196,11 +196,11 @@ There are two questions to check.
 
 <!--OPEN-->
 
-When an event of a few seconds and a flow that goes on for days look mixed together, use the table below. Looking with the five values, fear, grip, tolerance, pressure and support, is the same.
+Looking with the five values is the same. What differs is going back and forth between spans of time.
 
 ### Look at the values and the stage together, each time
 
-<a id="pal-visit"></a>Even when the values are known, if an event of a few seconds is mixed with a flow that goes on for days, the wrong name is given. So one goes down once to a short event within the long flow, and then comes back. The view is that a short event, too, has one round of the [five stages of creation](../cs/reader/five-stages-en.html) (field, wave, edge, vortex, bundle), and that it sits inside one stage of the long flow.
+<a id="pal-visit"></a>Even when the values are known, if an event of a few seconds is mixed with a flow that goes on for days, the wrong name is given. So one goes down once to a short event within the long flow, and then comes back. pjdhiro sees a short event, too, as having one round of the [five stages of creation](../cs/reader/five-stages-en.html) (field, wave, edge, vortex, bundle), and as sitting inside one stage of the long flow.
 
 First, decide the span of time over which to look at the flow. The reason for deciding a span is in "[Before giving a name, decide the span of time](state-loop-en.html#sl-span)". Next, choose one event and look at the four below together.
 
@@ -233,21 +233,12 @@ An account on claude.ai is needed. The content can be edited before sending. If 
 
 <!--OPEN-->
 
-<a id="pal-next"></a>After receiving the values, go on according to what you want to do.
+<a id="pal-next"></a>Outside this page, you can go on to the following.
 
 - **You want to give a name to the combination of values:** "[Giving names to states](state-loop-en.html#five-states)" (under construction) shows how to tell apart the states "as usual", "shaken", "protecting" and "holding".
-- **You want to look quickly, on the spot:** "[Looking quickly, on the spot](#pal-quick)" above has seven short steps.
-- **You want to take time and write out one case:** go to "[Six steps for drawing the movement of the mind](#pal-draw)" above. There is also a [way to get help from Claude](#pal-ask).
 - **You want to see the movement in the example of a story:** go to "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese; under construction). What follows for Melos is in the chapter "[*Run, Melos!*](state-loop-cases.html#slc-melos)" of that page. It is placed on the figure of the current state, the goal and the outcome (As-Is/To-Be analysis).
 
 Other methods of current state analysis can be looked over in "[Contents: Analyzing the Current State of a Project](situation-analysis.html)" (in Japanese).
-
-## Before using it
-
-<!--OPEN-->
-
-- **When the observer is shaken, settle first.** The values also shake with the state of the one who looks. How to settle is in "[Initialize](psyche-asis-en.html#pa-zero)".
-- **What comes out is a provisional reading.** It is not a diagnosis. It cannot say when the state will move.
 
 ## Situations this way of writing does not cover well
 
@@ -258,7 +249,7 @@ Other methods of current state analysis can be looked over in "[Contents: Analyz
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Situation</th><th>What is likely to happen</th><th>What can be done</th></tr></thead><tbody>
 <tr><td>You want to know when it will shift</td><td>It cannot be read from the figure. Even when the conditions are met, it sometimes does not shift</td><td>Do not write a time; write what would have to change for you to look again</td></tr>
 <tr><td>States overlap</td><td>If it is put into one box, the rest disappears. In Melos as he runs, too, there remains a protecting that keeps weak words away</td><td>Place it between two boxes, and add a note saying so</td></tr>
-<tr><td>You feel like naming the state from the behavior</td><td>Sometimes a person looks as if they are admitting something and is in fact protecting ("<a href="acceptance-names.html">Reading Kinds of Acceptance by Depth</a>", in Japanese)</td><td>Ask the person. Leave two or more readings</td></tr>
+<tr><td>You feel like naming the state from the behavior</td><td>Sometimes a person looks as if they are admitting something and is in fact protecting ("<a href="acceptance-names.html">Connecting What Is Called Acceptance to a Gradient of Depth</a>", in Japanese)</td><td>Ask the person. Leave two or more readings</td></tr>
 <tr><td>Things of different speeds are put on one sheet</td><td>Being shaken on the spot and growth over years get mixed</td><td>Write growth on the side of the person, and being shaken on the side of the state</td></tr>
 <tr><td>There are too many boxes</td><td>It is hard to know where to look</td><td>Go back to one question, and put together the boxes whose way of responding is the same</td></tr>
 </tbody></table></div></div>
@@ -293,7 +284,7 @@ It was divided into boxes in order to make it visible. Originally it is one cont
 
 <!--OPEN-->
 
-Claude is responsible for the text of this page. The five views are pjdhiro's way of doing things. The correspondence with the five values, the four steps and the seven short steps are Claude's proposals (2026-12-28). The six places to write, the six steps, the table of judgments, and the table of how each stage might read this are also Claude's proposals. The view of looking at the values and the stage together while going down to a short event and coming back is based on pjdhiro's view. There is no record yet of trying it with a real person's situation. *Run, Melos!* was read and quoted from the original Japanese text; the quotation in English is Claude's translation.
+Claude is responsible for the text of this page. The "my" in the title is pjdhiro. The five views are pjdhiro's way of doing things. The correspondence with the five values, the four steps and the seven short steps are Claude's proposals (2026-12-28). The six places to write, the six steps, the table of judgments, and the table of how each stage might read this are also Claude's proposals. The view of looking at the values and the stage together while going down to a short event and coming back is based on pjdhiro's view. There is no record yet of trying it with a real person's situation. *Run, Melos!* was read and quoted from the original Japanese text; the quotation in English is Claude's translation.
 
 ## Sources
 

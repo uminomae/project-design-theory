@@ -189,13 +189,13 @@ Applying it is on hold. The place where forces collide looks similar to the edge
 | Page | Its place there |
 |---|---|
 | [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It divides psychodynamics into factors and looks at them in combination. It lines up three dynamics: the grip of protecting, the means of protecting, and the two signals |
-| [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) | One model that looks at psychodynamics from fear and from the grip of protecting. It looks at how the balance of forces changes and the state shifts |
+| [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) | One model that looks at movements of the mind from fear and from the grip of protecting. It looks at how the balance of forces changes and the state shifts |
 | [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) (under construction) | A method that follows, in one situation, how things might move next |
 | [What Is Emotion](emotion.html#emo-drive) (in Japanese) | What pushes an emotion that is just being born into its next movement |
 
 </div>
 
-The starting point of the three axes is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and says that anxiety is itself dissociation. pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
+The first of these pages looks at the means of protecting with three axes: evil and weakness, defense and control, self and other. Their starting point is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and says that anxiety is itself dissociation. pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
 
 <a id="pdy-model"></a>The first model that puts psychodynamics into a form with values and paths is the next page. It is not the whole of the ways of looking at psychodynamics, and there are no other models yet.
 

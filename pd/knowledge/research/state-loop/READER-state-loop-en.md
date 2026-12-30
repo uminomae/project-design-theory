@@ -19,7 +19,7 @@ date: 2026-12-29
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>This page sees what a person fears as something that does not change easily over a short time. What changes is the strength of the grip of protecting. When it tightens, the person goes into protecting; when it loosens, the ways of responding widen.</p>
-<p>After being shaken, a person whose tolerance and support hold up can stay shaken and go on holding the discomfort and not knowing. If there is not enough, they turn toward protecting. Part of the support comes from what state the people nearby are in now.</p>
+<p>After being shaken, a person whose tolerance and support hold up can stay shaken and go on holding the discomfort and not knowing. If there is not enough, they tend to turn toward protecting. Part of the support comes from what state the people nearby are in now.</p>
 <p>There are other ways of seeing movements of the mind. This is one model, the first that this site has put together, and it does not cover everything about how the mind moves.</p>
 <p>This is not something that tells what will happen next. It is for looking over both the paths by which a state may shift and the places that are not yet known.</p>
 </div>
@@ -70,7 +70,7 @@ Fear and grip are the core, taken from the method. However, "answering smoothly"
 
 If a state is seen as one class (a grouping of things that can be described by the same items), these five become its properties (the items to describe). The table that receives the five values from the views of the method is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-core)" (under construction), and how the five were decided on is in "[How the five properties were decided](#sl-props)".
 
-That the mind moves as many forces struggle with one another is called [psychodynamics](psyche-dynamics-en.html). Even while forces are struggling, there are times when the way of responding does not change. The point where the balance changes and even the way of responding changes is what this page calls "shifting". What moves over a short time is mainly the strength of the grip.
+Many forces struggling with one another and moving within the mind is called [psychodynamics](psyche-dynamics-en.html). Even while forces are struggling, there are times when the way of responding does not change. The point where the balance changes and even the way of responding changes is what this page calls "shifting". What moves over a short time is mainly the strength of the grip.
 
 When there are two or more things a person wants to protect, the grip, too, is looked at separately for each of them. This is because it seems likely that only one of them may loosen.
 
@@ -109,9 +109,9 @@ What separates the states is the strength of the grip and the size of the pressu
 
 </details>
 
-The names are landmarks, not clear dividing lines. pjdhiro sees a state not as switching suddenly at a certain point but as shifting while the proportions change little by little. When one has two states half and half, that is conflict. So when it is hard to settle on one, one looks at which two states one is between, and which of them one is closer to.
+The names are landmarks, not clear dividing lines. pjdhiro sees a state not as switching suddenly at a certain point but as shifting while the proportions change little by little. pjdhiro sees having two states half and half as [conflict](conflict-en.html). So when it is hard to settle on one, one looks at which two states one is between, and which of them one is closer to.
 
-Protecting is not a bad state. "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese) sees protecting not as a sign of illness but as a coping response. It is also seen as very rare for fear to disappear completely.
+Protecting is not a bad state. "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese) sees protecting not as a sign of illness but as a coping response.
 
 ### Before giving a name, decide the span of time
 
@@ -141,7 +141,7 @@ How one person passes through the states is traced, using *Run, Melos!* and *Fri
 <tr><td><b>Support</b> (outside): resources that are outside, such as people and opportunities</td><td>There is none. Or there is, but one cannot make use of it</td><td>There is someone who listens with empathy. One confides in someone and relies on them. One can get meals and rest (<a href="defense-mechanisms.html#防衛はゆるむことがある">defenses sometimes loosen</a>, in Japanese)</td></tr>
 </tbody></table></div></div>
 
-What is counted under pressure and tolerance is in "[holes, pressure, tolerance](psyche-asis-en.html#pa-load)". In that chapter support is written about as part of tolerance; in the chapter "[Look at the dynamics](psyche-asis-en.html#pa-axes)" it is listed as one of the factors.
+What is counted under pressure and tolerance is in "[Split into factors](psyche-asis-en.html#pa-load)". In that chapter support is written about as part of tolerance; in the chapter "[Look at the dynamics](psyche-asis-en.html#pa-axes)" it is listed as one of the factors.
 
 <a id="sl-both-sides"></a>Tolerance and support are names for the same event seen from inside and from outside. When one feels better after talking to a friend, the friend is support, and the power to talk is tolerance. There are things that cannot be done unless both are present, and things that can be done with only one of them. When the power of the environment is strong, even people who could not do something sometimes become able to do it. pjdhiro sees it as impossible to decide from the outwardly visible form alone which of the two is at work.
 
@@ -184,9 +184,11 @@ This page sees the side of these conditions as mainly where the people around ca
 
 All of these are paths by which a state "may shift"; it is not said that it always shifts this way. The figure does not draw the path that goes back to protecting from "as usual" after the grip has loosened.
 
+When the model was applied to stories, a way of shifting that is not in this table was seen as well: from protecting straight to holding ("[Following the changes of the mind in two stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
+
 ### Being shaken
 
-When the pressure presses close to the limit of tolerance, one is shaken. From protecting, too, one returns to being shaken. pjdhiro takes anxiety as something that arises when one returns from a state in which one was protecting the mind to seeing reality directly ("[What Is Anxiety](anxiety.html)", in Japanese). That it has become painful may also be a sign that the protection has begun to come undone.
+When the pressure presses close to the limit of tolerance, one is shaken. From protecting, too, one sometimes returns to being shaken. pjdhiro takes anxiety as something that arises when one returns from a state in which one was protecting the mind to seeing reality directly ("[What Is Anxiety](anxiety.html)", in Japanese). That it has become painful may also be a sign that the protection has begun to come undone.
 
 ### Protecting
 
@@ -194,7 +196,7 @@ When the pressure goes beyond tolerance, the grip tightens and one tends to go i
 
 ### Holding
 
-This is the place where one can stay shaken without going back to protecting. Not knowing, and discomfort, are [held as questions](holding.html) (in Japanese). It takes an environment and relationships that give support. pjdhiro sees spirituality, too, as something that gives support. Among the five values, spirituality goes into tolerance, because it is an ability of the individual.
+This is the place where one can stay shaken without going back to protecting. Not knowing, and discomfort, are [held as questions](holding.html) (in Japanese). An environment and relationships that give support make it easier to hold. Even with little of them, one can sometimes go on holding. pjdhiro sees spirituality, too, as something that gives support. Among the five values, spirituality goes into tolerance, because it is an ability of the individual.
 
 ### Changing — the grip loosens
 
@@ -303,42 +305,44 @@ Matching the places where they have an effect to the states is this page's readi
 
 <!--OPEN-->
 
-On this site, similar movements were written about on separate pages: protecting and anxiety, acceptance, reviewing the way of doing things, and gaps that were put off. They were laid over one another into one. The definition of a state is taken from the way of reading the types and levels of the Enneagram that People Side of Current State Analysis uses.
+On this site, similar movements were written about on separate pages: protecting and anxiety, acceptance, reviewing the way of doing things, and gaps that were put off (debt). They were laid over one another into one. The definition of a state is taken from the way of reading the types and levels of the Enneagram that People Side of Current State Analysis uses.
 
 The way of writing in which the response to the same call changes with the present state is borrowed from the State pattern in program design. How it is borrowed is in "[State: writing the person and the present state separately](site-design-patterns-en.html#sdp-state)".
 
 ### How the five properties were decided
 
-<a id="sl-props"></a>With only a name such as "protecting", people differ in how they apply it. So a state was seen as one class, and what has to be settled before one can say that it is that state was decided first, as properties. A class is a grouping of things that can be described by the same items. Properties are those items.
+<a id="sl-props"></a>With only a name such as "protecting", people differ in how they apply it. So a state was seen as one class, and what has to be settled before one can say that it is that state was decided first, as properties.
 
-What pjdhiro and Claude decided is lined up in order. The left column may also be usable when writing the states of other subjects.
+What pjdhiro and Claude decided is lined up, arranged in an order that is easy to read. The left column may also be usable when writing the states of other subjects.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>What to do</th><th>For states of the mind</th><th>Properties decided</th></tr></thead><tbody>
 <tr><td><b>Take the states from the original analysis</b></td><td>"<a href="psyche-asis-en.html#pa-81">People Side of Current State Analysis</a>" matches events against 81 situations, nine types multiplied by nine levels. Each one of these was read as a present state</td><td>None yet</td></tr>
 <tr><td><b>Keep only what makes the states differ</b></td><td>From the type: which weak spot the person is trying to protect. From the level: how strongly they are caught up in that protecting. The 81 situations can be written with two values</td><td>Fear, grip</td></tr>
-<tr><td><b>Add to the places that the two cannot tell apart</b></td><td>"As usual" and "shaken" cannot be told apart by the strength of the grip alone. From the method's chapter "<a href="psyche-asis-en.html#pa-load">Divide into factors</a>", the load on the mind and the power to hold up were taken</td><td>Pressure, tolerance</td></tr>
-<tr><td><b>Add what still cannot be written</b></td><td>In the method's "Divide into factors", making use of outside resources, such as people and opportunities, is written about as part of tolerance. It was separated out as a name for what is seen from outside</td><td>Support</td></tr>
+<tr><td><b>Add to the places that the two cannot tell apart</b></td><td>"As usual" and "shaken" cannot be told apart by the strength of the grip alone. From the method's chapter "<a href="psyche-asis-en.html#pa-load">Split into factors</a>", the load on the mind and the power to hold up were taken</td><td>Pressure, tolerance</td></tr>
+<tr><td><b>Add what still cannot be written</b></td><td>In the method's "Split into factors", making use of outside resources, such as people and opportunities, is written about as part of tolerance. It was separated out as a name for what is seen from outside</td><td>Support</td></tr>
 <tr><td><b>Check that they connect to the original analysis</b></td><td>The five were checked one by one against the words of the method. Applying them to scenes from stories came after that</td><td>Stop at five</td></tr>
 </tbody></table></div></div>
 
 The five are gathered into two, inside and outside.
 
-- **Resources of the mind (inside):** fear, grip, tolerance
-- **The outside environment (outside):** pressure, support
+- **Psychological resources (inside):** fear, grip, tolerance
+- **External environment (outside):** pressure, support
 
 The names of the states are given to combinations of these five values. Which combination is called what is in "[Seen by the five values](#sl-values)", and how to look at the values is in "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html#pal-core)" (under construction).
 
-#### Where we stumbled on the way
+<details><summary>More — where we stumbled on the way</summary>
 
 - **The same values were held in two places.** When another class that bundled the values was made inside the class of the state, the same thing ended up being written twice. This is because once the combination of values is settled, the state is settled too.
 - **Each time a scene did not fit, a property was added or taken away.** Because the foundation moved, it became unclear what was being checked. Now the five are not moved, and where something does not fit, it is written down as not fitting.
 - **"Changing" was counted as one of the states too.** Because it is the movement in which the grip goes on loosening, it was made an arrow rather than a box.
 
+</details>
+
 The way of gathering them into inside and outside is the present proposal. Whether pressure and support should be placed on the side of the environment, or on the side of the person who receives them, has not been fully decided.
 
-<details><summary>Note — on the order in which they are lined up</summary>
+<details><summary>Note — on the order in which they were decided</summary>
 
-Pressure, tolerance and support were at first written as the triggers that shift a state. They were brought together as five properties for telling states apart after fear and grip had been taken out. Support was once removed and then put back. The table is in an order arranged to be easy to read.
+Pressure, tolerance and support were at first written as the triggers that shift a state. They were brought together as five properties for telling states apart after fear and grip had been taken out. Support was once removed and then put back.
 
 </details>
 
@@ -351,6 +355,12 @@ When things are looked at separately, the connections are overlooked.
 Sometimes a person knows that a way of proceeding does not fit and still cannot fix it. If one looks only at the way of doing things, it looks as if there are not enough clues. When what was said about protecting is laid over it, it begins to look as if the clues have arrived and the person may be in a state in which they cannot receive them.
 
 A project is something that is remade while it moves forward. This view was placed here in order to look together, when the remaking stops, at the way of doing things, the states of the people, and the field.
+
+## What became harder to see by cutting it out as fear and grip?
+
+<!--OPEN-->
+
+🚧 Under construction.
 
 ## Fine points in the shadow of the fear-and-grip state transition model
 
@@ -370,15 +380,15 @@ These are subjects tried against the view. They are only seen as similar; it is 
 
 ### Points that are easy to mistake
 
-- **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Reading Kinds of Acceptance by Depth](acceptance-names.html#謝っているように見えて守っているとき)", in Japanese).
+- **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html#謝っているように見えて守っているとき)", in Japanese).
 - **Holding is not always good.** If the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
-- **It is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions.html) (in Japanese).
+- **Tolerance is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions.html) (in Japanese).
 
 ## Applied to the five stages of creation
 
 <!--OPEN-->
 
-Applying it is on hold. Even though the number five is the same, the two are different ways of cutting. The five stages of creation (field, wave, edge, vortex, bundle) sometimes run at the same time, and they are not drawn as transitions between states. An attempt at looking at the values of the state and the stages side by side in one story is in "[Going down to a short event, and coming back](state-loop-cases.html#slc-melos-walk)" (in Japanese, under construction).
+Applying it is on hold. Even though the number five is the same, the two are different ways of cutting. The five stages of creation (field, wave, edge, vortex, bundle) look both as if they went step by step and as if they were happening at the same time, so they are not drawn as transitions between states. An attempt at looking at the values of the state and the stages side by side in one story is in "[Going down to a short event, and coming back](state-loop-cases.html#slc-melos-walk)" (in Japanese, under construction).
 
 ## Where can the fear-and-grip state transition model be used within this site?
 
@@ -390,7 +400,7 @@ To try it in a situation of one's own, one can ask the following three questions
 2. Do the people nearby seem able to go on holding while shaken? Do they have enough time and rest?
 3. Among the things that may happen next, which can be checked?
 
-For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese, under construction) can be used. For choosing from what is troubling you, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html)" (in Japanese, under construction).
+For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese, under construction) can be used. For choosing by what you want to know, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html)" (in Japanese, under construction).
 
 The same questions can also be handed over when consulting an AI. In that case, add "Do not settle on one state" and "Do not make up paths that are not written".
 
@@ -409,8 +419,8 @@ Before starting, decide the following. The goal sometimes changes on the way.
 <tr><td><b>The person looked at</b></td><td>Whose movement of the mind it is. Narrow it down to one person</td><td>Melos</td></tr>
 <tr><td><b>The question</b></td><td>What comes up again and again within that one case</td><td>Will he be in time?</td></tr>
 <tr><td><b>The span of time</b></td><td>Whether to look over tens of minutes, a day, or years</td><td>One day</td></tr>
-<tr><td><b>The line of scenes</b></td><td>Cut at the places where the way of responding changed, and lined up in order of time</td><td>From leaving the village in the morning to running in the evening sun</td></tr>
-<tr><td><b>The goal</b></td><td>What the person is aiming at, at that time</td><td>To reach the execution ground by sunset</td></tr>
+<tr><td><b>The line of scenes</b></td><td>Cut at the places where the way of responding changed, and lined up in order of time</td><td>From leaving the village in the morning to confiding in his friend at the execution ground</td></tr>
+<tr><td><b>The goal</b></td><td>What the person is aiming at, at that time</td><td>To show that good faith exists. On the way it changes into something larger</td></tr>
 </tbody></table></div></div>
 
 ## Falling
@@ -419,7 +429,7 @@ Before starting, decide the following. The goal sometimes changes on the way.
 
 - **Making a transition**: the balance of forces changes, the grip of protecting tightens or loosens, and the way of responding becomes different from before.
 
-This is not something one does by trying to do it, but something that happens to one without one's meaning it ([Falling](falling-en.html)). There is no how-to for it. Even if the person decides, and even if the people around give an order, it does not shift accordingly. Where one can lend a hand is on the side of the conditions.
+This is not something one does by trying to do it, but something that happens to one without one's meaning it ([Falling](falling-en.html)). There is no how-to for it. Even if the person decides, and even if the people around give an order, it does not shift accordingly. Where one can lend a hand is mainly on the side of the conditions.
 
 ## How might it be received, depending on the stage of development?
 

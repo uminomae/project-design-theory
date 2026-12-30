@@ -458,11 +458,11 @@
     "psyche-asis-loop.html": {
       "lang": "ja",
       "items": [
-        "本人の手法と Claude の案を分ける：五つの見方は pjdhiro の手法です。五つの値への対応づけと、四つの手順と、七つの順は Claude の案で、pjdhiro の手順として引かないでください。",
+        "本人の手法と Claude の案を分ける：五つの見方は pjdhiro の手法です。五つの値への対応づけ、四つの手順、七つの順、六つの書く所、六つの手順、判定の表は Claude の案で、pjdhiro の手順として引かないでください。",
         "診断に使わない：出てくる状態の名前と、移りうる先は、仮の見立てです。実在の人の心を、このページだけで決めないでください。",
         "五つの値を言葉の印象で決めない：恐れ・囚われは、表のリンク先の説明を読んでから当ててください。分からない値は「読めない」と書いてください。",
         {
-          "text": "段階ごとの読みを一つに丸めない：「[[発達の段階によって、このやり方はどう読まれるか]]」は工事中です。書かれるまで、推測で補わないでください。",
+          "text": "段階ごとの読みを一つに丸めない：「[[発達の段階によって、このやり方はどう読まれるか]]」の右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。",
           "href": "#pal-stages"
         }
       ]
@@ -470,11 +470,11 @@
     "psyche-asis-loop-en.html": {
       "lang": "en",
       "items": [
-        "Separate the person's method from Claude's proposal: the five views are pjdhiro's method. The correspondence with the five values, the four steps and the order of seven are Claude's proposals; do not cite them as pjdhiro's procedure.",
+        "Separate the person's method from Claude's proposal: the five views are pjdhiro's method. The correspondence with the five values, the four steps, the order of seven, the six places to write, the six steps and the table of judgments are Claude's proposals; do not cite them as pjdhiro's procedure.",
         "Do not use it for diagnosis: the names of the states that come out, and where they may shift, are provisional readings. Do not settle what is in a real person's mind from this page alone.",
         "Do not decide the five values from the impression of the words: for fear and grip, read the explanations linked in the table before applying them. For a value that is not known, write \"cannot be read\".",
         {
-          "text": "Do not fold the readings at each stage into one: \"[[How might this way of doing things be read, depending on the stage of development?]]\" is under construction. Until it is written, do not fill it in by conjecture.",
+          "text": "Do not fold the readings at each stage into one: \"[[How might this way of doing things be read, depending on the stage of development?]]\": the two columns on the right are Claude's inference. The reading at any stage can be used as it is.",
           "href": "#pal-stages"
         }
       ]

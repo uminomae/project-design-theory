@@ -231,8 +231,8 @@
 | `project.html` | プロジェクトとは | 1.042 | = | 工事中 | × | 1.005・12-12（+37） | - | - | - | 12-29・1.035（+7） | - |
 | `protected-holes.html` | 恐れの種類とは | 1.062 | = | 工事中 | × | 1.050・12-25（+12） | - | - | - | 12-29・1.058（+4） | 5 行 |
 | `psyche-asis-guide.html` | 心の現状分析手法の目次 | 1.003 | 1.002 | 工事中 | × | - | - | - | - | - | - |
-| `psyche-asis-loop.html` | 心の動きを、状態の移り変わりで見る（私の場合） | 1.042 | 1.034 | 工事中 | × | - | - | 1.022・12-28（+20） | - | - | ○ |
-| `psyche-dynamics.html` | 力動とは | 1.014 | 1.010 | 工事中 | × | - | - | - | - | - | 12 行 |
+| `psyche-asis-loop.html` | 心の動きを、状態の移り変わりで見る（私の場合） | 1.043 | 1.034 | 工事中 | × | - | - | 1.022・12-28（+21） | - | - | ○ |
+| `psyche-dynamics.html` | 力動とは | 1.015 | 1.010 | 工事中 | × | - | - | - | - | - | 16 行 |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルにつなぐ | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+2） | 3 行 |
 | `psychological-safety.html` | 心理的安全性とは | 1.092 | 1.090 | 随時更新中（ベータ版） | × | 1.077・12-23（+15） | 1.028→1.060・12-21（+32） | - | 11-14 | - | 4 行 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.047 | = | 工事中 | × | 1.004・12-03（+43） | - | - | - | 12-28・1.043（+4） | - |
@@ -264,7 +264,7 @@
 | `signal.html` | 信号とは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+4） | 14 行 |
 | `site-architecture.html` | ページの種類の目次 | 1.114 | = | 工事中 | × | - | - | - | - | 12-29・1.112（+2） | ○ |
 | `site-c4.html` | このサイトを、C4 モデルにつなぐ | 1.051 | = | 工事中 | × | - | - | - | - | 12-29・1.049（+2） | ○ |
-| `site-design-patterns.html` | このサイトを、デザインパターンにつなぐ | 1.030 | 1.028 | 工事中 | × | - | - | - | - | 12-29・1.026（+4） | ○ |
+| `site-design-patterns.html` | このサイトを、デザインパターンにつなぐ | 1.031 | 1.028 | 工事中 | × | - | - | - | - | 12-29・1.026（+5） | ○ |
 | `site-dita.html` | このサイトを、DITA につなぐ | 1.048 | = | 工事中 | × | - | - | - | - | 12-29・1.045（+3） | 7 行 |
 | `site-evaluation.html` | サイトの評価の目次 | 1.043 | = | 工事中 | × | 1.037・12-25（+6） | - | - | - | 12-29・1.043 | - |
 | `site-game-world.html` | このサイトを、ゲームワールドモデルにつなぐ | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+2） | 2 行 |
@@ -279,9 +279,9 @@
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.047 | 1.046 | 工事中 | × | 1.003・12-02（+44） | 1.003→1.034・12-21（+13） | - | - | 12-29・1.044（+3） | - |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像につなぐ | 1.060 | = | 工事中 | × | 1.030・12-14（+30） | - | - | - | 12-29・1.058（+2） | 2 行 |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.042 | = | 工事中 | × | 1.011・12-04（+31） | 1.011→1.037・12-21（+5） | - | - | - | ○ |
-| `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.001 | - | 工事中 | × | - | - | - | - | - | - |
-| `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.014 | 1.009 | 工事中 | × | - | - | - | - | 12-29・1.009（+5） | - |
-| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.037 | 1.031 | 工事中 | × | - | - | - | - | - | ○ |
+| `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.002 | - | 工事中 | × | - | - | - | - | - | - |
+| `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.015 | 1.009 | 工事中 | × | - | - | - | - | 12-29・1.009（+6） | - |
+| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.038 | 1.031 | 工事中 | × | - | - | - | - | - | ○ |
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.045 | = | 工事中 | × | 1.008・12-02（+37） | 1.036→1.037・12-22（+8） | - | - | 12-29・1.043（+2） | - |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.016 | 1.015 | 工事中 | × | - | - | - | - | 12-30・1.012（+4） | 11 行 |
@@ -380,12 +380,12 @@
 | `dita-en.html` | What Is DITA? | = | Under construction | × | - | - | 1.032 | 6 行 |
 | `effectuation-en.html` | What Is Effectuation? | = | Under construction | × | - | - | 1.041 | 29 行 |
 | `emotional-contagion-en.html` | What Is Emotional Contagion? | = | Under construction | × | - | - | 1.017 | 14 行 |
-| `emotional-processing-en.html` | What Is Emotional Processing? | = | Under construction | × | - | - | 1.089 | 23 行 |
-| `emotional-processing-mine-en.html` | The Process of Emotional Processing | = | Under construction | × | - | - | 1.014 | ○ |
+| `emotional-processing-en.html` | What Is Emotional Processing? | ≠ | Under construction | × | - | - | 1.089 | 23 行 |
+| `emotional-processing-mine-en.html` | The Process of Emotional Processing | ≠ | Under construction | × | - | - | 1.014 | ○ |
 | `empathy-interpersonal-en.html` | Reading Empathy Through the Four Stages of Interpersonal Skills | = | Under construction | × | - | - | 1.012 | 1 行 |
 | `enneagram-en.html` | What Is the Enneagram? | = | Under construction | × | - | - | 1.054 | 24 行 |
 | `euler-unfolded-en.html` | What Euler's Identity Folded Up | = | Under construction | × | - | - | 1.087 | 16 行 |
-| `falling-en.html` | What Is Falling? | = | Under construction | × | - | - | 1.072 | 4 行 |
+| `falling-en.html` | What Is Falling? | ≠ | Under construction | × | - | - | 1.072 | 4 行 |
 | `fundamental-theorem-of-algebra-analogy-en.html` | Thinking About Structural Similarity from the Fundamental Theorem of Algebra | = | Under construction | × | - | - | 1.037 | 10 行 |
 | `good-self-destruction-en.html` | The Self-Destruction of the Good | = | Under construction | × | - | - | 1.038 | 35 行 |
 | `gravity-love-en.html` | Isn't love like gravity? — A center that does not move, where nothing is, that cannot be seen from itself, and yet turns everything | = | Under construction | × | - | - | - | 43 行 |
@@ -444,9 +444,9 @@
 | `project-word-misreadings-en.html` | Where Do Project Words Get Misread? | = | Updated over time (beta) | × | - | - | 1.009 | 2 行 |
 | `protected-holes-en.html` | What Are the Kinds of Fear? | = | Under construction | × | - | - | 1.058 | 5 行 |
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 | - | 1.209 | 247 行 |
-| `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | ≠ | Under construction | × | - | - | 1.042 | ○ |
+| `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | ≠ | Under construction | × | - | - | 1.043 | ○ |
 | `psyche-asis-summary-en.html` | People Side of Current State Analysis: Contents Page | = | Updated over time (beta) | × | - | - | 1.045 | 1 行 |
-| `psyche-dynamics-en.html` | What Are Psychodynamics? | ≠ | Under construction | × | - | - | 1.003 | 12 行 |
+| `psyche-dynamics-en.html` | What Are Psychodynamics? | ≠ | Under construction | × | - | - | 1.003 | 16 行 |
 | `psyche-effectuation-en.html` | The Fine-Grained Knowledge It Takes to Put Effectuation into Practice | = | Updated over time (beta) | × | - | - | 1.088 | 11 行 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 | - | 1.082 | 4 行 |
 | `psychological-safety-interpersonal-en.html` | Reading Psychological Safety Through the Four Stages of Interpersonal Skills | = | Under construction | × | - | - | 1.012 | 3 行 |
@@ -459,7 +459,7 @@
 | `signal-en.html` | What Is a Signal? | = | Under construction | × | - | - | 1.017 | 14 行 |
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.112 | ○ |
 | `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
-| `site-design-patterns-en.html` | Connecting This Site to Design Patterns | ≠ | Under construction | × | - | - | 1.030 | ○ |
+| `site-design-patterns-en.html` | Connecting This Site to Design Patterns | ≠ | Under construction | × | - | - | 1.031 | ○ |
 | `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.045 | 7 行 |
 | `site-game-world-en.html` | Connecting This Site to a Game World Model | ≠ | Under construction | × | - | - | 1.016 | 2 行 |
 | `site-grimoire-en.html` | Connecting This Site to a Grimoire | ≠ | Under construction | × | - | - | 1.048 | ○ |
@@ -469,7 +469,7 @@
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | ○ |
-| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | ≠ | Under construction | × | - | - | 1.037 | ○ |
+| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | ≠ | Under construction | × | - | - | 1.038 | ○ |
 | `structural-similarity-en.html` | What Is Structural Similarity? | = | Under construction | × | - | - | 1.016 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.007 | 11 行 |
 | `survival-trust-signals-en.html` | Signals of Survival and Trust | = | Under construction | × | - | - | 1.015 | 24 行 |
@@ -481,7 +481,7 @@
 | `three-and-seven-en.html` | Why Are Only 3 and 7 Special? — The Division Algebra–Consciousness/Organization Hypothesis | = | Under construction | × | - | - | 1.056 | 3 行 |
 | `three-axes-en.html` | What Is Illuminating with Three Axes? | = | Under construction | × | - | - | 1.028 | 12 行 |
 | `time-en.html` | What Is Time? | = | Under construction | × | - | - | 1.024 | 11 行 |
-| `trust-en.html` | What Is Trust | = | Under construction | × | - | - | 1.074 | 87 行 |
+| `trust-en.html` | What Is Trust | ≠ | Under construction | × | - | - | 1.074 | 87 行 |
 | `trust-interpersonal-en.html` | Reading Trust Through the Four Stages of Interpersonal Skills | = | Under construction | × | - | - | 1.011 | 1 行 |
 | `uml-en.html` | What Is UML? | = | Under construction | × | - | - | 1.037 | 6 行 |
 | `unconscious-en.html` | What Is the Unconscious? | = | Under construction | × | - | - | 1.009 | 12 行 |
