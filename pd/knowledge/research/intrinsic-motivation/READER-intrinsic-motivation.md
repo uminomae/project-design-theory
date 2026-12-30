@@ -19,7 +19,8 @@
 
 <!--UML:class 内発的動機-->
 <!--UML:wip プロパティ | 名の無い線 1 本-->
-<!--UML:wip メソッド | メソッドが無い・確認待ち-->
+<!--UML:wip メソッド | 確認待ち-->
+<!--UML:op 湧く | 活動そのものに向かう動きが、欠けに動かされて湧く-->
 <!--UML:general 欠けに動かされる駆動 | その駆動が生む渦の一つ-->
 <!--UML:attr 活動と目的 | 切り離せる結果のためでなく、活動そのものに向かう-->
 <!--UML:attr 置き場 | 人の中と、人と活動の間-->
@@ -294,6 +295,14 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">内発的動機の誤解を、欠けの駆動につなぐ</span><span class="reader-linkcard__sub">七つのよくある誤解を、足場になる理論の言葉・原典に書かれていること・Love駆動開発の見方の三つで並べて解く。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html</span></span>
 </a>
 </div>
+
+## Falling
+
+<!--OPEN-->
+
+- **湧く**：活動そのものに向かう動きが、欠けに動かされて湧く。
+
+ここでは、なってしまう側（[Falling](falling.html)）を書いています。湧くもとを欠けと見るのは、このサイトの見方です。「[内発的動機の誤解を、欠けの駆動につなぐ](intrinsic-motivation-misreadings.html)」で、ほかの受け取り方と並べています。
 
 ## 発達の段階によって、どう受け取られうるか
 
