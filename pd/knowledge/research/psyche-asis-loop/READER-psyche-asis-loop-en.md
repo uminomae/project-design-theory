@@ -196,7 +196,7 @@ There are two questions to check.
 
 <!--OPEN-->
 
-Looking with the five values is the same. What differs is going back and forth between spans of time.
+As in the steps so far, look with the five values. What is added is going back and forth between a short event and a long flow.
 
 ### Look at the values and the stage together, each time
 
@@ -248,7 +248,7 @@ Other methods of current state analysis can be looked over in "[Contents: Analyz
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Situation</th><th>What is likely to happen</th><th>What can be done</th></tr></thead><tbody>
 <tr><td>You want to know when it will shift</td><td>It cannot be read from the figure. Even when the conditions are met, it sometimes does not shift</td><td>Do not write a time; write what would have to change for you to look again</td></tr>
-<tr><td>States overlap</td><td>If it is put into one box, the rest disappears. In Melos as he runs, too, there remains a protecting that keeps weak words away</td><td>Place it between two boxes, and add a note saying so</td></tr>
+<tr><td>States overlap</td><td>If it is put into one box, the rest disappears. Melos running in the evening sun can also be read as holding and being drawn at the same time</td><td>Place it between two boxes, and add a note saying so</td></tr>
 <tr><td>You feel like naming the state from the behavior</td><td>Sometimes a person looks as if they are admitting something and is in fact protecting ("<a href="acceptance-names.html">Connecting What Is Called Acceptance to a Gradient of Depth</a>", in Japanese)</td><td>Ask the person. Leave two or more readings</td></tr>
 <tr><td>Things of different speeds are put on one sheet</td><td>Being shaken on the spot and growth over years get mixed</td><td>Write growth on the side of the person, and being shaken on the side of the state</td></tr>
 <tr><td>There are too many boxes</td><td>It is hard to know where to look</td><td>Go back to one question, and put together the boxes whose way of responding is the same</td></tr>

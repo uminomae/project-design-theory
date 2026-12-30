@@ -10540,7 +10540,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
@@ -10703,7 +10703,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -14065,12 +14065,13 @@
    "authorship": "claude-request",
    "ditaType": "pdRecord",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
@@ -14118,6 +14119,7 @@
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html"
@@ -14133,7 +14135,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
@@ -14170,7 +14172,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

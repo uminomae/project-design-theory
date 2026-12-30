@@ -182,9 +182,9 @@ This page sees the side of these conditions as mainly where the people around ca
 <tr><td><b>Going back</b></td><td>Holding; or as usual, after the grip has loosened</td><td>The person comes under strong pressure, and the grip tightens again</td><td>Protecting</td></tr>
 </tbody></table></div></div>
 
-All of these are paths by which a state "may shift"; it is not said that it always shifts this way. The figure does not draw the path that goes back to protecting from "as usual" after the grip has loosened.
+All of these are paths by which a state "may shift"; it is not said that it always shifts this way. The [figure of the named states](state-loop.html#五つの状態) (in Japanese) does not draw the path that goes back to protecting from "as usual" after the grip has loosened.
 
-When the model was applied to stories, a way of shifting that is not in this table was seen as well: from protecting straight to holding ("[Following the changes of the mind in two stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
+When the model was applied to stories, ways of shifting that are not in this table were seen as well: from protecting straight to holding, and from being shaken straight back to "as usual" ("[Following the changes of the mind in two stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
 
 ### Being shaken
 

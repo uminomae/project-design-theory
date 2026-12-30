@@ -1,6 +1,6 @@
 ---
 title: "What Are Psychodynamics?"
-status: English edition of READER-psyche-dynamics.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-psyche-dynamics.md, translated by Claude (2026-12-29, brought up to date on 2026-12-30) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -143,6 +143,12 @@ At first Freud treated patients using hypnosis. The work went forward, but the r
 
 If one looks only at the force that tries to get well, one cannot understand the reason for not getting well. It can be read that a word for the struggle among forces was needed in order to see the force that holds back as well.
 
+## What became harder to see by cutting it out as psychodynamics?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
 ## Fine points hidden in the shadow of psychodynamics
 
 <!--OPEN-->
@@ -176,7 +182,7 @@ Let us go back to being silent after "What happened with that matter?". The forc
 
 <!--OPEN-->
 
-Applying it is on hold. The place where forces collide looks similar to the edge in the "[five stages of creation](https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html)", but the struggle seems likely to go on in the other stages as well.
+Applying it is on hold. The place where forces collide looks similar to the edge in the "[five stages of creation](../cs/reader/five-stages-en.html)", but the struggle seems likely to go on in the other stages as well.
 
 ## What do psychodynamics refer to within this site?
 
@@ -195,9 +201,9 @@ Applying it is on hold. The place where forces collide looks similar to the edge
 
 </div>
 
-The first of these pages looks at the means of protecting with three axes: evil and weakness, defense and control, self and other. Their starting point is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and says that anxiety is itself dissociation. pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
+The first of these pages looks at the means of protecting with three axes: evil and weakness, defense and control, self and other. Their starting point is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and writes that anxiety is itself dissociation ("[What Is Anxiety](anxiety.html)", in Japanese). pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
 
-<a id="pdy-model"></a>The first model that puts psychodynamics into a form with values and paths is the next page. It is not the whole of the ways of looking at psychodynamics, and there are no other models yet.
+<a id="pdy-model"></a>The next page is the first model on this site that puts psychodynamics into a form with values and paths. It does not cover every way of looking at psychodynamics.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="state-loop-en.html">
