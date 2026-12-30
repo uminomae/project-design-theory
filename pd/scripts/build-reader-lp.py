@@ -1203,13 +1203,6 @@ PAGES = [
         "flow",
     ),
     (
-        # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・題は仮・2026-12-27）
-        ROOT / "knowledge/research/project-pattern-state/READER-project-pattern-state.md",
-        ROOT / "scripts/reader-project-pattern-state-template.html",
-        ROOT / "reader/project-pattern-state.html",
-        "flow",
-    ),
-    (
         # 創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中・noindex・ほかのページからリンクしない・2026-12-26）
         ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
         ROOT / "scripts/reader-creation-framework-patterns-template.html",

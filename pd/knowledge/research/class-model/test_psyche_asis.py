@@ -164,7 +164,7 @@ class 続きのページと(unittest.TestCase):
 
 class 物語のページと(unittest.TestCase):
     def test_二つの物語の_値と状態の名前が_ページの表と同じ(self):
-        文 = ページ("project-pattern-state")
+        文 = ページ("state-loop-cases")
         行 = [tuple(文字だけ(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", y, re.S)) for y in re.findall(r"<tr>(.*?)</tr>", 文, re.S)]
         for 物語, 話 in 事例.items():
             for 場面 in 話["場面"]:

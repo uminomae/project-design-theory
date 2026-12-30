@@ -6,4 +6,4 @@
 - 持たないもの：言葉の意味（`state-loop`）、手順（`psyche-asis-loop`）。
 - 値と図の言葉の正本は `../project-pattern-state/state-core.json`。直したら `python3 -I pd/scripts/build-state-core-svg.py` を回す。手では直さない。
 - 戻さない決めは `../project-pattern-state/README.md`（値は五つ・場面の読み・フリーレンの筋の出し方）。
-- もとは `project-pattern-state` の章。元のページは、移した形を見てもらうまで残す。それまでは、直すときに両方を合わせる。
+- もとは `project-pattern-state` の章（2026-12-30 に移し、元のページはやめた）。

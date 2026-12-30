@@ -342,7 +342,11 @@ GoF の 23 そのものの説明は「[デザインパターンとは](design-pa
 
 別の大学の資料は、うれしさを三つ挙げています。直しやすく保てること、長い場合分けが減ること、状態の移り方が見えるようになることです（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 4 頁）。
 
-心の動きには、次のように読み替えています。
+心の動きでは、変わりにくい「人」の中に、入れ替わる「いまの状態」を入れます。『走れメロス』の、くり返し出てくる問いで描くと、次のようになります。
+
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="人と、いまの状態を分ける"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-idea.svg" alt="同じ問い「間に合うか」が、メロスに届く。メロスの中には、いまの状態を入れる枠が一つある。枠には、いつも通り・守っている、などの状態のどれかが入る。いつも通りのときは「ゆっくり歩こう」、守っているときは「おくれて行くだろう」と応じる。" width="640" height="470" loading="lazy"><figcaption>人は同じまま、枠に入る状態が入れ替わります。同じ問いへの応じ方が、状態ごとに変わります。</figcaption></figure>
+
+ソフトウェアの言葉は、次のように読み替えています。
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>ソフトウェアのステート</th><th>心の動きでは</th></tr></thead><tbody>
 <tr><td>持ち主と、状態を、別々に書く</td><td>人と、いまの状態を、別々に書く</td></tr>

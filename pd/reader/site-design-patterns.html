@@ -117,7 +117,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-design-patterns.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトを、デザインパターンにつなぐ <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
+                <h1>このサイトを、デザインパターンにつなぐ <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sdp-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -472,7 +472,10 @@
 <p><a id="sdp-state"></a>同じ人が、同じことに、昨日と今日で別人のように応じることがあります。「<a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a>」（工事中）は、その変わり方を性格にせず、State の書き方を借りて、変わりにくい「人」と、入れ替わる「いまの状態」に分けて書いています。</p>
 <p>ステートのねらいを、大学の授業の資料は、中の状態が変わったときに振る舞いを変えられるようにすること、と説明しています。外からは、別の種類のものに変わったように見えます。例に挙がるのは、通信のつながりです。つながっているときと、閉じているときとで、同じ「開く」「閉じる」への応じ方が違います（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 95・97 枚目）。</p>
 <p>別の大学の資料は、うれしさを三つ挙げています。直しやすく保てること、長い場合分けが減ること、状態の移り方が見えるようになることです（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 4 頁）。</p>
-<p>心の動きには、次のように読み替えています。</p>
+<p>心の動きでは、変わりにくい「人」の中に、入れ替わる「いまの状態」を入れます。『走れメロス』の、くり返し出てくる問いで描くと、次のようになります。</p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="人と、いまの状態を分ける"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-idea.svg" alt="同じ問い「間に合うか」が、メロスに届く。メロスの中には、いまの状態を入れる枠が一つある。枠には、いつも通り・守っている、などの状態のどれかが入る。いつも通りのときは「ゆっくり歩こう」、守っているときは「おくれて行くだろう」と応じる。" width="640" height="470" loading="lazy"><figcaption>人は同じまま、枠に入る状態が入れ替わります。同じ問いへの応じ方が、状態ごとに変わります。</figcaption></figure>
+
+<p>ソフトウェアの言葉は、次のように読み替えています。</p>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>ソフトウェアのステート</th><th>心の動きでは</th></tr></thead><tbody>
 <tr><td data-label="ソフトウェアのステート">持ち主と、状態を、別々に書く</td><td data-label="心の動きでは">人と、いまの状態を、別々に書く</td></tr>
 <tr><td data-label="ソフトウェアのステート">同じ呼びかけに、状態ごとに違う応じ方をする</td><td data-label="心の動きでは">同じ問いや出来事に、状態ごとに違う応じ方をする</td></tr>

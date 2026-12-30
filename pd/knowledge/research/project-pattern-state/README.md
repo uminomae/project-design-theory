@@ -1,16 +1,17 @@
-# プロジェクトのデザインパターン：ステート
+# やめたページ：プロジェクトのデザインパターン：ステート
 
-- 正本：`READER-project-pattern-state.md`（`pd/reader/project-pattern-state.html`・工事中・noindex・題は仮）
-- 図：`pd/scripts/build-project-pattern-state-svg.py`。物語の事例の値と図の言葉の正本は `state-core.json`。直したら `python3 -I pd/scripts/build-state-core-svg.py` で、図と、READER の CORE の印の間の表（「状態」は `state-loop`、事例はこのページ）を書き直す。手では直さない。`--check` で食い違いを見る
-- Claude に渡す文：`ask-state.txt`（ボタンと全文の畳みは `pd/scripts/ask_claude_markup.py` が組む）。もとの手順は `docs/tools/state-judge-prompt.md`
-- 段階の表：`mind-state-words.json` の `method-project-pattern-state`
+2026-12-30 に、中身をほかのページへ移して、やめた。`pd/reader/project-pattern-state.html` は、手で書いた転送のページ。このフォルダーには、いまも使う正本と、戻さない決めを残す。
+
+- `state-core.json`：物語の事例の値と、図の言葉の正本。直したら `python3 -I pd/scripts/build-state-core-svg.py` で、図と、`state-loop`・`state-loop-cases` の CORE の印の間の表を書き直す。手では直さない。`--check` で食い違いを見る
+- `ask-state.txt`：Claude に渡す文（`psyche-asis-loop` のボタン。`pd/scripts/ask_claude_markup.py` が組む）。もとの手順は `docs/tools/state-judge-prompt.md`
+- `RECORD-kept-parts.md`：移し先の決まっていない部分（AI との協働の記録・ほかのパターンとの組み方）
+- 図「人と、いまの状態を分ける」：`pd/scripts/build-project-pattern-state-svg.py`（`site-design-patterns` の `#sdp-state` に置く）
+- 段階の表：`mind-state-words.json` の `method-project-pattern-state`（`psyche-asis-loop` に置く）
 - 材料：`../class-model/STATE-parts.md`・`../class-model/RECORD-collaboration.md`
 
 状態の名前は「いつも通り・揺れる・守る・抱える・変わる」（2026-12-27 に一つめの名を決めた）。`state-loop` で名前が替わったら、本文・表・図（`cards` と、`state-core.json`）を合わせる。
 
-## 移している途中（2026-12-30）
-
-このページの中身は、次の所へ移した。元のページは、移した形を見てもらうまで残し、そのあとでやめる。残っている間に直すときは、移した先の側を直す。
+## 移した先（2026-12-30）
 
 | 中身 | 移した先 |
 |---|---|
@@ -18,9 +19,9 @@
 | 五つのプロパティを決めていった過程 | `state-loop`（`#sl-props`） |
 | 二つの物語 | `state-loop-cases`（新しいページ・記録） |
 | デザインパターンとしての説明 | `site-design-patterns`（`#sdp-state`） |
-| AI との協働の記録 | まだ決めていない（このページに残っている） |
+| AI との協働の記録 | まだ決めていない（`RECORD-kept-parts.md` に写した） |
 
-`state-core.json`・`ask-state.txt`・この README（戻さない決め）は、いまもこのフォルダーが正本。
+全文は commit `bb7b625c8` にある。下の「このページ」は、やめた元のページを指す。
 
 ## ゴールと、戻さない決め（2026-12-28。直すたびに、ここに照らす）
 
@@ -57,7 +58,7 @@
 
 まだ決めていないこと：判定の手順を hook にするか skill にするか。Falling を手順に入れるか。守りの向き（自と他）と、防衛か制御かを、どの値で受け取るか。
 
-上の「種類・ページ・持つもの」の表は、移す前の分担。いまの分担は「移している途中」の表で見る。
+上の「種類・ページ・持つもの」の表は、移す前の分担。いまの分担は「移した先」の表で見る。
 
 ## 独立したページに分けるもの（案・Claude・2026-12-27）
 
