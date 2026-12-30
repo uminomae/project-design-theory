@@ -14,7 +14,7 @@
 "beauty": ["concept", "美", ["ありか", "脳の働き", "考えへの働き"]],
 "blind-men-elephant": ["concept", "群盲象を評す", ["対象と見方の対応", "成り立つ条件"]],
 "boundary-objects-ai": ["adapter", "境界物の論を、AI と働く場につなぐ", "博物館を、研究機関・Wikipedia・AI のチームに読み替える", 0],
-"boundary-objects-ai-en": ["adapter", "Connecting the Theory of Boundary Objects to Settings of Work with AI", "Rereading the museum as research institutions, Wikipedia and teams with AI", 0],
+"boundary-objects-ai-en": ["adapter", "Connecting the Theory of Boundary Objects to Settings of Work with AI", "Reading collaboration in a museum in terms of research institutions, Wikipedia and teams with AI", 0],
 "breath-filter": ["log", "聞こえていなかった呼吸の音", "意識に昇る前の補正と、me", 0],
 "business-design-syllabus": ["adapter", "Love駆動開発を、事業構想の授業につなぐ", "事業構想の試案 — 総論と特論、それぞれ 15 回", 0],
 "business-words": ["adapter", "Love駆動開発：事業の言葉を、心の言葉につなぐ", "構想・心の言葉・価値創造 — Love駆動開発と呼びたいもの β から", 0],

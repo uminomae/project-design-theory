@@ -902,11 +902,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "If the collaboration through boundary objects found in a museum is replaced by research institutions, the internet, or a team with AI, what is the same and what is different?"
+      "text": "When the collaboration through boundary objects found in a museum is looked for in other settings (research institutions, the internet, a team with AI), what is the same and what is different?"
      },
      {
       "label": "Current answer",
-      "text": "In every setting, people in different positions are working while using the same thing, each in their own sense. The specimens of a museum, the arrangements that research institutions and companies built together, the articles of Wikipedia, and the records that AI agents hand over are that thing. The differences show in who shapes that thing and in what moves people. In the museum, the passion of a patron and the enjoyment of collectors supported the work. One theory holds that in a group of AI agents these are replaced by the making of context (instructions, records, tools, checks and permissions)."
+      "text": "In every setting, those in different positions work with a shared object, which means something different to each of them. The object is the specimens in the museum, the arrangements that research institutions and companies built together, the articles of Wikipedia, and the records that AI agents hand over. The differences show in who shapes that object and in what moves people. In the museum, the passion of a patron and the enjoyment of collectors supported the work. One theory holds that in a group of AI agents these are replaced by the way context is structured (instructions, records, tools, checks and permissions)."
      }
     ]
    }
