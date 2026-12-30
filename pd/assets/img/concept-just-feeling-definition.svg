@@ -10,7 +10,7 @@
 <text x="640.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="555.9" y1="178" x2="1124.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="557.4" y="356" width="565.2" height="34.5" fill="#fff1c2"/>
-<text x="573.9" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<text x="573.9" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
 <rect x="557.4" y="461" width="565.2" height="34.5" fill="#fff1c2"/>
 <text x="573.9" y="485" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#ただ感じるを一旦どう定義するか" aria-label="性質「感じるもの」の章へ"><title>性質「感じるもの」の章へ</title>

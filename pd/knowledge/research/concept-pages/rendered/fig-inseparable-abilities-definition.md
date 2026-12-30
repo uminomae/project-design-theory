@@ -15,7 +15,7 @@
 <p class="fig-title"><b>思考・心理・身体知が分けられないところのクラス図</b> <a class="info-i" href="#fig-inseparable-abilities-definition-props" aria-label="思考・心理・身体知が分けられないところのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-inseparable-abilities-definition" data-zoom data-zoom-title="思考・心理・身体知が分けられないところのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考・心理・身体知が分けられないところ」のクラスがあります。性質は、「見方」（考えることを頭の中だけに閉じない）、「暗黙知」（語れるより多くを知っている）、「測定の側の暗黙知」（主に自分の経験から得る）、「現場力」（白書の仮の定義の、解決の道筋の力）です。下位の組「面」に、「言葉にできない知」「経験で育つ技能と知恵」「身体と世界の中の心」「感じから考える」「感情と身体の内側の感覚」「修行で心と身体を一緒に鍛える」が並びます。つながりの線が、「思考」（拡張された心と、身体化された認知の六つの見方の総説）、「意思決定」（体の印の仮説とそれへの反論、時間に追われる現場の人の決め方）、「止観」（修行が何をしているか）、「思考を動かす構えと体力」（現場力の二つ目の面（考えることを動かす構えや体力）を受け持つ）、「ソフトスキル・非認知能力」（テストで測る頭の能力の外を名づけた面）、「人間関係のスキル」（人と関わる力の面）、「新しく注目されている能力」（いま能力として呼ばれ始めた名前）へ伸びます。読み違えを止める三つの制約の注があります：「六つの面の分け方を、論の側が決めた分け方と読まない」「現場力を、一義的に定まった語と読まない」「どれか一つの論を、本当のつなぎ目と読まない」。未完成の印が、プロパティの欄（名の無い線 7 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考・心理・身体知が分けられないところ」のクラスがあります。性質は、「見方」（考えることを頭の中だけに閉じない（思考））、「暗黙知」（語れるより多くを知っている）、「測定の側の暗黙知」（主に自分の経験から得る）、「現場力」（白書の仮の定義の、解決の道筋の力）です。下位の組「面」に、「言葉にできない知」「経験で育つ技能と知恵」「身体と世界の中の心」「感じから考える」「感情と身体の内側の感覚」「修行で心と身体を一緒に鍛える」が並びます。つながりの線が、「思考」（拡張された心と、身体化された認知の六つの見方の総説）、「意思決定」（体の印の仮説とそれへの反論、時間に追われる現場の人の決め方）、「止観」（修行が何をしているか）、「思考を動かす構えと体力」（現場力の二つ目の面（考えることを動かす構えや体力）を受け持つ）、「感情」（面）、「ソフトスキル・非認知能力」（テストで測る頭の能力の外を名づけた面）、「人間関係のスキル」（人と関わる力の面）、「新しく注目されている能力」（いま能力として呼ばれ始めた名前）へ伸びます。読み違えを止める三つの制約の注があります：「六つの面の分け方を、論の側が決めた分け方と読まない」「現場力を、一義的に定まった語と読まない」「どれか一つの論を、本当のつなぎ目と読まない」。未完成の印が、プロパティの欄（名の無い線 6 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="900" fill="#ffffff"/>
 <rect x="575.0" y="110" width="530" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考・心理・身体知が分けられないところ</text>
@@ -26,10 +26,10 @@
 <text x="660.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="575.0" y1="178" x2="1105.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="576.5" y="412" width="527" height="34.5" fill="#fff1c2"/>
-<text x="593.0" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 7 本</text>
+<text x="593.0" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 6 本</text>
 <rect x="576.5" y="448" width="527" height="34.5" fill="#fff1c2"/>
 <text x="593.0" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
-<text x="593.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">見方 = 考えることを頭の中だけに閉じない</text>
+<text x="593.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">見方 = 考えることを頭の中だけに閉じない（思考）</text>
 <a class="uml-link" href="#言葉にできるより多くを知っている" aria-label="性質「暗黙知」の章へ"><title>性質「暗黙知」の章へ</title>
 <rect class="uml-link__hit" x="581.0" y="241" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="593.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">暗黙知 = 語れるより多くを知っている</text>

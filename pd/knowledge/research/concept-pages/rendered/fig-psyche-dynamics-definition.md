@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「力動」
 - 性質（属性）：「力」「関わり方」「表に出るもの」
-- つながり（関連）：「葛藤」
+- つながり（関連）：「心の現状分析手法」「葛藤」
 - 制約：「力を、量って確かめたものと読まない」「止める力を、悪い力と読まない」
 - 下位の組（何のせめぎ合いと見るか）：「いくつもの傾向（フロイト）」「衝動と守り（A. フロイト）」「変化と釣り合い（ヴァイラント）」「葛藤と守り（ペリーたち）」「このサイトの一旦の定義」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>力動のクラス図</b> <a class="info-i" href="#fig-psyche-dynamics-definition-props" aria-label="力動のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-dynamics-definition" data-zoom data-zoom-title="力動のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 796" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「力動」のクラスがあります。性質は、「力」（何かへ向かう力と、それを止める力。二つとは限らない）、「関わり方」（一緒に働くことも、逆らい合うこともある）、「表に出るもの」（気持ち・言葉・ふるまい・言いまちがい）です。下位の組「何のせめぎ合いと見るか」に、「いくつもの傾向（フロイト）」「衝動と守り（A. フロイト）」「変化と釣り合い（ヴァイラント）」「葛藤と守り（ペリーたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「力を、量って確かめたものと読まない」「止める力を、悪い力と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 796" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「力動」のクラスがあります。性質は、「力」（何かへ向かう力と、それを止める力。二つとは限らない）、「関わり方」（一緒に働くことも、逆らい合うこともある）、「表に出るもの」（気持ち・言葉・ふるまい・言いまちがい）です。下位の組「何のせめぎ合いと見るか」に、「いくつもの傾向（フロイト）」「衝動と守り（A. フロイト）」「変化と釣り合い（ヴァイラント）」「葛藤と守り（ペリーたち）」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心の現状分析手法」（心の中の力のせめぎ合いとして見る）、「葛藤」（何のせめぎ合いと見るか）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「力を、量って確かめたものと読まない」「止める力を、悪い力と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="796" fill="#ffffff"/>
 <rect x="555.9" y="110" width="568.2" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">力動</text>
@@ -43,13 +43,20 @@
 <text class="uml-link__name" x="573.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">表に出るもの = 気持ち・言葉・ふるまい・言いまちがい</text>
 </a>
 <line x1="555.9" y1="392" x2="1124.1" y2="392" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="conflict.html" aria-label="葛藤のページへ"><title>葛藤のページへ</title>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">葛藤</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">何のせめぎ合いと見るか</text>
+<text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">心の中の力のせめぎ合いとして見る</text>
 <polyline points="230,66.0 476,66.0 555.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="conflict.html" aria-label="葛藤のページへ"><title>葛藤のページへ</title>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">葛藤</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">何のせめぎ合いと見るか</text>
+<polyline points="230,150.0 476,150.0 555.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1179.1 40H1408.0L1420.0 52V84H1179.1Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1299.1" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

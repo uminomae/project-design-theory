@@ -148,7 +148,7 @@
       "html": "pd/reader/comprehension-debt-term.html",
       "words": ["comprehension-debt-term", "comprehension-debt-gap"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "no", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
@@ -744,7 +744,7 @@
       "html": "pd/reader/judgment.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
     },
     {
@@ -813,7 +813,7 @@
       "html": "pd/reader/what-is-service-design-12.html",
       "words": [],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "five-stages": {"value": "partial", "note": "当てはめは保留（2026-12-28）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
@@ -855,7 +855,7 @@
       "html": "pd/reader/vulnerability.html",
       "words": ["vulnerability"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"},
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"},
@@ -1454,7 +1454,7 @@
       "html": "pd/reader/design-patterns.html",
       "words": ["design-patterns"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
     },
     {
       "id": "knowledge-type",

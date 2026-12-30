@@ -40,6 +40,7 @@
 <!--UML:op 防衛する | 不安や苦痛から心を守る-->
 <!--UML:attr 見え方 | 多くは不随意で、本人には見えにくい-->
 <!--UML:attr 守り方の並び | 現実を歪める未熟な水準から、成熟した水準まで-->
+<!--UML:attr たとえ | 海の像-->
 
 <!--FIGURE:defense-mechanisms-definition-->
 

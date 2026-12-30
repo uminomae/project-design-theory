@@ -13,10 +13,10 @@
 <text x="558.0" y="612" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="624" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="648" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
-<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「何の集まりか」の章へ"><title>性質「何の集まりか」の章へ</title>
+<a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「集まる点」の章へ"><title>性質「集まる点」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 何の集まりか = くり返したとき、</text>
-<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">まわりのふるまいが荒れる点</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 集まる点 = くり返したとき、まわりのふるまい</text>
+<text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">が荒れる点</text>
 </a>
 <a class="uml-link" href="#ジュリア集合を一旦どう定義するか" aria-label="性質「z² + c のとき」の章へ"><title>性質「z² + c のとき」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="265" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
