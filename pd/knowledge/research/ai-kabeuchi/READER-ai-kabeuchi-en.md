@@ -105,7 +105,7 @@ The same view is used to split checks. This site's reviews of its readers keep t
 
 Because several sides are layered, this page expects the point indicated not to move much even when one side misses (this has not been checked).
 
-The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes.html)" (in Japanese).
+The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes-en.html)".
 
 ## What to do with what misses
 
@@ -125,8 +125,8 @@ Put in other terms, it corresponds to the following two.
 On this site too, there is a case of removing frameworks with plausible names.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html#lt-cut" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable: cutting back what AI had inflated against the originals (in Japanese)</span><span class="reader-linkcard__sub">How frameworks such as "five pillars" and "a four-layer model" were checked against the originals and removed.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-cut</span></span>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html#lt-cut">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable: cutting back what AI had inflated against the originals</span><span class="reader-linkcard__sub">How frameworks such as "five pillars" and "a four-layer model" were checked against the originals and removed.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html#lt-cut</span></span>
 </a>
 </div>
 
@@ -204,8 +204,8 @@ One thing to watch for, though: an AI tends to return a confident, specific answ
 People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/knowledge-trust.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge (in Japanese)</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/knowledge-trust-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge?</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html</span></span>
 </a>
 </div>
 
@@ -230,8 +230,8 @@ In research too, when an answer comes back differing from what you expected, it 
 A reading that sets this beside how this site is made is on another page (in Japanese).
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/vibe-to-code.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's way, set beside Vibe to Code (in Japanese)</span><span class="reader-linkcard__sub">Six overlaps, such as using gaps as cues, moving between vague and concrete words, and keeping the decision on the human side.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's Way, Set Beside Vibe to Code</span><span class="reader-linkcard__sub">Six overlaps, such as using gaps as cues, moving between vague and concrete words, and keeping the decision on the human side.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html</span></span>
 </a>
 </div>
 
@@ -308,8 +308,8 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable (in Japanese)</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/about.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">About this site (in Japanese)</span><span class="reader-linkcard__sub">How to load the site's manuscripts into an AI as a knowledge base.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
@@ -338,6 +338,6 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 - <a id="kb-ref-4"></a>[4] Suzuki, K., & Sakurai, S. (2003). The construction, reliability and validity of a Japanese Need for Closure Scale. The Japanese Journal of Psychology, 74(3), 270–275, in Japanese ([DOI](https://doi.org/10.4992/jjpsy.74.270); [full text on J-STAGE](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf); the definition on p.270, translated by Claude: "the desire for a firm answer to a problem, and a dislike of ambiguity"; this definition cites Kruglanski and Webster 1996)
 - <a id="kb-ref-5"></a>[5] Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94 ([DOI](https://doi.org/10.1016/j.paid.2010.09.004); text checked in the [Wayback Machine copy](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf) of the author's version held in Ghent University's repository: p.4 of the author's version,  "the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure", "NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)")
 - <a id="kb-ref-6"></a>[6] Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122 ([DOI](https://doi.org/10.1073/pnas.2422633122); text checked in the [full text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/): the introduction's "students often use GPT Base as a “crutch” by asking for and copying solutions", the abstract's "students actually perform worse than those who never had access (17% reduction in grades for GPT Base)", and, in the results' "Student Perception" paragraph, "they did not perceive that they performed worse or learned less"; in the "Experimental Design" paragraphs, "The study took place at a large high school in Turkey", "We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students", "We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor"; and in "Potential Mechanism: Asking for Solutions", "GPT Base gives a correct answer only 51% of the time on average")
-- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](../reader/vibe-to-code.html#vc-paper)", in Japanese)
+- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](../reader/vibe-to-code-en.html#vc-paper)")
 
 </details>

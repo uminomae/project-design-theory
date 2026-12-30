@@ -36,6 +36,7 @@ TYPES = (
     ("pdTranslation", "reference"),
     ("pdCatalog", "reference"),
     ("pdFrameworkMap", "reference"),
+    ("pdQuickReference", "reference"),
     ("reference", "—（その他）"),
 )
 TYPE_NAMES = {t for t, _ in TYPES}
@@ -54,6 +55,7 @@ LABELS = {
     "pdTranslation": ("原典の訳", "原典の訳"),
     "pdCatalog": ("同じ欄の一覧", "一覧"),
     "pdFrameworkMap": ("外の物差しへの対応表", "対応表"),
+    "pdQuickReference": ("図と表で引く早見表", "早見表"),
 }
 OTHERS = ("map", "concept", "task", "reference")
 LEAD = "<!--DITA-LEAD-->"
@@ -68,7 +70,7 @@ GROUPS = (
     ("map", "並べて束ねる", ("pdGuideMap", "pdSiteGuide")),
     ("concept", "語や考えを説明する", ("pdTerm", "pdInquiry", "pdSurvey", "pdExplainer", "pdRecord", "glossgroup")),
     ("task", "手順", ("pdPractice", "troubleshooting")),
-    ("reference", "調べる表や一覧", ("pdTranslation", "pdCatalog", "pdFrameworkMap")),
+    ("reference", "調べる表や一覧", ("pdTranslation", "pdCatalog", "pdFrameworkMap", "pdQuickReference")),
 )
 # 表を載せるページ（pd/reader/site-dita.html）から見たリンクの頭
 HERE = "pd/reader"
@@ -193,6 +195,8 @@ def lead(ps):
 
 def expand(body_md):
     """印を表に置き換える。印が無ければそのまま返す。"""
+    from markup_en import english  # 英語版の印（-EN）
+    body_md = english(body_md, "DITA", expand)
     if not any(m in body_md for m in (COUNT, TABLE, FIGURE, LEAD)):
         return body_md, []
     ps = pages()

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 ninja-mind-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="pd-dita-note" content="読む：『萬川集海』『正忍記』『忍秘伝』の条ごとに、原文の引用と現代の日本語の訳・読みを対で並べる。C2・C3・C5 は当たらない">
     <title>忍術の伝書に書かれた、心の持ち方 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ninja-mind.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ninja-mind.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ninja-mind-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="忍術の伝書三つ（萬川集海・正忍記・忍秘伝）から、心の持ち方を書いた条を、写本の画像で読んで書ごとに並べたページ。刃の心と書く忍の字、堪忍、本心を奪う敵、臆病は心の錆、忍術の三病（恐れ・侮り・考えすぎ）、張に求めるこらえ性、危うい場で心を動かさないこと、温和と丁寧の心。翻字は崩し字を AI が読んだもので、各条から所蔵者の写本のコマへリンクする。">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="ninja-mind.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ninja-mind-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -105,7 +112,7 @@
                 注記：翻字は、写本の崩し字を Claude が読んだものです。読み違いがありえます。引用や論拠には、リンク先の写本の画像を見てください。
             </div>
             <header class="reader-hero">
-                <h1>忍術の伝書に書かれた、心の持ち方 <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
+                <h1>忍術の伝書に書かれた、心の持ち方 <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
                 <p class="reader-subtitle">萬川集海・正忍記・忍秘伝を、写本で読む</p>
             </header>
             <article class="reader-article prose-block">

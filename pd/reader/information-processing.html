@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 information-processing-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：概念ページの章の順（一部が工事中）。台帳に載る">
     <title>情報処理とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/information-processing.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/information-processing.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/information-processing-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="このサイトが、身体の中を流れる信号の処理を広い意味の情報処理と呼ぶときの概念ページ（工事中・一部）。記号情報処理と感情処理の二つの側面を、大まかな枠として包む。情報処理の語は曖昧で、多くは記号情報処理を指す。">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/information-processing.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「情報処理」のクラスの箱。性質の名は、受けるもの・信号の例・別の呼び名">
+    <meta property="og:image:alt" content="「情報処理」のクラスの箱。性質の名は、流れるもの・信号の例・別の呼び名。働きの名は、処理する">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/information-processing.png">
     <meta name="twitter:title" content="情報処理とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-10">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "情報処理", "url": "https://uminomae.github.io/project-design-theory/reader/information-processing.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-10",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "情報処理"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="information-processing.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="information-processing-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/information-processing/READER-information-processing.md">ver. 1.036</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing/READER-information-processing.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。創造の5段階・このサイトの中で・発達の段階の章は、工事中の所があります。
             </div>
             <header class="reader-hero">
-                <h1>情報処理とは <span class="reader-version" data-reader-version="1.050" title="版。直すたびに 0.001 上がります">ver. 1.050</span></h1>
+                <h1>情報処理とは <span class="reader-version" data-reader-version="1.051" title="版。直すたびに 0.001 上がります">ver. 1.051</span></h1>
                 <p class="reader-subtitle">記号情報処理と感情処理を側面に持つ、信号の処理</p>
             </header>
             <article class="reader-article prose-block">
@@ -135,7 +142,7 @@
 </a>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/information-processing.png" width="1200" height="630" alt="「情報処理」のクラスの箱。性質の名は、受けるもの・信号の例・別の呼び名" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/information-processing.png" width="1200" height="630" alt="「情報処理」のクラスの箱。性質の名は、流れるもの・信号の例・別の呼び名。働きの名は、処理する" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトでいう情報処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
@@ -144,15 +151,19 @@
 <p>このサイトでは、情報処理を、信号を受けて、解き、ほかの形に変えて渡すことと置きます。信号は広い意味で使い、神経伝達物質やホルモン、神経の働き、視覚や聴覚の情報を伝える信号も含みます。情報処理には、記号情報処理と感情処理の二つの側面があります（<a href="#ip-definition">一旦の定義</a>）。</p>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">主に見る面 → 感情処理</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">主に見る面 → 記号情報処理</span></p>
+
 <details id="fig-information-processing-definition-props" data-peek hidden><summary>情報処理のクラス図のプロパティ</summary>
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「情報処理」</li>
-<li>性質（属性）：「受けるもの」「信号の例」「別の呼び名」</li>
+<li>性質（属性）：「流れるもの」「信号の例」「別の呼び名」</li>
 <li>メソッド：「処理する」</li>
-<li>つながり（関連）：「信号」「情報処理のデザインパターン」</li>
+<li>つながり（関連）：「感情処理」「記号情報処理」「信号」「情報処理のデザインパターン」</li>
 <li>制約：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」</li>
 <li>下位の組（主に見る面）：「記号情報処理」「感情処理」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -164,9 +175,9 @@
 <p class="fig-title"><b>情報処理のクラス図</b> <a class="info-i" href="#fig-information-processing-definition-props" aria-label="情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-definition" data-zoom data-zoom-title="情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 773" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理」のクラスがあります。性質は、「受けるもの」（信号（身体の中を流れ、信号のように扱えるもの全部））、「信号の例」（神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号）、「別の呼び名」（信号処理）です。メソッドは、「処理する」（信号を解き、ほかの形に変えて渡す）です。下位の組「主に見る面」に、「記号情報処理」「感情処理」が並びます。つながりの線が、「信号」（受けて処理する）、「情報処理のデザインパターン」（情報処理の型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」。">
-<rect width="1440" height="773" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="363" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 845" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「情報処理」のクラスがあります。性質は、「流れるもの」（信号（身体の中を流れ、信号のように扱えるもの全部））、「信号の例」（神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号）、「別の呼び名」（信号処理）です。メソッドは、「処理する」（信号を解き、ほかの形に変えて渡す）です。下位の組「主に見る面」に、「記号情報処理」「感情処理」が並びます。つながりの線が、「感情処理」（主に見る面の一つ）、「記号情報処理」（主に見る面の一つ）、「信号」（受けて処理する）、「情報処理のデザインパターン」（情報処理の型を並べる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」「情報の量を、意味の量と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="845" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="435" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -174,9 +185,13 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「受けるもの」の章へ"><title>性質「受けるもの」の章へ</title>
+<rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="509" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="533" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「流れるもの」の章へ"><title>性質「流れるもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">受けるもの = 信号（身体の中を流れ、信号のように扱えるもの全</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">流れるもの = 信号（身体の中を流れ、信号のように扱えるもの全</text>
 <text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">部）</text>
 </a>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「信号の例」の章へ"><title>性質「信号の例」の章へ</title>
@@ -188,26 +203,40 @@
 <rect class="uml-link__hit" x="546.0" y="345" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">別の呼び名 = 信号処理</text>
 </a>
-<line x1="540.0" y1="404" x2="1140.0" y2="404" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="メソッド「処理する」の章へ"><title>メソッド「処理する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="411" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="445" font-size="19" text-anchor="start" fill="#0f172a">処理する()</text>
+<rect class="uml-link__hit" x="546.0" y="447" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="481" font-size="19" text-anchor="start" fill="#0f172a">処理する()</text>
 </a>
-<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">受けて処理する</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">主に見る面の一つ</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="information-processing-patterns.html" aria-label="情報処理のデザインパターンのページへ"><title>情報処理のデザインパターンのページへ</title>
+<a class="uml-link" href="symbolic-processing.html" aria-label="記号情報処理のページへ"><title>記号情報処理のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">情報処理のデザインパ</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">情報処理の型を並べる</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">主に見る面の一つ</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">受けて処理する</text>
+<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="information-processing-patterns.html" aria-label="情報処理のデザインパターンのページへ"><title>情報処理のデザインパターンのページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="315.0" font-size="14" text-anchor="middle" fill="#0f172a">情報処理のデザインパ</text>
+<text class="uml-link__name" x="125.0" y="332.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">情報処理の型を並べる</text>
+<polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -220,24 +249,24 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,509 840.0,489.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,473 L848.0,489.0 L832.0,489.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="501" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
-<line x1="705.0" y1="509" x2="975.0" y2="509" stroke="#6d28d9" stroke-width="2"/>
-<line x1="705.0" y1="509" x2="705.0" y2="543" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,581 840.0,561.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,545 L848.0,561.0 L832.0,561.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="573" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
+<line x1="705.0" y1="581" x2="975.0" y2="581" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="581" x2="705.0" y2="615" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「記号情報処理」の章へ"><title>「記号情報処理」の章へ</title>
-<rect x="585.0" y="543" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="578" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>
+<rect x="585.0" y="615" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="650" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 </a>
-<line x1="975.0" y1="509" x2="975.0" y2="543" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="581" x2="975.0" y2="615" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「感情処理」の章へ"><title>「感情処理」の章へ</title>
-<rect x="855.0" y="543" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="578" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
+<rect x="855.0" y="615" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="650" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
 </a>
-<path class="uml-link__edge" d="M20 633H1408L1420 645V753H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 633V645H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="667" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
-<text x="36" y="699" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
-<text x="36" y="731" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
-<polyline points="1140.0,453 1432,453 1432,693.0 1420,693.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 705H1408L1420 717V825H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 705V717H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="739" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
+<text x="36" y="771" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
+<text x="36" y="803" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
+<polyline points="1140.0,525 1432,525 1432,765.0 1420,765.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>情報処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -280,7 +309,7 @@
 <p><strong>情報処理は、信号を受けて、解き、ほかの形に変えて渡すことです。このサイトでは、信号を広い意味で使います。身体の中を流れ、信号のように扱えるものは、全部信号と呼びます。神経伝達物質やホルモン、脳や神経の働きも、視覚や聴覚の情報を伝える信号も含みます。そうした信号の処理を、このページでは情報処理と呼びます。信号処理と呼ぶときも、同じ所を指します。</strong></p>
 <p>たとえば、会議で人の話を聞き、要点をメモにして、欠席した人に渡す場面です（Claude の例）。受けるのは、耳に届いた声の信号です。それを言葉として解き、短い文字に変えて、欠席した人に渡します。</p>
 <p>信号が何を指すかは、概念ページ「<a href="signal.html#sg-definition">信号とは</a>」にあります。</p>
-<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">受けるもの → 信号</span></p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">流れるもの → 信号</span></p>
 
 <p>ただ、情報処理は曖昧な語です。通信や IT の文脈をはじめ、多くの場面では、下の記号情報処理を指して使われます。このサイトでも、情報処理の語に出会ったら、広い意味の情報処理か、記号情報処理か、感情処理かのどれに当たるかを、一旦立ち止まって見ます。</p>
 <p>広い意味の情報処理には、二つの側面があります。脳が信号を記号（言葉・数・図）として解釈する面を主に見たものを記号情報処理、心の情報を主に見たものを感情処理と呼びます（定義の図の「主に見る面」）。それぞれ、概念ページ「<a href="symbolic-processing.html">記号情報処理とは</a>」と「<a href="emotional-processing.html">感情処理とは</a>」で、入力から出力まで通して見ます。</p>
@@ -441,6 +470,8 @@
 <p><a id="ip-site"></a>概念ページ「<a href="emotional-processing.html#ep-two">感情処理とは</a>」の節「記号情報処理と、並んで動く」は、コミュニケーションを記号情報処理と感情処理に分けています。そこに引いた流れ図の左の列は、このページの二つの側面のうち、記号情報処理の側面に当たります。</p>
 <p>HOME のフローの図の札「情報処理」と、「<a href="susumekata.html#情報処理の側何をどう進めるか">プロジェクトデザイン論の目次</a>」の「情報処理の側」も、狭い意味の情報処理、つまり記号情報処理の側面を指しています。左の列の流れは「<a href="symbolic-processing.html#sp-definition">記号情報処理とは</a>」にあります。</p>
 <p>情報処理の型は、読み物「<a href="information-processing-patterns.html">情報処理のデザインパターン</a>」で並べます。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">情報処理のデザインパターン.対象 → 情報処理</span></p>
+
 <p>🚧 ほかは工事中</p>
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 

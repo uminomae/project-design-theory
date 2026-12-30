@@ -39,8 +39,10 @@ VIOLET, VIOLET_SOFT, VIOLET_FACE = "#6a5488", "#cfc3e0", "#f5f1fa"
 ALT = {"map": "二つの群を、分かれる線がつなぐ図", "proc": "二つの群を、一本の線が渡る図", "adapter": "形の違う二つの口を、間の部品がつなぐ図",
        "test": "確かめる項目が、一本の線に並ぶ図", "own-lib": "等高線の一か所を、拡大して見る図",
        "log": "二つの群を、足あとが渡っていく図"}
+ALT_EN = {"map": "Two groups joined by branching lines", "proc": "A single line crossing two groups", "adapter": "A part in the middle joining two openings of different shapes",
+          "test": "Items to check, lined up on one line", "own-lib": "One spot of a contour map, seen enlarged", "log": "Footprints crossing two groups"}
 em, esc = uml_class_marks.ems, html.escape
-# 字体（2026-12-29）。読む字（題・副題・概念名・性質の名）は明朝、札の字（番号・脚）はゴシック。サイトの --serif-jp と --sans の使い分けに合わせる。
+# 字体（2026-12-29）。読む字（題・副題・概念名・性質の名・働きの名）は明朝、札の字（番号・脚）はゴシック。サイトの --serif-jp と --sans の使い分けに合わせる。
 # サイトの Noto Serif JP は手元の Mac に無いので、ヒラギノ明朝で描く。題は、幅 240px のカードでも横の線が消えない W6 にする
 TITLE = 'font-family="Hiragino Mincho ProN" font-weight="600"'
 READ = 'font-family="Hiragino Mincho ProN" font-weight="300"'
@@ -76,7 +78,7 @@ def fold(s: str, room: float, split: bool = True) -> "list[str] | None":
 def heading(page: str, title: str, sub: str, face: str) -> "tuple[str, float, float]":
     """左上の題と副題と脚。戻り値は、絵・字の下の端・字の右の端。"""
     # 語の途中で折るより、字を小さくするほうを先に選ぶ
-    for size, split in [(z, False) for z in (64, 58, 52, 46, 40)] + [(z, True) for z in (64, 58, 52, 46, 40)]:
+    for size, split in [(z, False) for z in (64, 58, 52, 46, 40)] + [(z, True) for z in (64, 58, 52, 46, 40)] + [(z, False) for z in (36, 32)]:  # 36・32 は、英語の長い題だけ
         lines = fold(title, 1040 / size, split)
         if lines:
             break
@@ -210,21 +212,53 @@ def draw_log() -> str:
     return "".join(out)
 
 
-def draw_concept(name: str, attrs: "list[str]") -> str:
-    """クラスの箱。上の段に概念名、下の段に性質の名。"""
-    x, y, w, h, head, room = 130, 45, 940, 505, 220, 850
+def grid(names: "list[str]", wide: float, high: float, top: float) -> "tuple[float, int]":
+    """名の並びを、幅 wide・高さ high の欄に列で収める。いちばん大きい字と、そのときの列の数（同じなら少ない列）。"""
+    best = (0.0, 1)
+    for cols in (1, 2, 3):
+        rows = math.ceil(len(names) / cols)
+        size = min(top, high / rows / 1.5, (wide / cols - (24 if cols > 1 else 0)) / max(map(em, names)))
+        if size > best[0] + .5:
+            best = (size, cols)
+    return best
+
+
+def cells(names: "list[str]", x: float, y: float, wide: float, high: float, top: float) -> str:
+    """欄の中に、上から下・左から右の順で名を書く。"""
+    size, cols = grid(names, wide, high, top)
+    rows = math.ceil(len(names) / cols)
+    step = high / rows
+    return "".join(f'<text x="{x + i // rows * wide / cols:.0f}" y="{y + (i % rows + .5) * step + size * .36:.0f}" '
+                   f'font-size="{size:.0f}" {READ} fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(names))
+
+
+def draw_concept(name: str, attrs: "list[str]", ops: "list[str]") -> str:
+    """クラスの箱。上の段に概念名、中の段に性質の名の全部、下の段に働きの名の全部（働きが無ければ二段）。"""
+    x, y, w, h, room, pad = 130, 45, 940, 505, 850, 14
+    acts = [f"{s}()" for s in ops]
+
+    def split(head: int) -> "tuple[float, int]":
+        """性質と働きの欄の分け方。戻り値は、小さいほうの字の大きさと、働きの欄の高さ。"""
+        body = h - head
+        if not acts:
+            return grid(attrs, room, body - pad * 2, 52)[0], 0
+        return max((min(grid(attrs, room, body - b - pad * 2, 52)[0], grid(acts, room, b - pad * 2, 46)[0]), -b) for b in range(80, 241, 10))
+    # 名が多いクラスは、概念名の段を低くして、性質と働きの字を読める大きさに保つ
+    head = next((v for v in (220, 170) if split(v)[0] >= 40), 123)
+    foot = abs(split(head)[1])
     lines = [name]
     cuts = [i + 1 for i, c in enumerate(name[:-1]) if c == "・"]
     if em(name) > 14 and cuts:
         i = min(cuts, key=lambda c: abs(em(name[:c]) - em(name[c:])))
         lines = [name[:i], name[i:]]
-    size = min([130 if len(lines) == 1 else 76] + [room / em(s) for s in lines])
+    size = min([head * (.59 if len(lines) == 1 else .345)] + [room / em(s) for s in lines])
     out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{NAVY_FACE}" stroke="{NAVY}" stroke-width="3"/>',
            line(f"M{x} {y + head}H{x + w}", NAVY, 3)]
     out += [f'<text x="600" y="{y + head / 2 + (i - (len(lines) - 1) / 2) * size * 1.2 + size * .36:.0f}" text-anchor="middle" '
             f'font-size="{size:.0f}" {TITLE} fill="{NAVY}">{esc(s)}</text>' for i, s in enumerate(lines)]
-    out += [f'<text x="{x + 45}" y="{y + head + 78 + i * 82}" font-size="{min(52, room / em(s)):.0f}" {READ} fill="{NAVY}">{esc(s)}</text>'
-            for i, s in enumerate(attrs)]
+    out.append(cells(attrs, x + 45, y + head + pad, room, h - head - foot - pad * 2, 52))
+    if acts:
+        out += [line(f"M{x} {y + h - foot}H{x + w}", NAVY, 3), cells(acts, x + 45, y + h - foot + pad, room, foot - pad * 2, 46)]
     out.append(f'<text x="600" y="600" text-anchor="middle" font-size="22" {LABEL} fill="{MUTE}">Project Design - pjdhiro</text>')
     return "".join(out)
 
@@ -289,7 +323,8 @@ def words() -> dict:
 
 def word_of(page_html: str, md: str, page: str) -> "list | None":
     """画像に入れる字。[種類, …]。対象でないページは None。"""
-    if '<html lang="ja"' not in page_html:
+    english = '<html lang="en"' in page_html
+    if not english and '<html lang="ja"' not in page_html:
         return None
 
     def text(s: str) -> str:
@@ -301,11 +336,13 @@ def word_of(page_html: str, md: str, page: str) -> "list | None":
         m = re.search(r"<!--JO-DOTS:\s*(\d+)\s*\|\s*(\d+)\s*\|[^|]*\|(?:\s*(\d+)\s*\|)?", md)
         return ["joushiki", html.unescape(title.group(1)).partition(" — ")[0].strip(), *(int(x) for x in m.groups() if x)] if m and title else None
     concept = page in {Path(p["html"]).stem for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"] if p["type"] == "concept" and p["html"]}
+    if english and title and re.match(r"(What (Is|Are)|Definition of)\b", title.group(1), re.I):
+        return None  # 概念ページの箱は UML の印から描く。印は日本語版だけにある
     # 台帳では読み物でも、標準ライブラリで題が「〇〇とは」「〇〇の定義」のページは、同じ箱にする
     if concept or (title and re.search(r"とは$|の定義$", title.group(1)) and '<meta name="pd-knowledge-type" content="std-lib">' in page_html):
         m = uml_class_marks.parse(md)
-        attrs = [a[0] for a in m["attr"][:3]]
-        return ["concept", m["class"], attrs] if m["class"] and attrs else None  # 定義の箱が工事中なら、まだ描かない
+        attrs = [a[0] for a in m["attr"]]
+        return ["concept", m["class"], attrs, [o[0] for o in m["op"]]] if m["class"] and attrs else None  # 定義の箱が工事中なら、まだ描かない
     kind = re.search(r'<meta name="pd-knowledge-type" content="(map|proc|adapter|test|own-lib|log)">', page_html)
     if not kind or not title:
         return None
@@ -334,8 +371,14 @@ def head(page_html: str, md: str, out: Path) -> str:
         known[page] = word
         WORDS.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(known.items())) + "\n}\n",
                          encoding="utf-8")
-    alt = (f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" if word[0] == "concept"
-           else f"題「{word[1]}」と、動かない中心がつくるくぼみの図" if word[-1] == "well" else f"題「{word[1]}」と、{word[2]} の点のうち {' と '.join(map(str, word[3:]))} が濃い図" if word[0] == "joushiki" else f"「{word[1]}」。{ALT[word[0]]}")
+    if word[0] == "joushiki":
+        alt = f"題「{word[1]}」と、動かない中心がつくるくぼみの図" if word[-1] == "well" else f"題「{word[1]}」と、{word[2]} の点のうち {' と '.join(map(str, word[3:]))} が濃い図"
+    elif word[0] == "concept":
+        alt = f"「{word[1]}」のクラスの箱。性質の名は、{'・'.join(word[2])}" + (f"。働きの名は、{'・'.join(word[3])}" if word[3] else "")
+    elif '<html lang="en"' in page_html:
+        alt = f"{word[1]}. {ALT_EN[word[0]]}"
+    else:
+        alt = f"「{word[1]}」。{ALT[word[0]]}"
     url = f"{SITE}{DIR}{page}.png"
     tags = "".join(f"    <meta {t}>\n" for t in (
         f'property="og:image" content="{url}"', 'property="og:image:width" content="1200"', 'property="og:image:height" content="630"',

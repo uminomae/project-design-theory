@@ -86,7 +86,7 @@ case $? in
   3) printf '%s\n' "$toc"; echo "  ← 両方を開いて見て、目次に足すか、並べないわけを commit の前に決める" ;;
   *) echo "HOME と目次の突き合わせを回せなかった：python3 scripts/check-home-toc.py を単独で回して見る" >&2 ;;
 esac
-# 開いた本文の量（長い段落・文だけの章）。知らせるだけで止めない（structure.md「文章量を減らす手順」・2026-12-26）
+# 開いた本文の量（長い段落・文だけの章）。知らせるだけで止めない（structure.md「読みやすさの手順」・2026-12-26）
 volume="$(python3 -I "$(dirname "$0")/check-text-volume.py")"
 case $? in
   0) echo "本文の量の知らせ：無し（scripts/check-text-volume.py）" ;;

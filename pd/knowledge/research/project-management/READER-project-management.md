@@ -29,10 +29,14 @@
 
 <p class="reader-lead" id="pm-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</p>
 <!--UML:class プロジェクトマネジメント-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 対象 | 期限のある取り組み-->
 <!--UML:attr 当てるもの | 知識と技法と人の力-->
 <!--UML:attr 届く先 | 合意した目的と条件のもとの成果-->
 <!--UML:op マネジメントする | 知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る-->
+<!--UML:attr アジャイル | 流れの型の一つ、反復型の側-->
+<!--UML:attr 要件定義 | 作るものの中身と範囲を決める-->
 
 <!--FIGURE:project-management-definition-->
 

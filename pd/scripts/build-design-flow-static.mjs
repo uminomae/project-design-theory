@@ -13,6 +13,7 @@
 // デザインフローの作り方の図（design-flow-make.json。正本はこの JSON）は、印 <!--design-flow:make-->…<!--/design-flow:make--> に同じく入れる（id は dfm-。2026-12-25）。
 // 作り方の図の題も JSON の title から入れる：読み物は印 <!--design-flow:make_title-->…<!--/design-flow:make_title-->、HOME は h3 と site-data.mjs の overview.make.title（日英）。
 // 三段のループ図（design-levels.svg。正本はこの SVG）は、印 <!--design-flow:levels-->…<!--/design-flow:levels--> に同じく入れる。何のページか・何の目次かを、冒頭で示す図（2026-12-25）。
+// As-Is から To-Be へ進む途中の三つの輪の図（asis-tobe-loops.svg。正本はこの SVG。広い幅と狭い幅の二枚）は、印 <!--design-flow:loops-->…<!--/design-flow:loops--> に同じく入れる（2026-12-30）。
 // 図の説明文（図の下に見せる文・題の隣の i の小窓の箇条）の正本は src/content/figure-notes.json の一つ。HOME の印（home_…）・site-data.mjs の figure-notes の印（日英）・読み物の印（flow_cap・flow_read・make_note・make_read）へ写す（2026-12-25）。
 // 新しいページに図を置くとき：md に置き場（<div data-design-flow="make" data-design-flow-rendered="ja">）と印を書き、雛形で design-flow.js を読む。印のあるファイルは自動で拾う（一覧に足さなくてよい）。
 // ブログの記事（blog/）は、書いた時点の記録なので拾わない。図は画像で貼り、あとから図が変わっても直さない（2026-12-25）。
@@ -86,6 +87,7 @@ if (JSON.stringify(make.desc) !== JSON.stringify(notes.make.desc)) {
     }
 }
 const levels = readFileSync(path.join(pd, 'src/content/design-levels.svg'), 'utf8').trim();
+const loops = readFileSync(path.join(pd, 'src/content/asis-tobe-loops.svg'), 'utf8').trim();
 const siteRoot = pathToFileURL(pd + '/').href;
 
 function esc(value) {
@@ -145,6 +147,7 @@ const BLOCKS = {
     make: (prefix) => drawStatic(prefix, make, 'dfm-'),
     make_title: () => esc(make.title.ja),
     levels: () => levels,
+    loops: () => loops,
 };
 
 // HOME の題は言語の切り替え（data-i18n-key）で出すので、印でなく、鍵の所を JSON の title で置き換える

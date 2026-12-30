@@ -25,7 +25,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from unlinked_pages import UNLINKED  # noqa: E402
 
 # pjdhiro が HOME から外すと決めたページ（2026-12-10・付箋 i202612100226086bk）
-HOME_EXCLUDED = {"vibe-to-code.html"} | {f"{s}.html" for s in UNLINKED}
+HOME_EXCLUDED = {"vibe-to-code.html", "vibe-to-code-en.html"} | {f"{s}.html" for s in UNLINKED}
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PD = ROOT / "pd"

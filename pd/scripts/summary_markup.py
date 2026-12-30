@@ -5,7 +5,7 @@
   （スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので置かない）。中ほどは story の図を
   見方どうしの関係 → フローの上の位置 の順につなぐ。table があれば、after の図の次に表の一枚（表の中身は別の JSON を JS が描く）と解説の章へのリンクを置く。冒頭の一枚に、何のページかと詳しくは解説のページにあることの短い文と解説へのリンクカード（more）を置く。
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
-- 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・要点の畳み（着眼点・注意・対処）を、
+- 印 <!--SUMMARY:<page>:embed--> ：解説のページの、手順の表のあと。要点の畳み（注意・対処。五つの見方は手順の表が受け持つ・2026-12-30）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
 - 印 <!--SUMMARY:<page>:card--> ：解説のページの巻末の関連リンクに置く、まとめへのリンクカード。
 - 図は concept-figures.json の一件を <!--FIGURE:id--> で指し、concept_pages_markup が差し込む（この関数はその前に呼ぶ）。
@@ -33,22 +33,10 @@ def _card(d):
 
 
 def _embed(d):
-    # 解説のページの冒頭は、問い・今の答えを置かない（図と要点の畳みで足りる・2026-12-13）。まとめのページは問い・今の答えのまま
-    rows = "\n".join(f'<tr><td>{v["name"]}</td><td>{v["point"]}</td></tr>' for v in d["views"])
+    # 図は、解説のページの章「五つの手順」に <!--FIGURE:…--> で置く（2026-12-30）。問い・今の答えは置かない（2026-12-13）
     care = "\n".join(f"<li>{c}</li>" for c in d["care"]["items"])
     r = d["response"]
-    return f'''<!--FIGURE:{d["figure"]}-->
-
-<details><summary>要点 — {"・".join(v["name"] for v in d["views"])}・注意・対処</summary>
-
-<div class="tablefit cols-2">
-<table>
-<thead><tr><th>見方</th><th>着眼点</th></tr></thead>
-<tbody>
-{rows}
-</tbody>
-</table>
-</div>
+    return f'''<details><summary>要点 — 使うときの注意と、対処</summary>
 
 <p><strong>{d["care"]["title"]}</strong></p>
 <ul>
@@ -101,7 +89,10 @@ def _page(d):
     for i, st in enumerate(d["story"], 1):
         out += [f'<section class="sm-slide sm-slide--fig glow-card" aria-label="{st["title"]}">'
                 + _lead(f'図 {i} / {len(d["story"])}', st["lead"], st["title"]),
-                "", f'<!--FIGURE:{st["figure"]}-->', "", "</section>", ""]
+                "", f'<!--FIGURE:{st["figure"]}-->', "",
+                # 図の解説：解説のページでは手順の表に統合したので、表の無いまとめのページにだけ置く（2026-12-30）
+                *([f'<details open><summary>図の解説</summary>\n\n{st["explain"]}\n\n</details>', ""] if st.get("explain") else []),
+                "</section>", ""]
         t = d.get("table")
         if t and t["after"] == st["figure"]:
             out += [_table(t, ex), ""]

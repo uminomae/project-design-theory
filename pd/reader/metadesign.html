@@ -6,7 +6,8 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-26 に noindex を外し、随時更新中にした（pjdhiro の判定）
-  - 英語版は無い（2026-12-26）
+  - 英語版は metadesign-en.html（2026-12-29）
+  - 英語版 metadesign-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/metadesign.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/metadesign.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/metadesign-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。">
     <meta property="og:title" content="メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする">
@@ -51,14 +54,14 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metadesign.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「メタデザイン」のクラスの箱。性質の名は、前提・育て方">
+    <meta property="og:image:alt" content="「メタデザイン」のクラスの箱。性質の名は、実行者・前提・育て方。働きの名は、メタデザインのフローをやる・デザインさせる">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/metadesign.png">
     <meta name="twitter:title" content="メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする">
     <meta name="twitter:description" content="メタデザインとは何か。作る物の手前にある、デザインの進め方や、人がデザインに加われる環境のほうを、デザインの対象にすることです。フィッシャーとジャカルディなどの原典から二つの向きを見て、一旦の定義を置きます。AI の時代の使われ方と、プロジェクトの進め方のデザインと重なる所も並べています。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-26">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -80,7 +83,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "メタデザイン", "url": "https://uminomae.github.io/project-design-theory/reader/metadesign.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-26",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "メタデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="metadesign.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="metadesign-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -104,14 +111,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/metadesign/READER-metadesign.md">GitHub の原稿</a><br>
                 注記：随時追記中です。用語と定義は、一旦置いたものです。
             </div>
             <header class="reader-hero">
-                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>メタデザインとは <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
                 <p class="reader-subtitle">デザインの進め方や環境を、デザインする</p>
             </header>
             <article class="reader-article prose-block">
@@ -122,7 +129,7 @@
 <p>骨格：一旦の定義を先に置き、これまでの言われ方と来歴、語が要ったわけ、AI の時代の使われ方、隣の語を見て、このサイトとの重なりへ進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/metadesign.png" width="1200" height="630" alt="「メタデザイン」のクラスの箱。性質の名は、前提・育て方" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/metadesign.png" width="1200" height="630" alt="「メタデザイン」のクラスの箱。性質の名は、実行者・前提・育て方。働きの名は、メタデザインのフローをやる・デザインさせる" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>メタデザイン（metadesign / meta-design）という語は、何を指してきたのでしょうか。このサイトの扱う「プロジェクトデザインの方法のデザイン」とは、どこが重なり、どこが違うのでしょうか。</p>
@@ -138,9 +145,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「メタデザイン」</li>
-<li>性質（属性）：「前提」「育て方」</li>
-<li>メソッド：「デザインの進め方をデザインする」</li>
-<li>つながり（関連）：「プロジェクトの進め方をデザインする」「プロジェクトデザインフローの作り方」「デザイン」</li>
+<li>性質（属性）：「実行者」「前提」「育て方」</li>
+<li>メソッド：「メタデザインのフローをやる」「デザインさせる」</li>
+<li>つながり（関連）：「進め方のデザイン」「デザインフローの作り方」「デザイン」</li>
 <li>区別するもの：「利用者中心のデザイン」「参加型デザイン」</li>
 <li>制約：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」</li>
 <li>下位の組（言い方）：「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」</li>
@@ -153,9 +160,9 @@
 <p class="fig-title"><b>メタデザインのクラス図</b> <a class="info-i" href="#fig-metadesign-definition-props" aria-label="メタデザインのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-metadesign-definition" data-zoom data-zoom-title="メタデザインのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタデザイン」のクラスがあります。性質は、「前提」（作る時に、使い方を予想しきれない）、「育て方」（種まき・育ち・まき直し）です。メソッドは、「デザインの進め方をデザインする」（進め方や環境を、デザインの対象にする）です。下位の組「言い方」に、「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「プロジェクトの進め方をデザインする」（進め方を対象にする所が似る）、「プロジェクトデザインフローの作り方」（進め方の作り方まで問う）、「デザイン」（もとの語）へ伸びます。区別の線が、「利用者中心のデザイン」（おもに作る時に、使う人のことを考える）、「参加型デザイン」（おもに作る時に、使う人が加わる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」。">
-<rect width="1440" height="740" fill="#ffffff"/>
-<rect x="631.9" y="110" width="416.2" height="259" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 853" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「メタデザイン」のクラスがあります。性質は、「実行者」（人）、「前提」（作る時に、使い方を予想しきれない）、「育て方」（種まき・育ち・まき直し）です。メソッドは、「メタデザインのフローをやる」（進め方のデザインと、デザインフローの作り方で、デザインの方法をデザインする）、「デザインさせる」（デザインを、人や AI に任せる）です。下位の組「言い方」に、「過程のデザイン」「使う人が作れる環境のデザイン」「技術への警戒」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「進め方のデザイン」（進め方を対象にする所が似る）、「デザインフローの作り方」（進め方の作り方まで問う）、「デザイン」（もとの語）へ伸びます。区別の線が、「利用者中心のデザイン」（おもに作る時に、使う人のことを考える）、「参加型デザイン」（おもに作る時に、使う人が加わる）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める三つの制約の注があります：「一つの決まった手法の名と読まない」「作りきらないことを、手を抜くことと読まない」「このサイトの方法と、同じことをしていると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="853" fill="#ffffff"/>
+<rect x="631.9" y="110" width="416.2" height="443" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">メタデザイン</text>
 <rect x="631.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="706.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -163,31 +170,41 @@
 <polyline points="706.9,70 706.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M698.9,94.0 L706.9,110 L714.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#なぜメタデザインという語が切り出されたのか" aria-label="性質「前提」の章へ"><title>性質「前提」の章へ</title>
+<rect x="633.4" y="356" width="413.2" height="34.5" fill="#fff1c2"/>
+<text x="649.9" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="633.4" y="517" width="413.2" height="34.5" fill="#fff1c2"/>
+<text x="649.9" y="541" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="性質「実行者」の章へ"><title>性質「実行者」の章へ</title>
 <rect class="uml-link__hit" x="637.9" y="185" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="649.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">前提 = 作る時に、使い方を予想しきれない</text>
+<text class="uml-link__name" x="649.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">実行者 = 人</text>
+</a>
+<a class="uml-link" href="#なぜメタデザインという語が切り出されたのか" aria-label="性質「前提」の章へ"><title>性質「前提」の章へ</title>
+<rect class="uml-link__hit" x="637.9" y="241" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="649.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">前提 = 作る時に、使い方を予想しきれない</text>
 </a>
 <a class="uml-link" href="#作りきらずにどう育てるのか" aria-label="性質「育て方」の章へ"><title>性質「育て方」の章へ</title>
-<rect class="uml-link__hit" x="637.9" y="241" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="649.9" y="275" font-size="19" text-anchor="start" fill="#0f172a">育て方 = 種まき・育ち・まき直し</text>
+<rect class="uml-link__hit" x="637.9" y="297" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="649.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">育て方 = 種まき・育ち・まき直し</text>
 </a>
-<line x1="631.9" y1="300" x2="1048.1" y2="300" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="メソッド「デザインの進め方をデザインする」の章へ"><title>メソッド「デザインの進め方をデザインする」の章へ</title>
-<rect class="uml-link__hit" x="637.9" y="307" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="649.9" y="341" font-size="19" text-anchor="start" fill="#0f172a">デザインの進め方をデザインする()</text>
+<line x1="631.9" y1="392" x2="1048.1" y2="392" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="メソッド「メタデザインのフローをやる」の章へ"><title>メソッド「メタデザインのフローをやる」の章へ</title>
+<rect class="uml-link__hit" x="637.9" y="399" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="649.9" y="433" font-size="19" text-anchor="start" fill="#0f172a">メタデザインのフローをやる()</text>
 </a>
-<a class="uml-link" href="method-design.html" aria-label="プロジェクトの進め方をデザインするのページへ"><title>プロジェクトの進め方をデザインするのページへ</title>
+<a class="uml-link" href="#メタデザインを一旦どう定義するか" aria-label="メソッド「デザインさせる」の章へ"><title>メソッド「デザインさせる」の章へ</title>
+<rect class="uml-link__hit" x="637.9" y="455" width="404.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="649.9" y="489" font-size="19" text-anchor="start" fill="#0f172a">デザインさせる()</text>
+</a>
+<a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="63.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトの進め方を</text>
-<text class="uml-link__name" x="125.0" y="80.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインする</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">進め方のデザイン</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">進め方を対象にする所が似る</text>
 <polyline points="230,66.0 476,66.0 631.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="asis-tobe-loops.html" aria-label="プロジェクトデザインフローの作り方のページへ"><title>プロジェクトデザインフローの作り方のページへ</title>
+<a class="uml-link" href="asis-tobe-loops.html" aria-label="デザインフローの作り方のページへ"><title>デザインフローの作り方のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">プロジェクトデザインフ</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ローの作り方</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="14" text-anchor="middle" fill="#0f172a">デザインフローの作り方</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">進め方の作り方まで問う</text>
@@ -207,7 +224,7 @@
 <rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">参加型デザイン</text>
 <text x="256" y="395.0" font-size="11" text-anchor="start" fill="#334155">«区別» おもに作る時に、使う人が加わる</text>
-<polyline points="631.9,355 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="631.9,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -220,34 +237,34 @@
 <text class="uml-link__name" x="1295" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1048.1,134 1130,134 1130,148 1154.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,148 L1154.0,156.0 L1154.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,476 840.0,385.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,369 L848.0,385.0 L832.0,385.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="476" x2="1245.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="476" x2="435.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,589 840.0,569.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,553 L848.0,569.0 L832.0,569.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="581" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="589" x2="1245.0" y2="589" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="589" x2="435.0" y2="623" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#メタデザインはこれまでどう言われてきたか" aria-label="「過程のデザイン」の章へ"><title>「過程のデザイン」の章へ</title>
-<rect x="315.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">過程のデザイン</text>
+<rect x="315.0" y="623" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="658" font-size="17" text-anchor="middle" fill="#0f172a">過程のデザイン</text>
 </a>
-<line x1="705.0" y1="476" x2="705.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="589" x2="705.0" y2="623" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#メタデザインはこれまでどう言われてきたか" aria-label="「使う人が作れる環境のデザイン」の章へ"><title>「使う人が作れる環境のデザイン」の章へ</title>
-<rect x="585.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="545" font-size="15" text-anchor="middle" fill="#0f172a">使う人が作れる環境のデザイン</text>
+<rect x="585.0" y="623" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="658" font-size="15" text-anchor="middle" fill="#0f172a">使う人が作れる環境のデザイン</text>
 </a>
-<line x1="975.0" y1="476" x2="975.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="589" x2="975.0" y2="623" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#メタデザインはこれまでどう言われてきたか" aria-label="「技術への警戒」の章へ"><title>「技術への警戒」の章へ</title>
-<rect x="855.0" y="510" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a">技術への警戒</text>
+<rect x="855.0" y="623" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="658" font-size="17" text-anchor="middle" fill="#0f172a">技術への警戒</text>
 </a>
-<line x1="1245.0" y1="476" x2="1245.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="589" x2="1245.0" y2="623" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#メタデザインはこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="510" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="545" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="623" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="658" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 600H1408L1420 612V720H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 600V612H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="634" font-size="17" text-anchor="start" fill="#0f172a">{一つの決まった手法の名と読まない}</text>
-<text x="36" y="666" font-size="17" text-anchor="start" fill="#0f172a">{作りきらないことを、手を抜くことと読まない}</text>
-<text x="36" y="698" font-size="17" text-anchor="start" fill="#0f172a">{このサイトの方法と、同じことをしていると読まない}</text>
-<polyline points="1048.1,349 1432,349 1432,660.0 1420,660.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 713H1408L1420 725V833H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 713V725H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="747" font-size="17" text-anchor="start" fill="#0f172a">{一つの決まった手法の名と読まない}</text>
+<text x="36" y="779" font-size="17" text-anchor="start" fill="#0f172a">{作りきらないことを、手を抜くことと読まない}</text>
+<text x="36" y="811" font-size="17" text-anchor="start" fill="#0f172a">{このサイトの方法と、同じことをしていると読まない}</text>
+<polyline points="1048.1,533 1432,533 1432,773.0 1420,773.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>メタデザインを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -281,6 +298,8 @@
 </div>
 
 </details>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>このページには、同じことの書き方が二つあります。手順の名「メタデザインのフローをやる」と、「やり方」の畳みにある入れ子の形です。どちらを読者に渡すかは、文脈で選んでください。すぐ進めたい読者には手順の名が、しくみを知りたい読者には入れ子の形が合いそうです。</li><li>手順の名だけを渡すときは、「デザインの方法と、その方法の作り方を、デザインすること」という説明を添えてください。メタデザインという語を知らない読者には、名前だけでは中身が伝わりません。</li></ul></details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="メタデザインを一旦どう定義するか" open><summary><h2 class="sec-h2">メタデザインを、一旦どう定義するか</h2></summary><div class="secbody">
@@ -333,7 +352,8 @@
 
 <p>上の四行は、ジャカルディが 2005 年の論文で並べたものです。中小路の行は、水野の 2014 年の論文が引いたものです。</p>
 <p>並べると、おもな向きは二つに見えます。デザインの進め方をデザインすることと、使う人がデザインできる環境をデザインすることです。ヴィリリオの使い方は、この二つと違い、技術が人を作り変えることへの警戒です。二つに分けたのは、このページの整理です。</p>
-<p>ヴィリリオが恐れたのは、情報処理によって、人の知覚と認知のしくみを形作る、神経のデザインでした。生き物としての人が、機械の型に合わせて組み直されていくことです。人が物をデザインするのでなく、人のほうがデザインの対象になります。ジャカルディは、生物学者のマトゥラーナがこれに反対し、人の変わり方を決まった成り行きと見ることを退けた、とも紹介しています（ジャカルディ・2005、p.5）。</p>
+<p>ヴィリリオが恐れたのは、情報処理によって、人の知覚と認知のしくみを形作る、神経のデザインでした。生き物としての人が、機械の型に合わせて組み直されていくことです。</p>
+<p>人が物をデザインするのでなく、人のほうがデザインの対象になります。ジャカルディは、生物学者のマトゥラーナがこれに反対し、人の変わり方を決まった成り行きと見ることを退けた、とも紹介しています（ジャカルディ・2005、p.5）。</p>
 <p>フィッシャーとジャカルディの論文では、二つの向きが重なっています。二人はメタデザインを、デザインの過程をデザインすることが主な仕事になる企画に役立つ見方だ、とも書いています。論文の終わりでは、この語が使われるうちに広がった意味を、デザインをデザインすること、一緒にデザインすること、あいだをデザインすること、の三つに分けています。</p>
 </div></details><details class="sec" id="メタデザインという語はどこから来たか" open><summary><h2 class="sec-h2">メタデザインという語は、どこから来たか</h2></summary><div class="secbody">
 
@@ -458,6 +478,10 @@
 </table></div>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">メタデザインのフローをやる() → 進め方のデザイン</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">メタデザインのフローをやる() → デザインフローの作り方</span></p>
+
 <p>重ならない所もあります。</p>
 <div class="tablefit cols-3">
 
@@ -490,19 +514,37 @@
 </div>
 
 <p>似ているのは、対象を一段手前に移すという形です。同じことをしている、とまでは言えません。このサイトの使い方は「プロジェクトのメタデザイン」と呼び、ほかの使い方と分けます（「<a href="metadesign-names.html">メタデザインを、名前で読み分ける</a>」）。デザインという語そのものは、「<a href="design.html">デザインとは</a>」で見ています。</p>
-<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">デザインの進め方をデザインする() → デザイン</span></p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">メタデザインのフローをやる() → デザイン</span></p>
 
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
 
 
 <ul>
-<li><strong>デザインの進め方をデザインする</strong>：進め方や環境を、デザインの対象にする。</li>
+<li><strong>メタデザインのフローをやる</strong>：デザインの方法と、その方法の作り方を、デザインする。</li>
+<li><strong>デザインさせる</strong>：デザインを、人や AI に任せる。</li>
 </ul>
+<p>このサイトでは、方法を部品ごとに選んで組むことは「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」に、その方法の作り方は「<a href="asis-tobe-loops.html">プロジェクトデザインフローの作り方</a>」にあります。</p>
+<details id="md-as-class"><summary>詳しく — メタデザインのフローを、クラスで書くと</summary>
+
+<p>プログラムのクラスの形を借りて書くと、メタデザインが入れ子になっていることが見えます。クラスは、持つものと、することを、一つにまとめた箱です。下は、Claude が組んだ試しの書き方で、動くプログラムではありません。</p>
+<pre><code>デザイン
+  デザインする(対象)
+
+メタデザイン
+  実行者 ＝ 人
+  メタデザインのフローをやる()
+    デザインする(デザインの方法)
+    デザインする(その方法の作り方)</code></pre>
+<p>どの行でも、していることは同じ「デザインする」です。違うのは、かっこの中の対象です。プロジェクトを入れると、ふつうのプロジェクトデザインになります。デザインの方法を入れると、一段手前に移ります。その方法の作り方を入れると、もう一段手前に移ります。</p>
+<p>入れ子は、段が増えるほど、いまどの段の話かが分かりにくくなります。そこで、実際に進めるときは、入れ子のまま呼ばず、「メタデザインのフロー」という名前を一つ付けて呼びます。</p>
+</details>
+
 <p>人や AI に任せる場合の進め方は「<a href="letting-design.html">デザインさせる方法</a>」にあります。ほかは 🚧 工事中です。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p><a id="md-stages"></a>このページのはじめに一旦の定義を置きましたが、同じ定義を読んでも、同じものが伝わるとは限りません。「進め方のほうをデザインする」「作り変えられるように渡す」という言葉は、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
+<p><a id="md-stages"></a>このページのはじめに一旦の定義を置きましたが、同じ定義を読んでも、同じものが伝わるとは限りません。「進め方のほうをデザインする」「作り変えられるように渡す」という言葉は、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。</p>
+<p>ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに並べます。段階ごとの特徴の全体は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。</p>
 <div id="md-stages-table" data-peek-title="「メタデザイン」の受け取られ方">
 
 <div class="tablefit ks-stack cases even">
@@ -539,7 +581,7 @@
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote>多元</a></td>
 <td data-label="「メタデザイン」の受け取られ方と例（推測）">できた物より、みんなが作る過程に加わることのほうに、心が動くのかもしれない。全員の声を等しく聞こうとして、だれも決めなくなることも起こりそう。<br>例：欄を足すかどうかを話し合い続けて、表が決まらない</td>
-<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">成果から過程と関係へ</a>（p.57）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">誰も先に立って決めなくなる</a>（p.59）</td>
+<td data-label="根拠にした原典の記述"><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">成果から過程と関係へ</a>（p.57）<br><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">行き過ぎると、誰も先に立って決めなくなる</a>（p.59）</td>
 </tr>
 <tr>
 <td data-label="段階"><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote>戦略家</a></td>
@@ -567,7 +609,11 @@
 </div>
 
 <p>表のように受け取り方が分かれるのだとすると、使う人が作り変えられる環境を用意しても、だれもが作り変え始めるわけではありません。指示がほしい人もいれば、人に直されたくない人もいます。渡す側の受け取り方も、渡し方を変えます。</p>
+<details class="acc"><summary>出典</summary>
+
 <p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。</p>
+</details>
+
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -576,7 +622,7 @@
 <li>デザインの進め方をデザインするなら、その進め方は、どうデザインするのか。どこまで手前に戻れば足りるのか。</li>
 <li>使う人が作り手になりたくないとき、作りきらずに渡すことは、その人の助けになるのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-26）。論文は、Claude が本文を読んで確かめました（一部の節だけを読んだものは、出典にそう書いています）。訳は Claude のものです。頁と読んだ版は、出典に書いています。言われ方を二つの向きに分けたことと、このサイトとの重なりの読み、創造の5段階への当てはめ、段階ごとの受け取られ方は、Claude の案です。文責は Claude です。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>

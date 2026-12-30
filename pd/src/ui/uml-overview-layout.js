@@ -102,6 +102,21 @@ function middle(base) {
 /** 並べ方の定義をそろえる。auto の並べ方は、まんなか（hubs なら二つの入口）だけを層にし、ほかは線をたどる本数の輪に任せる */
 export const settle = (view, base) => (view.auto === 'hubs' ? { ...view, layers: [{ name: '二つの入口', color: '#eef2f7', strong: true, classes: view.hubs }] } : view.auto ? { ...view, layers: [{ name: 'まんなか', color: '#eef2f7', strong: true, classes: [{ class: middle(base) }] }] } : view);
 
+/** 呼び出し元（プロジェクトデザイン・サイト）を一つ選んだときの、見せるクラスと線。from の無いクラスは、プロジェクトデザインの側 */
+export function limit(base, from) {
+  if (!from) return base;
+  const nodes = base.nodes.filter((n) => (n.from || ['プロジェクトデザイン']).includes(from)), names = new Set(nodes.map((n) => n.name));
+  return { ...base, nodes, links: base.links.filter((l) => names.has(l.a) && names.has(l.b)) };
+}
+
+/** 並べ方を、見せるクラスだけにする。まんなかか入口が見えないとき、線が一本も無いときは null（その並べ方は使えない） */
+export function narrow(view, base) {
+  const known = new Set(base.nodes.map((n) => n.name)), keep = (list) => (list || []).filter((x) => known.has(x.class));
+  if (view.auto) return base.links.length && (view.hubs || []).every((x) => known.has(x.class)) ? view : null;
+  if (!view.layers[0].classes.every((x) => known.has(x.class))) return null;
+  return { ...view, layers: view.layers.map((l) => ({ ...l, classes: keep(l.classes) })).filter((l) => l.classes.length), include: keep(view.include).filter((x) => known.has(x.in)), undecided: keep(view.undecided), lines: (view.lines || []).filter((l) => known.has(l.from) && known.has(l.to)) };
+}
+
 /** 名を、左・同じ近さ・右の側ごとに分ける */
 const split = (names, side) => [-1, 0, 1].map((s) => names.filter((n) => side(n) === s));
 

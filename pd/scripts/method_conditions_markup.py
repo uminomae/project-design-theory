@@ -6,10 +6,12 @@
   小窓は組んだ HTML を読みにいくので、枠は JS でなく、ここで静的に組む。
 - 括り（group）と種類（kind）は、このページが置いた括りで、論文の分け方ではない。枠の中でもそう読める形で出す。
 - 項目に k があれば、その行に id="md-<id>-<k>" を付ける（terms は md-<id>-terms）。ほかのページは一行だけを小窓で呼べる。
+- 英語版（*-en.html）は、印の名の後ろに -EN を付け、method-conditions-en.json から組む。
 - 印 <!--METHOD-INDEX--> は、手法の名で一件へ飛ぶ一覧（括りの順）に置き換える。
 - 印 <!--METHOD-LINES:cpm,royce,…--> は、ほかの読み物（method-stages）に、括りごとの「名前（小窓のリンク）：一行の要約（gist）」の
   並びを差し込む。一行は JSON の gist だけから引き、読み物の側に手法の事実を書かない（stance 2-4・2026-12-06）。
 """
+import hashlib
 import html
 import json
 import re
@@ -17,9 +19,59 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "knowledge/research/method-conditions/method-conditions.json"
-MARK = "<!--METHOD-CONDITIONS-->"
-INDEX = "<!--METHOD-INDEX-->"  # 手法の名で飛ぶ一覧
-LINES_RE = re.compile(r"<!--METHOD-LINES:([a-z0-9,]+)-->")
+DATA_EN = DATA.with_name("method-conditions-en.json")  # 英語版のデータ（日本語の正本の訳）
+MARK = "<!--METHOD-CONDITIONS{}-->"
+INDEX = "<!--METHOD-INDEX{}-->"  # 手法の名で飛ぶ一覧
+LINES = r"<!--METHOD-LINES{}:([a-z0-9,]+)-->"
+
+# 枠に付ける決まった字。ja は日本語版、en は英語版（印の名の後ろに -EN）。{src} は original か paper
+WORDS = {
+    "ja": {
+        "title": '{name}（{who}、{year} 年）',
+        "page": '（{p}）',
+        "ref": '{link}「{title}」<i>{venue}</i>（<a href="{copy}">{copy_label}</a>の本文で確認）',
+        "original": '原典',
+        "paper": '論文',
+        "origin": '原典：{who}、{year} 年（{link}）。{note}',
+        "see": '語の由来と歴史は、<a href="{href}">{label}</a>で見ています。',
+        "terms": '{src}の呼び名と分け方',
+        "conditions": '{src}が書く、合う場と条件',
+        "benefits": '{src}が書く利点',
+        "limits": '{src}が書く限界',
+        "uses": '{src}が書く、使われた事例と広がり',
+        "later": 'その後の論文',
+        "empty": '🚧 工事中',
+        "group": 'このページの括り：{group}・{kind}',
+        "src": '出典',
+        "src_lead": '出典：',
+        "src_sep": '／',
+        "index": '手法の名で飛ぶ',
+        "line": '- **<a href="{page}#md-{id}" data-peek-remote>{name}</a>**：{gist}',
+    },
+    "en": {
+        "title": '{name} ({who}, {year})',
+        "page": ' ({p})',
+        "ref": '{link} “{title}” <i>{venue}</i> (checked in the text of the <a href="{copy}">{copy_label}</a>)',
+        "original": 'the original source',
+        "paper": 'the papers',
+        "origin": 'Original source: {who}, {year} ({link}). {note}',
+        "see": 'The origin and history of the term are looked at in <a href="{href}">{label}</a>{in_japanese}.',
+        "terms": 'Names and divisions used by {src}',
+        "conditions": 'Suitable settings and conditions, as written by {src}',
+        "benefits": 'Benefits, as written by {src}',
+        "limits": 'Limitations, as written by {src}',
+        "uses": 'Cases of use and spread, as written by {src}',
+        "later": 'Later papers',
+        "empty": '🚧 Under construction',
+        "group": 'Grouping on this page: {group} · {kind}',
+        "src": 'Sources',
+        "src_lead": 'Sources: ',
+        "src_sep": ' / ',
+        "index": 'Jump by the name of a method',
+        "line": '- **<a href="{page}#md-{id}" data-peek-remote>{name}</a>**: {gist}',
+    },
+}
+W = WORDS["ja"]  # expand() が、印の言葉に合わせて替える
 
 
 def _e(s):
@@ -36,12 +88,12 @@ def _idattr(m, x):
 def _title(m):
     """一行だけの小窓の題：手法の名と、原典の書き手と年（原典の無い件は、行の頁の括弧に書き手がある）"""
     o = m["origin"]
-    return f'{m["name"]}（{o["who"]}、{m["year"]} 年）' if o.get("ref") else m["name"]
+    return W["title"].format(name=m["name"], who=o["who"], year=m["year"]) if o.get("ref") else m["name"]
 
 
 def _pt(m, x):
     p = x.get("p", "")
-    return f'<li{_idattr(m, x)}>{_e(x["t"])}' + (f'<span class="mc-page">（{_e(p)}）</span>' if p else "") + "</li>"
+    return f'<li{_idattr(m, x)}>{_e(x["t"])}' + (f'<span class="mc-page">{W["page"].format(p=_e(p))}</span>' if p else "") + "</li>"
 
 
 def _list(m, title, items):
@@ -56,8 +108,8 @@ def _ref_link(r):
 
 
 def _ref_full(r):
-    return (f'{_ref_link(r)}「{_e(r["title"])}」<i>{_e(r["venue"])}</i>'
-            f'（<a href="{_e(r["copy"])}">{_e(r["copy_label"])}</a>の本文で確認）')
+    return W["ref"].format(link=_ref_link(r), title=_e(r["title"]), venue=_e(r["venue"]),
+                           copy=_e(r["copy"]), copy_label=_e(r["copy_label"]))
 
 
 def entry(m, data):
@@ -72,7 +124,7 @@ def entry(m, data):
     for s in m["studies"]:
         if s["ref"] not in used:
             used.append(s["ref"])
-    src = "論文" if not has_origin else "原典"
+    src = W["original" if has_origin else "paper"]
     out = [
         f'<article class="mc-entry" id="md-{m["id"]}" data-peek-title="{_e(m["name"])}"'
         f' data-year="{m["year"]}" data-group="{m["group"]}" data-kind="{m["kind"]}">',
@@ -82,36 +134,37 @@ def entry(m, data):
     if has_origin:
         r = refs[o["ref"]]
         year = r["cite"].rsplit("(", 1)[-1].rstrip(")")
-        out.append(f'<p class="mc-origin">原典：{_e(o["who"])}、{_e(year)} 年（{_ref_link(r)}）。{_e(o.get("note", ""))}</p>')
+        out.append('<p class="mc-origin">' + W["origin"].format(who=_e(o["who"]), year=_e(year), link=_ref_link(r), note=_e(o.get("note", ""))) + "</p>")
     else:
         out.append(f'<p class="mc-origin">{_e(o["note"])}</p>')
     # 語の由来と歴史を書いた概念ページがあれば、注の後に一行で呼ぶ（see: {"href", "label"}・2026-12-18）
     if m.get("see"):
-        out.append(f'<p class="mc-origin">語の由来と歴史は、<a href="{_e(m["see"]["href"])}">{_e(m["see"]["label"])}</a>で見ています。</p>')
+        out.append('<p class="mc-origin">' + W["see"].format(
+            href=_e(m["see"]["href"]), label=_e(m["see"]["label"]), in_japanese=" (in Japanese)" if m["see"].get("ja") else "") + "</p>")
     if m.get("terms"):
-        out.append(f'<p class="mc-h">{src}の呼び名と分け方</p>\n<p class="mc-terms" id="md-{m["id"]}-terms"'
+        out.append(f'<p class="mc-h">{W["terms"].format(src=src)}</p>\n<p class="mc-terms" id="md-{m["id"]}-terms"'
                    f' data-peek-title="{_e(_title(m))}">{_e(m["terms"])}</p>')
-    out.append(_list(m, f"{src}が書く、合う場と条件", m["conditions"]))
-    out.append(_list(m, f"{src}が書く利点", m["benefits"]))
-    out.append(_list(m, f"{src}が書く限界", m["limits"]))
+    out.append(_list(m, W["conditions"].format(src=src), m["conditions"]))
+    out.append(_list(m, W["benefits"].format(src=src), m["benefits"]))
+    out.append(_list(m, W["limits"].format(src=src), m["limits"]))
     # 使われた事例・普及の記録・使っている割合は、条件と分けて置く（2026-12-06・外のレビュー）
-    out.append(_list(m, f"{src}が書く、使われた事例と広がり", m.get("uses", [])))
+    out.append(_list(m, W["uses"].format(src=src), m.get("uses", [])))
     studies = [s for s in m["studies"] if not (has_origin and s["ref"] == o["ref"])]
-    out.append('<p class="mc-h">その後の論文</p>')
+    out.append(f'<p class="mc-h">{W["later"]}</p>')
     if studies:
         out.append('<ul class="mc-list mc-studies">')
         for s in studies:
             pts = "".join((f'<br><span{_idattr(m, x)}>' if x.get("k") else "<br>") + _e(x["t"])
-                          + (f'<span class="mc-page">（{_e(x["p"])}）</span>' if x.get("p") else "")
+                          + (f'<span class="mc-page">{W["page"].format(p=_e(x["p"]))}</span>' if x.get("p") else "")
                           + ("</span>" if x.get("k") else "")
                           for x in s["points"])
             out.append(f'<li><span class="mc-role">{_e(s["role"])}</span>{_ref_link(refs[s["ref"]])}{pts}</li>')
         out.append("</ul>")
     else:
-        out.append('<p class="mc-empty">🚧 工事中</p>')
-    out.append(f'<p class="mc-group">このページの括り：{_e(grp)}・{_e(kind)}</p>')
-    out.append('<details class="mc-src"><summary>出典</summary>\n<p>出典：'
-               + "／".join(_ref_full(refs[k]) for k in used) + "</p>\n</details>")
+        out.append(f'<p class="mc-empty">{W["empty"]}</p>')
+    out.append('<p class="mc-group">' + W["group"].format(group=_e(grp), kind=_e(kind)) + "</p>")
+    out.append(f'<details class="mc-src"><summary>{W["src"]}</summary>\n<p>{W["src_lead"]}'
+               + W["src_sep"].join(_ref_full(refs[k]) for k in used) + "</p>\n</details>")
     out.append("</article>")
     return "\n".join(x for x in out if x)
 
@@ -122,7 +175,7 @@ def page_md(data):
 
 def index_md(data):
     """手法の名で一件へ直に飛ぶ一覧。JS が無くても飛べる。括りの順に並べる"""
-    out = ['<nav class="mc-index" id="mc-index" aria-label="手法の名で飛ぶ">', '<p class="mc-tools__label">手法の名で飛ぶ</p>', "<ul>"]
+    out = [f'<nav class="mc-index" id="mc-index" aria-label="{W["index"]}">', f'<p class="mc-tools__label">{W["index"]}</p>', "<ul>"]
     for g, label in data["page_groups"].items():
         ms = [m for m in data["methods"] if m["group"] == g]
         if not ms:
@@ -133,7 +186,7 @@ def index_md(data):
     return "\n".join(out)
 
 
-def lines_md(data, ids):
+def lines_md(data, ids, page="method-conditions.html"):
     """ほかの読み物に差し込む、括りごとの「名前（小窓）：一行」の並び（MD）。括りの順は page_groups の順"""
     by = {m["id"]: m for m in data["methods"]}
     missing = [i for i in ids if i not in by]
@@ -145,17 +198,26 @@ def lines_md(data, ids):
         if not ms:
             continue
         out.append(f"### {label}\n")
-        out += [f'- **<a href="method-conditions.html#md-{m["id"]}" data-peek-remote>{_e(m["name"])}</a>**：{_e(m["gist"])}'
-                for m in ms]
+        out += [W["line"].format(page=page, id=m["id"], name=_e(m["name"]), gist=_e(m["gist"])) for m in ms]
         out.append("")
     return "\n".join(out).rstrip() + "\n"
 
 
 def expand(md):
     """印を置き換える。戻り値は (md, 日付を取るファイルの並び)。"""
-    if MARK not in md and INDEX not in md and not LINES_RE.search(md):
-        return md, []
-    data = json.loads(DATA.read_text(encoding="utf-8"))
-    md = LINES_RE.sub(lambda mo: lines_md(data, mo.group(1).split(",")), md)
-    md = md.replace(INDEX, index_md(data))
-    return md.replace(MARK, page_md(data)), [DATA]
+    global W
+    files = []
+    for lang, suf, path in (("ja", "", DATA), ("en", "-EN", DATA_EN)):
+        mark, index, lines = (x.format(suf) for x in (MARK, INDEX, LINES))
+        if mark not in md and index not in md and not re.search(lines, md):
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if lang == "en" and data["_ja_sha256"] != hashlib.sha256(DATA.read_bytes()).hexdigest():
+            print(f"知らせ：{DATA.name} が {path.name} を訳した時から変わっている。英語を直し、_ja_sha256 を合わせる")
+        W = WORDS[lang]
+        page = "method-conditions-en.html" if lang == "en" else "method-conditions.html"
+        md = re.sub(lines, lambda mo: lines_md(data, mo.group(1).split(","), page), md)
+        md = md.replace(index, index_md(data)).replace(mark, page_md(data))
+        files.append(path)
+    W = WORDS["ja"]
+    return md, files

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 design-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>デザインとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/design.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/design.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/design-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="デザインとは何かを、辞書・語の来歴・デザインの研究でたどる。辞書に見える意匠と計画の二つの面（デジタル大辞泉・日本国語大辞典。二つの意味として挙げるのは世界大百科事典）、ラテン語の designare と、心に抱いた考えの表れとしてのヴァザーリの disegno、産業社会の中でデザインの語が要った文脈と、語の下の無数の領域（世界大百科事典）、ブキャナン 1992 の四つの領域と、まだ無いものを構想し計画する働き、デザイン思考の二つの語り（ヨハンソン＝シェルドベリほか 2013 の、デザイナーらしい考え方の五つの流れと経営の語りの三つの出どころ）。五つの流れは同論文の分類に沿って紹介し、一部をサイモン（1973・1996）・全米科学アカデミーの報告（1986）・ショーン（1992・1996）・クロス（1982）・ドルスト（2010）の原典で補う。デザインを、意匠と計画の両方を含めて、まだ無いものを発想し、姿と道筋を構想し、先々まで多くの面から配慮して決めていく働きと一旦置き、このサイトが扱うのはプロジェクトのデザインで、意匠は扱わないことを示す。発達の段階ごとの語の受け取られ方の推測も、原典の記述と一対で置く。">
     <meta property="og:title" content="デザインとは">
@@ -52,13 +55,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/design.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「デザイン」のクラスの箱。性質の名は、向かう先・見た目の形・二つの意味">
+    <meta property="og:image:alt" content="「デザイン」のクラスの箱。性質の名は、向かう先・要件定義・見た目の形・二つの意味。働きの名は、デザインする">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/design.png">
     <meta name="twitter:title" content="デザインとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-29">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +82,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "デザイン", "url": "https://uminomae.github.io/project-design-theory/reader/design.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-29",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "デザイン"}, {"@type": "Thing", "name": "構想"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="design.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="design-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -104,14 +111,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/design/READER-design.md">ver. 1.019</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/design/READER-design.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページで、英語の design に至る語の道筋と、日本の設計学の論は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>デザインとは <span class="reader-version" data-reader-version="1.059" title="版。直すたびに 0.001 上がります">ver. 1.059</span></h1>
+                <h1>デザインとは <span class="reader-version" data-reader-version="1.060" title="版。直すたびに 0.001 上がります">ver. 1.060</span></h1>
                 <p class="reader-subtitle">意匠と計画の、二つの意味から</p>
             </header>
             <article class="reader-article prose-block">
@@ -122,7 +129,7 @@
 <p>骨格：一旦の定義を先に置き、言われ方と語の来歴、デザインの研究とデザイン思考を見て、このサイトがデザインのどこを扱うかへと進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/design.png" width="1200" height="630" alt="「デザイン」のクラスの箱。性質の名は、向かう先・見た目の形・二つの意味" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/design.png" width="1200" height="630" alt="「デザイン」のクラスの箱。性質の名は、向かう先・要件定義・見た目の形・二つの意味。働きの名は、デザインする" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>デザインという語は、見た目の形のことなのでしょうか。</p>
@@ -131,15 +138,19 @@
 見た目の形だけではありません。辞書には、デザインの意味として、意匠と計画の両方が見えます。世界大百科事典は、この二つを design の意味として挙げています。語の来歴をたどると、ラテン語の designare（印を付けて区切る・指し示す）と、心に抱いた考えが目に見える形に表れたものとしてのイタリア語の disegno に行き着きます。デザインの研究も、デザインを、まだ無いものを構想し、計画する働きとして論じてきました。このページは、デザインを、意匠と計画の両方を含めて、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、またその案、と一旦置きます。このサイトが扱うのは、このうちプロジェクトのデザインで、意匠は扱いません。
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">要件定義 → 要件定義</span></p>
+
+<!-- 使っていないメソッド：デザインの方法をデザインする（デザインの方法）。デザインする() に、デザインの方法を渡す、入れ子の形。メタデザインのメソッド「メタデザインのフローをやる()」と同じ機能なので、今は使用していない。印にはしない（2026-12-30） -->
+
 <details id="fig-design-definition-props" data-peek hidden><summary>デザインのクラス図のプロパティ</summary>
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「デザイン」</li>
-<li>性質（属性）：「向かう先」「見た目の形」「二つの意味」</li>
+<li>性質（属性）：「向かう先」「要件定義」「見た目の形」「二つの意味」</li>
 <li>メソッド：「デザインする」</li>
-<li>つながり（関連）：「計画」「構想」「プロジェクトデザイン」</li>
+<li>つながり（関連）：「要件定義」「計画」「構想」「プロジェクトデザイン」</li>
 <li>区別するもの：「デザイン思考」</li>
 <li>制約：「デザインを、見た目の形だけと読まない」「デザインを、段取りのパッケージだけと読まない」</li>
 <li>下位の組（言い方）：「辞書」「語の来歴」「デザインの研究」「このサイトの一旦の定義」</li>
@@ -152,9 +163,9 @@
 <p class="fig-title"><b>デザインのクラス図</b> <a class="info-i" href="#fig-design-definition-props" aria-label="デザインのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-design-definition" data-zoom data-zoom-title="デザインのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 693" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「デザイン」のクラスがあります。性質は、「向かう先」（まだ無いもの）、「見た目の形」（決めていく働きが、表に現れた一面）、「二つの意味」（意匠と計画が、一つの語に入る）です。メソッドは、「デザインする」（まだ無いものを発想し、姿と道筋を構想し、先々まで多くの面から配慮して決めていく）です。下位の組「言い方」に、「辞書」「語の来歴」「デザインの研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「計画」（厄介な問題を受ける）、「構想」（構想の働きと重なる）、「Love駆動開発」（起きうることまで構想する）、「プロジェクトデザイン」（進め方そのものに及ぶ）へ伸びます。区別の線が、「デザイン思考」（文脈で別のものを指す）へ伸びます。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「デザインを、見た目の形だけと読まない」「デザインを、段取りのパッケージだけと読まない」。">
-<rect width="1440" height="693" fill="#ffffff"/>
-<rect x="603.4" y="110" width="473.2" height="315" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 785" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「デザイン」のクラスがあります。性質は、「向かう先」（まだ無いもの）、「要件定義」（作るものの中身と範囲を決める）、「見た目の形」（決めていく働きが、表に現れた一面）、「二つの意味」（意匠と計画が、一つの語に入る）です。メソッドは、「デザインする」（まだ無いものを発想し、姿と道筋を構想し、先々まで多くの面から配慮して決めていく）です。下位の組「言い方」に、「辞書」「語の来歴」「デザインの研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「要件定義」（作るものの中身と範囲を決める）、「計画」（厄介な問題を受ける）、「構想」（構想の働きと重なる）、「Love駆動開発」（起きうることまで構想する）、「プロジェクトデザイン」（進め方そのものに及ぶ）へ伸びます。区別の線が、「デザイン思考」（文脈で別のものを指す）へ伸びます。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「デザインを、見た目の形だけと読まない」「デザインを、段取りのパッケージだけと読まない」。未完成の印が、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="785" fill="#ffffff"/>
+<rect x="603.4" y="110" width="473.2" height="407" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">デザイン</text>
 <rect x="603.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="678.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -162,80 +173,93 @@
 <polyline points="678.4,70 678.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M670.4,94.0 L678.4,110 L686.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="688.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="603.4" y1="178" x2="1076.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="604.9" y="481" width="470.2" height="34.5" fill="#fff1c2"/>
+<text x="621.4" y="505" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「向かう先」の章へ"><title>性質「向かう先」の章へ</title>
 <rect class="uml-link__hit" x="609.4" y="185" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="621.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">向かう先 = まだ無いもの</text>
 </a>
-<a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「見た目の形」の章へ"><title>性質「見た目の形」の章へ</title>
+<a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「要件定義」の章へ"><title>性質「要件定義」の章へ</title>
 <rect class="uml-link__hit" x="609.4" y="241" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="621.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">見た目の形 = 決めていく働きが、表に現れた一面</text>
+<text class="uml-link__name" x="621.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">要件定義 = 作るものの中身と範囲を決める</text>
+</a>
+<a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="性質「見た目の形」の章へ"><title>性質「見た目の形」の章へ</title>
+<rect class="uml-link__hit" x="609.4" y="297" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="621.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">見た目の形 = 決めていく働きが、表に現れた一面</text>
 </a>
 <a class="uml-link" href="#デザインはこれまでどう言われてきたか" aria-label="性質「二つの意味」の章へ"><title>性質「二つの意味」の章へ</title>
-<rect class="uml-link__hit" x="609.4" y="297" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="621.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">二つの意味 = 意匠と計画が、一つの語に入る</text>
+<rect class="uml-link__hit" x="609.4" y="353" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="621.4" y="387" font-size="19" text-anchor="start" fill="#0f172a">二つの意味 = 意匠と計画が、一つの語に入る</text>
 </a>
-<line x1="603.4" y1="356" x2="1076.6" y2="356" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="603.4" y1="412" x2="1076.6" y2="412" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="メソッド「デザインする」の章へ"><title>メソッド「デザインする」の章へ</title>
-<rect class="uml-link__hit" x="609.4" y="363" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="621.4" y="397" font-size="19" text-anchor="start" fill="#0f172a">デザインする()</text>
+<rect class="uml-link__hit" x="609.4" y="419" width="461.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="621.4" y="453" font-size="19" text-anchor="start" fill="#0f172a">デザインする()</text>
 </a>
-<a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
+<a class="uml-link" href="requirements-definition.html" aria-label="要件定義のページへ"><title>要件定義のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">要件定義</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">厄介な問題を受ける</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">作るものの中身と範囲を決める</text>
 <polyline points="230,66.0 476,66.0 603.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="kousou.html" aria-label="構想のページへ"><title>構想のページへ</title>
+<a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">構想</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">構想の働きと重なる</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">厄介な問題を受ける</text>
 <polyline points="230,150.0 476,150.0 603.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="what-is-project-design.html" aria-label="プロジェクトデザインのページへ"><title>プロジェクトデザインのページへ</title>
+<a class="uml-link" href="kousou.html" aria-label="構想のページへ"><title>構想のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン</text>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">構想</text>
 <path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">進め方そのものに及ぶ</text>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">構想の働きと重なる</text>
 <polyline points="230,234.0 476,234.0 603.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="what-is-project-design.html" aria-label="プロジェクトデザインのページへ"><title>プロジェクトデザインのページへ</title>
 <rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン思考</text>
-<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 文脈で別のものを指す</text>
-<polyline points="603.4,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="325.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">進め方そのものに及ぶ</text>
+<polyline points="230,318.0 476,318.0 603.4,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">デザイン思考</text>
+<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 文脈で別のものを指す</text>
+<polyline points="603.4,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
 <polyline points="1076.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<polyline points="840,461 840.0,441.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,425 L848.0,441.0 L832.0,441.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="453" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="435.0" y1="461" x2="1245.0" y2="461" stroke="#6d28d9" stroke-width="2"/>
-<line x1="435.0" y1="461" x2="435.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,553 840.0,533.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,517 L848.0,533.0 L832.0,533.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="545" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="435.0" y1="553" x2="1245.0" y2="553" stroke="#6d28d9" stroke-width="2"/>
+<line x1="435.0" y1="553" x2="435.0" y2="587" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="「辞書」の章へ"><title>「辞書」の章へ</title>
-<rect x="315.0" y="495" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="435.0" y="530" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<rect x="315.0" y="587" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="435.0" y="622" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
 </a>
-<line x1="705.0" y1="461" x2="705.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="553" x2="705.0" y2="587" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="「語の来歴」の章へ"><title>「語の来歴」の章へ</title>
-<rect x="585.0" y="495" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="530" font-size="17" text-anchor="middle" fill="#0f172a">語の来歴</text>
+<rect x="585.0" y="587" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="622" font-size="17" text-anchor="middle" fill="#0f172a">語の来歴</text>
 </a>
-<line x1="975.0" y1="461" x2="975.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="553" x2="975.0" y2="587" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインの研究はデザインをどう扱ってきたか" aria-label="「デザインの研究」の章へ"><title>「デザインの研究」の章へ</title>
-<rect x="855.0" y="495" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="530" font-size="17" text-anchor="middle" fill="#0f172a">デザインの研究</text>
+<rect x="855.0" y="587" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="622" font-size="17" text-anchor="middle" fill="#0f172a">デザインの研究</text>
 </a>
-<line x1="1245.0" y1="461" x2="1245.0" y2="495" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1245.0" y1="553" x2="1245.0" y2="587" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#デザインを一旦どう定義するか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="1125.0" y="495" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1245.0" y="530" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="1125.0" y="587" width="240" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="1245.0" y="622" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 585H1408L1420 597V673H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 585V597H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="619" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、見た目の形だけと読まない}</text>
-<text x="36" y="651" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、段取りのパッケージだけと読まない}</text>
-<polyline points="1076.6,405 1432,405 1432,629.0 1420,629.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 677H1408L1420 689V765H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 677V689H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="711" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、見た目の形だけと読まない}</text>
+<text x="36" y="743" font-size="17" text-anchor="start" fill="#0f172a">{デザインを、段取りのパッケージだけと読まない}</text>
+<polyline points="1076.6,497 1432,497 1432,721.0 1420,721.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>デザインを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -433,6 +457,8 @@
 <p>では、プロジェクトデザインと言うときのデザインは、どの面を指しているのでしょうか。ここまでは、デザイン一般の説明でした。ここからは、このサイトが扱う範囲です。</p>
 <p>このサイトは、プロジェクトデザインを、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み、と置いています（<a href="../index.html#overview">HOME のプロジェクトデザインとは</a>）。ここで扱うのは、標準的なプロジェクトのデザインで、前の章の後の三つの面、つまり発想し、構想し、先々まで多くの面に配慮して決めていく働きにあたります。色や形などの意匠は、デザインの意味に含まれますが、このサイトでは扱いません。デザインが関わる先は、できあがる物だけでなく、プロジェクトの進め方そのものにまで及びます。</p>
 <p>プロジェクトデザインが、学問のどの分野の上に立つかは、「<a href="what-is-project-design.html#ps-field">プロジェクトデザインとは</a>」にあります。</p>
+<p>デザインの方法のほうを対象にするデザインは、「<a href="metadesign.html">メタデザインとは</a>」で分けて扱います。</p>
+<p>決めていくことの連続として見ると、デザインは、判断力の別の言い方にもなります（「<a href="judgment.html#jd-definition">判断力とは</a>」）。</p>
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">プロジェクトデザイン.設計する() → デザイン</span></p>
 
 </div></details><details class="sec" id="やり方" open><summary><h2 class="sec-h2">やり方</h2></summary><div class="secbody">
@@ -481,7 +507,7 @@
 </tr>
 <tr>
 <td data-label="段階">多元</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dreamer">9 夢を見るだけの人と見られる</a>（p.61）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-idealist">13 困難を見落とす</a>（p.57）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-b">23 決まりきった仕事の暮らし</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-room">28 余地と時間があれば価値を持ち込む</a>（p.57）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-process">4 成果から過程と関係へ</a>（p.57）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-diff">7 違いそのものが関心の中心</a>（p.59）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dreamer">9 夢を見るだけの人と見られる</a>（p.61）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-idealist">13 困難を見落とす</a>（p.57）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-b">23 決まりきった仕事の暮らし</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 行き過ぎると、誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-room">28 余地と時間があれば価値を持ち込む</a>（p.57）</li></ul></td>
 <td data-label="「デザイン」の受け取られ方（推測）"><ul class="cell-list"><li>デザインは、解く問題より先に、何を「その」問題とするかを見定めることとして受け取られ、前向きな形では、遊び心のある探索として面白く感じられるのかもしれない</li><li>関心は成果から過程と関係へ移るので、みんなで意味を作っていく過程として受け取りやすく、個人主義の現れ方では、自由に試す余地と時間があれば、新しい見方を持ち込める</li><li>一方で、発見に夢中になって、先々の困難への配慮が抜けることもある</li><li>違いを一つの目標へまとめるより、違いそのものを大事にしたいので、全員の声を等しく扱う場では、誰も決めなくなることがある</li><li>自分を表し創ることを許さない決まりきった仕事への恐れもあり、達成を急ぐ場では、構想を語る人が実行しない夢想家と見られることもあるのかもしれない</li></ul></td>
 </tr>
 <tr>

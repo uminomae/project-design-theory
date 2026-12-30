@@ -8,7 +8,9 @@ const KEYS = ['A', 'B', 'C', 'D', 'E'];
 // 位置（最多の帯）を出す最小の回答数。これ未満は分布だけを示す
 // 移行期の判定は置かない。分布はグラデーションとして本人が読み取る（pjdhiro 2026-10-24）
 export const MIN_FOR_POSITION = 8;
-const CARE = '数字は優劣ではありません。どの帯も、次の見方へ移る途中の一つの場所です。';
+// 英語のページ（html の lang が en）では英語の字を出す（訳は Claude・2026-12-29）
+const EN = typeof document !== 'undefined' && /^en/i.test(document.documentElement.lang);
+const CARE = (EN ? 'The numbers do not mean better or worse. Every band is one place on the way to the next way of seeing.' : '数字は優劣ではありません。どの帯も、次の見方へ移る途中の一つの場所です。');
 
 // answers: 問ごとの帯 id（未回答は null）。bands: points（0〜4）の昇順
 export function score(answers, bands) {
@@ -52,7 +54,7 @@ function button(label, cls, onClick) {
 }
 
 function bandName(b) {
-    return `${b.label} ${b.name}（${b.phrase}）`;
+    return (EN ? `${b.label} ${b.name} (${b.phrase})` : `${b.label} ${b.name}（${b.phrase}）`);
 }
 
 function mount(root, data) {
@@ -73,8 +75,8 @@ function mount(root, data) {
 
     function renderStart() {
         ui.replaceChildren(
-            el('p', 'screener-lead', `全${questions.length}問、各問5つの選択肢から、ふだんの自分にいちばん近いものを1つ選びます。選択肢の並びは問ごとにランダムです。迷う問は飛ばせます。`),
-            button('Q1 から始める', 'screener-btn is-primary', () => { reset(); renderQuestion(); }),
+            el('p', 'screener-lead', (EN ? `There are ${questions.length} questions. For each, choose from five options the one closest to your usual self. The order of the options is random for each question. You can skip questions you are unsure about.` : `全${questions.length}問、各問5つの選択肢から、ふだんの自分にいちばん近いものを1つ選びます。選択肢の並びは問ごとにランダムです。迷う問は飛ばせます。`)),
+            button((EN ? 'Start with Q1' : 'Q1 から始める'), 'screener-btn is-primary', () => { reset(); renderQuestion(); }),
         );
         status.textContent = '';
     }
@@ -82,7 +84,7 @@ function mount(root, data) {
     function renderQuestion() {
         const q = questions[cur];
         const head = el('div', 'screener-progress');
-        head.append(el('span', null, `Q${cur + 1} / ${questions.length}`), el('span', null, `回答 ${answers.filter(Boolean).length}`));
+        head.append(el('span', null, `Q${cur + 1} / ${questions.length}`), el('span', null, (EN ? `Answered: ${answers.filter(Boolean).length}` : `回答 ${answers.filter(Boolean).length}`)));
         const bar = el('div', 'screener-bar');
         const fill = el('i');
         fill.style.width = `${cur / questions.length * 100}%`;
@@ -107,23 +109,23 @@ function mount(root, data) {
         const notes = perms[cur].map(oi => q.options[oi]).filter(o => o.note || o.example);
         if (notes.length) {
             const d = el('details', 'screener-notes');
-            d.append(el('summary', null, '選択肢の補足と例'));
+            d.append(el('summary', null, (EN ? 'Notes and examples for the options' : '選択肢の補足と例')));
             const dl = el('dl');
             perms[cur].forEach((oi, pos) => {
                 const o = q.options[oi];
                 if (!o.note && !o.example) return;
                 const dd = el('dd');
                 if (o.note) dd.append(el('span', null, o.note));
-                if (o.example) dd.append(el('span', 'screener-example', `例：${o.example}`));
+                if (o.example) dd.append(el('span', 'screener-example', (EN ? `Example: ${o.example}` : `例：${o.example}`)));
                 dl.append(el('dt', null, KEYS[pos]), dd);
             });
             d.append(dl);
             parts.push(d);
         }
         const nav = el('div', 'screener-nav');
-        const back = button('前の問に戻る', 'screener-btn', () => { cur -= 1; renderQuestion(); });
+        const back = button((EN ? 'Back to the previous question' : '前の問に戻る'), 'screener-btn', () => { cur -= 1; renderQuestion(); });
         back.disabled = cur === 0;
-        nav.append(back, button(cur === questions.length - 1 ? '飛ばして結果を見る' : 'この問を飛ばす', 'screener-btn', () => { answers[cur] = null; next(); }));
+        nav.append(back, button(cur === questions.length - 1 ? (EN ? 'Skip and see the result' : '飛ばして結果を見る') : (EN ? 'Skip this question' : 'この問を飛ばす'), 'screener-btn', () => { answers[cur] = null; next(); }));
         parts.push(nav);
         ui.replaceChildren(...parts);
         status.textContent = '';
@@ -146,17 +148,17 @@ function mount(root, data) {
 
     function exportText(r) {
         const lines = [];
-        lines.push(r.closeness == null ? '選んだ帯の平均点：回答なし' : `選んだ帯の平均点：${r.closeness}（0〜100・${r.answered}問に回答）`);
+        lines.push(r.closeness == null ? (EN ? 'Average score of the bands chosen: no answers' : '選んだ帯の平均点：回答なし') : (EN ? `Average score of the bands chosen: ${r.closeness} (0–100; questions answered: ${r.answered})` : `選んだ帯の平均点：${r.closeness}（0〜100・${r.answered}問に回答）`));
         lines.push(CARE);
-        if (r.top.length) lines.push(`いまの位置（参考）：${r.top.map(id => byId[id].label).join('・')}`);
-        lines.push(`帯ごとの回答数：${bands.map(b => `${b.label}=${r.counts[b.id]}`).join(' ')}`);
-        lines.push('回答：');
+        if (r.top.length) lines.push((EN ? `Current position (for reference): ${r.top.map(id => byId[id].label).join(', ')}` : `いまの位置（参考）：${r.top.map(id => byId[id].label).join('・')}`));
+        lines.push((EN ? `Number of answers per band: ${bands.map(b => `${b.label}=${r.counts[b.id]}`).join('; ')}` : `帯ごとの回答数：${bands.map(b => `${b.label}=${r.counts[b.id]}`).join(' ')}`));
+        lines.push((EN ? 'Answers:' : '回答：'));
         questions.forEach((q, i) => {
             const a = answers[i];
             const o = a && q.options.find(x => x.band === a);
-            lines.push(`Q${i + 1} ${q.text} → ${o ? `${o.text}（${byId[a].label}）` : '（飛ばした）'}`);
+            lines.push(`Q${i + 1} ${q.text} → ${o ? (EN ? `${o.text} (${byId[a].label})` : `${o.text}（${byId[a].label}）`) : (EN ? '(skipped)' : '（飛ばした）')}`);
         });
-        lines.push(`出典：${location.href.split(/[?#]/)[0]}`);
+        lines.push((EN ? `Source: ${location.href.split(/[?#]/)[0]}` : `出典：${location.href.split(/[?#]/)[0]}`));
         return lines.join('\n');
     }
 
@@ -164,11 +166,11 @@ function mount(root, data) {
         const r = score(answers, bands);
         const parts = [];
 
-        const label = el('p', 'screener-label', '選んだ帯の平均点');
+        const label = el('p', 'screener-label', (EN ? 'Average score of the bands chosen' : '選んだ帯の平均点'));
         label.tabIndex = -1;
         parts.push(label);
         const big = el('p', 'screener-closeness', r.closeness == null ? '—' : String(r.closeness));
-        big.append(el('small', null, r.closeness == null ? '回答がありません' : ` / 100（${r.answered}問に回答）`));
+        big.append(el('small', null, r.closeness == null ? (EN ? 'There are no answers' : '回答がありません') : (EN ? ` / 100 (questions answered: ${r.answered})` : ` / 100（${r.answered}問に回答）`)));
         parts.push(big);
         const meter = el('div', 'screener-meter');
         const mi = el('i');
@@ -176,12 +178,12 @@ function mount(root, data) {
         meter.append(mi);
         parts.push(meter);
         parts.push(el('p', 'screener-small', CARE));
-        parts.push(el('p', 'screener-small', '選んだ選択肢の帯を 〜3.5=0、4.0〜4.5=1、5.0〜5.5=2、6.0=3、6.5=4 として平均し、100 点に換算したものです。飛ばした問は数えません。'));
+        parts.push(el('p', 'screener-small', (EN ? 'The bands of the options you chose are averaged as up to 3.5 = 0, 4.0–4.5 = 1, 5.0–5.5 = 2, 6.0 = 3 and 6.5 = 4, and converted to a scale of 100. Skipped questions are not counted.' : '選んだ選択肢の帯を 〜3.5=0、4.0〜4.5=1、5.0〜5.5=2、6.0=3、6.5=4 として平均し、100 点に換算したものです。飛ばした問は数えません。')));
 
-        parts.push(el('p', 'screener-label', 'いまの位置（参考）'));
+        parts.push(el('p', 'screener-label', (EN ? 'Current position (for reference)' : 'いまの位置（参考）')));
         let pos;
-        if (r.answered < MIN_FOR_POSITION) pos = `回答が ${MIN_FOR_POSITION} 問に満たないため、位置は出していません。平均点と下の分布を見てください。`;
-        else pos = r.top.map(id => bandName(byId[id])).join('／');
+        if (r.answered < MIN_FOR_POSITION) pos = (EN ? `No position is shown, because there are fewer than ${MIN_FOR_POSITION} answers. Look at the average score and the distribution below.` : `回答が ${MIN_FOR_POSITION} 問に満たないため、位置は出していません。平均点と下の分布を見てください。`);
+        else pos = r.top.map(id => bandName(byId[id])).join(EN ? ' / ' : '／');
         parts.push(el('p', 'screener-position', pos));
         const dist = el('table', 'screener-dist');
         const max = Math.max(1, ...Object.values(r.counts));
@@ -193,23 +195,23 @@ function mount(root, data) {
             m.append(i);
             const td = el('td');
             td.append(m);
-            tr.append(el('th', null, b.label), td, el('td', 'screener-num', `${r.counts[b.id]}問`));
+            tr.append(el('th', null, b.label), td, el('td', 'screener-num', (EN ? `${r.counts[b.id]}` : `${r.counts[b.id]}問`)));
             dist.append(tr);
         });
         parts.push(dist);
-        parts.push(el('p', 'screener-small', 'いちばん多い帯を位置としていますが、帯の境目ははっきり分かれるものではありません。どの帯にどれだけ広がっているかを、グラデーションとして読み取ってください。'));
+        parts.push(el('p', 'screener-small', (EN ? 'The band with the most answers is taken as the position, but there are no clear borders between the bands. Read how your answers are spread over the bands as a gradation.' : 'いちばん多い帯を位置としていますが、帯の境目ははっきり分かれるものではありません。どの帯にどれだけ広がっているかを、グラデーションとして読み取ってください。')));
 
-        parts.push(el('p', 'screener-label', 'あなたの回答と対応する帯'));
+        parts.push(el('p', 'screener-label', (EN ? 'Your answers and their bands' : 'あなたの回答と対応する帯')));
         const list = el('div', 'screener-answers');
         questions.forEach((q, i) => {
             const a = answers[i];
             const d = el('details');
             const sm = el('summary');
             const o = a && q.options.find(x => x.band === a);
-            sm.append(el('span', 'screener-qn', `Q${i + 1}`), el('span', null, o ? o.text : '（飛ばした）'), el('span', 'screener-chip', a ? byId[a].label : '—'));
+            sm.append(el('span', 'screener-qn', `Q${i + 1}`), el('span', null, o ? o.text : (EN ? '(skipped)' : '（飛ばした）')), el('span', 'screener-chip', a ? byId[a].label : '—'));
             const ul = el('ul');
             q.options.forEach(x => {
-                const li = el('li', x.band === a ? 'is-mine' : null, `${byId[x.band].label}：${x.text}`);
+                const li = el('li', x.band === a ? 'is-mine' : null, (EN ? `${byId[x.band].label}: ${x.text}` : `${byId[x.band].label}：${x.text}`));
                 ul.append(li);
             });
             d.append(sm, ul);
@@ -217,27 +219,27 @@ function mount(root, data) {
         });
         parts.push(list);
 
-        parts.push(el('p', 'screener-label', '結果を書き出す'));
+        parts.push(el('p', 'screener-label', (EN ? 'Export the result' : '結果を書き出す')));
         const out = el('pre', 'screener-out', exportText(r));
         const note = el('span', 'screener-small');
         note.setAttribute('aria-live', 'polite');
-        const copy = button('コピー', 'screener-btn is-primary', () => {
+        const copy = button((EN ? 'Copy' : 'コピー'), 'screener-btn is-primary', () => {
             navigator.clipboard?.writeText(out.textContent).then(
-                () => { note.textContent = 'コピーしました'; },
-                () => { note.textContent = '選択してコピーしてください'; },
+                () => { note.textContent = (EN ? 'Copied' : 'コピーしました'); },
+                () => { note.textContent = (EN ? 'Please select the text and copy it' : '選択してコピーしてください'); },
             );
         });
         const row = el('div', 'screener-nav');
         row.append(copy, note);
         parts.push(out, row);
-        parts.push(el('p', 'screener-small', '書き出したテキストを好きな AI に貼ると、結果について話せます。'));
+        parts.push(el('p', 'screener-small', (EN ? 'If you paste the exported text into an AI of your choice, you can talk about the result.' : '書き出したテキストを好きな AI に貼ると、結果について話せます。')));
 
         const again = el('div', 'screener-nav');
-        again.append(button('最初からやり直す', 'screener-btn', () => renderStart()));
+        again.append(button((EN ? 'Start over' : '最初からやり直す'), 'screener-btn', () => renderStart()));
         parts.push(again);
 
         ui.replaceChildren(...parts);
-        status.textContent = `結果：選んだ帯の平均点 ${r.closeness ?? '—'}。いまの位置（参考）：${pos}`;
+        status.textContent = (EN ? `Result: average score of the bands chosen, ${r.closeness ?? '—'}. Current position (for reference): ${pos}` : `結果：選んだ帯の平均点 ${r.closeness ?? '—'}。いまの位置（参考）：${pos}`);
         root.scrollIntoView({ block: 'start' });
         label.focus({ preventScroll: true });
     }
@@ -280,7 +282,7 @@ if (typeof document !== 'undefined') document.querySelectorAll('[data-copy]').fo
     btn.addEventListener('click', async () => {
         try {
             await navigator.clipboard.writeText(target.textContent);
-            btn.textContent = 'コピーしました';
+            btn.textContent = (EN ? 'Copied' : 'コピーしました');
         } catch {
             // クリップボードが使えない環境では、全文を選択して手でコピーできるようにする
             const range = document.createRange();
@@ -288,7 +290,7 @@ if (typeof document !== 'undefined') document.querySelectorAll('[data-copy]').fo
             const sel = window.getSelection();
             sel.removeAllRanges();
             sel.addRange(range);
-            btn.textContent = '全文を選択しました（コピーしてください）';
+            btn.textContent = (EN ? 'The full text is selected (please copy it)' : '全文を選択しました（コピーしてください）');
         }
         setTimeout(() => { btn.textContent = label; }, 2500);
     });

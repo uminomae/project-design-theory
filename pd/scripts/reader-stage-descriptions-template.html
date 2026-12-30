@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-20 に noindex を外し、読者に出した（pjdhiro の判定）
+  - 英語版 stage-descriptions-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdCatalog：クック＝グロイター（2013）の段階ごとの記述を、段階・面ごとに番号と見出しを付けて並べた一覧。言葉の表の根拠が番号で指す">
     <title>クック＝グロイターの段階の記述 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="成人の発達の研究者クック＝グロイター（2013）が自我の発達の段階ごとに書いた記述について、Claude の文の短い要約と、記述のある頁の案内を、段階ごと（衝動からユニティブまで）・面ごと（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）に、番号と見出しを付けて並べた一覧。心の状態の言葉の表の根拠が、この番号で記述を指す。">
     <meta property="og:title" content="クック＝グロイターの段階の記述">
@@ -85,6 +88,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="stage-descriptions.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="stage-descriptions-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

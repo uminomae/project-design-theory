@@ -17,19 +17,23 @@
 <p class="fig-title"><b>C4 モデルのクラス図</b> <a class="info-i" href="#fig-c4-model-definition-props" aria-label="C4 モデルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-c4-model-definition" data-zoom data-zoom-title="C4 モデルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 633" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「C4 モデル」のクラスがあります。「設計の図の描き方」の実例として描きます。性質は、「段の分け方」（system・container・component・code）、「記号」（決まった記号を求めない）、「狙い」（設計の図の成熟の度合いを上げる）、「補う図」（landscape・dynamic・deployment）、「勧めること」（題と凡例・要素の型・技術を書く）です。メソッドは、「図を描く」（段ごとに図を描く）です。つながりの線が、「このサイトを、C4 モデルにつなぐ」（LLM に入れる repo を描く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。">
-<rect width="1440" height="633" fill="#ffffff"/>
-<rect x="567.3" y="110" width="545.4" height="427" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 705" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「C4 モデル」のクラスがあります。「設計の図の描き方」の実例として描きます。性質は、「段の分け方」（system・container・component・code）、「記号」（決まった記号を求めない）、「狙い」（設計の図の成熟の度合いを上げる）、「補う図」（landscape・dynamic・deployment）、「勧めること」（題と凡例・要素の型・技術を書く）です。メソッドは、「図を描く」（段ごとに図を描く）です。つながりの線が、「このサイトを、C4 モデルにつなぐ」（LLM に入れる repo を描く）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="705" fill="#ffffff"/>
+<rect x="567.3" y="110" width="545.4" height="499" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">C4 モデル : 設計の図の描き方</text>
 <line x1="654" y1="162" x2="1026" y2="162" stroke="#0f172a" stroke-width="2"/>
 <text x="1112.7" y="100" font-size="15" text-anchor="end" fill="#2e3a6e">モデルの層：一つの物（実例）</text>
-<text x="852" y="561" font-size="15" text-anchor="start" fill="#334155">ソフトウェアの設計を図にする方法の一つ</text>
+<text x="852" y="633" font-size="15" text-anchor="start" fill="#334155">ソフトウェアの設計を図にする方法の一つ</text>
 <rect x="567.3" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="642.3" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
 <text x="642.3" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="642.3,70 642.3,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M634.3,94.0 L642.3,110 L650.3,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="652.3" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="567.3" y1="178" x2="1112.7" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="568.8" y="468" width="542.4" height="34.5" fill="#fff1c2"/>
+<text x="585.3" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<rect x="568.8" y="573" width="542.4" height="34.5" fill="#fff1c2"/>
+<text x="585.3" y="597" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#c4-モデルを一旦どう定義するか" aria-label="性質「段の分け方」の章へ"><title>性質「段の分け方」の章へ</title>
 <rect class="uml-link__hit" x="573.3" y="185" width="533.4" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="585.3" y="219" font-size="19" text-anchor="start" fill="#0f172a">段の分け方 = system・container・component・code</text>
@@ -50,10 +54,10 @@
 <rect class="uml-link__hit" x="573.3" y="409" width="533.4" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="585.3" y="443" font-size="19" text-anchor="start" fill="#0f172a">勧めること = 題と凡例・要素の型・技術を書く</text>
 </a>
-<line x1="567.3" y1="468" x2="1112.7" y2="468" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="567.3" y1="504" x2="1112.7" y2="504" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#c4-モデルを一旦どう定義するか" aria-label="メソッド「図を描く」の章へ"><title>メソッド「図を描く」の章へ</title>
-<rect class="uml-link__hit" x="573.3" y="475" width="533.4" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="585.3" y="509" font-size="19" text-anchor="start" fill="#0f172a">図を描く()</text>
+<rect class="uml-link__hit" x="573.3" y="511" width="533.4" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="585.3" y="545" font-size="19" text-anchor="start" fill="#0f172a">図を描く()</text>
 </a>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#334155">網の層：語と概念のつながり</text>
 <a class="uml-link" href="site-c4.html" aria-label="このサイトを、C4 モデルにつなぐのページへ"><title>このサイトを、C4 モデルにつなぐのページへ</title>

@@ -5,7 +5,6 @@
 - クラス：「解釈」
 - 性質（属性）：「渡すもの」
 - メソッド：「解釈する」
-- この概念を部分に持つもの（集約の全体）：「感情処理」（出力の段）
 - つながり（関連）：「記号情報処理」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -16,9 +15,9 @@
 <p class="fig-title"><b>解釈のクラス図</b> <a class="info-i" href="#fig-interpretation-definition-props" aria-label="解釈のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-interpretation-definition" data-zoom data-zoom-title="解釈のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 383" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「解釈」のクラスがあります。性質は、「渡すもの」（🚧 工事中）です。メソッドは、「解釈する」（感情処理の出力の一つとして渡す）です。つながりの線が、「記号情報処理」（記号の側にも解釈の段がある）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。">
-<rect width="1440" height="383" fill="#ffffff"/>
-<rect x="650.0" y="110" width="380" height="203" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 455" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「解釈」のクラスがあります。性質は、「渡すもの」（🚧 工事中）です。メソッドは、「解釈する」（感情処理の出力の一つとして渡す）です。つながりの線が、「記号情報処理」（記号の側にも解釈の段がある）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="455" fill="#ffffff"/>
+<rect x="650.0" y="110" width="380" height="275" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">解釈</text>
 <rect x="650.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="725.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -26,29 +25,26 @@
 <polyline points="725.0,70 725.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M717.0,94.0 L725.0,110 L733.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="735.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="650.0" y1="178" x2="1030.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="651.5" y="244" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="268" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="651.5" y="349" width="377" height="34.5" fill="#fff1c2"/>
+<text x="668.0" y="373" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#解釈を一旦どう定義するか" aria-label="性質「渡すもの」の章へ"><title>性質「渡すもの」の章へ</title>
 <rect class="uml-link__hit" x="656.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="668.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">渡すもの = 🚧 工事中</text>
 </a>
-<line x1="650.0" y1="244" x2="1030.0" y2="244" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="650.0" y1="280" x2="1030.0" y2="280" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#解釈を一旦どう定義するか" aria-label="メソッド「解釈する」の章へ"><title>メソッド「解釈する」の章へ</title>
-<rect class="uml-link__hit" x="656.0" y="251" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="668.0" y="285" font-size="19" text-anchor="start" fill="#0f172a">解釈する()</text>
+<rect class="uml-link__hit" x="656.0" y="287" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="668.0" y="321" font-size="19" text-anchor="start" fill="#0f172a">解釈する()</text>
 </a>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
-<rect x="20" y="98.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="131.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
-<path transform="translate(210 102.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="256" y="117.0" font-size="15" text-anchor="start" fill="#334155">出力の段として持つ</text>
-<polyline points="254,124.0 476,124.0 650.0,124.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M230,124.0 L242,116.0 L254,124.0 L242,132.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
 <a class="uml-link" href="symbolic-processing.html" aria-label="記号情報処理のページへ"><title>記号情報処理のページへ</title>
-<rect x="20" y="182.0" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="215.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
-<path transform="translate(210 186.0) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="201.0" font-size="15" text-anchor="start" fill="#334155">記号の側にも解釈の段がある</text>
-<polyline points="230,208.0 476,208.0 650.0,208.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">記号の側にも解釈の段がある</text>
+<polyline points="230,66.0 476,66.0 650.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

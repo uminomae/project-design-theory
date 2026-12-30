@@ -7,6 +7,7 @@
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - このサイトを、デザインパターンにつなぐ（2026-12-24。「ページの種類の目次」の子。四つの見方の一つ）
   - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
+  - 英語版 site-design-patterns-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -44,6 +45,8 @@
     <meta name="robots" content="noindex">
     <title>このサイトを、デザインパターンにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="デザインパターンとこのサイトの関わりを、書き手がコンテンツを整理する・書き手がプログラムを書く・読み手が論とやり方をパターンとして読む、の三つの視点に分け、23 のパターンをどこでどのように使っているかを示す。">
     <meta property="og:title" content="このサイトを、デザインパターンにつなぐ">
@@ -89,6 +92,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="site-design-patterns.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="site-design-patterns-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

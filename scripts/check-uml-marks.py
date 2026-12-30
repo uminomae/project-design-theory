@@ -54,9 +54,10 @@
    ページ（reader/uml-overview.html）の静的な一覧が、同じ JSON から作ったものか。引用が本文に無いときは、知らせるだけ。
 19. HOME の章「言葉から探す」の文（2026-12-27）：データ（pd/src/content/home-words.json）が今のページと合い、文の無い言葉と、
    ひらがなの読み（pd/src/content/word-readings.json）の無い言葉が無いか。
-20. メソッドの章（§8.5「メソッドの決め方」7・2026-12-28）：op の印のあるページに、章「やり方」か「Falling」（段の並びが
+20. メソッドの章（§8.5「メソッドの決め方」7・2026-12-28）：op の印のあるページに、章「やり方」か「Falling」か「働き」（段の並びが
    そのままやり方のページは「作り方の流れ」）があり、メソッドの名が全部出ているか。
 21. クラス・プロパティ・メソッドの一覧（2026-12-29）：pd/knowledge/research/uml-map/CLASSES.md が今の印と合い、手で直されていないか。
+22. 未完成のタグ（wip・§8.5・2026-12-29）：「名の無い線 N 本」と書いた数が、そのページの三つ目の欄の無い関連の数と合うか。タグの無いクラスに名の無い線があれば、止めずに知らせる。
 
 見るのは uml_pages.files() の原稿（pd/knowledge/ の下の READER-*.md は、まだ add していない新しいものも）。
 """
@@ -147,10 +148,10 @@ def main():
                 bad = True
         page = uml_pages.slug_of(p)
         if "<!--UML:operations " in md:
-            # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
+            # やり方のページ：印は operations の一行と、呼び出し元の印（caller）だけ。章と表から操作と線を読む
             if bad:
                 continue
-            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink )", md):
+            if re.search(r"<!--UML:(?!operations |on |flow |out |frame |system |nolink |caller )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
             others[page] = (rel, md)
@@ -187,10 +188,10 @@ def main():
         # メソッドの章（20）
         ops = re.findall(r"<!--UML:op ([^|>]*?) *\|", md)
         if ops:
-            sec = "\n".join(re.findall(r"^## (?:やり方|Falling|作り方の流れ)[^\n]*\n(.*?)(?=^## |\Z)", md, re.M | re.S))
+            sec = "\n".join(re.findall(r"^## (?:やり方|Falling|働き|作り方の流れ)[^\n]*\n(.*?)(?=^## |\Z)", md, re.M | re.S))
             sec = re.sub(r"<!--.*?-->", "", sec, flags=re.S)
             if not sec:
-                errs.append(f"{rel}：メソッドの印（op）があるのに、章「やり方」（なってしまうことは「Falling」）が無い（設計書 §8.5「メソッドの決め方」7）")
+                errs.append(f"{rel}：メソッドの印（op）があるのに、章「やり方」（なってしまうことは「Falling」、環境の側の現象は「働き」）が無い（設計書 §8.5「メソッドの決め方」7）")
             elif gone := [o for o in ops if o not in sec and page not in OPS_ELSEWHERE]:
                 errs.append(f"{rel}：章「やり方」に、メソッドの名が無い：{'・'.join(gone)}")
         # 中身の印（§8.5・2026-12-20）：class の一行だけでは、箱一つと «manifest» の矢の空の図になる。
@@ -341,6 +342,12 @@ def main():
     if linked:
         site = uml_refs.site()
         errs += [f"{rel}：関連（assoc）「{to}」の接続の印：{why}" for rel, me, to, ref in linked for why in [uml_refs.fault(site, me, to, ref)] if why]
+    # 未完成のタグ（wip・2026-12-29・§8.5）：書いた「名の無い線 N 本」が、今の印と合っているか
+    errs += [f"{rel}：{why}" for rel, md, bad in marked.values() if not bad for why in [uml_class_marks.wip_fault(uml_class_marks.parse(md))] if why]
+    # タグを外したあと（または新しいページ）に、名の無い線があるクラス。止めずに知らせる
+    notes += [f"§8.5：{rel}：プロパティの未完成のタグが無いのに、名の無い線が {n} 本ある（接続の印を置くか、<!--UML:wip プロパティ | 名の無い線 {n} 本--> を戻す）"
+              for rel, md, bad in marked.values() if not bad for c in [uml_class_marks.parse(md)]
+              for n in [len(c["assoc"]) - len(c["refs"])] if n and "プロパティ" not in dict(c["wip"])]
     # 部分の側から全体へ、関連などを重ねて置かない（部分の側の図の線は、全体の側の part の印から道具が引く）
     for _, (rel, md, bad) in marked.items():
         if not bad:

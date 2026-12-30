@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 emotional-processing-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：「これまでどう言われてきたか」〜「一旦どう定義するか」「発達の段階によって」の概念ページの順で、語を一つ説明する">
     <title>感情処理とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="感情処理とは、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち望まれる感情処理を分けて置きます。心理学の研究での使われ方（ラックマン・フォアとコザック・ベイカーたちなど）を照らし、感情調整や感情表出との違い、このサイトでの使い方を分けて説明します。">
@@ -57,7 +60,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/emotional-processing.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-04">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "感情処理", "url": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-04",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "感情処理"}, {"@type": "Thing", "name": "コミュニケーション"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="emotional-processing.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="emotional-processing-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -103,14 +110,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/0286e5c92b45669ea036ccef0af231c4dcba3b63/pd/knowledge/research/emotional-processing/READER-emotional-processing.md">ver. 1.070</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/emotional-processing/READER-emotional-processing.md">GitHub の原稿</a><br>
                 注記：創造の5段階と、段階の受け取られ方の章は工事中です。段ごとの語は別のページに分けていて、解釈と慈悲のページは、まだ一旦の定義がありません。
             </div>
             <header class="reader-hero">
-                <h1>感情処理とは <span class="reader-version" data-reader-version="1.090" title="版。直すたびに 0.001 上がります">ver. 1.090</span></h1>
+                <h1>感情処理とは <span class="reader-version" data-reader-version="1.091" title="版。直すたびに 0.001 上がります">ver. 1.091</span></h1>
                 <p class="reader-subtitle">感情が湧く入力から、出力までの、変換の流れ</p>
             </header>
             <article class="reader-article prose-block">
@@ -151,6 +158,12 @@
 <p>このサイトでは、pjdhiro の整理に沿って、人から移ってくる感情を受け取る所から、解釈と慈悲を渡す所までを指して使います（<a href="#ep-site-definition">このサイトでの使い方</a>）。</p>
 </div>
 
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">抱えるもの → 不安</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">受け容れて、抱える（包摂）() → 抱持</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">消化する() → 赦しと救い</span></p>
+
 <details id="fig-emotional-processing-definition-props" data-peek hidden><summary>感情処理のクラス図のプロパティ</summary>
 
 <ul>
@@ -158,10 +171,9 @@
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「感情処理」</li>
 <li>何の一種か（汎化）：「情報処理」</li>
-<li>性質（属性）：「入力」「処理しきれないもの」</li>
-<li>メソッド：「評価する」「体験する」「気づく」「名づける」「表す」</li>
-<li>部分（集約。部分は、それだけでも成り立つ）：「情動伝染」「メタ認知」「自他境界」「価値」「受容」「解釈」「慈悲」</li>
-<li>つながり（関連）：「止観」「心の現状分析手法」「Love駆動開発」「心理的安全性」</li>
+<li>性質（属性）：「入力」「処理しきれないもの」「受け取るもの」「抱えるもの」「感じ取るもの」</li>
+<li>メソッド：「評価する」「体験する」「気づく」「名づける」「表す」「湧く」「感情を処理する」</li>
+<li>つながり（関連）：「不安」「抱持」「赦しと救い」「止観」「情動伝染」「メタ認知」「自他境界」「価値」「受容」「解釈」「慈悲」「心の現状分析手法」「Love駆動開発」「心理的安全性」</li>
 <li>区別するもの：「感情調整」「感情表出」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
@@ -172,15 +184,15 @@
 <p class="fig-title"><b>感情処理のクラス図</b> <a class="info-i" href="#fig-emotional-processing-definition-props" aria-label="感情処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotional-processing-definition" data-zoom data-zoom-title="感情処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 870" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「入力」（出来事に触れる）、「処理しきれないもの」（考えや行動の乱れとして残る）です。メソッドは、「評価する」（出来事の意味を、すばやく、意識しないうちに見積もる）、「体験する」（感情を、一つのまとまりとして感じる）、「気づく」（感情に気づき、見分ける）、「名づける」（見分けた感情に名をつけ、もとの出来事と結びつける）、「表す」（感情を、ふさわしい形で外に出す）です。つながりの線が、「止観」（整えて気づく行動）、「心の現状分析手法」（処理の実装例）、「Love駆動開発」（感情処理の考えが流れ込む）、「心理的安全性」（思ったことを言えるか）へ伸びます。クラスの箱には「一旦の定義」、部分とつながりの箱を囲む枠には「このサイトでの使い方」の題が付きます。区別の線が、「感情調整」（目的のために、感情に働きかける）、「感情表出」（含むかどうかが、論によって違う）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。">
-<rect width="1440" height="870" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1095" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情処理」のクラスがあります。一般の語「情報処理」の下位に立ちます。性質は、「入力」（出来事に触れる）、「処理しきれないもの」（考えや行動の乱れとして残る）、「受け取るもの」（情動伝染）、「抱えるもの」（不安）、「感じ取るもの」（価値）です。メソッドは、「評価する」（出来事の意味を、すばやく、意識しないうちに見積もる）、「体験する」（感情を、一つのまとまりとして感じる（ただ感じる））、「気づく」（感情に気づき、見分ける）、「名づける」（見分けた感情に名をつけ、もとの出来事と結びつける）、「表す」（感情を、ふさわしい形で外に出す）、「湧く」（出来事に触れて、感情が湧く）、「感情を処理する」（感情を受け止め、整理し、消化することをくり返す（心の現状分析手法は、その実践の一つ））です。つながりの線が、「不安」（受け容れて、抱える相手）、「抱持」（問いのまま抱える）、「赦しと救い」（悪さと弱さの、健全な処理）、「止観」（整えて気づく行動）、「情動伝染」（相手から受け取る感情の刺激）、「メタ認知」（自分の反応を外から見る）、「自他境界」（人の感情と自分の感情を分ける）、「価値」（込み入った心の動きから感じ取る）、「受容」（在ることを受け入れる）、「解釈」（処理した後に渡すもの）、「慈悲」（処理した後に渡すもの）、「心の現状分析手法」（処理の実装例）、「Love駆動開発」（感情処理の考えが流れ込む）、「心理的安全性」（思ったことを言えるか）へ伸びます。クラスの箱には「一旦の定義」、部分とつながりの箱を囲む枠には「このサイトでの使い方」の題が付きます。区別の線が、「感情調整」（目的のために、感情に働きかける）、「感情表出」（含むかどうかが、論によって違う）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="1095" fill="#ffffff"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="710" y="30" width="260" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="840" y="68" font-size="22" text-anchor="middle" fill="#0f172a">情報処理</text>
 <path transform="translate(952 34) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="982" y="52" font-size="15" text-anchor="start" fill="#334155">一般の語</text>
-<rect x="593.9" y="190" width="492.2" height="483" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="593.9" y="190" width="492.2" height="835" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情処理</text>
 <rect x="593.9" y="104" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="668.9" y="121" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -188,6 +200,10 @@
 <polyline points="668.9,150 668.9,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,174.0 L668.9,190 L676.9,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="678.9" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="593.9" y1="258" x2="1086.1" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="595.4" y="548" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="572" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="595.4" y="989" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="1013" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#入力から出力までに起きること" aria-label="性質「入力」の章へ"><title>性質「入力」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="265" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="299" font-size="19" text-anchor="start" fill="#0f172a">入力 = 出来事に触れる</text>
@@ -196,118 +212,158 @@
 <rect class="uml-link__hit" x="599.9" y="321" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="355" font-size="19" text-anchor="start" fill="#0f172a">処理しきれないもの = 考えや行動の乱れとして残る</text>
 </a>
-<line x1="593.9" y1="380" x2="1086.1" y2="380" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「受け取るもの」の章へ"><title>性質「受け取るもの」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="377" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="411" font-size="19" text-anchor="start" fill="#0f172a">受け取るもの = 情動伝染</text>
+</a>
+<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「抱えるもの」の章へ"><title>性質「抱えるもの」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="433" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="467" font-size="19" text-anchor="start" fill="#0f172a">抱えるもの = 不安</text>
+</a>
+<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="性質「感じ取るもの」の章へ"><title>性質「感じ取るもの」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="489" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="523" font-size="19" text-anchor="start" fill="#0f172a">感じ取るもの = 価値</text>
+</a>
+<line x1="593.9" y1="584" x2="1086.1" y2="584" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「評価する」の章へ"><title>メソッド「評価する」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="387" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="421" font-size="19" text-anchor="start" fill="#0f172a">評価する()</text>
+<rect class="uml-link__hit" x="599.9" y="591" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="625" font-size="19" text-anchor="start" fill="#0f172a">評価する()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「体験する」の章へ"><title>メソッド「体験する」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="443" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="477" font-size="19" text-anchor="start" fill="#0f172a">体験する()</text>
+<rect class="uml-link__hit" x="599.9" y="647" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="681" font-size="19" text-anchor="start" fill="#0f172a">体験する()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「気づく」の章へ"><title>メソッド「気づく」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="499" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="533" font-size="19" text-anchor="start" fill="#0f172a">気づく()</text>
+<rect class="uml-link__hit" x="599.9" y="703" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="737" font-size="19" text-anchor="start" fill="#0f172a">気づく()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「名づける」の章へ"><title>メソッド「名づける」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="555" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="589" font-size="19" text-anchor="start" fill="#0f172a">名づける()</text>
+<rect class="uml-link__hit" x="599.9" y="759" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="793" font-size="19" text-anchor="start" fill="#0f172a">名づける()</text>
 </a>
 <a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「表す」の章へ"><title>メソッド「表す」の章へ</title>
-<rect class="uml-link__hit" x="599.9" y="611" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="611.9" y="645" font-size="19" text-anchor="start" fill="#0f172a">表す()</text>
+<rect class="uml-link__hit" x="599.9" y="815" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="849" font-size="19" text-anchor="start" fill="#0f172a">表す()</text>
+</a>
+<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「湧く」の章へ"><title>メソッド「湧く」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="871" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="905" font-size="19" text-anchor="start" fill="#0f172a">湧く()</text>
+</a>
+<a class="uml-link" href="#感情処理を一旦どう定義するか入力から出力まで" aria-label="メソッド「感情を処理する」の章へ"><title>メソッド「感情を処理する」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="927" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="961" font-size="19" text-anchor="start" fill="#0f172a">感情を処理する()</text>
 </a>
 <polyline points="840,190 840.0,106.0" fill="none" stroke="#1d4ed8" stroke-width="2"/><path d="M840,90 L848.0,106.0 L832.0,106.0 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
 <text x="856" y="148" font-size="16" text-anchor="start" fill="#1d4ed8">信号を処理する広い意味での</text>
 <text x="1086.1" y="180" font-size="15" text-anchor="end" fill="#2e3a6e" font-weight="700">一旦の定義</text>
 <text x="20" y="26" font-size="15" text-anchor="start" fill="#2e3a6e" font-weight="700">このサイトでの使い方</text>
-<polyline points="230,62.0 522.95,62.0" fill="none" stroke="#15803d" stroke-width="2"/>
-<polyline points="230,122.0 522.95,122.0" fill="none" stroke="#15803d" stroke-width="2"/>
-<polyline points="230,182.0 522.95,182.0" fill="none" stroke="#15803d" stroke-width="2"/>
-<polyline points="230,242.0 522.95,242.0" fill="none" stroke="#15803d" stroke-width="2"/>
-<polyline points="230,302.0 522.95,302.0" fill="none" stroke="#15803d" stroke-width="2"/>
-<polyline points="230,362.0 522.95,362.0" fill="none" stroke="#15803d" stroke-width="2"/>
-<polyline points="230,422.0 522.95,422.0" fill="none" stroke="#15803d" stroke-width="2"/>
-<polyline points="522.95,62.0 522.95,422.0" fill="none" stroke="#15803d" stroke-width="2"/><polyline points="522.95,242.0 569.9,242.0" fill="none" stroke="#15803d" stroke-width="2"/><path d="M593.9,242.0 L581.9,234.0 L569.9,242.0 L581.9,250.0 Z" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
-<rect x="8" y="33" width="227" height="658" rx="8" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
+<rect x="8" y="33" width="227" height="838" rx="8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<a class="uml-link" href="anxiety.html" aria-label="不安のページへ"><title>不安のページへ</title>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
+<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">入力の段</text>
-<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
+<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">受け容れて、抱える相手</text>
+<polyline points="230,62.0 476,62.0 593.9,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
 <rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">抱持</text>
 <path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">感情メタ認知の段</text>
-<a class="uml-link" href="self-other-boundary.html" aria-label="自他境界のページへ"><title>自他境界のページへ</title>
+<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">問いのまま抱える</text>
+<polyline points="230,122.0 476,122.0 593.9,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="forgiveness-salvation.html" aria-label="赦しと救いのページへ"><title>赦しと救いのページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">自他境界</text>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">赦しと救い</text>
 <path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">心理的境界の段</text>
-<a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
+<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">悪さと弱さの、健全な処理</text>
+<polyline points="230,182.0 476,182.0 593.9,204" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
 <rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">価値</text>
+<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
 <path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">処理の段</text>
-<a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
+<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">整えて気づく行動</text>
+<polyline points="230,242.0 476,242.0 593.9,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">受容</text>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">処理の段</text>
-<a class="uml-link" href="interpretation.html" aria-label="解釈のページへ"><title>解釈のページへ</title>
+<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">相手から受け取る感情の刺激</text>
+<polyline points="230,302.0 476,302.0 593.9,302.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">解釈</text>
+<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">メタ認知</text>
 <path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="355.0" font-size="15" text-anchor="start" fill="#334155">出力の段</text>
-<a class="uml-link" href="compassion.html" aria-label="慈悲のページへ"><title>慈悲のページへ</title>
+<text x="238" y="355.0" font-size="15" text-anchor="start" fill="#334155">自分の反応を外から見る</text>
+<polyline points="230,362.0 476,362.0 593.9,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="self-other-boundary.html" aria-label="自他境界のページへ"><title>自他境界のページへ</title>
 <rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">慈悲</text>
+<text class="uml-link__name" x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">自他境界</text>
 <path transform="translate(210 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="415.0" font-size="15" text-anchor="start" fill="#334155">出力の段</text>
-<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
+<text x="238" y="415.0" font-size="15" text-anchor="start" fill="#334155">人の感情と自分の感情を分ける</text>
+<polyline points="230,422.0 476,422.0 593.9,422.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="value.html" aria-label="価値のページへ"><title>価値のページへ</title>
 <rect x="20" y="460" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
+<text class="uml-link__name" x="125.0" y="489.0" font-size="18" text-anchor="middle" fill="#0f172a">価値</text>
 <path transform="translate(210 464) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="475.0" font-size="15" text-anchor="start" fill="#334155">整えて気づく行動</text>
+<text x="238" y="475.0" font-size="15" text-anchor="start" fill="#334155">込み入った心の動きから感じ取る</text>
 <polyline points="230,482.0 476,482.0 593.9,482.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
+<a class="uml-link" href="acceptance.html" aria-label="受容のページへ"><title>受容のページへ</title>
 <rect x="20" y="520" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="549.0" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text class="uml-link__name" x="125.0" y="549.0" font-size="18" text-anchor="middle" fill="#0f172a">受容</text>
 <path transform="translate(210 524) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="535.0" font-size="15" text-anchor="start" fill="#334155">処理の実装例</text>
+<text x="238" y="535.0" font-size="15" text-anchor="start" fill="#334155">在ることを受け入れる</text>
 <polyline points="230,542.0 476,542.0 593.9,542.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="interpretation.html" aria-label="解釈のページへ"><title>解釈のページへ</title>
 <rect x="20" y="580" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="125.0" y="609.0" font-size="18" text-anchor="middle" fill="#0f172a">解釈</text>
 <path transform="translate(210 584) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="595.0" font-size="15" text-anchor="start" fill="#334155">感情処理の考えが流れ込む</text>
+<text x="238" y="595.0" font-size="15" text-anchor="start" fill="#334155">処理した後に渡すもの</text>
 <polyline points="230,602.0 476,602.0 593.9,602.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="psychological-safety.html" aria-label="心理的安全性のページへ"><title>心理的安全性のページへ</title>
+<a class="uml-link" href="compassion.html" aria-label="慈悲のページへ"><title>慈悲のページへ</title>
 <rect x="20" y="640" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的安全性</text>
+<text class="uml-link__name" x="125.0" y="669.0" font-size="18" text-anchor="middle" fill="#0f172a">慈悲</text>
 <path transform="translate(210 644) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="655.0" font-size="15" text-anchor="start" fill="#334155">思ったことを言えるか</text>
-<polyline points="230,662.0 476,662.0 593.9,659" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="655.0" font-size="15" text-anchor="start" fill="#334155">処理した後に渡すもの</text>
+<polyline points="230,662.0 476,662.0 593.9,662.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
 <rect x="20" y="700" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">感情調整</text>
-<text x="256" y="715.0" font-size="11" text-anchor="start" fill="#334155">«区別» 目的のために、感情に働きかける</text>
-<polyline points="593.9,659 476,722.0 230,722.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,714.0 L230,722.0 L246.0,730.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="729.0" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<path transform="translate(210 704) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="715.0" font-size="15" text-anchor="start" fill="#334155">処理の実装例</text>
+<polyline points="230,722.0 476,722.0 593.9,722.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="760" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="789.0" font-size="18" text-anchor="middle" fill="#0f172a">感情表出</text>
-<text x="256" y="775.0" font-size="11" text-anchor="start" fill="#334155">«区別» 含むかどうかが、論によって違う</text>
-<polyline points="593.9,659 476,782.0 230,782.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,774.0 L230,782.0 L246.0,790.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="789.0" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<path transform="translate(210 764) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="775.0" font-size="15" text-anchor="start" fill="#334155">感情処理の考えが流れ込む</text>
+<polyline points="230,782.0 476,782.0 593.9,782.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="psychological-safety.html" aria-label="心理的安全性のページへ"><title>心理的安全性のページへ</title>
+<rect x="20" y="820" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="849.0" font-size="18" text-anchor="middle" fill="#0f172a">心理的安全性</text>
+<path transform="translate(210 824) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="835.0" font-size="15" text-anchor="start" fill="#334155">思ったことを言えるか</text>
+<polyline points="230,842.0 476,842.0 593.9,842.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="880" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="909.0" font-size="18" text-anchor="middle" fill="#0f172a">感情調整</text>
+<text x="256" y="895.0" font-size="11" text-anchor="start" fill="#334155">«区別» 目的のために、感情に働きかける</text>
+<polyline points="593.9,902.0 476,902.0 230,902.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,894.0 L230,902.0 L246.0,910.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="940" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="969.0" font-size="18" text-anchor="middle" fill="#0f172a">感情表出</text>
+<text x="256" y="955.0" font-size="11" text-anchor="start" fill="#334155">«区別» 含むかどうかが、論によって違う</text>
+<polyline points="593.9,962.0 476,962.0 230,962.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,954.0 L230,962.0 L246.0,970.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -446,12 +502,14 @@
 </div></details><details class="sec" id="なぜ感情処理という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、感情処理という語が切り出されたのか</h2></summary><div class="secbody">
 
 
-<p>ラックマンは、人は嫌な出来事のほとんどをうまく処理しているが、感情の乱れを吸収できないと、気持ちの割り込みが多く、日々のことに集中しにくくなる、と述べました（マルティーノたち 2019 の紹介による）。思い出が何度も割り込んでくるような様子は、出来事がまだ十分に処理されていないしるしと見られます（ゲイたち 2017 の紹介による）。感情処理は、この、収まったときと収まらないときの違いを見るための語だった、と読めます（Claude の読み）。</p>
+<p>ラックマンは、人は嫌な出来事のほとんどをうまく処理しているが、感情の乱れを吸収できないと、気持ちの割り込みが多く、日々のことに集中しにくくなる、と述べました（マルティーノたち 2019 の紹介による）。</p>
+<p>思い出が何度も割り込んでくるような様子は、出来事がまだ十分に処理されていないしるしと見られます（ゲイたち 2017 の紹介による）。感情処理は、この、収まったときと収まらないときの違いを見るための語だった、と読めます（Claude の読み）。</p>
 <p><a id="ep-why"></a>このサイトでは、別のわけがあります。プロジェクトのコミュニケーションを、記号情報処理だけで見ると、抜けるものがある、と pjdhiro は見ています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>コミュニケーションには大きく二つの側面があります。耳や目で捉える、言葉や情報の側面と、心の反応を通じて感じ取る、感情の側面です。</p>
 </blockquote>
-<p>記号情報処理は、入力と処理と出力をつなぎ、作業をプロセス図のようにつないでいくことです。作業の日程を表すガントチャートや、作業の範囲を分ける WBS（作業分解構成図）も、こちらに置いています。PMBOK ガイドのようなプロジェクトの教科書が詳しく扱ってきたのも、こちらだ、と pjdhiro は見ています。言葉や記号で情報を伝え、理解することは、情報科学を中心に、論理学や社会学でも詳しく扱われてきた、とも見ています。pjdhiro は、自分のブログでは、記号情報処理の側の解説を省き、感情処理に焦点を当てて書いてきました。</p>
+<p>記号情報処理は、入力と処理と出力をつなぎ、作業をプロセス図のようにつないでいくことです。作業の日程を表すガントチャートや、作業の範囲を分ける WBS（作業分解構成図）も、こちらに置いています。PMBOK ガイドのようなプロジェクトの教科書が詳しく扱ってきたのも、こちらだ、と pjdhiro は見ています。</p>
+<p>言葉や記号で情報を伝え、理解することは、情報科学を中心に、論理学や社会学でも詳しく扱われてきた、とも見ています。pjdhiro は、自分のブログでは、記号情報処理の側の解説を省き、感情処理に焦点を当てて書いてきました。</p>
 <p>頭脳の働きと心の働きを、別のものと見る人もいます。コミュニケーションを語るときも、情報と感情は分けて語られることがあり、コンピュータの通信には感情がありません。一方で、信号を処理するという広い見方に立つと、人は、記号と感情を同時に、互いに頼り合いながら処理している、と pjdhiro は見ています。感情処理は、その見方から、信号を処理する広い意味での情報処理の、一つの側面として切り出した語です。</p>
 <p>広い意味の情報処理の一旦の定義は、概念ページ「<a href="information-processing.html#ip-definition">情報処理とは</a>」にあります。対になる記号情報処理は、「<a href="symbolic-processing.html">記号情報処理とは</a>」にあります。</p>
 </div></details><details class="sec" id="感情処理の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">感情処理の陰に隠れる細かな事柄</h2></summary><div class="secbody">
@@ -626,6 +684,8 @@
 <p><strong>pjdhiro の見方：</strong>重要なのは、「情動伝染」という言葉の厳密な定義そのものではありません。まずは、感情のやり取りが実際に起きていることに気づくことが大切です。</p>
 </blockquote>
 <p>研究の中で情動伝染がどう定義されてきたかは、「共感とは」の「<a href="empathy.html#気持ちがうつる情動伝染">気持ちがうつる、情動伝染</a>」にあります。この段の語の中身は「<a href="emotional-contagion.html">情動伝染とは</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">受け取るもの → 情動伝染</span></p>
+
 </details>
 
 <details class="ps-sub" id="感情メタ認知" open><summary>感情メタ認知：気づく、知る、心の中を分ける</summary>
@@ -637,6 +697,8 @@
 </div>
 
 <p>メタ認知という語が研究でどう定義されてきたかは「<a href="metacognition.html">メタ認知とは</a>」に、心の中の動きを一つずつ指さしていく pjdhiro の実践は「<a href="shikan.html">止観とは</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">分けて、知る（分離）() → メタ認知</span></p>
+
 </details>
 
 <details class="ps-sub" id="心理的境界" open><summary>心理的境界：自分と人を分ける</summary>
@@ -648,23 +710,33 @@
 </div>
 
 <p>自分と人の感情が分かれていない所から分けていくこと、分けたうえで分け合うことは「<a href="self-other-boundary.html">自他境界とは</a>」にあります。人の感情を自分のもののように感じながら、それに巻き込まれない、という共感の見方は、「共感とは」の「<a href="empathy.html#かのようにを保つ共感的理解">「かのように」を保つ、共感的理解</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">分けて、知る（分離）() → 自他境界</span></p>
+
 </details>
 
 <details class="ps-sub" id="価値" open><summary>価値：生まれる、見出す、分かる</summary>
 
 <p>人は、自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから、「価値」を感じ取る、と pjdhiro は見ています。この価値は、レーダーチャートのように、多くの次元の釣り合いとしてあり、それを定義し、評価することが大事だ、とも見ています。</p>
 <p>この段の語の中身は「<a href="value.html">価値とは</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">感じ取るもの → 価値</span></p>
+
 </details>
 
 <details class="ps-sub" id="受容" open><summary>受容：許す、在る、分け合う</summary>
 
 <p>この段では、感情を否定せず、その感情があることを受け入れます。それが、起きた現実を感情でも受け容れることへの道になります。受容には、諦念や忍耐に似た面もあるが、感情と共にいることで心が穏やかになり、信頼や自信を築く土台にもなる、と pjdhiro は見ています。</p>
 <p>この段の語の中身は「<a href="acceptance.html">受容とは</a>」にあります。自分を受け容れることは「<a href="self-acceptance.html">自己受容とは</a>」に、死の受容や諦めなど、受容と呼ばれるものを深さで見分ける読み方は「<a href="acceptance-names.html">受容と呼ばれるものを、深さのグラデーションにつなぐ</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">受け容れて、抱える（包摂）() → 受容</span></p>
+
 </details>
 
 <details class="ps-sub" id="処理しきれないもの" open><summary>出力と、処理しきれないもの</summary>
 
 <p>処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。二つの語の中身は「<a href="interpretation.html">解釈とは</a>」（🚧 工事中）と「<a href="compassion.html">慈悲とは</a>」にあります。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">渡す() → 解釈</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">渡す() → 慈悲</span></p>
+
 <p>処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。</p>
 <p>投影や行動化は、心理学で防衛（不安や苦痛から心を守る動き）と呼ばれてきたものの名前です。防衛の種類と、それが周りの人にどう現れるかは「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」に、何が脅威に見えるかが自我の発達段階ごとにどう違うと書かれてきたかは「<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">自我の発達段階とは</a>」にあります。</p>
 </details>
@@ -730,6 +802,8 @@
 <li>このサイトの中心の読み物：「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</li>
 <li>感情処理の言葉が、どの頃から出ていたか：「<a href="love-trajectory.html#lt-before">私というアプリを、読めるようにした一年</a>」</li>
 </ul>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">感情を処理する() → 心の現状分析手法</span></p>
+
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">Love駆動開発.どう鍛えるのか、どう修行するのか() → 感情処理</span></p>
 
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">相手のおそれに気づく() → 心理的安全性</span></p>
@@ -738,6 +812,7 @@
 
 
 <ul>
+<li><strong>感情を処理する</strong>：感情を受け止め、整理し、消化することをくり返す。下の五つは、その中で起きることです。</li>
 <li><strong>評価する</strong>：出来事の意味を、すばやく、意識しないうちに見積もる。</li>
 <li><strong>体験する</strong>：感情を、一つのまとまりとして感じる。</li>
 <li><strong>気づく</strong>：感情に気づき、見分ける。</li>
@@ -745,6 +820,14 @@
 <li><strong>表す</strong>：感情を、ふさわしい形で外に出す。</li>
 </ul>
 <p>どの順で何をするかは「<a href="emotional-processing-mine.html">感情処理のプロセス</a>」にあります。</p>
+<p>感情処理には、なってしまう側もあります。次の章に分けて置きます。</p>
+</div></details><details class="sec" id="falling" open><summary><h2 class="sec-h2">Falling</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>湧く</strong>：出来事に触れて、感情が湧く。</li>
+</ul>
+<p>ここでは、なってしまう側（<a href="falling.html">Falling</a>）を書いています。湧いたあとにできることは、「<a href="emotional-processing-mine.html">感情処理のプロセス</a>」にあります。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
@@ -826,7 +909,7 @@
 <li>記号情報処理と感情処理は、どこで分けられ、どこで分けられないのか。</li>
 <li>現状を分析する作業の実装例（心の現状分析手法）のほかに、設計する作業や実行する作業では、どんな処理が加わるのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>一般の定義は、pjdhiro の見方を芯に、Claude が研究の記述と合わせて書きました。研究の話は、論文の本文で照らしています。紹介をとおして読んだ論は、どの論文の紹介によるかを添えています。このサイトでの使い方は、pjdhiro のブログの「感情処理」のページ（2025-01-14）と、その下のページ、「プロジェクトデザイン」のページ、コミュニケーションの流れ図、用語のページの「性格」の項をまとめたものです。pjdhiro の言葉は、趣旨を変えずに、誤字と表記だけを直しています。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <p>出典は、章ごとの「出典」の畳みにあります。</p>

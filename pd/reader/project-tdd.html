@@ -60,7 +60,7 @@
     <meta name="twitter:description" content="「テスト駆動開発」を、このサイトの「素朴なテスト駆動開発」につなぐページ（工事中）。図や言葉のように、どうなれば合っているかを作る前に書けないものを、一つずつ確かめながら作るやり方を、そう呼び分けます。何がテストになるかで三つに分けて名前を付け、ファサードパターンのやり方に当てます。人とテストが一緒に設計を進めるという見方と、三つ目をさらに絞る名前「テストという境界物が駆動するテスト駆動開発」も置きます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -80,7 +80,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-tdd.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-28",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "テスト駆動開発"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -104,14 +104,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：Claude Fable 5.2・2026-12-28・<a href="https://github.com/uminomae/project-design-theory/blob/4aca50d68fac61d7bb78a6efd05bcf6a3e80cf74/pd/knowledge/research/project-tdd/READER-project-tdd.md">ver. 1.012</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-tdd/READER-project-tdd.md">GitHub の原稿</a><br>
                 注記：どの論がどこに入るかの判定は仮です。
             </div>
             <header class="reader-hero">
-                <h1>テスト駆動開発を、「素朴なテスト駆動開発」につなぐ <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
+                <h1>テスト駆動開発を、「素朴なテスト駆動開発」につなぐ <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
                 <p class="reader-subtitle">人の判断がテストになる作り方に、名前を付ける</p>
             </header>
             <article class="reader-article prose-block">
@@ -137,6 +137,7 @@
 
 
 <p><a id="ptd-definition"></a><strong>「素朴なテスト駆動開発（人の判断がテストのテスト駆動開発）」とは、どうなれば合っているかを先に書けないときに、人の判断がテストになり、一つ決めるたびに見て確かめ、分かったことで次を決める進め方です。</strong></p>
+<p>することと、だれが行うかは、「<a href="naive-tdd.html">「素朴なテスト駆動開発」のやり方</a>」に書いています。</p>
 <p>「人の判断がテストになる」は、書いたテストの代わりに、人が見て、合うか合わないかを決めることです。判断するのは、作っている本人のことも、ほかの人のこともあります。入口の言葉なら、「しっくりくる」「読んだ人が迷った」などが、その答えです。</p>
 <p>このとき、テストになるものは、作る前からあります。判断する人が、先にいるからです。先に無いのは、どうなれば合っているかの答えのほうです。答えは、作ったものをその人が見たときに出ます。テストに入っているものを四つに分けた表（「<a href="test-driven-development.html#tdd-details">テストには何が入っているか</a>」）で言えば、「判定するもの」は先にあり、「期待する結果」は先に書けません。</p>
 <p>「素朴な」は、このページでは、道具や自動の仕組みが無くても始められる、という意味で使います。</p>
@@ -270,11 +271,27 @@
 </table></div>
 </div>
 
+<p>A/B テスト（二つの版を使う人に出して、数で比べる確かめ方）は、三つにまたがるので、この表に入れていません。わけは「<a href="#ptd-ab">三つの名前に、収まらないもの</a>」で見ます。</p>
 <p>下の二つに入るものは、もとの論では、テスト駆動開発と呼ばれていません。上の一つにも、マーキュリー計画や評価駆動開発のように、そう呼ばれていないものがあります。どれも、このサイトでの呼び方です。目で見る確かめ方をテスト駆動開発の流儀に近いと書いた論は、一つ見つけています（コールマン）。ベックの広い言い方を入れていないわけは、「<a href="test-driven-development.html#tdd-axis">種類を、何で分けるか</a>」にあります。</p>
 <p>ハンソンは、テスト駆動開発を退ける記事を書いた人です。設計の良し悪しを、前より明快になったかで見る所は、「素朴なテスト駆動開発」に近く、それをテスト駆動開発と呼ばない所は逆です。一つ決めるたびに見て確かめる、という進み方は、読んだ二つの記事には書かれていません（「<a href="test-driven-development.html#tdd-origin">テスト駆動開発という語は、どこから来たか</a>」）。</p>
 <h3 id="一つの仕事の中で混ざる">一つの仕事の中で、混ざる</h3>
 <p><a id="ptd-mix"></a>作るものには、テストで決められる所と、人の判断に任せる所があります（「<a href="test-driven-development.html#tdd-judge">どこまでをテストで決め、どこからを人に任せるか</a>」）。会員登録の画面なら、「名前が空なら送れない」は、決めておいた答えがテストになります。「感じが良いか」は、このサイトの呼び方では、人の判断がテストになります。作っているうちに、感じが良くないわけを言葉にできれば、そこからは、その言葉がテストになります。</p>
-<p>次のものは、三つのどれにも当たりません。</p>
+<h3 id="三つの名前に収まらないもの">三つの名前に、収まらないもの</h3>
+<p><a id="ptd-ab"></a>三つの名前に、収まらないものもあります。A/B テストです（「<a href="test-driven-development.html#tdd-ab">どこまでをテストで決め、どこからを人に任せるか</a>」）。会員登録の画面なら、いまの画面と、入力の欄を減らした画面を、来た人に無作為に割り当て、登録を終えた人の割合を比べます。割合がどれだけ上がれば採るかは、先に書けます。どんな画面なら上がるかは、使ってもらうまで分かりません。</p>
+<p>「人の判断がテスト」とは、答えの返り方が違います。人の判断では、だれかが見て、合うか合わないかを決めます。A/B テストでは、良いかを聞かれていない大勢の人のふるまいを数えます。その数を見て、採るかどうかを決めるのは人です。このサイトでは、一つの名前に決めず、またがるまま置いておきます。</p>
+<p>テスト駆動開発の仲間と見るのは、三つと同じ約束を守っているときです。一つ決めて、確かめて、分かったことで次を決めます。コハヴィほかの論文によれば、書いたテストとは違う所があります。</p>
+<ul>
+<li><strong>差が出ないとき：</strong>本当に差が無いことも、試した人数が少なくて見分けられなかったこともあります。害が無いとも言えません。</li>
+<li><strong>分かること：</strong>どちらがどれだけ良いかまでです。わけは分かりません。</li>
+<li><strong>長い目で見ること：</strong>また来てくれた回数などを物差しに入れれば、一部は見積もれます。</li>
+</ul>
+<p>わけと、数に表れない所は、人が見ます。</p>
+<details class="acc"><summary>注 — 仲間と見る条件の出どころ</summary>
+
+<p>仲間と見る条件は、Claude の整理です。バリー・オライリーは 2013 年の記事で、テスト駆動開発を、実験の考え方が当てはまる例の一つに挙げました。A/B テストは、データの集め方の例に挙げています。このページとは、包む向きが逆です。オライリーは、A/B テストがテスト駆動開発だ、とは書いていません。</p>
+</details>
+
+<p>次のものは、三つのどれにも当たらず、テスト駆動開発の仲間にも入れません。</p>
 <div class="tablefit cols-2">
 
 <div class="tablewrap"><table>
@@ -302,6 +319,8 @@
 
 <p><a id="ptd-facade"></a>「<a href="project-pattern-facade.html">プロジェクトのデザインパターン：ファサード</a>」は、込み入った営みの手前に置く、入口の言葉の見つけ方です。六つの手順のそれぞれに、確かめる問いが付いています。言葉を指し示し、線でつなぎ、線に名前を付けることをくり返して、しっくりくる言葉を入口に置きます。</p>
 <p>どの言葉がしっくりくるかは、先に書けません。人が見て決めるので、三つのうちの「人の判断がテスト」に入ります。途中には、「関係がある」としか書けない線が無いか、のように、先に決めた問いで確かめる所もあります。</p>
+<p>線を一本つなぐたびに、二つのテストが働きます。先に、決めてあるルールに当てます。合わなければ、結び直します。次に、その線がしっくりくるかを、人が見て決めます。ルールのほうは「決めておいた答えがテスト」、人のほうは「人の判断がテスト」に入ります。</p>
+<p>たとえば、<a href="about.html">このサイト</a>で言葉どうしをつなぐときは、<a href="knowledge-type.html">ナレッジタイプ</a>・<a href="c4-model.html">C4 モデル</a>・<a href="uml.html">UML</a>・<a href="dita.html">DITA</a> のルールを呼び出します。線の名前がどちらの側のことかを言えなければ、結び直します。どのルールにも合うのに、しっくりこないこともあります。そのときは、ルールのほうを直すこともあります。</p>
 <p>ケント・ベックが 2023 年の記事に書いたテスト駆動開発の手順と並べると、次のようになります。</p>
 <div class="tablefit ks-stack">
 
@@ -459,7 +478,10 @@
 
 <p>このページの文責は Claude です。ファサードパターンのやり方をテスト駆動開発の仲間として呼ぶことと、名前を分けること、三つの名前、三つ目を絞る「テストという境界物が駆動する」という名前、やりとりの記録をその例と見ること、人とテストが一緒に設計を進めるという見方は、pjdhiro の見方をもとにしています。「素朴なテスト駆動開発」の定義の文は、Claude が書き、pjdhiro が確かめました。どの論がどこに入るかの判定は、Claude の案です。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
-<p>テスト駆動開発の原典は「<a href="test-driven-development.html">テスト駆動開発とは</a>」の出典に、境界物の原典は「<a href="boundary-objects.html">境界物とは</a>」の出典に挙げています。</p>
+<p>テスト駆動開発の原典と、A/B テストを扱ったコハヴィほかの論文は「<a href="test-driven-development.html">テスト駆動開発とは</a>」の出典に、境界物の原典は「<a href="boundary-objects.html">境界物とは</a>」の出典に挙げています。このページで足したものは、次の一つです。</p>
+<ul>
+<li>O'Reilly, B.「<a href="https://barryoreilly.com/explore/blog/how-to-implement-hypothesis-driven-development/">How to Implement Hypothesis-Driven Development</a>」（2013-10-21）。引いた所：実験の考え方とテスト駆動開発の段、何を見て判断するかを試す前に書くこと、データの集め方の例</li>
+</ul>
 </div></details>
             </article>
             <footer class="reader-footer">

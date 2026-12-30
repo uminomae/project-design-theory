@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-13 に検索に出した（随時更新中・ベータ版）。llms.txt・llms-full.txt の読み物の節に置く
+  - 英語版 vibe-to-code-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="pd-dita-note" content="読む：concept：「論文は、何をどう調べたか」「どこが重なって見えるか」「同じことの、別の面に見えるところ」「並べると、何が見えるか」で、論文と pjdhiro のやり方を並べて説明する。「方法と出典」は畳みの出典で、まとまった reference の節ではない">
     <title>Vibe to Code と並べて見る、pjdhiro のやり方 | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・対話の中で言葉にする・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。">
     <meta property="og:title" content="Vibe to Code と並べて見る、pjdhiro のやり方">
@@ -87,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="vibe-to-code.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="vibe-to-code-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

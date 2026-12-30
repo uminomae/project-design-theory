@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 agile-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>アジャイルとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/agile.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/agile.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/agile-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="アジャイルという語を定義する概念ページ（工事中）。辞典・アジャイルソフトウェア開発宣言（2001）・くり返しのやり方の歴史から、アジャイルがこれまで何として言われてきたかを原典で並べる。スクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文（The New New Product Development Game）のラグビーのたとえから、シュエイバーとサザーランドのスクラムへ受け継がれた経緯を、原典の本文でたどる。">
@@ -51,13 +54,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/agile.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「アジャイル」のクラスの箱。性質の名は、何の名か・価値の置き方・根">
+    <meta property="og:image:alt" content="「アジャイル」のクラスの箱。性質の名は、名が指す範囲・価値の置き方・根">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/agile.png">
     <meta name="twitter:title" content="アジャイルとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-18">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +81,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "アジャイル", "url": "https://uminomae.github.io/project-design-theory/reader/agile.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-18",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "アジャイル"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="agile.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="agile-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -102,14 +109,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/agile/READER-agile.md">GitHub の原稿</a><br>
                 注記：まだ部品の多くが工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>アジャイルとは <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
+                <h1>アジャイルとは <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
                 <p class="reader-subtitle">アジャイルとスクラムは、どこから来たか</p>
             </header>
             <article class="reader-article prose-block">
@@ -120,7 +127,7 @@
 <p>骨格：一旦の定義を先に置き、これまでの言われ方と語の来歴、語が切り出されたわけと陰に隠れる事柄を見て、このサイトの中で指すものへと進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/agile.png" width="1200" height="630" alt="「アジャイル」のクラスの箱。性質の名は、何の名か・価値の置き方・根" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/agile.png" width="1200" height="630" alt="「アジャイル」のクラスの箱。性質の名は、名が指す範囲・価値の置き方・根" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>アジャイルとは何を指し、どこから来た語なのでしょうか。</p>
@@ -136,7 +143,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「アジャイル」</li>
-<li>性質（属性）：「何の名か」「価値の置き方」「根」</li>
+<li>性質（属性）：「名が指す範囲」「価値の置き方」「根」</li>
 <li>つながり（関連）：「竹内と野中の 1986 年の論文」「進め方のデザイン」「メンバーに合わせた進め方のデザイン」「プロジェクト手法の適用条件」「計画」「プロジェクトマネジメント」</li>
 <li>区別するもの：「一つの手法」</li>
 <li>制約：「言い方が一つにまとまっていると読まない」「計画を捨てる進め方と読まない」「竹内と野中の論文がソフトウェアの手法を書いたと読まない」「どの案件にも合うと読まない」</li>
@@ -150,39 +157,44 @@
 <p class="fig-title"><b>アジャイルのクラス図</b> <a class="info-i" href="#fig-agile-definition-props" aria-label="アジャイルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-agile-definition" data-zoom data-zoom-title="アジャイルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アジャイル」のクラスがあります。性質は、「何の名か」（いくつもの開発手法をまとめて呼ぶ名）、「価値の置き方」（計画に従うことより、変化への対応に重く置く）、「根」（くり返して少しずつ作るやり方（反復と増分の開発））です。下位の組「言い方」に、「辞典の一般の語」「百科事典の手法の総称」「宣言の価値」「反復と増分の開発の一つ」「協働の文化」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「竹内と野中の 1986 年の論文」（スクラムの名と組み方の着想のもと）、「進め方のデザイン」（くり返して少しずつ作る側に置く）、「メンバーに合わせた進め方のデザイン」（このサイトで引かれる所）、「プロジェクト手法の適用条件」（手法ごとの合う場を並べる）、「計画」（計画より変化への対応を（宣言））、「プロジェクトマネジメント」（流れの型に反復型を挙げる（APM））へ伸びます。区別の線が、「一つの手法」（いくつもの手法をまとめた名）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「言い方が一つにまとまっていると読まない」「計画を捨てる進め方と読まない」「竹内と野中の論文がソフトウェアの手法を書いたと読まない」「どの案件にも合うと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 872" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アジャイル」のクラスがあります。性質は、「名が指す範囲」（いくつもの開発手法をまとめて呼ぶ名）、「価値の置き方」（計画に従うことより、変化への対応に重く置く）、「根」（くり返して少しずつ作るやり方（反復と増分の開発））です。下位の組「言い方」に、「辞典の一般の語」「百科事典の手法の総称」「宣言の価値」「反復と増分の開発の一つ」「協働の文化」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「竹内と野中の 1986 年の論文」（スクラムの名と組み方の着想のもと）、「進め方のデザイン」（くり返して少しずつ作る側に置く）、「メンバーに合わせた進め方のデザイン」（このサイトで引かれる所）、「プロジェクト手法の適用条件」（手法ごとの合う場を並べる）、「計画」（計画より変化への対応を（宣言））、「プロジェクトマネジメント」（流れの型に反復型を挙げる（APM））へ伸びます。区別の線が、「一つの手法」（いくつもの手法をまとめた名）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める四つの制約の注があります：「言い方が一つにまとまっていると読まない」「計画を捨てる進め方と読まない」「竹内と野中の論文がソフトウェアの手法を書いたと読まない」「どの案件にも合うと読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="872" fill="#ffffff"/>
-<rect x="546.4" y="127.0" width="587.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="840" y="171.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">アジャイル</text>
-<rect x="546.4" y="41.0" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="621.4" y="58.0" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="621.4" y="78.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="621.4,87.0 621.4,127.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,111.0 L621.4,127.0 L629.4,111.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="631.4" y="111.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="546.4" y1="195.0" x2="1133.6" y2="195.0" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#アジャイルを一旦どう定義するか" aria-label="性質「何の名か」の章へ"><title>性質「何の名か」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="202.0" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="236.0" font-size="19" text-anchor="start" fill="#0f172a">何の名か = いくつもの開発手法をまとめて呼ぶ名</text>
+<rect x="546.4" y="110" width="587.2" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">アジャイル</text>
+<rect x="546.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="621.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="621.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="621.4,70 621.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M613.4,94.0 L621.4,110 L629.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="631.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="546.4" y1="178" x2="1133.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="547.9" y="356" width="584.2" height="34.5" fill="#fff1c2"/>
+<text x="564.4" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<rect x="547.9" y="392" width="584.2" height="34.5" fill="#fff1c2"/>
+<text x="564.4" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
+<a class="uml-link" href="#アジャイルを一旦どう定義するか" aria-label="性質「名が指す範囲」の章へ"><title>性質「名が指す範囲」の章へ</title>
+<rect class="uml-link__hit" x="552.4" y="185" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">名が指す範囲 = いくつもの開発手法をまとめて呼ぶ名</text>
 </a>
 <a class="uml-link" href="#アジャイルを一旦どう定義するか" aria-label="性質「価値の置き方」の章へ"><title>性質「価値の置き方」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="258.0" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="292.0" font-size="19" text-anchor="start" fill="#0f172a">価値の置き方 = 計画に従うことより、変化への対応に重く置く</text>
+<rect class="uml-link__hit" x="552.4" y="241" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">価値の置き方 = 計画に従うことより、変化への対応に重く置く</text>
 </a>
 <a class="uml-link" href="#アジャイルの陰に隠れる細かな事柄" aria-label="性質「根」の章へ"><title>性質「根」の章へ</title>
-<rect class="uml-link__hit" x="552.4" y="314.0" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="564.4" y="348.0" font-size="19" text-anchor="start" fill="#0f172a">根 = くり返して少しずつ作るやり方（反復と増分の開発）</text>
+<rect class="uml-link__hit" x="552.4" y="297" width="575.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="564.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">根 = くり返して少しずつ作るやり方（反復と増分の開発）</text>
 </a>
+<line x1="546.4" y1="392" x2="1133.6" y2="392" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="69.0" font-size="14" text-anchor="middle" fill="#0f172a">竹内と野中の 1986 年の論文</text>
 <text x="238" y="55.0" font-size="14" text-anchor="start" fill="#334155">スクラムの名と組み方の着想のもと</text>
-<polyline points="230,62.0 476,62.0 546.4,141.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,62.0 476,62.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="method-design.html" aria-label="進め方のデザインのページへ"><title>進め方のデザインのページへ</title>
 <rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">進め方のデザイン</text>
 <path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">くり返して少しずつ作る側に置く</text>
-<polyline points="230,122.0 476,122.0 546.4,141.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,122.0 476,122.0 546.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="method-stages.html" aria-label="メンバーに合わせた進め方のデザインのページへ"><title>メンバーに合わせた進め方のデザインのページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="179.0" font-size="14" text-anchor="middle" fill="#0f172a">メンバーに合わせた進め</text>
@@ -211,23 +223,23 @@
 <path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <text x="238" y="355.0" font-size="14" text-anchor="start" fill="#334155">流れの型に反復型を挙げる（APM）</text>
-<polyline points="230,362.0 476,362.0 546.4,359.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="230,362.0 476,362.0 546.4,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">一つの手法</text>
 <text x="256" y="415.0" font-size="12" text-anchor="start" fill="#334155">«区別» いくつもの手法をまとめた名</text>
-<polyline points="546.4,359.0 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<polyline points="546.4,414 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1188.6 40H1408.0L1420.0 52V84H1188.6Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408.0 40V52H1420.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1303.6" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
 </a>
-<polyline points="1133.6,171.0 1162.6,171.0 1162.6,62 1188.6,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1133.6,154 1162.6,154 1162.6,62 1188.6,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="1188.6" y="100" width="231.4000000000001" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1303.6" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text class="uml-link__name" x="1303.6" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1133.6,151.0 1148.6,151.0 1148.6,128 1172.6,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,128 L1172.6,136.0 L1172.6,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,476 840.0,389.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,373.0 L848.0,389.0 L832.0,389.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="1133.6,134 1148.6,134 1148.6,128 1172.6,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1188.6,128 L1172.6,136.0 L1172.6,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<polyline points="840,476 840.0,444.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,428 L848.0,444.0 L832.0,444.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="468" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="476" x2="1275.0" y2="476" stroke="#6d28d9" stroke-width="2"/>
 <line x1="405.0" y1="476" x2="405.0" y2="510" stroke="#6d28d9" stroke-width="2"/>
@@ -267,7 +279,7 @@
 <text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{計画を捨てる進め方と読まない}</text>
 <text x="36" y="798" font-size="17" text-anchor="start" fill="#0f172a">{竹内と野中の論文がソフトウェアの手法を書いたと読まない}</text>
 <text x="36" y="830" font-size="17" text-anchor="start" fill="#0f172a">{どの案件にも合うと読まない}</text>
-<polyline points="1133.6,353.0 1432,353.0 1432,776.0 1420,776.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1133.6,408 1432,408 1432,776.0 1420,776.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>アジャイルを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -369,7 +381,9 @@
 
 
 <p><a id="ag-origin"></a>英語の agile は、身のこなしの速さを言う形容詞です。Online Etymology Dictionary は、1580 年代の語で、フランス語の agile と、ラテン語の agilis（すばやい）から来た、と書いています。agilis は、agere（動かす、動かし続ける）から来た語です。</p>
-<p>開発の手法の名としての「アジャイル」は、2001 年 2 月の集まりから広まりました。ハイスミスの記録によると、2000 年のあいだ、XP・アダプティブソフトウェア開発・クリスタル・スクラムなどは、「軽量（Light）」の手法と呼ばれていました。ただ、この呼び名を好む人はいませんでした。2001 年 2 月、米国ユタ州のスノーバードに 17 人が集まり、宣言をまとめ、自分たちを「アジャイル・アライアンス」と名付けました。agile の語への懸念は、多くの米国人はこの語の発音を知らない、というファウラーの一つだけだった、とハイスミスは書いています。ラーマンとバシリは、この集まりから、アジャイル・アライアンスと、今ではよく使われる「アジャイルな手法」の言い回しが生まれた、と書いています（刷られた頁 9–10）。</p>
+<p>開発の手法の名としての「アジャイル」は、2001 年 2 月の集まりから広まりました。ハイスミスの記録によると、2000 年のあいだ、XP・アダプティブソフトウェア開発・クリスタル・スクラムなどは、「軽量（Light）」の手法と呼ばれていました。ただ、この呼び名を好む人はいませんでした。</p>
+<p>2001 年 2 月、米国ユタ州のスノーバードに 17 人が集まり、宣言をまとめ、自分たちを「アジャイル・アライアンス」と名付けました。agile の語への懸念は、多くの米国人はこの語の発音を知らない、というファウラーの一つだけだった、とハイスミスは書いています。</p>
+<p>ラーマンとバシリは、この集まりから、アジャイル・アライアンスと、今ではよく使われる「アジャイルな手法」の言い回しが生まれた、と書いています（刷られた頁 9–10）。</p>
 <p>日本語の「アジャイル」は、英語をカタカナにした語です。宣言の公式の日本語訳は、平鍋健児の訳です。</p>
 <h3 id="スクラムという名はどこから来たか">スクラムという名は、どこから来たか</h3>
 <p><a id="ag-scrum"></a>宣言に名を連ねた 17 人には、スクラムを作ったシュエイバーとジェフ・サザーランド（Jeff Sutherland）が入っています。スクラムの名は、ラグビーのスクラムから来ています。その間には、竹内弘高と野中郁次郎の論文があります。</p>
@@ -418,9 +432,13 @@
 </table></div>
 </div>
 
-<p>竹内と野中の論文は、新しい製品の開発の進め方を、二つにたとえました。一つは、機能ごとの専門の集まりが、段から段へバトンを渡していくリレーです。もう一つは、選ばれた分野の違う人たちのチームが、初めから終わりまで一緒に働き、ボールを回しながら一つになって進むラグビーです。論文は、速さと柔軟さが要るこれからの競争には、ラグビーのやり方のほうが合うかもしれない、と書きました。調べた会社は、富士ゼロックス・キヤノン・ホンダ・NEC・エプソン・ブラザー・3M・ゼロックス・ヒューレット・パッカードです。スクラムの語は、六つの特徴を並べる節の題「Moving the Scrum Downfield」（スクラムを前へ運ぶ）に出てきます。</p>
-<p>論文が並べた六つの特徴は、組み込まれた不安定さ・自己組織化するプロジェクトチーム・重なり合う開発の段・多層の学び（multilearning）・目立たない管理・学びの組織への移転です。自己組織化について、論文は、前の知識が通じない「情報ゼロ」の状態に置かれたチームが、自分で動きを生み、自分たちの考えを作り始める、と書いています。重なり合う段の例には、富士ゼロックスの「刺身」の進め方を挙げています。刺身を皿に並べるように、開発の段を一枚ずつ重ねる進め方です。</p>
-<p>シュエイバーの論文は、竹内と野中が、富士ゼロックス・キヤノン・ホンダなどで、少人数の高い成果のチームによる、スクラムのやり方の変種を最初に見た、と書いています。そのうえで、自分たちの進め方を「スクラムの方法論」と呼ぶのは、ラグビーのスクラムにちなむ、と書きました。論文の参考文献には、野中と竹内の 1995 年の本『The Knowledge-Creating Company』も挙がっています。</p>
+<p>竹内と野中の論文は、新しい製品の開発の進め方を、二つにたとえました。一つは、機能ごとの専門の集まりが、段から段へバトンを渡していくリレーです。もう一つは、選ばれた分野の違う人たちのチームが、初めから終わりまで一緒に働き、ボールを回しながら一つになって進むラグビーです。</p>
+<p>論文は、速さと柔軟さが要るこれからの競争には、ラグビーのやり方のほうが合うかもしれない、と書きました。調べた会社は、富士ゼロックス・キヤノン・ホンダ・NEC・エプソン・ブラザー・3M・ゼロックス・ヒューレット・パッカードです。</p>
+<p>スクラムの語は、六つの特徴を並べる節の題「Moving the Scrum Downfield」（スクラムを前へ運ぶ）に出てきます。</p>
+<p>論文が並べた六つの特徴は、組み込まれた不安定さ・自己組織化するプロジェクトチーム・重なり合う開発の段・多層の学び（multilearning）・目立たない管理・学びの組織への移転です。</p>
+<p>自己組織化について、論文は、前の知識が通じない「情報ゼロ」の状態に置かれたチームが、自分で動きを生み、自分たちの考えを作り始める、と書いています。重なり合う段の例には、富士ゼロックスの「刺身」の進め方を挙げています。刺身を皿に並べるように、開発の段を一枚ずつ重ねる進め方です。</p>
+<p>シュエイバーの論文は、竹内と野中が、富士ゼロックス・キヤノン・ホンダなどで、少人数の高い成果のチームによる、スクラムのやり方の変種を最初に見た、と書いています。そのうえで、自分たちの進め方を「スクラムの方法論」と呼ぶのは、ラグビーのスクラムにちなむ、と書きました。</p>
+<p>論文の参考文献には、野中と竹内の 1995 年の本『The Knowledge-Creating Company』も挙がっています。</p>
 <p>サザーランドは、2004 年の文で、イーゼル社で最初のスクラムを始めたときを振り返っています。すでにくり返して少しずつ作るやり方を使っていたところに、竹内と野中が書いた、チームを組んで動かす進め方が目にとまった、と書いています。毎日、皆が製品の全体を見渡せる、自分たちで力を持つチームを作る考えが、合っていると思えた、とも書いています。</p>
 <p>ラーマンとバシリの歴史の論文も、スクラムが、1980 年代の日本の、ソフトウェアでない製品の開発のくり返しのやり方と、刺身と、1986 年に書かれたスクラムから着想を得た、と書いています。</p>
 <p>野中と竹内の側からの関わりとしては、平鍋健児の 2012 年の記録があります。野中が 2010 年に Agile Japan で基調講演をし、2011 年に Innovation Sprint でサザーランドと対談した、と書いています。</p>
@@ -444,7 +462,8 @@
 
 
 <p><a id="ag-why"></a>アジャイルの語が要ったのは、ソフトウェアの開発を、前もって計画し、見積もり、その通りに進められるものとして扱う見方が、うまくいかなかったからです。</p>
-<p>シュエイバーの 1995 年の論文は、冒頭で、開発の進め方はよく分かっていて、計画し、見積もり、うまく終えられる、という受け入れられてきた考えは、実際には正しくなかった、と書いています。スクラムは、開発を、全体の進みとしておおまかにしか書けない、予測できない複雑な過程とみなします。論文は、工業の工程の管理の、定義された工程と、経験で確かめながら進める工程（中身の見えない箱）の区別を借りて、開発の大きな部分を、管理された見えない箱として扱う、と書きました。</p>
+<p>シュエイバーの 1995 年の論文は、冒頭で、開発の進め方はよく分かっていて、計画し、見積もり、うまく終えられる、という受け入れられてきた考えは、実際には正しくなかった、と書いています。スクラムは、開発を、全体の進みとしておおまかにしか書けない、予測できない複雑な過程とみなします。</p>
+<p>論文は、工業の工程の管理の、定義された工程と、経験で確かめながら進める工程（中身の見えない箱）の区別を借りて、開発の大きな部分を、管理された見えない箱として扱う、と書きました。</p>
 <p>サザーランドの 2004 年の文は、最初のスクラムを始めたわけを、会社の存亡がかかった期日でした、と書いています。経営者は何年もガントチャートで計画を受け取ってきたが、どの計画も要る機能を期日に届けたことはなかった、と経営者自身も認めた、と書いています。</p>
 <p>ハイスミスは、スノーバードに集まったのは、文書に動かされる重い開発の進め方に代わるものが要る、と考える人たちだった、と書いています。</p>
 <p>竹内と野中の 1986 年の論文も、ソフトウェアとは別の所で、同じ形の問いを立てていました。段を一つずつ終えてから次に渡すリレーのやり方は、危うさを抑えるが、一つの段の詰まりで全体が止まりうる、と書いています（節「Overlapping Development Phases」）。</p>
@@ -486,6 +505,8 @@
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">メンバーに合わせた進め方のデザイン.進め方の部品を、段階の記述から組む() → アジャイル</span></p>
 
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">価値の置き方 → 計画</span></p>
+
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">プロジェクトマネジメント.アジャイル → アジャイル</span></p>
 
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
@@ -564,7 +585,7 @@
 <li>アジャイルの名で呼ばれる進め方は、ソフトウェアの外の仕事に、どこまで移せるのか。</li>
 <li>見る人しだいだと言われるアジャイルさを、何で確かめられるのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>このページは、アジャイルという語を定義する概念ページに、これまでの言われ方・語の来歴・スクラムの名の経緯・細かな事柄を、Claude が原典を読んで書き入れたものです。竹内と野中の 1986 年の論文は、Harvard Business Review の再刷りを、大学の授業の頁に置かれた写しで読みました。シュエイバーの 1995 年の論文、サザーランドの 2004 年の文、スクラムガイド 2020、宣言と原則とハイスミスの記録、ラーマンとバシリの論文、辞典と語源の頁も、本文で確かめました。クールマンたちの調査と、アジャイルの手法の総説は、「プロジェクト手法の適用条件」で本文を照らしたものを引いています。訳と、言われ方の並べ方は Claude のもので、そう分かるように「このページの読み」と添えています。一旦の定義は、言われ方の重なる所から取った足場です。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <details class="acc"><summary>出典</summary>

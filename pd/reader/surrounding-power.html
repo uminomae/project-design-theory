@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 surrounding-power-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>「個人の能力と思われている周囲の力」とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/surrounding-power.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/surrounding-power.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/surrounding-power-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="その人の能力だと見られている成果や振る舞いのうち、仲間や職場の支え、役による見え方など、周囲から来ているかもしれない分を「個人の能力と思われている周囲の力」と呼び、解説するページ（工事中）。花形アナリストの成績に仲間の質も影響していた研究と、役が人を物知りに見せたクイズの実験から始め、辞書や事典の「能力」との違いを見て、人を見るときに足せる問いへ進む。">
@@ -50,13 +53,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/surrounding-power.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響">
+    <meta property="og:image:alt" content="「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響・隠れるわけ・形が重なる相手・同じものの、別の見方。働きの名は、成果を押し上げる・見かけを大きくする">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/surrounding-power.png">
     <meta name="twitter:title" content="「個人の能力と思われている周囲の力」とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-27">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -76,7 +79,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/surrounding-power.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-27",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-30",
           "creativeWorkStatus": "Draft",
           "mainEntity": {"@type": "DefinedTerm", "name": "個人の能力と思われている周囲の力", "url": "https://uminomae.github.io/project-design-theory/reader/surrounding-power.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "about": [{"@type": "Thing", "name": "個人の能力と思われている周囲の力"}, {"@type": "Thing", "name": "能力"}],
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="surrounding-power.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="surrounding-power-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -101,14 +108,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-30<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/surrounding-power/READER-surrounding-power.md">GitHub の原稿</a><br>
                 注記：定義の文は一旦のもので、使いながら見直します。
             </div>
             <header class="reader-hero">
-                <h1>「個人の能力と思われている周囲の力」とは <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
+                <h1>「個人の能力と思われている周囲の力」とは <span class="reader-version" data-reader-version="1.012" title="版。直すたびに 0.001 上がります">ver. 1.012</span></h1>
                 <p class="reader-subtitle">個人の能力だと思っているものの一部は、周囲から来ているのかもしれない</p>
             </header>
             <article class="reader-article prose-block">
@@ -119,7 +126,7 @@
 <p>骨格：花形アナリストの研究から定義を置き、なぜ見えにくいのか、「能力」とどう違うかを見て、人を見るときに何を聞けるかへ進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/surrounding-power.png" width="1200" height="630" alt="「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/surrounding-power.png" width="1200" height="630" alt="「個人の能力と思われている周囲の力」のクラスの箱。性質の名は、出どころ・思われている能力・見え方への影響・隠れるわけ・形が重なる相手・同じものの、別の見方。働きの名は、成果を押し上げる・見かけを大きくする" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>「個人の能力と思われている周囲の力」とは、どんな力のことでしょうか。個人の能力に見えるものに、周囲の力は入っていないでしょうか。</p>
@@ -136,7 +143,7 @@
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「個人の能力と思われている周囲の力」</li>
 <li>性質（属性）：「出どころ」「思われている能力」「見え方への影響」「隠れるわけ」「形が重なる相手」「同じものの、別の見方」</li>
-<li>メソッド：「発揮を支える」「能力があるように見せる」</li>
+<li>メソッド：「成果を押し上げる」「見かけを大きくする」</li>
 <li>つながり（関連）：「リーダーシップ」「心理的安全性」「心の状態遷移」</li>
 <li>区別するもの：「能力」</li>
 <li>制約：「環境がすべてだ、と読まない」</li>
@@ -149,9 +156,9 @@
 <p class="fig-title"><b>個人の能力と思われている周囲の力のクラス図</b> <a class="info-i" href="#fig-surrounding-power-definition-props" aria-label="個人の能力と思われている周囲の力のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-surrounding-power-definition" data-zoom data-zoom-title="個人の能力と思われている周囲の力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 901" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「個人の能力と思われている周囲の力」のクラスがあります。性質は、「出どころ」（仲間・職場・役・心理的安全性など、本人の周囲）、「思われている能力」（成績を出す力・素直さ・物知りさなど）、「見え方への影響」（いまある能力がよく見える・実際より高く見える）、「隠れるわけ」（外から見えるのは本人で、支えた仲間や職場は目に入りにくい）、「形が重なる相手」（リーダーシップ。一人の性質と見られやすいものを、周りとのあいだで見る）、「同じものの、別の見方」（「いつも落ち着いている」を、心の状態遷移は、いまの状態とまわりの場として見る）です。メソッドは、「発揮を支える」（仲間や心理的な安全が、いまある能力が成果に表れるのを支える）、「能力があるように見せる」（役が、いまある能力を、実際より高く見せる）です。つながりの線が、「リーダーシップ」（一人の性質と見られやすいものを、周りとのあいだで見る）、「心理的安全性」（考えを改める素直さに見えるものの出どころ）、「心の状態遷移」（落ち着いていることを、いまの状態とまわりの場として見る）へ伸びます。区別の線が、「能力」（辞書と事典では、その人の中にある力。周囲の力は、能力に見えるものの中の、周囲から来ている分）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「環境がすべてだ、と読まない」。">
-<rect width="1440" height="901" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="635" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 973" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「個人の能力と思われている周囲の力」のクラスがあります。性質は、「出どころ」（仲間・職場・役・心理的安全性など、本人の周囲）、「思われている能力」（成績を出す力・素直さ・物知りさなど）、「見え方への影響」（いまある能力がよく見える・実際より高く見える）、「隠れるわけ」（外から見えるのは本人で、支えた仲間や職場は目に入りにくい）、「形が重なる相手」（リーダーシップ。一人の性質と見られやすいものを、周りとのあいだで見る）、「同じものの、別の見方」（「いつも落ち着いている」を、心の状態遷移は、いまの状態とまわりの場として見る）です。メソッドは、「発揮を支える」（仲間や心理的な安全が、いまある能力が成果に表れるのを支える）、「能力があるように見せる」（役が、いまある能力を、実際より高く見せる）です。つながりの線が、「リーダーシップ」（一人の性質と見られやすいものを、周りとのあいだで見る）、「心理的安全性」（考えを改める素直さに見えるものの出どころ）、「心の状態遷移」（落ち着いていることを、いまの状態とまわりの場として見る）へ伸びます。区別の線が、「能力」（辞書と事典では、その人の中にある力。周囲の力は、能力に見えるものの中の、周囲から来ている分）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「環境がすべてだ、と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<rect width="1440" height="973" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="707" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">個人の能力と思われている周囲の力</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -159,6 +166,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="620" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="644" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="781" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="805" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="性質「出どころ」の章へ"><title>性質「出どころ」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">出どころ = 仲間・職場・役・心理的安全性など、本人の周囲</text>
@@ -187,14 +198,14 @@
 <text class="uml-link__name" x="558.0" y="571" font-size="19" text-anchor="start" fill="#0f172a">同じものの、別の見方 = 「いつも落ち着いている」を、</text>
 <text class="uml-link__name" x="558.0" y="595" font-size="19" text-anchor="start" fill="#0f172a">心の状態遷移は、いまの状態とまわりの場として見る</text>
 </a>
-<line x1="540.0" y1="620" x2="1140.0" y2="620" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「発揮を支える」の章へ"><title>メソッド「発揮を支える」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="627" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="661" font-size="19" text-anchor="start" fill="#0f172a">発揮を支える()</text>
+<line x1="540.0" y1="656" x2="1140.0" y2="656" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「成果を押し上げる」の章へ"><title>メソッド「成果を押し上げる」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="663" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="697" font-size="19" text-anchor="start" fill="#0f172a">成果を押し上げる()</text>
 </a>
-<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「能力があるように見せる」の章へ"><title>メソッド「能力があるように見せる」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="683" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="717" font-size="19" text-anchor="start" fill="#0f172a">能力があるように見せる()</text>
+<a class="uml-link" href="#周囲の力を一旦どう定義するか" aria-label="メソッド「見かけを大きくする」の章へ"><title>メソッド「見かけを大きくする」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="719" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="753" font-size="19" text-anchor="start" fill="#0f172a">見かけを大きくする()</text>
 </a>
 <a class="uml-link" href="leadership.html" aria-label="リーダーシップのページへ"><title>リーダーシップのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -236,9 +247,9 @@
 <text class="uml-link__name" x="1307.0" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,128 1179.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,128 L1179.0,136.0 L1179.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<path class="uml-link__edge" d="M20 825H1408L1420 837V881H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 825V837H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="859" font-size="17" text-anchor="start" fill="#0f172a">{環境がすべてだ、と読まない}</text>
-<polyline points="1140.0,725 1432,725 1432,853.0 1420,853.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 897H1408L1420 909V953H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 897V909H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="931" font-size="17" text-anchor="start" fill="#0f172a">{環境がすべてだ、と読まない}</text>
+<polyline points="1140.0,797 1432,797 1432,925.0 1420,925.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>「周囲の力」を、「能力」と見分ける（ページの印から描いた図）</figcaption>
 </figure>
@@ -387,13 +398,13 @@
 <p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">出どころ → 心理的安全性</span></p>
 
 <h3 id="周囲の力は何をしているのか">「周囲の力」は、何をしているのか</h3>
-<p>「周囲の力」がしていることは、二つに分けられそうです。上の表の仲間と心理的な安全は「発揮を支える」に、役は「能力があるように見せる」に当たります。</p>
+<p>「周囲の力」の働きは、二つに分けられそうです。上の表の仲間と心理的な安全は「成果を押し上げる」に、役は「見かけを大きくする」に当たります。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>していること</th>
+<th>働き</th>
 <th>能力そのもの</th>
 <th>成果</th>
 <th>周囲が変わったあと</th>
@@ -401,13 +412,13 @@
 </thead>
 <tbody>
 <tr>
-<td data-label="していること">発揮を支える</td>
+<td data-label="働き">成果を押し上げる</td>
 <td data-label="能力そのもの">変わらないと見る</td>
 <td data-label="成果">上がる</td>
 <td data-label="周囲が変わったあと">成果が落ちるかもしれない</td>
 </tr>
 <tr>
-<td data-label="していること">能力があるように見せる</td>
+<td data-label="働き">見かけを大きくする</td>
 <td data-label="能力そのもの">変わらないと見る</td>
 <td data-label="成果">変わらない（クイズでは、筆記の点）</td>
 <td data-label="周囲が変わったあと">見え方だけが元に戻るかもしれない</td>
@@ -416,10 +427,10 @@
 </table></div>
 </div>
 
-<p>クイズの実験を通して読むと、こうなります。出どころは、出題者という役です。役が、能力があるように見せます。すると実際より高く見え、物知りさが、その人の能力だと思われます。</p>
+<p>クイズの実験を通して読むと、こうなります。出どころは、出題者という役です。役が、見かけを大きくします。すると実際より高く見え、物知りさが、その人の能力だと思われます。</p>
 <details class="acc"><summary>注 — 周囲の力としての読み</summary>
 
-<p>三つを「周囲の力」の例として並べ、していることを二つに分けたのは、Claude の読みです。もとの研究が、この言葉や分け方を使っているわけではありません。花形アナリストの例で、能力そのものが変わらないと見るのも、仮の置き方です。仲間から学んで、能力が育った分もあるのかもしれません。</p>
+<p>三つを「周囲の力」の例として並べ、働きを二つに分けたのは、Claude の読みです。もとの研究が、この言葉や分け方を使っているわけではありません。花形アナリストの例で、能力そのものが変わらないと見るのも、仮の置き方です。仲間から学んで、能力が育った分もあるのかもしれません。</p>
 </details>
 
 <h3 id="言っていないこと">言っていないこと</h3>
@@ -489,14 +500,14 @@
 <li><a href="state-loop.html">心の状態遷移とは</a>：人の性格や能力でなく、いまの状態と、まわりの場を見る</li>
 <li><a href="leadership.html">リーダーシップとは</a>：率いる人ひとりの性質でなく、率いる人と集団のあいだで働くものとして見る</li>
 </ul>
-</div></details><details class="sec" id="falling" open><summary><h2 class="sec-h2">Falling</h2></summary><div class="secbody">
+</div></details><details class="sec" id="働き" open><summary><h2 class="sec-h2">働き</h2></summary><div class="secbody">
 
 
 <ul>
-<li><strong>発揮を支える</strong>：仲間や心理的な安全が、いまある能力が成果に表れるのを支える。</li>
-<li><strong>能力があるように見せる</strong>：役が、いまある能力を、実際より高く見せる。</li>
+<li><strong>成果を押し上げる</strong>：仲間や心理的な安全がある所では、能力は同じでも、成果が上がる。</li>
+<li><strong>見かけを大きくする</strong>：役に就くと、能力は同じでも、実際より高く見える。</li>
 </ul>
-<p>どちらも、しようとしてすることでなく、なってしまうこと（<a href="falling.html">Falling</a>）として見ています。やり方は、ありません。</p>
+<p>どちらも、環境の側で働く現象として書いています。本人の能力や意思とも、周りの人が支えようとしたかどうかとも、別に見ています。人の側から見た言い方（能動・受動・<a href="falling.html">Falling</a>）には、入れていません。環境の側の現象と見るのは、pjdhiro の見方です。</p>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
@@ -573,7 +584,7 @@
 <li>周囲の力を除いていくと、個人の能力と呼べるものは何が残るのか。</li>
 <li>周りの人に支えられる環境を作ることも、その人の能力なのか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>このページの文責は Claude です。個人の能力に見えるもののうち、周囲の環境の力もあるかもしれない、という見方と、それを「個人の能力と思われている周囲の力」という概念でくくることは、pjdhiro のものです。定義の文、「能力」との比べ方、研究の当て方、「周囲の力」がしていることの分け方、問いの例は、Claude が作ったものです。</p>
 <p>能力と環境をめぐる論の全体を調べたものではありません。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">

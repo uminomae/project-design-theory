@@ -16,9 +16,9 @@
 <p class="fig-title"><b>信号のクラス図</b> <a class="info-i" href="#fig-signal-definition-props" aria-label="信号のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-signal-definition" data-zoom data-zoom-title="信号のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 740" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「信号」のクラスがあります。性質は、「定義」（身体の中を流れ、信号のように扱えるもの全部）、「例」（神経伝達物質・ホルモン・脳や神経の働き・視覚や聴覚の情報を伝える信号）、「記号とのつながり」（脳が、視覚や聴覚の信号を記号として解釈する）です。下位の組「分野ごとの言い方」に、「通信の工学」「神経の生理」「ホルモン」「生物の伝え合い」「経済学」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「情報処理」（信号を受けて処理する）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「例の一覧は閉じない」。">
-<rect width="1440" height="740" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="294" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「信号」のクラスがあります。性質は、「定義」（身体の中を流れ、信号のように扱えるもの全部）、「例」（神経伝達物質・ホルモン・脳や神経の働き・視覚や聴覚の情報を伝える信号）、「記号とのつながり」（脳が、視覚や聴覚の信号を記号として解釈する）です。下位の組「分野ごとの言い方」に、「通信の工学」「神経の生理」「ホルモン」「生物の伝え合い」「経済学」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「情報処理」（信号を受けて処理する）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「例の一覧は閉じない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="812" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="366" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">信号</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -26,6 +26,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="440" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="464" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#信号を一旦どう定義するか" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義 = 身体の中を流れ、信号のように扱えるもの全部</text>
@@ -40,6 +44,7 @@
 <text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">記号とのつながり = 脳が、視覚や聴覚の信号を記号として解釈す</text>
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">る</text>
 </a>
+<line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="information-processing.html" aria-label="情報処理のページへ"><title>情報処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">情報処理</text>
@@ -59,44 +64,44 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,440 840.0,420.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,404 L848.0,420.0 L832.0,420.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="432" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分野ごとの言い方</text>
-<line x1="12" y1="440" x2="1275.0" y2="440" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="440" x2="405.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,512 840.0,492.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,476 L848.0,492.0 L832.0,492.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="504" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 分野ごとの言い方</text>
+<line x1="12" y1="512" x2="1275.0" y2="512" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="512" x2="405.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「通信の工学」の章へ"><title>「通信の工学」の章へ</title>
-<rect x="275.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">通信の工学</text>
+<rect x="275.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">通信の工学</text>
 </a>
-<line x1="695.0" y1="440" x2="695.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="512" x2="695.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「神経の生理」の章へ"><title>「神経の生理」の章へ</title>
-<rect x="565.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">神経の生理</text>
+<rect x="565.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">神経の生理</text>
 </a>
-<line x1="985.0" y1="440" x2="985.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="512" x2="985.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「ホルモン」の章へ"><title>「ホルモン」の章へ</title>
-<rect x="855.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">ホルモン</text>
+<rect x="855.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">ホルモン</text>
 </a>
-<line x1="1275.0" y1="440" x2="1275.0" y2="474" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="512" x2="1275.0" y2="546" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「生物の伝え合い」の章へ"><title>「生物の伝え合い」の章へ</title>
-<rect x="1145.0" y="474" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="509" font-size="17" text-anchor="middle" fill="#0f172a">生物の伝え合い</text>
+<rect x="1145.0" y="546" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="581" font-size="17" text-anchor="middle" fill="#0f172a">生物の伝え合い</text>
 </a>
-<line x1="12" y1="540" x2="985.0" y2="540" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="440" x2="12" y2="540" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="540" x2="695.0" y2="574" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="612" x2="985.0" y2="612" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="512" x2="12" y2="612" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="612" x2="695.0" y2="646" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「経済学」の章へ"><title>「経済学」の章へ</title>
-<rect x="565.0" y="574" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="609" font-size="17" text-anchor="middle" fill="#0f172a">経済学</text>
+<rect x="565.0" y="646" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="681" font-size="17" text-anchor="middle" fill="#0f172a">経済学</text>
 </a>
-<line x1="985.0" y1="540" x2="985.0" y2="574" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="612" x2="985.0" y2="646" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#信号はこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="855.0" y="574" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="985.0" y="609" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="855.0" y="646" width="260" height="56" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="985.0" y="681" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<path class="uml-link__edge" d="M20 664H1408L1420 676V720H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 664V676H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="698" font-size="17" text-anchor="start" fill="#0f172a">{例の一覧は閉じない}</text>
-<polyline points="1140.0,384 1432,384 1432,692.0 1420,692.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 736H1408L1420 748V792H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 736V748H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="770" font-size="17" text-anchor="start" fill="#0f172a">{例の一覧は閉じない}</text>
+<polyline points="1140.0,456 1432,456 1432,764.0 1420,764.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>信号を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

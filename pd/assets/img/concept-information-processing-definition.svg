@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 773" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 845" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="773" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="363" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="845" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="435" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,9 +9,13 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「受けるもの」の章へ"><title>性質「受けるもの」の章へ</title>
+<rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="541.5" y="509" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="533" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「流れるもの」の章へ"><title>性質「流れるもの」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">受けるもの = 信号（身体の中を流れ、信号のように扱えるもの全</text>
+<text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">流れるもの = 信号（身体の中を流れ、信号のように扱えるもの全</text>
 <text class="uml-link__name" x="558.0" y="243" font-size="19" text-anchor="start" fill="#0f172a">部）</text>
 </a>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「信号の例」の章へ"><title>性質「信号の例」の章へ</title>
@@ -23,26 +27,40 @@
 <rect class="uml-link__hit" x="546.0" y="345" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">別の呼び名 = 信号処理</text>
 </a>
-<line x1="540.0" y1="404" x2="1140.0" y2="404" stroke="#2e3a6e" stroke-width="2"/>
+<line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="メソッド「処理する」の章へ"><title>メソッド「処理する」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="411" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="445" font-size="19" text-anchor="start" fill="#0f172a">処理する()</text>
+<rect class="uml-link__hit" x="546.0" y="447" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="481" font-size="19" text-anchor="start" fill="#0f172a">処理する()</text>
 </a>
-<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">受けて処理する</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">主に見る面の一つ</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="information-processing-patterns.html" aria-label="情報処理のデザインパターンのページへ"><title>情報処理のデザインパターンのページへ</title>
+<a class="uml-link" href="symbolic-processing.html" aria-label="記号情報処理のページへ"><title>記号情報処理のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="147.0" font-size="14" text-anchor="middle" fill="#0f172a">情報処理のデザインパ</text>
-<text class="uml-link__name" x="125.0" y="164.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">情報処理の型を並べる</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">主に見る面の一つ</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="signal.html" aria-label="信号のページへ"><title>信号のページへ</title>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">信号</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">受けて処理する</text>
+<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<a class="uml-link" href="information-processing-patterns.html" aria-label="情報処理のデザインパターンのページへ"><title>情報処理のデザインパターンのページへ</title>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="315.0" font-size="14" text-anchor="middle" fill="#0f172a">情報処理のデザインパ</text>
+<text class="uml-link__name" x="125.0" y="332.0" font-size="14" text-anchor="middle" fill="#0f172a">ターン</text>
+<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">情報処理の型を並べる</text>
+<polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -55,22 +73,22 @@
 <text class="uml-link__name" x="1307.0" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
 <polyline points="1140.0,134 1155.0,134 1155.0,148 1179.0,148.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1195.0,148 L1179.0,156.0 L1179.0,140.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
-<polyline points="840,509 840.0,489.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,473 L848.0,489.0 L832.0,489.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="501" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
-<line x1="705.0" y1="509" x2="975.0" y2="509" stroke="#6d28d9" stroke-width="2"/>
-<line x1="705.0" y1="509" x2="705.0" y2="543" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,581 840.0,561.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,545 L848.0,561.0 L832.0,561.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="573" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 主に見る面</text>
+<line x1="705.0" y1="581" x2="975.0" y2="581" stroke="#6d28d9" stroke-width="2"/>
+<line x1="705.0" y1="581" x2="705.0" y2="615" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「記号情報処理」の章へ"><title>「記号情報処理」の章へ</title>
-<rect x="585.0" y="543" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="705.0" y="578" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>
+<rect x="585.0" y="615" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="705.0" y="650" font-size="17" text-anchor="middle" fill="#0f172a">記号情報処理</text>
 </a>
-<line x1="975.0" y1="509" x2="975.0" y2="543" stroke="#6d28d9" stroke-width="2"/>
+<line x1="975.0" y1="581" x2="975.0" y2="615" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="「感情処理」の章へ"><title>「感情処理」の章へ</title>
-<rect x="855.0" y="543" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="975.0" y="578" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
+<rect x="855.0" y="615" width="240" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="975.0" y="650" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
 </a>
-<path class="uml-link__edge" d="M20 633H1408L1420 645V753H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 633V645H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="667" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
-<text x="36" y="699" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
-<text x="36" y="731" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
-<polyline points="1140.0,453 1432,453 1432,693.0 1420,693.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 705H1408L1420 717V825H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 705V717H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="739" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
+<text x="36" y="771" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
+<text x="36" y="803" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
+<polyline points="1140.0,525 1432,525 1432,765.0 1420,765.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

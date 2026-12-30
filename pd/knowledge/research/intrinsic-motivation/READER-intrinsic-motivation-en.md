@@ -26,7 +26,7 @@ date: 2026-12-26
 <details><summary>Main points — definition, common misunderstandings, the viewpoint of this page, conditions under which it works</summary>
 
 - **Definition**: Ryan and Deci (2000) define intrinsic motivation as doing an activity for its inherent satisfactions rather than for some separable consequence. This site's provisional definition takes over the sentence of that definition, and then places where it wells up from in the view of the drive moved by lack.
-- **Common misunderstandings**: On the side of research, too, Kruglanski and colleagues (2018) write that there is a deep-seated confusion about the meaning of the terms. This is because the same term has been divided between a usage that asks how means and end are connected and a usage that asks which motives count as intrinsic. The ways of receiving this term that are easily misunderstood are looked at one by one on a separate page, "[Misreadings of intrinsic motivation, read through the drive of lack](intrinsic-motivation-misreadings.html)" (in Japanese).
+- **Common misunderstandings**: On the side of research, too, Kruglanski and colleagues (2018) write that there is a deep-seated confusion about the meaning of the terms. This is because the same term has been divided between a usage that asks how means and end are connected and a usage that asks which motives count as intrinsic. The ways of receiving this term that are easily misunderstood are looked at one by one on a separate page, "[Misreadings of intrinsic motivation, read through the drive of lack](intrinsic-motivation-misreadings-en.html)".
 - **The viewpoint of this page**: The page lines up the accounts, seeing each as touching one aspect of intrinsic motivation. This site's reading, too, is one in that line.
 - **Conditions under which it works**: Ryan and Deci write that people are intrinsically motivated only for activities that hold intrinsic interest for them, and give as examples activities with the appeal of novelty, challenge or aesthetic value. What strengthens it and what weakens it is looked at in the chapter "[How has research measured intrinsic motivation, and what has it found?](#im-research)".
 
@@ -258,8 +258,8 @@ pjdhiro sees the direction in which the same drive flows as differing from perso
 - "Misreadings of intrinsic motivation, read through the drive of lack": looks in the original sources at why each of seven easily misunderstood ways of receiving it is received that way, and then untangles it in the view of Love-Driven Development.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="intrinsic-motivation-misreadings.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Misreadings of intrinsic motivation, read through the drive of lack (in Japanese)</span><span class="reader-linkcard__sub">Untangles seven common misunderstandings by lining up three things: the words of the theory that serve as footing, what is written in the original sources, and the view of Love-Driven Development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html</span></span>
+<a class="reader-linkcard glow-link" href="intrinsic-motivation-misreadings-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Misreadings of Intrinsic Motivation, Read Through the Drive of Lack</span><span class="reader-linkcard__sub">Untangles seven common misunderstandings by lining up three things: the words of the theory that serve as footing, what is written in the original sources, and the view of Love-Driven Development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings-en.html</span></span>
 </a>
 </div>
 
@@ -267,7 +267,7 @@ pjdhiro sees the direction in which the same drive flows as differing from perso
 
 <!--OPEN-->
 
-🚧 Under construction. The table of anxiety and defense at each stage is in the chapter "[The source of misunderstanding: judgments of good and bad, and the stages of development](intrinsic-motivation-misreadings.html#誤解の源泉--善悪の判断と発達の段階)" (in Japanese) of a separate page.
+🚧 Under construction. The table of anxiety and defense at each stage is in the chapter "[The source of misunderstanding: judgments of good and bad, and the stages of development](intrinsic-motivation-misreadings-en.html#the-source-of-the-misreadings--judgments-of-good-and-bad-and-the-stages-of-development)" of a separate page.
 
 Other words can be looked up in "[How words are misunderstood, depending on the state of the mind](mind-state-words.html)" (in Japanese).
 
@@ -279,7 +279,7 @@ Other words can be looked up in "[How words are misunderstood, depending on the 
 
 ## How this page was made
 
-Responsibility for this page lies with Claude. Claude (Anthropic's AI) wrote the accounts of intrinsic motivation on the basis of literature checked by reading the full text, and also introduces some of the research that the literature cites. Each account is seen as touching one aspect of intrinsic motivation, and no ranking is made among them. The provisional definition is a scaffold that joins the sentence of self-determination theory's definition with the view of the reader "What I Want to Call Love-Driven Development", and will be revised as the study goes on. The chapters that untangle common misunderstandings are placed on a separate page, "[Misreadings of intrinsic motivation, read through the drive of lack](intrinsic-motivation-misreadings.html)" (in Japanese).
+Responsibility for this page lies with Claude. Claude (Anthropic's AI) wrote the accounts of intrinsic motivation on the basis of literature checked by reading the full text, and also introduces some of the research that the literature cites. Each account is seen as touching one aspect of intrinsic motivation, and no ranking is made among them. The provisional definition is a scaffold that joins the sentence of self-determination theory's definition with the view of the reader "What I Want to Call Love-Driven Development", and will be revised as the study goes on. The chapters that untangle common misunderstandings are placed on a separate page, "[Misreadings of intrinsic motivation, read through the drive of lack](intrinsic-motivation-misreadings-en.html)".
 
 ## Sources
 

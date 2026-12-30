@@ -13,6 +13,7 @@
   <!-- grimoire-dict{-key}:start --> … <!-- grimoire-dict{-key}:end -->      辞書の表（正本。手で直す）
   <!-- grimoire-figure{-key} -->                                             図を置く所（組み立てが図に替える）
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -24,7 +25,8 @@ SOURCES = {"c4": SA / "READER-site-c4.md", "uml": SA / "READER-site-uml.md"}
 TARGETS = [ROOT / "knowledge/research/site-about/READER-site-grimoire.md",
            ROOT / "knowledge/research/site-about/READER-site-game-world.md"]
 SEP = "　"  # 図の箱の題の、名前と数の間の全角の空き
-HEADERS = {"ページの種類", "元の箱"}
+HEADERS = {"ページの種類", "元の箱", "Type of page", "Original box"}
+EN = SA / "grimoire-figure-en.json"  # 英語版の図の字
 
 # key：(元の図の題, 読み替えた図の題, 元の図の id を分ける後ろの字, 元の種類を [ ] に出すか, 読み替えた名前の呼び方)
 FIGURES = {
@@ -56,6 +58,51 @@ def read_dict(md: str, key: str) -> dict:
     if not d:
         sys.exit(f"ERROR: 辞書の表 {name} が空")
     return d
+
+
+def to_en(svg: str, table: dict) -> str:
+    """読み替えの前に、元の図の字を英語にする（# は数）。英語の無い字があれば止める。"""
+    def one(m):
+        t = m[2]
+        v = table.get(t) or table.get(re.sub(r"\d+", "#", t))
+        if v is None:
+            if re.search(r"[ぁ-んァ-ヶ一-龥]", t):
+                sys.exit(f"ERROR: {EN.name} に英語の無い字：{t}")
+            return m[0]
+        for n in ([] if t in table else re.findall(r"\d+", t)):
+            v = v.replace("#", n, 1)
+        return m[1] + v + m[3]
+    return re.sub(r"(<text[^>]*>)([^<]*)(</text>)", one, svg)
+
+
+def fit(svg: str) -> str:
+    """箱の中の英語の字が幅を越えるときだけ、字を小さくする。"""
+    num = lambda a, tag: re.search(rf'\b{a}="([\d.]+)"', tag)
+    rects = [tuple(float(num(a, r)[1]) for a in ("x", "y", "width", "height"))
+             for r in re.findall(r"<rect[^>]*>", svg) if all(num(a, r) for a in ("x", "y", "width", "height"))]
+
+    def one(m):
+        tag, t = m[1], m[2]
+        if 'text-anchor="middle"' not in tag or not all(num(a, tag) for a in ("x", "y", "font-size")):
+            return m[0]
+        x, y, fs = (float(num(a, tag)[1]) for a in ("x", "y", "font-size"))
+        inside = [w for a, b, w, h in rects if a <= x <= a + w and b <= y <= b + h + 2]
+        em = .6 if 'font-weight="700"' in tag else .54
+        need = sum(1 if ord(c) > 0x2FFF else em for c in t) * fs
+        if not inside or need <= min(inside) - 10:
+            return m[0]
+        new = max(8.5, round(fs * (min(inside) - 10) / need, 1))
+        return tag.replace(num("font-size", tag)[0], f'font-size="{new}"') + t + "</text>"
+    return re.sub(r"(<text[^>]*>)([^<]*)</text>", one, svg)
+
+
+def figure_en(md: str, key: str, src_title: str) -> tuple:
+    en = json.loads(EN.read_text(encoding="utf-8"))
+    f, d = en["figures"][key], read_dict(md, key)
+    svg = convert(to_en(source_svg(key, src_title), en["texts"][key]), d, key, f["source_title"])
+    label = (f'The {f["source_title"]} with the names of its boxes replaced by their {f["name_in"]}. '
+             + "; ".join(f"{k} is {v}" for k, v in d.items()))
+    return f["title"], fit(re.sub(r'aria-label="[^"]*"', lambda _: f'aria-label="{label}"', svg, count=1))
 
 
 def convert(svg: str, d: dict, key: str, src_title: str) -> str:
@@ -121,7 +168,7 @@ def source_svg(key: str, src_title: str) -> str:
     return site_shape_markup.expand(m[0])
 
 
-def expand(md: str) -> str:
+def expand(md: str, en: bool = False) -> str:
     """図を置く印を、同じ原稿の辞書で読み替えた図に替える。印が無ければそのまま返す。"""
     for key, (src_title, title, *_) in FIGURES.items():
         name = f"<!-- {mark('figure', key)} -->"
@@ -129,8 +176,11 @@ def expand(md: str) -> str:
             continue
         if md.count(name) != 1:
             sys.exit(f"ERROR: 図の印 {name} が一つでない")
-        fig = (f'<div><figure data-zoom data-zoom-title="{title}">'
-               + convert(source_svg(key, src_title), read_dict(md, key), key, src_title) + "</figure></div>")
+        if en:
+            title, svg = figure_en(md, key, src_title)
+        else:
+            svg = convert(source_svg(key, src_title), read_dict(md, key), key, src_title)
+        fig = f'<div><figure data-zoom data-zoom-title="{title}">{svg}</figure></div>'
         md = md.replace(name, fig)
     return md
 

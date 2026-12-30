@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-26 に noindex を外し、随時更新中にした（pjdhiro の判定）。意思決定に関わる部品のページを並べる、やり方のページ（#293・2026-12-25）
+  - 英語版 decision-guide-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdPractice：一つの決定を六つの動きに分け、動きごとに読むページと、まだ書けていないことを並べる">
     <title>意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/decision-guide.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/decision-guide.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="意思決定は、どんな順で、何をすればよいのか。自分をそろえて気づく所から、価値を感じ取り、違和感を持っておき、決めて動き、外れたら戻る所まで、意思決定のやり方を六つの動きに並べます。たどれば同じ決定になる手順ではなく、動きごとに、詳しく読むページへつなぎます。">
     <meta property="og:title" content="意思決定のやり方 — 決める前から決めたあとまでの、六つの動き">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="decision-guide.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="decision-guide-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

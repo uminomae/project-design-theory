@@ -958,6 +958,14 @@ ul.cell-list li { margin: 0 0 .2em; }
 .uml-link[href]:hover > .uml-link__hit, .uml-link[href]:focus-visible > .uml-link__hit { fill: #2563b8; fill-opacity: .08; stroke-width: 1.5; }
 .uml-link[href]:focus { outline: none; }
 .uml-link[href]:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
+/* 図を小さく二枚並べる（.fig-thumbs）。題が上の段、図が下の段。図の中のリンクは、この大きさでは押しにくいので、拡大したほうで押す（2026-12-30） */
+.fig-thumbs { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); grid-template-rows: auto auto; grid-auto-flow: column; gap: .4rem 1rem; margin: 1.5rem 0 2.5rem; }
+.fig-thumbs > .fig-title { margin: 0; align-self: end; font-size: .85rem; line-height: 1.5; }
+.fig-thumbs > figure.reader-figure { margin: 0; padding: .75rem; display: flex; flex-direction: column; min-width: 0; }
+.fig-thumbs > figure svg { display: block; width: auto !important; max-width: 100% !important; height: auto; max-height: 15rem; margin: 0 auto !important; pointer-events: none; }
+.fig-thumbs .fig-zoom { white-space: nowrap; }
+@media (max-width: 480px) { .fig-thumbs .fig-zoom { padding: 0 .7rem; font-size: .85rem; } }
+.fig-thumbs > figure figcaption { margin-top: auto; padding-top: .5rem; font-size: .8rem; }
 .fig-zoom-modal { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; padding: 0; color: #0f172a; background: #fff; font: inherit; overflow: hidden; }
 .fig-zoom-modal[open] { display: flex; flex-direction: column; }
 .fig-zoom-modal::backdrop { background: rgba(15, 23, 42, .45); }
@@ -1057,4 +1065,5 @@ body.reader-flow .reader-article .reader-branch { position: relative; margin: -0
 body.reader-flow .reader-article .reader-branch::before { content: ""; position: absolute; left: 0; top: -6px; width: 28px; height: 36px; border: solid var(--gold); border-width: 0 0 1px 1px; border-bottom-left-radius: 24px; }
 body.reader-flow .reader-article .reader-branch b { display: block; color: var(--mid); font-size: 0.8rem; font-weight: 400; }
 body.reader-flow .reader-article .reader-branch span { display: block; font-size: 0.85rem; }
+body.reader-flow .reader-article .reader-branch span + a { display: inline-block; margin-top: 0.6em; }
 @media (max-width: 600px) { body.reader-flow .reader-article .reader-branch { margin-left: 1.4em; padding-left: 2.2em; } body.reader-flow .reader-article .reader-branch::before { width: 22px; } }

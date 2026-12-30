@@ -202,7 +202,7 @@ Original sources: [Inoue et al. (2005)](https://doi.org/10.1038/nature03362), [B
 - Vortex: 「色即是空、空即是色」 (form is emptiness, emptiness is form). The two remain distinguishable, yet are spoken of as if they were one.
 - Bundle: from 「心無罣礙」 to the mantra. The sutra speaks of a mind without hindrance, and at the end gives the mantra. That wisdom remains as a way of being without hindrance is Claude's reading.
 
-This application is copied from the chapter in “[What is the Heart Sutra?](heart-sutra.html#hs-five-stages)” (in Japanese). For every stage, that chapter writes “might it not be read as …”. The order of the phrases in the sutra is not the order from field to bundle, so they have been rearranged. The sutra is not written as a story in which something changes in the flow of time.
+This application is copied from the chapter in “[What is the Heart Sutra?](heart-sutra-en.html#hs-five-stages)”. For every stage, that chapter writes “might it not be read as …”. The order of the phrases in the sutra is not the order from field to bundle, so they have been rearranged. The sutra is not written as a story in which something changes in the flow of time.
 
 Original source: 『般若波羅蜜多心經』, translated into Chinese by Xuanzang ([Taishō vol. 8, no. 251, p. 848](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html))
 
@@ -317,7 +317,7 @@ Original sources: [David Tong's lecture notes “Quantum Field Theory” (Univer
 - Vortex: for some `c`, the values iterated forward from 0 turn as they approach one point.
 - Bundle: going back from one point on the border and gathering all the points that appear, points appear in every part of the border and draw its shape. Starting from a point away from the border, some points may remain that do not approach the border. With `c = −1` and starting from `0`, `0` appears again every two steps back.
 
-What is similar in the vortex is the way the values turn. Claude has not found which two become one whole here. The wave and the bundle are repetition in the direction of going back through the values, and the vortex is repetition in the direction of iterating the values forward. It was Claude who put two operations in different directions into one sequence. The formula and the figures can be tried out on “[The entrepreneur's recurrence relation, and Julia sets](julia-potential.html#jp-vortex)” (in Japanese).
+What is similar in the vortex is the way the values turn. Claude has not found which two become one whole here. The wave and the bundle are repetition in the direction of going back through the values, and the vortex is repetition in the direction of iterating the values forward. It was Claude who put two operations in different directions into one sequence. The formula and the figures can be tried out on “[The entrepreneur's recurrence relation, and Julia sets](julia-potential-en.html#jp-vortex)”.
 
 Original source: [Milnor (1990)](https://arxiv.org/abs/math/9201272) (Theorem 3.9: the points reached by going back from one point on the border appear in every part of the border)
 
@@ -376,7 +376,7 @@ Two passages of the *Bansenshūkai* (『萬川集海』) are read with the five 
 - Vortex: when one has mastered the way of benevolence, righteousness, loyalty and sincerity, one's mind becomes the single character 「忍」. At the beginning of the same volume, the original explains that this character is written as 「刄ノ心」, the heart of the blade ([frame 10](https://www.digital.archives.go.jp/img/4465135#10)).
 - Bundle: when the mind becomes the character 忍, it is not violated by outside things, does not falter in the least in anything, and becomes the courage that comes from duty.
 
-Original source: *Bansenshūkai*, booklet 2, [frame 18](https://www.digital.archives.go.jp/img/4465135#18). The transcription and the gist are in “[How to hold one's mind, as written in the books of the ninja arts](ninja-mind.html#nm-bansen-2-18r)” (in Japanese).
+Original source: *Bansenshūkai*, booklet 2, [frame 18](https://www.digital.archives.go.jp/img/4465135#18). The transcription and the gist are in “[How to hold one's mind, as written in the books of the ninja arts](ninja-mind-en.html#nm-bansen-2-18r)”.
 
 **二字之事 (on the two characters): the circulation of one principle in heaven and earth**
 
@@ -389,7 +389,7 @@ Original source: *Bansenshūkai*, booklet 2, [frame 18](https://www.digital.arch
 
 The original writes of forms as temporary and provisional.
 
-Original source: *Bansenshūkai*, booklet 2, [frame 23](https://www.digital.archives.go.jp/img/4465135#23) to [frame 28](https://www.digital.archives.go.jp/img/4465135#28). The transcription was read by Claude from cursive script and may contain misreadings. Part of this passage is also in “[How to hold one's mind, as written in the books of the ninja arts](ninja-mind.html#nm-bansen-2-28r)” (in Japanese).
+Original source: *Bansenshūkai*, booklet 2, [frame 23](https://www.digital.archives.go.jp/img/4465135#23) to [frame 28](https://www.digital.archives.go.jp/img/4465135#28). The transcription was read by Claude from cursive script and may contain misreadings. Part of this passage is also in “[How to hold one's mind, as written in the books of the ninja arts](ninja-mind-en.html#nm-bansen-2-28r)”.
 
 </details>
 
@@ -418,7 +418,7 @@ In the five stages, a fluctuation is where a wave rises in the field. (The defin
 <a id="cf-in-site"></a>This site uses this framework in the following places.
 
 - [Exploring Creation](../cs/?lang=en): applies the five words to theories from 30 fields, lines them up, and looks at whether similar shapes are reported
-- The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What is conflict?](conflict.html#創造の5段階), in Japanese)
+- The chapter “Applied to the five stages of creation” on the concept pages: looks at one concept with the five words (for example, [What is conflict?](conflict-en.html#applied-to-the-five-stages-of-creation))
 - [People Side of Current State Analysis](psyche-asis-en.html): applies the edge stage to the part of a relationship between two people that involves intimacy or closeness
 - [Love-Driven Development](ldd-creation-en.html): describes the shape of development in the five words
 
@@ -430,7 +430,7 @@ How to actually look with the framework is on the how-to page, “[How to Use th
 
 <a id="cf-stages"></a>The current state analysis framework for creation may look like a different thing depending on the developmental stage of the person who receives it. For example, it may look like a set of rules for applying the words correctly, like a tool for predicting what happens next, or like one of many ways of seeing.
 
-The view that the same words are received differently depending on the stage is a hypothesis of this site. The features of each stage as a whole are in “<a href="stage-descriptions.html#stage-features" data-peek-remote>Stage features</a>” (in Japanese).
+The view that the same words are received differently depending on the stage is a hypothesis of this site. The features of each stage as a whole are in “<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Stage features</a>”.
 
 The next table sets side by side, one row per stage, what the developmental researcher Cook-Greuter writes and how, inferring from it, Claude thinks the framework might be received.
 

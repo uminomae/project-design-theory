@@ -140,7 +140,7 @@ The plot of “The Bremen Town Musicians” was checked against an English trans
 
 <!--OPEN-->
 
-<a id="cfu-stages"></a>This table sets out, for each stage of the reader's ego development (not a stage of the work being looked at), how this method might be read, and what can be used with that reading as it is. The names of the stages follow the table in “<a href="developmental-stages.html#発達の段階は一般にどう分けられているか">What are developmental stages?</a>” (in Japanese). The two columns on the right are Claude's inference. The reading at any stage can be used as it is.
+<a id="cfu-stages"></a>This table sets out, for each stage of the reader's ego development (not a stage of the work being looked at), how this method might be read, and what can be used with that reading as it is. The names of the stages follow the table in “<a href="developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>”. The two columns on the right are Claude's inference. The reading at any stage can be used as it is.
 
 <div class="tablefit cols-3">
 

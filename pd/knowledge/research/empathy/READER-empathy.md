@@ -28,10 +28,12 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 </div>
 
 <!--UML:class 共感-->
+<!--UML:wip プロパティ | 名の無い線 2 本-->
+<!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 広さ | 広くも狭くも定義されてきた-->
-<!--UML:attr 狭く取ると | 同じ形の気持ちで、源を知る-->
+<!--UML:attr 狭い意味 | 同じ形の気持ちで、源を知る-->
 <!--UML:op 共感する | 相手と同じ形の気持ちになり、それが相手から来たと分かっている-->
-<!--UML:attr 広く取ると | うつることから思いやりまで-->
+<!--UML:attr 広い意味 | うつることから思いやりまで-->
 <!--FIGURE:empathy-definition-->
 
 <details><summary>要点 — 定義・視点・効く条件</summary>
@@ -1101,7 +1103,7 @@ pjdhiro は、この五つを、海・波・波間・渦・海流とも言い換
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">目の前の人や自分の心が、いまどんな状態にあるのかを見る、pjdhiro のやり方の事例</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 </div>
-<!--UML:assoc 心の現状分析手法 | pjdhiro が人と関わる事例-->
+<!--UML:assoc 心の現状分析手法 | pjdhiro が人と関わる事例 | 心の現状分析手法.相手に溶け込む()-->
 
 このページの章を、人間関係のスキルの一旦の定義の四つの段に当てたものは、「[共感を、人間関係のスキルにつなぐ](empathy-interpersonal.html)」にあります（工事中）。
 

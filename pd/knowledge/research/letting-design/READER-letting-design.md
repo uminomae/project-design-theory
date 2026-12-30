@@ -31,7 +31,11 @@
 
 二つは、分けて書きますが、切り離せるものではありません。させる方法を考えるのも、一つのデザインです。このサイトでの話題の分け方は「[メタデザインを、名前で読み分ける](metadesign-names.html#mdn-let)」にあります。
 
+<details><summary>出典</summary>
+
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
+
+</details>
 
 ## 任せる前から、渡し方を直すまでの手順
 
@@ -128,7 +132,11 @@ AI に渡すときは、書いたものを増やしすぎることも起きま�
 
 表は、相手を段階に分けて、渡し方を決めるためのものではありません。心理学者グレイヴズは、率い方を相手の段階に合わせることを説きながら、働く人を検査で段階に分けることは勧めず、本人が好みを選んで示せる仕組みを勧めました（「[段階と組織を結んできた研究](method-stages.html#段階と組織を結んできた研究)」）。どんな渡し方がよいかは、相手に聞けます。
 
+<details><summary>出典</summary>
+
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
+
+</details>
 
 ## 使う前に
 

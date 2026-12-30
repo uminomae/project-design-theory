@@ -9,6 +9,8 @@
 // 10) 放って、散るものと残るもの（#jp-castfig、第五部）：たくさんの点をいっせいに前へ打ち、散る点・一点へ寄る点・縁に残る点を見る
 // 11) 見取り図（#jp-mapfig、第五部）：一つの c（届かない一点・軌跡の渦・縁・充填ジュリア集合・c・残る点が届く範囲）と、いろいろな c を重ねた円の雲（半径 2 の線の内の横に長い雲）を、ボタンで切り替えて描く
 (function () {
+  // 英語のページ（html の lang が en）では、動く字も英語で出す（訳は Claude・2026-12-29）。字を直すときは、両方を直す
+  const EN = /^en/i.test(document.documentElement.lang);
   const figs = document.querySelectorAll(".jp-fig");
   if (!figs.length) return;
   const css = (el, n) => getComputedStyle(el).getPropertyValue(n).trim();
@@ -174,23 +176,23 @@
     }
     function readout() {
       const fp = fixedPoint(st.c), n = Math.min(st.n, fwd.pts.length - 1), p = fwd.pts[n];
-      let s = "c = " + fmtC(st.c.re, st.c.im) + "　前へ " + n + " 歩：z = " + fmtC(p[0], p[1]) + "\n";
+      let s = "c = " + fmtC(st.c.re, st.c.im) + (EN ? "   forward " + n + " steps: z = " : "　前へ " + n + " 歩：z = ") + fmtC(p[0], p[1]) + "\n";
       // 外へ出るまでに歩数がかかる c は、マンデルブロ集合の縁のすぐ外。そのことを添えて、計算の誤りに見えないようにする
       // （2026-11-21・付箋 i20261121042142bgf「計算がおかしくない？このパラメータは最も複雑な画像が描けるパラメータのはず」）
-      if (fwd.escapedAt) s += fwd.escapedAt + " 歩目で外へ出る（発散）" + (fwd.escapedAt >= 10 ? "。この c はマンデルブロ集合の縁のすぐ外にあり、0 からの点は " + fwd.escapedAt + " 歩も粘ってから外へ出る。縁に近い c ほど、ジュリア集合の絵は込み入る" : "");
-      else if (fp.mod < 1) s += "寄る一点 z* = " + fmtC(fp.zr, fp.zi) + "　一歩ごとに " + fp.deg.toFixed(1) + "° 回り " + fp.mod.toFixed(3) + " 倍";
-      else s += N_MAX + " 歩まで外へ出ない（ハート形の外か縁で、渦にはならない）";
+      if (fwd.escapedAt) s += fwd.escapedAt + (EN ? " steps until it goes outside (diverges)" : " 歩目で外へ出る（発散）") + (fwd.escapedAt >= 10 ? (EN ? ". This c is just outside the edge of the Mandelbrot set, and the point from 0 holds on for " + fwd.escapedAt + " steps before going outside. The closer c is to the edge, the more intricate the picture of the Julia set" : "。この c はマンデルブロ集合の縁のすぐ外にあり、0 からの点は " + fwd.escapedAt + " 歩も粘ってから外へ出る。縁に近い c ほど、ジュリア集合の絵は込み入る") : "");
+      else if (fp.mod < 1) s += (EN ? "The one point closed in on, z* = " : "寄る一点 z* = ") + fmtC(fp.zr, fp.zi) + (EN ? "   at each step, turns " + fp.deg.toFixed(1) + "° and scales by " + fp.mod.toFixed(3) : "　一歩ごとに " + fp.deg.toFixed(1) + "° 回り " + fp.mod.toFixed(3) + " 倍");
+      else s += (EN ? "Does not go outside within " + N_MAX + " steps (c is outside the heart shape or on its edge, so it does not become a vortex)" : N_MAX + " 歩まで外へ出ない（ハート形の外か縁で、渦にはならない）");
       const d = st.d, back = Math.min(d, n);
-      s += "\n遡る " + d + " 段：" + (d <= 30 ? (2 ** d).toLocaleString("ja-JP") : "約 " + (2 ** d).toExponential(2).replace("e+", " × 10^")) + " 通り";
+      s += (EN ? "\nGoing back " + d + " stages: " : "\n遡る " + d + " 段：") + (d <= 30 ? (2 ** d).toLocaleString(EN ? "en-US" : "ja-JP") : (EN ? "about " : "約 ") + (2 ** d).toExponential(2).replace("e+", " × 10^")) + (EN ? " ways" : " 通り");
             if (d === 0) s += "";
-      else if (n === 0) s += "（出発点なので、通った道は無い）";
-      else s += "（通った道は赤い太線の一通り）";
+      else if (n === 0) s += (EN ? " (this is the starting point, so there is no path taken)" : "（出発点なので、通った道は無い）");
+      else s += (EN ? " (the path taken is the one way in the thick red line)" : "（通った道は赤い太線の一通り）");
       out.textContent = s;
     }
     drawLab = () => { mapImg = null; recompute(); drawMap(); draw1(); readout(); };
     const redrawLight = () => { draw1(); readout(); };
     const setC = (c) => { st.c = c; st.n = N_DEF; syncSliders(); clearTimeout(slowTimer); slowTimer = setTimeout(() => { recompute(); drawMap(); redrawLight(); }, 30); };
-    const stopPlay = () => { st.playing = false; clearTimeout(playTimer); const b = $("jp-lab-play"); b.setAttribute("aria-pressed", "false"); b.setAttribute("aria-label", "再生"); };
+    const stopPlay = () => { st.playing = false; clearTimeout(playTimer); const b = $("jp-lab-play"); b.setAttribute("aria-pressed", "false"); b.setAttribute("aria-label", (EN ? "Play" : "再生")); };
 
     // 図をクリックしてパラメータを決める：地図は c、①はいちばん近い赤の点を遡りの出発にする
     cvC.addEventListener("click", (e) => { stopPlay(); setC(fromPx(MV, e, cvC)); });
@@ -218,7 +220,7 @@
     $("jp-lab-reset").addEventListener("click", () => { stopPlay(); st.n = 0; syncSliders(); redrawLight(); });
     $("jp-lab-play").addEventListener("click", (e) => {
       if (st.playing) { stopPlay(); return; }
-      st.playing = true; e.currentTarget.setAttribute("aria-pressed", "true"); e.currentTarget.setAttribute("aria-label", "止める");
+      st.playing = true; e.currentTarget.setAttribute("aria-pressed", "true"); e.currentTarget.setAttribute("aria-label", (EN ? "Pause" : "止める"));
       if (st.n >= Math.min(N_MAX, fwd.pts.length - 1)) st.n = 0;
       const tick = () => {
         if (!st.playing) return;
@@ -253,7 +255,7 @@
       const f = julia.closest(".jp-fig"), ctx = julia.getContext("2d");
       ctx.putImageData(paint(julia, JV, escJfor(C), 110), 0, 0);
       const n = escM(C.re, C.im, 2000);
-      document.getElementById("jp-readout").textContent = "c = " + fmtC(C.re, C.im) + "　0 から二乗して c を足し続けると：" + (n < 0 ? "残る（形はひとつながり）" : n + 1 + " 歩で大きさ 2 を超える（形はかけらに散る）");
+      document.getElementById("jp-readout").textContent = "c = " + fmtC(C.re, C.im) + (EN ? "   Squaring and adding c again and again from 0: " : "　0 から二乗して c を足し続けると：") + (n < 0 ? (EN ? "it remains (the shape is in one connected piece)" : "残る（形はひとつながり）") : (EN ? "it exceeds size 2 in " + (n + 1) + " steps (the shape scatters into fragments)" : n + 1 + " 歩で大きさ 2 を超える（形はかけらに散る）"));
     };
     drawBig = () => { mandImg = paint(mand, MV, escM, 90); markC(); drawJulia(); };
     const sRe = document.getElementById("jp-cre"), sIm = document.getElementById("jp-cim");
@@ -396,9 +398,9 @@
     const STEP_TXT = ["− c", "√", "−√"];
     // 図の中に重ねる字幕（その一歩で何が起きたかの一文）
     const STEP_CAP = [
-      "一歩目：全体を、c の分だけ戻します（矢印）。c にあった点が 0 に来ます。",
-      "二歩目：√ で、0 の周りの角が半分になります。一周が、右半分に縮みます。",
-      "三歩目：−√ の写し（濃い色）が、左半分を埋めます。これで一段、遡りました。",
+      (EN ? "Step 1: the whole is moved back by c (arrow). The point that was at c comes to 0. " : "一歩目：全体を、c の分だけ戻します（矢印）。c にあった点が 0 に来ます。"),
+      (EN ? "Step 2: √ halves the angles around 0. One full round shrinks into the right half. " : "二歩目：√ で、0 の周りの角が半分になります。一周が、右半分に縮みます。"),
+      (EN ? "Step 3: the copy of −√ (dark colors) fills the left half. This is one stage back. " : "三歩目：−√ の写し（濃い色）が、左半分を埋めます。これで一段、遡りました。"),
     ];
     drawFold = () => {
       const f = fold, ctx = cv.getContext("2d"), W = cv.width, Hh = cv.height, panel = css(f, "--panel"), mid = css(f, "--mid"), coral = css(f, "--coral");
@@ -450,13 +452,13 @@
         if (sub === 0) { arrow(ctx, C.re, C.im, 0, 0); const [mx, my] = toPx(FV, C.re / 2, C.im / 2, cv); ctx.fillText("− c", mx + 8, my + 16); }
       }
       let t = "c = " + fmtC(C.re, C.im) + "\n";
-      if (pos === 0) t += "大きさ 2 の円（まだ遡っていない）。色は、円の上の位置";
+      if (pos === 0) t += (EN ? "The circle of size 2 (not gone back yet). The colors are positions on the circle" : "大きさ 2 の円（まだ遡っていない）。色は、円の上の位置");
       else {
-        t += lv + " 段目の " + (sub + 1) + " 歩目「" + STEP_TXT[sub] + "」（全 " + LAST + " 歩の " + pos + " 歩目）";
-        if (sub === 2) t += "。内側は、" + lv + " 歩前へ打っても大きさ 2 を超えない点";
+        t += (EN ? "Stage " + lv + ", step " + (sub + 1) + " “" + STEP_TXT[sub] + "” (step " + pos + " of " + LAST + " in all)" : lv + " 段目の " + (sub + 1) + " 歩目「" + STEP_TXT[sub] + "」（全 " + LAST + " 歩の " + pos + " 歩目）");
+        if (sub === 2) t += (EN ? ". The inside is the points that do not exceed size 2 when iterated " + lv + " steps forward" : "。内側は、" + lv + " 歩前へ打っても大きさ 2 を超えない点");
       }
-      if (cap) cap.textContent = pos === 0 ? "大きさ 2 の円から始めます。円の外の点は、前へ打つと遠くへ行きます。"
-        : STEP_CAP[sub] + (sub === 2 && lv >= 3 ? "段を重ねるほど、ジュリア集合の形に寄ります。" : "");
+      if (cap) cap.textContent = pos === 0 ? (EN ? "We start from the circle of size 2. Points outside the circle go far away when iterated forward." : "大きさ 2 の円から始めます。円の外の点は、前へ打つと遠くへ行きます。")
+        : STEP_CAP[sub] + (sub === 2 && lv >= 3 ? (EN ? "The more stages are added, the closer it comes to the shape of the Julia set." : "段を重ねるほど、ジュリア集合の形に寄ります。") : "");
       if (note) t += "\n" + note;
       out.textContent = t;
       drawMap();
@@ -484,7 +486,7 @@
     }));
     if (cvM) cvM.addEventListener("click", (e) => {
       const c = fromPx(MV, e, cvM);
-      if (escM(c.re, c.im, 300) >= 0 && escM(c.re, c.im, 300) < MAXK + 4) { stop(); note = "クリックした c（" + fmtC(c.re, c.im) + "）は黒い形の外です。曲線が二つに切れて一本でつなげないので、この図では黒い形の中と、そのすぐ近くの c だけを選べます。"; drawFold(); return; }
+      if (escM(c.re, c.im, 300) >= 0 && escM(c.re, c.im, 300) < MAXK + 4) { stop(); note = (EN ? "The c you clicked (" + fmtC(c.re, c.im) + ") is outside the black shape. The curve is cut in two and cannot be joined as one, so in this figure only c's inside the black shape, or very near it, can be chosen." : "クリックした c（" + fmtC(c.re, c.im) + "）は黒い形の外です。曲線が二つに切れて一本でつなげないので、この図では黒い形の中と、そのすぐ近くの c だけを選べます。"); drawFold(); return; }
       setC(c);
     });
     build();
@@ -513,8 +515,8 @@
     s.forEach((v, n) => { ctx.fillStyle = n === s.length - 1 ? css(rec, "--coral") : css(rec, "--navy"); dot(ctx, X(v), y0, n === s.length - 1 ? 9 : 6); });
     document.getElementById("jp-rec-chain").textContent = s.map((v, n) => "a" + sub(n + 1) + " = " + v).join("　→　");
     const out = document.getElementById("jp-rec-out"), n = s.length;
-    if (n === 2) out.textContent = "a₁ = 1、a₂ = 1 から始めます。「一歩進める」か「再生」をクリックすると、前の二つを足して、次の値を出します。";
-    else out.textContent = "a" + sub(n) + " = a" + sub(n - 2) + " + a" + sub(n - 1) + " = " + s[n - 3] + " + " + s[n - 2] + " = " + s[n - 1] + "。出てきた値で、また同じ決まりを当てます。" + (n >= REC_N ? "（この先は 100 を超えるので、ここまで）" : "");
+    if (n === 2) out.textContent = (EN ? "We start from a₁ = 1, a₂ = 1. Click “One step forward” or “Play”, and the previous two are added to give the next value." : "a₁ = 1、a₂ = 1 から始めます。「一歩進める」か「再生」をクリックすると、前の二つを足して、次の値を出します。");
+    else out.textContent = "a" + sub(n) + " = a" + sub(n - 2) + " + a" + sub(n - 1) + " = " + s[n - 3] + " + " + s[n - 2] + " = " + s[n - 1] + (EN ? ". The same rule is applied again to the value that came out." : "。出てきた値で、また同じ決まりを当てます。") + (n >= REC_N ? (EN ? " (Beyond this it exceeds 100, so it ends here.)" : "（この先は 100 を超えるので、ここまで）") : "");
   }
   if (rec) {
     const stopR = () => { if (R.timer) { clearInterval(R.timer); R.timer = null; } document.getElementById("jp-rec-play").setAttribute("aria-pressed", "false"); };
@@ -543,7 +545,7 @@
     ctx.beginPath(); ctx.moveTo(0, oy); ctx.lineTo(cv.width, oy); ctx.moveTo(ox, 0); ctx.lineTo(ox, cv.height); ctx.stroke();
     if (unit) { const [ux] = toPx(v, 1, 0, cv); ctx.setLineDash([5, 5]); ctx.beginPath(); ctx.arc(ox, oy, ux - ox, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]); }
     ctx.fillStyle = css(fig, "--mid"); ctx.font = "15px sans-serif"; ctx.textAlign = "right";
-    ctx.fillText("横：実軸", cv.width - 8, oy - 8); ctx.textAlign = "left"; ctx.fillText("縦：虚軸", ox + 8, 18);
+    ctx.fillText((EN ? "Horizontal: real axis" : "横：実軸"), cv.width - 8, oy - 8); ctx.textAlign = "left"; ctx.fillText((EN ? "Vertical: imaginary axis" : "縦：虚軸"), ox + 8, 18);
     ctx.textAlign = "center"; [-1, 1].forEach((k) => { const [px] = toPx(v, k, 0, cv); ctx.fillText(k < 0 ? "−1" : "1", px, oy + 20); const [, py] = toPx(v, 0, k, cv); ctx.fillText(k < 0 ? "−i" : "i", ox - 14, py + 5); });
     return [ox, oy];
   }
@@ -557,7 +559,7 @@
     ctx.strokeStyle = css(cplx, "--coral"); ctx.beginPath(); ctx.moveTo(px, oy); ctx.lineTo(px, py); ctx.stroke();
     ctx.fillStyle = css(cplx, "--navy"); dot(ctx, px, py, 7);
     ctx.font = "16px sans-serif"; ctx.textAlign = "left"; ctx.fillText("z", px + 10, py - 8);
-    document.getElementById("jp-cplx-out").textContent = "z = " + nf2(CZ.re) + (CZ.im < 0 ? " − " : " + ") + nf2(Math.abs(CZ.im)) + "i　（横に " + nf2(CZ.re) + "、縦に " + nf2(CZ.im) + "）";
+    document.getElementById("jp-cplx-out").textContent = "z = " + nf2(CZ.re) + (CZ.im < 0 ? " − " : " + ") + nf2(Math.abs(CZ.im)) + (EN ? "i   (" + nf2(CZ.re) + " horizontally, " + nf2(CZ.im) + " vertically)" : "i　（横に " + nf2(CZ.re) + "、縦に " + nf2(CZ.im) + "）");
   }
   const nf2 = (v) => (v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
   if (cplx) document.getElementById("jp-cplx-cv").addEventListener("click", (e) => { CZ = fromPx(PV, e, e.currentTarget); drawCplx(); });
@@ -610,12 +612,12 @@
     ctx.fillStyle = css(sq, "--navy"); dot(ctx, zx, zy, 9); ctx.font = "16px sans-serif"; ctx.textAlign = "left"; ctx.fillText("z", zx + 12, zy - 10);
     ctx.fillStyle = css(sq, "--coral"); dot(ctx, qx, qy, 7); ctx.fillText("z²", qx + 10, qy - 8);
     const d0 = (a) => Math.round(a) % 360, ad = d0(a1d), rr = +r1.toFixed(2);
-    let t = "z：角度 " + ad + "°・原点からの距離 " + rr.toFixed(2) + "\nz²：角度 " + (2 * ad) % 360 + "°（" + ad + "° の二倍" + (2 * ad >= 360 ? " の " + 2 * ad + "° から一周を引いた" : "") + "）・距離 " + (rr * rr).toFixed(2) + "（" + rr.toFixed(2) + " の二乗）";
-    t += r1 < 0.98 ? "\n距離 1 の円（点線）の内側なので、二乗すると原点に近づく" : r1 > 1.02 ? "\n距離 1 の円（点線）の外側なので、二乗すると原点から遠ざかる" : "\nほぼ距離 1 の円の上なので、距離はほとんど変わらない";
-    if (SQ.neg) { const b = (ad + 180) % 360; t += "\n−z：角度 " + b + "°。二乗すると " + 2 * b + "°" + (2 * b >= 360 ? "（一周を引くと " + (2 * b) % 360 + "°）" : "") + "で、z² と同じ所に行く（二対一）"; }
-    if (SQ.orbit.length) t = "二乗した回数：" + SQ.orbit.length + "（いまの z は、はじめの z を " + SQ.orbit.length + " 回" + (SQ.c.re || SQ.c.im ? "、二乗して c を足した" : "二乗した") + "値）\n" + t;
-    if (r1 > 2) t += "\nz が図の外（距離 2 の外）に出たので、ここで止めます";
-    if (SQ.c.re || SQ.c.im) t += "\n+ c：z² を、同じ向きに同じだけずらす（c = " + nf2(SQ.c.re) + (SQ.c.im < 0 ? " − " : " + ") + nf2(Math.abs(SQ.c.im)) + "i）";
+    let t = (EN ? "z: angle " + ad + "°, distance from the origin " : "z：角度 " + ad + "°・原点からの距離 ") + rr.toFixed(2) + (EN ? "\nz²: angle " : "\nz²：角度 ") + (2 * ad) % 360 + (EN ? "° (twice " + ad + "°" + (2 * ad >= 360 ? ", which is " + 2 * ad + "°, minus one full turn" : "") + "), distance " : "°（" + ad + "° の二倍" + (2 * ad >= 360 ? " の " + 2 * ad + "° から一周を引いた" : "") + "）・距離 ") + (rr * rr).toFixed(2) + (EN ? " (" + rr.toFixed(2) + " squared)" : "（" + rr.toFixed(2) + " の二乗）");
+    t += r1 < 0.98 ? (EN ? "\nInside the circle of distance 1 (dotted line), so squaring brings it closer to the origin" : "\n距離 1 の円（点線）の内側なので、二乗すると原点に近づく") : r1 > 1.02 ? (EN ? "\nOutside the circle of distance 1 (dotted line), so squaring takes it farther from the origin" : "\n距離 1 の円（点線）の外側なので、二乗すると原点から遠ざかる") : (EN ? "\nAlmost on the circle of distance 1, so the distance hardly changes" : "\nほぼ距離 1 の円の上なので、距離はほとんど変わらない");
+    if (SQ.neg) { const b = (ad + 180) % 360; t += (EN ? "\n−z: angle " + b + "°. Squared, it is at " : "\n−z：角度 " + b + "°。二乗すると ") + 2 * b + "°" + (2 * b >= 360 ? (EN ? " (minus one full turn, " + (2 * b) % 360 + "°)" : "（一周を引くと " + (2 * b) % 360 + "°）") : "") + (EN ? ", and goes to the same place as z² (two-to-one)" : "で、z² と同じ所に行く（二対一）"); }
+    if (SQ.orbit.length) t = (EN ? "Times squared: " + SQ.orbit.length + " (the current z is the initial z " + (SQ.c.re || SQ.c.im ? "squared with c added" : "squared") + ", repeated " + SQ.orbit.length + " times)\n" : "二乗した回数：" + SQ.orbit.length + "（いまの z は、はじめの z を " + SQ.orbit.length + " 回" + (SQ.c.re || SQ.c.im ? "、二乗して c を足した" : "二乗した") + "値）\n") + t;
+    if (r1 > 2) t += (EN ? "\nz has gone outside the figure (beyond distance 2), so it stops here" : "\nz が図の外（距離 2 の外）に出たので、ここで止めます");
+    if (SQ.c.re || SQ.c.im) t += (EN ? "\n+ c: shifts z² in the same direction by the same amount (c = " : "\n+ c：z² を、同じ向きに同じだけずらす（c = ") + nf2(SQ.c.re) + (SQ.c.im < 0 ? " − " : " + ") + (EN ? nf2(Math.abs(SQ.c.im)) + "i)" : nf2(Math.abs(SQ.c.im)) + "i）");
     document.getElementById("jp-sq-out").textContent = t;
     const sa = document.getElementById("jp-sq-a"), sr = document.getElementById("jp-sq-r");
     if (sa && document.activeElement !== sa) sa.value = ad; if (sa) sa.previousElementSibling.querySelector("output").textContent = ad + "°";
@@ -728,15 +730,15 @@
       if (sel && sel.k <= dd) { const [x, y] = tpos(sel.k, sel.i); ctx.strokeStyle = css(bt, "--navy"); ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(x, y, 9, 0, Math.PI * 2); ctx.stroke(); }
       // 文字：根と、一段目の枝の +√・−√、段の番号
       ctx.font = "15px sans-serif"; ctx.textAlign = "center"; ctx.fillStyle = coral;
-      const [rx, ry] = tpos(0, 0); ctx.fillText("赤の一点 z" + sb(ROOT_N), rx, ry - 14);
+      const [rx, ry] = tpos(0, 0); ctx.fillText((EN ? "The one red point z" : "赤の一点 z") + sb(ROOT_N), rx, ry - 14);
       if (dd >= 1) {
         const [ax, ay] = tpos(1, 0), [bx, by] = tpos(1, 1); ctx.fillStyle = mid;
         ctx.fillText("+√", (rx + ax) / 2 - 16, (ry + ay) / 2); ctx.fillText("−√", (rx + bx) / 2 + 16, (ry + by) / 2);
       }
       ctx.textAlign = "left"; ctx.font = "13px sans-serif"; ctx.fillStyle = mid;
-      for (let k = 1; k <= dd; k++) { const [, y] = tpos(k, 0); ctx.fillText(k + " 段", 0, y - 8); }
-      if (d > TREE_D) { ctx.textAlign = "center"; ctx.fillText("6 段目から先は、右の平面にだけ打つ（" + d + " 段目は " + (2 ** d).toLocaleString() + " 点）", W / 2, H - 12); }
-      else if (d === 0) { ctx.textAlign = "center"; ctx.fillText("「一段遡る」か ▶ をクリックすると、枝が二つずつ分かれる", W / 2, H / 2); }
+      for (let k = 1; k <= dd; k++) { const [, y] = tpos(k, 0); ctx.fillText(EN ? "stage " + k : k + " 段", 0, y - 8); }
+      if (d > TREE_D) { ctx.textAlign = "center"; ctx.fillText((EN ? "From stage 6 on, points go only on the plane at right (stage " + d + ": " + (2 ** d).toLocaleString("en-US") + " points)" : "6 段目から先は、右の平面にだけ打つ（" + d + " 段目は " + (2 ** d).toLocaleString() + " 点）"), W / 2, H - 12); }
+      else if (d === 0) { ctx.textAlign = "center"; ctx.fillText((EN ? "Click “Go back one stage” or ▶, and each branch splits in two" : "「一段遡る」か ▶ をクリックすると、枝が二つずつ分かれる"), W / 2, H / 2); }
     }
     function drawPlane() {
       const ctx = cvP.getContext("2d"), W = cvP.width, H = cvP.height, coral = css(bt, "--coral");
@@ -771,14 +773,14 @@
     }
     drawBtree = () => {
       drawTree(); drawPlane();
-      let t = "c = " + fmtC(C.re, C.im) + "　根：0 から " + ROOT_N + " 歩前へ打った値 z" + sb(ROOT_N) + "\n";
-      if (d === 0) t += "まだ遡っていない。";
+      let t = "c = " + fmtC(C.re, C.im) + (EN ? "   root: the value iterated " + ROOT_N + " steps forward from 0, z" : "　根：0 から " + ROOT_N + " 歩前へ打った値 z") + sb(ROOT_N) + "\n";
+      if (d === 0) t += (EN ? "Not gone back yet." : "まだ遡っていない。");
       else {
-        t += d + " 段遡った。" + d + " 段目は 2 の " + d + " 乗で " + (2 ** d).toLocaleString() + " 点（根を入れて合わせて " + (2 ** (d + 1) - 1).toLocaleString() + " 点）。";
-        t += d < ROOT_N ? "赤い太線は、実際に通ってきた道（z" + sb(ROOT_N - 1) + " から z" + sb(ROOT_N - d) + " まで）。" : "赤い太線は、実際に通ってきた道で、" + ROOT_N + " 段で出発の 0 に着く。ほかの枝は、通らなかった一つ前。";
-        if (d >= 6) t += "深い段の点（金に近い色）は、薄い色の形の縁（ジュリア集合の境目）に寄っている。";
+        t += (EN ? "Gone back " + d + " stage(s). Stage " + d + " has 2 to the power " + d + ", " + (2 ** d).toLocaleString("en-US") + " points (" + (2 ** (d + 1) - 1).toLocaleString("en-US") + " in all, with the root). " : d + " 段遡った。" + d + " 段目は 2 の " + d + " 乗で " + (2 ** d).toLocaleString() + " 点（根を入れて合わせて " + (2 ** (d + 1) - 1).toLocaleString() + " 点）。");
+        t += d < ROOT_N ? (EN ? "The thick red line is the path actually taken (from z" + sb(ROOT_N - 1) + " to z" + sb(ROOT_N - d) + "). " : "赤い太線は、実際に通ってきた道（z" + sb(ROOT_N - 1) + " から z" + sb(ROOT_N - d) + " まで）。") : (EN ? "The thick red line is the path actually taken, and arrives at the starting 0 in " + ROOT_N + " stages. The other branches are the one-before's that were not taken. " : "赤い太線は、実際に通ってきた道で、" + ROOT_N + " 段で出発の 0 に着く。ほかの枝は、通らなかった一つ前。");
+        if (d >= 6) t += (EN ? "The points of the deep stages (colors near gold) have come close to the edge of the pale shape (the boundary, the Julia set)." : "深い段の点（金に近い色）は、薄い色の形の縁（ジュリア集合の境目）に寄っている。");
       }
-      if (sel && sel.k <= d) { const [x, y] = L[sel.k][sel.i]; t += "\n選んだ点：" + sel.k + " 段目、根から " + ancestry(sel.k, sel.i).slice(1).map((i) => (i % 2 ? "−√" : "+√")).join(" → ") + "　値 " + fmtC(x, y); }
+      if (sel && sel.k <= d) { const [x, y] = L[sel.k][sel.i]; t += (EN ? "\nChosen point: stage " + sel.k + ", from the root " : "\n選んだ点：" + sel.k + " 段目、根から ") + ancestry(sel.k, sel.i).slice(1).map((i) => (i % 2 ? "−√" : "+√")).join(" → ") + (EN ? "   value " : "　値 ") + fmtC(x, y); }
       out.textContent = t;
     };
     const play = document.getElementById("jp-btree-play");
@@ -830,14 +832,14 @@
     const LATER = [{ re: 0, im: 0 }, MID, C0];
     const orbit0 = forward(C0, { re: 0, im: 0 }, 12).pts, orbitOut = forward(C0, { re: -1.1, im: 0.8 }, 6).pts;
     const SCENES = [
-      { d: 3500, cap: "z も c も、平面の上の一点で表せる数（複素数）です。まず、c を一つ決めます。" },
-      { d: 7000, cap: "0 から始めて、二乗して c を足す、をくり返します。打った点（赤）は、三つの点を回り続け、遠くへ行きません。" },
-      { d: 5000, cap: "別の点から始めると、くり返すうちに、遠くへ飛んでいく点（青）もあります。" },
-      { d: 6000, cap: "平面の点を一つずつ出発点にして試し、遠くへ行く点を青に、行かない点を淡い色に塗ります。" },
-      { d: 4000, cap: "塗り分けの縁（境目）が、ジュリア集合です。" },
-      { d: 7000, cap: "一歩を逆に戻すと、平方根が二つあるので、点は二つに分かれます。遡った点は、境目に集まっていきます。" },
-      { d: 7500, cap: "c を変えると、形が変わります（c = 0 なら円）。左上の地図の黒い形（マンデルブロ集合）の中に c があると、形はひとつながりです。" },
-      { d: 5000, cap: "c が黒い形の外に出ると、形は細かなかけらに散ります。縁に近い c ほど、絵は込み入ります。" },
+      { d: 3500, cap: (EN ? "Both z and c are numbers that can be shown as one point on a plane (complex numbers). First, we choose one c." : "z も c も、平面の上の一点で表せる数（複素数）です。まず、c を一つ決めます。") },
+      { d: 7000, cap: (EN ? "Starting from 0, we repeat squaring and adding c. The points placed (red) keep going around three points and do not go far away." : "0 から始めて、二乗して c を足す、をくり返します。打った点（赤）は、三つの点を回り続け、遠くへ行きません。") },
+      { d: 5000, cap: (EN ? "When we start from another point, there are also points (blue) that fly far away as it is repeated." : "別の点から始めると、くり返すうちに、遠くへ飛んでいく点（青）もあります。") },
+      { d: 6000, cap: (EN ? "We try the points of the plane one by one as starting points, and paint those that go far away blue and those that do not a pale color." : "平面の点を一つずつ出発点にして試し、遠くへ行く点を青に、行かない点を淡い色に塗ります。") },
+      { d: 4000, cap: (EN ? "The edge (boundary) between the colors is the Julia set." : "塗り分けの縁（境目）が、ジュリア集合です。") },
+      { d: 7000, cap: (EN ? "When one step is reversed, the point splits into two, because there are two square roots. The points gone back to gather on the boundary." : "一歩を逆に戻すと、平方根が二つあるので、点は二つに分かれます。遡った点は、境目に集まっていきます。") },
+      { d: 7500, cap: (EN ? "When c changes, the shape changes (a circle if c = 0). While c is inside the black shape of the map at upper left (the Mandelbrot set), the shape is in one connected piece." : "c を変えると、形が変わります（c = 0 なら円）。左上の地図の黒い形（マンデルブロ集合）の中に c があると、形はひとつながりです。") },
+      { d: 5000, cap: (EN ? "When c goes outside the black shape, the shape scatters into fine fragments. The closer c is to the edge, the more intricate the picture." : "c が黒い形の外に出ると、形は細かなかけらに散ります。縁に近い c ほど、絵は込み入ります。") },
     ];
     const LAST = SCENES.length - 1, HOLD = 2000;
     const reduce = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -923,7 +925,7 @@
       // 軸
       const [ax, ay] = P(0, 0); ctx.strokeStyle = line; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(0, ay); ctx.lineTo(W, ay); ctx.moveTo(ax, 0); ctx.lineTo(ax, H); ctx.stroke();
       ctx.fillStyle = mid; ctx.font = "13px sans-serif";
-      if (s <= 2) { ctx.fillText("実軸", W - 40, ay - 8); ctx.fillText("虚軸", ax + 8, 20); }
+      if (s <= 2) { ctx.fillText((EN ? "real axis" : "実軸"), W - 40, ay - 8); ctx.fillText((EN ? "imaginary axis" : "虚軸"), ax + 8, 20); }
       // c の印
       const [cx, cy] = P(c.re, c.im), rr = s === 0 ? 4 + 10 * (1 - p) : 6;
       ctx.globalAlpha = s === 0 ? Math.min(1, p * 2) : 1; ctx.strokeStyle = gold; ctx.fillStyle = gold; ctx.lineWidth = 3;
@@ -932,13 +934,13 @@
       if (s === 1 || s === 2) {
         ctx.fillStyle = set; dot(ctx, ax, ay, 3.5); ctx.font = "13px sans-serif"; ctx.fillText("0", ax + 6, ay + 16);
         const k = walk(ctx, orbit0, s === 1 ? p : 1, coral, s === 1 ? 1 : 0.35);
-        if (s === 1) { ctx.fillStyle = coral; ctx.font = "13px sans-serif"; ctx.fillText(k + " 回くり返した", 12, 44); }
+        if (s === 1) { ctx.fillStyle = coral; ctx.font = "13px sans-serif"; ctx.fillText((EN ? "repeated " + k + " times" : k + " 回くり返した"), 12, 44); }
       }
       if (s === 2) {
         const n = orbitOut.length - 1, q = Math.min(n, p * (n + 0.5)), k = Math.floor(q); ctx.fillStyle = navy; ctx.strokeStyle = navy;
         let last = P(orbitOut[0][0], orbitOut[0][1]); dot(ctx, last[0], last[1], 5);
         for (let i = 1; i <= Math.min(k, n); i++) { last = arrowTo(ctx, orbitOut[i - 1], orbitOut[i], navy); dot(ctx, last[0], last[1], 3.5); }
-        if (k >= 3) { ctx.font = "bold 13px sans-serif"; ctx.fillText("遠くへ", Math.min(W - 60, last[0] + 14), Math.max(40, last[1] + 18)); }
+        if (k >= 3) { ctx.font = "bold 13px sans-serif"; ctx.fillText((EN ? "far away" : "遠くへ"), Math.min(W - 60, last[0] + 14), Math.max(40, last[1] + 18)); }
       }
       // 遡る：一段ごとに二つに分かれる
       if (s === 5) {
@@ -953,7 +955,7 @@
           });
         }
         ctx.globalAlpha = 1; const [rx, ry] = P(root[0], root[1]); ctx.fillStyle = coral; dot(ctx, rx, ry, 5.5);
-        ctx.font = "13px sans-serif"; ctx.fillText("ここから遡る", rx + 8, ry - 10);
+        ctx.font = "13px sans-serif"; ctx.fillText((EN ? "go back from here" : "ここから遡る"), rx + 8, ry - 10);
       }
       // c を選ぶ地図
       if (s >= 6) {
@@ -1068,7 +1070,7 @@
       ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(zx, zy, 7, 0, Math.PI * 2); ctx.stroke();
       ctx.strokeStyle = set; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(zx, zy, 7, 0, Math.PI * 2); ctx.stroke();
       const tot = P.length || 1;
-      out.textContent = "歩 " + step + "　散った " + nOut + "（" + Math.round((100 * nOut) / tot) + "%）　残っている " + nIn + "（" + Math.round((100 * nIn) / tot) + "%）　一点の 0.01 以内に入った " + hits;
+      out.textContent = (EN ? "Step " + step + "   scattered " + nOut + " (" : "歩 " + step + "　散った " + nOut + "（") + Math.round((100 * nOut) / tot) + (EN ? "%)   remaining " + nIn + " (" : "%）　残っている " + nIn + "（") + Math.round((100 * nIn) / tot) + (EN ? "%)   within 0.01 of the one point " : "%）　一点の 0.01 以内に入った ") + hits;
     }
     function setPlaying(v) {
       playing = v; play.setAttribute("aria-pressed", String(v)); clearInterval(timer);
@@ -1189,42 +1191,42 @@
       ctx.beginPath(); ctx.arc(ox, oy, R2, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
       ctx.fillStyle = navy; for (const s of [-1, 1]) dot(ctx, ox + s * R2, oy, 3.5);
       ctx.globalAlpha = Math.max(alphaOf("many"), 0.12) === 0.12 ? 0.12 : 1;
-      label("私かもしれない円の雲（いろいろな c の縁・横に長い）", ox, oy - R2 - 12, navy, "center");
-      label("半径 2：雲が出られない線（触れるのは ±2 だけ）", ox, oy + R2 + 12, navy, "center");
+      label((EN ? "The cloud in the circle that may be the I (edges of many c's; horizontally long)" : "私かもしれない円の雲（いろいろな c の縁・横に長い）"), ox, oy - R2 - 12, navy, "center");
+      label((EN ? "Radius 2: the line the cloud cannot go beyond (only ±2 touch it)" : "半径 2：雲が出られない線（触れるのは ±2 だけ）"), ox, oy + R2 + 12, navy, "center");
       // 一つの c の充填ジュリア集合：別の色で塗る
       if (!filledImg) filledImg = filledOne();
       ctx.globalAlpha = alphaOf("filled") === 1 ? 1 : 0.25; ctx.drawImage(filledImg, 0, 0);
       { const sx = ox - (0.2 / (V.x1 - V.x0)) * W, sy = oy + (0.55 / (V.y1 - V.y0)) * H;
         ctx.globalAlpha = alphaOf("filled"); lead(sx, sy, sx - 70, sy + 130, mid);
-        label("縁が囲む内側（充填ジュリア集合）", sx - 70, sy + 142, set, "center"); label("別のポテンシャル。一部は一点へ寄る", sx - 70, sy + 160, set, "center"); }
+        label((EN ? "Inside surrounded by the edge (filled Julia set)" : "縁が囲む内側（充填ジュリア集合）"), sx - 70, sy + 142, set, "center"); label((EN ? "Another potential. A part closes in on one point" : "別のポテンシャル。一部は一点へ寄る"), sx - 70, sy + 160, set, "center"); }
       // この c で残る点が届く範囲（原点から縁の点までのいちばん遠い距離）
       ctx.globalAlpha = alphaOf("reach"); ctx.strokeStyle = mid; ctx.lineWidth = 1.5; ctx.setLineDash([6, 5]);
       ctx.beginPath(); ctx.arc(ox, oy, RR, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
-      label("この c で残る点が届く範囲（半径 " + reach.toFixed(2) + "）", ox, oy - RR - 26, mid, "center");
-      label("1.46 を超えたものは戻らない", ox, oy - RR - 8, mid, "center");
+      label((EN ? "Range the points remaining with this c reach (radius " + reach.toFixed(2) + ")" : "この c で残る点が届く範囲（半径 " + reach.toFixed(2) + "）"), ox, oy - RR - 26, mid, "center");
+      label((EN ? "What goes beyond 1.46 does not come back" : "1.46 を超えたものは戻らない"), ox, oy - RR - 8, mid, "center");
       // 縁（ジュリア集合）
       ctx.globalAlpha = alphaOf("cloud"); ctx.fillStyle = navy;
       let bx = 0, by = -9; for (const [x, y] of cloud) { const [px, py] = toPx(V, x, y, cv); ctx.fillRect(px - 0.8, py - 0.8, 1.6, 1.6); if (x > bx) { bx = x; by = y; } }
-      { const [px, py] = toPx(V, bx, by, cv); lead(px, py + 4, px - 30, py + 140, navy); label("縁（ジュリア集合）：揺らぎ・神や美", W - 10, py + 152, navy, "right"); }
+      { const [px, py] = toPx(V, bx, by, cv); lead(px, py + 4, px - 30, py + 140, navy); label((EN ? "Edge (Julia set): fluctuation, God, beauty" : "縁（ジュリア集合）：揺らぎ・神や美"), W - 10, py + 152, navy, "right"); }
       // z の軌跡（軌跡の渦）
       ctx.globalAlpha = alphaOf("orbit") * 0.3; ctx.strokeStyle = coral; ctx.lineWidth = 0.8; ctx.beginPath();
       orbit.slice(0, 12).forEach(([x, y], i) => { const [px, py] = toPx(V, x, y, cv); if (i) ctx.lineTo(px, py); else ctx.moveTo(px, py); }); ctx.stroke();
       ctx.globalAlpha = alphaOf("orbit"); ctx.fillStyle = coral;
       orbit.forEach(([x, y], i) => { const [px, py] = toPx(V, x, y, cv); dot(ctx, px, py, i === 0 ? 4.5 : Math.max(1.2, 3.2 - i * 0.02)); });
-      lead(ox + 4, oy + 4, ox + 30, oy + 40, coral); label("0：原点", ox + 10, oy + 52, coral);
-      { const [px, py] = toPx(V, orbit[2][0], orbit[2][1], cv); lead(px + 3, py - 3, px + 40, py - 60, coral); label("z の軌跡（軌跡の渦）", px + 40, py - 72, coral, "center"); }
+      lead(ox + 4, oy + 4, ox + 30, oy + 40, coral); label((EN ? "0: the origin" : "0：原点"), ox + 10, oy + 52, coral);
+      { const [px, py] = toPx(V, orbit[2][0], orbit[2][1], cv); lead(px + 3, py - 3, px + 40, py - 60, coral); label((EN ? "Trajectory of z (vortex of the trajectory)" : "z の軌跡（軌跡の渦）"), px + 40, py - 72, coral, "center"); }
       // c
       ctx.globalAlpha = alphaOf("c");
       { const [cx, cy] = toPx(V, C.re, C.im, cv); ctx.strokeStyle = mid; ctx.lineWidth = 1.2; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(cx, cy); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = mid; ctx.save(); ctx.translate(cx, cy); ctx.rotate(Math.PI / 4); ctx.fillRect(-4, -4, 8, 8); ctx.restore();
-        lead(cx - 4, cy - 4, cx - 40, cy - 70, mid); label("c：一歩ごとに足す一定の力", cx - 40, cy - 82, mid, "center"); }
+        lead(cx - 4, cy - 4, cx - 40, cy - 70, mid); label((EN ? "c: constant force added at each step" : "c：一歩ごとに足す一定の力"), cx - 40, cy - 82, mid, "center"); }
       // 届かない一点
       ctx.globalAlpha = alphaOf("star");
       { const [zx, zy] = toPx(V, ZS.re, ZS.im, cv);
         ctx.fillStyle = gold; ctx.beginPath();
         for (let k = 0; k < 10; k++) { const r = k % 2 ? 4 : 10, t = -Math.PI / 2 + (k * Math.PI) / 5; const X = zx + r * Math.cos(t), Y = zy + r * Math.sin(t); if (k) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }
         ctx.closePath(); ctx.fill(); ctx.strokeStyle = set; ctx.lineWidth = 1; ctx.stroke();
-        lead(zx - 10, zy + 4, zx - 50, zy + 40, gold); label("届かない一点：北極星のよう", zx - 50, zy + 52, set, "center"); }
+        lead(zx - 10, zy + 4, zx - 50, zy + 40, gold); label((EN ? "The point never reached: like the North Star" : "届かない一点：北極星のよう"), zx - 50, zy + 52, set, "center"); }
       ctx.globalAlpha = 1;
     }
     mapFig.querySelectorAll("[data-map]").forEach((b) => b.addEventListener("click", () => {
