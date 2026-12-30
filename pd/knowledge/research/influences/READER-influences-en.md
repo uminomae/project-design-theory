@@ -63,7 +63,7 @@ Sources: Jung (1917) *Die Psychologie der unbewußten Prozesse*, English transla
 
 Cook-Greuter built on Jane Loevinger's theory of ego development. From the answers to a test called the sentence completion method, Cook-Greuter looked at the stages of how people make meaning of the world and of themselves, and described in detail the stages that lie beyond the conventional ones.
 
-What can be seen as an object, and what looks threatening, at each stage is looked at in detail in [What are developmental stages?](developmental-stages.html) (in Japanese).
+What can be seen as an object, and what looks threatening, at each stage is looked at in detail in [What are developmental stages?](developmental-stages-en.html).
 
 ### Ken Wilber — the four quadrants
 
@@ -73,7 +73,7 @@ What can be seen as an object, and what looks threatening, at each stage is look
 
 <strong>pjdhiro's impression (translated by Claude):</strong> In the Enneagram there was a classification similar to the classification of personality disorders.
 
-The nine types and their root fears, how research has assessed the Enneagram, and the levels of health within a type are put together in "[What is the Enneagram?](enneagram.html)" (in Japanese).
+The nine types and their root fears, how research has assessed the Enneagram, and the levels of health within a type are put together in "[What is the Enneagram?](enneagram-en.html)".
 
 ## Psychology: Psychology for becoming happy — as a stepping stone
 
@@ -105,7 +105,7 @@ Sources: [Seligman & Csikszentmihalyi (2000)](https://doi.org/10.1037/0003-066X.
 
 ### Henry Mintzberg and others — *Strategy Safari* (1st edition)
 
-Mintzberg lined up the theories of how strategy is made in ten schools. The book places the poem of the blind men and the elephant at its beginning, and compares strategy formation to the elephant and those who discuss it to the people who cannot see. Each school is looked at in detail in [Reading Mintzberg's schools through driving sources and the flow of creation](mintzberg-schools.html) (in Japanese).
+Mintzberg lined up the theories of how strategy is made in ten schools. The book places the poem of the blind men and the elephant at its beginning, and compares strategy formation to the elephant and those who discuss it to the people who cannot see. Each school is looked at in detail in [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html).
 
 🚧 pjdhiro's impression is under construction.
 

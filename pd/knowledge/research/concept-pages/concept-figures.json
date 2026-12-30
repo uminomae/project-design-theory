@@ -373,16 +373,14 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-psyche-asis-flow.svg",
-      "alt": "心の現状分析手法の図。番号の箱は、それぞれの見方の解説の章へのリンク。縦は心の層で、下から身体や心の信号・感情や認知の処理・思考や言葉。横は左が自分（見る側）、右が相手（見る先）で、あいだに境の点線がある。自分の側の左に、1 初期化する（止観。見る側の心を落ち着いた基準に整え、そのずれとして変化を見る。まず観る、が土台）の縦の帯があり、身体や心の信号と感情や認知の処理にかかり、思考や言葉へ少しはみ出す。思考や言葉の層には、左から 5 力動で見る（心の動きを、因子に分けて組み合わせで見る。圧・囚われなど）、4 要因に分ける（現象を内と外に分けて推測する。内は穴・耐性、外は圧）、3 照らし合わせる（言葉や行動を、エニアグラムの型とレベルに照らす。型＝どの穴を守るか）が並ぶ。3 の型から 4 の穴へ矢印、4 と 5 のあいだに「＝」。3 から相手の思考や言葉の層の「相手の言葉や行動（見えるもの）」へ「3 で見る」の矢印、4 から相手の感情や認知の処理の層の「相手の心で起きていること（穴 → 防衛と制御 → 自と他）」へ「4 で見る」の点線。2 溶け込むは自分の信号の層にあり、境をまたいで相手の信号へ溶け込み、戻る弧に「戻れること → 耐性」と添える（相手を見るときだけ。境を薄くして溶け込み、戻って、分けて見る）。右端の外部（状況・出来事）から圧の矢印がかかる。下に、五つの見方は手順ではなく重ねて使い、自分の心を見るときは 2 を外した四つ、対処は対処の章へ、と書く。",
+      "alt": "心の現状分析手法の図。番号の箱は、それぞれの見方の解説の章へのリンク。縦は心の層で、下から身体や心の信号・感情や認知の処理・思考や言葉。横は左が自分（見る側）、右が相手（見る先）で、あいだに境の点線がある。自分の側の左に、1 初期化する（止観。見る側の心を落ち着いた基準に整え、そのずれとして変化を見る。まず観る、が土台）の縦の帯があり、身体や心の信号と感情や認知の処理にかかり、思考や言葉へ少しはみ出す。思考や言葉の層には、左から 5 力動で見る（心の動きを、因子に分けて組み合わせで見る。圧・囚われなど）、4 要因に分ける（現象を内と外に分けて推測する。内は穴・耐性、外は圧）、3 照らし合わせる（言葉や行動を、エニアグラムの型とレベルに照らす。型＝どの穴を守るか）が並ぶ。3 の型から 4 の穴へ矢印、4 と 5 のあいだに「＝」。3 から相手の思考や言葉の層の「相手の言葉や行動（見えるもの）」へ「3 で見る」の矢印、4 から相手の感情や認知の処理の層の「相手の心で起きていること（穴 → 防衛と制御 → 自と他）」へ「4 で見る」の点線。2 溶け込むは自分の信号の層にあり、境をまたいで相手の信号へ溶け込み、戻る弧に「戻れること → 耐性」と添える（相手を見るときだけ。境を薄くして溶け込み、戻って、分けて見る）。右端の外部（状況・出来事）から圧の矢印がかかる。下に、五つの見方はおおよその順番で重ねて使い、自分の心を見るときは 2 を外した四つ、対処は対処の章へ、と書く。",
       "caption": "縦は心の層、横は自分と相手です。番号の箱を押すと、その見方の解説の章に移ります。",
       "reading": null,
       "made_with": "pd/scripts/build-psyche-asis-flow-svg.py が SVG を組み、rsvg-convert で og の画像（pd/assets/ogp/psyche-asis.png）を書き出す",
       "updated": "2026-12-12",
       "stale_when": "今の答えの五つの見方か、見方どうしの関係（止観が土台・溶け込んで戻る・穴と悪と弱・圧と耐性）か、心の層の決め方を直したとき",
       "inline": true,
-      "zoom_title": "心の現状分析手法の五つの見方どうしの関係",
-      "explain": "<ul><li>縦は心の層です。下から、身体や心の信号、感情や認知の処理、思考や言葉と並びます。横は、左が自分（見る側）、右が相手（見る先）です。</li><li><a href=\"psyche-asis.html#pa-zero\">1 初期化する</a>（止観）は、自分の側の縦の帯です。見る側の心を落ち着いた基準に整え、そこからのずれとして変化を見ます。ほかの四つの土台です。</li><li><a href=\"psyche-asis.html#pa-merge\">2 溶け込む</a>は、相手を見るときだけ使います。境を薄くして相手に溶け込み、戻ってから分けて見ます。戻れることは、耐性の一つです。</li><li><a href=\"psyche-asis.html#pa-81\">3 照らし合わせる</a>は、相手の言葉や行動のように見えるものを、発達段階や性格の守りたい穴に照らします。</li><li><a href=\"psyche-asis.html#pa-load\">4 要因に分ける</a>は、相手の心で起きている見えないこと（守りたい穴 → 防衛と制御 → 自と他）を推測します。推測は、内（守りたい穴・耐性）と外（圧）に分けて行います。</li><li><a href=\"psyche-asis.html#pa-axes\">5 力動で見る</a>は、推測したものがどう動くかを、因子に分けて、その組み合わせで見ます。</li><li>五つは手順ではなく、重ねて使います。自分の心を見るときは、2 を外した四つで見ます。このとき、見る先も自分です。</li></ul>",
-      "explain_open": true
+      "zoom_title": "心の現状分析手法の五つの見方どうしの関係"
     },
     {
       "id": "psyche-asis-views",
@@ -403,7 +401,7 @@
       "made_with": "pd/scripts/build-psyche-asis-views-svg.py が design-flow.json の骨格に見方を重ねて SVG（日英）を書く。骨格が変わったら回し直す（check.sh が食い違いを止める）",
       "updated": "2026-12-12",
       "stale_when": "今の答えの五つの見方か、デザインフローの骨格（DESIGN-FLOW.md）を直したとき",
-      "explain": "<ul><li>フローの全体は、<a href=\"design-flow.html\">プロジェクトデザインのフローの目次</a>のページで見られます。</li><li>このページが扱うのは、作業の始めの「現状を分析する」のうち、人の心のいまの状態を見るところです。</li><li>見る処理はすべて自分の中で起き、相手との関わりは環境の側にあります。</li><li>縦の帯は、それぞれの見方がかかる所です。</li><li>2 から 4 では、わからなさに耐える<a href=\"holding.html\">抱持</a>が要ります。細部を分けて明らかにできないうちは、不快さを早く解消したい欲求と向き合います。</li><li>対処は、そのあとの構想する〜実行するにかかります。</li></ul>"
+      "explain": "<ul><li>フローの全体は、<a href=\"design-flow.html\">プロジェクトデザインのフローの目次</a>のページで見られます。</li><li>このページが扱うのは、作業の始めの「現状を分析する」のうち、人の心のいまの状態を見るところです。</li><li>見る処理はすべて自分の中で起き、相手との関わりは環境の側にあります。</li><li>縦の帯は、それぞれの見方がかかる所です。</li><li>対処は、そのあとの構想する〜実行するにかかります。</li></ul>"
     },
     {
       "id": "psyche-asis-circle",
@@ -437,7 +435,7 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-psyche-asis.svg",
-      "alt": "心の現状分析手法を一つのクラスとして描いた図。行う人は、分析する人。操作は五つで、便宜上、順に番号を付ける。1 見る側の心を初期化する（向ける先は、見る側の心）、2 相手に溶け込む（相手）、3 出来事を性格と発達に照らし合わせる（発言や行動などの出来事）、4 現象を内部要因と外部要因に分ける（現象）、5 力動で見る（心の動き）。左に、それぞれの章が案内するページが並ぶ。",
+      "alt": "心の現状分析手法を一つのクラスとして描いた図。行う人は、分析する人。操作は五つで、番号はおおよその順番。1 見る側の心を初期化する（向ける先は、見る側の心）、2 相手に溶け込む（相手）、3 出来事を性格と発達に照らし合わせる（発言や行動などの出来事）、4 現象を内部要因と外部要因に分ける（現象）、5 力動で見る（心の動き）。左に、それぞれの章が案内するページが並ぶ。",
       "caption": "五つの見方と、向ける先（印と章から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と章から作る）",
@@ -553,6 +551,27 @@
       "zoom_title": "状態の名前と、その間の道"
     },
     {
+      "id": "state-loop-five-en",
+      "page": "state-loop-en",
+      "anchor": "章「心の状態遷移を、一旦どう定義するか」の、名前の表の後",
+      "purpose": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと",
+      "prompt": "揺れたあとが分かれ道で、支えがあれば抱え、足りなければ守りに向かうこと。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-five-en.svg",
+      "alt": "A figure of four states and the paths between them. From “As usual”, when pressure presses close, to “Shaken”. When there is support, to “Holding”; when the pressure goes beyond tolerance, to “Protecting”. “Protecting” goes back to “Shaken” when the protection comes undone. “Holding” goes to “Protecting” when the pressure grows. From “Holding” to “As usual” runs a thick arrow on which is written “Changing, the grip loosens”.",
+      "caption": "The names of the states, and the paths between them",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-29",
+      "stale_when": "状態の名前か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "The names of the states, and the paths between them"
+    },
+    {
       "id": "state-loop-whole",
       "page": "state-loop",
       "anchor": "章「どんな道で、移るのか」の「詳しく — ほかにも道がある」の畳み",
@@ -574,6 +593,27 @@
       "zoom_title": "場と遅い層に包まれた、全体の図"
     },
     {
+      "id": "state-loop-whole-en",
+      "page": "state-loop-en",
+      "anchor": "章「どんな道で、移るのか」の「詳しく — ほかにも道がある」の畳み",
+      "purpose": "五つの状態の輪が、場と遅い層に包まれていること",
+      "prompt": "五つの状態の輪が、場と遅い層に包まれていること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-whole-en.svg",
+      "alt": "The whole figure. There are fifteen paths among the five states. Besides the six paths of the small figure, there are a path of being drawn and going willingly to be shaken, a path of laughing and coming undone, a path of having already fallen on noticing, a path of protecting without noticing, and others. Around them is the field, made of people, relations, environment and work; below is the slow layer, made of upbringing, the hole being protected, what has been left behind, and tolerance.",
+      "caption": "The whole figure, wrapped in the field and the slow layer",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-29",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "The whole figure, wrapped in the field and the slow layer"
+    },
+    {
       "id": "state-loop-between",
       "page": "state-loop",
       "anchor": "章「人と人では、何が起きているか」",
@@ -593,6 +633,27 @@
       "stale_when": "五つの状態か、その間の道を直したとき",
       "inline": true,
       "zoom_title": "二人の状態が、互いを動かす"
+    },
+    {
+      "id": "state-loop-between-en",
+      "page": "state-loop-en",
+      "anchor": "章「人と人では、何が起きているか」",
+      "purpose": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること",
+      "prompt": "そばの人が揺れを抱えられれば支えになり、守りに回れば圧になること。形・字・色は pd/scripts/build-state-loop-svg.py が持つ。良し悪しを感じさせる色分けをしない。",
+      "inputs": [
+        "READER-state-loop.md",
+        "class-model/state_whole.json"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-state-loop-between-en.svg",
+      "alt": "A figure of two people. On the left, “Person shaken now”; on the right, “Person nearby”. Both have three states: shaken, holding, protecting. The shaking on the left passes to the right. If the right is holding, it becomes support for the left to hold. If the right is protecting, it becomes pressure that turns the left toward protecting.",
+      "caption": "The states of two people move each other",
+      "reading": null,
+      "made_with": "pd/scripts/build-state-loop-svg.py",
+      "updated": "2026-12-29",
+      "stale_when": "五つの状態か、その間の道を直したとき",
+      "inline": true,
+      "zoom_title": "The states of two people move each other"
     },
     {
       "id": "psyche-asis-loop-uml",

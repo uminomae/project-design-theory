@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 enneagram-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>エニアグラムとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/enneagram.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/enneagram.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/enneagram-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="エニアグラムを、心理学の研究がどう言ってきたかで見る。グルジエフの過程の記号から、イチャーソ・ナランホ・パーマー・エニアグラム研究所の型の言い方までの並びと、語の来歴。九つの型と、型ごとの根の恐れと根の願い、強みと囚われ（痛みに対処するやり方）。イチャーソからナランホたちへの来歴。研究の総説の評価（質問紙の信頼性はほどほど、妥当性にはまだ慎重に）と、講座を受けた大人の自我の発達の段階を測った研究（ダニエルズたち）。パーソナリティ障害の型と似ていると見る研究（ナランホの理論・型の尺度と障害の相関・健康な人での障害ごとの信念との関わり）と、検討する研究（対応は一対一でない）。リソとハドソンの、型ごとの健全さの九つのレベル。">
     <meta property="og:title" content="エニアグラムとは">
@@ -95,6 +98,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="enneagram.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="enneagram-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -112,7 +119,7 @@
                 注記：まだ中途半端なページで、段階による受け取られ方と、pjdhiro が注目する使い方の一部は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>エニアグラムとは <span class="reader-version" data-reader-version="1.059" title="版。直すたびに 0.001 上がります">ver. 1.059</span></h1>
+                <h1>エニアグラムとは <span class="reader-version" data-reader-version="1.060" title="版。直すたびに 0.001 上がります">ver. 1.060</span></h1>
                 <p class="reader-subtitle">九つの型と根の恐れ、研究の評価、健全さのレベル</p>
             </header>
             <article class="reader-article prose-block">

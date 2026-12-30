@@ -8,6 +8,7 @@ AI のレビューと pjdhiro のしっくり感をどの版で受けたか・SE
 - レビュー・しっくり感：pd/content/reviews.json（pd/scripts/review_log.py で足す）
 - 公開の状態・検索：生成したページの「状態：」の行と robots の noindex
 - main の版：origin/main の同じページ（手元の origin/main。fetch していなければ古い）
+- 英語版の有無と古さ：docs/en-editions/translated-from.tsv（scripts/en-editions.py が足す）
 - SEO を済ませた記録：docs/page-ledger-seo.tsv（このスクリプトの seo で足す。手で書き足してもよい）
 - 形式だけのレビューを回した記録：docs/page-ledger-form.tsv（このスクリプトの form で足す。書き方は seo と同じ）
 
@@ -22,6 +23,7 @@ AI のレビューと pjdhiro のしっくり感をどの版で受けたか・SE
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import re
 import subprocess
 import sys
@@ -39,6 +41,10 @@ FORM_HEAD = "# 形式だけのレビュー（様式・文章量・表記と部�
 sys.path.insert(0, str(PD / "scripts"))
 import reader_version  # noqa: E402
 import review_log  # noqa: E402
+
+_spec = importlib.util.spec_from_file_location("en_editions", ROOT / "scripts/en-editions.py")
+en_editions = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(en_editions)
 
 # 読み物のほかに台帳に載せる入口
 ENTRANCES = [
@@ -165,6 +171,7 @@ def build() -> str:
         "- 状態：ページの頭の「状態：」（工事中／推敲中・内容確定／随時更新中（ベータ版）ほか）。検索：○ 出す／× noindex。",
         "- AI 全体・AI 差分・しっくり感：いちばん新しいものの版と日付（`pd/content/reviews.json`）。（+N）は、そのあと N 版進んだ。",
         "- SEO：検索の入口として整え終えた日と版（`docs/page-ledger-seo.tsv`。`python3 scripts/page-ledger.py seo <ページ>` で足す）。物差しは `docs/seo-pages.md`。",
+        "- 英語：- 英語版が無い／○ 今の日本語版から訳した／N 行 訳したあとに日本語の正本で変わった行の数（コメントは数えない）／? 元の版の記録が無い。元の版は `docs/en-editions/translated-from.tsv`、一覧は `python3 scripts/en-editions.py list`。",
         "- 形式：様式・文章量・表記と部品だけを見て、そろえ終えた日と版（`docs/page-ledger-form.tsv`。`python3 scripts/page-ledger.py form <ページ>` で足す）。中身のレビューではないので、帯の「最終レビュー」は進めない。",
         "- しっくり感を待っているページの一覧は、手で書く `docs/page-ledger-shikkuri.md`（優先の高・低と、見てほしいところ）。",
         "- 作り直すとき：Astra（ChatGPT）のレビューを記録したとき・pjdhiro のしっくり感を確かめたとき・SEO を済ませたときは、同じ commit で必ず作り直す。ほかに、見る前とセッションの終わり。",
@@ -186,8 +193,8 @@ def build() -> str:
 
     def section(title: str, names: list[str]) -> None:
         lines.extend(["", f"## {title}", "",
-                      "| ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO | 形式 |",
-                      "|---|---|---|---|---|---|---|---|---|---|---|"])
+                      "| ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO | 形式 | 英語 |",
+                      "|---|---|---|---|---|---|---|---|---|---|---|---|"])
         for name in names:
             _src, _tpl, out = pages[name]
             text = out.read_text(encoding="utf-8")
@@ -200,7 +207,7 @@ def build() -> str:
             lines.append(
                 f"| `{name}` | {title} | {v} | {mcell} | {status} | {'○' if search else '×'} | "
                 f"{review_cell(name, ents, 'ai', now)} | {review_cell(name, ents, 'ai-diff', now)} | "
-                f"{review_cell(name, ents, 'shikkuri', now)} | {seo_cell(seo.get(rel(out)), now, name)} | {form_cell(form.get(rel(out)), now)} |"
+                f"{review_cell(name, ents, 'shikkuri', now)} | {seo_cell(seo.get(rel(out)), now, name)} | {form_cell(form.get(rel(out)), now)} | {en_editions.cell(out.stem) if out.parent.name != 'translations' else '-'} |"
             )
 
     # AI協働のノート（ai-collab/・2026-12-18）は読み物と一緒に並べる
@@ -214,15 +221,18 @@ def build() -> str:
     section("原典の訳", trans)
 
     # 英語版
-    lines.extend(["", "## 英語版", "", "版は数えない（訳した日本語版の版はページに手で書く）。main：= 同じ・≠ 違う・- 無い。", "",
-                  "| ページ | 題 | main | 状態 | 検索 | SEO | 形式 |", "|---|---|---|---|---|---|---|"])
+    lines.extend(["", "## 英語版", "", "版は数えない。main：= 同じ・≠ 違う・- 無い。元の版：訳したときの日本語版。ずれ：そのあと日本語の正本で変わった行の数（○ は 0）。", "",
+                  "| ページ | 題 | main | 状態 | 検索 | SEO | 形式 | 元の版 | ずれ |", "|---|---|---|---|---|---|---|---|---|"])
     for out in sorted((PD / "reader").glob("*-en.html")) + sorted((PD / "ai-collab").glob("*-en.html")) + sorted((PD / "translations").glob("*-en.html")):
         path = rel(out)
         text = out.read_text(encoding="utf-8")
         title, status, search = page_facts(text)
         mt = main_text(path)
         same = "-" if mt is None else ("=" if mt == text else "≠")
-        lines.append(f"| `{out.name}` | {title} | {same} | {status} | {'○' if search else '×'} | {seo_cell(seo.get(path), None, None)} | {form_cell(form.get(path), None)} |")
+        ja = out.stem[:-3]
+        base = (en_editions.english(ja) or ("-",))[0] if ja in en_editions.pages() else "-"
+        gap = en_editions.cell(ja) if ja in en_editions.pages() else "-"
+        lines.append(f"| `{out.name}` | {title} | {same} | {status} | {'○' if search else '×'} | {seo_cell(seo.get(path), None, None)} | {form_cell(form.get(path), None)} | {base} | {gap} |")
     return "\n".join(lines) + "\n"
 
 

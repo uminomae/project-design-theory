@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 julia-potential-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>起業家の漸化式と、ジュリア集合 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/julia-potential.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/julia-potential.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="起業家の中で、自己と自己の掛け算のようなものが起きているのではないか。その一歩をくり返す形を、ジュリア集合の漸化式 z → z² + c に当てる工事中の読み物。漸化式は起業家のよう、Love と呼びたいものは重力のようにドリフトする、それはジュリア集合の漸化式のようだ、という pjdhiro の見立てから入る。起業家の行動を、「商いは、飽きない」を描いた入れ子の深さ優先探索の木で見て、ほかの意思決定の論は同じ木を別の位置から見たものとして対比し、一歩をくり返す形を漸化式に重ねる。z を起業家の脳内の自己（実軸に認知できるもの、虚軸に認知し得ないもの）、z² を脳内で起きる自己と自己の掛け算（掛け合わさる分 2ab は、どちらか一つの自己からは出ない。自己を系の連合や対話する位置の重なりと見る研究と、自我とシャドーの見方と、野中の知識創造のらせんを足場にする）、c を Love と呼びたいものの重力と、式の所ごとに仮説を一つずつ置き、その計算を図で見る。そのふるまいを解釈する後半では、0 から前へ打った値は渦になり、√ で遡ると枝がジュリア集合の境目に散る。その境目を、起業家を駆るものが出てくるポテンシャルの場と見て、美の定義から読み、美は起業家のエネルギーに近いのかもしれない、という仮説を置く（ジュリア集合のような形が神・愛・美のポテンシャルではないか）。第五部では、pjdhiro が当初に思い描いていた形（たくさんの点をいっせいに前へ打ち、散るものと残るもの）から同じ式を読み直し、円を超えたものは散り、内側は届かない一点へ縮み、縁にあったものだけが残る。c の値は一つに決まらない（一定なのは、一歩ごとに同じだけ足す働き方）と置き、ありえたいろいろな c の縁が重なって半径 2 の線の内に横に長い雲を形作る（円に触れるのは ±2 の二点だけ）、その円の雲が「私」かもしれない、と置く。結びでは、一定の力 c・一点へ寄る渦のような軌跡・その軌跡を惹きつける届かない一点の三つを星座のように結び、半径 2 の円の外の宇宙と一点のあいだに「私」がギリギリ保たれる形として眺め、ジュリア集合を、z の軌跡を眺めるために付けた星座の名と読む。近い先行研究は章ごとの畳みに置く。ページの全部が仮説で、論証ではない。">
     <meta property="og:title" content="起業家の漸化式と、ジュリア集合">
@@ -170,6 +173,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="julia-potential.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="julia-potential-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -187,7 +194,7 @@
                 注記：<b>探索中のノートです。</b>このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
             </div>
             <header class="reader-hero">
-                <h1>起業家の漸化式と、ジュリア集合 <span class="reader-version" data-reader-version="1.221" title="版。直すたびに 0.001 上がります">ver. 1.221</span></h1>
+                <h1>起業家の漸化式と、ジュリア集合 <span class="reader-version" data-reader-version="1.222" title="版。直すたびに 0.001 上がります">ver. 1.222</span></h1>
                 <p class="reader-subtitle">起業家を駆るものは、ジュリア集合のような、神・愛・美のポテンシャルか</p>
             </header>
             <article class="reader-article prose-block">

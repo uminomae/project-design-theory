@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 interpersonal-abilities-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="pd-adapts-ground" content="same-object | 外の研究が別々の名で測ってきた人と関わる力と、人間関係のスキルは、同じ所を指す。ただし中身は全部は一致しない">
     <title>人と関わる力の研究を、人間関係のスキルにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="人と関わる力は、これまでどう分けられ、どう研究されてきたのか（このサイトの人間関係のスキルにつなぐページ）。頭の知能の一つとして（ソーンダイク 1920 の社会的知能と、測る試みの百年）、感情を読んで使う知能として（サロベイとメイヤー 1990 の情動知能）、学校と職場の技能・性格の特性として（CASEL の社会的な気づきと関係のスキル・OECD 2021 の協働と他者と関わること）、集まりの性質として（ウーリーら 2010 の集団の知能・リードルら 2021）の四つの見方と、社会的知能を持っている知識として見る立場（キールストロムとキャンター）を、原典で並べる。人間関係のスキルの一旦の定義の四つの段（関係が内容を枠づける・受け取る人が読む・相手が、関係と時間の中で判定する・信頼が生まれる）で読み直すと、はじめの二つの段にはどの見方も触れていた。相手が判定する段は、情動知能に近い記述があるだけだった。信頼の段では、人を信じる度合いは OECD の調査が一人ずつ測っていたが、信頼に値する側は、このページで読んだ能力の研究にはその語で書いた力として見当たらない。">
@@ -94,6 +97,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="interpersonal-abilities.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="interpersonal-abilities-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/interpersonal-abilities/READER-interpersonal-abilities.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>人と関わる力の研究を、人間関係のスキルにつなぐ <span class="reader-version" data-reader-version="1.053" title="版。直すたびに 0.001 上がります">ver. 1.053</span></h1>
+                <h1>人と関わる力の研究を、人間関係のスキルにつなぐ <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
                 <p class="reader-subtitle">知能・感情・技能・集まりの、四つの見方から</p>
             </header>
             <article class="reader-article prose-block">

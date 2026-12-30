@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/no-road-ahead-en.html directly.
+  Source: knowledge/research/no-road-ahead/READER-no-road-ahead-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of no-road-ahead.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: no-road-ahead.html, "時間とは：時間の向き - 僕の前に道はない") of "What Is Time?: The Direction of Time — There Is No Road Ahead of Me". Is time seen as oneself heading toward the future, or as the future coming toward one? Both views are right, but when it is vague which of them one is using, misreadings may easily arise. This page, still under construction, starts from Kōtarō Takamura's poem “Dōtei”. On top of naive time, which flows in one direction, it sets the search trees, which branch toward the future (exhaustive search and nested depth-first search), and the tree of going back, which branches toward the past (the inverse map of the formula of the Julia set), so that readers pass through the places where their view of time changes. It also touches on the possibility that how time looks changes with the stage of the mind's growth.
+  Every matching of trees and time is placed provisionally, and is not an argument by proof. The figures of the trees are copies of those in julia-potential-en.html. The question at the end of each chapter is for the reader, and no answer is written.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：「前に道がないことは」から「枝分かれは、恐怖や欲が描くものかもしれない」まで、pjdhiro の見方と問いで時間の向きの見方を組み直していく。「意思決定の木」「遡りの木」に、動かして見る図（canvas・スライダー）と読み方がある。内側の topic：動かす模型の concept（遡りの木の動く図）">
+    <meta name="robots" content="noindex">
+    <title>What Is Time?: The Direction of Time — There Is No Road Ahead of Me | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="Is time seen as oneself heading toward the future, or as the future coming toward one? Both views are right, but when it is vague which of them one is using, misreadings may easily arise. This page, still under construction, starts from Kōtarō Takamura&#x27;s poem “Dōtei”. On top of naive time, which flows in one direction, it sets the search trees, which branch toward the future (exhaustive search and nested depth-first search), and the tree of going back, which branches toward the past (the inverse map of the formula of the Julia set), so that readers pass through the places where their view of time changes. It also touches on the possibility that how time looks changes with the stage of the mind&#x27;s growth.">
+    <meta property="og:title" content="What Is Time?: The Direction of Time — There Is No Road Ahead of Me">
+    <meta property="og:description" content="Is time seen as oneself heading toward the future, or as the future coming toward one? Both views are right, but when it is vague which of them one is using, misreadings may easily arise. This page, still under construction, starts from Kōtarō Takamura&#x27;s poem “Dōtei”. On top of naive time, which flows in one direction, it sets the search trees, which branch toward the future (exhaustive search and nested depth-first search), and the tree of going back, which branches toward the past (the inverse map of the formula of the Julia set), so that readers pass through the places where their view of time changes. It also touches on the possibility that how time looks changes with the stage of the mind&#x27;s growth.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="What Is Time?: The Direction of Time — There Is No Road Ahead of Me">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Time?: The Direction of Time — There Is No Road Ahead of Me",
+          "description": "Is time seen as oneself heading toward the future, or as the future coming toward one? Both views are right, but when it is vague which of them one is using, misreadings may easily arise. This page, still under construction, starts from Kōtarō Takamura's poem “Dōtei”. On top of naive time, which flows in one direction, it sets the search trees, which branch toward the future (exhaustive search and nested depth-first search), and the tree of going back, which branches toward the past (the inverse map of the formula of the Julia set), so that readers pass through the places where their view of time changes. It also touches on the possibility that how time looks changes with the stage of the mind's growth.",
+          "keywords": "time, frame of reference, Dōtei, Kōtarō Takamura, unequal hours, Japanese clocks, decision tree, depth-first search, Julia set, inverse map, ancestry, failure, plan, Kierkegaard, quaternions, stages of ego development, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "time"}, {"@type": "Thing", "name": "decision-making"}, {"@type": "Thing", "name": "Julia set"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. The quoted words of views and questions"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+    <style>
+      /* 第二部の「同じ木を三つの位置から見る」図（起業家の漸化式と、ジュリア集合から写した）。狭い幅では縦に積む（2026-11-21） */
+      .jp-trees { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.6rem; }
+      .jp-trees svg { display: block; width: 100%; height: auto; max-width: 22rem; margin-inline: auto; }
+      .jp-fig { --panel:#ffffff; --mid:#5b6476; --coral:#c4573f; --gold:#b7950b; --set:#1d2433; --esc0:#e6eaf2; --esc1:#9fb0cf; --line:#d9dde5; --navy:#24407a; padding: 1rem; }
+      .jp-fig__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; }
+      .jp-fig__panel { min-width: 0; }
+      .jp-fig__label { margin: 0 0 .3rem; font-size: .85rem; }
+      /* アニメの中の字幕：図の下の余白に、その場面・その一歩の一文を重ねる（2026-11-21） */
+      .jp-fig[hidden] { display: none !important; }
+      .jp-stage { position: relative; }
+      #jp-about-julia .jp-stage { max-width: 30rem; margin-inline: auto; }
+      .jp-stage__cap { position: absolute; left: .5rem; right: .5rem; bottom: .5rem; margin: 0; padding: .5rem .75rem; border-radius: 8px; border: 1px solid var(--line); background: rgba(255,255,255,.93); font-family: var(--sans); font-size: .95rem; line-height: 1.6; color: var(--set); }
+      .jp-stage__no { position: absolute; top: .4rem; right: .6rem; margin: 0; font-size: .78rem; color: var(--mid); font-variant-numeric: tabular-nums; }
+      #jp-fold .jp-stage__cap { font-size: .86rem; }
+      @media (max-width: 30rem) { .jp-stage__cap, #jp-fold .jp-stage__cap { left: .3rem; right: .3rem; bottom: .3rem; padding: .35rem .55rem; font-size: .8rem; line-height: 1.5; } }
+      .jp-fig__title { margin: 0 0 .7rem; font-family: var(--sans); font-size: .95rem; font-weight: 700; line-height: 1.5; color: var(--set); }
+      .jp-fig canvas.jp-fig__drag { touch-action: none; cursor: grab; }
+      .peek__body .jp-fig { margin: 0; }
+      .peek__body .jp-fig__title { display: none; }
+      .jp-fig canvas { width: 100%; height: auto; display: block; border-radius: 4px; touch-action: manipulation; }
+      #jp-mand { cursor: crosshair; }
+      .jp-fig__btns { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; align-items: center; }
+      .jp-fig__btns button { font: inherit; font-size: .86rem; border: 1px solid var(--line); background: var(--panel); color: #1d2433; border-radius: 999px; padding: .3rem .8rem; cursor: pointer; }
+      .jp-fig__btns button:hover { border-color: var(--navy); }
+      .jp-fig__btns button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+      .jp-fig__btns button[aria-pressed="true"] { background: var(--navy); color: var(--panel); border-color: var(--navy); }
+      .jp-fig__readout { font-size: .85rem; margin: .6rem 0 0; }
+      .jp-fig__readout--pre { white-space: pre-line; font-variant-numeric: tabular-nums; }
+      .jp-fig__grid--three { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+      /* 一枚の図は小さめにし、操作のボタンをすぐ下に、状態の文はその後に置く。図と操作が一つの画面に収まり、スクロールせずに動かせる（pjdhiro 2026-11-20） */
+      .jp-fig__grid--one { grid-template-columns: 1fr; max-width: 18rem; margin-inline: auto; }
+      .jp-fig__grid--fold { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; }
+      .jp-fig__grid--btree { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+      @media (max-width: 40rem) { .jp-fig__grid--btree { grid-template-columns: 1fr; } }
+      @media (max-width: 40rem) { .jp-fig__grid--fold { grid-template-columns: 1fr; } .jp-fig__grid--fold .jp-fig__panel:first-child canvas { max-width: 15rem; margin-inline: auto; } }
+      .jp-fig__group { margin-top: .9rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+      .jp-fig__glabel { margin: 0 0 .2rem; font-size: .8rem; letter-spacing: .04em; color: var(--mid); }
+      details.jp-fig__fold { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; padding-bottom: 0; background: none; border-left: 0; border-right: 0; border-bottom: 0; border-radius: 0; box-shadow: none; }
+      details.jp-fig__fold > summary { cursor: pointer; padding: 0; background: none; }
+      #jp-lab-c, #jp-lab-1, #jp-lab-2 { cursor: crosshair; }
+      .jp-fig__btns button[aria-pressed="true"] { background: var(--navy); color: var(--panel); border-color: var(--navy); }
+      /* 図の再生の操作は、オーディオや動画の操作のように、図のすぐ下に一列で置く（pjdhiro 2026-11-20）。▶ と ⏸ は aria-pressed で入れ替える */
+      .jp-media { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; padding: .35rem .5rem; border: 1px solid var(--line); border-radius: 1.6rem; background: var(--panel); width: fit-content; max-width: 100%; }
+      .jp-media button { font: inherit; font-size: .86rem; color: var(--set); background: transparent; border: 0; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+      .jp-media button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+      .jp-media svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+      .jp-media__icon { width: 2.2rem; height: 2.2rem; }
+      .jp-media__icon:hover, .jp-media__word:hover { background: var(--esc0); }
+      .jp-media__play { width: 2.6rem; height: 2.6rem; background: var(--navy) !important; color: var(--panel) !important; }
+      .jp-media__play .jp-media__off, .jp-media__play[aria-pressed="true"] .jp-media__on { display: none; }
+      .jp-media__play[aria-pressed="true"] .jp-media__off { display: block; }
+      .jp-media__word { padding: .35rem .7rem; border: 1px solid var(--line) !important; }
+      .jp-media__word[aria-pressed="true"] { background: var(--navy); color: var(--panel); border-color: var(--navy) !important; }
+      @media (max-width: 30rem) { .jp-media { gap: .25rem; } .jp-media__icon { width: 2rem; height: 2rem; } .jp-media__word { padding: .3rem .5rem; font-size: .8rem !important; } }
+      .jp-fig__sliders { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: end; margin-top: .8rem; }
+      .jp-fig__slider { display: grid; gap: .2rem; flex: 1 1 12rem; min-width: 0; font-size: .85rem; }
+      .jp-fig__slider output { font-variant-numeric: tabular-nums; margin-left: .3rem; }
+      .jp-fig__slider input[type="range"] { width: 100%; accent-color: var(--coral); }
+      .jp-fig__sliders button { font: inherit; font-size: .86rem; border: 1px solid var(--line); background: var(--panel); color: #1d2433; border-radius: 999px; padding: .3rem .8rem; cursor: pointer; }
+    </style>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="no-road-ahead.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="no-road-ahead-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: no-road-ahead.html, "時間とは：時間の向き - 僕の前に道はない") of "What Is Time?: The Direction of Time — There Is No Road Ahead of Me". Is time seen as oneself heading toward the future, or as the future coming toward one? Both views are right, but when it is vague which of them one is using, misreadings may easily arise. This page, still under construction, starts from Kōtarō Takamura's poem “Dōtei”. On top of naive time, which flows in one direction, it sets the search trees, which branch toward the future (exhaustive search and nested depth-first search), and the tree of going back, which branches toward the past (the inverse map of the formula of the Julia set), so that readers pass through the places where their view of time changes. It also touches on the possibility that how time looks changes with the stage of the mind's growth. Every matching of trees and time is placed provisionally, and is not an argument by proof. The figures of the trees are copies of those in julia-potential-en.html. The question at the end of each chapter is for the reader, and no answer is written. Claude is responsible for the text and the translation.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (<!--MODEL-->), and translated from the Japanese original by Claude.</b> Last updated: <!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                Note: <b>This is a note under exploration.</b> Every matching of trees and time is placed provisionally, and is not an argument by proof. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-24.</b> The original is <a href="no-road-ahead.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Time?: The Direction of Time — There Is No Road Ahead of Me</h1>
+                <p class="reader-subtitle">Three trees, and the stages of ego development</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="julia-potential-en.html">The Entrepreneur's Recurrence Relation, and Julia Sets</a> ・
+                <a href="developmental-stages-en.html">What Are Developmental Stages?</a> ・
+                <a href="stages-screener-en.html">Breadth-of-View Screener</a> ・
+                <a href="no-road-ahead.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/julia-potential-figs.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

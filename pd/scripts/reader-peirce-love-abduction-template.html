@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。デザイン思考の章を書いてから外し、sitemap.xml・llms.txt に入れる
+  - 英語版 peirce-love-abduction-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -45,6 +46,8 @@
     <meta name="robots" content="noindex">
     <title>パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="パースの創造的な愛による進化（agapasm）と、アブダクション。1893 年の論文「進化的な愛」（愛は憎しみを反対物に持たず、作ったものを独立へ押し出しながら調和へ引き寄せる・考えは心が持つ前から引き寄せる・直接の努力ではほとんど何もできない）、1878 年の論文「演繹、帰納、仮説」（豆の袋の三つの形）、1908 年の論文の純粋な遊びとミュージングと探究の第一段階（リトロダクション）。そのうえで、パースの著作を読まないまま自分を観察して Love駆動開発に来た pjdhiro の、Loveと呼びたいものはパースのアガパズムと似ているのではないかという見方と、Love駆動開発と近いところ・違うところの Claude の読みと、似ているという仮説を論より価値観や気質の側に置く pjdhiro の見方を並べる。デザイン思考をアブダクションの一つの理解の仕方として見る章は工事中。">
     <meta property="og:title" content="パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ">
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="peirce-love-abduction.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="peirce-love-abduction-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 emotional-processing-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：「これまでどう言われてきたか」〜「一旦どう定義するか」「発達の段階によって」の概念ページの順で、語を一つ説明する">
     <title>感情処理とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="感情処理とは、感情が湧く入力から出力までの、変換の流れです。感じたり、気づいて名づけたりするうちに、受けたものは形を変えて、言葉やふるまいとして外へ出ます。そのうち望まれる感情処理を分けて置きます。心理学の研究での使われ方（ラックマン・フォアとコザック・ベイカーたちなど）を照らし、感情調整や感情表出との違い、このサイトでの使い方を分けて説明します。">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="emotional-processing.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="emotional-processing-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 注記：創造の5段階と、段階の受け取られ方の章は工事中です。段ごとの語は別のページに分けていて、解釈と慈悲のページは、まだ一旦の定義がありません。
             </div>
             <header class="reader-hero">
-                <h1>感情処理とは <span class="reader-version" data-reader-version="1.092" title="版。直すたびに 0.001 上がります">ver. 1.092</span></h1>
+                <h1>感情処理とは <span class="reader-version" data-reader-version="1.093" title="版。直すたびに 0.001 上がります">ver. 1.093</span></h1>
                 <p class="reader-subtitle">感情が湧く入力から、出力までの、変換の流れ</p>
             </header>
             <article class="reader-article prose-block">

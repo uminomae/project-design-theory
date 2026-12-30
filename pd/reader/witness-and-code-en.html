@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/witness-and-code-en.html directly.
+  Source: knowledge/research/witness-and-code/READER-witness-and-code-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of witness-and-code.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: witness-and-code.html, "自己を、計算機科学の言葉につなぐ") of "Connecting the Self to the Language of Computer Science". The witness, which is said to see thoughts, feelings, the body and the world without itself being seen, is here called the self. This page draws on the original sources to compare how computer science writes about programs that handle their own processing and about models of the self: the reflective tower (Smith's 3-Lisp, Maes, ABCL/R by Watanabe and Yonezawa), loops and fixed points (the metaclasses of Smalltalk-80, Wand and Friedman, the fixed-point theorem, von Neumann), accounts that leave a blind spot (Thompson, the Gödel machine), active-inference models of meditation and the self, and robots with self-models, CLARION, Jun Tani and introspection in language models. They are compared by two questions: where the act of seeing is placed, and where the regress, the question of what sees the seeing, is stopped.
+  Not a claim that computer science decides what the self is, nor that these accounts say the same thing as the witness: many of them were written about programs that handle their own processing, not about meditation or the sense of self. Only the shape of stopping the regress is compared, and the division into three ways is this page's reading.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdSurvey">
+    <meta name="pd-dita-note" content="読む：計算機科学の論を、反射の塔・輪と不動点・盲点などの見方ごとに章で並べ、「並べて分かること」でまとめる">
+    <meta name="pd-adapts-hub" content="Where the self is placed">
+    <meta name="pd-adapts-members" content="reader/witness.html | Accounts in computer science of programs that handle their own processing and of models of the self">
+    <meta name="pd-adapts-ground" content="same-form | Between the self that sees and is not seen, and programs that handle their own processing, there looks to be a similar form: that of stopping the regress in which someone who sees the one who sees is needed">
+    <meta name="robots" content="noindex">
+    <title>Connecting the Self to the Language of Computer Science | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/witness-and-code-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/witness-and-code.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/witness-and-code-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="The witness, which is said to see thoughts, feelings, the body and the world without itself being seen, is here called the self. This page draws on the original sources to compare how computer science writes about programs that handle their own processing and about models of the self: the reflective tower (Smith&#x27;s 3-Lisp, Maes, ABCL/R by Watanabe and Yonezawa), loops and fixed points (the metaclasses of Smalltalk-80, Wand and Friedman, the fixed-point theorem, von Neumann), accounts that leave a blind spot (Thompson, the Gödel machine), active-inference models of meditation and the self, and robots with self-models, CLARION, Jun Tani and introspection in language models. They are compared by two questions: where the act of seeing is placed, and where the regress, the question of what sees the seeing, is stopped.">
+    <meta property="og:title" content="Connecting the Self to the Language of Computer Science">
+    <meta property="og:description" content="The witness, which is said to see thoughts, feelings, the body and the world without itself being seen, is here called the self. This page draws on the original sources to compare how computer science writes about programs that handle their own processing and about models of the self: the reflective tower (Smith&#x27;s 3-Lisp, Maes, ABCL/R by Watanabe and Yonezawa), loops and fixed points (the metaclasses of Smalltalk-80, Wand and Friedman, the fixed-point theorem, von Neumann), accounts that leave a blind spot (Thompson, the Gödel machine), active-inference models of meditation and the self, and robots with self-models, CLARION, Jun Tani and introspection in language models. They are compared by two questions: where the act of seeing is placed, and where the regress, the question of what sees the seeing, is stopped.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/witness-and-code-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/witness-and-code-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Connecting the Self to the Language of Computer Science. A part in the middle joining two openings of different shapes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/witness-and-code-en.png">
+    <meta name="twitter:title" content="Connecting the Self to the Language of Computer Science">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Connecting the Self to the Language of Computer Science",
+          "description": "The witness, which is said to see thoughts, feelings, the body and the world without itself being seen, is here called the self. This page draws on the original sources to compare how computer science writes about programs that handle their own processing and about models of the self: the reflective tower (Smith's 3-Lisp, Maes, ABCL/R by Watanabe and Yonezawa), loops and fixed points (the metaclasses of Smalltalk-80, Wand and Friedman, the fixed-point theorem, von Neumann), accounts that leave a blind spot (Thompson, the Gödel machine), active-inference models of meditation and the self, and robots with self-models, CLARION, Jun Tani and introspection in language models. They are compared by two questions: where the act of seeing is placed, and where the regress, the question of what sees the seeing, is stopped.",
+          "keywords": "self, witness, computer science, reflection, computational reflection, 3-Lisp, meta-object, fixed-point theorem, self-model, active inference, infinite regress, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/witness-and-code-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/witness-and-code-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-30",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "self"}, {"@type": "Thing", "name": "computational reflection"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. The words of the question"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="witness-and-code.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="witness-and-code-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: witness-and-code.html, "自己を、計算機科学の言葉につなぐ") of "Connecting the Self to the Language of Computer Science". The witness, which is said to see thoughts, feelings, the body and the world without itself being seen, is here called the self. This page draws on the original sources to compare how computer science writes about programs that handle their own processing and about models of the self: the reflective tower (Smith's 3-Lisp, Maes, ABCL/R by Watanabe and Yonezawa), loops and fixed points (the metaclasses of Smalltalk-80, Wand and Friedman, the fixed-point theorem, von Neumann), accounts that leave a blind spot (Thompson, the Gödel machine), active-inference models of meditation and the self, and robots with self-models, CLARION, Jun Tani and introspection in language models. They are compared by two questions: where the act of seeing is placed, and where the regress, the question of what sees the seeing, is stopped. Not a claim that computer science decides what the self is, nor that these accounts say the same thing as the witness: many of them were written about programs that handle their own processing, not about meditation or the sense of self. Only the shape of stopping the regress is compared, and the division into three ways is this page's reading. Claude is responsible for the text and the translation.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-30<br>
+                Last review: ChatGPT (GPT-6.2 Sol), 2026-12-30, of this English version <a href="https://github.com/uminomae/project-design-theory/blob/d51e29264ba3f7ba0370f6ac38d4a7ec502944d3/pd/knowledge/research/witness-and-code/READER-witness-and-code-en.md">ver. d51e29264</a>. There have been updates since.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/witness-and-code/READER-witness-and-code-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still partway through. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-28.</b> The original is <a href="witness-and-code.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Connecting the Self to the Language of Computer Science</h1>
+                <p class="reader-subtitle">Accounts from computing, compared by where they place the act of seeing and where they stop the regress that begins when one asks what sees the seeing</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="wc-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude draws on the original sources to answer a question from pjdhiro, and connects the witness (the self that sees and is not seen) with accounts in computer science of programs that handle their own processing and of models of the self.</p>
+<p>Question: if the self that sees, and is not itself seen, is written in the language of computer science, what happens?</p>
+<p>Answer for now: once the act of seeing is written as a part of a system, a regress appears: is another part needed to see that part? How the regress is stopped differs from one account to another.</p>
+<p>Outline: the page starts from where to place the self of the machine, reads the accounts in the order of the reflective tower, loops and fixed points, blind spots, models of meditation, and models that are built and run, and goes on to what comparing them shows.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/witness-and-code-en.png" width="1200" height="630" alt="Connecting the Self to the Language of Computer Science. A part in the middle joining two openings of different shapes" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>If the self that sees, and is not itself seen, is written in the language of computer science, what happens?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Read with this question, the accounts in computer science place the act of seeing in a processor one level up (a program that runs the program below it), in a separate object that represents the original object, in the upper layer of a model, in a value set from outside, and so on. The place differs from one account to another.</p>
+<p>Whichever account is taken, once the act of seeing is written as a part, the question of a regress can be asked: is another part needed to see that part? There is more than one way of dealing with it: leaving the infinite levels as they are, placing one processor that cannot be seen outside the levels, closing with a loop or a fixed point, leaving a place that cannot be seen, and others.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="can-the-self-that-is-seeing-be-written-as-a-program" open><summary><h2 class="sec-h2">Can the self that is seeing be written as a program?</h2></summary><div class="secbody">
+
+
+<p><a id="wc-define"></a>In 1982 Brian Cantwell Smith made a language for programs that can reason about their own processing. Smith wrote that the aim of modelling reflection in a way that follows people's intuition rests on the following wish.</p>
+<blockquote class="reader-callout">
+<p>"based on a vague desire to locate the self of the machine at some level or other" (Smith 1982, p.93)</p>
+</blockquote>
+<p>This page asks again about this "where to place the self", starting from the definition in "<a href="witness.html">What Is the Witness</a>" (in Japanese). The witness is the activity of seeing, which is said to see thoughts, feelings, the body and the world without itself becoming something that is seen. From here on, this page calls this witness the "self".</p>
+<p>Whether the witness is taken to be the same as the self differs by tradition. Sāṃkhya and Śaṅkara made the witness a name for the self. In Abhidharma and in Hume, even where there is seeing, it is not taken to be an unchanging self. This difference is left to the page on what the witness is.</p>
+<p>When the self is written in computer science, the second half of the definition becomes the problem: "is not itself seen". A program is something written, so whatever is written becomes something that can be seen. As soon as the act of seeing has been written, the question arises whether something that sees it is needed. This page calls this question the regress.</p>
+<details class="acc"><summary>Note — The range this page covers</summary>
+
+<p>This page compares only accounts from computer science. It does not use the accounts of computer science to decide what the self is. Many of the accounts gathered here were not trying to write about meditation or the sense of self. They met a question of the same shape while making mechanisms by which a program handles its own processing.</p>
+</details>
+
+</div></details><details class="sec" id="the-list--the-accounts-from-computing-compared-by-two-questions" open><summary><h2 class="sec-h2">The list — the accounts from computing, compared by two questions</h2></summary><div class="secbody">
+
+
+<p><a id="wc-table"></a>The same two questions are put to every account. The first is where it places the act of seeing. The second is where it stops the regress, that is, the question of what sees the seeing.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Account</th>
+<th>Where the act of seeing is placed</th>
+<th>Where the regress is stopped</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Account">Smith (3-Lisp)</td>
+<td data-label="Where the act of seeing is placed">In a processor one level up. It is a program of the same form, written in the same language as the one below</td>
+<td data-label="Where the regress is stopped">Does not stop it. Smith puts infinite levels into the definition, and says that the information is finite because the upper levels are all the same</td>
+</tr>
+<tr>
+<td data-label="Account">Maes</td>
+<td data-label="Where the act of seeing is placed">In a separate object that represents the original object (a meta-object)</td>
+<td data-label="Where the regress is stopped">Levels are made only when needed, and an implicit processor written in another language is placed outside the levels</td>
+</tr>
+<tr>
+<td data-label="Account">Watanabe and Yonezawa (ABCL/R)</td>
+<td data-label="Where the act of seeing is placed">In a meta-object, one for each object</td>
+<td data-label="Where the regress is stopped">Of the infinite levels, only the levels that are touched are made</td>
+</tr>
+<tr>
+<td data-label="Account">Smalltalk-80</td>
+<td data-label="Where the act of seeing is placed">self refers to the very receiver that has received a message and is acting</td>
+<td data-label="Where the regress is stopped">Following the class of each class leads to a loop between Metaclass and its own metaclass</td>
+</tr>
+<tr>
+<td data-label="Account">Wand and Friedman</td>
+<td data-label="Where the act of seeing is placed">All the upper levels are gathered into one argument</td>
+<td data-label="Where the regress is stopped">The levels as a whole are written from outside, in one expression, as a fixed point</td>
+</tr>
+<tr>
+<td data-label="Account">The fixed-point theorem</td>
+<td data-label="Where the act of seeing is placed">The program does not receive its own name from outside; it puts its own description into itself</td>
+<td data-label="Where the regress is stopped">It is settled all at once, as the solution of a condition that refers to itself</td>
+</tr>
+<tr>
+<td data-label="Account">Von Neumann</td>
+<td data-label="Where the act of seeing is placed">No separate part examines the automaton. It reads a description of itself that it holds beforehand</td>
+<td data-label="Where the regress is stopped">It does not look at itself as it lives and moves; a description at rest takes the place of that</td>
+</tr>
+<tr>
+<td data-label="Account">Thompson</td>
+<td data-label="Where the act of seeing is placed">The machine that reads its own source code is not written in that source code</td>
+<td data-label="Where the regress is stopped">The regress does not stop, however much the source code is checked. The question moves on to whether to trust the person who made the compiler</td>
+</tr>
+<tr>
+<td data-label="Account">Schmidhuber (the Gödel machine)</td>
+<td data-label="Where the act of seeing is placed">In the part that searches for proofs. That part, too, is part of the code that can be rewritten</td>
+<td data-label="Where the regress is stopped">The levels are folded into one. What cannot be proved, and what changes when it is looked at, remain</td>
+</tr>
+<tr>
+<td data-label="Account">Sandved-Smith et al.</td>
+<td data-label="Where the act of seeing is placed">In the states of the top layer of a three-layer model</td>
+<td data-label="Where the regress is stopped">A fourth layer is not placed</td>
+</tr>
+<tr>
+<td data-label="Account">Idei et al.</td>
+<td data-label="Where the act of seeing is placed">In a value set from outside the model (the meta-prior W)</td>
+<td data-label="Where the regress is stopped">The value is moved by the experimenter; the model itself does not look at it</td>
+</tr>
+<tr>
+<td data-label="Account">Kavi et al.</td>
+<td data-label="Where the act of seeing is placed">In a part that monitors, separate from the content</td>
+<td data-label="Where the regress is stopped">(This account does not raise the regress as a question)</td>
+</tr>
+<tr>
+<td data-label="Account">Limanowski and Blankenburg</td>
+<td data-label="Where the act of seeing is placed">In the "final cause" at the very top of the hierarchy, which is not represented</td>
+<td data-label="Where the regress is stopped">At the highest level, no further representational node is placed</td>
+</tr>
+<tr>
+<td data-label="Account">Bongard et al. (a robot with a self-model)</td>
+<td data-label="Where the act of seeing is placed">In a set of candidate models and the procedure that measures how far they disagree</td>
+<td data-label="Where the regress is stopped">No upper layer that checks the models is placed; the disagreement among the models serves as the guide</td>
+</tr>
+<tr>
+<td data-label="Account">Sun et al. (CLARION)</td>
+<td data-label="Where the act of seeing is placed">In a metacognitive subsystem</td>
+<td data-label="Where the regress is stopped">It stops at one level; that level may be trained beforehand</td>
+</tr>
+<tr>
+<td data-label="Account">Tani</td>
+<td data-label="Where the act of seeing is placed">No homunculus (little person) looking down from above is placed. The one who sees is contained in the inner loop of the interaction</td>
+<td data-label="Where the regress is stopped">Since no one who sees is stacked on top, the regress does not begin</td>
+</tr>
+<tr>
+<td data-label="Account">Lindsey (introspection in language models)</td>
+<td data-label="Where the act of seeing is placed">Not in one location. The explanation taken as the most prosaic spreads it over many narrow circuits</td>
+<td data-label="Where the regress is stopped">(This account does not raise the regress as a question)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>This page put the table together from two questions. It is not the way any of the accounts divides things. The wording in the cells shortens the sentences of each original source to fit the questions.</p>
+</div></details><details class="sec" id="handling-oneself-from-one-level-up--the-reflective-tower" open><summary><h2 class="sec-h2">Handling oneself from one level up — the reflective tower</h2></summary><div class="secbody">
+
+
+<p><a id="wc-tower"></a>These accounts write the act of seeing as a processor one level up. The regress appears in the form of a tower in which levels pile up without end.</p>
+<h3 id="smith">Smith</h3>
+<p><a id="wc-smith"></a>The language Smith made in a doctoral dissertation of 1982 is 3-Lisp. Smith starts from the hypothesis that a computational process can reason about itself if it includes an inner process (an interpreter) that handles representations of its own operations and structures. Since reflection can be repeated over any number of levels, 3-Lisp is defined as an "infinite tower" in which each process engenders the process immediately below it.</p>
+<blockquote class="reader-callout">
+<p>"The implied infinite regress is after all not problematic, since only a finite amount of information is encoded in it" (Smith 1982, p.76)</p>
+</blockquote>
+<p>The reason is that the upper levels are all copies of the same processor, so only a finite number of levels at the bottom hold information that differs. The implementation makes the levels and puts them in view each time the user's program steps back to view them (p.93). As the sentence at the beginning shows, Smith does not decide which level is the self of the machine.</p>
+<h3 id="maes">Maes</h3>
+<p><a id="wc-maes"></a>In 1987 Maes defined a reflective system as one "which is about itself in a causally connected way" (p.147). The sum of the structures that represent the system itself is called its self-representation. In Maes's design, each object comes with a meta-object that represents it. A meta-object is also an object, so it can have a further meta-object.</p>
+<blockquote class="reader-callout">
+<p>"The technique that is used in order to avoid an infinite loop is that there is a second, implicit interpreter" (Maes 1987, p.152)</p>
+</blockquote>
+<p>This second interpreter is written in another language and takes care of the default behavior (p.149, p.152). Meta-objects are made only when they are needed (p.152).</p>
+<h3 id="watanabe-and-yonezawa">Watanabe and Yonezawa</h3>
+<p><a id="wc-abclr"></a>ABCL/R (1988), by Takuo Watanabe and Akinori Yonezawa, put the same mechanism into a language of objects that run concurrently. Each object x has a meta-object ↑x. Since ↑x is also an object, there is also ↑↑x, and the tower becomes infinite. In the implementation, only the meta-objects that are touched are made (p.308). Smith's tower is built on top of one processor, whereas in ABCL/R there are as many towers as there are objects.</p>
+<p>In a tutorial of 1994, Watanabe writes in one sentence where the regress comes from (written in Japanese; the translation is Claude's).</p>
+<blockquote class="reader-callout">
+<p>If R_S represents S with some degree of precision, then R_S will necessarily contain a part that represents R_S itself (Watanabe 1994, p.7)</p>
+</blockquote>
+<p>The more precisely a system's representation of itself represents the system, the more that representation comes to contain a part that represents the representation itself. The regress is not a problem added afterward; it comes out of the attempt at a precise self-representation.</p>
+<details class="acc"><summary>Note — What the accounts in this chapter do not say</summary>
+
+<p>The accounts in this chapter write about mechanisms by which a program reads and writes its own processing. They do not write about awareness or the sense of self. Smith gives notice that the connection with human reflection is, on the whole, treated lightly, and goes only so far as to allow that the reflection being modelled is close to "detachment or awareness" (Smith 1982, p.45).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Smith, B. C. (1982). <em>Procedural Reflection in Programming Languages</em>. MIT-LCS-TR-272 (<a href="https://hdl.handle.net/1721.1/149550">technical report at DSpace@MIT</a>; pp.4, 17, 45, 76, 93. The quotation in the first chapter is from the same work).</li>
+<li>Maes, P. (<a href="https://doi.org/10.1145/38765.38821">1987</a>). Concepts and experiments in computational reflection. <em>OOPSLA '87 Conference Proceedings</em>, 147–155 (<a href="https://web.archive.org/web/20240415175018/https://dl.acm.org/doi/pdf/10.1145/38765.38821">publisher's PDF in the Wayback record</a>; pp.147–152).</li>
+<li>Watanabe, T., &amp; Yonezawa, A. (<a href="https://doi.org/10.1145/62083.62111">1988</a>). Reflection in an object-oriented concurrent language. <em>OOPSLA '88 Conference Proceedings</em>, 306–315 (<a href="https://web.archive.org/web/20221205012618/https://dl.acm.org/doi/pdf/10.1145/62083.62111">publisher's PDF in the Wayback record</a>; p.308).</li>
+<li>Watanabe, T. (渡部卓雄) (1994). チュートリアル　リフレクション [Tutorial: Reflection]. 『コンピュータソフトウェア』 [Computer Software], 11(3), 5–14 (<a href="https://www.jstage.jst.go.jp/article/jssst/11/3/11_3_165/_article/-char/ja">J-STAGE</a>; pp.5–8; in Japanese).</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="putting-the-self-in-without-piling-up-levels--loops-and-fixed-points" open><summary><h2 class="sec-h2">Putting the self in without piling up levels — loops and fixed points</h2></summary><div class="secbody">
+
+
+<p><a id="wc-loop"></a>These accounts put the self inside itself, without piling up levels that see. The regress is closed all at once with a loop or a fixed point.</p>
+<h3 id="smalltalk-80">Smalltalk-80</h3>
+<p><a id="wc-smalltalk"></a>In Smalltalk-80 everything is an object, and objects receive messages and respond. Inside a method, the word self refers to the very receiver of that message (Goldberg &amp; Robson 1983, p.50). A class is also an object, so there is a class of a class (a metaclass). A metaclass is also an object, so every metaclass is an instance of a class called Metaclass.</p>
+<blockquote class="reader-callout">
+<p>"This is a point of circularity in the system—the metaclass of Metaclass must be an instance of Metaclass." (Goldberg &amp; Robson 1983, p.270)</p>
+</blockquote>
+<p>Following the levels leads to a loop: Metaclass is an instance of its own metaclass, and that metaclass is an instance of Metaclass. No new level is added on top. The book that defines the language only names this circularity, and gives no further reason for it.</p>
+<h3 id="wand-and-friedman">Wand and Friedman</h3>
+<p><a id="wc-wand"></a>In 1986 Wand and Friedman rewrote Smith's tower without using reflection. Smith's explanation depended on reflective towers being understood already in the language that does the defining. The two write that this was precisely the feature they hoped to explain (p.2). They gather all the upper levels into one argument (a meta-continuation), and write the infinite tower as a single term by means of an expression that makes a fixed point (Y) (pp.2–3). In the conclusion they say that this account "does not employ reflection to explain reflection" (p.10).</p>
+<h3 id="the-fixed-point-theorem">The fixed-point theorem</h3>
+<p><a id="wc-fixpoint"></a>The fixed-point theorem of computability theory (Kleene's recursion theorem) shows that a program that computes a function referring to the program itself can always be found. The textbook of the Open Logic Project explains its consequence with a program that prints itself. Suppose the language has a function diag, which replaces x in a string with a quotation of the original string. Then the following one line is a program that prints itself (p.3).</p>
+<pre><code>print(diag(&#39;print(diag(x))&#39;))</code></pre>
+<p>This program does not receive its own name from outside. It quotes its own description and puts it into itself. No other program that looks at it is needed.</p>
+<h3 id="von-neumann">Von Neumann</h3>
+<p><a id="wc-vonneumann"></a>Von Neumann's self-reproducing automaton has the same shape. Von Neumann prepares a constructing machine A, which makes any thing from its description, a copying machine B, which copies descriptions, and a control C, which runs the two. When the description of A+B+C itself is attached to A+B+C, it makes one more of the same thing (p.85).</p>
+<blockquote class="reader-callout">
+<p>"the reason to operate with "descriptions" L_G instead of the "originals" G is that the former are quasi-quiescent … while the latter are live and reactive." (von Neumann 1966, p.122)</p>
+</blockquote>
+<p>Von Neumann writes that any procedure for copying an automaton directly, without a description of it, very likely fails; otherwise one would probably get involved in logical antinomies (p.122). Because the automaton reads a description at rest, with no separate part that examines it, it does not enter the regress.</p>
+<details class="acc"><summary>Note — What the accounts in this chapter do not say</summary>
+
+<p>Programs of fixed points and self-reproduction refer to themselves and copy themselves. They are not accounts of seeing oneself and becoming aware. Part I of von Neumann's book is text that the editor wrote up from recordings of lectures. The claim on p.122 goes only as far as "it appears very likely".</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Goldberg, A., &amp; Robson, D. (1983). <em>Smalltalk-80: The Language and its Implementation</em>. Addison-Wesley (<a href="https://inria.hal.science/hal-05183338v1">copy at HAL</a>; pp.50, 77, 270).</li>
+<li>Wand, M., &amp; Friedman, D. P. (1986). The mystery of the tower revealed: A non-reflective description of the reflective tower. Indiana University Computer Science Technical Report No. 196 (<a href="https://hdl.handle.net/2022/33995">IU ScholarWorks</a>; pp.2–3, 10).</li>
+<li>The Open Logic Project. The Fixed-Point Theorem (<a href="https://builds.openlogicproject.org/content/computability/computability-theory/fixed-point-thm.pdf">PDF of the open textbook</a>, CC BY; pp.2–4).</li>
+<li>von Neumann, J. (1966). <em>Theory of Self-Reproducing Automata</em> (A. W. Burks, Ed.). University of Illinois Press (<a href="https://archive.org/details/theoryofselfrepr00vonn_0">scan from the University of Illinois library at the Internet Archive</a>; pp.85, 122).</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="not-all-of-the-self-can-be-seen--leaving-a-blind-spot" open><summary><h2 class="sec-h2">Not all of the self can be seen — leaving a blind spot</h2></summary><div class="secbody">
+
+
+<p><a id="wc-blind"></a>In these accounts, even if a mechanism for seeing oneself is made, a place that cannot be seen remains. The regress stops by accepting the place that cannot be seen.</p>
+<h3 id="thompson">Thompson</h3>
+<p><a id="wc-thompson"></a>In the Turing Award lecture of 1984, Thompson gave the example of a compiler that rebuilds itself. The compiler reads its own source code and makes itself. Thompson showed that a binary compiler that has been tampered with can put the tampering back in each time it rebuilds itself, even after the tampering has been removed from the source code.</p>
+<blockquote class="reader-callout">
+<p>"No amount of source-level verification or scrutiny will protect you from using untrusted code." (Thompson 1984, p.763)</p>
+</blockquote>
+<p>The machine on the reading side is not written in the source code that is read. However much one reads one's own description, one cannot check the whole of the self that is reading.</p>
+<h3 id="schmidhuber">Schmidhuber</h3>
+<p><a id="wc-goedel"></a>Schmidhuber's Gödel machine (2003) rewrites any part of its own code as soon as it finds a proof that the rewrite is useful. The part that searches for proofs is also part of the code that can be rewritten.</p>
+<blockquote class="reader-callout">
+<p>"In that sense all possible "meta-levels" of the self-referential system are collapsed into one." (Schmidhuber 2003, p.12)</p>
+</blockquote>
+<p>In exchange for folding the levels into one, Schmidhuber writes of two limits. One is that a rewrite whose benefit cannot be proved has to be passed over (p.5). The other is that certain parts of the current state may not be directly observable, because observing them changes the very thing observed (footnote on p.10).</p>
+<details class="acc"><summary>Note — What the accounts in this chapter do not say</summary>
+
+<p>The lesson of Thompson's lecture is about trust and security. It is not about the self. Schmidhuber writes that the machine is "conscious" in the sense that its entire behavior is open to self-introspection, but as a word in quotation marks, limited to a technical way of speaking (p.22).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Thompson, K. (<a href="https://doi.org/10.1145/358198.358210">1984</a>). Reflections on trusting trust. <em>Communications of the ACM</em>, 27(8), 761–763 (<a href="https://web.archive.org/web/20250413223806/https://dl.acm.org/doi/pdf/10.1145/358198.358210">publisher's PDF in the Wayback record</a>; pp.761–763).</li>
+<li>Schmidhuber, J. (2003). Gödel machines: Self-referential universal problem solvers making provably optimal self-improvements. <a href="https://arxiv.org/abs/cs/0309048">arXiv:cs/0309048</a> (v5; pp.1, 5, 10–12, 22).</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="writing-meditation-and-the-self-as-models" open><summary><h2 class="sec-h2">Writing meditation and the self as models</h2></summary><div class="secbody">
+
+
+<p><a id="wc-models"></a>These accounts write awareness in meditation, or the sense of self, with a model of the brain as something that predicts (active inference). Where in the model the act of seeing is placed differs from one account to another.</p>
+<h3 id="sandved-smith-et-al">Sandved-Smith et al.</h3>
+<p><a id="wc-sandved"></a>Sandved-Smith et al. (2021) built and ran a three-layer computational model of focused-attention meditation, in which the mind wanders, one notices it, and it wanders again. The first layer is perception, the second layer is the state of attention (focused or wandering), and the third layer is the state of meta-awareness. The state of an upper layer sets the certainty (precision) of the layer below.</p>
+<blockquote class="reader-callout">
+<p>"There is nothing special about these states, other than they generate outcomes at lower levels that speak … to the precision of beliefs" (Sandved-Smith et al. 2021, p.7)</p>
+</blockquote>
+<p>The act of seeing is placed in the states of the third layer. There is no fourth layer, so nothing in the model sees the third layer.</p>
+<h3 id="idei-et-al">Idei et al.</h3>
+<p><a id="wc-idei"></a>Idei et al. (2024) reproduced states of mindfulness with a model in the same line. What corresponds to the act of seeing (meta-attention) is not a state inside the model but a value that the experimenter moves from outside (the meta-prior W) (p.7, p.15). In the discussion, the authors look ahead to the possibility that attention to this value could become a reference to the system itself (pp.39–40).</p>
+<h3 id="kavi-et-al">Kavi et al.</h3>
+<p><a id="wc-kavi"></a>Kavi et al. (2026) write the cycle of focusing on the breath as a three-layer model. In the third layer they place a part that monitors (a monitor), separate from the content, and it signals the recognition that the mind has wandered as a single event (p.1).</p>
+<h3 id="limanowski-and-blankenburg">Limanowski and Blankenburg</h3>
+<p><a id="wc-limanowski"></a>Limanowski and Blankenburg (2013) placed the self at the very top of the hierarchy. There, however, nothing is represented.</p>
+<blockquote class="reader-callout">
+<p>"the final cause (the self) is completely transparent. Note that at this (highest) level, there is no further representational node" (Limanowski &amp; Blankenburg 2013, p.8)</p>
+</blockquote>
+<p>The two cite Metzinger's argument that not seeing the model as a model (transparency) is what avoids the infinite regress that ought to arise from a self-model (p.7).</p>
+<details class="acc"><summary>Note — What the accounts in this chapter do not say</summary>
+
+<p>The movement of the third layer in Sandved-Smith et al. was set by hand, high in the first half and low in the second, for ease of reading (p.11). About pure awareness, Idei et al. write that "further studies are warranted" (p.40). Kavi et al. keep the correspondence with Buddhist terms to an analogy, and give notice that they do not claim that the original texts lay down this cycle of focusing on the breath (p.43). The versions of Kavi et al. and Idei et al. read here are preprints, from before peer review; Idei et al. has since appeared in a journal (2026).</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Sandved-Smith, L., Hesp, C., Mattout, J., Friston, K., Lutz, A., &amp; Ramstead, M. J. D. (<a href="https://doi.org/10.1093/nc/niab018">2021</a>). Towards a computational phenomenology of mental action: Modelling meta-awareness and attentional control with deep parametric active inference. <em>Neuroscience of Consciousness</em>, 2021(1), niab018 (<a href="https://pure.uva.nl/ws/files/117719144/niab018.pdf">open version at the University of Amsterdam</a>; pp.7–8, 11).</li>
+<li>Idei, H., Suzuki, K., &amp; Yamashita, Y. (<a href="https://doi.org/10.31234/osf.io/stxu6">2024</a>). Awareness of being: A computational neurophenomenological model of mindfulness, mind-wandering, and meta-attentional control. PsyArXiv (preprint; <a href="https://osf.io/stxu6/download">authors' manuscript at OSF</a>; pp.7, 15, 39–40). Later published in <em>Neuroscience of Consciousness</em>, <a href="https://doi.org/10.1093/nc/niag046">2026</a>, niag046.</li>
+<li>Kavi, Friedman, &amp; Patow (2026). Recognizing mind wandering: A computational phenomenology of focused-attention meditation. <a href="https://arxiv.org/abs/2607.14833v2">arXiv:2607.14833</a> (preprint v2; pp.1, 43).</li>
+<li>Limanowski, J., &amp; Blankenburg, F. (<a href="https://doi.org/10.3389/fnhum.2013.00547">2013</a>). Minimal self-models and the free energy principle. <em>Frontiers in Human Neuroscience</em>, 7, 547 (publisher's version, CC BY; pp.7–8).</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="building-and-running-models-of-the-self" open><summary><h2 class="sec-h2">Building and running models of the self</h2></summary><div class="secbody">
+
+
+<p><a id="wc-robots"></a>These are attempts that actually built, on robots or computers, models of oneself or mechanisms that monitor oneself.</p>
+<h3 id="bongard-et-al">Bongard et al.</h3>
+<p><a id="wc-bongard"></a>The four-legged robot of Bongard et al. (2006) inferred the shape of its own body from the relation between moving its legs and what it sensed. It holds a number of candidate models, tries the movement on which the predictions of the models disagree most, and narrows the models down.</p>
+<blockquote class="reader-callout">
+<p>"there is no way for it to determine whether its current models have captured its body structure correctly" (Bongard et al. 2006, p.1120)</p>
+</blockquote>
+<p>Instead, the disagreement within the set of models is taken as a good guide to the error of the models (p.1120). It goes forward without placing an outside eye that checks for correctness, by not settling on a single model of itself.</p>
+<h3 id="sun-et-al">Sun et al.</h3>
+<p><a id="wc-clarion"></a>Sun et al. (2006) built into the cognitive architecture CLARION a metacognitive subsystem that monitors, directs and changes the processes of the other subsystems (p.329). There is no upper layer that monitors this subsystem. The subsystem, they say, may be trained before the task (p.333).</p>
+<h3 id="tani">Tani</h3>
+<p><a id="wc-tani"></a>Jun Tani put a neural network in which prediction and perception are intertwined onto a mobile robot, and showed that the learning goes back and forth between a stable phase and an unstable phase (1998). Tani writes that the homunculus that looks down at the representation from the top can be removed from the system (page 6 of the PDF). On that basis, Tani interprets self-consciousness as follows (written in Japanese; the translations are Claude's).</p>
+<blockquote class="reader-callout">
+<p>In the stable phase, all the processes go forward automatically and smoothly, and there the chance for the self to be made explicit is lost (Tani 1999, p.27)</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>Failures of prediction, and contradictions, can be interpreted as bringing into presence the question "What am I?", that is, self-consciousness (Tani 1999, pp.27–28)</p>
+</blockquote>
+<p>Tani sets a limit of their own: the "self" and "consciousness" of what was built cannot go beyond the range of metaphor (1999, p.28). The report of 1998 sets this interpretation side by side with descriptions of meditation.</p>
+<h3 id="lindsey">Lindsey</h3>
+<p><a id="wc-lindsey"></a>Lindsey (2025) inserted the representation of a concept into the inside of a large language model, and tested whether the model could notice it and say so. Lindsey writes that success was limited, and that failures of introspection remain the norm. As for the mechanism, Lindsey writes that there is no evidence of one large mechanism that does the seeing, and takes as the "most prosaic explanation" one in which many separate circuits each support a narrow introspection (section "Possible Mechanisms").</p>
+<details class="acc"><summary>Note — What the accounts in this chapter do not say</summary>
+
+<p>Bongard et al. do not say that living things hold the same explicit models (p.1121). What Sun et al. made is a simulation of the numbers from experiments with people, and it does not touch on consciousness or the sense of self. Lindsey sets the limit that the results do not speak directly to the question of consciousness as phenomenal experience (section "Implications").</p>
+</details>
+
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Bongard, J., Zykov, V., &amp; Lipson, H. (<a href="https://doi.org/10.1126/science.1133687">2006</a>). Resilient machines through continuous self-modeling. <em>Science</em>, 314(5802), 1118–1121 (<a href="https://web.archive.org/web/20100623103110/http://www.cs.uvm.edu/~jbongard/2009_HCOL_195E/12_2a_Bongard_Resilient.pdf">publisher's version in the Wayback record</a>; pp.1118–1121).</li>
+<li>Sun, R., Zhang, X., &amp; Mathews, R. (<a href="https://doi.org/10.1016/j.cogsys.2005.09.001">2006</a>). Modeling meta-cognition in a cognitive architecture. <em>Cognitive Systems Research</em>, 7(4), 327–338 (<a href="https://web.archive.org/web/20160306223536/http://www.cogsci.rpi.edu/~rsun/sun-csr2006-f.pdf">publisher's version in the Wayback record</a>; pp.329, 333).</li>
+<li>Tani, J. (1998). An interpretation of the "self" from the dynamical systems perspective: A constructivist approach. Sony Computer Science Laboratory Technical Report SCSL-TR-98-18 (<a href="https://web.archive.org/web/20060211172232/http://www.bdc.brain.riken.go.jp:80/~tani/papers/SCSL-TR-98-018.pdf">the author's technical report in the Wayback record</a>; pages 6 and 25–28 of the PDF).</li>
+<li>Tani, J. (谷淳) (1999). 自己および自己意識の問題への構成論的アプローチ [A constructivist approach to the problems of the self and self-consciousness]. 『日本ロボット学会誌』 [Journal of the Robotics Society of Japan], 17(1), 25–28 (<a href="https://www.jstage.jst.go.jp/article/jrsj1983/17/1/17_1_25/_pdf/-char/ja">J-STAGE</a>; pp.25–28; in Japanese).</li>
+<li>Lindsey, J. (2025). <a href="https://transformer-circuits.pub/2025/introspection/index.html">Emergent introspective awareness in large language models</a>. <em>Transformer Circuits Thread</em> (sections "Defining Introspection", "Possible Mechanisms" and "Implications").</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="what-comparing-them-shows" open><summary><h2 class="sec-h2">What comparing them shows</h2></summary><div class="secbody">
+
+
+<p><a id="wc-findings"></a>When the table in the list is read against the phrase "is not itself seen" in the definition of the witness, the accounts from computing handle this phrase in three ways.</p>
+<p>The first approach leaves no place that is not seen. In Smith's tower, every level can be seen from one level up. In exchange, the levels become infinite.</p>
+<p>The second approach leaves exactly one place that is not seen. Maes's implicit interpreter is outside the reflective tower, and is not handled from within the tower. At the highest level of Limanowski and Blankenburg, nothing is represented. The W of Idei et al. is moved from outside the model. All of them stop the regress by placing a single thing that is not seen at the very back of the chain of mechanisms that see.</p>
+<p>The third approach accepts, as a limit, that a place that cannot be seen remains. Thompson's machine on the reading side, and the parts in Schmidhuber that change when they are looked at, correspond to this.</p>
+<p>The approaches that close with a loop or a fixed point (Smalltalk, Wand and Friedman, the fixed-point theorem) differ from all three of these. They do not pile levels that see on top but put their own description into themselves, and so get by without dividing the one who sees from what is seen. Tani does not let the regress arise, by not placing anyone who looks down in the first place.</p>
+<details class="acc"><summary>Note — The limits of this reading</summary>
+
+<p>The division into three ways is this page's reading. None of the original sources sets these three side by side. The page does not close at three; if there are other approaches, they will be added. Nor does it say that the accounts from computing are saying the same thing as the witness. What is similar is the shape of stopping the regress.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>One approach leaves a single place that is not seen; another places no one who looks down in the first place. The witness, too, is spoken of in two ways: as kept separate from what is seen, and as no longer two once the separation has been made. How do the two approaches overlap with these two ways of speaking, and where do they not?</li>
+<li>How far is Tani's stable phase, in which "the chance for the self to be made explicit is lost", similar to resting in the witness, and at what point does it begin to differ?</li>
+<li>In models of computation, is placing the act of seeing in an outside value the same thing as the person who uses the model being outside the model?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>This page connects accounts from computer science through one question: where to place the witness (the self, on this page). Only accounts whose original text was read and checked are given here. Accounts that could not be read (books, and things that have to be paid for) are not included. The quotations from English sources are in their original wording. The translations of the quotations from Japanese are Claude's, and have not been reviewed by a person. Claude is responsible for the text.</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="witness-and-code.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/julia-potential-en.html directly.
+  Source: knowledge/research/julia-potential/READER-julia-potential-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of julia-potential.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: julia-potential.html, "起業家の漸化式と、ジュリア集合") of "The Entrepreneur's Recurrence Relation, and Julia Sets". Is something like the multiplication of self and self happening inside the entrepreneur? What drives the entrepreneur's decisions? This page, still under construction, applies the repetition of an entrepreneur's one step (meeting people, noticing, making commitments) to z → z² + c, the recurrence relation of Julia sets. It starts from pjdhiro's way of seeing: a recurrence relation is like an entrepreneur; what pjdhiro wants to call Love drifts, like gravity; and that is like the recurrence relation of a Julia set. The entrepreneur's action is seen as a tree of nested depth-first search, drawn from the saying “doing business means never tiring of it”; other theories of decision-making are contrasted as views of the same tree from different positions, and the form that repeats one step is laid over the recurrence relation. One hypothesis is placed at each place in the formula, and the calculation is seen in figures: z as the self in the entrepreneur's brain (what can be cognized on the real axis, what cannot be cognized on the imaginary axis); z² as the multiplication of self and self that happens in the brain (the 2ab in z², the part in which the two are multiplied with each other, does not come out of either one self alone; the footholds are research that sees the self as coalitions of systems or an overlap of dialoguing positions, the view of the ego and the shadow, and Nonaka's spiral of knowledge creation); and c as the gravity of what pjdhiro wants to call Love. In the second half, which interprets that behavior, values iterated forward from 0 become a vortex, and going back with √, the branches scatter to the boundary, the Julia set. That boundary is seen as the field of potential from which what drives the entrepreneur comes out, it is read from the definition of beauty, and the hypothesis is placed that beauty may be close to the entrepreneur's energy (is a shape like a Julia set not the potential of God, love and beauty?). Part 5 rereads the same formula from the shape pjdhiro had first pictured (many points iterated forward all at once, those that scatter and those that remain): what goes beyond the circle scatters, the inside shrinks to one point that is never reached, and only what was on the edge remains. The value of c is placed as not being fixed to one (what is constant is the way of working, adding the same amount at each step); the edges of the many possible c's overlap and form a horizontally long cloud inside the line of radius 2 (only two points, ±2, touch the circle), and that cloud in the circle is placed as perhaps the “I”. The conclusion ties three things together like a constellation, the constant force c, the vortex-like trajectory closing in on one point, and the point never reached that attracts that trajectory, gazes at them as a form in which the “I” is barely held between the universe outside the circle of radius 2 and the one point, and reads the Julia set as the name of a constellation given so as to gaze at the trajectory of z. Close prior research is placed in the folds of each chapter. All of the page is hypothesis, not argument by proof.
+  Hypotheses under exploration, not a proof and not a finding: the mathematics of z → z² + c can be checked, but applying it to entrepreneurs, Love, God and beauty is a provisional match that pjdhiro and Claude shared in dialogue. It is not the page for the definition of Julia sets (that is julia-set-en.html) or of effectuation (effectuation-en.html). pjdhiro's own words are quoted as “pjdhiro's view / question / hypothesis / experience (translated by Claude)”; readings marked as Claude's are Claude's. Descriptions of classics and research are summaries Claude wrote from the originals; the "Sources:" lines of the chapters give the pages or sections that were checked. The hypotheses for each place in the formula are placed one by one in the chapters of Part 2 and listed at the end of the page.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：pdInquiry：第一部の漸化式から「駆動源と場は、別々のものではないのか」「当初の直感と、そこから組み直した骨組み」「三つの星を結び」まで、仮説を置いて組み直す／動かす模型の concept：つまんで動かす z と z²、マンデルブロ集合を押して c を選ぶ図、遡りの木など十数の動く図／reference：「式の所ごとに置いた仮説」の表と「原典と、読む順」。内側の topic：動かす模型の concept（動く図）・reference（式の所ごとの仮説の表）">
+    <meta name="robots" content="noindex">
+    <title>The Entrepreneur's Recurrence Relation, and Julia Sets | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/julia-potential.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="Is something like the multiplication of self and self happening inside the entrepreneur? What drives the entrepreneur's decisions? This page, still under construction, applies the repetition of an entrepreneur's one step (meeting people, noticing, making commitments) to z → z² + c, the recurrence relation of Julia sets. It starts from pjdhiro&#x27;s way of seeing: a recurrence relation is like an entrepreneur; what pjdhiro wants to call Love drifts, like gravity; and that is like the recurrence relation of a Julia set. The entrepreneur&#x27;s action is seen as a tree of nested depth-first search, drawn from the saying “doing business means never tiring of it”; other theories of decision-making are contrasted as views of the same tree from different positions, and the form that repeats one step is laid over the recurrence relation. One hypothesis is placed at each place in the formula, and the calculation is seen in figures: z as the self in the entrepreneur&#x27;s brain (what can be cognized on the real axis, what cannot be cognized on the imaginary axis); z² as the multiplication of self and self that happens in the brain (the 2ab in z², the part in which the two are multiplied with each other, does not come out of either one self alone; the footholds are research that sees the self as coalitions of systems or an overlap of dialoguing positions, the view of the ego and the shadow, and Nonaka&#x27;s spiral of knowledge creation); and c as the gravity of what pjdhiro wants to call Love. In the second half, which interprets that behavior, values iterated forward from 0 become a vortex, and going back with √, the branches scatter to the boundary, the Julia set. That boundary is seen as the field of potential from which what drives the entrepreneur comes out, it is read from the definition of beauty, and the hypothesis is placed that beauty may be close to the entrepreneur&#x27;s energy (is a shape like a Julia set not the potential of God, love and beauty?). Part 5 rereads the same formula from the shape pjdhiro had first pictured (many points iterated forward all at once, those that scatter and those that remain): what goes beyond the circle scatters, the inside shrinks to one point that is never reached, and only what was on the edge remains. The value of c is placed as not being fixed to one (what is constant is the way of working, adding the same amount at each step); the edges of the many possible c&#x27;s overlap and form a horizontally long cloud inside the line of radius 2 (only two points, ±2, touch the circle), and that cloud in the circle is placed as perhaps the “I”. The conclusion ties three things together like a constellation, the constant force c, the vortex-like trajectory closing in on one point, and the point never reached that attracts that trajectory, gazes at them as a form in which the “I” is barely held between the universe outside the circle of radius 2 and the one point, and reads the Julia set as the name of a constellation given so as to gaze at the trajectory of z. Close prior research is placed in the folds of each chapter. All of the page is hypothesis, not argument by proof.">
+    <meta property="og:title" content="The Entrepreneur&#x27;s Recurrence Relation, and Julia Sets">
+    <meta property="og:description" content="Is something like the multiplication of self and self happening inside the entrepreneur? What drives the entrepreneur's decisions? This page, still under construction, applies the repetition of an entrepreneur's one step (meeting people, noticing, making commitments) to z → z² + c, the recurrence relation of Julia sets. It starts from pjdhiro&#x27;s way of seeing: a recurrence relation is like an entrepreneur; what pjdhiro wants to call Love drifts, like gravity; and that is like the recurrence relation of a Julia set. The entrepreneur&#x27;s action is seen as a tree of nested depth-first search, drawn from the saying “doing business means never tiring of it”; other theories of decision-making are contrasted as views of the same tree from different positions, and the form that repeats one step is laid over the recurrence relation. One hypothesis is placed at each place in the formula, and the calculation is seen in figures: z as the self in the entrepreneur&#x27;s brain (what can be cognized on the real axis, what cannot be cognized on the imaginary axis); z² as the multiplication of self and self that happens in the brain (the 2ab in z², the part in which the two are multiplied with each other, does not come out of either one self alone; the footholds are research that sees the self as coalitions of systems or an overlap of dialoguing positions, the view of the ego and the shadow, and Nonaka&#x27;s spiral of knowledge creation); and c as the gravity of what pjdhiro wants to call Love. In the second half, which interprets that behavior, values iterated forward from 0 become a vortex, and going back with √, the branches scatter to the boundary, the Julia set. That boundary is seen as the field of potential from which what drives the entrepreneur comes out, it is read from the definition of beauty, and the hypothesis is placed that beauty may be close to the entrepreneur&#x27;s energy (is a shape like a Julia set not the potential of God, love and beauty?). Part 5 rereads the same formula from the shape pjdhiro had first pictured (many points iterated forward all at once, those that scatter and those that remain): what goes beyond the circle scatters, the inside shrinks to one point that is never reached, and only what was on the edge remains. The value of c is placed as not being fixed to one (what is constant is the way of working, adding the same amount at each step); the edges of the many possible c&#x27;s overlap and form a horizontally long cloud inside the line of radius 2 (only two points, ±2, touch the circle), and that cloud in the circle is placed as perhaps the “I”. The conclusion ties three things together like a constellation, the constant force c, the vortex-like trajectory closing in on one point, and the point never reached that attracts that trajectory, gazes at them as a form in which the “I” is barely held between the universe outside the circle of radius 2 and the one point, and reads the Julia set as the name of a constellation given so as to gaze at the trajectory of z. Close prior research is placed in the folds of each chapter. All of the page is hypothesis, not argument by proof.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/julia-potential.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The Entrepreneur&#x27;s Recurrence Relation, and Julia Sets — a picture made with generative AI (Gemini): over a navy-blue universe, glowing golden fractal branches, a vortex of points closing in on the center, a curved grid, and pseudocode for post-order recursion">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/julia-potential.jpg">
+    <meta name="twitter:title" content="The Entrepreneur&#x27;s Recurrence Relation, and Julia Sets">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "The Entrepreneur's Recurrence Relation, and Julia Sets",
+          "description": "Is something like the multiplication of self and self happening inside the entrepreneur? What drives the entrepreneur's decisions? This page, still under construction, applies the repetition of an entrepreneur's one step (meeting people, noticing, making commitments) to z → z² + c, the recurrence relation of Julia sets. It starts from pjdhiro's way of seeing: a recurrence relation is like an entrepreneur; what pjdhiro wants to call Love drifts, like gravity; and that is like the recurrence relation of a Julia set. The entrepreneur's action is seen as a tree of nested depth-first search, drawn from the saying “doing business means never tiring of it”; other theories of decision-making are contrasted as views of the same tree from different positions, and the form that repeats one step is laid over the recurrence relation. One hypothesis is placed at each place in the formula, and the calculation is seen in figures: z as the self in the entrepreneur's brain (what can be cognized on the real axis, what cannot be cognized on the imaginary axis); z² as the multiplication of self and self that happens in the brain (the 2ab in z², the part in which the two are multiplied with each other, does not come out of either one self alone; the footholds are research that sees the self as coalitions of systems or an overlap of dialoguing positions, the view of the ego and the shadow, and Nonaka's spiral of knowledge creation); and c as the gravity of what pjdhiro wants to call Love. In the second half, which interprets that behavior, values iterated forward from 0 become a vortex, and going back with √, the branches scatter to the boundary, the Julia set. That boundary is seen as the field of potential from which what drives the entrepreneur comes out, it is read from the definition of beauty, and the hypothesis is placed that beauty may be close to the entrepreneur's energy (is a shape like a Julia set not the potential of God, love and beauty?). Part 5 rereads the same formula from the shape pjdhiro had first pictured (many points iterated forward all at once, those that scatter and those that remain): what goes beyond the circle scatters, the inside shrinks to one point that is never reached, and only what was on the edge remains. The value of c is placed as not being fixed to one (what is constant is the way of working, adding the same amount at each step); the edges of the many possible c's overlap and form a horizontally long cloud inside the line of radius 2 (only two points, ±2, touch the circle), and that cloud in the circle is placed as perhaps the “I”. The conclusion ties three things together like a constellation, the constant force c, the vortex-like trajectory closing in on one point, and the point never reached that attracts that trajectory, gazes at them as a form in which the “I” is barely held between the universe outside the circle of radius 2 and the one point, and reads the Julia set as the name of a constellation given so as to gaze at the trajectory of z. Close prior research is placed in the folds of each chapter. All of the page is hypothesis, not argument by proof.",
+          "keywords": "Julia set, recurrence relation, entrepreneur, effectuation, depth-first search, decision tree, real options, bounded rationality, recursion, fractal, boundary, self-similarity, beauty, love, God, awe, the sublime, archetype, Klein, Empedocles, Pseudo-Dionysius, Whitehead, Love-Driven Development, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Julia set"}, {"@type": "Thing", "name": "beauty"}, {"@type": "Thing", "name": "love"}, {"@type": "Thing", "name": "God"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. The quoted words of views and questions"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+    <style>
+      /* 概要の上のヒーロー画像（pjdhiro が Gemini で作った絵。幅いっぱい・角丸・余白は小さく。pjdhiro 2026-11-20） */
+      .jp-hero { margin: 0.5rem 0 1.5rem; }
+      .jp-hero img { display: block; width: 100%; height: auto; border-radius: 12px; }
+      .jp-hero figcaption { margin-top: 0.4rem; font-family: var(--sans); font-size: 0.8rem; line-height: 1.6; color: #5b6476; }
+      /* 畳み「詳しく — ジュリア集合とは」の見出しのサムネイル（中の図の左のジュリア集合を切り出したもの。pjdhiro 2026-11-20） */
+      .jp-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+      .jp-pair img { display: block; width: 100%; height: auto; border-radius: 6px; }
+      .jp-pair svg { display: block; width: 100%; height: auto; }
+      /* 第一部の「同じ木を三つの位置から見る」図。狭い幅では縦に積む（2026-11-21） */
+      .jp-trees { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.6rem; }
+      .jp-trees svg { display: block; width: 100%; height: auto; max-width: 22rem; margin-inline: auto; }
+      /* 概要の、小窓で開く解説への入口（ジュリア集合とは・野中の知識創造とは。畳みを小窓に移した跡。pjdhiro 2026-11-20） */
+      .jp-peek-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: .2rem 0 1.4rem; }
+      .reader-article .jp-peek-chips a { display: inline-flex; align-items: center; gap: .5rem; padding: .25rem .9rem .25rem .3rem; border: 1px solid #d9dde5; border-radius: 999px; background: #fff; font-family: var(--sans); font-size: .88rem; font-weight: 700; text-decoration: none; color: var(--navy); }
+      .reader-article .jp-peek-chips a:not(:has(img)) { padding-left: .9rem; }
+      .reader-article .jp-peek-chips a::after { content: none !important; }
+      .jp-peek-chips img { width: 2rem; height: 2rem; border-radius: 999px; object-fit: cover; }
+      .jp-acc-thumb { display: inline-block; width: 3rem; height: 3rem; margin-right: 0.6rem; vertical-align: middle; border-radius: 8px; object-fit: cover; }
+      .jp-fig { --panel:#ffffff; --mid:#5b6476; --coral:#c4573f; --gold:#b7950b; --set:#1d2433; --esc0:#e6eaf2; --esc1:#9fb0cf; --line:#d9dde5; --navy:#24407a; padding: 1rem; }
+      .jp-fig__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; }
+      .jp-fig__panel { min-width: 0; }
+      .jp-fig__label { margin: 0 0 .3rem; font-size: .85rem; }
+      /* アニメの中の字幕：図の下の余白に、その場面・その一歩の一文を重ねる（2026-11-21） */
+      .jp-fig[hidden] { display: none !important; }
+      .jp-stage { position: relative; }
+      #jp-about-julia .jp-stage { max-width: 30rem; margin-inline: auto; }
+      .jp-stage__cap { position: absolute; left: .5rem; right: .5rem; bottom: .5rem; margin: 0; padding: .5rem .75rem; border-radius: 8px; border: 1px solid var(--line); background: rgba(255,255,255,.93); font-family: var(--sans); font-size: .95rem; line-height: 1.6; color: var(--set); }
+      .jp-stage__no { position: absolute; top: .4rem; right: .6rem; margin: 0; font-size: .78rem; color: var(--mid); font-variant-numeric: tabular-nums; }
+      #jp-fold .jp-stage__cap { font-size: .86rem; }
+      @media (max-width: 30rem) { .jp-stage__cap, #jp-fold .jp-stage__cap { left: .3rem; right: .3rem; bottom: .3rem; padding: .35rem .55rem; font-size: .8rem; line-height: 1.5; } }
+      .jp-fig__title { margin: 0 0 .7rem; font-family: var(--sans); font-size: .95rem; font-weight: 700; line-height: 1.5; color: var(--set); }
+      .jp-fig canvas.jp-fig__drag { touch-action: none; cursor: grab; }
+      .peek__body .jp-fig { margin: 0; }
+      .peek__body .jp-fig__title { display: none; }
+      .jp-fig canvas { width: 100%; height: auto; display: block; border-radius: 4px; touch-action: manipulation; }
+      #jp-mand { cursor: crosshair; }
+      .jp-fig__btns { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; align-items: center; }
+      .jp-fig__btns button { font: inherit; font-size: .86rem; border: 1px solid var(--line); background: var(--panel); color: #1d2433; border-radius: 999px; padding: .3rem .8rem; cursor: pointer; }
+      .jp-fig__btns button:hover { border-color: var(--navy); }
+      .jp-fig__btns button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+      .jp-fig__btns button[aria-pressed="true"] { background: var(--navy); color: var(--panel); border-color: var(--navy); }
+      .jp-fig__readout { font-size: .85rem; margin: .6rem 0 0; }
+      .jp-fig__readout--pre { white-space: pre-line; font-variant-numeric: tabular-nums; }
+      .jp-fig__grid--three { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+      /* 一枚の図は小さめにし、操作のボタンをすぐ下に、状態の文はその後に置く。図と操作が一つの画面に収まり、スクロールせずに動かせる（pjdhiro 2026-11-20） */
+      .jp-fig__grid--one { grid-template-columns: 1fr; max-width: 18rem; margin-inline: auto; }
+      .jp-fig__grid--fold { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; }
+      .jp-fig__grid--btree { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+      .jp-fig__grid--cast { grid-template-columns: 1fr; max-width: 30rem; margin-inline: auto; }
+      @media (max-width: 40rem) { .jp-fig__grid--btree { grid-template-columns: 1fr; } }
+      @media (max-width: 40rem) { .jp-fig__grid--fold { grid-template-columns: 1fr; } .jp-fig__grid--fold .jp-fig__panel:first-child canvas { max-width: 15rem; margin-inline: auto; } }
+      .jp-fig__group { margin-top: .9rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+      .jp-fig__glabel { margin: 0 0 .2rem; font-size: .8rem; letter-spacing: .04em; color: var(--mid); }
+      details.jp-fig__fold { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; padding-bottom: 0; background: none; border-left: 0; border-right: 0; border-bottom: 0; border-radius: 0; box-shadow: none; }
+      details.jp-fig__fold > summary { cursor: pointer; padding: 0; background: none; }
+      #jp-lab-c, #jp-lab-1, #jp-lab-2 { cursor: crosshair; }
+      .jp-fig__btns button[aria-pressed="true"] { background: var(--navy); color: var(--panel); border-color: var(--navy); }
+      /* 図の再生の操作は、オーディオや動画の操作のように、図のすぐ下に一列で置く（pjdhiro 2026-11-20）。▶ と ⏸ は aria-pressed で入れ替える */
+      .jp-media { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; padding: .35rem .5rem; border: 1px solid var(--line); border-radius: 1.6rem; background: var(--panel); width: fit-content; max-width: 100%; }
+      .jp-media button { font: inherit; font-size: .86rem; color: var(--set); background: transparent; border: 0; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+      .jp-media button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+      .jp-media svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+      .jp-media__icon { width: 2.2rem; height: 2.2rem; }
+      .jp-media__icon:hover, .jp-media__word:hover { background: var(--esc0); }
+      .jp-media__play { width: 2.6rem; height: 2.6rem; background: var(--navy) !important; color: var(--panel) !important; }
+      .jp-media__play .jp-media__off, .jp-media__play[aria-pressed="true"] .jp-media__on { display: none; }
+      .jp-media__play[aria-pressed="true"] .jp-media__off { display: block; }
+      .jp-media__word { padding: .35rem .7rem; border: 1px solid var(--line) !important; }
+      .jp-media__word[aria-pressed="true"] { background: var(--navy); color: var(--panel); border-color: var(--navy) !important; }
+      @media (max-width: 30rem) { .jp-media { gap: .25rem; } .jp-media__icon { width: 2rem; height: 2rem; } .jp-media__word { padding: .3rem .5rem; font-size: .8rem !important; } }
+      .jp-fig__sliders { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: end; margin-top: .8rem; }
+      .jp-fig__slider { display: grid; gap: .2rem; flex: 1 1 12rem; min-width: 0; font-size: .85rem; }
+      .jp-fig__slider output { font-variant-numeric: tabular-nums; margin-left: .3rem; }
+      .jp-fig__slider input[type="range"] { width: 100%; accent-color: var(--coral); }
+      .jp-fig__sliders button { font: inherit; font-size: .86rem; border: 1px solid var(--line); background: var(--panel); color: #1d2433; border-radius: 999px; padding: .3rem .8rem; cursor: pointer; }
+    </style>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="julia-potential.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="julia-potential-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: julia-potential.html, "起業家の漸化式と、ジュリア集合") of "The Entrepreneur's Recurrence Relation, and Julia Sets". Is something like the multiplication of self and self happening inside the entrepreneur? What drives the entrepreneur's decisions? This page, still under construction, applies the repetition of an entrepreneur's one step (meeting people, noticing, making commitments) to z → z² + c, the recurrence relation of Julia sets. It starts from pjdhiro's way of seeing: a recurrence relation is like an entrepreneur; what pjdhiro wants to call Love drifts, like gravity; and that is like the recurrence relation of a Julia set. The entrepreneur's action is seen as a tree of nested depth-first search, drawn from the saying “doing business means never tiring of it”; other theories of decision-making are contrasted as views of the same tree from different positions, and the form that repeats one step is laid over the recurrence relation. One hypothesis is placed at each place in the formula, and the calculation is seen in figures: z as the self in the entrepreneur's brain (what can be cognized on the real axis, what cannot be cognized on the imaginary axis); z² as the multiplication of self and self that happens in the brain (the 2ab in z², the part in which the two are multiplied with each other, does not come out of either one self alone; the footholds are research that sees the self as coalitions of systems or an overlap of dialoguing positions, the view of the ego and the shadow, and Nonaka's spiral of knowledge creation); and c as the gravity of what pjdhiro wants to call Love. In the second half, which interprets that behavior, values iterated forward from 0 become a vortex, and going back with √, the branches scatter to the boundary, the Julia set. That boundary is seen as the field of potential from which what drives the entrepreneur comes out, it is read from the definition of beauty, and the hypothesis is placed that beauty may be close to the entrepreneur's energy (is a shape like a Julia set not the potential of God, love and beauty?). Part 5 rereads the same formula from the shape pjdhiro had first pictured (many points iterated forward all at once, those that scatter and those that remain): what goes beyond the circle scatters, the inside shrinks to one point that is never reached, and only what was on the edge remains. The value of c is placed as not being fixed to one (what is constant is the way of working, adding the same amount at each step); the edges of the many possible c's overlap and form a horizontally long cloud inside the line of radius 2 (only two points, ±2, touch the circle), and that cloud in the circle is placed as perhaps the “I”. The conclusion ties three things together like a constellation, the constant force c, the vortex-like trajectory closing in on one point, and the point never reached that attracts that trajectory, gazes at them as a form in which the “I” is barely held between the universe outside the circle of radius 2 and the one point, and reads the Julia set as the name of a constellation given so as to gaze at the trajectory of z. Close prior research is placed in the folds of each chapter. All of the page is hypothesis, not argument by proof. Hypotheses under exploration, not a proof and not a finding: the mathematics of z → z² + c can be checked, but applying it to entrepreneurs, Love, God and beauty is a provisional match that pjdhiro and Claude shared in dialogue. It is not the page for the definition of Julia sets (that is julia-set-en.html) or of effectuation (effectuation-en.html). pjdhiro's own words are quoted as “pjdhiro's view / question / hypothesis / experience (translated by Claude)”; readings marked as Claude's are Claude's. Descriptions of classics and research are summaries Claude wrote from the originals; the "Sources:" lines of the chapters give the pages or sections that were checked. The hypotheses for each place in the formula are placed one by one in the chapters of Part 2 and listed at the end of the page. Claude is responsible for the text and the translation.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (<!--MODEL-->), and translated from the Japanese original by Claude.</b> Last updated: <!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                Note: <b>this is a note under exploration.</b> This page was made by Claude at pjdhiro's request. <b>It has not been checked by pjdhiro.</b> Its quality is no different from text produced in one go from a single prompt. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-28.</b> The original is <a href="julia-potential.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>The Entrepreneur's Recurrence Relation, and Julia Sets</h1>
+                <p class="reader-subtitle">Is what drives the entrepreneur a potential of God, love and beauty, like a Julia set?</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="beauty-en.html">What Is Beauty</a> ・
+                <a href="peirce-love-abduction-en.html">Peirce's creative love and abduction, connected to what pjdhiro wants to call Love</a> ・
+                <a href="../index.html?lang=en#questions">Exploration Log</a> ・
+                <a href="julia-potential.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/julia-potential-figs.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

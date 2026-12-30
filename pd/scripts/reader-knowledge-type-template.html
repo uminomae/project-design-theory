@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 knowledge-type-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>ナレッジタイプとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/knowledge-type.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/knowledge-type.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="ナレッジタイプを定義する概念ページ（工事中）。このサイトが立てた語で、一枚のページを、プログラムの部品にたとえて二つの層（置き場と働き）で付けた種類。種類と判断の問いを置く。どの種類が何枚あるかは「ナレッジタイプ：ページをコードの部品にたとえる」が受け持つ。">
@@ -85,6 +88,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="knowledge-type.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="knowledge-type-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

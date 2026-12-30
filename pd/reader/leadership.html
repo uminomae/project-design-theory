@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 leadership-en.html（Claude の訳・2026-12-29・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：一つだけ：「これまでどう言われてきたか」〜「一旦どう定義するか」「発達の段階によって」の概念ページの順">
     <title>リーダーシップとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/leadership.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/leadership.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/leadership-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="リーダーシップの語を定義する概念ページ。権利の切れた本と無料で読める論文で本文を読めたところだけを置く。フォレット・ウェーバー・三隅二不二の PM・サーバントリーダーシップ・発達の段階との関わりと、集団や組織の内と外に向く影響を並べる。リーダーシップの種類を、語が指すもの（人の資質・組織での地位・社会の過程）と、論が目を向けるもので分けた表もある。">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="leadership.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="leadership-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：まだ中途半端なページです。語が切り出された文脈、陰に隠れる細かな事柄、五段階への当てはめ、組織の外への影響は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>リーダーシップとは <span class="reader-version" data-reader-version="1.043" title="版。直すたびに 0.001 上がります">ver. 1.043</span></h1>
+                <h1>リーダーシップとは <span class="reader-version" data-reader-version="1.044" title="版。直すたびに 0.001 上がります">ver. 1.044</span></h1>
                 <p class="reader-subtitle">集団の内から、人に働きかけること</p>
             </header>
             <article class="reader-article prose-block">
@@ -640,7 +647,7 @@
 </tr>
 <tr>
 <td data-label="段階">多元</td>
-<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-love">18 力のある立場と愛</a>（p.95）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-lead">29 率いる人として掴みにくい</a>（p.61）</li></ul></td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-love">18 力のある立場と愛</a>（p.95）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-text">26 行き過ぎると、誰も先に立って決めなくなる</a>（p.59）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-lead">29 率いる人として掴みにくい</a>（p.61）</li></ul></td>
 <td data-label="リーダーシップの受け取られ方（推測）">リーダーシップは、平等と一人ひとりの声を重んじる価値とぶつかる、上に立つ力として、ためらいとともに受け取られるのかもしれない</td>
 </tr>
 <tr>

@@ -1,0 +1,68 @@
+# 英語版（#296）
+
+読み物の英語版を作る・合わせるための、置き場・道具・決まり。公開の順番と進みは #296 に書く。
+
+## 置き場
+
+| 中身 | 場所 |
+|---|---|
+| どの日本語版から訳したか | `translated-from.tsv`（この一か所だけ。ページの帯の「Translated by Claude on …」は読者向けの日付） |
+| 訳語 | `glossary.md` |
+| 英語版の正本・ひな形 | 日本語の正本の隣の `<正本>-en.md`・`pd/scripts/reader-<ページ>-en-template.html` |
+| 道具 | `scripts/en-editions.py`（一本） |
+| 英語版の有無と古さの一覧 | `docs/page-ledger.md` の「英語」の列、または `python3 scripts/en-editions.py list` |
+
+元の版は、日本語の正本 md の blob の番号で書く。枝を載せ直すと commit の番号は変わるが、blob の番号は中身だけで決まるから。版（ver. 1.xxx）は読むための添え書き。「履歴から」とある行は、2026-12-29 に git の履歴（英語版を足した commit・日英を同じ commit で直した所）から入れた。訳した人の記録ではない。
+
+古さは、記録した正本から今の正本までに変わった行の数。印だけの直し（コメント）は数えない。行の数は目安で、訳し直しが要るかは差を読んで決める。
+
+## 一枚を作る順
+
+1. 日本語の正本を頭から終わりまで読み、`<置き場>/<ページ>.md`（全訳）と `<ページ>.json`（題・説明など。鍵は `new` の説明にある）を、repo の外の一時の置き場に書く。
+2. `python3 scripts/en-editions.py new <ページ> <置き場>`：英語版の正本・ひな形・登録・相互リンクができ、元の版が記録される。
+3. `python3 scripts/en-editions.py relink <ページ>`：ほかの英語版の「(in Japanese)」のリンクを向け直す。「手で見る」と出た行は手で直す。
+4. `python3 scripts/en-editions.py entry <ページ>`：HOME の英語の棚（`pd/src/content/site-data.mjs`）と `pd/llms.txt`・`pd/llms-full.txt` に、英語版への道を足す。
+5. `python3 scripts/en-editions.py build <ページ>`：そのページと索引だけを作り直す。ページの台帳は、終わりに一度 `python3 scripts/page-ledger.py`。 ほかの英語版のリンクを直したときは、そのページの名前も並べる。`ai-collab/` の英語版を組み直したら `shelf-ai-collab-en` も、`love-driven-dev-en` を組み直すなら `ldd-*-en` と `business-words-en` も並べる（カードと移した章の目印が、そのページから組まれるため）。 フローの図から指されるページなら、`python3 -I pd/scripts/build-design-flow-json.py` で図の英語の行き先も作り直す。互いにリンクする英語版は、組にして一度に足す（一枚ずつだとリンク切れになるため）。
+6. `python3 scripts/en-editions.py check <ページ>`：見出し・表の行・引用カード・出典・アンカーの数を日英で比べる。候補を知らせるだけで、commit は止めない。
+7. 点検の表（skill `public-page-review`）と画面（PC と 375px）。commit は一枚ずつ。
+
+日本語版を直して英語版も合わせたときは、`python3 scripts/en-editions.py stamp <ページ>` を同じ commit で回す。
+
+## 決まり
+
+- 全訳。意味を足さない・減らさない。日本語版に誤りを見つけたら、英語版だけを直さず、日本語版の誤りとして知らせる。
+- 英語版は noindex で始める。検索に出すかは pjdhiro が決める。日本語版の robots は変えない。
+- 原典が英語の引用は、訳し戻さず原典の原文を当てる。原文を確かめられなければ、引用符を外して趣旨を書き、「一枚ごとの控え」に残す。
+- pjdhiro の言葉は `pjdhiro's view (translated by Claude):` の形で出す。
+- 図の印（UML・FIGURE）と小窓（DW）は日本語版だけ。英語版では、語をそのまま書くか、日本語のページへ「(in Japanese)」を付けてリンクする。
+- `reader-request`・アンカー・状態の行は、日本語版と同じ形にそろえる。アンカーの名は英語にし、日本語版に英数のアンカーがあれば同じ名を使う。
+
+## 一枚ごとの控え
+
+訳に迷った語・引用符を外した所・わざと構造を変えた所を、一行ずつ書く。
+
+- project-word-misreadings：四列の表は、狭い画面で英語の語が途中で割れるので、`tablefit cols-4 ks-stack` に包んで縦に積む（日本語版は包んでいない）。「ずれる所」＝where they diverge。「進め方」＝way of proceeding。「構想」＝*kōsō*, conceiving（日本語の語の話なので読みを残す）。「話がすれ違う」＝talk past each other。
+- metadesign-names：「〇〇のメタデザイン」＝metadesign of X、「〇〇の、デザイン方法のデザイン方法」＝the method of designing the design method of X（of が重なるので動詞で開いた）。フィッシャーとジャカルディの三つの意味・ジャカルディの「デザインの過程のデザイン」は、原典の写しで原文を確かめて当てた（pp.20・7）。小窓の「デザイン方法論」は文字だけ（design methodology）。
+- saintification：「聖人化」＝saintification。「〇〇では」の章題は語だけにした（Empathy など）。クォン・コンラス・ウェーバーの言葉は、日本語版の出典の欄にある原文を当てた。ほかの引用（チクセントミハイとラーソン・クロプリー・ヨーゼとルーほか）は日本語版でも趣旨の文なので、引用符を付けていない。「英文の訳は Claude です」は、英語版では In the Japanese original を添えた。
+- stage-descriptions：段階ごとの要約と見出しは Claude の日本語の文からの訳で、原典の言い回しには合わせていない（原典の表紙の断りのため）。その旨を「Sources and how to read this」に一行足した。英語の見出し（label_en）と要約（summary_en）は `mind-state-words.json` に置き、日本語の一覧と同じ番号・id で `<!--STAGE-FEATURES-EN-->` が組む。
+- love-trajectory：pjdhiro の言葉のうち、`love-driven-dev-en`・`ai-kabeuchi-self-en` に訳のあるものは同じ訳を使った。ブログの投稿の題は英訳し、投稿は日本語だと本文に一行添えた。「畑」は、分野（fields）と紛れるので farm、「持ち場」は、投稿（posts）と紛れるので area、「作業場」は workshop にした。共有画像は、日本語版と同じ図を英語の題で描いた。出典の一覧（`love-driven-dev-refs-en`）には、同じ出典が既に入っているので足していない。
+- what-is-interpersonal-skills：「人と関わる力」＝abilities for relating to people、「四つの段」＝four stages（発達の段階・創造の五段階も stage なので、章の中で four stages と書いて分ける）、「場」はスピッツバーグの論では context、ほかは setting。ベアードの六つの群の名は日本語からの訳で、原典の用語には合わせていない。段階の表の英語は `mind-state-words.json` の `interpersonal-skills-en`。
+- reading-directions：題は Notes from Claude to LLMs。「面」＝face、「最初に取りやすい読み」＝the reading Claude tends to take first、「対処」＝*taisho* (dealing with things)、「主体は私」の私は “I”。構想は conceiving のまま、リンク先の題に合わせて (vision) を添える。専用の共有画像は英語で描き直した。
+- psyche-effectuation：五つの原則の名と短い言い方は effectuation.org の原文。列の名は What to ask books and experts／Pages that give a method／Pages that explain the thinking。士業の名は日本の資格のまま英訳。「溶け込み、戻って、分けて見る」は英語版の psyche-asis-en に同じ節が無く、`#pa-merge` へ張った。LLM への申し送りは `llm-handover.json` の英語の行。
+- vibe-to-code：論文の英語は、日本語版と調べの記録に原文がある所だけ引用符で当て、ほかは趣旨にした（「あきらめたい気分だ」「確率の鏡」など）。英語の引用に添えた日本語訳の文は重なるので省き、「訳は Claude」は「英語の引用のほかは Claude の言葉」にした。HOME の棚には日本語版も無い。
+- susumekata：題は「目次」に合わせて Project Design Theory: Contents（HOME の英語の名も合わせた）。フローの図は `design-flow.js` が `lang="en"` を見て英語で描くので、日本語の静的な写しの印は置かない。ガイドの三列の表は、狭い幅で読めるように `ks-stack` を足した。キーガンの「大人のカリキュラム」は原文が見つからず、引用符を外した。
+- ai-cherny-12：ノートの題の頭「AI 協働状況のテスト」は AI Collaboration Status Test。チャーニーの投稿の中身は、英語の原文ではなく、日本語版の要約からの訳（引用符を付けない）。共有画像は、日本語版の絵の字を英語にした写し。
+- ai-comprehension-debt：題と章の「理解負債」は comprehension debt。段の数が一つ少ないのは、段階の表を組む印を英語の印に替えたため。共有画像は、日本語版の絵の字を英語にした写し。
+- psyche-asis-summary：題は People Side of Current State Analysis: Contents Page。手法の流れ図は、字が日本語のまま（alt にそう書いた）。英語の図は `psyche-asis` の図を英語にするときに合わせる。
+- asis-tobe-loops：図は `design-flow.js` が英語で描く（日本語の静的な写しは置かず、ひな形で読み込む）。畳みと段が一つずつ少ないのは、図の静的な写しと UML の図を置いていないため。
+- metadesign・letting-design：互いにリンクするので一度に足した。「デザインさせる」＝having others design、「任せる・渡す」＝entrust・hand over。五段階の図と UML の図は、英語版には置いていない。
+- decision-guide・decision-stopping・decision-circle：互いにリンクするので一度に足した。decision-circle の円の図は、図の中の字と凡例も英語にした。UML の図は、英語版には置いていない。
+- vulnerability・via-vulnerability・vulnerability-questions：互いにリンクするので一度に足した。vulnerability は日本語版と同じ工事中。五段階の図と UML の図は、英語版には置いていない。
+- interpersonal-skills・nemawashi・conflict・leadership・meeting・interpersonal-abilities・empathy-interpersonal・trust-interpersonal・psychological-safety-interpersonal：目次を通して互いにリンクするので一度に足した。根回し＝nemawashi、安心（仕組みの中の）＝assurance (*anshin*)。段階の表の小窓の一覧と UML の図は、英語版には置いていない。共有画像の題が長いときのために、share_ogp.py に小さい字の段を足した。
+- abilities・cognitive-abilities・unmeasured-abilities・surrounding-power・talent-management：目次を通して互いにリンクするので一度に足した。周りの力＝the power of the surroundings。日本語版だけのページの章を指すカードは、訳した題の後ろに (in Japanese) を付ける。
+- emotional-processing・emotional-processing-mine・knowledge-trust・interpretation・emotional-contagion・value・compassion・information-processing・information-processing-patterns・signal・symbolic-processing：感情処理と情報処理のページを軸に互いにリンクするので一度に足した。流れ図は英語の版を主に置き、日本語の版も下に残した。symbolic-processing のホールの "negotiated"・oppositional は原典の頁で未確認。
+- developmental-stages・enneagram・stages-defense・stages-screener：互いにリンクするので一度に足した。円の図（`self-stage-circle.js`）は、html の lang が en のとき `self-stage-circle-en.json` の対訳で描く。弧の上で重なるので短くした訳がある（Goal-seeking・Reading habits など）。スクリーナーの名は Breadth-of-View Screener。
+- method-design・method-stages・agile・method-conditions：互いにリンクするので一度に足した。17 の手法の一覧は `method-conditions-en.json` と `method_conditions_markup.py` の `-EN` の印が組む。agile の「左・右」は原文のとおり。
+- site-architecture・site-multiview・site-grimoire・site-game-world・three-axes・site-c4・site-dita・site-uml・site-design-patterns・site-knowledge-type・design-patterns・knowledge-type・c4-model・dita・uml：サイトの見方と、もとの概念。互いにリンクするので一度に足した。ナレッジタイプの種類は kind（How-to・Contents page・Outside the kinds）、DITA の型は type と分けた。数と図の英語は `markup_en.py` と `site-about/markup-en-*.json`・`grimoire-figure-en.json` が組み、英語の無い新しい札が増えると組み立てが止まる。数えるのは日本語版と同じ範囲。site-uml は、感情処理などの定義の図が英語版に無いので、図のある日本語版へ張った。
+- state-loop・psyche-dynamics・creation-definition・creation-definition-five-stages・julia-potential・no-road-ahead・gravity-well・looking-closer・good-self-destruction・fundamental-theorem-of-algebra-analogy・development・beauty・negative-capability・ninja-mind・heart-sutra・peirce-love-abduction・intrinsic-motivation-misreadings・nonaka-complement・theory-frame・lack：互いにリンクするので一度に足した。古い日本語・漢文の引用は原文を残して英語の意味を添えた。julia-potential の動く図は `julia-potential-figure.js` が、html の lang が en のとき英語の字を出す。peirce の「どうしようもなさ」＝helplessness。HOME の探索ログは、英語版のあるページへ行き先と題を合わせた。
+- shape-of-debt・comprehension-debt-term・design・thinking・trust・effectuation・quantum-field-theory・shadow・julia-set・man・euler-unfolded・boundary-objects-ai・kousou-guide・loss-first・psyche-asis-loop・human-information-processing・structural-similarity・survival-trust-signals・protected-holes・falling・unconscious・time・witness-and-code・debt-shapes：互いにリンクするので一度に足した。man の計算の小窓は `pd/src/reader-run.js` が英語の字を出し、euler-unfolded の exp の小窓は man-en から読み込む。euler-unfolded の図 17 枚の字は、枠に入る短い英語にした。time の道元の原文には英訳を添えた。日本語の辞書の用例は、原文の題を残して英語に訳した。

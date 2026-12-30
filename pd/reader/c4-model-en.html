@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/c4-model-en.html directly.
+  Source: knowledge/research/c4-model/READER-c4-model-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of c4-model.html (translated by Claude, 2026-12-29). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: c4-model.html, "C4 モデルとは") of "What Is the C4 Model?". A concept page (under construction) that defines the C4 model, a method made by Simon Brown that divides the design of software into the levels software system, container, component and code and draws it as diagrams. It is checked against the text of the official site, c4model.com. Its application to this site is taken care of by “Connecting This Site to the C4 Model”.
+  It covers the C4 model itself, as written on the official site. In C4 a container is an application or a data store, not Docker. How this site is drawn with the C4 model is on a separate page (site-c4-en.html).
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is the C4 Model? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/c4-model-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/c4-model.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/c4-model-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page (under construction) that defines the C4 model, a method made by Simon Brown that divides the design of software into the levels software system, container, component and code and draws it as diagrams. It is checked against the text of the official site, c4model.com. Its application to this site is taken care of by “Connecting This Site to the C4 Model”.">
+    <meta property="og:title" content="What Is the C4 Model?">
+    <meta property="og:description" content="A concept page (under construction) that defines the C4 model, a method made by Simon Brown that divides the design of software into the levels software system, container, component and code and draws it as diagrams. It is checked against the text of the official site, c4model.com. Its application to this site is taken care of by “Connecting This Site to the C4 Model”.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/c4-model-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="What Is the C4 Model?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-30">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is the C4 Model?",
+          "description": "A concept page (under construction) that defines the C4 model, a method made by Simon Brown that divides the design of software into the levels software system, container, component and code and draws it as diagrams. It is checked against the text of the official site, c4model.com. Its application to this site is taken care of by “Connecting This Site to the C4 Model”.",
+          "keywords": "C4 model, software architecture, design diagrams, Simon Brown, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "C4 model", "url": "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2026-12-29",
+          "dateModified": "2026-12-30",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "C4 model"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/c4-model.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="c4-model.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="c4-model-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: c4-model.html, "C4 モデルとは") of "What Is the C4 Model?". A concept page (under construction) that defines the C4 model, a method made by Simon Brown that divides the design of software into the levels software system, container, component and code and draws it as diagrams. It is checked against the text of the official site, c4model.com. Its application to this site is taken care of by “Connecting This Site to the C4 Model”. It covers the C4 model itself, as written on the official site. In C4 a container is an application or a data store, not Docker. How this site is drawn with the C4 model is on a separate page (site-c4-en.html). Claude is responsible for the text and the translation.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude Opus 5.6), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-30<br>
+                Last review: ChatGPT (GPT-6.2 Sol), 2026-12-30, of this English version <a href="https://github.com/uminomae/project-design-theory/blob/feda8abf48fe0eb483eed7965d130e8d1c427dd7/pd/knowledge/research/c4-model/READER-c4-model-en.md">ver. feda8abf4</a>. There have been updates since.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/c4-model/READER-c4-model-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still in progress. Many of its parts are under construction. <b>Translated by Claude on 2026-12-29 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="c4-model.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is the C4 Model?</h1>
+                <p class="reader-subtitle">A method that divides how software is built into levels and draws it as diagrams</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="c4m-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, has looked into the original source and explains the C4 model, a method made by Simon Brown for turning the design of software into diagrams.</p>
+<p>Question: what does the C4 model draw, and what kind of method is it?</p>
+<p>Answer for now: it is a method that divides how software is built into levels of different detail, and draws a diagram at each level that is useful.</p>
+<p>Outline: the page first sets down a provisional definition, then looks at how it has been described, the history of the term, why it was needed and what is hidden in its shadow, and goes on to the five stages, what it draws within this site, and the stages of development.</p>
+</div>
+
+<p>The diagrams that apply it to this site are on the following page.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="site-c4-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/site-c4-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting This Site to the C4 Model</span><span class="reader-linkcard__sub">This site, seen as software that is loaded into an LLM agent and used there, drawn with the diagrams of the C4 model.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4-en.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What does the C4 model draw, and what kind of method is it?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>It is a method, made by Simon Brown, for turning the design (architecture) of software into diagrams. It divides how the software is built into the levels software system, container, component and code, and draws a diagram at each level. Not every level has to be drawn, only those that are useful. It does not call for a fixed notation, and recommends, among other things, giving each diagram a title and a key.</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
+
+<p>🚧 Under construction</p>
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-the-c4-model-be-provisionally-defined" open><summary><h2 class="sec-h2">How can the C4 model be provisionally defined?</h2></summary><div class="secbody">
+
+
+<div><p>This page provisionally defines the C4 model as a method that divides how software is built into the levels software system, container, component and code, and draws it with a diagram at each level that is useful. This is a shortened form of the introduction on the official site and of the table of parts.</p></div>
+
+</div></details><details class="sec" id="how-has-the-c4-model-been-described" open><summary><h2 class="sec-h2">How has the C4 model been described?</h2></summary><div class="secbody">
+
+
+<div><p>The official site (c4model.com) is written by the person who made the model (<a href="https://c4model.com/">c4model.com</a>). Its top page introduces the C4 model as follows.</p><blockquote class="reader-callout">"The C4 model is an easy to learn, developer friendly approach to software architecture diagramming" (<a href="https://c4model.com/">c4model.com</a>)</blockquote><p>It is introduced as a way of drawing diagrams of software design that is easy to learn and suited to developers.</p><p>🚧 How it is described outside the official site is under construction</p></div>
+
+</div></details><details class="sec" id="where-did-the-term-c4-model-come-from" open><summary><h2 class="sec-h2">Where did the term C4 model come from?</h2></summary><div class="secbody">
+
+
+<div><p>The C4 model was made by Simon Brown, a software architect (<a href="https://c4model.com/faq">/faq</a>). The name C4 comes from the four diagrams at its center: (system) context, containers, components and code (<a href="https://c4model.com/diagrams">/diagrams</a>).</p><p>The questions and answers page of the official site says that an exact date is hard to settle, and then writes that its roots go back to around 2006–2009 and that the name C4 was first used at the beginning of 2011. The fourth type of diagram was at first called classes, and was renamed code in 2015–2016 (<a href="https://c4model.com/faq">/faq</a>).</p></div>
+
+</div></details><details class="sec" id="why-was-the-term-c4-model-needed" open><summary><h2 class="sec-h2">Why was the term C4 model needed?</h2></summary><div class="secbody">
+
+
+<div><p>The C4 model was made to help software development teams describe and communicate their design (<a href="https://c4model.com/introduction">/introduction</a>).</p><p>The introduction page of the official site gives problems that are common in the diagrams developers draw. For example, the notation (color coding and shapes) is not explained, or levels of abstraction are mixed. The aim of the C4 model, it writes, is to raise the level of maturity of design diagrams. It puts the way of doing so as making "maps of your code" at different levels of detail (<a href="https://c4model.com/introduction">/introduction</a>).</p></div>
+
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-the-c4-model" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of the C4 model</h2></summary><div class="secbody">
+
+
+<div><p>The C4 model assumes the following parts.</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>Part</th><th>What it is</th><th>Source</th></tr><tr><td data-label="Part">Abstractions in levels</td><td data-label="What it is">software system → container → component → code. People (person) use the software system</td><td data-label="Source"><a href="https://c4model.com/abstractions">/abstractions</a></td></tr><tr><td data-label="Part">Diagrams in levels</td><td data-label="What it is">Four diagrams matched to the four levels. The name C4 comes from context, containers, components and code (see “Kinds of diagrams, and what is recommended” below)</td><td data-label="Source"><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td data-label="Part">Supporting diagrams</td><td data-label="What it is">Three: system landscape, dynamic and deployment (see “Kinds of diagrams, and what is recommended” below)</td><td data-label="Source"><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td data-label="Part">Independent of notation</td><td data-label="What it is">It does not call for a fixed notation (see “The thinking on extension” below)</td><td data-label="Source"><a href="https://c4model.com/diagrams/notation">/diagrams/notation</a></td></tr><tr><td data-label="Part">Abstractions come first</td><td data-label="What it is">The official site calls the C4 model an “abstraction-first” way of drawing diagrams</td><td data-label="Source"><a href="https://c4model.com/abstractions">/abstractions</a></td></tr></table></div></div><p>The definitions of each level, the kinds of diagrams, and the ways of extending that the official site describes are placed below. In the Japanese original, the translations are by Claude.</p></div>
+
+<h3 id="definitions-of-each-level">Definitions of each level</h3>
+<div><p>The official site gives a definition for each abstraction. There are four levels: software system, container, component and code. A person is not a level, but is on the side that uses the system. In the Japanese original, "In brief" in the table below is Claude's translation and summary.</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>Abstraction</th><th>Definition (original text)</th><th>In brief</th></tr><tr><td data-label="Abstraction"><code>person (the people who use it)</code></td><td data-label="Definition (original text)">&quot;And people (actors, roles, personas, named individuals, etc) use the software systems that we build.&quot; (<a href="https://c4model.com/abstractions">/abstractions</a>)</td><td data-label="In brief">Not a level, but the side that uses the system being built. Includes roles, personas and named people</td></tr><tr><td data-label="Abstraction"><code>software system</code></td><td data-label="Definition (original text)">&quot;A software system is the highest level of abstraction and describes something that delivers value to its users&quot; (<a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>)</td><td data-label="In brief">The highest level. Something that delivers value to its users, whether or not they are human. In one way of looking at it, something that a single development team builds, owns and is responsible for</td></tr><tr><td data-label="Abstraction"><code>container</code></td><td data-label="Definition (original text)">&quot;A container is something that needs to be running in order for the overall software system to work.&quot; (<a href="https://c4model.com/abstractions/container">/abstractions/container</a>) / &quot;In C4, a container is an application or a data store.&quot; (<a href="https://c4model.com/diagrams/container">/diagrams/container</a>)</td><td data-label="In brief">An application or a data store that needs to be running for the system to work. It does not mean Docker (<a href="https://c4model.com/abstractions/container">/abstractions/container</a>)</td></tr><tr><td data-label="Abstraction"><code>component</code></td><td data-label="Definition (original text)">&quot;a component is a grouping of related functionality encapsulated behind a well-defined interface.&quot; (<a href="https://c4model.com/abstractions/component">/abstractions/component</a>)</td><td data-label="In brief">Related functions gathered behind a clear interface. Components cannot be deployed separately; the unit of deployment is the container</td></tr><tr><td data-label="Abstraction"><code>code</code></td><td data-label="Definition (original text)">&quot;components are made up of one or more code elements constructed with the basic building blocks of the programming language that you’re using - classes, interfaces, enums, functions, objects, etc.&quot; (<a href="https://c4model.com/abstractions/code">/abstractions/code</a>)</td><td data-label="In brief">The basic parts of a programming language that make up a component</td></tr></table></div></div><p>The definition of person was taken from one sentence on the abstractions page (/abstractions).</p></div>
+
+<h3 id="kinds-of-diagrams-and-what-is-recommended">Kinds of diagrams, and what is recommended</h3>
+<div><p>For the four central diagrams and the three supporting diagrams, the official site writes the scope, what is drawn, the audience, and whether the diagram is recommended for every team. In the Japanese original, the table is Claude's translation and summary.</p><div class="tablefit cols-5 ks-stack"><div class="tablewrap"><table><tr><th>Diagram</th><th>Scope</th><th>What is drawn</th><th>Audience</th><th>What C4 recommends</th></tr><tr><td data-label="Diagram">system context</td><td data-label="Scope">One system</td><td data-label="What is drawn">The system is a box in the middle, surrounded by the people who use it and the systems it connects to</td><td data-label="Audience">Everyone, technical or not</td><td data-label="What C4 recommends">Recommended</td></tr><tr><td data-label="Diagram">container</td><td data-label="Scope">One system</td><td data-label="What is drawn">Zooms in past the boundary of the system and draws the containers inside</td><td data-label="Audience">Technical people</td><td data-label="What C4 recommends">Recommended</td></tr><tr><td data-label="Diagram">component</td><td data-label="Scope">One container</td><td data-label="What is drawn">Draws the components inside the container</td><td data-label="Audience">Architects and developers</td><td data-label="What C4 recommends">Only when it is useful</td></tr><tr><td data-label="Diagram">code</td><td data-label="Scope">One component</td><td data-label="What is drawn">How the component is built in code</td><td data-label="Audience">Architects and developers</td><td data-label="What C4 recommends">Not recommended, except for the most important or complex components (tools can generate it)</td></tr><tr><td data-label="Diagram">system landscape</td><td data-label="Scope">An organization, for example</td><td data-label="What is drawn">The systems within the organization and the people who use them</td><td data-label="Audience">Everyone</td><td data-label="What C4 recommends">Recommended, especially for large organizations</td></tr><tr><td data-label="Diagram">dynamic</td><td data-label="Scope">One feature or flow</td><td data-label="What is drawn">The exchanges that take place while the software is running</td><td data-label="Audience">Everyone</td><td data-label="What C4 recommends">Not recommended. To be used sparingly, only for showing complicated exchanges or patterns that stand out or repeat</td></tr><tr><td data-label="Diagram">deployment</td><td data-label="Scope">One deployment environment</td><td data-label="What is drawn">On which deployment target the instances of systems and containers run</td><td data-label="Audience">Technical people</td><td data-label="What C4 recommends">Recommended</td></tr></table></div></div><p>Sources: <a href="https://c4model.com/diagrams">/diagrams</a> and the page of each diagram (<a href="https://c4model.com/diagrams/system-context">system-context</a>, <a href="https://c4model.com/diagrams/container">container</a>, <a href="https://c4model.com/diagrams/component">component</a>, <a href="https://c4model.com/diagrams/code">code</a>, <a href="https://c4model.com/diagrams/system-landscape">system-landscape</a>, <a href="https://c4model.com/diagrams/dynamic">dynamic</a>, <a href="https://c4model.com/diagrams/deployment">deployment</a>). C4 writes that, for most teams, the system context and container diagrams are enough (original text: "the system context and container diagrams are sufficient for most software development teams.", <a href="https://c4model.com/diagrams">/diagrams</a>).</p></div>
+
+<h3 id="the-thinking-on-extension">The thinking on extension</h3>
+<div><p>In the official pages that were read (the sources cited below), no fixed mechanism for extension, such as the profiles of UML, was found. What those pages write is the following four points.</p><ul><li>The words for the levels may be changed, as long as everyone clearly understands them: "Feel free to modify the terminology that you use to describe software architecture at different levels of abstraction. Just make sure that everybody explicitly understands it." (<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>)</li><li>If it is really needed, a level may be added. But it is to be treated as an advanced move, and unless the added level is defined exactly, imprecise words lead one back to diagrams with ad hoc levels (<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>).</li><li>What C4 draws is the static structure that makes up a system. Other aspects are supplemented with UML, ER diagrams and so on (<a href="https://c4model.com/faq">/faq</a>). It also writes that something like UML may be better for documenting a library or a framework.</li><li>The notation is not fixed. Colors can be chosen freely too. But every diagram should have a key, and the type of each element should be stated (<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>).</li></ul><p>In the Japanese original, the translations are by Claude.</p></div>
+
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction</p>
+</div></details><details class="sec" id="what-does-the-c4-model-draw-within-this-site" open><summary><h2 class="sec-h2">What does the C4 model draw within this site?</h2></summary><div class="secbody">
+
+
+<div><p>This site sees the whole repo as software that is installed into and used on a machine called an LLM agent, and draws it with the diagrams of the C4 model. In this reading, the code is already written in natural language, and when readers load the repo into their own LLM, that corresponds to installation. What is drawn is where the files are, what they go into and where they run; the content of the theory is not drawn. The whole of this reading, the five diagrams, and the application to each page are in "<a href="site-c4-en.html">Connecting This Site to the C4 Model</a>".</p></div>
+
+</div></details><details class="sec" id="how-to-do-it" open><summary><h2 class="sec-h2">How to do it</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong>Draw diagrams</strong>: choose the levels that are useful, and draw a diagram for each.</li>
+</ul>
+<p>What to do in what order is 🚧 under construction.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction</p>
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction</p>
+</div></details><details class="sec" id="how-this-page-was-made"><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+<div><p>The name, the purpose for which it was made and the parts were checked by opening the text of six pages of the official site c4model.com (top, questions and answers, introduction, abstractions, diagrams, notation) (2026-12-17). The definitions of each level, the kinds of diagrams and the thinking on extension were moved from the page that applies the model, "Connecting This Site to the C4 Model", and were checked again by opening the abstraction page for each level, the page for each diagram, and the questions and answers page on abstractions (2026-12-18). In the Japanese original, the translations are by Claude. Claude is responsible for the text.</p></div>
+
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<div><ul><li>Simon Brown. C4 model (official site). <a href="https://c4model.com/">https://c4model.com/</a> (top), <a href="https://c4model.com/faq">/faq</a>, <a href="https://c4model.com/introduction">/introduction</a>, <a href="https://c4model.com/abstractions">/abstractions</a>, <a href="https://c4model.com/diagrams">/diagrams</a>, <a href="https://c4model.com/diagrams/notation">/diagrams/notation</a> (read on 2026-12-17). The pages for each level: <a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>, <a href="https://c4model.com/abstractions/container">/abstractions/container</a>, <a href="https://c4model.com/abstractions/component">/abstractions/component</a>, <a href="https://c4model.com/abstractions/code">/abstractions/code</a>, <a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>; the pages for each diagram: <a href="https://c4model.com/diagrams/system-context">system-context</a>, <a href="https://c4model.com/diagrams/container">container</a>, <a href="https://c4model.com/diagrams/component">component</a>, <a href="https://c4model.com/diagrams/code">code</a>, <a href="https://c4model.com/diagrams/system-landscape">system-landscape</a>, <a href="https://c4model.com/diagrams/dynamic">dynamic</a>, <a href="https://c4model.com/diagrams/deployment">deployment</a> (read on 2026-12-18)</li></ul></div>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="site-architecture-en.html">Contents: Types of Pages</a> ・
+                <a href="site-c4-en.html">Connecting This Site to the C4 Model</a> ・
+                <a href="c4-model.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
