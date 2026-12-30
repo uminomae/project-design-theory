@@ -10112,7 +10112,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.068",
+   "version": "1.069",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -10131,8 +10131,10 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-defense.html"
    ]
   },
   {
@@ -10799,7 +10801,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -15498,7 +15500,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.019",
+   "version": "1.020",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
