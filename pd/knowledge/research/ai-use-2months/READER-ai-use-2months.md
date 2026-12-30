@@ -5,8 +5,8 @@
 <div class="reader-lead glow-card" id="au-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を Claude がまとめ、pjdhiro が AI と二か月やってきたことと、そこから見えてきた構想を紹介しています。</p>
 <p>問い：AI と、自分の判断の仕方を書き出していくと、その先で何ができそうでしょうか。</p>
-<p>今のところの答え：人も AI も、名前で呼んで使える判断のナレッジが作れそうです。</p>
-<p>骨格：12 月に試した四つのことから始め、それを部品として組み立てる構想と、その先で広がる使い道へ進みます。</p>
+<p>今のところの答え：人も AI も、名前で呼んで使える、判断の部品が作れそうです。</p>
+<p>骨格：書くつもりのなかったプログラムの言葉で書き始めた話から、12 月に試した四つのこと、部品として組み立てる構想、その先の使い道へ進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -17,18 +17,38 @@ AI と二か月、自分の判断の仕方を書き出してみて、何がで�
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>概念のつながり、デザイン方法の作り方、心の状態の移り変わりが、図や手順の形になりました。頭の中の判断が、少しずつ、部品のように取り出せています。</p>
-<p>部品がそろえば、組み合わせて使えます。場面を見て次の一手を選ぶ、AI に手伝ってもらう、人に任せる。そういう使い方の構想が見えてきました。</p>
+<p>部品がそろえば、組み合わせて使えそうです。場面を見て次の一手を選ぶ、AI に手伝ってもらう、人に任せる。そういう使い方の構想が見えてきました。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>一つのサイトの一事例です。pjdhiro の名前を添えた引用が本人の言葉で、ほかの文は Claude が書いています。後半は、これからの構想です。リンク先には、工事中のページもあります。</p>
 
 <!--PART:第一部|やったこと-->
 
+## 書こうと思ったわけではなかった
+
+<!--OPEN-->
+
+プログラムの直しを記録することを、コミットと呼びます。GitHub では、コミットした日のマスに緑の色が付き、一年分が並びます。その画面が話題になったころから、この話は始まります。
+
+<strong>pjdhiro の振り返り：</strong>昨年末、エンジニア出身の CEO の git コミットが明るい黄緑になったという画像が、タイムラインでよく見られた。私は 1 年遅れで。<!--出どころ:発言 2026-12-30-->
+
+この二か月より前の pjdhiro には、計算機に書きたいものがありませんでした。先に作ったのは、AI が自分で動く仕組みのほうです。ハーネスは、AI に仕事をさせるための枠組みのことです。
+
+<strong>pjdhiro の振り返り：</strong>友人には、計算機に向かって書きたいものがない、と言った。Claude Code CLI でハーネスだけ組んで、マルチエージェントで自律的に探索した論文が貯まる仕組みだけ作って、2ヶ月運用して止めた。Opus 4.6 では、それ以上無理そうなところまでやって。<!--出どころ:発言 2026-12-30-->
+
+それが、この二か月で変わりました。
+
+<strong>pjdhiro の振り返り：</strong>今、書いてしまっている。書こうと思ったわけではなかったのに。クラスとプロパティとメソッドだけだけど。<!--出どころ:発言 2026-12-30-->
+
+クラス、プロパティ、メソッドは、プログラムを組み立てるときの言葉です。クラスは一つのまとまりを表す箱で、箱が持つ性質をプロパティ、箱ができることをメソッドと呼びます。
+
+この言葉で書いていたのは、人の心のはたらきでした。
+
 ## 判断の仕方を、書き出してみた
 
 <!--OPEN-->
 
-pjdhiro は、AI の Claude と、プロジェクトデザイン論のサイトを作っています。始めたのは、2026 年 11 月 7 日です。
+書いている場所は、プロジェクトデザイン論のサイトです。pjdhiro が AI の Claude と、2026 年 11 月 7 日から作っています。
 
 <strong>pjdhiro の振り返り：</strong>AI でどこまでできるのか、試してみた。やりたいことは、プロジェクトデザイン論の作成。そのために探索しなければならないし、知識を表出化しなければならなかった。<!--出どころ:発言 2026-12-30-->
 
@@ -50,7 +70,7 @@ pjdhiro は、AI の Claude と、プロジェクトデザイン論のサイト�
 
 ### 概念のつながりが、一枚の図になった
 
-UML は、ソフトウェアの組み立てを箱と線で描く書き方です。12 月 30 日の時点で、146 の概念が 384 本の線でつながっています。
+UML は、ソフトウェアの組み立てを箱と線で描く書き方です。12 月 30 日の時点で、146 の概念が、400 本ほどの線でつながっています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/uml-overview.html">
@@ -60,11 +80,14 @@ UML は、ソフトウェアの組み立てを箱と線で描く書き方です�
 
 ### デザイン方法の作り方が、手順になった
 
-進め方そのものを、どう作るか。コントラストを強める、指し示す、つなぐ、名付ける、くり返す、持ち上げる、の六つの手順に書きました。いまは、Claude もこの手順で作業を見直しています。
+進め方そのものを、どう作るか。コントラストを強める、指し示す、つなぐ、名付ける、くり返す、持ち上げる、の六つの手順に書きました。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-ojt.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ</span><span class="reader-linkcard__sub">六つの手順の前に「分かる」を置き、七つの手順で七週間をたどったノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI に OJT：一筆書きから、ファサードパターンのやり方を表出化した七週間のケーススタディ</span><span class="reader-linkcard__sub">六つの手順の前に「分かる」を置き、七週間の作業をたどったノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/project-pattern-facade.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ファサード</span><span class="reader-linkcard__sub">六つの手順と、夏祭りの引き継ぎの例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade.html</span></span>
 </a>
 </div>
 
@@ -74,13 +97,22 @@ UML は、ソフトウェアの組み立てを箱と線で描く書き方です�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/state-loop.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは</span><span class="reader-linkcard__sub">状態の見分け方と、二つの物語の例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移とは</span><span class="reader-linkcard__sub">心の状態の見分け方と、移り変わりの定義。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/project-pattern-state.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ステート</span><span class="reader-linkcard__sub">『走れメロス』と『葬送のフリーレン』を、状態の図でたどった例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-state.html</span></span>
 </a>
 </div>
 
 ### 論の階層が、見えてきた
 
-目次からページへ、論の部から章へ、大きな概念から小さな概念へ。上から下へたどれる道が、いくつもできています。
+目次からページへ、論の部から章へ、大きな概念から小さな概念へ。上から下へたどれる道が、できはじめています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">章ごとの短い答えから、それぞれのページへ進める入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
 
 <!--UML:until 見渡せた-->
 
@@ -98,17 +130,17 @@ UML は、ソフトウェアの組み立てを箱と線で描く書き方です�
 
 <strong>pjdhiro の問い：</strong>LDD（Love駆動開発）について、クラスとメソッドで全てを接続できるのではないか？<br>心の分析手法について、システムのように疑似コードで記述できるのではないか？<!--出どころ:発言 2026-12-30-->
 
-Love駆動開発は、このサイトの中心にある論です。クラスは概念を表す箱、メソッドはその箱ができることです。疑似コードは、処理の流れを、プログラムに似せて短く書いたものです。
+Love駆動開発は、このサイトの中心にある論です。疑似コードは、処理の流れを、プログラムに似せて短く書いたものです。
 
 ## 文章を部品にして、組み立てる
 
 <!--OPEN-->
 
-二つの目標を合わせると、サイトの文章の役割が変わります。
+二つの目標を合わせると、サイトの文章の役割が変わります。概念ややり方を解説した一つ一つのページが、組み立てに使う部品になります。
 
 <strong>pjdhiro の構想：</strong>文章は、クラス、プロパティ、メソッドの解説書のようなもの。それを用いて、疑似コードで記述する。<!--出どころ:発言 2026-12-30-->
 
-たとえば Love駆動開発のうち、心に関わる所は、次のように書けます。
+たとえば Love駆動開発のうち、心に関わる所は、次のように書けそうです。Claude が組んでみた形です。
 
 ```
 Love駆動開発 {
@@ -124,7 +156,7 @@ Love駆動開発 {
 }
 ```
 
-流れは、これだけです。くわしく知りたくなったら、名前の先の解説書を開きます。どの名前にも、もうページがあります。
+流れは、この数行に収まります。くわしく知りたくなったら、名前の先の解説書を開きます。どの名前にも、もうページがあります。
 
 <div class="tablefit ks-stack">
 <table><thead><tr><th>疑似コードの名前</th><th>解説書になるページ</th></tr></thead><tbody><tr><td>心の現状分析手法()</td><td><a href="../reader/psyche-asis.html">心の現状分析手法（私の場合）</a></td></tr><tr><td>心の状態()</td><td><a href="../reader/state-loop.html">心の状態遷移とは</a></td></tr><tr><td>感情処理()</td><td><a href="../reader/emotional-processing.html">感情処理とは</a></td></tr><tr><td>意思決定()</td><td><a href="../reader/decision-making.html">意思決定とは</a></td></tr><tr><td>構想()</td><td><a href="../reader/kousou.html">構想とは</a></td></tr></tbody></table>
@@ -138,7 +170,7 @@ Love駆動開発 {
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/naive-tdd.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">「素朴なテスト駆動開発」のやり方</span><span class="reader-linkcard__sub">三つの手順の、もとのページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/naive-tdd.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">「素朴なテスト駆動開発」のやり方</span><span class="reader-linkcard__sub">一つ決める、見て確かめる、分かったことで次を決める、の三つの手順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/naive-tdd.html</span></span>
 </a>
 </div>
 
@@ -146,13 +178,13 @@ Love駆動開発 {
 
 <!--OPEN-->
 
-解説書と疑似コードがそろうと、判断の仕方を、人に渡せるようになります。手前から遠くへ、五つ並べます。
+解説書と疑似コードがそろうと、判断の仕方を、人に渡せるようになりそうです。手前から遠くへ、五つ並べます。
 
 - **場面を見て、次の一手を選ぶ**：会議がこじれたときに、流れをたどりながら、何が起きているかを見て、どう動くかを選ぶ
 - **AI に、同じ見方で手伝ってもらう**：「心の現状分析手法で見て」と頼むと、AI が解説書を開き、その手順で場面を読む
-- **自分の流れに組み替える**：読者が部品を選び、自分のプロジェクトに合わせて並べ替える
-- **人や AI に、デザインを任せる**：流れと解説書を一緒に渡す。人が決める所も、流れの中に書いておく
-- **チームや組織の動きも書く**：一人の心から始めた書き方を、人と人のあいだへ広げる
+- **自分の流れに組み替える**：読者が部品を選び、自分のプロジェクトに合わせて並べ替える。急ぐ場面なら、意思決定を先に置き、感情処理をあとに回す
+- **人や AI に、デザインを任せる**：新しく入った人や別の AI に、流れの一枚と解説書を渡して始めてもらう。人が決める所も、流れの中に書いておく
+- **チームや組織の動きも書く**：一人の心から始めた書き方を広げ、会議の場がいまどんな状態かを、みんなが同じ言葉で話す
 
 一人の頭の中にあった判断が、ほかの人や AI にも、名前で呼んで使えるものになる。二か月やってみて、そういう構想が見えてきました。
 
@@ -227,12 +259,14 @@ Love駆動開発 {
 
 <!--OPEN-->
 
-このページが引いた、サイトのページと記録です。概念と線の数は、2026 年 12 月 30 日に、repo のページの印から数えました。
+このページが引いた、サイトのページと記録です。概念と線の数は、2026 年 12 月 30 日に、repo のページの印から数えました（概念どうしの線は 411 本）。
 
 - [UML 全体図](../reader/uml-overview.html)
 - [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [心の現状分析手法（私の場合）](../reader/psyche-asis.html)
 - [心の状態遷移とは](../reader/state-loop.html)
+- [プロジェクトのデザインパターン：ステート](../reader/project-pattern-state.html)
+- [プロジェクトのデザインパターン：ファサード](../reader/project-pattern-facade.html)
 - [感情処理とは](../reader/emotional-processing.html)
 - [意思決定とは](../reader/decision-making.html)
 - [構想とは](../reader/kousou.html)
