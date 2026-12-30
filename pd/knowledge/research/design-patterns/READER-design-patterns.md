@@ -35,7 +35,6 @@
 <!--UML:op 当てはめる | くり返し出てくる場面に、名前の付いた形（ファサード・アダプター・ステート）を当てる-->
 <!--UML:assoc ファサード | 全体を、一つの面から使えるようにする | デザインパターン.当てはめる()-->
 <!--UML:assoc アダプター | 素直につながらない二つの、あいだに置く | デザインパターン.当てはめる()-->
-<!--UML:assoc ステート | 状態ごとに、応じ方を分けて書く | デザインパターン.当てはめる()-->
 <!--FIGURE:design-patterns-definition-->
 
 <details><summary>要点 — 定義・このページの視点・効く条件</summary>
@@ -159,7 +158,7 @@
 
 - **当てはめる**：くり返し出てくる場面に、名前の付いた形を当てる。
 
-プロジェクトに当てるやり方は、形ごとに「[ファサード](project-pattern-facade.html)」「[アダプター](project-pattern-adapter.html)」「[ステート](project-pattern-state.html)」にあります。
+プロジェクトに当てるやり方は、形ごとに「[ファサード](project-pattern-facade.html)」「[アダプター](project-pattern-adapter.html)」にあります。ステートの当て方は「[State：人と、いまの状態を、分けて書く](site-design-patterns.html#sdp-state)」にあります。
 
 ## 発達の段階によって、どう受け取られうるか
 

@@ -131,8 +131,8 @@ https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html
 物語は、本人ではありません。だから、答えでなく、問いとして持っていきます。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/project-pattern-state.html#pps-ask">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ステート：Claude と一緒に、場面ごとに読む</span><span class="reader-linkcard__sub">物語を貼る入口。押すと、くわしい手順の入った Claude が開き、表と図で返す。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-state.html#pps-ask</span></span>
+<a class="reader-linkcard glow-link" href="../reader/psyche-asis-loop.html#pal-ask">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の動きを、状態の移り変わりで見る（私の場合）：Claude と一緒に、場面ごとに読む</span><span class="reader-linkcard__sub">物語を貼る入口。押すと、くわしい手順の入った Claude が開き、表と図で返す。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html#pal-ask</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/psyche-asis.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">五つの見方の手順と、使うときの注意。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
@@ -260,8 +260,8 @@ pjdhiro の言うレベルは、どの年代に親しまれている物語か、
 職場の人の心も、本人が言葉にしてくれるとは限りません。気持ちを言葉にする人物と、言葉にしない人物の両方を通してあることが、現場に似た場面を読むときの足場になりそうです。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/project-pattern-state.html#pps-melos">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトのデザインパターン：ステート：『走れメロス』</span><span class="reader-linkcard__sub">場面ごとの読みと、そう読んだ理由。状態の移り変わりの図つき。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-state.html#pps-melos</span></span>
+<a class="reader-linkcard glow-link" href="../reader/state-loop-cases.html#slc-melos">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">二つの物語で、心の状態の移り変わりを見る：『走れメロス』</span><span class="reader-linkcard__sub">場面ごとの読みと、そう読んだ理由。状態の移り変わりの図つき。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-loop-cases.html#slc-melos</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="../reader/naive-tdd.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">「素朴なテスト駆動開発」のやり方</span><span class="reader-linkcard__sub">一つ決めて、見て確かめ、次を決める、三つの手順。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/naive-tdd.html</span></span>
@@ -430,5 +430,5 @@ pjdhiro の言うレベルは、どの年代に親しまれている物語か、
 - 中島敦「[山月記](https://www.aozora.gr.jp/cards/000119/files/624_14544.html)」（青空文庫）
 - [心の現状分析手法（私の場合）](../reader/psyche-asis.html)
 - [心の動きを、状態の移り変わりで見る（私の場合）](../reader/psyche-asis-loop.html)
-- [プロジェクトのデザインパターン：ステート](../reader/project-pattern-state.html)
+- [二つの物語で、心の状態の移り変わりを見る](../reader/state-loop-cases.html)
 - [AI に OJT](ai-ojt.html)

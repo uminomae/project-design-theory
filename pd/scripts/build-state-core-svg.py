@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""心の状態遷移のコアを、As-Is/To-Be 分析の図に載せる（project-pattern-state の図。広い版と狭い版）。
+"""心の状態遷移のコアを、As-Is/To-Be 分析の図に載せる（state-loop-cases の図。広い版と狭い版）。
 
   python3 -I pd/scripts/build-state-core-svg.py          描き直し、READER の表も書き直す
   python3 -I pd/scripts/build-state-core-svg.py --check  食い違えば 1
 
 正本は pd/knowledge/research/project-pattern-state/state-core.json。丸の名前は judge で出し、下の段と READER の表は正本の値から出す。
-表の行き先は二枚：「状態」は state-loop、物語の事例は project-pattern-state。
+表の行き先：「状態」は state-loop、物語の事例は state-loop-cases。
 五つのプロパティ（PROPS）は増減させない。欠け・空があれば止める。広い版は 1280×720（拡大して読める）、狭い版は幅 430。
 """
 import json,math,re,sys
 from pathlib import Path
 INK,MID,NAVY,RUST,W="#0f172a","#334155","#2e3a6e","#a04a2a","#ffffff"
 FONT="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
-ROOT=Path(__file__).resolve().parents[1]; SRC=ROOT/'knowledge/research/project-pattern-state/state-core.json'; MD=SRC.with_name('READER-project-pattern-state.md'); MD_STATE=ROOT/'knowledge/research/state-loop/READER-state-loop.md'; OUT=ROOT/'assets/img'
+ROOT=Path(__file__).resolve().parents[1]; SRC=ROOT/'knowledge/research/project-pattern-state/state-core.json'; MD_CASES=ROOT/'knowledge/research/state-loop-cases/READER-state-loop-cases.md'; MD_STATE=ROOT/'knowledge/research/state-loop/READER-state-loop.md'; OUT=ROOT/'assets/img'
 PROPS=("恐れ","囚われ","耐性","圧","支え"); R=42; GX=1205; G={1:(GX,226),2:(GX,82)}; TOP=506
 def t(x,y,s,size=16,fill=INK,bold=False,anchor="middle",halo=True):
     b=' font-weight="700"' if bold else ''; h=f' stroke="{W}" stroke-width="5" stroke-linejoin="round" paint-order="stroke"' if halo else ''
@@ -131,12 +131,13 @@ def tables(D):
 if __name__=='__main__':
     D=cases(); chk='--check' in sys.argv; bad=[]
     out={OUT/f"state-core-{q['図']['file']}{e}.svg":f(q)+'\n' for q in D['事例'].values() for e,f in(('',draw),('-narrow',narrow))}
-    md={p:p.read_text(encoding='utf-8') for p in(MD,MD_STATE)}
+    md={p:p.read_text(encoding='utf-8') for p in(MD_CASES,MD_STATE)}
     for k,v in tables(D).items():
-        p=MD_STATE if k=='状態' else MD; m=md[p]
         a,z=f'<!--CORE:{k}-->',f'<!--/CORE:{k}-->'
-        if m.count(a)!=1 or m.count(z)!=1: sys.exit(f'{p.name} に {a} の組が無い')
-        md[p]=m[:m.index(a)+len(a)]+'\n'+v+'\n'+m[m.index(z):]
+        for p in (MD_STATE,) if k=='状態' else (MD_CASES,):
+            m=md[p]
+            if m.count(a)!=1 or m.count(z)!=1: sys.exit(f'{p.name} に {a} の組が無い')
+            md[p]=m[:m.index(a)+len(a)]+'\n'+v+'\n'+m[m.index(z):]
     out.update(md)
     for f,v in out.items():
         if chk: bad+=[f.name]*(not f.exists() or f.read_text(encoding='utf-8')!=v)

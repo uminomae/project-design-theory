@@ -380,7 +380,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/acceptance-names.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -660,7 +660,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/design-patterns.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -860,7 +860,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/glossary.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -945,7 +945,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/holding-guide.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1539,8 +1539,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/project-pattern-state.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <loc>https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1590,12 +1590,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/psyche-dynamics-en.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/psyche-dynamics.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1760,7 +1760,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1820,7 +1820,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1929,18 +1929,23 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/state-loop-en.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/state-loop.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1965,7 +1970,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/surrounding-power.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

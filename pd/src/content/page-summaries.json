@@ -1838,9 +1838,6 @@
     },
     {
      "text": "当てはめる() → アダプター"
-    },
-    {
-     "text": "当てはめる() → ステート"
     }
    ],
    "en": {
@@ -4224,7 +4221,7 @@
     },
     {
      "label": "今の答え",
-     "text": "相手の揺れは、聞く側にも移ることがあります。聞く側が揺れを抱えていられれば、相手の支えになります。守りに回って急がせると、圧になります（「心の状態遷移とは」）。 そこで、相手を動かそうとする前に、自分の側を見ます。全部を順に行う必要はありません。いま困っている所の一つを、表から選んで開けます。"
+     "text": "相手の揺れは、聞く側にも移ることがあります。聞く側が揺れを抱えていられれば、相手の支えになります。守りに回って急がせると、圧になります（「恐れと囚われの状態遷移モデルとは」）。 そこで、相手を動かそうとする前に、自分の側を見ます。全部を順に行う必要はありません。いま困っている所の一つを、表から選んで開けます。"
     }
    ]
   },
@@ -5320,20 +5317,20 @@
     }
    ]
   },
-  "reader/project-pattern-state.html": {
+  "reader/project-pattern-state-howto.html": {
    "title": "プロジェクトのデザインパターン：ステート",
-   "image": "assets/ogp/project-pattern-state.png",
+   "image": "assets/ogp/project-pattern-state-howto.png",
    "alt": "「プロジェクトのデザインパターン：ステート」。二つの群を、一本の線が渡る図",
    "w": 1200,
    "h": 630,
    "overview": [
     {
      "label": "問い",
-     "text": "昨日は笑って聞いた一言に、今日は怒り出す。そんなとき、「気まぐれな人だ」と性格で片づけると、何が変わったのかは見えなくなります。人の応じ方の変わり方を、どう書き表せば、次に何が起きうるかまで考えられるのでしょうか。"
+     "text": "同じ人に、同じことを頼んだのに、昨日は引き受けてくれて、今日は断られることがあります。同じ画面が、ある時は役に立ち、ある時は空っぽに見えることもあります。相手が変わったわけではないとき、何を見て、何を決めておけばよいのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "ソフトウェアの設計には、中の状態が変わると、ふるまいも変わるものを、状態ごとに分けて書く方法があります。ステートと呼ばれるデザインパターンです。 心の動きに使うときは、変わりにくい「人」と、入れ替わる「いまの状態」を分けます。状態は、恐れと囚われを芯に、耐性・圧・支えも合わせた五つのプロパティで見分け、その組み合わせに名前を付けます。くり返し出てくる問いを一つ決め、それへの応じ方が、状態ごとにどう違うかを並べます。 応じ方が変わった所には、その間に何が変わったかを書きます。分からない所は、空けておきます。 書いた図は、一つの読みです。いつ移るかは言えず、外から見て、その人の状態を決めることもできません。"
+     "text": "ステートパターンは、プロジェクトでは、人にも、サービスにも、画面にも使えます。状態の種類を集め、いまの状態を指さします。次に、今の姿とありたい姿の間を埋める、資源と機会を挙げ、状態の移り方を図に描きます。 土台に置くのは、創造の5段階です。どんなものも、「場」「波」「縁」「渦」「束」と移りながら生まれてくる、と見る枠です。対象を一つに決めて細かくすると、その対象のための状態のモデルになります。 設計には、動かせない所があります。状態の移り変わりそのものです。設計できるのは、移る手前に何を置くかと、移ったあとにどう応じるかです。"
     }
    ]
   },
@@ -5464,7 +5461,7 @@
     },
     {
      "label": "今の答え",
-     "text": "心の現状分析手法は、ある時の心のいまを見ます。見たものを五つの値で書いておくと、どの値が変われば、次にどこへ動きうるかを考えられます。 圧が耐性を超えると、守りに入りやすくなります。守りへの囚われが強いままなら、耐性が戻っても、守りは続くことがあります。圧が耐性に収まり、つらいまま抱えていられると、囚われがゆるみはじめることがあります。 これは、『走れメロス』と『葬送のフリーレン』から読み取った見方で、いつ動くかまでは言えません。"
+     "text": "心の現状分析手法は、ある時の心のいまを見ます。見たものを五つの値で書いておくと、どの値が変われば、次にどこへ動きうるかを考えられます。 「圧」が「耐性」を超えると、守りに入りやすくなります。守りへの「囚われ」が強いままなら、「耐性」が戻っても、守りは続くことがあります。「圧」が「耐性」に収まり、つらいまま抱えていられると、「囚われ」がゆるみはじめることがあります。 これは、心の現状分析手法と、守りや抱持のページから Claude が組み、物語に当ててみた見方です。いつ動くかまでは言えません。"
     }
    ],
    "en": {
@@ -5476,7 +5473,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The method for analyzing the current state of the mind looks at the mind as it is at a certain time. If what was seen is written down as five values, it becomes possible to think about where the state may move next if one of those values changes. When the pressure goes beyond tolerance, a person goes more easily into protecting themselves. If they stay strongly caught up in protecting themselves (the grip of protecting), they sometimes go on doing so even when tolerance comes back. When the pressure stays within tolerance and the person can go on holding what is there, painful as it is, the grip sometimes begins to loosen. This way of seeing was drawn from two stories, Run, Melos! and Frieren: Beyond Journey's End, and it cannot say when the state will move."
+      "text": "The method for analyzing the current state of the mind looks at the mind as it is at a certain time. If what was seen is written down as five values, it becomes possible to think about where the state may move next if one of those values changes. When the pressure goes beyond tolerance, a person goes more easily into protecting themselves. If they stay strongly caught up in protecting themselves (the grip of protecting), they sometimes go on doing so even when tolerance comes back. When the pressure stays within tolerance and the person can go on holding what is there, painful as it is, the grip sometimes begins to loosen. This is a way of seeing that Claude put together from the method for analyzing the current state of the mind and from the pages on protecting and holding, and then tried on stories. It cannot say when the state will move."
      }
     ]
    }
@@ -5553,7 +5550,7 @@
   "reader/psyche-dynamics.html": {
    "title": "力動とは",
    "image": "assets/ogp/psyche-dynamics.png",
-   "alt": "「力動」のクラスの箱。性質の名は、力・関わり方・表に出るもの",
+   "alt": "「力動」のクラスの箱。性質の名は、関わり方・表に出るもの・起きる所・力の出どころ・力の働き・力の向き・力の強さ・移る向き・向かわせるもの・不安・守り・モデル",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5563,7 +5560,7 @@
     },
     {
      "label": "今の答え",
-     "text": "言いたい気持ちが消えたとは限りません。言おうとする力と、止めようとする力が、同時に働いているのかもしれません。このように、いくつもの力のせめぎ合いとして心を見るとき、その動きを力動と呼びます（一旦の定義）。 力動で見ると、「黙る人だ」と名付けて終わらずに、何が押し、何が止めているのかを問えます。力は目に見えないので、見えてくるのは推測です（読むときに気をつけること）。"
+     "text": "言いたい気持ちが消えたとは限りません。言おうとする力と、止めようとする力が、同時に働いているのかもしれません。このように、いくつもの力のせめぎ合いとして心を見るとき、その動きを「力動」と呼びます（一旦の定義）。 「力動」で見ると、「黙る人だ」と名付けて終わらずに、何が押し、何が止めているのかを問えます。力は目に見えないので、見えてくるのは推測です（読むときに気をつけること）。 「力動」は、五つの問いで分けられます。何と何が、どこでせめぎ合うのか。一つの力は、どんな力か。その向きは、どう変わるか。せめぎ合いのあと、どちらへ移るか、です（力動を、何で分けるか）。願いや「不安」、守りなどの因子は、それぞれのページで詳しく見られます（因子とページのつながり）。"
     },
     {
      "text": "心の現状分析手法.力動で見る() → 力動"
@@ -5578,7 +5575,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The wish to say it has not necessarily gone. A force trying to say it and a force trying to stop it may be at work at the same time. When the mind is seen in this way, as a struggle among a number of forces, that movement is called psychodynamics (provisional definition). Seen in terms of psychodynamics, one does not stop at the label \"a person who goes silent\", but can ask what is pushing and what is holding back. Forces cannot be seen with the eye, so what comes into view is conjecture (cautions when reading)."
+      "text": "The wish to say it has not necessarily gone. A force trying to say it and a force trying to stop it may be at work at the same time. When the mind is seen in this way, as a struggle among a number of forces, that movement is called psychodynamics (provisional definition). Seen in terms of psychodynamics, one does not stop at the label \"a person who goes silent\", but can ask what is pushing and what is holding back. Forces cannot be seen with the eye, so what comes into view is conjecture (cautions when reading). Psychodynamics can be divided by five questions. What struggles with what, and where? What kind of force is each one? How does its direction change? Which way do things shift after the struggle (what psychodynamics can be divided by)? Factors such as wishes, anxiety and defenses can be looked at in detail on their own pages (the factors and their pages)."
      }
     ]
    }
@@ -6366,7 +6363,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 467 枚のうち 462 枚）。そのページだけの部品を持つのは 51 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 469 枚のうち 463 枚）。そのページだけの部品を持つのは 51 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6378,7 +6375,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (462 of the 467 public HTML pages counted). 51 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (463 of the 469 public HTML pages counted). 51 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
      }
     ]
    }
@@ -6426,7 +6423,7 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・案内の目次・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 336 枚のうち、語の説明の pdTerm 102 枚・案内の目次の pdGuideMap 30 枚・やり方の pdPractice 30 枚、その他は concept 30 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・案内の目次・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 337 枚のうち、語の説明の pdTerm 102 枚・案内の目次の pdGuideMap 30 枚・やり方の pdPractice 30 枚、その他は concept 30 枚・task 1 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6438,7 +6435,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 336 pages counted by the mark on each page: explanations of terms (pdTerm) 102, contents pages that guide (pdGuideMap) 30, how-to (pdPractice) 30; other: concept 30, task 1, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 337 pages counted by the mark on each page: explanations of terms (pdTerm) 102, contents pages that guide (pdGuideMap) 30, how-to (pdPractice) 30; other: concept 30, task 1, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
      }
     ]
    }
@@ -6536,7 +6533,7 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 317 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 38 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 4 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 318 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 38 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 4 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ],
    "en": {
@@ -6552,7 +6549,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 317 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 38 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 4. Whether the lines between the kinds are drawn rightly has not been checked yet."
+      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 318 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 38 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 4. Whether the lines between the kinds are drawn rightly has not been checked yet."
      }
     ]
    }
@@ -6600,7 +6597,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 467 枚のうち 459 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 469 枚のうち 460 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6612,7 +6609,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (459 of the 467 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (460 of the 469 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -6779,10 +6776,30 @@
     ]
    }
   },
+  "reader/state-loop-cases.html": {
+   "title": "二つの物語で、心の状態の移り変わりを見る",
+   "image": "assets/ogp/state-loop-cases.png",
+   "alt": "「二つの物語で、心の状態の移り変わりを見る」。二つの群を、足あとが渡っていく図",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "同じ人が、同じ問いに、朝と夕方で違う応じ方をすることがあります。物語の中で、その間に何が変わったのかを追うと、何が見えるのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "「恐れと囚われの状態遷移モデル」（工事中）は、心の動きを、「恐れ」と、守りへの「囚われ」の強さから見る、一つのモデルです。二つの物語に当てると、どの場面も、五つの値と、状態の名前で書けました。当てたことで、じかに移る道も二つ見え、モデルの道の表に足しました。守っている所から、じかに抱えている所へ移る動きと、揺れている所から、そのままいつも通りへ戻る動きです。 「囚われ」がはっきりゆるむ動きは、メロスでは友に打ち明けた所、フリーレンでは人に尋ねた所に見えました。メロスの「囚われ」は、その前の夕日の中で、もう強くは見えなくなっています。二件からの読みなので、どの心にも当てはまるとは言えません。"
+    },
+    {
+     "text": "自分で書き表すときの手順は「心の動きを、状態の移り変わりで見る（私の場合）」（工事中）にあります。"
+    }
+   ]
+  },
   "reader/state-loop-guide.html": {
-   "title": "心の状態遷移の目次",
+   "title": "恐れと囚われの状態遷移モデルの目次",
    "image": "assets/ogp/state-loop-guide.png",
-   "alt": "「心の状態遷移の目次」。二つの群を、分かれる線がつなぐ図",
+   "alt": "「恐れと囚われの状態遷移モデルの目次」。二つの群を、分かれる線がつなぐ図",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6793,9 +6810,9 @@
    ]
   },
   "reader/state-loop.html": {
-   "title": "心の状態遷移とは",
+   "title": "恐れと囚われの状態遷移モデルとは",
    "image": "assets/ogp/state-loop.png",
-   "alt": "「心の状態遷移」のクラスの箱。性質の名は、状態・恐れ・囚われ・耐性・圧・支え・移ること・目印・変わっていく動き・分かれ道・場・守っている状態・心の資源。働きの名は、遷移する",
+   "alt": "「恐れと囚われの状態遷移モデル」のクラスの箱。性質の名は、心の状態・恐れ・囚われ・耐性・圧・支え・状態の名前・守っている状態・移りうる道・場・心の資源・見られる人・問い・時間の幅・場面の並び・目標。働きの名は、心の動きを見る・心の動きを図に描く・遷移する",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6805,17 +6822,14 @@
     },
     {
      "label": "今の答え",
-     "text": "何を恐れているかは、短い間には変わりにくいと見ます。変わるのは、守りへの囚われの強さです。強まると守りに入り、ゆるむと応じ方が広がります。 揺れたあと、支えがあれば抱えていられます。足りなければ、守りに向かいます。支えの一部は、そばにいる人が、いまどの状態にいるかから来ます。 次に何が起きるかを言い当てるものではありません。移りうる道と、まだ分からない所を、一緒に見渡すためのものです。"
+     "text": "何を恐れているかは、短い間には変わりにくいと見ます。変わるのは、守りへの「囚われ」の強さです。強まると守りに入り、ゆるむと応じ方が広がります。 揺れたあと、「耐性」と「支え」が持ちこたえれば、抱えていられます。足りなければ、守りに向かいやすくなります。「支え」の一部は、そばにいる人が、いまどの状態にいるかから来ます。 心の動きの見方は、ほかにもあります。これは、このサイトで初めにまとめた一つのモデルで、心の動きの全部は語れていません。 次に何が起きるかを言い当てるものではありません。移りうる道と、まだ分からない所を、一緒に見渡すためのものです。"
     },
     {
-     "text": "ステート.間を書く() → 心の状態遷移"
-    },
-    {
-     "text": "心の動きを見る.受け取る() → 心の状態遷移"
+     "text": "心の動きを見る.受け取る() → 恐れと囚われの状態遷移モデル"
     }
    ],
    "en": {
-    "title": "What Are State Transitions of the Mind?",
+    "title": "What Is the Fear-and-Grip State Transition Model?",
     "overview": [
      {
       "label": "Question",
@@ -6823,7 +6837,7 @@
      },
      {
       "label": "Current answer",
-      "text": "This page sees what a person fears as something that does not change easily over a short time. What changes is the strength of the grip of protecting. When it tightens, the person goes into protecting; when it loosens, the ways of responding widen. After being shaken, a person with support can stay shaken and go on holding the discomfort and not knowing. If there is not enough, they turn toward protecting. Part of the support comes from what state the people nearby are in now. This is not something that tells what will happen next. It is for looking over both the paths by which a state may shift and the places that are not yet known."
+      "text": "This page sees what a person fears as something that does not change easily over a short time. What changes is the strength of the grip of protecting. When it tightens, the person goes into protecting; when it loosens, the ways of responding widen. After being shaken, a person whose tolerance and support hold up can stay shaken and go on holding the discomfort and not knowing. If there is not enough, they tend to turn toward protecting. Part of the support comes from what state the people nearby are in now. There are other ways of seeing movements of the mind. This is one model, the first that this site has put together, and it does not cover everything about how the mind moves. This is not something that tells what will happen next. It is for looking over both the paths by which a state may shift and the places that are not yet known."
      }
     ]
    }

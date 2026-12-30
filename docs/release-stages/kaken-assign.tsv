@@ -359,7 +359,7 @@ page	emotional-contagion-en	-	reader/emotional-contagion-en.html	英語版
 page	value	-	reader/value.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	value-en	-	reader/value-en.html	英語版
 page	acceptance	-	reader/acceptance.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
-page	state-loop-guide	-	reader/state-loop-guide.html	心の状態遷移の目次（行き先だけなので区分に当てない）
+page	state-loop-guide	-	reader/state-loop-guide.html	恐れと囚われの状態遷移モデルの目次（行き先だけなので区分に当てない）
 page	tdd-guide	-	reader/tdd-guide.html	プロジェクトデザインのテスト駆動開発の目次（行き先だけなので区分に当てない）
 page	state-loop	-	reader/state-loop.html	心の状態遷移の概念ページ（自作ライブラリ・下書き。読者に出すと決まってから区分を当てる）
 page	state-loop-en	-	reader/state-loop-en.html	英語版
@@ -432,6 +432,7 @@ page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目
 page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
 page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念（工事中。区分は中身が入ってから当てる）
 page	shape-of-debt-en	-	reader/shape-of-debt-en.html	英語版
+page	project-pattern-state-howto	-	reader/project-pattern-state-howto.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が決まってから当てる）
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
@@ -439,7 +440,8 @@ page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目
 page	leadership-names	-	reader/leadership-names.html	リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	falling-names	-	reader/falling-names.html	Falling を、「〇〇な Falling」に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	naive-tdd	-	reader/naive-tdd.html	「素朴なテスト駆動開発」のやり方（やり方・工事中。区分は中身が決まってから当てる）
-page	project-pattern-state	-	reader/project-pattern-state.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が入ってから当てる）
+page	state-loop-cases	-	reader/state-loop-cases.html	二つの物語で、心の状態の移り変わりを見る（記録・工事中。区分は中身が決まってから当てる）
+page	project-pattern-state	-	reader/project-pattern-state.html	転送のページ（心の動きを、状態の移り変わりで見るへ）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
 page	asis-tobe-loops	80010	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図・デザインの方法の作り方
 page	asis-tobe-loops-en	-	reader/asis-tobe-loops-en.html	英語版

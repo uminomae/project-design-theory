@@ -1154,6 +1154,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・2026-12-30。対象は心に限らない）
+        ROOT / "knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md",
+        ROOT / "scripts/reader-project-pattern-state-howto-template.html",
+        ROOT / "reader/project-pattern-state-howto.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：アダプター（やり方・工事中・noindex・2026-12-24）
         ROOT / "knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md",
         ROOT / "scripts/reader-project-pattern-adapter-template.html",
@@ -1203,10 +1210,10 @@ PAGES = [
         "flow",
     ),
     (
-        # プロジェクトのデザインパターン：ステート（やり方・工事中・noindex・題は仮・2026-12-27）
-        ROOT / "knowledge/research/project-pattern-state/READER-project-pattern-state.md",
-        ROOT / "scripts/reader-project-pattern-state-template.html",
-        ROOT / "reader/project-pattern-state.html",
+        # 二つの物語で、心の状態の移り変わりを見る（記録・工事中・noindex・題は仮・2026-12-30）
+        ROOT / "knowledge/research/state-loop-cases/READER-state-loop-cases.md",
+        ROOT / "scripts/reader-state-loop-cases-template.html",
+        ROOT / "reader/state-loop-cases.html",
         "flow",
     ),
     (
@@ -3033,21 +3040,21 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移の目次（工事中・題は仮）。三枚への入口（2026-12-27）
+        # 恐れと囚われの状態遷移モデルの目次（工事中・題は仮）。三枚への入口（2026-12-27）
         ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide.md",
         ROOT / "scripts/reader-state-loop-guide-template.html",
         ROOT / "reader/state-loop-guide.html",
         "flow",
     ),
     (
-        # 心の状態遷移とは（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
+        # 恐れと囚われの状態遷移モデルとは（自作ライブラリ・下書き）。人やチームの動きを、行き来する五つの状態で見る（2026-12-27）
         ROOT / "knowledge/research/state-loop/READER-state-loop.md",
         ROOT / "scripts/reader-state-loop-template.html",
         ROOT / "reader/state-loop.html",
         "flow",
     ),
     (
-        # 心の状態遷移とはの英語版（2026-12-29・Claude の訳・noindex）
+        # 恐れと囚われの状態遷移モデルとはの英語版（2026-12-29・Claude の訳・noindex）
         ROOT / "knowledge/research/state-loop/READER-state-loop-en.md",
         ROOT / "scripts/reader-state-loop-en-template.html",
         ROOT / "reader/state-loop-en.html",
