@@ -129,6 +129,7 @@ page	site-history-2	-	ai-collab/site-history-2.html	このサイトの 12-07 か
 page	ai-42days-1	-	ai-collab/ai-42days-1.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 1／3）。区分に入らない
 page	ai-42days-2	-	ai-collab/ai-42days-2.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 2／3）。区分に入らない
 page	ai-42days-3	-	ai-collab/ai-42days-3.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 3／3）。区分に入らない
+page	ai-ojt	-	ai-collab/ai-ojt.html	AI 協働のやり方のノート（カテゴリ 全体の進め方）。区分に入らない
 page	ai-10x-2027	-	ai-collab/ai-10x-2027.html	AI 協働のやり方のノート（カテゴリ 事例）。区分に入らない
 page	ai-cherny-12	-	ai-collab/ai-cherny-12.html	AI 協働のやり方のノート（カテゴリ テスト）。区分に入らない
 page	ai-comprehension-debt	-	ai-collab/ai-comprehension-debt.html	AI 協働のやり方のノート（カテゴリ 全体の進め方・事例）。区分に入らない
@@ -238,6 +239,9 @@ page	listening-mind	-	reader/listening-mind.html	やり方のページ（主に�
 page	service12-lib	-	reader/service12-lib.html	やり方のページ（主に扱う小区分は置かない）
 page	what-is-service-design-12	-	reader/what-is-service-design-12.html	サービス設計12箇条を解説する外部ライブラリの概念（工事中のため、区分は中身が決まってから当てる）
 page	shadow	-	reader/shadow.html	ユングの語、影（シャドー）を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	attention	-	reader/attention.html	注意という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
+page	judgment	-	reader/judgment.html	判断力という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
+page	judgment-ai-era	-	reader/judgment-ai-era.html	道案内のページ（判断力・意思決定のやり方・デザイン方法のデザイン方法）
 page	unconscious	-	reader/unconscious.html	無意識という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	leadership	-	reader/leadership.html	リーダーシップの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	effectuation	-	reader/effectuation.html	エフェクチュエーションの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
@@ -262,6 +266,7 @@ page	fear-stages-personality	-	reader/fear-stages-personality.html	恐れを結�
 page	fear-stages-use	-	reader/fear-stages-use.html	恐れの見取りを使うときに確かめること（fear-stages-personality の第三部を分けたもの。区分は親に合わせる）
 page	psyche-asis	-	reader/psyche-asis.html	pjdhiro の心の現状分析のやり方を並べる素朴体験論（工事中のため、区分は中身が固まってから当てる）
 page	psyche-asis-en	-	reader/psyche-asis-en.html	英語の短い版（区分は日本語版に合わせる）
+page	psyche-asis-guide	-	reader/psyche-asis-guide.html	心の現状分析手法の目次（行き先だけなので区分に当てない）
 page	psyche-asis-summary	-	reader/psyche-asis-summary.html	まとめのページ（区分は解説のページに合わせる）
 page	psyche-effectuation	-	reader/psyche-effectuation.html	ノート：エフェクチュエーションと心の現状分析手法を重ねる（区分は心の現状分析手法に合わせる）
 page	time	-	reader/time.html	時間を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
@@ -319,6 +324,8 @@ page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
+page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目次（行き先だけなので区分に当てない）
+page	leadership-names	-	reader/leadership-names.html	リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	naive-tdd	-	reader/naive-tdd.html	「素朴なテスト駆動開発」のやり方（やり方・工事中。区分は中身が決まってから当てる）
 page	project-pattern-state	-	reader/project-pattern-state.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が入ってから当てる）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）

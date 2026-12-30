@@ -14,6 +14,8 @@
 <p class="reader-lead"><span class="reader-lead__label">今の答え</span>このサイトを作っている pjdhiro は、こう見ています。Falling は、物事が生まれるときの創造の段（場・波・縁・渦・束）のうち、場から渦までのことです。プロジェクトを動かしているもの（駆動源）は、Falling の側にあるのではないか、とも pjdhiro は見ています。Falling は、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えます。中身は、なること（becoming）と、引き寄せられること（falling）を併せたものです。</p>
 
 <!--UML:class Falling-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
+<!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 本人から | 起きていること（Being）に感じられる-->
 <!--UML:attr 周りから | していること（Doing）に見える-->
 <!--UML:attr 中身 | なることと、引き寄せられることを併せる-->

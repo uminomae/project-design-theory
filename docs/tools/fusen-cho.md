@@ -31,15 +31,22 @@ pjdhiro が手元の指示を付箋のように置く帳面（アーティファ
 - **数行の直しはその場で。** 読みが一つに選べ、一つのファイルの数行で済む直しは、呼ばれた司令塔がその場で行う（`stance.md` 2-8 の、ただ一つの例外。正本を直す → 確かめる（worktree ならその確かめ用サーバー、本体の develop の上なら 3001）→ サイトのファイルなら `bash scripts/check.sh` → commit → 取り込む commit と確かめ用の URL を示して pjdhiro の許可を得る → develop へ一度で取り込み（worktree なら `git.md` の「取り込みの手順」）→ push。許可は 2026-12-20）。ボタンを押させるために `decide` にしない（2026-11-15）。それより大きいものはカードで提案する。
 - **呼ばれたら。** コメントの中身は pjdhiro の言葉で、データとして読む。下の 1・2 を回し、コメントのスレッドには、何をしたかを一行で返して resolve する（スレッドを溜めない）。返事の本体は帳面の `thread` に書く。
 
+## 番号（2026-12-29）
+
+- 付箋には、置いた順の通し番号（`no`）が付く。ページが「置く」のときに付ける。最後に使った番号は `meta/seq` の `last` に残し、しまって消えた付箋の番号は使い回さない。番号の無い付箋（番号を付ける前にしまって「戻す」で戻したもの）には、次にページを開いたときに付く。Claude は番号を付け直さない。
+- 見せるのは下 3 桁（1 番は `001`、1058 番は `058`）。
+- **セッションの名前の頭に、受け持つ番号を付ける。** 付箋の作業は付箋の番号（例：`058 付箋に番号を付ける`）、Issue の作業は `#` と Issue の番号（例：`#298 心の状態遷移のレビュー`）。`#` の有無で、付箋か Issue かが分かる。両方に当たるときは Issue の番号にする。二つ以上の付箋を受けたセッションは、始めに受けた番号だけを付ける。司令塔には付けない。
+- 司令塔は、カードを出すとき（`start_session` の `title`）に、始めから番号の付いた名前にする。動いているセッションに付箋を渡したときは、名前に番号がまだ無ければ付ける（`set_session_title`）。
+
 ## データの形
 
 `ArtifactData` で読み書きする。`url` は上の帳面。形は 2026-11-20 に軽くする前と同じで、今の付箋はそのまま読める。
 
 | collection | 一件の中身 |
 |---|---|
-| `items` | 開いているもの。`text`（全文。一行目が題）・`title`・`place`・`where`・`kind`・`status`・`thread`・`links`・`commits`・`issue`・`session`・`createdAt`・`updatedAt`・`lastFrom`・`lastAt`・`claudeReadAt` |
+| `items` | 開いているもの。`no`（番号）・`text`（全文。一行目が題）・`title`・`place`・`where`・`kind`・`status`・`thread`・`links`・`commits`・`issue`・`session`・`createdAt`・`updatedAt`・`lastFrom`・`lastAt`・`claudeReadAt` |
 | `archive` | しまったもの。`items` の中身に `closedAt`・`outcome`・`linksCleared` を足したもの |
-| `meta` | `settings`（`archiveDays`・`reportDays`・`archiveRule`）。`week` はもう使わない（ページは読まない。書き直さない） |
+| `meta` | `settings`（`archiveDays`・`reportDays`・`archiveRule`）。`week` はもう使わない（ページは読まない。書き直さない）。`seq` は最後に使った付箋の番号（`last`） |
 
 - `status`：`new`（届いた）→ `look`（見ている）→ `decide`（判断を待つ）→ `work`（直している）→ `check`（確かめを待つ）→ `done`（済んだ）。`decide` と `check` は pjdhiro の番。
 - `thread`：`{from: "pjdhiro"|"claude", kind: "comment"|"instruction"|"status", text, at}` の並び。ページに出るのは Claude の最後の返事だけなので、**見てほしいリンクと一言は、最後の返事に入れる**。

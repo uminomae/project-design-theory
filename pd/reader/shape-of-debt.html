@@ -50,13 +50,13 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/shape-of-debt.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="「負債の形」のクラスの箱。性質の名は、始まり・成り行き・返し方">
+    <meta property="og:image:alt" content="「負債の形」のクラスの箱。性質の名は、始まり・成り行き・返し方・この形で見る差">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/shape-of-debt.png">
     <meta name="twitter:title" content="負債の形とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "負債の形", "url": "https://uminomae.github.io/project-design-theory/reader/shape-of-debt.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "負債の形"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -101,14 +101,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/shape-of-debt/READER-shape-of-debt.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。人の校閲はまだです。
             </div>
             <header class="reader-hero">
-                <h1>負債の形とは <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
+                <h1>負債の形とは <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <p class="reader-subtitle">後に回した差が、積もって表に出るまで</p>
             </header>
             <article class="reader-article prose-block">
@@ -119,7 +119,7 @@
 <p>骨格：会社の例を一つ見てから定義を置き、語の出どころ、取り違えやすい所、負債という約束とのつながりへ進みます。</p>
 </div>
 
-<figure class="reader-og"><img src="../assets/ogp/shape-of-debt.png" width="1200" height="630" alt="「負債の形」のクラスの箱。性質の名は、始まり・成り行き・返し方" decoding="async"></figure>
+<figure class="reader-og"><img src="../assets/ogp/shape-of-debt.png" width="1200" height="630" alt="「負債の形」のクラスの箱。性質の名は、始まり・成り行き・返し方・この形で見る差" decoding="async"></figure>
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>負債の形とは、どんな成り行きに付けた名前なのでしょうか。それを知っていると、何に気づけるのでしょうか。</p>
@@ -135,7 +135,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「負債の形」</li>
-<li>性質（属性）：「始まり」「成り行き」「返し方」</li>
+<li>性質（属性）：「始まり」「成り行き」「返し方」「この形で見る差」</li>
 <li>つながり（関連）：「負債」「理解負債」</li>
 <li>制約：「後に回すのは悪い、と読まない」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
@@ -147,9 +147,9 @@
 <p class="fig-title"><b>負債の形のクラス図</b> <a class="info-i" href="#fig-shape-of-debt-definition-props" aria-label="負債の形のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-shape-of-debt-definition" data-zoom data-zoom-title="負債の形のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 512" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債の形」のクラスがあります。性質は、「始まり」（先へ進むために、要る手間を後に回す）、「成り行き」（差が積もり、圧のかかる場面で表に出る）、「返し方」（手間をかけて、作り直すか扱い直す）です。つながりの線が、「負債」（先に得て、あとに負担が残る約束を、たとえに借りる）と「理解負債」（この成り行きで見る差の一つ）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「後に回すのは悪い、と読まない」。">
-<rect width="1440" height="512" fill="#ffffff"/>
-<rect x="593.9" y="110" width="492.2" height="246" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債の形」のクラスがあります。性質は、「始まり」（先へ進むために、要る手間を後に回す）、「成り行き」（差が積もり、圧のかかる場面で表に出る）、「返し方」（手間をかけて、作り直すか扱い直す）です。つながりの線が、「負債」（先に得て、あとに負担が残る約束を、たとえに借りる）と「理解負債」（この成り行きで見る差の一つ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「後に回すのは悪い、と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<rect width="1440" height="640" fill="#ffffff"/>
+<rect x="593.9" y="110" width="492.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">負債の形</text>
 <rect x="593.9" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="668.9" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -157,6 +157,10 @@
 <polyline points="668.9,70 668.9,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M660.9,94.0 L668.9,110 L676.9,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="678.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="593.9" y1="178" x2="1086.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="595.4" y="412" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<rect x="595.4" y="448" width="489.2" height="34.5" fill="#fff1c2"/>
+<text x="611.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#負債の形を一旦どう定義するか" aria-label="性質「始まり」の章へ"><title>性質「始まり」の章へ</title>
 <rect class="uml-link__hit" x="599.9" y="185" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">始まり = 先へ進むために、要る手間を後に回す</text>
@@ -169,6 +173,11 @@
 <rect class="uml-link__hit" x="599.9" y="297" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="611.9" y="331" font-size="19" text-anchor="start" fill="#0f172a">返し方 = 手間をかけて、作り直すか扱い直す</text>
 </a>
+<a class="uml-link" href="#このサイトの中で負債の形はどこに出てくるか" aria-label="性質「この形で見る差」の章へ"><title>性質「この形で見る差」の章へ</title>
+<rect class="uml-link__hit" x="599.9" y="353" width="480.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="611.9" y="387" font-size="19" text-anchor="start" fill="#0f172a">この形で見る差 = 理解負債</text>
+</a>
+<line x1="593.9" y1="448" x2="1086.1" y2="448" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="debt.html" aria-label="負債のページへ"><title>負債のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">負債</text>
@@ -190,13 +199,14 @@
 </a>
 <polyline points="1086.1,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
-<path class="uml-link__edge" d="M1170 100H1408L1420 112V144H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 100V112H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="128" font-size="15" text-anchor="middle" fill="#334155">段階の受け取られ方：🚧 工事中</text>
+<rect x="1170" y="100" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1295" y="122" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text class="uml-link__name" x="1295" y="145" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 </a>
-<polyline points="1086.1,154 1144,154 1144,122 1170,122" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
-<path class="uml-link__edge" d="M20 436H1408L1420 448V492H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 436V448H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{後に回すのは悪い、と読まない}</text>
-<polyline points="1086.1,336 1432,336 1432,464.0 1420,464.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="1086.1,134 1130,134 1130,128 1154.0,128.0" fill="none" stroke="#0e7490" stroke-width="2" stroke-dasharray="8 6"/><path d="M1170,128 L1154.0,136.0 L1154.0,120.0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="2"/>
+<path class="uml-link__edge" d="M20 564H1408L1420 576V620H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 564V576H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{後に回すのは悪い、と読まない}</text>
+<polyline points="1086.1,464 1432,464 1432,592.0 1420,592.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>負債の形を、後に回した差の成り行きとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -306,6 +316,8 @@
 </tbody></table></div></div></div>
 
 <p>二つは、先に得て、あとに負担が残る所が似ています。違うのは、返す日と額です。お金の負債なら、いつ、いくら返すかを、借りるときに約束します。後に回した差には、その約束がありません。そのために、忘れたまま進めてしまい、余裕の無いときに表に出るのかもしれません。</p>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">アダプタ「負債の形」 → 負債</span></p>
+
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 
 
@@ -324,11 +336,78 @@
 <li><a href="comprehension-debt.html#cd-shape">昔から積もった理解負債は、AI で清算されるのか</a>：理解負債を、この形で見る。<a href="comprehension-debt.html#cd-everywhere">負債の形は、どこにでもあるのか</a>という pjdhiro の見方も、ここにある</li>
 <li><a href="site-design-patterns.html#sdp-own">このサイトを、デザインパターンにつなぐ</a>：くり返し出てくるものに名前を付けたページの一つとして挙げる</li>
 </ul>
+<p class="uml-props"><span class="uml-joint"></span><span class="uml-props__names">この形で見る差 → 理解負債</span></p>
+
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。「負債」の語が段階によってどう受け取られうるかは、「<a href="debt.html#db-stages">負債とは</a>」にあります。</p>
-<p>他の単語は、<a href="mind-state-words.html">心の状態で誤解される言葉の目次</a>で見られます。</p>
+<p>負債の形という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「何を後に回したか」という同じ問いが、責任を問う声にも、作業の抜けの点検にも、見えない所への気づきにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述（番号と見出し）</th>
+<th>負債の形の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）"><ul class="cell-list"><li>後に回したものを問われることは、責めを負わされることとして受け取られるのかもしれない</li><li>表に出た困りごとは、ほかの人のせいに見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 規則を問わずに従う</a>（p.32）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）"><ul class="cell-list"><li>後に回したことがあると認めるのは、決まりを守れていないことのように感じられるのかもしれない</li><li>周りも同じなら、言い出しにくいのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 手順を磨き、効率を上げる</a>（p.38）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）"><ul class="cell-list"><li>負債の形は、正しい手順を省いた証として受け取られるのかもしれない</li><li>初めからきちんとやっていれば起きなかった、と見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）"><ul class="cell-list"><li>負債の形は、いつ、どれだけ返すかを決めて管理するものとして受け取られるのかもしれない</li><li>早く進むためなら、引き受けてよい負担に見えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules-2">17 序列を抑圧と見る</a>（p.59）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 何を問題とするかを見定める</a>（p.56）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）"><ul class="cell-list"><li>何を後に回したと見るかは、立場によって違う、と受け取られるのかもしれない</li><li>後回しにされた人の声が、先に気になるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-tm-st">21 大きな目的に動かされる</a>（p.64）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）"><ul class="cell-list"><li>負債の形は、進むことと整えることの、頼り合う二つのあいだに出てくる成り行きとして受け取られるのかもしれない</li><li>大きさが前もって分からないことも、込みで考えるのかもしれない</li></ul></td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（Construct-aware／Ego-aware）</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-maps">17 全体を包む地図を作る</a>（pp.77–78）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）">差があると見ていること自体が、あるべき姿を先に決めているからだ、という所に目が向くのかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述（番号と見出し）"><ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul></td>
+<td data-label="負債の形の受け取られ方（推測）">積もることも、表に出ることも、流れの中の一つの動きとして受け取られるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「負債の形」の受け取られ方の表について</summary>
+
+<p>この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「負債の形」という語の受け取られ方を推測したものです。</p>
+<p>根拠には、統制と不確かさ・時間の見方・守り方などの記述を使いました。原典が、負債の形という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。</p>
+<p>推測の列は、同じ行の根拠を負債の形に当てた Claude の推測です。原典にこの形の表はありません。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+<p>他の単語は、<a href="mind-state-words.html#msw-word-shape-of-debt">心の状態で誤解される言葉の目次</a>で見られます。</p>
+<p>「負債」の語が段階によってどう受け取られうるかは、「<a href="debt.html#db-stages">負債とは</a>」にあります。</p>
 </div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 
 
@@ -336,7 +415,7 @@
 <li>後に回しても、積もらずに済むのは、どんなときなのでしょうか。</li>
 <li>先に得る人と、あとで負担する人が違うとき、この形はどう変わるのでしょうか。</li>
 </ul>
-</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p>このページは、pjdhiro の依頼で、Claude が書きました（2026-12-24）。形は、「<a href="debt-shapes.html">技術・経営・心・理解の負債を、負債の形につなぐ</a>」で五つの差を並べて見えたことから取り出しました。一つの職に二人を置く例は、ホロウィッツの記事の本文を読み、日本語でまとめ直したものです。例を六つの問いに分けたことと、負債という約束との比べ方は、このサイトの読みです。</p>
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 <ul>

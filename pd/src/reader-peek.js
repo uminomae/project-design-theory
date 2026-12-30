@@ -381,6 +381,8 @@
       if (to && to.hasAttribute('data-peek')) { x.setAttribute('data-peek-remote', ''); x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); }
       x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
     });
+    /* もとから小窓で開く印のあるリンクにも、小窓の見た目を付ける。無いと、ページを移るリンクに見える（2026-12-29） */
+    Array.prototype.forEach.call(k.querySelectorAll('a[data-peek-remote]'), function (x) { x.classList.add('peek-link'); x.setAttribute('aria-haspopup', 'dialog'); });
   }
 
   function pageTitle(doc) {

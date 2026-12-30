@@ -169,6 +169,11 @@ function build(given, base, first, start) {
     tag.replaceChildren(chosen ? pageLink(`「${chosen}」のページを開く`, at[chosen].path) : '箱か名前を押すと、つながる相手が濃く残ります');
     show();
   }
+  /** 未完成のタグのあるクラスの箱：名・プロパティ・メソッドの三つの欄。足りないものは、その欄の下に出す */
+  const classBox = (n) => {
+    const part = (name, items) => el('div', '', el('b', 'uo-class__part', name), ...items.map((t) => el('p', '', t)), ...(n.box.wip[name] ? [el('p', 'uo-class__wip', `🚧 未完成：${n.box.wip[name]}`)] : []));
+    return el('div', 'uo-class', el('p', 'uo-class__name', n.name), part('プロパティ', n.box.attr.map(([k, v]) => `${k} = ${v}`)), part('メソッド', n.box.op.map((k) => `${k}()`)));
+  };
   function show() {
     info.replaceChildren();
     info.scrollTop = 0;
@@ -180,6 +185,7 @@ function build(given, base, first, start) {
     const paths = (view.hubs || []).map((x, i) => (chosen in a.far[i] && x.class !== chosen ? `${x.class}から線を ${a.far[i][chosen]} 本` : '')).filter(Boolean).join('、');
     const where = auto ? (layer ? (view.hubs ? `二つの入口の一つ（${c.side}）。${paths ? `${paths}たどると届きます。` : ''}` : 'まんなか。') : !a.step[chosen] ? `${core}から届く線がありません。` : view.hubs ? `${paths}たどると届きます。` : `まんなかから、線を ${a.step[chosen]} 本たどると届きます。`) : layer ? `層は「${layer.name}」。` : a.step[chosen] ? `層の外。線を ${a.step[chosen]} 本たどると、層の中に届きます。` : '層の外。層の中へ届く線がありません。';
     info.append(title, el('p', '', `${n.type}。${where} `, pageLink('ページを開く', n.path)));
+    if (n.box) info.append(classBox(n));
     if (c?.quote) info.append(el('p', '', `「${c.quote}」`, ' ', el('small', '', '（', pageLink(`${c.from || chosen}のページ`, at[c.from || chosen].path), '）')));
     if (c?.note) info.append(el('p', '', c.note));
     if (wait[chosen]) info.append(el('p', '', `迷って、層に入れていません。${wait[chosen]}。`));

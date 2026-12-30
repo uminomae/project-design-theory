@@ -191,7 +191,7 @@
 - <!--HOWTO:negotiation.under|要求が出たら、その下にある望みを尋ねる-->
 - <!--HOWTO:self-other-boundary.whose|ふだんと違う気持ちが湧いたら、だれのものかを分ける-->
 - [「特に無い」と返ってきたら、ほかにありうるわけを表で探す](#sd1-stages)
-- <a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、話さなくてもよいと伝える</a>
+- <a href="listening-mind.html#lm-ease" data-peek-remote>相手が身構えたら、急がずに聞き返し、話さなくてもよいと伝える</a>
 - <!--HOWTO:holding.unknown|何が問題か分からなくなったら、分からないまま置く-->（書き留めに「？」を付けます）
 
 #### 戻ったあとにすること

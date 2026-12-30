@@ -75,6 +75,9 @@
   "ai-collab/ai-kabeuchi.html": [
    "operations"
   ],
+  "ai-collab/ai-ojt.html": [
+   "operations"
+  ],
   "ai-collab/site-history-2.html": [
    "instances"
   ],
@@ -103,6 +106,9 @@
    "class"
   ],
   "reader/asis-tobe-loops.html": [
+   "class"
+  ],
+  "reader/attention.html": [
    "class"
   ],
   "reader/beauty.html": [
@@ -345,6 +351,9 @@
   "reader/intrinsic-motivation.html": [
    "class"
   ],
+  "reader/judgment.html": [
+   "class"
+  ],
   "reader/julia-potential-hs.html": [
    "class"
   ],
@@ -443,6 +452,9 @@
   ],
   "reader/ldd-viewpoints.html": [
    "class"
+  ],
+  "reader/leadership-names.html": [
+   "interface"
   ],
   "reader/leadership.html": [
    "class"

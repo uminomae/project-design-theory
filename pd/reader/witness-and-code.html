@@ -59,7 +59,7 @@
     <meta name="twitter:title" content="自己を、計算機科学の言葉につなぐ">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-18">
-    <meta property="article:modified_time" content="2026-12-28">
+    <meta property="article:modified_time" content="2026-12-29">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -79,7 +79,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-18",
-          "dateModified": "2026-12-28",
+          "dateModified": "2026-12-29",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "自己"}, {"@type": "Thing", "name": "計算の反射"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -104,14 +104,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-28<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/witness-and-code/READER-witness-and-code.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>自己を、計算機科学の言葉につなぐ <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
+                <h1>自己を、計算機科学の言葉につなぐ <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">見る働きの置き場所と、見ることを見るのは何かの止め方で、計算の論を並べる</p>
             </header>
             <article class="reader-article prose-block">
@@ -388,7 +388,8 @@
 </blockquote>
 <p>この第二のインタプリタは、別の言語で書かれ、既定のふるまいを担います（p.149・p.152）。メタオブジェクトは、要るときだけ作られます（p.152）。</p>
 <h3 id="渡部と米澤">渡部と米澤</h3>
-<p><a id="wc-abclr"></a>渡部卓雄と米澤明憲の ABCL/R（1988）は、並行に動くオブジェクトの言語に、同じ仕組みを入れました。各オブジェクト x に、メタオブジェクト ↑x があります。↑x もオブジェクトなので ↑↑x もあり、塔は無限になります。実装では、触れられたメタオブジェクトだけを作ります（p.308）。スミスの塔は一つの処理器の上に積まれますが、ABCL/R の塔はオブジェクトの数だけあります。</p>
+<p><a id="wc-abclr"></a>渡部卓雄と米澤明憲の ABCL/R（1988）は、並行に動くオブジェクトの言語に、同じ仕組みを入れました。各オブジェクト x に、メタオブジェクト ↑x があります。↑x もオブジェクトなので ↑↑x もあり、塔は無限になります。</p>
+<p>実装では、触れられたメタオブジェクトだけを作ります（p.308）。スミスの塔は一つの処理器の上に積まれますが、ABCL/R の塔はオブジェクトの数だけあります。</p>
 <p>渡部は 1994 年の解説で、後退がどこから来るかを一文で書いています。</p>
 <blockquote class="reader-callout">
 <p>「R_S が S をある程度精密に表現すれば，R_S 中には必然的に R_S 自身を表現する部分が含まれることになるため」（渡部 1994, p.7）</p>
@@ -414,15 +415,18 @@
 
 <p><a id="wc-loop"></a>見る段を上に積まずに、自分を自分の中に入れる書き方です。後退は、輪や不動点で一度に閉じられます。</p>
 <h3 id="smalltalk-80">Smalltalk-80</h3>
-<p><a id="wc-smalltalk"></a>Smalltalk-80 では、すべてのものがオブジェクトで、オブジェクトはメッセージを受けて応えます。メソッドの中では、self という語が、そのメッセージの受け手そのものを指します（Goldberg &amp; Robson 1983, p.50）。クラスもオブジェクトなので、クラスのクラス（メタクラス）があります。メタクラスもオブジェクトなので、どれも Metaclass というクラスのインスタンスです。</p>
+<p><a id="wc-smalltalk"></a>Smalltalk-80 では、すべてのものがオブジェクトで、オブジェクトはメッセージを受けて応えます。メソッドの中では、self という語が、そのメッセージの受け手そのものを指します（Goldberg &amp; Robson 1983, p.50）。</p>
+<p>クラスもオブジェクトなので、クラスのクラス（メタクラス）があります。メタクラスもオブジェクトなので、どれも Metaclass というクラスのインスタンスです。</p>
 <blockquote class="reader-callout">
 <p>「This is a point of circularity in the system—the metaclass of Metaclass must be an instance of Metaclass.」（Goldberg &amp; Robson 1983, p.270） ここが系の循環点で、Metaclass のメタクラスは、Metaclass のインスタンスでなければならない。</p>
 </blockquote>
 <p>段をたどると、一段上で元に戻ります。上に新しい段は足されません。定義書は、この循環を名指すだけで、それ以上の理由を書いていません。</p>
 <h3 id="ワンドとフリードマン">ワンドとフリードマン</h3>
-<p><a id="wc-wand"></a>ワンドとフリードマンは、1986 年に、スミスの塔を、反射を使わずに書き直しました。スミスの説明は、定義する側の言語の中で反射の塔を分かっていることに頼っていました。それこそが説明したいものだった、と二人は書きます（p.2）。二人は、上の段の全体を一つの引数（メタ継続）にまとめ、無限の塔を、不動点を作る式（Y）で一つの項として書きます（pp.2–3）。結論では、この説明は「反射を説明するのに反射を使わない」と言います（p.10）。</p>
+<p><a id="wc-wand"></a>ワンドとフリードマンは、1986 年に、スミスの塔を、反射を使わずに書き直しました。スミスの説明は、定義する側の言語の中で反射の塔を分かっていることに頼っていました。それこそが説明したいものだった、と二人は書きます（p.2）。</p>
+<p>二人は、上の段の全体を一つの引数（メタ継続）にまとめ、無限の塔を、不動点を作る式（Y）で一つの項として書きます（pp.2–3）。結論では、この説明は「反射を説明するのに反射を使わない」と言います（p.10）。</p>
 <h3 id="不動点定理">不動点定理</h3>
-<p><a id="wc-fixpoint"></a>計算論の不動点定理（クリーネの再帰定理）は、自分自身を参照する関数を計算するプログラムが、いつでも見つかることを示します。Open Logic Project の教科書は、その帰結を、自分を印字するプログラムで説明します。文字列の中の x を、引用した元の文字列で置き換える関数 diag が、言語にあるとします。すると、次の一行が、自分を印字するプログラムになります（p.3）。</p>
+<p><a id="wc-fixpoint"></a>計算論の不動点定理（クリーネの再帰定理）は、自分自身を参照する関数を計算するプログラムが、いつでも見つかることを示します。</p>
+<p>Open Logic Project の教科書は、その帰結を、自分を印字するプログラムで説明します。文字列の中の x を、引用した元の文字列で置き換える関数 diag が、言語にあるとします。すると、次の一行が、自分を印字するプログラムになります（p.3）。</p>
 <pre><code>print(diag(&#39;print(diag(x))&#39;))</code></pre>
 <p>このプログラムは、自分の名を外から受け取りません。自分の記述を引用して、自分に入れます。自分を見る別のプログラムは要りません。</p>
 <h3 id="フォンノイマン">フォン・ノイマン</h3>

@@ -26,8 +26,8 @@
   },
   "make": {
     "desc": {
-      "ja": "デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、ノイズを減らし、周囲との差を出して、コントラストを強める。言葉にするためである。そして、重要なことを一つずつ指し示して、それは何かを言い、関係を線でつなぐ。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合がある。つないだら、線に関係の名前を付ける。名付けたら指し示す所へ戻り、くり返す。線が集まる所を手がかりに、しっくりくるものを上に置くと、デザインフローができる。指し示せないときと、つなげないときは、それが何かを分かる所へ戻る。できたものがしっくりこないときは、指し示す所へ戻る。",
-      "en": "How a design flow is made. First, understand what each thing is. Next, raise the contrast: cut the noise so that differences from the surroundings show; this is for putting things into words. Then point out what matters, one thing at a time, saying what each one is, and connect them with lines. Some connect directly; others need an adapter in between that translates and interprets. Then name the relation on each line, go back to pointing out, and repeat. Using the places where lines meet as a clue, put what feels right on top, and a design flow takes shape. When something cannot be pointed out or connected, go back to understanding what it is. When the result does not feel right, go back to pointing out."
+      "ja": "デザインフローの作り方の流れ。はじめに、それが何かを分かる。次に、ノイズを減らし、周囲との差を出して、コントラストを強める。言葉にするためである。そして、重要なことを一つずつ指し示して、それは何かを言い、関係を線でつなぐ。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合がある。つないだら、線に関係の名前を付ける。名付けたら指し示す所へ戻り、くり返す。線が集まる所を手がかりに、しっくりくるものを、いったん上に置く。残りは、つなぐ所へ戻って、上のものにつなぐ。収まらないものがあれば、指し示す所へ戻る。残りがつながると、デザインフローができる。指し示せないときと、つなげないときは、それが何かを分かる所へ戻る。できたものがしっくりこないときは、持ち上げる所へ戻り、上に置くものを替える。",
+      "en": "How a design flow is made. First, understand what each thing is. Next, raise the contrast: cut the noise so that differences from the surroundings show; this is for putting things into words. Then point out what matters, one thing at a time, saying what each one is, and connect them with lines. Some connect directly; others need an adapter in between that translates and interprets. Then name the relation on each line, go back to pointing out, and repeat. Using the places where lines meet as a clue, put what feels right on top for now. Go back to connecting, and connect the rest to it. If something does not fit, go back to pointing out. Once the rest is connected, a design flow takes shape. When something cannot be pointed out or connected, go back to understanding what it is. When the result does not feel right, go back to lifting and put something else on top."
     },
     "cap": {
       "ja": "上のフローそのものを、どう作るかの流れです。",
@@ -43,20 +43,22 @@
     },
     "read": [
       {"on": ["home", "page"], "ja": "赤い箱は、作る人のすることです。", "en": "The red boxes are what the maker does."},
-      {"on": ["home", "page"], "ja": "赤い線は、くり返す道です。名付けたら、指し示す所へ戻ります。くり返すうちに、指し示すものと線が変わります。", "en": "The red line is the loop: after naming, go back to pointing out. As you repeat, what you point out and the lines change."},
-      {"on": ["home", "page"], "ja": "金の点線は、指し示せない・つなげない・しっくりこないと気づいて、戻る道です。", "en": "The dashed gold lines lead back when you notice that something cannot be pointed out or connected, or that the result does not feel right."},
+      {"on": ["home", "page"], "ja": "赤い線は、くり返す道です。名付けたら、指し示す所へ戻ります。一つを上に置いたら、つなぐ所へ戻り、残りを上のものにつなぎます。", "en": "The red lines are the loops. After naming, go back to pointing out. After putting one thing on top, go back to connecting, and connect the rest to it."},
+      {"on": ["home", "page"], "ja": "金の点線は、指し示せない・つなげない・収まらない・しっくりこないと気づいて、戻る道です。", "en": "The dashed gold lines lead back when you notice that something cannot be pointed out, cannot be connected or does not fit, or that the result does not feel right."},
       {"on": ["page"], "ja": "「コントラストを強める」では、ノイズを減らして、指し示すものと周囲との差を出します。それは何かを言葉にするときの箱で、<a href=\"#atl-in-vortex\">いつでも強めればよい、ということではありません</a>。"},
       {"on": ["page"], "ja": "「指し示す」では、重要なことを一つ取り出し、それは何かを言います。紙に描くときは、一つに一つずつ丸を付けます。いくつかをまとめる丸とは、別のものです。"},
       {"on": ["page"], "ja": "つなぎ方は二通りあります。素直につながる場合と、あいだにアダプターを置き、翻訳・解釈してつなぐ場合です。"},
-      {"on": ["page"], "ja": "「持ち上げる」では、線が集まる所を手がかりに、しっくりくるものを上に置きます。線の数だけでは決まりません。"},
+      {"on": ["page"], "ja": "「持ち上げる」では、線が集まる所を手がかりに、しっくりくるものを、いったん上に置きます。線の数だけでは決まりません。"},
+      {"on": ["page"], "ja": "残りをつなぐときは、上のものに含まれるかを、一つずつ確かめます。"},
+      {"on": ["page"], "ja": "収まらないときは、括りを立て直すか、混ざっているものを分けます。置き場がすぐに決まらないものは、「その他」にいったん置いておくこともあります。"},
       {"on": ["page"], "ja": "いちばん上の箱には、指し示す相手・つなぐ相手が何かを知ることが入ります。哲学・心理学などのページは、その一例です。何かをすっかり分かってから始めるのではなく、作りながら、分かっていない所へ戻ります。"},
       {"on": ["page"], "ja": "指し示せないときの戻り先は「それが何かを分かる」に描いていますが、コントラストを強め直す、渦中で経験する、という道もあります。"},
       {"on": ["page"], "ja": "つなげないときの戻り先も「それが何かを分かる」に描いていますが、無かったものを新しく指し示す、線の名前を直す、つながないまま残す、という道もあります。"},
-      {"on": ["page"], "ja": "しっくりこないときの戻り先は「指し示す」に描いていますが、何かを分かる所や、つなぐ所へ戻ることもあります。"},
+      {"on": ["page"], "ja": "しっくりこないときは「持ち上げる」へ戻り、上に置くものを替えます。もっと前の、指し示す所や、何かを分かる所へ戻ることもあります。上下の形そのものをやめて、全部をつないだ図にすることもあります。"},
       {"on": ["home", "page"], "ja": "順番どおりに一度で進む記録ではなく、見取り図です。", "en": "This is a sketch map, not a record of steps taken once in order."},
       {"on": ["page"], "ja": "中心が、初めから見えていることもあります。このサイトでは、Love駆動開発が先にあり、そこから要る概念をたどりました。"},
       {"on": ["home", "page"], "ja": "手順の芯は pjdhiro の見方で、一枚の流れに描いたのは Claude です。", "en": "The core of the steps is pjdhiro's view; Claude drew it as a single flow."},
-      {"on": ["page"], "ja": "コントラストを強めることと、指し示す・つなぐに要る理解と、つなぎ方が二通りあることも、pjdhiro の見方です。戻る道を点線で描いたのは、Claude の案です。このサイトの概念のページと、pjdhiro の記事ができるまでの履歴に照らして、しっくりこないときの戻りを足しました。"}
+      {"on": ["page"], "ja": "コントラストを強めることと、指し示す・つなぐに要る理解と、つなぎ方が二通りあることも、pjdhiro の見方です。戻る道を点線で描いたのは、Claude の案です。このサイトの概念のページと、pjdhiro の記事ができるまでの履歴、入口のページを組み直したときの記録に照らして、「持ち上げる」から出る線と、しっくりこないときの戻りを足しました。"}
     ]
   },
   "naive": {

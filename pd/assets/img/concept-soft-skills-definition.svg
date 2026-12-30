@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 836" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 908" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="836" fill="#ffffff"/>
-<rect x="540.0" y="110" width="600" height="358" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="908" fill="#ffffff"/>
+<rect x="540.0" y="110" width="600" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ソフトスキル・非認知能力</text>
 <rect x="540.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="615.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -9,6 +9,10 @@
 <polyline points="615.0,70 615.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M607.0,94.0 L615.0,110 L623.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="541.5" y="468" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<rect x="541.5" y="504" width="597" height="34.5" fill="#fff1c2"/>
+<text x="558.0" y="528" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#ソフトスキル非認知能力を一旦どう定義するか" aria-label="性質「指し方」の章へ"><title>性質「指し方」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">指し方 = テストで測られないと考えられているもの（残りの側）</text>
@@ -29,6 +33,7 @@
 <rect class="uml-link__hit" x="546.0" y="409" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">テストとの関係 = 点数の中にも入り込む</text>
 </a>
+<line x1="540.0" y1="504" x2="1140.0" y2="504" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="emerging-abilities.html" aria-label="新しく注目されている能力のページへ"><title>新しく注目されている能力のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="125.0" y="73.0" font-size="13" text-anchor="middle" fill="#0f172a">新しく注目されている能力</text>
@@ -55,38 +60,38 @@
 <text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">能力</text>
 <text x="238" y="395.0" font-size="15" text-anchor="start" fill="#334155">テストで測る力はその一部</text>
 <polyline points="230,402.0 476,402.0 540.0,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,504 840.0,484.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,468 L848.0,484.0 L832.0,484.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="496" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="504" x2="1275.0" y2="504" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="504" x2="405.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,576 840.0,556.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,540 L848.0,556.0 L832.0,556.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="568" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="576" x2="1275.0" y2="576" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="576" x2="405.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#ソフトスキル非認知能力を一旦どう定義するか" aria-label="「ソフトスキル」の章へ"><title>「ソフトスキル」の章へ</title>
-<rect x="275.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">ソフトスキル</text>
+<rect x="275.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">ソフトスキル</text>
 </a>
-<line x1="695.0" y1="504" x2="695.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="576" x2="695.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「性格の特性」の章へ"><title>「性格の特性」の章へ</title>
-<rect x="565.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">性格の特性</text>
+<rect x="565.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">性格の特性</text>
 </a>
-<line x1="985.0" y1="504" x2="985.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="576" x2="985.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「非認知の能力」の章へ"><title>「非認知の能力」の章へ</title>
-<rect x="855.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">非認知の能力</text>
+<rect x="855.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">非認知の能力</text>
 </a>
-<line x1="1275.0" y1="504" x2="1275.0" y2="538" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="576" x2="1275.0" y2="610" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「人格のスキル」の章へ"><title>「人格のスキル」の章へ</title>
-<rect x="1145.0" y="538" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">人格のスキル</text>
+<rect x="1145.0" y="610" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a">人格のスキル</text>
 </a>
-<line x1="12" y1="604" x2="840.0" y2="604" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="504" x2="12" y2="604" stroke="#6d28d9" stroke-width="2"/>
-<line x1="840.0" y1="604" x2="840.0" y2="638" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="676" x2="840.0" y2="676" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="576" x2="12" y2="676" stroke="#6d28d9" stroke-width="2"/>
+<line x1="840.0" y1="676" x2="840.0" y2="710" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「社会情動的スキル」の章へ"><title>「社会情動的スキル」の章へ</title>
-<rect x="710.0" y="638" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="840.0" y="673" font-size="17" text-anchor="middle" fill="#0f172a">社会情動的スキル</text>
+<rect x="710.0" y="710" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="840.0" y="745" font-size="17" text-anchor="middle" fill="#0f172a">社会情動的スキル</text>
 </a>
-<path class="uml-link__edge" d="M20 728H1408L1420 740V816H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 728V740H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="762" font-size="17" text-anchor="start" fill="#0f172a">{質問紙の答えを、ふるまいより確かと読まない}</text>
-<text x="36" y="794" font-size="17" text-anchor="start" fill="#0f172a">{ご褒美で上がった出来が続くと読まない}</text>
-<polyline points="1140.0,448 1432,448 1432,772.0 1420,772.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 800H1408L1420 812V888H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 800V812H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="834" font-size="17" text-anchor="start" fill="#0f172a">{質問紙の答えを、ふるまいより確かと読まない}</text>
+<text x="36" y="866" font-size="17" text-anchor="start" fill="#0f172a">{ご褒美で上がった出来が続くと読まない}</text>
+<polyline points="1140.0,520 1432,520 1432,844.0 1420,844.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
