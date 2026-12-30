@@ -10,10 +10,10 @@
 <text x="660.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="575.0" y1="178" x2="1105.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="576.5" y="412" width="527" height="34.5" fill="#fff1c2"/>
-<text x="593.0" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 7 本</text>
+<text x="593.0" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 6 本</text>
 <rect x="576.5" y="448" width="527" height="34.5" fill="#fff1c2"/>
 <text x="593.0" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
-<text x="593.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">見方 = 考えることを頭の中だけに閉じない</text>
+<text x="593.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">見方 = 考えることを頭の中だけに閉じない（思考）</text>
 <a class="uml-link" href="#言葉にできるより多くを知っている" aria-label="性質「暗黙知」の章へ"><title>性質「暗黙知」の章へ</title>
 <rect class="uml-link__hit" x="581.0" y="241" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="593.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">暗黙知 = 語れるより多くを知っている</text>

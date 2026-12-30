@@ -14,7 +14,7 @@
 <p class="fig-title"><b>Love駆動開発を見る五つの視点のクラス図</b> <a class="info-i" href="#fig-ldd-viewpoints-definition-props" aria-label="Love駆動開発を見る五つの視点のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-ldd-viewpoints-definition" data-zoom data-zoom-title="Love駆動開発を見る五つの視点のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love駆動開発を見る五つの視点」のクラスがあります。性質は、「視点」（教育・計算機科学・哲学・禅・数学）、「教育の視点」（中身より先に場の関わりに）、「計算機科学の視点」（渦は作る人の関わりを写す）、「哲学の視点」（知ることを行いから離さない）、「東洋の古典」（分けたものが離れていない）、「数学の視点」（ジュリア集合の漸化式を遡る）です。つながりの線が、「止観」（自分の中を心で指さすように観ていく作業）、「般若心経」（この論と最も近い）、「意思決定」（円の半径 1 を、人はどこで知るのか、という問い）へ伸びます。読み違えを止める三つの制約の注があります：「AI が、場に何が湧いているかまで変えると読まない」「引いた論を、体験が正しいことの証明と読まない」「冒頭の問いを、実存主義の問いと同じと読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 816" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love駆動開発を見る五つの視点」のクラスがあります。性質は、「視点」（教育・計算機科学・哲学・禅・数学）、「教育の視点」（中身より先に場の関わりに）、「計算機科学の視点」（渦は作る人の関わりを写す）、「哲学の視点」（知ることを行いから離さない）、「東洋の古典」（分けたものが離れていない）、「数学の視点」（ジュリア集合の漸化式を遡る）です。つながりの線が、「止観」（自分の中を心で指さすように観ていく作業）、「般若心経」（この論が持っている視点）、「意思決定」（円の半径 1 を、人はどこで知るのか、という問い）へ伸びます。読み違えを止める三つの制約の注があります：「AI が、場に何が湧いているかまで変えると読まない」「引いた論を、体験が正しいことの証明と読まない」「冒頭の問いを、実存主義の問いと同じと読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="816" fill="#ffffff"/>
 <rect x="586.3" y="110" width="507.40000000000003" height="486" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love駆動開発を見る五つの視点</text>
@@ -62,7 +62,7 @@
 <text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">般若心経</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">この論と最も近い</text>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">この論が持っている視点</text>
 <polyline points="230,150.0 476,150.0 586.3,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>

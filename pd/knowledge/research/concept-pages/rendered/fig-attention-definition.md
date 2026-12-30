@@ -16,7 +16,7 @@
 <p class="fig-title"><b>注意のクラス図</b> <a class="info-i" href="#fig-attention-definition-props" aria-label="注意のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-attention-definition" data-zoom data-zoom-title="注意のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「注意」のクラスがあります。性質は、「一旦の定義」（いくつもあるものの中から、あるものへ心が向くこと）、「辞書の定義」（気をつけること。一つの対象を選び、意識を集中する心の活動）、「向き方」（自分から向ける・引かれる）、「保ち方」（続くのでなく、逸れるたびに戻す（ジェームズ））です。下位の組「何と見るか」に、「心が一つを捉えること」「乏しい資源」「確かさを調える働き」「いくつもの仕組みの束」「心が向くこと」が並びます（「心が向くこと」を強めて描きます）。つながりの線が、「意識」（入り口で、何が上るかを左右する。同じものではない）、「判断力」（さまよう注意を戻す力が、判断の根（ジェームズ））、「思考」（考えるときにも、考える前にも向く（仮説））、「信号」（意識に上る前から流れている）、「止観」（心を静めて、小さな変化に気づく）、「メタ認知」（何に気を取られているかに気づく）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「注意が向けば必ず意識に上る、とは読まない」。未完成の印が、プロパティの欄（名の無い線 6 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「注意」のクラスがあります。性質は、「一旦の定義」（いくつもあるものの中から、あるものへ心が向くこと）、「辞書の定義」（気をつけること。一つの対象を選び、意識を集中する心の活動）、「向き方」（自分から向ける・引かれる）、「保ち方」（続くのでなく、逸れるたびに戻す（ジェームズ））です。下位の組「何と見るか」に、「心が一つを捉えること」「乏しい資源」「確かさを調える働き」「いくつもの仕組みの束」「心が向くこと」が並びます（「心が向くこと」を強めて描きます）。つながりの線が、「意識」（入り口で、何が上るかを左右する。同じものではない）、「判断力」（さまよう注意を戻す力が、判断の根（ジェームズ））、「思考」（考えるときにも、考える前にも向く（仮説））、「信号」（意識に上る前から流れている）、「止観」（心を静めて、小さな変化に気づく）、「メタ認知」（何に気を取られているかに気づく）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「注意が向けば必ず意識に上る、とは読まない」。未完成の印が、プロパティの欄（名の無い線 5 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="868" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="422" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">注意</text>
@@ -27,7 +27,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="460" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="484" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 6 本</text>
+<text x="558.0" y="484" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 5 本</text>
 <rect x="541.5" y="496" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="520" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#注意を一旦どう定義するか" aria-label="性質「一旦の定義」の章へ"><title>性質「一旦の定義」の章へ</title>

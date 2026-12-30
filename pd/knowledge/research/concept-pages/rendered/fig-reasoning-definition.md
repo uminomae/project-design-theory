@@ -16,7 +16,7 @@
 <p class="fig-title"><b>推論のクラス図</b> <a class="info-i" href="#fig-reasoning-definition-props" aria-label="推論のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-reasoning-definition" data-zoom data-zoom-title="推論のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 953" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「推論」のクラスがあります。性質は、「第一の切れ目」（結論が前提から必ず出るか）、「広げる側の当て」（「似ている」こと）、「形」（演繹・帰納・仮説・類推）、「類推の席」（どの形にも入り込む）です。メソッドは、「推論する」（分かることから、分からないことを引く）です。下位の組「数え方」に、「アリストテレス」「カント」「ミル」「パース」「CHC」が並びます。つながりの線が、「思考」（「考える」が指すもの）、「創造的思考」（考えを生み、確かめる力）へ伸びます。読み違えを止める三つの制約の注があります：「分け方に、合意があると読まない」「1883 年の仮説を、のちのアブダクションと読まない」「形を、切り離されて働くものと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 953" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「推論」のクラスがあります。性質は、「第一の切れ目」（結論が前提から必ず出るか）、「広げる側の当て」（「似ている」こと）、「形」（演繹・帰納・仮説・類推）、「類推の席」（どの形にも入り込む）です。メソッドは、「推論する」（分かることから、分からないことを引く）です。下位の組「数え方」に、「アリストテレス」「カント」「ミル」「パース」「CHC」が並びます。つながりの線が、「思考」（「考える」が指すもの）、「創造的思考」（考えを生み、確かめる力）へ伸びます。読み違えを止める三つの制約の注があります：「分け方に、合意があると読まない」「1883 年の仮説を、のちのアブダクションと読まない」「形を、切り離されて働くものと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="953" fill="#ffffff"/>
 <rect x="631.9" y="110" width="416.2" height="443" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">推論</text>
@@ -27,7 +27,7 @@
 <text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="633.4" y="412" width="413.2" height="34.5" fill="#fff1c2"/>
-<text x="649.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="649.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="633.4" y="517" width="413.2" height="34.5" fill="#fff1c2"/>
 <text x="649.9" y="541" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#推論を一旦どう定義するか" aria-label="性質「第一の切れ目」の章へ"><title>性質「第一の切れ目」の章へ</title>

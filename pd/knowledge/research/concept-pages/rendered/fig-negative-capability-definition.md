@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
 - クラス：「ネガティブ・ケイパビリティ」
-- 性質（属性）：「名づけ」「定義」「手を伸ばさない」「つくるもの」「持つ人の例」
+- 性質（属性）：「名づけ」「定義」「しないこと」「つくるもの」「持つ人の例」
 - つながり（関連）：「内発的動機」「変化に適応する力」
 - 制約：「定義文に我慢や努力の語はない」「満ち足りか抑えるかを決めて読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>ネガティブ・ケイパビリティのクラス図</b> <a class="info-i" href="#fig-negative-capability-definition-props" aria-label="ネガティブ・ケイパビリティのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-negative-capability-definition" data-zoom data-zoom-title="ネガティブ・ケイパビリティのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 728" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ネガティブ・ケイパビリティ」のクラスがあります。性質は、「名づけ」（キーツの 1817 年の手紙）、「定義」（不確かさの中にいられる）、「手を伸ばさない」（事実や理由へ苛立って）、「つくるもの」（何かを成し遂げる人の質（とりわけ文学で））、「持つ人の例」（シェイクスピア）です。つながりの線が、「内発的動機」（並べて見る心の言葉）、「変化に適応する力」（P21 の枠組みで探した語）へ伸びます。読み違えを止める二つの制約の注があります：「定義文に我慢や努力の語はない」「満ち足りか抑えるかを決めて読まない」。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 728" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「ネガティブ・ケイパビリティ」のクラスがあります。性質は、「名づけ」（キーツの 1817 年の手紙）、「定義」（不確かさの中にいられる）、「しないこと」（事実や理由へ、苛立って手を伸ばすこと）、「つくるもの」（何かを成し遂げる人の質（とりわけ文学で））、「持つ人の例」（シェイクスピア）です。つながりの線が、「内発的動機」（並べて見る心の言葉）、「変化に適応する力」（P21 の枠組みで探した語）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「定義文に我慢や努力の語はない」「満ち足りか抑えるかを決めて読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="728" fill="#ffffff"/>
 <rect x="565.4" y="110" width="549.2" height="430" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ネガティブ・ケイパビリティ</text>
@@ -37,9 +37,9 @@
 <rect class="uml-link__hit" x="571.4" y="241" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">定義 = 不確かさの中にいられる</text>
 </a>
-<a class="uml-link" href="#ネガティブケイパビリティを一旦どう定義するか" aria-label="性質「手を伸ばさない」の章へ"><title>性質「手を伸ばさない」の章へ</title>
+<a class="uml-link" href="#ネガティブケイパビリティを一旦どう定義するか" aria-label="性質「しないこと」の章へ"><title>性質「しないこと」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="297" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="583.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">手を伸ばさない = 事実や理由へ苛立って</text>
+<text class="uml-link__name" x="583.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">しないこと = 事実や理由へ、苛立って手を伸ばすこと</text>
 </a>
 <a class="uml-link" href="#ネガティブケイパビリティを一旦どう定義するか" aria-label="性質「つくるもの」の章へ"><title>性質「つくるもの」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="353" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
