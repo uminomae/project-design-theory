@@ -188,9 +188,19 @@ pjdhiro の長年の目標は、論を作ることです。北極星のような
 
 部品の説明には、なるべく、ほかの部品の名前だけを使います。そうすると、名前をたどって、どこまで書けていて、どこがまだなのかが分かります。プロジェクトデザイン論の全体も、同じやり方でつなぎます。
 
+### しているのは、判断の解析
+
+『葬送のフリーレン』に、一般攻撃魔法という、基礎の魔法があります。もとは、一人の魔族が作った魔法でした。大陸中の魔法使いが解析して、みんなの魔法になりました。
+
+判断は、まだ、そうなっていないように見えます。
+
+<figure class="glow-card reader-figure" id="au-analyze" data-zoom data-zoom-title="魔法の解析と、判断の解析"><p class="fig-title"><b>魔法の解析と、判断の解析</b></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 400 314" role="img" aria-label="二つの段を並べた図。上は、作品の一般攻撃魔法。一人の魔法が、解析されて、みんなの基礎の魔法になった。下は、判断。一人の頭の中にあるものを、解析している。この二か月は、ここ。みんなの基礎になるのは、まだ、これから"><text x="8" y="20" text-anchor="start" font-size="14" font-weight="700" style="fill:var(--navy)">作品の、一般攻撃魔法</text><circle cx="56" cy="82" r="46" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.6"/><text x="56" y="77" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">一人の</text><text x="56" y="97" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">魔法</text><circle cx="200" cy="82" r="46" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.6"/><text x="200" y="87" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--ink)">解析</text><circle cx="344" cy="82" r="46" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.6"/><text x="344" y="77" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">みんなの</text><text x="344" y="97" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">基礎の魔法</text><path d="M106 82H142" fill="none" stroke="var(--navy)" stroke-width="1.8"/><path d="M141 77V87L150 82Z" style="fill:var(--navy)"/><path d="M250 82H286" fill="none" stroke="var(--navy)" stroke-width="1.8"/><path d="M285 77V87L294 82Z" style="fill:var(--navy)"/><path d="M8 148H392" stroke="var(--ink)" stroke-opacity=".2" stroke-width="1"/><text x="8" y="174" text-anchor="start" font-size="14" font-weight="700" style="fill:var(--coral)">判断</text><circle cx="56" cy="236" r="46" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.6"/><text x="56" y="231" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">一人の</text><text x="56" y="251" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">頭の中</text><circle cx="200" cy="236" r="46" style="fill:var(--coral);stroke:var(--coral)" stroke-width="1.6"/><text x="200" y="241" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--white)">解析</text><circle cx="344" cy="236" r="46" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.6" stroke-dasharray="5 4"/><text x="344" y="231" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">まだ、</text><text x="344" y="251" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--ink)">これから</text><path d="M106 236H142" fill="none" stroke="var(--navy)" stroke-width="1.8"/><path d="M141 231V241L150 236Z" style="fill:var(--navy)"/><path d="M250 236H286" fill="none" stroke="var(--navy)" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M285 231V241L294 236Z" style="fill:var(--navy)"/><text x="200" y="304" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--coral)">この二か月は、ここ</text></svg></figure>
+
+pjdhiro がしているのは、アプリの開発でなく、論の開発です。自分の判断を解析して、ほかの人も使える文章にしようとしています。
+
 ### 論の品質管理
 
-pjdhiro がしているのは、アプリの開発でなく、論の開発です。図（UML）や、プログラムに似せた短い文（疑似コード）は、プロジェクトデザイン論の文章を試すために書きます。
+その文章が、上手く書けているか。試すために、図（UML）や、プログラムに似せた短い文（疑似コード）に書いてみます。
 
 <strong>pjdhiro の見方：</strong>文章に曖昧さが残っていないかのテストです。疑似コードに実装するのは、そのため。アプリに書けるほどの精緻さなら、上手く記述できている、と判断する。素朴なテスト駆動開発のような、品質管理です。<!--出どころ:発言 2027-01-01-->
 
@@ -362,7 +372,7 @@ pjdhiro がしているのは、アプリの開発でなく、論の開発です
 
 <!--OPEN-->
 
-- 山田鐘人（原作）・アベツカサ（作画）『葬送のフリーレン』。第 1 話の出来事は「[アニメ『葬送のフリーレン』1話あらすじ・感想](https://ciatr.jp/topics/326191)」（ciatr）で確かめました。魔法の探求（第 1 話）と旅の出来事（第 9〜11 話・第 15 話・第 18 話）は「葬送のフリーレンのあらすじ一覧」（WEB ザテレビジョン。[1 ページ目](https://thetv.jp/program/0001029147/plot/)・[2 ページ目](https://thetv.jp/program/0001029147/plot/p2/)）で確かめました。仲間が人を助けたわけ（第 2 話）は「[アニメ『葬送のフリーレン』名言集](https://times.abema.tv/articles/-/10128620)」（ABEMA TIMES）、ヒンメルの人助けは「[ヒンメルの徹底解説・考察まとめ](https://renote.net/articles/326183)」（RENOTE）、「この時代の魔法使いなら、それだけで十分」というフェルンの台詞（アニメ第 19 話）は「[フェルンの“ナチュラル煽り”に視聴者も感服](https://www.entax.news/post/202401231730.html)」（entax）で確かめました
+- 山田鐘人（原作）・アベツカサ（作画）『葬送のフリーレン』。第 1 話の出来事は「[アニメ『葬送のフリーレン』1話あらすじ・感想](https://ciatr.jp/topics/326191)」（ciatr）で確かめました。魔法の探求（第 1 話）と旅の出来事（第 9〜11 話・第 15 話・第 18 話）は「葬送のフリーレンのあらすじ一覧」（WEB ザテレビジョン。[1 ページ目](https://thetv.jp/program/0001029147/plot/)・[2 ページ目](https://thetv.jp/program/0001029147/plot/p2/)）で確かめました。仲間が人を助けたわけ（第 2 話）は「[アニメ『葬送のフリーレン』名言集](https://times.abema.tv/articles/-/10128620)」（ABEMA TIMES）、ヒンメルの人助けは「[ヒンメルの徹底解説・考察まとめ](https://renote.net/articles/326183)」（RENOTE）、一般攻撃魔法のなりたちは「[作中に登場した魔法の一覧](https://times.abema.tv/articles/-/10105511)」（ABEMA TIMES）、「この時代の魔法使いなら、それだけで十分」というフェルンの台詞（アニメ第 19 話）は「[フェルンの“ナチュラル煽り”に視聴者も感服](https://www.entax.news/post/202401231730.html)」（entax）で確かめました
 - [心の現状分析手法（私の場合）](../reader/psyche-asis.html)
 - [心の動きを、状態の移り変わりで見る（私の場合）](../reader/psyche-asis-loop.html)
 - [二つの物語で、心の状態の移り変わりを見る](../reader/state-loop-cases.html)
