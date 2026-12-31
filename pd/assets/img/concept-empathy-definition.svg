@@ -66,7 +66,7 @@
 <text class="uml-link__name" x="558.0" y="931" font-size="19" text-anchor="start" fill="#0f172a">向き = 相手から自分へ・自分から相手へ</text>
 </a>
 <line x1="540.0" y1="992" x2="1140.0" y2="992" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#共感を一旦どう定義するか" aria-label="メソッド「共感する」の章へ"><title>メソッド「共感する」の章へ</title>
+<a class="uml-link" href="#共感するはプロパティの中身で変わる" aria-label="メソッド「共感する」の章へ"><title>メソッド「共感する」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="999" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="1033" font-size="19" text-anchor="start" fill="#0f172a">共感する()</text>
 </a>
