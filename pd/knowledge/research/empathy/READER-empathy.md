@@ -1263,14 +1263,13 @@ pjdhiro は、この五つを、海・波・波間・渦・海流とも言い換
 
 ## 相手の心のいまを見る、pjdhiro のやり方
 
-<a id="em-mine"></a>近くの現象との見分け方まで見てきた共感を、pjdhiro が人と関わる場面でどう使っているかは、別のページに一つの事例として書いてあります。
+<a id="em-mine"></a>近くの現象との見分け方まで見てきた共感を、pjdhiro が人と関わる場面でどう使っているかは、別のページに一つの事例として書いてあります。そこで使っているのは、広い「共感」そのままでなく、意味を狭く決めた「[溶け込んで、抱持する共感](empathy-holding.html)」に近いものです。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">目の前の人や自分の心が、いまどんな状態にあるのかを見る、pjdhiro のやり方の事例</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 </div>
-<!--UML:assoc 心の現状分析手法 | pjdhiro が人と関わる事例 | 心の現状分析手法.相手に溶け込む()-->
 
 このページの章を、人間関係のスキルの一旦の定義の四つの段に当てたものは、「[共感を、人間関係のスキルにつなぐ](empathy-interpersonal.html)」にあります（工事中）。
 

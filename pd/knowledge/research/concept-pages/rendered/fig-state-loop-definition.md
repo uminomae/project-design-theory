@@ -5,7 +5,7 @@
 - クラス：「心の状態遷移」
 - 性質（属性）：「状態」「恐れ」「囚われ」「耐性」「圧」「支え」「移ること」「目印」「変わっていく動き」「分かれ道」「場」「守っている状態」「心の資源」
 - メソッド：「遷移する」
-- つながり（関連）：「ステート」「心の動きを見る」「共感」「抱持」「心理的防衛機制」
+- つながり（関連）：「ステート」「心の動きを見る」「溶け込んで、抱持する共感」「抱持」「心理的防衛機制」
 - 区別するもの：「創造の5段階」
 - 制約：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>心の状態遷移のクラス図</b> <a class="info-i" href="#fig-state-loop-definition-props" aria-label="心の状態遷移のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-state-loop-definition" data-zoom data-zoom-title="心の状態遷移のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1269" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「恐れ」（心が無意識に守ろうとする弱いところが、どれか）、「囚われ」（その守りに、どれだけ強く囚われているか）、「耐性」（持ちこたえる力）、「圧」（かかる負荷）、「支え」（人や機会などの、外の資源）、「移ること」（力の釣り合いが変わり、前と違う応じ方になる）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっていく動き」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の状態と、時間・お金・体・情報）、「守っている状態」（心理的防衛機制が働いている）、「心の資源」（耐性と支え。足りていると、揺れを問いのまま持てる（抱持））です。メソッドは、「遷移する」（力の釣り合いが変わって、前と違う応じ方になる）です。つながりの線が、「ステート」（五つの値の、どれが変わったかを書く）、「心の動きを見る」（見た場面を、五つの値で書く）、「共感」（移った揺れを、抱えるか、行動で流すか）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1269" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心の状態遷移」のクラスがあります。性質は、「状態」（どの恐れが、どのくらいの囚われの強さで出ているか）、「恐れ」（心が無意識に守ろうとする弱いところが、どれか）、「囚われ」（その守りに、どれだけ強く囚われているか）、「耐性」（持ちこたえる力）、「圧」（かかる負荷）、「支え」（人や機会などの、外の資源）、「移ること」（力の釣り合いが変わり、前と違う応じ方になる）、「目印」（いつも通り・揺れている・守っている・抱えている）、「変わっていく動き」（囚われがゆるんでいく動き）、「分かれ道」（揺れたあと、抱えるか、守るか）、「場」（ほかの人の状態と、時間・お金・体・情報）、「守っている状態」（心理的防衛機制が働いている）、「心の資源」（耐性と支え。足りていると、揺れを問いのまま持てる（抱持））です。メソッドは、「遷移する」（力の釣り合いが変わって、前と違う応じ方になる）です。つながりの線が、「ステート」（五つの値の、どれが変わったかを書く）、「心の動きを見る」（見た場面を、五つの値で書く）、「溶け込んで、抱持する共感」（移った揺れを、抱えたまま聞き続ける）、「抱持」（揺れたまま、問いとして持つ）、「心理的防衛機制」（守っている状態で、起きていること）へ伸びます。区別の線が、「創造の5段階」（数が同じだけで、別の切り方）へ伸びます。創造の5段階（保留）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「人の状態を言い当てる表と読まない」「守りを悪い状態と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="1269" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="971" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心の状態遷移</text>
@@ -103,12 +103,13 @@
 </a>
 <text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">見た場面を、五つの値で書く</text>
 <polyline points="230,122.0 476,122.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
+<a class="uml-link" href="empathy-holding.html" aria-label="溶け込んで、抱持する共感のページへ"><title>溶け込んで、抱持する共感のページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">共感</text>
+<text class="uml-link__name" x="125.0" y="179.0" font-size="14" text-anchor="middle" fill="#0f172a">溶け込んで、</text>
+<text class="uml-link__name" x="125.0" y="196.0" font-size="14" text-anchor="middle" fill="#0f172a">抱持する共感</text>
 <path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="175.0" font-size="12" text-anchor="start" fill="#334155">移った揺れを、抱えるか、行動で流すか</text>
+<text x="238" y="175.0" font-size="13" text-anchor="start" fill="#334155">移った揺れを、抱えたまま聞き続ける</text>
 <polyline points="230,182.0 476,182.0 540.0,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
 <rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>

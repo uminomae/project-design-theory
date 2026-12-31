@@ -92,32 +92,25 @@
 </a>
 <text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">自分と人の感情を分ける</text>
 <polyline points="230,122.0 476,122.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="psyche-asis.html" aria-label="心の現状分析手法のページへ"><title>心の現状分析手法のページへ</title>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">pjdhiro が人と関わる事例</text>
-<polyline points="230,182.0 476,182.0 540.0,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
+<text x="256" y="175.0" font-size="12" text-anchor="start" fill="#334155">«区別» 源が相手だと分かっていない</text>
+<polyline points="540.0,182.0 476,182.0 230,182.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,174.0 L230,182.0 L246.0,190.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">情動伝染</text>
-<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="256" y="235.0" font-size="12" text-anchor="start" fill="#334155">«区別» 源が相手だと分かっていない</text>
+<text x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">視点取得</text>
+<text x="256" y="235.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分は感情の状態にない</text>
 <polyline points="540.0,242.0 476,242.0 230,242.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,234.0 L230,242.0 L246.0,250.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">視点取得</text>
-<text x="256" y="295.0" font-size="14" text-anchor="start" fill="#334155">«区別» 自分は感情の状態にない</text>
+<text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">思いやり</text>
+<text x="256" y="295.0" font-size="15" text-anchor="start" fill="#334155">«区別» 相手のために感じる</text>
 <polyline points="540.0,302.0 476,302.0 230,302.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,294.0 L230,302.0 L246.0,310.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">思いやり</text>
-<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 相手のために感じる</text>
+<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">投影・転移・逆転移</text>
+<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 戻れるか・何に使うか</text>
 <polyline points="540.0,362.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">投影・転移・逆転移</text>
-<text x="256" y="415.0" font-size="15" text-anchor="start" fill="#334155">«区別» 戻れるか・何に使うか</text>
-<polyline points="540.0,422.0 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
