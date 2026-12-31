@@ -380,8 +380,9 @@ def basis_ref_cell(ids, stage, data, lang):
         if not g:
             continue
         # 小窓には、その段階の要約と見出しの全部を出し、指した見出しに印を付ける（data-peek-mark・2026-12-25）
+        ref = lambda it: " ".join(x for x in (data["sources"][it["source"]].get("short" if lang == "ja" else "short_en", ""), _pp(it["page"])) if x)
         links = "・".join(f'<a href="stage-descriptions.html#stage-features-{stage}" data-peek-remote data-peek-mark="sf-{i}">'
-                          f'{nums[i]} {items[i]["label"]}</a>（{_pp(items[i]["page"])}）' for i in g)
+                          f'{nums[i]} {items[i]["label"]}</a>（{ref(items[i])}）' for i in g)
         lis.append(f'<li><span class="cell-list__k">{ja if lang == "ja" else en}</span>{links}</li>')
     return '<ul class="cell-list cell-list--basis">' + "".join(lis) + "</ul>"
 

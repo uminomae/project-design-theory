@@ -158,13 +158,13 @@
 
 > Als ich die berühmten Untersuchungen von *Regnault* über die Abweichungen der Gase von dem *Mariotte*'schen und *Gay-Lussac*'schen Gesetze kennen lernte, versuchte ich mit Hülfe der eben angedeuteten Principien aus der Art der Abweichungen, welche *Regnault* bei den einzelnen Gasen gefunden hat, einige Schlüsse über den Molecularzustand derselben zu ziehen. Die Auseinandersetzung dieses Verfahrens würde aber zu weitläufig werden, und die Resultate sind auch wegen mancher Schwierigkeiten, auf die man bei der wirklichen Ausführung der Rechnung stösst, zu unzuverlässig, um hier darauf einzugehen.
 
-気体がマリオットの法則とゲイ＝リュサックの法則からずれることについてのレニョーの名高い研究を知ったとき、私はいま示した原理を用いて、レニョーが個々の気体に見出したずれの様子から、それらの気体の分子の状態について、いくつかの結論を引き出そうと試みた。しかしこの手順を詳しく述べると長くなりすぎるし、計算を実際に行うときに出会ういくつもの難しさのために、結果も確かさに欠けるので、ここでは立ち入らない。
+気体がマリオットの法則とゲイ＝リュサックの法則からずれることについてのルニョーの名高い研究を知ったとき、私はいま示した原理を用いて、ルニョーが個々の気体に見出したずれの様子から、それらの気体の分子の状態について、いくつかの結論を引き出そうと試みた。しかしこの手順を詳しく述べると長くなりすぎるし、計算を実際に行うときに出会ういくつもの難しさのために、結果も確かさに欠けるので、ここでは立ち入らない。
 
 ### ¶22　p.359
 
 > Ich werde daher auch im Folgenden, wie bisher, wenn von einem Gase die Rede ist, immer ein solches darunter verstehen, welches die vorigen Bedingungen *vollkommen* erfüllt, und welches *Regnault*, da alle wirklich vorhandenen Gase nur eine Annäherung an diese Zustände zeigen, ein *ideelles* Gas nennt.
 
-そこで以下でも、これまでと同じく、気体と言うときには、いつも先の条件を*完全に*満たす気体を意味することにする。実際にある気体はどれもこの状態に近づいているにすぎないので、レニョーはこうした気体を*理想的な*（ideell）気体と呼んでいる。
+そこで以下でも、これまでと同じく、気体と言うときには、いつも先の条件を*完全に*満たす気体を意味することにする。実際にある気体はどれもこの状態に近づいているにすぎないので、ルニョーはこうした気体を*理想的な*（ideell）気体と呼んでいる。
 
 訳注：ideelles Gas は今の「理想気体」（ideales Gas）に当たる。原語は ideell（考えの中の、の意を含む語）で、このページでは「理想的な」にそろえた。
 
@@ -720,7 +720,7 @@
 >
 > (8) <i>u</i> = 485<sup>m</sup> √(<i>T</i>/(273 . ϱ)).
 
-<i>v</i> を決めるには、レニョー（Regnault）によって、空気 1 キログラムが 1 気圧、氷点の温度で 0.7733 立方メートルを占めることが知られている。したがって、考えている気体の比重（specifisches Gewicht）を ϱ とすると、氷点での気体の体積は
+<i>v</i> を決めるには、ルニョー（Regnault）によって、空気 1 キログラムが 1 気圧、氷点の温度で 0.7733 立方メートルを占めることが知られている。したがって、考えている気体の比重（specifisches Gewicht）を ϱ とすると、氷点での気体の体積は
 
 0.7733/ϱ
 

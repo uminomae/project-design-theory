@@ -18,7 +18,7 @@
 <p class="fig-title"><b>信頼のクラス図</b> <a class="info-i" href="#fig-trust-definition-props" aria-label="信頼のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-trust-definition" data-zoom data-zoom-title="信頼のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 936" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「信頼」のクラスがあります。性質は、「不確かさ」（相手の振る舞いを確かめきれない所で働く）、「依存との区別」（ただ頼ることとは分けて書かれる）、「知への信頼」（知識が伝わるときの信頼）です。メソッドは、「信頼する」（不確かさの中で、相手に傷つけられうる所を預ける）です。下位の組「分野ごとの言い方」に、「古典」「哲学」「社会学」「発達と愛着の心理学」「組織論」「経済学」「知識の研究」「脳と体の研究」「人と機械の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「知への信頼」（知識が伝わるときの信頼）へ伸びます。区別の線が、「期待」（当てにする動き）、「受容」（自分への信頼とも）、「信仰」（裏づけを求めない信じ方）、「理想化」（良い面だけを大きくする）、「安心・依存」（切り離せない）、「愛着」（積み重なった見込み）、「心理的安全性」（チームと二人のあいだ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「仕組みの中の安心を、信頼と同じに見ない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 936" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「信頼」のクラスがあります。性質は、「不確かさ」（相手の振る舞いを確かめきれない所で働く）、「依存との区別」（ただ頼ることとは分けて書かれる）、「知への信頼」（知識が伝わるときの信頼）です。メソッドは、「信頼する」（不確かさの中で、相手が害さないと見込んで、傷つけられうる所を預ける）です。下位の組「分野ごとの言い方」に、「古典」「哲学」「社会学」「発達と愛着の心理学」「組織論」「経済学」「知識の研究」「脳と体の研究」「人と機械の研究」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「知への信頼」（知識が伝わるときの信頼）へ伸びます。区別の線が、「期待」（当てにする動き）、「受容」（自分への信頼とも）、「信仰」（裏づけを求めない信じ方）、「理想化」（良い面だけを大きくする）、「安心・依存」（切り離せない）、「愛着」（積み重なった見込み）、「心理的安全性」（チームと二人のあいだ）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「仕組みの中の安心を、信頼と同じに見ない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="936" fill="#ffffff"/>
 <rect x="584.4" y="110" width="511.2" height="387" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">信頼</text>
@@ -40,7 +40,7 @@
 <rect class="uml-link__hit" x="590.4" y="241" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">依存との区別 = ただ頼ることとは分けて書かれる</text>
 </a>
-<a class="uml-link" href="#信頼を一旦どう定義するか" aria-label="性質「知への信頼」の章へ"><title>性質「知への信頼」の章へ</title>
+<a class="uml-link" href="#知識の研究では多くの分野で信頼しない者は知ることができないとされた" aria-label="性質「知への信頼」の章へ"><title>性質「知への信頼」の章へ</title>
 <rect class="uml-link__hit" x="590.4" y="297" width="499.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="602.4" y="331" font-size="19" text-anchor="start" fill="#0f172a">知への信頼 = 知識が伝わるときの信頼</text>
 </a>
@@ -92,7 +92,7 @@
 <polyline points="584.4,482.0 476,482.0 230,482.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,474.0 L230,482.0 L246.0,490.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>
+<text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：🚧 工事中</text>
 </a>
 <polyline points="1095.6,154 1144,154 1144,62 1170,62" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 <a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>

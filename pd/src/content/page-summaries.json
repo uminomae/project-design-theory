@@ -311,6 +311,30 @@
     }
    ]
   },
+  "ai-collab/ai-use-2months.html": {
+   "title": "AI の活用：二か月やってみたら、できそうなことが見えてきた",
+   "image": "assets/ogp/ai-use-2months.png",
+   "alt": "題「AI の活用」と、物語の紙を AI に渡すと、心の移り変わりが、線でつながる四つの丸になって出てくる図。最後の丸は橙",
+   "w": 1200,
+   "h": 630,
+   "overview": [
+    {
+     "label": "問い",
+     "text": "自分を一つのアプリのように見ると、中では、何かを見て、受けとめ、決めるしくみが動いています。その判断のしかたを、いまの AI は、取り出して書けるのか。書けたら、仕事の何に使えるのか。"
+    },
+    {
+     "text": "pjdhiro の問い：Opus 5.6 は、私というアプリの判断のシステムを、オブジェクト指向で書けるのか？"
+    },
+    {
+     "label": "今の答え",
+     "text": "人の心や振る舞いを描いた物語から、その人の心の状態の移り変わりを判定するところまでできました。オブジェクト指向は、ものごとを、性質とできることを持つ部品に分けて書くやり方です。pjdhiro が人の心を見るときの見方を、この部品に分けて書き、『走れメロス』と『葬送のフリーレン』の場面で動かしました。 書いてあるので、使うときは貼るだけです。目の前のことをうまく言葉にできなくても、「あの場面に似ている」と思う物語を AI に貼ると、「恐れ」や「圧」の手がかりと、本人に確かめる問いが返ってきます。場面を選び、見比べて決めるのは人です。"
+    },
+    {
+     "label": "注意",
+     "text": "『山月記』の終わりに近い一節と、『走れメロス』の結末に触れます。pjdhiro の名前を添えた引用が本人の言葉で、ほかの文は Claude が書いています。試した条件と結果は、巻末の「試しのデータ」にまとめました。"
+    }
+   ]
+  },
   "ai-collab/shelf-ai-collab.html": {
    "title": "AI協働のやり方の目次",
    "image": "assets/ogp/shelf-ai-collab.png",
@@ -901,7 +925,7 @@
     },
     {
      "label": "今の答え",
-     "text": "注意は、いくつもあるものの中から、あるものへ心が向くことです。向いたものははっきりし、ほかのものは退きます。目に入っていても、注意が向かなければ気づかないことがあります。考えることも、感じ取ることも、決めることも、気づいたものから始まるとすれば、注意はその手前で効いています。 ただし、注意と意識は同じものではなさそうです。研究では、意識に上らないものにも注意が働くことが示されています。注意がほとんど無くても意識に上るものがあるかは、論が分かれています。"
+     "text": "注意は、いくつもあるものの中から、あるものへ心が向くことです。目に入っていても、注意が向かなければ気づかないことがあります。考えることも、感じ取ることも、決めることも、気づいたものから始まるとすれば、注意はその手前で効いています。 ただし、注意と意識は同じものではなさそうです。研究では、見えないようにした刺激にも、注意が働くことが示されています。狙って向ける注意がほとんど無くても意識に上るものがあるかは、論が分かれています。"
     }
    ]
   },
@@ -2904,7 +2928,7 @@
     },
     {
      "label": "今の答え",
-     "text": "すぐに片づけずに持ち続ける所は、同じです。抱えているものが違います。会議では違和感を、友だちの話では、だれのものか決まらない感じを抱えています。 このサイトでは、抱えるもので「〇〇の抱持」と呼び分けることにします。名は仮で、これから直します。文の一部なのか名前なのかが分かるように、しばらくのあいだ、名前には「」を付けます。"
+     "text": "すぐに片づけずに持ち続ける所は、同じです。抱えているものが違います。会議では違和感を、友だちの話では、胸の重さが自分のものか相手のものか決まらないまま、抱えていることがあります。 このサイトでは、抱えるもので「〇〇の抱持」と呼び分けることにします。名は仮で、これから直します。文の一部なのか名前なのかが分かるように、しばらくのあいだ、名前には「」を付けます。"
     }
    ]
   },
@@ -3370,7 +3394,7 @@
   "reader/judgment.html": {
    "title": "判断力とは",
    "image": "assets/ogp/judgment.png",
-   "alt": "「判断力」のクラスの箱。性質の名は、一旦の定義・辞書の定義・現状分析力・育ち方。働きの名は、判断する・判断してしまう",
+   "alt": "「判断力」のクラスの箱。性質の名は、一旦の定義・現状分析力・辞書の定義・育ち方。働きの名は、判断する・判断してしまう",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -4105,7 +4129,7 @@
   "reader/leadership.html": {
    "title": "リーダーシップとは",
    "image": "assets/ogp/leadership.png",
-   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・まとめるもの・働く所・二つの働き・率いる人の資源・マネージャーの働き・マネージャーのツール・周りの人の状態。働きの名は、人に働きかける・リーダーになってしまう",
+   "alt": "「リーダーシップ」のクラスの箱。性質の名は、向かう先・まとめるもの・働く所・二つの働き・率いる人の資源・マネージャーの働き・マネージャーのツール・周りの人の状態・リーダーの見え方。働きの名は、人に働きかける・リーダーになってしまう",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5530,7 +5554,7 @@
   "reader/psyche-dynamics.html": {
    "title": "力動とは",
    "image": "assets/ogp/psyche-dynamics.png",
-   "alt": "「力動」のクラスの箱。性質の名は、力・関わり方・表に出るもの・モデル",
+   "alt": "「力動」のクラスの箱。性質の名は、関わり方・表に出るもの・起きる所・力の出どころ・力の働き・力の向き・力の強さ・移る向き・向かわせるもの・不安・守り・モデル",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -5540,7 +5564,7 @@
     },
     {
      "label": "今の答え",
-     "text": "言いたい気持ちが消えたとは限りません。言おうとする力と、止めようとする力が、同時に働いているのかもしれません。このように、いくつもの力のせめぎ合いとして心を見るとき、その動きを力動と呼びます（一旦の定義）。 力動で見ると、「黙る人だ」と名付けて終わらずに、何が押し、何が止めているのかを問えます。力は目に見えないので、見えてくるのは推測です（読むときに気をつけること）。"
+     "text": "言いたい気持ちが消えたとは限りません。言おうとする力と、止めようとする力が、同時に働いているのかもしれません。このように、いくつもの力のせめぎ合いとして心を見るとき、その動きを「力動」と呼びます（一旦の定義）。 「力動」で見ると、「黙る人だ」と名付けて終わらずに、何が押し、何が止めているのかを問えます。力は目に見えないので、見えてくるのは推測です（読むときに気をつけること）。 「力動」は、五つの問いで分けられます。何と何が、どこでせめぎ合うのか。一つの力は、どんな力か。その向きは、どう変わるか。せめぎ合いのあと、どちらへ移るか、です（力動を、何で分けるか）。願いや「不安」、守りなどの因子は、それぞれのページで詳しく見られます（因子とページのつながり）。"
     },
     {
      "text": "心の現状分析手法.力動で見る() → 力動"
@@ -5555,7 +5579,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The wish to say it has not necessarily gone. A force trying to say it and a force trying to stop it may be at work at the same time. When the mind is seen in this way, as a struggle among a number of forces, that movement is called psychodynamics (provisional definition). Seen in terms of psychodynamics, one does not stop at the label \"a person who goes silent\", but can ask what is pushing and what is holding back. Forces cannot be seen with the eye, so what comes into view is conjecture (cautions when reading)."
+      "text": "The wish to say it has not necessarily gone. A force trying to say it and a force trying to stop it may be at work at the same time. When the mind is seen in this way, as a struggle among a number of forces, that movement is called psychodynamics (provisional definition). Seen in terms of psychodynamics, one does not stop at the label \"a person who goes silent\", but can ask what is pushing and what is holding back. Forces cannot be seen with the eye, so what comes into view is conjecture (cautions when reading). Psychodynamics can be divided by five questions. What struggles with what, and where? What kind of force is each one? How does its direction change? Which way do things shift after the struggle (what psychodynamics can be divided by)? Factors such as wishes, anxiety and defenses can be looked at in detail on their own pages (the factors and their pages)."
      }
     ]
    }
@@ -6343,7 +6367,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 469 枚のうち 463 枚）。そのページだけの部品を持つのは 52 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 470 枚のうち 464 枚）。そのページだけの部品を持つのは 52 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6355,7 +6379,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (463 of the 469 public HTML pages counted). 52 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (464 of the 470 public HTML pages counted). 52 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
      }
     ]
    }
@@ -6403,7 +6427,7 @@
     },
     {
      "label": "今の答え",
-     "text": "語を説明するページ・案内の目次・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 337 枚のうち、語の説明の pdTerm 102 枚・案内の目次の pdGuideMap 30 枚・やり方の pdPractice 30 枚、その他は concept 30 枚・task 2 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
+     "text": "語を説明するページ・案内の目次・やり方のページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた 338 枚のうち、語の説明の pdTerm 102 枚・案内の目次の pdGuideMap 30 枚・やり方の pdPractice 30 枚、その他は concept 30 枚・task 2 枚・reference 7 枚）。 多い型は、どれも DITA の元の型から特殊化して、このサイト向けに足した十二の型の一つです（章「読み替え：DITA の型を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6415,7 +6439,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 337 pages counted by the mark on each page: explanations of terms (pdTerm) 102, contents pages that guide (pdGuideMap) 30, how-to (pdPractice) 30; other: concept 30, task 2, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 338 pages counted by the mark on each page: explanations of terms (pdTerm) 102, contents pages that guide (pdGuideMap) 30, how-to (pdPractice) 30; other: concept 30, task 2, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
      }
     ]
    }
@@ -6513,7 +6537,7 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 318 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 38 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 5 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 319 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 38 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 5 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ],
    "en": {
@@ -6529,7 +6553,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 318 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 38 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 5. Whether the lines between the kinds are drawn rightly has not been checked yet."
+      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 319 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 38 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 5. Whether the lines between the kinds are drawn rightly has not been checked yet."
      }
     ]
    }
@@ -6577,7 +6601,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 469 枚のうち 460 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 470 枚のうち 461 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6589,7 +6613,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (460 of the 469 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (461 of the 470 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -7941,7 +7965,7 @@
     },
     {
      "label": "読み方",
-     "text": "段ごとに訳を置き、その下の「原文」の畳みに独語の原文を置きました。段の頭の「¶12 p.356–357」は、段の通し番号と誌面の頁です。訳と原文の中の [p.357] は、頁が変わる所です。段の頭の「1.」〜「20.」は、クラウジウスが付けた節の番号です（誌面では「10.」が抜けています）。 lebendige Kraft は「活力」と訳しました。今の運動エネルギーに当たる量です。fortschreitende Bewegung は「進む運動」と訳しました。今の並進運動に当たります。 式は、誌面で縦に組まれた分数を / で一行に書きました。誌面が掛け算に使う点は、原文では点のまま、訳では中黒（・）にしました。式の番号 (1)〜(13) は誌面のとおりです。 原文の綴りは誌面のとおりです（seyn・Theil・giebt・Molecül など、当時の綴り）。字間を空けた強調（隔字体）と斜体は、原文も訳も斜体で示しました。 「訳注：」で始まる小さな字の行は、Claude の注です。誌面の誤植と見たものも、訳注に書きました。[注1] から [注5] は、クラウジウス自身の脚注で、終わりにまとめました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。同じ文でパースが並べるクレーニッヒの論文は「クレーニッヒ「気体の理論の大要」（1856）」に、この論文が何度も挙げる 1850 年の論文は「クラウジウス「熱の動力について」（1850）」にあります。"
+     "text": "段ごとに訳を置き、その下の「原文」の畳みに独語の原文を置きました。段の頭の「¶12 p.356–357」は、段の通し番号と誌面の頁です。訳と原文の中の [p.357] は、頁が変わる所です。段の頭の「1.」〜「20.」は、クラウジウスが付けた節の番号です（誌面では「10.」が抜けています）。 lebendige Kraft は「活力」と訳しました。今の運動エネルギーに当たる量です。fortschreitende Bewegung は「進む運動」と訳しました。今の並進運動に当たります。 式は、誌面で縦に組まれた分数を / で一行に書きました。誌面が掛け算に使う点は、原文では点のまま、訳では中黒（・）にしました。式の番号 (1)〜(13) は誌面のとおりです。小数は、原文では誌面のとおりコンマ、訳では点で書きました（0,7733 は 0.7733）。 原文の綴りは誌面のとおりです（seyn・Theil・giebt・Molecül など、当時の綴り）。字間を空けた強調（隔字体）と斜体は、原文も訳も斜体で示しました。 「訳注：」で始まる小さな字の行は、Claude の注です。誌面の誤植と見たものも、訳注に書きました。[注1] から [注5] は、クラウジウス自身の脚注で、終わりにまとめました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。同じ文でパースが並べるクレーニッヒの論文は「クレーニッヒ「気体の理論の大要」（1856）」に、この論文が何度も挙げる 1850 年の論文は「クラウジウス「熱の動力について」（1850）」にあります。"
     }
    ]
   },
@@ -8038,11 +8062,11 @@
    "overview": [
     {
      "label": "これは何か",
-     "text": "スコットランドの哲学者ウィリアム・ハミルトン卿（Sir William Hamilton）が 1829 年に *Edinburgh Review* に書いた論文「Philosophy of the Unconditioned（無条件者の哲学について）」の全文を、段ごとに日本語に訳したページです。ハミルトンは、フランスの哲学者ヴィクトル・クザン（Victor Cousin）の講義録を取り上げ、人は無条件者（the Unconditioned）を理性によって直に知ることができる、というクザンの説を調べます。そして、無条件者は認識できず、考えることもできない、思考は条件づけられたもの（the Conditioned）にしか届かない、と答えます。のちにマンセルがこの原理を神学に当てはめ（1858）、ミルがそれを批判しました（1865）。パースは「進化的な愛」（1893）で、ダーウィンの『種の起源』を迎えた時代の空気を描く段に、「マンセル主席司祭の無分別な弁護が、ウィリアム・ハミルトン卿に縛られた従僕たちの間に反乱を引き起こし、ミルの唯名論はそれに応じて得をしていた」と書きました。その従僕たちが仕えた、ハミルトンの哲学の元の論文を読むためのページです。"
+     "text": "スコットランドの哲学者ウィリアム・ハミルトン卿（Sir William Hamilton）が 1829 年に Edinburgh Review に書いた論文「Philosophy of the Unconditioned（無条件者の哲学について）」の全文を、段ごとに日本語に訳したページです。ハミルトンは、フランスの哲学者ヴィクトル・クザン（Victor Cousin）の講義録を取り上げ、人は無条件者（the Unconditioned）を理性によって直に知ることができる、というクザンの説を調べます。そして、無条件者は認識できず、考えることもできない、思考は条件づけられたもの（the Conditioned）にしか届かない、と答えます。のちにマンセルがこの原理を神学に当てはめ（1858）、ミルがそれを批判しました（1865）。パースは「進化的な愛」（1893）で、ダーウィンの『種の起源』を迎えた時代の空気を描く段に、「マンセル主席司祭の無分別な弁護が、ウィリアム・ハミルトン卿に縛られた従僕たちの間に反乱を引き起こし、ミルの唯名論はそれに応じて得をしていた」と書きました。その従僕たちが仕えた、ハミルトンの哲学の元の論文を読むためのページです。"
     },
     {
      "label": "原典と訳",
-     "text": "原典は Sir William Hamilton, \"Philosophy of the Unconditioned; in reference to Cousin's Doctrine of the Infinito-Absolute\", *Edinburgh Review* 50（1829 年 10 月）です。原文は、ハミルトン自身が 1852 年に編んだ論集 Discussions on Philosophy and Literature, Education and University Reform（London: Longman, Brown, Green and Longmans, 1852）に再録された版（pp.1–37）を、その走査（Internet Archive。Library of Congress）の OCR の文字から起こし、三十七頁を画像と照らしたものを載せています。訳は Claude（AI）によるもので、人の校閲はまだです。誤訳がありうるので、引用や論拠には原文を使ってください。"
+     "text": "原典は Sir William Hamilton, \"Philosophy of the Unconditioned; in reference to Cousin's Doctrine of the Infinito-Absolute\", Edinburgh Review 50, No. xcix（1829 年 10 月）, pp.194–221 です。原文は、ハミルトン自身が 1852 年に編んだ論集 Discussions on Philosophy and Literature, Education and University Reform（London: Longman, Brown, Green and Longmans, 1852）に再録された版（pp.1–37）を、その走査（Internet Archive。Library of Congress）の OCR の文字から起こし、三十七頁を画像と照らしたものを載せています。訳は Claude（AI）によるもので、人の校閲はまだです。誤訳がありうるので、引用や論拠には原文を使ってください。"
     },
     {
      "label": "読み方",
@@ -8067,7 +8091,7 @@
     },
     {
      "label": "読み方",
-     "text": "段ごとに訳を置き、その下の「原文」の畳みに独語の原文を置きました。段の頭の「¶2 p.1–2」は、段の通し番号と本の頁です。原文の中の [p.2] は、頁が変わる所です（訳には付けていません）。 ヘルムホルツの Kraft は、今の「力」と「エネルギー」の両方にまたがる語です。このページでは訳し分けずに「力」としました。lebendige Kraft は「活力」（今の運動エネルギーに当たる）、Spannkraft は「緊張力」（点を動かそうとして、まだ運動を生じていない力。¶20 の「緊張力の和」が、今の位置エネルギーの差に当たる）、電気の Spannung は「張り」と訳しました。 式は、本で縦に組まれた分数を、括弧と / で一行に書きました。式の番号は本のとおりです。 原文の綴りは本のとおりです（Princip・Punct・Electricität など、当時の綴り）。字間を空けた強調（隔字体）は、原文も訳も斜体で示しました。 本の脚注は頁ごとに「*)」で付いていますが、このページでは通しの番号（注1〜注27）にして、終わりにまとめました。本の終わりの正誤（Berichtigung）は ¶105 に置きました。 「訳注：」で始まる小さな字の行は、Claude の注です。本の誤植と見たものも、訳注に書きました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。"
+     "text": "段ごとに訳を置き、その下の「原文」の畳みに独語の原文を置きました。段の頭の「¶2 p.1–2」は、段の通し番号と本の頁です。原文の中の [p.2] は、頁が変わる所です（訳には付けていません）。 ヘルムホルツの Kraft は、今の「力」と「エネルギー」の両方にまたがる語です。このページでは訳し分けずに「力」としました。lebendige Kraft は「活力」（今の運動エネルギーに当たる）、Spannkraft は「緊張力」（点を動かそうとして、まだ運動を生じていない力。¶20 の「緊張力の和」が、今の位置エネルギーの差に当たる）、電気の Spannung は「張り」と訳しました。 式は、本で縦に組まれた分数を、括弧と / で一行に書きました。式の番号は本のとおりです。小数は、原文では本のとおりコンマ、訳では点で書きました（136,5 は 136.5）。 原文の綴りは本のとおりです（Princip・Punct・Electricität など、当時の綴り）。字間を空けた強調（隔字体）は、原文も訳も斜体で示しました。 本の脚注は頁ごとに「*)」で付いていますが、このページでは通しの番号（注1〜注27）にして、終わりにまとめました。本の終わりの正誤（Berichtigung）は ¶105 に置きました。 「訳注：」で始まる小さな字の行は、Claude の注です。本の誤植と見たものも、訳注に書きました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。"
     }
    ]
   },
@@ -8109,7 +8133,7 @@
     },
     {
      "label": "読み方",
-     "text": "段ごとに訳を置き、その下の「原文」の畳みに原文を置きました。段の頭の「¶8 p.4」は、段の通し番号と、誌面の頁です。訳と原文の中の [p.5] は、誌面の頁が変わる所です。 誌面には節の見出しがありません。章の見出しは、読みやすくするために Claude が付けたものです。 ケトレーの書簡からの引用は、ハーシェルが英訳（1849）から引いたもので、誌面では小さな字の段です。ハーシェルの脚注は、終わりの章に置きました。 「訳注：」で始まる小さな字の行は、Claude の注です。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。 ケトレーの書簡のうち、この論評が ¶31〜¶51 で主に取り上げる誤差の法則と平均人の所（第 17〜22 書簡）と、大数の法則の第 30 書簡は、仏語の原文から訳してあります（「ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む」）。"
+     "text": "段ごとに訳を置き、その下の「原文」の畳みに原文を置きました。段の頭の「¶8 p.4」は、段の通し番号と、誌面の頁です。訳と原文の中の [p.5] は、誌面の頁が変わる所です。 誌面には節の見出しがありません。章の見出しは、読みやすくするために Claude が付けたものです。 ケトレーの書簡からの引用は、ハーシェルが英訳（1849）から引いたもので、誌面では小さな字の段です。ハーシェルの脚注は、終わりの章に置きました。 「訳注：」で始まる小さな字の行は、Claude の注です。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。 ケトレーの書簡のうち、この書評が ¶31〜¶51 で主に取り上げる誤差の法則と平均人の所（第 17〜22 書簡）と、大数の法則の第 30 書簡は、仏語の原文から訳してあります（「ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む」）。"
     }
    ]
   },
@@ -8382,7 +8406,7 @@
    "overview": [
     {
      "label": "これは何か",
-     "text": "ベルギーの天文学者・統計家アドルフ・ケトレー（Adolphe Quetelet・1796–1874）が 1846 年に出した『道徳科学と政治科学に応用された確率論についての書簡』（仏語）から、七通の書簡を、段ごとに日本語に訳したページです。山の高さや星の位置を何度も測ると、値は一つにそろいませんが、平均のまわりにでたらめに散るのでもありません。小さな偶然の誤差が重なると、値は計算で先に分かる決まった順序（可能性の目盛り）で落ちる、とケトレーは言います。そして、五千人あまりのスコットランドの兵士の胸囲や、フランスの徴集兵の身長が、同じ一人の胸囲や身長を何度も測ったときとまったく同じ法則で散ることを示し、人の身長には型（type）がある、つまり平均人（homme moyen）がいる、と論じます。最後の第 30 書簡では、試行を重ねると偶然の効果が消えていく大数の法則を述べ、この二つの例を、平均人が在ることの「最初の数学的な証明」と呼びます。パースは「進化的な愛」（1893）の ¶20 で、偶然が秩序を生むという考えの議論の口火を切ったのが、この書簡だと書きます。"
+     "text": "ベルギーの天文学者・統計家アドルフ・ケトレー（Adolphe Quetelet・1796–1874）が 1846 年に出した『道徳科学と政治科学に応用された確率論についての書簡』（仏語）から、七通の書簡を、段ごとに日本語に訳したページです。山の高さや星の位置を何度も測ると、値は一つにそろいませんが、平均のまわりにでたらめに散るのでもありません。小さな偶然の誤差が重なると、値は計算で先に分かる決まった順序（可能性の目盛り）で落ちる、とケトレーは言います。そして、五千人あまりのスコットランドの兵士の胸囲や、フランスの徴集兵の身長が、同じ一人の胸囲や身長を何度も測ったときとまったく同じ法則で散ることを示し、人の身長には型（type）がある、つまり平均人（homme moyen）がいる、と論じます。最後の第 30 書簡では、試行を重ねると偶然の効果が消えていく大数の法則を述べ、この二つの例が、少なくとも身長については、平均人が在ることの「最初の数学的な証明」を示していると考える、と書きます。パースは「進化的な愛」（1893）の ¶20 で、偶然が秩序を生むという考えの議論の口火を切ったのが、この書簡だと書きます。"
     },
     {
      "label": "原典と訳",
@@ -8390,7 +8414,7 @@
     },
     {
      "label": "読み方",
-     "text": "訳したのは、46 通のうち七通です。第二部「平均と限界」の第 17〜22 書簡（pp.113–156。誤差の秩序・確率誤差・天文の観測の例・スコットランドの兵士の胸囲と人の身長の型・フランスの徴集兵・並外れた出来事と巨人と小人）と、第三部の第 30 書簡（pp.213–216。大数の法則）です。パースは題だけを挙げるので、偶然が秩序を生む考えを述べる書簡を三つの案にして、その中から選びました。巻末の注（兵士の胸囲の表など）は訳していません。 段ごとに訳を置き、その下の「原文」の畳みに仏語の原文を置きました。段の頭の「¶54 p.133」は、七通を通した段の番号と、本の頁です。原文の中の [p.134] は、段の途中で頁が変わる所です。 書簡は公（殿下）に語りかける形で書かれているので、訳も「です・ます」にしました。数の小数点は誌面のとおりコンマです（1m,62 は 1.62 メートル）。 原文の綴りは誌面のとおりです（この版は reconnaitre など、いくつかの語に曲折アクサンを付けていません）。 「訳注：」で始まる小さな字の行は、Claude の注です。表と本文の数は前後から計算して確かめ、誌面の誤植と見たもの（p.121・p.128・p.148 ほか）も訳注に書きました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。この書簡をイギリスで紹介した論評は「ハーシェル「ケトレーの確率論」（1850）」で、同じ考えを社会の統計に用いた本は「バックル『イギリス文明史』（1857）」です。"
+     "text": "訳したのは、46 通のうち七通です。第二部「平均と限界」の第 17〜22 書簡（pp.113–156。誤差の秩序・確率誤差・天文の観測の例・スコットランドの兵士の胸囲と人の身長の型・フランスの徴集兵・並外れた出来事と巨人と小人）と、第三部の第 30 書簡（pp.213–216。大数の法則）です。パースは題だけを挙げるので、偶然が秩序を生む考えを述べる所として、誤差の秩序から平均人までと、大数の法則の書簡を、Claude が選びました。巻末の注（兵士の胸囲の表など）は訳していません。 段ごとに訳を置き、その下の「原文」の畳みに仏語の原文を置きました。段の頭の「¶54 p.133」は、七通を通した段の番号と、本の頁です。原文の中の [p.134] は、段の途中で頁が変わる所です。 書簡は公（殿下）に語りかける形で書かれているので、訳も「です・ます」にしました。原文の小数点は誌面のとおりコンマです（1m,62 は 1.62 メートル）。訳でも多くはコンマのままですが、段によっては「0.418」「1.668 メートル」のように、点と単位の語で書いています。 原文の綴りは誌面のとおりです（この版は reconnaitre など、いくつかの語に曲折アクサンを付けていません）。 「訳注：」で始まる小さな字の行は、Claude の注です。表と本文の数は前後から計算して確かめ、誌面の誤植と見たもの（p.121・p.128・p.148 ほか）も訳注に書きました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 にあります。この書簡をイギリスで紹介した書評は「ハーシェル「ケトレーの確率論」（1850）を、日本語で読む」で、同じ考えを社会の統計に用いた本は「バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む」です。"
     }
    ]
   },
@@ -8411,7 +8435,7 @@
     },
     {
      "label": "読み方",
-     "text": "段ごとに訳を置き、その下の「原文」の畳みに英語の原文を置きました。段の頭の「¶11 p.147–148」は、段の通し番号と誌面の頁です。訳と原文の中の [p.148] は、頁が変わる所です。 論文は、分子渦の仮説の要約の序（INTRODUCTION）と、四つの節（I 熱と膨張の仕事の相互の変換、II 真の比熱と見かけの比熱、III 蒸発の潜熱と全熱、IV 完全気体として扱った水蒸気の力学的作用）と、第四節への付録からなります。 atmosphere（原子の核を包むもの）は「大気」、molecular vortices は「分子渦」、vis viva は「活力」（今の運動エネルギーに当たる量）と訳しました。mechanical power は「力学的な仕事」と訳しました。ランキンの power は、今の仕事（力と距離の積）に当たる量で、時間あたりの仕事率ではありません。expansive power（膨張の仕事）など、ほかの power も「仕事」と訳しました。 式は、誌面で縦に組まれた分数を / で一行に書きました。分子や分母が二つ以上の項のときは、誌面に無い丸括弧で包みました。式の番号は誌面のとおりです。 誌面の数の表は、表のまま置きました。 原文の綴りは誌面のとおりです。誌面で小型大文字の人名は、ふつうの大小文字で起こしました。斜体は、原文も訳も斜体で示しました。 誌面の脚注は頁ごとに * や † で付いていますが、このページでは通しの番号にして、終わりにまとめました。 「訳注：」で始まる小さな字の行は、Claude の注です。誌面の誤植と見たものも、訳注に書きました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 と ¶58 にあります。同じ月のクラウジウスの論文は「クラウジウス「熱の動力について」（1850）を、日本語で読む」にあります。"
+     "text": "段ごとに訳を置き、その下の「原文」の畳みに英語の原文を置きました。段の頭の「¶11 p.147–148」は、段の通し番号と誌面の頁です。訳と原文の中の [p.148] は、頁が変わる所です。 論文は、分子渦の仮説の要約の序（INTRODUCTION）と、四つの節（I 熱と膨張の仕事の相互の変換、II 真の比熱と見かけの比熱、III 蒸発の潜熱と全熱、IV 完全気体として扱った水蒸気の力学的作用）と、第四節への付録からなります。 atmosphere（原子の核を包むもの）は「大気」、molecular vortices は「分子渦」、vis viva は「活力」（今の運動エネルギーに当たる量）と訳しました。mechanical power は「力学的な仕事」と訳しました。ランキンの power は、今の仕事（力と距離の積）に当たる量で、時間あたりの仕事率ではありません。expansive power（膨張の仕事）など、ほかの power も「仕事」と訳しました。 式は、誌面で縦に組まれた分数を / で一行に書きました。分子や分母が二つ以上の項のときは、誌面に無い丸括弧で包みました。式の番号は誌面のとおりです。 誌面の数の表は、表のまま置きました。 原文の綴りは誌面のとおりです。誌面で小型大文字の人名は、ふつうの大小文字で起こしました。斜体は、原文も訳も斜体で示しました。 誌面の脚注は p.168 の一つだけで、終わりに「注1」として置きました。 「訳注：」で始まる小さな字の行は、Claude の注です。誌面の誤植と見たものも、訳注に書きました。 パースの側の文は「パース「進化的な愛」を、日本語で読む」の ¶20 と ¶58 にあります。同じ月のクラウジウスの論文は「クラウジウス「熱の動力について」（1850）を、日本語で読む」にあります。"
     }
    ]
   },
@@ -8428,7 +8452,7 @@
     },
     {
      "label": "クラウジウスの名",
-     "text": "全文を誌面の画像で確かめると、クラウジウス（Clausius）の名は四か所に出ます。p.570 の欄外の注「ランキンが熱力学関数と呼び、クラウジウスとその後の著者たちがエントロピーと呼んだもの」（¶88）、p.579 の §76 の本文「クラウジウスとマクスウェルは、気体の運動論のみごとな展開から、空気その他の気体の熱伝導率を与えた」（¶138）、p.586 の表 VIII（熱伝導率・¶165）と表 IX（拡散率・¶166）の典拠の欄「Clausius and Maxwell, according to kinetic theory.」です。パースの「一度も挙げていない」は、字のとおりには当たりません。熱の本性についての考えの歩みと熱の動力学的当量を述べる §8・§9（¶14〜¶21）には、名が出ません。熱の動力学的理論を誰が立てたかを語る所に名が無い、という意味でなら当たります。"
+     "text": "全文を誌面の画像で確かめると、クラウジウス（Clausius）の名は四か所に出ます。p.570 の欄外の注「ランキンが熱力学関数と呼び、クラウジウスとその後の著者たちがエントロピーと呼んだもの」（¶88）、p.579 の §76 の本文「クラウジウスとマクスウェルは、気体の運動論のみごとな展開から、空気そのほかの気体の熱伝導率を与えた」（¶138）、p.586 の表 VIII（熱伝導率・¶165）と表 IX（拡散率・¶166）の典拠の欄「Clausius and Maxwell, according to kinetic theory.」です。パースの「一度も挙げていない」は、字のとおりには当たりません。熱の本性についての考えの歩みと熱の動力学的当量を述べる §8・§9（¶14〜¶21）には、名が出ません。熱が運動であるという考え（熱の運動論）が、誰の仕事で受け入れられたかを語る所に名が無い、という意味でなら当たります。温度の目盛りを熱力学で定める §33〜§67 では、カルノーとランキンの名が欄外に出ますが、クラウジウスの名は p.570 の欄外の一か所だけです。"
     },
     {
      "label": "原典と訳",

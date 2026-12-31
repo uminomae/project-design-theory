@@ -74,7 +74,7 @@
 
 > Die theoretische Naturwissenschaft wird daher, wenn sie nicht auf halbem Wege des Begreifens stehen bleiben will, ihre Ansichten mit der aufgestellten Forderung über die Natur der einfachen Kräfte und deren Folgerungen in [p.7] Einklang setzen müssen. Ihr Geschäft wird vollendet sein, wenn einmal die Zurückleitung der Erscheinungen auf einfache Kräfte vollendet ist, und zugleich nachgewiesen werden kann, dass die gegebene die einzig mögliche Zurückleitung sei, welche die Erscheinungen zulassen. Dann wäre dieselbe als die nothwendige Begriffsform der Naturauffassung erwiesen, es würde derselben alsdann also auch objective Wahrheit zuzuschreiben sein.
 
-ゆえに理論的な自然科学は、把握の道の半ばで立ち止まるつもりがないなら、その見解を、単純な力の性質について立てた要求と、そこから導かれることとに合わせなければならない。その仕事が完成するのは、現象を単純な力に帰着させることが一度やり遂げられ、同時に、与えた帰着が、現象の許す唯一可能な帰着であると示せたときである。そのときには、その帰着は、自然を捉えるための必然的な概念の形式であると証明されたことになり、したがってそれに客観的な真理を帰してよいことになろう。
+ゆえに理論的な自然科学は、把握の道の半ばで立ち止まるつもりがないなら、その見解を、単純な力の性質について立てた要求と、そこから導かれることとに合わせなければならない。その仕事が完成するのは、現象を単純な力に帰着させることがいつかやり遂げられ、同時に、与えた帰着が、現象の許す唯一可能な帰着であると示せたときである。そのときには、その帰着は、自然を捉えるための必然的な概念の形式であると証明されたことになり、したがってそれに客観的な真理を帰してよいことになろう。
 
 ### ¶10　p.7
 
@@ -914,7 +914,7 @@ V. 電気の過程の力の当量
 >
 > d. h. die Spannungsdifferenz muss bei verschiedenen Stücken derselben Metalle constant sein, und bei verschiedenen Metallen dem Gesetz der galvanischen Spannungsreihe folgen.
 
-これにより、実験の事実を二つに分けることができる。1) 第一の類の導体のあいだだけで起こるもの、すなわち触れ合う異なる金属が互いに異なる電気を帯びること。2) 両方の類の導体のあいだで起こるもの、すなわち開いた電池（Kette）での電気の張りの差と、閉じた電池での電流である。第一の類の導体をどう組み合わせても、電流は決して生じず、生じるのは電気の張りだけである。しかしこの張りは、これまで考えてきた張り、すなわち電気の釣り合いの乱れを表していた張りのようには、ある力の量と等価ではない。ガルバーニの張りは、むしろ電気の釣り合いができあがることによって生じたものであり、それによっては、導体そのものの位置が変わり、拘束された電気（gebundene Electricität）の分布が変わる場合を除いて、電気のどんな運動も呼び起こされない。地上のすべての金属を互いに触れさせ、それに見合う電気の分布ができたとしよう。そのとき、第二の類の導体との接触が起こらないかぎり、それらをほかのどんなふうにつなぎ直しても、どの金属も、その電気の自由な張りに変化を受けることはない。接触力（Contactkraft）、すなわち二つの異なる金属の接触する所で働き、両者の異なる電気の張りを生み出し保つ力の概念は、これまでまさにそうとしか定められてこなかった。というのも、人々はこの概念で、第一の類と第二の類の導体の接触の現象をもまとめようとしたからであり、しかもそれは、二つの現象の変わらない本質的な違い、すなわち化学の過程を、まだそのものとしては知らなかった時代のことだったからである。こうして避けられなくなった概念のとらえ方のあいまいさのもとでは、接触力は確かに、伝導によって電気分解されない第二の類の導体がただ一つでもあれば、限りなく多くの自由な電気を、したがって力学的な力・熱・光を生み出しうる力のように見える。まさにこの事情こそが、接触説（Contacttheorie）が現象を単純かつ精確に説明するにもかかわらず、それにあれほど断固とした反対が向けられてきた理由でもあろう [注15]。したがって、この力のこれまでの概念は、化学の過程の必然性がその中に取り入れられないかぎり、ここでわれわれが貫こうとする原理に真っ向から矛盾する。しかしそれが取り入れられ、第二の類の導体がガルバーニの張りの系列に従わないのは、まさにそれが電気分解によってしか伝えないからだと仮定するなら、接触力の概念はただちに本質的に簡単になり、引き合い押し返す力に帰着させることができる。すなわち、第一の類の導体の中のすべての現象は、次の仮定から導けることは明らかである。異なる化学の物質は二つの電気に対して異なる引き合う力をもち、その引き合う力は測れないほど小さな距離でしか働かないが、電気どうしはもっと大きな距離でも互いに働き合う、という仮定である。そうすると接触力は、接触する所のすぐそばにある金属の粒子が、その所の電気に及ぼす引き合う力の差にあることになり、一方から他方へ移る電気の粒子がもはや活力を失いも得もしなくなったとき、電気の釣り合いが生じることになる。<i>c</i><sub>,</sub> と <i>c</i><sub>,,</sub> を二つの金属の自由な張り、<i>a</i><sub>,</sub><i>e</i> と <i>a</i><sub>,,</sub><i>e</i> を、電気の粒子 <i>e</i> が充電されていない一方または他方の金属へ移るときに得る活力とすると、充電された一方の金属から他方へ移るときに粒子が得る力は
+これにより、実験の事実を二つに分けることができる。1) 第一の類の導体のあいだだけで起こるもの、すなわち触れ合う異なる金属が互いに異なる電気を帯びること。2) 両方の類の導体のあいだで起こるもの、すなわち開いた電池（Kette）での電気の張りの差と、閉じた電池での電流である。第一の類の導体をどう組み合わせても、電流は決して生じず、生じるのは電気の張りだけである。しかしこの張りは、これまで考えてきた張り、すなわち電気の釣り合いの乱れを表していた張りのようには、ある力の量と等価ではない。ガルバーニの張りは、むしろ電気の釣り合いができあがることによって生じたものであり、それによっては、導体そのものの位置が変わり、拘束された電気（gebundene Electricität）の分布が変わる場合を除いて、電気のどんな運動も呼び起こされない。地上のすべての金属を互いに触れさせ、それに見合う電気の分布ができたとしよう。そのとき、第二の類の導体との接触が起こらないかぎり、それらをほかのどんなふうにつなぎ直しても、どの金属も、その電気の自由な張りに変化を受けることはない。接触力（Contactkraft）、すなわち二つの異なる金属の接触する所で働き、両者の異なる電気の張りを生み出し保つ力の概念は、これまでまさにそうとしか定められてこなかった。というのも、人々はこの概念で、第一の類と第二の類の導体の接触の現象をもまとめようとしたからであり、しかもそれは、二つの現象の変わらない本質的な違い、すなわち化学的な過程を、まだそのものとしては知らなかった時代のことだったからである。こうして避けられなくなった概念のとらえ方のあいまいさのもとでは、接触力は確かに、伝導によって電気分解されない第二の類の導体がただ一つでもあれば、限りなく多くの自由な電気を、したがって力学的な力・熱・光を生み出しうる力のように見える。まさにこの事情こそが、接触説（Contacttheorie）が現象を単純かつ精確に説明するにもかかわらず、それにあれほど断固とした反対が向けられてきた理由でもあろう [注15]。したがって、この力のこれまでの概念は、化学的な過程の必然性がその中に取り入れられないかぎり、ここでわれわれが貫こうとする原理に真っ向から矛盾する。しかしそれが取り入れられ、第二の類の導体がガルバーニの張りの系列に従わないのは、まさにそれが電気分解によってしか伝えないからだと仮定するなら、接触力の概念はただちに本質的に簡単になり、引き合い押し返す力に帰着させることができる。すなわち、第一の類の導体の中のすべての現象は、次の仮定から導けることは明らかである。異なる化学の物質は二つの電気に対して異なる引き合う力をもち、その引き合う力は測れないほど小さな距離でしか働かないが、電気どうしはもっと大きな距離でも互いに働き合う、という仮定である。そうすると接触力は、接触する所のすぐそばにある金属の粒子が、その所の電気に及ぼす引き合う力の差にあることになり、一方から他方へ移る電気の粒子がもはや活力を失いも得もしなくなったとき、電気の釣り合いが生じることになる。<i>c</i><sub>,</sub> と <i>c</i><sub>,,</sub> を二つの金属の自由な張り、<i>a</i><sub>,</sub><i>e</i> と <i>a</i><sub>,,</sub><i>e</i> を、電気の粒子 <i>e</i> が充電されていない一方または他方の金属へ移るときに得る活力とすると、充電された一方の金属から他方へ移るときに粒子が得る力は
 
 <i>e</i>(<i>a</i><sub>,</sub> − <i>a</i><sub>,,</sub>) − <i>e</i>(<i>c</i><sub>,</sub> − <i>c</i><sub>,,</sub>).
 
@@ -932,7 +932,7 @@ V. 電気の過程の力の当量
 
 > Bei den galvanischen Strömen haben wir in Bezug auf die Erhaltung der Kraft hauptsächlich folgende Wirkungen zu betrachten: Wärmeentwicklung, chemische Processe und Polarisation. Die electrodynamischen Wirkungen werden wir beim Magnetismus durchnehmen. Die Wärmeentwick[p.48]lung ist allen Strömen gemein; nach den beiden anderen Wirkungen können wir sie für unseren Zweck unterscheiden in solche, welche blos chemische Zersetzungen, in solche, welche blos Polarisation, und in solche, welche beides hervorbringen.
 
-ガルバーニの電流については、力の保存に関して、主に次の作用を考えなければならない。熱の発生、化学の過程、分極（Polarisation）である。電気力学的な作用は、磁気のところで扱う。熱の発生はすべての電流に共通である。残りの二つの作用によって、われわれの目的のためには、電流を、化学の分解だけを生むもの、分極だけを生むもの、両方を生むものに分けることができる。
+ガルバーニの電流については、力の保存に関して、主に次の作用を考えなければならない。熱の発生、化学的な過程、分極（Polarisation）である。電気力学的な作用は、磁気のところで扱う。熱の発生はすべての電流に共通である。残りの二つの作用によって、われわれの目的のためには、電流を、化学の分解だけを生むもの、分極だけを生むもの、両方を生むものに分けることができる。
 訳注：Polarisation は、電極の表面に分解の生成物がたまって、電流と反対向きの起電力が生じること（今の言い方では電極の分極）。
 訳注：「Magnctismus」に見える誌面の字は Magnetismus の刷りの崩れと見える。原文は Magnetismus と起こした。
 
@@ -970,7 +970,7 @@ V. 電気の過程の力の当量
 
 <i>J</i> = (<i>n</i><i>A</i>)/<i>W</i> ,
 
-で与えられる。ここで定数 <i>A</i> を一つの素電池の起電力（electromotorische Kraft）、<i>W</i> を回路の抵抗と呼ぶ。こうした電池では、<i>A</i> と <i>W</i> は電流の強さによらない。このような電池が働くある時間のあいだ、その中で変わるのは化学の状態と熱量だけなので、力の保存の法則は、起こった化学の過程によって得られるはずの熱が、実際に得られた熱に等しいことを求めるだろう。レンツ [注16] によれば、抵抗 <i>w</i> の金属の導線の単純な一片では、時間 <i>t</i> のあいだに生じる熱は
+で与えられる。ここで定数 <i>A</i> を一つの素電池の起電力（electromotorische Kraft）、<i>W</i> を回路の抵抗と呼ぶ。こうした電池では、<i>A</i> と <i>W</i> は電流の強さによらない。このような電池が働くある時間のあいだ、その中で変わるのは化学の状態と熱量だけなので、力の保存の法則は、起こった化学的な過程によって得られるはずの熱が、実際に得られた熱に等しいことを求めるだろう。レンツ [注16] によれば、抵抗 <i>w</i> の金属の導線の単純な一片では、時間 <i>t</i> のあいだに生じる熱は
 
 <i>ϑ</i> = <i>J</i><sup>2</sup><i>w</i><i>t</i>,
 
@@ -1031,11 +1031,11 @@ V. 電気の過程の力の当量
 
 > In den nach Art der *Grove*schen Kette gebauten Elementen wird die Polarisation dadurch aufgehoben, dass der auszuscheidende Wasserstoff sogleich zur Reduction der sauerstoffreichen Bestandtheile der Flüssigkeit verbraucht wird, welche das negative Metall umgiebt. Es sind dahin zu rechnen die *Grove*schen und *Bunsen*schen Elemente: amalgamirtes Zink, verdünnte Schwefelsäure, rauchende Salpetersäure, Platin oder Kohle; ferner die mit Chromsäure gebauten constanten Ketten, unter denen genaueren Messungen unterworfen sind: amalgamirtes Zink, verdünnte Schwefelsäure, Lösung von saurem chromsaurem Kali mit Schwefelsäure, Kupfer oder Platin. Die chemischen Processe sind in den beiden mit Salpetersäure gebauten Ketten gleich, eben so die in den beiden genannten mit Chromsäure; daraus würde gemäss der eben gemachten Deduction folgen, dass auch die electromotorischen Kräfte gleich seien, [p.51] und das ist in der That nach den Messungen von *Poggendorf* [注17] sehr genau der Fall. Die mit Kohle gebaute Chromsäure-Kette ist sehr inconstant, und hat eine beträchtlich höhere electromotorische Kraft, wenigstens im Anfang; dieselbe ist deshalb hier nicht herzurechnen, sondern zu den Ketten mit Polarisation. Bei diesen constanten Ketten ist also die electromotorische Kraft unabhängig von dem negativen Metall; wir können sie uns auf den Typus der *Daniel*schen Kette zurückbringen, wenn wir als den letzten die Flüssigkeit unmittelbar berührenden Leiter erster Klasse die dem Platin zunächst liegenden Theilchen von salpetriger Säure und Chromoxyd ansehn, so dass wir die *Grove*schen und *Bunsen*schen Elemente als Ketten zwischen Zink und salpetriger Säure, die mit Chromsäure gebauten als Zink-Chromoxydketten erklären würden.
 
-グローブの電池の型にならって組んだ素電池では、析出するはずの水素が、負の金属を囲む液体の酸素に富む成分を還元するのにすぐ使われることで、分極（Polarisation）が打ち消される。これに数えられるのは、グローブとブンゼンの素電池（アマルガムにした亜鉛、薄めた硫酸、発煙硝酸、白金または炭素）であり、さらにクロム酸で組んだ定常電池で、そのうち精しい測定にかけられたもの（アマルガムにした亜鉛、薄めた硫酸、硫酸を加えた酸性クロム酸カリの溶液、銅または白金）である。硝酸で組んだ二つの電池では化学的な過程が同じであり、クロム酸で組んだ先の二つの電池でも同じである。そこから、いま行った演繹にしたがえば、起電力も等しいことになるはずであり、実際、ポッゲンドルフの測定[注17]によれば、それはきわめてよく当たっている。炭素で組んだクロム酸の電池はひどく定常でなく、少なくとも初めのうちは起電力がかなり高い。それゆえ、これはここには数えず、分極のある電池に数える。したがって、これらの定常電池では、起電力は負の金属によらない。液体にじかに触れる最後の第一種の導体として、白金のすぐそばにある亜硝酸と酸化クロムの粒子を見るならば、これらの電池をダニエルの電池の型に引き戻すことができる。そうすると、グローブとブンゼンの素電池は亜鉛と亜硝酸のあいだの電池、クロム酸で組んだものは亜鉛と酸化クロムの電池と説明されることになる。
+グローブの電池の型にならって組んだ素電池では、析出するはずの水素が、負の金属を囲む液体の酸素に富む成分を還元するのにすぐ使われることで、分極（Polarisation）が打ち消される。これに数えられるのは、グローブとブンゼンの素電池（アマルガムにした亜鉛、薄めた硫酸、発煙硝酸、白金または炭素）であり、さらにクロム酸で組んだ定常電池で、そのうち精しい測定にかけられたもの（アマルガムにした亜鉛、薄めた硫酸、硫酸を加えた酸性クロム酸カリの溶液、銅または白金）である。硝酸で組んだ二つの電池では化学的な過程が同じであり、クロム酸で組んだ先の二つの電池でも同じである。そこから、いま行った演繹にしたがえば、起電力も等しいことになるはずであり、実際、ポッゲンドルフの測定[注17]によれば、それはきわめてよく当たっている。炭素で組んだクロム酸の電池はひどく定常でなく、少なくとも初めのうちは起電力がかなり高い。それゆえ、これはここには数えず、分極のある電池に数える。したがって、これらの定常電池では、起電力は負の金属によらない。液体にじかに触れる最後の第一の類の導体として、白金のすぐそばにある亜硝酸と酸化クロムの粒子を見るならば、これらの電池をダニエルの電池の型に引き戻すことができる。そうすると、グローブとブンゼンの素電池は亜鉛と亜硝酸のあいだの電池、クロム酸で組んだものは亜鉛と酸化クロムの電池と説明されることになる。
 
 訳注：*Bunsen* は Robert Wilhelm Bunsen。*Poggendorf* は誌面の綴りで、今の綴りは Poggendorff（Johann Christian Poggendorff）。
 訳注：saures chromsaures Kali（酸性クロム酸カリ）は、今の重クロム酸カリウムに当たる。
-訳注：第一種の導体（Leiter erster Klasse）は金属のように化学変化なしに電気を通す導体、第二種は電解液。
+訳注：第一の類の導体（Leiter erster Klasse）は金属のように化学変化なしに電気を通す導体、第二の類は電解液。
 
 ### ¶73　p.51–52
 
@@ -1051,7 +1051,7 @@ V. 電気の過程の力の当量
 
 > Den verwickeltesten Fall bilden diejenigen Ketten, in welchen Polarisation und chemische Zersetzung neben einander vor sich gehen; dazu gehören die Ketten mit Gasentwickelung. Der Strom derselben ist, wie der der blossen Polarisationsketten, zu Anfang am stärksten, und sinkt schneller oder langsamer auf eine ziemlich constant bleibende Grösse. Bei einzelnen Elementen dieser Art, oder Ketten, welche nur aus solchen zusammengesetzt sind, hört der Polarisationsstrom nur äusserst langsam auf; leichter gelingt es dagegen, schnell constante Ströme zu erhalten, bei Combination von constanten Ketten mit einzelnen inconstanten, namentlich, wenn die Platten der letzteren verhältnissmässig klein sind. Bisher sind aber an solchen Zusammenstellungen nur wenige Messungsreihen gemacht worden; aus den wenigen, welche ich aufgefunden habe, von *Lenz* [注20] und *Poggendorf* [注21], geht hervor, dass die Intensitäten solcher Ketten bei verschiedenen Drathwiderständen nicht durch die einfache <i>Ohm</i>sche Formel gegeben werden können, sondern wenn man die Constanten derselben bei geringen Intensitäten berechnet, werden die Ergebnisse der Rechnung für höhere Intensitäten zu gross. Man muss deshalb den Zähler oder den Nenner derselben, oder beide als Functionen der Intensität betrachten; die bisher bekannten Thatsachen liefern uns keine Entscheidung dafür, welcher von diesen Fällen eigentlich stattfinde.
 
-いちばん込み入った場合をなすのは、分極と化学的な分解とが並んで進む電池であり、気体の発生する電池がこれに属する。その電流は、分極だけの電池の電流と同じく、初めに最も強く、速く、あるいはゆっくりと、かなり一定にとどまる大きさまで下がる。この種の素電池一つ、あるいはそれだけで組んだ電池では、分極の電流はきわめてゆっくりとしか止まない。これに対して、定常電池と、定常でない電池の一つとを組み合わせると、とくに後者の板が比較的小さいときには、定常な電流が速く得られやすい。しかし、このような組み合わせについては、これまで測定の系列がわずかしか作られていない。私が見つけたわずかなもの、レンツ[注20]とポッゲンドルフ[注21]のものからわかるのは、導線の抵抗を変えたときのこのような電池の電流の強さは、単純なオームの式では与えられず、その式の定数を弱い電流の強さで計算すると、強い電流の強さについての計算の結果が大きすぎる、ということである。それゆえ、その式の分子か分母か、あるいは両方を、電流の強さの関数と見なければならない。これまでに知られている事実からは、これらの場合のどれが本当に起こっているのかは決められない。
+いちばん込み入った場合をなすのは、分極と化学的な分解とが並んで進む電池であり、気体の発生する電池がこれに属する。その電流は、分極だけの電池の電流と同じく、初めに最も強く、速く、あるいはゆっくりと、かなり一定にとどまる大きさまで下がる。この種の素電池一つ、あるいはそれだけで組んだ電池では、分極の電流はきわめてゆっくりとしか止まない。これに対して、定常電池と、定常でない電池のいくつかとを組み合わせると、とくに後者の板が比較的小さいときには、定常な電流が速く得られやすい。しかし、このような組み合わせについては、これまで測定の系列がわずかしか作られていない。私が見つけたわずかなもの、レンツ[注20]とポッゲンドルフ[注21]のものからわかるのは、導線の抵抗を変えたときのこのような電池の電流の強さは、単純なオームの式では与えられず、その式の定数を弱い電流の強さで計算すると、強い電流の強さについての計算の結果が大きすぎる、ということである。それゆえ、その式の分子か分母か、あるいは両方を、電流の強さの関数と見なければならない。これまでに知られている事実からは、これらの場合のどれが本当に起こっているのかは決められない。
 
 訳注：*Lenz* は Heinrich Friedrich Emil Lenz。*Ohm* は Georg Simon Ohm。オームの式は、ここでは p.48 の <i>J</i> = <i>n</i><i>A</i>/<i>W</i> の形（分子が起電力、分母が抵抗）。
 
@@ -1097,12 +1097,12 @@ V. 電気の過程の力の当量
 
 > Als electromotorische Kraft einer solchen Kette würde nach Analogie der constanten Ketten, sobald der Polarisationsstrom aufgehört hat, die zwischen Zink und Wasserstoff zu bezeichnen sein. In der Ausdrucksweise der Contacttheorie wäre es die zwischen Zink und dem negativen Metall, vermindert um die Polarisation des letztern in Wasserstoff. Wir müssen dann nur dieses Maximum der Polarisation für unabhängig von der Intensität des Stroms ansehen, und für verschiedene Metalle um eben so viel verschieden, als es die electromotorischen Kräfte dieser Metalle sind. Der Zähler der <i>Ohm</i>schen Formel, berechnet aus Intensitätsmessungen bei verschiedenen Widerständen, kann aber ausser der electromotorischen Kraft einen Summanden enthalten, welcher von dem Uebergangswiderstande herrührt, und welcher bei verschiedenen Metallen vielleicht verschieden ist. Dass ein Uebergangswiderstand existire, folgt nach dem Princip von der Erhaltung der Kraft aus der Thatsache, dass die Intensitäten dieser Ketten nicht nach dem <i>Ohm</i>schen Gesetz zu berechnen sind, da doch die chemischen Processe dieselben bleiben. Dafür, dass in Ketten, wo die Polarisationsströme aufgehört haben, der Zähler der <i>Ohm</i>schen Formel von der Natur des negativen Metalls abhänge, habe ich noch keine sicheren Beobach- [p.56] tungen auffinden können. Um die Polarisationsströme schnell zu beseitigen ist es hierbei nöthig, die Dichtigkeit des Stroms an der polarisirten Platte möglichst zu erhöhen theils durch Einfügung von Zellen mit constanter electromotorischer Kraft, theils durch Verkleinerung der Oberfläche dieser Platte. In den hierher gehörenden Versuchen von *Lenz* und *Saweljev* [注22] ist nach ihrer eigenen Angabe die Constanz der Ströme nicht erreicht worden, die von ihnen berechneten electromotorischen Kräfte enthalten demnach noch die der Polarisationsströme. Sie fanden für Zink Kupfer in Schwefelsäure 0,51, für Zink Eisen 0,76, für Zink Quecksilber 0,90.
 
-このような電池の起電力としては、定常電池になぞらえれば、分極の電流が止んだのちは、亜鉛と水素のあいだの起電力を挙げることになるであろう。接触説（Contacttheorie）の言い方では、それは亜鉛と負の金属のあいだの起電力から、負の金属の水素による分極を差し引いたものである。そのときは、この分極の最大値を、電流の強さによらないと見なし、また金属が違えば、それらの金属の起電力が違うのとちょうど同じだけ違うと見なしさえすればよい。ところが、抵抗を変えて電流の強さを測り、そこから計算したオームの式の分子は、起電力のほかに、移行抵抗（Uebergangswiderstand）から来る項を含みうる。その項は金属によって違うかもしれない。移行抵抗があることは、力の保存の原理にしたがえば、化学的な過程は同じままなのに、これらの電池の電流の強さがオームの法則では計算できない、という事実から出てくる。分極の電流が止んだ電池で、オームの式の分子が負の金属の性質によることについては、私はまだ確かな観察を見つけることができていない。そのさい分極の電流を速く取り除くには、一つには起電力の一定な槽を組み入れることで、もう一つにはその板の表面を小さくすることで、分極した板での電流の密度をできるだけ高めることが要る。ここに属するレンツとサヴェリエフの実験[注22]では、彼ら自身の申し立てによれば、電流の一定は得られておらず、したがって彼らの計算した起電力は、まだ分極の電流の起電力を含んでいる。彼らは、硫酸の中の亜鉛と銅で 0,51、亜鉛と鉄で 0,76、亜鉛と水銀で 0,90 を得た。
+このような電池の起電力としては、定常電池になぞらえれば、分極の電流が止んだのちは、亜鉛と水素のあいだの起電力を挙げることになるであろう。接触説（Contacttheorie）の言い方では、それは亜鉛と負の金属のあいだの起電力から、負の金属の水素による分極を差し引いたものである。そのときは、この分極の最大値を、電流の強さによらないと見なし、また金属が違えば、それらの金属の起電力が違うのとちょうど同じだけ違うと見なしさえすればよい。ところが、抵抗を変えて電流の強さを測り、そこから計算したオームの式の分子は、起電力のほかに、移行抵抗（Uebergangswiderstand）から来る項を含みうる。その項は金属によって違うかもしれない。移行抵抗があることは、力の保存の原理にしたがえば、化学的な過程は同じままなのに、これらの電池の電流の強さがオームの法則では計算できない、という事実から出てくる。分極の電流が止んだ電池で、オームの式の分子が負の金属の性質によることについては、私はまだ確かな観察を見つけることができていない。そのさい分極の電流を速く取り除くには、一つには起電力の一定な槽を組み入れることで、もう一つにはその板の表面を小さくすることで、分極した板での電流の密度をできるだけ高めることが要る。ここに属するレンツとサヴェリエフの実験[注22]では、彼ら自身の申し立てによれば、電流の一定は得られておらず、したがって彼らの計算した起電力は、まだ分極の電流の起電力を含んでいる。彼らは、硫酸の中の亜鉛と銅で 0.51、亜鉛と鉄で 0.76、亜鉛と水銀で 0.90 を得た。
 
-訳注：接触説（Contacttheorie）は、ボルタ以来の、異なる金属の接触そのものに起電力の源を置く説。これに対し、化学説は化学反応に源を置く。
+訳注：接触説（Contacttheorie）は、ヴォルタ以来の、異なる金属の接触そのものに起電力の源を置く説。これに対し、化学説は化学反応に源を置く。
 訳注：移行抵抗（Uebergangswiderstand）は、金属と液体の境で生じるとされた抵抗。
 訳注：*Saweljev* は Lenz の共同研究者 Savelyev（ロシア語の名のドイツ語での綴り）。
-訳注：数値の 0,51 などは誌面のとおり小数点にコンマを使う。単位は誌面に書かれていない。
+訳注：数値の 0.51 などの単位は誌面に書かれていない。
 
 ### ¶77　p.56
 
@@ -1164,7 +1164,7 @@ V. 電気の過程の力の当量
 >
 > d. h. bei gleicher Temperatur der Löthstellen derselben Metalle und gleicher Intensität des Stroms müssen die entwickelten und verschluckten Wärmemengen gleich sein, unabhängig vom Querschnitt. Dürfen wir annehmen, dass dieser Vorgang in jedem Puncte des Querschnitts derselbe ist, so folgt, dass die in gleichen Flächenräumen verschiedener Querschnitte durch denselben Strom entwickelten Wärmemengen sich wie die Dichtigkeiten des Stroms verhalten, [p.60] und daraus wieder, dass die durch verschiedene Ströme in den ganzen Querschnitten entwickelten sich direct wie die Intensitäten der Ströme verhalten.
 
-ある定常なボルタ電池の電流を考え、その導線に別の金属の一片がはんだ付けされていて、その接合点の温度が <i>t</i>′ と <i>t</i>″ であるとしよう。すると、電流は、短い時間 <i>d</i><i>t</i> のあいだに、導線全体で熱 <i>J</i><sup>2</sup><i>W</i><i>d</i><i>t</i> を生じ、そのうえ一方の接合点で <i>q</i><sub>,</sub><i>d</i><i>t</i> を発生させ、他方の接合点で <i>q</i><sub>,,</sub><i>d</i><i>t</i> を吸い込む。<i>A</i> がボルタ電池の起電力で、したがって <i>A</i><i>J</i><i>d</i><i>t</i> が化学的に生じるはずの熱であれば、力の保存の法則から
+ある定常なヴォルタ電池の電流を考え、その導線に別の金属の一片がはんだ付けされていて、その接合点の温度が <i>t</i>′ と <i>t</i>″ であるとしよう。すると、電流は、短い時間 <i>d</i><i>t</i> のあいだに、導線全体で熱 <i>J</i><sup>2</sup><i>W</i><i>d</i><i>t</i> を生じ、そのうえ一方の接合点で <i>q</i><sub>,</sub><i>d</i><i>t</i> を発生させ、他方の接合点で <i>q</i><sub>,,</sub><i>d</i><i>t</i> を吸い込む。<i>A</i> がヴォルタ電池の起電力で、したがって <i>A</i><i>J</i><i>d</i><i>t</i> が化学的に生じるはずの熱であれば、力の保存の法則から
 
 <i>A</i><i>J</i> = <i>J</i><sup>2</sup><i>W</i> + <i>q</i><sub>,</sub> − <i>q</i><sub>,,</sub>　　1)
 
@@ -1182,7 +1182,7 @@ V. 電気の過程の力の当量
 
 が得られる。すなわち、同じ二つの金属の接合点の温度が等しく、電流の強さが等しければ、発生する熱量と吸い込まれる熱量とは、断面によらず等しくなければならない。この過程が断面のどの点でも同じだと仮定してよいなら、同じ電流によって、違う断面の等しい面積に発生する熱量どうしは電流の密度の比になり、さらにそこから、違う電流によって断面全体に発生する熱量どうしは、電流の強さにじかに比例する、ということが出てくる。
 
-訳注：hydroelectrisch（ボルタ電池の）は、液体を使う化学電池による、の意で、熱電気（thermoelectrisch）と対にした語。
+訳注：hydroelectrisch（ヴォルタ電池の）は、液体を使う化学電池による、の意で、熱電気（thermoelectrisch）と対にした語。
 訳注：本文の <i>t</i>′・<i>t</i>″ と、式とその後の <i>t</i><sub>,</sub>・<i>t</i><sub>,,</sub> とは、誌面で印の付け方が違うが、同じ二つの接合点の温度を指す。
 訳注：「Glelchung」は誌面の綴り（Gleichung の誤植か、i の欠け）。
 
@@ -1471,7 +1471,7 @@ VI. 磁気と電磁気の力の当量
 
 > Die gesammte Inductionskraft, welche während einer gewissen Bewegung der Leiter gegen einander ein Strom liefert, der selbst durch die Induction nicht verändert wird, ist hiernach wieder gleich der Aenderung in dem Potentiale desselben gegen den andern von − 1/<i>a</i> durchflossenen Leiter. In dieser Form erschliesst *Neumann* das Gesetz aus der Analogie der magnetischen und electrodynamischen Kräfte l. c. §. 10, und dehnt es auch auf den Fall aus, wo die [p.69] Induction in ruhenden Leitern durch Verstärkung oder Schwächung der Ströme hervorgebracht wird. *W. Weber* zeigt die Uebereinstimmung seiner Annahme für die electrodynamischen Kräfte mit diesen Theoremen l. c. S. 147—153. Aus dem Gesetz von der Erhaltung der Kräfte ist für diesen Fall keine Bestimmung zu entnehmen; nur muss durch Rückwirkung des inducirten Stroms auf den inducirenden eine Schwächung des letzteren eintreten, welche einem ebenso grossen Wärmeverlust entspricht, als in dem inducirten Strome gewonnen wird. Dasselbe Verhältniss muss bei der Wirkung des Stroms auf sich selbst zwischen der anfänglichen Schwächung und dem Extracurrent stattfinden. Indessen lassen sich hieraus keine weiteren Folgerungen ziehen, weil die Form des Ansteigens der Ströme nicht bekannt ist, und ausserdem das <i>Ohm</i>sche Gesetz nicht unmittelbar anwendbar ist, da diese Ströme wohl nicht gleichzeitig die ganze Ausdehnung der Leitung einnehmen möchten.
 
-したがって、導体どうしがある運動をするあいだに、誘導によって自分は変わらない電流がもたらす誘導の力の全体は、ここでもまた、− 1/<i>a</i> が流れるもう一方の導体に対するその電流のポテンシャルの変化に等しい。この形でノイマンは、磁気の力と電気力学の力の類比から前掲の §.10 でこの法則を推し、さらに、静止した導体の中で電流が強まったり弱まったりすることで誘導が起こる場合にも広げている。W. ヴェーバーは前掲の S.147—153 で、電気力学の力についての彼の仮定がこれらの定理と一致することを示している。この場合については、力の保存の法則から何も定められない。ただ、誘導された電流が誘導する電流へ及ぼす反作用によって、誘導する電流が弱まらなければならず、その弱まりは、誘導された電流の中で得られるのと同じ大きさの熱の損失に当たる。電流が自分自身に及ぼす作用でも、初めの弱まりと余剰電流（Extracurrent）とのあいだに同じ関係がなければならない。とはいえ、ここからそれ以上の結論は引き出せない。電流の立ち上がりの形が知られておらず、そのうえ、これらの電流はおそらく導線の全体の広がりを同時には占めないだろうから、オームの法則をそのまま当てはめられないからである。
+したがって、導体どうしがある運動をするあいだに、誘導によって自分は変わらない電流がもたらす誘導の力の全体は、ここでもまた、− 1/<i>a</i> が流れるもう一方の導体に対するその電流のポテンシャルの変化に等しい。この形でノイマンは、磁気の力と電気力学の力の類比から前掲の §.10 でこの法則を推し、さらに、静止した導体の中で電流が強まったり弱まったりすることで誘導が起こる場合にも広げている。W. ヴェーバーは前掲の 147〜153 頁で、電気力学の力についての彼の仮定がこれらの定理と一致することを示している。この場合については、力の保存の法則から何も定められない。ただ、誘導された電流が誘導する電流へ及ぼす反作用によって、誘導する電流が弱まらなければならず、その弱まりは、誘導された電流の中で得られるのと同じ大きさの熱の損失に当たる。電流が自分自身に及ぼす作用でも、初めの弱まりと余剰電流（Extracurrent）とのあいだに同じ関係がなければならない。とはいえ、ここからそれ以上の結論は引き出せない。電流の立ち上がりの形が知られておらず、そのうえ、これらの電流はおそらく導線の全体の広がりを同時には占めないだろうから、オームの法則をそのまま当てはめられないからである。
 
 訳注：「Extracurrent」は回路を開閉するときに現れる余分の電流で、今の言い方では自己誘導による電流に当たる。
 訳注：Weber の「l. c.」は注26 の『Electrodynamische Maassbestimmungen』を指す。「<i>Ohm</i>sche」は Georg Simon Ohm の名で、名の部分だけが斜体。
@@ -1491,11 +1491,13 @@ VI. 磁気と電磁気の力の当量
 
 > Schliesslich muss ich noch einiger Bemerkungen von *Matteucci* gegen die hier durchgeführte Betrachtungsweise erwähnen, welche sich in der Biblioth. univ. de Genève Suppl. No. 16. 1847. 15. Mai. S. 375 finden. Derselbe geht aus von dem Satze, dass nach derselben ein chemischer Process nicht so viel Wärme erzeugen könne, wenn er Electricität, Magnetismus oder Licht zugleich entwickelt, als wenn dies nicht der Fall sei. Er führt dagegen an, dass, wie er durch eine Reihe von Messungen zu zeigen sich bemüht, Zink bei seiner Auflösung in Schwefelsäure [p.71] ebenso viel Wärme erzeugt, wenn dieselbe unmittelbar durch die chemische Verwandtschaft geschieht, als wenn es mit Platin eine Kette bildet, und dass ein electrischer Strom, der einen Magneten in Ablenkung erhält, ebenso viel chemische und thermische Wirkungen erzeuge als ohne diese Ablenkung. Dass *Matteucci* diese Thatsachen als Einwürfe betrachtet, rührt von einem vollständigen Missverstehen der Ansicht her, welche er widerlegen will, wie sich aus einem Vergleich mit unserer Darstellung dieser Verhältnisse sogleich ergiebt. Dann führt er zwei calorimetrische Versuche an über die Wärme, welche bei der Verbindung von Aetzbaryt mit concentrirter oder verdünnter Schwefelsäure sich entwickelt, und über die, welche in einem Drathe in Gasen von verschiedenem Abkühlungsvermögen durch denselben electrischen Strom erzeugt wird, wobei jene Masse und der Drath bald glühend werden, bald nicht. Er findet diese Wärmemengen im ersteren Fall nicht kleiner als im letzteren. Wenn man aber die Unvollkommenheit unserer calorimetrischen Vorrichtungen bedenkt, so kann es nicht auffallen, dass Unterschiede der Abkühlung durch Strahlung nicht bemerkt werden, welche davon herrühren könnten, dass diese Strahlung je nach der leuchtenden oder nicht leuchtenden Natur derselben die umgebenden diathermanen Mittel leichter oder schwerer durchdringt. In dem ersteren Versuche von *Matteucci* geschieht die Vereinigung des Baryts mit der Schwefelsäure noch dazu in einem nicht diathermanen Gefässe von Blei, wo die leuchtenden Strahlen gar nicht einmal herausdringen können. Die Unvollkommenheiten von *Matteucci's* Methoden bei diesen Messungen können wir daher wohl unerwähnt lassen.
 
-最後に、ここで行った考え方に対するマッテウッチのいくつかの批評に触れておかなければならない。それは『Biblioth. univ. de Genève』の Suppl. No. 16、1847 年 5 月 15 日、S.375 にある。彼が出発するのは、この考え方によれば、化学的な過程は、電気・磁気・光を同時に生じるときには、そうでないときほど多くの熱を生めないはずだ、という命題である。これに対して彼は、一連の測定で示そうと努めているように、亜鉛が硫酸に溶けるとき、溶解が化学的な親和力によってじかに起こる場合にも、亜鉛が白金と電池（Kette）を組む場合と同じだけの熱が生じること、また、磁石を振れたままに保つ電流は、その振れが無い場合と同じだけの化学的・熱的な作用を生むことを挙げる。マッテウッチがこれらの事実を反論とみなすのは、彼が反駁しようとする見方をまったく誤解していることから来る。これは、これらの関係についてのわれわれの叙述と比べればすぐに分かる。次に彼は二つの熱量測定の実験を挙げる。一つは、苛性バリタを濃い硫酸または薄い硫酸と化合させるときに生じる熱について、もう一つは、冷やす能力の異なる気体の中で、同じ電流によって針金の中に生じる熱についての実験であり、そこでは、かのバリタの塊と針金が、あるときは灼熱し、あるときはしない。彼は、灼熱した場合の熱量が、灼熱しなかった場合より小さくないと見いだす。しかし、われわれの熱量測定の装置の不完全さを考えれば、放射による冷え方の違いに気づかれないのは驚くに当たらない。その違いは、放射が、光るものか光らないものかによって、まわりの熱を通す媒質（diatherman）を通りやすかったり通りにくかったりすることから来うるものである。マッテウッチの前者の実験では、そのうえ、バリタと硫酸の化合が、熱を通さない鉛の容器の中で行われ、光る光線はそもそも外へ出られない。だから、これらの測定でのマッテウッチの方法の不完全さには、触れないでおいてよいだろう。
+最後に、ここで行った考え方に対するマッテウッチのいくつかの批評に触れておかなければならない。それは『Biblioth. univ. de Genève』の Suppl. No. 16、1847 年 5 月 15 日、375 頁にある。彼が出発するのは、この考え方によれば、化学的な過程は、電気・磁気・光を同時に生じるときには、そうでないときほど多くの熱を生めないはずだ、という命題である。これに対して彼は、一連の測定で示そうと努めているように、亜鉛が硫酸に溶けるとき、溶解が化学的な親和力によってじかに起こる場合にも、亜鉛が白金と電池（Kette）を組む場合と同じだけの熱が生じること、また、磁石を振れたままに保つ電流は、その振れが無い場合と同じだけの化学的・熱的な作用を生むことを挙げる。マッテウッチがこれらの事実を反論とみなすのは、彼が反駁しようとする見方をまったく誤解していることから来る。これは、これらの関係についてのわれわれの叙述と比べればすぐに分かる。次に彼は二つの熱量測定の実験を挙げる。一つは、苛性バリタを濃い硫酸または薄い硫酸と化合させるときに生じる熱について、もう一つは、冷やす能力の異なる気体の中で、同じ電流によって針金の中に生じる熱についての実験であり、そこでは、かのバリタの塊と針金が、あるときは灼熱し、あるときはしない。彼は、灼熱した場合の熱量が、灼熱しなかった場合より小さくないと見いだす。しかし、われわれの熱量測定の装置の不完全さを考えれば、放射による冷え方の違いに気づかれないのは驚くに当たらない。その違いは、放射が、光るものか光らないものかによって、まわりの熱を通す媒質（diatherman）を通りやすかったり通りにくかったりすることから来うるものである。マッテウッチの前者の実験では、そのうえ、バリタと硫酸の化合が、熱を通さない鉛の容器の中で行われ、光る光線はそもそも外へ出られない。だから、これらの測定でのマッテウッチの方法の不完全さには、触れないでおいてよいだろう。
 
 訳注：「Drathe」「Drath」は当時の綴り（今の Draht）。
 訳注：Matteucci は Carlo Matteucci。『Biblioth. univ. de Genève』は『Bibliothèque universelle de Genève』。
 訳注：「Aetzbaryt」（苛性バリタ）は水酸化バリウム。「diatherman」は熱の放射を通す性質。
+
+訳注：「灼熱した場合」「灼熱しなかった場合」は、原文では「前者の場合」「後者の場合」（im ersteren Fall／im letzteren）。前の文の並びから、こう読んだ。
 
 ### ¶104　p.72
 
@@ -1523,15 +1525,15 @@ VI. 磁気と電磁気の力の当量
 
 > *Poggendorffs* Annalen LIX 446. 566.
 
-ポッゲンドルフの『年報』第 59 巻、446 頁、566 頁。
+『ポッゲンドルフ年報』第 59 巻、446 頁、566 頁。
 
-訳注：『年報』は Poggendorff が編んだ *Annalen der Physik und Chemie*。第 59 巻（1843 年）に、クラペイロンの論文（原文はフランス語、1834 年）の独訳が載っている。
+訳注：『ポッゲンドルフ年報』は Poggendorff が編んだ *Annalen der Physik und Chemie*。第 59 巻（1843 年）に、クラペイロンの論文（原文はフランス語、1834 年）の独訳が載っている。
 
 ### 注2　p.24
 
 > S. *Melloni* in *Poggd.* Ann. Bd. LVII. S. 300. *Brücke* in Ann. Bd. LXV. 593.
 
-メローニ、ポッゲンドルフの『年報』第 57 巻 300 頁を見よ。ブリュッケ、同『年報』第 65 巻 593 頁。
+メローニ、『ポッゲンドルフ年報』第 57 巻 300 頁を見よ。ブリュッケ、同年報 第 65 巻 593 頁。
 
 訳注：*Poggd.* Ann. は J. C. Poggendorff 編 *Annalen der Physik und Chemie*。メローニ（Macedonio Melloni, 1798–1854）はイタリアの物理学者で熱放射の研究者。ブリュッケ（Ernst Wilhelm von Brücke, 1819–1892）はドイツの生理学者。
 
@@ -1577,7 +1579,7 @@ Philosophical Magazine、1844 年。
 
 > *Hess* in *Poggd.* Ann. L 392. LVI 598.
 
-ヘス、ポッゲンドルフ『年報』50 巻 392 頁、56 巻 598 頁。
+ヘス、『ポッゲンドルフ年報』50 巻 392 頁、56 巻 598 頁。
 
 訳注：ヘスは Germain Henri Hess（1802–1850）。*Poggd.* Ann. は Poggendorffs *Annalen der Physik und Chemie*。
 
@@ -1593,7 +1595,7 @@ Philosophical Magazine 26 巻 369 頁。
 
 > *Poggd.* Ann. Bd. LIX 446. 566.
 
-ポッゲンドルフ『年報』59 巻 446 頁、566 頁。
+『ポッゲンドルフ年報』59 巻 446 頁、566 頁。
 
 訳注：クラペイロンの 1834 年の論文の独訳（1843）。
 
@@ -1601,7 +1603,7 @@ Philosophical Magazine 26 巻 369 頁。
 
 > Ueber die Wärme und Elasticität der Gase und Dämpfe. Mannheim, 1845. Ein Auszug davon in *Poggd.* Ann. Ergänzungsbd. II.
 
-『気体と蒸気の熱と弾性について』、マンハイム、1845 年。その抜粋がポッゲンドルフ『年報』補巻 2 にある。
+『気体と蒸気の熱と弾性について』、マンハイム、1845 年。その抜粋が『ポッゲンドルフ年報』補巻 2 にある。
 
 ### 注12　p.43
 
@@ -1621,7 +1623,7 @@ Philosophical Magazine 26 巻 369 頁。
 
 > Ann. LXII. 364. LXIV. 64.
 
-『年報』第 62 巻 364 頁、第 64 巻 64 頁。
+『ポッゲンドルフ年報』第 62 巻 364 頁、第 64 巻 64 頁。
 訳注：第 62 巻は 1844 年、第 64 巻は 1845 年。
 
 ### 注15　p.46
@@ -1651,7 +1653,7 @@ Philosophical Magazine 26 巻 369 頁。
 
 > Experimentaluntersuchungen über Electricität. 16te Reihe. Philos. Transact. 1840 p. I. u. *Poggd.* Ann. LII. S. 163 u. 547.
 
-『電気についての実験研究』第 16 系列。Philosophical Transactions 1840 年 第 1 部、および『ポッゲンドルフ年報』第 52 巻 163 頁と 547 頁。
+『電気の実験的研究』第 16 集。Philosophical Transactions 1840 年 第 1 部、および『ポッゲンドルフ年報』第 52 巻 163 頁と 547 頁。
 
 訳注：Faraday の Experimental Researches in Electricity の第 16 系列のドイツ語の題。
 
@@ -1701,7 +1703,7 @@ Philosophical Magazine 1841 年 第 19 巻 275 頁、および 1843 年 第 20 �
 
 > Ann. LXIV. 1.
 
-同年報、第 64 巻、1 頁。
+同年報 第 64 巻 1 頁。
 
 訳注：Annalen der Physik und Chemie, Bd. 64（1845）の H. Grassmann の論文（「Neue Theorie der Elektrodynamik」）。
 

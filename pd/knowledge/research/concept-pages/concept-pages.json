@@ -415,10 +415,10 @@
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "yes", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
-        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
-        "in-this-site": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
-        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
+        "origin": {"value": "yes", "note": "中身を書いた（2026-12-30）"},
+        "why-cut-out": {"value": "yes", "note": "中身を書いた（2026-12-30）"},
+        "in-this-site": {"value": "yes", "note": "中身を書いた（2026-12-30）"},
+        "how-made": {"value": "yes", "note": "中身を書いた（2026-12-30）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
       }
     },
@@ -731,7 +731,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/attention/READER-attention.md",
       "html": "pd/reader/attention.html",
-      "words": [],
+      "words": ["attention"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
@@ -742,7 +742,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/judgment/READER-judgment.md",
       "html": "pd/reader/judgment.html",
-      "words": [],
+      "words": ["judgment"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
@@ -768,7 +768,8 @@
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
-        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"}
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-25）"},
+        "five-stages": {"value": "no", "note": "章はあるが、当てはめは保留（2026-12-30）"}
       }
     },
     {

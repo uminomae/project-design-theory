@@ -456,5 +456,5 @@ anancasm を説く者（anancasticist）は、ここで口を挟み、自分の�
 > Thomson, himself, in his article *Heat* in the *Encyclopedia Britannica*, never once mentions the name of Clausius.
 
 トムソン自身、『ブリタニカ百科事典』の[項目「熱」](thomson-heat-ja.html)で、クラウジウスの名を一度も挙げていない。
-訳注：項目は William Thomson, "Heat", *Encyclopaedia Britannica*, 9th ed., vol. XI, 1880, pp.554–589。クラウジウスの名は四か所に出る（p.570 の欄外の注、p.579 の本文、p.586 の表 VIII と表 IX の典拠の欄）。熱の力学的理論の歴史を述べる §8–9（pp.556–558）には出ない。パースの「一度も挙げていない」は、字のとおりには当たらないが、熱の力学的理論の先取りの話の中では名が出ない、という意味なら当たる。
+訳注：項目は William Thomson, "Heat", *Encyclopaedia Britannica*, 9th ed., vol. XI, 1880, pp.554–589。クラウジウスの名は四か所に出る（p.570 の欄外の注、p.579 の本文、p.586 の表 VIII と表 IX の典拠の欄）。熱の力学的理論の歴史を述べる §8–9（pp.557–558）には出ない。パースの「一度も挙げていない」は、字のとおりには当たらないが、熱の力学的理論の先取りの話の中では名が出ない、という意味なら当たる。
 
