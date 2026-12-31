@@ -36,6 +36,13 @@ dialog::backdrop{background:#000a}
 .thumb b{display:block;font-weight:400}
 #fig.old{opacity:.35}
 figcaption{margin-top:8px;font-size:14px;color:var(--mid)}
+.guide{margin-top:44px;padding-top:22px;border-top:1px solid var(--line)}
+h2{font-size:22px;line-height:1.4;margin:0 0 6px}h3{font-size:17px;line-height:1.5;margin:26px 0 4px}
+table{width:100%;max-width:1000px;border-collapse:collapse;margin-top:8px;font-size:15px;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:13px;color:var(--mid)}tbody th{white-space:nowrap}
+.guide a{color:var(--navy)}.guide p+p,table+p{margin-top:8px}
+@media (max-width:700px){thead{display:none}table,tbody,tr,th,td{display:block}tr{padding:10px 0;border-bottom:1px solid var(--line)}th,td{border:0;padding:1px 0}td[data-label]::before{content:attr(data-label) "：";color:var(--mid);font-size:13px}}
 </style></head><body>
 <main>
 <h1>心の状態遷移を描く</h1>
@@ -45,8 +52,43 @@ figcaption{margin-top:8px;font-size:14px;color:var(--mid)}
 <textarea id="story" placeholder="原文を、ここに貼ってください（URL は開けません）"></textarea>
 <div class="row"><button id="go">図を描く</button><button id="stop" class="sub" type="button" hidden>止める</button><span id="say" role="status">文章は、あなたの Claude に送られます。</span></div>
 </form>
-<div class="samples" id="samples" hidden><span>見本</span></div>
 <figure id="result" hidden><div id="fig"></div><figcaption id="cap"></figcaption></figure>
+<div class="samples" id="samples" hidden><span>見本</span></div>
+<section class="guide" aria-labelledby="guide">
+<h2 id="guide">何を読み、何が出るか</h2>
+<p>一人の心の状態が、物語の中でどう移り変わったかを読みます。物語を二つから六つの場面に分け、場面ごとに五つの値を読み、値の組み合わせに状態の名前を付けます。出るのは、それを並べた一枚の図です。</p>
+<h3>読むもの：場面ごとの五つの値</h3>
+<table><thead><tr><th>値</th><th>何を読むか</th><th>どう書くか</th></tr></thead><tbody>
+<tr><th scope="row">恐れ</th><td>心が守ろうとしている弱いところ。何が失われるのを恐れているか</td><td data-label="書き方">言葉で書く</td></tr>
+<tr><th scope="row">囚われ</th><td>その守りに、どれだけ強く囚われているか。強いほど、考えるより先に守りが出る</td><td data-label="書き方">強い / 中くらい / ゆるい</td></tr>
+<tr><th scope="row">耐性</th><td>持ちこたえる力。体力や、心に残っている人や経験など</td><td data-label="書き方">足りている / ぎりぎり / 尽きる</td></tr>
+<tr><th scope="row">圧</th><td>外からかかる負荷。迫る刻限や、人の言葉など</td><td data-label="書き方">小さい / 迫る / 続くが、収まる / 超える</td></tr>
+<tr><th scope="row">支え</th><td>人や機会などの、外の助け</td><td data-label="書き方">だれ・何かと、活用しているか</td></tr>
+</tbody></table>
+<p>文章から読めない値は「読めない」と書きます。</p>
+<h3>状態の一覧：値から付く名前</h3>
+<p>名前は、「囚われ」の強さと、「圧」の大きさで決まります。「圧」は、「耐性」や「支え」と比べた大きさです。例は、仕事で「あの件、どうなった？」と聞かれたときの様子です。</p>
+<table id="states"><thead><tr><th>状態</th><th>囚われ</th><th>圧</th><th>例・意味</th></tr></thead><tbody>
+<tr data-hold="中くらい ゆるい" data-press="小さい"><th scope="row">いつも通り</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">小さい</td><td data-label="例">すらすら答える</td></tr>
+<tr data-hold="中くらい ゆるい" data-press="迫る"><th scope="row">揺れている</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">迫る</td><td data-label="例">言葉に詰まる</td></tr>
+<tr data-hold="強い" data-press="小さい 迫る 続くが、収まる 超える 読めない"><th scope="row">守っている</th><td data-label="囚われ">強い</td><td data-label="圧">どの大きさでも（読めなくても）</td><td data-label="例">むっとして、話を変える</td></tr>
+<tr data-hold="中くらい ゆるい" data-press="続くが、収まる"><th scope="row">抱えている</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">続くが、収まる</td><td data-label="例">「まだ決まっていません」と言い、一緒に考える</td></tr>
+<tr><th scope="row">変わっている</th><td data-label="囚われ">前の場面より、ゆるんでいく</td><td data-label="圧">どの大きさでも</td><td data-label="意味">状態と状態の間の動き。図では、丸でなく太い矢印になる</td></tr>
+<tr data-hold="中くらい ゆるい" data-press="超える"><th scope="row">名前が無い</th><td data-label="囚われ">中くらいか、ゆるい</td><td data-label="圧">超える</td><td data-label="意味">まだ名前を付けていない組。図では、破線の丸になる</td></tr>
+<tr><th scope="row">？</th><td colspan="2">囚われか圧が読めない</td><td data-label="意味">文章からは決められない。図では、破線の丸になる</td></tr>
+</tbody></table>
+<p>守っているのは、悪い状態ではありません。だれの心にもある働きです。</p>
+<h3>出るもの：一枚の図</h3>
+<table><thead><tr><th>図の部品</th><th>表しているもの</th></tr></thead><tbody>
+<tr><th scope="row">丸</th><td>場面ごとの状態。左から右へ、起きた順に並ぶ</td></tr>
+<tr><th scope="row">右上の丸</th><td>その人の目標。途中で変わったら、はじめの目標も残る</td></tr>
+<tr><th scope="row">青い矢印（能動）</th><td>目標へ向けて、その人がしたこと</td></tr>
+<tr><th scope="row">茶の破線（Falling）</th><td>選んだのでなく、気づくとなっていたこと</td></tr>
+<tr><th scope="row">太い茶の破線（変わっている）</th><td>Falling のうち、「囚われ」がゆるんだ動き</td></tr>
+<tr><th scope="row">下の表</th><td>場面ごとの五つの値と、そう読んだわけ</td></tr>
+</tbody></table>
+<p>性格の判定や助言は出ません。スマートフォンの幅では、図は上から下へ並びます。言葉の詳しい意味は「<a href="https://uminomae.github.io/project-design-theory/reader/state-loop.html" target="_blank" rel="noopener">恐れと囚われの状態遷移モデルとは</a>」（工事中）にあります。</p>
+</section>
 </main>
 <dialog id="zoom" aria-labelledby="zoomcap"><div class="bar"><span id="zoomcap"></span><button id="close" class="sub" type="button">閉じる</button></div><div id="zoomfig"></div></dialog>
 <script type="module">

@@ -124,3 +124,16 @@ test('Claude に渡す文は、図の部品と同じ言葉で頼む', async () =
   LEVELS.囚われ.slice(0, 3).concat(LEVELS.耐性.slice(0, 3), LEVELS.圧.slice(0, 4), PROPS, ['読めない', 'Falling', '変わっている', '変わる場面', '静か']).forEach(w => assert.ok(ask.includes(w), w));
   assert.ok(ask.trimEnd().endsWith('【読む文章】'));
 });
+
+test('試作のページの一覧は、値の言葉も状態の名前も、コードと同じ', async () => {
+  const app = await readFile(new URL('../../docs/tools/state-figure-app.html', import.meta.url), 'utf8');
+  const rows = [...app.matchAll(/<tr data-hold="([^"]+)" data-press="([^"]+)"><th scope="row">([^<]+)</g)];
+  const seen = new Map();
+  for (const [, holds, presses, name] of rows) for (const h of holds.split(' ')) for (const p of presses.split(' ')) { assert.equal(judge(h, p), name, `${h}・${p}`); seen.set(`${h}|${p}`, name); }
+  // 一覧に無い組は、「？」（読めない）だけ
+  for (const h of LEVELS.囚われ) for (const p of LEVELS.圧) if (!seen.has(`${h}|${p}`)) assert.equal(judge(h, p), '読めない', `${h}・${p}`);
+  const words = k => LEVELS[k].slice(0, -1);
+  for (const w of [words('囚われ').reverse(), words('耐性'), words('圧')]) says(app, w.join(' / '));
+  const model = await page('state-loop');
+  for (const s of ['すらすら答える', '言葉に詰まる', 'むっとして、話を変える', '「まだ決まっていません」と言い、一緒に考える']) { says(model, s); says(app, s); }
+});
