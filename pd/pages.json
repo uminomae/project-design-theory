@@ -799,14 +799,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html",
    "path": "pd/ai-collab/ai-use-2months.html",
-   "title": "AI協働の構想：二か月やってみたら、できそうなことが見えてきた | プロジェクトデザイン",
+   "title": "AI で判断を言葉にする — AI協働の構想：二か月やってみたら | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "other",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdRecord",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
