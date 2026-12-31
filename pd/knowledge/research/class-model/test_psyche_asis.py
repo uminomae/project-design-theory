@@ -13,7 +13,7 @@ import re
 import unittest
 
 import psyche_asis as m
-from psyche_asis import 心の現状分析手法, 心の動きを見る, 状況, 仮の分け方, 正本を読む人
+from psyche_asis import 心の現状分析手法, 心の動きを見る, 正本を読む人
 
 事例 = json.loads(m.正本.read_text(encoding="utf-8"))["事例"]
 サンプル = ("メロス", "峠の下で、投げ出す")
@@ -40,7 +40,7 @@ class 印を答える人(正本を読む人):
             "止観.心の動きを静める": "基準",
             "止観.いつもの自分との、ずれに気づく": "ずれ",
             "共感.相手の場面に、身を置いて想像する": "景色",
-            "自他境界.自分のものか、相手のものかを分ける": 仮の分け方("一", "二", "三"),
+            "自他境界.自分のものか、相手のものかを分ける": ("一", "二", "三"),
         })
 
     def 受け取ったもの(self):
@@ -85,7 +85,7 @@ class 手法のページと(unittest.TestCase):
         self.assertEqual(受["いつもの自分との、ずれに気づく"], ("基準",))
         self.assertEqual(受["相手の場面に、身を置いて想像する"], ("相手",))
         self.assertEqual(受["自分のものか、相手のものかを分ける"], ("ずれ", "景色"))
-        self.assertEqual(受["照らし合わせる"], ("出来事", 仮の分け方("一", "二", "三")))
+        self.assertEqual(受["照らし合わせる"], ("出来事", ("一", "二", "三")))
 
     def test_自分の心を見るとき_溶け込むを飛ばす(self):
         self.仕様("自分の心を見るときは、2 を飛ばします。")
@@ -98,25 +98,26 @@ class 手法のページと(unittest.TestCase):
         self.仕様("どの恐れが、どのくらいの囚われの強さで出ているか、として読めます。次の章は、その読みを内と外の要因に分けます。")
         _, 受 = self.通す(相手="相手")
         値 = 事例[サンプル[0]]["場面"][サンプル[1]]
-        self.assertEqual(受["内と外の要因に分ける"][1], 状況(値["恐れ"], 値["囚われ"]))
+        self.assertEqual(受["内と外の要因に分ける"][1:], (値["恐れ"], 値["囚われ"]))
 
     def test_力動で見るには_分けた要因が先に要る(self):
         self.仕様("4 が先に要る")
         self.仕様("前の章で分けた要因に力がかかったとき、心がどう動くかを見ます。")
         (出た,), _ = self.通す(相手="相手")
         値 = 事例[サンプル[0]]["場面"][サンプル[1]]
-        self.assertEqual((出た.五つの値.耐性, 出た.五つの値.圧, 出た.五つの値.支え), (値["耐性"], 値["圧"], 値["支え"]))
+        状態 = 出た[0]
+        self.assertEqual((状態.耐性, 状態.圧, 状態.支え), (値["耐性"], 値["圧"], 値["支え"]))
 
     def test_力動で見るが扱うのは_いまは状態遷移(self):
         self.仕様("一つめの力動を、状態の移り変わりとして見るのは、pjdhiro の場合の一つの例です。")
         self.仕様("何が変わると、どの状態へ移りうるのかは、次のページで見ています。")
-        self.assertIsInstance(self.通す(相手="相手")[0][0], m.見立て)
+        self.assertIsInstance(self.通す(相手="相手")[0][0][0], m.心の状態)
 
     def test_近い状況は_一つに限らない(self):
         self.仕様("近い状況は、一つに限りません。")
         人 = 印を答える人()
-        人.答え["心の現状分析手法.照らし合わせる"] = [状況("一"), 状況("二")]
-        self.assertEqual([x.五つの値.恐れ for x in 心の現状分析手法(人).分析する("出来事")], ["一", "二"])
+        人.答え["心の現状分析手法.照らし合わせる"] = [("一", "強い"), ("二", "強い")]
+        self.assertEqual([x[0].恐れ for x in 心の現状分析手法(人).分析する("出来事")], ["一", "二"])
 
     def test_呼ぶやり方は_それぞれのページにある(self):
         ある所 = {"止観": "shikan", "共感": "empathy", "自他境界": "self-other-boundary", "心の現状分析手法": "psyche-asis", "心の動きを見る": "psyche-asis-loop"}
@@ -141,16 +142,16 @@ class 続きのページと(unittest.TestCase):
         手順 = [x for x in vars(心の動きを見る) if not x.startswith("_") and x != "見る"]
         self.assertEqual(手順, ["受け取る", "釣り合いを見る", "値を選ぶ", "先を考える"])
         self.仕様("順に渡すもの：「五つの値」→「いまの状態」→「変わりうる値」→「移りうる先」")
-        self.assertEqual(list(m.見立て.__dataclass_fields__), ["五つの値", "いまの状態", "変わりうる値", "移りうる先"])
+        self.assertIn("順に渡すもの：五つの値 → いまの状態 → 変わりうる値 → 移りうる先", 心の動きを見る.__doc__)
 
     def test_五つの値は_表に書かれた見方から受け取る(self):
         表 = 続き.split('id="pal-core"', 1)[1].split("</table>", 1)[0]
         行 = [[文字だけ(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", y, re.S)] for y in re.findall(r"<tr>(.*?)</tr>", 表, re.S)]
         どこで = {x[0].split("（")[0]: x[2] for x in 行 if x}
         self.assertEqual(list(どこで), list(m.心の状態.__dataclass_fields__))
-        # 照らし合わせるが読むのは 状況 の二つ。残りは、要因に分けるが足す
-        self.assertEqual([x for x in どこで if "照らし合わせる" in どこで[x]], list(状況.__dataclass_fields__))
-        self.assertEqual([x for x in どこで if "照らし合わせる" not in どこで[x]], [x for x in m.要因.__dataclass_fields__ if x != "状況"])
+        # 照らし合わせるが読むのは、恐れと囚われの二つ。要因に分けるは、それを受け取って、残りを足す
+        受け取る = list(inspect.signature(心の現状分析手法.要因に分ける).parameters)[2:]
+        self.assertEqual([x for x in どこで if "照らし合わせる" in どこで[x]], 受け取る)
 
     def test_メロスの峠の下は_ページの例のとおりに通る(self):
         self.仕様("いまの状態は「守っている」です。")
@@ -159,7 +160,7 @@ class 続きのページと(unittest.TestCase):
             self.仕様(文)
         人 = 正本を読む人(*サンプル)
         出た, = 心の現状分析手法(人).分析する(サンプル[1], 相手=サンプル[0])
-        self.assertEqual((出た.いまの状態, 出た.変わりうる値, len(出た.移りうる先)), ("守っている", "耐性", 2))
+        self.assertEqual((出た[1], 出た[2], len(出た[3])), ("守っている", "耐性", 2))
 
 
 class 物語のページと(unittest.TestCase):
@@ -171,8 +172,8 @@ class 物語のページと(unittest.TestCase):
                 with self.subTest(物語=物語, 場面=場面):
                     人 = 正本を読む人(物語, 場面)
                     出た, = 心の現状分析手法(人).分析する(場面, 相手=物語)
-                    値 = 出た.五つの値
-                    self.assertIn((場面, 出た.いまの状態, 値.囚われ, 値.耐性, 値.圧, 値.支え), 行)
+                    値, 名前 = 出た[:2]
+                    self.assertIn((場面, 名前, 値.囚われ, 値.耐性, 値.圧, 値.支え), 行)
 
 
 if __name__ == "__main__":
