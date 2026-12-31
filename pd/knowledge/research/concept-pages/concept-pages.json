@@ -1674,7 +1674,7 @@
       "html": "pd/reader/psyche-dynamics.html",
       "words": ["psyche-dynamics"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "definition": "yes", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "cut-hidden": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "howto": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-28）"}
       }

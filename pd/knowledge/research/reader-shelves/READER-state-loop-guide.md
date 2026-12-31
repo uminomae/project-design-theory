@@ -68,6 +68,7 @@
 仕事の流れや、組織の状態の移り変わりは、次のページが扱っています。
 
 - 現状を分析する手法を選ぶ：[プロジェクトの現状分析の目次](situation-analysis.html)
+- 状態ごとの応じ方を、プロジェクトで設計する：[プロジェクトのデザインパターン：ステート](project-pattern-state-howto.html)（工事中）
 - 仕事の流れを、箱と矢印で書く：[プロジェクトデザインのフローの目次](design-flow.html)
 
 <div class="reader-branch"><b>プロジェクトマネジメントとは</b><a href="project-management.html#進め方はどう選ぶとされているか">進め方は、どう選ぶとされているか</a><span>状況に合わせて、進め方を選ぶ</span></div>
