@@ -1075,10 +1075,10 @@
 </a>
 <path d="M1272,3808.0 C1306,3808.0 1306,3808.0 1340,3808.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="../ai-collab/ai-use-2months.html" aria-label="「AI協働の構想」のページへ"><title>「AI協働の構想」のページへ</title>
-<rect x="1010" y="3799.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#4d7c0f" stroke-width="1.1"/>
+<rect x="1010" y="3799.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.1"/>
 <text class="uml-link__name" x="1017" y="3812.7" font-size="13" fill="#0f172a">AI協働の構想</text>
 </a>
-<path d="M942,3808.0 C976,3808.0 976,3808.0 1010,3808.0" fill="none" stroke="#4d7c0f" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
+<path d="M942,3808.0 C976,3808.0 976,3808.0 1010,3808.0" fill="none" stroke="#475569" stroke-width="1" stroke-opacity=".55" stroke-dasharray="4 3"/>
 <a class="uml-link" href="metadesign.html" aria-label="「メタデザインとは」のページへ"><title>「メタデザインとは」のページへ</title>
 <rect x="680" y="3799.5" width="262" height="17" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.1"/>
 <text class="uml-link__name" x="687" y="3812.7" font-size="13" fill="#0f172a">メタデザインとは</text>
