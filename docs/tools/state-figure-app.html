@@ -41,8 +41,9 @@ h2{font-size:22px;line-height:1.4;margin:0 0 6px}h3{font-size:17px;line-height:1
 table{width:100%;max-width:1000px;border-collapse:collapse;margin-top:8px;font-size:15px;line-height:1.6}
 th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
 thead th{font-size:13px;color:var(--mid)}tbody th{white-space:nowrap}
-.guide a{color:var(--navy)}.guide p+p,table+p{margin-top:8px}
-@media (max-width:700px){thead{display:none}table,tbody,tr,th,td{display:block}tr{padding:10px 0;border-bottom:1px solid var(--line)}th,td{border:0;padding:1px 0}td[data-label]::before{content:attr(data-label) "：";color:var(--mid);font-size:13px}}
+.guide a{color:var(--navy)}.guide p+p,table+p,.five+p{margin-top:10px}
+.five{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:28px;align-items:center;margin-top:8px}.five svg{width:100%;height:auto}.five i{font-style:normal;white-space:nowrap}
+@media (max-width:700px){.five{grid-template-columns:1fr;gap:8px}.five svg{max-width:340px}thead{display:none}table,tbody,tr,th,td{display:block}tr{padding:10px 0;border-bottom:1px solid var(--line)}th,td{border:0;padding:1px 0}td[data-label]::before{content:attr(data-label) "：";color:var(--mid);font-size:13px}}
 </style></head><body>
 <main>
 <h1>心の状態遷移を描く</h1>
@@ -58,13 +59,17 @@ thead th{font-size:13px;color:var(--mid)}tbody th{white-space:nowrap}
 <h2 id="guide">何を読み、何が出るか</h2>
 <p>一人の心の状態が、物語の中でどう移り変わったかを読みます。物語を二つから六つの場面に分け、場面ごとに五つの値を読み、値の組み合わせに状態の名前を付けます。出るのは、それを並べた一枚の図です。</p>
 <h3>読むもの：場面ごとの五つの値</h3>
+<div class="five"><svg viewBox="0 0 400 236" role="img" aria-label="円が心の内側。中心に恐れ、それを囲む囚われ、いちばん外の輪に耐性がある。左の外から圧がかかり、右の外から支えが届く">
+<g fill="var(--bg)" stroke="var(--navy)" stroke-width="1.8"><circle cx="200" cy="118" r="106" fill="var(--field)"/><circle cx="200" cy="131" r="72" stroke-dasharray="6 5"/><circle cx="200" cy="145" r="36" stroke="var(--rust)" stroke-width="2.2"/></g>
+<g font-size="17" font-weight="700" text-anchor="middle" fill="var(--ink)"><text x="200" y="151" fill="var(--rust)">恐れ</text><text x="200" y="92">囚われ</text><text x="200" y="42">耐性</text><text x="26" y="100">圧</text><text x="374" y="100">支え</text></g>
+<g fill="none" stroke="var(--navy)" stroke-width="2.2"><path d="M10 118H88M80 112L89 118L80 124"/><path d="M390 118H312" stroke-dasharray="6 5"/><path d="M320 112L311 118L320 124"/></g></svg>
 <table><thead><tr><th>値</th><th>何を読むか</th><th>どう書くか</th></tr></thead><tbody>
 <tr><th scope="row">恐れ</th><td>心が守ろうとしている弱いところ。何が失われるのを恐れているか</td><td data-label="書き方">言葉で書く</td></tr>
 <tr><th scope="row">囚われ</th><td>その守りに、どれだけ強く囚われているか。強いほど、考えるより先に守りが出る</td><td data-label="書き方">強い / 中くらい / ゆるい</td></tr>
 <tr><th scope="row">耐性</th><td>持ちこたえる力。体力や、心に残っている人や経験など</td><td data-label="書き方">足りている / ぎりぎり / 尽きる</td></tr>
-<tr><th scope="row">圧</th><td>外からかかる負荷。迫る刻限や、人の言葉など</td><td data-label="書き方">小さい / 迫る / 続くが、収まる / 超える</td></tr>
+<tr><th scope="row">圧</th><td>外からかかる負荷。迫る刻限や、人の言葉など</td><td data-label="書き方">小さい / 迫る / 続くが、収まる / <i>超える</i></td></tr>
 <tr><th scope="row">支え</th><td>人や機会などの、外の助け</td><td data-label="書き方">だれ・何かと、活用しているか</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>文章から読めない値は「読めない」と書きます。</p>
 <h3>状態の一覧：値から付く名前</h3>
 <p>名前は、「囚われ」の強さと、「圧」の大きさで決まります。「圧」は、「耐性」や「支え」と比べた大きさです。例は、仕事で「あの件、どうなった？」と聞かれたときの様子です。</p>
