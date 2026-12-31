@@ -60,7 +60,7 @@
 
 **議事の規則：集まりの仕事を、助ける決まり。** ヘンリー・ロバートは、議事の規則の本の 1915 年の版で、規則の目的を、集まりが、その目的の仕事を最もよい形で成し遂げるのを助けることだと書きました。そのためには、一人ひとりを、いくらか抑えることが要るとしています。
 
-**組織の論：一人では持てなかった考えを、一緒に作る。** メアリー・パーカー・フォレットは、1918 年の本で、委員会の会議の目的は、まず、共通の考えを作ることだと論じました。自分の考えを伝えるだけなら、手紙を書けば足ります。A の話を聞いて B に浮かんだ考えは、A のものでも B のものでもなく、二つが混ざったものです。多数の意見も、この意味での集まりの考えとは違う、とフォレットは見ました。
+**組織の論：一人では持てなかった考えを、一緒に作る。** メアリー・パーカー・フォレットは、1918 年の本で、委員会の会議の目的は、まず、共通の考えを作ることだと論じました。自分の考えを伝えるだけなら、手紙を書けば足ります。集まった人の考えは、めいめい違っていて、ただ足し合わせることはできません。A の話を聞いて B に浮かんだ考えは、A のものでも B のものでもなく、二つが混ざったものです。多数の意見も、この意味での集まりの考えとは違う、とフォレットは見ました。
 
 **小集団の研究：決めたあとに、張りをほどく。** ロバート・ベイルズは、1950 年の本で、集まりの中の一つひとつのふるまいを、12 の種類に分けて数える方法を示しました。そこには、意見を言う・提案するといったふるまいと並んで、張りつめた様子を見せる、冗談を言って笑う、といったふるまいも入っています。
 
@@ -132,7 +132,7 @@
 
 <a id="mt-link"></a>決めることと、感情の動きは、分けて書けますが、一つの会議の中で並んで進みます。三つの面から見ます。
 
-**決めることが、張りを生む。** ベイルズは、問題を解く過程そのものが、参加した人の間に張りを作ると見ました。集まりがつり合いを保つには、伝え合うことや決めることだけでなく、張りをゆるめることと、結び直すことも要ります。ベイルズは、それまでの観察から、張りをほどくふるまいは、集まりの真ん中より、初めと終わりに多いと見込んでいます。
+<a id="mt-strain"></a>**決めることが、張りを生む。** ベイルズは、問題を解く過程そのものが、参加した人の間に張りを作ると見ました。始まりは、外の状況に合わせる必要です。それが、問題を解く動きを生み、その動きが、集まりのつながりに張りを生みます。張りが強まると、集まりは、感情を表し、結び直すほうへ向かいます。けれども、そのあいだは問題が進まないので、また問題のほうへ戻ります。集まりがつり合いを保つには、伝え合うことや決めることだけでなく、張りをゆるめることと、結び直すことも要ります。ベイルズは、それまでの観察から、張りをほどくふるまいは、集まりの真ん中より、初めと終わりに多いと見込んでいます。
 
 **感情を隠すと、会議の受け取り方も変わりうる。** シャノックたちは、米国の働く人 178 人に、会議で本心と違う感情を見せることがどれくらいあるかを尋ねました。そうすることが多い人ほど、会議がうまくいっていないと答える傾向がありました。著者たちは、この調べ方からは、どちらが原因かは言えないと断っています。
 
@@ -149,17 +149,33 @@
 <!--CP:five-stages-->
 <!--OPEN-->
 
-<a id="mt-five"></a>Claude の見立て：フォレットの描いた会議は、創造の5段階を一回りする過程として読めるのではないか。五人の会議で、仮に当ててみます。
+<a id="mt-five"></a>会議は、どのように生まれるのでしょうか。[ベイルズの見方](#mt-strain)と、[フォレットの論](#mt-sayings)を、創造の5段階に並べてみます。
 
-- **場**：前の会議で決めたやり方のまま、仕事が進んでいます。
-- **波**：一人が、このやり方では困る、と感じ始めます。
-- **縁**：会議でそれが口に出され、今のままでよいという考えとぶつかります。
-- **渦**：A の話で B の考えが動き、B の話で A の考えも変わって戻ってきます。誰のものとも言えない考えが、言葉のやりとりの中に現れます。
-- **束**：新しいやり方が決まり、議事録に残ります。次の会議は、そこから始まります。
+Claude の見立て：会議は「渦」に当たる、と読めるのではないか。問題を解こうとする動きと、集まった人の間のつながりとがぶつかり、そこから、決めることと感情の動きとが並んで進む場が生まれます。
 
-渦まで進まない会議もあります。初めから通したい案があって、賛成の数だけを確かめる会議は、縁のところで終わっている、と見ることもできます。
+- **場**：外の状況に合わせる必要は、まだ出ていません。考えの違いも、張りつめたものも、表に出ていません。
+- **波**：外の状況に合わせる必要が出て、人が集まります。一つの問題に、めいめい違う考えが出てきます。
+- **縁**：問題を解こうとする動きと、集まった人の間のつながりとがぶつかり、張りが生まれます。
+- **渦**：一つの事柄について言葉を交わして、物事を決めたり、分かち合ったりします。その間に、参加した人の感情も動き、張りつめたり、ほどけたりします。これが会議です。
+- **束**：方針が固まります。笑いや冗談が出て張りがゆるみ、互いにねぎらって、集まりが結び直されます。
+
+渦まで進まないこともあります。初めから通したい案があって、賛成の数だけを確かめるとき、フォレットは、それを集まりの考えとは呼びませんでした。
+
+会議が張りつめたときの手がかりは、早く決めることのほかに、いま、問題のほうと、人の間のつながりのほうの、どちらに手が要るかを見ることにもあるのかもしれません。
+
+ベイルズの描いたのは、小さな集まりを理想化した図です。問題を解く動きと、つながりのぶつかりを縁と読んだのは、Claude です。
 
 五つの語で物事を見る手順と、『ブレーメンの音楽隊』でたどる例は、「[創造の現状分析フレームワーク（やり方）](creation-framework-use.html#cfu-walk)」にあります。
+
+<details><summary>出典 — 五つの段を、どこから取ったか</summary>
+
+- **場**：問題が出てくる前のようすを、下の波と縁の記述から、Claude が書いたもの
+- **波**：[決めることが、張りを生む](#mt-strain)の段。ベイルズ（1950）p.10。考えがめいめい違うことは、[これまでの言われ方](#mt-sayings)のフォレットの段。フォレット（1918）p.24
+- **縁**：[決めることが、張りを生む](#mt-strain)の段。ベイルズ p.8・p.10
+- **渦**：[一旦の定義](#mt-definition)の文
+- **束**：[会議の中の段](#mt-details)の 4 から 6。ベイルズ pp.11–12
+
+</details>
 
 ## このサイトの中で、会議は何を指すか
 
@@ -217,8 +233,8 @@
 - 『改訂新版 世界大百科事典』（平凡社）「[寄合](https://kotobank.jp/word/%E5%AF%84%E5%90%88-146512)」（コトバンクの本文で照合済。村の寄合の決め方は福田アジオの執筆）
 - 『日本書紀』巻第二十二、推古天皇 12 年の条、[十七条憲法の第十七条](https://zh.wikisource.org/wiki/%E6%97%A5%E6%9C%AC%E6%9B%B8%E7%B4%80/%E5%8D%B7%E7%AC%AC%E5%BB%BF%E4%BA%8C)（ウィキソースの本文で照合済）原文：「夫事不可獨断，必與衆宜論。少事是輕，不可必衆。」
 - Robert, H. M. (1915). [*Robert's Rules of Order Revised for Deliberative Assemblies*](https://archive.org/details/robertsrulesord00robegoog). Scott, Foresman.（書籍で DOI は無い。Internet Archive の写しで本文照合済。規則の目的は p.13）
-- Follett, M. P. (1918). [*The New State: Group Organization the Solution of Popular Government*](https://archive.org/details/newstategrouporg00folluoft). Longmans, Green.（書籍で DOI は無い。Internet Archive にある 1923 年の刷の写しで本文照合済。共通の考えを作ることは p.24、考えが混ざることは p.25、多数の意見は pp.27–28）原文：「The object of a committee meeting is first of all to create a common idea.」（p.24）
-- Bales, R. F. (1950). [*Interaction Process Analysis: A Method for the Study of Small Groups*](https://archive.org/details/interactionproce00bale). Addison-Wesley.（書籍で DOI は無い。Internet Archive にある 1951 年の刷の写しで本文照合済。会議の段は pp.11–12、張りをほどくふるまいの現れ方は p.16）
+- Follett, M. P. (1918). [*The New State: Group Organization the Solution of Popular Government*](https://archive.org/details/newstategrouporg00folluoft). Longmans, Green.（書籍で DOI は無い。Internet Archive にある 1923 年の刷の写しで本文照合済。共通の考えを作ることと、考えがめいめい違い、足し合わせられないことは p.24、考えが混ざることは p.25、多数の意見は pp.27–28）原文：「The object of a committee meeting is first of all to create a common idea.」（p.24）
+- Bales, R. F. (1950). [*Interaction Process Analysis: A Method for the Study of Small Groups*](https://archive.org/details/interactionproce00bale). Addison-Wesley.（書籍で DOI は無い。Internet Archive にある 1951 年の刷の写しで本文照合済。問題と感情のあいだを行き来することは p.8 と p.10、会議の段は pp.11–12、張りをほどくふるまいの現れ方は p.16）
 - Olien, J. L., Rogelberg, S. G., Lehmann-Willenbrock, N., & Allen, J. A. (2015). [Exploring meeting science](https://research.vu.nl/ws/files/1075502/Chapter%202%20Olien%20et%20al%20Exploring%20Meeting%20Science.pdf). In *The Cambridge Handbook of Meeting Science*, pp. 12–19. Cambridge University Press.（アムステルダム自由大学の機関リポジトリにある著者稿で本文照合済。頁は稿のもので、定義は p.20、入れ物としての会議は pp.21–22）
 - Mroz, J. E., Allen, J. A., Verhoeven, D. C., & Shuffler, M. L. (2018). [Do we really need another meeting? The science of workplace meetings](https://doi.org/10.1177/0963721418776307). *Current Directions in Psychological Science* 27(6), 484–491.（[米国国立科学財団の公開の写し](https://par.nsf.gov/servlets/purl/10086888)で本文照合済。四つの目的は表 1）
 - Shanock, L. R., Allen, J. A., Dunn, A. M., Baran, B. E., Scott, C. W., & Rogelberg, S. G. (2013). [Less acting, more doing: How surface acting relates to perceived meeting effectiveness and other employee outcomes](https://doi.org/10.1111/joop.12037). *Journal of Occupational and Organizational Psychology* 86(4), 457–476.（[ネブラスカ大学オマハ校の公開の写し](https://digitalcommons.unomaha.edu/psychfacpub/110)を、Wayback の記録で読んで本文照合済）
