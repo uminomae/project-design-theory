@@ -208,7 +208,7 @@ The course of loosening seems to show in the depth of acceptance as well. From "
 
 ### Going back
 
-Even after the grip has loosened, under strong pressure one sometimes goes back to protecting. Going back is not only a bad thing. It is written that there are also [people who notice that it is a temporary step back and go on ahead](developmental-stages-en.html#returning-is-not-only-a-bad-thing).
+Even while holding, and even after the grip has loosened, under strong pressure one sometimes goes back to protecting. Going back is not only a bad thing. It is written that there are also [people who notice that it is a temporary step back and go on ahead](developmental-stages-en.html#returning-is-not-only-a-bad-thing).
 
 <details><summary>More — there are other paths too (the figure of the whole)</summary>
 

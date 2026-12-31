@@ -69,9 +69,9 @@ If one looks only at the silence, it seems as if nothing is happening. Seen in t
 | [Freud](#pdy-freud) (*The Ego and the Id*, 1923) | The ego with the three things that threaten it (the outside world, the drives, and severity toward oneself) | To see what the ego is caught between |
 | [Lewin](#pdy-lewin) (English translation 1935) | Driving forces with restraining forces | To think about which way a person will move in a given situation |
 | [Anna Freud](#pdy-afreud) (1936) | Instinctual impulses with the movements that protect the ego. Also, opposing impulses with each other | To tell apart what the ego protects itself from, and how |
-| [Vaillant](#pdy-vaillant) (2011) | Sudden change with the mind's effort to keep its balance | To see defenses as coping responses, rather than simply as signs of illness |
+| [Vaillant](#pdy-vaillant) (2011) | Sudden stress with the mechanisms that keep the mind in balance | To see defenses as coping responses, not as signs of illness |
 | [Di Giuseppe and Perry](#pdy-perry) (2021) | Emotional conflicts and internal or external stress with defenses that work automatically | To assess how defenses work, using seven levels |
-| [Malan's triangles](#pdy-triangle) (as described in a 2013 paper by Johansson et al.) | True feelings with the anxiety and defenses that block them | To see which part is being worked on in therapy at the moment |
+| [Malan's triangles](#pdy-triangle) (as described in a 2013 paper by Johansson et al.) | True feelings with the anxiety and defenses that block them | To help people, in therapy, notice their defenses and anxiety and come to experience their feelings |
 | [OPD-2](#pdy-opd) (as described in a 2023 paper by Vierl et al.) | Opposing demands or motives that face each other within one person | To divide recurring conflicts into seven themes and use them in diagnosis |
 | [Systems psychodynamics](#pdy-systems) (as described in a 2020 paper by Barnard and Flotman) | The anxiety of a group with the defenses the group takes up | To study behavior beneath the surface in organizations |
 
@@ -126,11 +126,11 @@ What sets defenses in motion, she says, is mainly three anxieties: anxiety about
 
 </details>
 
-<details><summary>More — trying to regain balance (Vaillant)</summary>
+<details><summary>More — involuntary mechanisms that keep balance (Vaillant)</summary>
 
-<a id="pdy-vaillant"></a>In a paper whose title includes "a psychodynamic perspective", Vaillant wrote of defenses as ways of coping that one uses involuntarily. They are unconscious processes that try to bring a mind disturbed by sudden stress back toward balance. He sees this as the same as fever being the body's coping response (p.366).
+<a id="pdy-vaillant"></a>In a paper whose title includes "a psychodynamic perspective", Vaillant wrote of defenses as ways of coping that one uses involuntarily. They are unconscious mechanisms for keeping balance, which reduce the disorganizing effects of sudden stress. He sees this as the same as fever being the body's coping response (p.366).
 
-He also writes that defenses are dynamic and can be reversed.
+He also writes that, although defenses often look like the marks of major psychiatric syndromes, they are dynamic and, unlike the brain disease they mimic, are reversible.
 
 </details>
 
@@ -147,7 +147,7 @@ He also writes that defenses are dynamic and can be reversed.
 - **The triangle of conflict**: experiencing and expressing feelings is blocked by defenses and anxiety
 - **The triangle of person**: the pattern began with people in the past, continues with people in the present, and may also occur with the therapist
 
-The first is a diagram of what struggles with what. The second is a diagram of with whom it is repeated.
+In the reading of this page, the first is a diagram of what struggles with what, and the second is a diagram of with whom it is repeated.
 
 </details>
 
@@ -175,11 +175,11 @@ There are seven themes: individuation versus dependency, submission versus contr
 
 | Question that divides | Kinds that appear in the theories |
 |---|---|
-| 1. What struggles with what? | Opposing wishes with each other.<br>The ego with the outside world, the drives, and severity toward oneself.<br>Feelings with the anxiety and defenses that block them.<br>Sudden change with the work of keeping balance |
+| 1. What struggles with what? | Opposing wishes with each other.<br>The ego with the outside world, the drives, and severity toward oneself.<br>Feelings with the anxiety and defenses that block them.<br>Sudden stress with the mechanisms that keep balance |
 | 2. Where does the struggle take place? | Within one person's mind.<br>Between people.<br>Within a group or an organization |
 | 3. [What kind of force is each one?](#pdy-force) | Where it comes from. What it does. Which way it points. How strong it is |
 | 4. [How does the direction of a force change?](#pdy-turn) | From the other person to oneself. From doing to having it done. From inside to outside. Out of consciousness. Back to an earlier stage, and so on |
-| 5. [Which way do things shift after the struggle?](#pdy-move) | Forward. Back. To and fro. Staying in balance. Changing places |
+| 5. [Which way do things shift after the struggle?](#pdy-move) | Into defense. Forward. Back. To and fro. Staying in balance. Changing places |
 
 </div>
 
@@ -321,9 +321,9 @@ If one looks only at the force that tries to get well, one cannot understand the
 
 <!--OPEN-->
 
-When attention goes to the struggle, the strength to hold the struggle becomes harder to see.
+When attention goes to the struggle, the strength to hold the struggle seems to become harder to see (this page's reading).
 
-[OPD-2](#pdy-opd) also assesses the basic workings of the mind, on an axis separate from conflict: reflecting on oneself, restraining impulses, bearing one's emotions, and so on. Vierl et al. examined whether these workings and conflicts are the same or different, and write that the results support the view that the two are connected but distinct (pp.1, 3).
+[OPD-2](#pdy-opd) also assesses the basic workings of the mind, on an axis separate from conflict: reflecting on oneself, restraining impulses, bearing one's emotions, and so on. Vierl et al. analyzed interview ratings of 220 outpatients to examine whether these workings and conflicts are the same or different, and write that the results support the view that the two are connected but distinct (pp.1, 3).
 
 For someone who has fallen silent, looking at both the force that would say it and the force that stops it may still not be enough. The help that suits is likely to differ depending on whether the struggle is strong or the capacity to hold it has run low (this page's reading).
 
@@ -333,7 +333,7 @@ For someone who has fallen silent, looking at both the force that would say it a
 
 ### <span class="toc-sec"></span>How it differs from similar words
 
-<a id="pdy-near"></a>All of these are words that look, from different places, at what is happening in the mind of the same one person. The column on differences is a provisional proposal by Claude, based on the explanations on the linked pages.
+<a id="pdy-near"></a>All of these are words that look, from different places, at what is happening in the same situation. The column on differences is a provisional proposal by Claude, based on the explanations on the linked pages.
 
 <div class="tablefit cols-3">
 
@@ -391,7 +391,7 @@ Even in the vortex, the two intentions can still be told apart. Without an inter
 
 <a id="pdy-three"></a>In "People Side of Current State Analysis", the things that move the mind appear across several chapters. They are gathered here along the questions of "[What can psychodynamics be divided by?](#pdy-kinds)" above. The contents are the ways this site uses them. Some names, such as fixation, also appear in the theories in the earlier chapters, but here they carry the meaning given on the method page. Claude decided which question each is applied to.
 
-The five factors of pressure, fear, grip, tolerance and support are in the table of the chapter "[Look at the dynamics](psyche-asis-en.html#pa-axes)". The next table covers the others.
+The five factors of pressure, fear, grip, tolerance and support are the terms of this site's method. They have not been matched one by one with the factors taken from the theories in "[What are the factors, and which page does each lead to?](#pdy-factors)". They are in the table of the chapter "[Look at the dynamics](psyche-asis-en.html#pa-axes)". The next table covers the others.
 
 <div class="tablefit cols-3">
 
