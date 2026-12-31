@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <title>心の状態遷移を描く</title>
-<meta name="claude:search" content="物語の文章を貼って押すと、登場人物の心の状態の移り変わりが、現状から目標へ向かう一枚の図（SVG）になる試作のページ。Claude が場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）を読み、ページのコードが図を描く。白地に紺と茶の矢印の図。">
+<meta name="claude:search" content="物語の URL か文章を貼って押すと、登場人物の心の状態の移り変わりが、現状から目標へ向かう一枚の図（SVG）になる試作のページ。Claude が場面ごとの五つの値（恐れ・囚われ・耐性・圧・支え）を読み、ページのコードが図を描く。白地に紺と茶の矢印の図。">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#12141c);--ink:light-dark(#0f172a,#e8ebf2);--mid:light-dark(#475569,#a9b2c3);--navy:light-dark(#2e3a6e,#aab6ee);--rust:light-dark(#a04a2a,#eba184);--field:light-dark(#f4f6fa,#1b1f2b);--line:light-dark(#8b98ad,#5b667c);--go:#2e3a6e}
@@ -21,7 +21,10 @@ button.sub{background:none;color:var(--navy);border-color:var(--navy)}
 button:disabled{opacity:.5;cursor:default}
 [hidden]{display:none!important}
 #say{font-size:15px;color:var(--mid);flex:1 1 16em}
-#say.bad{color:var(--rust);font-weight:700}
+#say.bad,#backsay.bad{color:var(--rust);font-weight:700}
+#relay{margin-top:20px;padding:16px 18px 18px;border:1.5px solid var(--navy);border-radius:8px}#relay h2{font-size:18px;outline:0}
+#relay ol{margin:12px 0 0;padding-left:1.5em}#relay li+li{margin-top:12px}#relay a{color:var(--navy);font-weight:700}
+#relay label{font-weight:400}#relay textarea{height:84px;font-size:16px}#ask{margin-top:8px}#copy{min-height:44px;padding:0 14px;font-size:14px;margin-left:6px}#backsay{display:block;margin-top:6px;font-size:15px;color:var(--mid)}
 figure{margin:26px 0 0}
 #fig,#zoomfig{background:#fff;border-radius:8px;overflow:hidden}
 #fig svg,#zoomfig svg,.thumb svg{display:block;width:100%;height:auto}
@@ -47,12 +50,21 @@ thead th{font-size:13px;color:var(--mid)}tbody th{white-space:nowrap}
 </style></head><body>
 <main>
 <h1>心の状態遷移を描く</h1>
-<p>物語の文章を貼って押すと、一人の心の動きが一枚の図になります。Claude が場面ごとの値を読み、このページが図を描きます。診断ではなく、一つの読みです。</p>
+<p>物語の URL か文章を貼って押すと、一人の心の動きが一枚の図になります。Claude が場面ごとの値を読み、このページが図を描きます。診断ではなく、一つの読みです。</p>
 <form id="form">
-<label for="story">物語の文章</label>
-<textarea id="story" placeholder="原文を、ここに貼ってください（URL は開けません）"></textarea>
-<div class="row"><button id="go">図を描く</button><button id="stop" class="sub" type="button" hidden>止める</button><span id="say" role="status">文章は、あなたの Claude に送られます。</span></div>
+<label for="story">物語の URL か、文章</label>
+<textarea id="story" placeholder="https://… か、物語の文章を、ここに貼ってください"></textarea>
+<div class="row"><button id="go">図を描く</button><button id="stop" class="sub" type="button" hidden>止める</button><span id="say" role="status">貼ったものは、あなたの Claude が読みます。</span></div>
 </form>
+<section id="relay" hidden aria-labelledby="relayh">
+<h2 id="relayh" tabindex="-1"></h2>
+<p id="relaywhy"></p>
+<ol>
+<li><span id="copied"></span> <button id="copy" class="sub" type="button">もう一度コピー</button><textarea id="ask" readonly hidden aria-label="Claude に送る文"></textarea></li>
+<li><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude を開き</a>、貼って送ります。1〜2 分で、値の一覧（JSON）が返ります。</li>
+<li><label for="back">返ってきた値をコピーして、ここに貼ると、図が出ます。</label><textarea id="back" placeholder="{ &quot;人&quot;: … }"></textarea><span id="backsay" role="status"></span></li>
+</ol>
+</section>
 <figure id="result" hidden><div id="fig"></div><figcaption id="cap"></figcaption></figure>
 <div class="samples" id="samples" hidden><span>見本</span></div>
 <section class="guide" aria-labelledby="guide">
@@ -146,36 +158,91 @@ function busy(on) {
   tick(); clock = setInterval(tick, 1000);
 }
 stop.onclick = () => job?.abort();
+
+// チャットの Claude に読んでもらう道。URL のとき（このページから呼ぶ Claude は URL を開けない）と、Claude を呼べない画面で使う
+const LINK = /https?:\/\/[^\s<>「」（）]+/;
+const FROM_URL = `次の URL を開いて、そこに書かれている文章を終わりまで読み、それを【読む文章】とする。覚えていることや、検索で見つけた別のページで代えない。開けないとき、文章が終わりまで読めないときは、{"描けない":"わけを一文で"} だけを返す。
+`;
+const IN_CHAT = '\n\n【返し方】JSON は、そのままコピーできるよう、コードブロックに一つだけ入れる。';
+let relay = null;                                    // { text：送る文, source：貼った文章。URL のときは null }
+async function copy() {
+  $('ask').value = relay.text;
+  const ok = await navigator.clipboard.writeText(relay.text).then(() => true, () => false);
+  $('ask').hidden = ok;
+  $('copied').textContent = ok ? 'Claude に送る文を、コピーしました。' : '下の文を、全部選んでコピーします。';
+  $('copy').textContent = ok ? 'もう一度コピー' : 'コピーする';
+  if (ok) $('relayh').focus(); else $('ask').select();
+}
+$('copy').onclick = copy;
+function openRelay(state, title, why) {
+  relay = state; $('relayh').textContent = title; $('relaywhy').textContent = why;
+  $('back').value = ''; $('backsay').textContent = ''; $('relay').hidden = false;
+}
+const tell = (s, bad) => { $('backsay').textContent = s; $('backsay').classList.toggle('bad', !!bad); };
+const parse = s => { try { return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1)); } catch { return null; } };
+$('back').oninput = () => {
+  const s = $('back').value.trim();
+  if (!s) return tell('');
+  const d = parse(s);
+  if (!d || typeof d !== 'object') return tell('値を読み取れません。{ から } までを、全部コピーして貼ってください。', true);
+  if (d.描けない) return tell(String(d.描けない), true);
+  const bad = check(d);
+  if (bad.length) {
+    relay.text = fix(bad); $('copied').textContent = '直しを頼む文を、右のボタンでコピーできます。'; $('copy').textContent = '直しの文をコピー';
+    return tell(`このままでは図に描けません（${bad[0]}）。直しを頼む文をコピーして、同じチャットに送ってください。`, true);
+  }
+  const lost = relay.source === null ? [] : missingQuotes(d, relay.source);
+  tell(relay.source === null ? '描きました。引用が元の文章にあるかは、確かめていません。' : after(lost), lost.length > 0);
+  reveal(d);
+};
+const fix = bad => `次の所が、図に描けません。値の読みは変えず、形を直して、JSON の全体を返してください。囚われの動きが合わないときは、文章に戻って読み直してください。\n- ${bad.join('\n- ')}`;
+const after = lost => lost.length ? `描きました。貼った文章に見つからない引用があります：「${lost.join('」「')}」` : '描きました。引用は、貼った文章にある字でした。';
+function reveal(d) {
+  show(d, `${d.人}。くり返し出てくる問い：${d.問い}`);
+  $('result').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+}
 $('form').onsubmit = async e => {
   e.preventDefault();
   const text = story.value.trim();
-  if (!text) return say('物語の文章を貼ってください。', true);
-  if (/^https?:\/\/\S+$/.test(text)) return say('URL は開けません。原文を貼ってください。', true);
+  if (!text) return say('物語の URL か、文章を貼ってください。', true);
+  $('relay').hidden = true;
+  const url = text.length < 400 && text.match(LINK)?.[0];   // 短い書き込みの中の URL は、読む先と見る
+  if (url) {
+    say('');
+    openRelay({ text: `${(await ask).trim()}\n${FROM_URL}${url}${IN_CHAT}`, source: null }, 'URL は、Claude のチャットで読みます', 'このページから呼ぶ Claude は、URL を開けません。チャットの Claude に読んでもらい、返ってきた値を、ここで図にします。会員だけのページなど、Claude が読めない URL もあります。そのときは、文章を貼ってください。');
+    await copy();
+    return;
+  }
   if (text.length > MAX) return say(`文章が長すぎます（${text.length} 字）。${MAX} 字までに縮めてください。`, true);
   busy(true); job = new AbortController();
   const done = (s, bad) => { busy(false); say(s, bad); };
   try {
     const sample = await window.claude?.use('sample');
-    if (!sample) return done('ここでは Claude を呼べません。claude.ai で開いてください。', true);
+    if (!sample) {
+      done('');
+      openRelay({ text: `${(await ask).trim()}\n${text}${IN_CHAT}`, source: text }, 'Claude のチャットで読みます', 'この画面からは、Claude を直に呼べません。チャットの Claude に読んでもらい、返ってきた値を、ここで図にします。');
+      await copy();
+      return;
+    }
     const prompt = `${(await ask).trim()}\n${text}`, opt = { signal: job.signal, cache: false };
     let d = await sample.json(prompt, opt), bad = d?.描けない ? [] : check(d);
     // 図に描けない所があれば、所を挙げて一度だけ直してもらう
     if (bad.length) {
-      d = await sample.json([{ role: 'user', content: prompt }, { role: 'assistant', content: JSON.stringify(d) }, { role: 'user', content: `次の所が、図に描けません。値の読みは変えず、形を直して、JSON の全体を返してください。囚われの動きが合わないときは、文章に戻って読み直してください。\n- ${bad.join('\n- ')}` }], opt);
+      d = await sample.json([{ role: 'user', content: prompt }, { role: 'assistant', content: JSON.stringify(d) }, { role: 'user', content: fix(bad) }], opt);
       bad = d?.描けない ? [] : check(d);
     }
     if (d?.描けない) return done(String(d.描けない), true);
     if (bad.length) return done(`図にできませんでした（${bad[0]}）。もう一度押してください。`, true);
     const lost = missingQuotes(d, text);
-    show(d, `${d.人}。くり返し出てくる問い：${d.問い}`);
-    done(lost.length ? `描きました。貼った文章に見つからない引用があります：「${lost.join('」「')}」` : '描きました。引用は、貼った文章にある字でした。', lost.length > 0);
-    fig.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    done(after(lost), lost.length > 0);
+    reveal(d);
   } catch (err) {
     done(err?.code === 'cancelled' ? '止めました。' : WHY[err?.code] ?? 'うまくいきませんでした。もう一度押してください。', err?.code !== 'cancelled');
   }
 };
 // 新しい版に替わって読み直されても、貼った文章と図を戻す
-window.claude?.hot?.snapshot?.(() => ({ text: story.value, shown, cap: cap.textContent }));
-window.claude?.hot?.ready?.(d => { if (d?.text) story.value = d.text; if (d?.shown && !check(d.shown).length) show(d.shown, d.cap); });
+window.claude?.hot?.snapshot?.(() => ({ text: story.value, shown, cap: cap.textContent, relay: $('relay').hidden ? null : [relay, $('relayh').textContent, $('relaywhy').textContent, $('back').value] }));
+window.claude?.hot?.ready?.(d => { if (d?.text) story.value = d.text; if (d?.shown && !check(d.shown).length) show(d.shown, d.cap);
+  if (d?.relay) { openRelay(...d.relay.slice(0, 3)); $('back').value = d.relay[3]; $('copied').textContent = 'Claude に送る文は、ボタンでコピーできます。'; } });
 </script>
 </body></html>
