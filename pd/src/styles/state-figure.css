@@ -1,31 +1,76 @@
-/* 「心の状態遷移を描く」のページの道具（src/reader-state-figure.js・2026-12-31）。色と字は tokens.css の変数だけ。ボタンは .screener-btn と同じ作り */
-.sf { font-family: var(--sans); color: var(--mid); margin: 1.2rem 0; }
+/* 「心の状態遷移を描く」のページ（src/reader-state-figure.js・2026-12-31）。画面はアプリの形で、左に入れる所、右に図。
+   画面に文章を出さず、印は絵だけにする（名前は aria-label と title）。説明は i の窓（.sf-help）。色と字は tokens.css の変数だけ */
+.sf { box-sizing: border-box; display: flex; flex-direction: column; min-height: 100dvh; padding: 0 20px 20px; font-family: var(--sans); color: var(--mid); }
 .sf [hidden] { display: none !important; }
-.reader-article .sf-steps { margin: 0; padding-left: 1.5em; }
-.reader-article .sf-steps > li { margin: 0 0 1.6rem; }
-.reader-article .sf p { margin: 0.6rem 0 0; }
-.sf textarea { display: block; box-sizing: border-box; width: 100%; margin-top: 0.6rem; padding: 0.7rem 0.85rem; font: 400 16px/1.7 var(--sans); color: var(--ink); background: var(--white); border: 1px solid var(--mute); border-radius: 8px; resize: vertical; }
-.sf :is(textarea, .sf-btn, .sf-thumb):focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
-.sf-result:focus { outline: 0; }
-.sf-row { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; }
-.sf-btn { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0.4rem 1.1rem; font: 500 1rem/1.4 var(--sans); color: var(--navy); background: var(--white); border: 1px solid var(--navy); border-radius: 8px; cursor: pointer; }
-.sf-btn.is-primary, body.reader-flow .reader-article a.sf-btn.is-primary { color: var(--white); background: var(--navy); text-decoration: none; }
-body.reader-flow .reader-article a.sf-btn[href][target][rel]::after { content: none; }
-.sf-say { flex: 1 1 14em; font-size: 0.9rem; line-height: 1.6; }
+body.reader-flow .sf .reader-hero { flex: none; display: flex; align-items: center; gap: 2px 8px; max-width: calc(100% - 190px); min-height: 92px; margin: 0; padding: 0; }
+body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--serif-jp); color: var(--ink); }
+.sf .reader-hero .reader-version, .sf .reader-hero .page-meta-pop { display: none; }
+.sf-wip { font-size: 1.1rem; line-height: 1; cursor: default; }
+.sf-i { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
+.sf-i i { display: grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid var(--navy); border-radius: 50%; font: italic 500 0.95rem/1 var(--serif-en); color: var(--navy); background: var(--white); }
+.sf-i:hover i { color: var(--white); background: var(--navy); }
+.sf .reader-hero, .sf-off { text-shadow: none; }
+/* 右上の共通の部品も、この画面では狭い幅と同じ絵だけの形にする（site-bar.css の 740px 以下と同じ） */
+.sf-screen .site-bar .ask-claude__label { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.sf-screen .page-top { display: none; }
+
+.sf-board { flex: 1; display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 16px; min-height: 0; }
+.sf-side { display: flex; flex-direction: column; gap: 12px; padding: 16px; overflow: auto; }
+.sf textarea { display: block; box-sizing: border-box; width: 100%; padding: 12px; font: 400 16px/1.7 var(--sans); color: var(--ink); background: var(--white); border: 1px solid var(--mute); border-radius: 8px; resize: none; }
+#sf-story { flex: 1 1 180px; min-height: 140px; }
+.sf-row { display: flex; gap: 8px; }
+.sf-row .sf-btn { flex: 1; }
+.sf-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.3em; box-sizing: border-box; min-height: 48px; padding: 0.4rem 1rem; font: 500 1rem/1.4 var(--sans); color: var(--navy); background: var(--white); border: 1px solid var(--navy); border-radius: 8px; text-decoration: none; cursor: pointer; }
+.sf-btn.is-primary { color: var(--white); background: var(--navy); }
+.sf-side a[href][target][rel]::after { content: none; }
+.sf-icon { flex: none; display: grid; place-items: center; box-sizing: border-box; width: 48px; height: 48px; padding: 0; color: var(--navy); background: var(--white); border: 1px solid var(--mute); border-radius: 8px; cursor: pointer; }
+.sf-icon:hover { border-color: var(--navy); }
+.sf-icon svg, .sf-way svg, .sf-mark { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.sf :is(textarea, button, a):focus-visible, .sf-dialog button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.sf-say { margin: 0; font-size: 0.9rem; line-height: 1.6; overflow-wrap: anywhere; }
+.sf-say:empty { display: none; }
 .sf-say.is-bad { color: var(--coral); font-weight: 500; }
-.reader-article .sf .sf-note { font-size: 0.85rem; line-height: 1.7; }
-.sf-result { margin: 0.4rem 0 1.8rem; scroll-margin-top: 72px; }
-.sf-result figcaption { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; justify-content: space-between; margin-top: 0.6rem; font-size: 0.9rem; }
-.sf-fig { background: var(--white); border-radius: 8px; overflow: hidden; }
-.sf-fig svg, .sf-thumb svg { display: block; width: 100%; height: auto; }
-.sf-samples { display: flex; gap: 0.7rem; align-items: flex-start; font-size: 0.8rem; }
-.sf-samples > span { flex: none; }
-.sf-thumb { flex: 0 1 132px; min-width: 0; padding: 0; border: 0; background: none; color: var(--mid); font: 400 0.78rem/1.4 var(--sans); text-align: left; cursor: pointer; }
-.sf-thumb i { display: block; height: 74px; margin-bottom: 4px; overflow: hidden; background: var(--white); border: 1px solid var(--mute); border-radius: 5px; }
-.sf-thumb:hover i { border-color: var(--navy); }
-.sf-thumb b { display: block; font-weight: 400; }
-.sf-prompt { margin: 0.6rem 0 0; padding: 0.7rem 0.85rem; max-height: 16rem; overflow: auto; font: 400 0.82rem/1.6 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; background: var(--white); border-radius: 6px; }
-.sf-zoom { margin: auto; width: min(1240px, calc(100vw - 24px)); max-width: none; max-height: calc(100dvh - 24px); padding: 0 14px 16px; border: 1px solid var(--glass-border-faint); border-radius: 10px; color: var(--ink); background: var(--white); overflow: auto; }
-.sf-zoom::backdrop { background: rgba(15, 23, 42, 0.6); }
-.sf-bar { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; padding: 0.6rem 0; font-size: 0.9rem; background: var(--white); }
+.sf-next { display: flex; flex-direction: column; gap: 12px; }
+.sf-way { display: flex; justify-content: space-between; margin: 0; padding: 4px 10px; list-style: none; font-size: 0.8rem; }
+.sf-way li { display: grid; justify-items: center; gap: 2px; margin: 0; }
+.sf-way li + li::before { content: none; }
+.sf-samples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: auto; }
+.sf-thumb { position: relative; height: 64px; padding: 0; overflow: hidden; background: var(--white); border: 1px solid var(--mute); border-radius: 6px; color: var(--navy); cursor: pointer; }
+.sf-thumb:hover { border-color: var(--navy); }
+.sf-thumb i { display: block; opacity: 0.45; }
+.sf-fig svg, .sf-thumb i svg { display: block; width: 100%; height: auto; }
+.sf-mark { position: absolute; right: 4px; bottom: 4px; padding: 3px; background: var(--white); border-radius: 50%; box-sizing: content-box; }
+
+.sf-stage { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; padding: 12px; box-sizing: border-box; overflow: auto; background: var(--white); border-radius: 6px; }
+.sf-stage:focus { outline: 0; }
+.sf-ghost { width: min(76%, 720px); opacity: 0.45; }
+.sf-stage .sf-fig { width: 100%; }
+.sf-tools { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 8px; }
+.sf .glow-card * { text-shadow: none; }
+.sf-off { padding: 16px; animation: sf-late 0s 1.5s both; }   /* 動く画面で、読み込みの間に一瞬出ないように */
+@keyframes sf-late { from { visibility: hidden; } to { visibility: visible; } }
+
+.sf-dialog { margin: auto; max-width: none; max-height: calc(100dvh - 24px); padding: 0 16px 16px; border: 1px solid var(--glass-border-faint); border-radius: 10px; color: var(--ink); background: var(--white); overflow: auto; }
+.sf-dialog::backdrop { background: rgba(15, 23, 42, 0.6); }
+.sf-zoom { width: min(1240px, calc(100vw - 24px)); }
+.sf-help { width: min(760px, calc(100vw - 24px)); height: calc(100dvh - 24px); }
+.sf-bar { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; padding: 8px 0; font: 500 1rem/1.4 var(--sans); background: var(--white); }
+.sf-bar .sf-icon { border: 0; }
+body.reader-flow .sf-help .reader-article .reader-overview-end { display: none; }
+.sf-prompt { margin: 0.6rem 0 0; padding: 0.7rem 0.85rem; font: 400 0.82rem/1.6 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--glass-border-faint); border-radius: 6px; }
+.reader-article .sf-five { padding: 0.5rem; }
 .reader-article .sf-five svg { display: block; width: 100%; max-width: 380px; height: auto; margin: 0 auto; }
+
+@media (min-width: 901px) {
+    .sf { height: 100dvh; min-height: 560px; }
+}
+@media (max-width: 900px) {
+    .sf { padding: 0 12px 24px; }
+    body.reader-flow .sf .reader-hero { max-width: calc(100% - 128px); min-height: 78px; gap: 2px; }
+    body.reader-flow .sf .reader-hero h1 { font-size: 1rem; }
+    .sf-board { display: flex; flex-direction: column; }
+    #sf-story { flex: none; height: 150px; }
+    .sf-stage { min-height: 220px; padding: 8px; scroll-margin-top: 78px; }
+    .sf-tools { position: static; margin-top: 12px; }
+}
+body.reader-flow .sf-help details.sec { scroll-margin-top: 76px; }

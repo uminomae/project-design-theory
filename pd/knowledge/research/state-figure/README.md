@@ -8,7 +8,7 @@
 | Claude に渡す文。値の JSON だけを返させる | `ask-figure.txt` |
 | 見本の値。`state-core.json` の場面の値から起こした。フリーレンはアニメの第 1・2 話だけ | `sample-melos.json`・`sample-frieren.json` |
 | 見本の値。記事で場面を確かめて、Claude が付けた（下の「三井寿の見本」） | `sample-mitsui.json` |
-| 公開ページの正本。道具の部分は `pd/scripts/state_figure_markup.py` が組み、動きは `pd/src/reader-state-figure.js`、見た目は `pd/src/styles/state-figure.css` | `READER-state-figure.md` |
+| 公開ページの i の窓に入る説明の正本。画面そのものは雛形 `pd/scripts/reader-state-figure-template.html`、渡す文と見本は `pd/scripts/state_figure_markup.py`、動きは `pd/src/reader-state-figure.js`、見た目は `pd/src/styles/state-figure.css` | `READER-state-figure.md` |
 | 前の試作の画面（非公開のアーティファクトのもと） | `docs/tools/state-figure-app.html` |
 | 試験 | `node --test pd/scripts/state-figure.test.mjs` |
 
@@ -17,7 +17,7 @@
 - Claude には値だけを返させ、図はコードが描く。状態の名前も、値からコードが決める（`build-state-core-svg.py` の `judge` と同じ決まり）。
 - 値は、恐れ・囚われ・耐性・圧・支えの五つ。欠けたら描かずに、欠けた所を返す。
 - URL でも文章でも描けるようにする。アーティファクトから呼ぶ Claude は URL を開けないので、URL のときは、チャットの Claude に送る文をコピーさせ、返った値を貼り戻して描く。Claude を直に呼べない画面でも、同じ道を使う。URL から読んだときは、引用が元の文章にあるかを確かめられないので、そう知らせる。
-- 置き場はサイトの独立ページ（2026-12-31）。Claude には、読む人が自分の claude.ai で読ませる。ボタンを押すと、頼む文がコピーされて claude.ai が開き、返った値をページに貼り戻すと描く。頼む文を入れたリンクは二万字を超え、終わりまで届くかを確かめられていないので、コピーにした。
+- 置き場はサイトの独立ページ（2026-12-31）。Claude には、読む人が自分の claude.ai で読ませる。ボタンを押すと、頼む文がコピーされて claude.ai が開き、返った値をページに貼り戻すと描く。画面はアプリの形で、文章と字の印を出さない（`pd/docs/DESIGN-RULES.md` §14a）。頼む文を入れたリンクは二万字を超え、終わりまで届くかを確かめられていないので、コピーにした。
 - 物語を探す入口は「青空文庫 分野別リスト：913 小説．物語」。リンク先は図書カードなので、頼む文で、そこから本文へ進ませる。
 - 読めない値は「読めない」、名前の付かない組は「名前が無い」と、図の中に見せる。
 - 『走れメロス』と『葬送のフリーレン』の図の正本は、いまも `build-state-core-svg.py` が描く。この部品は、それを置き換えない。
