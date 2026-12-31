@@ -124,7 +124,7 @@ $('back').addEventListener('input', () => { if ($('back').value.trim()) receive(
 function open(d, title) {
     zoomed = d;
     $('zoomfig').innerHTML = fit(d);
-    $('zoomcap').textContent = title;
+    zoom.setAttribute('aria-label', title);
     zoom.showModal();
     zoom.scrollTop = 0;
 }
