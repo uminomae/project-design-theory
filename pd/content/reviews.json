@@ -155,6 +155,13 @@
         "commit": "5fcc285b00a13a0f221f2ecab1572cd2052fda2d",
         "version": "1.006",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "ecdbd849b995f6bb94738698fe2209c4eb734f7b",
+        "version": "1.024",
+        "model": "Claude Fable 5.2"
       }
     ],
     "analogy.html": [
