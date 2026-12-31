@@ -1,6 +1,8 @@
-（図を描くための頼み文です。リンクに収めるため、英語で書いています。返事は日本語の値だけです）
+（心の状態遷移の図の頼み文です。答えは日本語です）
 
-Read the text at [STORY] below: how ONE person's state of mind moves from scene to scene. Reply with only the JSON of [OUTPUT], in one code block, nothing before or after. Write every value in plain Japanese. The receiver draws a figure from the values. This is one reading, not a diagnosis.
+Read the text at [STORY] below: how ONE person's state of mind moves from scene to scene. Reply with the JSON of [OUTPUT] in one code block, then, below the block, exactly this line and nothing else:
+上の値をコピーして、元の画面の「図にする」の欄に貼り付けてください。
+Write every value in plain Japanese. The receiver draws a figure from the values. This is one reading, not a diagnosis.
 
 [RULES]
 - Decide values by the criteria below, not by the tone of words. What the text does not show is 読めない. Never fill in from memory, even if you know the story.

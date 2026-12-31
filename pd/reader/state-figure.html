@@ -98,7 +98,7 @@
     <div id="content">
         <main class="sf" id="sf">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
+                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
                 <span class="sf-wip" role="img" aria-label="工事中" title="工事中">🚧</span>
                 <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
             </header>
@@ -112,11 +112,10 @@
                     <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
                     <p class="sf-say" id="sf-asksay" role="status"></p>
                     <textarea id="sf-asktext" rows="4" readonly hidden aria-label="Claude に送る文"></textarea>
-                    <div class="sf-next" id="sf-next" hidden>
-                        <ol class="sf-way" aria-label="Claude の画面ですること"><li id="sf-paste" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H6V21H18V5H15M9 3H15V7H9Z"/></svg>貼る</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 11L10 14L13 21ZM21 3L10 14"/></svg>送る</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9H20V21H9ZM15 9V3H4V15H9"/></svg>コピー</li></ol>
-                        <button class="sf-btn is-primary" id="sf-draw" type="button">図にする</button>
+                    <div class="sf-next">
+                        <textarea id="sf-back" rows="2" aria-label="Claude の回答" placeholder="Claude の回答を貼り付けてください"></textarea>
+                        <button class="sf-btn" id="sf-draw" type="button">図にする</button>
                         <p class="sf-say" id="sf-drawsay" role="status"></p>
-                        <textarea id="sf-back" rows="4" hidden aria-label="Claude の返事" placeholder="Claude の返事を、ここに貼る"></textarea>
                     </div>
                     <div class="sf-row">
                         <a class="sf-btn" href="https://yozora.main.jp/9/1/ndc913.html" target="_blank" rel="noopener" title="青空文庫で物語を探す"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7C10 5 7 4.500 3 5V18C7 17.500 10 18 12 20C14 18 17 17.500 21 18V5C17 4.500 14 5 12 7ZM12 7V20"/></svg>青空文庫</a>
@@ -126,7 +125,7 @@
                 <section class="sf-stage" id="sf-stage" tabindex="-1" aria-label="図">
                     <svg class="sf-ghost" id="sf-ghost" viewBox="0 0 800 420" aria-hidden="true"><g fill="none" stroke="var(--mute)" stroke-width="3" stroke-dasharray="9 8"><circle cx="110" cy="320" r="44"/><circle cx="310" cy="320" r="44"/><circle cx="510" cy="320" r="44"/><circle cx="700" cy="90" r="50"/><path d="M160 306L225 278Q270 262 290 268M360 306L425 272Q470 254 492 268M556 300L664 142"/></g></svg>
                     <div class="sf-fig" id="sf-fig"></div>
-                    <div class="sf-tools" id="sf-tools" hidden><button class="sf-icon" id="sf-big" type="button" aria-label="拡大" title="拡大"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></button><button class="sf-icon" id="sf-save" type="button" aria-label="保存" title="保存"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V15M7 11L12 16L17 11M4 20H20"/></svg></button><button class="sf-icon" id="sf-reset" type="button" aria-label="やり直す" title="やり直す"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12A7 7 0 1 0 8 6.300M8 2V7H3"/></svg></button></div>
+                    <div class="sf-tools" id="sf-tools" hidden><button class="sf-tool" id="sf-big" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg>拡大</button><button class="sf-tool" id="sf-save" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V15M7 11L12 16L17 11M4 20H20"/></svg>ダウンロード</button><button class="sf-tool" id="sf-reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12A7 7 0 1 0 8 6.300M8 2V7H3"/></svg>やり直す</button></div>
                 </section>
             </div>
         </main>
@@ -141,7 +140,7 @@
 <ol type="1">
 <li>物語の URL か文章を入れて、「Claude に読ませる」を押します。頼む文の入った Claude が開きます。「サンプルの URL を入れる」を押すと、貼らずに試せます。</li>
 <li>Claude の画面で、送ります。値（JSON という形の文字）が返ります。長い文章を入れたときだけ、文章がコピーされるので、入力欄の終わりに貼ってから送ります。</li>
-<li>値をコピーして、この画面に戻り、「図にする」を押します。この画面に貼り付けても描けます。</li>
+<li>回答をコピーして、この画面に戻り、「Claude の回答を貼り付けてください」の欄に貼り付けます。貼らずに「図にする」を押しても、コピーした回答から描けます。</li>
 </ol>
 <p>使うには、claude.ai のアカウントが要ります。利用枠は、自分のものを使います。会員だけのページなど、Claude が開けない URL もあります。そのときは、文章を入れてください。青空文庫の作品のページは、URL をそのまま入れられます。</p>
 </div></details><details class="sec" id="五つの値"><summary><h2 class="sec-h2">五つの値</h2></summary><div class="secbody">
@@ -194,9 +193,11 @@
 </ul>
 </div></details><details class="sec" id="claude-に渡す文"><summary><h2 class="sec-h2">Claude に渡す文</h2></summary><div class="secbody">
 <p>この文の終わりに、入れた URL か文章が付きます。Claude を開くリンクには長さの限りがあり、日本語は一字が九字分になるので、英語で書いています。</p>
-<pre class="sf-prompt" id="sf-prompt">（図を描くための頼み文です。リンクに収めるため、英語で書いています。返事は日本語の値だけです）
+<pre class="sf-prompt" id="sf-prompt">（心の状態遷移の図の頼み文です。答えは日本語です）
 
-Read the text at [STORY] below: how ONE person&#x27;s state of mind moves from scene to scene. Reply with only the JSON of [OUTPUT], in one code block, nothing before or after. Write every value in plain Japanese. The receiver draws a figure from the values. This is one reading, not a diagnosis.
+Read the text at [STORY] below: how ONE person&#x27;s state of mind moves from scene to scene. Reply with the JSON of [OUTPUT] in one code block, then, below the block, exactly this line and nothing else:
+上の値をコピーして、元の画面の「図にする」の欄に貼り付けてください。
+Write every value in plain Japanese. The receiver draws a figure from the values. This is one reading, not a diagnosis.
 
 [RULES]
 - Decide values by the criteria below, not by the tone of words. What the text does not show is 読めない. Never fill in from memory, even if you know the story.

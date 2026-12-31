@@ -8,6 +8,9 @@ const story = $('story'), zoom = $('zoom'), help = $('help'), small = matchMedia
 const fit = (d) => (small.matches ? drawNarrow : draw)(d);   // 受け取った字は、部品の中で全部エスケープしている
 const say = (id, s, bad = false) => { $(id).textContent = s; $(id).classList.toggle('is-bad', bad); };
 
+// 二つのボタンは、いつも両方出しておく。次に押すほうだけ、色を付ける
+const main = (id) => { for (const b of ['ask', 'draw']) $(b).classList.toggle('is-primary', b === id); };
+
 const URL_IN = /https?:\/\/[^\s<>「」（）]+/;
 const FROM_URL = 'Open this URL and read it to the end; what is written there is the story. If it is a guide page (such as an Aozora Bunko card), go on from there to the full text. Do not use memory or another page found by search instead.';
 const NEW = 'https://claude.ai/new';
@@ -48,11 +51,9 @@ $('ask').addEventListener('click', (event) => {
         story.focus();
         return;
     }
-    $('next').hidden = false;
-    $('ask').classList.remove('is-primary');
+    main('draw');
     if (fixing) {   // 直しは、値を返した同じチャットでないと頼めないので、新しいチャットは開かない
         event.preventDefault();
-        $('paste').hidden = false;
         return copy(fixing) ? say('asksay', '直しを頼む文をコピーしました。さっきのチャットに貼ってください。') : say('asksay', '下の文をコピーして、さっきのチャットに貼ってください。', true);
     }
     const url = urlOf(text), prompt = $('prompt').textContent;
@@ -60,34 +61,33 @@ $('ask').addEventListener('click', (event) => {
     const body = url ? `${FROM_URL}\n${url}` : text;
     const whole = link(`${prompt}\n${body}`), fits = whole.length <= URL_MAX;
     $('ask').href = fits ? whole : link(`${prompt}\n`);
-    $('paste').hidden = fits;
     keep({ story: text });
     if (fits) { $('asktext').hidden = true; return say('asksay', ''); }
     if (copy(body)) return say('asksay', '長いので、文章をコピーしました。Claude の入力欄の終わりに貼ってください。');
     say('asksay', '長いので、下の文をコピーして、Claude の入力欄の終わりに貼ってください。', true);
 });
-story.addEventListener('input', () => { fixing = null; say('asksay', ''); $('ask').classList.add('is-primary'); });
+story.addEventListener('input', () => { fixing = null; say('asksay', ''); main('ask'); });
 
 const parse = (s) => { try { return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1)); } catch { return null; } };
 
 function receive(raw) {
-    if (raw.trim() === story.value.trim() || raw.trim().startsWith($('prompt').textContent.slice(0, 30))) return say('drawsay', 'まだ、頼む文のままです。Claude の返事をコピーしてください。', true);
+    if (raw.trim() === story.value.trim() || raw.trim().startsWith($('prompt').textContent.slice(0, 30))) return say('drawsay', 'まだ、頼む文のままです。Claude の回答をコピーしてください。', true);
     const d = parse(raw);
-    if (!d || typeof d !== 'object') return say('drawsay', '返事を読み取れません。{ から } までをコピーしてください。', true);
-    if (d.描けない) return say('drawsay', `Claude の返事：${d.描けない}`, true);
+    if (!d || typeof d !== 'object') return say('drawsay', '回答を読み取れません。{ から } までをコピーしてください。', true);
+    if (d.描けない) return say('drawsay', `Claude の回答：${d.描けない}`, true);
     const bad = check(d);
     if (bad.length) {
         fixing = FIX(bad);
-        $('ask').classList.add('is-primary');
+        main('ask');
         return say('drawsay', `描けません（${bad[0]}）。もう一度「Claude に読ませる」を押すと、直しを頼めます。`, true);
     }
     fixing = null;
     const text = story.value.trim(), lost = text && !urlOf(text) ? missingQuotes(d, text) : [];
     say('asksay', '');
     say('drawsay', lost.length ? `文章に見つからない引用：「${lost.join('」「')}」` : '', Boolean(lost.length));
-    $('back').hidden = $('asktext').hidden = true;
-    $('next').hidden = !lost.length;   // 描けたら、手順をしまう
-    $('ask').classList.add('is-primary');
+    $('back').value = '';   // 空にして、案内の字に戻す。次の回答を、そのまま貼れる
+    $('asktext').hidden = true;
+    main('ask');
     keep({ story: text, value: d });
     show(d);
 }
@@ -108,17 +108,17 @@ $('draw').addEventListener('click', async () => {
     try {
         receive(await navigator.clipboard.readText());
     } catch {
-        say('drawsay', '');
-        $('back').hidden = false;
+        say('drawsay', 'Claude の回答を、上の欄に貼り付けてください。');
         $('back').focus();
     }
 });
-// 欄の外に貼り付けたときも、返事として受け取る
+// 欄の外に貼り付けたときも、回答として受け取る
 document.addEventListener('paste', (event) => {
     if (event.target.closest?.('textarea, input, dialog, [contenteditable]')) return;
     const text = event.clipboardData?.getData('text') ?? '';
-    if (text.includes('{')) { $('next').hidden = false; receive(text); }
+    if (text.includes('{')) receive(text);
 });
+$('back').addEventListener('focus', () => $('back').select());
 $('back').addEventListener('input', () => { if ($('back').value.trim()) receive($('back').value); else say('drawsay', ''); });
 
 function open(d, title) {
@@ -142,9 +142,9 @@ $('reset').addEventListener('click', () => {
     story.value = $('back').value = $('fig').textContent = '';
     say('asksay', '');
     say('drawsay', '');
-    for (const id of ['next', 'tools', 'back', 'asktext']) $(id).hidden = true;
+    for (const id of ['tools', 'asktext']) $(id).hidden = true;
     $('ghost').style.display = '';
-    $('ask').classList.add('is-primary');
+    main('ask');
     story.focus();
 });
 $('info').addEventListener('click', () => { help.showModal(); help.scrollTop = 0; });
@@ -169,7 +169,7 @@ $('tool').hidden = false;
 const last = kept();
 if (last) {
     story.value = last.story ?? '';
-    if (last.value && !check(last.value).length) show(last.value); else $('next').hidden = false;
+    if (last.value && !check(last.value).length) show(last.value); else main('draw');
 }
 // 説明の章を指すリンクで来たときは、窓を開いて、その章を見せる
 const goal = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
