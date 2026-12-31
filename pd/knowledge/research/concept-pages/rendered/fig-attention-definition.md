@@ -6,7 +6,7 @@
 - 性質（属性）：「一旦の定義」「辞書の定義」「向き方」「保ち方」
 - つながり（関連）：「意識」「判断力」
 - 制約：「注意が向けば必ず意識に上る、とは読まない」
-- 下位の組（何と見るか）：「心が一つを捉えること」「乏しい資源」「確かさを調える働き」「いくつもの仕組みの束」「心が向くこと」
+- 下位の組（何と見るか）：「心が一つを捉えること」「乏しい資源」「確かさを調える働き」「一語をやめ、選ぶ仕組みを調べる」「心が向くこと」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -95,9 +95,9 @@
 <text class="uml-link__name" x="985.0" y="661" font-size="17" text-anchor="middle" fill="#0f172a">確かさを調える働き</text>
 </a>
 <line x1="1275.0" y1="592" x2="1275.0" y2="626" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#注意はこれまでどう言われてきたか" aria-label="「いくつもの仕組みの束」の章へ"><title>「いくつもの仕組みの束」の章へ</title>
+<a class="uml-link" href="#注意はこれまでどう言われてきたか" aria-label="「一語をやめ、選ぶ仕組みを調べる」の章へ"><title>「一語をやめ、選ぶ仕組みを調べる」の章へ</title>
 <rect x="1145.0" y="626" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="661" font-size="17" text-anchor="middle" fill="#0f172a">いくつもの仕組みの束</text>
+<text class="uml-link__name" x="1275.0" y="661" font-size="16" text-anchor="middle" fill="#0f172a">一語をやめ、選ぶ仕組みを調べる</text>
 </a>
 <line x1="12" y1="692" x2="840.0" y2="692" stroke="#6d28d9" stroke-width="2"/>
 <line x1="12" y1="592" x2="12" y2="692" stroke="#6d28d9" stroke-width="2"/>
