@@ -20,7 +20,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | ≠ | 12-25 |
+| HOME `pd/index.html` | - | ○ | = | 12-25 |
 | 創造の探索 `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
@@ -82,7 +82,7 @@
 | `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.016 | = | 工事中 | × | - | - | - | - | - | - |
 | `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.023 | = | 工事中 | × | - | - | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目の目次 | 1.035 | = | 工事中 | × | 1.006・12-03（+29） | 1.006→1.018・12-14（+17） | - | - | 12-30・1.035 | - |
-| `ai-use-2months.html` | AI の活用：二か月やってみたら、できそうなことが見えてきた | 1.013 | - | 工事中 | × | 1.006・12-30（+7） | - | - | - | - | - |
+| `ai-use-2months.html` | AI の活用：二か月やってみたら、できそうなことが見えてきた | 1.013 | = | 工事中 | × | 1.006・12-30（+7） | - | - | - | - | - |
 | `analogy.html` | 類推とは | 1.047 | = | 工事中 | × | 1.004・12-02（+43） | 1.004→1.030・12-21（+17） | - | - | 12-30・1.043（+4） | - |
 | `angle-rotation.html` | 角度とは | 1.045 | = | 工事中 | × | 1.007・12-02（+38） | 1.033→1.034・12-22（+11） | - | - | 12-29・1.042（+3） | - |
 | `anshin.html` | 安心とは | 1.059 | = | 工事中 | × | 1.007・12-02（+52） | 1.007→1.017・12-14（+42） | - | - | 12-29・1.052（+7） | - |
@@ -195,8 +195,8 @@
 | `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.023 | = | 工事中 | × | - | - | - | - | - | 20 行 |
 | `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.010 | = | 工事中 | × | - | - | - | - | - | 8 行 |
 | `leadership-guide.html` | リーダーシップの目次 | 1.001 | = | 工事中 | × | - | - | - | - | - | - |
-| `leadership-names.html` | リーダーシップを、能力・行動・現象に読み分ける | 1.002 | = | 工事中 | × | - | - | - | - | - | - |
-| `leadership.html` | リーダーシップとは | 1.047 | = | 工事中 | × | - | - | - | - | 12-29・1.039（+8） | 98 行 |
+| `leadership-names.html` | リーダーシップを、能力・行動・現象に読み分ける | 1.003 | 1.002 | 工事中 | × | - | - | - | - | - | - |
+| `leadership.html` | リーダーシップとは | 1.048 | 1.047 | 工事中 | × | - | - | - | - | 12-29・1.039（+9） | 98 行 |
 | `letting-design.html` | デザインさせる方法 — 人や AI に任せるとき、何を渡すか | 1.009 | = | 工事中 | × | - | - | - | - | 12-30・1.005（+4） | 5 行 |
 | `life-drivers.html` | 駆動源とは：人生の駆動源は、何として見られてきたか | 1.093 | = | 工事中 | × | 1.077・12-21（+16） | - | - | - | 12-30・1.090（+3） | - |
 | `listening-mind.html` | 話を聞いているあいだ、自分の心をどう保つか | 1.007 | = | 工事中 | × | - | - | - | - | 12-30・1.006（+1） | - |
@@ -211,7 +211,7 @@
 | `method-conditions.html` | プロジェクト手法の適用条件 | 1.042 | = | 工事中 | × | 1.038・12-31（+4） | 1.014→1.035・12-21（+7） | - | - | - | 3 行 |
 | `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.052 | = | 工事中 | × | 1.008・12-10（+44） | 1.008→1.035・12-21（+17） | - | - | 12-29・1.050（+2） | 12 行 |
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.030 | = | 工事中 | × | 1.027・12-31（+3） | 1.003→1.026・12-21（+4） | - | - | - | - |
-| `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.063 | 1.062 | 工事中 | × | 1.055・12-31（+8） | 1.023→1.047・12-21（+16） | - | - | 12-30・1.056（+7） | 26 行 |
+| `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.063 | = | 工事中 | × | 1.055・12-31（+8） | 1.023→1.047・12-21（+16） | - | - | 12-30・1.056（+7） | 26 行 |
 | `middle-voice.html` | 中動とは | 1.046 | = | 工事中 | × | 1.018・12-13（+28） | - | - | 12-01・1.006（+40） | 12-29・1.041（+5） | - |
 | `mind-in-thinking.html` | 思考は心理の影響を受けるのか | 1.033 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+4） | - |
 | `mind-state-words.html` | 心の状態で誤解される言葉の目次 | 1.060 | = | 工事中 | × | 1.055・12-25（+5） | 1.016→1.028・12-14（+32） | - | - | 12-29・1.060 | - |
@@ -240,7 +240,7 @@
 | `protected-holes.html` | 恐れの種類とは | 1.062 | = | 工事中 | × | 1.050・12-25（+12） | - | - | - | 12-29・1.058（+4） | 5 行 |
 | `psyche-asis-guide.html` | 心の現状分析手法の目次 | 1.003 | = | 工事中 | × | - | - | - | - | - | - |
 | `psyche-asis-loop.html` | 心の動きを、状態の移り変わりで見る（私の場合） | 1.045 | = | 工事中 | × | - | - | 1.022・12-28（+23） | - | - | ○ |
-| `psyche-dynamics.html` | 力動とは | 1.023 | 1.016 | 工事中 | × | - | - | - | - | - | ○ |
+| `psyche-dynamics.html` | 力動とは | 1.023 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルにつなぐ | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+2） | 3 行 |
 | `psychological-safety.html` | 心理的安全性とは | 1.092 | = | 随時更新中（ベータ版） | × | 1.077・12-23（+15） | 1.028→1.060・12-21（+32） | - | 11-14 | - | 4 行 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.048 | = | 工事中 | × | 1.004・12-03（+44） | - | - | - | 12-28・1.043（+5） | - |
@@ -283,7 +283,7 @@
 | `site-multiview.html` | このサイトを、四つの設計の描き方につなぐ | 1.022 | = | 工事中 | × | - | - | - | - | 12-29・1.021（+1） | ○ |
 | `site-uml.html` | このサイトを、UML につなぐ | 1.073 | = | 工事中 | × | - | - | - | - | 12-29・1.071（+2） | 4 行 |
 | `situation-analysis.html` | プロジェクトの現状分析の目次 — 手法を、何を見るかで分けて並べる | 1.035 | = | 工事中 | × | 1.008・12-13（+27） | - | - | - | 12-28・1.033（+2） | - |
-| `society-stages.html` | 自我の発達段階とは：人類や社会に、発達段階はあるのか | 1.042 | 1.041 | 工事中 | × | 1.036・12-31（+6） | 1.006→1.033・12-21（+9） | - | - | 12-29・1.038（+4） | - |
+| `society-stages.html` | 自我の発達段階とは：人類や社会に、発達段階はあるのか | 1.042 | = | 工事中 | × | 1.036・12-31（+6） | 1.006→1.033・12-21（+9） | - | - | 12-29・1.038（+4） | - |
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.049 | = | 工事中 | × | 1.003・12-02（+46） | 1.003→1.034・12-21（+15） | - | - | 12-29・1.044（+5） | - |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像につなぐ | 1.060 | = | 工事中 | × | 1.030・12-14（+30） | - | - | - | 12-29・1.058（+2） | 2 行 |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.044 | = | 工事中 | × | 1.041・12-31（+3） | 1.011→1.037・12-21（+7） | - | - | - | 4 行 |
@@ -328,30 +328,30 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `buckle-history-of-civilization-ja.html` | バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+2） | - | - | - | - | - |
 | `carus-onslaught-on-necessity-ja.html` | ケーラス「パース氏の必然論への猛攻」を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+2） | - | - | - | - | - |
-| `clausius-art-der-bewegung-ja.html` | クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む | 1.032 | 1.031 | 随時更新中（ベータ版） | × | 1.029・12-31（+3） | - | - | - | - | - |
-| `clausius-bewegende-kraft-der-warme-ja.html` | クラウジウス「熱の動力について」（1850）を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.029・12-31（+1） | - | - | - | - | - |
+| `clausius-art-der-bewegung-ja.html` | クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+3） | - | - | - | - | - |
+| `clausius-bewegende-kraft-der-warme-ja.html` | クラウジウス「熱の動力について」（1850）を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+1） | - | - | - | - | - |
 | `darwin-historical-sketch-ja.html` | ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+1） | - | - | - | - | - |
 | `darwin-wallace-1858-ja.html` | ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+2） | - | - | - | - | - |
 | `draper-intellectual-development-ja.html` | ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+1） | - | - | - | - | - |
-| `hamilton-philosophy-of-the-unconditioned-ja.html` | ハミルトン「無条件者の哲学について」（1829）を、日本語で読む | 1.032 | 1.030 | 随時更新中（ベータ版） | × | 1.030・12-31（+2） | - | - | - | - | - |
-| `helmholtz-erhaltung-der-kraft-ja.html` | ヘルムホルツ『力の保存について』（1847）を、日本語で読む | 1.030 | 1.029 | 随時更新中（ベータ版） | × | 1.029・12-31（+1） | - | - | - | - | - |
+| `hamilton-philosophy-of-the-unconditioned-ja.html` | ハミルトン「無条件者の哲学について」（1829）を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+2） | - | - | - | - | - |
+| `helmholtz-erhaltung-der-kraft-ja.html` | ヘルムホルツ『力の保存について』（1847）を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+1） | - | - | - | - | - |
 | `herapath-mathematical-physics-ja.html` | ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.031・12-31（+1） | - | - | - | - | - |
-| `herschel-quetelet-probabilities-ja.html` | ハーシェル「ケトレーの確率論」（1850）を、日本語で読む | 1.033 | 1.032 | 随時更新中（ベータ版） | × | 1.032・12-31（+1） | - | - | - | - | - |
+| `herschel-quetelet-probabilities-ja.html` | ハーシェル「ケトレーの確率論」（1850）を、日本語で読む | 1.033 | = | 随時更新中（ベータ版） | × | 1.032・12-31（+1） | - | - | - | - | - |
 | `james-substance-and-shadow-ja.html` | ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む | 1.029 | = | 随時更新中（ベータ版） | × | 1.029・12-31 | - | - | - | - | - |
 | `kolliker-darwinsche-schopfungstheorie-ja.html` | ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+2） | - | - | - | - | - |
 | `kronig-theorie-der-gase-ja.html` | クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む | 1.034 | = | 随時更新中（ベータ版） | × | 1.032・12-31（+2） | - | - | - | - | - |
 | `mandeville-grumbling-hive-ja.html` | マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.031・12-31（+1） | - | - | - | - | - |
-| `mansel-limits-of-religious-thought-ja.html` | マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む | 1.032 | 1.031 | 随時更新中（ベータ版） | × | 1.030・12-31（+2） | - | - | - | - | - |
+| `mansel-limits-of-religious-thought-ja.html` | マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+2） | - | - | - | - | - |
 | `maxwell-dynamical-theory-of-gases-ja.html` | マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む | 1.030 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+1） | - | - | - | - | - |
-| `mill-examination-of-hamilton-ja.html` | ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む | 1.033 | 1.032 | 随時更新中（ベータ版） | × | 1.030・12-31（+3） | - | - | - | - | - |
+| `mill-examination-of-hamilton-ja.html` | ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む | 1.033 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+3） | - | - | - | - | - |
 | `naegeli-abstammungslehre-ja.html` | ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+2） | - | - | - | - | - |
 | `newcomb-political-economy-ja.html` | ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.029・12-31（+2） | - | - | - | - | - |
-| `peirce-evolutionary-love-ja.html` | パース「進化的な愛」を、日本語で読む | 1.065 | 1.064 | 随時更新中（ベータ版） | × | 1.061・12-31（+4） | - | - | - | - | - |
+| `peirce-evolutionary-love-ja.html` | パース「進化的な愛」を、日本語で読む | 1.065 | = | 随時更新中（ベータ版） | × | 1.061・12-31（+4） | - | - | - | - | - |
 | `peirce-glassy-essence-ja.html` | パース「人間のガラスのような本質」を、日本語で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+2） | - | - | - | - | - |
 | `peirce-law-of-mind-ja.html` | パース「心の法則」を、日本語で読む | 1.034 | = | 随時更新中（ベータ版） | × | 1.032・12-31（+2） | - | - | - | - | - |
-| `quetelet-lettres-probabilites-ja.html` | ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む | 1.031 | 1.030 | 随時更新中（ベータ版） | × | 1.030・12-31（+1） | - | - | - | - | - |
-| `rankine-mechanical-action-of-heat-ja.html` | ランキン「熱の力学的作用について」（1850）を、日本語で読む | 1.033 | 1.032 | 随時更新中（ベータ版） | × | 1.032・12-31（+1） | - | - | - | - | - |
-| `thomson-heat-ja.html` | トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む | 1.033 | 1.032 | 随時更新中（ベータ版） | × | 1.032・12-31（+1） | - | - | - | - | - |
+| `quetelet-lettres-probabilites-ja.html` | ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む | 1.031 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+1） | - | - | - | - | - |
+| `rankine-mechanical-action-of-heat-ja.html` | ランキン「熱の力学的作用について」（1850）を、日本語で読む | 1.033 | = | 随時更新中（ベータ版） | × | 1.032・12-31（+1） | - | - | - | - | - |
+| `thomson-heat-ja.html` | トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む | 1.033 | = | 随時更新中（ベータ版） | × | 1.032・12-31（+1） | - | - | - | - | - |
 | `weismann-significance-of-sexual-reproduction-ja.html` | ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む | 1.035 | = | 随時更新中（ベータ版） | × | 1.033・12-31（+2） | - | - | - | - | - |
 | `william-james-self-ja.html` | ウィリアム・ジェームズの「I と Me」を、原典で読む | 1.032 | = | 随時更新中（ベータ版） | × | 1.030・12-31（+2） | - | - | - | - | - |
 
@@ -427,7 +427,7 @@
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 8 行 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 47 行 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 | - | 1.014 | 82 行 |
-| `leadership-en.html` | What Is Leadership? | = | Under construction | × | - | - | 1.038 | 98 行 |
+| `leadership-en.html` | What Is Leadership? | ≠ | Under construction | × | - | - | 1.038 | 98 行 |
 | `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | = | Under construction | × | - | - | 1.005 | 5 行 |
 | `looking-closer-en.html` | What Is a Gravity Well: What Happens When You Look Ever Closer? | = | Under construction | × | - | - | 1.031 | 9 行 |
 | `loss-first-en.html` | Say First What Will Not Be Lost | = | Under construction | × | - | - | 1.012 | ○ |
@@ -441,10 +441,10 @@
 | `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | = | Updated over time (beta) | × | - | - | 1.010 | 1 行 |
 | `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | 3 行 |
 | `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 12 行 |
-| `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | = | Under construction | × | - | - | 1.056 | 26 行 |
+| `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | ≠ | Under construction | × | - | - | 1.056 | 26 行 |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.042 | 63 行 |
 | `negative-capability-en.html` | What Is Negative Capability? | = | Under construction | × | - | - | 1.042 | 10 行 |
-| `nemawashi-en.html` | What Is Nemawashi? | = | Under construction | × | - | - | 1.018 | 1 行 |
+| `nemawashi-en.html` | What Is Nemawashi? | ≠ | Under construction | × | - | - | 1.018 | 1 行 |
 | `ninja-mind-en.html` | How to Hold One's Mind, as Written in the Books of the Ninja Arts | = | Under construction | × | - | - | 1.025 | 10 行 |
 | `no-road-ahead-en.html` | What Is Time?: The Direction of Time — There Is No Road Ahead of Me | = | Under construction | × | - | - | 1.060 | 5 行 |
 | `nonaka-complement-en.html` | Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For | = | Under construction | × | - | - | 1.077 | 59 行 |
@@ -454,7 +454,7 @@
 | `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 | - | 1.209 | 247 行 |
 | `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | = | Under construction | × | - | - | 1.045 | ○ |
 | `psyche-asis-summary-en.html` | People Side of Current State Analysis: Contents Page | = | Updated over time (beta) | × | - | - | 1.045 | 1 行 |
-| `psyche-dynamics-en.html` | What Are Psychodynamics? | ≠ | Under construction | × | - | - | 1.023 | ○ |
+| `psyche-dynamics-en.html` | What Are Psychodynamics? | = | Under construction | × | - | - | 1.023 | ○ |
 | `psyche-effectuation-en.html` | The Fine-Grained Knowledge It Takes to Put Effectuation into Practice | = | Updated over time (beta) | × | - | - | 1.088 | 11 行 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 | - | 1.082 | 4 行 |
 | `psychological-safety-interpersonal-en.html` | Reading Psychological Safety Through the Four Stages of Interpersonal Skills | = | Under construction | × | - | - | 1.012 | 3 行 |
@@ -468,13 +468,13 @@
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.112 | ○ |
 | `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
-| `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.045 | 7 行 |
-| `site-game-world-en.html` | Connecting This Site to a Game World Model | ≠ | Under construction | × | - | - | 1.016 | 2 行 |
-| `site-grimoire-en.html` | Connecting This Site to a Grimoire | ≠ | Under construction | × | - | - | 1.048 | ○ |
-| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | ≠ | Under construction | × | - | - | 1.033 | ○ |
-| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | ≠ | Under construction | × | - | - | 1.022 | ○ |
-| `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.069 | 4 行 |
-| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
+| `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.045 | 7 行 |
+| `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.016 | 2 行 |
+| `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
+| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
+| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
+| `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.069 | 4 行 |
+| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | ≠ | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
 | `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.040 | 1 行 |
