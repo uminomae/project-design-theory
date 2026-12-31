@@ -145,7 +145,7 @@
 "loss-first": ["proc", "何が失われないかを先に伝える", "相手のおそれに気づく手がかり", 0],
 "loss-first-en": ["proc", "Say First What Will Not Be Lost", "Clues for noticing what the other person fears", 0],
 "love-driven-dev-refs": ["map", "Love駆動開発の出典の目次", "各章に置いた出典を、分野ごとに", 0],
-"love-history": ["concept", "Love", ["対象"], ["愛する", "愛してしまう"]],
+"love-history": ["concept", "Love", ["対象", "欠け"], ["愛する", "愛してしまう"]],
 "man": ["adapter", "数学の関数を、man の書き方につなぐ", "", 0],
 "man-en": ["adapter", "Reading Math Functions in the Style of Man Pages", "", 0],
 "management-drivers": ["test", "経営学の考え方は、どこまで効くか", "七つの駆動源を一つずつ — よく効く場面と、正解として広げたときの取り違え", 0],
