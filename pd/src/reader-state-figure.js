@@ -18,6 +18,9 @@ const urlOf = (text) => (text.length < 400 ? text.match(URL_IN)?.[0] : undefined
 const keep = (o) => { try { if (o) sessionStorage.setItem('sf', JSON.stringify(o)); else sessionStorage.removeItem('sf'); } catch { /* 覚えられない画面では、覚えない */ } };
 const kept = () => { try { return JSON.parse(sessionStorage.getItem('sf')); } catch { return null; } };
 
+// 試すだけの人が、貼らずに押せるよう、はじめから一つ入れてある。欄に入ると全部が選ばれ、そのまま貼り替えられる
+story.addEventListener('focus', () => requestAnimationFrame(() => { if (story.value === story.defaultValue) story.select(); }));
+
 let fixing = null;   // 図に描けない値が返ったとき、次に送る「直しを頼む文」
 
 // 押したその場で写す。待ってから写すと、Claude を開いた画面に移ったあとで断られる
@@ -123,7 +126,8 @@ $('save').addEventListener('click', () => {
 $('reset').addEventListener('click', () => {
     keep(null);
     shown = fixing = null;
-    story.value = $('back').value = $('fig').textContent = '';
+    story.value = story.defaultValue;
+    $('back').value = $('fig').textContent = '';
     say('asksay', '');
     say('drawsay', '');
     for (const id of ['next', 'tools', 'back', 'asktext']) $(id).hidden = true;
@@ -138,9 +142,12 @@ for (const box of [zoom, help]) {
 zoom.addEventListener('close', () => { if (!zoom.open) { zoomed = null; $('zoomfig').textContent = ''; } });   // 閉じてすぐ開き直したときは、消さない
 small.addEventListener('change', () => { if (shown) $('fig').innerHTML = fit(shown); if (zoomed) $('zoomfig').innerHTML = fit(zoomed); });
 
-// 見本。描いた図と取り違えないよう、窓の中だけで見せる
+// 見本。描いた図と取り違えないよう、小さな絵で並べ、図は窓の中だけで見せる
 JSON.parse($('data').textContent).forEach(({ label, title, data }) => {
-    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-btn', textContent: label, title });
+    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-thumb', title });
+    b.innerHTML = `<i aria-hidden="true">${draw(data)}</i><span></span>`;
+    b.querySelector('svg').setAttribute('viewBox', '690 26 580 520');   // 小さくても形が見えるよう、終わりの丸と目標の所だけを切り取る
+    b.lastChild.textContent = label;
     b.addEventListener('click', () => open(data, label));
     $('samples').append(b);
 });
@@ -149,7 +156,7 @@ $('tool').hidden = false;
 
 const last = kept();
 if (last) {
-    story.value = last.story ?? '';
+    story.value = last.story ?? story.defaultValue;
     if (last.value && !check(last.value).length) show(last.value); else $('next').hidden = false;
 }
 // 説明の章を指すリンクで来たときは、窓を開いて、その章を見せる
