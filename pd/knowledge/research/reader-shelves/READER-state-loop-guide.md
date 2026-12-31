@@ -27,8 +27,7 @@
 <div class="reader-branch"><b>心の動きを、状態の移り変わりで見る（私の場合）</b>
 <a href="psyche-asis-loop.html#pal-pass">四つの手順</a><span>一つの場面を見て、次に移りうる先を考える</span>
 <a href="psyche-asis-loop.html#pal-quick">その場で、すばやく見る</a><span>急ぐときの、七つの順</span>
-<a href="psyche-asis-loop.html#pal-draw">心の動きを、図に描く六つの手順</a><span>一件の移り変わりを、図に描く</span>
-<a href="psyche-asis-loop.html#pal-ask">Claude と一緒に、場面ごとに読む</a><span>物語や文章を渡して、手伝ってもらう</span></div>
+<a href="psyche-asis-loop.html#pal-draw">心の動きを、図に描く六つの手順</a><span>一件の移り変わりを、図に描く</span></div>
 
 - 好きな物語を貼って、図だけを見たい：[心の状態遷移を描く](state-figure.html)（工事中）。自分の Claude に読ませた値から、一枚の図を描く道具です。
 
