@@ -6,7 +6,8 @@
 |---|---|
 | 図の部品。値の検査・状態の名前・広い版と狭い版の SVG | `pd/src/state-figure.js` |
 | Claude に渡す文。値の JSON だけを返させる | `ask-figure.txt` |
-| 見本の値。`state-core.json` の場面の値から起こした | `sample-melos.json`・`sample-frieren.json` |
+| 見本の値。`state-core.json` の場面の値から起こした。フリーレンはアニメの第 1・2 話だけ | `sample-melos.json`・`sample-frieren.json` |
+| 見本の値。記事で場面を確かめて、Claude が付けた（下の「三井寿の見本」） | `sample-mitsui.json` |
 | 試作の画面（非公開のアーティファクトのもと） | `docs/tools/state-figure-app.html` |
 | 試験 | `node --test pd/scripts/state-figure.test.mjs` |
 
@@ -21,7 +22,18 @@
 
 - 値の見分け方は、`../project-pattern-state/ask-state.txt` と同じ。どちらかを直したら、もう片方も見る。
 - `state-core.json` の場面の値を直したら、見本の値も直す（試験が落ちて知らせる）。見本の耐性の段（足りている・ぎりぎり・尽きる）は正本に無いので、正本の文から Claude が付けた。
-- 試作のアーティファクトには、`state-figure-app.html` を `index.html` の名で、`state-figure.js`・`ask-figure.txt`・`sample-melos.json` と一緒に置く。
+- 試作のアーティファクトには、`state-figure-app.html` を `index.html` の名で、`state-figure.js`・`ask-figure.txt`・`sample-*.json` の三つと一緒に置く。
+- 見本は、描いた図と取り違えないよう、小さく並べ、押したときだけ窓で開く。
+
+## 三井寿の見本（『SLAM DUNK』）
+
+原作は見ていない。出来事だけを次の記事で確かめ、五つの値は Claude が読んだ。しっくり来るかの判定は、まだ受けていない。
+
+- 中学の決勝・湘北を選んだわけ・膝の怪我と再発・離れた二年・安西先生の前で打ち明ける所：[ciatr](https://ciatr.jp/topics/184359)・[ダ・ヴィンチWeb](https://ddnavi.com/article/d585395/a/)
+- 入部のときの夢（全国制覇）と、二年を悔いる所：[RENOTE](https://renote.net/articles/28119)
+- 陵南戦で倒れ、木暮が代わる所：[ciatr](https://ciatr.jp/topics/340815)
+
+離れた二年の耐性と圧は、記事に書かれていないので「読めない」にした。体育館を襲う日は、二年と同じ応じ方（つらさを遠ざける）と見て、一つの場面にまとめた。恐れは候補。
 
 ## まだ決まっていないこと
 

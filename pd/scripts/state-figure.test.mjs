@@ -16,7 +16,7 @@ const at = p => new URL(`../${p}`, import.meta.url);
 const read = p => readFile(at(p), 'utf8');
 const json = async p => JSON.parse(await read(p));
 const DIR = 'knowledge/research/state-figure/';
-const melos = await json(`${DIR}sample-melos.json`), frieren = await json(`${DIR}sample-frieren.json`);
+const melos = await json(`${DIR}sample-melos.json`), frieren = await json(`${DIR}sample-frieren.json`), mitsui = await json(`${DIR}sample-mitsui.json`);
 const core = await json('knowledge/research/project-pattern-state/state-core.json');
 const page = async n => (await read(`reader/${n}.html`)).replace(/<[^>]+>/g, '');
 const says = (body, s) => assert.ok(body.includes(s), `ページの文が変わった：${s}`);
@@ -83,7 +83,7 @@ test('決まった物語の形でなくても、字が重ならずに描ける',
     '六つの場面と、上限の長さの字': story(Array.from({ length: MAX_SCENES }, (_, i) => scene('十字の長さの場面の名', '中くらい', '迫る', { 添え: '十字の長さのそのとき', 支え: 'いるが、活用しているかは、この文章からは読めない' })),
       Array.from({ length: MAX_SCENES - 1 }, () => fall({ 能動: ['七字のしたこと', '九字の長さの添え語'], なる: ['七字のなること', '十字の長さの添えの語'] })), { はじめ: '九字の長さの目標だ', あと: '九字の長さの変わる', 変わる場面: 4, 変わり方: '十字の長さの変わり方' }),
   };
-  for (const [k, d] of [...Object.entries(kinds), ['メロス', melos], ['フリーレン', frieren]]) {
+  for (const [k, d] of [...Object.entries(kinds), ['メロス', melos], ['フリーレン', frieren], ['三井', mitsui]]) {
     assert.deepEqual(check(d), [], k);
     assert.equal(overlap(d), 0, k);
     for (const svg of [draw(d), drawNarrow(d)]) assert.ok(!/NaN|undefined|null/.test(svg), k);
