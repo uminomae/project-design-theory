@@ -35,7 +35,7 @@
 | `ai-comprehension-debt.html` | AI と理解負債：どこで借りて、どこで返すかを、全体で見る | 1.041 | = | 随時更新中（ベータ版） | ○ | 1.035・12-25（+6） | - | - | - | - | ○ |
 | `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.051 | = | 随時更新中（ベータ版） | ○ | 1.041・12-25（+10） | - | - | 12-14・1.007（+44） | - | 25 行 |
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.075 | = | 随時更新中（ベータ版） | ○ | 1.062・12-25（+13） | - | - | 12-14・1.016（+59） | - | 67 行 |
-| `ai-ojt.html` | AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.061 | 1.060 | 随時更新中（ベータ版） | ○ | 1.060・12-31（+1） | - | - | - | - | - |
+| `ai-ojt.html` | AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.061 | = | 随時更新中（ベータ版） | ○ | 1.060・12-31（+1） | - | - | - | - | - |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | - | 3 行 |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.053 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | - | - | 12-16・1.010（+43） | - | 63 行 |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+9） | - | - | 12-22・1.010（+26） | 12-30・1.035 | 1 行 |
@@ -82,12 +82,12 @@
 | `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.016 | = | 工事中 | × | - | - | - | - | - | - |
 | `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.023 | = | 工事中 | × | - | - | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目の目次 | 1.035 | = | 工事中 | × | 1.006・12-03（+29） | 1.006→1.018・12-14（+17） | - | - | 12-30・1.035 | - |
-| `ai-use-2months.html` | AI の活用：二か月やってみたら、できそうなことが見えてきた | 1.015 | 1.013 | 工事中 | × | 1.006・12-30（+9） | - | - | - | - | - |
+| `ai-use-2months.html` | AI の活用：二か月やってみたら、できそうなことが見えてきた | 1.015 | = | 工事中 | × | 1.006・12-30（+9） | - | - | - | - | - |
 | `analogy.html` | 類推とは | 1.047 | = | 工事中 | × | 1.004・12-02（+43） | 1.004→1.030・12-21（+17） | - | - | 12-30・1.043（+4） | - |
 | `angle-rotation.html` | 角度とは | 1.045 | = | 工事中 | × | 1.007・12-02（+38） | 1.033→1.034・12-22（+11） | - | - | 12-29・1.042（+3） | - |
 | `anshin.html` | 安心とは | 1.059 | = | 工事中 | × | 1.007・12-02（+52） | 1.007→1.017・12-14（+42） | - | - | 12-29・1.052（+7） | - |
 | `anxiety.html` | 不安とは | 1.071 | = | 工事中 | × | 1.030・12-14（+41） | - | - | - | 12-29・1.066（+5） | - |
-| `attention.html` | 注意とは | 1.007 | 1.004 | 工事中 | × | 1.004・12-31（+3） | - | - | - | - | - |
+| `attention.html` | 注意とは | 1.007 | = | 工事中 | × | 1.004・12-31（+3） | - | - | - | - | - |
 | `beauty.html` | 美とは | 1.060 | = | 工事中 | × | 1.006・12-02（+54） | 1.006→1.018・12-14（+42） | - | - | 12-29・1.056（+4） | 53 行 |
 | `blind-men-elephant.html` | 群盲象を評すとは | 1.017 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+1） | - |
 | `boundary-objects-ai.html` | 境界物の論を、AI と働く場につなぐ | 1.021 | = | 工事中 | × | - | - | - | - | 12-29・1.019（+2） | 42 行 |
@@ -114,7 +114,7 @@
 | `debt-shapes.html` | 技術・経営・心・理解の負債を、負債の形につなぐ | 1.019 | = | 工事中 | × | - | - | - | - | 12-29・1.017（+2） | 18 行 |
 | `debt.html` | 負債とは | 1.062 | = | 工事中 | × | 1.021・12-13（+41） | - | - | 12-09・1.012（+50） | 12-29・1.058（+4） | - |
 | `decision-circle.html` | 決めることを、円と二つの軸で見る（仮案１） | 1.008 | = | 工事中 | × | - | - | - | - | 12-29・1.003（+5） | ○ |
-| `decision-making.html` | 意思決定とは | 1.077 | 1.075 | 工事中 | × | 1.009・12-02（+68） | 1.020→1.075・12-31（+2） | - | - | 12-30・1.064（+13） | - |
+| `decision-making.html` | 意思決定とは | 1.078 | 1.077 | 工事中 | × | 1.009・12-02（+69） | 1.020→1.075・12-31（+3） | - | - | 12-30・1.064（+14） | - |
 | `decision-stopping.html` | 意思決定の五つの論を、止め時の問いにつなぐ | 1.008 | = | 工事中 | × | - | - | - | - | 12-29・1.006（+2） | 2 行 |
 | `defense-mechanisms.html` | 心理的防衛機制とは | 1.080 | = | 工事中 | × | 1.057・12-25（+23） | 1.010→1.028・12-14（+52） | - | - | - | - |
 | `design-flow.html` | プロジェクトデザインのフローの目次 — 自分から、作業を通って環境へ出る流れ | 1.064 | = | 工事中 | × | 1.026・12-14（+38） | - | - | 12-09・1.007（+57） | 12-30・1.061（+3） | - |
@@ -139,7 +139,7 @@
 | `euler-formula.html` | オイラーの式とは | 1.051 | = | 工事中 | × | 1.012・12-02（+39） | 1.012→1.038・12-21（+13） | - | - | 12-29・1.046（+5） | - |
 | `euler-unfolded.html` | オイラーの等式が、たたんだもの | 1.093 | = | 工事中 | × | 1.044・12-04（+49） | 1.044→1.053・12-14（+40） | - | - | 12-29・1.087（+6） | 16 行 |
 | `executive-functions.html` | 能力とは：実行機能と作業記憶 | 1.040 | = | 工事中 | × | 1.002・12-02（+38） | 1.002→1.027・12-21（+13） | - | - | 12-29・1.038（+2） | - |
-| `falling-names.html` | Falling を、「〇〇な Falling」に読み分ける | 1.005 | 1.003 | 工事中 | × | 1.003・12-31（+2） | - | - | - | - | - |
+| `falling-names.html` | Falling を、「〇〇な Falling」に読み分ける | 1.005 | = | 工事中 | × | 1.003・12-31（+2） | - | - | - | - | - |
 | `falling.html` | Falling とは | 1.081 | = | 工事中 | × | 1.036・12-13（+45） | - | - | - | 12-29・1.071（+10） | 7 行 |
 | `fear-stages-personality.html` | 自我の発達段階と性格を、恐れにつなぐ | 1.058 | = | 随時更新中（ベータ版） | × | 1.026・12-14（+32） | - | - | 12-09・1.002（+56） | 12-29・1.058 | - |
 | `fear-stages-use.html` | 恐れの見取りを、使うときに確かめること | 1.021 | = | 随時更新中（ベータ版） | × | - | - | - | - | 12-29・1.021 | - |
@@ -159,7 +159,7 @@
 | `guides-mind.html` | プロジェクトのガイドは、心の側をどこまで書いているか | 1.005 | = | 工事中 | × | 1.003・12-31（+2） | - | - | - | - | - |
 | `heart-sutra.html` | 般若心経とは | 1.047 | = | 工事中 | × | 1.006・12-14（+41） | - | - | - | 12-29・1.039（+8） | 7 行 |
 | `holding-guide.html` | 抱持の目次 | 1.003 | = | 工事中 | × | - | - | - | - | - | - |
-| `holding-names.html` | 抱持を、「〇〇の抱持」につなぐ | 1.005 | 1.003 | 工事中 | × | 1.003・12-31（+2） | - | - | - | - | - |
+| `holding-names.html` | 抱持を、「〇〇の抱持」につなぐ | 1.005 | = | 工事中 | × | 1.003・12-31（+2） | - | - | - | - | - |
 | `holding.html` | 抱持とは | 1.045 | = | 工事中 | × | 1.030・12-25（+15） | - | - | - | 12-29・1.041（+4） | - |
 | `human-information-processing.html` | 人の情報処理の語を、意識とはの地図につなぐ | 1.015 | = | 工事中 | × | - | - | - | - | 12-29・1.013（+2） | 35 行 |
 | `hypothesis-thinking.html` | 仮説思考とは | 1.031 | = | 工事中 | × | - | - | - | - | 12-29・1.027（+4） | - |
@@ -175,7 +175,7 @@
 | `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動につなぐ | 1.036 | = | 工事中 | × | 1.024・12-25（+12） | - | - | - | 12-29・1.034（+2） | 18 行 |
 | `intrinsic-motivation.html` | 内発的動機とは | 1.076 | = | 工事中 | × | 1.064・12-23（+12） | 1.016→1.053・12-21（+23） | - | - | 12-29・1.073（+3） | 26 行 |
 | `judgment-ai-era.html` | AI 時代の判断力 | 1.002 | = | 工事中 | × | - | - | - | - | - | - |
-| `judgment.html` | 判断力とは | 1.012 | 1.010 | 工事中 | × | 1.010・12-31（+2） | - | - | - | - | - |
+| `judgment.html` | 判断力とは | 1.012 | = | 工事中 | × | 1.010・12-31（+2） | - | - | - | - | - |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.031 | = | 工事中 | × | 1.028・12-31（+3） | 1.004→1.027・12-21（+4） | - | - | - | - |
 | `julia-potential.html` | 起業家の漸化式と、ジュリア集合 | 1.228 | = | 工事中 | × | 1.177・12-14（+51） | - | - | - | 12-29・1.219（+9） | 97 行 |
 | `julia-set.html` | ジュリア集合とは | 1.028 | = | 工事中 | × | 1.014・12-25（+14） | - | - | - | 12-29・1.023（+5） | 15 行 |
@@ -195,10 +195,10 @@
 | `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.023 | = | 工事中 | × | - | - | - | - | - | 20 行 |
 | `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.010 | = | 工事中 | × | - | - | - | - | - | 8 行 |
 | `leadership-guide.html` | リーダーシップの目次 | 1.001 | = | 工事中 | × | - | - | - | - | - | - |
-| `leadership-names.html` | リーダーシップを、能力・行動・現象に読み分ける | 1.005 | 1.002 | 工事中 | × | 1.002・12-31（+3） | - | - | - | - | - |
-| `leadership.html` | リーダーシップとは | 1.048 | 1.047 | 工事中 | × | - | - | - | - | 12-29・1.039（+9） | 98 行 |
+| `leadership-names.html` | リーダーシップを、能力・行動・現象に読み分ける | 1.005 | = | 工事中 | × | 1.002・12-31（+3） | - | - | - | - | - |
+| `leadership.html` | リーダーシップとは | 1.048 | = | 工事中 | × | - | - | - | - | 12-29・1.039（+9） | 98 行 |
 | `letting-design.html` | デザインさせる方法 — 人や AI に任せるとき、何を渡すか | 1.009 | = | 工事中 | × | - | - | - | - | 12-30・1.005（+4） | 5 行 |
-| `life-drivers.html` | 駆動源とは：人生の駆動源は、何として見られてきたか | 1.094 | 1.093 | 工事中 | × | 1.077・12-21（+17） | 1.077→1.093・12-31（+1） | - | - | 12-30・1.090（+4） | - |
+| `life-drivers.html` | 駆動源とは：人生の駆動源は、何として見られてきたか | 1.094 | = | 工事中 | × | 1.077・12-21（+17） | 1.077→1.093・12-31（+1） | - | - | 12-30・1.090（+4） | - |
 | `listening-mind.html` | 話を聞いているあいだ、自分の心をどう保つか | 1.007 | = | 工事中 | × | - | - | - | - | 12-30・1.006（+1） | - |
 | `looking-closer.html` | 重力の井戸とは：細かく見ていくと、何が起きるか | 1.035 | = | 工事中 | × | 1.003・12-03（+32） | 1.003→1.027・12-21（+8） | - | - | 12-30・1.031（+4） | 9 行 |
 | `loss-first.html` | 何が失われないかを先に伝える | 1.012 | = | 工事中 | × | - | - | - | - | 12-29・1.011（+1） | ○ |
@@ -306,7 +306,7 @@
 | `time.html` | 時間とは | 1.030 | = | 工事中 | × | - | - | - | - | 12-29・1.025（+5） | 11 行 |
 | `to-james.html` | ジェームズに辿り着くまで | 1.048 | = | 随時更新中（ベータ版） | × | 1.045・12-31（+3） | 1.015→1.026・12-14（+22） | - | - | - | - |
 | `trust-interpersonal.html` | 信頼を、人間関係のスキルにつなぐ | 1.013 | = | 工事中 | × | - | - | - | - | 12-29・1.011（+2） | 1 行 |
-| `trust.html` | 信頼とは | 1.082 | 1.080 | 工事中 | × | 1.039・12-21（+43） | 1.039→1.080・12-31（+2） | - | - | 12-30・1.074（+8） | 92 行 |
+| `trust.html` | 信頼とは | 1.082 | = | 工事中 | × | 1.039・12-21（+43） | 1.039→1.080・12-31（+2） | - | - | 12-30・1.074（+8） | 92 行 |
 | `uml-overview.html` | UML 全体図 - 目次 | 1.009 | = | 工事中 | × | - | - | - | - | 12-29・1.009 | - |
 | `uml.html` | UML とは | 1.047 | = | 工事中 | × | - | - | - | - | 12-29・1.038（+9） | 6 行 |
 | `unconscious.html` | 無意識とは | 1.019 | = | 工事中 | × | - | - | - | - | 12-30・1.011（+8） | 12 行 |
@@ -427,7 +427,7 @@
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 8 行 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 47 行 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 | - | 1.014 | 82 行 |
-| `leadership-en.html` | What Is Leadership? | ≠ | Under construction | × | - | - | 1.038 | 98 行 |
+| `leadership-en.html` | What Is Leadership? | = | Under construction | × | - | - | 1.038 | 98 行 |
 | `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | = | Under construction | × | - | - | 1.005 | 5 行 |
 | `looking-closer-en.html` | What Is a Gravity Well: What Happens When You Look Ever Closer? | = | Under construction | × | - | - | 1.031 | 9 行 |
 | `loss-first-en.html` | Say First What Will Not Be Lost | = | Under construction | × | - | - | 1.012 | ○ |
@@ -441,10 +441,10 @@
 | `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | = | Updated over time (beta) | × | - | - | 1.010 | 1 行 |
 | `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | 3 行 |
 | `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 12 行 |
-| `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | ≠ | Under construction | × | - | - | 1.056 | 26 行 |
+| `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | = | Under construction | × | - | - | 1.056 | 26 行 |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.042 | 63 行 |
 | `negative-capability-en.html` | What Is Negative Capability? | = | Under construction | × | - | - | 1.042 | 10 行 |
-| `nemawashi-en.html` | What Is Nemawashi? | ≠ | Under construction | × | - | - | 1.018 | 1 行 |
+| `nemawashi-en.html` | What Is Nemawashi? | = | Under construction | × | - | - | 1.018 | 1 行 |
 | `ninja-mind-en.html` | How to Hold One's Mind, as Written in the Books of the Ninja Arts | = | Under construction | × | - | - | 1.025 | 10 行 |
 | `no-road-ahead-en.html` | What Is Time?: The Direction of Time — There Is No Road Ahead of Me | = | Under construction | × | - | - | 1.060 | 5 行 |
 | `nonaka-complement-en.html` | Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For | = | Under construction | × | - | - | 1.077 | 59 行 |
@@ -466,7 +466,7 @@
 | `shape-of-debt-en.html` | What Is the Shape of Debt? | = | Under construction | × | - | - | 1.006 | 3 行 |
 | `signal-en.html` | What Is a Signal? | = | Under construction | × | - | - | 1.017 | 14 行 |
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.112 | ○ |
-| `site-c4-en.html` | Connecting This Site to the C4 Model | = | Under construction | × | - | - | 1.049 | ○ |
+| `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
 | `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.045 | 7 行 |
 | `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.016 | 2 行 |
@@ -474,7 +474,7 @@
 | `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
 | `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
 | `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.069 | 4 行 |
-| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | ≠ | Updated over time (beta) | × | - | - | 1.012 | ○ |
+| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
 | `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.040 | 1 行 |
