@@ -138,17 +138,12 @@ for (const box of [zoom, help]) {
 zoom.addEventListener('close', () => { if (!zoom.open) { zoomed = null; $('zoomfig').textContent = ''; } });   // 閉じてすぐ開き直したときは、消さない
 small.addEventListener('change', () => { if (shown) $('fig').innerHTML = fit(shown); if (zoomed) $('zoomfig').innerHTML = fit(zoomed); });
 
-// 見本。描いた図と取り違えないよう、小さく並べ、押したときだけ窓で開く
-for (const { title, icon, data } of JSON.parse($('data').textContent)) {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'sf-thumb';
-    b.title = `見本：${title}`;
-    b.setAttribute('aria-label', b.title);
-    b.innerHTML = `<i aria-hidden="true">${draw(data)}</i><svg class="sf-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="${icon}"/></svg>`;
-    b.addEventListener('click', () => open(data, b.title));
+// 見本。描いた図と取り違えないよう、窓の中だけで見せる
+JSON.parse($('data').textContent).forEach(({ label, title, data }) => {
+    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-btn', textContent: label, title });
+    b.addEventListener('click', () => open(data, label));
     $('samples').append(b);
-}
+});
 $('off').hidden = true;
 $('tool').hidden = false;
 

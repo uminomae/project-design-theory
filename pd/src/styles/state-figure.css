@@ -19,13 +19,16 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf textarea { display: block; box-sizing: border-box; width: 100%; padding: 12px; font: 400 16px/1.7 var(--sans); color: var(--ink); background: var(--white); border: 1px solid var(--mute); border-radius: 8px; resize: none; }
 #sf-story { flex: 1 1 180px; min-height: 140px; }
 .sf-row { display: flex; gap: 8px; }
-.sf-row .sf-btn { flex: 1; }
+.sf-row .sf-btn { flex: 1; padding-inline: 0.5rem; border-color: var(--mute); }
+.sf-row .sf-btn:hover, .sf-samples .sf-btn:hover { border-color: var(--navy); }
+.sf-samples { display: grid; gap: 6px; }
+.sf-samples .sf-btn { justify-content: flex-start; padding-inline: 0.8rem; text-align: left; font-weight: 400; border-color: var(--mute); }
 .sf-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.3em; box-sizing: border-box; min-height: 48px; padding: 0.4rem 1rem; font: 500 1rem/1.4 var(--sans); color: var(--navy); background: var(--white); border: 1px solid var(--navy); border-radius: 8px; text-decoration: none; cursor: pointer; }
 .sf-btn.is-primary { color: var(--white); background: var(--navy); }
 .sf-side a[href][target][rel]::after { content: none; }
 .sf-icon { flex: none; display: grid; place-items: center; box-sizing: border-box; width: 48px; height: 48px; padding: 0; color: var(--navy); background: var(--white); border: 1px solid var(--mute); border-radius: 8px; cursor: pointer; }
 .sf-icon:hover { border-color: var(--navy); }
-.sf-icon svg, .sf-way svg, .sf-mark { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.sf-icon svg, .sf-way svg, .sf-row svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .sf :is(textarea, button, a):focus-visible, .sf-dialog button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 .sf-say { margin: 0; font-size: 0.9rem; line-height: 1.6; overflow-wrap: anywhere; }
 .sf-say:empty { display: none; }
@@ -34,12 +37,7 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf-way { display: flex; justify-content: space-between; margin: 0; padding: 4px 10px; list-style: none; font-size: 0.8rem; }
 .sf-way li { display: grid; justify-items: center; gap: 2px; margin: 0; }
 .sf-way li + li::before { content: none; }
-.sf-samples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: auto; }
-.sf-thumb { position: relative; height: 64px; padding: 0; overflow: hidden; background: var(--white); border: 1px solid var(--mute); border-radius: 6px; color: var(--navy); cursor: pointer; }
-.sf-thumb:hover { border-color: var(--navy); }
-.sf-thumb i { display: block; opacity: 0.45; }
-.sf-fig svg, .sf-thumb i svg { display: block; width: 100%; height: auto; }
-.sf-mark { position: absolute; right: 4px; bottom: 4px; padding: 3px; background: var(--white); border-radius: 50%; box-sizing: content-box; }
+.sf-fig svg { display: block; width: 100%; height: auto; }
 
 .sf-stage { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; padding: 12px; box-sizing: border-box; overflow: auto; background: var(--white); border-radius: 6px; }
 .sf-stage:focus { outline: 0; }
@@ -55,7 +53,7 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf-zoom { width: min(1240px, calc(100vw - 24px)); }
 .sf-help { width: min(760px, calc(100vw - 24px)); height: calc(100dvh - 24px); }
 .sf-bar { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; padding: 8px 0; font: 500 1rem/1.4 var(--sans); background: var(--white); }
-.sf-bar .sf-icon { border: 0; }
+.sf-bar .sf-icon { border: 0; margin-left: auto; }
 body.reader-flow .sf-help .reader-article .reader-overview-end { display: none; }
 .sf-prompt { margin: 0.6rem 0 0; padding: 0.7rem 0.85rem; font: 400 0.82rem/1.6 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--glass-border-faint); border-radius: 6px; }
 .reader-article .sf-five { padding: 0.5rem; }
@@ -72,5 +70,6 @@ body.reader-flow .sf-help .reader-article .reader-overview-end { display: none; 
     #sf-story { flex: none; height: 150px; }
     .sf-stage { min-height: 220px; padding: 8px; scroll-margin-top: 78px; }
     .sf-tools { position: static; margin-top: 12px; }
+    .sf-bar { gap: 6px; }
 }
 body.reader-flow .sf-help details.sec { scroll-margin-top: 76px; }

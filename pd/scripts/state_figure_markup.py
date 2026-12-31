@@ -6,10 +6,10 @@ import json
 from pathlib import Path
 
 MARK = "<!--STATE-FIGURE-->"
-# ファイル・開いたときの題・小さな絵（24×24 の線。沈む日／杖／バスケットボール）。札の字は画面に出さない
-SAMPLES = [("melos", "『走れメロス』", "M2 18H22M6 18A6 6 0 0 1 18 18M12 5V8M4 9L6.500 11M20 9L17.500 11"),
-           ("frieren", "『葬送のフリーレン』アニメ第 2 話まで（内容に触れます）", "M5 21L14 10M17 2L18.300 5.700L22 7L18.300 8.300L17 12L15.700 8.300L12 7L15.700 5.700Z"),
-           ("mitsui", "『SLAM DUNK』三井寿（内容に触れます）", "M12 3A9 9 0 1 0 12 21A9 9 0 1 0 12 3ZM12 3V21M3 12H21M5.500 5.800Q10 12 5.500 18.200M18.500 5.800Q14 12 18.500 18.200")]
+# ファイル・ボタンと窓の題・重ねたときの表示
+SAMPLES = [("melos", "見本：走れメロス", ""),
+           ("frieren", "見本：葬送のフリーレン第１〜２話", "内容に触れます"),
+           ("mitsui", "見本：スラダンの三井", "『SLAM DUNK』の三井寿。内容に触れます")]
 
 
 def expand(body, src):
@@ -18,7 +18,7 @@ def expand(body, src):
     here = Path(src).parent
     ask = here / "ask-figure.txt"
     files = [here / f"sample-{n}.json" for n, _, _ in SAMPLES]
-    data = [{"title": t, "icon": i, "data": json.loads(f.read_text(encoding="utf-8"))} for f, (_, t, i) in zip(files, SAMPLES)]
+    data = [{"label": s, "title": t, "data": json.loads(f.read_text(encoding="utf-8"))} for f, (_, s, t) in zip(files, SAMPLES)]
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     tool = (f'<pre class="sf-prompt" id="sf-prompt">{html.escape(ask.read_text(encoding="utf-8").strip())}</pre>\n'
             f'<script type="application/json" id="sf-data">{payload}</script>')

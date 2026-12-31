@@ -106,10 +106,7 @@
             <div class="sf-board" id="sf-tool" hidden>
                 <section class="sf-side glow-card" aria-label="物語を入れる">
                     <textarea id="sf-story" aria-label="物語の URL か、文章" placeholder="物語の URL か、文章"></textarea>
-                    <div class="sf-row">
-                        <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
-                        <a class="sf-icon sf-find" href="https://yozora.main.jp/9/1/ndc913.html" target="_blank" rel="noopener" aria-label="青空文庫で物語を探す" title="青空文庫で物語を探す"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7C10 5 7 4.500 3 5V18C7 17.500 10 18 12 20C14 18 17 17.500 21 18V5C17 4.500 14 5 12 7ZM12 7V20"/></svg></a>
-                    </div>
+                    <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
                     <p class="sf-say" id="sf-asksay" role="status"></p>
                     <textarea id="sf-asktext" rows="4" readonly hidden aria-label="Claude に送る文"></textarea>
                     <div class="sf-next" id="sf-next" hidden>
@@ -118,7 +115,10 @@
                         <p class="sf-say" id="sf-drawsay" role="status"></p>
                         <textarea id="sf-back" rows="4" hidden aria-label="Claude の返事" placeholder="Claude の返事を、ここに貼る"></textarea>
                     </div>
-                    <div class="sf-samples" id="sf-samples" role="group" aria-label="見本"></div>
+                    <div class="sf-row">
+                        <a class="sf-btn" href="https://yozora.main.jp/9/1/ndc913.html" target="_blank" rel="noopener" title="青空文庫で物語を探す"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7C10 5 7 4.500 3 5V18C7 17.500 10 18 12 20C14 18 17 17.500 21 18V5C17 4.500 14 5 12 7ZM12 7V20"/></svg>青空文庫</a>
+                    </div>
+                    <div class="sf-samples" id="sf-samples"></div>
                 </section>
                 <section class="sf-stage" id="sf-stage" tabindex="-1" aria-label="図">
                     <svg class="sf-ghost" id="sf-ghost" viewBox="0 0 800 420" aria-hidden="true"><g fill="none" stroke="var(--mute)" stroke-width="3" stroke-dasharray="9 8"><circle cx="110" cy="320" r="44"/><circle cx="310" cy="320" r="44"/><circle cx="510" cy="320" r="44"/><circle cx="700" cy="90" r="50"/><path d="M160 306L225 278Q270 262 290 268M360 306L425 272Q470 254 492 268M556 300L664 142"/></g></svg>
