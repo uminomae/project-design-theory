@@ -82,7 +82,7 @@
 | `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.016 | = | 工事中 | × | - | - | - | - | - | - |
 | `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.023 | = | 工事中 | × | - | - | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目の目次 | 1.035 | = | 工事中 | × | 1.006・12-03（+29） | 1.006→1.018・12-14（+17） | - | - | 12-30・1.035 | - |
-| `ai-use-2months.html` | AI の活用：二か月やってみたら、できそうなことが見えてきた | 1.016 | 1.013 | 工事中 | × | 1.006・12-30（+10） | - | - | - | - | - |
+| `ai-use-2months.html` | AI協働の構想：二か月やってみたら、できそうなことが見えてきた | 1.016 | 1.013 | 工事中 | × | 1.006・12-30（+10） | - | - | - | - | - |
 | `analogy.html` | 類推とは | 1.047 | = | 工事中 | × | 1.004・12-02（+43） | 1.004→1.030・12-21（+17） | - | - | 12-30・1.043（+4） | - |
 | `angle-rotation.html` | 角度とは | 1.045 | = | 工事中 | × | 1.007・12-02（+38） | 1.033→1.034・12-22（+11） | - | - | 12-29・1.042（+3） | - |
 | `anshin.html` | 安心とは | 1.059 | = | 工事中 | × | 1.007・12-02（+52） | 1.007→1.017・12-14（+42） | - | - | 12-29・1.052（+7） | - |
@@ -473,7 +473,7 @@
 | `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
 | `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
 | `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
-| `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.069 | 4 行 |
+| `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.069 | 4 行 |
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | ≠ | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
