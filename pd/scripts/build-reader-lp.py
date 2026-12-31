@@ -4254,8 +4254,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     if OUT.parent.name != "joushiki":  # 導入から本文へ一続きに読むので、概要の行も区切りも置かない（docs/rules/joushiki.md）
         page = mark_overview(page, STYLE)
-        if ONE_PATH_MARK not in page:
-            page = mark_overview_end(page)
+        page = mark_overview_end(page)
     # 専用の画像を持たないページの共有画像は、種類ごとの形で描いて head に入れる（scripts/share_ogp.py・2026-12-28）
     import share_ogp
     page = share_ogp.head(page, SRC.read_text(encoding="utf-8"), OUT)
@@ -4381,8 +4380,6 @@ UPDATED_MARK = "\x00UPDATED\x00"
 # 行き先は冒頭の概要の見出し（.reader-summary__title）。無いページは、glow 型は冒頭の最初の囲み、
 # flow 型はページの頭（.reader-hero）。行は glow 型はこのスクリプトが、flow 型は src/reader-flow.js が足す
 OVERVIEW_ID = "overview"
-# 題から一本道で読むページ（雛形の head の印）は、本文の前に区切りを挟まない（2026-12-31）
-ONE_PATH_MARK = '<meta name="pd-one-path" content="on">'
 
 
 def mark_overview(page: str, style: str) -> str:

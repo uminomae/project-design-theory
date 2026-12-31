@@ -2964,27 +2964,6 @@
       "zoom_title": "論の主張を 42 日の跡に当てる図"
     },
     {
-      "id": "ai-use-2months-uml",
-      "page": "ai-use-2months",
-      "anchor": "READER-ai-use-2months.md の UML の印の近く（ページに開いて置く）",
-      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
-      "prompt": null,
-      "inputs": [
-        "READER-ai-use-2months.md の UML の印と表・章"
-      ],
-      "status": "live",
-      "image": "../assets/img/uml-ai-use-2months.svg",
-      "alt": "AI に任せる仕事を、二回ずつ試した図。読むときの制約は、どの場面でも同じになる証拠ではないこと。確かめた場合は、『山月記』の一節から心のいまを読むことと、書類の食い違いを探すことの二つ。",
-      "caption": "読むときの制約・見るもの・確かめた場合（章の表から描いた図）",
-      "reading": null,
-      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-30",
-      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
-      "inline": true,
-      "from_uml": true,
-      "zoom_title": "AI に任せる仕事を、二回ずつ試した図"
-    },
-    {
       "id": "ai-42days-1-uml",
       "page": "ai-42days-1",
       "anchor": "READER-ai-42days-1.md の UML の印の近く（ページに開いて置く）",

@@ -319,7 +319,7 @@
    "h": 630,
    "overview": [
     {
-     "text": "AI が読んで実行できる手順書なら、人が読んでもできるのではないか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、いまの Claude（Opus 5.6）で今すぐできそうなことと、2027 年前半にできそうなことに分けて、管理者や経営者に向けて紹介します。"
+     "text": "「私という判断アプリ」を、AI は、オブジェクト指向で書けるのか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、物語を通して状況を読むこと（今すぐできそうなこと）と、Love駆動開発への拡張（2027 年前半にできそうなこと）に分けて、管理者や経営者に向けて紹介します。"
     }
    ],
    "from": "description"
@@ -6526,7 +6526,7 @@
     },
     {
      "label": "今の答え",
-     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 319 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 38 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 5 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
+     "text": "多いのは語の意味を書くライブラリで、手順を書くやり方は少ないです（各ページの印で数えた pd の日本語の公開ページ 319 枚のうち、ライブラリ〔標準・自作・外部〕は 175 枚、それをつなぐアダプタは 38 枚、やり方は 30 枚）。全部の公開ページに種類が付き、どの種類にも入らないその他は 6 枚です。種類の境目の引き方が合っているかまでは、まだ確かめていません。"
     }
    ],
    "en": {
@@ -6542,7 +6542,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 319 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 38 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 5. Whether the lines between the kinds are drawn rightly has not been checked yet."
+      "text": "Library pages, which explain what terms mean, are numerous, and how-to pages, which set out steps to follow, are few (counted from the marks on the 319 public Japanese pages of pd, the project design part of this site: 175 are libraries [standard, self-made, external], 38 are adapters that connect them, and 30 are how-to pages). Every public page has been given a kind, and the number of pages in Other, which fit none of the kinds, is 6. Whether the lines between the kinds are drawn rightly has not been checked yet."
      }
     ]
    }
