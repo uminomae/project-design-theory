@@ -49,4 +49,16 @@ Stogdill (1950)・Lewin, Lippitt & White (1939)・Heifetz & Laurie (1997)・OED 
 
 ## 探索の記録だけで使ったもの（2026-12-31）
 
-リーダーとリーダーシップの書き分けを調べたときの出典（Freud 1921・Fletcher & Jacques 1999・Ito ほか 2020・Shaughnessy ほか 2017・Baum 1900 ほか）は、ページに載せていない。読んだ写しと頁は `../leadership-names/EXPLORE-leader-and-leadership-20261231.md` に置く。
+リーダーとリーダーシップの書き分けを調べたときの出典のうち、Shaughnessy ほか 2017 などは、ページに載せていない。読んだ写しと頁は `../leadership-names/EXPLORE-leader-and-leadership-20261231.md` に置く。
+
+## 状況に合わせる論と、リーダーの見え方（2026-12-31）
+
+ページに使ったもの：Pascarella 1985・The Center for Leadership Studies の頁・Ito ほか 2020・Gruda & Kafetsios 2022・Hayden & Molenkamp（どれも本文照合済。頁と写しはページの出典の行）。Freud・Fletcher & Jacques・Baum・Greenleaf は `leadership-names.html` の出典の行。
+
+使わなかったもの：
+
+- Hersey & Blanchard (1969)・Vecchio (1987)・Blanchard, Zigarmi & Nelson (1993)・Thompson & Vecchio (2009)・Bennis & Shepard (1956)：未照合（有料）。
+- Fox (2018)、ダラム大学の博士論文（https://etheses.durham.ac.uk/id/eprint/12569/ ）：要旨照合済。愛着の回避が高い人ほど、相手を見るより、自分の持つリーダー像に頼って評価した。
+- 状況対応 II 型の 2001 年の記事：第三者が上げた写しだけなので使わない。
+- オーストラリア陸軍のサイトにあった 9 頁の要約：書いた人が分からないので使わない。
+- 検証の広い跡は `../flow-patterns/SURVEY-situation-analysis-20261205.md` の 5 節。

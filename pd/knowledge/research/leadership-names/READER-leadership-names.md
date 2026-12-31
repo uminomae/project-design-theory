@@ -6,7 +6,7 @@
 <p>このページは、pjdhiro の依頼で Claude が書き、リーダーシップという一つの語が指すものを、三つの名前で読み分けています。</p>
 <p>問い：「リーダーシップ」と言うとき、何の話をしているのでしょうか。</p>
 <p>今のところの答え：このサイトでは、一人が持つ能力・人にする行動・集まりに起きる現象の、どれかを名前で言い分けます。</p>
-<p>骨格：三つの名前を表で見て、昔話に当て、一つずつ解説してから、三つのつながりと、当てはまらないものへ進みます。</p>
+<p>骨格：三つの名前を表で見て、昔話に当て、一つずつ解説します。そのあと、三つのつながり、「リーダー」という語の言い分け、当てはまらないものへ進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -151,11 +151,59 @@
 
 一つを直せば、ほかの二つもそろうとは限りません。向かう先が合っていても、途中で崩れることもあります。
 
+## リーダーに見える人と、動かしている人
+
+<!--OPEN-->
+
+<a id="ldn-seen-moving"></a>「リーダー」という語も、一つのことだけを指してはいません。だれをリーダーと呼ぶかを一つに決めると、どこかの人が落ちます。リーダーと見られている人に決めれば、目立たずに支えている人が落ちます。そこで、このサイトでは三つに言い分けます。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 言い方 | 何のことか | たとえば |
+|---|---|---|
+| 役職のリーダー | 決められた役に就いている人 | 部長、班長 |
+| リーダーと見られている人 | 周りの人が、リーダーだと見ている人 | 役は無いが、困ったときにみなが顔を見る人 |
+| 動かしている人 | その人の働きで、向かう先や人の動きがそろっている人 | 会議の前に話を聞いて回り、段取りを整えておいた人 |
+
+</div>
+
+三つが同じ一人に重なることもあります。分かれることもあります。
+
+### 二つの問いを並べる
+
+<a id="ldn-two-questions"></a>役職は、名簿を見れば分かります。あとの二つは、別々に聞かないと混ざります。
+
+- だれが、そう見られているか。
+- だれの働きが、動かしているか。
+
+一つめの答えは、見る側の気持ちでも大きくなります。フロイトは、集団の人々が強い長を求める気持ちが、その人がほかでは持てなかったかもしれない優位を与えることがある、と書いています（1921 年、英訳 p.102）。良い面だけを大きく見る動きは、「[理想化と信頼は、どう違うのか](trust.html#ldd-idealize)」で見ています。
+
+二つめの答えは、目に入りにくいことがあります。フレッチャーとジャックは、人をつなぐ働きが、仕事として見えなくなる道すじを書きました。二人が引く看護の研究では、うまくできたときほど、した人も仕事も見えなくなります（1999 年、p.12）。二人は、この働きをリーダーシップと呼んではいません。
+
+### 二つが重なるとき
+
+<a id="ldn-overlap"></a>人を「見られている人」と「動かしている人」の二組に振り分けることはできません。二つは、同じ人や同じ場面で重なるからです。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 場合 | だれがそう見られているか | だれの働きが動かしているか |
+|---|---|---|
+| 見られていることが、人を動かす | 『オズの魔法使い』のオズ。雲から降りてきたのを見た人々が、偉大な魔法使いだと思った | 命じたのはオズで、都を建てたのは人々。魔法は使えなくても、魔法使いと見られていることが効いた |
+| 支える人が、長でもある | 『東方への旅』のレオ。旅の間は、召使いと見られていた | 雑用をして一行を支えたレオ。いなくなると、旅は終わった。のちに、教団の長だったと分かる |
+| 名乗る前に、周りが認める | 名乗っていないのに、リーダーと見られた人 | まだ分からない。見られたあとで、働きが生まれることもある |
+| うまくいくほど、見えなくなる | だれも見られていないか、別の人が見られている | 手前で整えた人 |
+
+</div>
+
+「本当に動かしているのは、あの人だ」という言い方も、見る人の見立てです。そこに理想化が混ざることもあります。だから、目立たない側を本物、見える側を偽物とは決めません。だれから見てそう見えるのかを添えて、二つの問いに答えます。
+
+だれがリーダーに見えるかは、同じ人が見ていても変わりそうです。見る人の心の状態との関わりは、「[リーダーの見え方は、見る人の状態で変わるか](leadership.html#ld-image)」に置いています。
+
 ## 三つに入らないもの
 
 <!--OPEN-->
 
-<a id="ldn-outside"></a>「組織での地位」を指してリーダーシップと言うこともあります。ハートリーとベニントンの分け方では、人・過程と並ぶ一つです（p.15）。このページの三つには入れていません。地位は、行動をしやすくしたり、周りの受け取り方を変えたりする、状況の側にあるものと見るからです。地位の話をするときは、「地位」「役割」と、そのまま言います。
+<a id="ldn-outside"></a>「組織での地位」を指してリーダーシップと言うこともあります。ハートリーとベニントンの分け方では、人・過程と並ぶ一つです（p.15）。このページの三つには入れていません。地位は、行動をしやすくしたり、周りの受け取り方を変えたりする、状況の側にあるものと見るからです。地位の話をするときは、「地位」「役割」と、そのまま言います。その地位にいる人のことは、「役職のリーダー」と言います。
 
 二つの分け方は、次のように重なります。重ね方は、このページの読みです。
 
@@ -191,8 +239,8 @@
 
 <!--OPEN-->
 
-- 何をもってリーダーと呼び、何をもってリーダーシップと呼ぶか。
-- 依存や理想化などの心の動きから、ある人がリーダーに見えてくることと、影にいて目立たない人が、実際には現場を動かしていること。この二つの現象を、どう書き分けるか。
+- 目立たない人が動かしていることを、何で確かめるか。その人が抜けたあとの変化には、ほかの理由も混ざる。
+- 理念や仕組みのように、人でないものが向かう先をそろえているとき、それも「動かしている」に入れるか。
 - 本人に働きかけるつもりが無く、周りが見習って動いたとき、それを行動に入れるか。
 - 向かう先がそろっても、よくない所へ向かっていたとき、それも現象としてのリーダーシップと呼ぶか。
 
@@ -203,5 +251,9 @@
 - [Uhl-Bien (2006)](https://doi.org/10.1016/j.leaqua.2006.10.007) "Relational Leadership Theory: Exploring the Social Processes of Leadership and Organizing", *The Leadership Quarterly* 17(6), 654–676（本文照合済。ネブラスカ大学リンカーン校の機関リポジトリの写しの [Wayback の記録](https://web.archive.org/web/20261031001605/https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1018&context=leadershipfacpub)。p.655 に「This perspective does not restrict leadership to hierarchical positions or roles」）。
 - [Uhl-Bien, Marion & McKelvey (2007)](https://doi.org/10.1016/j.leaqua.2007.04.002) "Complexity Leadership Theory: Shifting Leadership from the Industrial Age to the Knowledge Era", *The Leadership Quarterly* 18(4), 298–318（本文照合済。読んだのは、ネブラスカ大学リンカーン校の[機関リポジトリの写し](https://digitalcommons.unl.edu/leadershipfacpub/18/)。p.299 に「requires that we distinguish between leadership and leaders」と「leaders as individuals who act in ways that influence this dynamic and the outcomes」）。
 - [DeRue & Ashford (2010)](https://doi.org/10.5465/amr.2010.53503267) "Who Will Lead and Who Will Follow? A Social Process of Leadership Identity Construction in Organizations", *Academy of Management Review* 35(4), 627–647（本文照合済。読んだのは、プレトリア大学のサイトに置かれた出版社の版の写しの [Wayback の記録](https://web.archive.org/web/2022/https://www.up.ac.za/media/shared/78/ZP_Files/2020/derue_ashford-2010.zp195280.pdf)。写しの権利は未確認。p.627 に「why some supervisors are not seen as leaders」、p.638 に「Granting can occur both in response to claiming acts and without a prior claim by the focal person」）。
+- [Freud (1922)](https://archive.org/details/grouppsychologya00freu) *Group Psychology and the Analysis of the Ego*, trans. J. Strachey, Boni and Liveright（本文照合済。原著は 1921 年。ボストン大学の図書館の走査で、Internet Archive に著作権切れとある。p.102 に「the need for a strong chief will often meet him half-way and invest him with a predominance to which he would otherwise perhaps have had no claim」）。
+- [Fletcher & Jacques (1999)](https://internal.simmons.edu/wp-content/uploads/2026/02/CGO-Working-Paper-02.pdf) *Relational Practice: An Emerging Stream of Theory and Its Significance for Organizational Studies*, CGO Working Paper 2, Simmons（本文照合済。発行元の大学のサイトの PDF。p.12 に、看護の研究〔Jacques 1992〕からの引用として「when it is performed competently, the worker and the work disappear」）。
+- [Baum (1900)](https://archive.org/details/wonderfulwizardo00baumiala) *The Wonderful Wizard of Oz*, G. M. Hill（本文照合済。カリフォルニア大学ロサンゼルス校の図書館の走査で、Internet Archive に著作権切れとある。第 15 章。正体が分かる所は pp.184–186、都を建てた話は p.187）。
+- [Greenleaf (2005)](https://doi.org/10.33972/ijsl.319) "Greenleaf on Servant-Leadership: Who Is the Servant-Leader?", *International Journal of Servant-Leadership* 1(1), 19–27（本文照合済。読んだのは、ゴンザガ大学の機関リポジトリの PDF の [Wayback の記録](https://web.archive.org/web/20260904165924/https://repository.gonzaga.edu/cgi/viewcontent.cgi?article=1004&context=ijsl)。レオの話は p.21 の紹介による。ヘッセの原典は読んでいない）。
 - [Jacobs (1894)](https://www.gutenberg.org/files/28/28-h/28-h.htm) *The Fables of Aesop*, Macmillan（「Belling the Cat」。本文照合済。パブリックドメイン）。
 - [Афанасьев「Репка」](https://ru.wikisource.org/wiki/Народные_русские_сказки_(Афанасьев)/Репка)（『ロシア民話集』89 番。本文照合済。ウィキソースの本文。日本でよく知られた版とは、加わる者が違う）。

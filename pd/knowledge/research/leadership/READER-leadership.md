@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の依頼で Claude が出典を調べ、リーダーシップという概念を解説しています。</p>
 <p>問い：リーダーシップは、何をすることだと言われてきたのでしょうか。</p>
 <p>今のところの答え：読めた原典の多くは、リーダーシップを、率いる人ひとりの力より、率いる人と集団のあいだで働くものとして書いています。</p>
-<p>骨格：一旦の定義を先に置き、これまでの言われ方、種類の分け方、語の来歴、研究の調べ方、影響の向きを見て、プロジェクトデザインでの意味と発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、これまでの言われ方、種類の分け方、語の来歴、研究の調べ方、影響の向きを見て、プロジェクトデザインでの意味、発達の段階、見る人の心の状態へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -161,7 +161,28 @@
 
 </div>
 
-一本の論文がいくつもの論を使うので、本数を足すと 752 を超えます。論の中身を一つずつ見ることは、🚧 工事中です。このページで中身まで見ているのは、フォレット・三隅・グリーンリーフ・ウェーバーなど、ほかの章に書いたものだけです。
+一本の論文がいくつもの論を使うので、本数を足すと 752 を超えます。論の中身を一つずつ見ることは、🚧 工事中です。このページで中身まで見ているのは、次に置く状況的リーダーシップと、フォレット・三隅・グリーンリーフ・ウェーバーなど、ほかの章に書いたものだけです。
+
+### 状況に合わせる論：相手の状態で、率い方を変える
+
+<a id="ld-situational"></a>上の表の「状況に合わせる論」のうち、ハーシーとブランチャードの論を見ます。1969 年に「リーダーシップのライフサイクル理論」として出され、のちに状況的リーダーシップ（状況対応リーダーシップ）と呼ばれるようになりました。
+
+たとえば、仕事を覚えたての人と、一人で回せる人に、同じ率い方が合うとは限りません。この論は、その人が、その課題について「できるか」と「やる気があるか」を見て、率い方を替えます。1982 年の版をパスカレラが 1985 年の博士論文でまとめた所では、次のように対になります（pp.6・12–13・62–63）。
+
+<div class="tablefit cols-3 ks-stack">
+
+| その課題についての、相手の状態 | 合うとされる率い方 | 指示／人への支え |
+|---|---|---|
+| できない・やる気も低い | 教え、指示する | 多い／少ない |
+| できない・やる気は高い | 説明し、納得してもらう | 多い／多い |
+| できる・やる気は低い | 一緒に決める | 少ない／多い |
+| できる・やる気も高い | 任せる | 少ない／少ない |
+
+</div>
+
+相手の状態は、課題ごとに見ます。人の種類ではありません。変化が起きれば、できることもやる気も動くので、率い方も動かす必要がある、とハーシーの会社は説明しています。
+
+ただし、この論がデータで十分に確かめられているとは言えません。パスカレラは、論の全体が正しいことを示した研究は、その時点で見当たらない、と書いています。部分ごとの支持はあり、難しさの一つは、相手の状態を正確に測れないことだとしています（p.14）。
 
 ### 一人の性質として見る論も、続いている
 
@@ -319,6 +340,55 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 
 </div>
 
+## リーダーの見え方は、見る人の状態で変わるか
+
+<!--OPEN-->
+
+<a id="ld-image"></a>いつもは気にならない上司の一言が、余裕の無い日には、命令に聞こえることがあります。上司が変わったのでしょうか。見る側の状態が変わったのかもしれません。
+
+状況に合わせる論は、相手の状態に合わせて、率いる人が**ふるまい**を替える話でした。ここで見るのは、相手の状態によって、率いる人の**見え方**が替わる話です。
+
+リーダーの見え方も、リーダーシップという語の受け取られ方も、見る人の心の状態で違い、状態と一緒に移り変わる。これは pjdhiro の仮説です。<!--出どころ:発言 2026-12-31-->何を守っているか、どう守っているか、発達のどの段階にいるかでも、違ってくると見ます。
+
+### 手がかりになる研究
+
+<a id="ld-image-research"></a>この仮説を、そのまま確かめた研究には、まだ当たっていません。近いことを書いたものは三つあります。
+
+- **危機のとき。** 不安やあいまいさが強いと、人はカリスマのある人の働きかけを受け入れやすくなる、とイトウらは研究をまとめています（2020 年、著者稿の PDF の p.12）。
+- **人との近づき方の癖。** グルダとカフェツィオスの調査では、見捨てられる不安が強い人ほど、人と距離を置いて一人で動く率い方を、低く評価する傾向がありました。別の実験では、人に頼るのを避ける人が、そういう率い方をする人を、より有能だと見ました（2022 年、p.1）。
+- **集団が頼りきるとき。** ヘイデンとモレンカンプは、守ってもらおうと一人に頼る集団の動きを書いています。求めに応えきれないと、その人に失望と敵意が向きます（p.142）。
+
+三つめは、同じ人の見え方が、頼れる人から、がっかりさせる人へ移る例です。
+
+### 状態ごとに並べてみる
+
+<a id="ld-image-states"></a>「[恐れと囚われの状態遷移モデル](state-loop.html)」は、心の状態に「いつも通り」「揺れている」「守っている」「抱えている」の名前を付けています。その名前を借りて、見え方を並べます。
+
+<div class="tablefit cols-3 ks-stack">
+
+| 見る人の状態 | リーダーは、どう見えそうか（推測） | 「任せるよ」と言われたら（推測） |
+|---|---|---|
+| いつも通り | 役の一つを受け持つ人。頼むことも、断ることもできる | 分からない所だけ聞いて、始める |
+| 揺れている | 答えを持っていそうな人。いつもより頼もしく見える | 「これで合っていますか」と、何度も確かめたくなる |
+| 守っている | 良い面か悪い面の、片方だけが大きく見える。救ってくれる人にも、おびやかす人にも見える | 見放された、または試されている、と受け取る |
+| 抱えている | 頼れる所と頼れない所が、一緒に見える | 不安はあると伝えたうえで、どこまで任されたかを相談する |
+
+</div>
+
+<details><summary>注 — 表の読み方</summary>
+
+表の中身は Claude の推測で、研究で確かめたものではありません。「守っている」の行は、良い面と悪い面を分けて見る守り（[理想化と価値下げ](defense-mechanisms.html)）を手がかりにしました。人を四つの種類に分ける表ではなく、同じ人が行き来する状態の表です。
+
+</details>
+
+「守っている」の行がどちらに寄るかは、[何を恐れているか](protected-holes.html)でも変わりそうです。見捨てられることを恐れていれば「見放された」に、しくじることを恐れていれば「試されている」に寄るのかもしれません。
+
+### 二つの動きは、つながっている
+
+<a id="ld-image-link"></a>率いる人のふるまいは、見る人の状態にも効きます。揺れている人に、任せるとだけ言えば、圧になることがあります。話を聞けば、支えになることがあります。状態が変われば、見え方も変わり、次に合う率い方も変わります。
+
+ふるまいと見え方は、「周りの人の状態」を通して、互いに動かし合っていると見られそうです。だれかがリーダーに見えたとき、その人のふるまいと一緒に、見ている自分の状態も手がかりになります。
+
 ## 保持論点
 
 <!--CP:open-questions-->
@@ -330,6 +400,7 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 - 組織の外に向く影響（人のつながり・信頼・説得）を、リーダーシップの一部と見るのか、隣の力と見るのか。
 - 日本語の「リーダーシップ」と、指導力・統率などの訳語は、どう移り変わってきたか。
 - リーダーシップを、創造の五つの段の一つの過程として見られるか。
+- リーダーの見え方が移り変わることを、一人の心の状態として書くのか、集団の状態としても書くのか。
 
 ## 関連
 
@@ -356,7 +427,7 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 
 <!--CP:how-made-->
 
-pjdhiro の求めで、リーダーシップの語を一つのページにまとめました（2026-12-14）。ページの芯（定義の言われ方と主な論を、読めたところだけ並べる）、社会的影響力を影響の向きで二つに分けて扱うこと、このサイトの見方をリンクで示すこと、自我の発達の理論・心の現状分析手法・Love駆動開発・能動と受動の円を結ぶことは、pjdhiro が選びました。本文には原典で確かめられることを置き、原典の無い Claude の読みは入れていません。章「Falling」のリーダーシップの見方は、pjdhiro のものです。書いたのは、権利の切れた本の走査、出版社・大学・研修の機関・著者のサイトに無料で置かれた論文と文書、本文を照らした記録のある発達の研究の、本文で読めたところだけです。無料で読める写しが見つからなかった論文と本は使っていません。種類の章は、2026-12-29 に足しました。英文と独文の引用の訳は Claude によります。
+pjdhiro の求めで、リーダーシップの語を一つのページにまとめました（2026-12-14）。ページの芯（定義の言われ方と主な論を、読めたところだけ並べる）、社会的影響力を影響の向きで二つに分けて扱うこと、このサイトの見方をリンクで示すこと、自我の発達の理論・心の現状分析手法・Love駆動開発・能動と受動の円を結ぶことは、pjdhiro が選びました。本文には原典で確かめられることを置き、原典の無い Claude の読みは、章「リーダーの見え方は、見る人の状態で変わるか」の表とその前後にだけ、推測と示して置いています。章「Falling」のリーダーシップの見方は、pjdhiro のものです。書いたのは、権利の切れた本の走査、出版社・大学・研修の機関・著者のサイトに無料で置かれた論文と文書、本文を照らした記録のある発達の研究の、本文で読めたところだけです。無料で読める写しが見つからなかった論文と本は使っていません。種類の章は、2026-12-29 に足しました。状況に合わせる論と、リーダーの見え方の章は、2026-12-31 に足しました。英文と独文の引用の訳は Claude によります。
 
 ## 出典
 
@@ -380,3 +451,8 @@ pjdhiro の求めで、リーダーシップの語を一つのページにまと
 - [Uhl-Bien (2006)](https://doi.org/10.1016/j.leaqua.2006.10.007) "Relational Leadership Theory: Exploring the Social Processes of Leadership and Organizing", *The Leadership Quarterly* 17(6), 654–676（本文照合済。ネブラスカ大学リンカーン校の機関リポジトリの写しの [Wayback の記録](https://web.archive.org/web/20261031001605/https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1018&context=leadershipfacpub)。p.655 に「an entity perspective because it focuses on individual entities」と「starts with processes and not persons」）。
 - [Day et al. (2014)](https://doi.org/10.1016/j.leaqua.2013.11.004) "Advances in Leader and Leadership Development: A Review of 25 Years of Research and Theory", *The Leadership Quarterly* 25(1), 63–82（本文照合済。読んだのは、カリフォルニア大学ロサンゼルス校のサイトに置かれた[出版社の版の写し](https://harrt.ucla.edu/wp-content/uploads/2016/05/25-Year-Review-of-Leader-Development-Day-et-al.-2014-LQ.pdf)。写しの権利は未確認。p.64 に「Leader development focuses on developing individual leaders」）。
 - [McCauley (2014)](https://www.ccl.org/wp-content/uploads/2016/10/MakingLeadershipHappen.pdf) *Making Leadership Happen*, Center for Creative Leadership（本文照合済。発行元の白書。p.1 に「the only way to know if leadership has happened is to look for the presence of these three outcomes」）。
+- [Pascarella (1985)](https://ecommons.luc.edu/luc_diss/2386) *A Field Test of Hersey and Blanchard's Situational Leadership Theory*, Loyola University Chicago（本文照合済。博士論文で、CC BY-NC-ND 3.0。読んだのは、大学の機関リポジトリの PDF の [Wayback の記録](https://web.archive.org/web/2020id_/https://ecommons.luc.edu/cgi/viewcontent.cgi?article=3385&context=luc_diss)。元の名は p.60、四つの状態は pp.12–13、四つの率い方は pp.62–63、p.14 に「Actual support for the validity of the entire theory has not been evident in any research conducted to date」。ハーシーとブランチャードの 1969 年と 1982 年の原典は読めておらず、この論文のまとめによる）。
+- [The Center for Leadership Studies](https://situational.com/situational-leadership/) "What Is Situational Leadership?"（本文照合済。ハーシーの会社の公式の頁。「When change hits, the readiness of individuals and teams to perform usually shifts with it」。自社の研修を紹介する頁なので、論が正しいことの裏付けには使っていない）。
+- [Ito, Harrison, Bligh & Roland-Lévy (2020)](https://hal.science/hal-03086811v1) "A follower-centric perspective on charismatic leadership: An integrative review and agenda for future research", *Routledge International Handbook of Charisma*（本文照合済。HAL の著者稿。p.12 に「In times of crisis, stress, anxiety, or ambiguity, followers are more susceptible to domination attempts and persuasive communications by charismatic leaders」）。
+- [Gruda & Kafetsios (2022)](https://doi.org/10.3389/fpsyg.2022.728343) *Frontiers in Psychology* 13, 728343（本文照合済。公開誌。p.1 に「anxious individuals attributed less positive evaluations to an autonomous leadership style (Study 1), while avoidant persons attributed higher leader competence to an autonomous leader description (Study 2)」。研究 1 は一時点の調査、研究 2 は文章を読む実験で、どちらもインターネットで集めた参加者）。
+- [Hayden & Molenkamp](https://csudh.edu/Assets/csudh-sites/group-relations/documents/recommended-reading/Tavistock%20Primer%20II.pdf) "Tavistock Primer II"（本文照合済。カリフォルニア州立大学ドミンゲスヒルズ校のサイトに置かれた写しで、写しの権利は未確認。p.142 に「When every/any leader fails to meet these impossible demands, the group members express their disappointment and hostility in a variety of ways」。ビオンの論の解説で、ビオンの原典は読めていない）。
