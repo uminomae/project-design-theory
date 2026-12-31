@@ -977,7 +977,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI の活用（分類「AI 協働のやり方」のノート・カテゴリ ログ・工事中・2026-12-30）。日本語だけ
+        # AI協働の構想（分類「AI 協働のやり方」のノート・カテゴリ ログ・工事中・2026-12-30）。日本語だけ
         ROOT / "knowledge/research/ai-use-2months/READER-ai-use-2months.md",
         ROOT / "scripts/reader-ai-use-2months-template.html",
         ROOT / "ai-collab/ai-use-2months.html",
