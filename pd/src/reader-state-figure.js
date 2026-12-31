@@ -1,5 +1,5 @@
 // reader-state-figure.js — 「心の状態遷移を描く」のページの動き（2026-12-31）。
-// 入れた物語に頼む文を付けてコピーし、claude.ai を開く。返った値（JSON）を受け取り、図の部品（state-figure.js）で描く。
+// 入れた物語に頼む文を付けたリンクで、claude.ai を開く。返った値（JSON）を受け取り、図の部品（state-figure.js）で描く。
 // 画面には文章を出さず、説明は i の窓（#sf-help）に置く。サイトは何も受け取らない。Claude を呼ぶのは、読む人が claude.ai で送ったときだけ。HTML は pd/scripts/state_figure_markup.py が組む。
 import { check, draw, drawNarrow, missingQuotes } from './state-figure.js';
 
@@ -9,8 +9,9 @@ const fit = (d) => (small.matches ? drawNarrow : draw)(d);   // 受け取った�
 const say = (id, s, bad = false) => { $(id).textContent = s; $(id).classList.toggle('is-bad', bad); };
 
 const URL_IN = /https?:\/\/[^\s<>「」（）]+/;
-const FROM_URL = `次の URL を開いて、そこに書かれている文章を終わりまで読み、それを【読む文章】とする。作品の案内のページ（青空文庫の図書カードなど）なら、そこから本文のページへ進んで読む。覚えていることや、検索で見つけた別のページで代えない。開けないとき、文章が終わりまで読めないときは、{"描けない":"わけを一文で"} だけを返す。`;
-const IN_CHAT = '【返し方】JSON は、そのままコピーできるよう、コードブロックに一つだけ入れる。';
+const FROM_URL = 'Open this URL and read it to the end; what is written there is the story. If it is a guide page (such as an Aozora Bunko card), go on from there to the full text. Do not use memory or another page found by search instead.';
+const NEW = 'https://claude.ai/new';
+const URL_MAX = 11700;   // この長さのリンクで、終わりまで届いた（pd/scripts/ask_claude_markup.py）。日本語は一字が九字分になるので、頼む文は英語
 const FIX = (bad) => `次の所が、図に描けません。値の読みは変えず、形を直して、JSON の全体を返してください。囚われの動きが合わないときは、文章に戻って読み直してください。\n- ${bad.join('\n- ')}`;
 const urlOf = (text) => (text.length < 400 ? text.match(URL_IN)?.[0] : undefined);   // 短い書き込みの中の URL は、読む先と見る
 
@@ -38,6 +39,7 @@ function copy(text) {
     return ok;
 }
 
+// 頼む文と物語を入れたリンクで開き、貼る手間を無くす。長い文章でリンクに収まらないときだけ、文章をコピーして、貼ってもらう
 $('ask').addEventListener('click', (event) => {
     const text = story.value.trim();
     if (!text && !fixing) {
@@ -46,23 +48,30 @@ $('ask').addEventListener('click', (event) => {
         story.focus();
         return;
     }
-    const url = urlOf(text), prompt = $('prompt').textContent;
-    const ask = fixing ?? `${prompt}\n${url ? `${FROM_URL}\n${url}` : text}\n\n${IN_CHAT}`;
     $('next').hidden = false;
     $('ask').classList.remove('is-primary');
-    if (copy(ask)) {
-        keep({ story: text });
-        return say('asksay', fixing ? '同じチャットに貼ってください。' : '');
+    if (fixing) {   // 直しは、値を返した同じチャットでないと頼めないので、新しいチャットは開かない
+        event.preventDefault();
+        $('paste').hidden = false;
+        return copy(fixing) ? say('asksay', '直しを頼む文をコピーしました。さっきのチャットに貼ってください。') : say('asksay', '下の文をコピーして、さっきのチャットに貼ってください。', true);
     }
-    event.preventDefault();
-    say('asksay', 'コピーできませんでした。下の文をコピーして、claude.ai に貼ってください。', true);
+    const url = urlOf(text), prompt = $('prompt').textContent;
+    const link = (s) => `${NEW}?q=${encodeURIComponent(s)}`;
+    const body = url ? `${FROM_URL}\n${url}` : text;
+    const whole = link(`${prompt}\n${body}`), fits = whole.length <= URL_MAX;
+    $('ask').href = fits ? whole : link(`${prompt}\n`);
+    $('paste').hidden = fits;
+    keep({ story: text });
+    if (fits) { $('asktext').hidden = true; return say('asksay', ''); }
+    if (copy(body)) return say('asksay', '長いので、文章をコピーしました。Claude の入力欄の終わりに貼ってください。');
+    say('asksay', '長いので、下の文をコピーして、Claude の入力欄の終わりに貼ってください。', true);
 });
 story.addEventListener('input', () => { fixing = null; say('asksay', ''); $('ask').classList.add('is-primary'); });
 
 const parse = (s) => { try { return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1)); } catch { return null; } };
 
 function receive(raw) {
-    if (raw.trim().startsWith($('prompt').textContent.slice(0, 30))) return say('drawsay', 'まだ、頼む文のままです。Claude の返事をコピーしてください。', true);
+    if (raw.trim() === story.value.trim() || raw.trim().startsWith($('prompt').textContent.slice(0, 30))) return say('drawsay', 'まだ、頼む文のままです。Claude の返事をコピーしてください。', true);
     const d = parse(raw);
     if (!d || typeof d !== 'object') return say('drawsay', '返事を読み取れません。{ から } までをコピーしてください。', true);
     if (d.描けない) return say('drawsay', `Claude の返事：${d.描けない}`, true);

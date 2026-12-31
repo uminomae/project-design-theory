@@ -140,3 +140,11 @@ test('試作とサイトのページの一覧は、値の言葉も状態の名�
   for (const s of ['すらすら答える', '言葉に詰まる', 'むっとして、話を変える', '「まだ決まっていません」と言い、一緒に考える']) { says(model, s); says(app, s); }
   }
 });
+
+test('リンクに入れる英語の文は、決めた言葉を全部持ち、URL を付けても長さの限りに収まる', async () => {
+  const link = (await read(`${DIR}ask-figure-link.txt`)).trim(), js = await read('src/reader-state-figure.js');
+  for (const w of [...PROPS, ...Object.values(LEVELS).flat(), '人', '問い', '幅', '目標', 'はじめ', 'あと', '変わる場面', '変わり方', '場面', '名', '添え', '矢印', '能動', '静か', '動き', 'なる', '値', 'Falling', '変わっている', '描けない']) assert.ok(link.includes(w), w);
+  const [, from] = js.match(/FROM_URL = '([^']+)'/), max = Number(js.match(/URL_MAX = (\d+)/)[1]);
+  const url = `https://claude.ai/new?q=${encodeURIComponent(`${link}\n${from}\n`)}`;
+  assert.ok(url.length + 700 <= max, `リンクが ${url.length} 字`);
+});

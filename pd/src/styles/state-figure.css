@@ -42,7 +42,7 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf-say:empty { display: none; }
 .sf-say.is-bad { color: var(--coral); font-weight: 500; }
 .sf-next { display: flex; flex-direction: column; gap: 12px; }
-.sf-way { display: flex; justify-content: space-between; margin: 0; padding: 4px 10px; list-style: none; font-size: 0.8rem; }
+.sf-way { display: flex; justify-content: space-evenly; margin: 0; padding: 4px 10px; list-style: none; font-size: 0.8rem; }
 .sf-way li { display: grid; justify-items: center; gap: 2px; margin: 0; }
 .sf-way li + li::before { content: none; }
 .sf-fig svg { display: block; width: 100%; height: auto; }
