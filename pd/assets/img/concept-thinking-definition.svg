@@ -10,7 +10,7 @@
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="614.4" y="580" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="630.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="614.4" y="685" width="451.2" height="34.5" fill="#fff1c2"/>
 <text x="630.9" y="709" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#思考を一旦どう定義するか" aria-label="性質「定義の群」の章へ"><title>性質「定義の群」の章へ</title>
@@ -74,24 +74,17 @@
 </a>
 <text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">思考の一つの形</text>
 <polyline points="230,242.0 476,242.0 612.9,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<a class="uml-link" href="mind-in-thinking.html" aria-label="思考への心理の影響のページへ"><title>思考への心理の影響のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">思考への心理の影響</text>
 <path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">同じ処理の段の、心の側</text>
+<text x="238" y="295.0" font-size="13" text-anchor="start" fill="#334155">考えが、体や心の状態から受けるもの</text>
 <polyline points="230,302.0 476,302.0 612.9,302.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="mind-in-thinking.html" aria-label="思考への心理の影響のページへ"><title>思考への心理の影響のページへ</title>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">思考への心理の影響</text>
-<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="355.0" font-size="13" text-anchor="start" fill="#334155">考えが、体や心の状態から受けるもの</text>
-<polyline points="230,362.0 476,362.0 612.9,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">思う</text>
-<text x="256" y="415.0" font-size="15" text-anchor="start" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
-<polyline points="612.9,422.0 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">思う</text>
+<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
+<polyline points="612.9,362.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

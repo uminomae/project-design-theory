@@ -311,7 +311,7 @@ The content of the term for this stage is in "[What Is Value](value-en.html)".
 
 In this stage, one does not deny the emotion and accepts that the emotion is there. This becomes a way toward accepting, in one's emotions too, the reality that has happened. pjdhiro sees acceptance as having sides that resemble resignation and endurance, but also sees that being together with the emotion calms the mind and becomes a foundation for building trust and confidence.
 
-The content of the term for this stage is in "[What Is Acceptance?](acceptance.html)" (in Japanese). Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese), and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Reading Kinds of Acceptance by Depth](acceptance-names.html)" (in Japanese).
+The content of the term for this stage is in "[What Is Acceptance?](acceptance.html)" (in Japanese). Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese), and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html)" (in Japanese).
 
 </details>
 

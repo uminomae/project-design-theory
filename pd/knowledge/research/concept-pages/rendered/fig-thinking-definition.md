@@ -5,7 +5,7 @@
 - クラス：「思考」
 - 性質（属性）：「定義の群」「場所の言い方」「推論」「類推」「仮説思考」「芯の候補」「幅」
 - メソッド：「思考する」
-- つながり（関連）：「類推」「仮説思考」「創造的思考」「推論」「感情処理」「思考への心理の影響」
+- つながり（関連）：「類推」「仮説思考」「創造的思考」「推論」「思考への心理の影響」
 - 区別するもの：「思う」
 - 制約：「二十の全部に共通する芯と読まない」
 - 下位の組（言い方）：「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>思考のクラス図</b> <a class="info-i" href="#fig-thinking-definition-props" aria-label="思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-definition" data-zoom data-zoom-title="思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1057" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考」のクラスがあります。性質は、「定義の群」（二十の定義を七つの群に）、「場所の言い方」（魂・意識・頭と脳・体と頭の外）、「推論」（思考の一つの形）、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「芯の候補」（引き比べ、結び、判断へ向かう）、「幅」（意識のすべてから、根拠で確かめるまで）です。メソッドは、「思考する」（判断する（二十の定義に、いちばん多く出た働き））です。下位の組「言い方」に、「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「創造的思考」（考えが新しいものを生む）、「推論」（思考の一つの形）、「感情処理」（同じ処理の段の、心の側）、「思考への心理の影響」（考えが、体や心の状態から受けるもの）へ伸びます。区別の線が、「思う」（情や感覚・瞬間の判断）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二十の全部に共通する芯と読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1057" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「思考」のクラスがあります。性質は、「定義の群」（二十の定義を七つの群に）、「場所の言い方」（魂・意識・頭と脳・体と頭の外）、「推論」（思考の一つの形）、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「芯の候補」（引き比べ、結び、判断へ向かう）、「幅」（意識のすべてから、根拠で確かめるまで）です。メソッドは、「思考する」（判断する（二十の定義に、いちばん多く出た働き））です。下位の組「言い方」に、「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「類推」（推論の形の一つ）、「仮説思考」（仮説を立てる思考）、「創造的思考」（考えが新しいものを生む）、「推論」（思考の一つの形）、「思考への心理の影響」（考えが、体や心の状態から受けるもの）へ伸びます。区別の線が、「思う」（情や感覚・瞬間の判断）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める一つの制約の注があります：「二十の全部に共通する芯と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="1057" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="611" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考</text>
@@ -29,7 +29,7 @@
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="614.4" y="580" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="630.9" y="604" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="614.4" y="685" width="451.2" height="34.5" fill="#fff1c2"/>
 <text x="630.9" y="709" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#思考を一旦どう定義するか" aria-label="性質「定義の群」の章へ"><title>性質「定義の群」の章へ</title>
@@ -93,24 +93,17 @@
 </a>
 <text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">思考の一つの形</text>
 <polyline points="230,242.0 476,242.0 612.9,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
+<a class="uml-link" href="mind-in-thinking.html" aria-label="思考への心理の影響のページへ"><title>思考への心理の影響のページへ</title>
 <rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">思考への心理の影響</text>
 <path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">同じ処理の段の、心の側</text>
+<text x="238" y="295.0" font-size="13" text-anchor="start" fill="#334155">考えが、体や心の状態から受けるもの</text>
 <polyline points="230,302.0 476,302.0 612.9,302.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="mind-in-thinking.html" aria-label="思考への心理の影響のページへ"><title>思考への心理の影響のページへ</title>
 <rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">思考への心理の影響</text>
-<path transform="translate(210 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="355.0" font-size="13" text-anchor="start" fill="#334155">考えが、体や心の状態から受けるもの</text>
-<polyline points="230,362.0 476,362.0 612.9,362.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">思う</text>
-<text x="256" y="415.0" font-size="15" text-anchor="start" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
-<polyline points="612.9,422.0 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">思う</text>
+<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
+<polyline points="612.9,362.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

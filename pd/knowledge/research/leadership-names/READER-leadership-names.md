@@ -42,7 +42,7 @@
 
 ### 昔話に当ててみる
 
-<a id="ldn-tales"></a>イソップの「ねずみの相談」では、猫に困ったねずみたちが集まります。若いねずみが、猫の首に鈴を付けようと言い、みなが拍手します。年とったねずみが、だれが付けるのかと聞くと、だれも口を開きません（[ジェイコブズの版](https://www.gutenberg.org/files/28/28-h/28-h.htm)）。
+<a id="ldn-tales"></a>イソップ寓話として知られる「ねずみの相談」では、猫に困ったねずみたちが集まります。若いねずみが、猫の首に鈴を付けようと言い、みなが拍手します。年とったねずみが、だれが付けるのかと聞くと、だれも口を開きません（[ジェイコブズの版](https://www.gutenberg.org/files/28/28-h/28-h.htm)）。
 
 ロシアの昔話「かぶ」では、おじいさんがかぶを抜こうとしても抜けません。おばあさんを呼び、孫娘や犬も次々に後ろにつかまって、いっしょに引き、とうとう抜けます（[アファナーシエフの版](https://ru.wikisource.org/wiki/Народные_русские_сказки_(Афанасьев)/Репка)）。
 
@@ -80,7 +80,7 @@
 
 もとの論では、三隅二不二が、集団の働きとして、目標の達成に向かう P と、集団を保つ M の二つを分けました。三隅と田崎は、監督者のふるまいをこの二つの次元で調べています（「[リーダーシップは、これまでどう言われてきたか](leadership.html#ld-misumi)」）。
 
-地位のある人だけがするものとは見ません。かぶの話で次の人を呼ぶように、だれでも、その場で一度だけすることもあります。
+地位のある人だけがするものとは見ません。かぶの話でおじいさんがおばあさんを呼んだように、だれでも、その場で一度だけすることもあります。
 
 行動としてのリーダーシップがあったかは、周りが動いたかと分けて見ます。分けておくと、「声はかけたのに動かなかった」という場面を、声をかけなかった場面と混ぜずに話せます。
 
@@ -88,7 +88,7 @@
 
 <!--OPEN-->
 
-<a id="ldn-phenomenon"></a>人の集まりに起きることとして見るときの名前です。率いる人の働きかけ、周りの人の受け取り、その時の状況が重なって起きる、とこのサイトでは見ます。
+<a id="ldn-phenomenon"></a>人の集まりに起きることとして見るときの名前です。率いる人が働きかける場面では、その働きかけ、周りの人の受け取り、その時の状況が重なります。率いる人の働きかけが無くても、向かう先と、人の動きや関わりがそろっていけば、この名前で呼びます。
 
 <a id="ldn-stage-field"></a>状況の中には、周りの人の状態も入ります。周りの人の自我の発達段階も、その一つです。同じ働きかけでも、受け取る人の段階によって、違う意味に受け取られうるからです（「[発達の段階によって、どう受け取られうるか](leadership.html#ld-stages)」）。率いる人から見れば、周りの人の段階は環境の側にあります。
 
@@ -98,7 +98,7 @@
 
 | だれの段階か | どこにあるか | どう関わるか |
 |---|---|---|
-| 率いる人 | その人の側（個人の資源） | 能力としてのリーダーシップの一部になる |
+| 率いる人 | その人の側（個人の資源） | 技能や自己効力感と並ぶ、率いる人の資源の一つになる |
 | 周りの人 | 率いる人から見た環境 | 働きかけがどう受け取られるかに関わり、現象が起きるかに効きうる |
 
 </div>
@@ -122,7 +122,7 @@
 | つながらない所 | たとえば |
 |---|---|
 | 能力はあるが、行動が無い | 段取りの上手な人が、口を出してよい場だと思えず、黙っている |
-| 行動はあるが、現象が起きない | 案は出て拍手も起きるが、だれも引き受けない |
+| 行動はあるが、現象が起きない | 案を出したが、賛成する人も、引き受ける人も現れない |
 | 現象は起きたが、だれの行動かを言えない | 雨が降り出し、居合わせた人が、合図も無く荷物を軒下へ運び始める |
 
 </div>
@@ -179,7 +179,7 @@
 |---|---|---|
 | [リーダーシップとは：一旦の定義](leadership.html#ld-definition) | 行動と現象 | 「人に働きかけ」は行動、「率いる人と集団のあいだで働く」は現象に近い |
 | [2032 年に求められるスキルと、このサイトの読み物](wef-2027-skills.html) | 能力 | スキルの一覧の一つとして扱っている |
-| [リーダーシップとは：研究](leadership.html#ld-research)の、ルークとトーバート | 能力と現象 | 率いる人の発達の段階（個人の資源）と、組織に起きた変容（現象に近いもの）の結びつきを調べている |
+| [リーダーシップとは：研究](leadership.html#ld-research)の、ルークとトーバート | 能力と、組織の発達段階の変化（現象との対応は仮） | 率いる人の発達の段階（個人の資源）と、組織の発達の段階の変化の結びつきを調べている。人の動きや関わりがそろったかを、直に調べたものではない |
 
 </div>
 
@@ -187,12 +187,14 @@
 
 <!--OPEN-->
 
+- 何をもってリーダーと呼び、何をもってリーダーシップと呼ぶか。
+- 依存や理想化などの心の動きから、ある人がリーダーに見えてくることと、影にいて目立たない人が、実際には現場を動かしていること。この二つの現象を、どう書き分けるか。
 - 本人に働きかけるつもりが無く、周りが見習って動いたとき、それを行動に入れるか。
 - 向かう先がそろっても、よくない所へ向かっていたとき、それも現象としてのリーダーシップと呼ぶか。
 
 ## 出典
 
-- [Hartley & Benington (2010)](https://www.jstor.org/stable/j.ctt9qgmjk.6) "Leadership concepts", *Leadership for Healthcare*, Policy Press, 13–23（本文照合済。読んだのは、ヴァンダービルト大学医療センターの教員向けのサイトに置かれた[出版社の版の写し](https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf)。写しの権利は未確認。p.16 の表 2.1 に「Learned skills and capabilities」、p.17 に「the pre-eminence of the leader may be as much a social construction by ‘followers’」、p.23 に「The concept of leadership also shapes how leadership development is viewed」）。
+- [Hartley & Benington (2010)](https://www.jstor.org/stable/j.ctt9qgmjk.6) "Leadership concepts", *Leadership for Healthcare*, Policy Press, 13–24（本文照合済。読んだのは、ヴァンダービルト大学医療センターの教員向けのサイトに置かれた[出版社の版の写し](https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf)。写しの権利は未確認。p.16 の表 2.1 に「Learned skills and capabilities」、p.17 に「the pre-eminence of the leader may be as much a social construction by ‘followers’」、p.23 に「The concept of leadership also shapes how leadership development is viewed」）。
 - [McCauley (2014)](https://www.ccl.org/wp-content/uploads/2016/10/MakingLeadershipHappen.pdf) *Making Leadership Happen*, Center for Creative Leadership（本文照合済。発行元の白書。p.1 に「happens in the interactions and exchanges among people with shared work」、p.2 に「Sometimes it simply emerges in the conversations and interactions among people working together」）。
 - [Uhl-Bien (2006)](https://doi.org/10.1016/j.leaqua.2006.10.007) "Relational Leadership Theory: Exploring the Social Processes of Leadership and Organizing", *The Leadership Quarterly* 17(6), 654–676（本文照合済。ネブラスカ大学リンカーン校の機関リポジトリの写しの [Wayback の記録](https://web.archive.org/web/20261031001605/https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1018&context=leadershipfacpub)。p.655 に「This perspective does not restrict leadership to hierarchical positions or roles」）。
 - [Jacobs (1894)](https://www.gutenberg.org/files/28/28-h/28-h.htm) *The Fables of Aesop*, Macmillan（「Belling the Cat」。本文照合済。パブリックドメイン）。

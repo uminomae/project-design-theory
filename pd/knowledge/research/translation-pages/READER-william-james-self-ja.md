@@ -65,7 +65,7 @@
 
 開く所：『The Principles of Psychology』第 1 巻（New York: Holt, 1890）の第 10 章「The Consciousness of Self」pp.291–401。文字で読むなら [Classics in the History of Psychology の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)（頁の印つき）、頁の画像は [Internet Archive の p.291](https://archive.org/details/theprinciplesofp01jameuoft/page/291/mode/1up) から。
 
-章は、経験的自己（Me）、自己の感情、自己を求める行い、純粋自我（I）、自己の変容、まとめ、の順に進みます。Me には、体・服・家族・財（物の自己）、人から見られる自分（社会の自己）、心の力や傾き（精神の自己）が入ります。I については、魂のような変わらない実体を立てず、今の思考が、前の思考の持っていたものを、温かさと親しさを手がかりに引き受けていく、と書きます。読む所は、pp.291–301（Me）、pp.331–346（同一性の感じと、持ち主としての思考）、p.373 から（自己の変容）、pp.400–401（まとめ）です。
+章は、経験的自己（Me）、自己の感情、自己を求める行い、純粋自我（I）、自己の変容、まとめ、の順に進みます。Me には、体・服・家族・財（物の自己）、人から見られる自分（社会の自己）、心の力や傾き（精神の自己）が入ります。I については、魂のような変わらない実体を立てず、今の思考が、前の思考の持っていたものを、温かさと親しさを手がかりに引き受けていく、と書きます。読む所は、pp.291–301（Me）、pp.310–311（自分についての感情と、自尊の分数）、pp.331–346（同一性の感じと、持ち主としての思考）、p.373 から（自己の変容）、pp.400–401（まとめ）です。
 
 <!--JA-TEXT:../../translations/william-james-1890-consciousness-of-self.md-->
 

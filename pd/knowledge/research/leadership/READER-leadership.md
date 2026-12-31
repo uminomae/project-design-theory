@@ -22,7 +22,7 @@
 <!--UML:wip メソッド | 確認待ち-->
 <!--UML:attr 向かう先 | 集団が目指すもの-->
 <!--UML:op 人に働きかける | 集団の内から人に働きかける-->
-<!--UML:op リーダーになってしまう | 本人にはなってしまったこと、周りからはしていることに見える-->
+<!--UML:op リーダーになってしまう | 集まりで人の動きがそろっていくうちに、その中の一人が、結果として、リーダーになっている。本人には、なってしまったこと（becoming）のように感じられ、周りからは、していること（能動）に見える-->
 <!--UML:attr まとめるもの | 人の動きと関わり-->
 
 <!--FIGURE:leadership-definition-->
@@ -292,9 +292,11 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 
 <!--OPEN-->
 
-- **リーダーになってしまう**：人の集まりで、向かう先と人の動きがそろっていくうちに、結果として、リーダーになっていることがあります。本人には、なってしまったこと（becoming）のように感じられ、周りの人からは、その人がしていること（能動）に見えるのかもしれません。
+- **リーダーになってしまう**：集まりで人の動きがそろっていくうちに、その中の一人が、結果として、リーダーになっている。本人には、なってしまったこと（becoming）のように感じられ、周りからは、していること（能動）に見える。
 
-ここでは、なってしまう側（[Falling](falling.html)）を書いています。働きかける側は、上の「やり方」の「人に働きかける」にあります。そろっていくことそのものは、「[現象としてのリーダーシップ](leadership-names.html#現象としてのリーダーシップ)」で扱います。
+ここでは、なってしまう側（[Falling](falling.html)）を書いています。リーダーシップにこの面を見るのは、pjdhiro の見方です。<!--出どころ:発言 2026-12-30-->
+
+働きかける側は、上の「やり方」の「人に働きかける」にあります。そろっていくことそのものは、「[現象としてのリーダーシップ](leadership-names.html#現象としてのリーダーシップ)」で扱います。
 
 ## 発達の段階によって、どう受け取られうるか
 
@@ -354,7 +356,7 @@ leadership の語は 1821 年から使われ、はじめは「率いる人の地
 
 <!--CP:how-made-->
 
-pjdhiro の求めで、リーダーシップの語を一つのページにまとめました（2026-12-14）。ページの芯（定義の言われ方と主な論を、読めたところだけ並べる）、社会的影響力を影響の向きで二つに分けて扱うこと、このサイトの見方をリンクで示すこと、自我の発達の理論・心の現状分析手法・Love駆動開発・能動と受動の円を結ぶことは、pjdhiro が選びました。本文には原典で確かめられることだけを置き、原典の無い Claude の読みは入れていません。書いたのは、権利の切れた本の走査、出版社・大学・研修の機関・著者のサイトに無料で置かれた論文と文書、本文を照らした記録のある発達の研究の、本文で読めたところだけです。無料で読める写しが見つからなかった論文と本は使っていません。種類の章は、2026-12-29 に足しました。英文と独文の引用の訳は Claude によります。
+pjdhiro の求めで、リーダーシップの語を一つのページにまとめました（2026-12-14）。ページの芯（定義の言われ方と主な論を、読めたところだけ並べる）、社会的影響力を影響の向きで二つに分けて扱うこと、このサイトの見方をリンクで示すこと、自我の発達の理論・心の現状分析手法・Love駆動開発・能動と受動の円を結ぶことは、pjdhiro が選びました。本文には原典で確かめられることを置き、原典の無い Claude の読みは入れていません。章「Falling」のリーダーシップの見方は、pjdhiro のものです。書いたのは、権利の切れた本の走査、出版社・大学・研修の機関・著者のサイトに無料で置かれた論文と文書、本文を照らした記録のある発達の研究の、本文で読めたところだけです。無料で読める写しが見つからなかった論文と本は使っていません。種類の章は、2026-12-29 に足しました。英文と独文の引用の訳は Claude によります。
 
 ## 出典
 
@@ -372,7 +374,7 @@ pjdhiro の求めで、リーダーシップの語を一つのページにまと
 - [Rooke & Torbert (1998)](https://web.archive.org/web/20231111075236/https://dlib.bc.edu/islandora/object/bc-ir:100912/datastream/PDF/view) "Organizational Transformation as a Function of CEOs' Developmental Stage", *Organization Development Journal* 16(1), 11–28（本文照合済。ボストン・カレッジの機関リポジトリの写しの Wayback の記録。写しに誌面の頁が刷られている。p.11 の要旨に「the 5 CEOs measuring at the late Strategist stage of development supported 15 progressive organizational transformations」）。
 - Laloux (2014) *Reinventing Organizations*（本文照合済。著者は、自分のサイトの[配布の頁](https://www.reinventingorganizations.com/pay-what-feels-right.html)で本を配っている。読んだのは、著者の電子版の Wayback の記録。著者が写しを人に回さず配布の頁を紹介するよう求めているので、写しには張らない。p.41 に「an organization cannot evolve beyond its leadership's stage of development」）。
 - [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) *Nine Levels of Increasing Embrace in Ego Development*（本文照合済。著者が配っていた刊行前の版の Wayback の記録。序の p.1「Ego Development Theory (EDT for short) and the Leadership Maturity Framework (LMF)」と「Worldwide opportunities to teach EDT and how to do support others’ well-being and growth by skillfully tailoring one’s approach to their level of meaning making」〔do は原文のまま〕、p.11「EDT further postulates that almost any concept can be looked at through a developmental lens from feedback, to intimacy, to power, to spirit.」と「What a particular concept means depends on the user and his or her relationship or view of a given concept.」、p.12「one person’s coherence is another person’s gibberish」（ロヴィンジャーの引用）、p.31「Diplomats expect guidance from above or from those who lead them」、p.39「a clear-minded, pragmatic leadership style」、p.46「take on a leadership position whichever is required」、p.59「“decision paralysis” as no one dares to take a lead role」、p.61「One never knows where one stands with such a leader」、p.64「Both servant and steward leadership are part of one’s care for the larger system and future generations」、p.66「Making informed strategic decisions is part of the Strategist leader’s power」、p.70「Some Autonomous persons become charismatic moral leaders」、p.71「Followers often do not have the wherewithal to see the limitations」、p.83「As leaders, they tend to build their own novel organizations or work alone」）。
-- [Hartley & Benington (2010)](https://www.jstor.org/stable/j.ctt9qgmjk.6) "Leadership concepts", *Leadership for Healthcare*, Policy Press, 13–23（本文照合済。読んだのは、ヴァンダービルト大学医療センターの教員向けのサイトに置かれた[出版社の版の写し](https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf)。写しの権利は未確認。p.15 に「we use a threefold typology of leadership concepts」と「‘person, position and process’」、p.16 に表 2.1、p.20 に「Each has something to contribute to our understanding of leadership but each is deficient if applied in isolation on its own」、p.23 に「leadership may have elements of all three of the concepts of person, position and process in various combinations」）。
+- [Hartley & Benington (2010)](https://www.jstor.org/stable/j.ctt9qgmjk.6) "Leadership concepts", *Leadership for Healthcare*, Policy Press, 13–24（本文照合済。読んだのは、ヴァンダービルト大学医療センターの教員向けのサイトに置かれた[出版社の版の写し](https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf)。写しの権利は未確認。p.15 に「we use a threefold typology of leadership concepts」と「‘person, position and process’」、p.16 に表 2.1、p.20 に「Each has something to contribute to our understanding of leadership but each is deficient if applied in isolation on its own」、p.23 に「leadership may have elements of all three of the concepts of person, position and process in various combinations」）。
 - [Dinh et al. (2014)](https://doi.org/10.1016/j.leaqua.2013.11.005) "Leadership Theory and Research in the New Millennium: Current Theoretical Trends and Changing Perspectives", *The Leadership Quarterly* 25(1), 36–62（本文照合済。読んだのは、ダラム大学の機関リポジトリに置かれた著者稿の [Wayback の記録](https://web.archive.org/web/20240602071139/https://durham-repository.worktribe.com/preview/1437484/11980.pdf)。頁は著者稿の頁。pp.77–78 の表 2 の注に「The total frequency exceeds the number of articles because articles often employ multiple theoretical frameworks」、p.13 に「only in 11 instances were traits solely investigated」）。
 - [Judge et al. (2002)](https://doi.org/10.1037/0021-9010.87.4.765) "Personality and Leadership: A Qualitative and Quantitative Review", *Journal of Applied Psychology* 87(4), 765–780（本文照合済。著者のサイトに置かれた写しの [Wayback の記録](https://web.archive.org/web/20240629132937/http://www.timothy-judge.com/Judge,%20Bono,%20Ilies,%20%26%20Gerhardt.pdf)。p.765 の要旨に「222 correlations from 73 samples」、p.772 に「the strong and significant multiple correlations (R = .53, R = .39, and R = .48 for emergence, effectiveness, and overall, respectively) between the traits and leadership」、p.767 に「leader emergence refers to whether (or to what degree) an individual is viewed as a leader by others」）。
 - [Uhl-Bien (2006)](https://doi.org/10.1016/j.leaqua.2006.10.007) "Relational Leadership Theory: Exploring the Social Processes of Leadership and Organizing", *The Leadership Quarterly* 17(6), 654–676（本文照合済。ネブラスカ大学リンカーン校の機関リポジトリの写しの [Wayback の記録](https://web.archive.org/web/20261031001605/https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1018&context=leadershipfacpub)。p.655 に「an entity perspective because it focuses on individual entities」と「starts with processes and not persons」）。

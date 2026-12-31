@@ -57,7 +57,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/peirce-circular-motion.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/translations/quetelet-lettres-probabilites-ja.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Person", "name": "Adolphe Quetelet"}, {"@type": "Thing", "name": "Average man"}, {"@type": "Thing", "name": "Law of errors"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。訳と解説の文責"},
@@ -103,24 +103,24 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-19<br>
-                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/translation-pages/READER-quetelet-lettres-probabilites-ja.md">ver. 1.009</a>。そのあとに更新があります。<br>
+                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-31<br>
+                最終レビュー：Claude Fable 5.2・2026-12-31・<a href="https://github.com/uminomae/project-design-theory/blob/e787f400f1a5b357aa48ab15c686bd507946141e/pd/knowledge/research/translation-pages/READER-quetelet-lettres-probabilites-ja.md">ver. 1.030</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/translations/quetelet-1846-lettres-sur-la-theorie-des-probabilites.md">GitHub の対訳</a><br>
                 注記：人の校閲はまだです。引用や論拠には、各段の「原文」を使ってください。
             </div>
             <header class="reader-hero">
-                <h1><span style="display:inline-block">ケトレー『確率論についての書簡』</span><span style="display:inline-block">（1846）の、</span><span style="display:inline-block">平均と誤差の所を、日本語で読む</span> <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
+                <h1><span style="display:inline-block">ケトレー『確率論についての書簡』</span><span style="display:inline-block">（1846）の、</span><span style="display:inline-block">平均と誤差の所を、日本語で読む</span> <span class="reader-version" data-reader-version="1.031" title="版。直すたびに 0.001 上がります">ver. 1.031</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="qt-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、小さな偶然の誤差が重なると値は決まった順序で散り、人には平均の型がある、という考えを、ケトレーが 1846 年に『確率論についての書簡』で述べた所を、Claude が七通を抜き出して段ごとに日本語に訳しています。</p>
+<p>このページは、ケトレーの『確率論についての書簡』（1846）から、小さな偶然の誤差が重なると値は決まった順序で散り、人には平均の型がある、という考えを述べる七通を抜き出し、Claude が段ごとに日本語に訳したものです。</p>
 <p>骨格：第 17 書簡の誤差の順序から読み始め、天文の観測、人の身長の型、並外れた出来事を経て、第 30 書簡の大数の法則で閉じます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>ベルギーの天文学者・統計家アドルフ・ケトレー（Adolphe Quetelet・1796–1874）が 1846 年に出した『道徳科学と政治科学に応用された確率論についての書簡』（仏語）から、七通の書簡を、段ごとに日本語に訳したページです。山の高さや星の位置を何度も測ると、値は一つにそろいませんが、平均のまわりにでたらめに散るのでもありません。小さな偶然の誤差が重なると、値は計算で先に分かる決まった順序（可能性の目盛り）で落ちる、とケトレーは言います。そして、五千人あまりのスコットランドの兵士の胸囲や、フランスの徴集兵の身長が、同じ一人の胸囲や身長を何度も測ったときとまったく同じ法則で散ることを示し、人の身長には型（type）がある、つまり平均人（homme moyen）がいる、と論じます。最後の第 30 書簡では、試行を重ねると偶然の効果が消えていく大数の法則を述べ、この二つの例を、平均人が在ることの「最初の数学的な証明」と呼びます。パースは「進化的な愛」（1893）の ¶20 で、偶然が秩序を生むという考えの議論の口火を切ったのが、この書簡だと書きます。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>ベルギーの天文学者・統計家アドルフ・ケトレー（Adolphe Quetelet・1796–1874）が 1846 年に出した『道徳科学と政治科学に応用された確率論についての書簡』（仏語）から、七通の書簡を、段ごとに日本語に訳したページです。山の高さや星の位置を何度も測ると、値は一つにそろいませんが、平均のまわりにでたらめに散るのでもありません。小さな偶然の誤差が重なると、値は計算で先に分かる決まった順序（可能性の目盛り）で落ちる、とケトレーは言います。そして、五千人あまりのスコットランドの兵士の胸囲や、フランスの徴集兵の身長が、同じ一人の胸囲や身長を何度も測ったときとまったく同じ法則で散ることを示し、人の身長には型（type）がある、つまり平均人（homme moyen）がいる、と論じます。最後の第 30 書簡では、試行を重ねると偶然の効果が消えていく大数の法則を述べ、この二つの例が、少なくとも身長については、平均人が在ることの「最初の数学的な証明」を示していると考える、と書きます。パースは「進化的な愛」（1893）の ¶20 で、偶然が秩序を生むという考えの議論の口火を切ったのが、この書簡だと書きます。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
 原典は Adolphe Quetelet, <i>Lettres à S. A. R. le duc régnant de Saxe-Cobourg et Gotha, sur la théorie des probabilités, appliquée aux sciences morales et politiques</i>, Bruxelles: M. Hayez, 1846 です。原文は、ハーバード大学図書館の写しの走査（<a href="https://archive.org/details/lettressarleduc00quetgoog">Internet Archive</a>）の頁の画像から起こしたものを載せています。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありえます。引用や論拠には原文を使ってください。
@@ -128,12 +128,12 @@
 
 <div class="reader-lead"><span class="reader-lead__label">読み方</span>
 <ul class="reader-lead__list">
-<li>訳したのは、46 通のうち七通です。第二部「平均と限界」の第 17〜22 書簡（pp.113–156。誤差の秩序・確率誤差・天文の観測の例・スコットランドの兵士の胸囲と人の身長の型・フランスの徴集兵・並外れた出来事と巨人と小人）と、第三部の第 30 書簡（pp.213–216。大数の法則）です。パースは題だけを挙げるので、偶然が秩序を生む考えを述べる書簡を三つの案にして、その中から選びました。巻末の注（兵士の胸囲の表など）は訳していません。</li>
+<li>訳したのは、46 通のうち七通です。第二部「平均と限界」の第 17〜22 書簡（pp.113–156。誤差の秩序・確率誤差・天文の観測の例・スコットランドの兵士の胸囲と人の身長の型・フランスの徴集兵・並外れた出来事と巨人と小人）と、第三部の第 30 書簡（pp.213–216。大数の法則）です。パースは題だけを挙げるので、偶然が秩序を生む考えを述べる所として、誤差の秩序から平均人までと、大数の法則の書簡を、Claude が選びました。巻末の注（兵士の胸囲の表など）は訳していません。</li>
 <li>段ごとに訳を置き、その下の「原文」の畳みに仏語の原文を置きました。段の頭の「¶54　p.133」は、七通を通した段の番号と、本の頁です。原文の中の [p.134] は、段の途中で頁が変わる所です。</li>
-<li>書簡は公（殿下）に語りかける形で書かれているので、訳も「です・ます」にしました。数の小数点は誌面のとおりコンマです（1<sup>m</sup>,62 は 1.62 メートル）。</li>
+<li>書簡は公（殿下）に語りかける形で書かれているので、訳も「です・ます」にしました。原文の小数点は誌面のとおりコンマです（1<sup>m</sup>,62 は 1.62 メートル）。訳でも多くはコンマのままですが、段によっては「0.418」「1.668 メートル」のように、点と単位の語で書いています。</li>
 <li>原文の綴りは誌面のとおりです（この版は reconnaitre など、いくつかの語に曲折アクサンを付けていません）。</li>
 <li>「訳注：」で始まる小さな字の行は、Claude の注です。表と本文の数は前後から計算して確かめ、誌面の誤植と見たもの（p.121・p.128・p.148 ほか）も訳注に書きました。</li>
-<li>パースの側の文は「<a href="peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a>」の ¶20 にあります。この書簡をイギリスで紹介した論評は「<a href="herschel-quetelet-probabilities-ja.html">ハーシェル「ケトレーの確率論」（1850）</a>」で、同じ考えを社会の統計に用いた本は「<a href="buckle-history-of-civilization-ja.html">バックル『イギリス文明史』（1857）</a>」です。</li>
+<li>パースの側の文は「<a href="peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a>」の ¶20 にあります。この書簡をイギリスで紹介した書評は「<a href="herschel-quetelet-probabilities-ja.html">ハーシェル「ケトレーの確率論」（1850）を、日本語で読む</a>」で、同じ考えを社会の統計に用いた本は「<a href="buckle-history-of-civilization-ja.html">バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む</a>」です。</li>
 </ul>
 </div>
 
@@ -452,6 +452,8 @@
 <p id="p25"><small>¶25　p.120–121</small></p>
 
 <p>このように表の終わりまで足していっても、得られるのは、起こりうるすべての引き出し（tirage）の半分、つまり白い球（boule）が 500 より少ない引き出しの確率（probabilité）だけです。もう一方の側の引き出しの確率を得るには、和を二倍しなければなりません。</p>
+<p><small>訳注：二倍した和は、白い球が 500 より多い側も合わせた、両側の確率になる（¶27 の使い方）。</small></p>
+
 <details class="acc"><summary>原文（¶25）</summary>
 
 <blockquote lang="fr">
@@ -475,7 +477,7 @@
 
 <p id="p27"><small>¶27　p.121</small></p>
 
-<p>白い球を 480 より多く 519 より少なくとる確率は、白い球を 481、482、483、484……518 個とる確率の和でできており、それは 0,397172 の二倍、つまりおよそ 0,8 になります。これは、組み合わせが動きうる限界（limites）の幅の 0,020 だけ、平均（moyenne）から上にも下にも外れない確率です。可能性の曲線（courbe de possibilité）を表す図では、この確率は、<em>ab</em> の両側に対称に <em>ind</em> の上に立てた、隣り合う 40 個の長方形の面 <em>fe f′e′</em> で表されています。</p>
+<p>白い球を 480 より多く 519 より少なくとる確率は、白い球を 481、482、483、484……518 個とる確率の和でできており、それは 0,397172 の二倍、つまりおよそ 0,8 になります。これは、組み合わせが動きうる平均（moyenne）から上にも下にも、限界（limites）の幅の 0,020 を超えては外れない確率です。可能性の曲線（courbe de possibilité）を表す図では、この確率は、<em>ab</em> の両側に対称に <em>ind</em> の上に立てた、隣り合う 40 個の長方形の面 <em>fe f′e′</em> で表されています。</p>
 <p><small>訳注：誌面のまま。481 から 518 までは 38 個で、「40 個の長方形」とは数が合わない（480 と 519 は「より多く」「より少なく」で外れている）。前の書簡の例は 999 個の球を引く場合で、白い球 499 個のときがいちばん起こりやすい。この場合の二項分布で計算すると、白い球が 480〜499 個（20 個）の確率の和が 0.397173 で、誌面の 0,397172 とほぼ合う（481〜499 個なら 0.385379）。白い球が 480〜519 個なら長方形は 40 個で、平均からの外れは ±20 個、999 の約 0,020 になる。数と「40 個」と「0,020」は 480〜519 の範囲に合い、「plus de 480 et moins de 519」と「481……518」だけが一つずつ内側にずれている。0,397172 の二倍は 0,794344。数字は頁の画像を拡大して 0,397172 と読んだ（OCR の 0,387178 ではない）。「ni en plus ni moins」は誌面のまま（行末の ni のあと、次の行は moins で始まる）。次の段では「ni en plus ni en moins」と en が入る。この図は第 15 書簡にある（この対訳の頁には無い）。</small></p>
 
 <details class="acc"><summary>原文（¶27）</summary>
@@ -489,7 +491,7 @@
 
 <p id="p28"><small>¶28　p.121</small></p>
 
-<p>平均から上にも下にも、限界の幅の 0,01 だけ外れない確率は、0,236548 の二倍、つまりほぼ二分の一です。ですから、そのような隔たり（écart）が起こらないことに 1 対 1 で賭けることができます。この 0,01 の隔たりはたいへんよく用いられ、<em>確率誤差</em>（erreur probable）という名を受けています。これは可能性の曲線の締まりの度合いを測るのに役立ち、したがって精度の係数（module de la précision）になります。</p>
+<p>平均から上にも下にも、限界の幅の 0,01 を超えては外れない確率は、0,236548 の二倍、つまりほぼ二分の一です。ですから、そのような隔たり（écart）が起こらないことに 1 対 1 で賭けることができます。この 0,01 の隔たりはたいへんよく用いられ、<em>確率誤差</em>（erreur probable）という名を受けています。これは可能性の曲線の締まりの度合いを測るのに役立ち、したがって精度の係数（module de la précision）になります。</p>
 <p><small>訳注：0,236548 の二倍は 0,473096。999 個の球の二項分布で、白い球が 490〜499 個の確率の和は 0.236548 で、誌面と合う（平均からの外れは ±10 個、999 の約 0,01）。</small></p>
 
 <details class="acc"><summary>原文（¶28）</summary>
@@ -529,7 +531,7 @@
 
 <p id="p31"><small>¶31　p.122</small></p>
 
-<p>二番目の続きの観察にも同じやり方をとり、確率誤差の限界として + 8 センチメートルと − 8 センチメートルを得たとしましょう。すると、相対的な精度は 6 対 8 のようだ、と言えるでしょう。</p>
+<p>二番目の続きの観察にも同じやり方をとり、確率誤差の限界として + 8 センチメートルと − 8 センチメートルを得たとしましょう。すると、相対的な精度は 6 対 8 の比にある、と言えるでしょう。</p>
 <p><small>訳注：誌面のまま。数字は、同じ頁の「+ 6」「+ 8」の字の形と照らして「6 est à 8」と読んだ。確率誤差が小さいほど締まりが強く精度が高いという ¶22・¶30 の説明からは、精度の比は確率誤差の比の逆（8 対 6）になる。誌面の「6 対 8」は、精度の係数（確率誤差）どうしの比として読めば合う。</small></p>
 
 <details class="acc"><summary>原文（¶31）</summary>
@@ -966,7 +968,7 @@
 <p id="p44"><small>¶44　p.129</small></p>
 
 <p>第四の列がこのようにして作られると、それは経験にもとづいて、人がさらされる誤差（erreur）が第一の列に示された限界（limite）を越えて平均（moyenne）から隔たらない、さまざまな確率（probabilité）を与えます。たとえば、平均から負の側に 1 秒 5 を越えて隔たらない確率については、1000 のうち 418 の見込み（chances）、つまり 0.418 があります。同じように、正の側に 1 秒 5 を越えて隔たらない確率については 0.455 があります。</p>
-<p><small>訳注：「第四の列」は p.128 の表の「観察による隔たりの確率」の列。秒の印 s は時間の秒（¶53 の「時間の秒」）。0.418・0.455 は p.128 の表の −1,5 と +1,5 の行の 418・455 と合う。418 は平均の組の負の側の 68 から −1,5 の組までの数の和（68 + 150 + 126 + 74）で、平均から負の側へ 1 秒 5 の組までに入る観測の 1000 のうちの数。455 も同じく正の側の和（100 + 148 + 129 + 78）。</small></p>
+<p><small>訳注：「第四の列」は p.128 の表の「観測による隔たりの確率」の列。秒の印 s は時間の秒（¶53 の「時間の秒」）。0.418・0.455 は p.128 の表の −1,5 と +1,5 の行の 418・455 と合う。418 は平均の組の負の側の 68 から −1,5 の組までの数の和（68 + 150 + 126 + 74）で、平均から負の側へ 1 秒 5 の組までに入る観測の 1000 のうちの数。455 も同じく正の側の和（100 + 148 + 129 + 78）。</small></p>
 
 <details class="acc"><summary>原文（¶44）</summary>
 

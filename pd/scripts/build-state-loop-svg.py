@@ -45,6 +45,7 @@ EN = {
 def english(svg, name):
     if name == "five":
         svg = svg.replace(">守りが<", ">comes<").replace(">ほどける<", ">undone<")
+        svg = re.sub(r">圧が耐性<(/\w+><\w+[^>]*)>に収まる<", r">within<\1>tolerance<", svg)
         svg = re.sub(r'x="434"([^>]*)font-size="17"', r'x="440"\1font-size="16"', svg)  # 英語の字が箱に触れないように
     svg = re.sub(r">([^<>]*[ぁ-んァ-ヶ一-龠][^<>]*)<", lambda m: ">" + EN[m.group(1)] + "<", svg)
     svg = re.sub(r'aria-label="([^"]*)"', lambda m: f'aria-label="{EN[m.group(1)]}"', svg)
@@ -79,7 +80,7 @@ def write(name, w, h, title, body):
 def five():
     """囚われがゆるむ動き（変わっている）は、箱でなく太い矢印で描く"""
     p = [arrow("M172,56 H384"), label(278, 44, ["圧が迫る"], "middle"),
-         arrow("M400,102 L336,166"), label(352, 128, ["支えがある"], "end"),
+         arrow("M400,102 L336,166"), label(352, 120, ["圧が耐性", "に収まる"], "end"),
          arrow("M442,102 V296"), label(434, 192, ["圧が耐性", "を超える"], "end"),
          arrow("M508,298 V104"), label(518, 200, ["守りが", "ほどける"]),
          arrow("M330,234 L396,296"), label(350, 284, ["圧が強まる"], "end"),

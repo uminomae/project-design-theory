@@ -706,7 +706,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 因子で見た心のいまが、何が変わるとどう動くのかは、次の三つのページ（どれも工事中）で続けて見られます。
 
 - **力動という言葉の意味：** 「[力動とは](psyche-dynamics.html)」
-- **心の状態と、それが移ること：** 「[心の状態遷移とは](state-loop.html)」
+- **心の状態と、それが移ること：** 「[恐れと囚われの状態遷移モデルとは](state-loop.html)」
 - **場面に当てて、次の動きを考えるやり方：** 「[心の動きを、状態の移り変わりで見る（私の場合）](psyche-asis-loop.html)」。『走れメロス』の一場面を例にしています
 
 <aside id="pa-listen-6" class="reader-listening glow-card" aria-labelledby="pa-listen-6-title">

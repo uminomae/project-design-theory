@@ -2,12 +2,12 @@
 
 <div class="reader-lead glow-card" id="dh-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、種は変わる、という考えを自分より前に述べた人々を、ダーウィンが 1861 年に『種の起源』第 3 版の巻頭で挙げた概略を、Claude が段ごとに日本語に訳しています。</p>
-<p>骨格：ラマルクから読み始め、種は変わると述べた人々を順にたどって、ウォレスとの 1858 年の論文まで進み、終わりの脚注で、ほぼ同じころに別々の人に生じた例を見ます。</p>
+<p>骨格：ラマルクから読み始め、種は変わると述べた人々を順にたどって、ウォレスとの 1858 年の論文と、1859 年のハクスリーとフッカーまで進み、終わりの脚注で、ほぼ同じころに別々の人に生じた例を見ます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>チャールズ・ダーウィン（Charles Darwin・1809–1882）が、『種の起源』の第 3 版（1861）から巻頭に置いた「An Historical Sketch of the Recent Progress of Opinion on the Origin of Species（種の起源についての見解の近年の進展の歴史的概略）」の全文を、段ごとに日本語に訳したページです。ダーウィンは、種は変わるという考えを自分より前に述べた人々を、ラマルクから順に挙げます。マシューが 1831 年に自然選択と同じ見方を書きながら気づかれずにいたこと、ウォレスとの論文が 1858 年にリンネ協会で読まれたこと、似た見方がほぼ同じころに別々の人に生じた例（ゲーテ・エラズマス・ダーウィン・ジョフロワ）も書かれています。パースは「進化的な愛」（1893）の ¶58 で、大きな発見が独立に、ほぼ同時に起こる例として、この概略を挙げました。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>チャールズ・ダーウィン（Charles Darwin・1809–1882）が、『種の起源』の第 3 版（1861）から巻頭に置いた「An Historical Sketch of the Recent Progress of Opinion on the Origin of Species（種の起源についての見解の近年の進展の歴史的概略）」の全文を、段ごとに日本語に訳したページです。ダーウィンは、種は変わるという考えを自分より前に述べた人々を、ラマルクから順に挙げます。マシューが 1831 年に自然選択と同じ見方を書きながら気づかれずにいたこと、ウォレスとの論文が 1858 年にリンネ協会で読まれたこと、似た見方がほぼ同じころに別々の人に生じた例（ゲーテ・エラズマス・ダーウィン・ジョフロワ）も書かれています。パースは「進化的な愛」（1893）の ¶58 で、大きな発見が独立に、ほぼ同時に起こる例にウォレスとダーウィンの自然選択を挙げ、二人とも無名の先駆者たちに先取りされていたことを示すものとして、この概略を引きました。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
 原典は Charles Darwin, "An Historical Sketch of the Recent Progress of Opinion on the Origin of Species", <i>On the Origin of Species by Means of Natural Selection</i>, 3rd ed., London: John Murray, 1861, pp.xiii–xix です。原文は、第 3 版の走査（<a href="https://archive.org/details/b28075134">Internet Archive</a>）の OCR の文字から起こし、全 7 頁を画像と照らしたものを載せています。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありうるので、引用や論拠には原文を使ってください。

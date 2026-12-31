@@ -1,0 +1,14 @@
+{
+  "categories": [
+    {"id": "decide", "ja": "決める"},
+    {"id": "mind", "ja": "心の動き"},
+    {"id": "others", "ja": "人との関わり"},
+    {"id": "work", "ja": "仕事と組織"}
+  ],
+  "articles": [
+    {"ja": "think-and-decide.html"},
+    {"ja": "good-intentions.html"},
+    {"ja": "who-moves-first.html"}
+  ],
+  "coming": []
+}

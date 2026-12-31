@@ -83,7 +83,7 @@ def files():
     os.chdir(ROOT)
     out = ["index.html", "404.html"]
     # AI協働のノートは ai-collab/ にある（2026-12-18）
-    for pat in ("reader/**/*.html", "ai-collab/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
+    for pat in ("reader/**/*.html", "ai-collab/*.html", "joushiki/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
         out += sorted(glob.glob(pat, recursive=True))
     hidden = ("reader/archive/", "src/backgrounds/", "src/shaders/diag.html")
     return [f for f in out if not f.startswith(hidden) and is_tracked(os.path.join("pd", f))]

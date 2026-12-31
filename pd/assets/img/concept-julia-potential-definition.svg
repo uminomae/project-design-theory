@@ -10,7 +10,7 @@
 <text x="677.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="592.0" y1="178" x2="1088.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="593.5" y="356" width="493.0" height="34.5" fill="#fff1c2"/>
-<text x="610.0" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<text x="610.0" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
 <rect x="593.5" y="392" width="493.0" height="34.5" fill="#fff1c2"/>
 <text x="610.0" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#z-は起業家の脳内の自己" aria-label="性質「z」の章へ"><title>性質「z」の章へ</title>
@@ -46,13 +46,6 @@
 </a>
 <text x="238" y="227.0" font-size="14" text-anchor="start" fill="#334155">その重力を、漸化式の c に置いた</text>
 <polyline points="230,234.0 476,234.0 592.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="decision-circle.html" aria-label="決めることの円（仮案１）のページへ"><title>決めることの円（仮案１）のページへ</title>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="13" text-anchor="middle" fill="#0f172a">決めることの円（仮案１）</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">この置き方を意思決定に当てた仮の案</text>
-<polyline points="230,318.0 476,318.0 592.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 508H1408L1420 520V564H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 508V520H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="542" font-size="17" text-anchor="start" fill="#0f172a">{c の値に、良い値と悪い値があると読まない}</text>
 <polyline points="1088.0,408 1432,408 1432,536.0 1420,536.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>

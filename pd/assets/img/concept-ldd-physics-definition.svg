@@ -10,7 +10,7 @@
 <text x="650.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="566.9" y="636" width="546.2" height="34.5" fill="#fff1c2"/>
-<text x="583.4" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="583.4" y="660" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="566.9" y="672" width="546.2" height="34.5" fill="#fff1c2"/>
 <text x="583.4" y="696" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#一つの感じの下に見えない層がある" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
@@ -60,13 +60,6 @@
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">駆動源と重なる形として借りる</text>
 <polyline points="230,150.0 476,150.0 565.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="emotion.html" aria-label="感情のページへ"><title>感情のページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">感じられる気持ちの意味で使う</text>
-<polyline points="230,234.0 476,234.0 565.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <path class="uml-link__edge" d="M20 788H1408L1420 800V972H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 788V800H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="822" font-size="17" text-anchor="start" fill="#0f172a">{心は分子の動きにすぎないと読まない}</text>
 <text x="36" y="854" font-size="17" text-anchor="start" fill="#0f172a">{どれか一つの物理の形が Love の答えと読まない}</text>

@@ -3,7 +3,7 @@
 - 原典：Paul Carus（署名は "Editor"）, "Mr. Charles S. Peirce's Onslaught on the Doctrine of Necessity", *The Monist* 2(4), July 1892, pp.560–582。パースの "The Doctrine of Necessity Examined"（*The Monist* 2(3), April 1892）への反論。
 - 原文：初出の誌面の走査（[Internet Archive `jstor-27897004`](https://archive.org/details/jstor-27897004)。JSTOR Early Journal Content・パブリックドメイン）から起こした（2026-11-18・#175）。Wikisource に文字起こしが無いので（同じ巻の文字起こしは Project Gutenberg #76880 にある）、OCR の文字（`27897004_djvu.txt`）から `scripts/ocr-to-md.py` で段の骨を作り、照らす役（Claude のサブエージェント）が全 23 頁を画像と照らして直した。
 - 直したのは次のとおり。段の切れ目（OCR は引用や箇条を行ごとに切り、頁の柱を段に入れていた）。落ちていた節の見出し（I・IV）と、二段に割れていた見出し。本文に混ざっていた脚注の切り離し。頁の印（OCR の骨は p.569 から一頁ずれていた）。文字の OCR の誤り約 40 件（rs→is、Feirce→Peirce、Hoffding→Höffding、Tvxv→Τυχή、"Vorli-sungen ii/u-r"→Vorlesungen über、*n*-dimensional ほか）。式（2 × 2 = 4、H<sub>2</sub>O ほか）。斜体約 60 か所。行の中のハイフンの語（non-verifiable・four-dimensional ほか）。
-- 誌面の誤植と見える所も、誌面のまま置いた：¶16 の "which I hola has produced"（hold か）、同じ ¶16 の "utterly unaccounted,"（for が落ちたか）、¶64 の "Mr. Peirce's views, Mr. Peirce"（句点のはずの所が読点）、署名の "EDITOR.."。p.578 の一つ目の "acternitatis" は二つ目に合わせて aeternitatis とした。引用符の形と句読点の前の空きは、ふつうの形にそろえた。
+- 誌面の誤植と見える所も、誌面のまま置いた：¶16 の "which I hola has produced"（hold か）、同じ ¶16 の "utterly unaccounted,"（for が落ちたか）、¶64 の "Mr. Peirce's views, Mr. Peirce"（句点のはずの所が読点）、¶94 の "up on which we stand"（upon のはずの所）、署名の "EDITOR.."。p.578 の一つ目の "acternitatis" は二つ目に合わせて aeternitatis とした。引用符の形と句読点の前の空きは、ふつうの形にそろえた。
 - ゲーテ『ファウスト』の二行（¶109）は、原文の行の区切りを " / " で置いた。脚注5 は誌面で四段あるので、`### 注5` の下に段ごとに置いた。
 - **訳は Claude（AI）によるもの。** 2026-11-18 に全文を訳した。読む役（Claude のサブエージェント）二つに範囲を分けて訳の案を出させ、照らす役に原文と段ごとに照らさせ、Claude が直して入れた（#175）。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集でそろえた。`訳注：` の行は Claude の注。ドイツ語・ラテン語の句は、その言語から訳した。
 - 段の見出しの頁は誌面の頁。段の途中で頁が変わるところは `[p.N]`。
@@ -57,14 +57,14 @@ I　よみがえったデイヴィッド・ヒューム（redivivus）
 
 > Mr. Charles S. Peirce's article entitled "The Doctrine of Necessity Examined," which appeared in the last number of *The Monist*, must have been a surprise to many thinking readers. It must have affected them in a somewhat similar manner as Hume's "Treatise of Human Nature" affected Kant. It roused him from his dogmatic slumber: He abandoned dogmatism but nevertheless did not accept Hume's skepticism; he remained positive; yet he propounded a better positive view than was the old dogmatism; he established in philosophy the method of critique.
 
-前号の『モニスト（*The Monist*）』に載ったチャールズ・S・パース氏の論文「必然論の教義の吟味（The Doctrine of Necessity Examined）」は、考える読者の多くにとって驚きだったにちがいない。それは読者に、ヒュームの『人間本性論（Treatise of Human Nature）』がカントに及ぼしたのと、いくらか似た働きを及ぼしたにちがいない。それはカントを独断のまどろみから目覚めさせた。カントは独断論（dogmatism）を捨てたが、それでもヒュームの懐疑論（skepticism）は受け入れなかった。彼は積極的な立場にとどまった。しかし、古い独断論よりもよい積極的な見方を打ち出した。彼は哲学に批判（critique）の方法を打ち立てた。
+前号の『モニスト（*The Monist*）』に載ったチャールズ・S・パース氏の論文「必然論の吟味（The Doctrine of Necessity Examined）」は、考える読者の多くにとって驚きだったにちがいない。それは読者に、ヒュームの『人間本性論（Treatise of Human Nature）』がカントに及ぼしたのと、いくらか似た働きを及ぼしたにちがいない。それはカントを独断のまどろみから目覚めさせた。カントは独断論（dogmatism）を捨てたが、それでもヒュームの懐疑論（skepticism）は受け入れなかった。彼は積極的な立場にとどまった。しかし、古い独断論よりもよい積極的な見方を打ち出した。彼は哲学に批判（critique）の方法を打ち立てた。
 訳注：「独断のまどろみ」はカント『プロレゴーメナ』の序の言葉。ただしカントがそこで挙げるのはヒュームの因果の論で、どの著作を読んだかには議論がある。ケーラスは『人間本性論』と書いている。
 
 ### ¶9　p.561–562
 
 > The parallelism between David Hume, who doubted the validity of our conception of causation, and Mr. Charles S. Peirce who denies the universality of the doctrine of necessity, is very marked in more than one respect. It is, in spite of many differences, a case of close analogy, and the answer which we shall have to give to either, will in many respects be suited to both. Both shake the [p.562] ultimate ground of scientific research at its very root. Both call in question the most fundamental concept upon which all our methods of investigation and philosophy rest. Both challenge the reliability of an idea of which few would hesitate to say that it is all but universally accepted. In fact the ideas "causation" and "necessity" are more than kin. If analysed, many of their elements will be found to be actually identical. Thus the one cannot be either established or doubted without establishing or doubting the other. Accordingly Mr. Peirce, in some respect, repeats David Hume's onslaught upon the current conception of the basis of human knowledge with the more formidable weapons which a century of close thought and scientific investigation have furnished him.
 
-私たちの因果（causation）の概念の妥当性を疑ったデイヴィッド・ヒュームと、必然論の普遍性を否定するチャールズ・S・パース氏とのあいだの並行は、一つならぬ点でとても際立っている。多くの違いはあっても、これは近い類比の例である。だから、どちらか一方に与えねばならない答えは、多くの点で両方に合うだろう。両者はどちらも、科学の研究の [p.562] 究極の土台を、その根もとから揺さぶる。両者はどちらも、私たちの探究と哲学のあらゆる方法が拠って立つ、最も根本の概念を問いに付す。両者はどちらも、ほとんど普遍的に受け入れられていると言うのに迷う人はまずいない考えについて、その頼もしさに挑む。じっさい「因果」と「必然」という二つの考えは、親類以上のものである。分析すれば、その要素の多くは実のところ同じだと分かるだろう。だから、一方を打ち立てたり疑ったりすれば、他方も打ち立てたり疑ったりすることになる。それゆえパース氏は、ある点で、人間の知識の土台についての今の考え方に対するデイヴィッド・ヒュームの猛攻をくり返しているのである。ただし、一世紀の綿密な思考と科学の研究が彼に与えた、いっそう手ごわい武器をもってである。
+私たちの因果（causation）の概念の妥当性を疑ったデイヴィッド・ヒュームと、必然論の普遍性を否定するチャールズ・S・パース氏とのあいだの並行は、一つならぬ点でとても際立っている。多くの違いはあっても、これは近い類比の例である。だから、どちらか一方に与えねばならない答えは、多くの点で両方に合うだろう。両者はどちらも、科学の研究の [p.562] 究極の土台を、その根もとから揺さぶる。両者はどちらも、私たちの探究と哲学のあらゆる方法が拠って立つ、最も根本の概念を問いに付す。両者はどちらも、ほとんど普遍的に受け入れられていると言うのに迷う人はまずいない考えについて、その信頼性に挑む。じっさい「因果」と「必然」という二つの考えは、親類以上のものである。分析すれば、その要素の多くは実のところ同じだと分かるだろう。だから、一方を打ち立てたり疑ったりすれば、他方も打ち立てたり疑ったりすることになる。それゆえパース氏は、ある点で、人間の知識の土台についての今の考え方に対するデイヴィッド・ヒュームの猛攻をくり返しているのである。ただし、一世紀の綿密な思考と科学の研究が彼に与えた、いっそう手ごわい武器をもってである。
 
 ### ¶10　p.562
 
@@ -227,7 +227,7 @@ II　因果はただの継起ではない
 
 > Whatever the value of the logic of chance may be for scientific reasoning in establishing gradations of certainty and formulating the reliability of a certain belief, we deny most positively its applicability to the principle of causation in general. If we ask what the chance is of a combination of two congruent tetrahedrons becoming a hexahedron, we must answer that the probability is exactly 1, which means certainty, and certainty is but another name for necessity.
 
-確実さの度合いを定め、ある信念の頼もしさを式にするうえで、偶然の論理（logic of chance）が科学の推論にとってどれほどの値打ちをもつにせよ、それが因果の原理一般に当てはまることを、私たちはきっぱりと否定する。合同な二つの四面体の組み合わせが六面体になる見込み（chance）はどれほどか、と問うなら、その確率はちょうど 1 だと答えなければならない。それは確実を意味し、確実とは必然の別名にすぎない。
+確実さの度合いを定め、ある信念の信頼性を式にするうえで、偶然の論理（logic of chance）が科学の推論にとってどれほどの値打ちをもつにせよ、それが因果の原理一般に当てはまることを、私たちはきっぱりと否定する。合同な二つの四面体の組み合わせが六面体になる見込み（chance）はどれほどか、と問うなら、その確率はちょうど 1 だと答えなければならない。それは確実を意味し、確実とは必然の別名にすぎない。
 
 ### ¶36　p.567
 
@@ -416,7 +416,7 @@ III　パース氏の科学の論理
 > "To satisfy our doubts, therefore, it is necessary that a method should be found by which our beliefs may be caused by nothing human, but by some external permanency—by something upon which our thinking has no effect. . . . The method must be such that the ultimate conclusion of every man shall be the same. Such is the method of science" (ibid. p. 11.)
 
 「それゆえ、私たちの疑いを晴らすには、私たちの信念が、人間的なものによってではなく、何か外にある恒常的なもの（external permanency）によって——私たちの考えが何の影響も与えないものによって——引き起こされるような方法が見いだされねばならない。……その方法は、すべての人の究極の結論が同じになるようなものでなければならない。そのようなものが科学の方法である」（同、11 頁）。
-訳注：「同書」は、*Popular Science Monthly* の連載「科学の論理の例解」（1877–78）を指すと思われる。p. 11 は「信念の固め方」、pp. 293–300 は「私たちの観念を明晰にする方法」（How to Make Our Ideas Clear, 1878）の頁と思われる。確かめていない。
+訳注：「同」は、*Popular Science Monthly* の連載「科学の論理の例解」（1877–78）を指すと思われる。p. 11 は「信念の固め方」、pp. 293–300 は「私たちの観念を明晰にする方法」（How to Make Our Ideas Clear, 1878）の頁と思われる。確かめていない。
 
 ### ¶66　p.572
 
@@ -501,7 +501,7 @@ V　パース氏の進化論
 
 > And what he means by it is further elucidated in his article "The Doctrine of Necessity Examined" (*The Monist*, Vol. II, No. 3, p. 334):
 
-そして、彼がそれで何を言おうとしているのかは、論文「必然論の教義の吟味」（『モニスト』第 2 巻第 3 号、334 頁）でさらに明らかにされている。
+そして、彼がそれで何を言おうとしているのかは、論文「必然論の吟味」（『モニスト』第 2 巻第 3 号、334 頁）でさらに明らかにされている。
 
 ### ¶80　p.573
 
@@ -513,7 +513,7 @@ V　パース氏の進化論
 
 > It is perfectly true that "law is *par excellence* the thing that wants a reason," and any explanation that explains it by the assumption of an unknowable is unphilosophical. I agree with Mr. Peirce that we must not halt here; but I have no confidence in his method of explanation. Mr. Peirce's original idea, then, and I should add, his main mistake, is that he proposes to explain the origin of natural law by evolution.
 
-「法則こそ、*何よりも*理由を求めるものである」というのは、まったく正しい。そして、不可知なものを仮定することで法則を説明するような説明は、どれも哲学的でない。ここで立ち止まってはならないという点で、私はパース氏に同意する。しかし、彼の説明の方法には信頼をおけない。そうであれば、パース氏の独創的な考えは——そして付け加えるべきだが、彼の主な誤りは——自然法則（natural law）の起源を進化によって説明しようとすることにある。
+「法則こそ、*何よりも*理由を求めるものである」というのは、まったく正しい。そして、不可知なものを仮定することで法則を説明するような説明は、どれも哲学的でない。ここで立ち止まってはならないという点で、私はパース氏に同意する。しかし、彼の説明の方法には信頼をおけない。つまり、パース氏の独創的な考えは——そして付け加えるべきだが、彼の主な誤りは——自然法則（natural law）の起源を進化によって説明しようとすることにある。
 
 ### ¶82　p.574
 
@@ -550,7 +550,7 @@ V　パース氏の進化論
 
 > "In psychology Feeling is First, Sense of reaction Second, General conception Third, or mediation. In biology, the idea of arbitrary sporting is first, heredity is second, the process whereby the accidental characters become fixed is third."
 
-「心理学では、感じ（Feeling）が第一、反作用の感覚（Sense of reaction）が第二、一般概念が第三、すなわち媒介である。生物学では、気ままな変異（arbitrary sporting）の観念が第一、遺伝が第二、偶然の性質が固定される過程が第三である。」
+「心理学では、感じ（Feeling）が第一、反作用の感覚（Sense of reaction）が第二、一般概念が第三、すなわち媒介である。生物学では、気ままな変わり種の出現（arbitrary sporting）の観念が第一、遺伝が第二、偶然の性質が固定される過程が第三である。」
 訳注：sporting は、当時の生物学で、親と違う性質をもつ個体（sport）が不意にあらわれること。
 
 ### ¶88　p.574
@@ -677,7 +677,7 @@ VIII　法則は説明できないものではない
 > But is not Mr. Peirce justified in declaring that law remains unexplained? Is law really as he says "hard, ultimate, inexplicable, immutable"? Law is to be regarded as immutable but not as ultimate or inexplicable, and thus Mr. Peirce's denunciation of natural law is not [p.580] justified. All natural laws must be conceived as forming one system ascending from the lower to the higher, from the more special to the more general. And the more comprehensive law represents in each case the reason for the less comprehensive law which is comprised in it. Thus we must finally reach the most general or all-comprehensive law, which is a description of that which is a universal quality of existence.
 
 しかし、法則は説明されないままだと言明するパース氏は、正しいのではないか。法則は本当に、彼が言うように「動かしがたく、究極的で、説明できず、変わらない」ものなのか。法則は変わらないものとみなされるべきだが、究極的なもの、説明できないものとみなされるべきではない。それゆえ、パース氏の自然法則への非難は[p.580]正当ではない。すべての自然法則は、より低いものからより高いものへ、より特別なものからより一般的なものへと登っていく一つの体系をなすと考えられねばならない。そして、より包括的な法則は、それぞれの場合に、その中に含まれる、より包括的でない法則の理由を表す。こうして私たちは、最後には、最も一般的な、すなわちすべてを包む法則に至らねばならない。それは、存在の普遍的な性質であるものの記述である。
-訳注：引用の「動かしがたく、究極的で、説明できず、変わらない」は、¶80 で引かれた文とは語が少し違う。「必然論の教義の吟味」の別の箇所によるのか、ケーラスのまとめなのかは確かめていない。
+訳注：引用の「動かしがたく、究極的で、説明できず、変わらない」は、¶80 で引かれた文とは語が少し違う。「必然論の吟味」の別の箇所によるのか、ケーラスのまとめなのかは確かめていない。
 
 ### ¶108　p.580
 
@@ -722,7 +722,7 @@ VIII　法則は説明できないものではない
 > Those laws which appear in every respect to be universal are the formal laws of mathematics, arithmetic, and their kindred sciences. And all these formal sciences are not only *not* mystical, unintelligible, and inexplicable, but they are the most perspicuous, most reliable, and most certain knowledge we possess. All their theorems admit of the most rigid demonstration, and the last shadow of mysticism has been removed by Hermann Grassmann. Owing to his searching investigations we are no longer in need of axioms which were formerly supposed to be the indispensable basis of mathematics.
 
 どの点から見ても普遍的であると見える法則は、数学・算術と、それに近い学の形式的な法則（formal laws）である。そして、これらの形式的な学はすべて、神秘的で、理解できず、説明できないもので*ない*ばかりか、私たちのもつ最も見通しのよい、最も頼れる、最も確かな知識である。それらの定理はすべて、最も厳密な証明を許す。そして、神秘主義の最後の影は、ヘルマン・グラスマンによって取り除かれた。彼の徹底した研究のおかげで、私たちは、かつては数学の欠くことのできない土台と考えられていた公理を、もう必要としない。
-訳注：グラスマン（Hermann Grassmann, 1809–77）はドイツの数学者。ケーラスは『哲学の根本問題』（*Fundamental Problems*）で、グラスマンの「延長論」（*Ausdehnungslehre*）の形式一般の理論を、算術・幾何・代数などをその特別な場合として含み、公理を必要としないものとして挙げている。ここもそれを指すと思われる。
+訳注：グラスマン（Hermann Grassmann, 1809–77）はドイツの数学者。ケーラスは『根本問題』（*Fundamental Problems*）で、グラスマンの「延長論」（*Ausdehnungslehre*）の形式一般の理論を、算術・幾何・代数などをその特別な場合として含み、公理を必要としないものとして挙げている。ここもそれを指すと思われる。
 
 ### ¶115　p.581
 
@@ -758,7 +758,7 @@ IX　結論
 
 > Indeterminism leads to a conception of God which although we may call it "mind" and place it at the beginning of the world, is pure chance or the indeterminateness of an arbitrary sporting. Determinism on the other hand leads to a recognition of God as that something in nature that is as it is, that has been and will be. Science, whose method of cognising the truth is and can only be to know in parts, attempts to describe the partial qualities of this something in natural laws.
 
-非決定論は、ある神の概念へ導く。それは、私たちがそれを「心」（mind）と呼び、世界の始まりに置くとしても、純粋な偶然、すなわち気ままな変異の決まりのなさにほかならない。他方、決定論は、神を、自然の中にある、あるがままにあるもの、かつてあり、これからもあるであろう何ものかとして認めることへ導く。科学は、真理を認識するその方法が、部分において知ることであり、またそれでしかありえないので、この何ものかの部分的な性質を、自然法則の中に記述しようとする。
+非決定論は、ある神の概念へ導く。それは、私たちがそれを「心」（mind）と呼び、世界の始まりに置くとしても、純粋な偶然、すなわち気ままな変わり種の出現の決まりのなさにほかならない。他方、決定論は、神を、自然の中にある、あるがままにあるもの、かつてあり、これからもあるであろう何ものかとして認めることへ導く。科学は、真理を認識するその方法が、部分において知ることであり、またそれでしかありえないので、この何ものかの部分的な性質を、自然法則の中に記述しようとする。
 訳注：「部分において知る」は、新約聖書「コリントの信徒への手紙一」13:9 の句を思わせる言い方と思われる。
 
 ### ¶121　p.582
@@ -792,27 +792,27 @@ IX　結論
 
 > See *Fundamental Problems*, p. 55.
 
-『根本問題』（*Fundamental Problems*）p. 55 を見よ。
+『根本問題』（*Fundamental Problems*）55 頁を見よ。
 訳注：ケーラス自身の本『根本問題』（1889 年初版と思われる）。
 
 ### 注3　p.571
 
 > This is the position of the Societies for Ethical Culture which are not confessedly but practically agnostics. Professor Adler's position is characterised in *The Monist*, Vol I, No. 4, p. 567, 599, and *The Open Court* Nos. 225 and 234. Mr. Salter bases ethics upon "the immovable rock of conscience." (See his *Ethical Religion*, p. 295.)
 
-これは倫理文化協会（Societies for Ethical Culture）の立場であり、彼らは、公言してはいないが、実際には不可知論者である。アドラー教授の立場は、『モニスト』第 1 巻第 4 号、567・599 頁 と、*The Open Court* 第 225 号・第 234 号で論じられている。ソールター氏は、倫理を「良心という動かない岩」の上に置く（彼の『倫理的宗教』（*Ethical Religion*）p. 295 を見よ）。
+これは倫理文化協会（Societies for Ethical Culture）の立場であり、彼らは、公言してはいないが、実際には不可知論者である。アドラー教授の立場は、『モニスト』第 1 巻第 4 号、567・599 頁と、『オープン・コート（*The Open Court*）』第 225 号・第 234 号で特徴づけられている。ソールター氏は、倫理を「良心という動かない岩」の上に置く（彼の『倫理的宗教』（*Ethical Religion*）295 頁を見よ）。
 訳注：フェリックス・アドラー（Felix Adler）はニューヨークで倫理文化協会を始めた人、ソールター（William M. Salter）はシカゴの倫理文化協会の講師で、1892 年からフィラデルフィアの協会の講師。
 
 ### 注4　p.572
 
 > Ernst Schroeder in his great work *Vorlesungen über die Algebra der Logik* adopts in the main the results of Peirce. A sketch of Mr. Peirce's line of thought, (his *Gedankengang*, as Schroeder calls it,) is found in the *Einleitung*, pp. 107–118.
 
-エルンスト・シュレーダーは、その大著『論理代数講義』（*Vorlesungen über die Algebra der Logik*）で、主な点においてパースの成果を取り入れている。パース氏の思考の筋道（シュレーダーの呼び方では、彼の「思考の歩み」（*Gedankengang*））の素描が、「序論」（*Einleitung*）の pp. 107–118 にある。
+エルンスト・シュレーダーは、その大著『論理代数講義』（*Vorlesungen über die Algebra der Logik*）で、主な点においてパースの成果を取り入れている。パース氏の思考の筋道（シュレーダーの呼び方では、彼の「思考の歩み」（*Gedankengang*））の素描が、「序論」（*Einleitung*）の 107–118 頁にある。
 
 ### 注5　p.578–579
 
 > I laid down my views on the subject in a short monograph of only 82 pages, entitled *Ursache, Grund und Zweck, eine philosophische Abhandlung zur Klärung der Begriffe* (Dresden: R. von Grumbkow, Hof. Verlag, 1883). In all main points [p.579] I maintain the same standpoint still. See also *Fundamental Problems*, the chapter on Causality, pp. 79–91 and 96–109.
 
-この主題についての私の見解は、わずか 82 頁の短い論考『原因・根拠・目的——概念を明らかにするための哲学論文』（*Ursache, Grund und Zweck, eine philosophische Abhandlung zur Klärung der Begriffe*, Dresden: R. von Grumbkow, Hof. Verlag, 1883）に述べた。主な点のすべてにおいて、[p.579]私は今も同じ立場を保っている。『根本問題』の因果性（Causality）の章、pp. 79–91 と 96–109 も見よ。
+この主題についての私の見解は、わずか 82 頁の短い論考『原因・根拠・目的——概念を明らかにするための哲学論文』（*Ursache, Grund und Zweck, eine philosophische Abhandlung zur Klärung der Begriffe*, Dresden: R. von Grumbkow, Hof. Verlag, 1883）に述べた。主な点のすべてにおいて、[p.579]私は今も同じ立場を保っている。『根本問題』の因果性（Causality）の章、79–91 頁と 96–109 頁も見よ。
 訳注：書名はドイツ語から訳した。Grund（根拠）は、本文の reason（理由）に当たる。
 
 > Since the publication of my German pamphlet my confidence that we can, (not only in the special sciences such as chemistry, mineralogy, botany, etc., but also in philosophy) arrive at truth, has rather been confirmed than shaken. We can create a common ground on which all philosophers agree, as much as mathematicians agree concerning the Pythagorean theorem. But in order to achieve this ideal, philosophers must abandon all attempts at originality. The hankering after originality is an inherited evil in the family of philosophers. The first philosophers were poets, priests, and prophets; later on in the natural evolution of human culture, a differentiation of their combined functions took place. Originality is a virtue in the poet but a vice in his brother, the philosopher. The philosopher's ideal must be to free himself of all individualism, subjectivity, and original conceptions; he must become strictly objective. He must renounce his personal likes and dislikes, and make his soul a mirror of nature, faithfully and correctly to represent the facts and nothing but the facts. This is the ethics of philosophical inquiry, and the philosophy that takes its stand on this principle we call positivism.
@@ -831,4 +831,4 @@ IX　結論
 
 > I expect to discuss the problems of sameness, of chance, of mechanicalism, and the freedom of will in the next number of *The Monist* under the caption *The Doctrine of Necessity: Its Basis and its Scope*.
 
-同一性・偶然・機械論（mechanicalism）・意志の自由の問題は、*The Monist* の次の号で、「必然論の教義——その基礎と範囲」（*The Doctrine of Necessity: Its Basis and its Scope*）という題のもとで論じるつもりである。
+同一性・偶然・機械論（mechanicalism）・意志の自由の問題は、『モニスト』の次の号で、「必然論——その基礎と範囲」（*The Doctrine of Necessity: Its Basis and its Scope*）という題のもとで論じるつもりである。

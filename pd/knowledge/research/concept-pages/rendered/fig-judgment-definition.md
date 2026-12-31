@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「判断力」
-- 性質（属性）：「一旦の定義」「辞書の定義」「現状分析力」「育ち方」
+- 性質（属性）：「一旦の定義」「現状分析力」「辞書の定義」「育ち方」
 - メソッド：「判断する」「判断してしまう」
 - つながり（関連）：「心の現状分析手法」「創造の現状分析フレームワーク」「意思決定」「デザイン」「価値」
 - 制約：「「判断力が大切だ」と言えば、何をするかが分かる、とは読まない」「確かだと感じることを、正しいことのしるしと読まない」「カントの判断力の全体を言い換えたものと読まない」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>判断力のクラス図</b> <a class="info-i" href="#fig-judgment-definition-props" aria-label="判断力のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-judgment-definition" data-zoom data-zoom-title="判断力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 885" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「判断力」のクラスがあります。性質は、「一旦の定義」（意思決定とデザインをする力）、「辞書の定義」（物事を正しく認識し、評価する能力）、「現状分析力」（現状分析をする力（心の現状分析手法・創造の現状分析フレームワーク））、「育ち方」（教えられず、例と実際の仕事で練習する（カント））です。メソッドは、「判断する」（目の前の事例を見分ける。価値に当てて、一つに決める（意思決定）。選べるものが無ければ、作る（デザイン）。決めたことを返す）、「判断してしまう」（決めようとするより先に、良い・悪い、美しいなどと見ている）です。下位の組「言い方」に、「辞書」「カント」「心理学の辞典」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心の現状分析手法」（人の心のいまを見る）、「創造の現状分析フレームワーク」（物事が生まれる動きのいまを見る）、「意思決定」（選ぶ側から見た、同じ働き）、「デザイン」（作る側から見た、同じ働き。判断の連続）、「価値」（何で選ぶか）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「「判断力が大切だ」と言えば、何をするかが分かる、とは読まない」「確かだと感じることを、正しいことのしるしと読まない」「カントの判断力の全体を言い換えたものと読まない」。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 885" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「判断力」のクラスがあります。性質は、「一旦の定義」（意思決定とデザインをする力）、「辞書の定義」（物事を正しく認識し、評価する能力）、「現状分析力」（現状分析をする力（心の現状分析手法・創造の現状分析フレームワーク））、「育ち方」（教えられず、例と実際の仕事で練習する（カント））です。メソッドは、「判断する」（目の前の事例を見分ける。価値に当てて、一つに決める（意思決定）。選べるものが無ければ、作る（デザイン）。決めたことを返す）、「判断してしまう」（決めようとするより先に、何かに引かれて、良い・悪い、美しいなどと見ている）です。下位の組「言い方」に、「辞書」「カント」「心理学の辞典」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「心の現状分析手法」（人の心のいまを見る）、「創造の現状分析フレームワーク」（物事が生まれる動きのいまを見る）、「意思決定」（選ぶ側から見た、同じ働き）、「デザイン」（作る側から見た、同じ働き。判断の連続）、「価値」（何で選ぶか）へ伸びます。創造の5段階（工事中）と段階の受け取られ方（工事中）は、注釈に状態を書いています。読み違えを止める三つの制約の注があります：「「判断力が大切だ」と言えば、何をするかが分かる、とは読まない」「確かだと感じることを、正しいことのしるしと読まない」「カントの判断力の全体を言い換えたものと読まない」。">
 <rect width="1440" height="885" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="475" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">判断力</text>
@@ -31,26 +31,26 @@
 <rect class="uml-link__hit" x="546.0" y="185" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">一旦の定義 = 意思決定とデザインをする力</text>
 </a>
-<a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="性質「辞書の定義」の章へ"><title>性質「辞書の定義」の章へ</title>
-<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 辞書の定義 = 物事を正しく認識し、</text>
-<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">評価する能力</text>
-</a>
 <a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="性質「現状分析力」の章へ"><title>性質「現状分析力」の章へ</title>
+<rect class="uml-link__hit" x="546.0" y="241" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="558.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">現状分析力 = 現状分析をする力（心の現状分析手法・</text>
+<text class="uml-link__name" x="558.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">創造の現状分析フレームワーク）</text>
+</a>
+<a class="uml-link" href="#判断力はこれまでどう言われてきたか" aria-label="性質「辞書の定義」の章へ"><title>性質「辞書の定義」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="321" width="588" height="78" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">現状分析力 = 現状分析をする力（心の現状分析手法・</text>
-<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">創造の現状分析フレームワーク）</text>
+<text class="uml-link__name" x="558.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">«教科書の事実» 辞書の定義 = 物事を正しく認識し、</text>
+<text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">評価する能力</text>
 </a>
 <a class="uml-link" href="#なぜ判断力という語が切り出されたのか" aria-label="性質「育ち方」の章へ"><title>性質「育ち方」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="401" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="435" font-size="19" text-anchor="start" fill="#0f172a">育ち方 = 教えられず、例と実際の仕事で練習する（カント）</text>
 </a>
 <line x1="540.0" y1="460" x2="1140.0" y2="460" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="メソッド「判断する」の章へ"><title>メソッド「判断する」の章へ</title>
+<a class="uml-link" href="#やり方" aria-label="メソッド「判断する」の章へ"><title>メソッド「判断する」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="467" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="501" font-size="19" text-anchor="start" fill="#0f172a">判断する()</text>
 </a>
-<a class="uml-link" href="#判断力を一旦どう定義するか" aria-label="メソッド「判断してしまう」の章へ"><title>メソッド「判断してしまう」の章へ</title>
+<a class="uml-link" href="#falling" aria-label="メソッド「判断してしまう」の章へ"><title>メソッド「判断してしまう」の章へ</title>
 <rect class="uml-link__hit" x="546.0" y="523" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="558.0" y="557" font-size="19" text-anchor="start" fill="#0f172a">判断してしまう()</text>
 </a>

@@ -1,7 +1,7 @@
 # Psychology: Briefer Course（1892）第 12 章「The Self」の鍵の文 — 原文と日本語訳
 
 - 原典：William James, *Psychology*（*Briefer Course*）, London: Macmillan and Co., 1892, 第 12 章「The Self」pp.176–216。『心理学原理』（1890）を授業向けに縮めた本。著者は米国の哲学者・心理学者ウィリアム・ジェームズ（1842–1910）。神学者ヘンリー・ジェイムズ（父）の子で、`james-1863-substance-and-shadow.md` の著者とは別の人。
-- 訳した範囲：第 12 章の頭の一段（p.176）から三文と、章の結び（p.216）の一文。読む順のリンク集「ウィリアム・ジェームズを原典で読む」の鍵の文として選んだ所だけで、章のほかの所は訳していない（`docs/rules/sources.md` §11 の 5）。選んだのは Claude で、調べの記録 `../research/william-james/README.md` の §1 に合わせた。
+- 訳した範囲：第 12 章の頭の一段（p.176）から三文と、章の結び（p.216）の一文。読む順のリンク集「ウィリアム・ジェームズの「I と Me」を、原典で読む」の鍵の文として選んだ所だけで、章のほかの所は訳していない（`docs/rules/sources.md` §11 の 5）。選んだのは Claude で、調べの記録 `../research/william-james/README.md` の §1 に合わせた。
 - 原文：Internet Archive の走査（[`b21293648`](https://archive.org/details/b21293648)。キングス・カレッジ・ロンドンの所蔵。Public Domain Mark）の OCR の文字（`b21293648_djvu.txt`）から起こした（2026-11-24・#189）。頁は柱の頁で、p.176 は章の頭（OCR の「17G」）、p.216 は OCR の「210」の柱の下。
 - 直したのは次のとおり。OCR の文字の誤り（斜体の I が「/」や「1」になる所、j^O'f'sonal→personal、「1 am」→I am）。行末で切れた語のつなぎ（what-ever）。斜体（personal・I など）は写していない。
 - **訳は Claude（AI）によるもの。** 2026-11-24 に訳した。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（ウィリアム・ジェームズ：表）でそろえた。`訳注：` の行は Claude の注。

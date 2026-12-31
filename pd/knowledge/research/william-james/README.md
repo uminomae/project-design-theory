@@ -91,8 +91,8 @@
   - 4. 受け身（Passivity）：準備の行いで近づくことはできるが、その意識が始まると「the mystic feels as if his own will were in abeyance」（p.381）訳：自分の意志が止まっているかのように感じる。
   - 亜酸化窒素の経験から：「our normal waking consciousness, rational consciousness as we call it, is but one special type of consciousness, whilst all about it, parted from it by the filmiest of screens, there lie potential forms of consciousness entirely different.」（p.388）訳：ふだん目覚めている意識、理性の意識と呼ぶものは、意識の一つの型にすぎず、そのまわりには、ごく薄い幕で隔てられて、まったく違う意識の形がありうる。
   - 「This overcoming of all the usual barriers between the individual and the Absolute is the great mystic achievement.」（p.419）訳：個人と絶対者のあいだのふだんの隔てを越えることが、神秘の大きな達成である。
-  - 結論の三つ（pp.422–423）：(1) 神秘の状態は、よく育てば、それが訪れた人には絶対の権威を持ち、持ってよい。(2) その外にいる人に、それを批判なしに受け容れる義務を負わせる権威は出てこない。(3) 理解と感覚だけに拠る意識の権威を崩し、それが意識の一つの種類にすぎないことを示す。
-- 第 20 講「Conclusions」：個々の信仰の上乗せ（over-beliefs）を外して共通に残るものとして、「the conscious person is continuous with a wider self through which saving experiences come」（p.515）訳：意識している人は、救いの経験がそこを通って来る、より広い自己と続いている。ジェームズはこれを、そこまでは文字どおり客観的に真だと見る、と書き、その先の自分の仮説は自分の上乗せだと断る（同じ頁）。
+  - 結論の三つ（pp.422–423）：(1) 神秘の状態は、よく育てば、それが訪れた人には絶対の権威を持ち、持ってよい。(2) その外にいる人に、それを批判なしに受け容れる義務を負わせる権威は出てこない。(3) 知性と感覚だけに拠る意識の権威を崩し、それが意識の一つの種類にすぎないことを示す。
+- 第 20 講「Conclusions」：個々の信仰の上乗せ（over-beliefs）を外して共通に残るものとして、「the conscious person is continuous with a wider self through which saving experiences come」（p.515）訳：意識している人は、救いの経験がそこを通って来る、より広い自己と続いている。ジェームズはこれを、そこまでは、文字どおりに、また客観的に真だと見る、と書き、その先の自分の仮説は自分の上乗せだと断る（同じ頁）。
 
 ## 5. 「Does 'Consciousness' Exist?」1904
 

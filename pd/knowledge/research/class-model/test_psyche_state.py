@@ -23,7 +23,7 @@ def defined():
 def commented():
     """クラスのコメントから、「」の中の定義を取り出す"""
     src = (HERE / "psyche_state.py").read_text(encoding="utf-8")
-    return dict(re.findall(r"^    (\S+): str\s+# 「(.+?)」", src, re.M))
+    return dict(re.findall(r"^    (\S+): str\s+# 「(.+)」", src, re.M))
 
 
 class 定義と照らす(unittest.TestCase):

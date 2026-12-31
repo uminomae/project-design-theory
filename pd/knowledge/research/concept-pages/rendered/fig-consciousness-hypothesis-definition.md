@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「心と身体の間の仮説」
 - 性質（属性）：「上るもの」「形」「私」「上る先」
-- つながり（関連）：「信号」「意識」「情動伝染」「生存と信頼の信号」
+- つながり（関連）：「信号」「意識」
 - 制約：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>心と身体の間の仮説のクラス図</b> <a class="info-i" href="#fig-consciousness-hypothesis-definition-props" aria-label="心と身体の間の仮説のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-consciousness-hypothesis-definition" data-zoom data-zoom-title="心と身体の間の仮説のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 672" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」のクラスがあります。性質は、「上るもの」（門や閾値を通った信号）、「形」（出力が次の観測に戻る輪）、「私」（いくつもの候補から、一つが表に出る）、「上る先」（意識）です。つながりの線が、「信号」（上るもの）、「意識」（信号が意識に上るまでと、上ったあと）、「情動伝染」（相手から受けるもので自己がどう変わるかを、仮説の図で描く）、「生存と信頼の信号」（何で世界を切り取るかの見立て）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 672" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「心と身体の間の仮説」のクラスがあります。性質は、「上るもの」（門や閾値を通った信号）、「形」（出力が次の観測に戻る輪）、「私」（いくつもの候補から、一つが表に出る）、「上る先」（意識）です。つながりの線が、「信号」（上るもの）、「意識」（信号が意識に上るまでと、上ったあと）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「量子の比喩を、脳内で量子効果が起きているという断定と読まない」「図をまたいで似た形を、同じものと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="672" fill="#ffffff"/>
 <rect x="631.9" y="110" width="416.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と身体の間の仮説</text>
@@ -26,7 +26,7 @@
 <text x="716.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="631.9" y1="178" x2="1048.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="633.4" y="412" width="413.2" height="34.5" fill="#fff1c2"/>
-<text x="649.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="649.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="633.4" y="448" width="413.2" height="34.5" fill="#fff1c2"/>
 <text x="649.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#心と身体の間の仮説を一旦どう定義するか" aria-label="性質「上るもの」の章へ"><title>性質「上るもの」の章へ</title>
@@ -60,21 +60,6 @@
 </a>
 <text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">信号が意識に上るまでと、上ったあと</text>
 <polyline points="230,150.0 476,150.0 631.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="212.0" font-size="13" text-anchor="start" fill="#334155">相手から受けるもので自己がどう変わ</text>
-<text x="238" y="227.0" font-size="13" text-anchor="start" fill="#334155">るかを、仮説の図で描く</text>
-<polyline points="230,234.0 476,234.0 631.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="survival-trust-signals.html" aria-label="生存と信頼の信号のページへ"><title>生存と信頼の信号のページへ</title>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">生存と信頼の信号</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">何で世界を切り取るかの見立て</text>
-<polyline points="230,318.0 476,318.0 631.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

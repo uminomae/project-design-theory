@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
 - クラス：「シャドー」
 - 性質（属性）：「見ている向き」「扱いにくさ」「ほかの人から」「創造の5段階で当たる段」「人の本性の一部」「人格の立体」
-- つながり（関連）：「意識」「創造の5段階」「起業家の漸化式」「自己実現」「自我の発達段階」
+- つながり（関連）：「意識」「創造の5段階」「自己実現」
 - 区別するもの：「ペルソナ」「アニマとアニムス」
 - 制約：「段階の上下を、優劣と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>シャドーのクラス図</b> <a class="info-i" href="#fig-shadow-definition-props" aria-label="シャドーのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-shadow-definition" data-zoom data-zoom-title="シャドーのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「シャドー」のクラスがあります。性質は、「見ている向き」（本人の意識が見ていない、心のもう一方の側）、「扱いにくさ」（本人には扱いにくい）、「ほかの人から」（目に見えることがある）、「創造の5段階で当たる段」（波（揺らぎ）。創造の5段階のうち）、「人の本性の一部」（光だけでなく、影にも満ちている）、「人格の立体」（説明して片づけると、人格は形を失う）です。つながりの線が、「意識」（見ている向き）、「創造の5段階」（波（揺らぎ）に当たる）、「起業家の漸化式」（気づいていない側として）、「自己実現」（弱さも悪さも受け容れる論拠）、「自我の発達段階」（段階ごとの記述に影の語が出る）へ伸びます。区別の線が、「ペルソナ」（外に向けた態度）、「アニマとアニムス」（内に向けた態度）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「段階の上下を、優劣と読まない」。未完成の印が、プロパティの欄（名の無い線 3 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「シャドー」のクラスがあります。性質は、「見ている向き」（本人の意識が見ていない、心のもう一方の側）、「扱いにくさ」（本人には扱いにくい）、「ほかの人から」（目に見えることがある）、「創造の5段階で当たる段」（波（揺らぎ）。創造の5段階のうち）、「人の本性の一部」（光だけでなく、影にも満ちている）、「人格の立体」（説明して片づけると、人格は形を失う）です。つながりの線が、「意識」（見ている向き）、「創造の5段階」（波（揺らぎ）に当たる）、「自己実現」（弱さも悪さも受け容れる論拠）へ伸びます。区別の線が、「ペルソナ」（外に向けた態度）、「アニマとアニムス」（内に向けた態度）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める一つの制約の注があります：「段階の上下を、優劣と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="752" fill="#ffffff"/>
 <rect x="554.0" y="110" width="572.0" height="486" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">シャドー</text>
@@ -27,7 +27,7 @@
 <text x="639.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="554.0" y1="178" x2="1126.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="555.5" y="524" width="569.0" height="34.5" fill="#fff1c2"/>
-<text x="572.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 3 本</text>
+<text x="572.0" y="548" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="555.5" y="560" width="569.0" height="34.5" fill="#fff1c2"/>
 <text x="572.0" y="584" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#シャドーを一旦どう定義するか" aria-label="性質「見ている向き」の章へ"><title>性質「見ている向き」の章へ</title>
@@ -56,48 +56,34 @@
 </a>
 <line x1="554.0" y1="560" x2="1126.0" y2="560" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="consciousness.html" aria-label="意識のページへ"><title>意識のページへ</title>
-<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">意識</text>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">意識</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">見ている向き</text>
-<polyline points="230,62.0 476,62.0 554.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">見ている向き</text>
+<polyline points="230,66.0 476,66.0 554.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="../cs/reader/five-stages.html" aria-label="創造の5段階のページへ"><title>創造の5段階のページへ</title>
-<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="129.0" font-size="18" text-anchor="middle" fill="#0f172a">創造の5段階</text>
-<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="115.0" font-size="15" text-anchor="start" fill="#334155">波（揺らぎ）に当たる</text>
-<polyline points="230,122.0 476,122.0 554.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
-<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="18" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
-<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="175.0" font-size="15" text-anchor="start" fill="#334155">気づいていない側として</text>
-<polyline points="230,182.0 476,182.0 554.0,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">波（揺らぎ）に当たる</text>
+<polyline points="230,150.0 476,150.0 554.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
-<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">自己実現</text>
-<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="15" text-anchor="start" fill="#334155">弱さも悪さも受け容れる論拠</text>
-<polyline points="230,242.0 476,242.0 554.0,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
-<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<path transform="translate(210 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="295.0" font-size="15" text-anchor="start" fill="#334155">段階ごとの記述に影の語が出る</text>
-<polyline points="230,302.0 476,302.0 554.0,302.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">ペルソナ</text>
-<text x="256" y="355.0" font-size="15" text-anchor="start" fill="#334155">«区別» 外に向けた態度</text>
-<polyline points="554.0,362.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="400" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="429.0" font-size="18" text-anchor="middle" fill="#0f172a">アニマとアニムス</text>
-<text x="256" y="415.0" font-size="15" text-anchor="start" fill="#334155">«区別» 内に向けた態度</text>
-<polyline points="554.0,422.0 476,422.0 230,422.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,414.0 L230,422.0 L246.0,430.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">弱さも悪さも受け容れる論拠</text>
+<polyline points="230,234.0 476,234.0 554.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">ペルソナ</text>
+<text x="256" y="311.0" font-size="15" text-anchor="start" fill="#334155">«区別» 外に向けた態度</text>
+<polyline points="554.0,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">アニマとアニムス</text>
+<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 内に向けた態度</text>
+<polyline points="554.0,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1181.0" y="40" width="239.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1300.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

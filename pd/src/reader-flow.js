@@ -181,7 +181,8 @@
     var id = sec.id || ('sec-' + (i + 1));
     sec.id = id;
     var sum = sec.querySelector(':scope>summary');
-    var full = sum ? sum.textContent.replace(/\s+/g, ' ').trim() : (T.chapter + (i + 1));
+    /* 章題の上に札のある章（joushiki の章の役）は、題だけを data-title から取る */
+    var full = sum ? (sum.dataset.title || sum.textContent).replace(/\s+/g, ' ').trim() : (T.chapter + (i + 1));
     var p = tocParts(full);
     if (sum && sum.dataset.sub) { p.sub = sum.dataset.sub; }
     var li = document.createElement('li');

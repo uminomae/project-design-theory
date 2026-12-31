@@ -84,6 +84,9 @@
   "ai-collab/ai-ojt.html": [
    "operations"
   ],
+  "ai-collab/ai-use-2months.html": [
+   "results"
+  ],
   "ai-collab/site-history-2.html": [
    "instances"
   ],
@@ -780,7 +783,7 @@
   "reader/project-pattern-facade.html": [
    "operations"
   ],
-  "reader/project-pattern-state.html": [
+  "reader/project-pattern-state-howto.html": [
    "operations"
   ],
   "reader/project-tdd.html": [
@@ -986,6 +989,9 @@
   ],
   "reader/stages-defense.html": [
    "interface"
+  ],
+  "reader/state-loop-cases.html": [
+   "instances"
   ],
   "reader/state-loop-en.html": [
    "class"

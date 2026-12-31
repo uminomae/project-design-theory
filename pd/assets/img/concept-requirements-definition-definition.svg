@@ -10,7 +10,7 @@
 <text x="659.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="574.9" y1="178" x2="1105.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="576.4" y="468" width="527.2" height="34.5" fill="#fff1c2"/>
-<text x="592.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="592.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="576.4" y="797" width="527.2" height="34.5" fill="#fff1c2"/>
 <text x="592.9" y="821" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#要件定義を一旦どう定義するか" aria-label="性質「決めること」の章へ"><title>性質「決めること」の章へ</title>
@@ -54,44 +54,30 @@
 <rect class="uml-link__hit" x="580.9" y="735" width="518.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="592.9" y="769" font-size="19" text-anchor="start" fill="#0f172a">管理する()</text>
 </a>
-<a class="uml-link" href="agile.html" aria-label="アジャイルのページへ"><title>アジャイルのページへ</title>
-<rect x="20" y="40" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="69.0" font-size="18" text-anchor="middle" fill="#0f172a">アジャイル</text>
+<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="55.0" font-size="15" text-anchor="start" fill="#334155">要件を少しずつ決めていく進め方</text>
-<polyline points="230,62.0 476,62.0 574.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="what-is-project-design.html" aria-label="プロジェクトデザインのページへ"><title>プロジェクトデザインのページへ</title>
-<rect x="20" y="100" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="129.0" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクトデザイン</text>
-<path transform="translate(210 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="115.0" font-size="12" text-anchor="start" fill="#334155">作るものの中身と範囲を決める所で重なる</text>
-<polyline points="230,122.0 476,122.0 574.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
-<rect x="20" y="160" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="189.0" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
-<path transform="translate(210 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="175.0" font-size="14" text-anchor="start" fill="#334155">要求を満たすことが届く先（PMI）</text>
-<polyline points="230,182.0 476,182.0 574.9,182.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="59.0" font-size="14" text-anchor="start" fill="#334155">要求を満たすことが届く先（PMI）</text>
+<polyline points="230,66.0 476,66.0 574.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
-<rect x="20" y="220" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="249.0" font-size="18" text-anchor="middle" fill="#0f172a">計画</text>
-<path transform="translate(210 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
+<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="235.0" font-size="11" text-anchor="start" fill="#334155">日程や体制は、計画の側に置かれることがある</text>
-<polyline points="230,242.0 476,242.0 574.9,242.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="280" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="309.0" font-size="18" text-anchor="middle" fill="#0f172a">要望</text>
-<text x="256" y="280.0" font-size="13" text-anchor="start" fill="#334155">«区別» 望みや困りごとで、</text>
-<text x="256" y="295.0" font-size="13" text-anchor="start" fill="#334155">まだ整理していない</text>
-<polyline points="574.9,302.0 476,302.0 230,302.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,294.0 L230,302.0 L246.0,310.0" fill="none" stroke="#a21caf" stroke-width="2"/>
-<rect x="20" y="340" width="210" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="369.0" font-size="18" text-anchor="middle" fill="#0f172a">設計</text>
-<text x="256" y="340.0" font-size="13" text-anchor="start" fill="#334155">«区別» どう実現するかを決める。</text>
-<text x="256" y="355.0" font-size="13" text-anchor="start" fill="#334155">境目は見る位置で動く</text>
-<polyline points="574.9,362.0 476,362.0 230,362.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,354.0 L230,362.0 L246.0,370.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="238" y="143.0" font-size="11" text-anchor="start" fill="#334155">日程や体制は、計画の側に置かれることがある</text>
+<polyline points="230,150.0 476,150.0 574.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">要望</text>
+<text x="256" y="212.0" font-size="13" text-anchor="start" fill="#334155">«区別» 望みや困りごとで、</text>
+<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">まだ整理していない</text>
+<polyline points="574.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">設計</text>
+<text x="256" y="296.0" font-size="13" text-anchor="start" fill="#334155">«区別» どう実現するかを決める。</text>
+<text x="256" y="311.0" font-size="13" text-anchor="start" fill="#334155">境目は見る位置で動く</text>
+<polyline points="574.9,318.0 476,318.0 230,318.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,310.0 L230,318.0 L246.0,326.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

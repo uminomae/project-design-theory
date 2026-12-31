@@ -172,6 +172,8 @@
 
 このように表の終わりまで足していっても、得られるのは、起こりうるすべての引き出し（tirage）の半分、つまり白い球（boule）が 500 より少ない引き出しの確率（probabilité）だけです。もう一方の側の引き出しの確率を得るには、和を二倍しなければなりません。
 
+訳注：二倍した和は、白い球が 500 より多い側も合わせた、両側の確率になる（¶27 の使い方）。
+
 ### ¶26　p.121
 
 > Quelques exemples feront mieux comprendre ce qui précède.
@@ -182,7 +184,7 @@
 
 > La probabilité de prendre plus de 480 et moins de 519 boules blanches, se compose de la somme des probabilités de prendre 481, 482, 483, 484.... 518 boules blanches, ce qui donnerait le double de 0,397172, ou bien environ 0,8. C’est la probabilité qu’on ne s’écarte pas de la moyenne, ni en plus ni moins, de 0,020 de l’étendue des limites entre lesquelles les combinaisons peuvent varier. Dans la figure qui représente la courbe de possibilité, cette probabilité se trouve représentée par la surface *fe f′e′* des 40 rectangles contigus, construits sur *ind* symétriquement des deux côtés de *ab*.
 
-白い球を 480 より多く 519 より少なくとる確率は、白い球を 481、482、483、484……518 個とる確率の和でできており、それは 0,397172 の二倍、つまりおよそ 0,8 になります。これは、組み合わせが動きうる限界（limites）の幅の 0,020 だけ、平均（moyenne）から上にも下にも外れない確率です。可能性の曲線（courbe de possibilité）を表す図では、この確率は、*ab* の両側に対称に *ind* の上に立てた、隣り合う 40 個の長方形の面 *fe f′e′* で表されています。
+白い球を 480 より多く 519 より少なくとる確率は、白い球を 481、482、483、484……518 個とる確率の和でできており、それは 0,397172 の二倍、つまりおよそ 0,8 になります。これは、組み合わせが動きうる平均（moyenne）から上にも下にも、限界（limites）の幅の 0,020 を超えては外れない確率です。可能性の曲線（courbe de possibilité）を表す図では、この確率は、*ab* の両側に対称に *ind* の上に立てた、隣り合う 40 個の長方形の面 *fe f′e′* で表されています。
 
 訳注：誌面のまま。481 から 518 までは 38 個で、「40 個の長方形」とは数が合わない（480 と 519 は「より多く」「より少なく」で外れている）。前の書簡の例は 999 個の球を引く場合で、白い球 499 個のときがいちばん起こりやすい。この場合の二項分布で計算すると、白い球が 480〜499 個（20 個）の確率の和が 0.397173 で、誌面の 0,397172 とほぼ合う（481〜499 個なら 0.385379）。白い球が 480〜519 個なら長方形は 40 個で、平均からの外れは ±20 個、999 の約 0,020 になる。数と「40 個」と「0,020」は 480〜519 の範囲に合い、「plus de 480 et moins de 519」と「481……518」だけが一つずつ内側にずれている。0,397172 の二倍は 0,794344。数字は頁の画像を拡大して 0,397172 と読んだ（OCR の 0,387178 ではない）。「ni en plus ni moins」は誌面のまま（行末の ni のあと、次の行は moins で始まる）。次の段では「ni en plus ni en moins」と en が入る。この図は第 15 書簡にある（この対訳の頁には無い）。
 
@@ -190,7 +192,7 @@
 
 > La probabilité qu’on ne s’écarte pas de la moyenne, ni en plus ni en moins, de 0,01 de l’étendue des limites, est le double de 0,236548, ou un demi à peu près. On peut donc parier 1 contre 1 qu’un pareil écart n’aura pas lieu; cet écart de 0,01 est employé très-fréquemment; il a reçu le nom d’*erreur probable;* il sert à mesurer le degré de resserrement de la courbe de possibilité, et il devient par suite le module de la précision.
 
-平均から上にも下にも、限界の幅の 0,01 だけ外れない確率は、0,236548 の二倍、つまりほぼ二分の一です。ですから、そのような隔たり（écart）が起こらないことに 1 対 1 で賭けることができます。この 0,01 の隔たりはたいへんよく用いられ、*確率誤差*（erreur probable）という名を受けています。これは可能性の曲線の締まりの度合いを測るのに役立ち、したがって精度の係数（module de la précision）になります。
+平均から上にも下にも、限界の幅の 0,01 を超えては外れない確率は、0,236548 の二倍、つまりほぼ二分の一です。ですから、そのような隔たり（écart）が起こらないことに 1 対 1 で賭けることができます。この 0,01 の隔たりはたいへんよく用いられ、*確率誤差*（erreur probable）という名を受けています。これは可能性の曲線の締まりの度合いを測るのに役立ち、したがって精度の係数（module de la précision）になります。
 
 訳注：0,236548 の二倍は 0,473096。999 個の球の二項分布で、白い球が 490〜499 個の確率の和は 0.236548 で、誌面と合う（平均からの外れは ±10 個、999 の約 0,01）。
 
@@ -212,7 +214,7 @@
 
 > Supposons qu’on opère de la même manière pour la seconde série d’observations, et que l’on trouve pour limites de l’erreur probable + 8 et — 8 centimètres; on pourra dire que les précisions relatives sont comme 6 est à 8.
 
-二番目の続きの観察にも同じやり方をとり、確率誤差の限界として + 8 センチメートルと − 8 センチメートルを得たとしましょう。すると、相対的な精度は 6 対 8 のようだ、と言えるでしょう。
+二番目の続きの観察にも同じやり方をとり、確率誤差の限界として + 8 センチメートルと − 8 センチメートルを得たとしましょう。すると、相対的な精度は 6 対 8 の比にある、と言えるでしょう。
 
 訳注：誌面のまま。数字は、同じ頁の「+ 6」「+ 8」の字の形と照らして「6 est à 8」と読んだ。確率誤差が小さいほど締まりが強く精度が高いという ¶22・¶30 の説明からは、精度の比は確率誤差の比の逆（8 対 6）になる。誌面の「6 対 8」は、精度の係数（確率誤差）どうしの比として読めば合う。
 
@@ -350,7 +352,7 @@
 
 第四の列がこのようにして作られると、それは経験にもとづいて、人がさらされる誤差（erreur）が第一の列に示された限界（limite）を越えて平均（moyenne）から隔たらない、さまざまな確率（probabilité）を与えます。たとえば、平均から負の側に 1 秒 5 を越えて隔たらない確率については、1000 のうち 418 の見込み（chances）、つまり 0.418 があります。同じように、正の側に 1 秒 5 を越えて隔たらない確率については 0.455 があります。
 
-訳注：「第四の列」は p.128 の表の「観察による隔たりの確率」の列。秒の印 s は時間の秒（¶53 の「時間の秒」）。0.418・0.455 は p.128 の表の −1,5 と +1,5 の行の 418・455 と合う。418 は平均の組の負の側の 68 から −1,5 の組までの数の和（68 + 150 + 126 + 74）で、平均から負の側へ 1 秒 5 の組までに入る観測の 1000 のうちの数。455 も同じく正の側の和（100 + 148 + 129 + 78）。
+訳注：「第四の列」は p.128 の表の「観測による隔たりの確率」の列。秒の印 s は時間の秒（¶53 の「時間の秒」）。0.418・0.455 は p.128 の表の −1,5 と +1,5 の行の 418・455 と合う。418 は平均の組の負の側の 68 から −1,5 の組までの数の和（68 + 150 + 126 + 74）で、平均から負の側へ 1 秒 5 の組までに入る観測の 1000 のうちの数。455 も同じく正の側の和（100 + 148 + 129 + 78）。
 
 ### ¶45　p.129
 

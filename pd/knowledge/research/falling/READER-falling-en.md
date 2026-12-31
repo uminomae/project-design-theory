@@ -69,7 +69,7 @@ In *Dejitaru Daijisen* too, these two are divided into separate meanings. Fallin
 
 </div>
 
-The fever falling away (*okori ga ochiru*, waking from a state of being engrossed) has something close to acceptance. "[Reading Kinds of Acceptance by Depth](acceptance-names.html)" (in Japanese) writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has left one before one noticed, that resembles the fever falling away. The same acceptance, spoken of from the side of what comes off, may be "falls away", and spoken of from the side of where one arrives, may be "falls into the belly" (Claude's reading).
+The fever falling away (*okori ga ochiru*, waking from a state of being engrossed) has something close to acceptance. "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html)" (in Japanese) writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has left one before one noticed, that resembles the fever falling away. The same acceptance, spoken of from the side of what comes off, may be "falls away", and spoken of from the side of where one arrives, may be "falls into the belly" (Claude's reading).
 
 In English too, the same "fall" is used: to fall in love, and to fall asleep.
 
