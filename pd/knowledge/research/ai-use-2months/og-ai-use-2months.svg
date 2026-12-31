@@ -1,24 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif">
 <rect width="1200" height="630" fill="#fbfaf7"/>
-<text x="600" y="130" font-size="50" font-family="Hiragino Mincho ProN" font-weight="600" fill="#1f2a44">AI協働の構想</text>
-<text x="600" y="182" font-size="24" font-family="Hiragino Mincho ProN" font-weight="300" fill="#5b6475">二か月やってみたら、できそうなことが見えてきた</text>
-<g fill="#e8eef8" stroke="#3b6fc4" stroke-width="3">
-<path d="M190 315H275L310 350V455H190Z" stroke-linejoin="round"/>
-<path d="M275 315V350H310" fill="none" stroke-linejoin="round"/>
-<path d="M212 375H288M212 400H288M212 425H262" fill="none"/>
-<rect x="425" y="340" width="130" height="90" rx="12"/>
-<circle cx="700" cy="430" r="28"/>
-<circle cx="800" cy="345" r="28"/>
-<circle cx="900" cy="430" r="28"/>
-</g>
-<circle cx="1000" cy="345" r="34" fill="#fff4e6" stroke="#c26a00" stroke-width="3"/>
-<g fill="none" stroke="#3b6fc4" stroke-width="3">
-<path d="M322 385H411"/><path d="M400 377L412 385L400 393"/>
-<path d="M567 385H650"/><path d="M639 377L651 385L639 393"/>
-<path d="M721.300 411.900L778.700 363.100M821.300 363.100L878.700 411.900"/>
-</g>
-<path d="M921.300 411.900L974 367" fill="none" stroke="#c26a00" stroke-width="3"/>
-<text x="490" y="395" font-size="28" font-weight="600" fill="#1f2a44">AI</text>
-<g font-size="22" fill="#5b6475"><text x="250" y="500">物語</text><text x="850" y="500">心の移り変わり</text></g>
-<text x="600" y="590" font-size="22" font-weight="300" fill="#5b6475">Project Design - pjdhiro</text>
+<svg x="270" y="21" width="660" height="588" viewBox="0 0 400 356"><circle cx="44" cy="272" r="38" style="fill:#fff;stroke:#2e3a6e" stroke-width="1.8"/><text x="44" y="269" text-anchor="middle" font-size="12" fill="#334155">書きたい</text><text x="44" y="286" text-anchor="middle" font-size="12" fill="#334155">ものが無い</text><text x="44" y="328" text-anchor="middle" font-size="12" fill="#334155">二か月より前</text><path d="M81 254L112 239" stroke="#2e3a6e" stroke-width="3" fill="none"/><path d="M107.7 245.9L113 238.5L103.9 238.0" stroke="#2e3a6e" stroke-width="2" fill="none"/><text x="98" y="222" text-anchor="middle" font-size="12" fill="#334155">AI に探させる</text><path d="M118 238Q150 246 168 224" stroke="#b04a3a" stroke-width="2.4" stroke-dasharray="6 4" fill="none"/><path d="M167.6 231.5L169 222.5L160.6 226.1" stroke="#b04a3a" stroke-width="2" fill="none"/><text x="100" y="278" text-anchor="start" font-size="12" fill="#b04a3a">書いてしまっている</text><circle cx="200" cy="192" r="38" style="fill:#fff;stroke:#b04a3a" stroke-width="2.4"/><text x="200" y="189" text-anchor="middle" font-size="12" fill="#334155">骨格が</text><text x="200" y="206" text-anchor="middle" font-size="12" fill="#334155">書けている</text><text x="200" y="248" text-anchor="middle" font-size="13" fill="#334155" font-weight="700">いま（As-Is）</text><path d="M230 168L317 90" stroke="#334155" stroke-opacity=".7" stroke-width="1.8" stroke-dasharray="2 5" fill="none"/><path d="M316.0 96.6L319 88L310.1 90.1" stroke="#334155" stroke-width="2" fill="none"/><circle cx="258" cy="143" r="5" style="fill:#2e3a6e"/><circle cx="289" cy="115" r="5" style="fill:#2e3a6e"/><a href="#au-ch3"><text x="248" y="136" text-anchor="end" font-size="13" fill="#334155">今すぐ</text></a><a href="#au-ch4"><text x="279" y="107" text-anchor="end" font-size="13" fill="#334155">2027 年前半</text></a><circle cx="350" cy="62" r="38" style="fill:#fff;stroke:#2e3a6e" stroke-width="1.8"/><text x="350" y="59" text-anchor="middle" font-size="12" fill="#334155">動きで</text><text x="350" y="76" text-anchor="middle" font-size="12" fill="#334155">捉える論</text><text x="304" y="24" text-anchor="end" font-size="13" fill="#334155" font-weight="700">目標・成果（To-Be）</text><a href="#au-ch5"><text x="304" y="62" text-anchor="end" font-size="13" fill="#334155">その先</text></a><path d="M350 190V110" stroke="#b04a3a" stroke-width="2.4" stroke-dasharray="6 4" fill="none"/><path d="M354.4 114.0L350 106L345.6 114.0" stroke="#b04a3a" stroke-width="2" fill="none"/><circle cx="350" cy="232" r="38" style="fill:#fff;stroke:#334155" stroke-width="1.2" stroke-dasharray="4 4"/><text x="350" y="229" text-anchor="middle" font-size="12" fill="#334155">論を</text><text x="350" y="246" text-anchor="middle" font-size="12" fill="#334155">作る</text><text x="350" y="288" text-anchor="middle" font-size="12" fill="#334155">はじめの目標</text><path d="M6 346H30" stroke="#2e3a6e" stroke-width="3"/><text x="36" y="350" text-anchor="start" font-size="12" fill="#334155">する（能動）</text><path d="M128 346H152" stroke="#b04a3a" stroke-width="2.4" stroke-dasharray="6 4"/><text x="158" y="350" text-anchor="start" font-size="12" fill="#334155">なってしまう（Falling）</text><path d="M314 346H338" stroke="#334155" stroke-width="1.8" stroke-dasharray="2 5"/><text x="344" y="350" text-anchor="start" font-size="12" fill="#334155">これから</text></svg>
 </svg>

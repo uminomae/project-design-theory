@@ -12,7 +12,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（工事中）。人の頭の中にある判断のしかたを、いまの AI（Claude）はオブジェクト指向で書けるか。書いた手法を使い、目の前の現象に似た物語や映画の場面を貼り、人の心のいまを読むやり方を『山月記』で試し、書類の食い違い探しの結果とあわせて、管理者や経営者が任せられる所と、人が持つ所を紹介する。
+この文書は「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（工事中）。AI が読んで実行できる手順書なら、人が読んでもできるのではないか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、いまの Claude（Opus 5.6）で今すぐできそうなことと、2027 年前半にできそうなことに分けて、管理者や経営者に向けて紹介します。
   本人の言葉は pjdhiro の名前を添えたカードで引用（決めの台帳で出すと決めた言葉）。ほかの文は Claude。
   文責は Claude。
   ============================================================================
@@ -48,20 +48,22 @@
     <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html">
     <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="人の頭の中にある判断のしかたを、いまの AI（Claude）はオブジェクト指向で書けるか。書いた手法を使い、目の前の現象に似た物語や映画の場面を貼り、人の心のいまを読むやり方を『山月記』で試し、書類の食い違い探しの結果とあわせて、管理者や経営者が任せられる所と、人が持つ所を紹介する。">
+    <meta name="description" content="AI が読んで実行できる手順書なら、人が読んでもできるのではないか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、いまの Claude（Opus 5.6）で今すぐできそうなことと、2027 年前半にできそうなことに分けて、管理者や経営者に向けて紹介します。">
     <meta property="og:title" content="AI協働の構想：二か月やってみたら、できそうなことが見えてきた">
-    <meta property="og:description" content="人の頭の中にある判断のしかたを、いまの AI（Claude）はオブジェクト指向で書けるか。書いた手法を使い、目の前の現象に似た物語や映画の場面を貼り、人の心のいまを読むやり方を『山月記』で試し、書類の食い違い探しの結果とあわせて、管理者や経営者が任せられる所と、人が持つ所を紹介する。">
+    <meta property="og:description" content="AI が読んで実行できる手順書なら、人が読んでもできるのではないか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、いまの Claude（Opus 5.6）で今すぐできそうなことと、2027 年前半にできそうなことに分けて、管理者や経営者に向けて紹介します。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/ai-use-2months.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="題「AI協働の構想」と、物語の紙を AI に渡すと、心の移り変わりが、線でつながる四つの丸になって出てくる図。最後の丸は橙">
+    <meta property="og:image:alt" content="左下から右上へ上がる図。書きたいものが無い、から、骨格が書けている（いま）を経て、今すぐと 2027 年前半の二つの点を通り、その先の、動きで捉える論へ点線が延びる">
+    <meta name="pd-og-figure" content="off">
+    <meta name="pd-one-path" content="on">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/ai-use-2months.png">
     <meta name="twitter:title" content="AI協働の構想：二か月やってみたら、できそうなことが見えてきた">
-    <meta name="twitter:description" content="人の頭の中にある判断のしかたを、いまの AI（Claude）はオブジェクト指向で書けるか。書いた手法を使い、目の前の現象に似た物語や映画の場面を貼り、人の心のいまを読むやり方を『山月記』で試し、書類の食い違い探しの結果とあわせて、管理者や経営者が任せられる所と、人が持つ所を紹介する。">
+    <meta name="twitter:description" content="AI が読んで実行できる手順書なら、人が読んでもできるのではないか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、いまの Claude（Opus 5.6）で今すぐできそうなことと、2027 年前半にできそうなことに分けて、管理者や経営者に向けて紹介します。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-30">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -78,7 +80,7 @@
         {
           "@type": "Article",
           "headline": "AI協働の構想：二か月やってみたら、できそうなことが見えてきた",
-          "description": "人の頭の中にある判断のしかたを、いまの AI（Claude）はオブジェクト指向で書けるか。書いた手法を使い、目の前の現象に似た物語や映画の場面を貼り、人の心のいまを読むやり方を『山月記』で試し、書類の食い違い探しの結果とあわせて、管理者や経営者が任せられる所と、人が持つ所を紹介する。",
+          "description": "AI が読んで実行できる手順書なら、人が読んでもできるのではないか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、いまの Claude（Opus 5.6）で今すぐできそうなことと、2027 年前半にできそうなことに分けて、管理者や経営者に向けて紹介します。",
           "keywords": "AI 協働, AI協働 構想, AI 活用 事例, 生成 AI 使い方, Claude, プロジェクトデザイン, 疑似コード, UML, 表出化, ナレッジ",
           "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html",
@@ -103,7 +105,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（工事中）。人の頭の中にある判断のしかたを、いまの AI（Claude）はオブジェクト指向で書けるか。書いた手法を使い、目の前の現象に似た物語や映画の場面を貼り、人の心のいまを読むやり方を『山月記』で試し、書類の食い違い探しの結果とあわせて、管理者や経営者が任せられる所と、人が持つ所を紹介する。</p>
+        <p>これは「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（工事中）。AI が読んで実行できる手順書なら、人が読んでもできるのではないか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、いまの Claude（Opus 5.6）で今すぐできそうなことと、2027 年前半にできそうなことに分けて、管理者や経営者に向けて紹介します。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -116,7 +118,7 @@
             </div>
             <header class="reader-hero">
                 <h1>AI協働の構想：二か月やってみたら、できそうなことが見えてきた</h1>
-                <p class="reader-subtitle">AI 協働のやり方：判断のしかたを部品に分けて書き、管理と経営の仕事に使う</p>
+                <p class="reader-subtitle">AI 協働のやり方：判断のしかたを、AI が読んで実行できる手順書に書く</p>
             </header>
             <article class="reader-article prose-block">
 <!--BODY-->

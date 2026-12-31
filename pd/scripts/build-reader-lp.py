@@ -4243,7 +4243,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     if OUT.parent.name != "joushiki":  # 導入から本文へ一続きに読むので、概要の行も区切りも置かない（docs/rules/joushiki.md）
         page = mark_overview(page, STYLE)
-        page = mark_overview_end(page)
+        if ONE_PATH_MARK not in page:
+            page = mark_overview_end(page)
     # 専用の画像を持たないページの共有画像は、種類ごとの形で描いて head に入れる（scripts/share_ogp.py・2026-12-28）
     import share_ogp
     page = share_ogp.head(page, SRC.read_text(encoding="utf-8"), OUT)
@@ -4369,6 +4370,8 @@ UPDATED_MARK = "\x00UPDATED\x00"
 # 行き先は冒頭の概要の見出し（.reader-summary__title）。無いページは、glow 型は冒頭の最初の囲み、
 # flow 型はページの頭（.reader-hero）。行は glow 型はこのスクリプトが、flow 型は src/reader-flow.js が足す
 OVERVIEW_ID = "overview"
+# 題から一本道で読むページ（雛形の head の印）は、本文の前に区切りも申し送りも挟まない（2026-12-31）
+ONE_PATH_MARK = '<meta name="pd-one-path" content="on">'
 
 
 def mark_overview(page: str, style: str) -> str:
@@ -4578,7 +4581,12 @@ def mark_llm_handover(page: str, name: str) -> str:
     box = (f'<details id="{HANDOVER_ID}" class="acc llm-handover" data-audience="llm">'
            f'<summary>{text["title"]}</summary>{body}</details>\n')
     # 置き場：概要の終わりの区切りの前。区切りの無いページ（まとめのページのカード）は、最初のカードのすぐ後
+    # 一本道で読むページは、巻末の「AI がこのページを使うとき」の章の前
     at = page.find(f'<div class="{OVERVIEW_END_CLASS}"')
+    if at < 0 and ONE_PATH_MARK in page:
+        at = page.rfind('<details class="sec', 0, max(page.find('id="ks-ai"'), 0))
+        if at < 0:
+            sys.exit(f"ERROR: {name} に、申し送りを置く所（巻末の「AI がこのページを使うとき」の章）が無い")
     if at < 0:
         deck = page.find('<div class="sm-deck">')
         end = page.find("</section>", deck) if deck >= 0 else -1
