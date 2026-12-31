@@ -69,7 +69,7 @@
 | 隣に置くもの | 自分の感情に、名を付ける | [メタ認知](metacognition.html#mc-definition)のうち、[感情に名前を付けること](metacognition.html#mc-labeling) |
 | 隣に置くもの | 過去の経験に照らす | [心の現状分析手法](psyche-asis.html#pa-merge)と、止観を続けてきた履歴 |
 | 隣に置くもの | 分からなければ、持ち続ける | [抱持](holding.html#ho-two)のうち、本人が、不確かさを抱えるもの。仮の名は「[わからなさの抱持](holding-names.html#hon-wakaranasa)」と「[自他の抱持](holding-names.html#hon-jita)」 |
-| 起こり方 | 溶け込むことは、[なってしまう](#emh-falling)。それが起きているかは、確かめられる | [Falling](falling.html) |
+| 起こり方 | 溶け込むことは、なってしまう。それが起きているかを、確かめている | [Falling](falling.html)。「共感」の[溶け込んでしまう](empathy.html#em-merge)こと |
 | 通り道 | 🚧 工事中 | [無意識](unconscious.html) |
 | 育ち | 🚧 工事中 | [自我の発達段階](developmental-stages.html) |
 
@@ -153,14 +153,6 @@
 <!--OPEN-->
 
 することは、「[「溶け込んで、抱持する共感」のやり方](empathy-holding-howto.html)」に分けて置きます。五つの手順の案があります。
-
-## Falling
-
-<!--OPEN-->
-
-<a id="emh-falling"></a>**溶け込んでしまう**：自分と相手の境が薄くなり、相手の気持ちが、自分の気持ちのように湧く。
-
-しようとしてすることでなく、なってしまうこと（[Falling](falling.html)）として見ます。やり方があるとしても、まだ言葉で記述できません。pjdhiro が実際にしているのは、それが起きているかを、[止観](shikan.html#sk-pjdhiro)で確かめることです。<!--出どころ:発言 2026-12-31-->
 
 ## 発達の段階によって、どう受け取られうるか
 
