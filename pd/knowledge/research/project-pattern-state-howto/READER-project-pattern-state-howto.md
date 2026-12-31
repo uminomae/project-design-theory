@@ -79,7 +79,7 @@ pjdhiro は、創造の5段階を、万物の状態の移り変わりと見て�
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>広さ</th><th>対象</th><th>状態を見分ける言葉</th></tr></thead><tbody>
 <tr><td>いちばん広い</td><td>すべてのもの</td><td>場・波・縁・渦・束</td></tr>
-<tr><td>一段、細かい</td><td>人の心</td><td>恐れや、囚われの強さなど</td></tr>
+<tr><td>一段、細かい</td><td>人の心</td><td>「恐れ」や、「囚われ」の強さなど</td></tr>
 <tr><td>一段、細かい</td><td>画面</td><td>中身の量や、通信の結果など</td></tr>
 </tbody></table></div></div>
 
@@ -274,16 +274,16 @@ pjdhiro にとって、この制約は、数学の定理や物理の法則のよ
 <div><div class="tablefit ks-stack"><table><thead><tr><th>手順</th><th>この話では</th></tr></thead><tbody>
 <tr><td>1　集める</td><td>四つの名前（いつも通り・揺れている・守っている・抱えている）を借りる。もとは、<a href="psyche-asis.html#pa-81">心の現状分析手法</a>が使う 81 の状況（性格の九つの型と、健全さの九つのレベルの組み合わせ）</td></tr>
 <tr><td>2　指さす</td><td>峠の下のメロスは、「守っている」。自分をかばい、つらさを遠ざけている</td></tr>
-<tr><td>3　絞る</td><td>持ち主は、メロスという人。状態は、恐れ・囚われ・耐性・圧・支えの五つで見る</td></tr>
+<tr><td>3　絞る</td><td>持ち主は、メロスという人。状態は、「恐れ」「囚われ」「耐性」「圧」「支え」の五つで見る</td></tr>
 <tr><td>4　置く</td><td>今の姿は、歌って歩く朝（いつも通り）。ありたい姿は、王に信実を見せること。使える時間は、日没まで</td></tr>
 <tr><td>5　掘る</td><td>助けは、眠りと、水の一口と、信じられていること。負担は、迫る日没と、友の命</td></tr>
 <tr><td>6　描く</td><td>下の図と表</td></tr>
-<tr><td>7　通す</td><td>結末までたどると、力が戻ることと、囚われがゆるむことは、別々に起きていた</td></tr>
+<tr><td>7　通す</td><td>結末までたどると、力が戻ることと、「囚われ」がゆるむことは、別々に起きていた</td></tr>
 </tbody></table></div></div>
 
 1 の四つの名前と、3 の五つは「[恐れと囚われの状態遷移モデルとは](state-loop.html)」（工事中）で決めたものです。心を見るときの一つのモデルで、ほかの対象では、別のものを選びます。
 
-<figure class="glow-card reader-figure" id="psh-melos-fig" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#psh-melos-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」から「もっと大きいもの」へ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」から「もっと大きいもの」へ変わる。" width="430" height="1186" loading="lazy"><figcaption>左下が今の姿、右上がありたい姿。間を、丸と矢印でたどります。</figcaption></figure>
+<figure class="glow-card reader-figure" id="psh-melos-fig" data-zoom data-zoom-title="メロスの心の状態遷移（一日の単位）"><p class="fig-title"><b>メロスの心の状態遷移（一日の単位）</b> <a class="info-i" href="#psh-melos-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-core-melos.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="1280" height="720" loading="lazy"><img class="fig-narrow" src="../assets/img/state-core-melos-narrow.svg" alt="左下が現状、右上が目標・成果。丸が状態、まっすぐな矢印が能動、破線の矢印が Falling。歌って歩く所はいつも通り。力が尽きて、峠の下で守っている。希望が生れて走り出すが、泉のあとも守っている。夕日の中では抱えている。刑場で友に打ち明け、囚われがゆるむ。目標は「信実を見せる」からもっと大きいものへ変わる。" width="430" height="1186" loading="lazy"><figcaption>左下が今の姿、右上がありたい姿。間を、丸と矢印でたどります。</figcaption></figure>
 
 <details id="psh-melos-reading" data-peek hidden><summary>この図の読み方</summary>
 

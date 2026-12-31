@@ -202,7 +202,7 @@ The five can be applied to the same situation, one on top of another. The table 
 
 </div>
 
-A restraining force does not produce movement by itself. It only opposes driving forces (Lewin 1947, p. 28). Even where nothing seems to be happening, a restraining force comes into view because there is a force that drives.
+A restraining force does not produce movement by itself. It only opposes driving forces (Lewin 1947, reprint p. 218). Even where nothing seems to be happening, a restraining force comes into view because there is a force that drives.
 
 Horney's three directions describe how a child relates to people in unsettling surroundings. She writes that all three are always present in one person, and that one of them tends to stand out (p. 43).
 
@@ -257,14 +257,14 @@ For example, suppose someone was angry with a manager, could not say so, and lat
 | Back to an earlier stage | One meets great difficulty outside. The more that was left at earlier stages (fixation), the easier it is to go back | Freud (1920, pp. 295–296) |
 | Forward, toward bringing things together | Good experiences build up, anxiety eases, and trust in people grows. Hatred is softened by love | Klein (1940, p. 320) |
 | To and fro | Each step toward uniting the good and the bad other is followed by a renewed splitting | Klein (1935, p. 308) |
-| Staying in balance | Forces in opposite directions become equally strong | Lewin (1947, p. 16) |
+| Staying in balance | Forces in opposite directions become equally strong | Lewin (1947, reprint pp. 203–204) |
 | Changing places | Falling in love or a crushing experience brings a hidden direction to the surface | Horney (1945, p. 44) |
 
 </div>
 
 Going back is not described only as failure. Klein writes that, in young children, swinging between low feelings and feelings of being able to do anything is an essential part of normal development (p. 316).
 
-There are two ways of shifting to the same place: adding to the driving forces, and reducing the restraining ones. Lewin held that, even when the place reached is the same, tension is relatively high in the first case and relatively low in the second (1947, p. 26). He was writing about the pace of work in a factory; applying it to the mind is this page's reading.
+There are two ways of shifting to the same place: adding to the driving forces, and reducing the restraining ones. Lewin held that, even when the place reached is the same, tension is relatively high in the first case and relatively low in the second (1947, reprint p. 217). He was writing about the pace of work in a factory; applying it to the mind is this page's reading.
 
 What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages.html)" (in Japanese). The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
 
@@ -389,7 +389,7 @@ Even in the vortex, the two intentions can still be told apart. Without an inter
 
 ### Which forces are said to move the mind, and which way?
 
-<a id="pdy-three"></a>In "People Side of Current State Analysis", the things that move the mind appear across several chapters. They are gathered here along the questions of "[What can psychodynamics be divided by?](#pdy-kinds)" above. The contents are readings of this site, not factors that appear in the theories in the earlier chapters. Claude decided which question each is applied to.
+<a id="pdy-three"></a>In "People Side of Current State Analysis", the things that move the mind appear across several chapters. They are gathered here along the questions of "[What can psychodynamics be divided by?](#pdy-kinds)" above. The contents are the ways this site uses them. Some names, such as fixation, also appear in the theories in the earlier chapters, but here they carry the meaning given on the method page. Claude decided which question each is applied to.
 
 The five factors of pressure, fear, grip, tolerance and support are in the table of the chapter "[Look at the dynamics](psyche-asis-en.html#pa-axes)". The next table covers the others.
 
@@ -399,7 +399,7 @@ The five factors of pressure, fear, grip, tolerance and support are in the table
 |---|---|---|
 | Defense | Toward oneself or the other | Gets one through the moment. May later build up or leak out |
 | Control | Toward oneself or the other | Finishes the processing on the spot, without storing it up or pushing it onto others |
-| Fixation | Toward an earlier stage | How strong it is forms one part of tolerance |
+| Fixation | Toward an earlier stage | Its strength is one of the things that make up tolerance |
 | Transference | Toward the other | An emotional energy like being in love enters into defense |
 | Emotions flowing in from the other | From the other, to oneself | They well up when one blends in. One returns and separates them from one's own |
 | The survival signal and the trust signal | From inside the body | The two work at the same time and are mistaken for each other |
@@ -463,9 +463,9 @@ This page was written by Claude at pjdhiro's request (2026-12-28). The definitio
 - Freud, S. (1923). *Das Ich und das Es*; English translation by Riviere (1927), [*The Ego and the Id*](https://archive.org/details/freud-1927-id). London: Hogarth Press. (Checked in the text of the English translation. pp.82–83)
 - Freud, S. (1915). Instincts and their Vicissitudes; Repression. English translation supervised by Riviere (1925), [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press. (Checked in the text of the English translation. pp. 65–66, 69–70, 78; p. 86, respectively)
 - Freud, S. (1926). *Hemmung, Symptom und Angst*; English translation by A. Strachey (1936), [*Inhibitions, Symptoms and Anxiety*](https://archive.org/details/in.ernet.dli.2015.218590). London: Hogarth Press. (Checked in the text of the English translation. pp. 22–23)
-- Klein, M. (1935). A Contribution to the Psychogenesis of Manic-Depressive States; (1940). Mourning and its Relation to Manic-Depressive States. Both reprinted in *Contributions to Psycho-Analysis 1921–1945*. London: Hogarth Press (1948). (Checked in the text of the reprint. p. 308; pp. 316, 320)
-- Horney, K. (1945). [*Our Inner Conflicts: A Constructive Theory of Neurosis*](https://openlibrary.org/works/OL16045338W). New York: W. W. Norton. (Checked in the text of a publicly available copy. pp. 42–44)
-- Lewin, K. (1947). [Frontiers in Group Dynamics](https://doi.org/10.1177/001872674700100103). *Human Relations*, 1(1), 5–41. (Checked in the text. pp. 16, 26, 28)
+- Klein, M. (1935). A Contribution to the Psychogenesis of Manic-Depressive States; (1940). Mourning and its Relation to Manic-Depressive States. Both reprinted in [*Contributions to Psycho-Analysis 1921–1945*](https://archive.org/details/klein-1948-contributions). London: Hogarth Press (1948). (Checked in the text of the reprint. p. 308; pp. 316, 320)
+- Horney, K. (1945). *Our Inner Conflicts: A Constructive Theory of Neurosis*. New York: W. W. Norton. (Checked in the text of the British edition, [Routledge & Kegan Paul 1946](https://archive.org/details/in.ernet.dli.2015.509459), in the Digital Library of India copy. pp. 42–44)
+- Lewin, K. (1947). [Frontiers in Group Dynamics](https://doi.org/10.1177/001872674700100103). *Human Relations*, 1(1), 5–41. Reprinted in [*Field Theory in Social Science*](https://archive.org/details/dli.ernet.503983) (1951, Harper). (Checked in the text of the reprint, in the Digital Library of India copy. pp. 203–204, 216–218)
 - Lewin, K. (1935). [*A Dynamic Theory of Personality: Selected Papers*](https://archive.org/details/in.ernet.dli.2015.205983). Trans. Adams & Zener. New York: McGraw-Hill. (Checked in the text of the English translation. p.81)
 - Lewin, K. (1948). [*Resolving Social Conflicts*](https://archive.org/details/in.ernet.dli.2015.197012). New York: Harper. (Checked in the text of the chapter "The Solution of a Chronic Conflict in Industry". pp.125, 127–128, 138)
 - Freud, A. (1936). *Das Ich und die Abwehrmechanismen*; English translation by Baines (1937), [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego). (Checked in the text of the English translation. pp.45, 47, 58–63, 73–74)

@@ -1,6 +1,6 @@
 # 力動とは
 
-<!--組み立ての決まり：力動とは、は、標準ライブラリの概念ページの下書き（2026-12-28・工事中・noindex）。受け持つのは「力動」という言葉の意味だけ。三つの軸で見るやり方は psyche-asis の「力動で見る」、状態と移ることは state-loop、動きを追うやり方は psyche-asis-loop、守りの種類は defense-mechanisms が持つ。ほかのページとの UML の線は、pjdhiro の確認が済むまで引かない-->
+<!--組み立ての決まり：力動とは、は、標準ライブラリの概念ページの下書き（2026-12-28・工事中・noindex）。受け持つのは「力動」という言葉の意味だけ。三つの軸で見るやり方は psyche-asis の「力動で見る」、状態と移ることは state-loop、動きを追うやり方は psyche-asis-loop、守りの種類は defense-mechanisms が持つ。ほかのページとの UML の線は、pjdhiro の確認が済んだものだけを引く-->
 
 <div class="reader-lead glow-card" id="pdy-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が出典を調べ、「力動」という概念を解説しています。</p>
@@ -218,7 +218,7 @@
 <!--UML:attr 力の向き | 近づく・離れる・逆らう-->
 <!--UML:attr 力の強さ | 量として見る-->
 
-押しとどめる力は、それだけでは動きを生みません。押し進める力に逆らうだけです（レヴィン 1947・28 頁）。何も起きていないように見える所でも、押す力があるから、止める力が見えてきます。
+押しとどめる力は、それだけでは動きを生みません。押し進める力に逆らうだけです（レヴィン 1947・再録の 218 頁）。何も起きていないように見える所でも、押す力があるから、止める力が見えてきます。
 
 ホーナイの三つの向きは、子どもが、心細い環境の中で人とどう関わるかを見たものです。三つは一人の中にいつもそろっていて、表に出やすいものが一つある、と書いています（43 頁）。
 
@@ -273,7 +273,7 @@
 | 前の段へ戻る | 外で大きな困難に出会う。前の段に残したもの（固着）が多いほど、戻りやすい | フロイト（1920・295〜296 頁） |
 | まとまる側へ進む | 良い経験が重なり、不安が和らぎ、人への信頼が増す。憎しみが愛で和らぐ | クライン（1940・320 頁） |
 | 行き来する | 良い相手と悪い相手を一つにまとめる一歩ごとに、また分ける動きが起きる | クライン（1935・308 頁） |
-| 釣り合って留まる | 逆を向く力が、同じ強さになる | レヴィン（1947・16 頁） |
+| 釣り合って留まる | 逆を向く力が、同じ強さになる | レヴィン（1947・再録の 203〜204 頁） |
 | 入れ替わる | 恋や、ひどくつらい経験をきっかけに、隠れていた向きが表に出る | ホーナイ（1945・44 頁） |
 
 </div>
@@ -283,7 +283,7 @@
 
 戻ることは、失敗とだけは書かれていません。クラインは、幼い子が、沈んだ気持ちと、何でもできると思う気持ちの間を揺れることを、ふつうの育ちに欠かせない部分だと書いています（316 頁）。
 
-同じ所へ移るのにも、二つの道があります。押す力を足す道と、止める力を減らす道です。着いた所が同じでも、足した場合は張りつめた度合いが高く、減らした場合は低くなる、とレヴィンは見ました（1947・26 頁）。書かれているのは工場の仕事の速さの話で、心の中に当てるのは、このページの読みです。
+同じ所へ移るのにも、二つの道があります。押す力を足す道と、止める力を減らす道です。着いた所が同じでも、足した場合は張りつめた度合いが高く、減らした場合は低くなる、とレヴィンは見ました（1947・再録の 217 頁）。書かれているのは工場の仕事の速さの話で、心の中に当てるのは、このページの読みです。
 
 守りがゆるむきっかけは「[防衛は、ゆるむことがある](defense-mechanisms.html#防衛はゆるむことがある)」に、大人が前の段へ戻ることは「[自我の発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)」にあります。ただし、フロイトの言う「前の段」は、性の欲動（リビドー）が育つ段階のことです。「自我の発達段階」とは、物差しが違います。
 
@@ -368,10 +368,10 @@
 
 | 似ている言葉 | どこが違うか | もっと詳しく |
 |---|---|---|
-| 心の状態 | その時々の、心のありさま。力動は、その奥で働いている、力の関わり合い | — |
+| 心の状態 | その時々の、心のありさま。「力動」は、その奥で働いている、力の関わり合い | — |
 | 心の状態が移ること | ある状態から、別の状態へ変わること。力がせめぎ合っていても、状態が変わらない間もある | 一つのモデルとして：[恐れと囚われの状態遷移モデルとは](state-loop.html)（工事中） |
-| 「心理的防衛機制」 | 力動の中の、守る側の動き | [心理的防衛機制とは](defense-mechanisms.html) |
-| 「感情」 | 力動の中で湧いたり、次の動きを押したりするもの | [感情とは](emotion.html) |
+| 「心理的防衛機制」 | 「力動」の中の、守る側の動き | [心理的防衛機制とは](defense-mechanisms.html) |
+| 「感情」 | 「力動」の中で湧いたり、次の動きを押したりするもの | [感情とは](emotion.html) |
 
 </div>
 
@@ -414,8 +414,8 @@
 
 | ページ | そこでの置き所 |
 |---|---|
-| [心の現状分析手法：力動で見る](psyche-asis.html#pa-axes) | pjdhiro のやり方の、五つめの見方。力動を因子に分け、その組み合わせで見る。守りへの囚われ・守る手立て・二つの信号の、三つの力動を並べる |
-| [恐れと囚われの状態遷移モデルとは](state-loop.html)（工事中） | 心の動きを、恐れと、守りへの囚われから見る、一つのモデル。力の釣り合いが変わり、状態が移ることを見る |
+| [心の現状分析手法：力動で見る](psyche-asis.html#pa-axes) | pjdhiro のやり方の、五つめの見方。「力動」を因子に分け、その組み合わせで見る。守りへの囚われ・守る手立て・二つの信号の、三つの「力動」を並べる |
+| [恐れと囚われの状態遷移モデルとは](state-loop.html)（工事中） | 心の動きを、「恐れ」と、守りへの「囚われ」から見る、一つのモデル。力の釣り合いが変わり、状態が移ることを見る |
 | [心の動きを、状態の移り変わりで見る（私の場合）](psyche-asis-loop.html)（工事中） | 一つの場面で、次にどう動きうるかを追うやり方 |
 | [感情とは](emotion.html#emo-drive) | 生まれかけた感情が、何に押されて次の動きに移るか |
 
@@ -423,7 +423,7 @@
 
 ### どんな力が、どちらへ動かすと書かれているか
 
-<a id="pdy-three"></a>「心の現状分析手法」には、心を動かすものが、いくつもの章に分かれて出てきます。前の「[力動を、何で分けるか](#pdy-kinds)」の問いに沿って集めました。中身はこのサイトの読みで、前の章の論に出てくる因子ではありません。どの問いに当てるかは、Claude が決めました。
+<a id="pdy-three"></a>「心の現状分析手法」には、心を動かすものが、いくつもの章に分かれて出てきます。前の「[力動を、何で分けるか](#pdy-kinds)」の問いに沿って集めました。中身は、このサイトでの使い方です。「固着」のように、前の章の論に出てくる名もありますが、ここでは手法のページでの意味で載せています。どの問いに当てるかは、Claude が決めました。
 
 「圧」「恐れ」「囚われ」「耐性」「支え」の五つの因子は、「[力動で見る](psyche-asis.html#pa-axes)」の章の表にあります。次の表は、そのほかのものです。
 
@@ -433,7 +433,7 @@
 |---|---|---|
 | 防衛 | 自分か、相手へ | その場をしのぐ。あとで溜まったり、漏れたりする |
 | 制御 | 自分か、相手へ | その場で処理を閉じる。溜めず、ほかに押しつけない |
-| 固着 | 前の段へ | どのくらい強いかが、耐性に重なる |
+| 固着 | 前の段へ | 強さが、「耐性」に重なる事柄の一つになる |
 | 転移 | 相手へ | 恋のような感情の力が、守りの中に入ってくる |
 | 相手から流れ込む感情 | 相手から、自分へ | 溶け込むと湧く。戻って、自分のものと分ける |
 | 生存の信号・信頼の信号 | 体の内側から | 二つが同時に働き、取り違えられる |
@@ -507,9 +507,9 @@
 - Freud, S. (1923). *Das Ich und das Es*、英訳 Riviere (1927) [*The Ego and the Id*](https://archive.org/details/freud-1927-id). London: Hogarth Press.（英訳の本文で確認。pp.82–83）
 - Freud, S. (1915). Instincts and their Vicissitudes; Repression. 英訳は Riviere 監修 (1925) [*Collected Papers*, Vol. IV](https://archive.org/details/freud-1925-cp-5). London: Hogarth Press.（英訳の本文で確認。順に pp.65–66, 69–70, 78／p.86）
 - Freud, S. (1926). *Hemmung, Symptom und Angst*、英訳 A. Strachey (1936) [*Inhibitions, Symptoms and Anxiety*](https://archive.org/details/in.ernet.dli.2015.218590). London: Hogarth Press.（英訳の本文で確認。pp.22–23）
-- Klein, M. (1935). A Contribution to the Psychogenesis of Manic-Depressive States／(1940). Mourning and its Relation to Manic-Depressive States. どちらも *Contributions to Psycho-Analysis 1921–1945*. London: Hogarth Press（1948）に再録。（再録の本文で確認。p.308／pp.316, 320）
-- Horney, K. (1945). [*Our Inner Conflicts: A Constructive Theory of Neurosis*](https://openlibrary.org/works/OL16045338W). New York: W. W. Norton.（公開されている写しの本文で確認。pp.42–44）
-- Lewin, K. (1947). [Frontiers in Group Dynamics](https://doi.org/10.1177/001872674700100103). *Human Relations*, 1(1), 5–41.（本文で確認。pp.16, 26, 28）
+- Klein, M. (1935). A Contribution to the Psychogenesis of Manic-Depressive States／(1940). Mourning and its Relation to Manic-Depressive States. どちらも [*Contributions to Psycho-Analysis 1921–1945*](https://archive.org/details/klein-1948-contributions). London: Hogarth Press（1948）に再録。（再録の本文で確認。p.308／pp.316, 320）
+- Horney, K. (1945). *Our Inner Conflicts: A Constructive Theory of Neurosis*. New York: W. W. Norton.（英国版 [Routledge & Kegan Paul 1946](https://archive.org/details/in.ernet.dli.2015.509459) の、Digital Library of India の写しの本文で確認。pp.42–44）
+- Lewin, K. (1947). [Frontiers in Group Dynamics](https://doi.org/10.1177/001872674700100103). *Human Relations*, 1(1), 5–41. [*Field Theory in Social Science*](https://archive.org/details/dli.ernet.503983)（1951、Harper）に再録。（再録の、Digital Library of India の写しの本文で確認。pp.203–204, 216–218）
 - Lewin, K. (1935). [*A Dynamic Theory of Personality: Selected Papers*](https://archive.org/details/in.ernet.dli.2015.205983). Adams & Zener 訳. New York: McGraw-Hill.（英訳の本文で確認。p.81）
 - Lewin, K. (1948). [*Resolving Social Conflicts*](https://archive.org/details/in.ernet.dli.2015.197012). New York: Harper.（「The Solution of a Chronic Conflict in Industry」の章の本文で確認。pp.125, 127–128, 138）
 - Freud, A. (1936). *Das Ich und die Abwehrmechanismen*、英訳 Baines (1937) [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego).（英訳の本文で確認。pp.45, 47, 58–63, 73–74）
