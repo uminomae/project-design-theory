@@ -1210,6 +1210,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の状態遷移を描く（道具・工事中・noindex・題は仮・2026-12-31）。印 <!--STATE-FIGURE--> は state_figure_markup.py が組む
+        ROOT / "knowledge/research/state-figure/READER-state-figure.md",
+        ROOT / "scripts/reader-state-figure-template.html",
+        ROOT / "reader/state-figure.html",
+        "flow",
+    ),
+    (
         # 創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中・noindex・ほかのページからリンクしない・2026-12-26）
         ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
         ROOT / "scripts/reader-creation-framework-patterns-template.html",
@@ -4053,6 +4060,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import ask_claude_markup
     body_md, ak_files = ask_claude_markup.expand(body_md, SRC)
     date_paths += [str(p) for p in ak_files]
+    # 道具「心の状態遷移を描く」の印 <!--STATE-FIGURE-->。渡す文と見本の値は日付の材料に入れ、差し込みは畳みのあとにする（2026-12-31）
+    import state_figure_markup
+    date_paths += [str(p) for p in state_figure_markup.expand(body_md, SRC)[1]]
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
@@ -4217,6 +4227,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         html = html.replace("<!--SCREENER-->", screener_html, 1)
     # 記事のカードの一覧とカテゴリの一覧（scripts/article_cards_markup.py）。畳みのあとに差し込み、後処理に通さない
     html = article_cards_markup.expand(html, OUT.name)
+    html = state_figure_markup.expand(html, SRC)[0]
     if rmap:
         # 章の畳み（fold_sections）のあとに差し込む。升目の button・details は後処理に通さない
         html = release_map_markup.fill_maps(html, rmap[0], rmap_data, OUT.name)

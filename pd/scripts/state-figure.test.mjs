@@ -125,9 +125,11 @@ test('Claude に渡す文は、図の部品と同じ言葉で頼む', async () =
   assert.ok(ask.trimEnd().endsWith('【読む文章】'));
 });
 
-test('試作のページの一覧は、値の言葉も状態の名前も、コードと同じ', async () => {
-  const app = await readFile(new URL('../../docs/tools/state-figure-app.html', import.meta.url), 'utf8'), plain = app.replace(/<[^>]+>/g, '');
-  const rows = [...app.matchAll(/<tr data-hold="([^"]+)" data-press="([^"]+)"><th scope="row">([^<]+)</g)];
+test('試作とサイトのページの一覧は、値の言葉も状態の名前も、コードと同じ', async () => {
+  for (const app of [await readFile(new URL('../../docs/tools/state-figure-app.html', import.meta.url), 'utf8'), await read(`${DIR}READER-state-figure.md`)]) {   // 試作と、サイトのページの正本
+  const plain = app.replace(/<[^>]+>/g, '');
+  const rows = [...app.matchAll(/<tr data-hold="([^"]+)" data-press="([^"]+)">(?:<th scope="row">|<td>)([^<]+)</g)];
+  assert.equal(rows.length, 5);
   const seen = new Map();
   for (const [, holds, presses, name] of rows) for (const h of holds.split(' ')) for (const p of presses.split(' ')) { assert.equal(judge(h, p), name, `${h}・${p}`); seen.set(`${h}|${p}`, name); }
   // 一覧に無い組は、「？」（読めない）だけ
@@ -136,4 +138,5 @@ test('試作のページの一覧は、値の言葉も状態の名前も、コ�
   for (const w of [words('囚われ').reverse(), words('耐性'), words('圧')]) says(plain, w.join(' / '));
   const model = await page('state-loop');
   for (const s of ['すらすら答える', '言葉に詰まる', 'むっとして、話を変える', '「まだ決まっていません」と言い、一緒に考える']) { says(model, s); says(app, s); }
+  }
 });

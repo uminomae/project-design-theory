@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/state-figure.html を直接編集しないでください。
+  正本:   knowledge/research/state-figure/READER-state-figure.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「心の状態遷移を描く」のページです（工事中）。物語の URL か文章から、一人の心の動きの図を描く道具のページ。
+  しくみ：頼む文（ページの中の「Claude に渡る文の全文」）を読む人の Claude に送り、返った値（JSON）を貼り戻すと、ページのコードが図を描く。状態の名前は、値からコードが決める。
+  使いどき：物語の人物の心が、場面ごとにどう移ったかを、一枚で見たいとき。人を診断する道具ではない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="bin">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-dita-type" content="task">
+    <meta name="pd-dita-note" content="読む：task：「図を描く」の三つの手順をたどると、図が出る。reference：「何を読み、何が出るか」（五つの値・状態の一覧・図の部品の表）と「使う前に」">
+    <title>心の状態遷移を描く | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-figure.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="物語の URL か文章を貼り、自分の Claude に読ませると、一人の心の動きが一枚の図になる道具です。恐れ・囚われ・耐性・圧・支えの五つの値から状態の名前を付け、現状から目標までの移り変わりを描きます。診断ではなく、一つの読みです。">
+    <meta property="og:title" content="心の状態遷移を描く">
+    <meta property="og:description" content="物語の URL か文章を貼り、自分の Claude に読ませると、一人の心の動きが一枚の図になる道具です。恐れ・囚われ・耐性・圧・支えの五つの値から状態の名前を付け、現状から目標までの移り変わりを描きます。診断ではなく、一つの読みです。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/state-figure.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:title" content="心の状態遷移を描く">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-31">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/state-figure.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "心の状態遷移を描く",
+          "description": "物語の URL か文章を貼り、自分の Claude に読ませると、一人の心の動きが一枚の図になる道具です。恐れ・囚われ・耐性・圧・支えの五つの値から状態の名前を付け、現状から目標までの移り変わりを描きます。診断ではなく、一つの読みです。",
+          "keywords": "心の状態遷移, 恐れと囚われの状態遷移モデル, 心の状態, 物語, 図, 道具, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-31",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "恐れと囚われの状態遷移モデル"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「心の状態遷移を描く」のページです（工事中）。物語の URL か文章を貼り、自分の Claude に読ませると、一人の心の動きが一枚の図になる道具です。恐れ・囚われ・耐性・圧・支えの五つの値から状態の名前を付け、現状から目標までの移り変わりを描きます。診断ではなく、一つの読みです。一つの読みで、診断や点数には使わないでください。言葉の意味は state-loop.html、手順は psyche-asis-loop.html にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：試しに作っている道具です。
+            </div>
+            <header class="reader-hero">
+                <h1>心の状態遷移を描く</h1>
+                <p class="reader-subtitle">物語を渡すと、一人の心の動きが、一枚の図になる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a> ・
+                <a href="psyche-asis-loop.html">心の動きを、状態の移り変わりで見る</a> ・
+                <a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+    <script type="module" src="../src/reader-state-figure.js"></script>
+</body>
+</html>
