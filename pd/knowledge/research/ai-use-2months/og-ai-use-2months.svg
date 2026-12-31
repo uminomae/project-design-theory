@@ -2,19 +2,23 @@
 <rect width="1200" height="630" fill="#fbfaf7"/>
 <text x="600" y="130" font-size="50" font-family="Hiragino Mincho ProN" font-weight="600" fill="#1f2a44">AI の活用</text>
 <text x="600" y="182" font-size="24" font-family="Hiragino Mincho ProN" font-weight="300" fill="#5b6475">二か月やってみたら、できそうなことが見えてきた</text>
-<circle cx="600" cy="385" r="155" fill="#e8eef8" stroke="#3b6fc4" stroke-width="3"/>
-<circle cx="600" cy="405" r="107" fill="#fbfaf7" stroke="#3b6fc4" stroke-width="3" stroke-dasharray="9 7"/>
-<circle cx="600" cy="426" r="54" fill="#fff4e6" stroke="#c26a00" stroke-width="3"/>
-<g font-size="26" font-weight="600" fill="#1f2a44">
-<text x="600" y="435">恐れ</text>
-<text x="600" y="348">囚われ</text>
-<text x="600" y="276">耐性</text>
-<text x="262" y="394">圧</text>
-<text x="938" y="394">支え</text>
+<g fill="#e8eef8" stroke="#3b6fc4" stroke-width="3">
+<path d="M190 315H275L310 350V455H190Z" stroke-linejoin="round"/>
+<path d="M275 315V350H310" fill="none" stroke-linejoin="round"/>
+<path d="M212 375H288M212 400H288M212 425H262" fill="none"/>
+<rect x="425" y="340" width="130" height="90" rx="12"/>
+<circle cx="700" cy="430" r="28"/>
+<circle cx="800" cy="345" r="28"/>
+<circle cx="900" cy="430" r="28"/>
 </g>
+<circle cx="1000" cy="345" r="34" fill="#fff4e6" stroke="#c26a00" stroke-width="3"/>
 <g fill="none" stroke="#3b6fc4" stroke-width="3">
-<path d="M290 385H433"/><path d="M422 377L434 385L422 393"/>
-<path d="M898 385H767" stroke-dasharray="9 7"/><path d="M778 377L766 385L778 393"/>
+<path d="M322 385H411"/><path d="M400 377L412 385L400 393"/>
+<path d="M567 385H650"/><path d="M639 377L651 385L639 393"/>
+<path d="M721.300 411.900L778.700 363.100M821.300 363.100L878.700 411.900"/>
 </g>
+<path d="M921.300 411.900L974 367" fill="none" stroke="#c26a00" stroke-width="3"/>
+<text x="490" y="395" font-size="28" font-weight="600" fill="#1f2a44">AI</text>
+<g font-size="22" fill="#5b6475"><text x="250" y="500">物語</text><text x="850" y="500">心の移り変わり</text></g>
 <text x="600" y="590" font-size="22" font-weight="300" fill="#5b6475">Project Design - pjdhiro</text>
 </svg>
