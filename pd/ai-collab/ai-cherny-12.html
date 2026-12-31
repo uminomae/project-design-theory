@@ -66,7 +66,7 @@
     <meta name="twitter:description" content="Claude Code を作った Boris Cherny の今の使い方 12 項目のうち、一人と AI の repo が真似して役立つのはどれか。一項目ずつ照らしたテスト。確かめる手段・定期の見回り・細かく書きすぎない頼み方を取り入れ、クラウドへの全面の移行と承認の自動化は真似しなかった。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-24">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2026-12-31">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -86,7 +86,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-cherny-12.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-24",
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-31",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -115,13 +115,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：Claude Fable 5.2・2026-12-25・<a href="https://github.com/uminomae/project-design-theory/blob/6e27b908da4e5696120d5fcd4a5805f7ff552d2e/pd/knowledge/research/ai-cherny-12/READER-ai-cherny-12.md">ver. 1.005</a>。そのあとに更新があります。<br>
                 状態：<b>推敲中・内容確定</b>です。細かい表現を直すことがあります。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-cherny-12/READER-ai-cherny-12.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
+                <h1>AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：Boris Cherny の Claude Code の使い方を物差しにしたテスト</p>
             </header>
             <article class="reader-article prose-block">
@@ -311,70 +311,6 @@ Boris Cherny が書いた今の Claude Code の使い方を、一人と AI の r
 <div class="tablewrap"><div class="tablewrap"><table><tr><th>道具</th><th>このやり方での役</th></tr><tr><td data-label="道具">Claude Code</td><td data-label="このやり方での役">毎回読む指示・skill・禁じる操作の設定を持ち、Claude が手元で作業する</td></tr><tr><td data-label="道具">git</td><td data-label="このやり方での役">直す前と後を比べる元。commit の前に、検査を走らせる</td></tr><tr><td data-label="道具">GitHub</td><td data-label="このやり方での役">公開の repo の置き場。検査をもう一度回す</td></tr><tr><td data-label="道具">Claude のデスクトップアプリ</td><td data-label="このやり方での役">週の見回りを、決まった時に始める。アプリが開いているときに動く</td></tr></table></div></div>
 
 <p>直し残しの検査は、誤りを種類ごとに記録していたので、何を見つければよいかが決まりました。記録の無い所では、まず、くり返している誤りを書き留めることから始めることになります。</p>
-</div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
-
-
-<p><a id="bc-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。右の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
-<div class="tablefit cols-3">
-
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>段階</th>
-<th>どう読みそうか</th>
-<th>その読みで使える所</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="段階">衝動（2）</td>
-<td data-label="どう読みそうか">「作った人の使い方」という所に引かれ、すぐ試せそうな項目だけを拾って読む</td>
-<td data-label="その読みで使える所">12 項目の表から、気になる一つを選んで試す入口になる</td>
-</tr>
-<tr>
-<td data-label="段階">自己保護（2/3）</td>
-<td data-label="どう読みそうか">真似すれば楽ができる項目と、しなくて済む項目を探して読む</td>
-<td data-label="その読みで使える所">7 章の結果の表を、自分に要らない項目を先に外すための一覧として使える</td>
-</tr>
-<tr>
-<td data-label="段階">順応（3）</td>
-<td data-label="どう読みそうか">Claude Code を作った人のやり方なので、正しい手本として受け取る</td>
-<td data-label="その読みで使える所">12 項目の表を、自分の場にまだ無いものを見つける点検の表として使える</td>
-</tr>
-<tr>
-<td data-label="段階">専門家（3/4）</td>
-<td data-label="どう読みそうか">検査や点検の表の作り方と、6 章の数の数え方の粗さを見る</td>
-<td data-label="その読みで使える所">検査の道具も数の記録も公開の repo にあるので、自分の手で確かめ直せる</td>
-</tr>
-<tr>
-<td data-label="段階">達成者（4）</td>
-<td data-label="どう読みそうか">自分の仕事の成果が上がる項目はどれかを選ぶために読む</td>
-<td data-label="その読みで使える所">真似する・形を変える・真似しないの分け方を、道具を取り入れる前の判断の手順として使える</td>
-</tr>
-<tr>
-<td data-label="段階">多元（4/5）</td>
-<td data-label="どう読みそうか">誰にでも合う一つのやり方は無い、という断りを芯に、場ごとの違いとして読む</td>
-<td data-label="その読みで使える所">製品のコードを作るチームと、文章を作る一人の repo の違いを、自分の場と並べて見られる</td>
-</tr>
-<tr>
-<td data-label="段階">戦略家（5）</td>
-<td data-label="どう読みそうか">どこを AI に任せ、どこに人の判断を残すかという、仕組み全体の組み方として読む</td>
-<td data-label="その読みで使える所">5 章のレビューと承認の分け方を、自分の仕組みの境目を引き直す材料に使える</td>
-</tr>
-<tr>
-<td data-label="段階">構成への気づき（5/6）</td>
-<td data-label="どう読みそうか">12 項目も四つの分け方も、一つの切り取り方として読む</td>
-<td data-label="その読みで使える所">項目に当たらない所を、自分の物差しを見直す手がかりとして使える</td>
-</tr>
-<tr>
-<td data-label="段階">ユニティブ（6）</td>
-<td data-label="どう読みそうか">真似したことも、しなかったことも、人と AI の作業が形を変えていく流れの一部として受け取る</td>
-<td data-label="その読みで使える所">良し悪しを決めずに、いまの自分の作業の形を眺める一枚として使える</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-
 </div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
 
 
