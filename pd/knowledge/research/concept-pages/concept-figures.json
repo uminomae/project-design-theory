@@ -3615,6 +3615,27 @@
       "zoom_title": "サービス設計12箇条とこのサイトをつなぐ図"
     },
     {
+      "id": "love-adapter-uml",
+      "page": "love-adapter",
+      "anchor": "READER-love-adapter.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-love-adapter.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-love-adapter.svg",
+      "alt": "«interface» Love と呼びたいものの図。操作は三つ：形として、何をしているか・どこから動くと書かれているか・このサイトで。求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛の十が、それぞれ点線と白い三角で、この約束を満たす。",
+      "caption": "十の種類の愛と、「Love と呼びたいもの」（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-31",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "十の種類の愛と、Love と呼びたいものの図"
+    },
+    {
       "id": "project-tdd-uml",
       "page": "project-tdd",
       "anchor": "READER-project-tdd.md の UML の印の近く（段 6・ページに開いて置く）",

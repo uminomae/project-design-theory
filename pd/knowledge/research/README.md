@@ -106,6 +106,7 @@
 | `shape-of-debt/` | 「負債の形とは」（2026-12-24・自作ライブラリ・工事中・noindex）。正本は `READER-shape-of-debt.md`（`pd/reader/shape-of-debt.html`）。五つの負債への当てはめは `debt-shapes/` |
 | `project-pattern-adapter/` | 「プロジェクトのデザインパターン：アダプター」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-adapter.md`（`pd/reader/project-pattern-adapter.html`）。デザインパターンの定義は `design-patterns/`、このサイトでの使われ方は `site-about/` |
 | `project-pattern-facade/` | 「プロジェクトのデザインパターン：ファサード」（2026-12-24・やり方・工事中・noindex）。正本は `READER-project-pattern-facade.md`（`pd/reader/project-pattern-facade.html`）。対になるやり方は `project-pattern-adapter/`、デザインパターンの定義は `design-patterns/` |
+| `love-history/` | 「Love とは」（正本 `READER-love-history.md`）と、アダプタ「Love を、Love と呼びたいものにつなぐ」（2026-12-31・工事中・noindex・正本 `READER-love-adapter.md`・`pd/reader/love-adapter.html`）。愛の論 231 件の調べは `records/`、分類は `SURVEY-love.md`。 |
 | `project-tdd/` | 『テスト駆動開発を、「素朴なテスト駆動開発」につなぐ』（2026-12-28・アダプタ・題は仮・工事中・noindex）。正本は `READER-project-tdd.md`（`pd/reader/project-tdd.html`）。 |
 | `naive-tdd/` | 『「素朴なテスト駆動開発」のやり方』（2026-12-29・やり方・工事中・noindex）。ほかのやり方から呼び出すための小さなページ。正本は `READER-naive-tdd.md`（`pd/reader/naive-tdd.html`）。 |
 | `state-loop-cases/` | 「二つの物語で、心の状態の移り変わりを見る」（2026-12-30・記録・工事中・noindex・題は仮）。正本は `READER-state-loop-cases.md`（`pd/reader/state-loop-cases.html`）。値と図の正本は `project-pattern-state/state-core.json` |

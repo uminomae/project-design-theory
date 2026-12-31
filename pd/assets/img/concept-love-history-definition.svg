@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 933" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 897" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1440" height="933" fill="#ffffff"/>
-<rect x="565.4" y="110" width="549.2" height="387" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1440" height="897" fill="#ffffff"/>
+<rect x="565.4" y="110" width="549.2" height="351" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love</text>
 <rect x="565.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="640.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -11,8 +11,6 @@
 <line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="566.9" y="300" width="546.2" height="34.5" fill="#fff1c2"/>
 <text x="583.4" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="566.9" y="461" width="546.2" height="34.5" fill="#fff1c2"/>
-<text x="583.4" y="485" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#このページは何を並べるか" aria-label="性質「対象」の章へ"><title>性質「対象」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = 原典ごとに違う</text>
@@ -38,64 +36,64 @@
 <text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">「求める愛」は、欠けているものを求</text>
 <text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">めることとして書かれてきた</text>
 <polyline points="230,66.0 476,66.0 565.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<polyline points="840,533 840.0,513.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,497 L848.0,513.0 L832.0,513.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="852" y="525" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 働き</text>
-<line x1="12" y1="533" x2="1275.0" y2="533" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="533" x2="405.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
+<polyline points="840,497 840.0,477.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,461 L848.0,477.0 L832.0,477.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="489" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 働き</text>
+<line x1="12" y1="497" x2="1275.0" y2="497" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="497" x2="405.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#求める愛" aria-label="「求める愛」の章へ"><title>「求める愛」の章へ</title>
-<rect x="275.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">求める愛</text>
+<rect x="275.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">求める愛</text>
 </a>
-<line x1="695.0" y1="533" x2="695.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="497" x2="695.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#とらわれる恋" aria-label="「とらわれる恋」の章へ"><title>「とらわれる恋」の章へ</title>
-<rect x="565.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">とらわれる恋</text>
+<rect x="565.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">とらわれる恋</text>
 </a>
-<line x1="985.0" y1="533" x2="985.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="497" x2="985.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#気づかう愛" aria-label="「気づかう愛」の章へ"><title>「気づかう愛」の章へ</title>
-<rect x="855.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">気づかう愛</text>
+<rect x="855.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">気づかう愛</text>
 </a>
-<line x1="1275.0" y1="533" x2="1275.0" y2="567" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="497" x2="1275.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#なじんだ絆" aria-label="「なじんだ絆」の章へ"><title>「なじんだ絆」の章へ</title>
-<rect x="1145.0" y="567" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="602" font-size="17" text-anchor="middle" fill="#0f172a">なじんだ絆</text>
+<rect x="1145.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">なじんだ絆</text>
 </a>
-<line x1="12" y1="633" x2="1275.0" y2="633" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="533" x2="12" y2="633" stroke="#6d28d9" stroke-width="2"/>
-<line x1="405.0" y1="633" x2="405.0" y2="667" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="597" x2="1275.0" y2="597" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="497" x2="12" y2="597" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="597" x2="405.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#あいだの愛" aria-label="「あいだの愛」の章へ"><title>「あいだの愛」の章へ</title>
-<rect x="275.0" y="667" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="405.0" y="702" font-size="17" text-anchor="middle" fill="#0f172a">あいだの愛</text>
+<rect x="275.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">あいだの愛</text>
 </a>
-<line x1="695.0" y1="633" x2="695.0" y2="667" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="597" x2="695.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#見いだす愛" aria-label="「見いだす愛」の章へ"><title>「見いだす愛」の章へ</title>
-<rect x="565.0" y="667" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="702" font-size="17" text-anchor="middle" fill="#0f172a">見いだす愛</text>
+<rect x="565.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">見いだす愛</text>
 </a>
-<line x1="985.0" y1="633" x2="985.0" y2="667" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="597" x2="985.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#ささげる愛" aria-label="「ささげる愛」の章へ"><title>「ささげる愛」の章へ</title>
-<rect x="855.0" y="667" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="702" font-size="17" text-anchor="middle" fill="#0f172a">ささげる愛</text>
+<rect x="855.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">ささげる愛</text>
 </a>
-<line x1="1275.0" y1="633" x2="1275.0" y2="667" stroke="#6d28d9" stroke-width="2"/>
+<line x1="1275.0" y1="597" x2="1275.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#性の引き合い" aria-label="「性の引き合い」の章へ"><title>「性の引き合い」の章へ</title>
-<rect x="1145.0" y="667" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1275.0" y="702" font-size="17" text-anchor="middle" fill="#0f172a">性の引き合い</text>
+<rect x="1145.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">性の引き合い</text>
 </a>
-<line x1="12" y1="733" x2="985.0" y2="733" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="533" x2="12" y2="733" stroke="#6d28d9" stroke-width="2"/>
-<line x1="695.0" y1="733" x2="695.0" y2="767" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="697" x2="985.0" y2="697" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="497" x2="12" y2="697" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="697" x2="695.0" y2="731" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#世界を結ぶ愛" aria-label="「世界を結ぶ愛」の章へ"><title>「世界を結ぶ愛」の章へ</title>
-<rect x="565.0" y="767" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="695.0" y="802" font-size="17" text-anchor="middle" fill="#0f172a">世界を結ぶ愛</text>
+<rect x="565.0" y="731" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="766" font-size="17" text-anchor="middle" fill="#0f172a">世界を結ぶ愛</text>
 </a>
-<line x1="985.0" y1="733" x2="985.0" y2="767" stroke="#6d28d9" stroke-width="2"/>
+<line x1="985.0" y1="697" x2="985.0" y2="731" stroke="#6d28d9" stroke-width="2"/>
 <a class="uml-link" href="#決まりとしての愛" aria-label="「決まりとしての愛」の章へ"><title>「決まりとしての愛」の章へ</title>
-<rect x="855.0" y="767" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="985.0" y="802" font-size="17" text-anchor="middle" fill="#0f172a">決まりとしての愛</text>
+<rect x="855.0" y="731" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="766" font-size="17" text-anchor="middle" fill="#0f172a">決まりとしての愛</text>
 </a>
-<path class="uml-link__edge" d="M20 857H1408L1420 869V913H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 857V869H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="891" font-size="17" text-anchor="start" fill="#0f172a">{Love や愛と訳されてきた言葉を、原典で一つの語と読まない}</text>
-<polyline points="1114.6,477 1432,477 1432,885.0 1420,885.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<path class="uml-link__edge" d="M20 821H1408L1420 833V877H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 821V833H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="855" font-size="17" text-anchor="start" fill="#0f172a">{Love や愛と訳されてきた言葉を、原典で一つの語と読まない}</text>
+<polyline points="1114.6,441 1432,441 1432,849.0 1420,849.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
