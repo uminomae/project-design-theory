@@ -4370,7 +4370,7 @@ UPDATED_MARK = "\x00UPDATED\x00"
 # 行き先は冒頭の概要の見出し（.reader-summary__title）。無いページは、glow 型は冒頭の最初の囲み、
 # flow 型はページの頭（.reader-hero）。行は glow 型はこのスクリプトが、flow 型は src/reader-flow.js が足す
 OVERVIEW_ID = "overview"
-# 題から一本道で読むページ（雛形の head の印）は、本文の前に区切りも申し送りも挟まない（2026-12-31）
+# 題から一本道で読むページ（雛形の head の印）は、本文の前に区切りを挟まない（2026-12-31）
 ONE_PATH_MARK = '<meta name="pd-one-path" content="on">'
 
 
@@ -4581,12 +4581,7 @@ def mark_llm_handover(page: str, name: str) -> str:
     box = (f'<details id="{HANDOVER_ID}" class="acc llm-handover" data-audience="llm">'
            f'<summary>{text["title"]}</summary>{body}</details>\n')
     # 置き場：概要の終わりの区切りの前。区切りの無いページ（まとめのページのカード）は、最初のカードのすぐ後
-    # 一本道で読むページは、巻末の「AI がこのページを使うとき」の章の前
     at = page.find(f'<div class="{OVERVIEW_END_CLASS}"')
-    if at < 0 and ONE_PATH_MARK in page:
-        at = page.rfind('<details class="sec', 0, max(page.find('id="ks-ai"'), 0))
-        if at < 0:
-            sys.exit(f"ERROR: {name} に、申し送りを置く所（巻末の「AI がこのページを使うとき」の章）が無い")
     if at < 0:
         deck = page.find('<div class="sm-deck">')
         end = page.find("</section>", deck) if deck >= 0 else -1

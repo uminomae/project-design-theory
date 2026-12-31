@@ -249,12 +249,6 @@ What follows is Claude's reading of this site's material: the conditions for thi
 - **Keep the path to the originals open**: readers can tell what misses apart only when they can follow the sources to the originals.
 - **Have the meanings of words aligned**: in Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first.
 
-## How this way of working may be read at each stage
-
-<!--OPEN-->
-
-🚧 Under construction.
-
 ## When an AI uses this page
 
 <!--OPEN-->

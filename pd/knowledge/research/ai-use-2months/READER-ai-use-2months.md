@@ -3,11 +3,13 @@
 <!--分類「AI 協働のやり方」のノート（カテゴリ ログ・2026-12-30・工事中）。読者はプロジェクト管理者と経営者。構想を伝えるページ。題の順（構想・二か月・できそうなこと）に並べ、過去は振り返りの言葉と「詳しくは」のリンクで済ませ、手法やアプリの解説にしない。未来の予想は書かない。本人の言葉は decisions.md の「出すと決めた本人の言葉」の行。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="au-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、プロジェクトデザイン論を AI と作ってきた pjdhiro の構想を、Claude がまとめ、管理者や経営者に向けて紹介しています。</p>
+<p>「私という判断アプリ」を、オブジェクト指向で書いた二か月と、その先の構想です。pjdhiro が AI と作っている「プロジェクトデザイン論」の話を、Claude が、管理者や経営者に向けて書きました。</p>
 <p>問い：頭の中にある判断のしかたを、AI は、実行できる手順書に書けるでしょうか。</p>
-<p>今のところの答え：一つは書けて、いまの Claude（Opus 5.6）がそのとおりに進められました。残りも、つながりが見えてきました。</p>
+<p>今のところの答え：まだ途中です。書けたものは、部品の名前と、つながりです。AI の Claude（Opus 5.6）が実行できたものは、人の心を見る手順書一つです。</p>
 <p>骨格：構想、二か月やってみたこと、できそうなことの順に、上から読めます。</p>
 </div>
+
+次の図は、左下が二か月より前、まん中がいま、右上が行き先です。
 
 <details id="au-asis-read" data-peek hidden><summary>図の読み方：いまの場所と、行き先</summary>
 
@@ -27,17 +29,17 @@
 
 <a id="au-ch1"></a>
 
-自分を一つのアプリにたとえると、中では、いつも判断のしかたが動いています。何を見て、どう決めているのか。自分でも、うまく説明できません。それを、AI は書けるのでしょうか。
-
 <strong>pjdhiro の問い：</strong>Opus 5.6 は、私というアプリの判断のシステムを、オブジェクト指向で書けるのか？<!--出どころ:発言 2026-12-31-->
 
-書けたら、頭の中にしか無かった判断が、手順書になります。AI が実行でき、人も読んで使えます。プロジェクトの進め方について、それを書こうとしているのが、プロジェクトデザイン論です。
+<figure class="glow-card reader-figure" id="au-app" data-zoom data-zoom-title="この章の地図：私という判断アプリを書く"><p class="fig-title"><b>この章の地図：私という判断アプリを書く</b></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 400 438" role="img" aria-label="この章の地図。私という判断アプリを、オブジェクト指向で書く。書くのは、クラス（部品）、プロパティ（性質）、メソッド（できること）。それが手順書になる。手順書のうち、創造の現状分析フレームワークは、物事が生まれる動きを見る。心の現状分析手法は、人の心の動きを見る。二つで、物事の状態を動きの中で捉え、メタデザイン、つまり進め方そのもののデザインに結ぶ"><rect x="60" y="6" width="280" height="48" rx="14" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.4"/><text x="200" y="26" text-anchor="middle" font-size="14" fill="var(--ink)" font-weight="700">私という判断アプリ</text><text x="200" y="44" text-anchor="middle" font-size="12" fill="var(--ink)">何を見て、どう決めるかは、頭の中</text><path d="M200 54V92" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M195.6 86.0L200 94L204.4 86.0" stroke="var(--ink)" stroke-width="2" fill="none"/><text x="210" y="78" text-anchor="start" font-size="12" fill="var(--coral)">オブジェクト指向で書いた二か月</text><rect x="60" y="96" width="280" height="90" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="74" y="116" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">クラス</text><text x="326" y="116" text-anchor="end" font-size="12" fill="var(--ink)">部品</text><path d="M60 126H340" stroke="var(--navy)" stroke-width="1.2"/><text x="74" y="146" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">プロパティ</text><text x="326" y="146" text-anchor="end" font-size="12" fill="var(--ink)">部品の性質</text><path d="M60 156H340" stroke="var(--navy)" stroke-width="1.2"/><text x="74" y="176" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">メソッド</text><text x="326" y="176" text-anchor="end" font-size="12" fill="var(--ink)">部品にできること</text><path d="M200 186V212M100 212H300" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><text x="210" y="204" text-anchor="start" font-size="12" fill="var(--coral)">手順書になる</text><path d="M100 212V230" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M95.6 224.0L100 232L104.4 224.0" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="6" y="234" width="188" height="48" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="100" y="254" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-weight="700">創造の現状分析フレームワーク</text><text x="100" y="272" text-anchor="middle" font-size="12" fill="var(--ink)">物事が生まれる動きを見る</text><path d="M100 282V300" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M300 212V230" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M295.6 224.0L300 232L304.4 224.0" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="206" y="234" width="188" height="48" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="300" y="254" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-weight="700">心の現状分析手法</text><text x="300" y="272" text-anchor="middle" font-size="12" fill="var(--ink)">人の心の動きを見る</text><path d="M300 282V300" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M100 300H300M200 300V318" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M195.6 312.0L200 320L204.4 312.0" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="60" y="322" width="280" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="200" y="344" text-anchor="middle" font-size="13" fill="var(--ink)">物事の状態を、動きの中で捉える</text><path d="M200 356V380" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M195.6 374.0L200 382L204.4 374.0" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="60" y="384" width="280" height="48" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="200" y="404" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">メタデザイン</text><text x="200" y="422" text-anchor="middle" font-size="12" fill="var(--ink)">進め方そのものをデザインする</text></svg></figure>
 
-最終的には、ここまで行きたいと考えています。
+### 問いの背景
+
+人の判断は、たいてい、どこにも書いてありません。書き出せれば、AI が実行でき、人も読んで使える手順書になります。
+
+### 構想
 
 <strong>pjdhiro の構想：</strong>最終的には、創造の現状分析フレームワークと心の現状分析手法の二つで、物事の状態を動きの中で捉え、それをメタデザインに結びたい。<!--出どころ:発言 2026-12-31-->
-
-一つめは物事が生まれる動きを、二つめは人の心の動きを見るやり方です。メタデザインは、進め方のほうをデザインすることです。
 
 ## 二か月やってみたら
 
@@ -45,71 +47,83 @@
 
 <a id="au-ch2"></a>
 
-はじめから、書けると思っていたわけではありません。pjdhiro は、「計算機に向かって書きたいものがない」と友人に話していました。それが、二か月で変わりました。<!--出どころ:発言 2026-12-30-->
+「私という判断アプリ」を、オブジェクト指向で書いた二か月でした。
+
+### はじめ
+
+pjdhiro は、「計算機に向かって書きたいものがない」と友人に話していました。<!--出どころ:発言 2026-12-30-->
+
+### いま
 
 <strong>pjdhiro の振り返り：</strong>今、書いてしまっている。書こうと思ったわけではなかったのに。クラスとプロパティとメソッドだけだけど。<!--出どころ:発言 2026-12-30-->
-
-書いていたのは、自分の判断のしかたの手順書でした。
 
 <details><summary>詳しく — 二か月でやったこと</summary>
 
 <strong>pjdhiro の振り返り：</strong>人生という時間と場の中で、目撃者のようなメインループが回り続けている。そのコアの関数が、Love駆動開発。この二か月で、Love駆動開発を、クラスとメソッドの名前と、そのつながりだけで書き、ファサードを作った。その奥にある機能の一つ、心の状態の移り変わりを読んで図に出すアプリを、概念実証として試作した。そのついでに、デザインパターンという、デザインの方法のやり方も記述した。概念を定義し、関係を書いてつなぐやり方で、全体の地図になるファサードを。構造類似と、群盲象を評すという二つの見方で、違うものをつなぐアダプターを。今はステートを。<!--出どころ:発言 2026-12-31-->
 
-七週間の歩みは、[AI に OJT](ai-ojt.html)にあります。
+- **ファサード**：全体の入口を、一つにまとめる形
+- **アダプター**：そのままでは合わないものどうしを、つなぐ形
+- **ステート**：状態の移り変わりを書く形
+
+三つとも、プログラムの設計でよく使う形の名前です。七週間の歩みは、[AI に OJT](ai-ojt.html)にあります。
 
 </details>
 
-書けたものを見渡すと、これからできそうなことも見えてきました。近いものから、順に並べます。
-
-## 今すぐ：状況を、物語を通して読む
+## 今すぐ Opus 5.6 で：物語を通して状況を読む
 
 <!--OPEN-->
 
 <a id="au-ch3"></a>
 
-いちばん近いのは、もう書けた手順書を使うことです。心の見方を書いた手順書を Claude に渡すと、物語に描かれた人の、心の状態の移り変わりを判定するところまでできました。
+### うまく説明できない状況
 
-だから、Opus 5.6 で今すぐできそうなのは、**似ている物語を AI に渡し、一緒に状況を読むこと**です。その画面を試作しています。
+部下の様子がおかしい。会議の空気が重い。何が起きているのかは、言葉になりません。
 
-<figure class="glow-card reader-figure" id="au-mock" data-zoom data-zoom-title="試作の画面：物語を貼ると、図になる"><p class="fig-title"><b>試作の画面：物語を貼ると、図になる</b></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 400 560" role="img" aria-label="試作の画面。上の欄に、物語の URL か文章を貼り、「Claude に読ませる」を押す。下に、フリーレンの心の状態の移り変わりの図が出る。いつも通り、揺れている、抱えている、いつも通り、と右上へ移り、目標は、空から、人間を知る、へ変わる。見送る・旅に出る・わけを尋ねる、は自分からしたこと。揺れる・抱えていられる・ゆるむ、は、なってしまったこと"><rect x="4" y="4" width="392" height="552" rx="14" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="20" y="32" text-anchor="start" font-size="14" fill="var(--ink)">心の状態遷移を描く</text><text x="380" y="32" text-anchor="end" font-size="12" fill="var(--coral)">試作</text><rect x="20" y="46" width="360" height="56" rx="6" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="32" y="68" text-anchor="start" font-size="12" fill="var(--ink)">物語の URL か、文章</text><text x="32" y="90" text-anchor="start" font-size="13" fill="var(--ink)">『葬送のフリーレン』第 1・2 話</text><rect x="20" y="112" width="360" height="34" rx="6" style="fill:var(--navy)"/><text x="200" y="134" text-anchor="middle" font-size="13" fill="var(--white)">Claude に読ませる</text><path d="M200 150V162" stroke="var(--ink)" stroke-width="1.6"/><path d="M195.6 156.0L200 164L204.4 156.0" stroke="var(--ink)" stroke-width="2" fill="none"/><path d="M79 455L98 442" stroke="var(--navy)" stroke-width="3"/><path d="M94.9 449.4L99 441.3L89.9 442.2" stroke="var(--navy)" stroke-width="2" fill="none"/><path d="M101 444Q112 446 118 428" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3" fill="none"/><text x="88" y="432" text-anchor="end" font-size="12" fill="var(--ink)">見送る</text><text x="118" y="474" text-anchor="start" font-size="12" fill="var(--coral)">揺れる</text><path d="M167 395L186 382" stroke="var(--navy)" stroke-width="3"/><path d="M182.9 389.4L187 381.3L177.9 382.2" stroke="var(--navy)" stroke-width="2" fill="none"/><path d="M189 384Q200 386 206 368" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3" fill="none"/><text x="176" y="372" text-anchor="end" font-size="12" fill="var(--ink)">旅に出る</text><text x="206" y="414" text-anchor="start" font-size="12" fill="var(--coral)">抱えていられる</text><path d="M255 335L274 322" stroke="var(--navy)" stroke-width="3"/><path d="M270.9 329.4L275 321.3L265.9 322.2" stroke="var(--navy)" stroke-width="2" fill="none"/><path d="M277 324Q288 326 294 308" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3" fill="none"/><text x="264" y="312" text-anchor="end" font-size="12" fill="var(--ink)">わけを尋ねる</text><text x="294" y="354" text-anchor="start" font-size="12" fill="var(--coral)">ゆるむ</text><circle cx="54" cy="472" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="54" y="469" text-anchor="middle" font-size="12" fill="var(--ink)">いつも</text><text x="54" y="485" text-anchor="middle" font-size="12" fill="var(--ink)">通り</text><text x="54" y="518" text-anchor="middle" font-size="12" fill="var(--ink)">旅の終わり</text><circle cx="142" cy="412" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="142" y="409" text-anchor="middle" font-size="12" fill="var(--ink)">揺れて</text><text x="142" y="425" text-anchor="middle" font-size="12" fill="var(--ink)">いる</text><text x="142" y="458" text-anchor="middle" font-size="12" fill="var(--ink)">葬儀</text><circle cx="230" cy="352" r="30" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.8"/><text x="230" y="349" text-anchor="middle" font-size="12" fill="var(--ink)">抱えて</text><text x="230" y="365" text-anchor="middle" font-size="12" fill="var(--ink)">いる</text><text x="230" y="398" text-anchor="middle" font-size="12" fill="var(--ink)">旅の途中</text><circle cx="318" cy="292" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="318" y="289" text-anchor="middle" font-size="12" fill="var(--ink)">いつも</text><text x="318" y="305" text-anchor="middle" font-size="12" fill="var(--ink)">通り</text><text x="318" y="338" text-anchor="middle" font-size="12" fill="var(--ink)">弟子との旅</text><path d="M334 264L346 238" stroke="var(--ink)" stroke-opacity=".7" stroke-width="1.8" stroke-dasharray="2 5"/><path d="M347.6 245.1L347 236L339.7 241.4" stroke="var(--ink)" stroke-width="2" fill="none"/><circle cx="352" cy="204" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="352" y="201" text-anchor="middle" font-size="12" fill="var(--ink)">人間を</text><text x="352" y="217" text-anchor="middle" font-size="12" fill="var(--ink)">知る</text><circle cx="226" cy="204" r="30" style="fill:var(--white);stroke:var(--ink)" stroke-dasharray="4 4"/><text x="226" y="208" text-anchor="middle" font-size="12" fill="var(--ink)">空</text><text x="188" y="196" text-anchor="end" font-size="12" fill="var(--ink)">はじめの</text><text x="188" y="212" text-anchor="end" font-size="12" fill="var(--ink)">目標</text><path d="M258 204H316" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3"/><path d="M312.0 208.4L320 204L312.0 199.6" stroke="var(--coral)" stroke-width="2" fill="none"/><text x="288" y="194" text-anchor="middle" font-size="12" fill="var(--coral)">変わる</text><path d="M22 542H46" stroke="var(--navy)" stroke-width="3"/><text x="52" y="546" text-anchor="start" font-size="12" fill="var(--ink)">する（能動）</text><path d="M160 542H184" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3"/><text x="190" y="546" text-anchor="start" font-size="12" fill="var(--ink)">なってしまう（Falling）</text></svg></figure>
-
-うまく説明できない職場の様子も、「あの場面に似ている」と言えれば、読む手がかりができます。図の当てはめは Claude の読みで、診断ではありません。画面は試作の途中で、まだ公開していません。
-
-<details id="au-now-use"><summary>仕事では、どう使えそうか</summary>
-
-部下の様子がおかしい。会議の空気が重い。説明はできなくても、「あの場面に似ている」とは言えることがあります。
+### 似た物語を渡す
 
 <strong>pjdhiro の見方：</strong>目の前の現象とよく似た物語や映画のシーンを、Claude に渡す。それを通して、言語化ゼロで、コピペで、状況を分析できる。<!--出どころ:発言 2026-12-30-->
 
-『葬送のフリーレン』の葬式の場面と、心の見方の手順書を渡すと、Claude は手順のとおりに読みました。「同僚の退職や異動のあと、平気そうに見えたのに、急に悔やみ始めた人」を思い浮かべ、本人に聞くことを挙げました。その一つが、「いま一番心残りなのは、どんなことですか」です。
+### 物語の動きを読む：『葬送のフリーレン』
 
-「冷たい人」と見えていた相手に、聞いてみたいことが一つできます。会いに行って、確かめて、決めるのは人です。同じ手順書は、人が自分で読んで、AI なしでたどることもできます。
+長く生きる魔法使いが、旅の仲間の葬儀で、相手をよく知らないままだったと涙を流し、人間を知る旅に出る物語です。
 
-</details>
+<figure class="glow-card reader-figure" id="au-mock" data-zoom data-zoom-title="試作の画面：物語を貼ると、図になる"><p class="fig-title"><b>試作の画面：物語を貼ると、図になる</b></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 400 560" role="img" aria-label="試作の画面。上の欄に、物語の URL か文章を貼り、「Claude に読ませる」を押す。下に、フリーレンの心の状態の移り変わりの図が出る。いつも通り、揺れている、抱えている、いつも通り、と右上へ移り、目標は、空から、人間を知る、へ変わる。見送る・旅に出る・わけを尋ねる、は自分からしたこと。揺れる・抱えていられる・ゆるむ、は、なってしまったこと"><rect x="4" y="4" width="392" height="552" rx="14" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="20" y="32" text-anchor="start" font-size="14" fill="var(--ink)">心の状態遷移を描く</text><text x="380" y="32" text-anchor="end" font-size="12" fill="var(--coral)">試作</text><rect x="20" y="46" width="360" height="56" rx="6" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="32" y="68" text-anchor="start" font-size="12" fill="var(--ink)">物語の URL か、文章</text><text x="32" y="90" text-anchor="start" font-size="13" fill="var(--ink)">『葬送のフリーレン』第 1・2 話</text><rect x="20" y="112" width="360" height="34" rx="6" style="fill:var(--navy)"/><text x="200" y="134" text-anchor="middle" font-size="13" fill="var(--white)">Claude に読ませる</text><path d="M200 150V162" stroke="var(--ink)" stroke-width="1.6"/><path d="M195.6 156.0L200 164L204.4 156.0" stroke="var(--ink)" stroke-width="2" fill="none"/><path d="M79 455L98 442" stroke="var(--navy)" stroke-width="3"/><path d="M94.9 449.4L99 441.3L89.9 442.2" stroke="var(--navy)" stroke-width="2" fill="none"/><path d="M101 444Q112 446 118 428" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3" fill="none"/><text x="88" y="432" text-anchor="end" font-size="12" fill="var(--ink)">見送る</text><text x="118" y="474" text-anchor="start" font-size="12" fill="var(--coral)">揺れる</text><path d="M167 395L186 382" stroke="var(--navy)" stroke-width="3"/><path d="M182.9 389.4L187 381.3L177.9 382.2" stroke="var(--navy)" stroke-width="2" fill="none"/><path d="M189 384Q200 386 206 368" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3" fill="none"/><text x="176" y="372" text-anchor="end" font-size="12" fill="var(--ink)">旅に出る</text><text x="206" y="414" text-anchor="start" font-size="12" fill="var(--coral)">抱えていられる</text><path d="M255 335L274 322" stroke="var(--navy)" stroke-width="3"/><path d="M270.9 329.4L275 321.3L265.9 322.2" stroke="var(--navy)" stroke-width="2" fill="none"/><path d="M277 324Q288 326 294 308" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3" fill="none"/><text x="264" y="312" text-anchor="end" font-size="12" fill="var(--ink)">わけを尋ねる</text><text x="294" y="354" text-anchor="start" font-size="12" fill="var(--coral)">ゆるむ</text><circle cx="54" cy="472" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="54" y="469" text-anchor="middle" font-size="12" fill="var(--ink)">いつも</text><text x="54" y="485" text-anchor="middle" font-size="12" fill="var(--ink)">通り</text><text x="54" y="518" text-anchor="middle" font-size="12" fill="var(--ink)">旅の終わり</text><circle cx="142" cy="412" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="142" y="409" text-anchor="middle" font-size="12" fill="var(--ink)">揺れて</text><text x="142" y="425" text-anchor="middle" font-size="12" fill="var(--ink)">いる</text><text x="142" y="458" text-anchor="middle" font-size="12" fill="var(--ink)">葬儀</text><circle cx="230" cy="352" r="30" style="fill:var(--white);stroke:var(--coral)" stroke-width="1.8"/><text x="230" y="349" text-anchor="middle" font-size="12" fill="var(--ink)">抱えて</text><text x="230" y="365" text-anchor="middle" font-size="12" fill="var(--ink)">いる</text><text x="230" y="398" text-anchor="middle" font-size="12" fill="var(--ink)">旅の途中</text><circle cx="318" cy="292" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="318" y="289" text-anchor="middle" font-size="12" fill="var(--ink)">いつも</text><text x="318" y="305" text-anchor="middle" font-size="12" fill="var(--ink)">通り</text><text x="318" y="338" text-anchor="middle" font-size="12" fill="var(--ink)">弟子との旅</text><path d="M334 264L346 238" stroke="var(--ink)" stroke-opacity=".7" stroke-width="1.8" stroke-dasharray="2 5"/><path d="M347.6 245.1L347 236L339.7 241.4" stroke="var(--ink)" stroke-width="2" fill="none"/><circle cx="352" cy="204" r="30" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.8"/><text x="352" y="201" text-anchor="middle" font-size="12" fill="var(--ink)">人間を</text><text x="352" y="217" text-anchor="middle" font-size="12" fill="var(--ink)">知る</text><circle cx="226" cy="204" r="30" style="fill:var(--white);stroke:var(--ink)" stroke-dasharray="4 4"/><text x="226" y="208" text-anchor="middle" font-size="12" fill="var(--ink)">空</text><text x="188" y="196" text-anchor="end" font-size="12" fill="var(--ink)">はじめの</text><text x="188" y="212" text-anchor="end" font-size="12" fill="var(--ink)">目標</text><path d="M258 204H316" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3"/><path d="M312.0 208.4L320 204L312.0 199.6" stroke="var(--coral)" stroke-width="2" fill="none"/><text x="288" y="194" text-anchor="middle" font-size="12" fill="var(--coral)">変わる</text><path d="M22 542H46" stroke="var(--navy)" stroke-width="3"/><text x="52" y="546" text-anchor="start" font-size="12" fill="var(--ink)">する（能動）</text><path d="M160 542H184" stroke="var(--coral)" stroke-width="2.2" stroke-dasharray="5 3"/><text x="190" y="546" text-anchor="start" font-size="12" fill="var(--ink)">なってしまう（Falling）</text></svg></figure>
 
-## 2027 年前半：論を、ほかのクラスだけでつなぐ
+葬儀で揺れ、揺れを抱えたまま旅に出て、弟子との旅で、いつも通りに戻っていきます。その間に、空だった目標が「人間を知る」に変わりました。
+
+### 目の前の状況に重ねる
+
+いま、どの丸にいるのか。何をして、何が起きてしまったのか。目標は変わったのか。物語と同じ図の形で、目の前の状況を読みます。
+
+### できたところまで
+
+物語を読む所までは、Claude が、人の心を見る手順書のとおりにできました。図は Claude の読みで、診断ではありません。画面は試作の途中で、まだ公開していません。
+
+## 2027 年前半にできそう：それを Love駆動開発に拡張
 
 <!--OPEN-->
 
 <a id="au-ch4"></a>
 
-実行できた手順書は、まだ一つです。けれども、一つだけで立っているのではなく、ほかの手順書とつながっています。
+### 心の状態から、判断の全体へ
 
-このつながりを書くのに、プログラムの言葉を借ります。一つの考え方ややり方を書いた一枚が「クラス」、その性質が「プロパティ」、できることが「メソッド」です。
+いま読めるのは、人の心の状態です。それを、目標や意欲がなぜ生まれるのかを探り、起きていることを分析して、対処する所まで広げます。その全体が、Love駆動開発です。
 
-次の図は、論の中心にある Love駆動開発の「メソッド」が、どのクラスにつながるかです。
+### いまの場所と、広げる先
 
-<figure class="glow-card reader-figure" id="au-ldd" data-zoom data-zoom-title="見本：Love駆動開発の「メソッド」がつながるクラス"><p class="fig-title"><b>見本：Love駆動開発の「メソッド」がつながるクラス</b></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 400 562" role="img" aria-label="クラス図。Love駆動開発の、分析する()は、創造の現状分析フレームワーク・心の現状分析手法・欠け・無意識・心理的防衛機制・自我の発達段階・構想につながる。対処する()は、感情処理・意思決定・構想につながる。心の現状分析手法は、Claude が実行できた所"><rect x="4" y="6" width="126" height="550" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><path d="M4 38H130" stroke="var(--navy)" stroke-width="1.2"/><text x="67" y="27" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">Love駆動開発</text><text x="14" y="222.0" text-anchor="start" font-size="13" fill="var(--coral)">分析する()</text><path d="M130 218.0H147M147 68V368" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M147 68H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 72.4L166 68L158.0 63.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="48" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="65" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">創造の現状分析フレームワーク</text><text x="282" y="82" text-anchor="middle" font-size="12" fill="var(--ink)">起きている現象を見る</text><path d="M147 118H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 122.4L166 118L158.0 113.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="98" width="228" height="41" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.4"/><text x="282" y="115" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">心の現状分析手法</text><text x="282" y="132" text-anchor="middle" font-size="12" fill="var(--coral)">人の心のいまを見る（実行できた）</text><path d="M147 168H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 172.4L166 168L158.0 163.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="148" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="165" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">欠け</text><text x="282" y="182" text-anchor="middle" font-size="12" fill="var(--ink)">人が動き出すもと</text><path d="M147 218H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 222.4L166 218L158.0 213.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="198" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="215" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">無意識</text><text x="282" y="232" text-anchor="middle" font-size="12" fill="var(--ink)">見えない所で働く心</text><path d="M147 268H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 272.4L166 268L158.0 263.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="248" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="265" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">心理的防衛機制</text><text x="282" y="282" text-anchor="middle" font-size="12" fill="var(--ink)">自分を守る動き</text><path d="M147 318H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 322.4L166 318L158.0 313.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="298" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="315" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">自我の発達段階</text><text x="282" y="332" text-anchor="middle" font-size="12" fill="var(--ink)">何が脅威に見えるか</text><path d="M147 368H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 372.4L166 368L158.0 363.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="348" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="365" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">構想</text><text x="282" y="382" text-anchor="middle" font-size="12" fill="var(--ink)">湧いてしまった像</text><text x="14" y="476.0" text-anchor="start" font-size="13" fill="var(--coral)">対処する()</text><path d="M130 472.0H147M147 422V522" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M147 422H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 426.4L166 422L158.0 417.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="402" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="419" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">感情処理</text><text x="282" y="436" text-anchor="middle" font-size="12" fill="var(--ink)">湧いた感情を受け止める</text><path d="M147 472H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 476.4L166 472L158.0 467.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="452" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="469" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">意思決定</text><text x="282" y="486" text-anchor="middle" font-size="12" fill="var(--ink)">どうするかを決める</text><path d="M147 522H164" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6"/><path d="M158.0 526.4L166 522L158.0 517.6" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="168" y="502" width="228" height="41" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="282" y="519" text-anchor="middle" font-size="13" fill="var(--ink)" font-weight="700">構想</text><text x="282" y="536" text-anchor="middle" font-size="12" fill="var(--ink)">湧いた像を組み立てる</text></svg></figure>
+<figure class="glow-card reader-figure" id="au-ldd" data-zoom data-zoom-title="見本：Love駆動開発の、クラスの階層"><p class="fig-title"><b>見本：Love駆動開発の、クラスの階層</b></p><svg xmlns="http://www.w3.org/2000/svg" class="fig-compact fig-w30" viewBox="0 0 400 682" role="img" aria-label="クラスの階層の図。一番上は Love駆動開発。分析するは、創造の現状分析フレームワーク、心の現状分析手法、欠け、無意識、構想を使う。心の現状分析手法は、さらに下のクラスを使う。初期化するは止観。溶け込むは共感と自他境界。照らし合わせるはエニアグラム、性格、自我の発達段階。要因に分けるは自我の発達段階。力動で見るは力動で、その下に心理的防衛機制と、恐れと囚われの状態遷移モデル。対処するは、感情処理、意思決定、構想を使う。Claude が実行できたのは、心の現状分析手法"><rect x="4" y="6" width="392" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="200" y="28" text-anchor="middle" font-size="14" fill="var(--ink)" font-weight="700">Love駆動開発</text><rect x="36" y="122" width="360" height="270" style="fill:var(--white);stroke:var(--coral)" stroke-width="2.4"/><text x="18" y="67" text-anchor="start" font-size="13" fill="var(--coral)" font-weight="700">分析する()</text><path d="M18 97H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 100.3L34 97L28.0 93.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="36" y="80" width="360" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="48" y="102" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">創造の現状分析フレームワーク</text><text x="386" y="102" text-anchor="end" font-size="12" fill="var(--ink)">起きている現象を見る</text><path d="M18 139H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 142.3L34 139L28.0 135.7" stroke="var(--ink)" stroke-width="2" fill="none"/><path d="M36 156H396" stroke="var(--coral)" stroke-width="1.2"/><text x="48" y="144" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">心の現状分析手法</text><text x="386" y="144" text-anchor="end" font-size="12" fill="var(--coral)">人の心のいまを見る（実行できた）</text><text x="48" y="183" text-anchor="start" font-size="12" fill="var(--coral)">初期化する()</text><path d="M150 179H162" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M158.0 182.3L164 179L158.0 175.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="166" y="166" width="32" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="182.0" y="183" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">止観</text><text x="48" y="215" text-anchor="start" font-size="12" fill="var(--coral)">溶け込む()</text><path d="M150 211H162" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M158.0 214.3L164 211L158.0 207.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="166" y="198" width="32" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="182.0" y="215" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">共感</text><rect x="202" y="198" width="56" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="230.0" y="215" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">自他境界</text><text x="48" y="247" text-anchor="start" font-size="12" fill="var(--coral)">照らし合わせる()</text><path d="M150 243H162" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M158.0 246.3L164 243L158.0 239.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="166" y="230" width="80" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="206.0" y="247" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">エニアグラム</text><rect x="250" y="230" width="32" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="266.0" y="247" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">性格</text><rect x="286" y="230" width="92" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="332.0" y="247" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">自我の発達段階</text><text x="48" y="279" text-anchor="start" font-size="12" fill="var(--coral)">要因に分ける()</text><path d="M150 275H162" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M158.0 278.3L164 275L158.0 271.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="166" y="262" width="92" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="212.0" y="279" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">自我の発達段階</text><text x="48" y="311" text-anchor="start" font-size="12" fill="var(--coral)">力動で見る()</text><path d="M150 307H162" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M158.0 310.3L164 307L158.0 303.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="166" y="294" width="32" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="182.0" y="311" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">力動</text><path d="M176 320V371M176 339H188M176 371H188" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M184.0 342.3L190 339L184.0 335.7" stroke="var(--ink)" stroke-width="2" fill="none"/><path d="M184.0 374.3L190 371L184.0 367.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="192" y="326" width="100" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="242.0" y="343" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">心理的防衛機制</text><rect x="192" y="358" width="184" height="26" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="284.0" y="375" text-anchor="middle" font-size="12" fill="var(--ink)" font-weight="700">恐れと囚われの状態遷移モデル</text><path d="M18 417H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 420.3L34 417L28.0 413.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="36" y="400" width="360" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="48" y="422" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">欠け</text><text x="386" y="422" text-anchor="end" font-size="12" fill="var(--ink)">人が動き出すもと</text><path d="M18 459H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 462.3L34 459L28.0 455.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="36" y="442" width="360" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="48" y="464" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">無意識</text><text x="386" y="464" text-anchor="end" font-size="12" fill="var(--ink)">見えない所で働く心</text><path d="M18 501H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 504.3L34 501L28.0 497.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="36" y="484" width="360" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="48" y="506" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">構想</text><text x="386" y="506" text-anchor="end" font-size="12" fill="var(--ink)">湧いてしまった像</text><path d="M18 74V501" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><text x="18" y="547" text-anchor="start" font-size="13" fill="var(--coral)" font-weight="700">対処する()</text><path d="M18 577H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 580.3L34 577L28.0 573.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="36" y="560" width="360" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="48" y="582" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">感情処理</text><text x="386" y="582" text-anchor="end" font-size="12" fill="var(--ink)">湧いた感情を受け止める</text><path d="M18 619H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 622.3L34 619L28.0 615.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="36" y="602" width="360" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="48" y="624" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">意思決定</text><text x="386" y="624" text-anchor="end" font-size="12" fill="var(--ink)">どうするかを決める</text><path d="M18 661H32" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M28.0 664.3L34 661L28.0 657.7" stroke="var(--ink)" stroke-width="2" fill="none"/><rect x="36" y="644" width="360" height="34" style="fill:var(--white);stroke:var(--navy)" stroke-width="1.5"/><text x="48" y="666" text-anchor="start" font-size="13" fill="var(--ink)" font-weight="700">構想</text><text x="386" y="666" text-anchor="end" font-size="12" fill="var(--ink)">湧いた像を組み立てる</text><path d="M18 554V661" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/><path d="M8 40V542M8 62H14M8 542H14" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.6" fill="none"/></svg></figure>
 
-赤い枠が、今すぐの章で使った手順書です。つないだ先を Claude が実行できたので、一つ分の概念実証（PoC）になりました。
+クラスの「メソッド」が、下のクラスを使います。そのクラスも、また下のクラスを使います。赤い枠が、Claude が実行できた所です。ほかのクラスも、同じように下まで開いていきます。
 
-2027 年前半にできそうなのは、これを広げて、**Love駆動開発とプロジェクトデザイン論の「プロパティ」と「メソッド」を、なるべくほかのクラスだけでつなぐこと**です。どこから読んでも、分からない言葉は、つながる先で確かめられるようになります。
+### 広げ方
 
-書けたかどうかは、先にテストを置いて確かめます。この図（UML）と、プログラムの形を借りた下書き（疑似コード）に書けるかが、テストです。
+「プロパティ」と「メソッド」を、なるべくほかの「クラス」だけでつなぎます。プロジェクトデザイン論も、同じやり方でつなぎます。
+
+### 広げられたかのテスト
 
 <strong>pjdhiro の見方：</strong>文章に曖昧さが残っていないかのテストです。疑似コードに実装するという意味。素朴なテスト駆動開発的な意味で。<!--出どころ:発言 2026-12-30-->
 
-Claude が理解して実行できる手順書なら、人が読んでもできるだろう、と pjdhiro は見ています。<!--出どころ:発言 2026-12-31-->会社の仕事でも、「あの人にしか決められない」と言われてきたことを、同じように書いて試せます。AI が止まった所は、引き継いだ人も迷いそうな所です。
+図（UML）と、プログラムに似せた短い文（疑似コード）に書き直します。Claude が実行できる手順書なら、人が読んでもできるだろう、と pjdhiro は見ています。<!--出どころ:発言 2026-12-31-->
 
 ## その先：物事を、動きの中で捉える
 
@@ -117,13 +131,13 @@ Claude が理解して実行できる手順書なら、人が読んでもでき�
 
 <a id="au-ch5"></a>
 
-やり方がつながった先にあるのは、**読んだ人が、動いているプロジェクトの中で、進め方を自分でデザインできる論**です。
+### 例：会議で、二つの案がぶつかる
 
-計画を立てるときは、いまの姿と、ありたい姿を、止まった二つの点として描きがちです。けれども、進むうちに、どちらも動きます。
+案の中身が、まだ固まっていないのか。だれかが、不安で譲れないのか。どちらなのかで、打つ手は変わります。
 
-動きには、物事の側と、人の心の側があります。たとえば、案どうしがぶつかっているとき、案の中身がまだ揺れているのか、だれかが何かを守ろうとしているのかで、打つ手は変わります。
+### できるようになること
 
-両方が見えれば、計画を守るか変えるかだけでなく、進め方のほうも途中で直せそうです。はじめに置いた構想の、二つのやり方を合わせて使うのは、このためです。
+物事の動きと、人の心の動きの両方を見て、プロジェクトが動いている最中に、進め方を自分で直せるようになること。それを目指しています。
 
 ## 私というアプリは、書けるのか
 
@@ -131,11 +145,12 @@ Claude が理解して実行できる手順書なら、人が読んでもでき�
 
 <a id="au-ch6"></a>
 
-はじめの問いに戻ります。判断のしかたは、骨格まで書けました。そのうち一つは、Claude が実行できました。残りは、一つずつ書いて、つないでいく作業です。
+まだ、書いている途中です。
 
-二つのやり方を一つのプロジェクトで合わせて使うことと、人が読んでもできるかは、これから確かめます。
-
-書きたいものが無かった二か月前には、見えていなかった道のりです。
+- **書けたもの**：部品の名前と、つながり
+- **Claude が実行できたもの**：人の心を見る手順書、一つ
+- **これから書くもの**：ほかの手順書の中身
+- **これから試すこと**：二つの手順書を合わせて使うこと
 
 ## この使い方が働く条件
 
@@ -146,50 +161,6 @@ Claude が理解して実行できる手順書なら、人が読んでもでき�
 - **見比べる**：似ている所と、違う所を一つずつ挙げてから使う
 - **あらすじは、自分の言葉で書く**：原文を貼れるのは、青空文庫などにある、著作権の切れた作品
 - **決めつけない**：人の評価や、性格の判定には使わない。命や安全が心配なときは、分析をやめて、専門の窓口につなぐ
-
-## 段階によって、このやり方はどう読まれるか
-
-<!--OPEN-->
-
-🚧 工事中です。
-
-## AI がこのページを使うとき
-
-<!--OPEN-->
-
-<a id="ks-ai"></a>このページは、AI に読ませて使うこともできます。<a class="info-i" href="#ks-ai-howto" aria-label="AI に読ませる使い方について"></a>
-
-<details id="ks-ai-howto" data-peek hidden><summary>AI に読ませる使い方</summary>
-
-たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、物語の場面を読む相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
-
-</details>
-
-<details><summary>AI に守ってほしいこと</summary>
-
-#### いつ使うか
-
-- 目の前の様子に似た物語の場面から、人に会う前の問いを用意したいとき
-- 仕事の判断のしかたを、名前の付いた手順に書き出したいとき
-
-#### 一つに丸めない
-
-- 二回だけの小さな試しです。2027 年前半とその先のことは見立てで、まだできていません。どの会社でも同じ結果になる証拠として読まないでください
-- 状態の名前は、同じ場面でも割れることがあります。診断や、人の評価として返さないでください
-
-#### 何を返すか
-
-- 書かれていないことは「読めない」と返し、推測には推測と付けます
-- 文章が無いときや開けないときは、記憶で埋めず、原文か、あらすじを貼るように頼みます
-- 読むのは登場人物の心です。現場の人の心として、言い切りません
-- 終わりに、本人に確かめることを挙げます。どの読みを取るかを決めるのは、人に委ねます
-
-#### 本人の言葉と、AI の説明を分ける
-
-- pjdhiro の名前を添えた引用のカードは、本人の言葉です。ほかの文は、Claude が書いた説明です
-- AI のまとめを、本人の言葉として書き戻しません
-
-</details>
 
 ## 関連するページ
 
@@ -374,3 +345,42 @@ https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop.html
 - [創造の現状分析フレームワークとは](../reader/creation-framework.html)
 - [メタデザインとは](../reader/metadesign.html)
 - [AI に OJT](ai-ojt.html)
+
+## AI がこのページを使うとき
+
+<!--OPEN-->
+
+<a id="ks-ai"></a>このページは、AI に読ませて使うこともできます。<a class="info-i" href="#ks-ai-howto" aria-label="AI に読ませる使い方について"></a>
+
+<details id="ks-ai-howto" data-peek hidden><summary>AI に読ませる使い方</summary>
+
+たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、物語の場面を読む相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+
+</details>
+
+<details><summary>AI に守ってほしいこと</summary>
+
+#### いつ使うか
+
+- 目の前の様子に似た物語の場面から、人に会う前の問いを用意したいとき
+- 仕事の判断のしかたを、名前の付いた手順に書き出したいとき
+
+#### 一つに丸めない
+
+- 二回だけの小さな試しです。2027 年前半とその先のことは見立てで、まだできていません。どの会社でも同じ結果になる証拠として読まないでください
+- 状態の名前は、同じ場面でも割れることがあります。診断や、人の評価として返さないでください
+
+#### 何を返すか
+
+- 書かれていないことは「読めない」と返し、推測には推測と付けます
+- 文章が無いときや開けないときは、記憶で埋めず、原文か、あらすじを貼るように頼みます
+- 読むのは登場人物の心です。現場の人の心として、言い切りません
+- 終わりに、本人に確かめることを挙げます。どの読みを取るかを決めるのは、人に委ねます
+
+#### 本人の言葉と、AI の説明を分ける
+
+- pjdhiro の名前を添えた引用のカードは、本人の言葉です。ほかの文は、Claude が書いた説明です
+- AI のまとめを、本人の言葉として書き戻しません
+
+</details>
+
