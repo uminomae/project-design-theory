@@ -111,6 +111,8 @@
 
 ユール＝ビーンも、リーダーシップを、まとまりと変化が作られていく社会的な影響の過程と見て、地位や役割に限りませんでした（2006 年、p.655）。
 
+<a id="ldn-leader-person"></a>「リーダー」と「リーダーシップ」を、分けて書く論もあります。ユール＝ビーン、マリオン、マッケルヴィーは、人のやりとりから現れ、適応をもたらす動きを、リーダーシップの一つとして見ます。リーダーのほうは、その動きと結果に影響するようにふるまう個人と見ます（2007 年、p.299）。
+
 ## 三つは、どうつながるか
 
 <!--OPEN-->
@@ -128,6 +130,8 @@
 </div>
 
 逆の向きもあります。現象が起きたあとで、「あの人に力があったからだ」と、一人の能力に戻して語られることがあります。率いる人が際立って見えるのは、その人の実際の資質だけでなく、従う人たちの気持ちや考えから作られた面もあるかもしれない、という論があります（マインドルとエーリックの 1987 年の論を、ハートリーとベニントンが紹介した所。p.17）。周りの働きが一人の能力に見えることは、「[「個人の能力と思われている周囲の力」とは](surrounding-power.html)」で見ています。
+
+<a id="ldn-granted"></a>だれがリーダーと見られるかも、本人の行動だけでは決まらないようです。デルーとアシュフォードの論では、リーダーという見られ方は、本人が名乗ることと、周りが認めることのやりとりで作られていきます。本人が名乗るより先に、周りが認めることもあります（2010 年、p.638）。監督の役職にいてもリーダーと見られない人や、役職が無くてもリーダーと見られる人がいることが、この論の出発点の一つです（p.627）。
 
 ### 何の役に立つか
 
@@ -197,5 +201,7 @@
 - [Hartley & Benington (2010)](https://www.jstor.org/stable/j.ctt9qgmjk.6) "Leadership concepts", *Leadership for Healthcare*, Policy Press, 13–24（本文照合済。読んだのは、ヴァンダービルト大学医療センターの教員向けのサイトに置かれた[出版社の版の写し](https://www.vumc.org/faculty/sites/default/files/leadership%20concepts.pdf)。写しの権利は未確認。p.16 の表 2.1 に「Learned skills and capabilities」、p.17 に「the pre-eminence of the leader may be as much a social construction by ‘followers’」、p.23 に「The concept of leadership also shapes how leadership development is viewed」）。
 - [McCauley (2014)](https://www.ccl.org/wp-content/uploads/2016/10/MakingLeadershipHappen.pdf) *Making Leadership Happen*, Center for Creative Leadership（本文照合済。発行元の白書。p.1 に「happens in the interactions and exchanges among people with shared work」、p.2 に「Sometimes it simply emerges in the conversations and interactions among people working together」）。
 - [Uhl-Bien (2006)](https://doi.org/10.1016/j.leaqua.2006.10.007) "Relational Leadership Theory: Exploring the Social Processes of Leadership and Organizing", *The Leadership Quarterly* 17(6), 654–676（本文照合済。ネブラスカ大学リンカーン校の機関リポジトリの写しの [Wayback の記録](https://web.archive.org/web/20261031001605/https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1018&context=leadershipfacpub)。p.655 に「This perspective does not restrict leadership to hierarchical positions or roles」）。
+- [Uhl-Bien, Marion & McKelvey (2007)](https://doi.org/10.1016/j.leaqua.2007.04.002) "Complexity Leadership Theory: Shifting Leadership from the Industrial Age to the Knowledge Era", *The Leadership Quarterly* 18(4), 298–318（本文照合済。読んだのは、ネブラスカ大学リンカーン校の[機関リポジトリの写し](https://digitalcommons.unl.edu/leadershipfacpub/18/)。p.299 に「requires that we distinguish between leadership and leaders」と「leaders as individuals who act in ways that influence this dynamic and the outcomes」）。
+- [DeRue & Ashford (2010)](https://doi.org/10.5465/amr.2010.53503267) "Who Will Lead and Who Will Follow? A Social Process of Leadership Identity Construction in Organizations", *Academy of Management Review* 35(4), 627–647（本文照合済。読んだのは、プレトリア大学のサイトに置かれた出版社の版の写しの [Wayback の記録](https://web.archive.org/web/2022/https://www.up.ac.za/media/shared/78/ZP_Files/2020/derue_ashford-2010.zp195280.pdf)。写しの権利は未確認。p.627 に「why some supervisors are not seen as leaders」、p.638 に「Granting can occur both in response to claiming acts and without a prior claim by the focal person」）。
 - [Jacobs (1894)](https://www.gutenberg.org/files/28/28-h/28-h.htm) *The Fables of Aesop*, Macmillan（「Belling the Cat」。本文照合済。パブリックドメイン）。
 - [Афанасьев「Репка」](https://ru.wikisource.org/wiki/Народные_русские_сказки_(Афанасьев)/Репка)（『ロシア民話集』89 番。本文照合済。ウィキソースの本文。日本でよく知られた版とは、加わる者が違う）。
