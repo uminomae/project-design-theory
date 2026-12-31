@@ -98,15 +98,17 @@
     <div id="content">
         <main class="sf" id="sf">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
+                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
                 <span class="sf-wip" role="img" aria-label="工事中" title="工事中">🚧</span>
                 <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
             </header>
             <p class="sf-off glow-card" id="sf-off">この画面は、JavaScript が動くときに使えます。描いた図の例：<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>（工事中）</p>
             <div class="sf-board" id="sf-tool" hidden>
                 <section class="sf-side glow-card" aria-label="物語を入れる">
-                    <textarea id="sf-story" aria-label="物語の URL か、文章" placeholder="物語の URL か、文章">葬送のフリーレン第１話
-https://ciatr.jp/topics/326191</textarea>
+                    <div class="sf-in">
+                        <textarea id="sf-story" aria-label="物語の URL か、文章" placeholder="物語の URL か、文章"></textarea>
+                        <button class="sf-fill" id="sf-fill" type="button" data-text="葬送のフリーレン第１話&#10;https://ciatr.jp/topics/326191">サンプルの URL を入れる</button>
+                    </div>
                     <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
                     <p class="sf-say" id="sf-asksay" role="status"></p>
                     <textarea id="sf-asktext" rows="4" readonly hidden aria-label="Claude に送る文"></textarea>
@@ -137,7 +139,7 @@ https://ciatr.jp/topics/326191</textarea>
 
 <p>物語の中の一人の心が、場面ごとにどんな状態にあり、どう移り変わったかを、一枚の図にします。値を読むのは自分の Claude、図を描くのはこの画面です。</p>
 <ol type="1">
-<li>物語の URL か文章を入れて、「Claude に読ませる」を押します。頼む文がコピーされ、Claude が開きます。はじめから入っている URL のままでも試せます。</li>
+<li>物語の URL か文章を入れて、「Claude に読ませる」を押します。頼む文がコピーされ、Claude が開きます。「サンプルの URL を入れる」を押すと、貼らずに試せます。</li>
 <li>Claude の入力欄に貼り付けて、送ります。値（JSON という形の文字）が返ります。</li>
 <li>値をコピーして、この画面に戻り、「図にする」を押します。この画面に貼り付けても描けます。</li>
 </ol>

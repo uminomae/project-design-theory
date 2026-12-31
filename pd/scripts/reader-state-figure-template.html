@@ -105,8 +105,10 @@
             <p class="sf-off glow-card" id="sf-off">この画面は、JavaScript が動くときに使えます。描いた図の例：<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>（工事中）</p>
             <div class="sf-board" id="sf-tool" hidden>
                 <section class="sf-side glow-card" aria-label="物語を入れる">
-                    <textarea id="sf-story" aria-label="物語の URL か、文章" placeholder="物語の URL か、文章">葬送のフリーレン第１話
-https://ciatr.jp/topics/326191</textarea>
+                    <div class="sf-in">
+                        <textarea id="sf-story" aria-label="物語の URL か、文章" placeholder="物語の URL か、文章"></textarea>
+                        <button class="sf-fill" id="sf-fill" type="button" data-text="葬送のフリーレン第１話&#10;https://ciatr.jp/topics/326191">サンプルの URL を入れる</button>
+                    </div>
                     <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
                     <p class="sf-say" id="sf-asksay" role="status"></p>
                     <textarea id="sf-asktext" rows="4" readonly hidden aria-label="Claude に送る文"></textarea>

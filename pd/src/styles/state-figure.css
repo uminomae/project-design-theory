@@ -17,7 +17,11 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf-board { flex: 1; display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 16px; min-height: 0; }
 .sf-side { display: flex; flex-direction: column; gap: 12px; padding: 16px; overflow: auto; }
 .sf textarea { display: block; box-sizing: border-box; width: 100%; padding: 12px; font: 400 16px/1.7 var(--sans); color: var(--ink); background: var(--white); border: 1px solid var(--mute); border-radius: 8px; resize: none; }
-#sf-story { flex: 1 1 180px; min-height: 140px; }
+.sf-in { flex: 1 1 180px; position: relative; display: flex; min-height: 140px; }
+#sf-story { flex: 1; }
+.sf-fill { display: none; position: absolute; left: 8px; bottom: 8px; min-height: 44px; padding: 0 0.8rem; font: 400 0.9rem/1.3 var(--sans); color: var(--navy); background: var(--white); border: 1px dashed var(--mute); border-radius: 8px; cursor: pointer; }
+#sf-story:placeholder-shown + .sf-fill { display: block; }
+.sf-fill:hover { border-color: var(--navy); }
 .sf-row { display: flex; gap: 8px; }
 .sf-row .sf-btn { flex: 1; padding-inline: 0.5rem; border-color: var(--mute); }
 .sf-row .sf-btn:hover { border-color: var(--navy); }
@@ -71,7 +75,7 @@ body.reader-flow .sf-help .reader-article .reader-overview-end { display: none; 
     body.reader-flow .sf .reader-hero { max-width: calc(100% - 128px); min-height: 78px; gap: 2px; }
     body.reader-flow .sf .reader-hero h1 { font-size: 1rem; }
     .sf-board { display: flex; flex-direction: column; }
-    #sf-story { flex: none; height: 150px; }
+    .sf-in { flex: none; height: 150px; }
     .sf-stage { min-height: 220px; padding: 8px; scroll-margin-top: 78px; }
     .sf-tools { position: static; margin-top: 12px; }
     .sf-bar { gap: 6px; }

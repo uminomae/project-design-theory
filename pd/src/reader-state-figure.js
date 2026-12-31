@@ -18,8 +18,12 @@ const urlOf = (text) => (text.length < 400 ? text.match(URL_IN)?.[0] : undefined
 const keep = (o) => { try { if (o) sessionStorage.setItem('sf', JSON.stringify(o)); else sessionStorage.removeItem('sf'); } catch { /* 覚えられない画面では、覚えない */ } };
 const kept = () => { try { return JSON.parse(sessionStorage.getItem('sf')); } catch { return null; } };
 
-// 試すだけの人が、貼らずに押せるよう、はじめから一つ入れてある。欄に入ると全部が選ばれ、そのまま貼り替えられる
-story.addEventListener('focus', () => requestAnimationFrame(() => { if (story.value === story.defaultValue) story.select(); }));
+// 動きを試すだけの人のために、押すと物語が一つ入る。書いたものを消さないよう、欄が空のときだけ見せる（state-figure.css）
+$('fill').addEventListener('click', () => {
+    story.value = $('fill').dataset.text;
+    story.dispatchEvent(new Event('input'));
+    $('ask').focus({ preventScroll: true });
+});
 
 let fixing = null;   // 図に描けない値が返ったとき、次に送る「直しを頼む文」
 
@@ -126,8 +130,7 @@ $('save').addEventListener('click', () => {
 $('reset').addEventListener('click', () => {
     keep(null);
     shown = fixing = null;
-    story.value = story.defaultValue;
-    $('back').value = $('fig').textContent = '';
+    story.value = $('back').value = $('fig').textContent = '';
     say('asksay', '');
     say('drawsay', '');
     for (const id of ['next', 'tools', 'back', 'asktext']) $(id).hidden = true;
@@ -156,7 +159,7 @@ $('tool').hidden = false;
 
 const last = kept();
 if (last) {
-    story.value = last.story ?? story.defaultValue;
+    story.value = last.story ?? '';
     if (last.value && !check(last.value).length) show(last.value); else $('next').hidden = false;
 }
 // 説明の章を指すリンクで来たときは、窓を開いて、その章を見せる
