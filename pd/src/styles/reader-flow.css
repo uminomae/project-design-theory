@@ -979,6 +979,8 @@ ul.cell-list li { margin: 0 0 .2em; }
 .fig-zoom-modal__many { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1rem 2rem; }
 .fig-zoom-modal__many > svg { display: block; flex: 1 1 22rem; max-width: 40rem; height: auto; }
 @media (max-width: 700px) { .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+/* 狭い幅のために描き分けた図（.fig-narrow）は、広げずに画面の幅で見せる。横に送らずに読める（2026-12-31） */
+@media (max-width: 700px) { .fig-zoom-modal__body > svg.fig-narrow { width: 100%; } }
 /* クラス図の箱と性質の行は押せるリンク。スマホの拡大では 1 単位 1px 以上（図の幅 1440 を 1440px）で出し、いちばん低い箱（高さ 44）も 44px を下回らない（DESIGN-RULES のタッチターゲット・2026-12-19。図の幅が広がったので 2026-12-23 に 1080px から直した） */
 @media (max-width: 700px) { .fig-zoom-modal__body > svg:not(.uml-system):has(a.uml-link) { width: max(1440px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
 /* つながりの全部をたどるフル版の図（uml_system_map.py）：縦に長いので、画面の高さに縮めず、字の読める幅で開いて送る（2026-12-23） */
