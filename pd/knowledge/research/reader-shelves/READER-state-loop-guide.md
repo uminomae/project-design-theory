@@ -1,6 +1,6 @@
 # 恐れと囚われの状態遷移モデルの目次
 
-<!-- 工事中（2026-12-27。2026-12-30 に「心の状態遷移の目次」から題を変え、力動 → モデル → やり方 → 事例の順に組み直した。題は仮）。目次（ファサード）。自分では論じず、行き先だけを持つ。中身は state-loop（クラス）・psyche-asis-loop（やり方）・state-loop-cases（記録）が持つ -->
+<!-- 工事中（2026-12-27。2026-12-30 に「心の状態遷移の目次」から題を変え、力動 → モデル → やり方 → 事例の順に組み直した。題は仮）。目次（ファサード）。自分では論じず、行き先だけを持つ。中身は state-loop（クラス）・psyche-asis-loop（やり方）・state-loop-cases（記録）・state-figure（道具）が持つ -->
 
 <div class="reader-lead glow-card" id="slg-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、心の動きを見る一つのモデル「恐れと囚われの状態遷移モデル」のページを並べ、どこから読むかを案内しています。</p>
@@ -29,6 +29,8 @@
 <a href="psyche-asis-loop.html#pal-quick">その場で、すばやく見る</a><span>急ぐときの、七つの順</span>
 <a href="psyche-asis-loop.html#pal-draw">心の動きを、図に描く六つの手順</a><span>一件の移り変わりを、図に描く</span>
 <a href="psyche-asis-loop.html#pal-ask">Claude と一緒に、場面ごとに読む</a><span>物語や文章を渡して、手伝ってもらう</span></div>
+
+- 好きな物語を貼って、図だけを見たい：[心の状態遷移を描く](state-figure.html)（工事中）。自分の Claude に読ませた値から、一枚の図を描く道具です。
 
 ## 物語の例で見る
 

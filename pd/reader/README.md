@@ -286,6 +286,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（恐れと囚われの状態遷移モデルの目次・目次・2026-12-27・工事中・noindex） | flow |
 | `tdd-guide.html` | `knowledge/research/reader-shelves/READER-tdd-guide.md`（プロジェクトデザインのテスト駆動開発の目次・目次・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `state-loop-cases.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases.md`（二つの物語で、心の状態の移り変わりを見る・記録・2026-12-30・工事中・noindex・題は仮。図と表は `scripts/build-state-core-svg.py`） | flow |
+| `state-figure.html` | `knowledge/research/state-figure/READER-state-figure.md`（心の状態遷移を描く・道具・2026-12-31・工事中・noindex・題は仮。アプリの形で、画面は雛形、説明は i の窓。動きは `src/reader-state-figure.js`、図は `src/state-figure.js`） | flow |
 | `project-pattern-state-howto.html` | `knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md`（プロジェクトのデザインパターン：ステート・やり方・2026-12-30・工事中・noindex。前の `project-pattern-state.html` は転送のページ） | flow |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |

@@ -14074,6 +14074,214 @@
         ]
       },
       "example": "「分からない」に置いたまま、相手のそばにいる"
+    },
+    {
+      "id": "attention-self-protective",
+      "word": "attention",
+      "stage": "self-protective",
+      "text": "「注意して」と言われることは、とがめられることや、だまされかけているという知らせとして受け取られるのかもしれない。注意は、つけこまれないように相手を見張ることに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "attention-conformist",
+      "word": "attention",
+      "stage": "conformist",
+      "text": "注意は、怒られないように気をつけることとして受け取られるのかもしれない。周りの人が何を見ているかのほうへ、心が向きやすいのかもしれない",
+      "basis": {
+        "items": [
+          "conf-feedback",
+          "conf-appear",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "attention-expert",
+      "word": "attention",
+      "stage": "expert",
+      "text": "注意は、細かな誤りを見落とさない力として受け取られるのかもしれない。気づかなかったと言われると、腕を疑われたように感じるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-detail",
+          "ex-right",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "attention-achiever",
+      "word": "attention",
+      "stage": "achiever",
+      "text": "注意は、目標のために割り振る、限りのある資源として受け取られるのかもしれない。大事なことに集中し、ほかを切り捨てる工夫に目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "ach-urgent",
+          "ach-measure",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "attention-pluralist",
+      "word": "attention",
+      "stage": "pluralist",
+      "text": "何に注意が向くかは、育った文化や立場が決めてきたものとして受け取られるのかもしれない。いま自分の体や気持ちに何が起きているかへ、注意を向けたくなるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "plu-emo-1",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "attention-strategist",
+      "word": "attention",
+      "stage": "strategist",
+      "text": "自分の注意が何を選び、何を落としているかを、いくつもの見方と比べて確かめるものに見えるのかもしれない。強い気持ちに引かれたことも、手がかりとして読むのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "attention-construct-aware",
+      "word": "attention",
+      "stage": "construct-aware",
+      "text": "注意が向いたとたんに、名前を付け、良い悪いを決める癖のほうに、目が留まるのかもしれない。考えや気持ちが行き来するのを、見届けることに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-self-1",
+          "ca-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "attention-unitive",
+      "word": "attention",
+      "stage": "unitive",
+      "text": "注意は、何かを選んで向けることというより、起きていることを、とらわれずに見届けることとして受け取られるのかもしれない。小さな一つのものに、全体を見るのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-grain",
+          "un-goal"
+        ]
+      }
+    },
+    {
+      "id": "judgment-self-protective",
+      "word": "judgment",
+      "stage": "self-protective",
+      "text": "判断力は、損をせず、だまされない抜け目なさとして受け取られるのかもしれない。外れたときは、相手や運のせいに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-def",
+          "sp-causal"
+        ]
+      }
+    },
+    {
+      "id": "judgment-conformist",
+      "word": "judgment",
+      "stage": "conformist",
+      "text": "判断力は、上の人が持っているものとして受け取られるのかもしれない。「判断力が足りない」と言われると、皆と違うことをした、と責められたように聞こえるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-feedback",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "judgment-expert",
+      "word": "judgment",
+      "stage": "expert",
+      "text": "判断力は、専門の知識から正しい答えを出せることとして受け取られるのかもしれない。人の判断には、自分の基準に合わない所が目に入りやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-oth-1",
+          "ex-rules"
+        ]
+      }
+    },
+    {
+      "id": "judgment-achiever",
+      "word": "judgment",
+      "stage": "achiever",
+      "text": "判断力は、結果を出すための能力として受け取られるのかもしれない。調べ、測り、見直せば伸ばせるもの、と見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "judgment-pluralist",
+      "word": "judgment",
+      "stage": "pluralist",
+      "text": "だれの物差しで「正しく評価する」と言っているのかを、先に問いたくなるのかもしれない。判断することが、人を裁くことに近く感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-oth-3",
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "judgment-strategist",
+      "word": "judgment",
+      "stage": "strategist",
+      "text": "判断力は、合わない見方や両立しにくい価値を抱えたまま、見通しの限りの中で決めていく力として受け取られるのかもしれない。何を問いにするかも、判断のうちに入るのかもしれない",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-design",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "judgment-construct-aware",
+      "word": "judgment",
+      "stage": "construct-aware",
+      "text": "判断する、という癖そのものに目が向くのかもしれない。確かだと感じる自分の判断も、組み立てては崩せるものの一つに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-emo-2",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "judgment-unitive",
+      "word": "judgment",
+      "stage": "unitive",
+      "text": "良い・悪いと分ける前の所へ、目が向くのかもしれない。決めることも、ぶつかり合いを見届けることも、流れの中の一つとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-conflict",
+          "un-drop"
+        ]
+      }
     }
   ],
   "tables": {
@@ -22765,6 +22973,112 @@
       ],
       "kind": "test",
       "compact": true
+    },
+    {
+      "id": "attention",
+      "page": "attention",
+      "lang": "ja",
+      "term": "注意",
+      "yomi": "ちゅうい",
+      "title": "「注意」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "注意の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「注意」という語の受け取られ方を推測したものです。",
+        "根拠には、人の見方・規則や正しさ・統制・感情の扱いなどの記述を使いました。原典が、注意という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を注意に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "attention-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "attention-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "attention-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "attention-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "attention-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "attention-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "attention-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "attention-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "judgment",
+      "page": "judgment",
+      "lang": "ja",
+      "term": "判断力",
+      "yomi": "はんだんりょく",
+      "title": "「判断力」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "判断力の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「判断力」という語の受け取られ方を推測したものです。",
+        "根拠には、規則や正しさ・統制と不確かさ・組織などの記述を使いました。原典が、判断力という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を判断力に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "judgment-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "judgment-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "judgment-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "judgment-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "judgment-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "judgment-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "judgment-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "judgment-unitive"
+        }
+      ],
+      "kind": "test"
     }
   ]
 }
