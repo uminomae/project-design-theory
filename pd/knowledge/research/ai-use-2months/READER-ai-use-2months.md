@@ -260,6 +260,11 @@ pjdhiro がしているのは、アプリの開発でなく、論の開発です
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/30lXCrnKs5TJJOuSVwiQn1" title="Spotifyで聴く Evan Call「Zoltraak」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
+<aside id="au-watch" class="reader-listening glow-card" aria-labelledby="au-watch-title">
+  <h3 id="au-watch-title" class="reader-listening__title">あわせて見たい</h3>
+  <iframe class="reader-listening__short" src="https://www.youtube-nocookie.com/embed/DOPUawIp2u4" title="YouTubeで見る 『葬送のフリーレン』第19話「入念な計画」より（TOHO animation チャンネル）" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
 ## 関連するページ
 
 <!--OPEN-->

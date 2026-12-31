@@ -425,7 +425,7 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 原文と出典の区切り | `p.ps-def-head` | `parts.css`（共有） | 畳みの中で論者ごとに段を分ける。段の上に `--glass-border-soft` の線と余白。最初の段の上には引かない。2026-12-04 に概論の埋め込みから移した |
 | こう読まれることもある | `details.ps-readings` | `reader.css`（素の「詳しく」の畳みの形） | 概論の章の終わりに置き、同じ定義の違う読まれ方を箇条で並べる。独自の CSS は持たない |
 | 寄り道・ⓘ 補足 | `details.pd-column`・`details.pd-info` | `reader.css` | §9a |
-| あわせて聴きたい | `aside.reader-listening.glow-card`・`.reader-listening__title`・`.reader-listening__audio` | `reader.css` | 本文と響き合う曲を紹介する。中身は、見出し「あわせて聴きたい」（英語版は「Listen along」）・一言・公式の埋め込みの三つだけ。配信元へのリンクの行、曲名・歌い手・作品名の添え書き、ジャケット画像は置かない。Spotify と YouTube は公式の埋め込みを使う（2026-12-11。読み物どうしで統一するため） |
+| あわせて聴きたい | `aside.reader-listening.glow-card`・`.reader-listening__title`・`.reader-listening__audio` | `reader.css` | 本文と響き合う曲を紹介する。中身は、見出し「あわせて聴きたい」（英語版は「Listen along」）・一言・公式の埋め込みの三つだけ。配信元へのリンクの行、曲名・歌い手・作品名の添え書き、ジャケット画像は置かない。Spotify と YouTube は公式の埋め込みを使う（2026-12-11。読み物どうしで統一するため）。縦の動画（YouTube ショート）は、すぐ下に同じ形の「あわせて見たい」を置き、`.reader-listening__short`（9:16・幅は 300px まで）で埋め込む（2027-01-01） |
 | 本人の言葉のカード | `blockquote.reader-callout.reader-request` | `reader.css`・`reader-flow.css` | §13。正本 MD は段落のまま書き、build が包む。`parts.css` へ移す候補（63 ページに効くので、移すときは読み物を数ページ並べて見る） |
 | 行を積む表（段階の表ほか） | `div.tablefit.ks-stack`（`td[data-label]`） | `reader-flow.css` | 狭い幅で一行を一枚に積み、列の名を `attr(data-label)` で出す。列の名を CSS に書かない |
 | 概要と本文の区切り | `.reader-overview-end` | `reader-flow.css` | 冒頭の概要が終わってすぐ本文が始まると、どこまでが概要か分からないので、概要と第1章（部があれば第一部）のあいだを、余白と、中央の短い金の線に挟んだ小さな「本文」（英語版は Main text）で区切る。build（`build-reader-lp.py` の `mark_overview_end`）が最初の部か章の前に一つだけ置き、正本 MD とページに手で足さない。手で作ったページ（gravity-love）だけは同じ要素を手で置く。検索の索引と概要のモーダルには入れない（2026-12-12・判断のページで余白だけ・余白と細い線・短い線と札の三案から選んだ） |
