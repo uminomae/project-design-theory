@@ -29,13 +29,14 @@
 
 | ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO | 形式 | 英語 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `ai-10x-2027.html` | AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす | 1.055 | = | 随時更新中（ベータ版） | ○ | 1.041・12-25（+14） | - | - | - | - | - |
-| `ai-cherny-12.html` | AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす | 1.015 | = | 推敲中・内容確定 | ○ | 1.005・12-25（+10） | - | - | - | - | ○ |
-| `ai-collab.html` | AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | 1.052 | = | 随時更新中（ベータ版） | ○ | 1.042・12-25（+10） | - | - | 12-16・1.016（+36） | - | 18 行 |
-| `ai-comprehension-debt.html` | AI と理解負債：どこで借りて、どこで返すかを、全体で見る | 1.041 | = | 随時更新中（ベータ版） | ○ | 1.035・12-25（+6） | - | - | - | - | ○ |
-| `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.051 | = | 随時更新中（ベータ版） | ○ | 1.041・12-25（+10） | - | - | 12-14・1.007（+44） | - | 25 行 |
-| `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.075 | = | 随時更新中（ベータ版） | ○ | 1.062・12-25（+13） | - | - | 12-14・1.016（+59） | - | 67 行 |
+| `ai-10x-2027.html` | AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす | 1.056 | 1.055 | 随時更新中（ベータ版） | ○ | 1.041・12-25（+15） | - | - | - | - | - |
+| `ai-cherny-12.html` | AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす | 1.016 | 1.015 | 推敲中・内容確定 | ○ | 1.005・12-25（+11） | - | - | - | - | 4 行 |
+| `ai-collab.html` | AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | 1.053 | 1.052 | 随時更新中（ベータ版） | ○ | 1.042・12-25（+11） | - | - | 12-16・1.016（+37） | - | 20 行 |
+| `ai-comprehension-debt.html` | AI と理解負債：どこで借りて、どこで返すかを、全体で見る | 1.042 | 1.041 | 随時更新中（ベータ版） | ○ | 1.035・12-25（+7） | - | - | - | - | 5 行 |
+| `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.052 | 1.051 | 随時更新中（ベータ版） | ○ | 1.041・12-25（+11） | - | - | 12-14・1.007（+45） | - | 27 行 |
+| `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.076 | 1.075 | 随時更新中（ベータ版） | ○ | 1.062・12-25（+14） | - | - | 12-14・1.016（+60） | - | 69 行 |
 | `ai-ojt.html` | AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.061 | = | 随時更新中（ベータ版） | ○ | 1.060・12-31（+1） | - | - | - | - | - |
+| `ai-use-2months.html` | AI協働の構想：二か月やってみたら、できそうなことが見えてきた | 1.022 | 1.015 | 随時更新中（ベータ版） | ○ | 1.006・12-30（+16） | - | - | - | - | - |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | 12-30・1.040（+14） | 3 行 |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.053 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | - | - | 12-16・1.010（+43） | - | 63 行 |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+9） | - | - | 12-22・1.010（+26） | 12-30・1.035 | 1 行 |
@@ -78,11 +79,10 @@
 | `acceptance-names.html` | 受容と呼ばれるものを、深さのグラデーションにつなぐ | 1.015 | = | 工事中 | × | - | - | - | - | - | - |
 | `acceptance.html` | 受容とは | 1.034 | 1.030 | 工事中 | × | - | - | - | - | - | - |
 | `agile.html` | アジャイルとは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.018（+5） | 14 行 |
-| `ai-42days-1.html` | AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする | 1.024 | = | 工事中 | × | - | - | - | - | - | - |
-| `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.016 | = | 工事中 | × | - | - | - | - | - | - |
-| `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.023 | = | 工事中 | × | - | - | - | - | - | - |
+| `ai-42days-1.html` | AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする | 1.025 | 1.024 | 工事中 | × | - | - | - | - | - | - |
+| `ai-42days-2.html` | AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | 1.017 | 1.016 | 工事中 | × | - | - | - | - | - | - |
+| `ai-42days-3.html` | AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | 1.024 | 1.023 | 工事中 | × | - | - | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目の目次 | 1.035 | = | 工事中 | × | 1.006・12-03（+29） | 1.006→1.018・12-14（+17） | - | - | 12-30・1.035 | - |
-| `ai-use-2months.html` | AI の活用：二か月やってみたら、できそうなことが見えてきた | 1.015 | = | 工事中 | × | 1.006・12-30（+9） | - | - | - | - | - |
 | `analogy.html` | 類推とは | 1.047 | = | 工事中 | × | 1.004・12-02（+43） | 1.004→1.030・12-21（+17） | - | - | 12-30・1.043（+4） | - |
 | `angle-rotation.html` | 角度とは | 1.045 | = | 工事中 | × | 1.007・12-02（+38） | 1.033→1.034・12-22（+11） | - | - | 12-29・1.042（+3） | - |
 | `anshin.html` | 安心とは | 1.059 | = | 工事中 | × | 1.007・12-02（+52） | 1.007→1.017・12-14（+42） | - | - | 12-29・1.052（+7） | - |
@@ -503,9 +503,9 @@
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | = | Updated over time (beta) | ○ | 12-28 | - | 1.003 | 220 行 |
 | `what-is-interpersonal-skills-en.html` | What Are Interpersonal Skills? | = | Updated over time (beta) | × | - | - | 1.040 | 21 行 |
 | `witness-and-code-en.html` | Connecting the Self to the Language of Computer Science | = | Under construction | × | - | - | 1.016 | 8 行 |
-| `ai-cherny-12-en.html` | AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It | = | Polishing, content settled | × | - | - | 1.015 | ○ |
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 | - | 1.034 | 18 行 |
-| `ai-comprehension-debt-en.html` | AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay | = | Updated over time (beta) | × | - | - | 1.041 | ○ |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 | - | 1.046 | 67 行 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 | - | 1.029 | 25 行 |
-| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | = | Updated over time (beta) | ○ | 12-20 | - | 1.003 | 16 行 |
+| `ai-cherny-12-en.html` | AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It | ≠ | Polishing, content settled | × | - | - | 1.015 | 4 行 |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.034 | 20 行 |
+| `ai-comprehension-debt-en.html` | AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay | ≠ | Updated over time (beta) | × | - | - | 1.041 | 5 行 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 | - | 1.046 | 69 行 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 | - | 1.029 | 27 行 |
+| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | ≠ | Updated over time (beta) | ○ | 12-20 | - | 1.003 | 16 行 |

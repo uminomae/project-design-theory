@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 分類「AI 協働のやり方」のノート（カテゴリ ログ・2026-12-30）。工事中のあいだは noindex で、sitemap・llms に置かない。英語版は無い。初めて読者に出すかは pjdhiro が決める
+  - 分類「AI 協働のやり方」のノート（カテゴリ ログ・2026-12-30）。検索に出す（随時更新中・ベータ版・2026-12-31 に pjdhiro が決めた）。英語版は無い
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（工事中）。「私という判断アプリ」を、AI は、オブジェクト指向で書けるのか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、物語を通して状況を読むこと（今すぐできそうなこと）と、Love駆動開発への拡張（2027 年前半にできそうなこと）に分けて、管理者や経営者に向けて紹介します。
+この文書は「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（随時更新中・ベータ版）。「私という判断アプリ」を、AI は、オブジェクト指向で書けるのか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、物語を通して状況を読むこと（今すぐできそうなこと）と、Love駆動開発への拡張（2027 年前半にできそうなこと）に分けて、管理者や経営者に向けて紹介します。
   本人の言葉は pjdhiro の名前を添えたカードで引用（決めの台帳で出すと決めた言葉）。ほかの文は Claude。
   文責は Claude。
   ============================================================================
@@ -34,8 +34,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
-    <meta name="pd-page-status" content="draft">
-    <meta name="robots" content="noindex">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="other">
     <meta name="pd-ai-collab-categories" content="log">
     <meta name="pd-dita-type" content="pdRecord">
@@ -83,7 +82,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-30",
           "dateModified": "2026-12-31",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
@@ -101,7 +100,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（工事中）。「私という判断アプリ」を、AI は、オブジェクト指向で書けるのか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、物語を通して状況を読むこと（今すぐできそうなこと）と、Love駆動開発への拡張（2027 年前半にできそうなこと）に分けて、管理者や経営者に向けて紹介します。</p>
+        <p>これは「AI協働の構想：二か月やってみたら、できそうなことが見えてきた」のページです（随時更新中・ベータ版）。「私という判断アプリ」を、AI は、オブジェクト指向で書けるのか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、物語を通して状況を読むこと（今すぐできそうなこと）と、Love駆動開発への拡張（2027 年前半にできそうなこと）に分けて、管理者や経営者に向けて紹介します。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -109,11 +108,11 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.6）が調査し、執筆しています。</b>最終更新：2026-12-31<br>
                 最終レビュー：Claude Fable 5.2・2026-12-30・<a href="https://github.com/uminomae/project-design-theory/blob/5fcc285b00a13a0f221f2ecab1572cd2052fda2d/pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md">ver. 1.006</a>。そのあとに更新があります。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-use-2months/READER-ai-use-2months.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero" id="overview">
-                <h1>AI協働の構想：二か月やってみたら、できそうなことが見えてきた <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
+                <h1>AI協働の構想：二か月やってみたら、できそうなことが見えてきた <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：自分の判断のしかたを、オブジェクト指向で書く</p>
             </header>
             <article class="reader-article prose-block">

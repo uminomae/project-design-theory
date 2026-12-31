@@ -372,6 +372,11 @@ URL: https://uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html
 
 A seven-week case study (7 November to 25 December 2026) of how pjdhiro, while building this site with the AI Claude, taught it by on-the-job training a way of designing that had until then been intuitive: the facade pattern, a simple entrance placed in front of intricate contents. An article in the guide "Ways of Collaborating with AI: A Collection of Notes". The flow that went well is told scene by scene, in the order of seven steps, and each scene is restated from viewpoints added one at a time: on-the-job training, how to build a facade, knowledge management (externalizing tacit knowledge), object orientation and test-driven development. Failures are kept in folded notes. The viewpoint readings are Claude's; it is one case, not a method to recommend, and no before-and-after measure of the teaching exists. Japanese only. Status: updated over time (beta). Written by Claude; pjdhiro's words are quoted and marked.
 
+#### AI協働の構想：二か月やってみたら、できそうなことが見えてきた
+URL: https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html
+
+A concept for working with AI, written for project managers and executives; an article in the guide "Ways of Collaborating with AI: A Collection of Notes". It asks whether the AI Claude (Opus 5.6) can write, in an object-oriented way, the system of judgments that pjdhiro uses, called here "an app named me". It looks back on the two months of November and December 2026, in which documents were written in everyday language and turned into classes, properties and methods, and then sets out two parts: what can be tried now (reading a situation through a story; a prototype app draws the movement of a mind as a diagram, with "Frieren: Beyond Journey's End" as the example) and what may become possible in the first half of 2027 (extending this to Love-Driven Development). So far only one procedure, the one for reading a person's state of mind, has been run by the AI; the app is still under construction.
+
 #### AI と理解負債：どこで借りて、どこで返すかを、全体で見る
 URL: https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html
 
@@ -812,7 +817,6 @@ These pages are public drafts under construction. They carry noindex so that sea
 - [AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする](https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html) — pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作った一例。直しの履歴を論の「プロジェクトデザインのフロー」の図に当てると、作業の跡の多くが沿っていた。作るものと作り方を同時に直し、作り方は規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がった。
 - [AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く](https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html) — pjdhiro が AI（Claude）と 42 日でサイトを作ったときの、AI との組み方。理解負債には、論のコアを自分で書き、周辺を AI に任せて手当てした。AI の弱点を使い道に変えた六つのやり方と、セッションの記録 1,048 本に見る、AI が回した所と人が判断した所。
 - [AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す](https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html) — pjdhiro が AI（Claude）と 42 日でサイトを作った跡を、論の主張のテスト・フローの図・ほかの視点（エフェクチュエーション・デザイン思考ほか）から見直す。落ちた主張は無かったが、落ちにくいテストだった。
-- [AI協働の構想：二か月やってみたら、できそうなことが見えてきた](https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html) — 「私という判断アプリ」を、AI は、オブジェクト指向で書けるのか。プロジェクトデザイン論を二か月作って見えてきた AI 協働の構想を、物語を通して状況を読むこと（今すぐできそうなこと）と、Love駆動開発への拡張（2027 年前半にできそうなこと）に分けて、管理者や経営者に向けて紹介します。
 - [このサイトの歩み：12 月 7 日から](https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html) — 2026 年 12 月 7 日からのこのサイトの作業を、出来事と量で短くたどるページ（区切りごとに書き足す）。12 月 17 日までの 11 日で、読み物と原典の訳のページは 133 本から 198 本になった。
 - [このサイトの歩み：一つにまとめてからの一か月](https://uminomae.github.io/project-design-theory/ai-collab/site-history.html) — 2026 年 11 月 7 日に四つのサイトを一つにまとめてから、12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどるページ。書き手の主力は Claude Opus 5.5。読み物と原典の訳のページは 13 本から 133 本になった。
 <!-- draft-pages:end -->
