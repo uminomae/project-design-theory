@@ -61,7 +61,7 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 
 <p><strong>Cautions for use</strong></p>
 <ul>
-<li>Merging, matching and splitting into factors need <a href="holding.html">holding</a> (in Japanese): bearing ambiguity and not knowing.</li>
+<li>Merging, matching and splitting into factors need <a href="holding-en.html">holding</a>: bearing ambiguity and not knowing.</li>
 </ul>
 
 <p><strong>Responses</strong></p>
@@ -77,13 +77,13 @@ This page deals with looking at the current state of a person's mind. In <a href
 
 <details><summary>Figure notes</summary>
 
-<ul><li>The whole flow can be seen on the page <a href="design-flow-en.html">the flow of project design</a>.</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with the other person belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding.html">holding</a> (in Japanese), which bears not knowing. While the details cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly.</li><li>Responses apply to the later steps, Conceive to Execute.</li></ul>
+<ul><li>The whole flow can be seen on the page <a href="design-flow-en.html">the flow of project design</a>.</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with the other person belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding-en.html">holding</a>, which bears not knowing. While the details cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly.</li><li>Responses apply to the later steps, Conceive to Execute.</li></ul>
 
 </details>
 
 <details><summary>More — laid directly on the circle of self–other and cognition</summary>
 
-Laying the five views from the figure above on the circle of <a href="self-stage-circle.html">Active, Passive, and Falling on the Circle of Self–Other and Cognition</a> (in Japanese) gives the following. The skeleton (axes, layers, the observing self, the input and output arrows) is the same as in the circle figure of <a href="design-flow-en.html">the design flow</a>.
+Laying the five views from the figure above on the circle of <a href="self-stage-circle-en.html">Active, Passive, and Falling on the Circle of Self–Other and Cognition</a> gives the following. The skeleton (axes, layers, the observing self, the input and output arrows) is the same as in the circle figure of <a href="design-flow-en.html">the design flow</a>.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-circle" data-zoom data-zoom-title="The five views of analyzing the mind's current state, laid on the circle of self–other and cognition">
 <img src="../assets/img/psyche-asis-circle.svg" alt="Figure with labels in Japanese. The five views laid on the circle of self–other and cognition. The horizontal axis is the self on the left and what is not the self on the right; the vertical axis is hard to notice, inside and small at the top, and easy to notice, outside and large at the bottom. The skeleton of the design flow (the layers of the self, the observing self, the work box, and the input and output arrows) is drawn as in the design-flow circle figure. Numbered badges 1 to 5, each in its own color, mark where each view is used, and arrows in the same color point to what it looks at." loading="lazy">
@@ -138,11 +138,11 @@ pjdhiro places the foundation of this analysis on metacognition.<!--出どころ
 - First, observe what one is feeling and what one has thought, as if pointing at it
 - Then handle what is happening intellectually, as symbols, information and knowledge
 
-Metacognition is the ability to grasp the movements of one's own mind as an object, as if looking at them from outside. <a href="self-stage-circle.html">How far one can grasp them differs with the stage of development</a> (in Japanese), pjdhiro sees. Even pointing at one's own feelings needs this ability to some degree. Shikan trains this ability, and within a mind calmed by shikan, one becomes able to notice the movements of one's own mind.<!--出どころ:decisions 2026-12-11-->
+Metacognition is the ability to grasp the movements of one's own mind as an object, as if looking at them from outside. <a href="self-stage-circle-en.html">How far one can grasp them differs with the stage of development</a>, pjdhiro sees. Even pointing at one's own feelings needs this ability to some degree. Shikan trains this ability, and within a mind calmed by shikan, one becomes able to notice the movements of one's own mind.<!--出どころ:decisions 2026-12-11-->
 
 When the mind is kept calm, the changes that arise in it become easier to see. When a change can be seen, it gives a clue for guessing what is happening. From the next step on, the page looks with that calmed mind.<!--出どころ:発言 2026-12-11-->
 
-More: [What Is Shikan](shikan.html#sk-pjdhiro) (in Japanese).
+More: [What Is Shikan](shikan-en.html#sk-pjdhiro).
 
 ## pjdhiro merges into the other — thinning the self–other boundary
 
@@ -352,7 +352,7 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 <strong>pjdhiro's view (translated by Claude):</strong> When my child was a baby, I was delighted by the poop they passed, as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-12-->
 
 - As the ninja book says, for the clouds over the mind to clear, one ends up letting go of selfish desire. That also means accepting what one most wants to avoid, and it requires enduring<!--出どころ:decisions 2026-12-11-->
-- Merging, matching and splitting into factors need <a href="holding.html">holding</a>: bearing ambiguity and not knowing. While the details of the object cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly<!--出どころ:decisions 2026-12-12-->
+- Merging, matching and splitting into factors need <a href="holding-en.html">holding</a>: bearing ambiguity and not knowing. While the details of the object cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly<!--出どころ:decisions 2026-12-12-->
 
 ### How to train
 
@@ -426,7 +426,7 @@ The page also says that acceptance, inclusion and empathy often seem to work bet
 | What you want to see | Page |
 |---|---|
 | The present state of a person's mind | This page |
-| The technique of initializing the observer's mind itself | [What is shikan](shikan.html) (in Japanese) |
+| The technique of initializing the observer's mind itself | [What is shikan](shikan-en.html) |
 | The structure of receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine-en.html) |
 | What the term emotional processing means | [What is emotional processing](emotional-processing-en.html) |
 | A way of thinking driven by the lack or discomfort felt in the body | [Kesson-driven thinking](../ks/) (in Japanese) |

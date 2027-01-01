@@ -267,10 +267,10 @@ In seeing everything from receiving to putting out as one flow, it is the same a
 
 | Frame | Group | Elements | Where to look in detail |
 |---|---|---|---|
-| Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan.html) (in Japanese); [What Is a Signal](signal-en.html) |
+| Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan-en.html); [What Is a Signal](signal-en.html) |
 | Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion](emotional-contagion-en.html); [What Is Empathy](empathy.html#気持ちがうつる情動伝染) (in Japanese) |
 | Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition.html) (in Japanese); [What is the self-other boundary?](self-other-boundary.html) (in Japanese) |
-| Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Holding (*hōji*)](holding.html) (in Japanese) |
+| Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Holding (*hōji*)](holding-en.html) |
 | Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value](value-en.html); [What Are Forgiveness and Salvation](forgiveness-salvation.html) (in Japanese) |
 | Output | Passing on | Interpretation and compassion. Putting out the emotion after processing | [What Is Interpretation](interpretation-en.html); [What Is Compassion](compassion-en.html) |
 | Output | Accumulating, leaking | What cannot be fully processed accumulates or leaks (projection, acting out and so on) | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
@@ -285,7 +285,7 @@ From here, for each element, what is received, what happens and what is passed o
 
 *Shikan* is quieting the mind and watching what has arisen as it is. Meditation is included in it as one kind. When scattered awareness is settled and the mind is brought to 0, one comes into a quiet state in which even slight changes in emotion can be noticed. What matters, pjdhiro sees, is noticing what "feeling" is, more than being particular about the correct form.
 
-*Shikan* also continues into the emotional metacognition that comes next. Watching what has arisen and pointing at it in the mind as "that" corresponds to dividing. The details are in "[What Is Shikan](shikan.html)" (in Japanese).
+*Shikan* also continues into the emotional metacognition that comes next. Watching what has arisen and pointing at it in the mind as "that" corresponds to dividing. The details are in "[What Is Shikan](shikan-en.html)".
 
 </details>
 
@@ -309,7 +309,7 @@ One way of dividing the inside of the mind is to give a name in words to the emo
 
 </div>
 
-How the term metacognition has been defined in research is in "[What Is Metacognition](metacognition.html)" (in Japanese), and pjdhiro's practice of pointing at the movements in the mind one by one is in "[What Is Shikan](shikan.html)" (in Japanese).
+How the term metacognition has been defined in research is in "[What Is Metacognition](metacognition.html)" (in Japanese), and pjdhiro's practice of pointing at the movements in the mind one by one is in "[What Is Shikan](shikan-en.html)".
 
 </details>
 

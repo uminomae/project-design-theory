@@ -602,7 +602,7 @@ To read the originals: a Japanese translation of Winnicott's paper is in *Jōcho
 
 <!--OPEN-->
 
-It was also said that holding a sense of something being off without resolving it right away ([holding, *hōji*](holding.html), in Japanese) is hard to sustain alone, and is supported by stable relationships. Then why can one keep holding it even when there is no one nearby?
+It was also said that holding a sense of something being off without resolving it right away ([holding, *hōji*](holding-en.html)) is hard to sustain alone, and is supported by stable relationships. Then why can one keep holding it even when there is no one nearby?
 
 When one feels helpless, someone who is beside one and holds one's hand is a support. Then what about when the other person is not there?
 

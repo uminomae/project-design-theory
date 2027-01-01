@@ -51,7 +51,7 @@ Lined up here are pages about emotion, which moves alongside the exchange of inf
 - [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols such as words, numbers and diagrams, which runs alongside emotional processing. Processing in the broad sense that enfolds the two is looked at in "[What Is Information Processing?](information-processing-en.html)", and the signals received there in "[What Is a Signal?](signal-en.html)".
 - [What Is Metacognition?](metacognition.html) (in Japanese): what it is to see what is inside oneself as an object. It looks separately at making oneself an object and at seeing from the other person's position.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion-en.html#how-far-can-one-see-ones-own-emotions-as-an-object--the-stages-of-development)" of "What Is Emotion?" (in Japanese): looks at how the way of putting emotions into words changes with the stage of development.
-- [What Is Shikan?](shikan.html) (in Japanese): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing out, one by one, what has arisen in it.
+- [What Is Shikan?](shikan-en.html): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing out, one by one, what has arisen in it.
 - [What Is Empathy?](empathy.html) (in Japanese): lines up, by the definitions in the original sources, what has been called empathy and the words near it (emotional contagion, theory of mind, compassion, empathic understanding and so on).
 - The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): looks at words for coming closer to the other person not by feeling but by thinking.
 - [What Is the Self-Other Boundary?](self-other-boundary.html) (in Japanese): looks at telling one's own emotions apart from other people's.
@@ -130,14 +130,14 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 - [What Is Decision-Making?](decision-making.html) (in Japanese): a page that looks at deciding itself.
 - [What Is Negative Capability?](negative-capability-en.html): being able to stay in uncertainty without hurrying to an answer.
-- [What Is Holding (*hōji*)?](holding.html) (in Japanese): carrying and keeping the sense that something is off as a question, without processing it at once.
+- [What Is Holding (*hōji*)?](holding-en.html): carrying and keeping the sense that something is off as a question, without processing it at once.
 - [What Is Anxiety?](anxiety.html) (in Japanese): seeing anxiety not as something to erase but as something that wells up where protection comes off.
 
 #### Growing: developing oneself, and nurturing the relationship and the setting
 
 - [What Is Metacognition?](metacognition.html) (in Japanese): seeing what is inside oneself as an object.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion-en.html#how-far-can-one-see-ones-own-emotions-as-an-object--the-stages-of-development)" of "What Is Emotion?" (in Japanese): that the way of putting emotions into words changes with the stage of development.
-- [What Is Shikan?](shikan.html) (in Japanese): the practice of calming the mind and pointing out, one by one, what has arisen in it.
+- [What Is Shikan?](shikan-en.html): the practice of calming the mind and pointing out, one by one, what has arisen in it.
 - [What Is Emotional Processing?](emotional-processing-en.html): the flow of receiving emotions, sorting them out and digesting them.
 - [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols, which runs alongside emotional processing.
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): the movements by which the mind protects itself.

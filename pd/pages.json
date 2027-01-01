@@ -557,7 +557,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml-en.html",
     "https://uminomae.github.io/project-design-theory/reader/witness.html"
    ]
@@ -799,7 +799,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html",
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-en.html"
@@ -2185,7 +2185,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-en.html"
    ]
@@ -2510,7 +2510,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james-en.html",
     "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
    ]
@@ -2656,7 +2656,7 @@
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/kousou.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
@@ -3265,7 +3265,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html"
    ]
   },
@@ -3803,7 +3803,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
    ]
   },
@@ -3851,7 +3851,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/judgment.html",
     "https://uminomae.github.io/project-design-theory/reader/lack-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
@@ -3863,7 +3863,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/value-en.html"
    ]
@@ -3974,7 +3974,7 @@
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/effectuation-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html"
    ],
@@ -4147,14 +4147,14 @@
     "https://uminomae.github.io/project-design-theory/reader/project-management.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-en.html"
    ]
@@ -4455,7 +4455,7 @@
     "https://uminomae.github.io/project-design-theory/reader/production-apparatus.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/saintification-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html",
@@ -4853,7 +4853,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",
@@ -4866,7 +4866,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html",
@@ -4897,7 +4897,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpretation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first-en.html",
@@ -4906,7 +4906,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/unconscious-en.html",
     "https://uminomae.github.io/project-design-theory/reader/value-en.html"
@@ -5353,7 +5353,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/middle-voice.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
    ]
   },
@@ -5880,7 +5880,7 @@
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nondual.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html",
     "https://uminomae.github.io/project-design-theory/reader/three-and-seven-en.html"
    ]
@@ -6312,7 +6312,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nondual.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html"
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html"
    ]
   },
   {
@@ -6345,6 +6345,31 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+   "path": "pd/reader/holding-en.html",
+   "title": "What Is Holding (Hōji)? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-guide.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/lack-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/negative-capability-en.html"
    ]
   },
   {
@@ -6420,13 +6445,12 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -6983,7 +7007,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
@@ -7001,7 +7025,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html",
@@ -7333,7 +7357,7 @@
     "https://uminomae.github.io/project-design-theory/reader/beauty-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-hs-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-set-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
@@ -7993,7 +8017,7 @@
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
@@ -8383,7 +8407,7 @@
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
    ]
@@ -8592,7 +8616,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html"
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html"
    ]
   },
   {
@@ -8700,7 +8724,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html"
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html"
    ]
   },
   {
@@ -8769,7 +8793,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
@@ -9084,7 +9108,7 @@
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
@@ -9164,7 +9188,7 @@
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well-en.html",
     "https://uminomae.github.io/project-design-theory/reader/heart-sutra-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-compare-en.html",
@@ -9189,8 +9213,8 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
@@ -10826,7 +10850,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html"
    ]
   },
@@ -11560,7 +11584,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
@@ -11568,8 +11592,8 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html"
@@ -11618,7 +11642,7 @@
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
@@ -11675,9 +11699,9 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html"
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html"
    ]
   },
   {
@@ -11859,7 +11883,7 @@
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
@@ -11881,7 +11905,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html",
@@ -12704,6 +12728,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
+   "path": "pd/reader/self-stage-circle-en.html",
+   "title": "Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial) | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
    "path": "pd/reader/self-stage-circle.html",
    "title": "能動・受動と Falling を、自他と認知の円に置く（試し） | Project Design",
@@ -12713,10 +12760,9 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.079",
+   "version": "1.080",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
@@ -13463,6 +13509,31 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
+   "path": "pd/reader/shikan-en.html",
+   "title": "What Is Shikan (Stopping and Seeing)? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/heart-sutra-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/to-james-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/shikan.html",
    "path": "pd/reader/shikan.html",
    "title": "止観とは | Project Design",
@@ -13472,13 +13543,11 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.049",
+   "version": "1.050",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -15199,7 +15268,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html"
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html"
    ]
   },
   {
@@ -15407,7 +15476,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
@@ -15416,7 +15485,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-dynamics-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
@@ -15777,7 +15846,7 @@
     "https://uminomae.github.io/project-design-theory/reader/reasoning-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/structural-similarity-en.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html",
@@ -16359,7 +16428,7 @@
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nondual.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
    ]
   },
@@ -16415,7 +16484,7 @@
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/lack-en.html",

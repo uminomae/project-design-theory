@@ -52,7 +52,7 @@ The two things that pjdhiro named, in the chapter "[In what situations does the 
 
 | The two sides | Pages that write the way of doing it | Pages that write the way of thinking |
 |---|---|---|
-| Knowing the mechanisms of one's own mind and what happens within it | [People Side of Current State Analysis: pjdhiro initializes the observer's mind](psyche-asis-en.html#pa-zero) | [What is *shikan*?](shikan.html#sk-pjdhiro) (in Japanese) |
+| Knowing the mechanisms of one's own mind and what happens within it | [People Side of Current State Analysis: pjdhiro initializes the observer's mind](psyche-asis-en.html#pa-zero) | [What is *shikan*?](shikan-en.html#sk-pjdhiro) |
 | Loosening the mind's protection, accepting weakness and badness, and processing emotions | [People Side of Current State Analysis: pages useful for responding](psyche-asis-en.html#pa-response) | [How do acceptance and trust differ?](love-driven-dev-en.html#how-do-acceptance-and-trust-differ) / [What is emotional processing?](emotional-processing-en.html#ep-flow-table) |
 
 </div>
@@ -61,7 +61,7 @@ The table gathers the two sides of practice and the pages to open for each side.
 
 ### Knowing — watching the mind with *shikan*, as if pointing at it
 
-The first is the side of knowing the mechanisms of one's own mind and what happens within it. With *shikan*, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work *shikan* is, together with pjdhiro's analogy, is gathered on the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese). Psychological knowledge is what was seen in Part 4 of the original reader, "[How does the mind feel trust and reassurance?](love-driven-dev-en.html#ldd-part4-premise)", as the unconscious and the mechanisms of defense. The chapter on the unconscious is in "[What is the unconscious?](ldd-unconscious-en.html)", and the chapter on defense is "[The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)".
+The first is the side of knowing the mechanisms of one's own mind and what happens within it. With *shikan*, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work *shikan* is, together with pjdhiro's analogy, is gathered on the standalone page "[What is *shikan*?](shikan-en.html#sk-pjdhiro)". Psychological knowledge is what was seen in Part 4 of the original reader, "[How does the mind feel trust and reassurance?](love-driven-dev-en.html#ldd-part4-premise)", as the unconscious and the mechanisms of defense. The chapter on the unconscious is in "[What is the unconscious?](ldd-unconscious-en.html)", and the chapter on defense is "[The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)".
 
 How pjdhiro uses *shikan* as preparation before looking at another person's mind is in the chapter "[pjdhiro initializes the observer's mind — shikan](psyche-asis-en.html#pa-zero)" of the page on a way of doing it, "People Side of Current State Analysis". The order is to first watch what one is feeling and thinking, as if pointing at it, and then to handle what is happening as symbols and knowledge.
 

@@ -326,7 +326,7 @@ When a stage button below the figure is clicked, the band of the self and the li
 
 <div class="ssc" data-self-stage-circle></div>
 
-How to read the figure, and what Claude decided provisionally (the words on the rings, the values of the angles and so on), are in [Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)](self-stage-circle.html) (in Japanese).
+How to read the figure, and what Claude decided provisionally (the words on the rings, the values of the angles and so on), are in [Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)](self-stage-circle-en.html).
 
 <details><summary>Sources</summary>
 

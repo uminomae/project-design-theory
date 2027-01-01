@@ -1747,6 +1747,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 止観とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/shikan/READER-shikan-en.md",
+        ROOT / "scripts/reader-shikan-en-template.html",
+        ROOT / "reader/shikan-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/emotional-processing/READER-emotional-processing.md",
         ROOT / "scripts/reader-emotional-processing-template.html",
         ROOT / "reader/emotional-processing.html",
@@ -2813,6 +2820,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 能動・受動と Falling を、自他と認知の円に置く（試し）の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/self-stage-circle/READER-self-stage-circle-en.md",
+        ROOT / "scripts/reader-self-stage-circle-en-template.html",
+        ROOT / "reader/self-stage-circle-en.html",
+        "flow",
+    ),
+    (
         # デザインフロー（工事中）。HOME の図を一枚だけ置き、検索と共有（og:image）に出すページ（2026-12-09）。
         # 図・説明・リンクの一覧は、md の印のあいだに pd/scripts/build-design-flow-static.mjs が JSON から入れる
         ROOT / "knowledge/research/design-flow/READER-design-flow.md",
@@ -3069,6 +3083,13 @@ PAGES = [
         ROOT / "knowledge/research/holding/READER-holding.md",
         ROOT / "scripts/reader-holding-template.html",
         ROOT / "reader/holding.html",
+        "flow",
+    ),
+    (
+        # 抱持とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/holding/READER-holding-en.md",
+        ROOT / "scripts/reader-holding-en-template.html",
+        ROOT / "reader/holding-en.html",
         "flow",
     ),
     (

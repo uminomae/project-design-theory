@@ -199,5 +199,5 @@ Sources: James (1890), Chapter 10, p.294 (the same copy as in the fold of source
 ### What is not yet known
 
 - Why was the sound heard as "dry"? Are its arriving without being weakened and its being heard as dry the same thing?
-- Is it something that happens only just after waking? Is the same correction involved when, in shikan ("[What Is Shikan (Calming and Insight)](shikan.html)" (in Japanese)), the me separates from the I ("[The Road to James](to-james-en.html#tj-shikan)")?
+- Is it something that happens only just after waking? Is the same correction involved when, in shikan ("[What Is Shikan (Calming and Insight)](shikan-en.html)"), the me separates from the I ("[The Road to James](to-james-en.html#tj-shikan)")?
 - Is there research that has checked whether the sound of breathing itself is anticipated as one's own movement and weakened?

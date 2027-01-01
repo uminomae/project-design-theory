@@ -5,7 +5,7 @@
   "title": { "ja": "プロジェクトデザインのフロー", "en": "The flow of project design" },
   "desc": {
     "ja": "プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へ、また現状の分析へ、フィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（フローで、フローを直す）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造の探索などの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。",
-    "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, conceive, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
+    "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, conceive, design, execute), which sends a response to the environment. Inside the work, feedback / improvement arrows return from execute to design and to analyze. The same flow nests inside the work (the flow improves the flow). Above sits the driving source; when it is Love, the whole is Love-Driven Development. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as the exploration of creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
   },
   "shapes": [
     { "t": "rect", "role": "frame", "x": 14, "y": 40, "w": 500, "h": 616, "rx": 12 },
@@ -57,7 +57,7 @@
     { "x": 26, "y": 60, "s": 14, "w": 700, "key": "self", "ja": "自分", "en": "Self" },
     { "x": 64, "y": 60, "s": 11, "href": "as/", "ja": "意識とは（as）↗", "en": "Consciousness (as)↗" },
     { "x": 190, "y": 60, "s": 11, "href": "reader/shelf-self.html", "ja": "自我の目次↗", "en": "The ego↗" },
-    { "x": 306, "xEn": 258, "y": 60, "s": 11, "href": "reader/self-stage-circle.html", "ja": "自我の発達段階と Falling の図↗", "en": "Stages and Falling↗" },
+    { "x": 306, "xEn": 258, "y": 60, "s": 11, "href": "reader/self-stage-circle.html", "hrefEn": "reader/self-stage-circle-en.html", "ja": "自我の発達段階と Falling の図↗", "en": "Stages and Falling↗" },
     { "x": 270, "y": 151, "s": 12, "w": 700, "a": "middle", "o": 0.7, "ja": "頭・心・身体（三つが重なって動く）", "en": "Head, heart, and body (the three move overlapping)" },
     { "x": 270, "y": 132, "s": 10, "a": "middle", "href": "reader/abilities.html", "hrefEn": "reader/abilities-en.html", "ja": "能力の目次↗", "en": "Abilities↗" },
     { "x": 234, "y": 186, "s": 11, "a": "middle", "o": 0.75, "key": "head", "ja": "頭", "en": "Head" },
@@ -78,7 +78,7 @@
     { "x": 200, "y": 481, "s": 10, "a": "end", "href": "reader/decision-making.html", "ja": "意思決定とは↗", "en": "Decision-making↗" },
     { "x": 420, "y": 179, "s": 11, "a": "middle", "key": "event", "ja": "変化・イベント", "en": "Change / event" },
     { "x": 420, "y": 202, "s": 10, "a": "middle", "o": 0.85, "ja": "身体や神経の信号", "en": "Body and nerve signals" },
-    { "x": 340, "y": 228, "s": 10, "href": "reader/shikan.html", "ja": "止観とは↗", "en": "Shikan↗" },
+    { "x": 340, "y": 228, "s": 10, "href": "reader/shikan.html", "hrefEn": "reader/shikan-en.html", "ja": "止観とは↗", "en": "Shikan↗" },
     { "x": 340, "y": 242, "s": 10, "href": "reader/developmental-stages.html", "hrefEn": "reader/developmental-stages-en.html", "ja": "自我の発達段階とは↗", "en": "Developmental stages↗" },
     { "x": 340, "y": 256, "s": 10, "href": "reader/metacognition.html", "ja": "メタ認知とは↗", "en": "Metacognition↗" },
     { "x": 208, "y": 278, "s": 10, "a": "end", "o": 0.85, "ja": "情報処理", "en": "Information processing" },

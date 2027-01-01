@@ -61,7 +61,7 @@ Object orientation is a way of writing in which a program is put together as a c
 
 In *The Principles of Psychology*, James wrote that the Me is all that a person is tempted to call by the name of “me” ([p.291](../translations/william-james-self-ja.html#sp1), in Japanese). Broadly speaking, it is the sum total of all that the person can call theirs, and it takes in not only the body and the powers of the mind but also clothes, house, family, reputation and work ([p.291](../translations/william-james-self-ja.html#sp2), in Japanese). In James's terms, what one can point to and call “that” would seem to fall under the Me, the side that is known.
 
-pjdhiro says that the work of shikan, too, is “pointing with the mind”. Those words are placed, as pjdhiro's own, on the separate page “[What Is Shikan (Calming and Insight)](shikan.html#sk-pjdhiro)” (in Japanese).
+pjdhiro says that the work of shikan, too, is “pointing with the mind”. Those words are placed, as pjdhiro's own, on the separate page “[What Is Shikan (Calming and Insight)](shikan-en.html#sk-pjdhiro)”.
 
 <details><summary>Sources — the Me in Chapter 10 of James's *The Principles of Psychology*</summary>
 
@@ -75,7 +75,7 @@ James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, Chapter
 
 <strong>pjdhiro's experience (translated by Claude):</strong> While I was doing shikan, what I had thought was I went on separating into me.
 
-What kind of practice shikan is, is gathered on the separate page “[What Is Shikan (Calming and Insight)](shikan.html)” (in Japanese). pjdhiro says that this separation is an extension of the experience written in Chapter 4 of “[Isn't Love Like Gravity?](gravity-love-en.html#gl-shikan)” (as one goes on looking inside oneself as if pointing a finger, the observing I is what remains last).
+What kind of practice shikan is, is gathered on the separate page “[What Is Shikan (Calming and Insight)](shikan-en.html)”. pjdhiro says that this separation is an extension of the experience written in Chapter 4 of “[Isn't Love Like Gravity?](gravity-love-en.html#gl-shikan)” (as one goes on looking inside oneself as if pointing a finger, the observing I is what remains last).
 
 In summing up Chapter 10, James wrote that the Me is an empirical aggregate of things known as objects, and that the I which knows them cannot itself be an aggregate ([pp.400–401](../translations/william-james-self-ja.html#sp17), in Japanese). He also writes that the I is a thought which at each moment is different from that of the last moment, and which takes the earlier thought over as its own. Borrowing Hodgson's words, he writes as well that the present moment of consciousness is the darkest in the whole series, and is known only after it has passed ([p.341](../translations/william-james-self-ja.html#sp13), in Japanese). In James's terms, what has been pointed to and known goes into the side of the Me, if it is received as one's own.
 
@@ -85,7 +85,7 @@ A stage that turns back to look at the I that watches is also found in the origi
 
 The Zen record *Linji lu* (*Rinzai-roku*) points a finger at what preaches the Dharma and listens to the Dharma: not the body, not the inner organs, not empty space, but what is vividly before your eyes, without a single form, alone and clear (p.497b26–b29). In another passage, Linji speaks of “the true person of no rank”, seizes the monk who asked what that is, and presses for an answer. When the monk is at a loss, he pushes the monk away and says: the true person of no rank, what a dried stick of dung! (some take the word to mean a spatula for scraping dung) (p.496c10–c14).
 
-Both point once at the side that is watching, and go on to where no form is found at the place pointed to. The system of shikan seen here was set up in the Tiantai school, and the Zen school is a separate school (for its history, see “[What Is Shikan (Calming and Insight)](shikan.html#sk-tiantai)”, in Japanese). Which stage of the two original texts pjdhiro's experience of shikan corresponds to has not yet been checked.
+Both point once at the side that is watching, and go on to where no form is found at the place pointed to. The system of shikan seen here was set up in the Tiantai school, and the Zen school is a separate school (for its history, see “[What Is Shikan (Calming and Insight)](shikan-en.html#sk-tiantai)”). Which stage of the two original texts pjdhiro's experience of shikan corresponds to has not yet been checked.
 
 Sources: Zhiyi, *Mohe zhiguan* 摩訶止観 (Taishō Tripiṭaka vol. 46, No. 1911, fascicle 2, part 2, p.16c11–c15; [text at CBETA](https://cbetaonline.dila.edu.tw/zh/T1911_002); checked against the text). *Zhenzhou Linji Huizhao chanshi yulu* 鎮州臨濟慧照禪師語録 (Taishō Tripiṭaka vol. 47, No. 1985, p.496c10–c14 and p.497b26–b29; [text at CBETA](https://cbetaonline.dila.edu.tw/zh/T1985_001); checked against the text). The translations are Claude's.
 

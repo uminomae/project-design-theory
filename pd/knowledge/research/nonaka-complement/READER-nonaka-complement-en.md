@@ -613,7 +613,7 @@ To use Nonaka's words in the direction that moves people forward, the person who
 
 Love-Driven Development gives one page to how to train this. The chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)" of "Training and Practice" looks at training the mind not as holding down unpleasant thoughts and weakness but from the side of knowing what is happening and accepting it. Practice is taking the bugs out of the system of the mind, and there are two kinds.
 
-One is to separate the movements of the mind finely through *shikan* ("[What Is Shikan (Stopping and Seeing)](shikan.html)", in Japanese), to gain knowledge of psychology, and to know what is happening. The other is to loosen one's protection, accept the weakness and evil in oneself, and process emotions. It can be read as close in arrangement to the two sides seen in the chapter on empathy, the side that observes one's own mind and the side that embraces.
+One is to separate the movements of the mind finely through *shikan* ("[What Is Shikan (Stopping and Seeing)](shikan-en.html)"), to gain knowledge of psychology, and to know what is happening. The other is to loosen one's protection, accept the weakness and evil in oneself, and process emotions. It can be read as close in arrangement to the two sides seen in the chapter on empathy, the side that observes one's own mind and the side that embraces.
 
 <!--PART:Part 5|Points to watch out for when aiming for Nonaka's ideal-->
 

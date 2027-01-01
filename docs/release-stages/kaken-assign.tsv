@@ -34,6 +34,7 @@ page	kousou-guide	-	reader/kousou-guide.html	やり方のページ（主に扱�
 page	kousou-guide-en	-	reader/kousou-guide-en.html	英語版
 page	mind-state-words	10020	reader/mind-state-words.html	成人の自我発達（段階ごとの不安・おそれ・抑うつの記述を心の状態ごとに並べる）
 page	self-stage-circle	10020	reader/self-stage-circle.html	成人の自我発達（段階ごとの自己の記述を円に置いた試しの図）
+page	self-stage-circle-en	-	reader/self-stage-circle-en.html	英語版
 page	design	80010	reader/design.html	デザインの語の来歴と、デザインの研究（ブキャナン 1992 の四つの領域・構想と計画）
 page	design-en	-	reader/design-en.html	英語版
 page	metadesign	80010	reader/metadesign.html	メタデザインの語の使われ方（フィッシャーとジャカルディ 2006・ジャカルディ 2005 のデザインの論）
@@ -233,6 +234,7 @@ page	emotional-processing-mine	-	reader/emotional-processing-mine.html	やり方
 page	emotional-processing-mine-en	-	reader/emotional-processing-mine-en.html	英語版
 page	self-other-boundary	10010 10030	reader/self-other-boundary.html	自他境界（自他の区別の発達と共感・愛着と自他の似かた・情動伝染）
 page	shikan	01020	reader/shikan.html	止観
+page	shikan-en	-	reader/shikan-en.html	英語版
 page	witness	01020	reader/witness.html	目撃者（sākṣin）の語の来歴と、ウパニシャッド・サーンキヤ・ヴェーダーンタ・ラマナの言い方（印度哲学）
 page	witness-and-code	60010 60050 61030 61050	reader/witness-and-code.html	反射の塔と不動点（ソフトウェア・情報学基礎論）・自己の模型（知能情報学・知能ロボティクス）
 page	witness-and-code-en	-	reader/witness-and-code-en.html	英語版
@@ -314,6 +316,7 @@ page	quantum-field-theory-en	-	reader/quantum-field-theory-en.html	英語版
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）
 page	negative-capability-en	-	reader/negative-capability-en.html	英語版
 page	holding	-	reader/holding.html	抱持（いだき持つこと）という語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	holding-en	-	reader/holding-en.html	英語版
 page	holding-names	-	reader/holding-names.html	抱持を、「〇〇の抱持」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
 page	holding-guide	-	reader/holding-guide.html	抱持の目次（行き先だけなので区分に当てない）
 page	three-axes	-	reader/three-axes.html	互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する概念（工事中のため、区分は中身が入ってから当てる）

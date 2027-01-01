@@ -139,9 +139,9 @@ Looked at from the angle of Falling, one may be able to notice, for example, the
 How it looks at each stage of development can be checked on the following page with a trial figure. With the stage buttons, the range one feels to be oneself (the band of the self) and the line of Being move. The line of Falling comes from the top of the circle at every stage.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="self-stage-circle.html" hreflang="ja">
+<a class="reader-linkcard glow-link" href="self-stage-circle-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/self-stage-circle.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial; in Japanese)</span><span class="reader-linkcard__sub">How does being drawn in and coming to be so without meaning to differ from doing something and from having something done to one? A figure in which the view switches with the stage buttons</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)</span><span class="reader-linkcard__sub">How does being drawn in and coming to be so without meaning to differ from doing something and from having something done to one? A figure in which the view switches with the stage buttons</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html</span></span>
 </a>
 </div>
 

@@ -11707,6 +11707,109 @@
       }
     },
     {
+      "id": "holding-en-self-protective",
+      "word": "holding-en",
+      "stage": "self-protective",
+      "text": "Carrying and keeping something may be received as being kept waiting while someone has hold of one's weak point. The person may feel that it is safer to settle the matter quickly",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-oth-2",
+          "sp-uncert"
+        ]
+      }
+    },
+    {
+      "id": "holding-en-conformist",
+      "word": "holding-en",
+      "stage": "conformist",
+      "text": "Going on holding a sense that something is off may be received as being someone different from everyone else. The person may find it easier to treat that sense as if it had never been there",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-main",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "holding-en-expert",
+      "word": "holding-en",
+      "stage": "expert",
+      "text": "Holding may be received as an excuse for not being able to give an answer. Once it has been explained by reasoning, the person may think they are no longer carrying it",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-def",
+          "ex-main-3"
+        ]
+      }
+    },
+    {
+      "id": "holding-en-achiever",
+      "word": "holding-en",
+      "stage": "achiever",
+      "text": "Holding may be received as putting off what ought to be decided. The person may want to decide first by when an answer will be given",
+      "basis": {
+        "items": [
+          "ach-urgent",
+          "ach-fear-2",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "holding-en-pluralist",
+      "word": "holding-en",
+      "stage": "pluralist",
+      "text": "Holding may be received as leaving every voice side by side, without erasing any. It may become hard to tell apart from never deciding",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-parts",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "holding-en-strategist",
+      "word": "holding-en",
+      "stage": "strategist",
+      "text": "Holding may be received as looking at two opposite things at the same time, and still deciding when it is needed",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-design",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "holding-en-construct-aware",
+      "word": "holding-en",
+      "stage": "construct-aware",
+      "text": "Holding may be received as going on noticing the self that wants to treat things as understood",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-uncert",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
+      "id": "holding-en-unitive",
+      "word": "holding-en",
+      "stage": "unitive",
+      "text": "Holding may be received as seeing through what is happening, without dividing it into a self that holds and a question that is held",
+      "basis": {
+        "items": [
+          "un-conflict",
+          "un-self-1"
+        ]
+      }
+    },
+    {
       "id": "surrounding-power-self-protective",
       "word": "surrounding-power",
       "stage": "self-protective",
@@ -25563,6 +25666,58 @@
         {
           "stage": "unitive",
           "reading": "holding-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "holding-en",
+      "page": "holding-en",
+      "lang": "en",
+      "term": "\"Holding\"",
+      "title": "How \"holding\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How holding may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"holding\" (<em>hōji</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on the stance toward uncertainty, ways of protecting oneself, the handling of emotion, and so on. The original source does not directly describe how the word holding is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to holding. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "holding-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "holding-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "holding-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "holding-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "holding-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "holding-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "holding-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "holding-en-unitive"
         }
       ],
       "kind": "test"

@@ -67,7 +67,7 @@ Turning and then deciding gives a different result from deciding and then turnin
 
 <strong>pjdhiro's view (translated by Claude):</strong> If you can choose an axis and turn, turn; when you can't turn, there is nothing to do but hold it as a question.
 
-Knowing the size does not tell one how to turn. When one cannot see which way to turn to make the vertical component smaller, one goes on holding the question ([holding](holding.html), in Japanese).
+Knowing the size does not tell one how to turn. When one cannot see which way to turn to make the vertical component smaller, one goes on holding the question ([holding](holding-en.html)).
 
 Looking, too, is already one act of deciding. That only the cosine is recognized means that, before any choosing, it has already been settled on which axis one looks. The decision frame, seen in "[What Is Decision-Making](decision-making.html#dm-heuristics)" (in Japanese), can be read as corresponding to this choice of axis.
 

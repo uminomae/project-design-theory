@@ -112,6 +112,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `kousou.html` | `knowledge/research/kousou/READER-kousou.md`（構想とは・2026-11-28。これまでの言われ方〔辞書・漱石・事業の研究〕→ 一旦の定義 → 発達段階ごとの読み〔推測〕→ 照らし合わせた面 → 駆動源が分かるまで分からない） | flow（トップと同じ Menu。随時更新中（ベータ版）。検索の対象の外＝noindex） |
 | `mind-state-words.html` | `knowledge/research/mind-state-words/READER-mind-state-words.md`（心の状態で誤解される言葉の目次・2026-12-02・#236。表は `mind-state-words.json` から `<!--MIND-STATE-SUMMARY-->` に差し込み、言葉ごとに畳む〔根拠と推測の三列の表と特記事項〕。段階の特徴（段階ごとに面の箇条。表にしない）も、このページの `<!--STAGE-FEATURES-->` に差し込み、`#stage-features` を小窓で開く。中身の `#msw-body` を、ほかのページから小窓〔`data-peek-remote`〕で開く） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `self-stage-circle.html` | `knowledge/research/self-stage-circle/READER-self-stage-circle.md`（能動・受動と Falling を、自他と認知の円に置く（試し）・2026-12-02。図は `src/self-stage-circle.js`〔CSS は `src/styles/self-stage-circle.css`〕が `data-self-stage-circle` の中に描く。発達段階とはにも同じ図を埋め込む） | flow（トップと同じ Menu。**工事中＝noindex**） |
+| `self-stage-circle-en.html` | `knowledge/research/self-stage-circle/READER-self-stage-circle-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `design.html` | `knowledge/research/design/READER-design.md`（デザインとは・2026-11-29・工事中・noindex。辞書の意匠と計画 → 語の来歴〔designare・ヴァザーリの disegno〕→ デザインの研究〔ブキャナン 1992〕→ 一旦の定義 → 照らし合わせた面 → プロジェクトデザインの「デザイン」。意匠と計画の両方を含む標準の説明として置き、このサイトでは意匠を扱わない。2026-12-07・#246 で、概論の章「デザインとは」にあって無かった五つの流れの原典〔サイモン・全米科学アカデミー・ショーン・クロス・ドルスト〕と、段階による受け取られ方の表を移した） |
 | `design-en.html` | `knowledge/research/design/READER-design-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `project.html` | `knowledge/research/project/READER-project.md`（プロジェクトとは・副題「取り組みか、組織か、計画か」・2026-12-07・工事中・noindex。概論の章「プロジェクトとは」から分けた。団体の定義に共通すること〔独自・一時的・成果に向かう〕→ 成果はどこまで先を見るか → 何として見るか〔行う取り組み・一時的に集まる組織・先に立てる計画〕→ どこまでをプロジェクトと呼ぶか。団体と辞書の原文と出典、バッカー 2010 の畳みもここ。概論の章は一旦の定義と短いまとめとリンクだけを残す。棚は経営学と金融。HOME にはまだ張らない。2026-12-07・#246 で、概論にあった「プロジェクト」「成果」の段階の表もここへ移した） |
@@ -187,6 +188,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `trust.html` | `knowledge/research/trust/READER-trust.md`（信頼とは・副題「分野ごとの言われ方を、並べて見る」・2026-12-11・工事中・noindex・骨組みだけ。信頼が分野ごとにどう定義されてきたかを原典で並べ、輪郭を見る概念ページ。HOME に置くかは決めていない） | flow |
 | `trust-en.html` | `knowledge/research/trust/READER-trust-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shikan.html` | `knowledge/research/shikan/READER-shikan.md`（止観とは・副題「止と観の来歴と、pjdhiro の止観」〔仮〕・2026-11-25・工事中・noindex。経の二つ一組・天台の智顗・禅・pjdhiro の止観・原典と並べた読み。止観に触れる読み物のリンクを集める置き場） |
+| `shikan-en.html` | `knowledge/research/shikan/READER-shikan-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `heart-sutra.html` | `knowledge/research/heart-sutra/READER-heart-sutra.md`（般若心経とは・副題「短い経は、どう読まれてきたか」・2026-12-12・工事中・noindex。玄奘訳を段ごとに読み、学派ごとの読みと成り立ちの論争を割れたまま並べる概念ページ。不二（非二元）とはと Love駆動開発に散っていた心経の説明を一つにまとめた） |
 | `heart-sutra-en.html` | `knowledge/research/heart-sutra/READER-heart-sutra-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `einstein-rosen-bridge.html` | `knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge.md`（つながっているのに、通れない橋・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の 4 章の畳み「橋の先」と、Love駆動開発のワームホールの段から切り出した物理の解説のモジュール） | flow |
@@ -196,6 +198,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `negative-capability.html` | `knowledge/research/negative-capability/READER-negative-capability.md`（ネガティブ・ケイパビリティとは・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の末尾の表の下の段から切り出し、キーツの手紙を Colvin 編 1891 で照らしたモジュール。ビオンは本文が読めないので載せていない） | flow |
 | `negative-capability-en.html` | `knowledge/research/negative-capability/READER-negative-capability-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `holding.html` | `knowledge/research/holding/READER-holding.md`（抱持とは・標準ライブラリ・2026-12-11、2026-12-30 に一般の語のページへ書き直し・工事中・noindex） | flow |
+| `holding-en.html` | `knowledge/research/holding/READER-holding-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `holding-names.html` | `knowledge/research/holding-names/READER-holding-names.md`（抱持を、「〇〇の抱持」につなぐ・アダプタ・名は仮・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
 | `holding-guide.html` | `knowledge/research/reader-shelves/READER-holding-guide.md`（抱持の目次・目次・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
 | `attention.html` | `knowledge/research/attention/READER-attention.md`（注意とは・副題「意識の入り口で、何が起きているのか」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。「AI の時代に、差になるスキルは何か」の注意の節から分けて広げた。ひな形 `scripts/reader-attention-template.html`） |

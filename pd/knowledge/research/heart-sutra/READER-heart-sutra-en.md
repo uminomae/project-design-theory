@@ -242,7 +242,7 @@ The phrases of negation (「不生不滅・不垢不淨・不增不減」, neith
 - [What Is Funi (Nonduality)](nondual.html#nd-shingyo) (in Japanese): where form and emptiness are seen as not two
 - [Love-Driven Development: Seen from five viewpoints](ldd-viewpoints-en.html#ldd-zen): in the chapter on the viewpoint of Zen, as one of the words cited
 - [A Year of Making the App Called Me Readable](love-trajectory-en.html#ldd-shingyo): in “From emotion processing to what is not two”, as a clue by which the yardsticks of good and bad come off
-- [What Is Shikan (Stopping and Seeing)](shikan.html) (in Japanese): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
+- [What Is Shikan (Stopping and Seeing)](shikan-en.html): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
 - [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-zero): where the mind of the one who looks is brought by shikan to a calm baseline state (through shikan)
 
 In the chapter on the viewpoint of Zen in Love-Driven Development, pjdhiro sees the closeness of this sutra and this theory as follows.

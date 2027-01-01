@@ -26,8 +26,8 @@ For the 2013 paper by Cook-Greuter, a researcher of adult development, this chap
 There is also a trial figure that takes four things from the same paper (the center of “I”, what one can look at in oneself, how others appear, and the main concern) and moves them with a button for each stage.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="self-stage-circle.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial; in Japanese)</span><span class="reader-linkcard__sub">As the stage is moved, what one can look at in oneself, and what one is looking out from within, move on the circle. The shortened wording and the angles are Claude's provisional choices</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+<a class="reader-linkcard glow-link" href="self-stage-circle-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)</span><span class="reader-linkcard__sub">As the stage is moved, what one can look at in oneself, and what one is looking out from within, move on the circle. The shortened wording and the angles are Claude's provisional choices</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html</span></span>
 </a>
 </div>
 

@@ -130,7 +130,7 @@ The two are repeated, and, with the things where many lines gather as a clue, wh
 
 ### Raising the contrast, and experiencing from within the vortex
 
-<a id="atl-field"></a>Pointing out overlaps with pjdhiro's shikan (stopping and seeing). In shikan, pjdhiro watches the thoughts and feelings that have welled up as if pointing at them with the mind (“[What Is Shikan](shikan.html#sk-pjdhiro)”, in Japanese). What takes the most work is cutting out something that was one with oneself so that it can be pointed at as “that” (“[People Side of Current State Analysis](psyche-asis.html#pa-oo)”, in Japanese).
+<a id="atl-field"></a>Pointing out overlaps with pjdhiro's shikan (stopping and seeing). In shikan, pjdhiro watches the thoughts and feelings that have welled up as if pointing at them with the mind (“[What Is Shikan](shikan-en.html#sk-pjdhiro)”). What takes the most work is cutting out something that was one with oneself so that it can be pointed at as “that” (“[People Side of Current State Analysis](psyche-asis.html#pa-oo)”, in Japanese).
 
 Making a design flow differs from shikan in the following places.
 

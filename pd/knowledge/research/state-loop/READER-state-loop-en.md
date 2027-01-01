@@ -137,7 +137,7 @@ How one person passes through the states is traced, using *Run, Melos!* and *Fri
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>What moves it</th><th>The side on which the grip tightens</th><th>The side on which the grip loosens</th></tr></thead><tbody>
 <tr><td><b>Pressure</b> (outside): the load that the environment puts on the mind</td><td>It goes beyond tolerance. Words arrive that touch the weak spot one wants to protect</td><td>It decreases and comes within tolerance</td></tr>
-<tr><td><b>Tolerance</b> (inside): the power to hold up</td><td>It decreases through tiredness or poor condition. When fixation is strong, <a href="developmental-stages-en.html#fixation-and-regression-even-when-the-stages-have-advanced-one-may-return-to-an-earlier-place">one tends to return to an earlier place</a></td><td>Physical strength returns. One can tell oneself and others apart. With <a href="shikan.html"><i>shikan</i></a> (stopping and seeing; in Japanese), one can notice what has welled up. The people and experiences that remain in the mind also have an effect</td></tr>
+<tr><td><b>Tolerance</b> (inside): the power to hold up</td><td>It decreases through tiredness or poor condition. When fixation is strong, <a href="developmental-stages-en.html#fixation-and-regression-even-when-the-stages-have-advanced-one-may-return-to-an-earlier-place">one tends to return to an earlier place</a></td><td>Physical strength returns. One can tell oneself and others apart. With <a href="shikan-en.html"><i>shikan</i></a> (stopping and seeing; in Japanese), one can notice what has welled up. The people and experiences that remain in the mind also have an effect</td></tr>
 <tr><td><b>Support</b> (outside): resources that are outside, such as people and opportunities</td><td>There is none. Or there is, but one cannot make use of it</td><td>There is someone who listens with empathy. One confides in someone and relies on them. One can get meals and rest (<a href="defense-mechanisms.html#防衛はゆるむことがある">defenses sometimes loosen</a>, in Japanese)</td></tr>
 </tbody></table></div></div>
 
@@ -198,7 +198,7 @@ When the pressure goes beyond tolerance, the grip tightens and one tends to go i
 
 ### Holding
 
-This is the place where one can stay shaken without going back to protecting. Not knowing, and discomfort, are [held as questions](holding.html) (in Japanese). An environment and relationships that give support make it easier to hold. Even with little of them, one can sometimes go on holding. pjdhiro sees spirituality, too, as something that helps. Among the five values, spirituality goes into tolerance, because it is an ability of the individual.
+This is the place where one can stay shaken without going back to protecting. Not knowing, and discomfort, are [held as questions](holding-en.html). An environment and relationships that give support make it easier to hold. Even with little of them, one can sometimes go on holding. pjdhiro sees spirituality, too, as something that helps. Among the five values, spirituality goes into tolerance, because it is an ability of the individual.
 
 ### Changing — the grip loosens
 

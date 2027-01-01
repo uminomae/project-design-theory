@@ -468,6 +468,9 @@
   "reader/heart-sutra.html": [
    "class"
   ],
+  "reader/holding-en.html": [
+   "class"
+  ],
   "reader/holding-names.html": [
    "interface"
   ],
@@ -975,6 +978,9 @@
   "reader/self-realization.html": [
    "class"
   ],
+  "reader/self-stage-circle-en.html": [
+   "class"
+  ],
   "reader/self-stage-circle.html": [
    "class"
   ],
@@ -1000,6 +1006,9 @@
    "class"
   ],
   "reader/shape-of-debt.html": [
+   "class"
+  ],
+  "reader/shikan-en.html": [
    "class"
   ],
   "reader/shikan.html": [

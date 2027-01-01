@@ -20,7 +20,7 @@ Businesses and projects are usually told starting from a vision. The picture is 
 
 <a id="ldd-question-why"></a><strong>pjdhiro's question (translated by Claude):</strong> Why do we try to become something different from what we were?
 
-With this "try to become", pjdhiro wants to say, without separating them, both the passive sense of becoming without meaning to and the active sense of seeming to try to become. A trial figure that places the difference between passive and active, and becoming drawn in without meaning to (Falling), on one circle is in "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)" (in Japanese). The first half of this reader (Parts 1 to 6) looks at the first question, and the second half (Part 7) at the second. Part 8 bundles the two together and looks at what what I want to call Love-Driven Development is.
+With this "try to become", pjdhiro wants to say, without separating them, both the passive sense of becoming without meaning to and the active sense of seeming to try to become. A trial figure that places the difference between passive and active, and becoming drawn in without meaning to (Falling), on one circle is in "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle-en.html)". The first half of this reader (Parts 1 to 6) looks at the first question, and the second half (Part 7) at the second. Part 8 bundles the two together and looks at what what I want to call Love-Driven Development is.
 
 The movement before a vision, and pjdhiro's experience of it, have been moved to a separate page.
 
@@ -215,7 +215,7 @@ If the center cannot be seen from oneself, seeing it means dividing the self tha
 
 <a id="ldd-shikan"></a><strong>pjdhiro's view (translated by Claude):</strong> Metacognition should also be the work of dividing oneself. When you practice *shikan* (stopping and seeing), watching the inside of yourself as if pointing at it as an object, in the end the observing I remains. From trying to watch even that, the watching I and the watched I become the same. They can no longer be divided. The process from there becomes a different sense, as if changing from classical to quantum. If I were to explain metacognition, the closest analogy, I think, is the work of looking at an electron in ever finer detail.
 
-*Shikan* is a Buddhist practice that pairs calming the mind with observing things as they are. pjdhiro likens it to the work of setting the mind to 0 and going to look at the 1 that has been set, and points with the mind at what wells up. The history of *shikan*, and pjdhiro's words on *shikan*, are gathered on the separate page "[What is shikan?](shikan.html)" (in Japanese).
+*Shikan* is a Buddhist practice that pairs calming the mind with observing things as they are. pjdhiro likens it to the work of setting the mind to 0 and going to look at the 1 that has been set, and points with the mind at what wells up. The history of *shikan*, and pjdhiro's words on *shikan*, are gathered on the separate page "[What is shikan?](shikan-en.html)".
 
 At the end of dividing, the layer changes. The I that conceives, plans and decides can be written in classical terms. When that I is divided, the observing I and the observed I can no longer be divided, and from there on it becomes a different sensation. What is felt beyond that, pjdhiro writes as follows.
 
@@ -412,7 +412,7 @@ Kesson-driven thinking is a stance of thinking and mind that takes the feeling o
 
 Kesson-driven thinking can also be called an attitude of picking up error as a question, or a feeling that there is something in a direction other than the aspect being seen. This may be one of the ways of thinking that Love-Driven Development needs. There may also be other means of touching what people cannot perceive.
 
-<a id="ldd-hold"></a>"Kesson-Driven Thinking" calls holding on to it as a question without answering right away when one notices a kesson *hōji* (holding). Its definition and what supports it are gathered on the separate page "[What Is Holding](holding.html)" (Japanese).
+<a id="ldd-hold"></a>"Kesson-Driven Thinking" calls holding on to it as a question without answering right away when one notices a kesson *hōji* (holding). Its definition and what supports it are gathered on the separate page "[What Is Holding](holding-en.html)" (Japanese).
 
 </details>
 
@@ -609,7 +609,7 @@ As examples of things that loosen the protection, that enfold, pjdhiro names emp
 
 <a id="ldd-holding"></a><strong>pjdhiro's view (translated by Claude):</strong> I think two things are important for mental growth: active things that point at the mind, like cognitive behavioral therapy, shikan or metacognition; and being in situations that undo defense, like empathy and relationships of trust. So much so that I think those two alone are enough. Separation and inclusion. That is, poking at defense and pulling one back to reality, and making a safe situation where defense is not needed. I think that, often, I feel that the balance spoken of in child-rearing and education is about this.
 
-The first is the side of watching one's own mind as an object, the side that points. Watching emotions as objects appears as emotional metacognition in the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Cognitive behavioral therapy and *shikan* (the separate page "[What is shikan?](shikan.html)", in Japanese) are examples of this side.
+The first is the side of watching one's own mind as an object, the side that points. Watching emotions as objects appears as emotional metacognition in the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Cognitive behavioral therapy and *shikan* (the separate page "[What is shikan?](shikan-en.html)") are examples of this side.
 
 The second is the enfolding side, of situations that undo protection. What Winnicott called "holding", the whole of the care surrounding the infant, is an example of this side. What he called holding is seen in the chapter "[How do reassurance and dependence differ from trust?](#ldd-safety)". An introduction to Winnicott's theory is on the separate page "[Theories and books that influenced pjdhiro](influences-en.html#donald-winnicott--holding)". Empathic understanding and reverie (Bion's containing) are also examples of this side. In Miller's interviews at the head of the chapter, the first side, giving back the results, and the second side, listening and reflecting back, were in the same setting.
 
@@ -660,7 +660,7 @@ When considering whether Love-Driven Development could be drawn as a diagram of 
 
 <a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong> The details and complexity this system can handle differ by stage of development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
 
-Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages-en.html); a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
+Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages-en.html); a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle-en.html)"). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
 
 As an overview, Cook-Greuter writes that defenses include those that come from the reflexes of flight, fight and freeze against bodily threats, and mental ones such as denial, projection and rationalization, and that both are indispensable for survival and for coping with stress. When the meaning-making mechanism is disturbed, people deny or do not pay attention in order to stay safely within what they know, and the greater the threat feels, the more they may harden their current view. It is written that, in general, the later the stage, the less need there is for defensive moves, but also that maladaptation and pathology can occur at any period.
 
@@ -1024,7 +1024,7 @@ To read the originals: a Japanese translation of Winnicott's paper is in *Jōcho
 
 <!--OPEN-->
 
-It was also said that holding a sense of something being off without resolving it right away ([holding](holding.html)) is hard to sustain alone, and is supported by stable relationships. Then why can one keep holding it even when there is no one nearby?
+It was also said that holding a sense of something being off without resolving it right away ([holding](holding-en.html)) is hard to sustain alone, and is supported by stable relationships. Then why can one keep holding it even when there is no one nearby?
 
 When one feels helpless, someone who is beside one and holds one's hand is a support. Then what about when the other person is not there? Eisenberger and colleagues gave heat pain to women who were in long-term relationships, while showing them photographs of their partner, of a stranger and of an object (2011). The relationships had lasted three and a half years on average, from nine months to thirteen years, and three of the women were married. While they were looking at their partner's photograph, the unpleasantness of the pain was reported as weaker than with the other photographs, and in trials with strong pain, activity in the brain regions involved in pain was also smaller. With the partner's photograph, compared with a stranger's, a region that works when receiving a signal that one is not in danger was more strongly active, and the longer the relationship had lasted, the more strongly it was active. The partner was not in the room. The authors read the partner's image as working as a safety signal. It can be read that what eased the pain was not the body in front of them but the partner who had come to live, over the years, inside the person who looked.
 
@@ -1808,7 +1808,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | The drive that moves projects and people, and a way of seeing it | This page |
 | The present state of a person's mind | [People Side of Current State Analysis](psyche-asis-en.html) |
 | Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability-en.html) |
-| The technique of calming the observer's mind | [What is shikan](shikan.html) (in Japanese) |
+| The technique of calming the observer's mind | [What is shikan](shikan-en.html) |
 | Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing-en.html) |
 | The definition of Love-Driven Development, how it differs from the names of methods, and where the name came from (chapters of Parts 1, 7 and 8, moved out) | [Definition of Love-Driven Development](ldd-concept-en.html) |
 | What what I want to call Love is and is not, what aspects it has, and how it connects to the driving source of projects (chapters of Part 6, moved out) | [What I Want to Call Love](ldd-love-en.html) |
@@ -1840,7 +1840,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 - <span id="term-signals">**Signals of survival and trust**</span>: the two directions in which people cut out the world, set out by "What Is Consciousness": whether they can stay alive (survival), and whether they can stay connected (trust) ([first appearance](#ldd-signals)).
 - <span id="term-kesson">**Kesson**</span>: a word of "Kesson-Driven Thinking" (lack, deficit). It is not fixed in one sentence; pjdhiro's ways of putting it (an intuition that has a value on the imaginary axis and is 0 in cognition; something defined as zero on the real axis that had meaning on the imaginary axis; feeling a sense of something being off or of lack; and others) are lined up as aspects of kesson. It is also something noticed through error against prediction ([first appearance](#ldd-kesson)).
 - <span id="term-imaginary">**Imaginary axis**</span>: an axis easy to understand through the multiplication of rotation. An axis standing at right angles to the original number line; values on it come out as 0 when measured on the original axis. pjdhiro likens the bodily sense of kesson to "an intuition that has a value on the imaginary axis and yet is 0 in cognition" ([first appearance](#ldd-kesson)).
-- <span id="term-hold">**Holding (*hōji*)**</span>: a word of "Kesson-Driven Thinking": when noticing a kesson, holding on to it as a question without answering right away ([What Is Holding](holding.html), Japanese).
+- <span id="term-hold">**Holding (*hōji*)**</span>: a word of "Kesson-Driven Thinking": when noticing a kesson, holding on to it as a question without answering right away ([What Is Holding](holding-en.html), Japanese).
 
 ## Where does it look different from other people's theories?
 

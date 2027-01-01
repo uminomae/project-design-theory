@@ -133,7 +133,7 @@ It is a way of writing in which connections that could not be seen on the way ah
 
 <details><summary>More — keeping hold without hurrying to an answer (holding)</summary>
 
-The part about moving on while holding things without deciding their meaning looks as if it overlaps with “holding” (*hōji*), which pjdhiro remembered from the talk of post-order recursion. Holding is a word of “[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)”: when you notice a lack or a sense of something being off, you do not give an answer right away but keep it as a question. The definition, and what supports it, are gathered on a separate page, “[What Is Holding (hōji)](holding.html)” (in Japanese).
+The part about moving on while holding things without deciding their meaning looks as if it overlaps with “holding” (*hōji*), which pjdhiro remembered from the talk of post-order recursion. Holding is a word of “[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)”: when you notice a lack or a sense of something being off, you do not give an answer right away but keep it as a question. The definition, and what supports it, are gathered on a separate page, “[What Is Holding (hōji)](holding-en.html)”.
 
 </details>
 

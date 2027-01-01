@@ -162,13 +162,13 @@ Sources: the end of the chapter "Qiwulun" (齊物論) of the *Zhuangzi* ([Chines
 
 - **Turn consciousness inward**: look from within at one's own thoughts and feelings, and at one's own state.
 
-This site sees shikan as a way of turning consciousness toward one's own inside. The following two have the same content as "[What Is Shikan (Stopping and Seeing)?](shikan.html#やり方)" (in Japanese).
+This site sees shikan as a way of turning consciousness toward one's own inside. The following two have the same content as "[What Is Shikan (Stopping and Seeing)?](shikan-en.html#how-to-do-it)".
 
-**[Calm the movements of the mind](shikan.html#howto-calm) (in Japanese)** (stopping, *shi* 止)
+**[Calm the movements of the mind](shikan-en.html#howto-calm)** (stopping, *shi* 止)
 
 <ol><li>Simply feel the sensation of the soles of your feet touching the floor, the inner organs moving with the breath, and the air touching your face.</li><li>When distracting thoughts well up, accept them, and then bring your awareness back.</li><li>Remember your state as it is now. There is no need to make the mind empty. The state you remember becomes the baseline for telling changes apart.</li></ol>
 
-**[Observe things as they are](shikan.html#howto-observe) (in Japanese)** (seeing, *kan* 観)
+**[Observe things as they are](shikan-en.html#howto-observe)** (seeing, *kan* 観)
 
 <ol><li>When a thought or a feeling wells up, feel it as it is.</li><li>Point with the mind at what has welled up, calling it "that".</li><li>Compare it with the state you remembered, and see what has changed.</li><li>Confirm that there is an I who is feeling.</li></ol>
 

@@ -105,7 +105,7 @@ Kesson-driven thinking is a way of thinking, and a stance of mind, driven by suc
 
 Kesson-driven thinking can also be called an attitude of taking up such a difference from what was predicted as a question, or a feeling that there is something in a direction other than the aspect being seen. This may be one of the ways of thinking that Love-Driven Development needs. There may also be other means of touching what people cannot perceive.
 
-<a id="ldd-hold"></a>When one notices a kesson, one can keep it as a question without answering right away. "Kesson-Driven Thinking" calls this *hōji* (holding). The definition of holding and what supports it are gathered on the separate page "[What Is Holding (*hōji*)](holding.html)" (in Japanese).
+<a id="ldd-hold"></a>When one notices a kesson, one can keep it as a question without answering right away. "Kesson-Driven Thinking" calls this *hōji* (holding). The definition of holding and what supports it are gathered on the separate page "[What Is Holding (*hōji*)](holding-en.html)".
 
 ## When the lack turns away from creating
 

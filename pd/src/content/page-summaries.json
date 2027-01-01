@@ -3265,7 +3265,20 @@
      "label": "今の答え",
      "text": "辞書では、抱持は、いだき持つことです。用例は、人の体を抱える場面です。 心理学には、赤ちゃんを抱える環境や、湧いた感情を持ちこたえることを書いた論があります。読んだ範囲では、それを「抱持」と呼んではいません。このサイトでの呼び分けは、抱持を、「〇〇の抱持」につなぐで見ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Holding (Hōji)?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In Japanese, holding a baby in one's arms and carrying a feeling of bitter frustration are written with the same character, 抱. What does the word hōji (holding) refer to doing, and to what?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In the dictionary, hōji is to embrace and keep hold of something. The example given is a scene in which a person's body is held. In psychology there are theories that write about the environment that holds a baby, and about bearing an emotion that has arisen. Within the range that was read, they do not call it hōji. How this site tells kinds of holding apart by name is looked at in Connecting holding to “the holding of X” (in Japanese)."
+     }
+    ]
+   }
   },
   "reader/human-information-processing.html": {
    "title": "人の情報処理の語を、意識とはの地図につなぐ",
@@ -6465,7 +6478,16 @@
      "label": "このページ",
      "text": "能動（すること）・受動（されること）と、Falling（引かれてなってしまうこと）の違いを、一つの円に置いた試しの図です。下の段階のボタンで、発達の段階ごとの見え方に切り替わります。pjdhiro の図を、Claude が組みました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "This is a trial figure that places on one circle the difference between active (doing) and passive (having things done to one) and Falling (being drawn in and coming to be so without meaning to). The stage buttons below switch it to how it looks at each stage of development. Claude put together pjdhiro's figure."
+     }
+    ]
+   }
   },
   "reader/service-design-12-1.html": {
    "title": "サービス設計12箇条の第1条を、実際にやる",
@@ -6776,7 +6798,24 @@
     {
      "text": "心の現状分析手法.見る側の心を初期化する() → 止観"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Shikan (Stopping and Seeing)?",
+    "overview": [
+     {
+      "label": "Note",
+      "text": "The texts of the scriptures were read in the original, and the translations on this page are Claude's. pjdhiro's shikan is a report of one person's practice, and is not written as a recommended way of doing it."
+     },
+     {
+      "label": "Question",
+      "text": "What is shikan? Where does the word come from, and how does pjdhiro do it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Stopping is calming the movements of the mind, and seeing is observing things as they are; the scriptures have taught the two as a pair, to be cultivated without separating them. Zhiyi of the Tiantai school, in the lectures of 594, the Mohe zhiguan, put this together as a path running through the whole of practice. The Zen school is a separate school, but it has the same form of saying that calming and seeing are not to be divided. pjdhiro's shikan is the work of evening out the mind like a quiet surface of the sea, and going to look, as if pointing with the mind, at the thoughts that well up there and the sounds and images that are perceived."
+     }
+    ]
+   }
   },
   "reader/signal.html": {
    "title": "信号とは",

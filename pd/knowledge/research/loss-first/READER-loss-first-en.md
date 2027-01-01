@@ -44,7 +44,7 @@ Then how? That is what this site deals with. The next chapter gives the clues.
 | Working back from how people defend themselves to what they are protecting | — | [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese) |
 | Guessing common fears from the features of the stages | [Breadth-of-View Screener](stages-screener-en.html) | [What Are Developmental Stages?](developmental-stages-en.html) |
 | Building relationships in which one can feel reassured | — | [What Is Psychological Safety?](psychological-safety-en.html)・[What Is Anxiety?](anxiety.html) (in Japanese)・[What Is *Anshin*?](anshin.html) (in Japanese) |
-| Training oneself through *shikan* (stopping and seeing) | — | [What Is *Shikan*?](shikan.html) (in Japanese) |
+| Training oneself through *shikan* (stopping and seeing) | — | [What Is *Shikan*?](shikan-en.html) |
 | Abilities for relating to people | — | [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)・[What Is Metacognition?](metacognition.html) (in Japanese) |
 
 </div>
@@ -61,7 +61,7 @@ These are clues for noticing what the other person fears and telling them what w
 
 **Building relationships in which one can feel reassured**<br>Rogers placed accepting a person unconditionally, not evaluating from outside, and understanding with empathy among the conditions in which creativity grows ("[1954: Rogers's conditions for creativity](psychological-safety-en.html#1954-rogerss-conditions-for-creativity)" in "What Is Psychological Safety?"). In a 1995 working paper, Schein gives eight conditions for lowering the anxiety of learning, and puts first the feeling that one can learn something new without losing one's identity or sense of competence (psychological safety) ("[Going back to protecting, or going on facing it](anxiety.html#守りに戻るか向き合い続けるか)" (in Japanese) in "What Is Anxiety?"). Reassurance (*anshin*) can be a footing for facing what one fears, and it can also be a protection that lets one get by without facing it. This is in "[Does *anshin* loosen protection, or harden it?](anshin.html#安心は守りをほどくのか固めるのか)" (in Japanese) in "What Is *Anshin*?".
 
-**Training oneself**<br>For facing the other person's fear, stilling one's own mind and watching it is also a clue. It is in "[What Is *Shikan*?](shikan.html)" (in Japanese).
+**Training oneself**<br>For facing the other person's fear, stilling one's own mind and watching it is also a clue. It is in "[What Is *Shikan*?](shikan-en.html)".
 
 **Abilities for relating to people**<br>What the abilities that have been grouped together as "communication ability" or "soft skills" refer to is in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)" and "[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)", and the activity of looking at one's own mind from outside is in "[What Is Metacognition?](metacognition.html)" (in Japanese).
 
