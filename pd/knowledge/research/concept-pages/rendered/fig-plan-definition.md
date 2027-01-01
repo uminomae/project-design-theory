@@ -5,7 +5,7 @@
 - クラス：「計画」
 - 性質（属性）：「時」「考えるもの」「二つの面」「外れるわけ」「あてにするもの」
 - メソッド：「計画する」
-- つながり（関連）：「意思決定」「デザイン」「設計」「変化への対応」
+- つながり（関連）：「意思決定」「デザイン」
 - 区別するもの：「創発的戦略」
 - 制約：「形式化した手続きだけを計画と読まない」「従来の方法を捨てよと読まない」
 - 下位の組（言い方）：「辞書」「事典」「ミンツバーグの狭い定義」「このサイトの一旦の定義」
@@ -18,7 +18,7 @@
 <p class="fig-title"><b>計画のクラス図</b> <a class="info-i" href="#fig-plan-definition-props" aria-label="計画のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-plan-definition" data-zoom data-zoom-title="計画のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 855" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「計画」のクラスがあります。性質は、「時」（行う前に考えておく）、「考えるもの」（目指すものと、手段や順序）、「二つの面」（考えることと、その中身）、「外れるわけ」（変動の予測・合意の欠けなど）、「あてにするもの」（その場で足りない所を埋める）です。メソッドは、「計画する」（行う前に、目指すものと、そこへ向かう手段や順序を考えておく（どれにするかを決めるのは、意思決定））です。下位の組「言い方」に、「辞書」「事典」「ミンツバーグの狭い定義」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「意思決定」（どれにするかを決める）、「デザイン」（厄介な問題が受け継がれた）、「設計」（意図が途中で育つ）、「変化への対応」（計画に従うより価値を置く）へ伸びます。区別の線が、「創発的戦略」（行いの型で形になる）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「形式化した手続きだけを計画と読まない」「従来の方法を捨てよと読まない」。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 855" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「計画」のクラスがあります。性質は、「時」（行う前に考えておく）、「考えるもの」（目指すものと、手段や順序）、「二つの面」（考えることと、その中身）、「外れるわけ」（変動の予測・合意の欠けなど）、「あてにするもの」（その場で足りない所を埋める）です。メソッドは、「計画する」（行う前に、目指すものと、そこへ向かう手段や順序を考えておく（どれにするかを決めるのは、意思決定））です。下位の組「言い方」に、「辞書」「事典」「ミンツバーグの狭い定義」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「意思決定」（どれにするかを決める）、「デザイン」（厄介な問題が受け継がれた）へ伸びます。区別の線が、「創発的戦略」（行いの型で形になる）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「形式化した手続きだけを計画と読まない」「従来の方法を捨てよと読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
 <rect width="1440" height="855" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="477" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">計画</text>
@@ -29,7 +29,7 @@
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="614.4" y="468" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="630.9" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="614.4" y="551" width="451.2" height="34.5" fill="#fff1c2"/>
 <text x="630.9" y="575" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <text x="630.9" y="219" font-size="19" text-anchor="start" fill="#0f172a">時 = 行う前に考えておく</text>
@@ -60,17 +60,9 @@
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">厄介な問題が受け継がれた</text>
 <polyline points="230,150.0 476,150.0 612.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">設計</text>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">意図が途中で育つ</text>
-<polyline points="230,234.0 476,234.0 612.9,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">変化への対応</text>
-<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">計画に従うより価値を置く</text>
-<polyline points="230,318.0 476,318.0 612.9,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">創発的戦略</text>
-<text x="256" y="395.0" font-size="15" text-anchor="start" fill="#334155">«区別» 行いの型で形になる</text>
-<polyline points="612.9,402.0 476,402.0 230,402.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,394.0 L230,402.0 L246.0,410.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">創発的戦略</text>
+<text x="256" y="227.0" font-size="15" text-anchor="start" fill="#334155">«区別» 行いの型で形になる</text>
+<polyline points="612.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

@@ -3,10 +3,11 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「Love」
-- 性質（属性）：「対象」
-- メソッド：「愛する」
+- 性質（属性）：「対象」「欠け」
+- メソッド：「愛する」「愛してしまう」
+- つながり（関連）：「欠け」
 - 制約：「Love や愛と訳されてきた言葉を、原典で一つの語と読まない」
-- 下位の組（何として書かれてきたか）：「苦の原因としての渇き」「育てる心」「欠けているものを求める欲求」「互いに善を願う関係」「神について言われるもの」「自分を運ぶ重さ」「喜びの一種」「進化の様式」「切望の状態」「三つの成分の組み合わせ」
+- 下位の組（働き）：「求める愛」「とらわれる恋」「気づかう愛」「なじんだ絆」「あいだの愛」「見いだす愛」「ささげる愛」「性の引き合い」「世界を結ぶ愛」「決まりとしての愛」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -15,89 +16,103 @@
 <p class="fig-title"><b>Love のクラス図</b> <a class="info-i" href="#fig-love-history-definition-props" aria-label="Love のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-love-history-definition" data-zoom data-zoom-title="Love のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 821" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love」のクラスがあります。性質は、「対象」（原典ごとに違う）です。メソッドは、「愛する」（何を対象にするかは、原典ごとに違う）です。下位の組「何として書かれてきたか」に、「苦の原因としての渇き」「育てる心」「欠けているものを求める欲求」「互いに善を願う関係」「神について言われるもの」「自分を運ぶ重さ」「喜びの一種」「進化の様式」「切望の状態」「三つの成分の組み合わせ」が並びます。読み違えを止める一つの制約の注があります：「Love や愛と訳されてきた言葉を、原典で一つの語と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1200" height="821" fill="#ffffff"/>
-<rect x="410.0" y="110" width="380" height="275" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love</text>
-<rect x="410.0" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="485.0" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
-<text x="485.0" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<rect x="411.5" y="244" width="377" height="34.5" fill="#fff1c2"/>
-<text x="428.0" y="268" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
-<rect x="411.5" y="349" width="377" height="34.5" fill="#fff1c2"/>
-<text x="428.0" y="373" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 897" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「Love」のクラスがあります。性質は、「対象」（原典ごとに違う）です。メソッドは、「愛する」（何を対象にするかは、原典ごとに違う）です。下位の組「何として書かれてきたか」に、「苦の原因としての渇き」「育てる心」「欠けているものを求める欲求」「互いに善を願う関係」「神について言われるもの」「自分を運ぶ重さ」「喜びの一種」「進化の様式」「切望の状態」「三つの成分の組み合わせ」が並びます。読み違えを止める一つの制約の注があります：「Love や愛と訳されてきた言葉を、原典で一つの語と読まない」。未完成の印が、プロパティの欄（確認待ち）に付いています。">
+<rect width="1440" height="897" fill="#ffffff"/>
+<rect x="565.4" y="110" width="549.2" height="351" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Love</text>
+<rect x="565.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="640.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
+<text x="640.4" y="61" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="640.4,70 640.4,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M632.4,94.0 L640.4,110 L648.4,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="650.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<rect x="566.9" y="300" width="546.2" height="34.5" fill="#fff1c2"/>
+<text x="583.4" y="324" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#このページは何を並べるか" aria-label="性質「対象」の章へ"><title>性質「対象」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="185" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = 原典ごとに違う</text>
+<rect class="uml-link__hit" x="571.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象 = 原典ごとに違う</text>
 </a>
-<line x1="410.0" y1="280" x2="790.0" y2="280" stroke="#2e3a6e" stroke-width="2"/>
+<a class="uml-link" href="#求める愛" aria-label="性質「欠け」の章へ"><title>性質「欠け」の章へ</title>
+<rect class="uml-link__hit" x="571.4" y="241" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="275" font-size="19" text-anchor="start" fill="#0f172a">欠け = 「求める愛」の始まり。欠けているものを、求める</text>
+</a>
+<line x1="565.4" y1="336" x2="1114.6" y2="336" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#このページは何を並べるか" aria-label="メソッド「愛する」の章へ"><title>メソッド「愛する」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="287" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="321" font-size="19" text-anchor="start" fill="#0f172a">愛する()</text>
+<rect class="uml-link__hit" x="571.4" y="343" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="377" font-size="19" text-anchor="start" fill="#0f172a">愛する()</text>
 </a>
-<polyline points="600,421 600.0,401.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M600,385 L608.0,401.0 L592.0,401.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
-<text x="612" y="413" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 何として書かれてきたか</text>
-<line x1="12" y1="421" x2="1035.0" y2="421" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="421" x2="165.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「苦の原因としての渇き」の章へ"><title>「苦の原因としての渇き」の章へ</title>
-<rect x="35.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">苦の原因としての渇き</text>
+<a class="uml-link" href="#このページは何を並べるか" aria-label="メソッド「愛してしまう」の章へ"><title>メソッド「愛してしまう」の章へ</title>
+<rect class="uml-link__hit" x="571.4" y="399" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="583.4" y="433" font-size="19" text-anchor="start" fill="#0f172a">愛してしまう()</text>
 </a>
-<line x1="455.0" y1="421" x2="455.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「育てる心」の章へ"><title>「育てる心」の章へ</title>
-<rect x="325.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">育てる心</text>
+<a class="uml-link" href="lack.html" aria-label="欠けのページへ"><title>欠けのページへ</title>
+<rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">欠け</text>
+<path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<line x1="745.0" y1="421" x2="745.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「欠けているものを求める欲求」の章へ"><title>「欠けているものを求める欲求」の章へ</title>
-<rect x="615.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">欠けているものを求める欲求</text>
+<text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">「求める愛」は、欠けているものを求</text>
+<text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">めることとして書かれてきた</text>
+<polyline points="230,66.0 476,66.0 565.4,124" fill="none" stroke="#c2410c" stroke-width="2"/>
+<polyline points="840,497 840.0,477.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,461 L848.0,477.0 L832.0,477.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="852" y="489" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 働き</text>
+<line x1="12" y1="497" x2="1275.0" y2="497" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="497" x2="405.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#求める愛" aria-label="「求める愛」の章へ"><title>「求める愛」の章へ</title>
+<rect x="275.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">求める愛</text>
 </a>
-<line x1="1035.0" y1="421" x2="1035.0" y2="455" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「互いに善を願う関係」の章へ"><title>「互いに善を願う関係」の章へ</title>
-<rect x="905.0" y="455" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="490" font-size="17" text-anchor="middle" fill="#0f172a">互いに善を願う関係</text>
+<line x1="695.0" y1="497" x2="695.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#とらわれる恋" aria-label="「とらわれる恋」の章へ"><title>「とらわれる恋」の章へ</title>
+<rect x="565.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">とらわれる恋</text>
 </a>
-<line x1="12" y1="521" x2="1035.0" y2="521" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="421" x2="12" y2="521" stroke="#6d28d9" stroke-width="2"/>
-<line x1="165.0" y1="521" x2="165.0" y2="555" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「神について言われるもの」の章へ"><title>「神について言われるもの」の章へ</title>
-<rect x="35.0" y="555" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="590" font-size="17" text-anchor="middle" fill="#0f172a">神について言われるもの</text>
+<line x1="985.0" y1="497" x2="985.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#気づかう愛" aria-label="「気づかう愛」の章へ"><title>「気づかう愛」の章へ</title>
+<rect x="855.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">気づかう愛</text>
 </a>
-<line x1="455.0" y1="521" x2="455.0" y2="555" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「自分を運ぶ重さ」の章へ"><title>「自分を運ぶ重さ」の章へ</title>
-<rect x="325.0" y="555" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="590" font-size="17" text-anchor="middle" fill="#0f172a">自分を運ぶ重さ</text>
+<line x1="1275.0" y1="497" x2="1275.0" y2="531" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#なじんだ絆" aria-label="「なじんだ絆」の章へ"><title>「なじんだ絆」の章へ</title>
+<rect x="1145.0" y="531" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="566" font-size="17" text-anchor="middle" fill="#0f172a">なじんだ絆</text>
 </a>
-<line x1="745.0" y1="521" x2="745.0" y2="555" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「喜びの一種」の章へ"><title>「喜びの一種」の章へ</title>
-<rect x="615.0" y="555" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="590" font-size="17" text-anchor="middle" fill="#0f172a">喜びの一種</text>
+<line x1="12" y1="597" x2="1275.0" y2="597" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="497" x2="12" y2="597" stroke="#6d28d9" stroke-width="2"/>
+<line x1="405.0" y1="597" x2="405.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#あいだの愛" aria-label="「あいだの愛」の章へ"><title>「あいだの愛」の章へ</title>
+<rect x="275.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="405.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">あいだの愛</text>
 </a>
-<line x1="1035.0" y1="521" x2="1035.0" y2="555" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「進化の様式」の章へ"><title>「進化の様式」の章へ</title>
-<rect x="905.0" y="555" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="590" font-size="17" text-anchor="middle" fill="#0f172a">進化の様式</text>
+<line x1="695.0" y1="597" x2="695.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#見いだす愛" aria-label="「見いだす愛」の章へ"><title>「見いだす愛」の章へ</title>
+<rect x="565.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">見いだす愛</text>
 </a>
-<line x1="12" y1="621" x2="745.0" y2="621" stroke="#6d28d9" stroke-width="2"/>
-<line x1="12" y1="421" x2="12" y2="621" stroke="#6d28d9" stroke-width="2"/>
-<line x1="455.0" y1="621" x2="455.0" y2="655" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「切望の状態」の章へ"><title>「切望の状態」の章へ</title>
-<rect x="325.0" y="655" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="690" font-size="17" text-anchor="middle" fill="#0f172a">切望の状態</text>
+<line x1="985.0" y1="597" x2="985.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#ささげる愛" aria-label="「ささげる愛」の章へ"><title>「ささげる愛」の章へ</title>
+<rect x="855.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">ささげる愛</text>
 </a>
-<line x1="745.0" y1="621" x2="745.0" y2="655" stroke="#6d28d9" stroke-width="2"/>
-<a class="uml-link" href="#このページは何を並べるか" aria-label="「三つの成分の組み合わせ」の章へ"><title>「三つの成分の組み合わせ」の章へ</title>
-<rect x="615.0" y="655" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="690" font-size="17" text-anchor="middle" fill="#0f172a">三つの成分の組み合わせ</text>
+<line x1="1275.0" y1="597" x2="1275.0" y2="631" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#性の引き合い" aria-label="「性の引き合い」の章へ"><title>「性の引き合い」の章へ</title>
+<rect x="1145.0" y="631" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1275.0" y="666" font-size="17" text-anchor="middle" fill="#0f172a">性の引き合い</text>
 </a>
-<path class="uml-link__edge" d="M20 745H1168L1180 757V801H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1168 745V757H1180" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="779" font-size="17" text-anchor="start" fill="#0f172a">{Love や愛と訳されてきた言葉を、原典で一つの語と読まない}</text>
-<polyline points="790.0,365 1192,365 1192,773.0 1180,773.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<line x1="12" y1="697" x2="985.0" y2="697" stroke="#6d28d9" stroke-width="2"/>
+<line x1="12" y1="497" x2="12" y2="697" stroke="#6d28d9" stroke-width="2"/>
+<line x1="695.0" y1="697" x2="695.0" y2="731" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#世界を結ぶ愛" aria-label="「世界を結ぶ愛」の章へ"><title>「世界を結ぶ愛」の章へ</title>
+<rect x="565.0" y="731" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="695.0" y="766" font-size="17" text-anchor="middle" fill="#0f172a">世界を結ぶ愛</text>
+</a>
+<line x1="985.0" y1="697" x2="985.0" y2="731" stroke="#6d28d9" stroke-width="2"/>
+<a class="uml-link" href="#決まりとしての愛" aria-label="「決まりとしての愛」の章へ"><title>「決まりとしての愛」の章へ</title>
+<rect x="855.0" y="731" width="260" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="985.0" y="766" font-size="17" text-anchor="middle" fill="#0f172a">決まりとしての愛</text>
+</a>
+<path class="uml-link__edge" d="M20 821H1408L1420 833V877H20Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 821V833H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="855" font-size="17" text-anchor="start" fill="#0f172a">{Love や愛と訳されてきた言葉を、原典で一つの語と読まない}</text>
+<polyline points="1114.6,441 1432,441 1432,849.0 1420,849.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>Love を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

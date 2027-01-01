@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「価値」
 - 性質（属性）：「感じ取る元」「形」「生まれる所」
-- つながり（関連）：「Love と呼びたいもの」「情動伝染」
+- つながり（関連）：「情動伝染」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -14,7 +14,7 @@
 <p class="fig-title"><b>価値のクラス図</b> <a class="info-i" href="#fig-value-definition-props" aria-label="価値のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-value-definition" data-zoom data-zoom-title="価値のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 546" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「価値」のクラスがあります。性質は、「感じ取る元」（自分と人の感情や、善悪・好き嫌いのような込み入った心の動き）、「形」（多くの次元の釣り合い（レーダーチャートのように））、「生まれる所」（受け取る人の意識）です。つながりの線が、「Love と呼びたいもの」（構造が似ているのかもしれない）、「情動伝染」（価値の判断に効く）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 2 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 546" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「価値」のクラスがあります。性質は、「感じ取る元」（自分と人の感情や、善悪・好き嫌いのような込み入った心の動き）、「形」（多くの次元の釣り合い（レーダーチャートのように））、「生まれる所」（受け取る人の意識）です。つながりの線が、「情動伝染」（価値の判断に効く）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="546" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="366" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">価値</text>
@@ -25,7 +25,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="404" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 2 本</text>
+<text x="558.0" y="428" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="440" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="464" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#価値を一旦どう定義するか" aria-label="性質「感じ取る元」の章へ"><title>性質「感じ取る元」の章へ</title>
@@ -43,20 +43,13 @@
 <text class="uml-link__name" x="558.0" y="379" font-size="19" text-anchor="start" fill="#0f172a">«視点の論理» 生まれる所 = 受け取る人の意識</text>
 </a>
 <line x1="540.0" y1="440" x2="1140.0" y2="440" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="ldd-love.html" aria-label="Love と呼びたいもののページへ"><title>Love と呼びたいもののページへ</title>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="16" text-anchor="middle" fill="#0f172a">Love と呼びたいもの</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">構造が似ているのかもしれない</text>
+<text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">価値の判断に効く</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">価値の判断に効く</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1195.0" y="40" width="225.0" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1307.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

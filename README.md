@@ -19,6 +19,8 @@
 
 最終ゴールは、プロジェクトデザイン論を作ることです。HOME は pjdhiro 自身の場合の側で、素朴な体験から出てきたものを、集めてつないだ目次です。一般論の側の入口は「プロジェクトデザイン概論」です。pjdhiro のやり方（Love駆動開発）は、論の中で引く事例の一つで、総論ではありません。創造の探索・意識とは・欠損駆動思考の三つの探究は、論が引用する部品です。この repo を作るプロジェクトそのものも、論の事例に引きます。履歴が公開されているので、LLM が確かめられる事例です。
 
+品質管理の原則は、Claude が理解できるレベルの手順（UML・疑似コード）に落とし込めたなら、人間の読者が実行可能な手順に落とし込んだと言えるだろう、という見立てです。文章を書いたら、UML をテストのように当て、書けない所があれば文章を直します（`docs/TESTING.md` の「原則：テストと品質」）。
+
 論ができあがるまでの途中でも、repo は次の二つの姿で使えます。
 
 ### AI にインポートするもの
@@ -145,6 +147,7 @@ HOME の目次の背骨は、Falling（引かれてなってしまうこと）�
 ## 置き場
 
 - `pd/`：プロジェクトデザイン論（サイト・読み物・knowledge・wiki）
+- `pd/letters/`：pjdhiro から LLM と、LLM を作る人への手紙。AI社会への憂いと希望の帳（ルールは `pd/letters/README.md`）
 - `cs/`・`as/`・`ks/`：創造の探索・意識とは・欠損駆動思考
 - `docs/`：この repo 全体の方針と規約
 - `redirects/`：今までの URL を今の場所へ送る転送ページの雛形（`python3 redirects/build.py`）
@@ -171,4 +174,4 @@ https://pjdhiro-shelf.pages.dev/ （非公開・ログインが要る）
 
 ## ライセンス
 
-MIT（`LICENSE`）。
+MIT（`LICENSE`）。CJML v3.0（© SINTEF）に倣った二段の図（`pd/assets/img/state-touch-*.svg`・`pd/knowledge/research/cjml-state/fig-two-rows.svg` と、`pd/src/state-figure-touch.js` が描く図）だけは CC BY-SA 4.0。

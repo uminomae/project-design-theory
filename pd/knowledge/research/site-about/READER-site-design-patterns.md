@@ -50,7 +50,7 @@
 
 ### 一部だけ重なる 2
 
-<div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#論の中身が23-のパターンと似て見える所">State</a>（中の状態が変わると、振る舞いも変わる）</td><td>—</td><td>点検の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.githooks/pre-commit#L27-L44">印の有無と古さ</a>で、門の答えが変わる<br>違う所：一つの門の中で確かめる</td><td><a href="creation-framework.html#五つの語と当てはめるときの見極め">創造の5段階</a>。どの語で見えるかで、問いが変わる<br>違う所：五つは、同時に起きているようにも見える</td></tr><tr><td>Flyweight（共有して、たくさんの細かな物を支える）</td><td>一か所に書いた<a href="stage-descriptions.html#stage-features">段階の特徴</a>を、<a href="debt.html#段階によってどう受け取られうるか">負債とは</a>などから呼ぶ<br>違う所：ねらいは、食い違いを防ぐこと</td><td>一枚の図の中で、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L401-L402">矢じりの形</a>を一度だけ書き、どの線からも<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L366">呼ぶ</a><br>違う所：数が少なく、軽くなるかは測っていない</td><td>—</td></tr></tbody></table></div></div>
+<div><p>同じ所はありますが、「使っている」と言うと、取り違えやすいものです。</p><div class="tablefit ks-stack cases four"><table><thead><tr><th>パターン（ねらい）</th><th>① コンテンツの整理</th><th>② プログラム</th><th>③ 論とやり方</th></tr></thead><tbody><tr><td><a href="#論の中身が23-のパターンと似て見える所">State</a>（中の状態が変わると、振る舞いも変わる）</td><td>—</td><td>点検の<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/.githooks/pre-commit#L27-L44">印の有無と古さ</a>で、門の答えが変わる<br>違う所：一つの門の中で確かめる</td><td><a href="creation-framework.html#五つの語と当てはめるときの見極め">創造の5段階</a>。どの語で見えるかで、問いが変わる<br>違う所：五つは、同時に起きているようにも見える<br><a href="#sdp-state">恐れと囚われの状態遷移モデル</a>。同じ問いへの応じ方が、心の状態で変わる<br>違う所：心は、決めたとおりには移らない</td></tr><tr><td>Flyweight（共有して、たくさんの細かな物を支える）</td><td>一か所に書いた<a href="stage-descriptions.html#stage-features">段階の特徴</a>を、<a href="debt.html#段階によってどう受け取られうるか">負債とは</a>などから呼ぶ<br>違う所：ねらいは、食い違いを防ぐこと</td><td>一枚の図の中で、<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L401-L402">矢じりの形</a>を一度だけ書き、どの線からも<a href="https://github.com/uminomae/project-design-theory/blob/71452edb0388482c69231e8644970f571055605d/pd/scripts/uml_trunk.py#L366">呼ぶ</a><br>違う所：数が少なく、軽くなるかは測っていない</td><td>—</td></tr></tbody></table></div></div>
 
 ## 混ざりやすい、三つの視点
 
@@ -334,6 +334,35 @@ GoF の 23 そのものの説明は「[デザインパターンとは](design-pa
 
 対応の表を、プロジェクトで作る手順は「[プロジェクトのデザインパターン：アダプター](project-pattern-adapter.html)」にあります。
 
+### State：人と、いまの状態を、分けて書く
+
+<a id="sdp-state"></a>同じ人が、同じことに、昨日と今日で別人のように応じることがあります。「[恐れと囚われの状態遷移モデルとは](state-loop.html)」（工事中）は、その変わり方を性格にせず、State の書き方を借りて、変わりにくい「人」と、入れ替わる「いまの状態」に分けて書いています。
+
+State のねらいを、大学の授業の資料は、中の状態が変わったときに振る舞いを変えられるようにすること、と説明しています。外からは、別の種類のものに変わったように見えます。例に挙がるのは、通信のつながりです。つながっているときと、閉じているときとで、同じ「開く」「閉じる」への応じ方が違います（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 95・97 枚目）。
+
+別の大学の資料は、うれしさを三つ挙げています。直しやすく保てること、長い場合分けが減ること、状態の移り方が見えるようになることです（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 4 頁）。
+
+心の動きでは、変わりにくい「人」の中に、入れ替わる「いまの状態」を入れます。『走れメロス』の、くり返し出てくる問いで描くと、次のようになります。
+
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="人と、いまの状態を分ける"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-state-idea.svg" alt="同じ問い「間に合うか」が、メロスに届く。メロスの中には、いまの状態を入れる枠が一つある。枠には、いつも通り・守っている、などの状態のどれかが入る。いつも通りのときは「ゆっくり歩こう」、守っているときは「おくれて行くだろう」と応じる。" width="640" height="470" loading="lazy"><figcaption>人は同じまま、枠に入る状態が入れ替わります。同じ問いへの応じ方が、状態ごとに変わります。</figcaption></figure>
+
+ソフトウェアの言葉は、次のように読み替えています。
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>ソフトウェアの State</th><th>心の動きでは</th></tr></thead><tbody>
+<tr><td>持ち主と、状態を、別々に書く</td><td>人と、いまの状態を、別々に書く</td></tr>
+<tr><td>同じ呼びかけに、状態ごとに違う応じ方をする</td><td>同じ問いや出来事に、状態ごとに違う応じ方をする</td></tr>
+<tr><td>別の種類のものに変わったように見える</td><td>別人のように見える</td></tr>
+<tr><td>次の状態への移り方を、はっきり書く</td><td>何が変わって移ったかを書く。分からない所は空ける</td></tr>
+<tr><td>ある時の状態は、一つ</td><td>二つの状態の間にいることがある。どちら寄りかを書く</td></tr>
+<tr><td>移すのは、書いたプログラム</td><td>本人が決めても、周りが命じても、そのとおりには移らない。周りや体の条件が変わったときに、起きうる</td></tr>
+</tbody></table></div></div>
+
+最後の行は、二つがいちばん違う所です。プログラムは、決めたとおりに移ります。心は、条件がそろっても移らないことがあります。ソフトウェアでは、次の状態を決めるのは、持ち主の側でも、状態の側でもよいとされています（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 5〜6 頁）。心では、どちらか片方には置ききれず、人と環境の間で起きる、と置いています。
+
+形がよく似た Strategy は、同じ目当てに届くやり方を差し替えます（<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">プレトリア大学の資料</a> 7 頁）。State では、状態が次の状態へ移っていきます（<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">カーネギーメロン大学の資料</a> 96 枚目）。やり方を選ぶ話なら Strategy、応じ方が変わってしまう話なら State が合います。
+
+自分で図に描く手順は「[心の動きを、図に描く六つの手順](psyche-asis-loop.html#pal-draw)」（工事中）に、物語に当てた例は「[二つの物語で、心の状態の移り変わりを見る](state-loop-cases.html)」（工事中）にあります。
+
 ### Strategy：同じ目的の、いくつかのやり方を読む
 
 やり方のページには、章の中で代わりのやり方を示している所があります。[心の現状分析手法](psyche-asis.html)の、照らし合わせる章には、エニアグラムを使うやり方と、簡易版として発達の段階を見るやり方が並んでいます。読者は、手元の材料に合うほうを選べます。
@@ -382,4 +411,4 @@ GoF の 23 そのものの説明は「[デザインパターンとは](design-pa
 
 ## このページについて
 
-ハーネスの節目は、AI の道具（Claude Code）が持つ仕組みで、このサイトが書いたのは、そこに登録する中身です。どのパターンが当たるかの見立ては、名を当てると決めてある二つを除いて、Claude のものです。パターンのねらいは、四人の <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a>の付録にある一覧と、カーネギーメロン大学の<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">授業資料</a>で確かめました。書誌は「[デザインパターンとは](design-patterns.html)」の出典にあります。文責は Claude です。
+ハーネスの節目は、AI の道具（Claude Code）が持つ仕組みで、このサイトが書いたのは、そこに登録する中身です。どのパターンが当たるかの見立ては、名を当てると決めてある二つを除いて、Claude のものです。パターンのねらいは、四人の <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">1993 年の論文</a>の付録にある一覧と、カーネギーメロン大学の<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">授業資料</a>で確かめました。State のうれしさと、Strategy との違いは、プレトリア大学の<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">授業資料</a>（Marshall・Pieterse、2014）でも確かめました。書誌は「[デザインパターンとは](design-patterns.html)」の出典にあります。文責は Claude です。

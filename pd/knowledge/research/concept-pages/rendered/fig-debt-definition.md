@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「負債」
 - 性質（属性）：「当事者」「約束」「線を引く所」「取り分」
-- つながり（関連）：「理解負債」「間にある概念の目次」
+- つながり（関連）：「理解負債」
 - 区別するもの：「証拠金の借り入れ」
 - 制約：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」
 - 下位の組（言い方）：「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」
@@ -17,7 +17,7 @@
 <p class="fig-title"><b>負債のクラス図</b> <a class="info-i" href="#fig-debt-definition-props" aria-label="負債のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-debt-definition" data-zoom data-zoom-title="負債のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）、「間にある概念の目次」（会計と金融の間に立つ）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「負債」のクラスがあります。性質は、「当事者」（貸し手と借り手）、「約束」（先に受け取り、あとで決まった額を渡す）、「線を引く所」（不確かな先の価値の幅）、「取り分」（貸し手は上限まで、株主は床から上）です。下位の組「言い方」に、「会計の目」「金融の目」「ソフトウェアのたとえ」「このサイトの一旦の定義」が並びます（「このサイトの一旦の定義」を強めて描きます）。つながりの線が、「理解負債」（負債の語を借りた名）へ伸びます。区別の線が、「証拠金の借り入れ」（足りない分を負う人が違う）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（保留）は、注釈に状態を書いています。読み違えを止める二つの制約の注があります：「貸すと信じるの語のつながりを、同じ形の証と読まない」「たとえの負債の貸し手を、契約の上の貸し手と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="752" fill="#ffffff"/>
 <rect x="612.9" y="110" width="454.2" height="374" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">負債</text>
@@ -28,7 +28,7 @@
 <text x="697.9" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="612.9" y1="178" x2="1067.1" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="614.4" y="412" width="451.2" height="34.5" fill="#fff1c2"/>
-<text x="630.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="630.9" y="436" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="614.4" y="448" width="451.2" height="34.5" fill="#fff1c2"/>
 <text x="630.9" y="472" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#負債を一旦どう定義するか" aria-label="性質「当事者」の章へ"><title>性質「当事者」の章へ</title>
@@ -55,17 +55,10 @@
 </a>
 <text x="238" y="59.0" font-size="15" text-anchor="start" fill="#334155">負債の語を借りた名</text>
 <polyline points="230,66.0 476,66.0 612.9,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="knowledge-map.html" aria-label="間にある概念の目次のページへ"><title>間にある概念の目次のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="18" text-anchor="middle" fill="#0f172a">間にある概念の目次</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">会計と金融の間に立つ</text>
-<polyline points="230,150.0 476,150.0 612.9,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">証拠金の借り入れ</text>
-<text x="256" y="227.0" font-size="13" text-anchor="start" fill="#334155">«区別» 足りない分を負う人が違う</text>
-<polyline points="612.9,234.0 476,234.0 230,234.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,226.0 L230,234.0 L246.0,242.0" fill="none" stroke="#a21caf" stroke-width="2"/>
+<text x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">証拠金の借り入れ</text>
+<text x="256" y="143.0" font-size="13" text-anchor="start" fill="#334155">«区別» 足りない分を負う人が違う</text>
+<polyline points="612.9,150.0 476,150.0 230,150.0" fill="none" stroke="#a21caf" stroke-width="2" stroke-dasharray="8 6"/><path d="M246.0,142.0 L230,150.0 L246.0,158.0" fill="none" stroke="#a21caf" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <path class="uml-link__edge" d="M1170 40H1408L1420 52V84H1170Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><path d="M1408 40V52H1420" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <text class="uml-link__name" x="1295" y="68" font-size="16" text-anchor="middle" fill="#334155">創造の5段階：保留</text>

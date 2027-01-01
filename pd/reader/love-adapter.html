@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/love-adapter.html を直接編集しないでください。
+  正本:   knowledge/research/love-history/READER-love-adapter.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は『Love を、Love と呼びたいものにつなぐ』のページです。世の中で Love や愛と呼ばれてきたものを、このサイトの「Love と呼びたいもの」につなぐページ（工事中）。十の種類は愛が取る形の名、「Love と呼びたいもの」はそれを動かしているものの名、と分けて、働き・対象・欠けの三つの項目で狭く定めます。どの種類か一つを選ぶのではありません。パースの創造的な愛の例と、弱い所も置きます。形と、それを動かしているものを分けること、どの種類からも取り出すことは pjdhiro が決めた。表の当て方は Claude の仮の案。愛の種類の説明と出典は love-history.html にある。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：「Love と呼びたいもの」が、書かれてきた愛のどこに当たるかの説明。読み手が手順を行う形ではない">
+    <meta name="pd-adapts-hub" content="Love と呼びたいもの">
+    <meta name="pd-adapts-members" content="reader/love-history.html | reader/ldd-love.html">
+    <meta name="pd-adapts-ground" content="same-word | 同じ Love という語が、書かれてきた論では愛の形を、このサイトではその形を動かしているものを指していて、それを読み分ける">
+    <title>Love を、Love と呼びたいものにつなぐ | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/love-adapter.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="世の中で Love や愛と呼ばれてきたものを、このサイトの「Love と呼びたいもの」につなぐページ（工事中）。十の種類は愛が取る形の名、「Love と呼びたいもの」はそれを動かしているものの名、と分けて、働き・対象・欠けの三つの項目で狭く定めます。どの種類か一つを選ぶのではありません。パースの創造的な愛の例と、弱い所も置きます。">
+    <meta property="og:title" content="Love を、Love と呼びたいものにつなぐ">
+    <meta property="og:description" content="世の中で Love や愛と呼ばれてきたものを、このサイトの「Love と呼びたいもの」につなぐページ（工事中）。十の種類は愛が取る形の名、「Love と呼びたいもの」はそれを動かしているものの名、と分けて、働き・対象・欠けの三つの項目で狭く定めます。どの種類か一つを選ぶのではありません。パースの創造的な愛の例と、弱い所も置きます。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/love-adapter.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-adapter.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「Love を、Love と呼びたいものにつなぐ」。形の違う二つの口を、間の部品がつなぐ図">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-adapter.png">
+    <meta name="twitter:title" content="Love を、Love と呼びたいものにつなぐ">
+    <meta name="twitter:description" content="世の中で Love や愛と呼ばれてきたものを、このサイトの「Love と呼びたいもの」につなぐページ（工事中）。十の種類は愛が取る形の名、「Love と呼びたいもの」はそれを動かしているものの名、と分けて、働き・対象・欠けの三つの項目で狭く定めます。どの種類か一つを選ぶのではありません。パースの創造的な愛の例と、弱い所も置きます。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Love を、Love と呼びたいものにつなぐ",
+          "description": "世の中で Love や愛と呼ばれてきたものを、このサイトの「Love と呼びたいもの」につなぐページ（工事中）。十の種類は愛が取る形の名、「Love と呼びたいもの」はそれを動かしているものの名、と分けて、働き・対象・欠けの三つの項目で狭く定めます。どの種類か一つを選ぶのではありません。パースの創造的な愛の例と、弱い所も置きます。",
+          "keywords": "Love, 愛, Love と呼びたいもの, 駆動源, 欠け, Love駆動開発, アダプタ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/love-adapter.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/love-adapter.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-31",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Love"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは『Love を、Love と呼びたいものにつなぐ』のページです。世の中で Love や愛と呼ばれてきたものを、このサイトの「Love と呼びたいもの」につなぐページ（工事中）。十の種類は愛が取る形の名、「Love と呼びたいもの」はそれを動かしているものの名、と分けて、働き・対象・欠けの三つの項目で狭く定めます。どの種類か一つを選ぶのではありません。パースの創造的な愛の例と、弱い所も置きます。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-history/READER-love-adapter.md">GitHub の原稿</a><br>
+                注記：十の種類への当て方は仮です。
+            </div>
+            <header class="reader-hero">
+                <h1>Love を、Love と呼びたいものにつなぐ <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">愛の形の名と、それを動かしているものの名を分ける</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="la-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、世の中で Love や愛と呼ばれてきたものを、このサイトの「Love と呼びたいもの」につなぎ、二つの違いを説明しています。</p>
+<p>問い：いろいろな愛を並べたとき、「Love と呼びたいもの」は、そのどこにあるのでしょうか。</p>
+<p>今のところの答え：どれか一つの種類ではなく、どの種類についても、その愛を動かしている側にあります。</p>
+<p>骨格：愛の形と、それを動かしているものを分け、十の種類に当て、三つの項目で狭く定めてから、どのページがどちらを使うかと、パースの例、弱い所を見ます。</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/love-adapter.png" width="1200" height="630" alt="「Love を、Love と呼びたいものにつなぐ」。形の違う二つの口を、間の部品がつなぐ図" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>「<a href="love-history.html#lh-kinds">Love とは</a>」では、愛について書かれた論を、十の種類に分けました。求めることも、気づかうことも、恋にとらわれることも、愛と呼ばれています。では、「プロジェクトは Love に動かされている」と言うとき、その Love は、十のうちのどれなのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>このサイトでは、十のうちの一つを選びません。十の種類は、愛が取る形の名と見ます。「<a href="ldd-love.html">Love と呼びたいもの</a>」は、その形を動かしているものの名です。</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="形の名と動かしているものを分ける" open><summary><h2 class="sec-h2">形の名と、動かしているものを分ける</h2></summary><div class="secbody">
+
+
+<p><a id="la-split"></a>夜中に子が泣き、親が起きて抱き上げます。眠くて苛立っていて、温かい気持ちは湧いていません。それでも体は動き、あとから、あれも愛だったと言われることがあります（「<a href="ldd-love.html">Love と呼びたいもの</a>」の例）。</p>
+<p>この晩を種類の名で呼ぶなら、「気づかう愛」が近いかもしれません。世話をしているからです。けれども、その名が言っているのは、親が何をしているかです。気持ちが湧いていないのに、何がこの人を動かしたのかは、まだ言っていません。</p>
+<p>そこで、二つに分けて書きます。</p>
+<ul>
+<li><strong>形の名：</strong>愛する人や世界が、何をしているか。「Love とは」の十の種類です。</li>
+<li><strong>動かしているもの：</strong>その形が現れるとき、そこで働いているもの。このサイトは、これを「Love と呼びたいもの」と呼びます。</li>
+</ul>
+<p>二つは、別々に在るものではありません。動かしているものは、形になって現れたときに、はじめて見えます。</p>
+<p>分けておくと、「Love駆動開発」の「駆動源」に何を入れるかが決まります。広いままの Love を入れると、恋のことか、世話のことか、社会の決まりのことかが分かりません。</p>
+</div></details><details class="sec" id="十の種類では何が動かしているのか" open><summary><h2 class="sec-h2">十の種類では、何が動かしているのか</h2></summary><div class="secbody">
+
+
+<p><a id="la-kinds"></a>それでは、論を書いた人たちは、愛を動かしているものを、どこに見ていたのでしょうか。十の種類に、同じ二つの問いを当て、終わりの列に、このサイトでの読みを置きます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>種類</th>
+<th>形として、何をしているか</th>
+<th>どこから動くと書かれているか</th>
+<th>このサイトで</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="種類">求める愛</td>
+<td data-label="形として、何をしているか">欠けているものを、得ようとする</td>
+<td data-label="どこから動くと書かれているか">自分の欠け（プラトン）</td>
+<td data-label="このサイトで">欠けに動かされて、求めている</td>
+</tr>
+<tr>
+<td data-label="種類">とらわれる恋</td>
+<td data-label="形として、何をしているか">一人の相手に、心を占められる</td>
+<td data-label="どこから動くと書かれているか">自分の意志の外（スタンダール）</td>
+<td data-label="このサイトで">しようとしなくても、引き寄せられている</td>
+</tr>
+<tr>
+<td data-label="種類">気づかう愛</td>
+<td data-label="形として、何をしているか">相手のために善かれと願う</td>
+<td data-label="どこから動くと書かれているか">育てていく心（慈経）</td>
+<td data-label="このサイトで">善かれと願う心に動かされて、世話をしている</td>
+</tr>
+<tr>
+<td data-label="種類">なじんだ絆</td>
+<td data-label="形として、何をしているか">離れると求め、居ると安らぐ</td>
+<td data-label="どこから動くと書かれているか">しがみつく、後を追うなどの反応（ボウルビィ）</td>
+<td data-label="このサイトで">共に居た相手のほうへ、引き戻されている</td>
+</tr>
+<tr>
+<td data-label="種類">あいだの愛</td>
+<td data-label="形として、何をしているか">二人で一つのものを生む</td>
+<td data-label="どこから動くと書かれているか">二人のあいだ（三木清）</td>
+<td data-label="このサイトで">二人のあいだにあるものに、二人が動かされている</td>
+</tr>
+<tr>
+<td data-label="種類">見いだす愛</td>
+<td data-label="形として、何をしているか">相手の良さを喜ぶ</td>
+<td data-label="どこから動くと書かれているか">相手の完全さや幸い（ライプニッツ）</td>
+<td data-label="このサイトで">相手の良さに動かされて、喜んでいる</td>
+</tr>
+<tr>
+<td data-label="種類">ささげる愛</td>
+<td data-label="形として、何をしているか">大きいと見るものへ、身を向ける</td>
+<td data-label="どこから動くと書かれているか">自分を運ぶ重さとしての愛（アウグスティヌス）</td>
+<td data-label="このサイトで">大きいと見るもののほうへ、運ばれている</td>
+</tr>
+<tr>
+<td data-label="種類">性の引き合い</td>
+<td data-label="形として、何をしているか">体が引き合う</td>
+<td data-label="どこから動くと書かれているか">教わらずに働く本能（ジェームズ）</td>
+<td data-label="このサイトで">体の働きに動かされて、近づいている</td>
+</tr>
+<tr>
+<td data-label="種類">世界を結ぶ愛</td>
+<td data-label="形として、何をしているか">離れているものを集め、生む</td>
+<td data-label="どこから動くと書かれているか">世界そのものの働き（エンペドクレス、朱熹）</td>
+<td data-label="このサイトで">物や生き物が、世界の働きに動かされて、結びついている</td>
+</tr>
+<tr>
+<td data-label="種類">決まりとしての愛</td>
+<td data-label="形として、何をしているか">愛とは何かの形を決める</td>
+<td data-label="どこから動くと書かれているか">触れてきた物語（スタンバーグ）</td>
+<td data-label="このサイトで">身についた物語に動かされて、愛し方を選んでいる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-love-adapter-uml-props" data-peek hidden><summary>十の種類の愛と、Love と呼びたいものの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「Love と呼びたいもの」</li>
+<li>操作：「形として、何をしているか」「どこから動くと書かれているか」「このサイトで」</li>
+<li>約束を満たすもの：「求める愛」「とらわれる恋」「気づかう愛」「なじんだ絆」「あいだの愛」「見いだす愛」「ささげる愛」「性の引き合い」「世界を結ぶ愛」「決まりとしての愛」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>十の種類の愛と、Love と呼びたいものの図</b> <a class="info-i" href="#fig-love-adapter-uml-props" aria-label="十の種類の愛と、Love と呼びたいものの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-love-adapter-uml" data-zoom data-zoom-title="十の種類の愛と、Love と呼びたいものの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 714" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» Love と呼びたいものの図。操作は三つ：形として、何をしているか・どこから動くと書かれているか・このサイトで。求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛の十が、それぞれ点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="約束「Love と呼びたいもの」の章へ"><title>約束「Love と呼びたいもの」の章へ</title>
+<rect x="380" y="20" width="440" height="184" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text class="uml-link__name" x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Love と呼びたいもの</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">形として、何をしているか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">どこから動くと書かれているか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">このサイトで()</text>
+</a>
+<path d="M600.0,220 L600.0,622.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「求める愛」の章へ"><title>「求める愛」の章へ</title>
+<rect x="220.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">求める愛</text>
+</a>
+<path d="M660.0,302.0 L600.0,302.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「とらわれる恋」の章へ"><title>「とらわれる恋」の章へ</title>
+<rect x="660.0" y="274" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="309" font-size="18" text-anchor="middle" fill="#0f172a">とらわれる恋</text>
+</a>
+<path d="M540.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「気づかう愛」の章へ"><title>「気づかう愛」の章へ</title>
+<rect x="220.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">気づかう愛</text>
+</a>
+<path d="M660.0,382.0 L600.0,382.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「なじんだ絆」の章へ"><title>「なじんだ絆」の章へ</title>
+<rect x="660.0" y="354" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="389" font-size="18" text-anchor="middle" fill="#0f172a">なじんだ絆</text>
+</a>
+<path d="M540.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「あいだの愛」の章へ"><title>「あいだの愛」の章へ</title>
+<rect x="220.0" y="434" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">あいだの愛</text>
+</a>
+<path d="M660.0,462.0 L600.0,462.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「見いだす愛」の章へ"><title>「見いだす愛」の章へ</title>
+<rect x="660.0" y="434" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="469" font-size="18" text-anchor="middle" fill="#0f172a">見いだす愛</text>
+</a>
+<path d="M540.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「ささげる愛」の章へ"><title>「ささげる愛」の章へ</title>
+<rect x="220.0" y="514" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">ささげる愛</text>
+</a>
+<path d="M660.0,542.0 L600.0,542.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「性の引き合い」の章へ"><title>「性の引き合い」の章へ</title>
+<rect x="660.0" y="514" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="549" font-size="18" text-anchor="middle" fill="#0f172a">性の引き合い</text>
+</a>
+<path d="M540.0,622.0 L600.0,622.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「世界を結ぶ愛」の章へ"><title>「世界を結ぶ愛」の章へ</title>
+<rect x="220.0" y="594" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="380.0" y="629" font-size="18" text-anchor="middle" fill="#0f172a">世界を結ぶ愛</text>
+</a>
+<path d="M660.0,622.0 L600.0,622.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<a class="uml-link" href="#十の種類では何が動かしているのか" aria-label="「決まりとしての愛」の章へ"><title>「決まりとしての愛」の章へ</title>
+<rect x="660.0" y="594" width="320" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="820.0" y="629" font-size="18" text-anchor="middle" fill="#0f172a">決まりとしての愛</text>
+</a>
+<path d="M590.0,220 L600.0,204 L610.0,220 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="694" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、表の一行ずつ</text>
+</svg>
+<figcaption>十の種類の愛と、「Love と呼びたいもの」（表から描いた図）</figcaption>
+</figure>
+
+<p>二つ目の問いへの答えは、そろいません。自分の中に見た人も、相手に見た人も、二人のあいだや世界に見た人もいます。出典は、「<a href="love-history.html#lh-kinds">Love とは</a>」のそれぞれの種類にあります。</p>
+<p>終わりの列では、どの種類も「何かに動かされている」と読めます。この「何か」を、このサイトは「Love と呼びたいもの」と呼びます。</p>
+<p>表と、終わりの列の読みは、Claude が組みました。論を書いた人たちが、「Love と呼びたいもの」という一つのものを、違う所から見ていたと言えるわけではありません。このサイトは、そう見てみる、という仮説に立っています。</p>
+</div></details><details class="sec" id="love-と呼びたいものを狭く定める" open><summary><h2 class="sec-h2">「Love と呼びたいもの」を、狭く定める</h2></summary><div class="secbody">
+
+
+<p><a id="la-definition"></a>動かしている側、と言うだけでは、まだ広すぎます。クラス「Love」が持つ三つの項目を使って、中身を決めます。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>Love（世の中での広い意味）</th>
+<th>Love と呼びたいもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">働き</td>
+<td data-label="Love（世の中での広い意味）">十の種類のうちの一つ、または二つ以上</td>
+<td data-label="Love と呼びたいもの">どの種類にも決めず、その形を動かす</td>
+</tr>
+<tr>
+<td data-label="項目">対象</td>
+<td data-label="Love（世の中での広い意味）">人、神、物など、論ごとに決まる</td>
+<td data-label="Love と呼びたいもの">先に決めない</td>
+</tr>
+<tr>
+<td data-label="項目">欠け</td>
+<td data-label="Love（世の中での広い意味）">「求める愛」の始まり。自分に欠けているものを求める</td>
+<td data-label="Love と呼びたいもの">「Love と呼びたいもの」と自分とのギャップが、欠けとして感じられるのかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>違いがいちばん出るのは、「欠け」の行です。「求める愛」では、欠けているものは、これから手に入れる相手や美しさです。「Love と呼びたいもの」では、<a href="lack.html">欠け</a>は、人が動かされていることの信号として読まれます。プロジェクトの駆動源は、この欠けなのかもしれません（「<a href="ldd-love.html#ldd-conclusion">それが、プロジェクトの駆動源である</a>」）。</p>
+<p>この定め方は、「<a href="ldd-love.html">Love と呼びたいもの</a>」のページの定義から取りました。</p>
+</div></details><details class="sec" id="何でないか" open><summary><h2 class="sec-h2">何でないか</h2></summary><div class="secbody">
+
+
+<p><a id="la-not"></a>形の名でないと分けると、次の三つと取り違えにくくなります。</p>
+<ul>
+<li><strong>温かい気持ち：</strong>気持ちは、動かされた人が感じる一面です。夜中の親のように、気持ちが湧かないまま動くこともあります。</li>
+<li><strong>良い愛だけ：</strong>pjdhiro は、権力欲や支配欲のようなものも、Love の一面だと予想しています（「<a href="ldd-love.html#ldd-love-not">Love と呼びたいものは、何でないか</a>」）。動かしている、ということは、良い結果になることを約束しません。</li>
+<li><strong>十一番目の種類：</strong>十の横に並ぶ、新しい愛ではありません。</li>
+</ul>
+</div></details><details class="sec" id="どちらの-love-を呼ぶか" open><summary><h2 class="sec-h2">どちらの Love を呼ぶか</h2></summary><div class="secbody">
+
+
+<p><a id="la-callers"></a>このサイトのページは、二つを使い分けています。物差しは、愛がどう書かれてきたかを見たいのか、何が動かしているのかを言いたいのか、です。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>呼ぶもの</th>
+<th>呼んでいるページ</th>
+<th>何のために</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="呼ぶもの">Love と呼びたいもの</td>
+<td data-label="呼んでいるページ"><a href="ldd-concept.html#ldd-definition">Love駆動開発の定義</a></td>
+<td data-label="何のために">目標や意欲の背後で、それらを動かしているものを指す</td>
+</tr>
+<tr>
+<td data-label="呼ぶもの">Love と呼びたいもの</td>
+<td data-label="呼んでいるページ"><a href="kousou.html">構想とは</a></td>
+<td data-label="何のために">構想がどこから湧くのかを、手前の駆動源から見る</td>
+</tr>
+<tr>
+<td data-label="呼ぶもの">Love と呼びたいもの</td>
+<td data-label="呼んでいるページ"><a href="lack.html">欠けとは</a></td>
+<td data-label="何のために">人が受け身で欠けを感じてしまうわけを考える</td>
+</tr>
+<tr>
+<td data-label="呼ぶもの">Love と呼びたいもの</td>
+<td data-label="呼んでいるページ"><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a></td>
+<td data-label="何のために">一歩ごとに、同じ向きへ引き寄せるものを置く</td>
+</tr>
+<tr>
+<td data-label="呼ぶもの">Love</td>
+<td data-label="呼んでいるページ"><a href="life-drivers.html">駆動源とは</a></td>
+<td data-label="何のために">『饗宴』で、話す人ごとに愛がどう書かれたかを見る</td>
+</tr>
+<tr>
+<td data-label="呼ぶもの">Love</td>
+<td data-label="呼んでいるページ"><a href="compassion.html">慈悲とは</a></td>
+<td data-label="何のために">慈悲を説いた原典の言葉を確かめる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>「Love と呼びたいもの」にも、することの側と、なってしまう側があります。名は暫定で、「<a href="ldd-love.html#やり方">Love と呼びたいものをする</a>」と「<a href="ldd-love.html#falling">Love と呼びたいものをしてしまう</a>」です。何をすることなのかは、まだ決めていません。</p>
+</div></details><details class="sec" id="パースの創造的な愛では" open><summary><h2 class="sec-h2">パースの創造的な愛では</h2></summary><div class="secbody">
+
+
+<p><a id="la-peirce"></a>アメリカの哲学者パースは、進化を進めるはたらきを「創造的な愛」と呼びました。十の種類で言えば、「世界を結ぶ愛」と「気づかう愛」の両方に当たります。宇宙の進化の様式であり、相手を慈しんで育てる愛でもあるからです。</p>
+<p>パースの愛は、一人の人の気持ちの名ではなく、進化を進めるはたらきの名です。ここが、動かしている側を見る「Love と呼びたいもの」と近い所です。違う所もあります。パースの愛には善い向きがあり、「Love と呼びたいもの」は、善い愛に限りません。</p>
+<p>くわしくは、「<a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ</a>」で見ます。</p>
+</div></details><details class="sec" id="弱い所" open><summary><h2 class="sec-h2">弱い所</h2></summary><div class="secbody">
+
+
+<p><a id="la-weak"></a>この分け方には、弱い所が二つあります。</p>
+<ul>
+<li><strong>動かしているものが、一つとは限らない：</strong>性の引き合いと、友との結びつきでは、別々のものが働いているのかもしれません。<a href="love-history.html#lh-neuro">フィッシャー</a>は、性欲、魅惑、愛着を、別の系として分けています。</li>
+<li><strong>外れるものを、まだ言えていない：</strong>何かに動かされていれば、どれも「Love と呼びたいもの」だと言えてしまうなら、この名は何も分けていません。何が入らないのかは、これから見る問いです。</li>
+</ul>
+</div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+<ul>
+<li>十の種類を動かしているものは、一つなのか、いくつもあるのか。</li>
+<li>「Love と呼びたいもの」に動かされていない動きは、あるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページの文責は Claude です。愛の形と、それを動かしているものを分けること、十の種類のすべてから取り出すことは、pjdhiro が決めました。二つの問いと、表の当て方は Claude の案です。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<p>愛について書いた人たちの原典は、「<a href="love-history.html#lh-refs">Love とは</a>」の参照に、パースの原典は、「<a href="peirce-love-abduction.html">パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ</a>」に挙げています。このページで新しく足した原典はありません。</p>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-love.html">Love と駆動源の目次</a><a class="reader-trail__prev" rel="prev" href="love-history.html">← 前へ：Love とは</a><a class="reader-trail__next" rel="next" href="ldd-love.html">次へ：Love駆動開発：Love と呼びたいもの →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-history.html">Love とは</a> ・
+                <a href="ldd-love.html">Love と呼びたいもの</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

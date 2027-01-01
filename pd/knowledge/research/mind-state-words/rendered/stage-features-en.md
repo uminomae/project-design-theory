@@ -321,7 +321,7 @@ A stage at which one moves toward goals of one’s own choosing, through repeate
     - <span class="sf-item" id="sf-ach-frame"><span class="sf-no">18</span>The very way a problem is framed (p.42)</span>
     - <span class="sf-item" id="sf-ach-society"><span class="sf-no">19</span>Society can be controlled and made better (p.47)</span>
     - <span class="sf-item" id="sf-ach-control"><span class="sf-no">20</span>A high estimate of what can be controlled (p.48)</span>
-    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">21</span>Deciding one-sidedly for everyone’s sake (pp.48–49)</span>
+    - <span class="sf-item" id="sf-ach-control-2"><span class="sf-no">21</span>When in charge, deciding one-sidedly in what one sees as everyone’s interest (pp.48–49)</span>
     - <span class="sf-item" id="sf-ach-measure"><span class="sf-no">22</span>Control through knowledge, measurement and prediction (p.50)</span>
 
 </div>
@@ -393,7 +393,7 @@ A stage at which one notices that one’s accustomed view is one of many, and at
 - **Rules and rightness**
     - <span class="sf-item" id="sf-pl-rules"><span class="sf-no">15</span>All views seem equally valid (p.53)</span>
     - <span class="sf-item" id="sf-pl-distrust"><span class="sf-no">16</span>Hard to trust common sense and reasoning (p.55)</span>
-    - <span class="sf-item" id="sf-pl-rules-2"><span class="sf-no">17</span>Hierarchy seen as oppression (p.59)</span>
+    - <span class="sf-item" id="sf-pl-rules-2"><span class="sf-no">17</span>Many supporters of radical pluralism see every hierarchy as oppression (p.59)</span>
     - <span class="sf-item" id="sf-pl-love"><span class="sf-no">18</span>Positions of power, and love (p.95)</span>
 
 </div>

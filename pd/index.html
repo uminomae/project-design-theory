@@ -19,7 +19,7 @@
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-knowledge-type" content="map">
     <meta name="pd-dita-type" content="pdGuideMap">
-    <meta name="pd-dita-note" content="読む：pdGuideMap：Falling・Being・Doing・探索ログ・ツール・影響を受けた論の節が、読み物と概念ページを並べて案内する（本文の大半）。pdSiteGuide：「このサイトについて」「どう作っているか」「このサイトについて、Claude に質問する」。pdPractice：「このプロジェクトを AI に読ませる」の 3ステップと A〜D・Tips。concept：「プロジェクトデザインとは」の一旦の定義の一文と、デザインフローの図（対象・射程・領域と行動原理・環境適応・コミュニケーションの枠は、概念ページ theory-frame.html へ移し、HOME にはそこへの入口のカードだけを置く）。内側の topic：「このサイトについて」を内側の pdSiteGuide、「AI に読ませる」を内側の pdPractice、「プロジェクトデザインとは」を内側の concept">
+    <meta name="pd-dita-note" content="読む：pdGuideMap：Falling・Being・Doing・問いの探索・ツール・影響を受けた論の節が、読み物と概念ページを並べて案内する（本文の大半）。pdSiteGuide：「このサイトについて」「どう作っているか」「このサイトについて、Claude に質問する」。pdPractice：「このプロジェクトを AI に読ませる」の 3ステップと A〜D・Tips。concept：「プロジェクトデザインとは」の一旦の定義の一文と、デザインフローの図（対象・射程・領域と行動原理・環境適応・コミュニケーションの枠は、概念ページ theory-frame.html へ移し、HOME にはそこへの入口のカードだけを置く）。内側の topic：「このサイトについて」を内側の pdSiteGuide、「AI に読ませる」を内側の pdPractice、「プロジェクトデザインとは」を内側の concept">
     <script>
     // 知の窓（?knowledge=…）は HOME とは別のページで、検索の対象の外（2026-12-10・docs/rules/decisions.md）。HOME 自身は検索に出す
     if (new URLSearchParams(location.search).has('knowledge')) {
@@ -47,7 +47,7 @@
     章の種類（ガイド文の書き方が分かれる）
     ・定義の章：プロジェクトデザインとは（#overview）
     ・基底の章：引かれてなってしまうこと（#direction）・起きていること（#being）・やること（#doing）の順
-    ・案内の章：言葉から探す（#words。定義の章のすぐ後）・探索ログ（#questions）・ツール（#tools）・影響を受けた論（#references）・このサイトについて（#about-site）
+    ・案内の章：言葉から探す（#words。定義の章のすぐ後）・問いの探索（#inquiry。その下に小さく、その他の探索 #questions）・ツール（#tools）・影響を受けた論（#references）・このサイトについて（#about-site）
 
     章の中の並び（上から。無い部品は飛ばす）
     章題 → ガイド文 → 白いカード（論の枠） → 流れの図のコンテナ → 透明なカード（主な入口） → 棚（モジュールの一覧）
@@ -66,10 +66,11 @@
       行き先のページに共有画像（og:image）があるカードは、その画像を左に置く（.repo-card--thumb）。640px 以下では、画像を上に、題と説明を下に積む。無いカードは字だけにし、汎用の画像で埋めない。行き先の og:image を替えたら、ここも替える（2026-12-23）。
       題は行き先のページの題のまま。説明は一行で、何の問いに答えるか・何をするページか。兄弟の探究のサイトの名前と一文は docs/site-intros.md から写す。ガイド文を繰り返さない。
       押せることが見て分かるように、行き先のページの題の後ろに印を薄く付ける（本文のリンクと同じ決まり：同じサイトの別ページは紙の印、サイトの外は箱から出る矢印。サイト全体のカード型のリンクと同じ決まりで、pd/src/styles/link-mark.css が付ける。2026-12-08・12-09）。押せない囲みには付けない。
-    ・探索ログのカード（a.log-card）：問いの読み物を一問一答（問い・今の答え・ページの題）で並べる。役が違うので、カードの形は同じまま問いと答えの印を付ける。HOME には最初の数枚、残りは「ほかの探索ログを開く」の窓。新しく置いたものから。
+    ・問いの探索（#inquiry・2026-12-29）：シリーズ「私の常識を疑ってみる」の入口。シリーズは置き場（joushiki/）を分けたので、ここには目次へのカードを一枚だけ置き、記事は目次から読む。棚には並べない。
+    ・その他の探索のカード（探索ログ。a.log-card。題・字・余白は、問いの探索より小さくする）：問いの読み物を一問一答（問い・今の答え・ページの題）で並べる。役が違うので、カードの形は同じまま問いと答えの印を付ける。HOME には最初の数枚、残りは「ほかの探索を開く」の窓。新しく置いたものから。
     ・棚（.shelf-group・.card-sub と、その下の木）：モジュール（一つの主題を一ページにまとめたページ）の置き場。主な入口ではなく一覧なので、カードにせず題を一行ずつ並べる。親の下の子は一段下げる。見出しは並びのページか親のページへのリンク。見出しと行のリンクには、リンクのカードと同じ行き先の印を薄く付ける（link-mark.css。2026-12-09）。「目次」「ポータル」の札や説明の文を付けない。
     ・棚の残り（button.shelf-more とモーダル #shelf-more-modal。src/ui/shelf-overflow.js）：一つの棚が 10 件を超えたら、先頭の 10 件だけを出し、残りを「その他（N 件）」から開く。件は木の行を上から数え、子も一件。並びの順は変えない。隠すのは JavaScript が付けるクラスだけにし、棚の HTML には全件を置いたまま（noscript と機械向けの読み取りで全件が読めるように）。
-    ・木の網羅：章のカード・棚・探索ログの窓をあわせた木に、pd/reader/ の独立ページを工事中も含めて全部置く（転送だけのページと、日本語版が木にある英語版は除く）。新しいページは今の群に入れ、どの群にも合わないものは、新しい群を作らず「このサイトについて」の章の棚「その他のページ」に置く。例外は、pjdhiro が分類として決めた群「AI 協働のやり方」（同じ章の棚。単発の記事の群。2026-12-13）。抜けは check.sh（pd/scripts/home-coverage-check.py）が止める（2026-12-10）。
+    ・木の網羅：章のカード・棚・その他の探索の窓をあわせた木に、pd/reader/ の独立ページを工事中も含めて全部置く（転送だけのページと、日本語版が木にある英語版は除く）。新しいページは今の群に入れ、どの群にも合わないものは、新しい群を作らず「このサイトについて」の章の棚「その他のページ」に置く。例外は、pjdhiro が分類として決めた群「AI 協働のやり方」（同じ章の棚。単発の記事の群。2026-12-13）。抜けは check.sh（pd/scripts/home-coverage-check.py）が止める（2026-12-10）。
     ・白いカード（.card.glow-card）：論の枠そのもので、リンクではない。白い地を敷いて、透明なカードと見分ける。直しは論の組み立ての判断。対象・射程・領域と、行動原理・環境適応・コミュニケーションの二組は、概念ページ reader/theory-frame.html に移し、HOME には定義の章の透明なカードで入口だけを置く（pjdhiro・2026-12-20・決めた。目次に置くのは項目と案内と一旦の定義の一文だけ、の決まりに合わせた）。今の HOME に白いカードは無く、流れの図の容器だけがこのクラスを使う。
     ・流れの図のコンテナ（figure.pd-flow）：定義の章の、題（「プロジェクトデザインのフロー」）と、デザインフローの図と、その添え書き（figcaption）。題は、白いカードと同じ形の h3 で、図の頭に置く（2026-12-08）。ほかの部品と役が違う：論の枠（白いカード）でも、入口（透明なカード）でも、案内の文でもなく、定義の動きを一枚の図として見せる。
       置き場はガイド文のすぐ下。容器の見た目は、白いカードと同じ形と白い地にし、クラス（.card.glow-card）を共有する。図は畳まずに出す。添え書きは小さめの字で、何の流れかと、緑のラベルが押せることだけを書く。駆動源の位置・円と箱と矢印の意味は、題の隣の i から小窓（dialog.fig-reading）で開く（2026-12-25・docs/rules/figures.md §5）。語の定義の積み上げを流れとして並べない。
@@ -102,11 +103,11 @@
     直すときの置き場
     文は pd/src/content/site-data.mjs の日本語と英語の両方。このファイルにも日本語の文が静的に入っているので、同じ鍵の文をそろえる。章を足す・外すと目次も変わる。この決まりが変わったら、同じ作業でここを直す。
     -->
-    <title>プロジェクトデザイン — 進め方そのものを構想し、設計する探索ノートと素朴体験論 | pjdhiro</title>
+    <title>プロジェクトデザイン — 進め方そのものを、どう設計するか | pjdhiro</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/">
     <link rel="icon" href="./favicon.ico">
     <meta name="description" content="どの進め方で進めるかは、どう決めればよいのでしょうか。プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。現状を分析し、構想し、設計し、実行する流れを一枚の図にまとめ、pjdhiro のやり方を一事例として置いています。人間関係のスキルなど、進め方を支える力の読み物も並べています。">
-    <meta property="og:title" content="プロジェクトデザイン — 進め方そのものを構想し、設計する探索ノートと素朴体験論 | pjdhiro">
+    <meta property="og:title" content="プロジェクトデザイン — 進め方そのものを、どう設計するか | pjdhiro">
     <meta property="og:description" content="どの進め方で進めるかは、どう決めればよいのでしょうか。プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。現状を分析し、構想し、設計し、実行する流れを一枚の図にまとめ、pjdhiro のやり方を一事例として置いています。人間関係のスキルなど、進め方を支える力の読み物も並べています。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/">
@@ -119,13 +120,13 @@
     <meta property="og:image:alt" content="淡い水色の雲の流れの上に、Love-Driven Dev — pjdhiro と、二段の Project Design の題">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/home.jpg">
-    <meta name="twitter:title" content="プロジェクトデザイン — 進め方そのものを構想し、設計する探索ノートと素朴体験論 | pjdhiro">
+    <meta name="twitter:title" content="プロジェクトデザイン — 進め方そのものを、どう設計するか | pjdhiro">
     <meta name="twitter:description" content="どの進め方で進めるかは、どう決めればよいのでしょうか。プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。現状を分析し、構想し、設計し、実行する流れを一枚の図にまとめ、pjdhiro のやり方を一事例として置いています。人間関係のスキルなど、進め方を支える力の読み物も並べています。">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/style.css">
-    <!-- JavaScript を切った画面では、押しても何も起きないボタン（Menu・言語・i・ほかの探索ログ）を出さない -->
+    <!-- JavaScript を切った画面では、押しても何も起きないボタン（Menu・言語・i・ほかの探索）を出さない -->
     <noscript><style>[data-menu-toggle],[data-lang-button],.about-trigger,.log-more,.ask-claude__trigger,.site-find__trigger{display:none !important}</style></noscript>
     <script type="application/ld+json">
     {
@@ -133,7 +134,7 @@
       "@graph": [
         {
           "@type": "CollectionPage",
-          "name": "プロジェクトデザイン — 進め方そのものを構想し、設計する探索ノートと素朴体験論 | pjdhiro",
+          "name": "プロジェクトデザイン — 進め方そのものを、どう設計するか | pjdhiro",
           "url": "https://uminomae.github.io/project-design-theory/",
           "description": "どの進め方で進めるかは、どう決めればよいのでしょうか。プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。現状を分析し、構想し、設計し、実行する流れを一枚の図にまとめ、pjdhiro のやり方を一事例として置いています。人間関係のスキルなど、進め方を支える力の読み物も並べています。",
           "inLanguage": "ja",
@@ -647,7 +648,11 @@
                                     <li><a href="./reader/falling-names.html" data-i18n-key="shelfItem.fallingNames">Falling を、「〇〇な Falling」に読み分ける（🚧 工事中）</a></li>
                                 </ul>
                             </li>
-                            <li><a href="./reader/love-history.html" data-i18n-key="shelfItem.loveHistory">Love とは</a></li>
+                            <li class="shelf-group__parent"><a href="./reader/love-history.html" data-i18n-key="shelfItem.loveHistory">Love とは</a>
+                                <ul class="shelf-group__children">
+                                    <li><a href="./reader/love-adapter.html" data-i18n-key="shelfItem.loveAdapter">Love を、Love と呼びたいものにつなぐ（🚧 工事中）</a></li>
+                                </ul>
+                            </li>
                             <li><a href="./reader/life-drivers.html" data-i18n-key="shelfItem.lifeDrivers">駆動源とは：人生の駆動源は、何として見られてきたか</a></li>
                             <li><a href="./reader/good-self-destruction.html" data-i18n-key="shelfItem.goodSelfDestruction" data-i18n-href-key="shelfItem.goodSelfDestruction.href">良いの自滅</a></li>
                             <li><a href="./reader/beauty.html" data-i18n-key="shelfItem.beauty" data-i18n-href-key="shelfItem.beauty.href">美とは</a></li>
@@ -823,10 +828,10 @@
                                     <li><a href="./reader/shelf-project-patterns.html" data-i18n-key="shelfItem.shelfProjectPatterns">プロジェクトのデザインパターンの目次</a></li>
                                     <li><a href="./reader/project-pattern-adapter.html" data-i18n-key="shelfItem.projectPatternAdapter">プロジェクトのデザインパターン：アダプター</a></li>
                                     <li><a href="./reader/project-pattern-facade.html" data-i18n-key="shelfItem.projectPatternFacade">プロジェクトのデザインパターン：ファサード</a></li>
+                                    <li><a href="./reader/project-pattern-state-howto.html" data-i18n-key="shelfItem.projectPatternStateHowto">プロジェクトのデザインパターン：ステート（🚧 工事中）</a></li>
                                     <li><a href="./reader/tdd-guide.html" data-i18n-key="shelfItem.tddGuide">プロジェクトデザインのテスト駆動開発の目次（🚧 工事中）</a></li>
                                     <li><a href="./reader/project-tdd.html" data-i18n-key="shelfItem.projectTdd">テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（🚧 工事中）</a></li>
                                     <li><a href="./reader/naive-tdd.html" data-i18n-key="shelfItem.naiveTdd">「素朴なテスト駆動開発」のやり方（🚧 工事中）</a></li>
-                                    <li><a href="./reader/project-pattern-state.html" data-i18n-key="shelfItem.projectPatternState">プロジェクトのデザインパターン：ステート（🚧 工事中）</a></li>
                                     <li class="shelf-group__parent"><a href="./reader/project-guides.html" data-i18n-key="shelfItem.projectGuides">ほかのガイドと、このサイト - 目次</a>
                                     <ul class="shelf-group__children">
                                         <li><a href="./reader/guide-essence.html" data-i18n-key="shelfItem.guideEssence">Essence から引く、このサイトの目次</a></li>
@@ -960,11 +965,14 @@
                                     <li><a href="./reader/compassion.html" data-i18n-key="shelfItem.compassion" data-i18n-href-key="shelfItem.compassion.href">慈悲とは</a></li>
                                 </ul>
                             </li>
-                            <li class="shelf-group__parent"><a href="./reader/state-loop-guide.html" data-i18n-key="shelfItem.stateLoopGuide">心の状態遷移の目次（🚧 工事中）</a>
+                            <li class="shelf-group__parent"><a href="./reader/state-loop-guide.html" data-i18n-key="shelfItem.stateLoopGuide">恐れと囚われの状態遷移モデルの目次（🚧 工事中）</a>
                                 <ul class="shelf-group__children">
                                     <li><a href="./reader/psyche-dynamics.html" data-i18n-key="shelfItem.psycheDynamics" data-i18n-href-key="shelfItem.psycheDynamics.href">力動とは（🚧 工事中）</a></li>
-                                    <li><a href="./reader/state-loop.html" data-i18n-key="shelfItem.stateLoop" data-i18n-href-key="shelfItem.stateLoop.href">心の状態遷移とは（🚧 工事中）</a></li>
+                                    <li><a href="./reader/state-loop.html" data-i18n-key="shelfItem.stateLoop" data-i18n-href-key="shelfItem.stateLoop.href">恐れと囚われの状態遷移モデルとは（🚧 工事中）</a></li>
                                     <li><a href="./reader/psyche-asis-loop.html" data-i18n-key="shelfItem.psycheAsisLoop" data-i18n-href-key="shelfItem.psycheAsisLoop.href">心の動きを、状態の移り変わりで見る（私の場合）（🚧 工事中）</a></li>
+                                    <li><a href="./reader/state-loop-cases.html" data-i18n-key="shelfItem.stateLoopCases">二つの物語で、心の状態の移り変わりを見る（🚧 工事中）</a></li>
+                                    <li><a href="./reader/state-figure.html" data-i18n-key="shelfItem.stateFigure">心の状態遷移を描く</a></li>
+                                    <li><a href="./reader/state-figure-stable.html" data-i18n-key="shelfItem.stateFigureStable">心の状態遷移を描く（安定版）</a></li>
                                 </ul>
                             </li>
                             <li><a href="./reader/self-other-boundary.html" data-i18n-key="shelfItem.selfOtherBoundary">自他境界とは</a></li>
@@ -1067,9 +1075,21 @@
             </section>
 
 
-            <!-- Questions（探索ログ） -->
-            <section class="content-section content-section--questions" id="questions" aria-labelledby="questions-title">
-                <h2 class="glow-heading" id="questions-title" data-i18n-key="section.questions.title">探索ログ</h2>
+            <!-- 問いの探索（シリーズ「私の常識を疑ってみる」）と、その下に小さく、その他の探索（探索ログ） -->
+            <section class="content-section content-section--questions" id="inquiry" aria-labelledby="inquiry-title">
+                <h2 class="glow-heading" id="inquiry-title" data-i18n-key="section.inquiry.title">問いの探索</h2>
+                <div class="questions-desc prose-block glow-text section-prose">
+                    <p data-i18n-key="section.inquiry.body">当たり前だと思っていることを、一つの問いにして確かめてみます。身近な問いから読み始めて、このサイトのほかのページへたどっていけます。今の答えは途中のもので、調べながら直しています。</p>
+                </div>
+                <div class="grid repo-grid">
+                    <a href="./joushiki/shelf-joushiki.html" class="repo-card repo-card--feature repo-card--thumb glow-link">
+                        <img class="repo-card__thumb" src="./assets/ogp/shelf-joushiki.png" alt="" width="1200" height="630" loading="lazy">
+                        <span class="repo-card__title" data-i18n-key="repo.joushiki">「私の常識を疑ってみる」の目次</span>
+                        <span class="repo-card__desc" data-i18n-key="repo.joushikiDesc">私は、考えて決めているのか。私が動くから、周りは動くのか。pjdhiro の問いに、Claude が一つずつ答えるシリーズ</span>
+                    </a>
+                </div>
+                <div class="log-others" id="questions">
+                <h3 class="log-others__title glow-heading" id="questions-title" data-i18n-key="section.questions.title">その他の探索</h3>
                 <div class="questions-desc prose-block glow-text section-prose">
                     <p data-i18n-key="section.questions.body">プロジェクトデザイン論の途中で立った問いと、今の答えです。どれも読み物にして、調べながら更新しています。</p>
                 </div>
@@ -1090,7 +1110,8 @@
                         <span class="log-card__page" data-i18n-key="log.noRoadAhead.t">時間とは：時間の向き - 僕の前に道はない</span>
                     </a>
                 </div>
-                <p class="log-more-wrap glow-text"><button type="button" class="log-more" data-modal-open="explore" data-i18n-key="log.more">ほかの探索ログを開く（5 件）</button></p>
+                <p class="log-more-wrap glow-text"><button type="button" class="log-more" data-modal-open="explore" data-i18n-key="log.more">ほかの探索を開く（5 件）</button></p>
+                </div>
             </section>
 
 
@@ -1200,6 +1221,7 @@
                                     <li><span data-i18n-key="shelfItem.ai42days2"><a href="./ai-collab/ai-42days-2.html">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</a></span></li>
                                     <li><span data-i18n-key="shelfItem.ai42days3"><a href="./ai-collab/ai-42days-3.html">AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す</a></span></li>
                                     <li><span data-i18n-key="shelfItem.aiOjt"><a href="./ai-collab/ai-ojt.html">AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.aiUse2months"><a href="./ai-collab/ai-use-2months.html">AI協働の構想：二か月やってみたら、できそうなことが見えてきた</a></span></li>
                                     <li><span data-i18n-key="shelfItem.ai10x2027"><a href="./ai-collab/ai-10x-2027.html">AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす</a></span></li>
                                     <li><span data-i18n-key="shelfItem.aiCherny12"><a href="./ai-collab/ai-cherny-12.html">AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす</a></span></li>
                                     <li><span data-i18n-key="shelfItem.aiComprehensionDebt"><a href="./ai-collab/ai-comprehension-debt.html">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</a></span></li>
@@ -1402,12 +1424,12 @@
         </div>
     </div>
 
-    <!-- Explore Modal（探索ログの残り） -->
+    <!-- Explore Modal（その他の探索の残り） -->
     <div id="explore-modal" class="modal modal--howto" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="explore-modal-title">
         <div class="modal__backdrop" data-modal-close="explore"></div>
         <div class="modal__panel modal__panel--howto">
             <div class="howto-modal__header">
-                <h2 id="explore-modal-title" data-i18n-key="log.modalTitle">探索ログ</h2>
+                <h2 id="explore-modal-title" data-i18n-key="log.modalTitle">その他の探索</h2>
                 <button class="modal__close" type="button" data-modal-close="explore" data-i18n-aria-label-key="modal.close" aria-label="閉じる">
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
                 </button>

@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「感情の言われ方」
 - 性質（属性）：「範囲」「一語が指すもの」「日本語の呼び名」
-- つながり（関連）：「感情」「意思決定」
+- つながり（関連）：「感情」
 - 制約：「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」
 - 下位の組（言い方）：「デカルト」「ダーウィン」「ジェームズとランゲ」「ヴント」「キャノン」「シャクターとシンガー」「基本の感情」「評価理論」「文化と感情」「ラッセル」「バレット」「ダマシオ」「セス」「アドルフスとルドゥー」「武藤と白井」
 - 読み取り元：ページに置いた class の印
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>感情の言われ方のクラス図</b> <a class="info-i" href="#fig-emotion-history-definition-props" aria-label="感情の言われ方のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-emotion-history-definition" data-zoom data-zoom-title="感情の言われ方のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1028" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「感情の言われ方」。性質は、範囲（心理学と神経科学を中心に、デカルトとダーウィンも含めた 15 の見方）・一語が指すもの（体と脳の状態・感じられる気持ち・言葉の概念）・日本語の呼び名（A 感情・E 感情・F 感情）。下位の組「言い方」にデカルトから武藤と白井までの十五を並べ、感情・意思決定と線で結び、制約は「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1028" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「感情の言われ方」のクラスがあります。性質は、「範囲」（心理学と神経科学を中心に 15 の見方）、「一語が指すもの」（体と脳の状態・感じられる気持ち・言葉の概念）、「日本語の呼び名」（A 感情・E 感情・F 感情）です。下位の組「言い方」に、「デカルト」「ダーウィン」「ジェームズとランゲ」「ヴント」「キャノン」「シャクターとシンガー」「基本の感情」「評価理論」「文化と感情」「ラッセル」「バレット」「ダマシオ」「セス」「アドルフスとルドゥー」「武藤と白井」が並びます。つながりの線が、「感情」（「感情とは」の一覧表の、一つずつの見方を開く）へ伸びます。読み違えを止める三つの制約の注があります：「デカルト以外の哲学者や東洋思想の見方まで並べたと読まない」「「基本」の感情を、三人が同じ所に置いていると読まない」「内受容の推論を、じかに確かめられた説と読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="1028" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情の言われ方</text>
@@ -26,7 +26,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="356" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="558.0" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="541.5" y="392" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <text x="558.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">範囲 = 心理学と神経科学を中心に 15 の見方</text>
@@ -47,13 +47,6 @@
 <text x="238" y="44.0" font-size="13" text-anchor="start" fill="#334155">「感情とは」の一覧表の、</text>
 <text x="238" y="59.0" font-size="13" text-anchor="start" fill="#334155">一つずつの見方を開く</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
-<rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
-<path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">選ぶことと感情のつながり</text>
-<polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,464 840.0,444.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,428 L848.0,444.0 L832.0,444.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="456" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="464" x2="1275.0" y2="464" stroke="#6d28d9" stroke-width="2"/>

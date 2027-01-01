@@ -379,13 +379,13 @@
 
 > *Cor.* Because the numeratoms are reciprocally proportional to the spaces occupied, it follows that [p.242] the elasticities are, under equal temperatures, directly as the numeratoms.
 
-系　原子数（numeratom）は占める空間（space）に反比例するので、温度が等しいとき、弾性（elasticity）は原子数に正比例することになる。
+*系*　原子数（numeratom）は占める空間（space）に反比例するので、温度が等しいとき、弾性（elasticity）は原子数に正比例することになる。
 
 ### ¶56　p.242
 
 > *Scholium.*
 
-注解
+*注解*
 
 ### ¶57　p.242
 
@@ -405,7 +405,7 @@
 
 > *The same things remaining, the elasticity of a gas under a variable temperature and compression, is proportional to its numeratom and the square of its temperature conjointly; or the elasticity varies as the square of the temperature directly, and the simple of the space inversely.*
 
-ほかの条件が同じままなら、温度と圧縮が変わる気体の弾性は、その原子数と、その温度の二乗とに、合わせて比例する。言いかえれば、弾性は温度の二乗に正比例し、空間の一乗に反比例して変わる。
+*ほかの条件が同じままなら、温度と圧縮が変わる気体の弾性は、その原子数と、その温度の二乗とに、合わせて比例する。言いかえれば、弾性は温度の二乗に正比例し、空間の一乗に反比例して変わる。*
 
 訳注：ヘラパスの「温度」は粒子の運動量（同じ気体では速さ）に比例する量として立てられているので、今の言い方の圧力 ∝ <i>nT</i> ではなく、弾性 ∝（原子数）×（温度）<sup>2</sup> となる。
 
@@ -419,13 +419,13 @@
 
 > *Cor.* 1. Hence the elasticities are also in a ratio which is equal to that compounded of the simple ratio of the numeratoms, and the duplicate of the velocities of the particles of the gas.
 
-系 1　ここから、弾性の比は、原子数の一乗の比と、気体の粒子の速さの二乗の比とを合成した比にも等しい。
+*系* 1　ここから、弾性の比は、原子数の一乗の比と、気体の粒子の速さの二乗の比とを合成した比にも等しい。
 
 ### ¶62　p.243
 
 > *Cor.* 2. And hence, also, the elasticities are in a ratio compounded of these three simple ratios; namely, the ratio of the numeratoms, the ratio of the temperatures, and the ratio of the velocities of the gaseous particles.
 
-系 2　またここから、弾性の比は、次の三つの一乗の比を合成した比でもある。すなわち、原子数の比、温度の比、気体の粒子の速さの比である。
+*系* 2　またここから、弾性の比は、次の三つの一乗の比を合成した比でもある。すなわち、原子数の比、温度の比、気体の粒子の速さの比である。
 
 ### ¶63　p.243
 
@@ -437,7 +437,7 @@
 
 > *The spaces occupied by equal portions of the* [p.244] same gas, under equal elasticities, are directly proportional to the squares of the temperatures.
 
-同じ気体の等しい量が占める空間は、弾性が等しいとき、温度の二乗に正比例する。
+同じ気体の*等しい量が占める空間は*、弾性が等しいとき、温度の二乗に正比例する。
 
 訳注：誌面は命題の文の p.243 の部分だけが斜体で、p.244 に移った部分は立体で刷られている。
 
@@ -451,19 +451,19 @@
 
 > *Cor.* 1. Because this is true of any gas, it follows that equal volumes of any gases whatever, under equal pressures and temperatures, will be equally augmented by equal augmentations of temperature.
 
-系 1　これはどんな気体にも成り立つので、圧力（pressure）と温度が等しいもとで体積の等しい気体は、どんな気体であれ、温度を等しく上げれば等しく増えることになる。
+*系* 1　これはどんな気体にも成り立つので、圧力（pressure）と温度が等しいもとで体積の等しい気体は、どんな気体であれ、温度を等しく上げれば等しく増えることになる。
 
 ### ¶67　p.244
 
 > *Cor.* 2. Or more generally, if the elasticities of any two gases have an invariable ratio, and if their temperatures also have an invariable ratio, their volumes will have an invariable ratio.
 
-系 2　もっと一般に言えば、任意の二つの気体の弾性の比が変わらず、温度の比も変わらないなら、体積の比も変わらない。
+*系* 2　もっと一般に言えば、任意の二つの気体の弾性の比が変わらず、温度の比も変わらないなら、体積の比も変わらない。
 
 ### ¶68　p.244
 
 > *Cor.* 3. It has been found by MM. Dalton and Gay Lussac, and lately confirmed by the further experiments of MM. Dulong and Petit, that the volume of a given portion of gas at the temperature of water-freezing is to its volume under an equal pressure at the temperature of water-boiling as 1000 to 1375, or as 8 to 11. Therefore, granting the truth of our principles, the temperature of water-freezing is to that of water-boiling in the subduplicate ratio of 8 to 11; that is, nearly in the ratio of 6 to 7; or, more nearly, in that of 100 to 117, or that of 579 to 679.
 
-系 3　ドルトン（Dalton）とゲイ＝リュサック（Gay-Lussac）が見いだし、近年デュロン（Dulong）とプティ（Petit）のさらなる実験で確かめられたところでは、ある量の気体の、水の凍る温度での体積と、等しい圧力のもと水の沸く温度での体積との比は、1000 対 1375、すなわち 8 対 11 である。したがって、われわれの原理が正しいとすれば、水の凍る温度と水の沸く温度との比は、8 対 11 の平方根の比（subduplicate ratio）になる。つまり、ほぼ 6 対 7、もっと近くは 100 対 117、あるいは 579 対 679 である。
+*系* 3　ドルトン（Dalton）とゲイ＝リュサック（Gay-Lussac）が見いだし、近年デュロン（Dulong）とプティ（Petit）のさらなる実験で確かめられたところでは、ある量の気体の、水の凍る温度での体積と、等しい圧力のもと水の沸く温度での体積との比は、1000 対 1375、すなわち 8 対 11 である。したがって、われわれの原理が正しいとすれば、水の凍る温度と水の沸く温度との比は、8 対 11 の平方根の比（subduplicate ratio）になる。つまり、ほぼ 6 対 7、もっと近くは 100 対 117、あるいは 579 対 679 である。
 
 訳注：誌面の人名は「Gay Lussac」（つなぎの線なし）。ここの「温度」は粒子の運動から立てたヘラパスの温度で、氷点と沸点の比は √(8/11) ≒ 0.8528 になる（6/7 ≒ 0.857、100/117 ≒ 0.855、579/679 ≒ 0.8527）。今の絶対温度の比（273 対 373 ≒ 8 対 11）は、体積の比そのものに一致する。
 
@@ -471,13 +471,13 @@
 
 > *Cor.* 4. Because the temperatures are in the same [p.245] gas as the velocities, the spaces occupied at equal elasticities are as the square of the velocities.
 
-系 4　同じ気体では温度は速さに比例するので、弾性が等しいときに占める空間は、速さの二乗に比例する。
+*系* 4　同じ気体では温度は速さに比例するので、弾性が等しいときに占める空間は、速さの二乗に比例する。
 
 ### ¶70　p.245
 
 > *Cor.* 5. It has been demonstrated by the experiments of philosophers, that the volumes of mercury and air, under the same pressure, go on *pari passu* within certain limits; namely, from about—36 of Centigrade to nearly 150. Therefore, let <i>AB</i>, *fig.* 41, be a common mercurial thermometer, of which <i>F</i> is the freezing and <i>B</i> the boiling point of water; and let the tube, or a line by the side of it, be continued to the point <i>C</i>, so that <i>BC</i> : <i>FC</i> :: 11 : 8; and let <i>CB</i> be made the axis of a parabola, whose vertex is <i>C</i>; then will any semiordinate <i>MP</i>, between the limits <i>l</i> (—36) and <i>L</i> (nearly 150,) drawn from the surface <i>M</i> of the mercury, represent the temperature of the body in which the thermometer is plunged; and <i>CM</i> the volume, due to the expansion of air under the same temperature and a uniform pressure.
 
-系 5　学者たちの実験により、同じ圧力のもとで水銀と空気の体積は、ある範囲の中で、すなわち摂氏およそ −36 度からほぼ 150 度まで、歩調をそろえて（*pari passu*）変わることが示されている。そこで、図 41 の <i>AB</i> をふつうの水銀温度計（thermometer）とし、<i>F</i> を水の氷点、<i>B</i> を水の沸点とする。管、あるいはその脇の線を点 <i>C</i> まで延ばし、<i>BC</i> : <i>FC</i> :: 11 : 8 とする。そして <i>CB</i> を、頂点を <i>C</i> とする放物線の軸とする。すると、水銀の面 <i>M</i> から引いた半縦線（semiordinate）<i>MP</i> は、<i>l</i>（−36）から <i>L</i>（ほぼ 150）までの範囲で、温度計を差し入れた物体の温度を表し、<i>CM</i> は、同じ温度で一定の圧力のもとでの空気の膨張（expansion）による体積を表す。
+*系* 5　学者たちの実験により、同じ圧力のもとで水銀と空気の体積は、ある範囲の中で、すなわち摂氏およそ −36 度からほぼ 150 度まで、歩調をそろえて（*pari passu*）変わることが示されている。そこで、図 41 の <i>AB</i> をふつうの水銀温度計（thermometer）とし、<i>F</i> を水の氷点、<i>B</i> を水の沸点とする。管、あるいはその脇の線を点 <i>C</i> まで延ばし、<i>BC</i> : <i>FC</i> :: 11 : 8 とする。そして <i>CB</i> を、頂点を <i>C</i> とする放物線の軸とする。すると、水銀の面 <i>M</i> から引いた半縦線（semiordinate）<i>MP</i> は、<i>l</i>（−36）から <i>L</i>（ほぼ 150）までの範囲で、温度計を差し入れた物体の温度を表し、<i>CM</i> は、同じ温度で一定の圧力のもとでの空気の膨張（expansion）による体積を表す。
 
 訳注：誌面の「—36」はダッシュで負の符号を刷ったもの。放物線では半縦線の二乗が頂点からの軸の長さに比例するので、<i>MP</i>（温度）の二乗が <i>CM</i>（体積）に比例し、命題 IV を図に表したことになる。<i>BC</i> : <i>FC</i> = 11 : 8 は、系 3 の沸点と氷点の体積の比にあたる。
 
@@ -485,13 +485,13 @@
 
 > *Cor.* 6. Since, if the temperatures are the same, the volumes are inversely proportional to the elasticities, it follows that the volumes being the same, the squares of the temperatures are as the elasticities. Hence, therefore, the same results would be obtained by measuring the temperatures by the elasticities, under an invariable volume, as by the volumes under an invariable compression, which is conformable to what MM. Dulong and Petit say they have found from experiment.
 
-系 6　温度が同じなら体積は弾性に反比例するので、体積が同じなら温度の二乗は弾性に比例することになる。したがって、体積を一定にして弾性で温度を測っても、圧縮する力を一定にして体積で温度を測っても、同じ結果が得られるはずである。これは、デュロンとプティが実験から見いだしたと述べていることに合っている。
+*系* 6　温度が同じなら体積は弾性に反比例するので、体積が同じなら温度の二乗は弾性に比例することになる。したがって、体積を一定にして弾性で温度を測っても、圧縮する力を一定にして体積で温度を測っても、同じ結果が得られるはずである。これは、デュロンとプティが実験から見いだしたと述べていることに合っている。
 
 ### ¶72　p.245
 
 > *Scholium* 1.
 
-注解 1
+*注解* 1
 
 ### ¶73　p.245
 
@@ -527,7 +527,7 @@
 
 > *Scholium* 2.
 
-注解 2
+*注解* 2
 
 ### ¶78　p.248
 
@@ -579,7 +579,7 @@
 
 > *Scholium* 3.
 
-注解 3
+*注解* 3
 
 ### ¶80　p.249
 
@@ -601,7 +601,7 @@
 
 > The want of precision in this point is a matter of great inconvenience in investigations of the laws of heat, and much interferes with our own researches. [p.250] All our tables, which have been constructed for many years, and some of them stereotyped, were computed on the faith of the accuracy of Lussac and Dalton’s experiments; and as a great portion of the other computations were made just after Dulong and Petit’s celebrated Memoir respecting the Cooling Power of Gases appeared, I could make no alteration without nearly recasting the work, a labour for which I do not at all feel disposed. We shall, therefore, keep to the expansion laid down by Lussac and Dalton.
 
-この点が精確でないことは、熱の法則を調べるうえで大きな不便であり、私たち自身の研究をひどく妨げている。私たちの表はどれも何年もかけて作ったもので、そのいくつかはすでに鉛版（stereotype）にしてあるが、すべてリュサックとドルトンの実験が精確だと信じて計算したものである。また、ほかの計算の多くは、気体の冷却の力についてのデュロンとプティの名高い論文が出た直後に行った。そのため、この著作をほとんど作り直さなければ、どこも改められない。そのような労を取る気はまったく無い。したがって、リュサックとドルトンが定めた膨張の率をそのまま使う。
+この点が精確でないことは、熱の法則を調べるうえで大きな不便であり、私たち自身の研究をひどく妨げている。私たちの表はどれも、作ってからもう何年もたっており、そのいくつかはすでに鉛版（stereotype）にしてあるが、すべてリュサックとドルトンの実験が精確だと信じて計算したものである。また、ほかの計算の多くは、気体の冷却の力についてのデュロンとプティの名高い論文が出た直後に行った。そのため、この著作をほとんど作り直さなければ、どこも改められない。そのような労を取る気はまったく無い。したがって、リュサックとドルトンが定めた膨張の率をそのまま使う。
 
 訳注：「Cooling Power of Gases」は、デュロンとプティの、温度の測り方と熱の伝わり方（とくに気体の中での冷却）についての論文を指すと見られる。『化学・物理学年報』（<i>Annales de chimie et de physique</i>）第 7 巻に載った。巻の扉の年は 1817 年だが、同じ巻に 1818 年 1〜3 月の記事が入っており、号が出たのは 1818 年。stereotyped は、組んだ活字から鉛版を取って刷り増しに備えたこと。
 
@@ -667,13 +667,13 @@
 
 > *Cor.* 1. From this theorem it appears, that if the ratio of the first temperatures be a ratio of equality; and if the same be the case with the ratio of the second temperatures, no matter what be the ratio of the first and second temperatures, and if the same hold good with the ratios of the first and second volumes, then will the ratio of the first elasticities be equal to that of the second. That is, the volumes and temperatures of two gases always preserving ratios of equality, however much these volumes and temperatures may vary, the elasticities will maintain a given ratio. This is precisely what follows from *Cor.* 2 to the preceding Proposition.
 
-系 1　この定理から次のことがわかる。最初の温度（temperature）の比が等しさの比（1 対 1）であり、二度目の温度の比も同じくそうであれば、最初と二度目の温度の比がどうであっても、また最初と二度目の体積（volume）の比についても同じことが成り立つならば、最初の弾性（elasticity）の比は二度目の弾性の比に等しい。つまり、二つの気体の体積と温度が、どれほど変わっても、いつも互いに等しい比を保つなら、弾性は一定の比を保つ。これはちょうど、前の命題の系 2 から出てくることである。
+*系* 1　この定理から次のことがわかる。最初の温度（temperature）の比が等しさの比（1 対 1）であり、二度目の温度の比も同じくそうであれば、最初と二度目の温度の比がどうであっても、また最初と二度目の体積（volume）の比についても同じことが成り立つならば、最初の弾性（elasticity）の比は二度目の弾性の比に等しい。つまり、二つの気体の体積と温度が、どれほど変わっても、いつも互いに等しい比を保つなら、弾性は一定の比を保つ。これはちょうど、前の命題の系 2 から出てくることである。
 
 ### ¶89　p.251
 
 > *Cor.* 2. Supposing the same things to hold good respecting the temperatures, the theorem becomes <i>v</i><sub>1</sub> : 1 :: { <i>e</i> : 1, 1 : <i>e</i><sub>1</sub>, <i>v</i> : 1 }; that is, the ratio of the second volumes is equal to the ratio compounded of these three ratios; namely, the direct ratio of the first elasticities, the inverse of the second, and the direct of the first volumes.
 
-系 2　温度について同じことが成り立つとすると、定理は <i>v</i><sub>1</sub> : 1 :: { <i>e</i> : 1, 1 : <i>e</i><sub>1</sub>, <i>v</i> : 1 } となる。すなわち、二度目の体積の比は、次の三つの比を合成した比に等しい。最初の弾性の比そのもの、二度目の弾性の比の逆、最初の体積の比そのもの、の三つである。
+*系* 2　温度について同じことが成り立つとすると、定理は <i>v</i><sub>1</sub> : 1 :: { <i>e</i> : 1, 1 : <i>e</i><sub>1</sub>, <i>v</i> : 1 } となる。すなわち、二度目の体積の比は、次の三つの比を合成した比に等しい。最初の弾性の比そのもの、二度目の弾性の比の逆、最初の体積の比そのもの、の三つである。
 
 訳注：誌面は波括弧の中に三つの比を縦に並べる。それらを合成した比（掛け合わせた比）の意。今の言い方では <i>v</i><sub>1</sub> = <i>e</i>・<i>v</i>/<i>e</i><sub>1</sub>。
 
@@ -687,7 +687,7 @@
 
 > *Cor.* 3. In the construction of Mr. Leslie’s differential thermometer, it is supposed when the two balls are of equal temperatures, that the elasticities and volumes are also equal. Therefore in this case, <i>e</i>, <i>t</i>, and <i>v</i>, are each unity, and <i>t</i><sub>1</sub> : 1 :: √{ <i>v</i><sub>1</sub> : 1, <i>e</i><sub>1</sub> : 1 } which, because the alteration in volume is but trifling, is nearly equal to √ <i>e</i><sub>1</sub> : 1. Hence, if we know the ratios of the second volumes and elasticities, we also know the ratio of the second temperatures; or if we know only the ratio of the second elasticities, this ratio of the second temperatures is nearly ascertained; and, therefore, one of the second temperatures being known, the other, and the difference of the two, become known. But the ratio of the volumes is easily ascertained, by admeasurements previous to the making of the instrument; and the difference in the elastic forces is determined by the difference in the altitudes of the fluid in the two legs, from which and by keeping one of the legs at a certain temperature, and by having measured the elastic force of the gas at that temperature, before the finishing of the instrument, we shall be enabled to obtain the difference and ratio of the two elasticities, and thence the temperature of the gas in the other leg.
 
-系 3　レズリー（Leslie）氏の示差温度計（differential thermometer）の作りでは、二つの球が等しい温度にあるとき、弾性と体積も等しいと仮定している。したがってこの場合、<i>e</i>、<i>t</i>、<i>v</i> はどれも 1 であり、<i>t</i><sub>1</sub> : 1 :: √{ <i>v</i><sub>1</sub> : 1, <i>e</i><sub>1</sub> : 1 } となる。体積の変化はごくわずかなので、これはほぼ √<i>e</i><sub>1</sub> : 1 に等しい。それゆえ、二度目の体積と弾性の比がわかれば、二度目の温度の比もわかる。また二度目の弾性の比だけがわかっても、二度目の温度の比はほぼ確かめられる。したがって、二度目の温度の一方がわかれば、もう一方と、二つの差もわかる。ところで体積の比は、器具を作る前の測定によってたやすく確かめられる。また弾性力（elastic force）の差は、二本の脚の中の液の高さの差によって定まる。このことから、一方の脚をある決まった温度に保ち、器具を仕上げる前にその温度での気体の弾性力を測っておけば、二つの弾性の差と比を得ることができ、そこからもう一方の脚の中の気体の温度を得ることができる。
+*系* 3　レズリー（Leslie）氏の示差温度計（differential thermometer）の作りでは、二つの球が等しい温度にあるとき、弾性と体積も等しいと仮定している。したがってこの場合、<i>e</i>、<i>t</i>、<i>v</i> はどれも 1 であり、<i>t</i><sub>1</sub> : 1 :: √{ <i>v</i><sub>1</sub> : 1, <i>e</i><sub>1</sub> : 1 } となる。体積の変化はごくわずかなので、これはほぼ √<i>e</i><sub>1</sub> : 1 に等しい。それゆえ、二度目の体積と弾性の比がわかれば、二度目の温度の比もわかる。また二度目の弾性の比だけがわかっても、二度目の温度の比はほぼ確かめられる。したがって、二度目の温度の一方がわかれば、もう一方と、二つの差もわかる。ところで体積の比は、器具を作る前の測定によってたやすく確かめられる。また弾性力（elastic force）の差は、二本の脚の中の液の高さの差によって定まる。このことから、一方の脚をある決まった温度に保ち、器具を仕上げる前にその温度での気体の弾性力を測っておけば、二つの弾性の差と比を得ることができ、そこからもう一方の脚の中の気体の温度を得ることができる。
 
 訳注：√ は平方根で、誌面は波括弧の中に二つの比を縦に並べる（合成した比の平方根）。今の言い方では <i>t</i><sub>1</sub> = √(<i>v</i><sub>1</sub>・<i>e</i><sub>1</sub>)。レズリーはスコットランドの物理学者ジョン・レズリー（John Leslie, 1766–1832）。示差温度計は、管でつないだ二つの空気の球の温度差を、間の液柱の高さの差で示す器具。
 
@@ -703,7 +703,7 @@
 
 > *Scholium.*
 
-注解
+*注解*
 
 ### ¶94　p.253
 
@@ -739,7 +739,7 @@
 
 > *Scholium.*
 
-注解
+*注解*
 
 ### ¶99　p.254
 
@@ -807,7 +807,7 @@
 
 > *Scholium.*
 
-注解
+*注解*
 
 ### ¶106　p.257
 
@@ -965,7 +965,7 @@
 >
 > <i>E</i> : <i>e</i> :: <i>N</i><sup>2</sup><i>T</i><sup>2</sup><i>d</i> : <i>n</i><sup>2</sup><i>t</i><sup>2</sup><i>D</i>.
 
-弾性が <i>E</i>, <i>e</i>、密度（density）が <i>D</i>, <i>d</i>、温度が <i>T</i>, <i>t</i>、原子数が <i>N</i>, <i>n</i> の二つの気体があれば、次が成り立つ。
+*弾性が <i>E</i>, <i>e</i>、密度（density）が <i>D</i>, <i>d</i>、温度が <i>T</i>, <i>t</i>、原子数が <i>N</i>, <i>n</i> の二つの気体があれば、次が成り立つ。*
 
 <i>E</i> : <i>e</i> :: <i>N</i><sup>2</sup>・<i>T</i><sup>2</sup>・<i>d</i> : <i>n</i><sup>2</sup>・<i>t</i><sup>2</sup>・<i>D</i>
 
@@ -1029,7 +1029,7 @@
 >
 > That is, the numbers of particles in given volumes, under equal pressures and temperatures, are as the square roots of the specific gravities. Consequently, if oxygen is 16 times heavier than hydrogen, there is quadruple the number of particles of oxygen in a given volume that there is of hydrogen.
 
-系 1　<i>E</i> = <i>e</i> かつ <i>T</i> = <i>t</i> のとき、<i>D</i>/<i>d</i> は比重の比である。したがって、
+*系* 1　<i>E</i> = <i>e</i> かつ <i>T</i> = <i>t</i> のとき、<i>D</i>/<i>d</i> は比重の比である。したがって、
 
 <i>N</i><sup>2</sup>/<i>n</i><sup>2</sup> = <i>D</i>/<i>d</i> = <i>G</i>/<i>g</i>
 
@@ -1047,7 +1047,7 @@
 >
 > <b>N</b><sup>2</sup>/<small>N</small><sup>2</sup> = <i>G</i>/<i>g</i>　(7)
 
-系 2　<i>G</i> : <i>g</i> :: <b>N</b><i>M</i> : <small>N</small><i>m</i> であるから、前の系によって、弾性と温度が等しいときには次が得られる。
+*系* 2　<i>G</i> : <i>g</i> :: <b>N</b><i>M</i> : <small>N</small><i>m</i> であるから、前の系によって、弾性と温度が等しいときには次が得られる。
 
 <b>N</b>・<i>M</i>/(<small>N</small>・<i>m</i>) = <i>G</i>/<i>g</i> = <i>N</i><sup>2</sup>/<i>n</i><sup>2</sup>　(6)
 
@@ -1071,7 +1071,7 @@
 >
 > That is, the masses of the particles, and their velocities at the same temperature, are as the numeratoms or square roots of the specific gravities.
 
-系 3　ここから、また次のようになる。
+*系* 3　ここから、また次のようになる。
 
 <i>s</i>/<i>S</i> = <i>M</i>/<i>m</i> = <b>N</b>/<small>N</small> = √(<i>G</i>/<i>g</i>)　(8)
 
@@ -1085,7 +1085,7 @@
 >
 > Δ<sup>6</sup>/δ<sup>6</sup> = <i>G</i>/<i>g</i> and <b>N</b>/<small>N</small> = Δ<sup>3</sup>/δ<sup>3</sup>　(9)
 
-系 4　Δ、δ が粒子の直径を表し、粒子が互いに相似な形と同じ密度（density）をもつとすれば、次のようになる。
+*系* 4　Δ、δ が粒子の直径を表し、粒子が互いに相似な形と同じ密度（density）をもつとすれば、次のようになる。
 
 Δ<sup>6</sup>/δ<sup>6</sup> = <i>G</i>/<i>g</i>　および　<b>N</b>/<small>N</small> = Δ<sup>3</sup>/δ<sup>3</sup>　(9)
 
@@ -1095,7 +1095,7 @@
 >
 > <i>C</i>/<i>c</i> = <i>Et</i>/<i>Te</i> = (<i>N</i><sup>2</sup><i>Td</i>)/(<i>n</i><sup>2</sup><i>tD</i>) = (<i>N</i><sup>2</sup><i>T</i><sup>3</sup><i>eg</i>)/(<i>n</i><sup>2</sup><i>t</i><sup>3</sup><i>EG</i>)　(10)
 
-系 5　こうして次のことがわかる。
+*系* 5　こうして次のことがわかる。
 
 <i>C</i>/<i>c</i> = (<i>E</i>・<i>t</i>)/(<i>T</i>・<i>e</i>) = (<i>N</i><sup>2</sup>・<i>T</i>・<i>d</i>)/(<i>n</i><sup>2</sup>・<i>t</i>・<i>D</i>) = (<i>N</i><sup>2</sup>・<i>T</i><sup>3</sup>・<i>e</i>・<i>g</i>)/(<i>n</i><sup>2</sup>・<i>t</i><sup>3</sup>・<i>E</i>・<i>G</i>)　(10)
 
@@ -1107,7 +1107,7 @@
 >
 > <i>E</i>/<i>e</i> = (<i>NT</i><sup>2</sup>√<i>g</i>)/(<i>nt</i><sup>2</sup>√<i>G</i>)　(11)
 
-系 6　この最後の式から、次が得られる。
+*系* 6　この最後の式から、次が得られる。
 
 <i>E</i>/<i>e</i> = (<i>N</i>・<i>T</i><sup>2</sup>・√<i>g</i>)/(<i>n</i>・<i>t</i><sup>2</sup>・√<i>G</i>)　(11)
 
@@ -1153,7 +1153,7 @@
 >
 > <i>E</i><sup>2</sup> ∝ (<i>NT</i><sup>3</sup><i>CD</i><sup>3</sup><i>V</i><sup>3</sup>)/(<i>MP</i><sup>2</sup><i>WG</i>)　(13).
 
-系 1　前置きの式 (2) と (3) を使って <i>R</i>、<i>L</i>、<i>S</i> を消去すると、式 (12) の後のほうから次が得られる。
+*系* 1　前置きの式 (2) と (3) を使って <i>R</i>、<i>L</i>、<i>S</i> を消去すると、式 (12) の後のほうから次が得られる。
 
 <i>E</i><sup>2</sup> ∝ (<i>N</i>・<i>T</i><sup>3</sup>・<i>C</i>・<i>D</i><sup>3</sup>・<i>V</i><sup>3</sup>)/(<i>M</i>・<i>P</i><sup>2</sup>・<i>W</i>・<i>G</i>)　(13)
 
@@ -1167,7 +1167,7 @@
 >
 > <i>E</i> ∝ (<i>NT</i><sup>2</sup>)/√<i>G</i>　(15).
 
-系 2　さらに <i>D</i>、<i>V</i>、<i>P</i>、<i>W</i> を消去すると、次が得られる。
+*系* 2　さらに <i>D</i>、<i>V</i>、<i>P</i>、<i>W</i> を消去すると、次が得られる。
 
 <i>E</i><sup>2</sup> ∝ (<i>N</i>・<i>T</i><sup>3</sup>・<i>C</i>・<i>M</i>)/<i>G</i>　(14)
 
@@ -1189,7 +1189,7 @@
 >
 > <i>E</i> ∝ (<i>TCM</i><sup>2</sup>)/<i>G</i>.
 
-系 3　(14) の中の <i>N</i>・<i>T</i><sup>2</sup> に、その値 <i>E</i>・<i>M</i> を入れると、次のようになる。
+*系* 3　(14) の中の <i>N</i>・<i>T</i><sup>2</sup> に、その値 <i>E</i>・<i>M</i> を入れると、次のようになる。
 
 <i>E</i> ∝ (<i>T</i>・<i>C</i>・<i>M</i><sup>2</sup>)/<i>G</i>
 
@@ -1201,7 +1201,7 @@
 >
 > <i>E</i><sup>2</sup> ∝ (<i>NT</i><sup>3</sup><i>C</i>)/√<i>G</i>　(16)
 
-系 4　(3) により <i>M</i> ∝ √<i>G</i> であるから、(14) は次のようになる。
+*系* 4　(3) により <i>M</i> ∝ √<i>G</i> であるから、(14) は次のようになる。
 
 <i>E</i><sup>2</sup> ∝ (<i>N</i>・<i>T</i><sup>3</sup>・<i>C</i>)/√<i>G</i>　(16)
 
@@ -1211,7 +1211,7 @@
 
 > *Scholium* 1.
 
-注解 1
+*注解* 1
 
 ### ¶136　p.263
 
@@ -1245,7 +1245,7 @@
 
 > *Scholium* 2.
 
-注解 2
+*注解* 2
 
 ### ¶141　p.263
 

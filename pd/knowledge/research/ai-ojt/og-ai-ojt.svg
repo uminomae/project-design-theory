@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif" text-anchor="middle">
 <rect width="1200" height="630" fill="#fbfaf7"/>
-<text x="600" y="130" font-size="50" font-weight="700" fill="#1f2a44">AI に OJT</text>
-<text x="600" y="182" font-size="24" font-weight="400" fill="#5b6475">ファサードパターンのやり方を表出化した七週間のケーススタディ</text>
+<text x="600" y="130" font-size="50" font-family="Hiragino Mincho ProN" font-weight="600" fill="#1f2a44">AI に OJT</text>
+<text x="600" y="182" font-size="24" font-family="Hiragino Mincho ProN" font-weight="300" fill="#5b6475">ファサードパターンのやり方を表出化した七週間のケーススタディ</text>
 <path d="M229 385 L449 430" stroke="#3b6fc4" stroke-width="2" fill="none"/>
 <path d="M344 290 L564 300" stroke="#3b6fc4" stroke-width="2" fill="none"/>
 <path d="M449 430 L669 455" stroke="#3b6fc4" stroke-width="2" fill="none"/>

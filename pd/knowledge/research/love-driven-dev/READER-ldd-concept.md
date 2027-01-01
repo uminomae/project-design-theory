@@ -53,7 +53,7 @@ Love駆動開発は、Love を、恋愛に限らず、ひとまず二つの面�
 <!--UML:attr 二つの面 | 引き寄せられるように感じる力・人がその中にいる場の性質 | 視点の論理-->
 <!--UML:constraint Love と呼びたいものを、恋愛や好意の感情に限ると読まない-->
 
-この二つの面は、「Love駆動開発：Love と呼びたいもの」の章「[Love と呼びたいものは、どういう面を持つか](ldd-love.html#ldd-love-faces)」で、ほかの面と並べています。
+この二つの面は、「Love駆動開発：Love と呼びたいもの」の章「[Love と呼びたいものは、どういう面を持つか](ldd-love.html#ldd-love-faces)」で、ほかの面と並べています。世の中で Love と呼ばれてきたものと、どこが違うかは、「[Love を、Love と呼びたいものにつなぐ](love-adapter.html)」で見ます。
 
 元の読み物の「[後半の答え](love-driven-dev.html#ldd-development-answer)」は、開発と呼ばれるものの全体を動かしているのは、Love と呼びたいものと自分とのギャップ、欠けなのかもしれない、と置いています。
 

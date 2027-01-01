@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/state-figure.html を直接編集しないでください。
+  正本:   knowledge/research/state-figure/READER-state-figure.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 随時更新中（ベータ版）で、検索に出す（2027-01-01）。llms.txt の読み物の節に入れてある
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「心の状態遷移を描く」のページです（随時更新中）。物語や体験談の URL か文章から、相手とのやりとり（接点）と心の状態を二段に並べた図、つまりカスタマージャーニーマップの下書きを描く道具のページ。
+  しくみ：頼む文（ページの中の「Claude に渡る文の全文」）を読む人の Claude に送り、返った値（JSON）を貼り戻すと、ページのコードが図を描く。状態の名前は、値からコードが決める。
+  使いどき：物語の人物の心が、場面ごとにどう移ったかを、一枚で見たいとき。人を診断する道具ではない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja" data-site-bar-nofind data-site-bar-noask>
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="bin">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="beta">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-dita-type" content="task">
+    <meta name="pd-dita-note" content="読む：task：「使い方」の三つの手順をたどると、図が出る。reference：「五つの値」「状態の一覧」「図の見方」の表と「使う前に」">
+    <title>心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/state-figure.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。">
+    <meta property="og:title" content="心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ">
+    <meta property="og:description" content="サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/state-figure.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <!-- 共有画像は、図が出たあとの画面の写し。画面そのものが同じ絵なので、窓の中には置かない -->
+    <meta name="pd-og-figure" content="off">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-figure.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="「心の状態遷移を描く」の画面。左に物語の URL を入れる欄とボタン、右に『走れメロス』のメロスの心の状態遷移と、相手とのやりとりを二段に並べた図が出ている">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/state-figure.png">
+    <meta name="twitter:title" content="心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ">
+    <meta name="twitter:description" content="サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-31">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/state-figure.css">
+    <link rel="stylesheet" href="../src/styles/state-figure-version.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ",
+          "description": "サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。",
+          "keywords": "カスタマージャーニーマップ, CJML, 心の状態遷移, 恐れと囚われの状態遷移モデル, 心の状態, 物語, 図, 道具, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-31",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Published",
+          "about": [{"@type": "Thing", "name": "恐れと囚われの状態遷移モデル"}, {"@type": "Thing", "name": "カスタマージャーニーマップ"}],
+          "audience": [{"@type": "Audience", "audienceType": "サービスデザイナー（図と表を、そのまま下書きに使う）"}, {"@type": "Audience", "audienceType": "UXデザイナー、物語の書き手と読み手（図を読み解いて使う）"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow sf-screen">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「心の状態遷移を描く」のページです（随時更新中）。サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリです。カスタマージャーニーマップの下書きに、そのまま使えます。物語や体験談の URL か文章を自分の Claude に読ませると、相手とのやりとり（接点）と心の状態が、二段の図の下書きになります。表（CSV）と CJML形式でも書き出せます。診断ではなく、一つの読みです。一つの読みで、診断や点数には使わないでください。言葉の意味は state-loop.html、手順は psyche-asis-loop.html にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <!-- 画面はアプリの形。文章は出さず、使い方・値の説明・断り・帯は i の窓（#sf-help）の畳みに入れる（2026-12-31） -->
+    <div id="content">
+        <main class="sf" id="sf">
+            <header class="reader-hero" id="overview">
+                <h1>心の状態遷移を描く</h1>
+                <span class="sf-beta">随時更新中</span>
+                <nav class="sf-ver" aria-label="版の切り替え"><a href="state-figure-stable.html">安定版</a><a href="state-figure.html" aria-current="page">開発版</a></nav>
+                <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
+                <p class="sf-sub">サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリ</p>
+                <p class="sf-sub sf-sub-note"><a href="psyche-asis-loop.html">心の分析のアルゴリズム</a>を開発するためのテスト用の試作（概念実装）です（<a href="../ai-collab/ai-use-2months.html">その理由</a>）</p>
+            </header>
+            <p class="sf-off glow-card" id="sf-off">この画面は、JavaScript が動くときに使えます。描いた図の例：<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>（工事中）</p>
+            <div class="sf-board" id="sf-tool" hidden>
+                <section class="sf-side glow-card" aria-label="物語を入れる">
+                    <div class="sf-in">
+                        <textarea id="sf-story" aria-label="物語の URL か、文章" placeholder="物語の URL か、文章"></textarea>
+                        <button class="sf-fill" id="sf-fill" type="button" data-text="葬送のフリーレン第１話&#10;https://ciatr.jp/topics/326191">サンプルの URL を入れる</button>
+                    </div>
+                    <label class="sf-opt" title="お店や相手とのやりとりも読んで、心の状態と二段に並べる"><input type="checkbox" id="sf-touch" checked>やりとり・接点も読む（CJML形式）</label>
+                    <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
+                    <p class="sf-say" id="sf-asksay" role="status"></p>
+                    <textarea id="sf-asktext" rows="4" readonly hidden aria-label="Claude に送る文"></textarea>
+                    <div class="sf-next">
+                        <textarea id="sf-back" rows="2" aria-label="Claude の回答" placeholder="Claude の回答を貼り付けてください"></textarea>
+                        <button class="sf-btn" id="sf-draw" type="button">図にする</button>
+                        <p class="sf-say" id="sf-drawsay" role="status"></p>
+                    </div>
+                    <div class="sf-row">
+                        <a class="sf-btn" href="https://yozora.main.jp/9/1/ndc913.html" target="_blank" rel="noopener" title="青空文庫で物語を探す"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7C10 5 7 4.500 3 5V18C7 17.500 10 18 12 20C14 18 17 17.500 21 18V5C17 4.500 14 5 12 7ZM12 7V20"/></svg>青空文庫</a>
+                    </div>
+                    <div id="sf-samples"></div>
+                </section>
+                <section class="sf-stage" id="sf-stage" tabindex="-1" aria-label="図">
+                    <svg class="sf-ghost" id="sf-ghost" viewBox="0 0 800 420" aria-hidden="true"><g fill="none" stroke="var(--mute)" stroke-width="3" stroke-dasharray="9 8"><circle cx="110" cy="320" r="44"/><circle cx="310" cy="320" r="44"/><circle cx="510" cy="320" r="44"/><circle cx="700" cy="90" r="50"/><path d="M160 306L225 278Q270 262 290 268M360 306L425 272Q470 254 492 268M556 300L664 142"/></g></svg>
+                    <div class="sf-tools" id="sf-tools" hidden><button class="sf-tool" id="sf-big" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg>拡大</button><details class="sf-menu" id="sf-menu"><summary class="sf-tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V15M7 11L12 16L17 11M4 20H20"/></svg>ダウンロード<span aria-hidden="true">▾</span></summary><div class="sf-list"><button type="button" id="sf-png">画像（PNG）<small>スライドや文書に貼る</small></button><button type="button" id="sf-save">図（SVG）<small>拡大しても粗くならない</small></button><button type="button" id="sf-csv">表（CSV）<small>Smaply・UXPressia・表計算へ</small></button><button type="button" id="sf-cjml">CJML形式（XML）<small>CJML Editor へ</small></button></div></details><button class="sf-tool" id="sf-reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12A7 7 0 1 0 8 6.300M8 2V7H3"/></svg>やり直す</button></div>
+                    <div class="sf-fig" id="sf-fig"></div>
+                </section>
+            </div>
+        </main>
+        <dialog class="sf-dialog sf-help" id="sf-help" aria-labelledby="sf-helpcap">
+            <div class="sf-bar"><span id="sf-helpcap">使い方と説明</span><button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            <details class="sec" id="sf-about"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：開発版です。同じ画面のまま変わり続けます。pjdhiro が見た版は「<a href="state-figure-stable.html">安定版</a>」にあります。合わない文章や、読み違いがあります。下書きとして使ってください。
+            </div>
+            <p>このページは、pjdhiro の依頼で、Claude が作りました（2026-12-31）。五つの値と状態の名前は「<a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a>」（工事中）から、図の形は「<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>」（工事中）から取りました。見本の四つは、どれも Claude の読みです。『走れメロス』と『葬送のフリーレン』の値は、「二つの物語で、心の状態の移り変わりを見る」から起こしました。『走れメロス』の接点と、『注文の多い料理店』の値と接点は、青空文庫の本文から読みました。『葬送のフリーレン』の接点と、三井寿の値と接点は、作品を紹介する記事で出来事を確かめて読みました。</p>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a> ・
+                <a href="psyche-asis-loop.html">心の動きを、状態の移り変わりで見る</a> ・
+                <a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+            </div></details>
+            </article>
+        </dialog>
+        <dialog class="sf-dialog sf-zoom" id="sf-zoom">
+            <button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>
+            <div class="sf-fig" id="sf-zoomfig"></div>
+        </dialog>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+    <script type="module" src="../src/reader-state-figure.js"></script>
+</body>
+</html>

@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「性格」
 - 性質（属性）：「定義」「働き」「形づくるもの」
-- つながり（関連）：「心の現状分析手法」「心理的防衛機制」「パーソナリティ障害」「エニアグラム」
+- つながり（関連）：「心の現状分析手法」「心理的防衛機制」「エニアグラム」
 - 制約：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」
 - 下位の組（言い方）：「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>性格のクラス図</b> <a class="info-i" href="#fig-personality-definition-props" aria-label="性格のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-personality-definition" data-zoom data-zoom-title="性格のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 696" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「性格」のクラスがあります。性質は、「定義」（持続する特徴と振る舞い）、「働き」（生きることへの適応の仕方）、「形づくるもの」（遺伝・育ち・文化・経験）です。下位の組「言い方」に、「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」が並びます。つながりの線が、「心の現状分析手法」（出来事を、性格に照らし合わせる）、「心理的防衛機制」（防衛の傾向とも言える）、「パーソナリティ障害」（型から重さと特性へ）、「エニアグラム」（型で分ける見方の一つ）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 696" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「性格」のクラスがあります。性質は、「定義」（持続する特徴と振る舞い）、「働き」（生きることへの適応の仕方）、「形づくるもの」（遺伝・育ち・文化・経験）です。下位の組「言い方」に、「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」が並びます。つながりの線が、「心の現状分析手法」（出来事を、性格に照らし合わせる）、「心理的防衛機制」（防衛の傾向とも言える）、「エニアグラム」（型で分ける見方の一つ）へ伸びます。満たす約束の interface は、「創造の5段階」、「段階の受け取られ方」です。読み違えを止める二つの制約の注があります：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」。未完成の印が、プロパティの欄（確認待ち）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="696" fill="#ffffff"/>
 <rect x="641.4" y="110" width="397.2" height="318" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">性格</text>
@@ -27,7 +27,7 @@
 <text x="726.4" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="641.4" y1="178" x2="1038.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="642.9" y="356" width="394.2" height="34.5" fill="#fff1c2"/>
-<text x="659.4" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
+<text x="659.4" y="380" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <rect x="642.9" y="392" width="394.2" height="34.5" fill="#fff1c2"/>
 <text x="659.4" y="416" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#性格は持続する特徴と振る舞いのまとまり" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
@@ -57,17 +57,13 @@
 </a>
 <text x="238" y="143.0" font-size="15" text-anchor="start" fill="#334155">防衛の傾向とも言える</text>
 <polyline points="230,150.0 476,150.0 641.4,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">パーソナリティ障害</text>
-<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">型から重さと特性へ</text>
-<polyline points="230,234.0 476,234.0 641.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="enneagram.html" aria-label="エニアグラムのページへ"><title>エニアグラムのページへ</title>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">エニアグラム</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">エニアグラム</text>
+<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="311.0" font-size="15" text-anchor="start" fill="#334155">型で分ける見方の一つ</text>
-<polyline points="230,318.0 476,318.0 641.4,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="238" y="227.0" font-size="15" text-anchor="start" fill="#334155">型で分ける見方の一つ</text>
+<polyline points="230,234.0 476,234.0 641.4,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="1170" y="40" width="250" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1295" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>

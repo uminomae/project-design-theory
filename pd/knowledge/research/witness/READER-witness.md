@@ -20,7 +20,7 @@
 </div>
 
 <!--UML:class 目撃者-->
-<!--UML:wip プロパティ | 名の無い線 2 本-->
+<!--UML:wip プロパティ | 名の無い線 1 本-->
 <!--UML:wip メソッド | メソッドが無い・確認待ち-->
 <!--UML:attr 見るもの | 思い・感じ・体・世界-->
 <!--UML:attr 見られないこと | 目撃者そのものは対象にならない-->
@@ -90,7 +90,6 @@
 
 </details>
 
-<!--UML:assoc One Taste | 目撃者が消えて一つになる-->
 
 <details><summary>出典</summary>
 

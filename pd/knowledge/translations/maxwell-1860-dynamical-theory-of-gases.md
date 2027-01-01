@@ -4,7 +4,7 @@
 - 訳した範囲：全文（Part I・II・III。題と本文 137 段・脚注 1）。パースが「進化的な愛」（1893）の ¶20 で「ダーウィンの出版の直前の夏には、マクスウェルが英国学術協会で、この主題についての彼の研究のうち最初の、そして最も重要なものを読み上げていた」と書く研究（#175 の A20）。パースは題を挙げていない。協会で読んだのは 1859 年 9 月で、その本論が翌 1860 年にこの誌に載った。一覧の範囲は Part I（19 巻 pp.19–32）と Part II（20 巻 pp.21–37）で、20 巻のこの頁の中に Part III と、論文全体のまとめが入っている。だから Part III も訳した。
 - 原文：Internet Archive の誌面の走査に合わせた（2026-11-24・#175）。19 巻は [`londonedinburghp19maga`](https://archive.org/details/londonedinburghp19maga)（頁と画像の対応は p = n − 13。p.19 が `page/n32`、p.32 が `n45`）。20 巻は [`londonedinburghd20lond`](https://archive.org/details/londonedinburghd20lond)（p = n − 15。p.21 が `page/n36`、p.37 が `n52`）。文字起こしが無いので、IA の OCR を下敷きに、読む役（Claude のサブエージェント）七つが全 31 頁の画像と照らして起こし、照らす役七つが段ごとに画像と照らし直した。式・記号・上付き下付きは画像から起こした。
 - 直したのは次のとおり。綴りは誌面のとおり（centre・vapour など）。誌面の誤植と見えるものは直さずに置き、訳注に書いた：19 巻 p.24 で指数の底が ε と組まれていること（ほかの頁は e。訳は e にそろえた）、p.27 の 1/<i>l</i><sub>1</sub>・1/<i>l</i><sub>2</sub> の式の N<sub>1</sub>・N<sub>2</sub>、pp.28–29 の式 (14)・(15) の添字と指数、p.32 の平均の速度 1505（√<i>k</i> = 930 から計算すると約 1484）、20 巻 p.21 の「vol. xix. p, 32」、p.24 の式 (30)・(31) の符号、p.28 の式 (43) の <i>l</i>（<i>L</i> と見られる）と q<sub>1</sub> の閉じない括弧、p.30 の式 (54) の係数 4/3（計算では 5/3）、p.31 の deutoxide of nitrogen（今の一酸化窒素。二酸化炭素と密度が等しいのは亜酸化窒素）、p.34 の式 (64) の U′<sub>1</sub>（U′<sub>2</sub> と見られる）、p.35 で本文が引く式の番号 (63)・(64)（(62)・(63) と見られる）、式 (68) の閉じない波括弧。ほかに、計算で確かめた所も訳注に書いた。
-- 式の書き方：誌面で分数として縦に組まれた式は、/ で一行に書いた。誌面の小数点（0·0036）は、原文では誌面のまま、訳では 0.0036 にした。掛け算は、訳では中黒（・）にした。独立の行の式は、原文でも訳でも独立の行に置いた。式の番号 (1)〜(69) は誌面のとおり。誌面の小さな線の図（20 巻 p.22 ほか）は写さず、訳注で形を書いた。
+- 式の書き方：誌面で分数として縦に組まれた式は、/ で一行に書いた。誌面の小数点（0·0036）は、原文では誌面のまま、訳では 0.0036 にした。掛け算は、訳では所により中黒（・）を挟んだ。独立の行の式は、原文でも訳でも独立の行に置いた。式の番号 (1)〜(69) は誌面のとおり。誌面の小さな線の図（20 巻 p.22 ほか）は写さず、訳注で形を書いた。
 - 段の分け方：誌面の段落のとおり。Part I の題と、20 巻の題（「[Concluded from vol. xix. p. 32.]」まで）は、それぞれ一つの段にした。命題（Prop.）の見出しは、誌面のとおり段の頭に残した。
 - **訳は Claude（AI）によるもの。** 2026-11-24 に訳した。既にある日本語訳を見ずに、英語の原文から付けた。読む役に原文の起こしと訳の案を出させ、照らす役に原文と画像・訳を段ごとに照らさせ、Claude がつないで入れた（#175）。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（マクスウェルの表）でそろえた。`訳注：` の行は Claude の注。
 - マクスウェルは、気体の性質を、たくさんの小さな完全に弾性のある球がぶつかり合いながら動くことから説く。Part I では、たくさんの衝突のあとで粒子の速度が「最小二乗法の理論で誤差が分布するのと同じ法則」に従って分布することを示し（命題 IV。今のマクスウェル分布）、二種類の粒子の活力が平均で等しくなること、道のりの平均の長さ、壁にかかる圧力、内部摩擦を求め、ストークスの空気の実験から道のりの平均の長さを見積もる。Part II では、二種類の気体の拡散と熱の伝導を同じ考えで扱い、グレアムの実験から道のりの長さを出し直す。Part III では、球でない物体の衝突で並進と回転の活力が等しくなることを示し、それが比熱の比の 1.408 と合わないことから、気体が硬い弾性の粒子の系だという仮説をそのまま受け入れることに反する結果だ、と結ぶ。
@@ -978,7 +978,7 @@ F = (1/3)MN<i>lv</i>B = (1/3)ρ<i>lv</i>・<i>du</i>/<i>dz</i> = μ・<i>du</i>/
 
 > II. *Illustrations of the Dynamical Theory of Gases. By* J. C. Maxwell, *M.A., Professor of Natural Philosophy in Marischal College and University of Aberdeen.* [Concluded from vol. xix. p, 32.]
 
-II. 気体の動力学的理論（dynamical theory of gases）の例解（illustrations）。アバディーンのマリシャル・カレッジ・アンド・ユニヴァーシティの自然哲学の教授、修士 J. C. マクスウェル。［第 19 巻 32 頁からの続き、完結。］
+II. 気体の動力学的理論（dynamical theory of gases）の例解（illustrations）。アバディーンのマーシャル・カレッジの自然哲学の教授、文学修士 J. C. マクスウェル。［第 19 巻 32 頁からの続き、完結。］
 
 訳注：「p, 32」の p の後はコンマで刷られている。誤植と見て、原文は誌面のとおりに置いた。
 
@@ -986,13 +986,13 @@ II. 気体の動力学的理論（dynamical theory of gases）の例解（illust
 
 > Part II. *On the Process of Diffusion of two or more kinds of moving particles among one another.*
 
-第二部　二種類以上の動く粒子が互いのあいだに拡散する過程について。
+第 II 部　二種類以上の動く粒子が互いのあいだに拡散する過程について。
 
 ### ¶64　20 巻 p.21–22
 
 > We have shown, in the first part of this paper, that the motions of a system of many small elastic particles are of two kinds: one, a general motion of translation of the whole system, which may be called the motion in mass; and the other a motion of agitation, or molecular motion, in virtue of which velocities in all directions are distributed among the particles according to a certain law. In the cases we are considering, the collisions are so frequent that the law of distribution of the molecular velocities, if disturbed in any way, will be re-established in an inappreciably short time; so that the motion will always con- [p.22] sist of this definite motion of agitation, combined with the general motion of translation.
 
-この論文の第一部で、多くの小さな弾性のある粒子（particle）の系（system）の運動は二種類からなることを示した。一つは系の全体の一般的な並進の運動（motion of translation）で、全体としての運動（motion in mass）と呼んでよい。もう一つは揺動の運動（motion of agitation）、つまり分子の運動で、これによって、あらゆる方向の速度がある法則に従って粒子のあいだに分配されている。いま考えている場合には、衝突（collision）がたいへん頻繁なので、分子の速度の分布の法則は、どのように乱されても、気付けないほど短い時間のうちに元に戻る。したがって運動は、いつも、この定まった揺動の運動に、一般的な並進の運動を合わせたものからなる。
+この論文の第 I 部で、多くの小さな弾性のある粒子（particle）の系（system）の運動は二種類からなることを示した。一つは系の全体の一般的な並進の運動（motion of translation）で、全体としての運動（motion in mass）と呼んでよい。もう一つは揺動の運動（motion of agitation）、つまり分子の運動で、これによって、あらゆる方向の速度がある法則に従って粒子のあいだに分配されている。いま考えている場合には、衝突（collision）がたいへん頻繁なので、分子の速度の分布の法則は、どのように乱されても、気付けないほど短い時間のうちに元に戻る。したがって運動は、いつも、この定まった揺動の運動に、一般的な並進の運動を合わせたものからなる。
 
 ### ¶65　20 巻 p.22
 
@@ -1620,7 +1620,7 @@ Q<sub>1</sub> = U/<i>v</i><sub>1</sub>、Q<sub>2</sub> = −U/<i>v</i><sub>2</su
 >
 > We have also the equation, derived from Props. XVI. and XVII.,
 >
-> (<i>dp</i><sub>1</sub>/<i>dx</i>)(Aρ<sub>1</sub><i>l</i><sub>1</sub>(M<sub>1</sub>+M<sub>2</sub>)+Bρ<sub>2</sub><i>l</i><sub>1</sub>M<sub>1</sub>−Cρ<sub>1</sub><i>l</i><sub>2</sub>M<sub>1</sub>) +Bρ<sub>1</sub>ρ<sub>2</sub><i>v</i><sub>1</sub>M<sub>2</sub>(V<sub>1</sub>−V<sub>2</sub>)=0. (52)
+> (<i>dp</i><sub>1</sub>/<i>dx</i>)(Aρ<sub>1</sub><i>l</i><sub>1</sub>(M<sub>1</sub>+M<sub>2</sub>)<wbr>+Bρ<sub>2</sub><i>l</i><sub>1</sub>M<sub>1</sub>−Cρ<sub>1</sub><i>l</i><sub>2</sub>M<sub>1</sub>) +Bρ<sub>1</sub>ρ<sub>2</sub><i>v</i><sub>1</sub>M<sub>2</sub>(V<sub>1</sub>−V<sub>2</sub>)<wbr>=0. (52)
 
 さて、第一の気体の拡散の速さは
 
@@ -1632,7 +1632,7 @@ Q<sub>1</sub> = U/<i>v</i><sub>1</sub>、Q<sub>2</sub> = −U/<i>v</i><sub>2</su
 
 となる。また、命題 XVI と XVII から導いた次の式もある。
 
-(<i>dp</i><sub>1</sub>/<i>dx</i>)(Aρ<sub>1</sub><i>l</i><sub>1</sub>(M<sub>1</sub>+M<sub>2</sub>)+Bρ<sub>2</sub><i>l</i><sub>1</sub>M<sub>1</sub>−Cρ<sub>1</sub><i>l</i><sub>2</sub>M<sub>1</sub>)+Bρ<sub>1</sub>ρ<sub>2</sub><i>v</i><sub>1</sub>M<sub>2</sub>(V<sub>1</sub>−V<sub>2</sub>)=0　(52)
+(<i>dp</i><sub>1</sub>/<i>dx</i>)(Aρ<sub>1</sub><i>l</i><sub>1</sub>(M<sub>1</sub>+M<sub>2</sub>)<wbr>+Bρ<sub>2</sub><i>l</i><sub>1</sub>M<sub>1</sub>−Cρ<sub>1</sub><i>l</i><sub>2</sub>M<sub>1</sub>)<wbr>+Bρ<sub>1</sub>ρ<sub>2</sub><i>v</i><sub>1</sub>M<sub>2</sub>(V<sub>1</sub>−V<sub>2</sub>)<wbr>=0　(52)
 
 訳注：(52) は誌面で二行に分けて組まれている（二行目は「+Bρ<sub>1</sub>ρ<sub>2</sub>…」から）。(50)・(51) の <i>q</i> は命題 XIV の式 (28) の、揺動の運動で運ばれる物質の量で、<i>l</i> は道のりの平均の長さ。<i>k</i><sub>1</sub> は、第 I 部の <i>p</i> = <i>k</i>ρ（¶53）を第一の気体に当てたときの <i>p</i><sub>1</sub>/ρ<sub>1</sub>。
 
@@ -1845,8 +1845,6 @@ J=772 フィート・ポンド、<i>p</i>=1 平方フィートあたり 2116 ポ
 > It appears, therefore, that the resistance of a stratum of air to the conduction of heat is about 10,000,000 times greater than [p.33] that of a stratum of copper of equal thickness. It would be almost impossible to establish the value of the conductivity of a gas by direct experiment, as the heat radiated from the sides of the vessel would be far greater than the heat conducted through the air, even if currents could be entirely prevented.
 
 したがって、熱の伝導（conduction of heat）に対する空気の層の抵抗（resistance）は、同じ厚さの銅の層の抵抗の約 10,000,000 倍大きい。気体の伝導率（conductivity）の値を直接の実験で確かめることは、ほとんどできないだろう。流れをすっかり止められたとしても、容器の壁から放射される熱が、空気を通って伝導される熱よりはるかに大きくなるからである。
-
-訳注：この文は次の頁で「同じ厚さの銅の層の抵抗の約 10,000,000 倍大きい」と続く。
 
 訳注：「約 10,000,000 倍大きい」は前の頁の終わりの語（about 10,000,000 times greater than）で、日本語の語順のためここに置いた。
 
@@ -2156,13 +2154,13 @@ M<sub>1</sub>U<sub>1</sub><sup>2</sup> = M<sub>2</sub>U<sub>2</sub><sup>2</sup> 
 >
 > whereas, according to our hypothesis, β = 2.
 
-この結果は、回転の運動が衝突から少しでも影響を受けるなら、物体がどれほど球の形に近くても成り立つ。この結果は、気体がこのような硬い弾性のある粒子の系であるという仮説（hypothesis）を、そのまま受け入れることに対して決定的に不利であるように見える。というのは、定圧の比熱（specific heat）と定積の比熱の比 γ が 1·408 に等しいという確かめられた事実からは、全体の活力と並進の活力の比が
+この結果は、回転の運動が衝突から少しでも影響を受けるなら、物体がどれほど球の形に近くても成り立つ。この結果は、気体がこのような硬い弾性のある粒子の系であるという仮説（hypothesis）を、そのまま受け入れることに対して決定的に不利であるように見える。というのは、定圧の比熱（specific heat）と定積の比熱の比 γ が 1.408 に等しいという確かめられた事実は、全体の活力と並進の活力の比が
 
 β = 2/(3(γ − 1)) = 1.634
 
-でなければならない。ところが私たちの仮説によれば β = 2 である。
+であることを求める。ところが私たちの仮説によれば β = 2 である。
 
-訳注：「of .the」の余分な点は誌面のとおり。1·408 などの中ほどの点は小数点（誌面のとおり）。
+訳注：「of .the」の余分な点は誌面のとおり。原文の 1·408 などの中ほどの点は小数点（誌面のとおり）。
 
 ### ¶133　20 巻 p.36
 

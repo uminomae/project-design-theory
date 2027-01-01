@@ -34,7 +34,7 @@
 > Vast Numbers throng'd the fruitful Hive; / Yet those vast Numbers made 'em thrive; / Millions endeavouring to supply / Each other's Lust and Vanity; / [p.3] Whilst other Millions were employ'd, / To see their Handy-works destroy'd; / They furnish'd half the Universe; / Yet had more Work than Labourers. / Some with vast Stocks, and little Pains / Jump'd into Business of great Gains; / And some were damn'd to Sythes and Spades, / And all those hard laborious Trades; / Where willing Wretches daily sweat, / And wear out Strength and Limbs to eat:
 
 実り豊かな巣には、おびただしい数がひしめいていた。 / それでも、そのおびただしい数が巣を栄えさせた。 / 何百万もが、互いの / 情欲と虚栄を満たそうと励み、 / [p.3] また別の何百万もが、 / 先の者たちの手仕事を使ってすり減らす役に就いていた。 / 彼らは世界の半分に品を納め、 / それでも働き手より仕事の方が多かった。 / 大きな元手を持つ者は、ほとんど苦労もなく / 大もうけの商売に飛び込み、 / ある者は大鎌と鋤に縛りつけられ、 / あらゆるきつい骨折り仕事に就いた。 / そこでは、すすんで働く哀れな者たちが日々汗を流し、 / 食うために力と手足をすり減らす。
-訳注：To see their Handy-works destroy'd の their は、先の何百万（作り手）を指すと読んだ。後の版の注釈（G）でマンデヴィルはこの二行を引き、怠け者や放蕩者も、勤勉な者が作る物を着て、すり減らしている、と説く。
+訳注：To see their Handy-works destroy'd の their は、先の何百万（作り手）を指すと読んだ。1732 年の版の注釈（G）でマンデヴィルはこの二行の終わりを引き、怠け者や放蕩者も、勤勉な者が作る物を着て、すり減らしている、と説く。
 
 ### ¶5　p.3
 

@@ -618,6 +618,8 @@
  * 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない（DESIGN-RULES §16・2026-12-19）。
  * data-zoom の付いた図（<figure data-zoom><img …> か、ページに直に置いた <svg>。div などに包まれた SVG も、並んだ複数の SVG も開く）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
  * モーダルで画像を開く。見た目は HOME のデザインフローの図の「拡大する」（src/ui/design-flow.js の df-zoom）にそろえる。
+ * 行き先のある図（data-zoom-href。アプリの画面の写しなど）は、図を押しても開き、画面いっぱいでなく小窓で見せ、右下に行き先へ移るボタンを置く。
+ * ボタンの文字は data-zoom-go（2027-01-01）。
  * 題は data-zoom-title。JS の無い画面にはボタンを出さない。小窓に写された図には置き直さない。
  * 図の中のリンク（概念ページのクラス図の箱 a.uml-link ほか・2026-12-19）：拡大は図を押すのでなくボタンで開くので、箱を押すとリンクへ行く。
  * 拡大の中では ZOOM_LINKS で決める。'follow'：押せる。ページの中へのリンク（#…）は、拡大を閉じてから、ページに置いた元の図の同じリンクで跳ぶ
@@ -627,7 +629,7 @@
   'use strict';
   if (typeof document === 'undefined' || typeof HTMLDialogElement === 'undefined') return;
   var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
-  var T = EN ? { zoom: 'Enlarge', close: 'Close' } : { zoom: '拡大する', close: '閉じる' };
+  var T = EN ? { zoom: 'Enlarge', close: 'Close', go: 'Open the page' } : { zoom: '拡大する', close: '閉じる', go: 'ページを開く' };
   var figs = document.querySelectorAll('figure[data-zoom]');
   if (!figs.length) return;
   var ZOOM_LINKS = 'follow';
@@ -641,8 +643,15 @@
     dlg.setAttribute('aria-labelledby', 'fig-zoom-title');
     dlg.innerHTML = '<div class="fig-zoom-modal__head"><h2 class="fig-zoom-modal__title" id="fig-zoom-title"></h2>' +
       '<button type="button" class="fig-zoom-modal__x" aria-label="' + T.close + '">×</button></div>' +
-      '<div class="fig-zoom-modal__body"><img alt=""></div>';
+      '<div class="fig-zoom-modal__body"><img alt=""></div>' +
+      '<div class="fig-zoom-modal__foot" hidden><a class="fig-zoom-modal__go"></a></div>';
     dlg.querySelector('.fig-zoom-modal__x').addEventListener('click', function () { dlg.close(); });
+    /* 小窓の形のときは、外側を押しても閉じる */
+    dlg.addEventListener('click', function (e) {
+      if (e.target !== dlg || !dlg.classList.contains('fig-zoom-modal--go')) return;
+      var r = dlg.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+    });
     dlg.addEventListener('close', function () { if (opener) opener.focus({ preventScroll: !!dlg.leaving }); dlg.leaving = false; });
     /* 拡大の中のページ内リンク：拡大を閉じ、元の図の同じリンクを押し直す（ZOOM_LINKS が 'follow' のとき） */
     dlg.addEventListener('click', function (e) {
@@ -694,6 +703,15 @@
   function own(x) {
     return !x.closest('button') && !x.closest('figcaption') && !(x.parentElement && x.parentElement.closest('svg'));
   }
+  /* 行き先のある図なら、右下のボタンに行き先を入れる */
+  function setGo(d, fig) {
+    var href = fig.getAttribute('data-zoom-href');
+    var go = d.querySelector('.fig-zoom-modal__go');
+    d.classList.toggle('fig-zoom-modal--go', !!href);
+    d.querySelector('.fig-zoom-modal__foot').hidden = !href;
+    if (href) { go.setAttribute('href', href); go.textContent = (fig.getAttribute('data-zoom-go') || T.go) + ' →'; }
+    else go.removeAttribute('href');
+  }
   function open(fig, btn) {
     var src = Array.prototype.filter.call(fig.querySelectorAll('img'), function (x) { return own(x); })[0] || null;
     var svgs = Array.prototype.filter.call(fig.querySelectorAll('svg'), function (x) { return own(x); });
@@ -708,6 +726,7 @@
       else { svgs = []; svg = null; }
     }
     var d = ensure();
+    setGo(d, fig);
     var img = d.querySelector('.fig-zoom-modal__body img');
     var old = d.querySelector('.fig-zoom-modal__body > svg, .fig-zoom-modal__body > .fig-zoom-modal__many');
     if (old) old.remove();
@@ -760,5 +779,10 @@
     btn.textContent = T.zoom;
     btn.addEventListener('click', function () { open(fig, btn); });
     fig.insertBefore(btn, first);
+    if (fig.hasAttribute('data-zoom-href')) {
+      Array.prototype.forEach.call(fig.querySelectorAll('img'), function (x) {
+        if (own(x)) x.addEventListener('click', function () { open(fig, btn); });
+      });
+    }
   });
 })();

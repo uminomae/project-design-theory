@@ -36,7 +36,7 @@
 
 > 2. *Krönig* nimmt an, dass die Gasmolecüle nicht um bestimmte Gleichgewichtslagen oscilliren, sondern sich in gerader Linie mit constanter Geschwindigkeit fortbewegen, bis sie gegen andere Gasmolecule oder gegen eine für sie undurchdringliche Wand stossen. Diese Ansicht theile ich vollkommen, und glaube ebenfalls, dass durch diese Bewegung die Expansivkraft des Gases entsteht. Dagegen halte ich diese Bewegung nicht für die einzig vorhandene.
 
-2. クレーニッヒは、気体の分子（Gasmolecül）は決まったつり合いの位置のまわりで振動するのではなく、一定の速さ（Geschwindigkeit）で直線に沿って進み、ほかの気体の分子か、分子が通り抜けられない壁（Wand）に衝突する（stossen）までそうしている、と仮定する。この見方に私はまったく同意し、気体の膨張力（Expansivkraft）がこの運動によって生じると同じく考える。しかし私は、この運動がただ一つある運動だとは考えない。
+2. クレーニッヒは、気体の分子（Gasmolecül）は決まった釣り合いの位置のまわりで振動するのではなく、一定の速さ（Geschwindigkeit）で直線に沿って進み、ほかの気体の分子か、分子が通り抜けられない壁（Wand）に衝突する（stossen）までそうしている、と仮定する。この見方に私はまったく同意し、気体の膨張力（Expansivkraft）がこの運動によって生じると同じく考える。しかし私は、この運動がただ一つある運動だとは考えない。
 
 訳注：「Gasmolecule」（二度目）は誌面のとおりウムラウトが無い。一度目は Gasmolecüle。
 
@@ -86,7 +86,7 @@
 
 > Wenn zwei Molecüle, deren Bestandtheile in Bewegung sind, gegen einander stossen, so werden sie nicht nach den gewöhnlichen Elasticitätsgesetzen, wie zwei elastische Kugeln, von einander abprallen, sondern die Geschwindigkeiten und Richtungen, in welchen sie aus einander fliegen, werden ausser von der Bewegung, welche die ganzen Molecüle vor dem Stosse hatten, noch von der augenblicklich stattfindenden Bewegung derjenigen Bestandtheile, welche sich beim Stosse am nächsten kommen, abhängen. Wenn aber die verschiedenen Bewegungen sich einmal so ausgeglichen haben, dass die fortschreitende Bewegung durch die Bewegungen der Bestandtheile durchschnittlich nicht vermehrt oder vermindert wird, so kann man bei der Untersuchung der Gesammtwirkung einer grossen Anzahl von Molecülen die bei den einzelnen Stössen vorkommenden Unregelmässigkeiten vernachlässigen, und annehmen, dass die Molecüle in Bezug auf die fortschreitende Bewegung den gewöhnlichen Elasticitätsgesetzen folgen.
 
-構成部分が運動している二つの分子が互いに衝突するとき、それらは二つの弾性のある球のように、普通の弾性の法則（Elasticitätsgesetze）に従ってはね返るのではない。分子が離れて飛んでいくときの速さと向きは、分子全体が衝突の前に持っていた運動のほかに、衝突のときに最も近づき合う構成部分がその瞬間にしている運動にもよる。しかし、さまざまな運動がいったんつり合って、進む運動が構成部分の運動によって平均として増えも減りもしなくなれば、多数の分子の全体としての働きを調べるときには、個々の衝突で起こる不規則さを無視し、分子は進む運動については普通の弾性の法則に従う、と仮定してよい。
+構成部分が運動している二つの分子が互いに衝突するとき、それらは二つの弾性のある球のように、普通の弾性の法則（Elasticitätsgesetze）に従ってはね返るのではない。分子が離れて飛んでいくときの速さと向きは、分子全体が衝突の前に持っていた運動のほかに、衝突のときに最も近づき合う構成部分がその瞬間にしている運動にもよる。しかし、さまざまな運動がいったん釣り合って、進む運動が構成部分の運動によって平均として増えも減りもしなくなれば、多数の分子の全体としての働きを調べるときには、個々の衝突で起こる不規則さを無視し、分子は進む運動については普通の弾性の法則に従う、と仮定してよい。
 
 ### ¶12　p.356–357
 
@@ -158,15 +158,15 @@
 
 > Als ich die berühmten Untersuchungen von *Regnault* über die Abweichungen der Gase von dem *Mariotte*'schen und *Gay-Lussac*'schen Gesetze kennen lernte, versuchte ich mit Hülfe der eben angedeuteten Principien aus der Art der Abweichungen, welche *Regnault* bei den einzelnen Gasen gefunden hat, einige Schlüsse über den Molecularzustand derselben zu ziehen. Die Auseinandersetzung dieses Verfahrens würde aber zu weitläufig werden, und die Resultate sind auch wegen mancher Schwierigkeiten, auf die man bei der wirklichen Ausführung der Rechnung stösst, zu unzuverlässig, um hier darauf einzugehen.
 
-気体がマリオットの法則とゲイ＝リュサックの法則からずれることについてのレニョーの名高い研究を知ったとき、私はいま示した原理を用いて、レニョーが個々の気体に見出したずれの様子から、それらの気体の分子の状態について、いくつかの結論を引き出そうと試みた。しかしこの手順を詳しく述べると長くなりすぎるし、計算を実際に行うときに出会ういくつもの難しさのために、結果も確かさに欠けるので、ここでは立ち入らない。
+気体がマリオットの法則とゲイ＝リュサックの法則からずれることについてのルニョーの名高い研究を知ったとき、私はいま示した原理を用いて、ルニョーが個々の気体に見出したずれの様子から、それらの気体の分子の状態について、いくつかの結論を引き出そうと試みた。しかしこの手順を詳しく述べると長くなりすぎるし、計算を実際に行うときに出会ういくつもの難しさのために、結果も確かさに欠けるので、ここでは立ち入らない。
 
 ### ¶22　p.359
 
 > Ich werde daher auch im Folgenden, wie bisher, wenn von einem Gase die Rede ist, immer ein solches darunter verstehen, welches die vorigen Bedingungen *vollkommen* erfüllt, und welches *Regnault*, da alle wirklich vorhandenen Gase nur eine Annäherung an diese Zustände zeigen, ein *ideelles* Gas nennt.
 
-そこで以下でも、これまでと同じく、気体と言うときには、いつも先の条件を*完全に*満たす気体を意味することにする。実際にある気体はどれもこの状態に近づいているにすぎないので、レニョーはこうした気体を*理念上の*（ideell）気体と呼んでいる。
+そこで以下でも、これまでと同じく、気体と言うときには、いつも先の条件を*完全に*満たす気体を意味することにする。実際にある気体はどれもこの状態に近づいているにすぎないので、ルニョーはこうした気体を*理想的な*（ideell）気体と呼んでいる。
 
-訳注：ideelles Gas は今の「理想気体」に当たるが、ここでは原語の ideell（理念上の、考えの中の）に沿って訳した。
+訳注：ideelles Gas は今の「理想気体」（ideales Gas）に当たる。原語は ideell（考えの中の、の意を含む語）で、このページでは「理想的な」にそろえた。
 
 ### ¶23　p.359
 
@@ -243,8 +243,6 @@
 液体の表面が、その上の蒸気に対してどうふるまうかについて先に述べたことは、蒸気で満たされた空間を囲むほかの壁についても、同じように成り立つ。まず壁にいくらかの蒸気が凝結し、それがまた蒸発を受ける。ここでも最後には、蒸発と凝結が互いに等しくなる状態が生じなければならない。そのために要る、表面に凝縮した（condensirt）蒸気の量は、囲まれた空間の中の蒸気の密度（Dichtigkeit）と、蒸気と壁の温度と、蒸気の分子が壁から引かれる力とによって決まる。この点で起こりうる最大の [p.363] ことは、壁が、凝結した液体にすっかり濡らされることであり、そうなった後は、壁は同じ液体の表面とちょうど同じようにふるまう。
 
 訳注：「Das Maxi-」は次の頁の「mum」に続いて Maximum（最大）となる語。
-
-訳注：頭の「mum」は前の頁の終わりから続く語（Maxi- mum ＝最大）の後ろ半分である。
 
 ### ¶34　p.363
 
@@ -440,7 +438,7 @@
 
 > Es giebt bekanntlich einige einfache Stoffe, welche im gasförmigen Zustande nicht dasjenige Volumen einnehmen, welches man nach ihrem Atomgewichte und nach dem Volumen ihrer Verbindungen erwarten sollte, sondern ein [p.370] anderes in den meisten Fällen kleineres, welches zu jenem in einem einfachen Verhältniss steht. Eine speciellere Betrachtung dieser Stoffe würde hier um so weniger an ihrem Orte seyn, als zwei derselben, Schwefel und Phosphor, auch in anderer Beziehung, durch die Mannichfaltigkeit der Zustände, welche sie annehmen können, ein so auffälliges Verhalten zeigen, dass man wohl von der Chemie noch besondere Aufschlüsse über diese Körper erwarten darf, welche dann zugleich mit den anderen Unregelmässigkeiten vielleicht auch diejenigen des Dampfvolumens erklären. Indessen möchte ich doch an einen Umstand erinnern, der möglicher Weise in einigen Fällen zur Erklärung beitragen kann, nämlich den, dass die obige Annahme, dass die Molecüle der einfachen Stoffe aus je *zwei* Atomen bestehen, zwar die einfachste, aber nicht die einzig mögliche ist.
 
-知られているように、いくつかの単体は、気体の状態で、その原子量（Atomgewicht）とその化合物の体積から期待される体積を占めず、[p.370] 別の、たいていはより小さい体積を占める。その体積は期待される体積と簡単な比をなしている。これらの単体をここでくわしく考えるのは、場違いであろう。そのうちの二つ、硫黄と燐は、とりうる状態の多様さという別の点でも、きわめて目立つふるまいを示すので、これらの物体については化学からさらに特別な解明が期待してよいだろう。そのことを思えば、なおさら場違いである。その解明は、ほかの不規則さとともに、おそらく蒸気の体積の不規則さも説明するだろう。それでも、場合によっては説明の助けになりうる一つの事情を思い出してもらいたい。すなわち、単体の分子はそれぞれ*二つ*の原子からできているという先の仮定は、もっとも単純ではあるが、ただ一つありうるものではない、ということである。
+知られているように、いくつかの単体は、気体の状態で、その原子量（Atomgewicht）とその化合物の体積から期待される体積を占めず、[p.370] 別の、たいていはより小さい体積を占める。その体積は期待される体積と簡単な比をなしている。これらの単体をここでくわしく考えるのは、場違いであろう。そのうちの二つ、硫黄と燐は、とりうる状態の多様さという別の点でも、きわめて目立つふるまいを示すので、これらの物体については化学からさらに特別な解明が期待してよいだろう。そのことを思えば、なおさら場違いである。その解明は、ほかの不規則さとともに、ことによると蒸気の体積の不規則さも説明するかもしれない。それでも、場合によっては説明の助けになりうる一つの事情を思い出してもらいたい。すなわち、単体の分子はそれぞれ*二つ*の原子からできているという先の仮定は、もっとも単純ではあるが、ただ一つありうるものではない、ということである。
 
 訳注：zwei は誌面で斜体。um so weniger … als は「…なので、なおさら…でない」の意で、ここでは理由の文（als 以下）を後ろに回して訳した。
 
@@ -516,7 +514,7 @@
 
 16. これらの前提のもとでは、一つの分子が単位時間のあいだに、考えるために選んだ壁に何回衝突するかを、たやすく示すことができる。すなわち、その分子が自分の運動の方向のまま、単位時間のあいだに、この壁からもう一方の壁へ行き、また初めの壁へ戻ってこられる回数である。二つの壁の間隔を <i>h</i> で、運動の方向が法線（Normale）となす角を <i>ϑ</i> で表すと（この角は 0 から 90° までだけで数える）、<i>h</i>/cos <i>ϑ</i> が一方の壁からもう一方の壁までの道のりの長さである。したがって、<i>u</i> が [p.373] 分子の速さを表すとき、壁への衝突（Stoss）の数は次のとおりである。
 
-(1) (<i>u</i> cos ϑ)/2<i>h</i>
+(1) (<i>u</i>・cos ϑ)/2<i>h</i>
 
 訳注：<i>h</i>/cos <i>ϑ</i> は誌面では本文の行の中の小さな分数。角の記号は誌面で ϑ（シータの異体）。
 
@@ -556,9 +554,9 @@
 >
 > (3) 2<i>mu</i>.cos ϑ.
 
-17. 一回の衝突の強さを決めるには、速度（Geschwindigkeit）の全体を二つの成分に分けなければならない。一つは壁（Wand）に平行な成分、もう一つは壁に垂直な成分である。前者は衝突によって変わらないので、衝突の強さを決めるときには考えに入れなくてよい。後者は大きさが <i>u</i> cos ϑ で表され、衝突によって逆向きのものに変わる。したがって、壁が分子に及ぼす作用は、法線の方向の一方の向きに速度 <i>u</i> cos ϑ を奪い、もう一方の向きに同じ速度を与えることである。同じことだが、後者の向きに速度 2<i>u</i> cos ϑ を与えることである。ここから、分子の質量を <i>m</i> とすると、[p.374] 分子に与えられる運動の量（Grösse der Bewegung）は次のとおりになる。
+17. 一回の衝突の強さを決めるには、速度（Geschwindigkeit）の全体を二つの成分に分けなければならない。一つは壁（Wand）に平行な成分、もう一つは壁に垂直な成分である。前者は衝突によって変わらないので、衝突の強さを決めるときには考えに入れなくてよい。後者は大きさが <i>u</i>・cos ϑ で表され、衝突によって逆向きのものに変わる。したがって、壁が分子に及ぼす作用は、法線の方向の一方の向きに速度 <i>u</i> cos ϑ を奪い、もう一方の向きに同じ速度を与えることである。同じことだが、後者の向きに速度 2<i>u</i> cos ϑ を与えることである。ここから、分子の質量を <i>m</i> とすると、[p.374] 分子に与えられる運動の量（Grösse der Bewegung）は次のとおりになる。
 
-(3) 2<i>mu</i> cos ϑ
+(3) 2<i>mu</i>・cos ϑ
 
 訳注：Grösse der Bewegung（運動の量）は今の運動量に当たる。
 
@@ -578,7 +576,7 @@
 
 回起こる。したがって、単位時間のあいだにこれらの分子に与えられる運動は次のとおりである。
 
-(4) (<i>nmu</i><sup>2</sup>/<i>h</i>) cos<sup>2</sup> ϑ sin ϑ <i>d</i>ϑ
+(4) (<i>nmu</i><sup>2</sup>/<i>h</i>) cos<sup>2</sup> ϑ・sin ϑ <i>d</i>ϑ
 
 ### ¶76　p.374
 
@@ -594,7 +592,7 @@
 
 > Denken wir uns nun die Wand als frei beweglich, so muss, damit sie durch die Stösse der Molecüle nicht zurückgetrieben wird, von der andern Seite eine Gegenkraft vorhanden seyn, und zwar kann man sich wegen der grossen Anzahl der Stösse und der Schwäche jedes einzelnen die entgegenwirkende Kraft als eine stetige denken. Die Stärke dieser Kraft ist dadurch bestimmt, dass sie die durch den vorigen Ausdruck dargestellte Bewegung während der Zeiteinheit muss hervorbringen können. Da nun aber die Grösse der Bewegung, welche eine Kraft während der Zeiteinheit hervorbringen kann, das Maass der Kraft selbst ist, so stellt der vorige Ausdruck ohne Weiteres jene Kraft, und somit auch den vom Gase ausgeübten Druck, welchem sie das Gleichgewicht hält, dar.
 
-ここで壁が自由に動けるものと考えると、分子の衝突によって壁が押し戻されないためには、反対の側から逆向きの力がはたらいていなければならない。衝突の数が非常に多く、一つ一つの衝突は弱いので、この逆向きの力は絶え間なくはたらく力と考えてよい。この力の強さは、前の式で表された運動を単位時間のあいだに生み出せる、ということで決まる。ところで、力が単位時間のあいだに生み出せる運動の量は、その力そのものの尺度である。したがって前の式は、そのままその力を表し、それゆえ、その力とつり合っている、気体（Gas）が及ぼす圧力（Druck）も表す。
+ここで壁が自由に動けるものと考えると、分子の衝突によって壁が押し戻されないためには、反対の側から逆向きの力がはたらいていなければならない。衝突の数が非常に多く、一つ一つの衝突は弱いので、この逆向きの力は絶え間なくはたらく力と考えてよい。この力の強さは、前の式で表された運動を単位時間のあいだに生み出せる、ということで決まる。ところで、力が単位時間のあいだに生み出せる運動の量は、その力そのものの尺度である。したがって前の式は、そのままその力を表し、それゆえ、その力と釣り合っている、気体（Gas）が及ぼす圧力（Druck）も表す。
 
 ### ¶78　p.374–375
 
@@ -642,7 +640,7 @@
 
 (6<sub>a</sub>) (3/2)<i>pv</i> = <i>nmu</i><sup>2</sup>/2
 
-の形に書くと、右辺は*気体の分子の進む運動（fortschreitende Bewegung）の活力（lebendige Kraft）*を表す [注4]。ところで、マリオットの法則とゲイ＝リュサックの法則によれば、絶対温度を <i>T</i> とすると
+の形に書くと、右辺は<i>気体の分子の進む運動（fortschreitende Bewegung）の活力（lebendige Kraft）</i>を表す [注4]。ところで、マリオットの法則とゲイ＝リュサックの法則によれば、絶対温度を <i>T</i> とすると
 
 <i>pv</i> = <i>T</i>・定数
 
@@ -682,7 +680,7 @@
 
 ### ¶83　p.376
 
-> Wir wollen nun als Längeneinheit das Meter und als Gewichtseinheit das Kilogramm wählen und voraussetzen, es sey ein Kilogramm eines Gases unter dem Drucke von 1 At. oder von 10333<sup>kg</sup> auf das Quadratmeter gegeben. Dann ist:
+> Wir wollen nun als Längeneinheit das Meter und als Gewichtseinheit das Kilogramm wählen und voraussetzen, es sey ein Kilogramm eines Gases unter dem Drucke von 1 At. oder von 10333<sup>kgr</sup> auf das Quadratmeter gegeben. Dann ist:
 >
 > <i>g</i> = 9<sup>m</sup>,80896
 >
@@ -700,7 +698,7 @@
 
 である。
 
-訳注：At. は気圧（Atmosphäre）の略。誌面では小数点にコンマを使い、単位を上付きで添える（9<sup>m</sup>,80896 ＝ 9.80896 m、10333<sup>kg</sup> ＝ 10333 kg）。
+訳注：At. は気圧（Atmosphäre）の略。誌面では小数点にコンマを使い、単位を上付きで添える（9<sup>m</sup>,80896 ＝ 9.80896 m、10333<sup>kgr</sup> ＝ 10333 kg）。
 
 ### ¶84　p.376–377
 
@@ -722,7 +720,7 @@
 >
 > (8) <i>u</i> = 485<sup>m</sup> √(<i>T</i>/(273 . ϱ)).
 
-<i>v</i> を決めるには、レニョー（Regnault）によって、空気 1 キログラムが 1 気圧、氷点の温度で 0.7733 立方メートルを占めることが知られている。したがって、考えている気体の比重（specifisches Gewicht）を ϱ とすると、氷点での気体の体積は
+<i>v</i> を決めるには、ルニョー（Regnault）によって、空気 1 キログラムが 1 気圧、氷点の温度で 0.7733 立方メートルを占めることが知られている。したがって、考えている気体の比重（specifisches Gewicht）を ϱ とすると、氷点での気体の体積は
 
 0.7733/ϱ
 
@@ -796,7 +794,7 @@
 
 さらに、体積一定での気体の比熱、すなわち真の比熱を <i>c</i> で表すと、気体の量 <i>q</i> に含まれる熱量が、温度が <i>dT</i> だけ上がるときに増える分は次のとおりである。
 
-<i>dH</i> = <i>qc</i>/<i>A</i> <i>dT</i>.
+<i>dH</i> = <i>qc</i>/<i>A</i> <i>dT</i>
 
 この式を積分すると次が得られる。
 
@@ -846,7 +844,7 @@
 
 気体の量 <i>q</i> の温度を <i>dT</i>、体積を <i>dv</i> だけ増やすために与えなければならない熱量は、次の式で表される。
 
-<i>qc</i>/<i>A</i> <i>dT</i> + <i>p dv</i>,
+<i>qc</i>/<i>A</i> <i>dT</i> + <i>p dv</i>
 
 ここで、第一の項は気体の中にある熱の増えた分を、第二の項は仕事に使われた熱を表す。いま、温める（Erwärmung）のが圧力一定のもとで行われるとすると、それによって <i>dT</i> と <i>dv</i> の比が決まる。一般に次の式が成り立つからである。
 
@@ -858,11 +856,11 @@
 
 となる。ここから、前の式を使って、値を決めずにおいた定数を消すことができ、次が得られる。
 
-<i>dv</i> = <i>v</i>/<i>T</i> <i>dT</i>.
+<i>dv</i> = <i>v</i>/<i>T</i> <i>dT</i>
 
 この <i>dv</i> の値を、上の式に入れよう。同時に、<i>c'</i> が圧力一定での気体の比熱を表すとすれば、この場合に気体に与えられる熱量の全体は <i>qc'</i>/<i>A</i> <i>dT</i> と書ける。こうして次の式ができる。
 
-<i>qc'</i>/<i>A</i> <i>dT</i> = <i>qc</i>/<i>A</i> <i>dT</i> + <i>pv</i>/<i>T</i> <i>dT</i>,
+<i>qc'</i>/<i>A</i> <i>dT</i> = <i>qc</i>/<i>A</i> <i>dT</i> + <i>pv</i>/<i>T</i> <i>dT</i>
 
 ここから次が出る。
 
@@ -910,7 +908,7 @@
 
 (13) <i>K</i>/<i>H</i> = 3/2・(<i>γ'</i> − <i>γ</i>)/<i>γ</i>
 
-気体の状態が完全でないことに由来する外れを考えに入れず、すべての気体を理想の状態にあるものと考えれば、私が論文「熱の動力について」 [注5] で示したように、差 <i>γ'</i> − <i>γ</i> はすべての気体で等しい。したがって、比 <i>K</i>/<i>H</i> は*体積の単位あたりで数えた気体の真の比熱に反比例する*。
+気体の状態が完全でないことに由来する外れを考えに入れず、すべての気体を理想的な状態にあるものと考えれば、私が論文「熱の動力について」 [注5] で示したように、差 <i>γ'</i> − <i>γ</i> はすべての気体で等しい。したがって、比 <i>K</i>/<i>H</i> は*体積の単位あたりで数えた気体の真の比熱に反比例する*。
 
 訳注：「unvollkommenen Gaszustande」は、気体が理想の気体からずれている状態（実在の気体であること）を指す。
 
@@ -928,13 +926,13 @@
 
 体積の点で不規則さを示さない単体の気体と、[p.380] 化合のときに体積が減らなかった化合物の気体では、<i>γ</i> は等しく、したがって <i>K</i>/<i>H</i> も等しい。これらの気体では、およそ次のとおりである。
 
-<i>γ'</i>/<i>γ</i> = 1.421,
+<i>γ'</i>/<i>γ</i> = 1.421
 
 ここから次が出る。
 
 <i>K</i>/<i>H</i> = 0.6315
 
-これに対し、化合のときに体積が減った化合物の気体では、<i>γ</i> は大きく、それに応じて <i>K</i>/<i>H</i> は小さい。その度合いは、構成部分（Bestandtheil）をすべて気体と考えたときの体積の和に比べて、化合物（Verbindung）の体積が小さいほど大きい。
+これに対し、化合のときに体積が減った化合物の気体では、<i>γ</i> はより大きく、それに応じて <i>K</i>/<i>H</i> はより小さい。その度合いは、構成部分（Bestandtheil）をすべて気体と考えたときの体積の和に比べて、化合物（Verbindung）の体積が小さいほど大きい。
 
 訳注：誌面の小数点はコンマ（1,421・0,6315）。訳では小数点で書いた。einfache Gase は単体の気体（酸素・窒素・水素など）、zusammengesetzte Gase は化合物の気体。
 

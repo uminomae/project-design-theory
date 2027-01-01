@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「人生の駆動源」
 - 性質（属性）：「北極星の所」「駆動源の名」「愛の名」「二つの見方」
-- つながり（関連）：「起業家の漸化式」「Love」「愛と重力の類似」「Love駆動開発」「自己実現」
+- つながり（関連）：「Love」「Love駆動開発」
 - 制約：「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」
 - 下位の組（視点）：「愛として」「意志として」「承認として」「死として」「退屈として」「好奇心として」「帰ることとして」「力として」「在り続けようとすることとして」「友愛として」「対立や揺らぎそのものとして」「欲求と快として」「結ぶことと分けることとして」「生み続けることとして」「怒りとして」「気概として」「自由として」「遊びとして」
 - 読み取り元：ページに置いた class の印
@@ -15,7 +15,7 @@
 <p class="fig-title"><b>人生の駆動源のクラス図</b> <a class="info-i" href="#fig-life-drivers-definition-props" aria-label="人生の駆動源のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-life-drivers-definition" data-zoom data-zoom-title="人生の駆動源のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1176" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「人生の駆動源」のクラスがあります。性質は、「北極星の所」（多くの視点が届かない一点を置く）、「駆動源の名」（散って残らない側にも付く）、「愛の名」（一人の論者の中でも一つの所に収まらない。話す人ごとの書き方は、Love にある）、「二つの見方」（五つの所と、場・揺らぎ・渦）です。下位の組「視点」に、「愛として」「意志として」「承認として」「死として」「退屈として」「好奇心として」「帰ることとして」「力として」「在り続けようとすることとして」「友愛として」「対立や揺らぎそのものとして」「欲求と快として」「結ぶことと分けることとして」「生み続けることとして」「怒りとして」「気概として」「自由として」「遊びとして」が並びます。つながりの線が、「起業家の漸化式」（人・北極星・愛・駆動源・宇宙の場という五つの所を、ここの像から取った）、「Love」（話す人ごとの愛の書き方（『饗宴』の段））、「愛と重力の類似」（Love と呼びたいものを重力にたとえた）、「Love駆動開発」（全てをコントロールできないところで、何もしないのでなく対処する）、「自己実現」（駆動源を、自己実現や成ることとして見る視点（まだ書いていない））へ伸びます。読み違えを止める二つの制約の注があります：「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。未完成の印が、プロパティの欄（名の無い線 4 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1176" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「人生の駆動源」のクラスがあります。性質は、「北極星の所」（多くの視点が届かない一点を置く）、「駆動源の名」（散って残らない側にも付く）、「愛の名」（一人の論者の中でも一つの所に収まらない。話す人ごとの書き方は、Love にある）、「二つの見方」（五つの所と、場・揺らぎ・渦）です。下位の組「視点」に、「愛として」「意志として」「承認として」「死として」「退屈として」「好奇心として」「帰ることとして」「力として」「在り続けようとすることとして」「友愛として」「対立や揺らぎそのものとして」「欲求と快として」「結ぶことと分けることとして」「生み続けることとして」「怒りとして」「気概として」「自由として」「遊びとして」が並びます。つながりの線が、「Love」（話す人ごとの愛の書き方（『饗宴』の段））、「Love駆動開発」（全てをコントロールできないところで、何もしないのでなく対処する）へ伸びます。読み違えを止める二つの制約の注があります：「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。未完成の印が、プロパティの欄（名の無い線 1 本）、メソッドの欄（メソッドが無い・確認待ち）に付いています。">
 <rect width="1440" height="1176" fill="#ffffff"/>
 <rect x="540.0" y="110" width="600" height="398" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">人生の駆動源</text>
@@ -26,7 +26,7 @@
 <text x="625.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="540.0" y1="178" x2="1140.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="541.5" y="436" width="597" height="34.5" fill="#fff1c2"/>
-<text x="558.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 4 本</text>
+<text x="558.0" y="460" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：名の無い線 1 本</text>
 <rect x="541.5" y="472" width="597" height="34.5" fill="#fff1c2"/>
 <text x="558.0" y="496" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：メソッドが無い・確認待ち</text>
 <a class="uml-link" href="#人生の駆動源を一旦どう定義するか" aria-label="性質「北極星の所」の章へ"><title>性質「北極星の所」の章へ</title>
@@ -47,44 +47,21 @@
 <text class="uml-link__name" x="558.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">二つの見方 = 五つの所と、場・揺らぎ・渦</text>
 </a>
 <line x1="540.0" y1="472" x2="1140.0" y2="472" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
+<a class="uml-link" href="love-history.html" aria-label="Loveのページへ"><title>Loveのページへ</title>
 <rect x="20" y="40" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
+<text class="uml-link__name" x="125.0" y="73.0" font-size="20" text-anchor="middle" fill="#0f172a">Love</text>
 <path transform="translate(210 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="46.0" font-size="11" text-anchor="start" fill="#334155">人・北極星・愛・駆動源・宇宙の場という五つ</text>
-<text x="238" y="59.0" font-size="11" text-anchor="start" fill="#334155">の所を、ここの像から取った</text>
+<text x="238" y="59.0" font-size="12" text-anchor="start" fill="#334155">話す人ごとの愛の書き方（『饗宴』の段）</text>
 <polyline points="230,66.0 476,66.0 540.0,124" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="love-history.html" aria-label="Loveのページへ"><title>Loveのページへ</title>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="124" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love</text>
+<text class="uml-link__name" x="125.0" y="157.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <path transform="translate(210 128) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<text x="238" y="143.0" font-size="12" text-anchor="start" fill="#334155">話す人ごとの愛の書き方（『饗宴』の段）</text>
+<text x="238" y="128.0" font-size="13" text-anchor="start" fill="#334155">全てをコントロールできないところ</text>
+<text x="238" y="143.0" font-size="13" text-anchor="start" fill="#334155">で、何もしないのでなく対処する</text>
 <polyline points="230,150.0 476,150.0 540.0,150.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="gravity-love.html" aria-label="愛と重力の類似のページへ"><title>愛と重力の類似のページへ</title>
-<rect x="20" y="208" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="241.0" font-size="20" text-anchor="middle" fill="#0f172a">愛と重力の類似</text>
-<path transform="translate(210 212) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="227.0" font-size="12" text-anchor="start" fill="#334155">Love と呼びたいものを重力にたとえた</text>
-<polyline points="230,234.0 476,234.0 540.0,234.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
-<rect x="20" y="292" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="325.0" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
-<path transform="translate(210 296) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="296.0" font-size="13" text-anchor="start" fill="#334155">全てをコントロールできないところ</text>
-<text x="238" y="311.0" font-size="13" text-anchor="start" fill="#334155">で、何もしないのでなく対処する</text>
-<polyline points="230,318.0 476,318.0 540.0,318.0" fill="none" stroke="#c2410c" stroke-width="2"/>
-<a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
-<rect x="20" y="376" width="210" height="52" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="125.0" y="409.0" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
-<path transform="translate(210 380) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-</a>
-<text x="238" y="380.0" font-size="13" text-anchor="start" fill="#334155">駆動源を、自己実現や成ることとして</text>
-<text x="238" y="395.0" font-size="13" text-anchor="start" fill="#334155">見る視点（まだ書いていない）</text>
-<polyline points="230,402.0 476,402.0 540.0,402.0" fill="none" stroke="#c2410c" stroke-width="2"/>
 <polyline points="840,544 840.0,524.0" fill="none" stroke="#6d28d9" stroke-width="2"/><path d="M840,508 L848.0,524.0 L832.0,524.0 Z" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
 <text x="852" y="536" font-size="16" text-anchor="start" fill="#6d28d9">{incomplete, overlapping} 視点</text>
 <line x1="12" y1="544" x2="1275.0" y2="544" stroke="#6d28d9" stroke-width="2"/>
