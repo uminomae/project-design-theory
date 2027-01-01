@@ -79,3 +79,4 @@
 - euler-formula・fundamental-theorem-of-algebra・complex-plane：動く図の英語の字は `pd/src/reader-microworlds.js` の `tr(日本語, 英語)` に置いた。「指数の形」は in exponential form。
 - self-stage-circle・shikan・holding：円の図の英語の字は `pd/reader/self-stage-circle-en.json`。止観は shikan (stopping and seeing)、抱持は holding。shikan と holding のやり方は、印でなく畳みで置いた。
 - society-stages・self-other-boundary・negotiation：self-other-boundary の pjdhiro の図（画像）は日本語のまま置き、題と、本文が触れる四つの組み合わせを英語で添えた。
+- requirements-definition・what-is-service-design-12・service12-lib：行政の文書の名は日本語の題に英語の訳を添えた。service12-lib の部品の英語は `pjdhiro-service12-lib-en.json`（`service12_lib_markup.py` が読む）。

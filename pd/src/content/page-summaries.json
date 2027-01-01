@@ -6308,7 +6308,20 @@
      "label": "今の答え",
      "text": "要件定義は、関わる人の望みと必要を引き出し、作るものが何を満たせばよいかを書き表して、合意する仕事です。IPA（情報処理推進機構）の 2019 年の手引きでは、企画と基本設計のあいだの工程の名です。英語の requirements engineering は、要求の変更の管理までを含む、広い範囲を指します。 国際規格・知識体系・資格・公的な手引きを並べると、本文を読めた範囲では、引き出す・分析する・書く・確かめる・管理する、という仕事がほぼ共通しています。どこまでを含めるかと、何を書くかは、標準ごとに違います。 要件定義とプロジェクトデザインを同じものとした標準は、調べた範囲では見つかりませんでした。二つは、作るものの中身と範囲を決める所で重なります。日程・費用・体制は、置き場を確かめられた三つ（SWEBOK・IPA・デジタル庁）が、別の所に置いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Requirements Definition?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is it that one does in requirements definition? What standards are there in general use, and what does each decide? Can making a requirements definition generally be called project design?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Requirements definition is the work of drawing out the wishes and needs of the people involved, writing down what the thing to be made has to satisfy, and agreeing on it. In the 2019 guide of IPA (the Information-technology Promotion Agency, Japan), it is the name of a process between planning and basic design. The English term requirements engineering points to a wide range that includes managing changes in requirements. When international standards, bodies of knowledge, a certification and public guides are lined up, then, within the range whose text could be read, the work of drawing out, analyzing, writing, checking and managing is nearly common to them. How much is included, and what is written, differ from standard to standard. No standard that treats requirements definition and project design as the same thing was found in the range looked into. The two overlap where the content and scope of the thing to be made are decided. Schedule, cost and team structure are placed elsewhere by the three whose placing could be confirmed (SWEBOK, IPA and the Digital Agency)."
+     }
+    ]
+   }
   },
   "reader/requirements-help.html": {
    "title": "要件定義の標準を、このサイトにつなぐ",
@@ -6585,7 +6598,20 @@
      "label": "今の答え",
      "text": "止まった場面に合うやり方を、一件ずつ使えます。もう分かったと感じたら、その気持ちの裏にある推測を書きます。一つの答えに決めたくなったら、ほかにありうることを並べます。平均の数字で分かった気がしたら、ほかと離れている一件を探します。 どのやり方にも、することと、手に残るものを書いています。条の手順からは、小窓で開けます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Small Methods for the 12 Principles of Service Design",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When you are carrying out the 12 Principles of Service Design and get stuck, what should you do next?"
+     },
+     {
+      "label": "Current answer",
+      "text": "You can use, one at a time, the method that fits the situation where you got stuck. When you feel you have already understood, write down the conjecture behind that feeling. When you want to settle on one answer, line up what else is possible. When averages make you feel you have understood, look for one case that is far from the rest. Every method says what to do and what you will have in hand afterwards. From the steps of an article, it opens in a pop-up window."
+     }
+    ]
+   }
   },
   "reader/shadow.html": {
    "title": "シャドーとは",
@@ -8505,7 +8531,20 @@
     {
      "text": "実際にやる() → 12箇条の小さなやり方"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are the 12 Principles of Service Design?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What are the 12 Principles of Service Design? Who is asking for what, and for what purpose?"
+     },
+     {
+      "label": "Current answer",
+      "text": "They are twelve articles that the government addressed to its ministries and agencies in order to remake administrative services from the side of their users. They now appear in the Digital Agency's standard guidelines (DS-100) as an attitude and viewpoint. Each article briefly shows what to head for; the way of proceeding is taken on by separate guidebooks."
+     }
+    ]
+   }
   },
   "reader/what-to-use-when.html": {
    "title": "困りごとから引く目次",

@@ -117,7 +117,7 @@ Sources: *Dejitaru Daijisen* (デジタル大辞泉), "プロジェクト" (proj
 
 "A unique outcome and the value beyond it" in the provisional definition points to the range of ways of placing the outcome.
 
-**What is made**<br>PMI, in the wording of the definition on its page for the general public, writes of the product, service or result that is produced. The work of deciding what the thing made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition.html)" (in Japanese).
+**What is made**<br>PMI, in the wording of the definition on its page for the general public, writes of the product, service or result that is produced. The work of deciding what the thing made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition-en.html)".
 
 **What happens because of it, and what is gained**<br>APM writes that objectives can be expressed not only as outputs (what was made) but also as outcomes and benefits.
 

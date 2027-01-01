@@ -1931,7 +1931,7 @@
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-en.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management.html",
-    "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html"
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html"
    ]
   },
   {
@@ -4107,7 +4107,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
-    "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
@@ -11196,7 +11196,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
    ]
@@ -12354,6 +12354,30 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
+   "path": "pd/reader/requirements-definition-en.html",
+   "title": "What Is Requirements Definition? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/agile-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
    "path": "pd/reader/requirements-definition.html",
    "title": "要件定義とは | Project Design",
@@ -12363,7 +12387,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.019",
+   "version": "1.020",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -12420,7 +12444,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
@@ -12992,6 +13016,31 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/service12-lib-en.html",
+   "path": "pd/reader/service12-lib-en.html",
+   "title": "Small Methods for the 12 Principles of Service Design | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
    "path": "pd/reader/service12-lib.html",
    "title": "サービス設計12箇条で使う、小さなやり方 | Project Design",
@@ -13001,7 +13050,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
@@ -17562,6 +17611,26 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12-en.html",
+   "path": "pd/reader/what-is-service-design-12-en.html",
+   "title": "What Are the 12 Principles of Service Design? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+    "https://uminomae.github.io/project-design-theory/reader/service12-lib-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12.html",
    "path": "pd/reader/what-is-service-design-12.html",
    "title": "サービス設計12箇条とは | Project Design",
@@ -17571,7 +17640,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.018",
+   "version": "1.019",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

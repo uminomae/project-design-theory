@@ -231,6 +231,7 @@
 "service-design-12-1": ["proc", "サービス設計12箇条の第1条を、実際にやる", "推測を一つに決めず、調べることに変える", 5],
 "service-design-12-2": ["proc", "サービス設計12箇条の第2条を、実際にやる", "現場で起きていることを、一件ずつ見に行く", 4],
 "service12-lib": ["proc", "サービス設計12箇条で使う、小さなやり方", "条をまたいで、小窓で呼び出す", 0],
+"service12-lib-en": ["proc", "Small Methods for the 12 Principles of Service Design", "Called in a pop-up window, across the articles", 0],
 "shadow": ["concept", "シャドー", ["見ている向き", "扱いにくさ", "ほかの人から", "創造の5段階で当たる段", "人の本性の一部", "人格の立体"], []],
 "shape-of-debt": ["concept", "負債の形", ["始まり", "成り行き", "返し方", "この形で見る差"], []],
 "shelf-ai-society": ["map", "AI 社会の諸問題の目次", "", 0],

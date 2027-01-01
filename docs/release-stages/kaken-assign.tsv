@@ -328,6 +328,7 @@ page	insight-en	-	reader/insight-en.html	英語版（区分は日本語版に合
 page	agile	-	reader/agile.html	アジャイルという語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	agile-en	-	reader/agile-en.html	英語版
 page	requirements-definition	-	reader/requirements-definition.html	要件定義という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
+page	requirements-definition-en	-	reader/requirements-definition-en.html	英語版
 page	test-driven-development	-	reader/test-driven-development.html	テスト駆動開発という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	requirements-help	-	reader/requirements-help.html	要件定義の標準とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
 page	requirements-help-en	-	reader/requirements-help-en.html	英語版
@@ -336,7 +337,9 @@ page	service-design-12-1	-	reader/service-design-12-1.html	やり方のページ
 page	service-design-12-2	-	reader/service-design-12-2.html	やり方のページ（主に扱う小区分は置かない）
 page	listening-mind	-	reader/listening-mind.html	やり方のページ（主に扱う小区分は置かない）
 page	service12-lib	-	reader/service12-lib.html	やり方のページ（主に扱う小区分は置かない）
+page	service12-lib-en	-	reader/service12-lib-en.html	英語版
 page	what-is-service-design-12	-	reader/what-is-service-design-12.html	サービス設計12箇条を解説する外部ライブラリの概念（工事中のため、区分は中身が決まってから当てる）
+page	what-is-service-design-12-en	-	reader/what-is-service-design-12-en.html	英語版
 page	shadow	-	reader/shadow.html	ユングの語、影（シャドー）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	shadow-en	-	reader/shadow-en.html	英語版
 page	attention	-	reader/attention.html	注意という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）

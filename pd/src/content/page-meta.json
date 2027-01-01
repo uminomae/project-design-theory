@@ -948,6 +948,9 @@
   "reader/reasoning.html": [
    "class"
   ],
+  "reader/requirements-definition-en.html": [
+   "class"
+  ],
   "reader/requirements-definition.html": [
    "class"
   ],
@@ -998,6 +1001,9 @@
   ],
   "reader/service-design-12.html": [
    "interface"
+  ],
+  "reader/service12-lib-en.html": [
+   "operations"
   ],
   "reader/service12-lib.html": [
    "operations"
@@ -1267,6 +1273,9 @@
    "class"
   ],
   "reader/what-is-project-design.html": [
+   "class"
+  ],
+  "reader/what-is-service-design-12-en.html": [
    "class"
   ],
   "reader/what-is-service-design-12.html": [

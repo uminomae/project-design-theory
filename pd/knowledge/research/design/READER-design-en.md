@@ -239,7 +239,7 @@ This is the side of Vasari's disegno. The visible lines appear as an idea held i
 
 ### As the work of conceiving and planning what does not yet exist
 
-This is the side of the example of designare and of Buchanan's theory. As one draws beforehand the outline of a city not yet built, one puts together beforehand the shape of, and the path to, something that does not yet exist. On this side, conceiving and designing appear to overlap. How the Japanese word *kōsō* (conceiving) has been received is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese). The work, in developing information systems, of writing out before design what the thing to be made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition.html)" (in Japanese).
+This is the side of the example of designare and of Buchanan's theory. As one draws beforehand the outline of a city not yet built, one puts together beforehand the shape of, and the path to, something that does not yet exist. On this side, conceiving and designing appear to overlap. How the Japanese word *kōsō* (conceiving) has been received is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese). The work, in developing information systems, of writing out before design what the thing to be made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition-en.html)".
 
 ### As caring for many sides, further ahead
 

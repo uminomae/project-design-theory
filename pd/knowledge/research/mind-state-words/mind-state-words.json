@@ -15678,6 +15678,109 @@
       }
     },
     {
+      "id": "requirements-definition-en-self-protective",
+      "word": "requirements-definition-en",
+      "stage": "self-protective",
+      "text": "Requirements definition may be received as making evidence for pushing the responsibility onto someone later. The person may think that what is not written does not have to be done",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-causal",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "requirements-definition-en-conformist",
+      "word": "requirements-definition-en",
+      "stage": "conformist",
+      "text": "Requirements definition may be received as the work of copying into a set form what those above or the client have decided. Even when something seems wrong, it may be hard for the person to bring it up",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "requirements-definition-en-expert",
+      "word": "requirements-definition-en",
+      "stage": "expert",
+      "text": "Requirements definition may be received as something to be written out correctly, in full and without omissions. Changes that come later may look as if they were the fault of poor writing",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "requirements-definition-en-achiever",
+      "word": "requirements-definition-en",
+      "stage": "achiever",
+      "text": "Requirements definition may be received as agreeing on what to make in order to reach the goal. Changes, too, may be decided by reasons and effects",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-trust",
+          "ach-rules"
+        ]
+      }
+    },
+    {
+      "id": "requirements-definition-en-pluralist",
+      "word": "requirements-definition-en",
+      "stage": "pluralist",
+      "text": "Requirements definition may be received as work in which one is concerned with whose voices are included and whose voices are missing",
+      "basis": {
+        "items": [
+          "pl-problem",
+          "pl-oth-4",
+          "pl-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "requirements-definition-en-strategist",
+      "word": "requirements-definition-en",
+      "stage": "strategist",
+      "text": "Requirements definition may be received as finding out, together with people in different positions, what is needed. The person may handle both deciding and leaving things undecided",
+      "basis": {
+        "items": [
+          "st-stake",
+          "st-limits",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "requirements-definition-en-construct-aware",
+      "word": "requirements-definition-en",
+      "stage": "construct-aware",
+      "text": "The person's eyes may turn to what the written requirements have made invisible. They may begin to question again from the very idea that things can be fully decided in words",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-uncert",
+          "ca-sowhat"
+        ]
+      }
+    },
+    {
+      "id": "requirements-definition-en-unitive",
+      "word": "requirements-definition-en",
+      "stage": "unitive",
+      "text": "Requirements may be received as things placed as the form needed now, and let go of when they are no longer needed",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-catalyst"
+        ]
+      }
+    },
+    {
       "id": "forgiveness-salvation-self-protective",
       "word": "forgiveness-salvation",
       "stage": "self-protective",
@@ -27812,6 +27915,58 @@
         {
           "stage": "unitive",
           "reading": "requirements-definition-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "requirements-definition-en",
+      "page": "requirements-definition-en",
+      "lang": "en",
+      "term": "\"Requirements definition\"",
+      "title": "How \"requirements definition\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How requirements definition may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"requirements definition\" (<em>yōken teigi</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "Statements about how people are seen, about control and uncertainty, about how organizations are seen, and so on were used as the basis. The original source does not directly describe how the term requirements definition is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to requirements definition. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "requirements-definition-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "requirements-definition-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "requirements-definition-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "requirements-definition-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "requirements-definition-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "requirements-definition-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "requirements-definition-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "requirements-definition-en-unitive"
         }
       ],
       "kind": "test"

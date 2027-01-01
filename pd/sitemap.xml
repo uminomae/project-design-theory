@@ -1819,6 +1819,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/requirements-definition.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
@@ -1896,6 +1901,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/service-design-12.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/service12-lib-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -2415,6 +2425,11 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/what-is-service-design-12-en.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>

@@ -172,15 +172,18 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `agile.html` | `knowledge/research/agile/READER-agile.md`（アジャイルとは・副題「アジャイルとスクラムは、どこから来たか」・2026-12-18・工事中・noindex。標準ライブラリの概念ページ。プロジェクト手法の適用条件・進め方のデザイン・計画とはから指す。HOME の棚は「プロジェクトの進め方をデザインする」の組の次。ひな形 `scripts/reader-agile-template.html`） | flow |
 | `agile-en.html` | `knowledge/research/agile/READER-agile-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `requirements-definition.html` | `knowledge/research/requirements-definition/READER-requirements-definition.md`（要件定義とは・副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex。標準ライブラリの概念ページ） |
+| `requirements-definition-en.html` | `knowledge/research/requirements-definition/READER-requirements-definition-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `test-driven-development.html` | `knowledge/research/test-driven-development/READER-test-driven-development.md`（テスト駆動開発とは・副題「作る前に置いたテストが、次の一歩を決める」・2026-12-28・工事中・noindex。標準ライブラリの概念ページ） |
 | `requirements-help.html` | `knowledge/research/requirements-help/READER-requirements-help.md`（要件定義の標準を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。標準ごとに、プロジェクトデザインとの境目とつなぎ先を並べる） |
 | `requirements-help-en.html` | `knowledge/research/requirements-help/READER-requirements-help-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `service-design-12.html` | `knowledge/research/service-design-12/READER-service-design-12.md`（サービス設計12箇条を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。外の指針を条ごとにこのサイトへつなぐ） |
 | `what-is-service-design-12.html` | `knowledge/research/service-design-12/READER-what-is-service-design-12.md`（サービス設計12箇条とは・2026-12-28・工事中・noindex・外部ライブラリの概念ページ） |
+| `what-is-service-design-12-en.html` | `knowledge/research/service-design-12/READER-what-is-service-design-12-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `service-design-12-1.html` | `knowledge/research/service-design-12/READER-service-design-12-1.md`（サービス設計12箇条の第1条を、実際にやる・2026-12-28・工事中・noindex・やり方。第1条の言葉を働きごとに分けた手順） |
 | `service-design-12-2.html` | `knowledge/research/service-design-12/READER-service-design-12-2.md`（サービス設計12箇条の第2条を、実際にやる・2026-12-28・工事中・noindex・やり方。分かったつもりの所に気づいてから、一件ずつ見る手順） |
 | `listening-mind.html` | `knowledge/research/listening-mind/READER-listening-mind.md`（話を聞いているあいだ、自分の心をどう保つか・2026-12-28・工事中・noindex・やり方。小さなやり方 `#lm-<名>` を、ほかのページから小窓で呼ぶ） |
 | `service12-lib.html` | `knowledge/research/pjdhiro-service12-lib/READER-service12-lib.md`（サービス設計12箇条で使う、小さなやり方・2026-12-28・工事中・noindex・やり方。中身の正本は同じフォルダーの JSON。条のページから小窓で呼ぶ） |
+| `service12-lib-en.html` | `knowledge/research/pjdhiro-service12-lib/READER-service12-lib-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `c4-model.html`・`uml.html`・`dita.html`・`knowledge-type.html` | `knowledge/research/{c4-model,uml,dita,knowledge-type}/READER-*.md`（C4 モデルとは・UML とは・DITA とは・ナレッジタイプとは・2026-12-17・工事中・noindex。四つの見方の概念ページ。目次は site-architecture.html、当てはめは site-*.html。HOME の棚「ページの種類の目次」の子に、当てはめの次に置く。ひな形 `scripts/reader-*-template.html`） | flow |
 | `design-patterns.html`・`site-design-patterns.html` | `knowledge/research/design-patterns/READER-design-patterns.md`・`knowledge/research/site-about/READER-site-design-patterns.md`（デザインパターンとは・このサイトを、デザインパターンにつなぐ・2026-12-24・工事中・noindex。HOME の棚「ページの種類の目次」の子） | flow |
 | `information-processing.html` | `knowledge/research/information-processing/READER-information-processing.md`（情報処理とは・副題「感情処理と並んで動く、記号の処理系」・2026-12-10・工事中・noindex・骨組みだけ。感情処理とはと対になる、情報処理を定義する概念ページ。HOME は能力とはの棚の思考とはの隣に置く（能力の目次の並びにも）） | flow |

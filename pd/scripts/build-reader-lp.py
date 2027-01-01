@@ -2363,6 +2363,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サービス設計12箇条とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/service-design-12/READER-what-is-service-design-12-en.md",
+        ROOT / "scripts/reader-what-is-service-design-12-en-template.html",
+        ROOT / "reader/what-is-service-design-12-en.html",
+        "flow",
+    ),
+    (
         # 話を聞いているあいだ、自分の心をどう保つか（工事中・やり方）。小さなやり方（#lm-<id>）を、ほかのページから小窓（data-peek-remote）で呼ぶ（2026-12-28）
         ROOT / "knowledge/research/listening-mind/READER-listening-mind.md",
         ROOT / "scripts/reader-listening-mind-template.html",
@@ -2374,6 +2381,13 @@ PAGES = [
         ROOT / "knowledge/research/pjdhiro-service12-lib/READER-service12-lib.md",
         ROOT / "scripts/reader-service12-lib-template.html",
         ROOT / "reader/service12-lib.html",
+        "flow",
+    ),
+    (
+        # サービス設計12箇条で使う、小さなやり方の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/pjdhiro-service12-lib/READER-service12-lib-en.md",
+        ROOT / "scripts/reader-service12-lib-en-template.html",
+        ROOT / "reader/service12-lib-en.html",
         "flow",
     ),
     (
@@ -3089,6 +3103,13 @@ PAGES = [
         ROOT / "knowledge/research/requirements-definition/READER-requirements-definition.md",
         ROOT / "scripts/reader-requirements-definition-template.html",
         ROOT / "reader/requirements-definition.html",
+        "flow",
+    ),
+    (
+        # 要件定義とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/requirements-definition/READER-requirements-definition-en.md",
+        ROOT / "scripts/reader-requirements-definition-en-template.html",
+        ROOT / "reader/requirements-definition-en.html",
         "flow",
     ),
     (

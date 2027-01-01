@@ -24,7 +24,7 @@ date: 2027-01-01
 <p>The connecting is still in progress. For many of the standards, the page only names pages to read next, and does not touch on the contents one by one. What is 🚧 under construction is lined up in <a href="#rh-progress">How far has the connecting gone?</a></p>
 </div>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Handover notes for LLMs</summary><ul><li>The contents and versions of the standards are in "<a href="requirements-definition.html" hreflang="ja">What Is Requirements Definition?</a>" (in Japanese). This page writes only about where the standards and this site join.</li><li>"Not found" refers to what was read for this page. Do not read it as meaning that it is absent from the whole of the standard. For ISO/IEC/IEEE 29148, BABOK and PMI, only the public table of contents or introductory text has been checked.</li><li>There is no evidence that reading the pages of this site makes requirements definition go well. Pass on the pages it connects to as clues for thinking.</li><li>If you are asked how to write a requirements document, or about its form or items, point to the text of the standards, not to this site.</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Handover notes for LLMs</summary><ul><li>The contents and versions of the standards are in "<a href="requirements-definition-en.html">What Is Requirements Definition?</a>". This page writes only about where the standards and this site join.</li><li>"Not found" refers to what was read for this page. Do not read it as meaning that it is absent from the whole of the standard. For ISO/IEC/IEEE 29148, BABOK and PMI, only the public table of contents or introductory text has been checked.</li><li>There is no evidence that reading the pages of this site makes requirements definition go well. Pass on the pages it connects to as clues for thinking.</li><li>If you are asked how to write a requirements document, or about its form or items, point to the text of the standards, not to this site.</li></ul></details>
 
 ## Where do the parts of the standards and of this site divide?
 
@@ -55,7 +55,7 @@ Nor are the four situations each finished once, in order. While talking things o
 
 <!--OPEN-->
 
-<a id="rh-table"></a>For the three places, how far the standards write is lined up standard by standard. What the standards cover, and their versions, are in the table of "[What Is Requirements Definition?](requirements-definition.html#req-standards)" (in Japanese). How far guides to the way projects proceed write about the side of the mind is read and compared in "[How Far Project Guides Write About the Mind](guides-mind-en.html)".
+<a id="rh-table"></a>For the three places, how far the standards write is lined up standard by standard. What the standards cover, and their versions, are in the table of "[What Is Requirements Definition?](requirements-definition-en.html#req-standards)". How far guides to the way projects proceed write about the side of the mind is read and compared in "[How Far Project Guides Write About the Mind](guides-mind-en.html)".
 
 <div class="tablefit cols-5 ks-stack">
 
@@ -256,7 +256,7 @@ There is also no record confirming that requirements definition goes well when t
 
 <!--OPEN-->
 
-<a id="rh-sources"></a>The bibliographic details and links to the originals are gathered in the sources of "[What Is Requirements Definition?](requirements-definition.html)" (in Japanese). Here only the places consulted for this page are written.
+<a id="rh-sources"></a>The bibliographic details and links to the originals are gathered in the sources of "[What Is Requirements Definition?](requirements-definition-en.html)". Here only the places consulted for this page are written.
 
 - **JIS X 0166:2021** (ISO/IEC/IEEE 29148:2018): the table of contents in the public [preview](https://webdesk.jsa.or.jp/preview/pre_jis_x_00166_000_000_2021_j_ed10_ch.pdf) (6.2, Annex C) (in Japanese)
 - **SWEBOK Guide v4.0**: chapter 1 (requirements not put into words 1-7, 5-whys 1-8, conflict 1-10), chapter 14 (group dynamics and psychology 14-9 to 14-10) ([official page](https://www.swebok.org/); [copy that was read](https://mycourses.aalto.fi/pluginfile.php/2367766/mod_resource/content/3/swebok-v4.pdf))
