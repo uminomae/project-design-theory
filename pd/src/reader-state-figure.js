@@ -3,6 +3,7 @@
 // 画面には文章を出さず、説明は i の窓（#sf-help）に置く。サイトは何も受け取らない。Claude を呼ぶのは、読む人が claude.ai で送ったときだけ。HTML は pd/scripts/state_figure_markup.py が組む。
 import { check, draw, drawNarrow, hasTouch, missingQuotes } from './state-figure.js';
 import { drawTouch } from './state-figure-touch.js';
+import { toCsv, toCjml } from './state-figure-export.js';
 
 const $ = (id) => document.getElementById(`sf-${id}`);
 const story = $('story'), zoom = $('zoom'), help = $('help'), small = matchMedia('(max-width: 700px)');
@@ -68,7 +69,7 @@ $('ask').addEventListener('click', (event) => {
     if (copy(body)) return say('asksay', '長いので、文章をコピーしました。Claude の入力欄の終わりに貼ってください。');
     say('asksay', '長いので、下の文をコピーして、Claude の入力欄の終わりに貼ってください。', true);
 });
-// 「やりとりも読む」（はじめから選んである）のときは、接点の読み取り方を足した、別の頼む文を渡す
+// 「やりとり・接点も読む」（はじめから選んである）のときは、接点の読み取り方を足した、別の頼む文を渡す
 const asked = () => $($('touch').checked ? 'prompt-touch' : 'prompt').textContent;
 for (const box of [story, $('touch')]) box.addEventListener('input', () => { fixing = null; say('asksay', ''); main('ask'); });
 
@@ -102,6 +103,7 @@ function show(d) {
     $('fig').innerHTML = fit(d);
     $('ghost').style.display = 'none';
     $('tools').hidden = false;
+    $('cjml').hidden = !toCjml(d);   // 接点が足りない図は、CJML のデータ形式に合わない
     $('stage').focus({ preventScroll: true });
     $('stage').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: small.matches ? 'start' : 'nearest' });
 }
@@ -133,13 +135,35 @@ function open(d, title) {
     zoom.scrollTop = 0;
 }
 $('big').addEventListener('click', () => open(shown, `${shown.人}の心の状態遷移`));
-$('save').addEventListener('click', () => {
+function save(body, type, ext) {
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([fit(shown)], { type: 'image/svg+xml' }));
-    a.download = `${shown.人}の心の状態遷移.svg`;
+    a.href = URL.createObjectURL(new Blob([body], { type }));
+    a.download = `${shown.人}の心の状態遷移.${ext}`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-});
+}
+/** 図を、2 倍の大きさの PNG にする。描くのは、この画面の中だけ */
+async function png(svg) {
+    const [, , w, h] = svg.match(/viewBox="([^"]+)"/)[1].split(/\s+/).map(Number), url = URL.createObjectURL(new Blob([svg.replace('<svg ', `<svg width="${w}" height="${h}" `)], { type: 'image/svg+xml' }));
+    try {
+        const img = new Image();
+        img.src = url;
+        await img.decode();
+        const c = Object.assign(document.createElement('canvas'), { width: w * 2, height: h * 2 }), g = c.getContext('2d');
+        g.fillStyle = '#fff';
+        g.fillRect(0, 0, c.width, c.height);
+        g.drawImage(img, 0, 0, c.width, c.height);
+        return await new Promise((done) => c.toBlob(done, 'image/png'));
+    } finally { URL.revokeObjectURL(url); }
+}
+// ダウンロードの一覧は、選んだとき・外を押したとき・Esc で閉じる
+const menu = $('menu');
+document.addEventListener('click', (event) => { if (!event.target.closest('#sf-menu summary')) menu.open = false; });
+menu.addEventListener('keydown', (event) => { if (event.key === 'Escape') { menu.open = false; menu.firstElementChild.focus(); } });
+$('png').addEventListener('click', async () => save(await png(fit(shown)), 'image/png', 'png'));
+$('save').addEventListener('click', () => save(fit(shown), 'image/svg+xml', 'svg'));
+$('csv').addEventListener('click', () => save(toCsv(shown), 'text/csv', 'csv'));
+$('cjml').addEventListener('click', () => save(toCjml(shown), 'application/xml', 'xml'));
 $('reset').addEventListener('click', () => {
     keep(null);
     shown = fixing = null;
@@ -158,16 +182,25 @@ for (const box of [zoom, help]) {
 zoom.addEventListener('close', () => { if (!zoom.open) { zoomed = null; $('zoomfig').textContent = ''; } });   // 閉じてすぐ開き直したときは、消さない
 small.addEventListener('change', () => { if (shown) $('fig').innerHTML = fit(shown); if (zoomed) $('zoomfig').innerHTML = fit(zoomed); });
 
-// 見本。描いた図と取り違えないよう、小さな絵で並べ、図は窓の中だけで見せる
-JSON.parse($('data').textContent).forEach(({ label, title, data }) => {
-    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-thumb', title });
-    b.innerHTML = `<i aria-hidden="true">${wide(data)}</i><span></span>`;
-    const svg = b.querySelector('svg');
-    svg.setAttribute('viewBox', `${svg.viewBox.baseVal.width - 590} 26 580 520`);   // 小さくても形が見えるよう、終わりの丸と目標の所だけを切り取る
-    b.lastChild.textContent = label;
-    b.addEventListener('click', () => open(data, label));
-    $('samples').append(b);
-});
+// 見本。同じ物語を、接点を読んだ図と、読まない図の二段に並べる。描いた図と取り違えないよう、小さな絵で並べ、図は窓の中だけで見せる
+const samples = JSON.parse($('data').textContent);
+const plain = (d) => ({ ...d, 場面: d.場面.map(({ 接点, ...s }) => s) });
+for (const [row, pick, high, named] of [['やりとり・接点も読む（CJML形式）', (d) => d, 800, true], ['心の状態だけ', plain, 520, false]]) {
+    const box = Object.assign(document.createElement('div'), { className: 'sf-samples' });
+    box.append(Object.assign(document.createElement('p'), { textContent: row }));
+    samples.forEach(({ label, title, data }) => {
+        const d = pick(data), name = `${label}（${row}）`;
+        const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-thumb', title: title ? `${name}。${title}` : name });
+        b.innerHTML = `<i aria-hidden="true">${wide(d)}</i>${named ? '<span></span>' : ''}`;   // 作品の名は、上の段だけに出す
+        b.setAttribute('aria-label', name);
+        const svg = b.querySelector('svg');
+        svg.setAttribute('viewBox', `${svg.viewBox.baseVal.width - 590} 26 580 ${high}`);   // 小さくても形が見えるよう、終わりの丸と目標の所だけを切り取る
+        if (named) b.lastChild.textContent = label;
+        b.addEventListener('click', () => open(d, name));
+        box.append(b);
+    });
+    $('samples').append(box);
+}
 $('off').hidden = true;
 $('tool').hidden = false;
 

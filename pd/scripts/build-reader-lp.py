@@ -1217,10 +1217,17 @@ PAGES = [
         "flow",
     ),
     (
-        # 心の状態遷移を描く（道具・工事中・noindex・題は仮・2026-12-31）。印 <!--STATE-FIGURE--> は state_figure_markup.py が組む
+        # 心の状態遷移を描く（道具・随時更新中・検索に出す・題は仮・2027-01-01）。印 <!--STATE-FIGURE--> は state_figure_markup.py が組む
         ROOT / "knowledge/research/state-figure/READER-state-figure.md",
         ROOT / "scripts/reader-state-figure-template.html",
         ROOT / "reader/state-figure.html",
+        "flow",
+    ),
+    (
+        # 心の状態遷移を描く（安定版）。CJML の接点を入れる直前（版 1.009・commit 55c3b210d）の写し。中身は直さない（2027-01-01）
+        ROOT / "knowledge/research/state-figure-stable/READER-state-figure-stable.md",
+        ROOT / "scripts/reader-state-figure-stable-template.html",
+        ROOT / "reader/state-figure-stable.html",
         "flow",
     ),
     (

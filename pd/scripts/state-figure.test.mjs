@@ -12,6 +12,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { PROPS, LEVELS, MAX_SCENES, MAX_TOUCH, FROM, PLAN, CREDIT, judge, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
 import { drawTouch } from '../src/state-figure-touch.js';
+import { toCsv, toCjml } from '../src/state-figure-export.js';
 
 const at = p => new URL(`../${p}`, import.meta.url);
 const read = p => readFile(at(p), 'utf8');
@@ -162,13 +163,39 @@ const full = (counts, more) => ({ ...story(counts.map((n, i) => scene('十字の
   counts.slice(1).map(() => fall({ 能動: ['七字のしたこと', ''], なる: ['七字のなること', ''] }))), 相手: '六字の相手だ' });
 
 test('接点の無い値は、今までと同じ図のまま。接点があれば、二段の図になる', () => {
-  assert.ok(!hasTouch(melos) && hasTouch(ryouri));
+  for (const d of [melos, frieren, mitsui, ryouri]) assert.ok(hasTouch(d), d.人);
+  const none = { ...melos, 場面: melos.場面.map(({ 接点, ...s }) => s) };   // 見本の「心の状態だけ」の段と同じ外し方
   const bare = structuredClone(melos); bare.場面.forEach(s => { s.接点 = []; });
-  assert.ok(!hasTouch(bare));
+  assert.ok(!hasTouch(bare) && !hasTouch(none));
   assert.deepEqual(check(bare), []);
   const ids = svg => svg.replace(/s[fn]\d+/g, 'id');
-  assert.equal(ids(draw(bare)), ids(draw(melos)));
-  assert.equal(ids(drawNarrow(bare)), ids(drawNarrow(melos)));
+  assert.equal(ids(draw(bare)), ids(draw(none)));
+  assert.equal(ids(drawNarrow(bare)), ids(drawNarrow(none)));
+});
+
+test('ページの「ほかの道具へ渡す」のとおり、表は 1 行目が場面・1 列目が行の名、CJML は接点の全部を持つ', async () => {
+  says(await page('state-figure'), '1 行目が場面、1 列目が行の名（接点・心の状態・五つの値など）');
+  for (const d of [melos, frieren, mitsui, ryouri]) {
+    const rows = toCsv(d).slice(1).trimEnd().split('\r\n').map(r => r.slice(1, -1).split('","'));
+    assert.deepEqual(rows[0], ['場面', ...d.場面.map(s => s.名)]);
+    assert.ok(rows.every(r => r.length === d.場面.length + 1), d.人);
+    for (const w of ['接点 1', '心の状態', ...PROPS]) assert.ok(rows.some(r => r[0] === w), w);
+    const x = toCjml(d), all = re => [...x.matchAll(re)].map(m => m[1]);
+    assert.deepEqual(all(/<initiatorLabel>([^<]*)</g), touchesOf(d).map(t => t.名));
+    // 予定は CJML の言葉のまま渡し、読めないものは書かない。番号の頭の D は、CJML Editor が外れた段に置く印
+    assert.deepEqual(all(/<compliance>(\w+)</g), touchesOf(d).map(t => t.予定).filter(p => p !== 'unread'));
+    assert.equal(all(/<touchpointID>(D)/g).length, touchesOf(d).filter(t => ['adhoc', 'failing'].includes(t.予定)).length);
+    const names = all(/phaseID="([^"]+)"/g);
+    assert.ok(new Set(names).size === d.場面.length && all(/phaseIDref="([^"]+)"/g).every(r => names.includes(r)));
+  }
+});
+
+test('書き出しは、字に印が混ざっても壊れず、接点が足りなければ CJML を出さない', () => {
+  const odd = { ...story([scene('=A&<b>"', '中くらい', '迫る', { 接点: [touch({ 名: '<x>&\u0001' }), touch()] }), scene('（）', '中くらい', '迫る')], [fall()]), 相手: 'A&B' };
+  assert.ok(toCsv(odd).includes(`"'=A&<b>"""`));
+  const x = toCjml(odd);
+  for (const w of ['<initiatorLabel>&lt;x&gt;&amp;</initiatorLabel>', '<actorName>A&amp;B</actorName>', 'phaseID="P2_"']) assert.ok(x.includes(w), w);
+  assert.equal(toCjml(story([scene('一', '中くらい', '迫る', { 接点: [touch()] }), scene('二', '中くらい', '迫る')], [fall()])), null);
 });
 
 test('二段の図に、接点・言葉・状態・五つの値・出どころが、全部入る', () => {
@@ -225,4 +252,10 @@ test('接点も読む頼む文は、値の見分け方がいつもの文と同�
 
 test('公開ページに置いた二段の図は、今の値と部品で描いたもの', () => {
   execFileSync('node', [fileURLToPath(at('scripts/build-state-touch-svg.mjs')), '--check']);
+});
+
+test('現在地の一文が、副題・説明文・i の窓の始めで同じ', async () => {
+    const page = await read('reader/state-figure.html'), now = page.match(/<p class="sf-sub">([^<]+)<\/p>/)[1];
+    for (const key of ['name="description"', 'property="og:description"', 'name="twitter:description"']) assert.ok(page.includes(`<meta ${key} content="${now}です。`), key);
+    assert.ok((await read('knowledge/research/state-figure/READER-state-figure.md')).includes(`\n${now}です。`));
 });

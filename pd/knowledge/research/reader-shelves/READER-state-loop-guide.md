@@ -29,7 +29,7 @@
 <a href="psyche-asis-loop.html#pal-quick">その場で、すばやく見る</a><span>急ぐときの、七つの順</span>
 <a href="psyche-asis-loop.html#pal-draw">心の動きを、図に描く六つの手順</a><span>一件の移り変わりを、図に描く</span></div>
 
-- 好きな物語を貼って、図だけを見たい：[心の状態遷移を描く](state-figure.html)（工事中）。自分の Claude に読ませた値から、一枚の図を描く道具です。
+- 好きな物語を貼って、図だけを見たい：[心の状態遷移を描く](state-figure.html)。自分の Claude に読ませた値から、一枚の図を描く道具です。
 
 ## 物語の例で見る
 

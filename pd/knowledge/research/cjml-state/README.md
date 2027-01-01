@@ -146,3 +146,29 @@ Claude の読みは本人の申告でないので、CJML の体験の欄に入�
 - **頼む文は分けた。** 接点も読む英語の文は、物語の URL の分を除いて 11,393 字。上限まで 307 字。
 - **試し。** 『注文の多い料理店』を別の Claude に読ませると、値は見本と少し違ったが、店の予定どおりの接点が続く間を「守っている」と読む所は同じだった。『ごん狐』のように、相手が気づいていないやりとりでは、「相手の予定」が当てにくい。
 - **やり方のページ。** 「事例 — サービスと、画面」の習い事の例を、この物語に替えた。
+
+## 書き出し（2027-01-01）
+
+二段の図の上の段は、試しの平らな帯をやめ、左下の現状から右上の目標へ向かう図に戻した。平らに並べると、目標との差と、向かう動きが見えなかったため。
+
+### CJML のデータ形式
+
+- xCJML という XML があり、公式サイトに [v2.0 のスキーマ（XSD）](https://cjml.no/wpc-spec/Schema%20CJML%20v2.0.xsd)と例が置かれている。v3.0 の「データ形式」は準備中（[CJML のページ](https://cjml.no/cjml/)で確かめた）。
+- 読める道具は、公式の [CJML Editor](https://cjml.netlify.app/)（ブラウザで使う。ベータ版）と、[CJML Converter](https://github.com/CJML-official/CJML-Converter)（Excel の型から xCJML へ）。
+- **xCJML を受け付けると書いている市販の SaaS は、見つからなかった。** 探したのは一度の検索と、下の二つの公式の説明まで。
+
+### 表を受け付ける SaaS
+
+| 道具 | 受ける形 | 確かめた所 |
+|---|---|---|
+| Smaply | .xlsx・.xls・.csv。1 行目が段階、1 列目が行の名。1 マスが 1 枚の札。Repository プラン以上。JSON は Smaply が書き出したものだけ | [公式の説明](https://helpdesk.smaply.app/migration/how-to-import-from-excel) |
+| UXPressia | Excel・CSV・貼り付け・Google スプレッドシート。段階の名と行の名が要る | [公式の説明](https://help.uxpressia.com/en/articles/6956148-how-to-import-customer-journey-maps-as-table-data-to-uxpressia)と、その見本の Excel |
+
+どちらも、実際の取り込みは試していない（契約が要る）。Custellence・Miro・TheyDo・QuestionPro は、公式の説明を読めていない。
+
+### アプリの書き出し（`pd/src/state-figure-export.js`）
+
+- xCJML は、見本の四つとも v2.0 の XSD に通った。『注文の多い料理店』の見本を CJML Editor に読み込ませ、登場人物と接点が出ることを見た。
+- 接点は全部、やりとり（actualCommunicationPoint）として書く。形式では、一人の動作（actualAction）に日時が要り、物語からは読めないため。元の形（札・動作など）は comment に残す。
+- 「予定かは読めない」は、形式に無いので compliance を書かない。心の状態と五つの値は、場面（journeyPhase）の説明に入れる。CJML Editor の図には出ない。
+- CJML Editor は、番号の頭が D の接点を、予定から外れた段に置く。頭の注記が無いと読み込みで止まる（配られているコードを読んで確かめた）。

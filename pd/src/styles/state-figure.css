@@ -4,8 +4,13 @@
 .sf [hidden] { display: none !important; }
 body.reader-flow .sf .reader-hero { flex: none; display: flex; align-items: center; gap: 2px 8px; max-width: calc(100% - 190px); min-height: 92px; margin: 0; padding: 0; }
 body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--serif-jp); color: var(--ink); }
-.sf .reader-hero .reader-version, .sf .reader-hero .page-meta-pop { display: none; }
-.sf-wip { font-size: 1.1rem; line-height: 1; cursor: default; }
+.sf .reader-hero .page-meta-pop { display: none; }
+body.reader-flow .sf .reader-hero { flex-wrap: wrap; align-content: center; }
+.sf-sub { order: 2; flex: 1 0 100%; margin: 0; font: 400 0.85rem/1.4 var(--sans); color: var(--ink); }   /* アプリの現在地の一文。いつも見せる */
+.sf-sub-note { font-size: 0.8rem; color: var(--mid); }
+.sf-sub-note a { color: var(--navy); }
+.sf .reader-hero .reader-version { font: 400 0.8rem/1.3 var(--sans); color: var(--mid); white-space: nowrap; }
+.sf-beta { padding: 2px 8px; font: 400 0.8rem/1.3 var(--sans); color: var(--mid); border: 1px solid var(--mute); border-radius: 8px; white-space: nowrap; }
 .sf-i { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
 .sf-i i { display: grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid var(--navy); border-radius: 50%; font: italic 500 0.95rem/1 var(--serif-en); color: var(--navy); background: var(--white); }
 .sf-i:hover i { color: var(--white); background: var(--navy); }
@@ -27,6 +32,8 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf-row { display: flex; gap: 8px; }
 .sf-row .sf-btn { flex: 1; padding-inline: 0.5rem; border-color: var(--mute); }
 .sf-row .sf-btn:hover { border-color: var(--navy); }
+.sf-samples p { grid-column: 1 / -1; margin: 0; font: 500 0.8rem/1.4 var(--sans); color: var(--mid); }
+.sf-samples + .sf-samples { margin-top: 12px; }
 .sf-samples { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
 .sf-thumb { display: flex; flex-direction: column; padding: 0; font: 400 0.75rem/1.4 var(--sans); color: var(--mid); text-align: left; background: none; border: 0; border-radius: 8px; cursor: pointer; }
 .sf-thumb i { display: block; box-sizing: border-box; width: 100%; margin-bottom: 4px; padding: 4px; background: var(--white); border: 1px solid var(--mute); border-radius: 8px; }
@@ -39,7 +46,7 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf-icon { flex: none; display: grid; place-items: center; box-sizing: border-box; width: 48px; height: 48px; padding: 0; color: var(--navy); background: var(--white); border: 1px solid var(--mute); border-radius: 8px; cursor: pointer; }
 .sf-icon:hover { border-color: var(--navy); }
 .sf-icon svg, .sf-row svg, .sf-tool svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.sf :is(textarea, button, a, input):focus-visible, .sf-dialog button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.sf :is(textarea, button, a, input, summary):focus-visible, .sf-dialog button:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 .sf-say { margin: 0; font-size: 0.9rem; line-height: 1.6; overflow-wrap: anywhere; }
 .sf-say:empty { display: none; }
 .sf-say.is-bad { color: var(--coral); font-weight: 500; }
@@ -53,9 +60,18 @@ body.reader-flow .sf .reader-hero h1 { margin: 0; font: 400 1.5rem/1.3 var(--ser
 .sf-ghost { margin: auto; width: min(76%, 720px); opacity: 0.45; }
 .sf-stage .sf-fig { width: 100%; }
 .sf-stage .sf-fig:not(:empty) { margin: auto 0; }
-.sf-tools { flex: none; align-self: flex-end; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; margin-top: 4px; }
+.sf-tools { flex: none; align-self: flex-end; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; position: sticky; top: -12px; z-index: 1; margin: -12px 0 0; background: var(--white); border-radius: 8px; }   /* 図の右上。図を下へ送っても残る */
+.sf-tools[hidden] { display: none; }
 .sf-tool { display: inline-flex; align-items: center; gap: 0.35em; min-height: 44px; padding: 0 0.6rem; font: 400 0.8rem/1.4 var(--sans); color: var(--mid); background: none; border: 0; border-radius: 8px; cursor: pointer; }
 .sf-tool:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.sf-menu { position: relative; }
+.sf-menu summary { list-style: none; }
+.sf-menu summary::-webkit-details-marker { display: none; }
+.sf-list { position: absolute; top: 100%; right: 0; z-index: 2; display: flex; flex-direction: column; width: max-content; padding: 4px; background: var(--white); border: 1px solid var(--mute); border-radius: 8px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16); }
+.sf-list button { min-height: 48px; padding: 6px 12px; font: 500 0.9rem/1.4 var(--sans); color: var(--ink); text-align: left; background: none; border: 0; border-radius: 6px; cursor: pointer; }
+.sf-list button[hidden] { display: none; }
+.sf-list button:hover { background: rgba(43, 58, 110, 0.08); }
+.sf-list small { display: block; font: 400 0.78rem/1.4 var(--sans); color: var(--mid); }
 .sf .glow-card * { text-shadow: none; }
 .sf-off { padding: 16px; animation: sf-late 0s 1.5s both; }   /* 動く画面で、読み込みの間に一瞬出ないように */
 @keyframes sf-late { from { visibility: hidden; } to { visibility: visible; } }
@@ -86,7 +102,7 @@ body.reader-flow .sf-help .reader-article .reader-overview-end { display: none; 
     .sf-board { display: flex; flex-direction: column; }
     .sf-in { flex: none; height: 150px; }
     .sf-stage { min-height: 220px; padding: 8px; scroll-margin-top: 78px; }
-    .sf-tools { align-self: center; justify-content: center; }
+    .sf-tools { top: 0; margin-top: 0; }
     .sf-bar { gap: 6px; }
 }
 @media (max-width: 700px) {
