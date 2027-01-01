@@ -108,12 +108,12 @@
     <div id="content">
         <main class="sf" id="sf">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
+                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
                 <span class="sf-beta">随時更新中</span>
                 <nav class="sf-ver" aria-label="版の切り替え"><a href="state-figure-stable.html">安定版</a><a href="state-figure.html" aria-current="page">開発版</a></nav>
                 <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
                 <p class="sf-sub">サービスデザイナーのための、物語のあらすじをコピペすると Claude が JSON を作ってくれるので、それをコピペしてカスタマージャーニーと深層心理を一枚に出力するアプリ</p>
-                <p class="sf-sub sf-sub-note">心の分析のアルゴリズムを開発するためのテスト用の試作（概念実装）です（<a href="../ai-collab/ai-use-2months.html">その理由</a>）</p>
+                <p class="sf-sub sf-sub-note"><a href="psyche-asis-loop.html">心の分析のアルゴリズム</a>を開発するためのテスト用の試作（概念実装）です（<a href="../ai-collab/ai-use-2months.html">その理由</a>）</p>
             </header>
             <p class="sf-off glow-card" id="sf-off">この画面は、JavaScript が動くときに使えます。描いた図の例：<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>（工事中）</p>
             <div class="sf-board" id="sf-tool" hidden>
@@ -154,7 +154,7 @@
 <ol type="1">
 <li>物語の URL か文章を入れて、「Claude に読ませる」を押します。頼む文の入った Claude が開きます。「サンプルの URL を入れる」を押すと、貼らずに試せます。</li>
 <li>Claude の画面で、送ります。値（JSON という形の文字）が返ります。長い文章を入れたときだけ、文章がコピーされるので、入力欄の終わりに貼ってから送ります。</li>
-<li>回答をコピーして、この画面に戻り、「Claude の回答を貼り付けてください」の欄に貼り付けます。貼らずに「図にする」を押しても、コピーした回答から描けます。</li>
+<li>回答をコピーして、この画面に戻り、「Claude の回答を貼り付けてください」の欄に貼り付けます。貼らずに「図にする」を押しても、コピーした回答から描けます。足りない値があって描けないときは、もう一度「Claude に読ませる」を押すと、直しを頼む文がコピーされます。同じチャットに貼ってください。</li>
 </ol>
 <p>使うには、claude.ai のアカウントが要ります。利用枠は、自分のものを使います。会員だけのページなど、Claude が開けない URL もあります。そのときは、文章を入れてください。青空文庫の作品のページは、URL をそのまま入れられます。</p>
 </div></details><details class="sec" id="だれに向くか"><summary><h2 class="sec-h2">だれに向くか</h2></summary><div class="secbody">
@@ -224,6 +224,7 @@
 <tr><td data-label="図の部品">下の表</td><td data-label="表しているもの">場面ごとの五つの値と、そう読んだわけ</td></tr>
 </tbody></table></div></div></div>
 
+<p>スマホなどの狭い画面では、図が縦長になります。場面は上から下へ進み、目標はいちばん下です。五つの値と接点は、場面ごとに、丸の近くに字で添えます。</p>
 <p>はじめは「やりとり・接点も読む（CJML形式）」が選んであり、現状から目標へ向かう図の下に、お店や相手とのやりとり（接点）を並べた、二段の図になります。やりとりがうまく進んで見える間に、心がどんな状態にあるかを見比べられます。やりとりの無い物語のときや、選ぶのをやめたときは、上の段だけの図になります。</p>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table id="sf-touches"><thead><tr><th>二段の図の部品</th><th>表しているもの</th></tr></thead><tbody>
 <tr><td data-label="二段の図の部品">下の段の丸と四角</td><td data-label="表しているもの">接点。中の字は形（札・声など）。四角は、言葉のやりとりでない動作</td></tr>
@@ -255,7 +256,12 @@
 <li><strong>このサイトは、入れた文章も、返ってきた値も受け取りません。</strong> 図は、開いている画面の中で描きます。入れた文章と値は、このタブを閉じると消えます。このページの閲覧の状況は、Google アナリティクスで計測しています。</li>
 </ul>
 </div></details><details class="sec" id="開発の方針"><summary><h2 class="sec-h2">開発の方針</h2></summary><div class="secbody">
-<p>確かめたいのは、論のほうです。心の分析の考え方が、だれがやっても同じように動く手順（アルゴリズム）になるかを試しています。これが概念実証です。このアプリは、そのために作ったテスト用の試作、つまり概念実装です。なぜこういう作り方をしているかは、「<a href="../ai-collab/ai-use-2months.html">AI協働の構想：二か月やってみたら</a>」に書いています。</p>
+<p>確かめたいのは、論のほうです。心の分析の考え方が、だれがやっても同じように動く手順（アルゴリズム）になるかを試しています。これが概念実証です。このアプリは、そのために作ったテスト用の試作、つまり概念実装です。いま使っている手順と考え方は、次の二つのページに書いています。</p>
+<ul>
+<li>手順：「<a href="psyche-asis-loop.html">心の動きを、状態の移り変わりで見る（私の場合）</a>」（工事中）。五つの値を読み、次に移りうる先を考え、図に描くまでです。</li>
+<li>もとの考え方：「<a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a>」（工事中）。五つの値が何を指し、何が状態を動かすかです。</li>
+</ul>
+<p>なぜこういう作り方をしているかは、「<a href="../ai-collab/ai-use-2months.html">AI協働の構想：二か月やってみたら</a>」に書いています。</p>
 <p>合わない文章はありますし、読み違えることもあります。そのたびに、その文章だけの条件（if 文）を足していくことはしていません。</p>
 <p>pjdhiro は、文章から心の動きを読む手順（アルゴリズム）を作ることに集中しています。画面の動きの試験と直しは、Claude に任せています。いろいろな文章を、同じ五つの値と状態の名前で、より精密に読めるように、包括的な一つの手順として見直していきます。</p>
 </div></details><details class="sec" id="claude-に渡す文"><summary><h2 class="sec-h2">Claude に渡す文</h2></summary><div class="secbody">
@@ -438,7 +444,7 @@ Within the span, draw a line wherever the way of responding to the question chan
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/state-figure/READER-state-figure.md">GitHub の原稿</a><br>
                 注記：開発版です。同じ画面のまま変わり続けます。pjdhiro が見た版は「<a href="state-figure-stable.html">安定版</a>」にあります。合わない文章や、読み違いがあります。下書きとして使ってください。
             </div>
-            <p>このページは、pjdhiro の依頼で、Claude が作りました（2026-12-31）。五つの値と状態の名前は「<a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a>」（工事中）から、図の形は「<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>」（工事中）から取りました。見本のうち、『注文の多い料理店』の値は、青空文庫の本文を読んで Claude が付けました。三井寿の値と、『葬送のフリーレン』の接点は、作品を紹介する記事で出来事を確かめて、Claude が読んだものです。予定どおりだったかも、Claude の読みです。</p>
+            <p>このページは、pjdhiro の依頼で、Claude が作りました（2026-12-31）。五つの値と状態の名前は「<a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a>」（工事中）から、図の形は「<a href="state-loop-cases.html">二つの物語で、心の状態の移り変わりを見る</a>」（工事中）から取りました。見本の四つは、どれも Claude の読みです。『走れメロス』と『葬送のフリーレン』の値は、「二つの物語で、心の状態の移り変わりを見る」から起こしました。『走れメロス』の接点と、『注文の多い料理店』の値と接点は、青空文庫の本文から読みました。『葬送のフリーレン』の接点と、三井寿の値と接点は、作品を紹介する記事で出来事を確かめて読みました。</p>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
                 <a href="state-loop.html">恐れと囚われの状態遷移モデルとは</a> ・
