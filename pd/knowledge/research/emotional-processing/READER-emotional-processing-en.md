@@ -269,7 +269,7 @@ In seeing everything from receiving to putting out as one flow, it is the same a
 |---|---|---|---|
 | Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan-en.html); [What Is a Signal?](signal-en.html) |
 | Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion?](emotional-contagion-en.html); [What Is Empathy](empathy.html#気持ちがうつる情動伝染) (in Japanese) |
-| Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition.html) (in Japanese); [What Is the Self-Other Boundary?](self-other-boundary-en.html) |
+| Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition-en.html); [What Is the Self-Other Boundary?](self-other-boundary-en.html) |
 | Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance-en.html); [What Is Holding (Hōji)?](holding-en.html) |
 | Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value?](value-en.html); [What Are Forgiveness and Salvation?](forgiveness-salvation-en.html) |
 | Output | Passing on | Interpretation and compassion. Putting out the emotion after processing | [What Is Interpretation?](interpretation-en.html); [What Is Compassion?](compassion-en.html) |
@@ -305,11 +305,11 @@ Emotional metacognition is being aware of one's own emotions as if observing the
 
 <div id="ep-labeling" data-peek-title="What Is Emotional Processing? — from the stage of emotional metacognition">
 
-One way of dividing the inside of the mind is to give a name in words to the emotion one is feeling now. Psychology calls this affect labeling, and has studied how finely emotions can be told apart under the name emotional granularity. The account of the research is in "[Naming emotions, and how finely to tell them apart](metacognition.html#mc-labeling)" (in Japanese) of "What Is Metacognition".
+One way of dividing the inside of the mind is to give a name in words to the emotion one is feeling now. Psychology calls this affect labeling, and has studied how finely emotions can be told apart under the name emotional granularity. The account of the research is in "[Naming emotions, and how finely to tell them apart](metacognition-en.html#mc-labeling)" of "What Is Metacognition".
 
 </div>
 
-How the term metacognition has been defined in research is in "[What Is Metacognition](metacognition.html)" (in Japanese), and pjdhiro's practice of pointing at the movements in the mind one by one is in "[What Is Shikan](shikan-en.html)".
+How the term metacognition has been defined in research is in "[What Is Metacognition](metacognition-en.html)", and pjdhiro's practice of pointing at the movements in the mind one by one is in "[What Is Shikan](shikan-en.html)".
 
 </details>
 

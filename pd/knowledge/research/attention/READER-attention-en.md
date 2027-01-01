@@ -166,7 +166,7 @@ Some things are still unclear.
 - What has been said about what rises to consciousness: [Definition of Consciousness](consciousness-en.html)
 - A sound that was always there yet went unnoticed: [The Sound of Breathing That Had Not Been Heard](breath-filter-en.html)
 - Quieting the mind and noticing small changes: [What Is Shikan (Stopping and Seeing)?](shikan-en.html)
-- Noticing what is occupying one's attention: [What Is Metacognition?](metacognition.html) (in Japanese)
+- Noticing what is occupying one's attention: [What Is Metacognition?](metacognition-en.html)
 - Thinking and deciding from what has been noticed: [What Is Thinking?](thinking-en.html) and [What Is Judgment?](judgment-en.html)
 
 Attention as something that grows scarce in the age of AI is touched on in “[In the age of AI, which skills make the difference?](capacity-after-ai-en.html#attention-may-come-before-thinking)”.

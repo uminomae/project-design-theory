@@ -129,7 +129,7 @@ Between the view that posits inborn kinds (basic emotions) and the views that pu
 
 Many of the views also have in common that they write that part of the processes involved in emotion goes on without one being aware of it. They write that appraisal often goes on automatically (appraisal theory), that classification happens outside awareness (Barrett), and that markers in the body also work without one being aware of them (Damasio).
 
-As connections with other pages, handling emotions is on “[What Is Emotional Processing?](emotional-processing-en.html)”, and telling emotions apart one by one is on “[What Is Metacognition?](metacognition.html)” (in Japanese).
+As connections with other pages, handling emotions is on “[What Is Emotional Processing?](emotional-processing-en.html)”, and telling emotions apart one by one is on “[What Is Metacognition?](metacognition-en.html)”.
 
 ## What drives emotions to move?
 

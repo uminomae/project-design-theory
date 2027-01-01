@@ -2459,6 +2459,13 @@ PAGES = [
         "flow",
     ),
     (
+        # メタ認知とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/metacognition/READER-metacognition-en.md",
+        ROOT / "scripts/reader-metacognition-en-template.html",
+        ROOT / "reader/metacognition-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/middle-voice/READER-middle-voice.md",
         ROOT / "scripts/reader-middle-voice-template.html",
         ROOT / "reader/middle-voice.html",

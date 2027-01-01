@@ -55,7 +55,7 @@ It is placed here as one of the concepts in between, standing between being ther
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): from 25 pages
 - [What Is Anxiety](anxiety-en.html): from 21 pages
 - [What Is Shikan (Stopping and Seeing)?](shikan-en.html): from 20 pages
-- [What Is Metacognition?](metacognition.html) (in Japanese): from 19 pages
+- [What Is Metacognition?](metacognition-en.html): from 19 pages
 - [What Is Empathy?](empathy.html) (in Japanese): from 18 pages
 - [What Is Psychological Safety?](psychological-safety-en.html): from 17 pages
 - [What Is Creative Thinking?](creative-thinking-en.html): from 13 pages

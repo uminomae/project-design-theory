@@ -45,7 +45,7 @@ Then how? That is what this site deals with. The next chapter gives the clues.
 | Guessing common fears from the features of the stages | [Breadth-of-View Screener](stages-screener-en.html) | [What Are Developmental Stages?](developmental-stages-en.html) |
 | Building relationships in which one can feel reassured | — | [What Is Psychological Safety?](psychological-safety-en.html)・[What Is Anxiety?](anxiety-en.html)・[What Is *Anshin*?](anshin-en.html) |
 | Training oneself through *shikan* (stopping and seeing) | — | [What Is *Shikan*?](shikan-en.html) |
-| Abilities for relating to people | — | [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)・[What Is Metacognition?](metacognition.html) (in Japanese) |
+| Abilities for relating to people | — | [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)・[What Is Metacognition?](metacognition-en.html) |
 
 </div>
 
@@ -63,7 +63,7 @@ These are clues for noticing what the other person fears and telling them what w
 
 **Training oneself**<br>For facing the other person's fear, stilling one's own mind and watching it is also a clue. It is in "[What Is *Shikan*?](shikan-en.html)".
 
-**Abilities for relating to people**<br>What the abilities that have been grouped together as "communication ability" or "soft skills" refer to is in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)" and "[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)", and the activity of looking at one's own mind from outside is in "[What Is Metacognition?](metacognition.html)" (in Japanese).
+**Abilities for relating to people**<br>What the abilities that have been grouped together as "communication ability" or "soft skills" refer to is in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)" and "[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)", and the activity of looking at one's own mind from outside is in "[What Is Metacognition?](metacognition-en.html)".
 
 <details id="ps-word-misreadings"><summary>How might other words be received?</summary>
 

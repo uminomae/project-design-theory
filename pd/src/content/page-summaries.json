@@ -2511,7 +2511,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Research on adult development has described the stages as differences in what one can look at as an object, and what one still sees the world through (O'Fallon, Cook-Greuter). In how far one can look at oneself as an object, the stages can be read as overlapping with metacognition, the looking at one's own thoughts and feelings as objects that is dealt with in What Is Metacognition (in Japanese) (Claude's reading). One reason the same word arrives differently from person to person seems to lie in this difference of stage in the person receiving it. pjdhiro sees stages as something like information processing systems in which the detail and complexity that can be handled differ from person to person, while the position of zero and the rough movement seem likely to be the same."
+      "text": "Research on adult development has described the stages as differences in what one can look at as an object, and what one still sees the world through (O'Fallon, Cook-Greuter). In how far one can look at oneself as an object, the stages can be read as overlapping with metacognition, the looking at one's own thoughts and feelings as objects that is dealt with in What Is Metacognition (Claude's reading). One reason the same word arrives differently from person to person seems to lie in this difference of stage in the person receiving it. pjdhiro sees stages as something like information processing systems in which the detail and complexity that can be handled differ from person to person, while the position of zero and the rough movement seem likely to be the same."
      }
     ]
    }
@@ -5764,7 +5764,23 @@
      "label": "今の答え",
      "text": "メタ認知は、自分が考えていること・感じていることを、対象として見ることです。気づかないうちは、人は考えや感情の中から物事を見ています。気づくと、考えや感情そのものが見えるようになり、次にどうするかを選びやすくなります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Metacognition?",
+    "overview": [
+     {
+      "text": "While angry, a person may notice, “I'm angry right now.” While reading a book, a person may also notice, “I had only thought I understood.” This working of noticing one's own thoughts and emotions is called metacognition."
+     },
+     {
+      "label": "Question",
+      "text": "What does it mean to engage in metacognition?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Metacognition means seeing what one is thinking and feeling as objects. Until they notice, people see things from within their thoughts and emotions. Once they notice, the thoughts and emotions themselves come into view, and it becomes easier to choose what to do next."
+     }
+    ]
+   }
   },
   "reader/metadesign-names.html": {
    "title": "メタデザインを、名前で読み分ける",

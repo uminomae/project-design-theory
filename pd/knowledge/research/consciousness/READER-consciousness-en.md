@@ -121,7 +121,7 @@ For example, Seth (2025) holds that the content of consciousness is given not by
 
 Some disagreements still remain. Solms writes that consciousness itself is affective. Seth writes that feeling does not need emotional content.
 
-Block (1995) also places consciousness as the monitoring of one's own states from within as a concept separate from experience itself. Looking at one's own thoughts and feelings is dealt with in "[What Is Metacognition?](metacognition.html)" (in Japanese).
+Block (1995) also places consciousness as the monitoring of one's own states from within as a concept separate from experience itself. Looking at one's own thoughts and feelings is dealt with in "[What Is Metacognition?](metacognition-en.html)".
 
 ## Applied to the five stages of creation
 

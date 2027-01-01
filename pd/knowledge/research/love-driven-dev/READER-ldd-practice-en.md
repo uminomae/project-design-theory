@@ -101,7 +101,7 @@ Input (meditation, emotional contagion): receiving emotional stimuli from the ex
 Processing (emotional metacognition, psychological boundaries, values, acceptance): using metacognition to observe feelings and see one's own reactions objectively. By being aware of psychological boundaries, distinguishing others' feelings from one's own.<br>
 Output ([interpretation](interpretation-en.html), [compassion](compassion-en.html)): discharging the feelings after processing. What cannot be fully processed accumulates and leaks (projection, acting out, and so on).
 
-What each of the six words in the brackets of input and processing (meditation, [emotional contagion](emotional-contagion-en.html), emotional [metacognition](metacognition.html) (in Japanese), psychological boundaries, [values](value-en.html), [acceptance](acceptance-en.html)) does is explained in "Key points of emotion processing" on the same page. On this site, the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)" looks at this flow stage by stage.
+What each of the six words in the brackets of input and processing (meditation, [emotional contagion](emotional-contagion-en.html), emotional [metacognition](metacognition-en.html), psychological boundaries, [values](value-en.html), [acceptance](acceptance-en.html)) does is explained in "Key points of emotion processing" on the same page. On this site, the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)" looks at this flow stage by stage.
 
 ### <span class="toc-sec"></span>Accepting and processing
 

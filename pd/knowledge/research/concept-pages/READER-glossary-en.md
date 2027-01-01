@@ -33,7 +33,7 @@ At present, 74 of the 117 terms have a provisional definition. Terms that do not
 - **[Falling](falling-en.html)**: In terms of how it differs from Being and Doing, Falling (being drawn in and coming to be so without meaning to) is what feels to the person themselves like something that is happening (Being) and looks to other people like something the person is doing (Doing).
 - **[Soft skills and non-cognitive skills](soft-skills-en.html)**: 🚧 A provisional definition is under construction
 - **[Negative capability](negative-capability-en.html)**: 🚧 A provisional definition is under construction
-- **[Metacognition](metacognition.html)** (in Japanese): A provisional definition is in the chapter “[Metacognition is taking as an object what is within oneself](metacognition.html#メタ認知は自分の中にあるものを対象にすること)” (in Japanese).
+- **[Metacognition](metacognition-en.html)** (in Japanese): A provisional definition is in the chapter “[Metacognition is taking as an object what is within oneself](metacognition-en.html#metacognition-means-taking-what-is-inside-oneself-as-an-object)”.
 - **[*Funi* (nonduality)](nondual-en.html)**: 🚧 A provisional definition is under construction
 - **[Anxiety](anxiety-en.html)**: 🚧 A provisional definition is under construction
 - **[Middle voice](middle-voice-en.html)**: 🚧 A provisional definition is under construction

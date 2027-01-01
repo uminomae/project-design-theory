@@ -151,7 +151,7 @@ pjdhiro gives two things that are important for the mind to grow.
 
 Placed on thinking, it might become the following (it was Claude who placed it).
 
-- **Pointing**: seeing what state one is thinking in right now (“[What Is Metacognition?](metacognition.html)” (in Japanese)).
+- **Pointing**: seeing what state one is thinking in right now (“[What Is Metacognition?](metacognition-en.html)”).
 - **Being in a situation where protection is not needed**: with a person or in a place that lets one feel at ease, one may not have to use thought for protection (“[What Is Psychological Safety?](psychological-safety-en.html)”).
 
 The movements of protection are hard to notice for the person using them. There also seem to be places that are hard to reach by pointing alone, on one's own.
@@ -238,7 +238,7 @@ There is a clue from an experiment for the last row. People who made a collage a
 |---|---|---|---|
 | Widening the ideas | The mood moves toward the bright side | One goes on widening when the time to decide has come (a reading) | Is now the time to widen, or the time to narrow? |
 | Asking “why” | Seen from a distance, one grasps the meaning anew and the pain becomes smaller | One goes back inside the event and keeps tracing the same place | From where is one looking at oneself? |
-| Giving a feeling a name | One becomes able to see the feeling from outside (“[What Is Metacognition?](metacognition.html#mc-labeling)” (in Japanese)) | One tries to change it right after giving it a name | Having given it a name, is one hurrying? |
+| Giving a feeling a name | One becomes able to see the feeling from outside (“[What Is Metacognition?](metacognition-en.html#mc-labeling)”) | One tries to change it right after giving it a name | Having given it a name, is one hurrying? |
 | Looking for another view | The feeling eases | One gets by without looking at what is inconvenient (a reading) | Did it become easier because more can be seen, or because one no longer has to look? |
 
 </div>

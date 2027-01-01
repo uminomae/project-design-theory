@@ -127,7 +127,7 @@ What to do in what order is 🚧 Under construction.
 
 ## Where this site uses this material
 
-<a id="lc-used"></a>This material is used as an analogy for explaining [metacognition](metacognition.html) (in Japanese). pjdhiro brings up this work while talking about how to explain metacognition.
+<a id="lc-used"></a>This material is used as an analogy for explaining [metacognition](metacognition-en.html). pjdhiro brings up this work while talking about how to explain metacognition.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Metacognition should also be the work of dividing oneself. When you practice <i>shikan</i> (stopping and seeing), watching the inside of yourself as if pointing at it as an object, in the end the observing I remains. From trying to watch even that, the watching I and the watched I become the same. They can no longer be divided. The process from there becomes a different sense, as if changing from classical to quantum. If I were to explain metacognition, the closest analogy, I think, is the work of looking at an electron in ever finer detail.
 

@@ -191,7 +191,7 @@ Claude provisionally set out the differences in the second column based on the e
 |---|---|---|
 | Sensation and interoception | Names for the working that takes in changes in the body. Just feeling is adding nothing to what has been taken in | [Emotion and the sense of the inside of the body](inseparable-abilities-en.html#ia-feeling) |
 | Emotion | A name for what wells up, such as sadness or anger. A heaviness whose name is unknown can still be felt | [What Is Emotion?](emotion-en.html) |
-| Noticing | Knowing "Oh, I'm irritated right now". When there is only feeling, it may still be too early to say that | [What Is Metacognition?](metacognition.html) (in Japanese) |
+| Noticing | Knowing "Oh, I'm irritated right now". When there is only feeling, it may still be too early to say that | [What Is Metacognition?](metacognition-en.html) |
 | Empathy | Directed toward the other person's feelings. In just feeling, whose feelings they are has yet to be distinguished | [What Is Empathy?](empathy.html) (in Japanese) |
 | Accepting | Accepting the reality of what happened emotionally as well. Feeling does not necessarily lead to this | [What Is Acceptance?](acceptance-en.html) |
 

@@ -205,7 +205,7 @@ Some people have no sense of another person's feelings passing over to them. In 
 
 | Small practice | When to use it | Page describing the practice | Page describing the thinking behind it |
 |---|---|---|---|
-| [Compare what you were glad to hear with what you wanted to get through quickly](#lm-pull) | When rereading your notes | — | [What Is Metacognition](metacognition.html) (in Japanese) |
+| [Compare what you were glad to hear with what you wanted to get through quickly](#lm-pull) | When rereading your notes | — | [What Is Metacognition](metacognition-en.html) |
 | [Digest what remains without carrying it over](#lm-digest) | When something stays with you after the meeting | — | [What Is Emotional Processing?](emotional-processing-en.html) |
 
 </div>

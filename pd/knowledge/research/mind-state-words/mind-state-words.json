@@ -20479,6 +20479,109 @@
           "uni-emo-2"
         ]
       }
+    },
+    {
+      "id": "metacognition-en-self-protective",
+      "word": "metacognition-en",
+      "stage": "self-protective",
+      "text": "Being told \"try looking at yourself\" may be received as being blamed, or as being made to admit a weakness. Feelings may look like something that happened because of the other person, not something inside oneself",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-emo-1",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-en-conformist",
+      "word": "metacognition-en",
+      "stage": "conformist",
+      "text": "Metacognition may be received as checking whether one is standing out from everyone else. On noticing a feeling one does not want to be there, one may treat it as if it had never been",
+      "basis": {
+        "items": [
+          "conf-oth-4",
+          "conf-emo-1",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-en-expert",
+      "word": "metacognition-en",
+      "stage": "expert",
+      "text": "Metacognition may be received as a skill to be acquired correctly. While meaning to look at oneself, one may be explaining oneself with reasoning",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "ex-auth",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-en-achiever",
+      "word": "metacognition-en",
+      "stage": "achiever",
+      "text": "Metacognition may be received as finding and correcting the habits in one's own way of thinking in order to reach a goal. Noticing that does not lead to results may be put off until later",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-oth-2",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-en-pluralist",
+      "word": "metacognition-en",
+      "stage": "pluralist",
+      "text": "Metacognition may be received as noticing that one's own way of seeing was shaped within the culture one grew up in. The eye may turn not only to thoughts but also to the sensations of the body",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-self-2",
+          "plu-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-en-strategist",
+      "word": "metacognition-en",
+      "stage": "strategist",
+      "text": "Metacognition may be received as watching, just as it is, a self that has conflicting feelings. A strong feeling may be read as a clue to knowing oneself",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "str-emo-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-en-construct-aware",
+      "word": "metacognition-en",
+      "stage": "construct-aware",
+      "text": "The self that is watching may also be received as something put together with words. One may try to see the seeing, too, from outside it, and feel that there is no end to it",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "tm-ca",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-en-unitive",
+      "word": "metacognition-en",
+      "stage": "unitive",
+      "text": "Metacognition may be received not as something one goes out of one's way to do, but as one's everyday way of being, watching over things without being caught by them",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "uni-emo-2"
+        ]
+      }
     }
   ],
   "tables": {
@@ -33651,6 +33754,58 @@
         {
           "stage": "unitive",
           "reading": "metacognition-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "metacognition-en",
+      "page": "metacognition-en",
+      "lang": "en",
+      "term": "\"Metacognition\"",
+      "title": "How \"metacognition\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How metacognition may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"metacognition\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on how one sees oneself, the handling of emotion, ways of protecting, and so on. The rows for Expert, Achiever, Construct-aware and Unitive also take as their basis statements that directly describe how one sees one's own inside. Even so, the original source does not directly describe how the word metacognition is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to metacognition. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "metacognition-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "metacognition-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "metacognition-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "metacognition-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "metacognition-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "metacognition-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "metacognition-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "metacognition-en-unitive"
         }
       ],
       "kind": "test"

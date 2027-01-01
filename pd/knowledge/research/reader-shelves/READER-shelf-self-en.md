@@ -34,7 +34,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind-en.html), [Cont
 
 <!--OPEN-->
 
-- [What Is Metacognition?](metacognition.html) (in Japanese) (updated from time to time): it looks at seeing one's own thoughts and emotions as objects, in the order of its definition, how it has been described, where it is of use, and how to do it.
+- [What Is Metacognition?](metacognition-en.html) (updated from time to time): it looks at seeing one's own thoughts and emotions as objects, in the order of its definition, how it has been described, where it is of use, and how to do it.
     - [Breadth-of-View Screener](stages-screener-en.html) (under construction): a tool that gives a rough indication, for looking back with 16 five-choice questions, from three sides (standpoint, metacognition and inclusion), on how much one includes in what one sees. It is not a formal measurement.
 - [The Road to James](to-james-en.html) (updated from time to time): pjdhiro had thought that the difference between I and me in English was a matter of grammar. This page writes down, like a diary, the one time when, from experiences such as object orientation, *shikan* and the sound of breathing on waking, pjdhiro noticed that one lives as a composite of I and me.
     - [The Sound of Breathing That Had Not Been Heard](breath-filter-en.html) (updated from time to time): starting from the experience of hearing the sound of one's own breathing as dry on waking, it considers this with the help of experiments that measured how signals one produces oneself arrive weakened, and of the theory that the feel of the body is put together from predictions.

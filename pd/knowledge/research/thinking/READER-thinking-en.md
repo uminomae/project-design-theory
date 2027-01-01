@@ -500,7 +500,7 @@ Aristotle's "the soul never thinks without an image" and the claim Wilson lists,
 
 Kant wrote that knowing arises only when the faculty that receives and the faculty that thinks are united, and also wrote that they must not be mixed up. Dewey divided four senses, and then wrote that there are no sharp boundaries and that they blend into one another.
 
-Thinking about thinking is in "[What Is Metacognition](metacognition.html)" (in Japanese), the place where thought gives rise to something new is in "[What Is Creative Thinking?](creative-thinking-en.html)", and the place where one takes in, by trusting people, knowledge one cannot confirm oneself, and uses it in thinking, is in "[What Is Trust in Knowledge?](knowledge-trust-en.html)".
+Thinking about thinking is in "[What Is Metacognition](metacognition-en.html)", the place where thought gives rise to something new is in "[What Is Creative Thinking?](creative-thinking-en.html)", and the place where one takes in, by trusting people, knowledge one cannot confirm oneself, and uses it in thinking, is in "[What Is Trust in Knowledge?](knowledge-trust-en.html)".
 
 ## Reasoning is one form of thinking
 

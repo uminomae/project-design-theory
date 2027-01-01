@@ -27,7 +27,7 @@ Among the 29 elements of ICB4, only those that have to do with the human mind ar
 |---|---|---|
 | 4.3 Perspective | **4.3.4**<br>Power and interest (p.58) | [What Is Nemawashi?](nemawashi-en.html) |
 | 4.3 Perspective | **4.3.5**<br>Culture and values (p.61) | [What Are Boundary Objects?](boundary-objects-en.html)<br>[A Design Pattern for Projects: Adapter](project-pattern-adapter-en.html) |
-| 4.4 People | **4.4.1**<br>Self-reflection and self-management (p.66) | [What Is Metacognition](metacognition.html) (in Japanese)<br>[What Is Emotional Processing?](emotional-processing-en.html) |
+| 4.4 People | **4.4.1**<br>Self-reflection and self-management (p.66) | [What Is Metacognition](metacognition-en.html)<br>[What Is Emotional Processing?](emotional-processing-en.html) |
 | 4.4 People | **4.4.2**<br>Personal integrity and reliability (p.70) | [What Is Trust](trust-en.html) |
 | 4.4 People | **4.4.3**<br>Personal communication (p.73) | [How Words Are Misread by State of Mind](mind-state-words-en.html)<br>[Say First What Will Not Be Lost](loss-first-en.html) |
 | 4.4 People | **4.4.4**<br>Relationships and engagement (p.77) | [What Is Empathy](empathy.html) (in Japanese)<br>[What Is Psychological Safety](psychological-safety-en.html) |

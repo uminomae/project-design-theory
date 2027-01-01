@@ -189,7 +189,7 @@ The phrase kinds of fear, too, may sound like a different thing depending on the
 - **Reading a type as a kind of person.** A type is read as something that shows itself within one person, and that shows differently depending on the situation.
 - **Reading a level as a ranking of people.** A level is a state that moves from day to day and from moment to moment.
 - **Reading the name of a disorder as a diagnosis.** The name of a disorder is a name given to the most prominent vortex.
-- **Thinking one has understood, because it is easy to understand.** If the table is taken as the right answer, one stops there, feeling that one has understood. Making out one's own state calls for metacognition ("[What Is Metacognition](metacognition.html)", in Japanese) and for the skill of taking the feelings that arise in oneself as clues ("[What Is Empathy](empathy.html#共感は近くの現象とどう見分けるのか)", in Japanese).
+- **Thinking one has understood, because it is easy to understand.** If the table is taken as the right answer, one stops there, feeling that one has understood. Making out one's own state calls for metacognition ("[What Is Metacognition](metacognition-en.html)") and for the skill of taking the feelings that arise in oneself as clues ("[What Is Empathy](empathy.html#共感は近くの現象とどう見分けるのか)", in Japanese).
 
 ## A sketch that crosses types with levels
 

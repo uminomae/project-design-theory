@@ -141,7 +141,7 @@ Kegan writes that one cannot be responsible for what one is one with.
 
 <details><summary>More — Kegan's subject and object are originally a view of development</summary>
 
-Kegan sees the form of knowing as a balance of subject and object. An object is what a person can look at, be responsible for, reflect on and handle. A subject is what a person is moved by and is one with. Kegan sees development as a process in which what was subject little by little becomes object (this site divides Kegan's stages from the stages of ego development and calls them stages of the development of meaning). This view is looked at in [What Is Metacognition?](metacognition.html#mc-self-object) (in Japanese) as making the self an object.
+Kegan sees the form of knowing as a balance of subject and object. An object is what a person can look at, be responsible for, reflect on and handle. A subject is what a person is moved by and is one with. Kegan sees development as a process in which what was subject little by little becomes object (this site divides Kegan's stages from the stages of ego development and calls them stages of the development of meaning). This view is looked at in [What Is Metacognition?](metacognition-en.html#mc-self-object) as making the self an object.
 
 </details>
 

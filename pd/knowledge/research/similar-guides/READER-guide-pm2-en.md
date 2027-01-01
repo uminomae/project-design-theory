@@ -27,7 +27,7 @@ Among the sections of the overview edition of PM², only those that have to do w
 |---|---|---|
 | 2 Projects | **2.1**<br>What a project is (p.6) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html) |
 | 2 Projects | **2.5**<br>Agile management (p.9) | [What Is Agile?](agile-en.html) |
-| 3 PM² as a whole | **3.5**<br>Mindsets (p.17) | [What Is Metacognition](metacognition.html) (in Japanese)<br>[Looking back](method-stages-en.html#looking-back) |
+| 3 PM² as a whole | **3.5**<br>Mindsets (p.17) | [What Is Metacognition](metacognition-en.html)<br>[Looking back](method-stages-en.html#looking-back) |
 | 3 PM² as a whole | **3.6**<br>Tailoring (p.19) | [Designing How a Project Proceeds](method-design-en.html)<br>[Conditions for Applying Project Methods](method-conditions-en.html) |
 | 4 Phases | **4.1**<br>Initiating (p.21) | [What Is *Kōsō* (Conceiving)?](kousou-en.html)<br>[Contents: Analyzing the Current State of a Project](situation-analysis-en.html) |
 | 4 Phases | **4.2**<br>Planning (p.24) | [What Is a Plan?](plan-en.html)<br>[How to reach agreement with the people involved](method-design-en.html#how-to-reach-agreement-with-the-people-involved) |

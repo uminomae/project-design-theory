@@ -201,7 +201,7 @@ Some things are still unknown.
 - The mind turns toward something: [What Is Attention?](attention-en.html)
 - Taking in the emotion that arises and changing it: [What Is Emotional Processing?](emotional-processing-en.html)
 - Sensing value in the intricate movements of the mind: [What Is Value?](value-en.html)
-- Seeing one's own way of looking at things as an object: [What Is Metacognition?](metacognition.html) (in Japanese)
+- Seeing one's own way of looking at things as an object: [What Is Metacognition?](metacognition-en.html)
 - Choosing: [What Is Decision-Making?](decision-making-en.html)
 - Continuing to decide while creating: [What Is Design?](design-en.html) and [Contents: The Flow of Project Design](design-flow-en.html)
 

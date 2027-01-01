@@ -183,7 +183,7 @@ Sources: Woolley, A. W., Chabris, C. F., Pentland, A., Hashmi, N., & Malone, T. 
 
 Kihlstrom and Cantor write that research on the autism spectrum, which asked about the working of attributing states of mind to others (theory of mind), also became linked with research on social intelligence.
 
-Several names are close to this working, such as theory of mind, perspective taking, empathy and emotional contagion. What they point to is close, and so is also easily confused. What each has pointed to is in "[What Is Empathy](empathy.html#em-tom)" (in Japanese), and the difference between looking at oneself and looking through another person's eyes is in "[What Is Metacognition](metacognition.html#mc-perspective)" (in Japanese).
+Several names are close to this working, such as theory of mind, perspective taking, empathy and emotional contagion. What they point to is close, and so is also easily confused. What each has pointed to is in "[What Is Empathy](empathy.html#em-tom)" (in Japanese), and the difference between looking at oneself and looking through another person's eyes is in "[What Is Metacognition](metacognition-en.html#mc-perspective)".
 
 <details><summary>Sources</summary>
 

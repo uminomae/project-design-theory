@@ -49,7 +49,7 @@ Lined up here are pages about emotion, which moves alongside the exchange of inf
 
 - [What Is Emotional Processing?](emotional-processing-en.html): the repeating flow of receiving emotions, sorting them out and digesting them.
 - [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols such as words, numbers and diagrams, which runs alongside emotional processing. Processing in the broad sense that enfolds the two is looked at in "[What Is Information Processing?](information-processing-en.html)", and the signals received there in "[What Is a Signal?](signal-en.html)".
-- [What Is Metacognition?](metacognition.html) (in Japanese): what it is to see what is inside oneself as an object. It looks separately at making oneself an object and at seeing from the other person's position.
+- [What Is Metacognition?](metacognition-en.html): what it is to see what is inside oneself as an object. It looks separately at making oneself an object and at seeing from the other person's position.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion-en.html#how-far-can-one-see-ones-own-emotions-as-an-object--the-stages-of-development)" of "What Is Emotion?" (in Japanese): looks at how the way of putting emotions into words changes with the stage of development.
 - [What Is Shikan?](shikan-en.html): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing out, one by one, what has arisen in it.
 - [What Is Empathy?](empathy.html) (in Japanese): lines up, by the definitions in the original sources, what has been called empathy and the words near it (emotional contagion, theory of mind, compassion, empathic understanding and so on).
@@ -135,7 +135,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Growing: developing oneself, and nurturing the relationship and the setting
 
-- [What Is Metacognition?](metacognition.html) (in Japanese): seeing what is inside oneself as an object.
+- [What Is Metacognition?](metacognition-en.html): seeing what is inside oneself as an object.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion-en.html#how-far-can-one-see-ones-own-emotions-as-an-object--the-stages-of-development)" of "What Is Emotion?" (in Japanese): that the way of putting emotions into words changes with the stage of development.
 - [What Is Shikan?](shikan-en.html): the practice of calming the mind and pointing out, one by one, what has arisen in it.
 - [What Is Emotional Processing?](emotional-processing-en.html): the flow of receiving emotions, sorting them out and digesting them.
