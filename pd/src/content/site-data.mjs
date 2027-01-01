@@ -261,7 +261,7 @@ export const TRANSLATIONS = {
     "repo.joushikiDesc": "私は、考えて決めているのか。私が動くから、周りは動くのか。pjdhiro の問いに、Claude が一つずつ答えるシリーズ",
     "section.questions.title": "その他の探索",
     "section.questions.body":
-      "プロジェクトデザイン論の途中で立った問いと、今の答えです。どれも読み物にして、調べながら更新しています。",
+      "プロジェクトデザインの途中で立った問いと、今の答えです。どれも読み物にして、調べながら更新しています。",
     "log.tagQ": "問い",
     "log.tagA": "今の答え",
     "log.modalTitle": "その他の探索",
@@ -826,7 +826,7 @@ export const TRANSLATIONS = {
     "menu.toolScreener": "Breadth-of-View Screener",
     "controls.topBarAria": "Site controls",
     "controls.languageAria": "Language switcher",
-    "hero.titleName": "Project Design Theory",
+    "hero.titleName": "Project Design",
     "hero.noticeLead":
       'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.',
     "hero.noticeScope":
