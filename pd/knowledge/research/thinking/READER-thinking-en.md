@@ -169,7 +169,7 @@ In the *Prolegomena*, Kant separates the business of the senses, which is to int
 
 In the *Critique of Pure Reason*, Kant writes as follows of the relation between the faculty that receives and the faculty that thinks. "Thoughts without contents are empty, intuitions without concepts are blind". "The understanding cannot see, the senses cannot think". Only when the two are united does knowing arise.
 
-For all that, the share of each must not be mixed up; "they should always be carefully separated and distinguished". It is a way of writing in which the two can be told apart, and yet knowing arises only when they become one. A page that gathers things that can be told apart but not cut off from each other is "[What Is Funi (Nonduality)?](nondual.html)" (in Japanese).
+For all that, the share of each must not be mixed up; "they should always be carefully separated and distinguished". It is a way of writing in which the two can be told apart, and yet knowing arises only when they become one. A page that gathers things that can be told apart but not cut off from each other is "[What Is Funi (Nonduality)?](nondual-en.html)".
 
 For example, when one looks at the sky and says, "That is a rain cloud", the gray mass that entered the eye and the concept "rain cloud" are united into one. If it only enters the eye, one does not know what cloud it is, and with only the words "rain cloud", one does not know which cloud is meant.
 

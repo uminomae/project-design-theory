@@ -5881,7 +5881,22 @@
     {
      "text": "「非二元」は、英語の non-dual（non-duality）にあたる語です。英語のサンスクリット辞書は、この訳語を、仏教の advaya と、インドの哲学の advaita の二つの語に当てています。どちらも「二つ」に打ち消しを付けた、「二つでない」という形の語です。advaya は、漢訳の仏典では「不二（ふに）」と訳されました。このページで見る『維摩経』の「入不二法門」は、サンスクリットの写本では「advaya の法門に入る」と書かれています。同じ辞書は、二つの語に「一つであること・同じであること」の意味も載せています。advaita の古い用例のウパニシャッドの一文も、見る者が、ただ一つで二つ目の無いものになる、と読める文です。非二元が「すべては一つ」と受け取られやすいのは、語がその意味も運んできたからだと読めます（この読みは Claude のものです）。このページでは、伝統の訳語に沿って、不二と非二元を同じものとして扱います。扱うのは、そのうちの、二つが見分けられるのに切り離せない、という形の方です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Funi (Nonduality)?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does funi (nonduality) point to? Two things can be told apart, and yet cannot be separated. In which fields, and in what forms, has such a thing been written about?"
+     },
+     {
+      "text": "This page places funi as two things being distinguishable and yet inseparable. The distinction does not disappear. In this form, while the distinction remains, one side alone cannot be taken out."
+     },
+     {
+      "text": "The Japanese word hinigen (非二元) corresponds to the English non-dual (non-duality). An English dictionary of Sanskrit gives this translation to two words: advaya in Buddhism, and advaita in Indian philosophy. Both are words of the form \"not two\", with a negation attached to \"two\". Advaya was translated as 不二 (funi) in the Chinese versions of the Buddhist scriptures. The phrase \"entering the Dharma gate of not-two\" (入不二法門) of the Vimalakīrti Sūtra, seen on this page, is written in the Sanskrit manuscript as \"entering the Dharma gate of advaya\". The same dictionary also gives both words the meaning of being one and being the same. A sentence from an Upanishad that is an old example of advaita can also be read as saying that the seer becomes only one, with no second. That nonduality is easily taken as \"all is one\" can be read as coming from the words having carried that meaning too (this reading is Claude's). Following the traditional translations, this page treats funi and nonduality as the same thing. What it deals with, within that, is the form in which two things can be told apart and yet cannot be separated."
+     }
+    ]
+   }
   },
   "reader/orthogonal-axis-tools.html": {
    "title": "直交する軸とは",

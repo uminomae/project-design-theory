@@ -6201,7 +6201,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener-en.html",
     "https://uminomae.github.io/project-design-theory/reader/three-and-seven-en.html"
@@ -6634,7 +6634,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan-en.html"
    ]
@@ -7011,7 +7011,7 @@
     "https://uminomae.github.io/project-design-theory/reader/just-feeling.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization-en.html"
    ]
   },
@@ -11612,6 +11612,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/nondual-en.html",
+   "path": "pd/reader/nondual-en.html",
+   "title": "What Is Funi (Nonduality)? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/heart-sutra-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html",
+    "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/nondual.html",
    "path": "pd/reader/nondual.html",
    "title": "不二（非二元）とは | Project Design",
@@ -11621,7 +11644,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.079",
+   "version": "1.080",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -13094,7 +13117,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds-en.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james-en.html",
@@ -17301,7 +17324,7 @@
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual-en.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning-en.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james-en.html"
    ]
@@ -17498,7 +17521,7 @@
     "https://uminomae.github.io/project-design-theory/reader/breath-filter-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
    ]

@@ -2190,6 +2190,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 不二（非二元）とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/nondual/READER-nondual-en.md",
+        ROOT / "scripts/reader-nondual-en-template.html",
+        ROOT / "reader/nondual-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/decision-making/READER-decision-making.md",
         ROOT / "scripts/reader-decision-making-template.html",
         ROOT / "reader/decision-making.html",

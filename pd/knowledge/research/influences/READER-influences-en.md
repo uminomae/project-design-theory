@@ -231,7 +231,7 @@ These pages of this site draw on the book.
 
 - [What is just feeling?](just-feeling.html#jf-pure) (in Japanese, under construction): reads pure experience and "just feeling" as pointing to the same place, except for how subject and object are spoken of.
 - [Subject and object part later](ldd-viewpoints-en.html#ldd-pure-experience): looks at it side by side with James's pure experience.
-- [What is nonduality?](nondual.html#nd-nishida) (in Japanese): looks at it as experience before it is divided in two.
+- [What is nonduality?](nondual-en.html#nd-nishida): looks at it as experience before it is divided in two.
 
 Bibliography: Kitaro Nishida, *Zen no kenkyu* [An Inquiry into the Good], Kodokan, 1911. Claude read [the text at Aozora Bunko](https://www.aozora.gr.jp/cards/000182/files/946_74853.html) (based on the Iwanami Bunko edition). The places drawn on are the prefaces and the first paragraph of Part 1, Chapter 1, "Pure Experience".
 
