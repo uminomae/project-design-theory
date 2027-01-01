@@ -7280,7 +7280,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -7765,7 +7765,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -7781,6 +7781,7 @@
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
     "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well.html",
     "https://uminomae.github.io/project-design-theory/reader/lack.html",
@@ -8399,7 +8400,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html"
@@ -8411,7 +8412,6 @@
     "https://uminomae.github.io/project-design-theory/reader/lack.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love.html",
-    "https://uminomae.github.io/project-design-theory/reader/ldd-practice.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html"
