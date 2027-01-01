@@ -71,7 +71,7 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 生存の信号は、脅威・安全・地位・資源にかかわります。信頼の信号は、愛着・所属・信頼・間主観性にかかわります。間主観性は、人と人のあいだで、経験や意味が分かち合われることを指す言葉です。このページは、意識が人と人の関係の中でどう立ち上がるかも問うています。
 
-間主観性の側では、二人のやり取りを身体の次元で書く研究があります。やり取りは、どちらか一人には帰せられない型を生む、と書かれます（Fuchs と De Jaegher 2009 年、Froese と Fuchs 2012 年）。理論と模型の段で、読み方には批判もあります。近年は、やり取りする二人の脳や体の活動がそろうことを測る研究が増えました。そろうことがやり取りの経験をなしているのか、同じものを見聞きした副産物なのかは、決着していません（Czeszumski ら 2022 年、Holroyd 2022 年）。
+間主観性の側では、二人のやり取りを身体の次元で書く研究があります。やり取りは、どちらか一人に帰せられるとは限らない意味や型を生む、と書かれます（Fuchs と De Jaegher 2009 年、Froese と Fuchs 2012 年）。理論と模型の段で、読み方には批判もあります。近年は、やり取りする二人の脳や体の活動がそろうことを測る研究が増えました（Czeszumski ら 2022 年）。そろうことがやり取りの経験をなしているのか、同じものを見聞きした副産物なのかは、決着していません（Holroyd 2022 年）。
 
 「生存と信頼の信号」は、便宜上の呼び名です。pjdhiro は、厳密には、闘争と逃避の生存の信号と、信頼と嫌悪のような快・不快の精神的な信号ではないか、と見ています。
 
@@ -143,9 +143,9 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 入ってきた実験者は「何をしたの？　どのキーを押したの？」と尋ね、課題は初めからやり直しだと告げます。実験者の振る舞いは、誰に対しても同じです。
 
-それでも、空腹で来た学生は、先に自分の気持ちに目を向ける課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に気持ちに目を向けていた学生では、空腹による差は出ませんでした。
+それでも、空腹で来た学生は、先に写真の人の怒りや悲しみについて書く課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に怒りや悲しみについて書いていた学生では、空腹による差は出ませんでした。なお、自分の怒りだけを尋ねた答えには、はっきりした差は出ていません。
 
-家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。
+家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。この研究は、空腹を感じていたかを尋ねていません。血糖と針の数が一緒に動いたことまでを示しています。
 
 違っていたのは相手でなく体の状態で、苛立ちの出どころの一部は、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。
 
@@ -166,7 +166,7 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 体の内側の感覚の多くは、予測でできている、と考える研究があります（Barrett と Simmons 2015 年、Seth 2013 年）。脳は、瞬間ごとに体の状態を先に予測し、体から届いた信号で、その予測を直していきます。この見方では、信号として目立つのは、予測と、受け取ったものとのずれです。
 
-ずれの全部が、意識に上るわけではありません。研究は、予測とのずれが見過ごされることもあると書いています（Barrett と Simmons 2015 年）。「意識とは」の作業の枠組みも、ずれの多くは気づかれないまま吸収され、一部だけが先へ送られる、と置いています。
+ずれの全部が、意識に上るわけではありません。体から届く信号の雑音が増えると、予測とのずれが見過ごされることもある、と書く研究があります（Barrett と Simmons 2015 年。うつの始まりを説明する仮説の中の記述です）。「意識とは」の作業の枠組みも、ずれの多くは気づかれないまま吸収され、一部だけが先へ送られる、と置いています。
 
 体の内側の感覚は、ふつう、快いか不快か、落ち着いているか高ぶっているか、くらいの大まかな感じとして経験される、とも書かれています（Barrett 2017 年）。言葉になる前に、ぼんやりした感じとして届く、ということです。同じ研究は、体の内側の同じ感覚にもいくつもの原因がありえ、脳がそれまでに覚えた概念でその場ごとに感覚を読み分けて情動をつくっている、と考えています（Barrett 2017 年）。章の頭の、空腹の不快さが家族への苛立ちとして感じられる例は、この見方に近いものです。
 
@@ -306,7 +306,7 @@ pjdhiro は、精神分析や発達心理学、神経伝達物質、神経経済
 
 <!--REF:神経と情動-->
 
-出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301（[著者のサイトに置かれた Online First 版の PDF](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf) で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔空腹の操作を確かめられた参加者の主分析で、気持ちに目を向けなかった空腹の組の、強い不快の自己評定の平均が高い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／[Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254（米国国立医学図書館の PMC にある [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
+出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301（[著者のサイトに置かれた Online First 版の PDF](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf) で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔空腹の操作を確かめられた参加者の主分析で、感情について書かなかった空腹の組の、強い不快の自己評定の平均が高い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／[Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254（米国国立医学図書館の PMC にある [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
 
 </details>
 

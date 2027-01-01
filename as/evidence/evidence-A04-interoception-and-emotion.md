@@ -2,7 +2,7 @@
 file_id: EV-A04
 area_id: A04
 title: "内受容と情動：論ごとの照合の記録"
-last_updated: 2026-11-10
+last_updated: 2027-01-01
 status: reviewed
 ---
 
@@ -48,6 +48,8 @@ status: reviewed
 6. 研究室の昔のサイト：Wayback の一覧（CDX）で、Barrett の研究室のサイト（PDF のうち 2006 年の論文の行）、Davidson と Lutz の研究室のサイト（内受容の語のある PDF 3 件）、Russell の大学の頁（2003 年の論文 1 件）、Critchley がいた研究所のサイト（内受容の語のある PDF 2 件。どちらも別の論文）、Craig の所属先のサイト（二つのドメインで 0 件）を探しました。Barrett（2006）・Khalsa ら（2008）・Russell（2003）が残っていました。出版社の PDF の URL そのものの Wayback の写しを、Craig（2002・2009）・Critchley ら（2004）・Damasio & Carvalho（2013）で引きましたが、どれも案内の頁への転送だけでした。Damasio ら（2013）は、PMC の PDF の Wayback の写し（2023-01-28）が残っていました。
 7. 使っていないもの：PhilPapers・PMC の頁・nature.com は、確認画面を返すと分かっているので、取りに行っていません。有料の論文は、決まりに従い参考にしていません。Google Scholar とウェブ検索は使っていません。
 
+8. あとから足した論（2027-01-01）：公開ページの「生存と信頼」の信号の章が引く、空腹と苛立ちの研究 2 本（MacCormack & Lindquist 2019、Bushman ら 2014）が、この記録に無かったので足しました。その後の研究と批判は、OpenAlex で Bushman ら（2014）と空腹・情動の語から辿り、Lange & Kurzban（2014）・Swami ら（2022）・Kaduk ら（2025）を読みました。
+
 選んだ理由は、この領域で見る六つの所（体の内側の信号の道筋と島皮質、内受容の測り方と正確さ・自己評価・気づきの区別、内受容を予測として書く見方、情動は自然種か構成か、防御の回路と恐れの感じ、瞑想者の内受容）に、支える論と批判する論をそろえることと、意識と気づきの区別を原典の語で拾える論を入れることです。候補に無かった Philippi ら（2012）・Murphy ら（2019）・Ainley ら（2020）・Zimprich ら（2020）・Mehling ら（2012）・Daubenmier ら（2013）・Fox ら（2012）・Khalsa ら（2020）・Izard（2007）・Panksepp（2011、*PLoS ONE*）・Mobbs ら（2019）を足しました。DOI のある文献は、書誌と DOI を Crossref で照らしました。
 
 足さなかったもの：
@@ -58,7 +60,7 @@ status: reviewed
 - Singer & Damasio（2025）の内受容と意識の総説（*Philosophical Transactions of the Royal Society B*、DOI 10.1098/rstb.2024.0305）。総説の検索で出ましたが、開いていません。
 - Lindquist ら（2012）の情動の脳の基盤のメタ分析と、それへの基本情動の側の反論。構成の見方と基本情動の見方の論争は、この記録では Barrett（2006・2017）・Izard（2007）・Panksepp（2011）・Adolphs（2017）・Mobbs ら（2019）で見ます。
 
-本文を読めた論は 13 で、一面の表に並べています。本文を読めなかった論は 2（内受容の道筋と前部島皮質、感じの起源）で、表の下に分け、論の数に入れていません。
+本文を読めた論は 14 で、一面の表に並べています。本文を読めなかった論は 2（内受容の道筋と前部島皮質、感じの起源）で、表の下に分け、論の数に入れていません。
 
 ## 一面の表
 
@@ -79,13 +81,14 @@ status: reviewed
 | 13. 基本情動の回路（Panksepp 2011 の二本、Panksepp 1998） | 三人称：動物の脳の電気刺激で引き出せる情動の行動と、報酬・罰としての働き | 総説。仮説（人の感じへの当てはめ） | 動物の行動から感じを推し量ることへの批判（LeDoux 2012）。情動の種類に専用の回路は無い（Barrett 2006） | primary-process の感じと、tertiary-process の認知 | 二つ・層 | ― | ― | 本文照合済（PLoS ONE）・要旨照合済（Neuroscience & Biobehavioral Reviews）・未照合（1998 の書籍） |
 | 14. 情動の状態・概念・経験を分ける（Adolphs 2017） | 理論と事例：扁桃体を失った患者 S.M. の恐れの状態と概念の分かれ | 論考。仮説 | 構成の見方との論争（同じ特集の Barrett 2017） | emotion state と conscious experience（feelings）と concept | 層・二つ | ― | ― | 本文照合済 |
 | 15. 生存の回路と感じを分ける（LeDoux 2012、LeDoux & Brown 2017、Mobbs ら 2019） | 理論：生存の回路の機能と、意識される感じを分ける。閾下の脅威の実験の紹介 | 理論と総説、専門家の対談。仮説 | 恐れを機能の状態として定義する立場（Adolphs、Fanselow。Mobbs ら 2019） | survival circuit と conscious feeling（高次の表象） | 二つ・層・信号 | ― | ― | 本文照合済（3 本） |
+| 16. 空腹と苛立ち（MacCormack & Lindquist 2019、Bushman ら 2014、Lange & Kurzban 2014、Swami ら 2022、Kaduk ら 2025） | 一人称：空腹・怒り・苛立ち・気分の自己評定。三人称：絶食の操作、血糖、人形に刺した針の数 | 実験 N=236（分析は約 170）、日誌の研究 107 組・64 人・90 人、論評 1 本。経験則（空腹と不快の関連） | 怒りだけの評定では差が無い。血糖の研究は相関で、自制の説明は支えられていない（Lange & Kurzban 2014） | 空腹の自覚と血糖。感情に注意が向いているかどうか | 信号・層 | ― | ― | 本文照合済（5 本） |
 
 本文を読めなかった論（2）は、表に並べず、論の数に入れていません。読めた範囲と読めなかった理由は、論ごとの節の最後の「本文を読めなかった論」に書いています。
 
 - 1\. 内受容の道筋と前部島皮質（Craig 2002・2009、Critchley ら 2004）：要旨照合済（3 本）
 - 3\. 感じの起源（Damasio & Carvalho 2013、Damasio 1994）：要旨照合済（2013）・未照合（1994 の書籍）
 
-文献の本数では、本文で確かめたのは 23 本、要旨までが 8 本、書籍で読めていないものが 2 本です（論ごとの節の「照合の状態」）。上げた人を確かめていない写しで読んだものはありません。兄弟の記録で本文照合済のもの（Seth & Friston 2016、Suksasilp & Garfinkel 2022、Engelen ら 2023、Allen ら 2022、Damasio 1996、Maia & McClelland 2004）は、読み直さずに参照したので、この数に入れていません。
+文献の本数では、本文で確かめたのは 28 本、要旨までが 8 本、書籍で読めていないものが 2 本です（論ごとの節の「照合の状態」）。上げた人を確かめていない写しで読んだものはありません。兄弟の記録で本文照合済のもの（Seth & Friston 2016、Suksasilp & Garfinkel 2022、Engelen ら 2023、Allen ら 2022、Damasio 1996、Maia & McClelland 2004）は、読み直さずに参照したので、この数に入れていません。
 
 ここまでで見えたことを、見立てとして書きます。体の内側の信号の研究は、信号が脳に届くことと、それが感じとして意識に上ることを、はじめから分けて書いていました。内受容の多くの過程は意識の外で起きる、という書き方は総説に共通です（Khalsa ら 2018, p.2）。どの信号が、どういう条件で感じになるかについては、島皮質（とくに前のほう）に置く見方と、皮質の下や皮膚の道筋にも置く見方が並んでいます。情動の研究では、回路の活動と意識された感じを分ける書き方が、立場を越えて見られました（LeDoux、Adolphs、Barrett）。ただし、感じが生まれる所を皮質の下に置くか（Panksepp、Damasio）、皮質の高次の表象に置くか（LeDoux & Brown）は、正反対に分かれています。
 
@@ -468,6 +471,39 @@ status: reviewed
 **並べる相手とのかかわり（Claude の読み）**：公開ページの見立ては「生き延びられるか（生存）と、つながっていられるか（信頼）の二つの値」です。この論の生存の回路は、防御・エネルギー・体液・体温・生殖の五つの機能の回路で、意識される感じと分けて書かれています。並べます。見立ての「値」が回路の働きを指すのか、感じを指すのかは、この記述からは分かりません。
 
 **論点との関わり**：二つの信号かについて、生存の回路を少なくとも五つ挙げ、他者とのつながりの回路は挙げていません（要旨と「Survival Circuits」の節の範囲）。信号が立つ層と自覚する層について、回路の活動（意識されない入力）と、高次の表象としての感じを分けます。身体と意識を結ぶ信号について、体の反応からの帰還は、生体全体の状態の材料の一つに入ります（「Survival Circuits and Human Feelings」の節）。
+
+### 16. 空腹と苛立ち（MacCormack & Lindquist 2019、Bushman ら 2014、Lange & Kurzban 2014、Swami ら 2022、Kaduk ら 2025）
+
+**要旨**：空腹という体の状態が、ほかの人への不快や苛立ちとして感じられるかを調べた研究です。MacCormack & Lindquist（2019）の三つ目の実験では、空腹の学生のうち、先に写真の人の怒りか悲しみについて書く課題をしなかった組（中立の人について書いた組）で、強い不快の自己評定が高くなりました。Bushman ら（2014）は、107 組の夫婦で、夜の血糖が本人の平均より低い日ほど、配偶者に見立てた人形に刺す針が多いと報告しました。Swami ら（2022）は、日常の空腹の自己評定が、怒りと苛立ちの自己評定と関連すると報告しました。Kaduk ら（2025）は、血糖と気分の関連を、空腹か満腹かの自己評定が仲立ちしていたと報告しました。
+
+**確かめ先と読んだ頁**：
+
+- MacCormack, J. K., & Lindquist, K. A. (2019). Feeling hangry? When hunger is conceptualized as emotion. *Emotion* 19(2), 301–319. DOI 10.1037/emo0000422。読んだ版：著者のサイトに置かれた Online First 版（https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf ）。読んだ所：要旨、三つ目の実験の方法・結果、限界の節。
+- Bushman, B. J., DeWall, C. N., Pond, R. S., & Hanus, M. D. (2014). Low glucose relates to greater aggression in married couples. *PNAS* 111(17), 6254–6257. DOI 10.1073/pnas.1400619111。読んだ版：出版社の版の Wayback の記録（元は pnas.org、2025-01-16 の写し）。読んだ所：全文。
+- Lange, F., & Kurzban, R. (2014). Sugar levels relate to aggression in couples without supporting the glucose model of self-control. *Frontiers in Psychology* 5, 572. DOI 10.3389/fpsyg.2014.00572（出版社の OA）。読んだ所：全文。
+- Swami, V., Hochstöger, S., Kargl, E., & Stieger, S. (2022). Hangry in the field: An experience sampling study on the impact of hunger on anger, irritability, and affect. *PLoS ONE* 17(7), e0269629. DOI 10.1371/journal.pone.0269629（出版社の OA）。読んだ所：要旨、参加者、考察。
+- Kaduk, K., Kaeber, M., Kühnel, A., ほか (2025). Glucose levels are associated with mood, but the association is mediated by ratings of metabolic state. *eBioMedicine* 124, 106035. DOI 10.1016/j.ebiom.2025.106035（オンラインの公開は 2025、巻は 2026 年 2 月）。読んだ版：Europe PMC の全文 XML（PMC12905624、https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12905624/fullTextXML ）。読んだ所：要旨、結果の初めの二節、考察の限界の段。
+
+**照合の状態**：本文照合済（5 本。MacCormack & Lindquist は Online First 版）。
+
+**研究の型と厚み**：絶食を操作した実験が一つ（割り当ては 236 人、主な分析は約 170 人）と、日誌の研究が三つ（107 組・64 人・90 人）、論評が一本です。空腹と不快の自己評定の関連は複数の研究で出ているので、経験則とします。なぜそうなるかの説明は仮説です。
+
+**鍵の文**：
+
+- 空腹の組で、主な分析から外した人がいます。五時間以上食べなかった 119 人のうち 54 人が、空腹でないか、やや満腹だと答えました（MacCormack & Lindquist 2019、三つ目の実験の結果）。
+- 差が出たのは、強い不快をまとめた評定と、憎しみの評定です。「we again found significant effects for self-reports of hate, but not for anger」（同じ節）。
+- 実験者を「決めつける人」と評した結果は「should be taken as preliminary and speculative」と書かれています。全員を含めた分析では再現しなかったためです（同じ節）。
+- 血糖の研究の結びは「low glucose levels might be one factor that contributes to intimate partner violence」です（Bushman ら 2014, p.6256）。
+- 64 人の研究では、空腹と、落ち着いているか高ぶっているか（覚醒）との関連は有意ではありませんでした（Swami ら 2022、要旨）。
+- 「we focus on glucose as one signal related to energy metabolism」と書き、ほかのホルモンの働きは調べていないと断ります（Kaduk ら 2025、考察）。
+
+**批判と追試**：Bushman ら（2014）は、血糖が自制の力の元になるという説明を置きました。Lange & Kurzban（2014, p.1）は、この研究は自制を測っておらず、言えるのは血糖が怒りの一項目の自己報告と関連することだけだ、と批判します。MacCormack & Lindquist（2019）の実験でも、空腹の組と満腹の組で、課題を続けた時間に差はありませんでした。Bushman ら（2014）は空腹の自己評定を測っていません。血糖と針の数の関連が、空腹の自覚を通ったものかは、この研究からは分かりません。Kaduk ら（2025）が測ったのは嬉しさと悲しさで、怒りや、ほかの人への苛立ちではありません。
+
+**一人称と三人称**：空腹・怒り・気分の評定は一人称の報告で、絶食の操作・血糖・針の数は三人称の測定です。血糖の値と空腹の自覚は、同じものとして扱えません。
+
+**並べる相手とのかかわり（Claude の読み）**：空欄にします。体験の記述に、空腹の話はありません。
+
+**論点との関わり**：体の内側の信号が、ほかの人への感じとして読まれることがある、という公開ページの書き方を支える材料です。ただし、怒りだけを取り出した評定では差が出ておらず、血糖の研究は相関です。体の状態を自覚していたかどうかで結果が変わる点は、信号が立つ層と、自覚する層を分ける論点にかかわります。
 
 ### 本文を読めなかった論
 
