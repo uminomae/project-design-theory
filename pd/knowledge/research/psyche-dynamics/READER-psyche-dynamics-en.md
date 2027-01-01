@@ -276,7 +276,7 @@ What loosens a defense is described in "[What are psychological defense mechanis
 
 | Factor | In the scene of the meeting | Page with more detail |
 |---|---|---|
-| What moves one toward something (wishes and emotions) | Wanting to answer honestly. Wanting to get help soon | [Emotion](emotion.html) (in Japanese) |
+| What moves one toward something (wishes and emotions) | Wanting to answer honestly. Wanting to get help soon | [Emotion](emotion-en.html) |
 | Anxiety | If the delay becomes known, I may be blamed | [Anxiety](anxiety.html) (in Japanese) |
 | Defenses | Falling silent. Changing the subject | [Psychological defense mechanisms](defense-mechanisms.html) (in Japanese) |
 | How they face each other | Wanting to say it, yet unable to | [Conflict](conflict-en.html) |
@@ -342,7 +342,7 @@ For someone who has fallen silent, looking at both the force that would say it a
 | State of mind | The condition of the mind at each time. Psychodynamics are the interaction of the forces at work behind it | — |
 | A state of mind shifting | Changing from one state to another. There are also times when forces are struggling and yet the state does not change | As one model: [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) |
 | Psychological defense mechanism | The movement on the protecting side within psychodynamics | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
-| Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion](emotion.html) (in Japanese) |
+| Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion](emotion-en.html) |
 
 </div>
 
@@ -383,7 +383,7 @@ Even in the vortex, the two intentions can still be told apart. Without an inter
 | [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It divides psychodynamics into factors and looks at them in combination. It lines up three dynamics: the grip of protecting, the means of protecting, and the two signals |
 | [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) | One model that looks at movements of the mind from fear and from the grip of protecting. It looks at how the balance of forces changes and the state shifts |
 | [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) (under construction) | A method that follows, in one situation, how things might move next |
-| [What Is Emotion](emotion.html#emo-drive) (in Japanese) | What pushes an emotion that is just being born into its next movement |
+| [What Is Emotion](emotion-en.html#emo-drive) | What pushes an emotion that is just being born into its next movement |
 
 </div>
 

@@ -3721,6 +3721,103 @@
       }
     },
     {
+      "id": "emotion-en-self-protective",
+      "word": "emotion-en",
+      "stage": "self-protective",
+      "text": "\"Emotion\" may be received less as something one looks at within oneself than as something that happens because of the other person or the situation, something that is outside. Putting one's own emotions into words may be close to showing weakness, and talk about emotions may look like something to avoid. Words for emotions may be grasped only as broad names, such as feeling bad or being angry",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotion-en-conformist",
+      "word": "emotion-en",
+      "stage": "conformist",
+      "text": "\"Emotion\" may be received as the name of feelings that suit the occasion, feelings it is all right to show. There may be good emotions and bad emotions, and bad emotions may be received as things not to let out, things to cover with positive feelings. Feelings such as anger may sometimes go unnoticed as one's own emotions and be received as the feelings of the other person",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotion-en-expert",
+      "word": "emotion-en",
+      "stage": "expert",
+      "text": "\"Emotion\" may be received as something hard to handle when set beside reasoning, something to be dealt with by reasoning. The shame and guilt felt on going against a rule, too, may easily be replaced by talk of being right or wrong, rather than taken as feelings",
+      "basis": {
+        "items": [
+          "exp-emo-2",
+          "exp-emo-3",
+          "exp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "emotion-en-achiever",
+      "word": "emotion-en",
+      "stage": "achiever",
+      "text": "\"Emotion\" may be received as a clue for knowing oneself and for understanding one's own and other people's motives. It may become an object whose feelings beneath the surface one explores, names finely and can handle, and feelings that do not fit, too, may become something to explore rather than to cancel out at once",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "ach-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotion-en-pluralist",
+      "word": "emotion-en",
+      "stage": "pluralist",
+      "text": "\"Emotion\" may be received as a here-and-now experience, surer than thought. It may be received as something that cannot be separated from bodily sensations and thoughts and that spreads through the whole body, and \"feeling\" itself may seem to have value",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotion-en-strategist",
+      "word": "emotion-en",
+      "stage": "strategist",
+      "text": "\"Emotion\" may be received as something natural, ambivalent emotions included, and as a signal that tells of what is happening in oneself and in other people. Strong emotions, too, may be handled not as something to drive away but as clues to what should be looked at, and fine differences between similar emotions may carry meaning",
+      "basis": {
+        "items": [
+          "str-emo-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotion-en-construct-aware",
+      "word": "emotion-en",
+      "stage": "construct-aware",
+      "text": "\"Emotion\" may be received as something whose certainty is questioned again as soon as it is felt. It may become something seen from a little distance, as one of the workings of the mind that shift easily and repeat the same patterns",
+      "basis": {
+        "items": [
+          "ca-emo-1",
+          "ca-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotion-en-unitive",
+      "word": "emotion-en",
+      "stage": "unitive",
+      "text": "The word \"emotion\", too, like other words, may be received as a division people have drawn where there is no boundary. Feelings that seem likely to clash, such as the feeling of belonging and the feeling of being separate, may also be received as things that are there together",
+      "basis": {
+        "items": [
+          "un-oth-1",
+          "uni-emo-2"
+        ]
+      }
+    },
+    {
       "id": "susumekata-design-unitive",
       "word": "susumekata-design",
       "stage": "unitive",
@@ -8300,6 +8397,105 @@
       "word": "consciousness",
       "stage": "unitive",
       "text": "意識は、誰かが持っているものというより、来るものを見届けている、その開かれた場のこととして受け取られるのかもしれない。名を付ける要りようは認めたまま、名の無い所も含めて見るのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-self-protective",
+      "word": "consciousness-en",
+      "stage": "self-protective",
+      "text": "Consciousness may be received as keeping an eye on the other person and leaving no opening. An invitation to look into oneself may feel like having one's weak points found out",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-conformist",
+      "word": "consciousness-en",
+      "stage": "conformist",
+      "text": "Consciousness may be received as an attitude that those around regard as good, as in the Japanese phrase \"having a high consciousness\" (being high-minded). That there are feelings inside oneself that do not fit in may not yet come into the talk of consciousness",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-emo-1",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-expert",
+      "word": "consciousness-en",
+      "stage": "expert",
+      "text": "Consciousness may be received as a specialist problem that has one correct explanation. Attention may go to which theory is right rather than to looking into oneself",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "ex-rules",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-achiever",
+      "word": "consciousness-en",
+      "stage": "achiever",
+      "text": "Consciousness may be received as a power for looking back on oneself and making oneself better. How it can be used may be asked, more than what is not yet understood",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-pluralist",
+      "word": "consciousness-en",
+      "stage": "pluralist",
+      "text": "Consciousness may be received as that person's own experience, which appears differently from person to person and culture to culture. Settling on one definition may look like leaving out other experiences",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-self-2",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-strategist",
+      "word": "consciousness-en",
+      "stage": "strategist",
+      "text": "Consciousness may be received as becoming aware, by many paths, of the movements of oneself, of others and of the situation. The differences between theories may look like material for comparing and putting together, rather than for choosing one",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-construct-aware",
+      "word": "consciousness-en",
+      "stage": "construct-aware",
+      "text": "Both the word consciousness and the self that is looking may appear as divisions made by people. The more one tries to hit it exactly with a word, the further one may feel from the experience one was witnessing",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "consciousness-en-unitive",
+      "word": "consciousness-en",
+      "stage": "unitive",
+      "text": "Consciousness may be received less as something that someone has than as the open field itself that witnesses what comes. While granting the need to give names, the person may look at it including the places that have no name",
       "basis": {
         "items": [
           "un-self-1",
@@ -21042,6 +21238,58 @@
       "kind": "test"
     },
     {
+      "id": "emotion-en",
+      "page": "emotion-en",
+      "lang": "en",
+      "term": "\"Emotion\"",
+      "title": "How \"emotion\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How \"emotion\" may be received (inference)"
+      },
+      "notes": [
+        "That the same word is received as different things depending on the stage of development of the person receiving it is the basic hypothesis placed by the readings on this site (the chapter “The same words are received differently by stage” of “<a href=\"developmental-stages-en.html#the-same-words-are-received-differently-by-stage\" data-peek-remote>What Are Developmental Stages?</a>”). Cook-Greuter, too, writes that the way of relating to almost any concept looks different along the path of development, and that what a concept means depends on the person who uses it and how they relate to it (2013, pp.10–11). This table applies that hypothesis to the word \"emotion\" (<em>kanjō</em>).",
+        "The basis column picks out, from the explanations Cook-Greuter (2013) gives for each stage, the places that touch on how one's own emotions are handled (how far one notices them, puts them into words, and sees them as an object), and lines them up with numbers and headings. The headings were added by Claude. The original source has no table of this form. The inference column is Claude's inference, applying the basis in the same row to the word \"emotion\". The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "What Cook-Greuter writes for each stage is the difference in how emotions are handled. It is not a description of how the word \"emotion\" is received at each stage.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "emotion-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "emotion-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "emotion-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "emotion-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "emotion-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "emotion-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "emotion-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "emotion-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ms-kugiri",
       "page": "method-stages",
       "lang": "ja",
@@ -23200,6 +23448,58 @@
         {
           "stage": "unitive",
           "reading": "consciousness-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "consciousness-en",
+      "page": "consciousness-en",
+      "lang": "en",
+      "term": "\"Consciousness\"",
+      "title": "How \"consciousness\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How \"consciousness\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column picks up, from the explanations of each stage in Cook-Greuter (2013), the places that touch on how far one looks into oneself and how one sees the self that is looking, and lines them up with numbers and headings. The headings were given by Claude. The original source has no table of this form. The inference column is Claude's inference, applying the basis in the same row to the word \"consciousness\".",
+        "The original source does not write of how the word \"consciousness\" is received at each stage. In it the word consciousness sometimes refers to development itself, and sometimes to the field of what comes into awareness.",
+        "The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to Strategist, since few people apply and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (\"<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>\"). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "consciousness-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "consciousness-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "consciousness-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "consciousness-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "consciousness-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "consciousness-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "consciousness-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "consciousness-en-unitive"
         }
       ],
       "kind": "test"

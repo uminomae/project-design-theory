@@ -1744,6 +1744,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 感情とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/emotion/READER-emotion-en.md",
+        ROOT / "scripts/reader-emotion-en-template.html",
+        ROOT / "reader/emotion-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/emotion/READER-emotion-history.md",
         ROOT / "scripts/reader-emotion-history-template.html",
         ROOT / "reader/emotion-history.html",
@@ -2056,15 +2063,36 @@ PAGES = [
         "flow",
     ),
     (
+        # 知能とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/intelligence-structure/READER-intelligence-structure-en.md",
+        ROOT / "scripts/reader-intelligence-structure-en-template.html",
+        ROOT / "reader/intelligence-structure-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/executive-functions/READER-executive-functions.md",
         ROOT / "scripts/reader-executive-functions-template.html",
         ROOT / "reader/executive-functions.html",
         "flow",
     ),
     (
+        # 能力とは：実行機能と作業記憶の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/executive-functions/READER-executive-functions-en.md",
+        ROOT / "scripts/reader-executive-functions-en-template.html",
+        ROOT / "reader/executive-functions-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/unsupported-ability-models/READER-unsupported-ability-models.md",
         ROOT / "scripts/reader-unsupported-ability-models-template.html",
         ROOT / "reader/unsupported-ability-models.html",
+        "flow",
+    ),
+    (
+        # 能力とは：広く知られたが、測定で残らなかった分け方の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/unsupported-ability-models/READER-unsupported-ability-models-en.md",
+        ROOT / "scripts/reader-unsupported-ability-models-en-template.html",
+        ROOT / "reader/unsupported-ability-models-en.html",
         "flow",
     ),
     (
@@ -3046,6 +3074,13 @@ PAGES = [
         ROOT / "knowledge/research/consciousness/READER-consciousness.md",
         ROOT / "scripts/reader-consciousness-template.html",
         ROOT / "reader/consciousness.html",
+        "flow",
+    ),
+    (
+        # 意識の定義の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/consciousness/READER-consciousness-en.md",
+        ROOT / "scripts/reader-consciousness-en-template.html",
+        ROOT / "reader/consciousness-en.html",
         "flow",
     ),
     (

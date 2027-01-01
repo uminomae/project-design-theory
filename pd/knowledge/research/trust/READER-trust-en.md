@@ -654,7 +654,7 @@ In that paper, love is a mixture of joy and acceptance. Acceptance is written as
 
 But there is more than one way to divide emotions, and what is being divided also differs from study to study. Plutchik's circle lines up words for emotions and the types of adaptation that correspond to them. Panksepp's table lines up the emotional systems (neural circuits) in the mammalian brain; in that table, love is placed as one of the emotions arising from the CARE system, and there is no system named trust.
 
-Looking at a table listing each researcher's basic emotions, several counted love as basic, but only Plutchik counted acceptance, and no one counted trust. Depending on the way of dividing and the layer being divided, the closeness of trust and love looks different. Which layers the word "emotion" has pointed to is in "[What Is Emotion](emotion.html#emo-meanings)" (in Japanese).
+Looking at a table listing each researcher's basic emotions, several counted love as basic, but only Plutchik counted acceptance, and no one counted trust. Depending on the way of dividing and the layer being divided, the closeness of trust and love looks different. Which layers the word "emotion" has pointed to is in "[What Is Emotion](emotion-en.html#emo-meanings)".
 
 The "love" of the research read here is a narrower word than what the page "Love-Driven Development" wants to call Love. Even seen from the side of that narrow love, trust is not placed far away. On Plutchik's circle, love is a mixture that has acceptance, which is close to trust, as half of it.
 

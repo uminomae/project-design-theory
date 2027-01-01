@@ -42,7 +42,7 @@ date: 2026-12-29
 
 <a id="sh-definition"></a>This page provisionally places the shadow as follows, following the wording of the English translations of Jung (1923 and 1928).
 
-**The shadow is the other side of the mind, which the person's own [consciousness](consciousness.html) (in Japanese) does not see. It is hard for the person to deal with, and is sometimes visible to other people.**
+**The shadow is the other side of the mind, which the person's own [consciousness](consciousness-en.html) does not see. It is hard for the person to deal with, and is sometimes visible to other people.**
 
 ## How has the shadow been described until now?
 

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 emotion-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -40,6 +41,8 @@
     <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、感情の語の受け止め方・発達の段階・共通点を説明する。reference：「感情は、どう言われてきたか」の表（見方・年・ひとこと）。pdGuideMap：「感情は何に駆られて動くのか」が球の模型と歴史のページへ案内する。内側の topic：「感情は、どう言われてきたか」の表を内側の reference、「感情は何に駆られて動くのか」を内側の pdGuideMap">
     <title>感情とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotion.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/emotion.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/emotion-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="感情という言葉をどう受け止めるか。身体の変化、出来事の受け取り方、感じられる気持ちを手がかりに、代表的な見方を表で比べ、感情の力動を考える試作を紹介します。">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="emotion.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="emotion-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：並べる説の選び方と訳語は、まだ見直しの途中です。
             </div>
             <header class="reader-hero">
-                <h1>感情とは <span class="reader-version" data-reader-version="1.056" title="版。直すたびに 0.001 上がります">ver. 1.056</span></h1>
+                <h1>感情とは <span class="reader-version" data-reader-version="1.057" title="版。直すたびに 0.001 上がります">ver. 1.057</span></h1>
                 <p class="reader-subtitle">体と、解釈と、感じられる気持ちのあいだ</p>
             </header>
             <article class="reader-article prose-block">

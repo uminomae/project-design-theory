@@ -49,7 +49,7 @@ Where emotional contagion fits in the flow of emotional processing is on the fol
 
 <a id="ec-definition"></a>On the basis of what pjdhiro wrote on the blog page "Emotional processing", this page provisionally places emotional contagion as follows.
 
-**Emotional contagion is one person's [emotion](emotion.html) (in Japanese) passing to another person naturally, mostly outside awareness.**
+**Emotional contagion is one person's [emotion](emotion-en.html) passing to another person naturally, mostly outside awareness.**
 
 This stage receives emotional stimuli from the outside environment and from people. What it passes to the next stage is the emotion that has arisen in oneself and the body's reactions.
 

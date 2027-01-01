@@ -1520,7 +1520,20 @@
      "label": "今の答え",
      "text": "意識の研究は、感じがあること、いま上っている中身、目覚めの度合い、感情など、違うものを同じ「意識」の語で書いています。論が食い違って見えるとき、同じものについて反対のことを言っているとは限りません。 このサイトの定義は、まだ置いていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Definition of Consciousness",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word \"consciousness\" refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Research on consciousness writes of different things with the same word \"consciousness\": there being a feeling, the content that is coming up now, the degree of wakefulness, emotion, and so on. When theories seem at odds, they are not necessarily saying opposite things about the same thing. This site's definition has not been set yet."
+     }
+    ]
+   }
   },
   "reader/creation-definition-five-stages.html": {
    "title": "創造の定義を、創造の5段階につなぐ",
@@ -2274,7 +2287,24 @@
      "label": "注意",
      "text": "このページは、感情について、一般に言われてきた見方を中心にまとめた入口です。並べ方と読み方には、pjdhiro の補正が入っています。英語の emotion を「感情」と訳します。研究の文脈では「情動」と訳されることも多い語です。原典の文の訳は Claude によります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Emotion?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is emotion? How are changes in the body, interpretation in the head, and the feelings that are felt connected?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There is no single settled answer. Views differ in which they put first and which they give weight to: changes in the body, how an event is taken, or the feelings that are felt. Whether emotions have inborn kinds or are put together by concepts is a point on which opinion is still divided today. Nor do all the views necessarily explain the same meaning of the word “emotion”."
+     },
+     {
+      "label": "Note",
+      "text": "This page is an entrance that gathers mainly the views of emotion that have generally been put forward. pjdhiro's corrections have gone into how they are arranged and read. The Japanese original translates the English word emotion as kanjō. In the context of research, it is also often translated as jōdō. In the Japanese original, the translations of sentences from the sources are by Claude."
+     }
+    ]
+   }
   },
   "reader/emotional-contagion.html": {
    "title": "情動伝染とは",
@@ -2584,7 +2614,27 @@
      "label": "注意",
      "text": "このページは、能力の分け方を並べるもので、誰かの能力を測ったり比べたりするものではありません。英文の訳は Claude です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Ability? Executive Functions and Working Memory",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Along a line other than that of the factors of intelligence tests, how have the workings of the head been divided up?"
+     },
+     {
+      "text": "This page is one of the pages called from \"Contents: Cognitive Abilities\"."
+     },
+     {
+      "label": "Current answer",
+      "text": "Outside intelligence tests, executive functions and working memory have been divided up along another line. Executive functions are the power to move the workings of the head in line with one's own aims, without being pulled about by what is in front of one. Miyake and colleagues wrote that three functions, shifting, updating and inhibition, are moderately correlated with one another yet clearly separable. Executive functions and intelligence overlap but are not the same, write the researchers who measured them. Working memory is the working that holds what the present work needs in the head for a little while and handles it, and what can be held, Cowan writes, is about 3 to 5 meaningful chunks in young adults. The researchers on both sides write of the difficulty of measuring itself. Workings of the head that have been divided up outside intelligence tests: executive functions and working memory."
+     },
+     {
+      "label": "Note",
+      "text": "This page lines up ways of dividing abilities; it is not for measuring or comparing anyone's abilities. In the Japanese original, all translations from English are by Claude."
+     }
+    ]
+   }
   },
   "reader/falling-names.html": {
    "title": "Falling を、「〇〇な Falling」に読み分ける",
@@ -3356,7 +3406,27 @@
      "label": "注意",
      "text": "このページは、能力の分け方を並べるもので、誰かの能力を測ったり比べたりするものではありません。英文の訳は Claude です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Intelligence?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "By what arrangements have the scores of intelligence tests been divided up? Which way of dividing has now become a common language?"
+     },
+     {
+      "text": "This page is one of the pages called from \"Contents: Cognitive Abilities\"."
+     },
+     {
+      "label": "Current answer",
+      "text": "What research has been building up for a long time is an arrangement that divides abilities by the correlations between the scores of intelligence tests. In 1904 Spearman wrote that a common function shows its face in every test. Later, fluid intelligence, which solves new problems on the spot, was divided from crystallized intelligence, the knowledge one has acquired. Now a classification of abilities called CHC, which lays these over each other, is the most widely accepted in the field. Carroll's theory, one of the sources of CHC, lines abilities up in three strata: narrow abilities, broad abilities and general ability. One function shows its face in every test: Spearman's general factor. The power to solve new problems, and acquired knowledge: fluid intelligence and crystallized intelligence. Today's arrangement lines them up in three strata: CHC, and the abilities of reasoning within it."
+     },
+     {
+      "label": "Note",
+      "text": "This page lines up ways of dividing abilities; it is not for measuring or comparing anyone's abilities. In the Japanese original, all translations from English are by Claude."
+     }
+    ]
+   }
   },
   "reader/interpersonal-abilities.html": {
    "title": "人と関わる力の研究を、人間関係のスキルにつなぐ",
@@ -7803,7 +7873,27 @@
      "label": "注意",
      "text": "このページは、能力の分け方を並べるもので、誰かの能力を測ったり比べたりするものではありません。英文の訳は Claude です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Ability? Well-Known Ways of Dividing It That Did Not Survive Measurement",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Among the ways of dividing the abilities of the head that are often heard in classrooms and books, which were not supported by research that measures, and why did they not survive?"
+     },
+     {
+      "text": "This page is one of the pages called from \"Contents: Cognitive Abilities\"."
+     },
+     {
+      "label": "Current answer",
+      "text": "The ways of dividing abilities into multiple intelligences, and people into right-brained and left-brained, became widely known, but were not supported by research that measures. The effect of matching the teaching to learning styles, too, was hardly supported in the research that checked it, and at the time of a review of 2008 for many of the types it had not even been checked. What is ability? Well-known ways of dividing it that did not survive measurement: multiple intelligences, right brain and left brain, learning styles."
+     },
+     {
+      "label": "Note",
+      "text": "This page lines up ways of dividing abilities; it is not for measuring or comparing anyone's abilities. In the Japanese original, all translations from English are by Claude."
+     }
+    ]
+   }
   },
   "reader/value.html": {
    "title": "価値とは",

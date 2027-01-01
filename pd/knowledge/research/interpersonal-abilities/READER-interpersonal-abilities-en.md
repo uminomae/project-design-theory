@@ -74,7 +74,7 @@ Sources: Kihlstrom, J. F., & Cantor, N. ([2011](https://doi.org/10.1017/CBO97805
 
 <a id="ia-emotional"></a>Around the time when research on social intelligence came to a standstill, abilities for relating to people were called again by other names. One is the theory of multiple intelligences, published by the psychologist Gardner in 1983. Beside verbal and logical intelligence, Gardner placed intrapersonal intelligence, which gains access to one's own inner feelings, and interpersonal intelligence, which notices differences among other people and tells them apart.
 
-The theory of multiple intelligences as a whole, and the later criticism, are in "[Well-known ways of dividing abilities that did not survive measurement](unsupported-ability-models.html#ca-myth)" (in Japanese).
+The theory of multiple intelligences as a whole, and the later criticism, are in "[Well-known ways of dividing abilities that did not survive measurement](unsupported-ability-models-en.html#ca-myth)".
 
 The other is emotional intelligence. In a paper in 1990 the psychologists Salovey and Mayer defined emotional intelligence as a part of social intelligence. It is the ability to monitor one's own and others' feelings and emotions, to tell them apart, and to use that information to guide one's thinking and actions.
 

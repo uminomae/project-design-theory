@@ -1691,12 +1691,12 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emerging-abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/executive-functions.html",
+    "https://uminomae.github.io/project-design-theory/reader/executive-functions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
+    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
@@ -1715,7 +1715,7 @@
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html",
+    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models-en.html",
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills-en.html"
@@ -2760,14 +2760,14 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
-    "https://uminomae.github.io/project-design-theory/reader/executive-functions.html",
+    "https://uminomae.github.io/project-design-theory/reader/executive-functions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
+    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/unmeasured-abilities-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html"
+    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models-en.html"
    ]
   },
   {
@@ -3154,6 +3154,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/consciousness-en.html",
+   "path": "pd/reader/consciousness-en.html",
+   "title": "Definition of Consciousness | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis.html",
    "path": "pd/reader/consciousness-hypothesis.html",
    "title": "心と身体の間の仮説 | Project Design",
@@ -3197,7 +3219,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.023",
+   "version": "1.024",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
@@ -4564,6 +4586,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
+   "path": "pd/reader/emotion-en.html",
+   "title": "What Is Emotion? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-dynamics-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
    "path": "pd/reader/emotion-history.html",
    "title": "感情とは：感情は、どう言われてきたか | Project Design",
@@ -4595,12 +4640,11 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/guide-ds120.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -4632,7 +4676,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
@@ -4736,7 +4780,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/compassion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -5107,6 +5151,27 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/executive-functions-en.html",
+   "path": "pd/reader/executive-functions-en.html",
+   "title": "What Is Ability? Executive Functions and Working Memory | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-and-seven-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/executive-functions.html",
    "path": "pd/reader/executive-functions.html",
    "title": "能力とは：実行機能と作業記憶 | Project Design",
@@ -5116,12 +5181,10 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -6243,7 +6306,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
@@ -6575,6 +6638,27 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html",
+   "path": "pd/reader/intelligence-structure-en.html",
+   "title": "What Is Intelligence? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/analogy.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/reasoning.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
    "path": "pd/reader/intelligence-structure.html",
    "title": "知能とは | Project Design",
@@ -6584,12 +6668,10 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.037",
+   "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -6627,7 +6709,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html",
+    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills-en.html"
    ],
    "adapts": {
@@ -6714,7 +6796,7 @@
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -8255,7 +8337,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
@@ -8872,7 +8954,7 @@
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
@@ -11481,7 +11563,7 @@
     "https://uminomae.github.io/project-design-theory/reader/conflict-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
@@ -12590,7 +12672,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
+    "https://uminomae.github.io/project-design-theory/reader/consciousness-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -15294,8 +15376,8 @@
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/consciousness-en.html",
     "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis.html",
-    "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
@@ -15991,7 +16073,7 @@
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
@@ -16378,7 +16460,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/consciousness.html",
+    "https://uminomae.github.io/project-design-theory/reader/consciousness-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-en.html",
@@ -16439,15 +16521,15 @@
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emerging-abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/executive-functions.html",
+    "https://uminomae.github.io/project-design-theory/reader/executive-functions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
+    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html"
+    "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models-en.html"
    ]
   },
   {
@@ -16484,6 +16566,26 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models-en.html",
+   "path": "pd/reader/unsupported-ability-models-en.html",
+   "title": "What Is Ability? Well-Known Ways of Dividing It That Did Not Survive Measurement | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html",
    "path": "pd/reader/unsupported-ability-models.html",
    "title": "能力とは：広く知られたが、測定で残らなかった分け方 | Project Design",
@@ -16493,12 +16595,10 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -16788,7 +16888,7 @@
     "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/emerging-abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",

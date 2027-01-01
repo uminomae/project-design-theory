@@ -41,9 +41,9 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
       - [What Is Analogy?](analogy.html) (in Japanese) (under construction): how has the mental process of mapping the structure of one thing onto that of another, distant thing been studied?
   - [What Is Information Processing?](information-processing-en.html) (under construction): what does information processing point to? How do the processing of symbols and the processing of emotions bear on each other?
     - [Design Patterns of Information Processing](information-processing-patterns-en.html) (under construction): what patterns appear again and again in information processing?
-  - [What Is Intelligence?](intelligence-structure.html) (in Japanese) (under construction): in what ways have the scores of intelligence tests been sorted into groups? It looks at the general factor, fluid and crystallized intelligence, and CHC.
-  - [What Is Ability: Executive Functions and Working Memory](executive-functions.html) (in Japanese) (under construction): in a line of research separate from the factors of intelligence tests, how have the workings of the mind been divided up?
-  - [What Is Ability: Well-Known Ways of Dividing That Did Not Survive Measurement](unsupported-ability-models.html) (in Japanese) (under construction): why did measurement not bear out the ideas of multiple intelligences, right-brain and left-brain types, and learning styles?
+  - [What Is Intelligence?](intelligence-structure-en.html) (under construction): in what ways have the scores of intelligence tests been sorted into groups? It looks at the general factor, fluid and crystallized intelligence, and CHC.
+  - [What Is Ability: Executive Functions and Working Memory](executive-functions-en.html) (under construction): in a line of research separate from the factors of intelligence tests, how have the workings of the mind been divided up?
+  - [What Is Ability: Well-Known Ways of Dividing That Did Not Survive Measurement](unsupported-ability-models-en.html) (under construction): why did measurement not bear out the ideas of multiple intelligences, right-brain and left-brain types, and learning styles?
   - [What Has Not Yet Been Measured in Cognitive Abilities](unmeasured-abilities-en.html) (under construction): in the ways cognitive abilities have been divided up, what has been left unmeasured?
 
 ## What lies outside the cognitive abilities measured by intelligence tests

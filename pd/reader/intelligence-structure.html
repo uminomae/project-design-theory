@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 intelligence-structure-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：スピアマン・流動性と結晶性・CHC の三つの整理を章で並べ、「原典と、読む順」で閉じる">
     <title>知能とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="知能検査の点は、どんな整理で分けられてきたか。スピアマン 1904 の一般因子（g）、キャッテルの流動性知能と結晶性知能、キャッテル・ホーン・キャロルの三つの層の整理（CHC）と、流動性知能の下の狭い能力のうち推論の形に当たるもの（帰納・一般的な系列推論・量的推論）を原典で並べる独立ページ（工事中）。ガイド「頭脳の能力の目次」（cognitive-abilities.html）から呼ばれる一つ。">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="intelligence-structure.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="intelligence-structure-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -108,7 +115,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/intelligence-structure/READER-intelligence-structure.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>知能とは <span class="reader-version" data-reader-version="1.037" title="版。直すたびに 0.001 上がります">ver. 1.037</span></h1>
+                <h1>知能とは <span class="reader-version" data-reader-version="1.038" title="版。直すたびに 0.001 上がります">ver. 1.038</span></h1>
                 <p class="reader-subtitle">一般因子、流動性と結晶性、三つの層</p>
             </header>
             <article class="reader-article prose-block">

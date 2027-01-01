@@ -145,6 +145,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `guides-mind-en.html` | `knowledge/research/guides-mind/READER-guides-mind-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `self-other-boundary.html` | `knowledge/research/self-other-boundary/READER-self-other-boundary.md`（自他境界とは・副題「自分の気持ちと人の気持ちを、分けて、分け合う」・2026-12-05・工事中・noindex。pjdhiro の言葉「自他境界」〔2025 年は「心理的境界」〕を、本人が書いた感情処理の要素・情動伝染の体験・瞑想の変化・2023 年の英語のブログ・図「私の感情メタ認知（v1.4）」から見て、自他の区別〔ラムたち 2016・シュタインバイス 2016〕と愛着と自他の似かた〔ミクリンサーとシェイヴァー 2003〕の原典と並べる。自己の分化は、感情処理とはの心理的境界の段に置き、ここからは一文と小窓で呼ぶ〔#237・2026-12-05〕。共感とはの「近くの現象と、どう見分けるのか」と、感情処理とはの心理的境界の段からつなぐ） |
 | `emotion.html` | `knowledge/research/emotion/READER-emotion.md`（感情とは・工事中・noindex。感情の語の受け止め方、各説への一覧表、見方の共通点、力動の試作への案内） | flow |
+| `emotion-en.html` | `knowledge/research/emotion/READER-emotion-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `emotion-history.html` | `knowledge/research/emotion/READER-emotion-history.md`（感情は、どう言われてきたか・工事中・noindex。デカルトから近年の心理学・神経科学まで、一覧表の15項目の詳説と出典） | flow |
 | `falling.html` | `knowledge/research/falling/READER-falling.md`（Falling とは・副題「引かれてなってしまうことの定義と図」・2026-12-05・工事中・noindex。定義と図の部品：定義の一文と、それを図で示した「能動・受動と Falling を、自他と認知の円に置く（試し）」だけを置く。論は足していない。HOME の Falling の節の棚の先頭と、Love と駆動源の目次の一項に置く） |
 | `falling-en.html` | `knowledge/research/falling/READER-falling-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
@@ -231,8 +232,11 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `cognitive-abilities.html` | `knowledge/research/cognitive-abilities/READER-cognitive-abilities.md`（頭脳の能力の目次・ガイド・2026-11-25・工事中・noindex。2026-11-27 に、もとの「頭脳の能力は、どう分けられてきたか」の章を子のページへ移し、思考とは・知能とは・実行機能と作業記憶・広く知られたが、測定で残らなかった分け方を一文ずつで指すガイドにした。測られていない所はガイドの終わりの章。2026-12-20 に、思考と知能の扱われ方とともに unmeasured-abilities.html へ移し、章はそこへの一項にした） |
 | `cognitive-abilities-en.html` | `knowledge/research/cognitive-abilities/READER-cognitive-abilities-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `intelligence-structure.html` | `knowledge/research/intelligence-structure/READER-intelligence-structure.md`（知能とは・2026-11-27・工事中・noindex。g・流動性知能と結晶性知能・CHC の章を cognitive-abilities から移した） |
+| `intelligence-structure-en.html` | `knowledge/research/intelligence-structure/READER-intelligence-structure-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `executive-functions.html` | `knowledge/research/executive-functions/READER-executive-functions.md`（実行機能と作業記憶・2026-11-27・工事中・noindex。cognitive-abilities から移した） |
+| `executive-functions-en.html` | `knowledge/research/executive-functions/READER-executive-functions-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `unsupported-ability-models.html` | `knowledge/research/unsupported-ability-models/READER-unsupported-ability-models.md`（広く知られたが、測定で残らなかった分け方・2026-11-27・工事中・noindex。cognitive-abilities から移した） |
+| `unsupported-ability-models-en.html` | `knowledge/research/unsupported-ability-models/READER-unsupported-ability-models-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `analogy.html` | `knowledge/research/analogy/READER-analogy.md`（類推とは・副題「関係を重ねる仕組みと、仮説が生まれるところ」・2026-11-26・工事中・noindex・#206 の M7。ゲントナーの構造写像・ホリオークとサガードの多重の制約・ホフスタッターらの知覚の側・ジックとホリオークの問題解決の実験と図式・関係を見る力の発達と構え・マクスウェルとケプラーとダンバーの研究室の観察で、類推が確かめる前の推測として仮説を生むところ。調べの記録は同じディレクトリの `README.md`） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `emerging-abilities.html` | `knowledge/research/emerging-abilities/READER-emerging-abilities.md`（新しく注目されている能力・副題「テストの外で、いま能力と呼ばれ始めた名前」・2026-11-26・工事中・noindex・#206 の M4。決まった手順でない仕事・自動化のボトルネック・社会的スキル・『仕事の未来』の伸びるスキルと減るスキル・コンピテンシー〔DeSeCo・P21・欧州連合・OECD 2030〕・生きる力・社会人基礎力・三つの柱・計算論的思考・AI リテラシー・名前の付け直し〔ソフトスキル・社会情動的スキル〕・年の順の名前の一覧・「考える」能力の名前は何と組みで呼ばれたか・なぜ今かの四つの読み。並びは能力の目次の下〔思考とはからも章の問いで指す〕。調べの記録は同じディレクトリの `README.md`） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `thinking-dispositions.html` | `knowledge/research/thinking-dispositions/READER-thinking-dispositions.md`（思考を動かす構えと体力・副題「考える力が働くかを左右する、気づき・向かう気持ち・続けること・体の状態」・2026-11-26・工事中・noindex・#208 の A3。「できる」と「する」・気づく／向かう／できる・頭の良さと別に測れる構え・続ける構え・疲れと眠りと追い込まれ・並べて見えること。テンプレートは `scripts/reader-thinking-dispositions-template.html`） |
@@ -391,6 +395,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `material-checklist-en.html` | `knowledge/research/material-checklist/READER-material-checklist-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `fear-stages-use-en.html` | `knowledge/research/fear-stages-personality/READER-fear-stages-use-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `design-flow-en.html` | `knowledge/research/design-flow/READER-design-flow-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `consciousness-en.html` | `knowledge/research/consciousness/READER-consciousness-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

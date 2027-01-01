@@ -41,7 +41,7 @@ date: 2026-12-29
 
 <a id="un-definition"></a>This page provisionally defines the unconscious as follows.
 
-**The unconscious is the part of the mind's activity that goes on without rising into [consciousness](consciousness.html) (in Japanese).**
+**The unconscious is the part of the mind's activity that goes on without rising into [consciousness](consciousness-en.html).**
 
 This definition takes only what applies to both Freud and Jung. What is in it and where it comes from differ even between the two.
 

@@ -70,7 +70,7 @@ This is the place where emotion is received.
 | What happens | Concept |
 |---|---|
 | The body's reactions and a sense of something being off arrive as signals | [What Is a Signal](signal-en.html) |
-| One notices that an emotion is arising | [What Is Emotion](emotion.html) (in Japanese) |
+| One notices that an emotion is arising | [What Is Emotion](emotion-en.html) |
 
 </div>
 
