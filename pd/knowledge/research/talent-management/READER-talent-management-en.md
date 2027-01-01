@@ -19,8 +19,8 @@ Talent management is one of the skills that a World Economic Forum report lists 
 <a class="reader-linkcard glow-link" href="wef-2027-skills-en.html#wf-table">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027: Which pages cover the skill you want to build?</span><span class="reader-linkcard__sub">A table that matches pages of this site to 16 skills listed in the report. The row for talent management is "Candidate" (a possible match), and this page looks at its contents again, divided into four functions.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html#wf-table</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="competency-frameworks.html#cf-method">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">The Scope of This Site, Measured by Public Competency Frameworks: The measure (in Japanese)</span><span class="reader-linkcard__sub">The result of matching pages of this site to frameworks of ability issued by countries, international organizations and associations. The measure used on this page is borrowed from there.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/competency-frameworks.html#cf-method</span></span>
+<a class="reader-linkcard glow-link" href="competency-frameworks-en.html#cf-method">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">The Scope of This Site, Measured by Public Competency Frameworks: The yardstick</span><span class="reader-linkcard__sub">The result of matching pages of this site to frameworks of ability issued by countries, international organizations and associations. The measure used on this page is borrowed from there.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/competency-frameworks-en.html#cf-method</span></span>
 </a>
 </div>
 
@@ -82,7 +82,7 @@ Leadership is, in the report, a separate skill from talent management. In O*NET 
 
 <!--OPEN-->
 
-<a id="tm-method"></a>The measure is the same as in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html#cf-method)" (in Japanese). For each function, whether there is a page that deals with it was sorted into three.
+<a id="tm-method"></a>The measure is the same as in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html#cf-method)". For each function, whether there is a page that deals with it was sorted into three.
 
 - **Yes**: a section of a page explains the core of the function as its main topic. It need not cover every aspect; the missing aspects are written in the notes.
 - **Candidate**: the judgment depends on whether a way of doing things of this site's author can be read as an explanation of the function. It was left without being settled either way.

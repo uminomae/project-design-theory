@@ -33,6 +33,7 @@
 "cognitive-surrender": ["concept", "認知の降伏", ["委ねるもの", "自信", "見えにくいわけ"], ["降伏する"]],
 "compassion": ["concept", "慈悲", ["このサイトでの置き所", "このサイトで向かう先", "このサイトで渡すもの"], ["思いやり・慈悲を持つ", "楽を与える", "苦を抜く"]],
 "competency-frameworks": ["log", "公的な能力の枠組みで測った、このサイトの範囲", "", 0],
+"competency-frameworks-en": ["log", "The Scope of This Site, Measured by Public Competency Frameworks", "", 0],
 "complex-plane": ["map", "複素平面の目次", "複素数が関わる、十七の法則", 0],
 "complex-plane-en": ["map", "Contents: The Complex Plane", "Seventeen laws in which complex numbers are involved", 0],
 "comprehension-debt": ["own-lib", "昔から積もった理解負債は、AI で清算されるのか", "なぜ、負債を負ってまで進むのか", 0],

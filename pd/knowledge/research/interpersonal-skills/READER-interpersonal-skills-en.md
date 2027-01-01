@@ -165,7 +165,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 <a id="is-pmbok"></a>**PMBOK Guide**<br>This page also serves as a guide to where on this site one can read what corresponds to section 2.2.4.4, Interpersonal Skills, of the PMBOK Guide, seventh edition.
 
-<a id="is-competency"></a>**Public frameworks of ability**<br>Which pages of this site deal with each item of Japan's Fundamental Competencies for Working Persons and of the OECD's social and emotional skills is in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese).
+<a id="is-competency"></a>**Public frameworks of ability**<br>Which pages of this site deal with each item of Japan's Fundamental Competencies for Working Persons and of the OECD's social and emotional skills is in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html)".
 
 <a id="is-leadership"></a>**Leadership**<br>The word leadership appears in several readers on this site. Which page to start reading from is in "[Contents: Leadership](leadership-guide-en.html)".
 

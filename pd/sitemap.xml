@@ -639,8 +639,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html</loc>
+    <loc>https://uminomae.github.io/project-design-theory/reader/competency-frameworks-en.html</loc>
     <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

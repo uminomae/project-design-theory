@@ -191,7 +191,7 @@ The differences between the report's rankings and this site's view are on other 
 - "[Newly noticed abilities](emerging-abilities-en.html#ea-wef)": reads this report's growing and declining skills side by side with the names given in other research.
 - "[Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-skills2030)": the six skills where the zone of core skills in 2032 overlaps with the chapters of Love-Driven Development.
 - "[Which skills make the difference in the age of AI?](capacity-after-ai-en.html)": names judgment and seven abilities that support it, drawing an analogy from the history of tools.
-- "[The scope of this site, measured by public competency frameworks](competency-frameworks.html)" (in Japanese): matches pages of this site to the items of 11 frameworks, such as Japan's Fundamental Competencies for Working Persons and the OECD's social and emotional skills.
+- "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html)": matches pages of this site to the items of 11 frameworks, such as Japan's Fundamental Competencies for Working Persons and the OECD's social and emotional skills.
 
 </details>
 
@@ -276,7 +276,7 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 ## How were skills matched to pages?
 
-<a id="wf-method"></a>The measure is borrowed from "[The scope of this site, measured by public competency frameworks](competency-frameworks.html#cf-method)" (in Japanese), with a category for cases added. For each skill, whether there is a page that covers it is sorted into four.
+<a id="wf-method"></a>The measure is borrowed from "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html#cf-method)", with a category for cases added. For each skill, whether there is a page that covers it is sorted into four.
 
 - **Yes**: a section of a page has as its main topic how to think about the skill, how to train it, or how to use it. It need not cover every aspect; the missing aspects are written in the "Not here yet" column of the table.
 - **Candidate**: a section deals with something near the skill, but it is undecided whether its main topic is the core of the skill.

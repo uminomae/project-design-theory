@@ -107,7 +107,7 @@ The version beside the title of a reader (ver. 1.xxx) goes up by 0.001 each time
 
 <!--OPEN-->
 
-- [Contents: Evaluations of This Site](site-evaluation-en.html) (under construction): lines up the results of measuring this site with public standards issued by governments, international organizations and others. There are three now, “[This site's range, measured by public competency frameworks](competency-frameworks.html)” (in Japanese), “[The Scope of This Site, Measured by KAKENHI Review Sections](kaken-map-en.html)” and “[A Checklist for Evaluating This Site's Pages as Teaching Material](material-checklist-en.html)”, all under construction.
+- [Contents: Evaluations of This Site](site-evaluation-en.html) (under construction): lines up the results of measuring this site with public standards issued by governments, international organizations and others. There are three now, “[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html)”, “[The Scope of This Site, Measured by KAKENHI Review Sections](kaken-map-en.html)” and “[A Checklist for Evaluating This Site's Pages as Teaching Material](material-checklist-en.html)”, all under construction.
 
 ## Having an AI read and use it
 

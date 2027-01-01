@@ -120,3 +120,4 @@
 - empathy-names・empathy-holding・empathy-holding-howto・empathy-guide：名の英語は “empathy that melts in and holds”。定義文は listening-mind-en と同じ文にした。property の「持つ」は、抱持の holding と紛れないよう contents とした。HOME の棚の題も同じ名にそろえた。
 - project-pattern-state-howto：図二枚（state-touch-ryouriten-en.svg・-narrow-en.svg）を作った。図と本文の物語の言葉は、日本語の正本にある引用を Claude が訳した。「動かせない」は文脈で cannot be moved と cannot be brought about に分けた。
 - empathy：日本語で約 16 万字。原典の英語の引用は原文、仏語・独語は原文に Claude の英訳を添えた。本文の言い換えの段は趣旨の文のままにし、原文は「鍵の文」の表に置いた。
+- competency-frameworks：探した語は「English (日本語)」の形で、数と順は正本のまま。社会人基礎力の 12 の名は、公の英訳を確かめられず Claude の訳（章の頭に一文で断った）。表の根拠の引用は、リンク先の英語版にある文をそのまま引き、無いものは日本語から訳した。

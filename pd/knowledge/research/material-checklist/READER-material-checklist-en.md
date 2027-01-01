@@ -56,7 +56,7 @@ For each of the ten viewpoints, one of the five marks below is given.
 
 </div>
 
-The elements of the Fundamental Competencies for Working Persons are placed in A. B, E and F are looked at with regard to the elements placed in A. For example, if flexibility is the element placed in A, one looks at whether the definition of flexibility is explained and whether situations for using flexibility are shown. The names of the twelve elements of the Fundamental Competencies for Working Persons are in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese), and the definitions are in the table of the interim report ("From which documents" below).
+The elements of the Fundamental Competencies for Working Persons are placed in A. B, E and F are looked at with regard to the elements placed in A. For example, if flexibility is the element placed in A, one looks at whether the definition of flexibility is explained and whether situations for using flexibility are shown. The names of the twelve elements of the Fundamental Competencies for Working Persons are in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html)", and the definitions are in the table of the interim report ("From which documents" below).
 
 ## About this evaluation (why, what, who, when, from which documents, how they were changed, the order in which things were decided)
 

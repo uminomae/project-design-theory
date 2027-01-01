@@ -260,7 +260,7 @@ Sources: Heckman, J. J., & Kautz, T. ([2012](https://doi.org/10.1016/j.labeco.20
 
 The years and sources are those of the original works read for this page. They do not necessarily identify who first used a name or when. Heckman and Kautz listed the many names already in use in the literature. Long and Magerko gave a definition based on existing research on AI literacy.
 
-The results of using some of the frameworks in this list to measure which items this site covers are in “[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)” (in Japanese).
+The results of using some of the frameworks in this list to measure which items this site covers are in “[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html)”.
 
 ## What were the names of abilities for “thinking” grouped with?
 

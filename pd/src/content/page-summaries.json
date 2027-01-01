@@ -1634,7 +1634,32 @@
     {
      "text": "測ったのは範囲だけです。ページを読むとその力が育つか、教材としての質はどうかは、まだ測っていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Scope of This Site, Measured by Public Competency Frameworks",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Which abilities can one read explanations of on this site? How far do those explanations go (an account of what the ability is, how to do it, or questions for practice)?"
+     },
+     {
+      "text": "pjdhiro thinks that what people who use this site care about is whether its contents can be evaluated objectively. So the yardstick is not criteria this site set for itself but competency frameworks issued by governments, international organizations and other bodies. The two main ones are the Fundamental Competencies for Working Persons (shakaijin kisoryoku) of Japan's Ministry of Economy, Trade and Industry and the OECD's Survey on Social and Emotional Skills (SSES). Nine other frameworks (from Japan's Central Council for Education, the OECD, the EU, UNESCO, the World Economic Forum and others) were measured in the same way and placed in a later part for reference. The results of measuring this site by public standards, including others besides this one, are lined up in “Contents: Evaluations of This Site”."
+     },
+     {
+      "label": "Current answer",
+      "text": "Seen through the two main frameworks, what this site explains is abilities of the mind and of thinking, such as creating, perseverance, empathy, trust and regulating emotions and stress, and also influencing others and working together with them (17 of the 29 items). Most of the explanations are accounts of what the ability is, through definitions and the distinctions made in research (9), and accounts of where the ability wells up from, through the classics and this site's views (3). Those that go as far as how to do it (5) include a way of regulating anxiety and emotions by observing and accepting them without holding them down, a way of listening that rephrases what the other person says and gives it back, and pair programming, in which two people write one program. The way of regulating is written about as one, but what it is directed at differs by item in the original sources (sources of stress, anger and irritation, and so on). The only practice questions that readers can try are the self-check in the Breadth-of-View Screener. Making plans, conveying things, grasping the situation, energy, optimism, motivation to achieve and accepting different views have no section that explains them as its main subject. But there are sections that touch on why and where the ability comes to be acquired, and why those who cannot do it cannot (7 candidates, mostly sections on the stages of ego development and on psychological research). Discipline, responsibility, sociability, assertiveness and self-confidence have no matching section (5)."
+     },
+     {
+      "text": "The numbers are not scores that measure good or bad. They show which abilities this site reaches, and how far."
+     },
+     {
+      "text": "In the nine frameworks used for reference, of 105 items, 36 are definite matches, 25 are candidates, 13 have examples only and 31 have no match. 6 also have questions and tasks. Examples only means that an item has nothing but things the author made using that ability, or records of the path taken. Most of these are abilities related to AI, information and digital technology."
+     },
+     {
+      "text": "Only the scope was measured. Whether reading the pages develops the abilities, and how good the pages are as teaching materials, have yet to be measured."
+     }
+    ]
+   }
   },
   "reader/complex-plane.html": {
    "title": "複素平面の目次",

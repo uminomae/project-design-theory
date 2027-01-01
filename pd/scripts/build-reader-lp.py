@@ -3143,6 +3143,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 公的な能力の枠組みで測った、このサイトの範囲の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/competency-frameworks/READER-competency-frameworks-en.md",
+        ROOT / "scripts/reader-competency-frameworks-en-template.html",
+        ROOT / "reader/competency-frameworks-en.html",
+        "flow",
+    ),
+    (
         # WEF『仕事の未来レポート2027』のスキル 16 に、このサイトのページを当てた案内（2026-12-14）
         ROOT / "knowledge/research/wef-2027/READER-wef-2027-skills.md",
         ROOT / "scripts/reader-wef-2027-skills-template.html",

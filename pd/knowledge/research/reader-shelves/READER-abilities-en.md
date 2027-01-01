@@ -75,6 +75,6 @@ The other lists are [Contents: Movements of the Mind](shelf-mind-en.html), [Cont
 
 Other pages that bear on how abilities are received and how they work are [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html), [What Are Developmental Stages?](developmental-stages-en.html), [Knowing the Whole from Its Vulnerabilities](via-vulnerability-en.html), [Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html) and [Kesson-Driven Thinking](../ks/) (in Japanese).
 
-Which of the abilities listed in public competency frameworks this site's public pages covered, as of 2026-11-26, is shown in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese).
+Which of the abilities listed in public competency frameworks this site's public pages covered, as of 2026-11-26, is shown in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks-en.html)".
 
 A guide that uses the same yardstick to match pages to the skills listed in the World Economic Forum's *Future of Jobs Report 2027* is "[Skills Required in 2032, and the Readers of This Site](wef-2027-skills-en.html)". A guide to pages useful for talent management (identifying the right people, developing them, motivating them and directing their work) is "[Talent Management, and the Readers of This Site](talent-management-en.html)".
