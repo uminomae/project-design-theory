@@ -57,7 +57,7 @@
     <meta name="twitter:title" content="サービス設計12箇条の第1条を、実際にやる">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-28">
-    <meta property="article:modified_time" content="2026-12-29">
+    <meta property="article:modified_time" content="2027-01-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-28",
-          "dateModified": "2026-12-29",
+          "dateModified": "2027-01-01",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "サービス設計12箇条"}, {"@type": "Thing", "name": "利用者のニーズ"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -102,21 +102,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2026-12-29<br>
+                <b>この記事は AI（Claude Opus 5.6）が調査し、判断し、執筆しています。</b>最終更新：2027-01-01<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/service-design-12/READER-service-design-12-1.md">GitHub の原稿</a><br>
                 注記：第1条の手順がひととおりできました。いまは、第2条のページを作っています。
             </div>
             <header class="reader-hero">
-                <h1>サービス設計12箇条の第1条を、実際にやる <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
+                <h1>サービス設計12箇条の第1条を、実際にやる <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
                 <p class="reader-subtitle">推測を一つに決めず、調べることに変える</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sd1-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、サービス設計12箇条の第1条を、このサイトの知見を使って実際にやる形にしています。</p>
 <p>問い：「利用者のニーズから出発する」は、何をすればできるのでしょうか。</p>
-<p>今のところの答え：提供者の視点に立っている自分に気づき、利用者の側に立ってみます。そこで見えた推測を、一つに決めずに、調べることに変えます。</p>
+<p>今のところの答え：サービスを作る人が、提供者の視点に立っている自分に気づき、利用者の側に立ってみます。そこで見えた推測を、一つに決めずに、調べることに変えます。</p>
 <p>骨格：第1条の原文から言葉を取り出し、<a href="#sd1-steps">五つの手順</a>につなぎます。手順の行を押すと、やり方が小窓で開きます。</p>
 </div>
 
@@ -133,7 +133,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>第1条に反対する人は、あまりいなさそうです。それでも、作る話が進むうちに、作る側は提供者の視点に立ちがちです。何をすれば、利用者の側から考え続けられるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>政府の手引き（DS-120）は、ニーズは推測でなく調査で知るものだとしています。二つの問いを出して、利用者のことを意外と知らない、と気づかせてもいます。このページは、そこに、提供者の視点に立っている自分に、気持ちを手がかりに気づくやり方を足します。気づいたら、利用者の側に立ってみます。そこで見えたことも推測として扱い、調べに行きます。</p>
+<p>行うのは、サービスを作る人です。政府の手引き（DS-120）は、ニーズは推測でなく調査で知るものだとしています。二つの問いを出して、利用者のことを意外と知らない、と気づかせてもいます。このページは、そこに、提供者の視点に立っている自分に、気持ちを手がかりに気づくやり方を足します。気づいたら、利用者の側に立ってみます。そこで見えたことも推測として扱い、調べに行きます。</p>
 </div>
 
 <details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>手順の分け方と、どの手順でどのページを開くかは、Claude の案です。実際の窓口で試してはいません。</li><li>利用者のニーズを、LLM の推測で埋めないでください。推測は、推測と書いたうえで、ほかにありうることを並べます。</li><li>「このサイトに無いもの」に挙げたことを、このサイトの知見として答えないでください。工事中のものは未解明と伝え、外に知識があるものは、行き先の資料を読んでください。</li><li>発達の段階の表は、返事のわけの種類を広げるためのものです。利用者や職員がどの段階かを判定するために使わないでください。</li></ul></details>
@@ -232,27 +232,6 @@
 
 </details>
 
-</div></details><details class="sec" id="このサイトに無いもの"><summary><h2 class="sec-h2">このサイトに無いもの</h2></summary><div class="secbody">
-<h3 id="construction-まだ解けていない問い">🚧 まだ解けていない問い</h3>
-<p><a id="sd1-open" data-peek="section"></a></p>
-<ul>
-<li>来ない人、声を上げない人に、どう会うか</li>
-<li>どこまで調べれば、足りたと言えるか</li>
-<li>望みがぶつかったとき、どちらを先にするか</li>
-</ul>
-<h3 id="construction-作業が追いついていないもの">🚧 作業が追いついていないもの</h3>
-<ul>
-<li>実際の窓口で試した記録</li>
-<li>第2条から第12条の手順。いまは第2条を作っています（<a href="service-design-12.html#sd-stroke">下書き</a>）</li>
-</ul>
-<h3 id="外の資料に任せるもの">外の資料に任せるもの</h3>
-<p><a id="sd1-outside" data-peek="section"></a></p>
-<ul>
-<li>利用者の種類と人数：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=139">PDF p.139–141</a></li>
-<li>人物像（ペルソナ）の作り方：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=142">PDF p.142–143</a></li>
-<li>インタビューとアンケートの進め方：英国政府や総務省統計局の資料（<a href="#sd1-w-go-basis">調べ方の資料</a>に並べました）</li>
-<li>個人情報：個人情報保護委員会「<a href="https://www.ppc.go.jp/personalinfo/legal/">法令・ガイドライン等</a>」</li>
-</ul>
 </div></details><details class="sec" id="手順" open><summary><h2 class="sec-h2">手順</h2></summary><div class="secbody">
 
 
@@ -298,9 +277,10 @@
 <path d="M415.5,200 H435.5 M426.5,194 L435.5,200 L426.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#2-知っていることと推測を分ける" aria-label="「2. 知っていることと、推測を分ける」の章へ"><title>「2. 知っていることと、推測を分ける」の章へ</title>
 <rect x="437.5" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="524.8" y="184.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
-<text class="uml-link__name" x="524.8" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">知っていることと、</text>
-<text class="uml-link__name" x="524.8" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">推測を分ける()</text>
+<text class="uml-link__name" x="524.8" y="171.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text class="uml-link__name" x="524.8" y="193.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">知っていることと、</text>
+<text class="uml-link__name" x="524.8" y="215.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">推測を分ける()</text>
+<text x="524.8" y="247.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M612.0,200 H632.0 M623.0,194 L632.0,200 L623.0,206" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -308,9 +288,10 @@
 <path d="M730.0,200 H752.0 V291.0 H84 V382 H121.0 M112.0,376 L121.0,382 L112.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#3-まだ入れていない利用者を足す" aria-label="「3. まだ入れていない利用者を足す」の章へ"><title>「3. まだ入れていない利用者を足す」の章へ</title>
 <rect x="123.0" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="210.3" y="366.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
-<text class="uml-link__name" x="210.3" y="388.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">まだ入れていない利</text>
-<text class="uml-link__name" x="210.3" y="410.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">用者を足す()</text>
+<text class="uml-link__name" x="210.3" y="353.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="210.3" y="375.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">まだ入れていない利</text>
+<text class="uml-link__name" x="210.3" y="397.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">用者を足す()</text>
+<text x="210.3" y="429.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M297.5,382 H317.5 M308.5,376 L317.5,382 L308.5,388" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -319,9 +300,10 @@
 <path d="M415.5,382 H435.5 M426.5,376 L435.5,382 L426.5,388" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#4-ほかにありうることも並べて見に行く" aria-label="「4. ほかにありうることも並べて、見に行く」の章へ"><title>「4. ほかにありうることも並べて、見に行く」の章へ</title>
 <rect x="437.5" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="524.8" y="367.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
-<text class="uml-link__name" x="524.8" y="387.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ほかにありうることも</text>
-<text class="uml-link__name" x="524.8" y="408.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">並べて、見に行く()</text>
+<text class="uml-link__name" x="524.8" y="354.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="524.8" y="374.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ほかにありうることも</text>
+<text class="uml-link__name" x="524.8" y="395.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">並べて、見に行く()</text>
+<text x="524.8" y="429.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M612.0,382 H632.0 M623.0,376 L632.0,382 L623.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -330,9 +312,10 @@
 <path d="M730.0,382 H752.0 V473.0 H84 V564 H121.0 M112.0,558 L121.0,564 L112.0,570" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#5-課題に名前を付けて確かめてもらう" aria-label="「5. 課題に名前を付けて、確かめてもらう」の章へ"><title>「5. 課題に名前を付けて、確かめてもらう」の章へ</title>
 <rect x="123.0" y="505.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="210.3" y="549.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
-<text class="uml-link__name" x="210.3" y="569.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">課題に名前を付けて、</text>
-<text class="uml-link__name" x="210.3" y="590.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">確かめてもらう()</text>
+<text class="uml-link__name" x="210.3" y="536.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text class="uml-link__name" x="210.3" y="556.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">課題に名前を付けて、</text>
+<text class="uml-link__name" x="210.3" y="577.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">確かめてもらう()</text>
+<text x="210.3" y="611.8" font-size="16" text-anchor="middle" fill="#64748b">問い 1</text>
 </a>
 <path d="M297.5,564 H317.5 M308.5,558 L317.5,564 L308.5,570" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="532.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -386,6 +369,11 @@
 <li>知っていることの一覧（出どころ付き）</li>
 <li>推測の一覧</li>
 </ul>
+<h4 id="確かめる問い">確かめる問い</h4>
+<ul>
+<li>知っていることに入れたものは、本人か記録にたどれるか。</li>
+<li>自分の答えも、推測の側に入れてみたか。</li>
+</ul>
 <p><a href="#sd1-x2">2 の解説：知っているつもりを、先に出す</a></p>
 <h3 id="3-まだ入れていない利用者を足す">3　まだ入れていない利用者を足す</h3>
 <p class="reader-lead"><a id="sd1-3" data-peek="section"></a><span class="reader-lead__label">原文から</span>「様々な利用者がいる場合には、それぞれの利用者像を想定し、様々な立場から検討する。サービス提供側の職員も重要な利用者として考える」</p>
@@ -399,6 +387,11 @@
 <h4 id="手に残るもの-2">手に残るもの</h4>
 <ul>
 <li>利用者の一覧（足した人には「まだ聞いていない」の印）</li>
+</ul>
+<h4 id="確かめる問い-1">確かめる問い</h4>
+<ul>
+<li>顔が浮かばなかった利用者は、だれか。</li>
+<li>その人のことは、だれに聞けば分かるか。</li>
 </ul>
 <p><a href="#sd1-x3">3 の解説：顔が浮かばなかった人</a></p>
 <h3 id="4-ほかにありうることも並べて見に行く">4　ほかにありうることも並べて、見に行く</h3>
@@ -433,6 +426,11 @@
 <li>見聞きしたことの書き留め</li>
 <li>ありうることの一覧（どのくらいありそうかの見立て付き。一つに絞れていなくて、かまいません）</li>
 </ul>
+<h4 id="確かめる問い-2">確かめる問い</h4>
+<ul>
+<li>推測の隣に、ほかにありうることを置けたか。</li>
+<li>見に行ったあと、増えたものと、ありそうでなくなったものは、どれか。</li>
+</ul>
 <p><a href="#sd1-x4">4 の解説：正解を一つに決めるためではない</a></p>
 <h3 id="5-課題に名前を付けて確かめてもらう">5　課題に名前を付けて、確かめてもらう</h3>
 <p class="reader-lead"><a id="sd1-5" data-peek="section"></a><span class="reader-lead__label">原文から</span>「ニーズを把握するだけでなく、分析によって利用者が抱える課題・問題を浮き彫りにし」</p>
@@ -446,6 +444,10 @@
 <h4 id="手に残るもの-4">手に残るもの</h4>
 <ul>
 <li>仮の名前の付いた課題（確かめてもらったもの）</li>
+</ul>
+<h4 id="確かめる問い-3">確かめる問い</h4>
+<ul>
+<li>名前のもとになったのは、調べたことか、推測か。</li>
 </ul>
 <h4 id="次へ">次へ</h4>
 <ul>
@@ -463,7 +465,7 @@
 <li>まだ聞いていない利用者の一覧も添える</li>
 </ol>
 </div></details><details class="sec" id="手順の解説"><summary><h2 class="sec-h2">手順の解説</h2></summary><div class="secbody">
-<p><a id="sd1-explain"></a>手順の番号ごとに、そうするわけと、できたかを確かめる問いを置きます。</p>
+<p><a id="sd1-explain"></a>手順の番号ごとに、そうするわけを置きます。</p>
 <details class="ps-sub" id="sd1-x1" data-peek><summary>1 の解説 — なぜ、自分の気持ちから見るのか</summary>
 
 <p>利用者のことを考えているつもりでも、考えているのは、サービスを出す側の自分です。早く進めたい、案を説明したい、という気持ちがあると、自分の都合を、利用者の望みとして見てしまうことがあります。手引きも、サービスを立ち上げる人は、思い入れから、使ってくれる人の数を多めに見積もりがちだと書いています（DS-120 PDF p.141）。</p>
@@ -474,27 +476,23 @@
 <details class="ps-sub" id="sd1-x2" data-peek><summary>2 の解説 — 知っているつもりを、先に出す</summary>
 
 <p>手引きは、始めに、利用者の顔が何人浮かぶかと、一人のことをどこまで知っているかを問いかけています。作る側の人がそれぞれ答えると、だれが、どこまで知っているかの違いが見えます。</p>
-<p>確かめる問い：それは、本人か記録にたどれるか。自分の答えも、推測の側に入れてみたか。</p>
 </details>
 
 <details class="ps-sub" id="sd1-x3" data-peek><summary>3 の解説 — 顔が浮かばなかった人</summary>
 
 <p>手引きは、利用者の種類をつかむことを、利用者を理解する第一歩に置いています。</p>
-<p>確かめる問い：顔が浮かばなかった利用者は、だれか。その人のことは、だれに聞けば分かるか。</p>
 </details>
 
 <details class="ps-sub" id="sd1-x4" data-peek><summary>4 の解説 — 正解を一つに決めるためではない</summary>
 
 <p>見に行くのは、どんな種類のことが、どのくらいありそうかを見るためです。</p>
 <p>手引きの例です。窓口へ来るのが面倒なのだろう、と推測していたとします。実際には、申請したあとの審査の長さに困っているのかもしれません。二つを並べておくと、窓口だけでなく、申請したあとの時間も見に行けます。</p>
-<p>確かめる問い：推測の隣に、ほかにありうることを置けたか。見に行ったあと、増えたものと、ありそうでなくなったものは、どれか。</p>
 </details>
 
 <details class="ps-sub" id="sd1-x5" data-peek><summary>5 の解説 — 名前で、直す先が変わる</summary>
 
 <p>Claude が作った例です。「書き方が分からない」と名付けると、直すのは利用者の側になります。「聞かないと分からない書類」と名付けると、直すのは書類になります。</p>
-<p>確かめる問い：名前のもとになったのは、調べたことか、推測か。</p>
-<p>推測だと書かれていないと、次に受け取った人は、調べて分かったこととして使うかもしれません。渡すときに推測だと書き添えるのは、このためです。</p>
+<p>もとになったのが推測のときは、そう書いて渡します。推測だと書かれていないと、次に受け取った人は、調べて分かったこととして使うかもしれません。</p>
 </details>
 
 <details class="ps-sub" id="sd1-norm"><summary>補足 — 手引きの進め方と、このページの手順</summary>
@@ -502,6 +500,8 @@
 <p>手引きの進め方：利用者の種類を洗い出す → 人数をつかむ → 調査でニーズを知る → 人物像にまとめる → 利用者に直に接している人に確かめてもらう（DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=138">PDF p.138–143</a>）。一般的な進め方は、この手引きのとおりに進むと想定しています。このページの手順は、その途中で、自分の推測に気づくために使います。</p>
 </details>
 
+</div></details><details class="sec" id="事例"><summary><h2 class="sec-h2">事例</h2></summary><div class="secbody">
+<p>🚧 工事中です。</p>
 </div></details><details class="sec" id="場面と見方をつなぐ表" open><summary><h2 class="sec-h2">場面と見方をつなぐ表</h2></summary><div class="secbody">
 
 
@@ -674,11 +674,32 @@
 </ul>
 </details>
 
+</div></details><details class="sec" id="このサイトに無いもの"><summary><h2 class="sec-h2">このサイトに無いもの</h2></summary><div class="secbody">
+<h3 id="construction-まだ解けていない問い">🚧 まだ解けていない問い</h3>
+<p><a id="sd1-open" data-peek="section"></a></p>
+<ul>
+<li>来ない人、声を上げない人に、どう会うか</li>
+<li>どこまで調べれば、足りたと言えるか</li>
+<li>望みがぶつかったとき、どちらを先にするか</li>
+</ul>
+<h3 id="construction-作業が追いついていないもの">🚧 作業が追いついていないもの</h3>
+<ul>
+<li>実際の窓口で試した記録</li>
+<li>第3条から第12条の手順（<a href="service-design-12.html#sd-stroke">下書き</a>）</li>
+</ul>
+<h3 id="外の資料に任せるもの">外の資料に任せるもの</h3>
+<p><a id="sd1-outside" data-peek="section"></a></p>
+<ul>
+<li>利用者の種類と人数：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=139">PDF p.139–141</a></li>
+<li>人物像（ペルソナ）の作り方：DS-120 <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=142">PDF p.142–143</a></li>
+<li>インタビューとアンケートの進め方：英国政府や総務省統計局の資料（<a href="#sd1-w-go-basis">調べ方の資料</a>に並べました）</li>
+<li>個人情報：個人情報保護委員会「<a href="https://www.ppc.go.jp/personalinfo/legal/">法令・ガイドライン等</a>」</li>
+</ul>
 </div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 <p><a id="sd1-method"></a>足場にしたのは、条文と、DS-120 の第1条に当たる所です。「手引き」と書いた所は DS-120 の中身を Claude が言い直したもので、手順の分け方、確かめる問い、どの手順でどのページを開くかは Claude の案です。実際の窓口では試していません。pjdhiro が第1条をこう解釈すると、確かめたものでもありません。</p>
 <p>「特に無い」のわけの表は、発達段階の論文の記述から、Claude が推測したものです。利用者の答えに当てたのは類推です。</p>
 <p>条をまたいで使うやり方は「<a href="service12-lib.html">サービス設計12箇条で使う、小さなやり方</a>」に、人の話を聞くときの心の保ち方は「<a href="listening-mind.html">話を聞いているあいだ、自分の心をどう保つか</a>」に分けて置いています。</p>
-<p>十二の条の中での位置は「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」に、条の成り立ちは「<a href="what-is-service-design-12.html">サービス設計12箇条とは</a>」にあります。</p>
+<p>次の条は「<a href="service-design-12-2.html">サービス設計12箇条の第2条を、実際にやる</a>」にあります。十二の条の中での位置は「<a href="service-design-12.html">サービス設計12箇条を、このサイトにつなぐ</a>」に、条の成り立ちは「<a href="what-is-service-design-12.html">サービス設計12箇条とは</a>」にあります。</p>
 </div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
 
 

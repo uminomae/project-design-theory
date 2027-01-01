@@ -11781,7 +11781,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -11797,6 +11797,7 @@
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-2.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
@@ -11813,17 +11814,20 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/joushiki/good-intentions.html",
+    "https://uminomae.github.io/project-design-theory/reader/attention.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
     "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
     "https://uminomae.github.io/project-design-theory/reader/service12-lib.html",

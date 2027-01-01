@@ -39,9 +39,10 @@
 <path d="M415.5,200 H435.5 M426.5,194 L435.5,200 L426.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#2-知っていることと推測を分ける" aria-label="「2. 知っていることと、推測を分ける」の章へ"><title>「2. 知っていることと、推測を分ける」の章へ</title>
 <rect x="437.5" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="524.8" y="184.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
-<text class="uml-link__name" x="524.8" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">知っていることと、</text>
-<text class="uml-link__name" x="524.8" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">推測を分ける()</text>
+<text class="uml-link__name" x="524.8" y="171.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2.</text>
+<text class="uml-link__name" x="524.8" y="193.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">知っていることと、</text>
+<text class="uml-link__name" x="524.8" y="215.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">推測を分ける()</text>
+<text x="524.8" y="247.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M612.0,200 H632.0 M623.0,194 L632.0,200 L623.0,206" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -49,9 +50,10 @@
 <path d="M730.0,200 H752.0 V291.0 H84 V382 H121.0 M112.0,376 L121.0,382 L112.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#3-まだ入れていない利用者を足す" aria-label="「3. まだ入れていない利用者を足す」の章へ"><title>「3. まだ入れていない利用者を足す」の章へ</title>
 <rect x="123.0" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="210.3" y="366.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
-<text class="uml-link__name" x="210.3" y="388.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">まだ入れていない利</text>
-<text class="uml-link__name" x="210.3" y="410.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">用者を足す()</text>
+<text class="uml-link__name" x="210.3" y="353.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="210.3" y="375.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">まだ入れていない利</text>
+<text class="uml-link__name" x="210.3" y="397.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">用者を足す()</text>
+<text x="210.3" y="429.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M297.5,382 H317.5 M308.5,376 L317.5,382 L308.5,388" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -60,9 +62,10 @@
 <path d="M415.5,382 H435.5 M426.5,376 L435.5,382 L426.5,388" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#4-ほかにありうることも並べて見に行く" aria-label="「4. ほかにありうることも並べて、見に行く」の章へ"><title>「4. ほかにありうることも並べて、見に行く」の章へ</title>
 <rect x="437.5" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="524.8" y="367.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
-<text class="uml-link__name" x="524.8" y="387.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ほかにありうることも</text>
-<text class="uml-link__name" x="524.8" y="408.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">並べて、見に行く()</text>
+<text class="uml-link__name" x="524.8" y="354.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="524.8" y="374.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ほかにありうることも</text>
+<text class="uml-link__name" x="524.8" y="395.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">並べて、見に行く()</text>
+<text x="524.8" y="429.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M612.0,382 H632.0 M623.0,376 L632.0,382 L623.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -71,9 +74,10 @@
 <path d="M730.0,382 H752.0 V473.0 H84 V564 H121.0 M112.0,558 L121.0,564 L112.0,570" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#5-課題に名前を付けて確かめてもらう" aria-label="「5. 課題に名前を付けて、確かめてもらう」の章へ"><title>「5. 課題に名前を付けて、確かめてもらう」の章へ</title>
 <rect x="123.0" y="505.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="210.3" y="549.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
-<text class="uml-link__name" x="210.3" y="569.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">課題に名前を付けて、</text>
-<text class="uml-link__name" x="210.3" y="590.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">確かめてもらう()</text>
+<text class="uml-link__name" x="210.3" y="536.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5.</text>
+<text class="uml-link__name" x="210.3" y="556.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">課題に名前を付けて、</text>
+<text class="uml-link__name" x="210.3" y="577.6" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">確かめてもらう()</text>
+<text x="210.3" y="611.8" font-size="16" text-anchor="middle" fill="#64748b">問い 1</text>
 </a>
 <path d="M297.5,564 H317.5 M308.5,558 L317.5,564 L308.5,570" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="532.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
