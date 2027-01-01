@@ -2751,7 +2751,7 @@
       "text": "Every chapter writes the view (pjdhiro's hypothesis, and how this page places things) first, and what happens in mathematics after it. The heads of paragraphs carry the marks View and In mathematics. The fold-out sections marked “More” are paragraphs of mathematics. Historical facts checked against the original sources are also written in the “In mathematics” paragraphs."
      },
      {
-      "text": "The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “What is an angle?”."
+      "text": "The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “What Is an Angle?”."
      }
     ]
    }
@@ -4928,7 +4928,7 @@
     "title": "Connecting Math Functions to the Style of Man Pages",
     "overview": [
      {
-      "text": "At the end of the page \"What Euler's identity folded up\", Claude added what had been unfolded on that page to the manual entry for the function exp. On reading that entry, pjdhiro said this."
+      "text": "At the end of the page \"What Euler's Identity Folded Up\", Claude added what had been unfolded on that page to the manual entry for the function exp. On reading that entry, pjdhiro said this."
      },
      {
       "text": "pjdhiro's view (translated by Claude): I'd like something where you gather descriptions like this and call them up as the man of humankind. It's humor, but wouldn't it be good for an LLM?"
@@ -5679,7 +5679,26 @@
     {
      "text": "「直交」には、道具ごとに違う意味があります。ふつうの直角（ユークリッドの直交）のほかに、時間と空間の直交（ミンコフスキーの直交）、関数どうしの直交があります。位置と運動量は、直交とは別の「対」（シンプレクティックの対）です。一覧では、どの意味の直交か、対かも書きます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is an Orthogonal Axis?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Were the natural logarithm and e, from the very start, tools for handling the axis orthogonal to the plane of the circle? What other tools are there that handle an orthogonal axis?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Checked against original sources, the name \"natural\" was used as a pair with the \"tabular\" logarithm, whose base is 10. In the same supplement Mercator also used this logarithm for the quadrature of the hyperbola. Later Euler explained, as the reason for the name, that it can express the quadrature of the hyperbola. In the places checked in the texts of those who gave the name, no mention of circles or imaginary numbers is found, and it was after the name had come into use that this logarithm was tied to the arc of the circle by imaginary numbers. In mathematics, what gives rise to the right-angled direction is i, and e is the base that makes the speed of turning in that direction exactly 1. Besides the imaginary axis of the complex numbers, there are many tools that handle an axis crossing the number line at a right angle, such as the three imaginary axes of the quaternions and the turning arrows of alternating current."
+     },
+     {
+      "text": "At the head of each passage a mark is placed to show which of the following it is: View (pjdhiro's question, and this page's reading), In mathematics and In history. The \"plain words\" lines in the list of tools are rewordings written by Claude for people who do not come in by way of the number line, and are not meant as assertions of mathematics. Translations from the original sources are by Claude."
+     },
+     {
+      "text": "\"Orthogonal\" has a different meaning for each tool. Besides the ordinary right angle (Euclidean orthogonality), there are the orthogonality of time and space (Minkowski orthogonality) and the orthogonality of functions to each other. Position and momentum are a \"pair\" that is something other than orthogonal (a symplectic pair). The list also says which meaning of orthogonality it is, or whether it is a pair."
+     }
+    ]
+   }
   },
   "reader/peirce-love-abduction.html": {
    "title": "パースの創造的な愛とアブダクションを、Love と呼びたいものにつなぐ",
@@ -7828,7 +7847,7 @@
      },
      {
       "label": "Current answer",
-      "text": "First, the table below matches the definitions of five words. Next, the page looks at why words miss each other even when definitions are matched. What is where is lined up in the guide table. What project design is, and where it sits among the academic fields, is written in \"What Is Project Design?\" (in Japanese). pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose."
+      "text": "First, the table below matches the definitions of five words. Next, the page looks at why words miss each other even when definitions are matched. What is where is lined up in the guide table. What project design is, and where it sits among the academic fields, is written in \"What Is Project Design?\". pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose."
      },
      {
       "label": "Provisional definitions",
@@ -8692,7 +8711,20 @@
     {
      "text": "対象 → プロジェクト"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Project Design?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is project design, and where among the fields of study does it stand?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way it proceeds. PMI too, in its explanation of project management, writes that ways of proceeding such as predictive and adaptive are chosen and tailored to fit the setting. In remaking the way of proceeding, what project design claims is the same. Project design sees everything that becomes a problem for a project to go well as something it deals with. It also takes into view what psychology has shown: that estimates tend to be too optimistic, and that people have habits in how they behave when things miss. In this view it stands between management studies, industrial engineering and design studies. This site looks at this practice from three viewpoints: Doing (what is done), Being (what is happening) and Falling (being drawn in and coming to be so without meaning to)."
+     }
+    ]
+   }
   },
   "reader/what-is-service-design-12.html": {
    "title": "サービス設計12箇条とは",

@@ -79,7 +79,7 @@ The side on which, in perception, light and sound from outside become signals wi
 
 The same textbook writes of emotion as a subjective state that we often call our feelings, and writes that it results from the combination of subjective experience, expression, cognitive appraisal and physiological responses. MeSH places emotions as affective states that can be experienced and have arousing and motivational properties.
 
-GO has almost no terms for emotion or feeling. The review above writes that emotion, like cognition, is a fuzzy and contentious category. The ways in which emotion has been seen are lined up on the concept page "[What Is Emotion](emotion-en.html)".
+GO has almost no terms for emotion or feeling. The review above writes that emotion, like cognition, is a fuzzy and contentious category. The ways in which emotion has been seen are lined up on the concept page "[What Is Emotion?](emotion-en.html)".
 
 The textbook writes that how the experience of emotion relates to cognitive processing, and which happens first, is still a topic of research and debate. It then sets side by side the view of Lazarus, that appraisal mediates between a stimulus and an emotional response, and the view of Zajonc, that some emotions occur separately from, or before, our cognitive interpretation.
 

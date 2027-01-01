@@ -182,7 +182,7 @@ It can be inferred that the word holding may be received in different directions
 
 ## About this page
 
-Claude is responsible for the text of this page. Treating holding as a general word, and putting this site's own reading of it on a separate page, are both based on pjdhiro's view. The earlier version, written on 2026-12-11, contained this site's own reading. The definition, the two cases and the view of what supports holding were moved on 2026-12-30 to "[Connecting holding to “the holding of X”](holding-names.html)" (in Japanese).
+Claude is responsible for the text of this page. Treating holding as a general word, and putting this site's own reading of it on a separate page, are both based on pjdhiro's view. The earlier version, written on 2026-12-11, contained this site's own reading. The definition, the two cases and the view of what supports holding were moved on 2026-12-30 to "[Connecting Holding to “the Holding of X”](holding-names.html)" (in Japanese).
 
 ## Sources
 

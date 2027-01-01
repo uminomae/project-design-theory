@@ -24,7 +24,7 @@ date: 2026-12-23
 
 <!--OPEN-->
 
-The meaning of the word itself is looked at in the concept page "[What is development?](development-en.html)". Here, "development" in the dictionary and the development of Love-Driven Development are lined up at the same three places.
+The meaning of the word itself is looked at in the concept page "[What Is Development?](development-en.html)". Here, "development" in the dictionary and the development of Love-Driven Development are lined up at the same three places.
 
 <div class="tablefit ks-stack">
 
@@ -180,7 +180,7 @@ Within the name "Love-Driven Development", the driving source is [what I want to
 
 <!--OPEN-->
 
-This page moves and rearranges the passages on how Love-Driven Development sees development, from the chapter "What does development point to?" in Part 7 of the reader "What I Want to Call Love-Driven Development β". In the English edition, the passages on dictionaries and strategy research remain in the original reader; in Japanese they are in the concept page "[What is development?](development-en.html)".
+This page moves and rearranges the passages on how Love-Driven Development sees development, from the chapter "What does development point to?" in Part 7 of the reader "What I Want to Call Love-Driven Development β". In the English edition, the passages on dictionaries and strategy research remain in the original reader; in Japanese they are in the concept page "[What Is Development?](development-en.html)".
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-en.html">

@@ -241,7 +241,7 @@ People move when they feel that something is missing. That missingness is usuall
 Other pages that touch on what I want to call Love are these.
 
 - Isn't it like gravity? — "[Isn't love like gravity?](gravity-love-en.html)"
-- What other people have written as Love — "[What is Love?](love-history.html)" (in Japanese)
+- What other people have written as Love — "[What Is Love?](love-history.html)" (in Japanese)
 
 ## How it may be received at different stages of development
 

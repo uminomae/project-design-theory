@@ -133,7 +133,7 @@ It is a way of writing in which connections that could not be seen on the way ah
 
 <details><summary>More — keeping hold without hurrying to an answer (holding)</summary>
 
-The part about moving on while holding things without deciding their meaning looks as if it overlaps with “holding” (*hōji*), which pjdhiro remembered from the talk of post-order recursion. Holding is a word of “[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)”: when you notice a lack or a sense of something being off, you do not give an answer right away but keep it as a question. The definition, and what supports it, are gathered on a separate page, “[What Is Holding (hōji)](holding-en.html)”.
+The part about moving on while holding things without deciding their meaning looks as if it overlaps with “holding” (*hōji*), which pjdhiro remembered from the talk of post-order recursion. Holding is a word of “[Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/)”: when you notice a lack or a sense of something being off, you do not give an answer right away but keep it as a question. The definition, and what supports it, are gathered on a separate page, “[What Is Holding (Hōji)?](holding-en.html)”.
 
 </details>
 
@@ -385,7 +385,7 @@ What is borrowed is the part that sees the self as an overlap of more than one, 
 
 If self-recognition sees only the side of the ego, the actual steps drift away from the estimate. When one looks back on that gap, a self one was not aware of comes into view; that is the reading (the calculation applied to the formula is in the fold below).
 
-Jung's word shadow itself is gathered on the concept page “[What Is the Shadow (Jung)](shadow-en.html)”.
+Jung's word shadow itself is gathered on the concept page “[What Is the Shadow (Jung)?](shadow-en.html)”.
 
 <details id="jp-self-calc" data-peek><summary>More — applying the multiplication of self and self to the formula</summary>
 
@@ -734,7 +734,7 @@ Splitting here is what the psychoanalyst Klein calls splitting. It is a movement
 - Ishizu and Zeki (2014): when the results of an experiment on the sublime are compared with earlier experiments on beauty, separate brain systems seem to be involved in the sublime and in beauty. At the same time, photographs felt to be sublime can be felt as beautiful or as ugly ([paper](https://doi.org/10.3389/fnhum.2014.00891))
 - Klein (1946): splitting is a defense against anxiety, and idealization comes out as a pair with the fear of persecution ([PEP-Web record](https://pep-web.org/browse/document/IJP.027.0099A))
 - Carhart-Harris et al. (2014): the hypothesis that regressed states of cognition, such as the psychedelic state and dreams, may be at the boundary between order and disorder (criticality). That archetypal themes rise to consciousness in dreams, psychosis and altered states of consciousness is introduced by citing Jung ([paper](https://doi.org/10.3389/fnhum.2014.00020))
-- Research in which the beauty of mathematical formulas works in the same place in the brain as the beauty of pictures and music is seen in the reader “[What Is Beauty](beauty-en.html#bt-euler)”.
+- Research in which the beauty of mathematical formulas works in the same place in the brain as the beauty of pictures and music is seen in the reader “[What Is Beauty?](beauty-en.html#bt-euler)”.
 
 All of these were checked against the text. In the Japanese original of this page, the translations are by Claude.
 
@@ -803,7 +803,7 @@ If the shape of the field of beauty, God and love is the same at every size, the
 
 Within mathematics there are examples in which similar shapes also appear in other formulas. When the calculation that looks for the solutions of a cubic equation by Newton's method is lined up on a map by the number that moves the places of the solutions, copies of the Mandelbrot set appear on that map (Douady and Hubbard, 1985).
 
-However, the reason is not self-similarity under change of size. It is that a part of the repeated formula folds a disc-like region over two-to-one in the same way as `z² + c`. What resembles the hypothesis of this chapter goes only as far as the same shape appearing in another place. Details are on the concept page “[What Is the Julia Set](julia-set-en.html)”.
+However, the reason is not self-similarity under change of size. It is that a part of the repeated formula folds a disc-like region over two-to-one in the same way as `z² + c`. What resembles the hypothesis of this chapter goes only as far as the same shape appearing in another place. Details are on the concept page “[What Is the Julia Set?](julia-set-en.html)”.
 
 In the chapter “[Seeing the formula one step at a time, with numbers on the plane](#jp-sq)”, this page has seen the two-to-one that sends `z` and `−z` to one place. Since copies appearing in other formulas also come from the same two-to-one folding, the two may be connected at one place. This is Claude's reading, not something that has been confirmed.
 

@@ -41,7 +41,7 @@ The definition of "information processing" is on the following page.
 
 <a id="ipp-three"></a>This page sets side by side three ways of looking at information processing in terms of symbols, and gives them equal weight.
 
-- This site's symbolic information processing: decoding, interpretation, encoding (the concept page "[What Is Symbolic Information Processing](symbolic-processing-en.html)")
+- This site's symbolic information processing: decoding, interpretation, encoding (the concept page "[What Is Symbolic Information Processing?](symbolic-processing-en.html)")
 - The design patterns of software
 - The symbol processing of cognitive science
 

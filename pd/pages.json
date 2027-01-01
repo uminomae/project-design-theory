@@ -772,7 +772,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -3175,7 +3175,7 @@
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-set-en.html",
     "https://uminomae.github.io/project-design-theory/reader/man-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html",
+    "https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools-en.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html"
    ]
   },
@@ -4245,7 +4245,7 @@
     "https://uminomae.github.io/project-design-theory/reader/requirements-definition-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -5491,7 +5491,7 @@
     "https://uminomae.github.io/project-design-theory/reader/middle-voice.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -8059,7 +8059,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -8546,7 +8546,7 @@
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -10063,7 +10063,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -11152,6 +11152,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools-en.html",
+   "path": "pd/reader/orthogonal-axis-tools-en.html",
+   "title": "What Is an Orthogonal Axis? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdInquiry",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html",
    "path": "pd/reader/orthogonal-axis-tools.html",
    "title": "直交する軸とは | Project Design",
@@ -11161,10 +11184,9 @@
    "authorship": "claude-request",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
@@ -12546,7 +12568,7 @@
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/value-en.html",
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -12671,7 +12693,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-management.html",
     "https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -12747,7 +12769,7 @@
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ],
    "adapts": {
     "hub": "where it helps in requirements definition",
@@ -16279,7 +16301,7 @@
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
+    "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
   },
   {
@@ -17888,6 +17910,40 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html",
+   "path": "pd/reader/what-is-project-design-en.html",
+   "title": "What Is Project Design? How the Term Is Used, and One Definition | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/plan-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-management.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html",
    "path": "pd/reader/what-is-project-design.html",
    "title": "プロジェクトデザインとは — 語の使われ方と、一つの定義 | プロジェクトデザイン",
@@ -17897,7 +17953,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

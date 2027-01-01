@@ -154,8 +154,8 @@ It can also end with merely being grated on, without going on to the vortex. The
 
 - [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-shadow): in an exploratory reading that sees the self as two overlapping parts, the ego and the shadow, for the side one is not aware of
 - [What Is the Unconscious?](unconscious-en.html#un-in-site): as something within the unconscious, and also as one of the workings of the unconscious
-- [What Is Self-Realization](self-realization-en.html#sr-accept): as one of the grounds for the view of accepting both weakness and evil, it draws on the passage where Jung says that human nature is also full of shadows
-- [How words are misread by state of mind](mind-state-words.html) (in Japanese): as the suppression of the shadow, in Cook-Greuter's descriptions of the stages
+- [What Is Self-Realization?](self-realization-en.html#sr-accept): as one of the grounds for the view of accepting both weakness and evil, it draws on the passage where Jung says that human nature is also full of shadows
+- [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese): as the suppression of the shadow, in Cook-Greuter's descriptions of the stages
 
 ## How might it be received, depending on the stage of development?
 

@@ -222,7 +222,7 @@ Sources: [Sutton (2012)](https://repository.mmu.ac.uk/articles/journal_contribut
 
 </details>
 
-More: [What Is the Enneagram](enneagram-en.html).
+More: [What Is the Enneagram?](enneagram-en.html).
 
 ## pjdhiro splits the phenomenon into internal and external factors — holes, pressure, tolerance
 
@@ -376,8 +376,8 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 <a id="pa-response"></a>For responding after the analysis, there are, for example, accepting, and supporting being with anxiety.<!--出どころ:発言 2026-12-10--> These pages are in Japanese.
 
 - [What Is Anxiety: returning to protection, or continuing to face it](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese)
-- [What Is Emotional Processing](emotional-processing-en.html#ep-flow-table)
-- [What Is Trust in Knowledge](knowledge-trust-en.html)
+- [What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)
+- [What Is Trust in Knowledge?](knowledge-trust-en.html)
 - [How words are misunderstood depending on the state of the mind](mind-state-words.html) (in Japanese)
 
 There are more pages that help, beyond those above. They can be followed from the guide [Interpersonal skills](interpersonal-skills-en.html).
@@ -427,7 +427,7 @@ The page also says that acceptance, inclusion and empathy often seem to work bet
 |---|---|
 | The present state of a person's mind | This page |
 | The technique of initializing the observer's mind itself | [What is shikan](shikan-en.html) |
-| The structure of receiving, digesting and passing on emotions that arise | [The process of emotional processing](emotional-processing-mine-en.html) |
-| What the term emotional processing means | [What is emotional processing](emotional-processing-en.html) |
+| The structure of receiving, digesting and passing on emotions that arise | [The Process of Emotional Processing](emotional-processing-mine-en.html) |
+| What the term emotional processing means | [What Is Emotional Processing?](emotional-processing-en.html) |
 | A way of thinking driven by the lack or discomfort felt in the body | [Kesson-driven thinking](../ks/) (in Japanese) |
 | Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills-en.html) |

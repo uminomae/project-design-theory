@@ -97,7 +97,7 @@ The numbers with i (i, 2i, 3i, …) are lined up straight above 0, at right angl
 
 Raise the arrow, and although its length is the same, the value measured on the real axis gets smaller. This value is found by length × cos(angle). cos (cosine) is the proportion of the length that remains on the real axis when one drops straight down to it from a slanted arrow.
 
-Since cos 90 degrees = 0, an arrow standing straight up is 0 on the real axis. For a refresher on cos and sin as the horizontal and vertical position of the tip of a turned rod, see the chapter on trigonometric ratios of "[What is an angle?](angle-rotation-en.html#ar-ratio)".
+Since cos 90 degrees = 0, an arrow standing straight up is 0 on the real axis. For a refresher on cos and sin as the horizontal and vertical position of the tip of a turned rod, see the chapter on trigonometric ratios of "[What Is an Angle?](angle-rotation-en.html#ar-ratio)".
 
 ### It is similar to the height of a mountain on a map
 

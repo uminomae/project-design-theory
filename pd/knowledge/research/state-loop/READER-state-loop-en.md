@@ -57,7 +57,7 @@ The same person is being asked the same thing. It is hard to think that ability 
 <tr><td><b>Grip</b> (level)</td><td>How strongly one is caught up in that protecting. The stronger the grip, the more defensive, reactive and automatic one becomes; the weaker it is, the looser one's way of responding</td><td>Goes up and down from day to day and from moment to moment</td></tr>
 </tbody></table></div></div>
 
-pjdhiro reads the combination of type and level not as a kind of person but as a present state ("[What are the kinds of fear?](protected-holes-en.html)"). This page uses this as its definition of a state of the mind.
+pjdhiro reads the combination of type and level not as a kind of person but as a present state ("[What Are the Kinds of Fear?](protected-holes-en.html)"). This page uses this as its definition of a state of the mind.
 
 <div class="reader-lead" id="sl-definition"><span class="reader-lead__label">Provisional definition</span>
 <p><b>The fear-and-grip state transition model</b> is one model that looks at movements of the mind from fear and from the strength of the grip of protecting.</p>
@@ -76,7 +76,7 @@ When there are two or more things a person wants to protect, the grip, too, is l
 
 There is no need to assign a level number. What is looked at is whether the way of responding in the same situation has become heavier than before.
 
-The sources for this way of writing, with types, levels, and movement from day to day, are in "[What Is the Enneagram?](enneagram-en.html#the-nine-levels-of-health-within-a-type)" and "[What are the kinds of fear?](protected-holes-en.html)".
+The sources for this way of writing, with types, levels, and movement from day to day, are in "[What Is the Enneagram?](enneagram-en.html#the-nine-levels-of-health-within-a-type)" and "[What Are the Kinds of Fear?](protected-holes-en.html)".
 
 ### Giving names to states
 
@@ -111,7 +111,7 @@ What separates the states is the strength of the grip and the size of the pressu
 
 The names are landmarks, not clear dividing lines. pjdhiro sees a state not as switching suddenly at a certain point but as shifting while the proportions change little by little. pjdhiro sees having two states half and half as [conflict](conflict-en.html). So when it is hard to settle on one, one looks at which two states one is between, and which of them one is closer to.
 
-Protecting is not a bad state. "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese) sees protecting not as a sign of illness but as a coping response.
+Protecting is not a bad state. "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese) sees protecting not as a sign of illness but as a coping response.
 
 ### Before giving a name, decide the span of time
 
@@ -127,7 +127,7 @@ When two people's readings do not agree, too, one may be looking at a remark mad
 
 ### Tracing it in one person
 
-How one person passes through the states is traced, using *Run, Melos!* and *Frieren: Beyond Journey's End* as examples, in "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese, under construction).
+How one person passes through the states is traced, using *Run, Melos!* and *Frieren: Beyond Journey's End* as examples, in "[Following the Changes of the Mind in Two Stories](state-loop-cases.html)" (in Japanese, under construction).
 
 ## What moves a state?
 
@@ -186,7 +186,7 @@ This page sees the side of these conditions as mainly where the people around ca
 
 All of these are paths by which a state "may shift"; it is not said that it always shifts this way. The [figure of the named states](state-loop.html#五つの状態) (in Japanese) does not draw the path that goes back to protecting from "as usual" after the grip has loosened.
 
-The two that were added are the path from protecting straight to holding, and the path from being shaken straight back to "as usual". Both were seen in the one day of Melos ("[Following the changes of the mind in two stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
+The two that were added are the path from protecting straight to holding, and the path from being shaken straight back to "as usual". Both were seen in the one day of Melos ("[Following the Changes of the Mind in Two Stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
 
 ### Being shaken
 
@@ -246,7 +246,7 @@ The section "[Stages and states](developmental-stages-en.html#stages-and-states)
 
 If they are written mixed together, even what happened without one's meaning it looks as if it had been done on purpose. So one tries writing "doing" in the upper row and "ending up" in the lower row. Places where one of them stops the other, or sets it moving, may come into view.
 
-They are separated to make them easier to see. Both are happening to the same one person. Even what the person did not mean to do can look, to those around, like something the person is doing ("[What Is Falling](falling-en.html)"). What cannot be said to be either is placed between the two rows.
+They are separated to make them easier to see. Both are happening to the same one person. Even what the person did not mean to do can look, to those around, like something the person is doing ("[What Is Falling?](falling-en.html)"). What cannot be said to be either is placed between the two rows.
 
 ### Seeing resources behind pressure, tolerance and support
 
@@ -382,7 +382,7 @@ These are subjects tried against the view. They are only seen as similar; it is 
 
 ### Points that are easy to mistake
 
-- **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names-en.html#when-an-apology-looks-like-an-acknowledgment-but-serves-as-a-defense)").
+- **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Reading Kinds of Acceptance by Depth](acceptance-names-en.html#when-an-apology-looks-like-an-acknowledgment-but-serves-as-a-defense)").
 - **Holding is not always good.** If the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
 - **Tolerance is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions-en.html).
 
@@ -396,7 +396,7 @@ To try it in a situation of one's own, one can ask the following three questions
 2. Do the people nearby seem able to go on holding while shaken? Do they have enough time and rest?
 3. Among the things that may happen next, which can be checked?
 
-For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese, under construction) can be used. For choosing by what you want to know, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html)" (in Japanese, under construction).
+For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the Changes of the Mind in Two Stories](state-loop-cases.html)" (in Japanese, under construction) can be used. For choosing by what you want to know, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html)" (in Japanese, under construction).
 
 The same questions can also be handed over when consulting an AI. In that case, add "Do not settle on one state" and "Do not make up paths that are not written".
 

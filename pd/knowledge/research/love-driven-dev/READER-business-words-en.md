@@ -227,13 +227,13 @@ Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *Americ
 
 </details>
 
-To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages-en.html).
+To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation-en.html) to the paper of Ryan and Deci. The theory of stages can be followed from [What Are Developmental Stages?](developmental-stages-en.html).
 
 <a id="ldd-negative-capability"></a>
 
 ### Negative capability
 
-The letter of Keats, who named this word, can be read in "[What is negative capability?](negative-capability-en.html)".
+The letter of Keats, who named this word, can be read in "[What Is Negative Capability?](negative-capability-en.html)".
 
 <div class="tablefit cols-2">
 

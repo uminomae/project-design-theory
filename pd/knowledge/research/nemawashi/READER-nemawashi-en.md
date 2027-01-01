@@ -77,7 +77,7 @@ The *Britannica International Encyclopaedia, Micropaedia* explains that, from th
 
 <a id="nw-why"></a>When things are decided in a meeting, what people did before the decision does not remain in the minutes. The word nemawashi gives a name to those hard-to-see moves.
 
-The *Britannica International Encyclopaedia, Micropaedia* gives the way villages decided things as the background of this practice. In Japanese villages unanimity was the principle, and a conflict of opinions was held to endanger the village's existence. For a decision to take the form of everyone agreeing together, opinions need to be brought into line before that. The way villages decided things is also touched on in "[What is a meeting?](meeting-en.html#mt-why)".
+The *Britannica International Encyclopaedia, Micropaedia* gives the way villages decided things as the background of this practice. In Japanese villages unanimity was the principle, and a conflict of opinions was held to endanger the village's existence. For a decision to take the form of everyone agreeing together, opinions need to be brought into line before that. The way villages decided things is also touched on in "[What Is a Meeting?](meeting-en.html#mt-why)".
 
 There are other words for similar moves. The same encyclopedia compares nemawashi with lobbying directed at legislators in the United States. Its explanation is that, while lobbying extends to trying to influence public opinion, nemawashi has more the character of adjusting interests among the parties concerned.
 
@@ -133,7 +133,7 @@ It is also possible to see the voices at the edge only as obstacles to getting t
 <a id="nw-site"></a>This site takes up nemawashi as one of the situations of interpersonal skills.
 
 - **As a mechanism that processes emotions**: the "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)" places nemawashi alongside [meetings](meeting-en.html), [negotiation](negotiation-en.html) and [conflict](conflict-en.html). They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
-- **The link with the flow of receiving emotions**: "[What Is Emotional Processing](emotional-processing-en.html)" looks at the flow in which emotions are received, sorted out and digested. The third side on this page corresponds to the case where that receiving is done one person at a time, before the meeting.
+- **The link with the flow of receiving emotions**: "[What Is Emotional Processing?](emotional-processing-en.html)" looks at the flow in which emotions are received, sorted out and digested. The third side on this page corresponds to the case where that receiving is done one person at a time, before the meeting.
 
 ## How to do it
 

@@ -192,7 +192,7 @@ There are also places where they do not overlap.
 
 </div>
 
-What is alike is the form of moving the object one step back. It cannot be said that the two do the same thing. This site's use is called "metadesign of projects" and is told apart from the other uses ("[Telling Kinds of Metadesign Apart by Name](metadesign-names-en.html)"). The word design itself is looked at in "[What Is Design](design-en.html)".
+What is alike is the form of moving the object one step back. It cannot be said that the two do the same thing. This site's use is called "metadesign of projects" and is told apart from the other uses ("[Telling Kinds of Metadesign Apart by Name](metadesign-names-en.html)"). The word design itself is looked at in "[What Is Design?](design-en.html)".
 
 ## How to do it
 

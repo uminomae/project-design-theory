@@ -15,7 +15,7 @@ date: 2026-12-29
 
 <p class="reader-summary__title">Overview</p>
 
-At the end of the page "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)", Claude added what had been unfolded on that page to the manual entry for the function exp. On reading that entry, pjdhiro said this.
+At the end of the page "[What Euler's Identity Folded Up](euler-unfolded-en.html#eo-help)", Claude added what had been unfolded on that page to the manual entry for the function exp. On reading that entry, pjdhiro said this.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I'd like something where you gather descriptions like this and call them up as the man of humankind. It's humor, but wouldn't it be good for an LLM?
 
@@ -57,7 +57,7 @@ When a function is written in the form of a manual entry, default values that ar
 
 This entry takes the form of additions to something that came before. What came before is content written, in separate places, in the longer explanations of mathematical libraries and textbooks (Exp in the Wolfram Language, man exp(3) in C, textbooks of complex analysis and so on).
 
-To that was added what was unfolded on the page "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)". <span class="help-add">The colored lines</span> are the additions.
+To that was added what was unfolded on the page "[What Euler's Identity Folded Up](euler-unfolded-en.html#eo-help)". <span class="help-add">The colored lines</span> are the additions.
 
 <pre class="help-doc" id="man-exp-doc"><b>exp(z)</b>
   Takes a complex number z and returns e to the power z.
@@ -135,9 +135,9 @@ To that was added what was unfolded on the page "[What Euler's identity folded u
 <p>Pages to read in detail:</p>
 
 - [Euler's formula](euler-formula-en.html): explains, in words that can be read with junior high school mathematics, that e<sup>iθ</sup> is the point reached by going a distance θ round the circle of radius 1 (definition and explanation).
-- [What Euler's identity folded up](euler-unfolded-en.html): starting from the question of whether the Zen circle and the unit circle are alike, it starts from the unit circle, then looks at the identity again in terms of quaternions to unfold it, and checks the assumptions (the axis of rotation, the order of multiplication, the rotating number that comes back after two turns) and the views on the sphere and on the map. The colored lines of this entry come from here.
-- [What is an angle?](angle-rotation-en.html): a review that reads an angle as an amount of turning.
-- [Reading the Zen circle with high-school math](zen-circle-hs-en.html): follows, with high school mathematics only, that the turning is counterclockwise at speed 1 only when the base is e, and the view on the sphere.
+- [What Euler's Identity Folded Up](euler-unfolded-en.html): starting from the question of whether the Zen circle and the unit circle are alike, it starts from the unit circle, then looks at the identity again in terms of quaternions to unfold it, and checks the assumptions (the axis of rotation, the order of multiplication, the rotating number that comes back after two turns) and the views on the sphere and on the map. The colored lines of this entry come from here.
+- [What Is an Angle?](angle-rotation-en.html): a review that reads an angle as an amount of turning.
+- [Reading the Zen Circle with High-School Math](zen-circle-hs-en.html): follows, with high school mathematics only, that the turning is counterclockwise at speed 1 only when the base is e, and the view on the sphere.
 
 <details><summary>More — code for checking the numbers of the entry on the spot</summary>
 

@@ -370,7 +370,7 @@ Reading the table from top to bottom, the main anxiety from Conformist to Plural
 
 At Self-protective the main anxiety is written as being eliminated, at Strategist as not being able to live by one's potential or one's cherished principles, and at the Construct-aware stage as being understood by hardly anyone. In this view, the differences in what looks threatening and how one protects oneself lie on the side of the details and complexity one can handle, that is, of what one can take as an object and what one still sees the world through (Claude's reading).
 
-Defenses are not written of only as something bad (for the nature of defenses, see "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛は心が自分を守る不随意の動き)", in Japanese). Cook-Greuter writes that the greater the threat feels, the more people may harden their current view (p.9).
+Defenses are not written of only as something bad (for the nature of defenses, see "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛は心が自分を守る不随意の動き)", in Japanese). Cook-Greuter writes that the greater the threat feels, the more people may harden their current view (p.9).
 
 It is written that, on the whole, the later the stage, the less need there is for defensive moves (p.9). At the same time, it is also written that narcissistic tendencies appear at every stage (p.10). A stage without defenses is not depicted here either.
 
@@ -378,7 +378,7 @@ The page that looks at stages and defenses crossed with each other is [Reading e
 
 <details><summary>More — the levels of defense, and the organizations one is drawn to</summary>
 
-The names used for the levels of defense ("immature" for fantasy and projection, "mature" for suppression and sublimation) are Vaillant's. Cook-Greuter writes that Vaillant was the first to look at defenses as means of coping, and wrote of the defenses preferred along the path of ego development (p.9). The levels of defense as a whole are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
+The names used for the levels of defense ("immature" for fantasy and projection, "mature" for suppression and sublimation) are Vaillant's. Cook-Greuter writes that Vaillant was the first to look at defenses as means of coping, and wrote of the defenses preferred along the path of ego development (p.9). The levels of defense as a whole are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
 
 For some stages, Cook-Greuter also writes of the organizations people are drawn to. People at the Conformist stage are said to seek acceptance and protection by something large, and to be drawn to organizations with a clear identity and hierarchy, and to the military with its command and control (p.34). Some engineers, bureaucrats and members of various professions are said to fit in with the Expert stage (p.39). These are descriptions of what people are drawn to, and do not confirm that organizations work well in those combinations.
 
@@ -398,7 +398,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 <details class="ps-sub" id="when-threatened-one-protects-ones-current-view"><summary>When threatened, one protects one's current view</summary>
 
-**Defense**<br>The mind has ways of protecting itself from anxiety and pain, and these are called defenses ("[What Are Psychological Defense Mechanisms](defense-mechanisms.html)", in Japanese). Cook-Greuter writes that when their current mechanism of meaning-making is disturbed, people tend to deny what disturbs it, or not to look at it, in order to stay safely within what they know. As examples of psychological defenses, Cook-Greuter gives denial, projection and rationalization. It is also written, on the other hand, that defenses are indispensable for survival and for coping with stress (p.9).
+**Defense**<br>The mind has ways of protecting itself from anxiety and pain, and these are called defenses ("[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)", in Japanese). Cook-Greuter writes that when their current mechanism of meaning-making is disturbed, people tend to deny what disturbs it, or not to look at it, in order to stay safely within what they know. As examples of psychological defenses, Cook-Greuter gives denial, projection and rationalization. It is also written, on the other hand, that defenses are indispensable for survival and for coping with stress (p.9).
 
 **Loevinger's text**<br>Loevinger, as cited by Cook-Greuter (from p.4 of the book written with Hy), writes that the ego keeps its stability, its identity and its coherence by selecting observations that do not fit its current state and shutting them out, and also grants that what is coherent to one person is meaningless words to another (p.9 of Cook-Greuter).
 
@@ -460,7 +460,7 @@ Apart from the stage, which is one's usual way of seeing, O'Fallon calls the pos
 
 pjdhiro sees states as moving back and forth regardless of the stage of development. pjdhiro also sees that, even if the stage roughly fits, there are differences from person to person. As one of those differences, pjdhiro sees a difference in the kind of fear, arising from fixation, which is itself also related to temperament. pjdhiro does not look at it in a frame in which people at the same stage protect themselves in the same way and return in the same way.
 
-The note that places this view as a hypothesis, that the kind of fear has an effect on differences in how one returns, and sets it beside types of personality and the severity of protection, is "[Connecting ego development stages and personality to fear](fear-stages-personality-en.html)".
+The note that places this view as a hypothesis, that the kind of fear has an effect on differences in how one returns, and sets it beside types of personality and the severity of protection, is "[Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html)".
 
 <details><summary>Sources</summary>
 
@@ -619,7 +619,7 @@ It is also written that talk of diversity and equality has taken root in the law
 
 For pjdhiro, theories of adult development also gave words for sharing with others how people talk past each other.
 
-When the texts on this site take up a single word, they apply this view to that word. For the word *kōsō* it is in "[What Is Kōsō (Vision and Conception)](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese); for the call for psychological safety, in the table in Part 1 of "[What Is Psychological Safety](psychological-safety-en.html#ps-stage-table)"; for intrinsic motivation, in "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html)"; and for the words of business, on the page "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-words)", which belongs to What I Want to Call Love-Driven Development. Other words can be looked up in [How words are misread by state of mind](mind-state-words.html) (in Japanese).
+When the texts on this site take up a single word, they apply this view to that word. For the word *kōsō* it is in "[What Is Kōsō (Vision and Conception)](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese); for the call for psychological safety, in the table in Part 1 of "[What Is Psychological Safety](psychological-safety-en.html#ps-stage-table)"; for intrinsic motivation, in "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html)"; and for the words of business, on the page "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-words)", which belongs to What I Want to Call Love-Driven Development. Other words can be looked up in [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese).
 
 <details><summary>Sources</summary>
 

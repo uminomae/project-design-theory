@@ -105,7 +105,7 @@ The sutra begins: when the bodhisattva Avalokiteśvara was practicing the deep p
 
 Form points to what exists as a thing, such as visible shapes and sounds. Emptiness has been read as form having no fixed content, not as there being nothing (<a href="#hs-sayings">What has been said of the Heart Sutra?</a>).
 
-The phrase says that there is no emptiness apart from form, and no form apart from emptiness. The place where this phrase is seen as not two (nonduality) is in the concept page “[What Is Funi (Nonduality)](nondual.html#nd-shingyo)” (in Japanese).
+The phrase says that there is no emptiness apart from form, and no form apart from emptiness. The place where this phrase is seen as not two (nonduality) is in the concept page “[What Is Funi (Nonduality)?](nondual.html#nd-shingyo)” (in Japanese).
 
 ### The pairs are negated one by one
 
@@ -239,10 +239,10 @@ The phrases of negation (「不生不滅・不垢不淨・不增不減」, neith
 
 <a id="hs-in-site"></a>On this site, the Heart Sutra is touched on in the following places. The last one does not touch on the Heart Sutra, but is connected with it through shikan.
 
-- [What Is Funi (Nonduality)](nondual.html#nd-shingyo) (in Japanese): where form and emptiness are seen as not two
+- [What Is Funi (Nonduality)?](nondual.html#nd-shingyo) (in Japanese): where form and emptiness are seen as not two
 - [Love-Driven Development: Seen from five viewpoints](ldd-viewpoints-en.html#ldd-zen): in the chapter on the viewpoint of Zen, as one of the words cited
 - [A Year of Making the App Called Me Readable](love-trajectory-en.html#ldd-shingyo): in “From emotion processing to what is not two”, as a clue by which the yardsticks of good and bad come off
-- [What Is Shikan (Stopping and Seeing)](shikan-en.html): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
+- [What Is Shikan (Stopping and Seeing)?](shikan-en.html): where the opening of the sutra, in which Avalokiteśvara sees the five aggregates by the light of wisdom, overlaps with the practice of contemplation
 - [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-zero): where the mind of the one who looks is brought by shikan to a calm baseline state (through shikan)
 
 In the chapter on the viewpoint of Zen in Love-Driven Development, pjdhiro sees the closeness of this sutra and this theory as follows.

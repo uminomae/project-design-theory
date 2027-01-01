@@ -57,7 +57,7 @@ Its counterpart, emotional processing, and information processing, which contain
 
 On this site, following pjdhiro's view, a symbol is pictured as what results when the brain interprets, as a symbol, a signal that conveys visual or auditory information ("[What Is a Signal?](signal-en.html#sg-definition)").
 
-Information processing in the broad sense is the processing of the signals that flow through the body ("[What Is Information Processing](information-processing-en.html#ip-definition)"). It has two aspects, symbolic information processing and emotional processing. That the two are treated as a rough frame is explained in "[What Is Information Processing](information-processing-en.html#ip-definition)".
+Information processing in the broad sense is the processing of the signals that flow through the body ("[What Is Information Processing?](information-processing-en.html#ip-definition)"). It has two aspects, symbolic information processing and emotional processing. That the two are treated as a rough frame is explained in "[What Is Information Processing?](information-processing-en.html#ip-definition)".
 
 The flow from input to output is in the left column of the flow chart that pjdhiro made. The input is a message. In the processing stage, decoding, interpretation and encoding are lined up vertically. The output is a message. The chart and how to read it are in the section on running side by side with symbolic information processing in the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-flow)". The left column of the chart is the symbolic information processing of this page.
 

@@ -1147,6 +1147,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザインとはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/what-is-project-design/READER-what-is-project-design-en.md",
+        ROOT / "scripts/reader-what-is-project-design-en-template.html",
+        ROOT / "reader/what-is-project-design-en.html",
+        "flow",
+    ),
+    (
         # プロジェクトの語は、どこで取り違えられるか（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/project-word-misreadings/READER-project-word-misreadings.md",
         ROOT / "scripts/reader-project-word-misreadings-template.html",
@@ -2078,6 +2085,13 @@ PAGES = [
         ROOT / "knowledge/research/orthogonal-axis-tools/READER-orthogonal-axis-tools.md",
         ROOT / "scripts/reader-orthogonal-axis-tools-template.html",
         ROOT / "reader/orthogonal-axis-tools.html",
+        "flow",
+    ),
+    (
+        # 直交する軸とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/orthogonal-axis-tools/READER-orthogonal-axis-tools-en.md",
+        ROOT / "scripts/reader-orthogonal-axis-tools-en-template.html",
+        ROOT / "reader/orthogonal-axis-tools-en.html",
         "flow",
     ),
     (

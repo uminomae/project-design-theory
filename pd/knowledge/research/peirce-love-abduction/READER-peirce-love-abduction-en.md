@@ -179,7 +179,7 @@ In the same paper Peirce takes up a conviction of the nineteenth century, that p
 
 <details><summary>Sources</summary>
 
-Sources: Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200 (the original journal is in [a copy on the Internet Archive](https://archive.org/details/sim_monist_1893-01_3_2)). Pages are those of [the reprint in Cohen (ed.), *Chance, Love, and Logic* (1923)](https://archive.org/details/chanceloveandlog00peiruoft); pp.267–300 were checked against the text (public domain; a scan of a University of Toronto copy). In the Japanese original, the translations are by Claude. [What is Love?](love-history.html#lh-peirce) (in Japanese) cites the same paper by the pages of The Monist. The page that sets a full Japanese translation beside the original is "[Reading Peirce's "Evolutionary Love" in Japanese](../translations/peirce-evolutionary-love-ja.html)" (in Japanese) (the translation is by Claude and has not yet been reviewed by a person).
+Sources: Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200 (the original journal is in [a copy on the Internet Archive](https://archive.org/details/sim_monist_1893-01_3_2)). Pages are those of [the reprint in Cohen (ed.), *Chance, Love, and Logic* (1923)](https://archive.org/details/chanceloveandlog00peiruoft); pp.267–300 were checked against the text (public domain; a scan of a University of Toronto copy). In the Japanese original, the translations are by Claude. [What Is Love?](love-history.html#lh-peirce) (in Japanese) cites the same paper by the pages of The Monist. The page that sets a full Japanese translation beside the original is "[Reading Peirce's "Evolutionary Love" in Japanese](../translations/peirce-evolutionary-love-ja.html)" (in Japanese) (the translation is by Claude and has not yet been reviewed by a person).
 
 </details>
 
@@ -307,7 +307,7 @@ In the three papers read for this page, the word abduction itself does not appea
 
 Peirce also writes that, since retroduction does not give certainty, the hypothesis must be tested. Even so, he writes that every plank of the bridge by which science advances is first laid by retroduction. Those planks are, in his way of writing, the spontaneous conjectures of instinctive reason.
 
-"[What Is Hypothesis Thinking](hypothesis-thinking-en.html)" looks at where this inference of making hypotheses falls within the general definition of creative thinking and the research on it, and at what writers have said drives the making of hypotheses.
+"[What Is Hypothesis Thinking?](hypothesis-thinking-en.html)" looks at where this inference of making hypotheses falls within the general definition of creative thinking and the research on it, and at what writers have said drives the making of hypotheses.
 
 <details><summary>More — key sentences of the original</summary>
 

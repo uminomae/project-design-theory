@@ -85,3 +85,4 @@
 - anshin・leadership-names・acceptance-names：安心は本文で *anshin*、山岸の語は assurance (*anshin*)。辞書と報告書の引用は日本語の題を残して Claude の訳を添えた。
 - personality・angle-rotation：性格は personality、パーソナリティ障害の区分の名は DSM-5・ICD-11 の英語。動く図（angle-add・angle-faces）の字も英語。
 - plan・project-pattern-facade：ファサードの図 5 枚は `pd/assets/img/project-pattern-facade-<名>-en.svg`（日本語の svg を直したら、英語の svg も直す）。見立て＝conjecture、付箋＝sticky note。service12-lib の英語の JSON のリンクは、行き先の英語版ができた時に、組み直すと自分で英語版へ向く。
+- orthogonal-axis-tools・what-is-project-design：ページへのリンクの字は h1 に合わせる（head の題は検索向けで長いことがある）。プロジェクトデザインの定義は conceiving, designing and, while moving forward, remaking。

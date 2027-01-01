@@ -195,7 +195,7 @@ Sources: ironic processes = [Wegner (1994)](https://doi.org/10.1037/0033-295X.10
 
 It may be that the self-destruction of the good is hard to stop because pursuing the good feels like happiness to the person who is pursuing it. Theories that speak for good things make the people who read them feel positive. For that reason, this page thinks, going on taking in only that theory may make it hard to see the side that the theory has cut off (fluctuations, collisions, the bad side).
 
-In *Strategy Safari*, Mintzberg and coauthors lined up views of strategy as ten schools, and placed at the opening the poem of the blind men and the elephant. That flatness is looked at in "[Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html)". How to aim for Nonaka's ideal is in "[Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement-en.html)".
+In *Strategy Safari*, Mintzberg and coauthors lined up views of strategy as ten schools, and placed at the opening the poem of the blind men and the elephant. That flatness is looked at in "[Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html)". How to aim for Nonaka's ideal is in "[Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For](nonaka-complement-en.html)".
 
 The movement of seeing the good side as larger than it is has been called idealization in psychoanalysis (Freud). Klein tied idealization to the movement of separating the good side and the bad side. These two movements are looked at in the chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" of "What Is Trust".
 

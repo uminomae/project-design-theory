@@ -42,7 +42,7 @@ date: 2026-12-29
 <p><strong>In terms of the stages of creation,</strong> this site writes the process by which things come into being in five stages: field, wave, edge, vortex and bundle ("<a href="../cs/?lang=en">Exploring Creation</a>"; a tentative definition). Falling is the part of these from the field to the vortex. Field, wave and edge look as if they go on without any relation to me. Within that, with me and the field still not separable, things swirl into a vortex as if drawn in by something.</p>
 </div>
 
-On HOME and in "[What is project design](what-is-project-design.html#三つの視点と二つの順番)" (in Japanese), it is put briefly as "being drawn by something I want to call Love, so that it happens, with me as the place where it happens".
+On HOME and in "[What Is Project Design?](what-is-project-design-en.html#three-viewpoints-and-two-orders)", it is put briefly as "being drawn by something I want to call Love, so that it happens, with me as the place where it happens".
 
 **Falling is different from the middle voice.** Both words call to mind a movement that cannot be said outright to be either something one does or something done to one, so one is drawn to read them as overlapping. But the middle voice is a name given to a form of the verb (voice). Falling is the name this site gave to the movement described in the provisional definition above. Moreover, where the middle voice directs attention differs from one theory to another, and it has not settled into one definition. To keep the two apart is pjdhiro's view. How the middle voice has been defined is in "[What Is the Middle Voice?](middle-voice.html)" (in Japanese).
 
@@ -71,7 +71,7 @@ In *Dejitaru Daijisen* too, these two are divided into separate meanings. Fallin
 
 </div>
 
-The fever falling away (*okori ga ochiru*, waking from a state of being engrossed) has something close to acceptance. "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names-en.html)" writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has left one before one noticed, that resembles the fever falling away.
+The fever falling away (*okori ga ochiru*, waking from a state of being engrossed) has something close to acceptance. "[Reading Kinds of Acceptance by Depth](acceptance-names-en.html)" writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has left one before one noticed, that resembles the fever falling away.
 
 The same acceptance, spoken of from the side of what comes off, may be "falls away", and spoken of from the side of where one arrives, may be "falls into the belly" (Claude's reading).
 

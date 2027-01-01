@@ -74,7 +74,7 @@ Where compassion fits in the flow of emotional processing is on the following pa
 <details id="cp-checked" data-peek hidden><summary>How far this was checked</summary>
 
 - The *Visuddhimagga* was read not in the original Pali but in the English translation by Ñāṇamoli, which Claude put into Japanese for the Japanese original of this page.
-- For the *Dà zhìdù lùn* and the *Tannishō*, the page uses what was checked against the original text for "[What Is Love](love-history.html#lh-karuna)" (in Japanese).
+- For the *Dà zhìdù lùn* and the *Tannishō*, the page uses what was checked against the original text for "[What Is Love?](love-history.html#lh-karuna)" (in Japanese).
 - The papers by Goetz and colleagues and by Neff were read in the original.
 
 </details>
@@ -185,7 +185,7 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 ### <span class="toc-sec"></span>Where the views divide, depending on the theory
 
 - **Whether one shares the suffering**: there is also a way of speaking that calls the compassion of the Buddha *dōtai no daihi* (同体の大悲, "great compassion of one body"), in which the suffering of living beings is one's own suffering (*Nihon Dai-hyakka Zensho*).
-- **The barrier between oneself and the other**: the *Visuddhimagga* teaches [breaking down the barriers](#cp-boundary). In psychology, Goetz and colleagues write that the distinction between self and other ("[What is the self-other boundary?](self-other-boundary-en.html)") is indispensable. The two may be referring to different things.
+- **The barrier between oneself and the other**: the *Visuddhimagga* teaches [breaking down the barriers](#cp-boundary). In psychology, Goetz and colleagues write that the distinction between self and other ("[What Is the Self-Other Boundary?](self-other-boundary-en.html)") is indispensable. The two may be referring to different things.
 - **How far it can be extended**: Buddhist treatises write of [extending it to all living things](#cp-range). Goetz and colleagues see it as changing with such things as how close the other person is.
 
 <details><summary>More — breaking down barriers, and having a distinction</summary>

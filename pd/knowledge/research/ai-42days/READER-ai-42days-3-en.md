@@ -203,5 +203,5 @@ These are the pages and records of the site that this page draws on. The numbers
 - [What Is Empathy](../reader/empathy.html) (in Japanese)
 - [What Is Shikan (Calming and Insight)](../reader/shikan-en.html)
 - [People Side of Current State Analysis: Five Views of the Mind (one case from pjdhiro's practice)](../reader/psyche-asis-en.html)
-- [What Is the Witness](../reader/witness.html) (in Japanese)
+- [What Is the Witness?](../reader/witness.html) (in Japanese)
 - [The repo of Project Design Theory (git records, rules, ledgers)](https://github.com/uminomae/project-design-theory)

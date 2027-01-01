@@ -156,7 +156,7 @@ ICB4 writes that people's experience affects how they see things, and has the si
 
 On the side of the guides, too, there are ways of writing that stop things from going too far. The page on retrospectives in Disciplined Agile writes, side by side, of making it a blame-free setting and of not letting complaints made without any will to improve go on for long. ICB4 holds that when and how opinions and feelings may be expressed is to be made clear.
 
-When things do not go well with the guides' indicators, protection may be at work. At such times "[What Is Anxiety](anxiety.html)" (in Japanese) and "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)" (in Japanese) can be clues for thinking further. For thinking from the side of how to proceed, there is "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)".
+When things do not go well with the guides' indicators, protection may be at work. At such times "[What Is Anxiety](anxiety.html)" (in Japanese) and "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese) can be clues for thinking further. For thinking from the side of how to proceed, there is "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)".
 
 ## Held questions
 

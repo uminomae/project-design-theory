@@ -44,7 +44,7 @@ The situations for checking fall into three: when checking the words one has rec
 
 | Situation for checking | Pages that write the way of doing it | Pages that write the way of thinking |
 |---|---|---|
-| Checking the words one has received | — | [Where are the words of business misunderstood?](business-words-en.html) / [What are developmental stages?](developmental-stages-en.html#the-same-words-are-received-differently-by-stage) |
+| Checking the words one has received | — | [Where are the words of business misunderstood?](business-words-en.html) / [What Are Developmental Stages?](developmental-stages-en.html#the-same-words-are-received-differently-by-stage) |
 | Giving something form | — | [What shape does creation take?](ldd-creation-en.html) / [Peirce's creative love, and abduction](peirce-love-abduction-en.html#pa-design) |
 | What changes when one checks, and how far it works | — | [Where are the words of business misunderstood?](business-words-en.html#ldd-words) / [How do expectation and trust differ?](love-driven-dev-en.html#ldd-expect) |
 
@@ -92,7 +92,7 @@ Next, the field on the making side. The value creation section of "[Where are th
 
 </details>
 
-What design engages with also includes what has not yet happened. pjdhiro sees it as conceiving and designing even what will likely happen and what may happen. [Project design](what-is-project-design.html) engages with both the shape of a project and its way of proceeding itself. What "design" refers to there is on "[What is design?](design-en.html#what-does-the-design-of-project-design-refer-to)".
+What design engages with also includes what has not yet happened. pjdhiro sees it as conceiving and designing even what will likely happen and what may happen. [Project design](what-is-project-design-en.html) engages with both the shape of a project and its way of proceeding itself. What "design" refers to there is on "[What Is Design?](design-en.html#what-does-the-design-of-project-design-refer-to)".
 
 <details class="pd-column" id="ldd-thinking"><summary><span>Types of thinking, and design rules<span class="pd-column__sub">Logical, process, systems and design thinking, and Baldwin and Clark's modularity</span></span></summary>
 
@@ -222,7 +222,7 @@ In consciousness research, metacognition is written of as a higher-order process
 
 Research on adult development writes that what at one stage one sees from within and cannot take as an object comes to be seen as an object at the next stage. O'Fallon defines a stage as a perspective, and counts it by which person-perspective one can take (2020, p.18; the chapter "[What looks threatening changes with the stage of development](love-driven-dev-en.html#ldd-stages)" of the original reader). One's own thoughts and values, too, are invisible while one sees from within them, and become visible when they become objects. One's self, too, gradually comes to be seen as an object in this transition.
 
-What comes to be seen as an object at each stage is laid out, summarized from the descriptions of O'Fallon and Barta, in the table "What can and cannot be taken as an object" in [What are developmental stages?](developmental-stages-en.html#what-can-and-cannot-be-taken-as-an-object). Picking out what concerns others' perspectives and how oneself appears: at 2.0, how oneself appears from the other; at 2.5, the other's feelings; at 3.0, oneself seen from a little distance; at 4.0, oneself thinking, and that one's values were formed by upbringing and culture; at 4.5, how the other sees oneself, and one's own meaning-making mechanism, come to be seen as objects.
+What comes to be seen as an object at each stage is laid out, summarized from the descriptions of O'Fallon and Barta, in the table "What can and cannot be taken as an object" in [What Are Developmental Stages?](developmental-stages-en.html#what-can-and-cannot-be-taken-as-an-object). Picking out what concerns others' perspectives and how oneself appears: at 2.0, how oneself appears from the other; at 2.5, the other's feelings; at 3.0, oneself seen from a little distance; at 4.0, oneself thinking, and that one's values were formed by upbringing and culture; at 4.5, how the other sees oneself, and one's own meaning-making mechanism, come to be seen as objects.
 
 Cook-Greuter's descriptions of the stages also show the handling of others' views stage by stage. At the Expert stage, losing one's current certainty by opening to others' views becomes a fear (2013, pp.39–40). At the Pluralist stage, many perspectives are visible, and it is written that when fairness and respect for voices are too strong, one becomes unable to decide for fear of being seen as one-sided (pp.53, 58–59). For people at the earlier stage, taking others' perspectives amounts to going beyond fear and seeing what could not yet be taken as an object; for people who already see many perspectives, it can also amount to staying where they are.
 
@@ -403,7 +403,7 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 </details>
 
-Of the rest, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management (on the word leadership, see "[What is leadership?](leadership-en.html)").
+Of the rest, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management (on the word leadership, see "[What Is Leadership?](leadership-en.html)").
 
 ### Useful when one's way of working and the situation do not match
 

@@ -246,6 +246,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `nonaka-complement-hs.html` | `knowledge/research/nonaka-complement/READER-nonaka-complement-hs.md`（やさしく読む 野中の知識創造・2026-11-27・工事中・noindex。nonaka-complement の高校生向けの解説。2026-11-27 まで claude.ai のアーティファクトに置いていたものを、中身はそのままで repo のページにした。SECI の四つと五つの言葉は表に組み直した） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `nonaka-complement-hs-en.html` | `knowledge/research/nonaka-complement/READER-nonaka-complement-hs-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `orthogonal-axis-tools.html` | `knowledge/research/orthogonal-axis-tools/READER-orthogonal-axis-tools.md`（直交する軸を扱っている道具たち・副題「自然対数と e は、はじめから円の平面と直交する軸を扱う道具だったのか」・2026-11-27・工事中・noindex・#212〔#204 の子〕。調べの記録 SURVEY-orthogonal-axis-tools-20261127.md を読み物にした。道具ごとに「素朴な言葉」と「数学では」の二段、段ごとに見方・数学では・歴史では の印。pjdhiro の問いは開いたまま。目次「複素平面で考える」のざっくりからリンク） | flow（その場で動くコードに `src/reader-run.js`。**工事中＝noindex**。本人の確認後に noindex を外し sitemap・llms.txt へ） |
+| `orthogonal-axis-tools-en.html` | `knowledge/research/orthogonal-axis-tools/READER-orthogonal-axis-tools-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `angle-rotation.html` | `knowledge/research/angle-rotation/READER-angle-rotation.md`（三角関数から複素平面まで、回転を扱うための角度の話だった・副題「中学の図形から e^{iθ} まで、角度を回る量として読み直す」・2026-11-26・工事中・noindex。目次「複素平面で考える」の章「掛け算は、伸ばして、回す」から指す、高校生向けのおさらいの独立ページ〔#204〕。角度は回った量・三角比は回した棒の先の横と縦・三角関数は回り続ける棒の先の波・弧度法は道のり・複素数を掛けると回り加法定理は角度が足されること・e^{iθ} は円の上を進む点。学年と科目は学習指導要領で確かめ、表と出典の畳みに置いた。図は二つ〔angle-faces・angle-add〕） | flow（対話図 angle-faces・angle-add を src/reader-microworlds.js で読み込む） |
 | `angle-rotation-en.html` | `knowledge/research/angle-rotation/READER-angle-rotation-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `reasoning.html` | `knowledge/research/reasoning/READER-reasoning.md`（推論とは・副題「いくつに数えられてきたか、と類推の席」・2026-11-25・工事中・noindex・#206 の M2。推論がいくつに数えられてきたか〔アリストテレス・カント・ミル・パース・入門書と事典・CHC〕から始め、演繹・帰納・仮説・類推の四つを、何から何へ推論するかと止まる所で並べる。調べの記録は同じディレクトリの `README.md`。パースの三つの推論の詳細は `peirce-love-abduction.html` を指すだけ） | flow（トップと同じ Menu。**工事中＝noindex**。本人の確認後に noindex を外し sitemap・llms.txt へ。並びは能力の目次 → 思考とはの子〔HOME も同じ〕） |
@@ -432,6 +433,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `negotiation-en.html` | `knowledge/research/negotiation/READER-negotiation-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `situation-analysis-en.html` | `knowledge/research/flow-patterns/READER-situation-analysis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `acceptance-names-en.html` | `knowledge/research/acceptance-names/READER-acceptance-names-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `what-is-project-design-en.html` | `knowledge/research/what-is-project-design/READER-what-is-project-design-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

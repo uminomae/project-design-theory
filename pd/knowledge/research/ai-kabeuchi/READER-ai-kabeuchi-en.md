@@ -57,7 +57,7 @@ A paper by researchers at OpenAI and elsewhere (Kalai et al. 2025)<sup class="re
 
 ### What this page calls an AI sounding board
 
-<a id="kb-what"></a>Even so, to build a theory of [project design](../reader/what-is-project-design.html) (in Japanese), this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI.
+<a id="kb-what"></a>Even so, to build a theory of [project design](../reader/what-is-project-design-en.html), this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI.
 
 On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, again and again. Its use is less in polishing text than in researching and coming to know things.
 
@@ -197,7 +197,7 @@ In the tutor-AI arm, this drop largely disappeared (a table that sets this besid
 
 This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
 
-The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What is cognitive surrender](../reader/cognitive-surrender-en.html)" (under construction, in Japanese).
+The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What Is Cognitive Surrender?](../reader/cognitive-surrender-en.html)" (under construction, in Japanese).
 
 ### How to take it that AI makes mistakes
 

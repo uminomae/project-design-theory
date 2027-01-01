@@ -114,7 +114,7 @@ The nesting of the previous chapter means using the design flow to fix the desig
 
 What is done comes down to two things: defining concepts (what it is, and what it has) and describing relations (how two things are involved with each other). The classes of UML, making design rules into modules, and the Adapter of design patterns can also be seen as [similar methods](asis-tobe-loops-en.html#similar-methods).
 
-The steps are in “[A design pattern for projects: Facade](project-pattern-facade-en.html)”, and the difference between fixing the flow and changing the way it is made is in “[How the Project Design Flow Is Made](asis-tobe-loops-en.html)”.
+The steps are in “[A Design Pattern for Projects: Facade](project-pattern-facade-en.html)”, and the difference between fixing the flow and changing the way it is made is in “[How the Project Design Flow Is Made](asis-tobe-loops-en.html)”.
 
 ## Links in the diagram
 

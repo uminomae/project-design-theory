@@ -133,7 +133,7 @@ Here abilities for relating to people are placed, along the five domains of pers
 
 In the United States between 1980 and 2012, jobs that require much interaction with people came to make up a larger share of workers (Deming 2017). This is in "[Abilities newly drawing attention](emerging-abilities.html#ea-work)" (in Japanese). The "ability to work in a team" in Japan's Fundamental Competencies for Working Persons (社会人基礎力) is in "[Japan's frameworks](emerging-abilities.html#ea-japan)" (in Japanese) on the same page.
 
-The whole current of renaming what had been called personality or character as non-cognitive abilities or soft skills is in "[What Are Soft Skills and Non-Cognitive Skills](soft-skills-en.html)".
+The whole current of renaming what had been called personality or character as non-cognitive abilities or soft skills is in "[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)".
 
 <details><summary>Sources</summary>
 

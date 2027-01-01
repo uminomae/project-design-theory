@@ -98,6 +98,7 @@ page	euler-formula-en	-	reader/euler-formula-en.html	英語版
 page	euler-unfolded	12010 11020 01020	reader/euler-unfolded.html	ステレオ投影
 page	euler-unfolded-en	-	reader/euler-unfolded-en.html	英語版
 page	orthogonal-axis-tools	12010 13010	reader/orthogonal-axis-tools.html	直交する軸の道具・自然対数の名の由来
+page	orthogonal-axis-tools-en	-	reader/orthogonal-axis-tools-en.html	英語版
 page	forgiveness-salvation	01030 01020	reader/forgiveness-salvation.html	キリスト教ほかの伝統
 page	fundamental-theorem-of-algebra	11010 12010	reader/fundamental-theorem-of-algebra.html	代数学の基本定理
 page	fundamental-theorem-of-algebra-en	-	reader/fundamental-theorem-of-algebra-en.html	英語版
@@ -477,6 +478,7 @@ page	knowledge-type-en	-	reader/knowledge-type-en.html	英語版
 page	glossary	-	reader/glossary.html	概念ページの語と一旦の定義の並び（中身は呼ぶ先のページの側）
 page	convergent-pointing	-	reader/convergent-pointing.html	転送のページ（三つの軸で照らすとはへ）
 page	what-is-project-design	07060 80010	reader/what-is-project-design.html	プロジェクトデザインとは（定義・語の使われ方・このサイトの見方）
+page	what-is-project-design-en	-	reader/what-is-project-design-en.html	英語版
 page	project-word-misreadings	07060	reader/project-word-misreadings.html	プロジェクトの語の取り違え（テストコード）
 page	project-word-misreadings-en	-	reader/project-word-misreadings-en.html	英語版
 page	loss-first	10040	reader/loss-first.html	何が失われないかを先に伝える（やり方）

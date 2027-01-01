@@ -71,7 +71,7 @@ Sources: Jung (1917) *Die Psychologie der unbewußten Prozesse*, English transla
 
 Cook-Greuter built on Jane Loevinger's theory of ego development. From the answers to a test called the sentence completion method, Cook-Greuter looked at the stages of how people make meaning of the world and of themselves, and described in detail the stages that lie beyond the conventional ones.
 
-What can be seen as an object, and what looks threatening, at each stage is looked at in detail in [What are developmental stages?](developmental-stages-en.html).
+What can be seen as an object, and what looks threatening, at each stage is looked at in detail in [What Are Developmental Stages?](developmental-stages-en.html).
 
 ### Ken Wilber — the four quadrants
 
@@ -81,7 +81,7 @@ What can be seen as an object, and what looks threatening, at each stage is look
 
 <strong>pjdhiro's impression (translated by Claude):</strong> In the Enneagram there was a classification similar to the classification of personality disorders.
 
-The nine types and their root fears, how research has assessed the Enneagram, and the levels of health within a type are put together in "[What is the Enneagram?](enneagram-en.html)".
+The nine types and their root fears, how research has assessed the Enneagram, and the levels of health within a type are put together in "[What Is the Enneagram?](enneagram-en.html)".
 
 ## Psychology: Psychology for becoming happy — as a stepping stone
 
@@ -95,7 +95,7 @@ Many of the theories so far have dealt with the suffering of the mind and with i
 
 Maslow arranged human needs in the order of physiological needs, safety, belongingness and love, esteem, and self-actualization (1943). The same paper also writes that this order is not fixed, and that in many of the normal people of the society Maslow calls "our society", many needs are partially satisfied at the same time.
 
-The history of the term self-actualization, and the theories that have placed acceptance at its core, are looked at in "[What is self-realization?](self-realization-en.html)".
+The history of the term self-actualization, and the theories that have placed acceptance at its core, are looked at in "[What Is Self-Realization?](self-realization-en.html)".
 
 <details><summary>Sources</summary>
 

@@ -31,8 +31,8 @@ A manual of functions, and a list of the tools that handle an axis crossing the 
 <a class="reader-linkcard glow-link" href="man-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting Math Functions to the Style of Man Pages</span><span class="reader-linkcard__sub">A page that lines up mathematical functions and formulas in the form of a program's manual (man pages).</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/man-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="orthogonal-axis-tools.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Tools That Handle an Orthogonal Axis (in Japanese)</span><span class="reader-linkcard__sub">A list that lines up the imaginary axis, quaternions, time and space, alternating current and others in two layers, plain words and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html</span></span>
+<a class="reader-linkcard glow-link" href="orthogonal-axis-tools-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is an Orthogonal Axis?</span><span class="reader-linkcard__sub">A list that lines up the imaginary axis, quaternions, time and space, alternating current and others in two layers, plain words and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools-en.html</span></span>
 </a>
 </div>
 

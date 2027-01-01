@@ -67,7 +67,7 @@ The examples are not limited to those given here. When something that can be tre
 
 <a id="sg-sayings"></a>The word signal has been used with attention to different places in different fields. Here the page looks at four uses: communication engineering, the physiology of nerves, communication among living things, and economics. As for hormones, the person who named them called them "messengers", not "signals". Since this site's provisional definition includes them among signals, they are placed after nerves.
 
-**Communication engineering: a form that can be sent over a channel.** In a paper of 1948, Claude Shannon divided a communication system into five parts. The transmitter changes the message one wants to send into a form that can be sent over the channel. That changed form is the signal. The receiver ordinarily reverses the transmitter's operation and reconstructs the message from the signal. Here the message and the signal are different things. The five parts are in "[What Is Information Processing](information-processing-en.html#ip-shannon)".
+**Communication engineering: a form that can be sent over a channel.** In a paper of 1948, Claude Shannon divided a communication system into five parts. The transmitter changes the message one wants to send into a form that can be sent over the channel. That changed form is the signal. The receiver ordinarily reverses the transmitter's operation and reconstructs the message from the signal. Here the message and the signal are different things. The five parts are in "[What Is Information Processing?](information-processing-en.html#ip-shannon)".
 
 **The physiology of nerves: impulses that travel along nerve fibers.** Edgar Adrian opened his Nobel lecture of 1932 by saying that the sense organs respond to certain changes in the environment and send messages, or signals, to the central nervous system. According to Adrian, a single nerve fiber can convey only a succession of brief impulses. The size of the impulses does not change. What can be changed is only their frequency and their number. In the body, what travels along many fibers works in combination.
 
@@ -125,7 +125,7 @@ Sources: Loewi, O. (1936). [The chemical transmission of nerve action](https://w
 
 <!--OPEN-->
 
-<a id="sg-site"></a>On this site, the processing that receives a signal, decodes it, changes it into another form and passes it on is called information processing in the broad sense. That processing has two aspects, symbolic information processing and emotional processing. The processing side is in the concept page "[What Is Information Processing](information-processing-en.html#ip-definition)".
+<a id="sg-site"></a>On this site, the processing that receives a signal, decodes it, changes it into another form and passes it on is called information processing in the broad sense. That processing has two aspects, symbolic information processing and emotional processing. The processing side is in the concept page "[What Is Information Processing?](information-processing-en.html#ip-definition)".
 
 🚧 The rest is under construction
 

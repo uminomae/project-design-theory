@@ -2467,6 +2467,101 @@
       }
     },
     {
+      "id": "susumekata-en-self-protective",
+      "word": "susumekata-en",
+      "stage": "self-protective",
+      "text": "A bargaining game. Reviewing is an opening for others to take advantage of.",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-en-conformist",
+      "word": "susumekata-en",
+      "stage": "conformist",
+      "text": "Departing from “the way things are done here”.",
+      "basis": {
+        "items": [
+          "conf-main"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-en-expert",
+      "word": "susumekata-en",
+      "stage": "expert",
+      "text": "The skill of refining procedures. An alternative proposal is something that breaks down one's own way of doing things.",
+      "basis": {
+        "items": [
+          "ex-main",
+          "ex-main-3"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-en-achiever",
+      "word": "susumekata-en",
+      "stage": "achiever",
+      "text": "A strategy for reaching the goal efficiently and managing progress.",
+      "basis": {
+        "items": [
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-en-pluralist",
+      "word": "susumekata-en",
+      "stage": "pluralist",
+      "text": "Questioning the way of proceeding again is something the person can sympathize with, but deciding looks like imposing.",
+      "basis": {
+        "items": [
+          "pl-dep-a",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-en-strategist",
+      "word": "susumekata-en",
+      "stage": "strategist",
+      "text": "A stance of continuing to review according to the setting. At times, though, it also puts other people into one's own frame.",
+      "basis": {
+        "items": [
+          "st-main",
+          "st-main-3",
+          "st-main-4"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-en-construct-aware",
+      "word": "susumekata-en",
+      "stage": "construct-aware",
+      "text": "A story that people make. It may mean setting down proposals as if sowing seeds, and it may mean keeping a distance from deciding.",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-main",
+          "ca-main-2"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-en-unitive",
+      "word": "susumekata-en",
+      "stage": "unitive",
+      "text": "Reviewing while watching over what is happening. To people in a hurry, it looks as if nothing is being done.",
+      "basis": {
+        "items": [
+          "un-oth-1"
+        ]
+      }
+    },
+    {
       "id": "comprehension-debt-self-protective",
       "word": "comprehension-debt",
       "stage": "self-protective",
@@ -21585,6 +21680,57 @@
         {
           "stage": "unitive",
           "reading": "susumekata-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "susumekata-en",
+      "page": "what-is-project-design-en",
+      "lang": "en",
+      "term": "\"Project design\"",
+      "title": "How \"project design\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the way of proceeding may look (inference)"
+      },
+      "notes": [
+        "That the same words are received as different things depending on the receiver's stage of development is a basic hypothesis set by the pages of this site (the chapter “The same words are received differently depending on the stage” of “<a href=\"developmental-stages-en.html#the-same-words-are-received-differently-by-stage\" data-peek-remote>What Are Developmental Stages?</a>”). This table applies that hypothesis to choosing the way of proceeding again.",
+        "The basis column gives the anxieties and fears that Cook-Greuter (2013) wrote of for each stage. The original source uses different headings depending on the stage (\"main anxiety\", \"depression\", \"fear\"), but this page handles anxiety and fear in one column without dividing them. The Construct-aware row also includes the statement that one notices that purposes and even time are made by people. For the Unitive stage, the original source names no main anxiety, so statements on other facets are given (the same goes for the other tables on this page). The inference column is what this page inferred from the basis in the same row. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "susumekata-en-unitive"
         }
       ],
       "kind": "test"

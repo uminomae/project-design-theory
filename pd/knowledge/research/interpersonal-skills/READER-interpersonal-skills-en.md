@@ -88,7 +88,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Trust and *anshin* can be written about separately, but perhaps cannot be cut apart
 
-- [What Is Trust?](trust-en.html): looks at trust as a stance of the mind in which, amid uncertainty, one lets oneself be vulnerable to the other person, expecting that they will do no harm.
+- [What Is Trust](trust-en.html): looks at trust as a stance of the mind in which, amid uncertainty, one lets oneself be vulnerable to the other person, expecting that they will do no harm.
 - [What Is *Anshin*?](anshin-en.html): looks at how *anshin* (reassurance) becomes both a foothold for loosening protection and a working that hardens it.
 - [What Is Psychological Safety](psychological-safety-en.html): looks at whether people on a team can say what they think, from the viewpoint of anxiety and defense.
 - "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?": tell trust apart from similar feelings such as expectation, faith and idealization.
@@ -130,7 +130,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 - [What Is Decision-Making?](decision-making.html) (in Japanese): a page that looks at deciding itself.
 - [What Is Negative Capability?](negative-capability-en.html): being able to stay in uncertainty without hurrying to an answer.
-- [What Is Holding (*hōji*)?](holding-en.html): carrying and keeping the sense that something is off as a question, without processing it at once.
+- [What Is Holding (Hōji)?](holding-en.html): carrying and keeping the sense that something is off as a question, without processing it at once.
 - [What Is Anxiety?](anxiety.html) (in Japanese): seeing anxiety not as something to erase but as something that wells up where protection comes off.
 
 #### Growing: developing oneself, and nurturing the relationship and the setting

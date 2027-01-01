@@ -134,7 +134,7 @@ A state includes the strength of the grip. If there is room, add the other two a
 
 <!--OPEN-->
 
-<a id="pal-draw"></a>The one who carries out the steps is the person who writes out the movement of the mind. At first it is easier to try it with oneself or with a character in a story. What was made in one step is used in the next. Finished examples can be seen in "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese, under construction).
+<a id="pal-draw"></a>The one who carries out the steps is the person who writes out the movement of the mind. At first it is easier to try it with oneself or with a character in a story. What was made in one step is used in the next. Finished examples can be seen in "[Following the Changes of the Mind in Two Stories](state-loop-cases.html)" (in Japanese, under construction).
 
 If it is about yourself, recall, for example, how you responded when asked "What happened with that matter?": the day you answered smoothly, the day you were at a loss for words, the day you bristled, the day you were able to say "It hasn't been decided yet". What had changed in between can be written one line at a time.
 
@@ -236,7 +236,7 @@ At first it is easier to try it with a story. How to use it, and what to know be
 <a id="pal-next"></a>Outside this page, you can go on to the following.
 
 - **You want to give a name to the combination of values:** "[Giving names to states](state-loop-en.html#five-states)" (under construction) shows how to tell apart the states "as usual", "shaken", "protecting" and "holding".
-- **You want to see the movement in the example of a story:** go to "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese; under construction). What follows for Melos is in the chapter "[*Run, Melos!*](state-loop-cases.html#slc-melos)" of that page. It is placed on the figure of the current state, the goal and the outcome (As-Is/To-Be analysis).
+- **You want to see the movement in the example of a story:** go to "[Following the Changes of the Mind in Two Stories](state-loop-cases.html)" (in Japanese; under construction). What follows for Melos is in the chapter "[*Run, Melos!*](state-loop-cases.html#slc-melos)" of that page. It is placed on the figure of the current state, the goal and the outcome (As-Is/To-Be analysis).
 
 Other methods of current state analysis can be looked over in "[Contents: Analyzing the Current State of a Project](situation-analysis-en.html)".
 

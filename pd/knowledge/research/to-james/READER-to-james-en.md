@@ -191,7 +191,7 @@ James (1890), Chapter 10, pp.331, 333–335, 337–339 and 400–401 ([Chapter 1
 
 The sociologist and philosopher Mead also divided I and me. The way of dividing differs from James's. Mead's me is the organized social side, made by taking the attitudes of others into oneself. The I is the side that responds to it and that cannot be calculated beforehand. In James, the social self was one part of the Me; in Mead, the whole of the me is put together from society. On the point that the present I cannot be caught on the spot, the two look close (Mead, “I cannot turn around quick enough to catch myself.”; James, “the darkest in the whole series”). This closeness is Claude's reading.
 
-Mead's I and me is written of in one paragraph in the section on “I” and “me” of the reader “[What Is Funi (Nonduality)](nondual.html#nd-mead)” (in Japanese). The two are also set side by side in Chapter 7 of “[William James's “I and Me”, Read in the Original Texts](../translations/william-james-self-ja.html)” (in Japanese).
+Mead's I and me is written of in one paragraph in the section on “I” and “me” of the reader “[What Is Funi (Nonduality)?](nondual.html#nd-mead)” (in Japanese). The two are also set side by side in Chapter 7 of “[William James's “I and Me”, Read in the Original Texts](../translations/william-james-self-ja.html)” (in Japanese).
 
 Sources: Mead, G. H. (1934). *Mind, Self, and Society*, ed. C. W. Morris. Chicago: University of Chicago Press, Section 22, “The 'I' and the 'me'”, pp.173–178 ([Wayback copy of the Mead Project page](http://web.archive.org/web/20261005153913/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_22.html); checked against the text). pp.174 and 175.
 

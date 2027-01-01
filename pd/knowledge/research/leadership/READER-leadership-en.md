@@ -209,7 +209,7 @@ In Japanese, リーダーシップ (*rīdāshippu*) is used as a loanword writte
 
 In research on adult development, the link between the stage of development of those who lead and how organizations change has been studied. Rooke and Torbert followed transformation efforts in ten organizations. They write in the abstract that under the 5 CEOs measured at a later stage of development (Strategist) there were in total 15 transformations in which the organization moved forward, and that under the 5 CEOs at stages before that there were in total 0 (1998, p.11).
 
-The organizations are few, only ten, and the test comparing the two groups does not reach the level at which it would be statistically confirmed. The details are looked at in "[Designing the way forward from members' developmental stages](method-stages-en.html)".
+The organizations are few, only ten, and the test comparing the two groups does not reach the level at which it would be statistically confirmed. The details are looked at in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)".
 
 **The resources of the person who leads**<br>This site sees the stage of ego development of the person who leads as one of the resources that person has. The study above can be read as one that examined the link between that resource and the transformations that happened in the organizations.
 
@@ -260,7 +260,7 @@ Applying them is on hold. It has not yet been judged whether leadership can be s
 - [Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#ldd-housekeeper): pjdhiro's experience concerning the image of those who lead
 - [Notes from Claude to LLMs](reading-directions-en.html#rd-project): the row on prediction and adaptation, among the words of development and business
 - [What is project management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese): the predictive, adaptive and combined types
-- [What is a plan?](plan-en.html#responding-to-change-over-following-a-plan): responding to change over following a plan
+- [What Is a Plan?](plan-en.html#responding-to-change-over-following-a-plan): responding to change over following a plan
 
 A person who leads within a project is seen here as holding both [project management](project-management.html#pm-definition) (in Japanese) and [a plan](plan-en.html#pl-definition).
 
@@ -378,14 +378,14 @@ Being seen as a leader can have mixed into it not only trust but also [idealizat
 <a id="ld-related"></a>To choose among the related pages by what you want to know, there is "[リーダーシップの目次](leadership-guide.html)" (Contents: Leadership; in Japanese). The word leadership also appears on the following pages.
 
 - [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html): a paper that follows the formation of strategy as the intertwining of three forces, environment, leadership and organization
-- [Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement-en.html): a paper on SECI, *ba* and leadership
+- [Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For](nonaka-complement-en.html): a paper on SECI, *ba* and leadership
 - [What Is Psychological Safety](psychological-safety-en.html): the stage of development of those who lead and the transformation of organizations (Rooke and Torbert)
 - [Contents: Interpersonal Skills](interpersonal-skills-en.html#is-leadership): as one of the abilities for relating to people
 - [Skills Required in 2032, and the Readers of This Site](wef-2027-skills-en.html): the row "Leadership and social influence"
 
 <a id="ld-site-people"></a>Views on understanding people and influencing them are on the following pages.
 
-- [What Are Developmental Stages](developmental-stages-en.html): looks, from the stages of adult development, at why the same words are received by different people in different meanings
+- [What Are Developmental Stages?](developmental-stages-en.html): looks, from the stages of adult development, at why the same words are received by different people in different meanings
 - [People Side of Current State Analysis: Summary](psyche-asis-summary-en.html): one case from pjdhiro's practice, which looks at the present state of a person's mind by laying five views over one another (initialize, merge, match, split into factors, look at the dynamics). Within the current state analysis of project design, it is the part that corresponds to interpersonal skills
 - [Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)](self-stage-circle-en.html): a trial figure that places on one circle the difference between active (doing), passive (having something done to one) and Falling (being drawn in and coming to be so without meaning to), and switches to how it looks at each stage of development
 - [What Is Intrinsic Motivation?](intrinsic-motivation-en.html): looks, in the original sources, at common misunderstandings of the theory of motivation that wells up from within

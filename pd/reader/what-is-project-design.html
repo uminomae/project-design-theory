@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 2026-12-20 に noindex を外し、読者に出した（pjdhiro の判定）
+  - 英語版 what-is-project-design-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>プロジェクトデザインとは — 語の使われ方と、一つの定義 | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="プロジェクトデザインとは何でしょうか。語は、国際協力の PDM・大学の科目・プロジェクトマネジメントの標準などで使われてきました。このページは、その使われ方を出典つきで並べ、pjdhiro の今のところの定義「プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み」を、その一つとして置きます。">
     <meta property="og:title" content="プロジェクトデザインとは — 語の使われ方と、一つの定義">
@@ -92,6 +95,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="what-is-project-design.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="what-is-project-design-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -109,7 +116,7 @@
                 注記：まだ途中のページです。定義は pjdhiro の今のところのもので、書き換わることがあります。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトデザインとは <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
+                <h1>プロジェクトデザインとは <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
                 <p class="reader-subtitle">プロジェクトの形と、その進め方そのものをデザインする営み</p>
             </header>
             <article class="reader-article prose-block">

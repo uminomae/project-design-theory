@@ -69,7 +69,7 @@ Sources: Riso, D. R., & Hudson, R. (1996) (checked in the text. It can be read f
 
 In explanations of the Enneagram, each of the nine types is introduced as having a root fear and a root desire ("basic fear" and "basic desire" in the original, by Alexander and Schnipke). The table for each type is in "[What Is the Enneagram?](enneagram-en.html#what-has-been-said-of-the-enneagram-until-now)".
 
-Perry's Defense Mechanism Rating Scales distinguish the levels of defense by what the mind is protected from and how. That ordering is in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#守りたい心の弱点には体系がある)" (in Japanese).
+Perry's Defense Mechanism Rating Scales distinguish the levels of defense by what the mind is protected from and how. That ordering is in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#守りたい心の弱点には体系がある)" (in Japanese).
 
 <details><summary>Sources</summary>
 
@@ -127,8 +127,8 @@ Beneath the single phrase kinds of fear, there are a number of ways of dividing 
 | Way of dividing | Number | What it divides by | In detail |
 |---|---|---|---|
 | The types of Riso's Enneagram | Nine | The root fear and root desire of each type | What Is the Enneagram? |
-| The types of personality disorders (DSM-5) | Ten | The types that the diagnostic manual lines up | [What Is Personality](personality-en.html#the-classification-of-personality-disorders-too-moves-from-types-toward-combining-severity-and-traits) |
-| The kinds of holes regrouped by fear | See the page that brings things together | The fears written of by stages, types, names of disorders and defenses, regrouped by what would be lost. A provisional foothold for moving the discussion forward, not a settled way of dividing | [Connecting ego development stages and personality to fear](fear-stages-personality-en.html#when-the-four-views-are-connected-by-fear-the-holes-one-wants-to-protect-gather-into-these-kinds) |
+| The types of personality disorders (DSM-5) | Ten | The types that the diagnostic manual lines up | [What Is Personality?](personality-en.html#the-classification-of-personality-disorders-too-moves-from-types-toward-combining-severity-and-traits) |
+| The kinds of holes regrouped by fear | See the page that brings things together | The fears written of by stages, types, names of disorders and defenses, regrouped by what would be lost. A provisional foothold for moving the discussion forward, not a settled way of dividing | [Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html#when-the-four-views-are-connected-by-fear-the-holes-one-wants-to-protect-gather-into-these-kinds) |
 
 </div>
 
@@ -162,7 +162,7 @@ This site has looked at the mind through the stages of development and psycholog
 
 Cook-Greuter writes that, as ego development goes on, more mature defenses are seen to be used, but that maladjustment and pathology can occur at any point in life. Read that way, the two may be seen in combination, as if the stage were the size of a vessel and the level were the health inside the vessel.
 
-The sketch that lines up the kinds of fear (the kinds of holes one wants to protect), and connects stages, types, the names of personality disorders and defenses by fear, is gathered in "[Connecting ego development stages and personality to fear](fear-stages-personality-en.html#when-the-four-views-are-connected-by-fear-the-holes-one-wants-to-protect-gather-into-these-kinds)". This page takes charge of the definition of the kinds of fear, and of the axis of looking by crossing types with levels.
+The sketch that lines up the kinds of fear (the kinds of holes one wants to protect), and connects stages, types, the names of personality disorders and defenses by fear, is gathered in "[Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html#when-the-four-views-are-connected-by-fear-the-holes-one-wants-to-protect-gather-into-these-kinds)". This page takes charge of the definition of the kinds of fear, and of the axis of looking by crossing types with levels.
 
 <details><summary>Sources</summary>
 
@@ -221,11 +221,11 @@ From here, the plan is to bring out the fear in each personality disorder, apply
 
 <!--OPEN-->
 
-- [What Is Personality](personality-en.html): an overview of the ways of seeing personality
+- [What Is Personality?](personality-en.html): an overview of the ways of seeing personality
 - [What Is the Enneagram?](enneagram-en.html): the nine types and the table of root fears, and the names of Riso's levels
-- [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese): the levels of defense, and the ways of dividing by type and by how strong the defense is
+- [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): the levels of defense, and the ways of dividing by type and by how strong the defense is
 - [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): the image of the sea, and the view that combines stages and defenses
-- [Connecting ego development stages and personality to fear](fear-stages-personality-en.html): the list of the kinds of fear (the kinds of holes one wants to protect), and the sketch that connects four views by fear
+- [Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html): the list of the kinds of fear (the kinds of holes one wants to protect), and the sketch that connects four views by fear
 
 ## About this page
 

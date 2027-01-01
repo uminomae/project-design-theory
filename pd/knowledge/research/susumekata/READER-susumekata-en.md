@@ -40,7 +40,7 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 
 | Opening, development, turn, conclusion | On this page | To learn more |
 |---|---|---|
-| Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design.html) (in Japanese)・[What Is a Project?](project-en.html)・[What Is Project Management?](project-management.html) (in Japanese)・[What Is a Plan?](plan-en.html)・[What Is Design?](design-en.html)・[What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese) |
+| Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design-en.html)・[What Is a Project?](project-en.html)・[What Is Project Management?](project-management.html) (in Japanese)・[What Is a Plan?](plan-en.html)・[What Is Design?](design-en.html)・[What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese) |
 | Development: the textbooks are thorough | [The textbooks are thorough](#textbooks-are-rich) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html)・[What Is Decision-Making?](decision-making.html) (in Japanese)・[What Is Thinking?](thinking-en.html)・[Contents: Management Studies and Finance](shelf-org.html) (in Japanese) |
 | Turn: on the other hand, there is a concept that is not well understood, called communication | [On the other hand, there is a concept that is not well understood, called communication](#communication-not-well-understood)・[When someone follows the textbook and says "Let's start by reviewing how we proceed"](#lets-review-how-we-proceed) | [What Are Developmental Stages?](developmental-stages-en.html)・[What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese)・[What Is Anxiety?](anxiety.html) (in Japanese)・[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)・[What Are Boundary Objects?](boundary-objects-en.html) |
 | Conclusion: this site deals with that too | [What is where on this site](#ps-matome) | [Say First What Will Not Be Lost](loss-first-en.html)・[What Is Emotional Processing?](emotional-processing-en.html)・[What Is Psychological Safety?](psychological-safety-en.html)・[What Is *Anshin*?](anshin-en.html)・[What Is Empathy?](empathy.html) (in Japanese)・[What Is *Shikan*?](shikan-en.html)・[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What I Want to Call Love-Driven Development β](love-driven-dev-en.html) |
@@ -54,7 +54,7 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 <p class="reader-lead"><span class="reader-lead__label">Question</span>Where is it best to start reading Project Design Theory, and what is where?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-First, the table below matches the definitions of five words. Next, the page looks at why words miss each other even when definitions are matched. What is where is lined up in the <a href="#ps-guide">guide table</a>. What project design is, and where it sits among the academic fields, is written in "<a href="what-is-project-design.html">What Is Project Design?</a>" (in Japanese).
+First, the table below matches the definitions of five words. Next, the page looks at why words miss each other even when definitions are matched. What is where is lined up in the <a href="#ps-guide">guide table</a>. What project design is, and where it sits among the academic fields, is written in "<a href="what-is-project-design-en.html">What Is Project Design?</a>".
 
 pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose.
 </div>
@@ -85,7 +85,7 @@ Different writers put the weight of the words project, project management, plan 
 
 Project design sees everything that becomes a problem for a project's going well as something it deals with. It also takes into view what psychology has shown: that estimates tend to be too optimistic, and that people have habits in how they behave when a plan fails.
 
-What is designed, why even the way of proceeding is designed, how this differs from project management, how the term "project design" has been used, where it sits among the divisions of the academic fields, and how the way of proceeding looks at different stages of development are all in "[What Is Project Design?](what-is-project-design.html)" (in Japanese).
+What is designed, why even the way of proceeding is designed, how this differs from project management, how the term "project design" has been used, where it sits among the divisions of the academic fields, and how the way of proceeding looks at different stages of development are all in "[What Is Project Design?](what-is-project-design-en.html)".
 
 <a id="ps-scope"></a>**Scope**<br>This introduction takes into view projects of every kind: for-profit, non-profit and private. It is not only about projects with a business purpose. Using structural similarity as a clue, it extends its thinking to purposeful human activities in general, such as research and life ("[What Is Structural Similarity?](structural-similarity-en.html)"). Where it extends, it is making an attempt, not giving a proof.
 
@@ -133,7 +133,7 @@ Dictionaries give both ornamental design and purposeful planning and laying out 
 
 <!--OPEN-->
 
-- **Designing a project**: the practice of project design. One conceives, designs and remakes the form and the way of proceeding. How to do it is in [Project design](what-is-project-design.html#やり方) (in Japanese).
+- **Designing a project**: the practice of project design. One conceives, designs and remakes the form and the way of proceeding. How to do it is in [Project design](what-is-project-design-en.html#how-to-do-it).
 - **Managing**: the practice of project management. One applies knowledge, techniques and people's abilities to obtain outcomes. How to do it is in [Project management](project-management.html#やり方) (in Japanese).
 - **Planning**: before acting, one thinks out what one aims for and the means and order. How to do it is in [Plan](plan-en.html#how-to-do-it).
 - **Designing**: one decides what to make and how to proceed, with care for what lies further ahead. How to do it is in [Design](design-en.html#how-to-do-it).
@@ -218,7 +218,7 @@ The whole site is also brought together in a single flow diagram that starts fro
 
 <a id="ps-pmbok-interpersonal"></a>**Where can one read about the abilities for relating to people (interpersonal skills)?**<br>The pages that deal with the abilities for relating to people are lined up, according to this site's way of seeing, in "[Contents: Interpersonal Skills](interpersonal-skills-en.html)". The parts that correspond to section 2.2.4.4, Interpersonal Skills, of the PMBOK Guide, seventh edition, can also be reached from there.
 
-This site's way of seeing (conceiving the way of proceeding as if nested, and the three viewpoints) and its connection with what the developmental psychologist Kegan described as a curriculum for adults are in "[What Is Project Design?](what-is-project-design.html#進め方そのものをデザインする)" (in Japanese). The case of this site itself, which has changed the form of what it makes and its way of proceeding, is in "[The case of this site](what-is-project-design.html#事例このサイトも形と進め方が変わった)" (in Japanese) on the same page.
+This site's way of seeing (conceiving the way of proceeding as if nested, and the three viewpoints) and its connection with what the developmental psychologist Kegan described as a curriculum for adults are in "[What Is Project Design?](what-is-project-design-en.html#designing-the-way-of-proceeding-itself)". The case of this site itself, which has changed the form of what it makes and its way of proceeding, is in "[The case of this site](what-is-project-design-en.html#case-this-site-changed-too)" on the same page.
 
 <details id="ps-word-misreadings"><summary>How might other words be received?</summary>
 

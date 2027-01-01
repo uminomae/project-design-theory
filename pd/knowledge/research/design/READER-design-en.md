@@ -263,7 +263,7 @@ Which side, then, does design refer to when one says project design? Up to here 
 
 This site describes project design as the practice of conceiving and designing the form of a project and the very way of carrying it out, and of remaking both as the work goes forward ([What is project design, on HOME](../index.html?lang=en#overview)). What is dealt with here is the design of a standard project. It corresponds to the last three sides in the chapter "When these are held up against one another, what does design look like?", that is, to the work of coming up with ideas, conceiving, and making decisions while considering many sides further ahead. Giving form (*ishō*), such as color and shape, is included in the meaning of design, but this site does not deal with it. What design is concerned with is not limited to the thing that results, but extends to the very way a project proceeds.
 
-Which academic fields project design stands on is in "[What Is Project Design?](what-is-project-design.html#ps-field)" (in Japanese).
+Which academic fields project design stands on is in "[What Is Project Design?](what-is-project-design-en.html#ps-field)".
 
 Design whose object is the method of design itself is treated separately in "[What Is Metadesign?](metadesign-en.html)".
 

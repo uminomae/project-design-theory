@@ -266,7 +266,7 @@ Sources: [Ryan & Deci (2000a)](https://doi.org/10.1006/ceps.1999.1020) *Contempo
 
 pjdhiro sees the direction in which the same drive flows as differing from person to person. Everyone moves toward what is called results. Beyond that, some people drift toward money, honor or power; others are drawn to things that do not make money, like knowledge. pjdhiro wants to treat these equally, not as good and bad but each as a manifestation ([the viewpoint added about the entrepreneur's mind](ldd-drivers-en.html#ldd-drift)).
 
-pjdhiro sees the strength and tendencies of psychological defense mechanisms as bearing on which direction it flows in ("[What are psychological defense mechanisms?](defense-mechanisms.html#ldd-defense)", in Japanese).
+pjdhiro sees the strength and tendencies of psychological defense mechanisms as bearing on which direction it flows in ("[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#ldd-defense)", in Japanese).
 
 - "[Intrinsic motivation](business-words-en.html#ldd-intrinsic)", in the part on words of the mind of the reader "What I Want to Call Love-Driven Development": lines up intrinsic motivation in the same view as psychological safety, GRIT, resilience and negative capability.
 - "Misreadings of intrinsic motivation, read through the drive of lack": looks in the original sources at why each of seven easily misunderstood ways of receiving it is received that way, and then untangles it in the view of Love-Driven Development.

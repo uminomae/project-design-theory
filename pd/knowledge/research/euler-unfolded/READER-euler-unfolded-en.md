@@ -50,7 +50,7 @@ Squaring and √ are written just as “doubling the angle” and “halving the
 
 Every chapter writes the view (pjdhiro's hypothesis, and how this page places things) first, and what happens in mathematics after it. The heads of paragraphs carry the marks <span class="step-mark">View</span> and <span class="step-mark step-mark--math">In mathematics</span>. The fold-out sections marked “More” are paragraphs of mathematics. Historical facts checked against the original sources are also written in the “In mathematics” paragraphs.
 
-The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “[What is an angle?](angle-rotation-en.html)”.
+The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “[What Is an Angle?](angle-rotation-en.html)”.
 
 <!--PART:Beginning|The Zen circle, and the unit circle-->
 
@@ -492,7 +492,7 @@ What gives rise to the direction at a right angle on the plane is not e but i. e
 
 <!--OPEN-->
 
-<a id="eo-circle"></a><span class="step-mark">View</span>Now that the pictures of the circle and of 0 and ∞ are all here, the page comes back to the Zen circle of the beginning. So far it has been talking about e and the unit circle, but the starting point was pjdhiro's feeling that the Zen circle looks like the unit circle. An explanation that reads this chapter in the words of high school mathematics only is “[Reading the Zen circle with high-school math](zen-circle-hs-en.html)”.
+<a id="eo-circle"></a><span class="step-mark">View</span>Now that the pictures of the circle and of 0 and ∞ are all here, the page comes back to the Zen circle of the beginning. So far it has been talking about e and the unit circle, but the starting point was pjdhiro's feeling that the Zen circle looks like the unit circle. An explanation that reads this chapter in the words of high school mathematics only is “[Reading the Zen Circle with High-School Math](zen-circle-hs-en.html)”.
 
 **0 and ∞ are two equal poles**
 
@@ -848,7 +848,7 @@ With this way of counting, the points gathered by the iteration in reverse are c
 
 <!--OPEN-->
 
-<a id="eo-more"></a>That e<sup>iθ</sup> is a point going round a circle, and the five numbers of e<sup>iπ</sup> + 1 = 0, are on the separate page “[Euler's formula](euler-formula-en.html)”. An explanation that looks at the multiplication that turns, from −1 to i, one step at a time from the number line is in the reader “[What Is the Multiplication of Rotations?](rotation-multiplication-en.html)”. An explanation that follows the chapter on the Zen circle in the words of high school mathematics, with pictures and words, is “[Reading the Zen circle with high-school math](zen-circle-hs-en.html)”.
+<a id="eo-more"></a>That e<sup>iθ</sup> is a point going round a circle, and the five numbers of e<sup>iπ</sup> + 1 = 0, are on the separate page “[Euler's formula](euler-formula-en.html)”. An explanation that looks at the multiplication that turns, from −1 to i, one step at a time from the number line is in the reader “[What Is the Multiplication of Rotations?](rotation-multiplication-en.html)”. An explanation that follows the chapter on the Zen circle in the words of high school mathematics, with pictures and words, is “[Reading the Zen Circle with High-School Math](zen-circle-hs-en.html)”.
 
 The story of a circle being treated as if it were the truth also connects to the cloud in the circle in the reader on Julia sets (the cloud made inside the line of radius 2 by the overlapping points of the edges of the Julia sets of various c). The cloud in the circle, and the entrepreneur's recurrence relation, are in the page “[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-cloud)”.
 

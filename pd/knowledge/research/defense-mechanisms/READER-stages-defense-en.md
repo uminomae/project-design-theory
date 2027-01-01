@@ -17,7 +17,7 @@ date: 2026-12-29
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>When the stage of the mind's growth differs, what differences appear in the things the mind tries to protect, and in how it protects them?</p>
 
-This site has a page on the movements by which the mind protects itself, [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese), and a page on the stages of development after becoming an adult, [What Are Developmental Stages?](developmental-stages-en.html). This page looks at how the two combine. On where to start, pjdhiro, who makes this site, says the following.
+This site has a page on the movements by which the mind protects itself, [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese), and a page on the stages of development after becoming an adult, [What Are Developmental Stages?](developmental-stages-en.html). This page looks at how the two combine. On where to start, pjdhiro, who makes this site, says the following.
 
 <strong>pjdhiro's view (translated by Claude):</strong> If I were to take just one book with me to where a project is under way, I would choose the book that describes, for each type of Riso's Enneagram, the characteristic phenomena at nine levels of health.
 
@@ -109,11 +109,11 @@ The view of the levels of health placed within each of the nine types is in the 
 
 ### Kernberg and colleagues, and Shinya Nitta
 
-The levels of severity, judged from how the mind as a whole is put together, and the types placed along those levels, are in the chapter "Levels of severity, and the types placed along them" of [What Are Psychological Defense Mechanisms](defense-mechanisms.html#重さの水準とその上に並ぶ型) (in Japanese).
+The levels of severity, judged from how the mind as a whole is put together, and the types placed along those levels, are in the chapter "Levels of severity, and the types placed along them" of [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#重さの水準とその上に並ぶ型) (in Japanese).
 
 ### Perry and Vaillant
 
-The levels of defense are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
+The levels of defense are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
 
 ### Cook-Greuter
 

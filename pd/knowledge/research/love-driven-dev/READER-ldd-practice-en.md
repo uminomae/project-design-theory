@@ -53,7 +53,7 @@ The two things that pjdhiro named, in the chapter "[In what situations does the 
 | The two sides | Pages that write the way of doing it | Pages that write the way of thinking |
 |---|---|---|
 | Knowing the mechanisms of one's own mind and what happens within it | [People Side of Current State Analysis: pjdhiro initializes the observer's mind](psyche-asis-en.html#pa-zero) | [What is *shikan*?](shikan-en.html#sk-pjdhiro) |
-| Loosening the mind's protection, accepting weakness and badness, and processing emotions | [People Side of Current State Analysis: pages useful for responding](psyche-asis-en.html#pa-response) | [How do acceptance and trust differ?](love-driven-dev-en.html#how-do-acceptance-and-trust-differ) / [What is emotional processing?](emotional-processing-en.html#ep-flow-table) |
+| Loosening the mind's protection, accepting weakness and badness, and processing emotions | [People Side of Current State Analysis: pages useful for responding](psyche-asis-en.html#pa-response) | [How do acceptance and trust differ?](love-driven-dev-en.html#how-do-acceptance-and-trust-differ) / [What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table) |
 
 </div>
 
@@ -74,7 +74,7 @@ Input (meditation, emotional contagion): receiving emotional stimuli from the ex
 Processing (emotional metacognition, psychological boundaries, values, acceptance): using metacognition to observe feelings and see one's own reactions objectively. By being aware of psychological boundaries, distinguishing others' feelings from one's own.<br>
 Output (interpretation, compassion): discharging the feelings after processing. What cannot be fully processed accumulates and leaks (projection, acting out, and so on).
 
-What each of the six words in the brackets of input and processing (meditation, emotional contagion, emotional metacognition, psychological boundaries, values, acceptance) does is explained in "Key points of emotion processing" on the same page. On this site, the concept page "[What is emotional processing?](emotional-processing-en.html#ep-flow-table)" looks at this flow stage by stage.
+What each of the six words in the brackets of input and processing (meditation, emotional contagion, emotional metacognition, psychological boundaries, values, acceptance) does is explained in "Key points of emotion processing" on the same page. On this site, the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)" looks at this flow stage by stage.
 
 ### Accepting and processing — being, dividing
 

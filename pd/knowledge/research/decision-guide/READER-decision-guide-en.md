@@ -37,7 +37,7 @@ date: 2026-12-29
 | What to do | How to do it | To know more |
 |---|---|---|
 | Settle | [The Process of Emotional Processing: settling](emotional-processing-mine-en.html#epm-1) | The analogy of a quiet sea surface is in "[What Is Shikan](shikan-en.html#sk-pjdhiro)" |
-| Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine-en.html#epm-2) | Emotions that pass over from other people are in "[What Is Emotional Contagion](emotional-contagion-en.html)", and the signals received in "[What Is a Signal](signal-en.html)" |
+| Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine-en.html#epm-2) | Emotions that pass over from other people are in "[What Is Emotional Contagion?](emotional-contagion-en.html)", and the signals received in "[What Is a Signal?](signal-en.html)" |
 | Separate | [The Process of Emotional Processing: dividing and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary-en.html)" |
 
 </div>
@@ -71,7 +71,7 @@ As for where to stop when looking at the other person's mind, "[People Side of C
 | What one wants to know | Page to read |
 |---|---|
 | How to look at value when deciding | [Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-use) |
-| The word value | [What Is Value](value-en.html) |
+| The word value | [What Is Value?](value-en.html) |
 | What can happen when only one yardstick is pursued | [The Self-Destruction of the Good](good-self-destruction-en.html#gs-target) |
 
 </div>
@@ -86,9 +86,9 @@ As for where to stop when looking at the other person's mind, "[People Side of C
 
 | What one wants to know | Page to read |
 |---|---|
-| Holding, and what supports it | [What Is Holding (*hōji*)](holding-en.html) |
+| Holding, and what supports it | [What Is Holding (Hōji)?](holding-en.html) |
 | A provisional idea that sees the sense that something is off as telling how much would be thrown away if one decided now | [Seeing the Act of Deciding with a Circle and Two Axes: Provisional Idea 1](decision-circle-en.html) |
-| The example of Hamlet, who took part in the match with a bad feeling, although by the reckoning of gain and loss there was nothing to trouble him | [What Is Lack](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
+| The example of Hamlet, who took part in the match with a bad feeling, although by the reckoning of gain and loss there was nothing to trouble him | [What Is Lack?](lack-en.html#feeling-that-something-does-not-fit-while-unable-to-say-what) |
 
 </div>
 
@@ -129,7 +129,7 @@ One reviews when a wave rises again at what has come back, or when a sense that 
 
 <!--OPEN-->
 
-<a id="dg-others"></a>The six moves are written in the form they take when one person decides alone. When several people decide, similar things happen between them as well. That deciding creates tension in the room is in "[What Is a Meeting?](meeting-en.html#mt-link)", and talking with people one by one before the occasion for deciding is in "[What Is *Nemawashi*?](nemawashi-en.html)".
+<a id="dg-others"></a>The six moves are written in the form they take when one person decides alone. When several people decide, similar things happen between them as well. That deciding creates tension in the room is in "[What Is a Meeting?](meeting-en.html#mt-link)", and talking with people one by one before the occasion for deciding is in "[What Is Nemawashi?](nemawashi-en.html)".
 
 🚧 Under construction (how the six moves change when several people decide)
 

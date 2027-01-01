@@ -74,7 +74,7 @@ The numbers are an order for reading. When something is learned by taking action
 
 <!--OPEN-->
 
-<a id="kg-pd"></a>When conceiving within "[project design](what-is-project-design.html)" (in Japanese), the same seven steps are used. Two things are different.
+<a id="kg-pd"></a>When conceiving within "[project design](what-is-project-design-en.html)", the same seven steps are used. Two things are different.
 
 - What is conceived becomes two things: the form of the project, and its way of proceeding.
 - The way of conceiving itself also becomes something to conceive.

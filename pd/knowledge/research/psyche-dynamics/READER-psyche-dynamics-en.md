@@ -136,7 +136,7 @@ He also writes that, although defenses often look like the marks of major psychi
 
 <details><summary>More — assessing defenses by level (Di Giuseppe and Perry)</summary>
 
-<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic processes that mediate the response to emotional [conflicts](conflict-en.html) and to internal or external stress. They describe a way of assessing defenses with a hierarchy of seven levels, which Vaillant had proposed and Perry had made usable for assessment (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)" (in Japanese).
+<a id="pdy-perry"></a>Di Giuseppe and Perry call defense mechanisms a psychodynamic concept, and define them as automatic processes that mediate the response to emotional [conflicts](conflict-en.html) and to internal or external stress. They describe a way of assessing defenses with a hierarchy of seven levels, which Vaillant had proposed and Perry had made usable for assessment (pp.2, 4). What the levels contain is in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準)" (in Japanese).
 
 </details>
 
@@ -241,7 +241,7 @@ The object can change any number of times. When a drive is attached so closely t
 
 Freud writes that such changes in the drives can also be regarded as modes of defense against them (1915, p. 69). Taking this up, Anna Freud listed ten methods of defense: regression, repression, reaction-formation, isolation, undoing, projection, introjection, turning against the self, reversal, and sublimation (or displacement of aims) (p. 47).
 
-The ways in which a force changes direction are thus also kinds of defense. The present way of dividing them is in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese).
+The ways in which a force changes direction are thus also kinds of defense. The present way of dividing them is in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese).
 
 For example, suppose someone was angry with a manager, could not say so, and later blames themselves. The one the anger is directed at may have changed from the manager to oneself.
 
@@ -266,7 +266,7 @@ Going back is not described only as failure. Klein writes that, in young childre
 
 There are two ways of shifting to the same place: adding to the driving forces, and reducing the restraining ones. Lewin held that, even when the place reached is the same, tension is relatively high in the first case and relatively low in the second (1947, reprint p. 217). He was writing about the pace of work in a factory; applying it to the mind is this page's reading.
 
-What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages-en.html)". The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
+What loosens a defense is described in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages-en.html)". The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
 
 ### What are the factors, and which page does each lead to?
 
@@ -341,8 +341,8 @@ For someone who has fallen silent, looking at both the force that would say it a
 |---|---|---|
 | State of mind | The condition of the mind at each time. Psychodynamics are the interaction of the forces at work behind it | — |
 | A state of mind shifting | Changing from one state to another. There are also times when forces are struggling and yet the state does not change | As one model: [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) |
-| Psychological defense mechanism | The movement on the protecting side within psychodynamics | [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese) |
-| Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion](emotion-en.html) |
+| Psychological defense mechanism | The movement on the protecting side within psychodynamics | [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese) |
+| Emotion | Something that wells up within psychodynamics, or that pushes the next movement | [What Is Emotion?](emotion-en.html) |
 
 </div>
 
@@ -383,7 +383,7 @@ Even in the vortex, the two intentions can still be told apart. Without an inter
 | [People Side of Current State Analysis: the chapter on looking at the dynamics](psyche-asis-en.html#pa-axes) | The fifth view in pjdhiro's method. It divides psychodynamics into factors and looks at them in combination. It lines up three dynamics: the grip of protecting, the means of protecting, and the two signals |
 | [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html) (under construction) | One model that looks at movements of the mind from fear and from the grip of protecting. It looks at how the balance of forces changes and the state shifts |
 | [Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html) (under construction) | A method that follows, in one situation, how things might move next |
-| [What Is Emotion](emotion-en.html#emo-drive) | What pushes an emotion that is just being born into its next movement |
+| [What Is Emotion?](emotion-en.html#emo-drive) | What pushes an emotion that is just being born into its next movement |
 
 </div>
 

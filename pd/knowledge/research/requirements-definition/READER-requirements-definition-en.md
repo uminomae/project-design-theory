@@ -284,7 +284,7 @@ The application is on hold. It has not yet been judged whether requirements defi
 
 <a id="req-project-design"></a>It seems one can go as far as saying that requirements definition takes on a part of project design. One cannot say that the two are generally the same thing.
 
-This site provisionally places project design as [the practice of conceiving, designing and, while moving forward, remaking the form of a project and the very way it proceeds](what-is-project-design.html#pjd-definition) (in Japanese). The table lines up where the standards deal with each of the form and the way of proceeding in this definition.
+This site provisionally places project design as [the practice of conceiving, designing and, while moving forward, remaking the form of a project and the very way it proceeds](what-is-project-design-en.html#pjd-definition). The table lines up where the standards deal with each of the form and the way of proceeding in this definition.
 
 <div class="tablefit cols-3 ks-stack">
 
@@ -297,7 +297,7 @@ This site provisionally places project design as [the practice of conceiving, de
 
 </div>
 
-The same can be seen from how the words are used. The uses gathered in "[What Is Project Design?](what-is-project-design.html#ps-prior)" (in Japanese) are the planning table of international cooperation, a subject in university education, methods of co-creation between companies and regions, and so on. None of them calls requirements definition project design.
+The same can be seen from how the words are used. The uses gathered in "[What Is Project Design?](what-is-project-design-en.html#ps-prior)" are the planning table of international cooperation, a subject in university education, methods of co-creation between companies and regions, and so on. None of them calls requirements definition project design.
 
 What comes close is Löwy (2019), in software engineering. It separates the design of the system to be made from the design of the project that makes it, and calls the latter project design. In this division, requirements definition is work closer to the side of the system to be made (this page's reading).
 
@@ -365,6 +365,6 @@ This page was made by Claude, who looked into the standards in general use and l
 - IPA (2026) 『AI 時代の要求管理ハンドブック』 (Handbook of requirements management in the age of AI), Version 1.0.0 ([official PDF](https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf), in Japanese). Checked against the text (the column on "Requirements" in international standards and *yōkyū* and *yōken* in the handbook; section 1.2).
 - Digital Agency (2026) 『デジタル・ガバメント推進標準ガイドライン』 (Digital Government Standard Guidelines), DS-100, revised June 12, 2026 ([official PDF](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/54d8725e/20260715_resources_standard_guidelines_guideline_01.pdf), in Japanese). Checked against the text (Part 3, chapter 2, pp. 38–43; chapter 5, pp. 53–59; chapter 7, pp. 67–69).
 - *Dejitaru Daijisen* (Shogakukan), "[要件定義](https://kotobank.jp/word/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9-2137)" (requirements definition) and "[要件](https://kotobank.jp/word/%E8%A6%81%E4%BB%B6-652115)" (requirement) (Kotobank, in Japanese). Checked against the text.
-- The sources for how the term project design is used, and for Löwy (2019), are in "[What Is Project Design?](what-is-project-design.html#ps-prior)" (in Japanese).
+- The sources for how the term project design is used, and for Löwy (2019), are in "[What Is Project Design?](what-is-project-design-en.html#ps-prior)".
 
 </details>

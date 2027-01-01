@@ -109,7 +109,7 @@ For example, when going over the answers to a test, one may ask in one's mind, "
 
 <a id="th-plato-line"></a>In Book 6 of the *Republic*, Plato likens knowing to four sections of a single line. At its conclusion, what the mind does in studies such as geometry is called not reason but understanding (*dianoia*). This is because geometry starts from what has been provisionally placed (hypotheses) and descends to a conclusion, and does not ascend to the principle before the hypotheses. Understanding, it writes, is intermediate between opinion and reason. The faculties of the soul are four, from the top: reason, understanding, conviction and the perception of shadows, and the clearness of each is held to correspond to the degree of truth of its objects.
 
-Within the same "thinking", the thinking that descends step by step from something provisionally placed to a conclusion, and the thinking that ascends to the principle before it, are placed separately. The forms of the thinking that leads step by step to a conclusion (deduction, induction, hypothesis, analogy) are looked at in "[What Is Reasoning](reasoning-en.html)".
+Within the same "thinking", the thinking that descends step by step from something provisionally placed to a conclusion, and the thinking that ascends to the principle before it, are placed separately. The forms of the thinking that leads step by step to a conclusion (deduction, induction, hypothesis, analogy) are looked at in "[What Is Reasoning?](reasoning-en.html)".
 
 Sources: Plato, *Republic*, Book 6, 511d–e (Jowett translation; checked against the text of [Book 6 in MIT's Internet Classics Archive](http://classics.mit.edu/Plato/republic.7.vi.html); "understanding and not reason, as being intermediate between opinion and reason", and the passage on the four faculties).
 
@@ -151,7 +151,7 @@ The American psychologist James too, in *The Principles of Psychology* of 1890, 
 
 James wrote that within each person's consciousness thought is felt as continuing without a seam, and flows like a river.
 
-For example, when someone who has been gazing idly out of the window is asked, "What were you thinking about?", they may answer, "Nothing special, this and that." In this wide use, that idle time too counts as having been thinking. James's view of the stream is written of on the separate page "[The road to James](to-james-en.html)".
+For example, when someone who has been gazing idly out of the window is asked, "What were you thinking about?", they may answer, "Nothing special, this and that." In this wide use, that idle time too counts as having been thinking. James's view of the stream is written of on the separate page "[The Road to James](to-james-en.html)".
 
 <details><summary>Sources</summary>
 
@@ -169,7 +169,7 @@ In the *Prolegomena*, Kant separates the business of the senses, which is to int
 
 In the *Critique of Pure Reason*, Kant writes as follows of the relation between the faculty that receives and the faculty that thinks. "Thoughts without contents are empty, intuitions without concepts are blind". "The understanding cannot see, the senses cannot think". Only when the two are united does knowing arise.
 
-For all that, the share of each must not be mixed up; "they should always be carefully separated and distinguished". It is a way of writing in which the two can be told apart, and yet knowing arises only when they become one. A page that gathers things that can be told apart but not cut off from each other is "[What Is Funi (Nonduality)](nondual.html)" (in Japanese).
+For all that, the share of each must not be mixed up; "they should always be carefully separated and distinguished". It is a way of writing in which the two can be told apart, and yet knowing arises only when they become one. A page that gathers things that can be told apart but not cut off from each other is "[What Is Funi (Nonduality)?](nondual.html)" (in Japanese).
 
 For example, when one looks at the sky and says, "That is a rain cloud", the gray mass that entered the eye and the concept "rain cloud" are united into one. If it only enters the eye, one does not know what cloud it is, and with only the words "rain cloud", one does not know which cloud is meant.
 
@@ -210,7 +210,7 @@ As an example, Dewey gives an elementary case of thinking, lying between careful
 
 Picturing a human face in the shape of a cloud is the same in that one thing calls another to mind, but one does not even consider whether the face is really there. The two divide by whether one considers the connection between what is seen and what comes to mind, and treats what is seen as a ground for believing.
 
-The passage in which Dewey places the origin of thinking in a difficulty, and calls coming up with a prospect of a solution the heart of inference, is looked at in "[What Is Hypothesis Thinking](hypothesis-thinking-en.html#hypotheses-come-out-of-difficulty)".
+The passage in which Dewey places the origin of thinking in a difficulty, and calls coming up with a prospect of a solution the heart of inference, is looked at in "[What Is Hypothesis Thinking?](hypothesis-thinking-en.html#hypotheses-come-out-of-difficulty)".
 
 <details><summary>Sources</summary>
 
@@ -508,7 +508,7 @@ Thinking about thinking is in "[What Is Metacognition](metacognition.html)" (in 
 
 <a id="th-reasoning"></a>Within thinking, the activity that draws a conclusion from what is known is called reasoning. The psychology dictionary of the American Psychological Association defines reasoning as "thinking in which logical processes of an inductive or deductive character are used to draw conclusions from facts or premises". Reasoning is placed as one form of thinking.
 
-- [What Is Reasoning](reasoning-en.html) (under construction): into how many kinds has reasoning been counted? In what relation have deduction, induction, hypothesis (abduction) and analogy been placed?
+- [What Is Reasoning?](reasoning-en.html) (under construction): into how many kinds has reasoning been counted? In what relation have deduction, induction, hypothesis (abduction) and analogy been placed?
   - [What Is Analogy?](analogy-en.html) (under construction): how have analogy as one form of reasoning, and the act of overlaying the structures of distant things, been studied?
 
 <details><summary>Sources</summary>
@@ -531,7 +531,7 @@ The application is on hold. Whether thinking can be seen as one process of the f
 
 On the side of the mind in the same stage of processing is "[What Is Emotional Processing?](emotional-processing-en.html)", which looks at the repetition of receiving, sorting out and digesting feelings.
 
-What in thinking is changed by the state of the body, by feelings and by the mind's defenses is lined up in "[How the Mind Shapes Thinking](mind-in-thinking.html)" (in Japanese).
+What in thinking is changed by the state of the body, by feelings and by the mind's defenses is lined up in "[Is Thinking Influenced by the Mind?](mind-in-thinking.html)" (in Japanese).
 
 ## How to do it
 
