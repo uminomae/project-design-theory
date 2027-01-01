@@ -18588,6 +18588,109 @@
       }
     },
     {
+      "id": "witness-en-self-protective",
+      "word": "witness-en",
+      "stage": "self-protective",
+      "text": "The witness may be received as being watched by someone. Anger that has welled up may look not like something to watch but like something that belongs to the person who caused it",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-emo-1",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "witness-en-conformist",
+      "word": "witness-en",
+      "stage": "conformist",
+      "text": "The witness may be received as an eye that watches over oneself so as not to do what one must not. When an unpleasant feeling comes into view, the person may want to treat it as if it had never been",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-emo-1",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "witness-en-expert",
+      "word": "witness-en",
+      "stage": "expert",
+      "text": "The witness may be received as a cool head that observes oneself without being swayed by emotion",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "exp-emo-3",
+          "exp-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "witness-en-achiever",
+      "word": "witness-en",
+      "stage": "achiever",
+      "text": "The witness may be received as a viewpoint for looking back into oneself and making use of it next time. The person may want to ask what changes after the watching",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-emo-1",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "witness-en-pluralist",
+      "word": "witness-en",
+      "stage": "pluralist",
+      "text": "It may be received that the self that is watching, too, is watching from the culture and position it grew up in. The person may be concerned about whether this moves them away from what they are feeling in the body now",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-oth-4",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "witness-en-strategist",
+      "word": "witness-en",
+      "stage": "strategist",
+      "text": "The witness may be received as a way of seeing in which one can be in the middle of strong feelings and still be aware of them",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "str-emo-2",
+          "str-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "witness-en-construct-aware",
+      "word": "witness-en",
+      "stage": "construct-aware",
+      "text": "It may sound familiar, as watching thoughts and feelings come and go. The person may see the name “witness”, too, as something the mind has made",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-emo-1",
+          "ca-maps"
+        ]
+      }
+    },
+    {
+      "id": "witness-en-unitive",
+      "word": "witness-en",
+      "stage": "unitive",
+      "text": "The division between the one who sees and what is seen may be received as a border drawn where there was none to begin with",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "uni-emo-2"
+        ]
+      }
+    },
+    {
       "id": "test-driven-development-self-protective",
       "word": "test-driven-development",
       "stage": "self-protective",
@@ -19357,6 +19460,79 @@
         {
           "stage": "construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware。pp.84–85）",
+          "fear": [
+            "ca-main"
+          ]
+        }
+      ]
+    },
+    "anxiety-en": {
+      "about": "anxiety の英語版（2027-01-01）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "label",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "Anxiety and fear",
+          "type": "items",
+          "key": "fear"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "label": "Self-protective (p.27)",
+          "fear": [
+            "sp-main"
+          ]
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist (p.34)",
+          "fear": [
+            "conf-main",
+            "conf-main-2"
+          ]
+        },
+        {
+          "stage": "expert",
+          "label": "Expert (pp.39–40)",
+          "fear": [
+            "ex-main",
+            "ex-main-3"
+          ]
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever (pp.49–50)",
+          "fear": [
+            "ach-fear",
+            "ach-fear-2"
+          ]
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist (pp.53, 58–59)",
+          "fear": [
+            "pl-parts",
+            "pl-box"
+          ]
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist (pp.71–72)",
+          "fear": [
+            "st-main",
+            "st-main-3",
+            "st-main-4"
+          ]
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware / Ego-aware (pp.84–85)",
           "fear": [
             "ca-main"
           ]
@@ -30457,6 +30633,58 @@
         {
           "stage": "unitive",
           "reading": "witness-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "witness-en",
+      "page": "witness-en",
+      "lang": "en",
+      "term": "\"Witness\"",
+      "title": "How \"witness\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the witness may be received (inference)"
+      },
+      "notes": [
+        "This table infers, on the basis of the descriptions of the stages in Cook-Greuter (2013), how the term \"witness\" may be received.",
+        "For the basis, statements on how the self is seen, how emotions are handled, the frames of seeing, and so on were used. The original source does not directly state how the term \"witness\" is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the witness. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "witness-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "witness-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "witness-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "witness-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "witness-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "witness-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "witness-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "witness-en-unitive"
         }
       ],
       "kind": "test"

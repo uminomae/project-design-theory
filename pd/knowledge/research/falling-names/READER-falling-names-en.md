@@ -101,7 +101,7 @@ Many things can be rephrased as “Before one knows it, one is …” Giving the
 
 <a id="fln-strict"></a>This is what one ends up in even at the Unitive stage.
 
-To judge this would mean first seeing everything apart from the self that is watching (the [witness](witness.html) (in Japanese)) as an object, the movements of the mind, the body and the world alike, and then checking whether it can still be said that one ends up that way. In pjdhiro's view, this is work for a person who can recognize the Unitive stage, and an LLM cannot do it. It might be different if the LLM could pick out just the descriptions written by people at that stage from the texts it learned from and reason from those descriptions.<!--出どころ:発言 2026-12-30-->
+To judge this would mean first seeing everything apart from the self that is watching (the [witness](witness-en.html)) as an object, the movements of the mind, the body and the world alike, and then checking whether it can still be said that one ends up that way. In pjdhiro's view, this is work for a person who can recognize the Unitive stage, and an LLM cannot do it. It might be different if the LLM could pick out just the descriptions written by people at that stage from the texts it learned from and reason from those descriptions.<!--出どころ:発言 2026-12-30-->
 
 For this reason, this page gives no example labeled “This is Falling in the strict sense.”
 

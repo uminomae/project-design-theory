@@ -95,7 +95,7 @@ How to choose and put together the way of proceeding itself is looked at on anot
 
 The direction of fitting the way of proceeding to the other person overlaps with Praxis and ICB4. What differs is the clue by which the other person is seen. The theory of leading that Praxis carries looks at ability at the task and willingness. ICB4 fits the size of the work one entrusts to the maturity of the person taking it on. This site takes the descriptions of developmental stages (of the ego) as its clue.
 
-The side of the mind is written about in other guides too. Which guide writes what, and how far, is compared in "[How Far Do Project Guides Write About the Side of the Mind?](guides-mind-en.html)". The workings of the mind's protection are written about on this site in "[What Is Anxiety](anxiety.html)" (in Japanese) and "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)". How the mind's protection changes the way procedures are used has not yet been written well enough on this site either.
+The side of the mind is written about in other guides too. Which guide writes what, and how far, is compared in "[How Far Do Project Guides Write About the Side of the Mind?](guides-mind-en.html)". The workings of the mind's protection are written about on this site in "[What Is Anxiety](anxiety-en.html)" and "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)". How the mind's protection changes the way procedures are used has not yet been written well enough on this site either.
 
 Which guide to consult for procedures and templates is gathered in "[Choosing by what you are looking for](#pg-choose)".
 
@@ -133,7 +133,7 @@ Of the three, the one that deals with defense is Sher's essay. When one wants to
 - **You need procedures for costs, procurement and quality**: consult the relevant items in DS-120 (in Japanese) or Praxis. Items on risk and budget are also in Praxis.
 - **You want to survey the abilities you or your team need**: use the competence elements of ICB4 as a yardstick.
 - **You want to check whether the present way of proceeding is working well**: look through the items of Essence on the team and the way of working.
-- **Talk does not get through, anxiety is strong, or rules are not kept**: enter from "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)" and "[What Is Anxiety](anxiety.html)" (in Japanese) on this site.
+- **Talk does not get through, anxiety is strong, or rules are not kept**: enter from "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)" and "[What Is Anxiety](anxiety-en.html)" on this site.
 
 There is no need to settle on one. For example, one could begin with "Creating a Project Charter", write out the governance with the artefacts of PM², and open this site when stuck on matters of people.
 

@@ -286,7 +286,7 @@ In his book of 1928 the psychiatrist Shōma Morita wrote that reassurance is not
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think reassurance is being with anxiety.
 
-In Morita's way of writing, reassurance is not something that comes after anxiety is removed. Dwelling in a mind that is uneasy, and the great reassurance, are written of as one way for the mind to be. The two can be told apart in words. Nor does Morita write that one does not feel anxiety. Morita's theory of anxiety is placed in the reader "[What Is Anxiety](anxiety.html#よりよく生きたいという欲望の裏森田正馬)" (in Japanese).
+In Morita's way of writing, reassurance is not something that comes after anxiety is removed. Dwelling in a mind that is uneasy, and the great reassurance, are written of as one way for the mind to be. The two can be told apart in words. Nor does Morita write that one does not feel anxiety. Morita's theory of anxiety is placed in the reader "[What Is Anxiety](anxiety-en.html#the-reverse-side-of-the-desire-to-live-better-shoma-morita)".
 
 <details><summary>Sources</summary>
 

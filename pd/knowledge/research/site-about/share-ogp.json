@@ -310,6 +310,7 @@
 "state-loop-cases": ["log", "二つの物語で、心の状態の移り変わりを見る", "『走れメロス』と『葬送のフリーレン』に、モデルを当ててみた", 0],
 "state-loop-cases-en": ["log", "Following the Changes of the Mind in Two Stories", "Trying the model on Run, Melos! and Frieren: Beyond Journey's End", 0],
 "state-loop-guide": ["map", "恐れと囚われの状態遷移モデルの目次", "", 0],
+"state-loop-guide-en": ["map", "The Fear-and-Grip State Transition Model: Contents", "", 0],
 "structural-similarity": ["concept", "構造類似", ["対象と見方の対応", "重なるもの"], []],
 "subtraction-kinds": ["concept", "引き算", ["ふつうの引き算", "引き算の定め方"], ["引き算する"]],
 "surrounding-power": ["concept", "個人の能力と思われている周囲の力", ["出どころ", "思われている能力", "見え方への影響", "隠れるわけ", "形が重なる相手", "同じものの、別の見方"], ["成果を押し上げる", "見かけを大きくする"]],

@@ -71,7 +71,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): looks at the movements by which the mind protects itself, by what it protects itself from and how it does so.
 - [What Are the Kinds of Fear?](protected-holes-en.html): looks at what the mind fears when it goes into protection, as differences in the weak places it tries to protect.
 - [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): looks at how, when the stage differs, what the mind tries to protect and its way of protecting show up differently.
-- [What Is Anxiety?](anxiety.html) (in Japanese): looks at anxiety as something that wells up where protection comes off.
+- [What Is Anxiety?](anxiety-en.html): looks at anxiety as something that wells up where protection comes off.
 
 #### The same words come across differently depending on who receives them
 
@@ -131,7 +131,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Decision-Making?](decision-making.html) (in Japanese): a page that looks at deciding itself.
 - [What Is Negative Capability?](negative-capability-en.html): being able to stay in uncertainty without hurrying to an answer.
 - [What Is Holding (Hōji)?](holding-en.html): carrying and keeping the sense that something is off as a question, without processing it at once.
-- [What Is Anxiety?](anxiety.html) (in Japanese): seeing anxiety not as something to erase but as something that wells up where protection comes off.
+- [What Is Anxiety?](anxiety-en.html): seeing anxiety not as something to erase but as something that wells up where protection comes off.
 
 #### Growing: developing oneself, and nurturing the relationship and the setting
 

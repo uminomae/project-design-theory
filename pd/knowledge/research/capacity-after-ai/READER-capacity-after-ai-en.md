@@ -225,7 +225,7 @@ The following pages on this site bear on the question raised here. They cannot b
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): A page that looks at how the mind protects itself in terms of what it protects itself from and how it does so.
 - [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): How ways of protecting oneself show up differently at different stages of the mind's development.
 - [What Are Developmental Stages?](developmental-stages-en.html): Why do different people take the same words to mean different things?
-- [What Is Anxiety](anxiety.html) (in Japanese): Anxiety as a feeling that arises where protection falls away.
+- [What Is Anxiety](anxiety-en.html): Anxiety as a feeling that arises where protection falls away.
 
 <b>Quieting the mind and noticing small changes (attention)</b>
 

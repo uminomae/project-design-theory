@@ -13,6 +13,7 @@ page	angle-rotation-en	-	reader/angle-rotation-en.html	英語版
 page	anshin	01020 01040 10010	reader/anshin.html	達磨安心・語の来歴・山岸の安心と信頼
 page	anshin-en	-	reader/anshin-en.html	英語版
 page	anxiety	10030 52030	reader/anxiety.html	新田（精神科医）の定義
+page	anxiety-en	-	reader/anxiety-en.html	英語版
 page	beauty	01050	reader/beauty.html	美学
 page	beauty-en	-	reader/beauty-en.html	英語版
 page	breath-filter	10040 80030	reader/breath-filter.html	止観の体験・知覚
@@ -255,6 +256,7 @@ page	self-other-boundary-en	-	reader/self-other-boundary-en.html	英語版
 page	shikan	01020	reader/shikan.html	止観
 page	shikan-en	-	reader/shikan-en.html	英語版
 page	witness	01020	reader/witness.html	目撃者（sākṣin）の語の来歴と、ウパニシャッド・サーンキヤ・ヴェーダーンタ・ラマナの言い方（印度哲学）
+page	witness-en	-	reader/witness-en.html	英語版
 page	witness-and-code	60010 60050 61030 61050	reader/witness-and-code.html	反射の塔と不動点（ソフトウェア・情報学基礎論）・自己の模型（知能情報学・知能ロボティクス）
 page	witness-and-code-en	-	reader/witness-and-code-en.html	英語版
 page	material-checklist	-	reader/material-checklist.html	評価の物差し（教材としての評価チェックシート。測った結果ではない）
@@ -434,6 +436,7 @@ page	value	-	reader/value.html	感情処理の処理の段の語を定義する�
 page	value-en	-	reader/value-en.html	英語版
 page	acceptance	-	reader/acceptance.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	state-loop-guide	-	reader/state-loop-guide.html	恐れと囚われの状態遷移モデルの目次（行き先だけなので区分に当てない）
+page	state-loop-guide-en	-	reader/state-loop-guide-en.html	英語版
 page	tdd-guide	-	reader/tdd-guide.html	プロジェクトデザインのテスト駆動開発の目次（行き先だけなので区分に当てない）
 page	tdd-guide-en	-	reader/tdd-guide-en.html	英語版
 page	state-loop	-	reader/state-loop.html	心の状態遷移の概念ページ（自作ライブラリ・下書き。読者に出すと決まってから区分を当てる）

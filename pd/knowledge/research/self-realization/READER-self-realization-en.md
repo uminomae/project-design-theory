@@ -173,7 +173,7 @@ Being with anxiety is itself something that a psychotherapy, Acceptance and Comm
 
 ### <span class="toc-sec"></span>When the three theories are lined up
 
-Morita wrote of reassurance, Goldstein of courage in situations where existence is threatened, and ACT of feeling without defense. The three theories may each have written, from a different side, of what pjdhiro laid over one state in calling it both courage and reassurance. What anxiety is, is looked at in "[What Is Anxiety](anxiety.html)" (in Japanese).
+Morita wrote of reassurance, Goldstein of courage in situations where existence is threatened, and ACT of feeling without defense. The three theories may each have written, from a different side, of what pjdhiro laid over one state in calling it both courage and reassurance. What anxiety is, is looked at in "[What Is Anxiety](anxiety-en.html)".
 
 <details><summary>Sources</summary>
 

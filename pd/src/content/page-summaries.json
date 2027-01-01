@@ -1010,7 +1010,23 @@
      "label": "今の答え",
      "text": "精神科医の新田信也は「不安こそ解離である」と書いています。新田の言う解離は、心を守る働き（防衛）と正反対の動きです。守りがはがれて、守られていた不快な自分が出てくることを指します。不安は、守りがほどけて、見ないでいたものに向き合い始めるところに湧く、と読めます。新田を含め、このページで並べた論の多くは、不安を恐怖と分けてきました。分ける基準は、論ごとに違います。並べた論に照らすと、不安は、その人を支えてきたもの（守り・安心の型・人との結びつき）が揺らぐところに、向ける先が定まらないまま湧く感情、と仮に置けそうです。多くの論は、それを消すものとしてでなく、備えや育ちの側から書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Anxiety",
+    "overview": [
+     {
+      "text": "pjdhiro's view (translated by Claude): I like Shinya Nitta's definition: something like the dissociation that happens when returning from a state of psychological defense to facing reality."
+     },
+     {
+      "label": "Question",
+      "text": "What is happening in the mind when that anxiety wells up?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The psychiatrist Shinya Nitta writes that “anxiety is precisely dissociation.” Dissociation in Nitta's sense is a movement exactly opposite to the work that protects the mind (defense). It means that the protection peels away and the unpleasant self that had been protected comes out. Anxiety can be read as welling up where the protection comes undone and one begins to face what one had not been looking at. Many of the theories set out on this page, including Nitta's, have distinguished anxiety from fear. The criteria for the distinction differ from one theory to another. In light of these theories, anxiety could provisionally be described as an emotion that wells up when what has sustained a person (protection, a pattern of reassurance, or a bond with another person) begins to waver, with no clear object to which it is directed. Many theories write about anxiety in terms of preparedness or growth, rather than as something to be eliminated."
+     }
+    ]
+   }
   },
   "reader/asis-tobe-loops.html": {
    "title": "プロジェクトデザインフローの作り方",
@@ -8193,7 +8209,16 @@
      "label": "問い",
      "text": "同じ人が、同じことに、昨日と今日で別人のように応じることがあります。その変わり方を考えたいとき、どのページから読めばよいのでしょうか。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Fear-and-Grip State Transition Model: Contents",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The same person sometimes responds to the same thing today as if they were a different person from yesterday. When one wants to think about how that change happens, from which page should one start reading?"
+     }
+    ]
+   }
   },
   "reader/state-loop.html": {
    "title": "恐れと囚われの状態遷移モデルとは",
@@ -9397,7 +9422,20 @@
      "label": "今の答え",
      "text": "目撃者は、もとはサンスクリットの sākṣin の訳語です。sākṣin は、文法家パーニニの規則では「じかに見る者」の名です。ウパニシャッドとサーンキヤでは、行為せずに見る自己の呼び名になりました。英語では 1837 年の訳に、もう「witness」と出ます。 ウィルバーの目撃者には、二つの動きがあります。一つは、「〜に気づいている、だから〜ではない」と、見えるものを「自分ではない」と一つずつ外し、見ている側にとどまることです。ウィルバーは、これを、目撃者に休む、と書きます。もう一つは、休んでいると、目撃者が見るものと別のものでなくなり、すべての中に消えることです。どちらの段も、ウィルバーは、今のふつうの気づきの中でもう起きていることとして書いています。 このサイトでは、pjdhiro が、見る側の私を目撃者と置いています。止観をしているのは目撃者の私で、共感しているのは目撃者以外の私だ、と分けて見ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Witness?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word witness refer to, and how has it been described?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The witness was originally a translation of the Sanskrit word sākṣin. In a rule of the grammarian Pāṇini, sākṣin is the name for “one who sees directly”. In the Upanishads and in Sāṃkhya it became a name for the self that sees without acting. In English, the word “witness” already appears in a translation of 1837. Wilber's witness has two movements. One is to take the things one can see and remove them one by one as “not myself”, saying that one is aware of something and therefore is not that thing, and to stay on the side that is seeing. Wilber writes of this as resting in the witness. The other is that, as one rests, the witness is no longer something apart from what it sees, and disappears into everything. Wilber writes of both steps as something already happening within present, ordinary awareness. On this site, pjdhiro takes the I on the side that sees as the witness. pjdhiro looks at it in divided form: the I that is doing shikan (stopping and seeing) is the I that is the witness, and the I that is empathizing is the I other than the witness."
+     }
+    ]
+   }
   },
   "reader/zen-circle-hs.html": {
    "title": "禅の円を、高校の数学で読む",

@@ -153,7 +153,7 @@ The shape in which the path divides after being shaken can also be seen in separ
 
 <div><div class="tablefit cols-4 ks-stack"><table><thead><tr><th>Author</th><th>Where one is shaken</th><th>Where the path divides to</th><th>The condition that divides it</th></tr></thead><tbody>
 <tr><td>Schein (<a href="psychological-safety-en.html">What Is Psychological Safety</a>)</td><td>News arrives that goes against expectations</td><td>The entrance to change, or denial and defense</td><td>Whether there is enough psychological safety</td></tr>
-<tr><td>Rogers (<a href="anxiety.html">What Is Anxiety</a>, in Japanese)</td><td>One's image of oneself and one's experience disagree, and one becomes anxious</td><td>Whether a change of personality takes place</td><td>Whether six conditions of the relationship continue over a certain period</td></tr>
+<tr><td>Rogers (<a href="anxiety-en.html">What Is Anxiety</a>)</td><td>One's image of oneself and one's experience disagree, and one becomes anxious</td><td>Whether a change of personality takes place</td><td>Whether six conditions of the relationship continue over a certain period</td></tr>
 <tr><td>Maslow (<a href="self-realization-en.html">What Is Self-Realization</a>)</td><td>There is anxiety about growing</td><td>Growing forward, or staying in safety</td><td>Which is greater, the delight or the anxiety</td></tr>
 </tbody></table></div></div>
 
@@ -190,7 +190,7 @@ The two that were added are the path from protecting straight to holding, and th
 
 ### Being shaken
 
-When the pressure presses close to the limit of tolerance, one is shaken. From protecting, too, one sometimes returns to being shaken. pjdhiro takes anxiety as something that arises when one returns from a state in which one was protecting the mind to seeing reality directly ("[What Is Anxiety](anxiety.html)", in Japanese). That it has become painful may also be a sign that the protection has begun to come undone.
+When the pressure presses close to the limit of tolerance, one is shaken. From protecting, too, one sometimes returns to being shaken. pjdhiro takes anxiety as something that arises when one returns from a state in which one was protecting the mind to seeing reality directly ("[What Is Anxiety](anxiety-en.html)"). That it has become painful may also be a sign that the protection has begun to come undone.
 
 ### Protecting
 
@@ -396,7 +396,7 @@ To try it in a situation of one's own, one can ask the following three questions
 2. Do the people nearby seem able to go on holding while shaken? Do they have enough time and rest?
 3. Among the things that may happen next, which can be checked?
 
-For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html)" (under construction) can be used. For choosing by what you want to know, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html)" (in Japanese, under construction).
+For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html)" (under construction) can be used. For choosing by what you want to know, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide-en.html)" (under construction).
 
 The same questions can also be handed over when consulting an AI. In that case, add "Do not settle on one state" and "Do not make up paths that are not written".
 

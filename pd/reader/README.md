@@ -63,6 +63,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `love-history.html` | `knowledge/research/love-history/READER-love-history.md`（Love とは、どう言われてきたか・#79。Love と呼ばれてきたものを、仏教の流れと西洋哲学の流れに沿って歴史の順に並べ、現代の恋愛の定義と心理学の分類・神経科学を足す。誰が何を Love と呼んだかを、原典の本文を読めた出典だけで並べる。ほかのページとの関係を書かない独立した読み物で、どこから参照されてもよい（pjdhiro 2026-11-09）） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `love-adapter.html` | `knowledge/research/love-history/READER-love-adapter.md`（Love を、Love と呼びたいものにつなぐ・アダプタ・2026-12-31・工事中・noindex・#303。HOME の「Love と駆動源」の「Love とは」の下） | flow |
 | `anxiety.html` | `knowledge/research/anxiety/READER-anxiety.md`（不安とは・#135。新田信也の定義「不安こそ解離である」〔解離＝防衛と正反対の動き〕と、それを「心理防衛状態から現実直視に戻る時に起こる解離のようなもの」と読む pjdhiro の言葉を起点にし、理解に要る視点〔不安と恐怖・フロイトの流れ・新田の制御とシャインの学ぶ不安・恥の危険・発達段階ごとの主な不安〕だけを足す。照合の記録は同ディレクトリ `README.md`。どこから参照されてもよい独立した読み物） | flow（トップと同じ Menu。**工事中＝noindex**） |
+| `anxiety-en.html` | `knowledge/research/anxiety/READER-anxiety-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `forgiveness-salvation.html` | `knowledge/research/forgiveness-salvation/READER-forgiveness-salvation.md`（赦しと救いとは・付箋帳 i20261118234114cox・2026-11-19。キリスト教の伝統が罪を医者の要る病として扱い、赦し〔放つ〕と癒し〔赦されたあとの弱りを癒す〕を二つの層で書いてきたことを、新約・アウグスティヌス・ルター・キェルケゴール『死に至る病』の原文で読み、パーリ経典・マイモニデス・『歎異抄』・赦しの心理学・新田信也の許しの環と救いの環を並べ、pjdhiro の「罪と赦し、恥（弱さ）と救い」と見比べる。照合の状態は同ディレクトリ `README.md` と `love-driven-dev/SURVEY-forgiveness-salvation-20261119.md`。Love駆動開発の畳み「闘争と逃避、信頼と嫌悪のスイッチ」からリンク。どこから参照されてもよい独立した読み物） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `forgiveness-salvation-en.html` | `knowledge/research/forgiveness-salvation/READER-forgiveness-salvation-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `anshin.html` | `knowledge/research/anshin/READER-anshin.md`（安心とは。違和感帳の一件から。安心の語を、来歴の順〔禅の達磨安心・浄土のあんじん・日常語・文部科学省 2004 の安全と安心・山岸の安心と信頼・心理学〕にたどり、守りをほどくか固めるかと、確かめずにつながっている安定の二つの見方を当てる。調べの記録は同ディレクトリ `SURVEY-01-what-anshin-points-to.md`。どこから参照されてもよい独立した読み物） | flow（トップと同じ Menu。**工事中＝noindex**） |
@@ -345,6 +346,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `psyche-dynamics.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics.md`（力動とは・標準ライブラリ・2026-12-28・工事中・noindex） | flow |
 | `psyche-dynamics-en.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（恐れと囚われの状態遷移モデルの目次・目次・2026-12-27・工事中・noindex） | flow |
+| `state-loop-guide-en.html` | `knowledge/research/reader-shelves/READER-state-loop-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `tdd-guide.html` | `knowledge/research/reader-shelves/READER-tdd-guide.md`（プロジェクトデザインのテスト駆動開発の目次・目次・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `tdd-guide-en.html` | `knowledge/research/reader-shelves/READER-tdd-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `state-loop-cases.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases.md`（二つの物語で、心の状態の移り変わりを見る・記録・2026-12-30・工事中・noindex・題は仮。図と表は `scripts/build-state-core-svg.py`） | flow |
@@ -474,6 +476,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `kaken-map-en.html` | `knowledge/research/site-evaluation/READER-kaken-map-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `site-evaluation-en.html` | `knowledge/research/site-evaluation/READER-site-evaluation-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `uml-overview-en.html` | `knowledge/research/site-about/READER-uml-overview-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `witness-en.html` | `knowledge/research/witness/READER-witness-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

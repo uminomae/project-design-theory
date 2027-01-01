@@ -41,7 +41,7 @@ People Side of Current State Analysis is pjdhiro's way of looking at the current
 <!--OPEN-->
 
 - To look at the present of things, and not only of people's minds: [Current State Analysis Framework for Creation](creation-framework-en.html) (updated from time to time)
-- To think about how the present of the mind that has come into view may move next: [The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html) (in Japanese) (under construction)
+- To think about how the present of the mind that has come into view may move next: [The Fear-and-Grip State Transition Model: Contents](state-loop-guide-en.html) (under construction)
 - To choose from other methods of current state analysis: [Contents: Analyzing the Current State of a Project](situation-analysis-en.html) (under construction)
 
 ## Try it out

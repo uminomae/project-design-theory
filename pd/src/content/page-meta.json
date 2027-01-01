@@ -141,6 +141,9 @@
   "reader/anshin.html": [
    "class"
   ],
+  "reader/anxiety-en.html": [
+   "class"
+  ],
   "reader/anxiety.html": [
    "class"
   ],
@@ -1367,6 +1370,9 @@
   ],
   "reader/witness-and-code.html": [
    "interface"
+  ],
+  "reader/witness-en.html": [
+   "class"
   ],
   "reader/witness.html": [
    "class"

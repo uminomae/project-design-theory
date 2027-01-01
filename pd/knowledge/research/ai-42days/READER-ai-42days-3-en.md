@@ -117,7 +117,7 @@ In design thinking, empathy is the entrance. pjdhiro also sees the 42 days of wo
 
 When the site's trail is lined up by date, it comes out as follows.
 
-<table><tr><th>Date</th><th>Trail</th></tr><tr><td>11-14</td><td>The view of shikan was added to the Love-Driven Development reader</td></tr><tr><td>11-17</td><td>The page “<a href="../reader/empathy.html" hreflang="ja">What Is Empathy</a>” (in Japanese) came in</td></tr><tr><td>11-25</td><td>The page “<a href="../reader/shikan-en.html">What Is Shikan (Calming and Insight)</a>” came in</td></tr><tr><td>12-12</td><td>At the beginning of <a href="../reader/psyche-asis-en.html">People Side of Current State Analysis</a>, it was written that this method is also pjdhiro's way of doing what design thinking calls empathy</td></tr><tr><td>12-18</td><td>The page “<a href="../reader/witness.html" hreflang="ja">What Is the Witness</a>” (in Japanese) was put together. In its class diagram it was written that the witness itself does not become an object</td></tr></table>
+<table><tr><th>Date</th><th>Trail</th></tr><tr><td>11-14</td><td>The view of shikan was added to the Love-Driven Development reader</td></tr><tr><td>11-17</td><td>The page “<a href="../reader/empathy.html" hreflang="ja">What Is Empathy</a>” (in Japanese) came in</td></tr><tr><td>11-25</td><td>The page “<a href="../reader/shikan-en.html">What Is Shikan (Calming and Insight)</a>” came in</td></tr><tr><td>12-12</td><td>At the beginning of <a href="../reader/psyche-asis-en.html">People Side of Current State Analysis</a>, it was written that this method is also pjdhiro's way of doing what design thinking calls empathy</td></tr><tr><td>12-18</td><td>The page “<a href="../reader/witness-en.html">What Is the Witness</a>” was put together. In its class diagram it was written that the witness itself does not become an object</td></tr></table>
 
 When the documents of the repo (plans, rules, tools, research records) are read by date, other viewpoints are found too.
 
@@ -203,5 +203,5 @@ These are the pages and records of the site that this page draws on. The numbers
 - [What Is Empathy](../reader/empathy.html) (in Japanese)
 - [What Is Shikan (Calming and Insight)](../reader/shikan-en.html)
 - [People Side of Current State Analysis: Five Views of the Mind (one case from pjdhiro's practice)](../reader/psyche-asis-en.html)
-- [What Is the Witness?](../reader/witness.html) (in Japanese)
+- [What Is the Witness?](../reader/witness-en.html)
 - [The repo of Project Design Theory (git records, rules, ledgers)](https://github.com/uminomae/project-design-theory)

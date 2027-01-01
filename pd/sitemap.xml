@@ -474,6 +474,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/anxiety-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/anxiety.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
@@ -2409,6 +2414,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
@@ -2721,6 +2731,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/witness-and-code.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/witness-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

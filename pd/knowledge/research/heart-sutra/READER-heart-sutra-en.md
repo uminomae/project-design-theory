@@ -117,7 +117,7 @@ Claude's conjecture: this form, which negates one by one the pairs of arising an
 
 Because there is nothing to attain, the bodhisattva, relying on prajñāpāramitā, has no hindrance in the mind; because there is no hindrance, there is no fear; and leaving upside-down delusions behind, the bodhisattva reaches nirvāṇa to the full, the sutra says. The buddhas of past, present and future, it continues, have also attained the highest awakening through this.
 
-What the sutra speaks of here is 「恐怖」 (fear). On this site, fear and anxiety are treated as separate emotions (the concept page “[What Is Anxiety](anxiety.html)”, in Japanese). The sutra's “there is no fear” is not read as the same as there being no anxiety.
+What the sutra speaks of here is 「恐怖」 (fear). On this site, fear and anxiety are treated as separate emotions (the concept page “[What Is Anxiety](anxiety-en.html)”). The sutra's “there is no fear” is not read as the same as there being no anxiety.
 
 ### It ends with a mantra
 

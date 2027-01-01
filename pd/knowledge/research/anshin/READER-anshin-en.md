@@ -231,7 +231,7 @@ Maslow listed a preference for the familiar as a sign of the need for safety and
 
 Yamagishi's assurance (*anshin*) can also be read from this viewpoint. As long as the arrangement prevents betrayal, there is no need to count on the other person's character. In the experiment, the possibility that participants had not distinguished *anshin* from trust came to light in a transaction after they had spent time under the arrangement and it had been removed.
 
-The workings of the mind's protection themselves are looked at in “[What Is Anxiety?](anxiety.html)” (in Japanese) and in the chapter “[The mind has ways of protecting itself](psychological-safety-en.html#the-mind-has-ways-of-protecting-itself)” in “What Is Psychological Safety.”
+The workings of the mind's protection themselves are looked at in “[What Is Anxiety?](anxiety-en.html)” and in the chapter “[The mind has ways of protecting itself](psychological-safety-en.html#the-mind-has-ways-of-protecting-itself)” in “What Is Psychological Safety.”
 
 <details><summary>Sources</summary>
 

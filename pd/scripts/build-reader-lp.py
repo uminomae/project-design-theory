@@ -560,6 +560,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 目撃者とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/witness/READER-witness-en.md",
+        ROOT / "scripts/reader-witness-en-template.html",
+        ROOT / "reader/witness-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/witness-and-code/READER-witness-and-code.md",
         ROOT / "scripts/reader-witness-and-code-template.html",
         ROOT / "reader/witness-and-code.html",
@@ -576,6 +583,13 @@ PAGES = [
         ROOT / "knowledge/research/anxiety/READER-anxiety.md",
         ROOT / "scripts/reader-anxiety-template.html",
         ROOT / "reader/anxiety.html",
+        "flow",
+    ),
+    (
+        # 不安とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/anxiety/READER-anxiety-en.md",
+        ROOT / "scripts/reader-anxiety-en-template.html",
+        ROOT / "reader/anxiety-en.html",
         "flow",
     ),
     (
@@ -3765,6 +3779,13 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide.md",
         ROOT / "scripts/reader-state-loop-guide-template.html",
         ROOT / "reader/state-loop-guide.html",
+        "flow",
+    ),
+    (
+        # 恐れと囚われの状態遷移モデルの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-state-loop-guide-en.md",
+        ROOT / "scripts/reader-state-loop-guide-en-template.html",
+        ROOT / "reader/state-loop-guide-en.html",
         "flow",
     ),
     (

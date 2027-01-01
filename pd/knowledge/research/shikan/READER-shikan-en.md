@@ -67,7 +67,7 @@ In the setting of practice, stopping and seeing are one within sitting. The pass
 
 A short manual for people sitting for the first time, the *Xiuxi zhiguan zuochan fayao* 修習止觀坐禪法要 (known as the *Tendai shōshikan*), is also handed down as Zhiyi's. Its opening says that there are many ways to enter nirvana but the essential points do not go beyond the two of stopping and seeing, likens the two to the two wheels of a cart and the two wings of a bird, and writes that one goes wrong by leaning to one side.
 
-It also names the forms of leaning: it calls concentration that lacks the wisdom of seeing "foolish concentration" (癡定), and likens to a lamp in the wind a mind that scatters and moves because its concentration is slight, though its wisdom is clear. The words of this manual can be read with the original text in the fold "Zhiyi's words on stopping and seeing" of a chapter of "[What Is Anxiety](anxiety.html#守りに戻るか向き合い続けるか)" (in Japanese).
+It also names the forms of leaning: it calls concentration that lacks the wisdom of seeing "foolish concentration" (癡定), and likens to a lamp in the wind a mind that scatters and moves because its concentration is slight, though its wisdom is clear. The words of this manual can be read with the original text in the fold "Zhiyi's words on stopping and seeing" of a chapter of "[What Is Anxiety](anxiety-en.html#going-back-to-protection-or-going-on-facing-it)".
 
 The disciple Guanding records in the biography that Zhiyi died on the twenty-fourth day of the eleventh month of the seventeenth year of the Kaihuang era (in the Western calendar, the beginning of January 598), at sixty by the traditional way of counting.
 
@@ -105,7 +105,7 @@ Both speak of the leaning in which calming alone becomes the aim, and can be rea
 
 <details><summary>A detour: decentering in today's psychology</summary>
 
-Today's research on cognitive behavioral therapy and mindfulness has gathered under the name decentering the power to notice thoughts and feelings and to stop regarding them as the same as oneself. It cannot be said to be the same thing as shikan, but the two look close in form, in that one takes a step over to being the one who observes what has welled up. A summary of the research is in a chapter of "[What Is Anxiety](anxiety.html#守りに戻るか向き合い続けるか)" (in Japanese).
+Today's research on cognitive behavioral therapy and mindfulness has gathered under the name decentering the power to notice thoughts and feelings and to stop regarding them as the same as oneself. It cannot be said to be the same thing as shikan, but the two look close in form, in that one takes a step over to being the one who observes what has welled up. A summary of the research is in a chapter of "[What Is Anxiety](anxiety-en.html#going-back-to-protection-or-going-on-facing-it)".
 
 </details>
 
@@ -129,7 +129,7 @@ Then what does one do on going to look at the 1 that has been set? pjdhiro goes 
 
 What happens further on when this work is continued, pjdhiro writes in other readers. The view that, as one goes on watching the inside of oneself as if pointing at it, in the end the observing I remains, and that when one tries to watch even that, the watching I and the watched I can no longer be divided, is in chapter 4 of "[Isn't love like gravity?](gravity-love-en.html#gl-shikan)". The experience in shikan in which what had been thought to be "I" went on separating into "me" is in "[The Road to James](to-james-en.html#tj-shikan)". The view that places using shikan to know how the mind works as the first of the two sides of practice is in the chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)" of "Love-Driven Development: Training and Practice".
 
-pjdhiro sees the one doing shikan as the I that is the witness ("[What Is the Witness?](witness.html#wt-shikan-empathy)" (in Japanese)).
+pjdhiro sees the one doing shikan as the I that is the witness ("[What Is the Witness?](witness-en.html#wt-shikan-empathy)").
 
 ## Set beside the original texts, where is it close?
 

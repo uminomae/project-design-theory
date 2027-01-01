@@ -256,7 +256,7 @@ Other methods of current state analysis can be looked over in "[Contents: Analyz
 
 One more caution is needed: do not write protecting as a bad state. When the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
 
-There are other methods for writing the flow of work itself ("[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html#プロジェクトの側へ)", in Japanese). What this way of doing things may be able to add is the places where a person's way of responding changes within the same process. Even while the process stays at "waiting for confirmation", the state of the person who is waiting is moving.
+There are other methods for writing the flow of work itself ("[The Fear-and-Grip State Transition Model: Contents](state-loop-guide-en.html#to-the-side-of-projects)"). What this way of doing things may be able to add is the places where a person's way of responding changes within the same process. Even while the process stays at "waiting for confirmation", the state of the person who is waiting is moving.
 
 It was divided into boxes in order to make it visible. Originally it is one continuous movement. The meaning of the states is in "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)" (under construction).
 

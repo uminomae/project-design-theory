@@ -375,7 +375,7 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 
 <a id="pa-response"></a>For responding after the analysis, there are, for example, accepting, and supporting being with anxiety.<!--出どころ:発言 2026-12-10--> These pages are in Japanese.
 
-- [What Is Anxiety: returning to protection, or continuing to face it](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese)
+- [What Is Anxiety: returning to protection, or continuing to face it](anxiety-en.html#going-back-to-protection-or-going-on-facing-it)
 - [What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)
 - [What Is Trust in Knowledge?](knowledge-trust-en.html)
 - [How words are misunderstood depending on the state of the mind](mind-state-words-en.html)

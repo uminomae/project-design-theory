@@ -30,7 +30,7 @@ date: 2026-12-29
 
 > "based on a vague desire to locate the self of the machine at some level or other" (Smith 1982, p.93)
 
-This page asks again about this "where to place the self", starting from the definition in "[What Is the Witness?](witness.html)" (in Japanese). The witness is the activity of seeing, which is said to see thoughts, feelings, the body and the world without itself becoming something that is seen. From here on, this page calls this witness the "self".
+This page asks again about this "where to place the self", starting from the definition in "[What Is the Witness?](witness-en.html)". The witness is the activity of seeing, which is said to see thoughts, feelings, the body and the world without itself becoming something that is seen. From here on, this page calls this witness the "self".
 
 Whether the witness is taken to be the same as the self differs by tradition. Sāṃkhya and Śaṅkara made the witness a name for the self. In Abhidharma and in Hume, even where there is seeing, it is not taken to be an unchanging self. This difference is left to the page on what the witness is.
 

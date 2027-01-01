@@ -221,7 +221,7 @@ On how to decide, the model of the effectiveness of <a href="agile-en.html">Scru
 
 ### Care for anxiety
 
-At the end of the chapter “Suitable settings include conditions about people”, methods were read as the shape of what their makers wanted to prevent. This part is where the fear that a method is trying to prevent is fitted to the fear that many of the members have. It is set up not as something that removes <a href="anxiety.html">anxiety</a> (in Japanese) but as a form in which progress does not stop when anxiety comes out.
+At the end of the chapter “Suitable settings include conditions about people”, methods were read as the shape of what their makers wanted to prevent. This part is where the fear that a method is trying to prevent is fitted to the fear that many of the members have. It is set up not as something that removes <a href="anxiety-en.html">anxiety</a> but as a form in which progress does not stop when anxiety comes out.
 
 <!--WORD-TABLE:ms-fuan-en-->
 

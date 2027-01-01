@@ -415,7 +415,7 @@ The two columns can be read as not flowing separately but crossing at the double
 <a id="ep-links"></a>The idea of emotional processing flows into a number of readers on this site.
 
 - Why people talk past each other with project words even when the definitions are matched: "[Project Design Theory: Contents](susumekata-en.html#communication-not-well-understood)"
-- The emotion that arises when one cannot see ahead: "[What Is Anxiety](anxiety.html)" (in Japanese)
+- The emotion that arises when one cannot see ahead: "[What Is Anxiety](anxiety-en.html)"
 - Whether *anshin* (reassurance) loosens the protection or hardens it: "[What is *anshin*?](anshin-en.html)"
 - Whether people in a team can say what they think: "[What Is Psychological Safety?](psychological-safety-en.html)"
 - What has been grouped together as abilities for relating to people: "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)"

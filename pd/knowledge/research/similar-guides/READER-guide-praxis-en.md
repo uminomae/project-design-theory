@@ -27,7 +27,7 @@ The eight pages that were read are listed here. The topics of Praxis have no num
 |---|---|---|
 | Knowledge | [Interpersonal skills](https://www.praxisframework.org/en/knowledge/interpersonal-skills) | [Contents: Interpersonal Skills](interpersonal-skills-en.html) |
 | Knowledge | [Communication](https://www.praxisframework.org/en/knowledge/communication) | [How Words Are Misread by State of Mind](mind-state-words-en.html)<br>[Say First What Will Not Be Lost](loss-first-en.html) |
-| Knowledge | [Conflict management](https://www.praxisframework.org/en/knowledge/conflict-management) | [What Is Conflict?](conflict-en.html)<br>[What Is Anxiety](anxiety.html) (in Japanese) |
+| Knowledge | [Conflict management](https://www.praxisframework.org/en/knowledge/conflict-management) | [What Is Conflict?](conflict-en.html)<br>[What Is Anxiety](anxiety-en.html) |
 | Knowledge | [Teamwork](https://www.praxisframework.org/en/knowledge/teamwork) | [What Is Trust](trust-en.html)<br>[What Is Psychological Safety](psychological-safety-en.html) |
 | Knowledge | [Leadership](https://www.praxisframework.org/en/knowledge/leadership) | [What Is Leadership?](leadership-en.html)<br>[What Is Intrinsic Motivation?](intrinsic-motivation-en.html) |
 | Knowledge | [Competence](https://www.praxisframework.org/en/knowledge/competence) | [Contents: Abilities](abilities-en.html) |

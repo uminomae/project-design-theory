@@ -77,7 +77,7 @@ The difference between despairing, blaming others and accepting after an expecta
 
 Defense has not been described only as something bad. Anna Freud wrote of “identification with the aggressor”, in which one identifies oneself with the side of a frightening adult, as a stage that is not unusual in the normal development of the superego. Cook-Greuter writes that defenses are indispensable for survival and for coping with stress.
 
-Anxiety itself is looked at, as the going back and forth between defense and anxiety, on the page [What Is Anxiety?](anxiety.html) (in Japanese).
+Anxiety itself is looked at, as the going back and forth between defense and anxiety, on the page [What Is Anxiety?](anxiety-en.html).
 
 <details><summary>Sources</summary>
 
@@ -203,7 +203,7 @@ As routes by which immature defenses break down, Vaillant gives the following: c
 
 Faced with a stubborn person, we tend to think that the protection is that person's personality, and that the only way is to break it down with well-reasoned argument. There is research that, as in the fable “The North Wind and the Sun”, compared how resistance comes out under different styles. In 1993 the psychologist Miller and colleagues, when giving people with drinking problems the results of an assessment of their drinking, interviewed them in two styles. One was a style that argues the need to change and confronts resistance; the other was a style that reflects back the person's own views. In the group with the listening style, the words of resistance the person showed during the session were about half those in the other group. Resistance varies considerably with the counselor's style, Miller writes. In how much drinking fell overall, no difference by style appeared. However, giving back the results of the assessment and showing reality was there in both groups. What differed was the way it was given back.
 
-At the core of the listening style is the way of listening that Carl Rogers, of client-centered therapy, called empathy: listening carefully to what the other says and giving it back slightly rephrased (active listening). Miller explains Rogers's empathy as this reflecting back, and writes that this way of giving back is less likely to call up resistance. The six conditions Rogers named are on the separate page “[What Is Anxiety?](anxiety.html#守りに戻るか向き合い続けるか)” (in Japanese).
+At the core of the listening style is the way of listening that Carl Rogers, of client-centered therapy, called empathy: listening carefully to what the other says and giving it back slightly rephrased (active listening). Miller explains Rogers's empathy as this reflecting back, and writes that this way of giving back is less likely to call up resistance. The six conditions Rogers named are on the separate page “[What Is Anxiety?](anxiety-en.html#going-back-to-protection-or-going-on-facing-it)”.
 
 ### The side that points at the mind and the side that enfolds
 
@@ -230,7 +230,7 @@ A case of pjdhiro's way of seeing the present state of one's own mind or of the 
 
 ### After it loosens, going on facing it
 
-After defense has loosened, what supports going on facing things without going back to protection? That question is looked at in the chapter “Going back to protection, or going on facing it” of the page [What Is Anxiety?](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese), which lines up Shinya Nitta's control, Schein's psychological safety, Rogers's conditions of the relationship, and training in introspection such as decentering and *shikan* (“[What Is Shikan (Stopping and Seeing)?](shikan-en.html)”). The view that, after weakness, badness and anxiety are accepted, protection comes undone and the self with its protection removed appears, is looked at in “[What Is Self-Realization?](self-realization-en.html)”.
+After defense has loosened, what supports going on facing things without going back to protection? That question is looked at in the chapter “Going back to protection, or going on facing it” of the page [What Is Anxiety?](anxiety-en.html#going-back-to-protection-or-going-on-facing-it), which lines up Shinya Nitta's control, Schein's psychological safety, Rogers's conditions of the relationship, and training in introspection such as decentering and *shikan* (“[What Is Shikan (Stopping and Seeing)?](shikan-en.html)”). The view that, after weakness, badness and anxiety are accepted, protection comes undone and the self with its protection removed appears, is looked at in “[What Is Self-Realization?](self-realization-en.html)”.
 
 When AI lowers the effort of checking, errors in what one has believed also come to light more easily. Whether defense loosens at such a time may come to stand out as a difference between people. This reading is looked at in the chapter “Summary so far” of [In the age of AI, which skills make the difference?](capacity-after-ai-en.html#ca-acceptance).
 

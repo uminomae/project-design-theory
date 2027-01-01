@@ -170,7 +170,7 @@ Schein also introduces the view that an equilibrium is moved more easily by remo
 
 <strong>pjdhiro's view (translated by Claude):</strong> Reducing threat is a state where psychological defense mechanisms aren't triggered; barriers to change means giving up psychological defense mechanisms and accepting reality. I think this has been reported a lot in counseling practice, by Shinya Nitta, Rogers and others. The methods and the difficulties.
 
-The methods and difficulties, on the counseling side, of the process in which defenses loosen and reality is accepted are looked at in the chapter "Going back to defense, or keeping on facing it" of [What Is Anxiety](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese).
+The methods and difficulties, on the counseling side, of the process in which defenses loosen and reality is accepted are looked at in the chapter "Going back to defense, or keeping on facing it" of [What Is Anxiety](anxiety-en.html#going-back-to-protection-or-going-on-facing-it).
 
 pjdhiro sees the line of thought above, about disconfirming information and psychological safety, as also answering a question Shinya Nitta raised: "Are expectations bad?" Schein had written that information that disconfirms expectations becomes an entrance to change when there is enough psychological safety, and turns toward denial and defense when there is not. Nitta's question, and how people act after their expectations are disappointed, are looked at in the chapter "How do expectation and trust differ?" of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-expect).
 
@@ -200,7 +200,7 @@ pjdhiro places this shame anxiety inside a wider view.
 
 <strong>pjdhiro's view (translated by Claude):</strong> The aspect of defense against anxiety is important. I put forward one viewpoint within it, the anxiety called shame anxiety, but to put it comprehensively, it's defense against anxiety. That's what a state without psychological safety is.
 
-In Part 2, following this view, we look at a state without psychological safety as a state of the movement of protecting the mind from anxiety (defense). Anxiety itself is looked at on the page [What Is Anxiety](anxiety.html) (in Japanese), starting from Shinya Nitta's definition, as a back-and-forth between anxiety and defense.
+In Part 2, following this view, we look at a state without psychological safety as a state of the movement of protecting the mind from anxiety (defense). Anxiety itself is looked at on the page [What Is Anxiety](anxiety-en.html), starting from Shinya Nitta's definition, as a back-and-forth between anxiety and defense.
 
 🚧 This chapter is under construction.
 
@@ -429,7 +429,7 @@ On where the misreading occurs when it is read toward punishment, pjdhiro sees i
 
 <strong>pjdhiro's view (translated by Claude):</strong> Edmondson puts weight on psychological defense against weakness and wretchedness. I think what causes the misunderstanding is that some people, from the word safety, take it at the entrance to be a matter of wrongdoing, sin, gratitude or apology.
 
-The view that separates wrongdoing from weakness is one pjdhiro took from Shinya Nitta's way of dividing them ([What Is Anxiety](anxiety.html), in Japanese).
+The view that separates wrongdoing from weakness is one pjdhiro took from Shinya Nitta's way of dividing them ([What Is Anxiety](anxiety-en.html)).
 
 In line with this view, the 1999 paper names appearing incompetent and losing face as reasons why people hesitate to admit errors. It has no words for sin, apology or wrongdoing. However, among the interviews it quotes are voices from a team where people are blamed for errors.
 

@@ -89,7 +89,7 @@ Then which combination is good for which situation? In their next paper (2020), 
 
 Citing earlier research, the same paper also writes that <a href="method-conditions-en.html#md-hybrid-tailor" data-peek-remote>the work of tailoring the way of proceeding to each project seems to be done on the basis of the needs and experience of the moment more than on evidence</a>. It can be read that a reliable rule saying which combination suits which situation has not yet been established in the papers read here.
 
-So this site puts forward the idea of dividing the way of proceeding into parts and putting them together. For each part, such as the length of the units, how the <a href="plan-en.html">plan</a> is set, how rules are shown, how decisions are made, care for <a href="anxiety.html">anxiety</a> (in Japanese), and looking back, one chooses what fits the situation, and adjusts it while proceeding. How the parts are divided, and how to put each part together, are in “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>”.
+So this site puts forward the idea of dividing the way of proceeding into parts and putting them together. For each part, such as the length of the units, how the <a href="plan-en.html">plan</a> is set, how rules are shown, how decisions are made, care for <a href="anxiety-en.html">anxiety</a>, and looking back, one chooses what fits the situation, and adjusts it while proceeding. How the parts are divided, and how to put each part together, are in “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>”.
 
 ## Reading the situation
 

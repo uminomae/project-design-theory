@@ -122,7 +122,7 @@ Later he applied the same view to groups. The speed of work in a factory is dete
 
 <a id="pdy-afreud"></a>Anna Freud writes that, within psychoanalytic theory, the term "defense" was the earliest expression of the dynamic standpoint. The term first appears in a study of 1894 by her father, Sigmund Freud. There it referred to the ego's struggle against painful or unbearable ideas or feelings (p.45 of the English translation).
 
-What sets defenses in motion, she says, is mainly three anxieties: anxiety about the instincts, anxiety about the outside world, and anxiety of conscience. Strife between opposing impulses alone can also set defenses in motion (pp.73–74). The order of anxiety and defense is looked at in "[What Is Anxiety](anxiety.html#不安が先か守りが先か)" (in Japanese).
+What sets defenses in motion, she says, is mainly three anxieties: anxiety about the instincts, anxiety about the outside world, and anxiety of conscience. Strife between opposing impulses alone can also set defenses in motion (pp.73–74). The order of anxiety and defense is looked at in "[What Is Anxiety](anxiety-en.html#which-comes-first-anxiety-or-protection)".
 
 </details>
 
@@ -277,7 +277,7 @@ What loosens a defense is described in "[What Are Psychological Defense Mechanis
 | Factor | In the scene of the meeting | Page with more detail |
 |---|---|---|
 | What moves one toward something (wishes and emotions) | Wanting to answer honestly. Wanting to get help soon | [Emotion](emotion-en.html) |
-| Anxiety | If the delay becomes known, I may be blamed | [Anxiety](anxiety.html) (in Japanese) |
+| Anxiety | If the delay becomes known, I may be blamed | [Anxiety](anxiety-en.html) |
 | Defenses | Falling silent. Changing the subject | [Psychological defense mechanisms](defense-mechanisms-en.html) |
 | How they face each other | Wanting to say it, yet unable to | [Conflict](conflict-en.html) |
 | The side one is not aware of | Not knowing oneself why one fell silent | [The unconscious](unconscious-en.html) |
@@ -423,7 +423,7 @@ The chapter on looking at the dynamics lines up three dynamics, according to wha
 
 ### Where do they come from?
 
-The means of protecting are looked at with three axes: evil and weakness, defense and control, self and other. Their starting point is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and writes that anxiety is itself dissociation ("[What Is Anxiety](anxiety.html)", in Japanese). pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
+The means of protecting are looked at with three axes: evil and weakness, defense and control, self and other. Their starting point is the integrated psychoanalytic theory of the psychiatrist Shinya Nitta. Nitta calls dissociation the stripping away of a defense, and writes that anxiety is itself dissociation ("[What Is Anxiety](anxiety-en.html)"). pjdhiro takes hints from this theory. The definition on this page was not taken from Nitta's theory.
 
 ### The first model
 
@@ -474,5 +474,5 @@ This page was written by Claude at pjdhiro's request (2026-12-28). The definitio
 - Johansson, R., Björklund, M., Hornborg, C., et al. (2013). [Affect-focused psychodynamic psychotherapy for depression and anxiety through the Internet](https://doi.org/10.7717/peerj.102). *PeerJ*, 1, e102. (Checked in the text at [PMC3709106](https://pmc.ncbi.nlm.nih.gov/articles/PMC3709106/). Introduction and Figure 2. Malan's triangles are as summed up in this paper)
 - Vierl, L., Von Bremen, C., Hagmayer, Y., Benecke, C., & Sell, C. (2023). [How are psychodynamic conflicts associated with personality functioning? A network analysis](https://doi.org/10.3389/fpsyg.2023.1152150). *Frontiers in Psychology*, 14, 1152150. (Checked in the text. pp.1–3. The contents of OPD-2 are as summed up in this paper)
 - Barnard, A., & Flotman, A.-P. (2020). [Coping Dynamics of Consulting Psychology Doctoral Students Transitioning a Professional Role Identity: A Systems Psychodynamic Perspective](https://doi.org/10.3390/ijerph17155492). *International Journal of Environmental Research and Public Health*, 17(15), 5492. (Checked in the text at [PMC7432064](https://pmc.ncbi.nlm.nih.gov/articles/PMC7432064/). Section 2.1. The account of systems psychodynamics is as summed up in this paper)
-- The page "[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)" (Dissociation theory) in the section 精神分析統合理論 (Integrated psychoanalytic theory) of the website of 新田信也 (Shinya Nitta) (in Japanese; the text was checked for "[What Is Anxiety](anxiety.html)" (in Japanese))
+- The page "[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)" (Dissociation theory) in the section 精神分析統合理論 (Integrated psychoanalytic theory) of the website of 新田信也 (Shinya Nitta) (in Japanese; the text was checked for "[What Is Anxiety](anxiety-en.html)")
 - Kotobank, "[力動](https://kotobank.jp/word/%E5%8A%9B%E5%8B%95-408684)" (*rikidō*) (*Seisen-ban Nihon Kokugo Daijiten*) and "[力動精神医学](https://kotobank.jp/word/%E5%8A%9B%E5%8B%95%E7%B2%BE%E7%A5%9E%E5%8C%BB%E5%AD%A6-148455)" (dynamic psychiatry) (*Kaitei Shinpan Sekai Daihyakka Jiten*; *Britannica Kokusai Daihyakka Jiten: Shō-kōmoku Jiten*) (in Japanese)

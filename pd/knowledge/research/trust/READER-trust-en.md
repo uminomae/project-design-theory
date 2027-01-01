@@ -412,7 +412,7 @@ Other theories have also defined anxiety. Freud wrote of it as a signal that giv
 
 Many theories, like Nitta, separate anxiety from fear, write of it as something without a fixed object, and see anxiety as doing something important. How it relates to reassurance differs by theory. The side of attachment writes that coming close to and touching a person who responds can be a comfort, and Morita wrote that only by living in the mind that is always uneasy is there great reassurance.
 
-A page that starts from the definition of anxiety and lines up its difference from fear, the definitions of other theories, whether anxiety or protection comes first, whether one returns to protection or keeps facing, and how what anxiety faces differs by stage, is placed as the separate page "[What Is Anxiety](anxiety.html)" (in Japanese). The definitions of other theories are in its chapter "[How have other theories defined anxiety?](anxiety.html#ほかの論は不安をどう定義してきたか)" (in Japanese).
+A page that starts from the definition of anxiety and lines up its difference from fear, the definitions of other theories, whether anxiety or protection comes first, whether one returns to protection or keeps facing, and how what anxiety faces differs by stage, is placed as the separate page "[What Is Anxiety](anxiety-en.html)". The definitions of other theories are in its chapter "[How have other theories defined anxiety?](anxiety-en.html#how-have-other-theories-defined-anxiety)".
 
 <details><summary>More — how does anxiety well up when one cannot see ahead? (research on preparation and the feeling of safety)</summary>
 
@@ -440,7 +440,7 @@ Sources: [Grupe & Nitschke (2013)](https://doi.org/10.1038/nrn3524) "Uncertainty
 
 <!--REF:Psychology-->
 
-Sources: the page "[Dissociation theory](https://www.seishin-bunseki.jp/category/2010409.html)" on Shinya Nitta's website "Integrated theory of psychoanalysis" (in Japanese; sections "Conventional ideas about dissociation", "My ideas about dissociation" and "The position of dissociative disorders"; full text checked; the author's own site). Where Nitta's definition and pjdhiro's words come from is in the chapter "Anxiety wells up where protection peels away" of the separate page "[What Is Anxiety](anxiety.html#不安は守りがはがれるところに湧く)" (in Japanese).
+Sources: the page "[Dissociation theory](https://www.seishin-bunseki.jp/category/2010409.html)" on Shinya Nitta's website "Integrated theory of psychoanalysis" (in Japanese; sections "Conventional ideas about dissociation", "My ideas about dissociation" and "The position of dissociative disorders"; full text checked; the author's own site). Where Nitta's definition and pjdhiro's words come from is in the chapter "Anxiety wells up where protection peels away" of the separate page "[What Is Anxiety](anxiety-en.html#anxiety-wells-up-where-protection-peels-away)".
 
 </details>
 

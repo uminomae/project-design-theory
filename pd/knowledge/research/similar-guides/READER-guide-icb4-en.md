@@ -33,7 +33,7 @@ Among the 29 elements of ICB4, only those that have to do with the human mind ar
 | 4.4 People | **4.4.4**<br>Relationships and engagement (p.77) | [What Is Empathy](empathy.html) (in Japanese)<br>[What Is Psychological Safety](psychological-safety-en.html) |
 | 4.4 People | **4.4.5**<br>Leadership (p.81) | [What Is Leadership?](leadership-en.html)<br>[What Is Decision-Making](decision-making.html) (in Japanese) |
 | 4.4 People | **4.4.6**<br>Teamwork (p.85) | [Talent Management, and the Readers of This Site](talent-management-en.html)<br>[Looking back](method-stages-en.html#looking-back) |
-| 4.4 People | **4.4.7**<br>Conflict and crisis (p.89) | [What Is Conflict?](conflict-en.html)<br>[What Is Anxiety](anxiety.html) (in Japanese) |
+| 4.4 People | **4.4.7**<br>Conflict and crisis (p.89) | [What Is Conflict?](conflict-en.html)<br>[What Is Anxiety](anxiety-en.html) |
 | 4.4 People | **4.4.8**<br>Resourcefulness (p.93) | [What Is Creative Thinking?](creative-thinking-en.html)<br>[What Is Hypothesis Thinking?](hypothesis-thinking-en.html) |
 | 4.4 People | **4.4.9**<br>Negotiation (p.97) | [What Is Negotiation?](negotiation-en.html) |
 | 4.5 Practice | **4.5.1**<br>Project design (p.106) | [Designing How a Project Proceeds](method-design-en.html)<br>[Conditions for Applying Project Methods](method-conditions-en.html) |

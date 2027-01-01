@@ -53,7 +53,7 @@ It is placed here as one of the concepts in between, standing between being ther
 
 - [What Are Developmental Stages?](developmental-stages-en.html): from 46 pages
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): from 25 pages
-- [What Is Anxiety](anxiety.html) (in Japanese): from 21 pages
+- [What Is Anxiety](anxiety-en.html): from 21 pages
 - [What Is Shikan (Stopping and Seeing)?](shikan-en.html): from 20 pages
 - [What Is Metacognition?](metacognition.html) (in Japanese): from 19 pages
 - [What Is Empathy?](empathy.html) (in Japanese): from 18 pages
