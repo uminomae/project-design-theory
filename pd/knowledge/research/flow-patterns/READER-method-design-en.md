@@ -1,6 +1,6 @@
 ---
 title: "Designing How a Project Proceeds — Which Management Method to Take"
-status: English edition of READER-method-design.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-method-design.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -45,9 +45,13 @@ The pages of this site are written in <a href="uml-en.html">UML</a>, as one syst
 
 When designing a <a href="project.html">project</a> (in Japanese), one decides how to proceed, alongside what to make: how long the units of work are, how far ahead the plan is made, how rules are shown, who decides, and so on. This pattern is called a management method, or a way of proceeding. This page treats <a href="design-en.html">designing</a> the way of proceeding as part of <a href="what-is-project-design.html">project design</a> (in Japanese).
 
-The line of thought that considers the form of an organization in relation to the environment around it has long existed in organization theory within management studies. For example, in a paper of 1962 Tom Burns explains two ideal types of organization, “mechanistic”, which suits relatively stable situations, and “organic”, which suits unstable ones. Burns had set them up in earlier research with G. M. Stalker (their joint book of 1961), when they studied companies in the fast-changing electronics industry (translation, pp.168–169 and note 1). This page places the question of which management method to take as the same thing asked at the level of a project's way of proceeding.
+The line of thought that considers the form of an organization in relation to the environment around it has long existed in organization theory within management studies. For example, in a paper of 1962 Tom Burns explains two ideal types of organization, “mechanistic”, which suits relatively stable situations, and “organic”, which suits unstable ones. Burns had set them up in earlier research with G. M. Stalker (their joint book of 1961), when they studied companies in the fast-changing electronics industry (translation, pp.168–169 and note 1).
 
-A way of proceeding is not something chosen once at the start of a project and then finished. A survey of combined approaches writes, from results in which respondents rated how well their combined approach suited the goals they had set, that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience (<a href="method-conditions-en.html#md-hybrid" data-peek-remote>the entry on hybrid approaches</a>; the authors also caution that the effect size is small). On this page, both choosing the way of proceeding and adjusting it while proceeding are included in design.
+This page places the question of which management method to take as the same thing asked at the level of a project's way of proceeding.
+
+A way of proceeding is not something chosen once at the start of a project and then finished. A survey of combined approaches writes, from results in which respondents rated how well their combined approach suited the goals they had set, that the best strategy seems to be to plan the combination first and then let it grow on the basis of experience (<a href="method-conditions-en.html#md-hybrid" data-peek-remote>the entry on hybrid approaches</a>; the authors also caution that the effect size is small).
+
+On this page, both choosing the way of proceeding and adjusting it while proceeding are included in design.
 
 <details><summary>Sources</summary>
 
@@ -79,7 +83,11 @@ When papers on methods are lined up, the view of combining appears more often th
 - In the international survey by Klünder and colleagues (2019), <a href="method-conditions-en.html#md-hybrid-klunder" data-peek-remote>562 of the 732 responses analyzed (76.8%) reported using a combined approach</a>.
 - Kuhrmann and colleagues (2022) looked at 556 responses, selected from the same international survey by different criteria, discipline by discipline, such as project management and implementation. <a href="method-conditions-en.html#md-hybrid-kuhrmann" data-peek-remote>The responses reporting the same leaning across all disciplines, whether all closer to agile, all closer to traditional, or all half and half, numbered 83</a>, about 15% of the 556.
 
-Then which combination is good for which situation? In their next paper (2020), Klünder and colleagues used 829 responses to look into the connections between the groups of methods in use and factors of the situation. <a href="method-conditions-en.html#md-hybrid-klunder2020" data-peek-remote>For each group, only a few factors were connected with using more than half of the methods in that group; depending on the group, these included distributed development within one continent, the application domain, and small size</a>. Citing earlier research, the same paper also writes that <a href="method-conditions-en.html#md-hybrid-tailor" data-peek-remote>the work of tailoring the way of proceeding to each project seems to be done on the basis of the needs and experience of the moment more than on evidence</a>. It can be read that a reliable rule saying which combination suits which situation has not yet been established in the papers read here.
+Then which combination is good for which situation? In their next paper (2020), Klünder and colleagues used 829 responses to look into the connections between the groups of methods in use and factors of the situation.
+
+<a href="method-conditions-en.html#md-hybrid-klunder2020" data-peek-remote>For each group, only a few factors were connected with using more than half of the methods in that group; depending on the group, these included distributed development within one continent, the application domain, and small size</a>.
+
+Citing earlier research, the same paper also writes that <a href="method-conditions-en.html#md-hybrid-tailor" data-peek-remote>the work of tailoring the way of proceeding to each project seems to be done on the basis of the needs and experience of the moment more than on evidence</a>. It can be read that a reliable rule saying which combination suits which situation has not yet been established in the papers read here.
 
 So this site puts forward the idea of dividing the way of proceeding into parts and putting them together. For each part, such as the length of the units, how the <a href="plan.html">plan</a> (in Japanese) is set, how rules are shown, how decisions are made, care for <a href="anxiety.html">anxiety</a> (in Japanese), and looking back, one chooses what fits the situation, and adjusts it while proceeding. How the parts are divided, and how to put each part together, are in “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>”.
 
@@ -118,7 +126,9 @@ Sources: [Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae0
 - **Experience**: a claim is reported that XP <a href="method-conditions-en.html#md-xp-exp" data-peek-remote>works best with experienced teams</a>. On the other hand, Boehm writes that <a href="method-conditions-en.html#md-homeground-pair" data-peek-remote>projects that succeeded with a mix of experienced and junior people</a> are plentiful for both ways of proceeding.
 - **Discretion and autonomy**: in a study of XP, when requirements changed greatly, the connection between using XP and quality differed with <a href="method-conditions-en.html#md-xp-control" data-peek-remote>to whom discretion was given</a>. A case study of Scrum writes of <a href="method-conditions-en.html#md-scrum-autonomy" data-peek-remote>places where individual autonomy and team autonomy collide</a>.
 
-Papers on methods name conditions of people in rows of tables and in reports. Cynefin writes that where it is not clear which domain one is in, people <a href="method-conditions-en.html#md-cynefin-disorder" data-peek-remote>contend over the interpretation on the basis of the way of acting they prefer</a>. But in the papers on methods consulted, no description was found that sets out, as stages, the differences in how people make meaning of things. As a clue for looking there, this site puts forward the idea of applying <a href="developmental-stages-en.html">the stage-by-stage descriptions from research on adult development</a>. If the parts of the way of proceeding are to be put together to fit how the members are, that way of seeing may help. When reading the environment and reading the people suggest different approaches, this way of seeing may also be needed for considering which of them to use in which part.
+Papers on methods name conditions of people in rows of tables and in reports. Cynefin writes that where it is not clear which domain one is in, people <a href="method-conditions-en.html#md-cynefin-disorder" data-peek-remote>contend over the interpretation on the basis of the way of acting they prefer</a>. But in the papers on methods consulted, no description was found that sets out, as stages, the differences in how people make meaning of things.
+
+As a clue for looking there, this site puts forward the idea of applying <a href="developmental-stages-en.html">the stage-by-stage descriptions from research on adult development</a>. If the parts of the way of proceeding are to be put together to fit how the members are, that way of seeing may help. When reading the environment and reading the people suggest different approaches, this way of seeing may also be needed for considering which of them to use in which part.
 
 A page for a closer look: “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>” (it puts forward an idea for putting together the parts of the way of proceeding from the side of the people)
 
@@ -162,13 +172,15 @@ Sources: [Bryde, Unterhitzenberger and Joby (2018)](https://doi.org/10.1016/j.ij
 
 <!--OPEN-->
 
-When reading a situation, the frameworks of analysis of management studies (7S, the BCG matrix and so on) may come to mind. Within the range consulted, the original sources of the frameworks set out where in a situation to look. Only one paper had tested by experiment the effect of using one, and its result was that <a href="method-frameworks-en.html#mf-bcg" data-peek-remote>the group shown the BCG matrix chose the less profitable option more often than the group not shown it</a>. The idea of using the frameworks as tools for checking what has been overlooked is on the next page.
+When reading a situation, the frameworks of analysis of management studies (7S, the BCG matrix and so on) may come to mind. Within the range consulted, the original sources of the frameworks set out where in a situation to look.
+
+Only one paper had tested by experiment the effect of using one, and its result was that <a href="method-frameworks-en.html#mf-bcg" data-peek-remote>the group shown the BCG matrix chose the less profitable option more often than the group not shown it</a>. The idea of using the frameworks as tools for checking what has been overlooked is on the next page.
 
 A page for a closer look: “<a href="method-frameworks-en.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
 
 A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a>” (in Japanese)
 
-A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides.html">Contents: Guides to Projects</a>” (in Japanese)
+A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides.html">Contents: Other Guides and This Site</a>” (in Japanese)
 
 ## Held questions
 

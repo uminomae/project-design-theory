@@ -1,6 +1,6 @@
 ---
 title: "Definitions of Creation"
-status: English edition of READER-creation-definition.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-creation-definition.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -90,9 +90,13 @@ Definitions on the side of creative thinking are lined up in the table of "[What
 
 <!--OPEN-->
 
-<a id="crd-origin"></a>The origin of the English word create is Latin creare. It meant to bring something forth, to make. According to Glăveanu and Kaufman (2021), this idea was for a long time not applied to human creation. That is because it was tied to God and to the generative power of nature. The oldest use in English, in the 13th century, is in the passive form, "created". The present form, "create", began to be used in the 15th century.
+<a id="crd-origin"></a>The origin of the English word create is Latin creare. It meant to bring something forth, to make. According to Glăveanu and Kaufman (2021), this idea was for a long time not applied to human creation. That is because it was tied to God and to the generative power of nature.
 
-Creativity is a much newer word. Its first appearance on record is in 1875, when a British book on the history of drama used it to describe Shakespeare's poetry. Writers differ a little on when it spread. Nelson (2010) writes that it came into ordinary use about half a century later. Colin (2017) writes that before the 1940s it was hardly heard in English, German or French.
+The oldest use in English, in the 13th century, is in the passive form, "created". The present form, "create", began to be used in the 15th century.
+
+Creativity is a much newer word. Its first appearance on record is in 1875, when a British book on the history of drama used it to describe Shakespeare's poetry.
+
+Writers differ a little on when it spread. Nelson (2010) writes that it came into ordinary use about half a century later. Colin (2017) writes that before the 1940s it was hardly heard in English, German or French.
 
 The Japanese word *sōzō* (創造) has examples in old Chinese books. *Seisenban Nihon Kokugo Daijiten* cites the *Book of the Later Han*. The Japanese examples the same dictionary gives are from the end of the Edo period to the beginning of Meiji.
 
@@ -116,9 +120,13 @@ No document has been found that writes directly about when *sōzōsei* became th
 
 <a id="crd-why-cut-out"></a>People made new things from before the word existed. Glăveanu and Kaufman give the cathedrals and icons of the Middle Ages as examples. Today they would be called creative, but at the time they were neither called nor understood in the same way as now. Two situations in which the word came to be needed are looked at here.
 
-The first is Europe from the 18th to the 19th century. Nelson writes that ancient Greece had no word with the same meaning as "to create". Techne, which corresponds to art, was making things according to rules. After Kant and the Romantics, imagination comes to be looked at anew: from a place that stores up images from outside to a working that gives form from itself. Genius was held to be a quality of mind that does not follow rules but makes them. Perhaps a word was needed to speak separately of making according to rules and of bringing forth from a place without rules.
+The first is Europe from the 18th to the 19th century. Nelson writes that ancient Greece had no word with the same meaning as "to create". Techne, which corresponds to art, was making things according to rules.
 
-The second is America in the 1950s. In 1950 Guilford, then president of the American Psychological Association, stated in a lecture that research on creativity made up only about 0.2% of all research in psychology. Several years later the Soviet Union launched the artificial satellite Sputnik. America began to look for people with qualities such as scientific talent and creativity (Kaufman and Beghetto 2009). Foundations and institutes for fostering creativity increased, and tests measuring children's creativity were also made (Nelson 2010). What was needed at this time may have been the name of a quality that many people have and that can be measured.
+After Kant and the Romantics, imagination comes to be looked at anew: from a place that stores up images from outside to a working that gives form from itself. Genius was held to be a quality of mind that does not follow rules but makes them. Perhaps a word was needed to speak separately of making according to rules and of bringing forth from a place without rules.
+
+The second is America in the 1950s. In 1950 Guilford, then president of the American Psychological Association, stated in a lecture that research on creativity made up only about 0.2% of all research in psychology. Several years later the Soviet Union launched the artificial satellite Sputnik.
+
+America began to look for people with qualities such as scientific talent and creativity (Kaufman and Beghetto 2009). Foundations and institutes for fostering creativity increased, and tests measuring children's creativity were also made (Nelson 2010). What was needed at this time may have been the name of a quality that many people have and that can be measured.
 
 In the first situation, what people bring forth comes to be told apart from what God creates and from making things by rules. In the second, a quality that people have comes to be told apart from finished works. It was Claude who set the two side by side and read them this way; the originals do not compare them in this form.
 
@@ -152,7 +160,9 @@ The borders are not clear. The entry "creativity" in *Encyclopedia Nipponica* gi
 
 ### What becomes new?
 
-What becomes new is not limited to works and inventions. Rogers lined up painting a picture, composing a symphony, setting up a scientific theory, finding new ways of relating to people, and newly forming one's own personality in psychotherapy, as processes with no fundamental difference among them. Kaufman and Beghetto also include the interpretations born within a person who is learning. Corazza and Lubart placed the origin at the beginning of the universe and extended it to the layers of matter, life, and society and culture. The two take creation by human beings, who have intention and intelligence, as the narrow sense, and what does not necessarily require intention as the broad sense.
+What becomes new is not limited to works and inventions. Rogers lined up painting a picture, composing a symphony, setting up a scientific theory, finding new ways of relating to people, and newly forming one's own personality in psychotherapy, as processes with no fundamental difference among them.
+
+Kaufman and Beghetto also include the interpretations born within a person who is learning. Corazza and Lubart placed the origin at the beginning of the universe and extended it to the layers of matter, life, and society and culture. The two take creation by human beings, who have intention and intelligence, as the narrow sense, and what does not necessarily require intention as the broad sense.
 
 ### For whom is it new?
 
@@ -219,6 +229,16 @@ When it is to be read apart from creation in general, creation on this site can 
 - **Creating**: make something new for the first time by one's own ideas or skill.
 
 What to do in what order is 🚧 Under construction.
+
+Creation on this site also has a way of saying it from the side of what comes to be of itself. It is placed separately in the next chapter.
+
+## Falling
+
+<!--OPEN-->
+
+- **Rising**: as a vortex rises between the waves, it rises as one coherent whole.
+
+Written here is the side of creation on this site that comes to be of itself ([Falling](falling-en.html)). The "Creating" in "How to do it" above was taken from the meaning in the dictionaries, and the two are not necessarily the front and back of the same movement. How it rises is looked at in "[Creation that rises like a vortex between the waves](creation-definition-five-stages-en.html#creation-that-rises-like-a-vortex-between-the-waves)".
 
 ## How might it be received, depending on the stage of development?
 

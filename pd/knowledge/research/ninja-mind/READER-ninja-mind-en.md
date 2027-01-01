@@ -1,13 +1,13 @@
 ---
 title: "How to Hold One's Mind, as Written in the Books of the Ninja Arts"
-status: English edition of READER-ninja-mind.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-19. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-ninja-mind.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
 # How to Hold One's Mind, as Written in the Books of the Ninja Arts
 
 <div class="reader-lead glow-card" id="nm-gist"><span class="reader-lead__label">In short</span>
-<p>This page takes up a way of thinking: the mind is the root of the ninja arts, and one keeps it unshaken in dangerous places. Claude chose passages on it from three Edo-period books of the ninja arts, read them in images of the manuscripts, and added transcriptions and summaries of what they say (gists).</p>
+<p>For this page, Claude chose passages on how to hold one's mind from three books of the ninja arts (all Edo-period manuscripts), read them in images of the manuscripts, and added transcriptions and summaries of what they say (gists). The <em>Bansenshūkai</em> places the root of the ninja arts in the mind, and the <em>Shōninki</em> asks that one not let the mind be moved in dangerous places.</p>
 <p>Outline: the page starts from the <em>Bansenshūkai</em> and goes on to the <em>Shōninki</em> and the <em>Ninpiden</em>, lining up passages book by book. Each passage has a transcription, a gist and a link to the image of that part of the manuscript.</p>
 </div>
 
@@ -29,7 +29,7 @@ date: 2026-12-29
 <ul class="reader-lead__list">
 <li>The marks on the last line of a passage: ◎ is where Claude read twice and judged the reading almost certain; ○ is where the framework could be read but some characters are uncertain. Both are Claude's readings, not proofreading by a person. Places where most of the reading is guesswork are not quoted on this page.</li>
 <li>In the transcriptions, ［？］ means that the character just before it is uncertain, 〓 is a character that could not be read, and … is a place that has been left out.</li>
-<li>「メ」 copies an abbreviation that writes 「シテ」 (<em>shite</em>) as one character, and 「丁」 and 「ヿ」 copy abbreviations of 「事（こと）」 (<em>koto</em>, matter).</li>
+<li>「メ」 copies an abbreviation that writes 「シテ」 (<em>shite</em>) as one character, and 「丁」 and 「ヿ」 copy abbreviations of 「事（こと）」 (<em>koto</em>, matter). 「氏」 copies an abbreviation that writes 「トモ（ドモ）」 (<em>tomo</em>, <em>domo</em>) as one character, and 「亊」 copies a variant form of the character 「事」.</li>
 <li>“Frame 22, right page” gives the running number of the image of the manuscript (the frame) and whether it is the right or left page of the opening.</li>
 <li>The gists are Claude's summaries. The English is translated by Claude.</li>
 </ul>
@@ -38,7 +38,7 @@ date: 2026-12-29
 <details><summary>What was not in the manuscripts looked at — “a heart under a blade” and the character 「耐」</summary>
 
 - The character 「忍」 is read *nin*, as in *ninja*, and also *shinobi*. The saying that it is written with a heart (心) under a blade (刃) was not found in the parts of these manuscripts that could be read. The *Bansenshūkai* writes 「刄ノ心ト書」 (written as the heart of the blade), and the *Shōninki* writes 「刃に心を置たる形」 (a form with a heart placed on a blade).
-- The wording with above and below, “a heart under a blade”, has been seen only in an article in which a researcher introduces 『当流奪口忍之巻註』 (held by the Iga-ryū Ninja Museum) (Yūji Yamada, “[「忍」のもつ意味](https://www.igaportal.co.jp/ninja/1804)” (the meanings held by 忍), Iga Portal, in Japanese). The original of that book has not been seen.
+- The wording with above and below, “a heart under a blade”, has been seen only in an article in which a researcher introduces 『当流奪口忍之巻註』 (the article gives the title as 『当流奪口忍之巻』, held by the Iga-ryū Ninja Museum) (Yūji Yamada, “[「忍」のもつ意味](https://www.igaportal.co.jp/ninja/1804)” (the meanings held by 忍), Iga Portal, in Japanese). The original of that book has not been seen.
 - The character 「耐」 (to endure) was not found in the parts of these manuscripts that could be read. Enduring is written as 「堪忍」, 「忍」 or 「こらへ」. In the passage on the *hari* (lookout) in the *Bansenshūkai*, it is written with the character 「怺」 (*koraeru*, to hold out), as 「怺ヘ情」 and 「怺情」 (patience, the disposition to hold out).
 - In the *Ninpiden*, all the frames were looked through, and in the parts that could be read, no place was found that explains the character 「忍」 by blade and heart, or that teaches forbearance (堪忍).
 
@@ -50,7 +50,7 @@ date: 2026-12-29
 
 <!--OPEN-->
 
-<a id="nm-bansen"></a>The *Bansenshūkai* is a book that collects the ninja arts. According to the National Archives of Japan, which holds it, it was compiled by Fujibayashi Yasutake in Enpō 4 (1676). It places the volumes on *seishin* (正心, the right mind), on making the mind right, before the volumes on the arts.
+<a id="nm-bansen"></a>The *Bansenshūkai* is a book that collects the ninja arts. According to the [commentary](https://www.lib.mie-u.ac.jp/tenji201906.pdf) (in Japanese) of the Mie University Library's exhibition "伊賀と忍者" (Iga and the ninja, 2019), its compiler was Fujibayashi Yasutake (保武, also 保義); it has the compiler's own preface of Enpō 4 (1676), and is a large compilation of the ninja arts handed down in Iga and Kōka. It places the volumes on *seishin* (正心, the right mind), on making the mind right, before the volumes on the arts.
 
 Manuscript: the Naikaku Bunko copy in the National Archives of Japan, [booklet 1](https://www.digital.archives.go.jp/item/4465133) (volume 1), [booklet 2](https://www.digital.archives.go.jp/item/4465135) (volumes 2 and 3, 正心), [booklet 3](https://www.digital.archives.go.jp/item/4351709) (volume 5, 将知), [booklet 5](https://www.digital.archives.go.jp/item/4352568) (volume 11, 陰忍一), [booklet 7](https://www.digital.archives.go.jp/item/4465139) (volume 15, 陰忍五), [booklet 11](https://www.digital.archives.go.jp/item/4465954) (the separate book 『萬川集海軍要秘記』). The link for each passage opens that frame.
 
@@ -190,7 +190,7 @@ Location: booklet 3, [frame 29](https://www.digital.archives.go.jp/img/4351709#2
 
 This is the last of eight articles on what to keep in mind when stealing into an enemy's castle or camp. The ninja arts have three illnesses, it writes. The first is to fear, the second is to make light of the enemy, and the third is to think too much. If one gets rid of these three, one can go in as fast as lightning, it goes on.
 
-When one fears, the mind loses nerve, one gets confused about what comes before and after, loses even what one has learned and worked out day by day, one's hands and feet tremble, one's face changes color, and one is noticed and challenged. When one makes light of the enemy and thinks people foolish, the plan becomes shallow and one fails. When one takes the matter as weighty and thinks too much, one doubts even what need not be doubted, the mind is not settled, and one wavers and fails. Get rid of the three, make the plan deep, and when the time comes go in quickly, it concludes, citing the *Liutao* (『六韜』): the calamities of an army arise from hesitation and doubt.
+When one fears, the mind loses nerve, one gets confused about what comes before and after, loses even what one has learned and worked out day by day, one's hands and feet tremble, one's face changes color, and one is noticed and challenged. When one makes light of the enemy and thinks people foolish, the plan becomes shallow and one fails. When one takes the matter as weighty and thinks too much, one doubts even what need not be doubted, the mind is not settled, and one wavers and fails. Get rid of the three, make the plan deep, and when the time comes go in quickly, it concludes. After that, the manuscript cites, as words of the *Liutao* (『六韜』), 「三軍禍起狐疑」 (the calamities of an army arise from hesitation and doubt).
 
 Location: booklet 5, [frame 44](https://www.digital.archives.go.jp/img/4352568#44), left page to [frame 45](https://www.digital.archives.go.jp/img/4352568#45), left page ◎ · [Link to this passage](#nm-bansen-5-44l)
 
@@ -212,7 +212,7 @@ The same character also appears in the passage on the *hari* in volume 13, 家�
 
 Booklet 11 is a separate book, 『萬川集海軍要秘記』, bound after the main work. It is a book of military strategy for a general leading an army, not a book of the ninja arts. Because it has places that write of how to hold one's mind, just two are quoted.
 
-> <a id="nm-bansen-11-24r"></a>智外ヘ發シタルハ軍賢ク働トモ越度有モノ之コレヲ慎ム智ノ内ニ含タルハ軍ニ越度ナク謀深ケレ氏眼前ニ急ノ変化難移慎ム之勇盛ニカサノ有将ハ必敵ヲ思コナシテヲゴリ付物之是ヲ慎ム以上吾ハ慎敵ハ察セヨ
+> <a id="nm-bansen-11-24r"></a>智外ヘ發シタルハ軍賢ク働トモ越度有モノ也コレヲ慎ム智ノ内ニ含タルハ軍ニ越度ナク謀深ケレ氏眼前ニ急ノ変化難移慎之勇盛ニカサノ有将ハ必敵ヲ思コナシテヲゴリ付物也是ヲ慎ム以上吾ハ慎敵ハ察セヨ
 
 This is 「将意三慎」, the three cautions for the mind of a general. A general who puts their wisdom on show makes mistakes, even if clever in war. A general who holds their wisdom inside makes no mistakes, but because the plan is deep, cannot shift to a sudden change before their eyes. A general who is full of courage and momentum is sure to look down on the enemy and become arrogant. Be cautious of these three in yourself, and discern these three in the enemy, it writes.
 
@@ -230,7 +230,7 @@ The *Bansenshūkai* looks for the name 忍 in the character written as the heart
 
 <!--OPEN-->
 
-<a id="nm-shoninki"></a>The *Shōninki* is a book in three volumes, upper (天, Heaven), middle (地, Earth) and lower (人, Man). The preface is dated Enpō 9 (1681) and is signed 勝田何求斎養真. The manuscript in the National Diet Library is a copy of Kanpō 3 (1743). It is written in semi-cursive and cursive script, and places with much guesswork remain. Places where most of the reading is guesswork are not quoted.
+<a id="nm-shoninki"></a>The *Shōninki* is a book in three volumes, upper (天, Heaven), middle (地, Earth) and lower (人, Man). The manuscript writes the heading inside the upper volume as 「初巻」 (first volume). In the bibliographic record of the National Diet Library, the author is Natori Masatake (名取正武) and another title is 「当流正忍記」. The preface is dated Enpō 9 (1681) and is signed 勝田何求斎養真. The manuscript in the National Diet Library was copied by Watanabe Rokurōzaemon (渡辺六郎左衛門) in Kanpō 3 (1743). It is written in semi-cursive and cursive script, and places with much guesswork remain. Places where most of the reading is guesswork are not quoted.
 
 Manuscript: the National Diet Library Digital Collections, [Heaven](https://dl.ndl.go.jp/pid/12865777), [Earth](https://dl.ndl.go.jp/pid/12865778) and [Man](https://dl.ndl.go.jp/pid/12865779). The link for each passage opens that frame.
 
@@ -300,11 +300,11 @@ The *Shōninki* writes in separate chapters of keeping the mind unshaken in dang
 
 Manuscript: *Ninpiden*, held by the Tohoku University Library (Kanō Bunko). [Kokusho Database](https://kokusho.nijl.ac.jp/biblio/100331067/1) (DOI 10.20730/100331067). The link for each passage opens that frame.
 
-### <span class="toc-sec"></span>Honest, like a small child — 竊盗 (characters for theft, also read *shinobi*)
+### <span class="toc-sec"></span>Honest, like a small child — the passage before volume 3, 「竊盗」 (characters for theft, also read *shinobi*)
 
-> <a id="nm-ninpiden-19r"></a>口イ　小児ノ如ク正直ニト［？］セ［？］
+> <a id="nm-ninpiden-19r"></a>口イ　小児ノ如ク正直ニト也
 
-This is a phrase added as an oral teaching at the end of a passage that tells how great the work of a ninja is, breaking a great army with the plan of one person. 「口イ」 was read as an abbreviation of 口伝 (oral teaching). The reading of 「トセ」 at the end is not certain.
+This is a phrase added as an oral teaching at the end of a passage that tells how great the work of a ninja is, breaking a great army with the plan of one person. 「口イ」 was read as an abbreviation of 口伝 (oral teaching).
 
 Location: [frame 19, right page](https://kokusho.nijl.ac.jp/biblio/100331067/19) ○ · [Link to this passage](#nm-ninpiden-19r)
 

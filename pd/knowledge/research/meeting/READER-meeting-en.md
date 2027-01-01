@@ -1,6 +1,6 @@
 ---
 title: "What Is a Meeting?"
-status: English edition of READER-meeting.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-meeting.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -53,7 +53,7 @@ Conditions for a good meeting are not put into the definition either.
 
 **Rules of order: rules that help an assembly do its work.** In the 1915 edition of his book on rules of order, Henry Robert wrote that the purpose of the rules is to help an assembly accomplish in the best possible way the work for which it was formed. For that, he holds, it is necessary to restrain each individual somewhat.
 
-**Theory of organizations: making together an idea that no one could have had alone.** In a book of 1918, Mary Parker Follett argued that "The object of a committee meeting is first of all to create a common idea." If the aim is only to convey one's own idea, writing a letter is enough. The idea that comes to B on hearing A speak is neither A's nor B's; it is the two mixed together. Follett saw the opinion of the majority, too, as different from the idea of the group in this sense.
+**Theory of organizations: making together an idea that no one could have had alone.** In a book of 1918, Mary Parker Follett argued that "The object of a committee meeting is first of all to create a common idea." If the aim is only to convey one's own idea, writing a letter is enough. The ideas of the people gathered differ from one person to another, and cannot simply be added together. The idea that comes to B on hearing A speak is neither A's nor B's; it is the two mixed together. Follett saw the opinion of the majority, too, as different from the idea of the group in this sense.
 
 **Research on small groups: after deciding, the tension is relieved.** In a book of 1950, Robert Bales presented a method of sorting each act within a group into 12 kinds and counting them. Alongside acts such as giving an opinion and making a suggestion, these include acts such as showing tension, and joking and laughing.
 
@@ -117,7 +117,9 @@ There are also things that are easily mistaken for a meeting.
 
 <a id="mt-link"></a>Deciding and the movement of emotions can be written about separately, but they go on side by side within one meeting. Here they are seen from three sides.
 
-**Deciding creates tension.** Bales saw the very process of solving a problem as creating tension among the people taking part. For a group to keep its balance, not only communicating and deciding but also relieving the tension and coming together again are needed. From observations up to then, Bales expects that acts that relieve tension are more frequent at the beginning and the end of a gathering than in the middle.
+<a id="mt-strain"></a>**Deciding creates tension.** Bales saw the very process of solving a problem as creating tension among the people taking part. It begins with the need to adapt to the outer situation. That need gives rise to the movement of solving the problem, and that movement creates tension in the ties of the group. When the tension grows strong, the group turns toward expressing emotions and coming together again. But the problem does not move forward in the meantime, so the group goes back again toward the problem.
+
+For a group to keep its balance, not only communicating and deciding but also relieving the tension and coming together again are needed. From observations up to then, Bales expects that acts that relieve tension are more frequent at the beginning and the end of a gathering than in the middle.
 
 **When emotions are hidden, how the meeting is received may also change.** Shanock and colleagues asked 178 working people in the United States how often they show, in meetings, emotions different from what they really feel. People who did so more often tended to answer that their meetings were not going well. The authors note that, from this way of studying it, it cannot be said which is the cause.
 
@@ -131,17 +133,33 @@ Sometimes a conclusion has been reached, and yet the same talk is brought up aga
 
 <!--OPEN-->
 
-<a id="mt-five"></a>Claude's reading: might the meeting that Follett depicted be read as a process that goes once around the five stages of creation? Here it is tentatively applied to a meeting of five people.
+<a id="mt-five"></a>How does a meeting come into being? Let us line up [how Bales saw it](#mt-strain) and [Follett's argument](#mt-sayings) along the five stages of creation.
 
-- **Field**: work is moving forward in the way that was decided at the last meeting.
-- **Wave**: one person begins to feel that this way of doing things is a problem.
-- **Edge**: this is spoken aloud in the meeting, and collides with the idea that things are fine as they are.
-- **Vortex**: A's words move B's idea, and B's words come back having changed A's idea too. An idea that cannot be called anyone's own appears within the exchange of words.
-- **Bundle**: a new way of doing things is decided and remains in the minutes. The next meeting starts from there.
+Claude's reading: might a meeting correspond to the "vortex"? The movement of trying to solve the problem collides with the ties among the people gathered, and from there an occasion is born in which deciding and the movement of emotions go on side by side.
 
-There are also meetings that do not go as far as the vortex. A meeting in which there is a proposal someone wants to push through from the start, and only the number in favor is checked, can be seen as having ended at the edge.
+- **Field**: the need to adapt to the outer situation has not yet come up. Neither differences in ideas nor any tension has come to the surface.
+- **Wave**: the need to adapt to the outer situation comes up, and people gather. Ideas that differ from person to person come out about one problem.
+- **Edge**: the movement of trying to solve the problem collides with the ties among the people gathered, and tension arises.
+- **Vortex**: people exchange words about one matter, to decide things and share what they know or think. As they do, the emotions of the people taking part also move, growing tense and easing. This is the meeting.
+- **Bundle**: the course of action is settled. Laughter and jokes come out and the tension eases, people show appreciation to one another, and the group comes together again.
+
+There are also times when it does not go as far as the vortex. When there is a proposal someone wants to push through from the start, and only the number in favor is checked, Follett did not call that the idea of the group.
+
+When a meeting has grown tense, the clue may lie, besides deciding quickly, also in looking at which side needs a hand now: the problem, or the ties among the people.
+
+What Bales depicted is an idealized picture of a small group. It is Claude who read the collision between the movement of solving the problem and the ties as the edge.
 
 The steps for looking at things with the five words, and an example that follows "The Bremen Town Musicians", are in "[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html#cfu-walk)".
+
+<details><summary>Sources — where the five stages were taken from</summary>
+
+- **Field**: written by Claude, from the descriptions of the wave and the edge below, as the state before the problem comes out
+- **Wave**: the paragraph [Deciding creates tension](#mt-strain). Bales (1950), p.10. That ideas differ from person to person is from the paragraph on Follett in [how meetings have been described until now](#mt-sayings). Follett (1918), p.24
+- **Edge**: the paragraph [Deciding creates tension](#mt-strain). Bales, p.8 and p.10
+- **Vortex**: the sentence of the [provisional definition](#mt-definition)
+- **Bundle**: 4 to 6 of the [stages within a meeting](#mt-details). Bales, pp.11–12
+
+</details>
 
 ## What does a meeting refer to within this site?
 
@@ -191,8 +209,8 @@ This page was written by Claude, who took up a question from pjdhiro and read th
 - *Kaitei Shinpan Sekai Daihyakka Jiten* (Heibonsha), "[寄合](https://kotobank.jp/word/%E5%AF%84%E5%90%88-146512)" (*yoriai*, assembly) (in Japanese; checked against the text on Kotobank. How village *yoriai* decided was written by 福田アジオ)
 - 『日本書紀』 (*Nihon Shoki*), Book 22, under the 12th year of Empress Suiko, [Article 17 of the Seventeen-Article Constitution](https://zh.wikisource.org/wiki/%E6%97%A5%E6%9C%AC%E6%9B%B8%E7%B4%80/%E5%8D%B7%E7%AC%AC%E5%BB%BF%E4%BA%8C) (checked against the text on Wikisource). Original text: 「夫事不可獨断，必與衆宜論。少事是輕，不可必衆。」
 - Robert, H. M. (1915). [*Robert's Rules of Order Revised for Deliberative Assemblies*](https://archive.org/details/robertsrulesord00robegoog). Scott, Foresman. (A book, with no DOI. Checked against the text in the Internet Archive copy. The purpose of the rules is on p.13)
-- Follett, M. P. (1918). [*The New State: Group Organization the Solution of Popular Government*](https://archive.org/details/newstategrouporg00folluoft). Longmans, Green. (A book, with no DOI. Checked against the text in the Internet Archive copy of the 1923 printing. Making a common idea is on p.24, ideas mixing on p.25, and the opinion of the majority on pp.27–28.) Original text: "The object of a committee meeting is first of all to create a common idea." (p.24)
-- Bales, R. F. (1950). [*Interaction Process Analysis: A Method for the Study of Small Groups*](https://archive.org/details/interactionproce00bale). Addison-Wesley. (A book, with no DOI. Checked against the text in the Internet Archive copy of the 1951 printing. The stages of a meeting are on pp.11–12, and how acts that relieve tension appear on p.16)
+- Follett, M. P. (1918). [*The New State: Group Organization the Solution of Popular Government*](https://archive.org/details/newstategrouporg00folluoft). Longmans, Green. (A book, with no DOI. Checked against the text in the Internet Archive copy of the 1923 printing. Making a common idea, and that ideas differ from person to person and cannot be added together, are on p.24, ideas mixing on p.25, and the opinion of the majority on pp.27–28.) Original text: "The object of a committee meeting is first of all to create a common idea." (p.24)
+- Bales, R. F. (1950). [*Interaction Process Analysis: A Method for the Study of Small Groups*](https://archive.org/details/interactionproce00bale). Addison-Wesley. (A book, with no DOI. Checked against the text in the Internet Archive copy of the 1951 printing. Going back and forth between the problem and emotions is on p.8 and p.10, the stages of a meeting on pp.11–12, and how acts that relieve tension appear on p.16)
 - Olien, J. L., Rogelberg, S. G., Lehmann-Willenbrock, N., & Allen, J. A. (2015). [Exploring meeting science](https://research.vu.nl/ws/files/1075502/Chapter%202%20Olien%20et%20al%20Exploring%20Meeting%20Science.pdf). In *The Cambridge Handbook of Meeting Science*, pp. 12–19. Cambridge University Press. (Checked against the text in the author manuscript in the institutional repository of Vrije Universiteit Amsterdam. Page numbers are those of the manuscript: the definition is on p.20, and meetings as a container on pp.21–22)
 - Mroz, J. E., Allen, J. A., Verhoeven, D. C., & Shuffler, M. L. (2018). [Do we really need another meeting? The science of workplace meetings](https://doi.org/10.1177/0963721418776307). *Current Directions in Psychological Science* 27(6), 484–491. (Checked against the text in [the public copy at the U.S. National Science Foundation](https://par.nsf.gov/servlets/purl/10086888). The four purposes are in Table 1)
 - Shanock, L. R., Allen, J. A., Dunn, A. M., Baran, B. E., Scott, C. W., & Rogelberg, S. G. (2013). [Less acting, more doing: How surface acting relates to perceived meeting effectiveness and other employee outcomes](https://doi.org/10.1111/joop.12037). *Journal of Occupational and Organizational Psychology* 86(4), 457–476. (Checked against the text of [the public copy at the University of Nebraska at Omaha](https://digitalcommons.unomaha.edu/psychfacpub/110), read in the Wayback record)

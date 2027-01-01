@@ -1,6 +1,6 @@
 ---
 title: "Project Design Theory: Contents"
-status: English edition of READER-susumekata.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-susumekata.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -8,8 +8,8 @@ date: 2026-12-29
 
 <div class="reader-lead glow-card" id="ps-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, checking the original sources, gathers pjdhiro's views and explains project design, starting from the definitions of the words and from why people talk past each other when they use them.</p>
-<p>Question: what is project design, and where does it sit among the academic fields?</p>
-<p>Answer for now: this page sees it as the practice of conceiving and designing both a project and the very way of carrying it out, and of remaking both as the work goes forward. This page also sees it as standing between management studies, industrial engineering and design studies.</p>
+<p>Question: where is it best to start reading Project Design Theory, and what is where?</p>
+<p>Answer for now: it seems easiest to read if one first matches the definitions of five words, then sees why words still miss each other even so, and then goes on to the pages of interest from the guide table.</p>
 <p>Outline: the page starts from the definitions of project design, project, project management, plan and design, looks at why people talk past each other when they use these words, and goes on to what is where on this site.</p>
 <p>There is also <a href="#ps-easy">an explanation for high school students</a>.</p>
 </div>
@@ -51,10 +51,12 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>What is project design, and where does it sit among the academic fields?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Where is it best to start reading Project Design Theory, and what is where?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way of carrying it out. This page sees it as standing between management studies, industrial engineering and design studies. pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose.
+First, the table below matches the definitions of five words. Next, the page looks at why words miss each other even when definitions are matched. What is where is lined up in the <a href="#ps-guide">guide table</a>. What project design is, and where it sits among the academic fields, is written in "<a href="what-is-project-design.html">What Is Project Design?</a>" (in Japanese).
+
+pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose.
 </div>
 
 <div class="reader-lead" id="ps-definitions"><span class="reader-lead__label">Provisional definitions</span>
@@ -123,7 +125,7 @@ Why plans fail, and how the fact that things do not go according to plan has bee
 
 <p class="reader-lead"><a id="ps-design"></a><span class="reader-lead__label">Provisional definition</span>Design is the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; it is also the proposal that results (the provisional definition in "<a href="design-en.html#how-can-design-be-provisionally-defined">What Is Design?</a>").</p>
 
-Dictionaries give both ornamental design and purposeful planning and laying out as meanings of design. What this introduction takes up is the side that has to do with planning and laying out: the work of conceiving what to make and how to proceed, and designing it while considering what lies further ahead. Ornamental design, such as color and shape, is not dealt with. According to the overview by Johansson-Sköldberg and colleagues, design research has discussed design as, among other things, the creation of artifacts (Simon), a reflective practice (Schön) and a problem-solving activity (Rittel and Webber, Buchanan).
+Dictionaries give both ornamental design and purposeful planning and laying out as meanings of design. What this introduction takes up is the side that has to do with planning and laying out: the work of conceiving what to make and how to proceed, and designing it while considering what lies further ahead. Ornamental design, such as color and shape, is also included in the meaning of design, but this site does not deal with it. According to the overview by Johansson-Sköldberg and colleagues, design research has discussed design as, among other things, the creation of artifacts (Simon), a reflective practice (Schön) and a problem-solving activity (Rittel and Webber, Buchanan).
 
 "Design thinking", as it is spoken of in management, has been described as, among other things, the way design firms work and a capability for facing an organization's ill-defined problems. The history of the word, the five streams of design research and their original sources, and how the management side speaks of it are in "[What Is Design?](design-en.html)".
 

@@ -1,6 +1,6 @@
 ---
 title: "Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love"
-status: English edition of READER-peirce-love-abduction.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-peirce-love-abduction.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -123,7 +123,11 @@ Following this view, pjdhiro asked the following.
 
 <a id="pa-mirror"></a><strong>pjdhiro's question (translated by Claude):</strong> More than that, I want to know Peirce's temperament, personality and so on. More than the theory, I want to know where it came from, something like the driving source. Could Peirce be used as a mirror?
 
-Love-Driven Development comes from pjdhiro's observation of themselves. If it becomes visible what drove Peirce to write the theory of creative love, it may become a mirror that shows what has been driving pjdhiro (Claude's reading). How Peirce argued for his own theory is looked at briefly in Part 2. Peirce confesses a passionate predilection for the doctrine of evolution by love, and counts that warmth as one of the arguments. On that basis he asks readers to be on their guard. He also writes that he cannot produce a decisive demonstration, and that he will await the final decision (the "More" fold of "[What did Peirce call love?](#pa-love)"). pjdhiro has decided to read, in the originals and not in summaries, how Peirce argued for his own theory. The order for reading is lined up in "[The originals, and how to read them in Japanese](#pa-reading)" at the end.
+Love-Driven Development comes from pjdhiro's observation of themselves. If it becomes visible what drove Peirce to write the theory of creative love, it may become a mirror that shows what has been driving pjdhiro (Claude's reading).
+
+How Peirce argued for his own theory is looked at briefly in Part 2. Peirce confesses a passionate predilection for the doctrine of evolution by love, and counts that warmth as one of the arguments. On that basis he asks readers to be on their guard.
+
+He also writes that he cannot produce a decisive demonstration, and that he will await the final decision (the "More" fold of "[What did Peirce call love?](#pa-love)"). pjdhiro has decided to read, in the originals and not in summaries, how Peirce argued for his own theory. The order for reading is lined up in "[The originals, and how to read them in Japanese](#pa-reading)" at the end.
 
 🚧 Under construction: the part that looks at Peirce's driving source from his temperament and personality, and uses it as a mirror, is still to be written.
 
@@ -141,9 +145,17 @@ Nietzsche's letter: Nietzsche an Franz Overbeck, Nizza, 23. Februar 1887 ([Digit
 
 <a id="pa-love"></a>The opposite of love is hatred, we usually think. In his 1893 paper "Evolutionary Love", Peirce did not place it that way.
 
-Peirce takes as his clue "God is love" in the epistle of John. Just as darkness is merely the defect of light, he reads hatred and evil as imperfect stages of love and loveliness. Empedocles made love and hate two coordinate powers of the universe. Peirce writes that the love that God is does not have hatred as its contrary but embraces it as an imperfect stage, and even needs hatred as its object. He also writes that, since self-love is no love, if God's self is love, what God loves must be a lack of love. His comparison is that a light can light up only what would otherwise be dark.
+Peirce takes as his clue "God is love" in the epistle of John. Just as darkness is merely the defect of light, he reads hatred and evil as imperfect stages of love and loveliness.
 
-Peirce calls the way love moves circular. With one and the same impulse, it projects what it has created into independence and draws it into harmony. It resembles, for example, how a parent lets go of a child's bicycle once the training wheels are off, and also runs up when the child falls, both out of one and the same feeling. Peirce reads this statement of John's as the formula of an evolutionary philosophy, a philosophy in which growth comes only from love. Peirce does not call that love self-sacrifice; he rephrases it as "the ardent impulse to fulfil another's highest impulse". He also writes that his own idea is like a little person, and is made to grow not by cold justice but by cherishing and tending it like the flowers in a garden.
+Empedocles made love and hate two coordinate powers of the universe. Peirce writes that the love that God is does not have hatred as its contrary but embraces it as an imperfect stage, and even needs hatred as its object.
+
+He also writes that, since self-love is no love, if God's self is love, what God loves must be a lack of love. His comparison is that a light can light up only what would otherwise be dark.
+
+Peirce calls the way love moves circular. With one and the same impulse, it projects what it has created into independence and draws it into harmony. It resembles, for example, how a parent lets go of a child's bicycle once the training wheels are off, and also runs up when the child falls, both out of one and the same feeling.
+
+Peirce reads this statement of John's as the formula of an evolutionary philosophy, a philosophy in which growth comes only from love.
+
+Peirce does not call that love self-sacrifice; he rephrases it as "the ardent impulse to fulfil another's highest impulse". He also writes that his own idea is like a little person, and is made to grow not by cold justice but by cherishing and tending it like the flowers in a garden.
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -173,13 +185,33 @@ Sources: Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200 (the ori
 
 ## Ideas draw people before people possess them
 
-<a id="pa-attraction"></a>Peirce divides the modes of evolution into three: evolution by fortuitous variation (tychasm), evolution by mechanical necessity (anancasm), and evolution by creative love (agapasm). He writes that the three modes are composed of the same elements and that agapasm exhibits them most clearly, and he places the first two as degenerate forms of agapasm. Degenerate is a word of geometry. An ellipse crossed by a straight line is counted as a kind of cubic curve, but it does not have the characteristics of a cubic. In geometry it is called a degenerate cubic. He writes that the line between the three is not sharp, but that the line is real all the same, and the three are really different. He also notes that there is no absolute criterion for telling the kinds of development of thought apart.
+<a id="pa-attraction"></a>Peirce divides the modes of evolution into three: evolution by fortuitous variation (tychasm), evolution by mechanical necessity (anancasm), and evolution by creative love (agapasm). He writes that the three modes are composed of the same elements and that agapasm exhibits them most clearly, and he places the first two as degenerate forms of agapasm.
 
-Peirce writes that the same three are found in the development of thought. In development by chance, thought departs little by little from habitual ideas in one direction and another, without purpose, and by later results that were not foreseen, some of these departures become fixed as habits more than others. In development by necessity, new ideas are adopted without foreseeing where they lead, because of changes in the circumstances around, or as logical consequences of ideas already accepted. In development by love, certain tendencies of mind are acquired by an immediate attraction for the idea itself. He writes that the nature of the idea is divined before the mind possesses it, by the power of sympathy, that is, by the continuity of mind. For example, when looking for a room, a person may be unable to state the conditions well, and yet know "this is it" the moment they step into a certain room. It has this shape: one is already drawn before having it in words.
+Degenerate is a word of geometry. An ellipse crossed by a straight line is counted as a kind of cubic curve, but it does not have the characteristics of a cubic. In geometry it is called a degenerate cubic.
 
-Peirce goes on to say that development by love has three paths. In the first, it happens to a whole people or community, and is passed on to those who are strongly connected with it by sympathy. In the second, it happens to one person, but the person can grasp the idea, or feel its attraction, only through sympathy with the people around, under a striking experience or a development of thought (he gives the conversion of Paul as an example). In the third, in the mind of one person, apart from affection for people, an idea exercises an attraction before the person has understood it. Peirce holds the third to be the phenomenon that has been called "the divination of genius", and writes that it is due to the continuity between the person's mind and the Most High.
+He writes that the line between the three is not sharp, but that the line is real all the same, and the three are really different. He also notes that there is no absolute criterion for telling the kinds of development of thought apart.
 
-In the same paper Peirce writes that Lamarckian evolution (evolution in which new forms come about by effort and by growth through exercise) coincides with the general description of the action of love, and goes on to the form it takes within consciousness. Direct endeavor can achieve almost nothing. However hard one strains to squeeze out an idea, it does not come before it is ready to come. The deeper workings of the spirit go on at their own slow pace, without our taking part. When those deeper workings sound their signal, that is where we may make our effort. This is how he writes it. He also writes that growth by exercise takes place in the mind too, and that this is what it is to learn. In addition he touches on how the environment breaks up habits, and writes that when a habit continues for long people become dull, while when surprises continue ideas become wonderfully bright.
+Peirce writes that the same three are found in the development of thought.
+
+- In development by chance, thought departs little by little from habitual ideas in one direction and another, without purpose, and by later results that were not foreseen, some of these departures become fixed as habits more than others.
+- In development by necessity, new ideas are adopted without foreseeing where they lead, because of changes in the circumstances around, or as logical consequences of ideas already accepted.
+- In development by love, certain tendencies of mind are acquired by an immediate attraction for the idea itself. He writes that the nature of the idea is divined before the mind possesses it, by the power of sympathy, that is, by the continuity of mind.
+
+For example, when looking for a room, a person may be unable to state the conditions well, and yet know "this is it" the moment they step into a certain room. It has this shape: one is already drawn before having it in words.
+
+Peirce goes on to say that development by love has three paths.
+
+- In the first, it happens to a whole people or community, and is passed on to those who are strongly connected with it by sympathy.
+- In the second, it happens to one person, but the person can grasp the idea, or feel its attraction, only through sympathy with the people around, under a striking experience or a development of thought (he gives the conversion of Paul as an example).
+- In the third, in the mind of one person, apart from affection for people, an idea exercises an attraction before the person has understood it.
+
+Peirce holds the third to be the phenomenon that has been called "the divination of genius", and writes that it is due to the continuity between the person's mind and the Most High.
+
+In the same paper Peirce writes that Lamarckian evolution (evolution in which new forms come about by effort and by growth through exercise) coincides with the general description of the action of love, and goes on to the form it takes within consciousness. Direct endeavor can achieve almost nothing.
+
+However hard one strains to squeeze out an idea, it does not come before it is ready to come. The deeper workings of the spirit go on at their own slow pace, without our taking part. When those deeper workings sound their signal, that is where we may make our effort. This is how he writes it.
+
+He also writes that growth by exercise takes place in the mind too, and that this is what it is to learn. In addition he touches on how the environment breaks up habits, and writes that when a habit continues for long people become dull, while when surprises continue ideas become wonderfully bright.
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -209,7 +241,9 @@ Sources: Peirce (1893) "Evolutionary Love" (checked against the text in [the rep
 
 ## Three kinds of inference
 
-<a id="pa-three"></a>Part 2 looked at Peirce's theory of love, in which ideas draw people before the mind possesses them. Part 3 looks, in other papers by Peirce, at how new ideas come out as inference. In the 1878 paper "Deduction, Induction, and Hypothesis", Peirce divides inference into three. In this paper, what he would later call abduction is still called "hypothesis". Later Peirce rewrites the three as three stages of inquiry (looked at in the chapter on the 1908 paper).
+<a id="pa-three"></a>Part 2 looked at Peirce's theory of love, in which ideas draw people before the mind possesses them. Part 3 looks, in other papers by Peirce, at how new ideas come out as inference.
+
+In the 1878 paper "Deduction, Induction, and Hypothesis", Peirce divides inference into three. In this paper, what he would later call abduction is still called "hypothesis". Later Peirce rewrites the three as three stages of inquiry (looked at in the chapter on the 1908 paper).
 
 When we speak of inference, two things come to mind: drawing an answer from a rule, or finding a rule from many examples. Peirce wrote that there is a third.
 
@@ -249,15 +283,27 @@ Douven (2011, revised 2025) "[Abduction](https://plato.stanford.edu/entries/abdu
 
 <a id="pa-musement"></a>For example, looking out of a train window, one may start wondering why only that house has a roof of a different color, and think of this reason and that. There is no intention of looking into it. One thinks because it is interesting.
 
-In the 1908 paper "A Neglected Argument for the Reality of God", Peirce writes that there is a pleasant activity of the mind that does not yet have a settled name. It is a play of the mind that has no purpose, except the purpose of setting serious purposes aside. It is the very opposite of a vague, dreamy state; it is a lively use of one's powers, and Peirce calls it "Pure Play". Its only rule is the one law of liberty. There is a form of that play in which one notices something wondrous in one of what Peirce calls the three universes of experience, or some connection between two of them, and wonders about its cause. This form Peirce named "Musement".
+In the 1908 paper "A Neglected Argument for the Reality of God", Peirce writes that there is a pleasant activity of the mind that does not yet have a settled name.
 
-He also writes of how to begin musement. At first, passively, one drinks in the impression of some corner of the world. The impression soon passes into attentive observation, observation into musing, and musing into a lively exchange between oneself and oneself. Peirce encourages the reader to open the eyes, to be awake to what is around and within, and to talk with oneself, since all meditation is of that kind.
+It is a play of the mind that has no purpose, except the purpose of setting serious purposes aside. It is the very opposite of a vague, dreamy state; it is a lively use of one's powers, and Peirce calls it "Pure Play". Its only rule is the one law of liberty.
+
+There is a form of that play in which one notices something wondrous in one of what Peirce calls the three universes of experience, or some connection between two of them, and wonders about its cause. This form Peirce named "Musement".
+
+He also writes of how to begin musement. At first, passively, one drinks in the impression of some corner of the world. The impression soon passes into attentive observation, observation into musing, and musing into a lively exchange between oneself and oneself.
+
+Peirce encourages the reader to open the eyes, to be awake to what is around and within, and to talk with oneself, since all meditation is of that kind.
 
 Peirce encourages musement because he sees it as arriving, in time, at the hypothesis of God's reality. This paper calls the way of arriving there one argument (the neglected argument), and argues that it corresponds to the first stage of inquiry.
 
 ### The inference of the first stage of inquiry is retroduction
 
-In the same paper Peirce divides inquiry into three stages. The first stage is the whole activity of the mind from noticing a wondrous phenomenon to accepting for the time being, as plausible, a hypothesis that explains it. It includes searching for the relevant circumstances and getting hold of them (at times without noticing), examining them, toiling in the dark, the bursting out of a startling conjecture, noticing that the conjecture fits exactly, like a key turned back and forth in a lock, and estimating its plausibility. Peirce calls the inference of this stage "Retroduction", and writes that it is reasoning that goes back from consequent to antecedent. The entry on Peirce in the *Stanford Encyclopedia of Philosophy* lists hypothesis, retroduction and abduction as names for the same inference. In the three papers read for this page, the word abduction itself does not appear. The second stage is deduction, and the third is induction.
+In the same paper Peirce divides inquiry into three stages. The first stage is the whole activity of the mind from noticing a wondrous phenomenon to accepting for the time being, as plausible, a hypothesis that explains it.
+
+It includes searching for the relevant circumstances and getting hold of them (at times without noticing), examining them, toiling in the dark, the bursting out of a startling conjecture, noticing that the conjecture fits exactly, like a key turned back and forth in a lock, and estimating its plausibility.
+
+Peirce calls the inference of this stage "Retroduction", and writes that it is reasoning that goes back from consequent to antecedent. The entry on Peirce in the *Stanford Encyclopedia of Philosophy* lists hypothesis, retroduction and abduction as names for the same inference.
+
+In the three papers read for this page, the word abduction itself does not appear. The second stage is deduction, and the third is induction.
 
 Peirce also writes that, since retroduction does not give certainty, the hypothesis must be tested. Even so, he writes that every plank of the bridge by which science advances is first laid by retroduction. Those planks are, in his way of writing, the spontaneous conjectures of instinctive reason.
 
@@ -300,7 +346,13 @@ How design thinking has been spoken of, what misunderstandings there are, and ho
 
 <a id="pa-diff"></a>The table in Part 1 lined up the close places. This chapter places, from the same comparison, where they differ, and where what the overlap rests on is not the same.
 
-On Peirce's side, the theory of love and the theory of abduction are written in separate papers. In the three papers read for this page (1893, 1878, 1908), Peirce does not link the two by name. Even so, the two theories look as if they overlap at two points, surprise and being drawn before possessing. "Evolutionary Love" writes that when surprises continue ideas become bright, and the paper of 1908 writes that inquiry begins from a surprising phenomenon that breaks a habit of expectation. "Evolutionary Love" writes that the nature of an idea is divined before the mind possesses it, and the paper of 1908 writes of hypotheses as spontaneous conjectures of instinctive reason. In the paper of 1893, however, ideas are divined in advance because mind is continuous with mind, while in the paper of 1908 what this rests on is the course of science. He writes there that the way science advances has reason, interpretation and logic in it, and that to those who can see rational relations this shows beyond doubt that the human mind must have been attuned to the truth of things. What the two papers rest on is not the same. This overlap is Claude's reading.
+On Peirce's side, the theory of love and the theory of abduction are written in separate papers. In the three papers read for this page (1893, 1878, 1908), Peirce does not link the two by name.
+
+Even so, the two theories look as if they overlap at two points, surprise and being drawn before possessing. "Evolutionary Love" writes that when surprises continue ideas become bright, and the paper of 1908 writes that inquiry begins from a surprising phenomenon that breaks a habit of expectation.
+
+"Evolutionary Love" writes that the nature of an idea is divined before the mind possesses it, and the paper of 1908 writes of hypotheses as spontaneous conjectures of instinctive reason. In the paper of 1893, however, ideas are divined in advance because mind is continuous with mind, while in the paper of 1908 what this rests on is the course of science.
+
+He writes there that the way science advances has reason, interpretation and logic in it, and that to those who can see rational relations this shows beyond doubt that the human mind must have been attuned to the truth of things. What the two papers rest on is not the same. This overlap is Claude's reading.
 
 <details><summary>More — a passage that might be read as a link</summary>
 

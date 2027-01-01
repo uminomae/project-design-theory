@@ -1,6 +1,6 @@
 ---
 title: "What Is Design?"
-status: English edition of READER-design.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-design.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -9,8 +9,8 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="ds-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, looking into sources, answers a question from pjdhiro and explains the concept of design from dictionaries and original sources.</p>
 <p>Question: does the word design mean visible form?</p>
-<p>Answer for now: visible form is one side of design. Behind it, this page provisionally holds, is the work of conceiving something that does not yet exist and making decisions about it while considering what may happen further ahead.</p>
-<p>Outline: the page first places a provisional definition, looks at how design has been described, at the history of the word, at design research and at design thinking, and goes on to what the "design" of project design refers to.</p>
+<p>Answer for now: it is a word that points to both visible form (ishō, giving form) and the work of putting something together beforehand (planning). This page provisionally places it as the work of conceiving something that does not yet exist and making decisions about it while considering what may happen further ahead; also the proposal that results.</p>
+<p>Outline: the page first places a provisional definition, looks at how design has been described, at the history of the word, at design research and at design thinking, and goes on to which part of design this site deals with.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,10 +18,10 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>Does the word design mean visible form?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-Visible form is one side of design. In Japanese dictionaries, both giving form to things (<em>ishō</em>, 意匠) and planning can be seen as meanings of <em>dezain</em> (デザイン, design). The <em>Sekai Daihyakka Jiten</em> encyclopedia gives these two as the meanings of the English design. Tracing the history of the word leads back to Latin designare (to mark out and set limits; to point to) and to Italian disegno, as an idea held in the mind that has appeared in visible form. Design research, too, has discussed design as the work of conceiving and planning what does not yet exist. This page provisionally defines design as the work that lies behind both visible form and detailed planning, that is, the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead. The "design" of project design is used in this sense too.
+It is not only visible form. In Japanese dictionaries, both giving form to things (<em>ishō</em>, 意匠) and planning can be seen as meanings of <em>dezain</em> (デザイン, design). The <em>Sekai Daihyakka Jiten</em> encyclopedia gives these two as the meanings of the English design. Tracing the history of the word leads back to Latin designare (to mark out and set limits; to point to) and to Italian disegno, as an idea held in the mind that has appeared in visible form. Design research, too, has discussed design as the work of conceiving and planning what does not yet exist. This page provisionally defines design, including both giving form and planning, as the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; also the proposal that results. What this site deals with is, within this, the design of projects; it does not deal with giving form (<em>ishō</em>).
 </div>
 
-<details><summary>Key points — definition, viewpoint, conditions where it works</summary>
+<details><summary>Key points — definition, scope, conditions where it works</summary>
 
 <div class="tablefit cols-2">
 
@@ -29,8 +29,8 @@ Visible form is one side of design. In Japanese dictionaries, both giving form t
 |---|---|
 | Dictionary definitions | Devising the form of a visual or plastic work with practical and other aspects in mind. Devising motifs and patterns. Drawing up and designing something concretely, with a purpose (*Dejitaru Daijisen*). The plan or design of a visual or plastic work, or a preliminary sketch for it (*Seisenban Nihon Kokugo Daijiten*) |
 | This page's provisional definition | The work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; also the proposal that results |
-| This page's viewpoint | In conceiving a project, designing it and deciding how to carry it out, pjdhiro sees recognizing and creating value as design work. Visible form is treated as one side, in which the work behind it has come to the surface |
-| Conditions where it works | When people say "to design" or "design is needed", it gives a foothold for checking with one another whether they are talking about looks or about the work behind them. It does not mean making light of visible form |
+| Scope dealt with on this site | The design of projects. Giving form (*ishō*), such as color and shape, is included in the meaning of design, but this site does not deal with it |
+| Conditions where it works | When people say "to design" or "design is needed", it gives a foothold for checking with one another whether they are talking about giving form or about planning |
 
 </div>
 
@@ -45,8 +45,6 @@ Putting together the dictionaries, the history of the word and the research look
 <p class="reader-lead"><span class="reader-lead__label">Provisional definition</span>Design is the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; it is also the proposal that results.</p>
 
 "Something that does not yet exist" was taken from the city not yet built in the example of designare, and from Buchanan's "particular that does not yet exist". "Coming up with" takes up the fact that Vasari placed disegno as starting from an idea held in the mind. "Conceiving its shape and the path to it" brings together two senses in the dictionaries: giving form (the shape) and planning (the path). "Considering, from many sides, what may happen further ahead" takes up, as this page reads them, the fact that Buchanan's four areas are connected with one another, and the fact that problems of social planning are wicked problems.
-
-The three, coming up with ideas, conceiving, and care for the future along many axes, are also terms that pjdhiro gave for the work at the source of design. Making these three the frame of the definition was this page's choice.
 
 The work and the resulting proposal are left together in one sentence. That is because the dictionary lines up thinking out a motif or pattern and that motif or pattern itself in one sense of the word. In this definition, visible form corresponds to one side of the proposal, in which the work of deciding has come to the surface.
 
@@ -245,11 +243,11 @@ This is the side of the example of designare and of Buchanan's theory. As one dr
 
 ### As caring for many sides, further ahead
 
-Buchanan wrote of the four areas that things, symbols, activities and environments are connected with one another. Even when only one side is decided, it may affect the other sides further ahead. On this side, design looks like the work of making decisions while seeing many axes at the same time: the people who will use a thing, the people who will make it, its surroundings, and what lies further on in time. pjdhiro, too, sees it as conceiving and designing not only what is happening but also what will probably happen and what might happen (the fold-out section in the chapter "Where does design come in?" of "[Arranging the Input](ldd-input-en.html#ldd-design-field)").
+Buchanan wrote of the four areas that things, symbols, activities and environments are connected with one another. Even when only one side is decided, it may affect the other sides further ahead. On this side, design looks like the work of making decisions while seeing many axes at the same time: the people who will use a thing, the people who will make it, its surroundings, and what lies further on in time.
 
 ### Lined up one side at a time
 
-This page's provisional definition takes the last three sides as its frame, and includes the first, the form visible to the eye, as their expression. Visible form, too, is within this definition. As in Beck's map of the London Underground lines, care for who will use a thing, and how, may show in the very way a visible form is decided (the same chapter of "[Arranging the Input](ldd-input-en.html#ldd-design-field)").
+This page's provisional definition takes the last three sides as its frame, and includes the first, the form visible to the eye, as their expression. Visible form, too, is within this definition. As in Beck's map of the London Underground lines, care for who will use a thing, and how, may show in the very way a visible form is decided (the chapter "Where does design come in?" of "[Arranging the Input](ldd-input-en.html#ldd-design-field)").
 
 ## Applied to the five stages of creation
 
@@ -261,13 +259,15 @@ The application is on hold. Whether design can be seen as one process of the fiv
 
 <!--OPEN-->
 
-Which side, then, does design refer to when one says project design?
+Which side, then, does design refer to when one says project design? Up to here the page has explained design in general. From here on, it is about the scope this site deals with.
 
-This site describes project design as the practice of conceiving and designing the form of a project and the very way of carrying it out, and of remaking both as the work goes forward ([What is project design, on HOME](../index.html?lang=en#overview)). Design here refers not to visible form but to the last three sides in the chapter "When these are held up against one another, what does design look like?", that is, to coming up with ideas, conceiving, and making decisions while considering many sides further ahead. pjdhiro sees it as follows.
+This site describes project design as the practice of conceiving and designing the form of a project and the very way of carrying it out, and of remaking both as the work goes forward ([What is project design, on HOME](../index.html?lang=en#overview)). What is dealt with here is the design of a standard project. It corresponds to the last three sides in the chapter "When these are held up against one another, what does design look like?", that is, to the work of coming up with ideas, conceiving, and making decisions while considering many sides further ahead. Giving form (*ishō*), such as color and shape, is included in the meaning of design, but this site does not deal with it. What design is concerned with is not limited to the thing that results, but extends to the very way a project proceeds.
 
-<strong>pjdhiro's view (translated by Claude):</strong> Regarding a project's vision, design and way of working, the recognition and creation of value is design work.
+Which academic fields project design stands on is in "[What Is Project Design?](what-is-project-design.html#ps-field)" (in Japanese).
 
-In this view, what design is concerned with is not limited to the thing that results or to its looks, but extends to the very way a project proceeds (the chapter "Where does design come in?" of "[Arranging the Input](ldd-input-en.html#ldd-design-field)"). Which academic fields project design stands on is in "[What Is Project Design?](what-is-project-design.html#ps-field)" (in Japanese).
+Design whose object is the method of design itself is treated separately in "[What Is Metadesign?](metadesign-en.html)".
+
+Seen as a succession of decisions, design also becomes another way of saying judgment ("[What Is Judgment?](judgment.html#jd-definition)" (in Japanese)).
 
 ## How to do it
 
@@ -293,7 +293,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 ## Held questions
 
-- How do giving form and planning overlap within one person, and which comes first? Does one sometimes start thinking from looks and return to the work at the source?
+- How do giving form and planning overlap within one person, and which comes first? Does one sometimes start thinking from giving form and return to planning?
 - Where do the three, coming up with ideas, conceiving, and care for the future along many axes, divide, and where do they overlap? In particular, are conceiving and design different sides of the same work?
 - Is the word design, like the word *kōsō* (conceiving), received as different things depending on the stage of development of the person who hears it?
 - What, and how many, need to be counted as the axes of the "many sides" for it to be enough? If they cannot be counted out, where does one decide?
@@ -301,7 +301,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 ## About this page
 
-It was pjdhiro who decided to treat design not as looks or decoration but as the work that lies behind both detailed planning and visible form. As for the title, the provisional definition, and the placing of the three terms made the frame of the definition (coming up with ideas, conceiving, care for the future along many axes), pjdhiro kept the form that Claude had put together as it now is. The chapter "Which aspects of design has 'design thinking' referred to?" was added following pjdhiro's judgment to add another reading while keeping the present arrangement. The table of stages was moved from the introduction to project design when its chapter on what design is was split off. Only originals whose text could be read were used. The dictionaries and the encyclopedia were checked on the pages of Kotobank. In the Japanese original, the Japanese translations of English, Latin and Italian are by Claude; in this edition, the English wording of the Japanese, Latin and Italian sources is by Claude too. The inference column of the table of stages is what Claude inferred from Cook-Greuter's statements.
+It was pjdhiro who decided to make this a standard page that explains the general meaning of design from dictionaries, the history of the word and research, and who decided that giving form is not dealt with on this site. The three terms coming up with ideas, conceiving, and care for the future along many axes are terms pjdhiro gave in dialogue, and Claude put them into the definition after checking them against the statements in the originals. As for the title, the provisional definition, and the placing of the three terms made the frame of the definition, pjdhiro kept the form that Claude had put together as it now is. The chapter "Which aspects of design has 'design thinking' referred to?" was added following pjdhiro's judgment to add another reading while keeping the present arrangement. The table of stages was moved from the introduction to project design when its chapter on what design is was split off. Only originals whose text could be read were used. The dictionaries and the encyclopedia were checked on the pages of Kotobank. In the Japanese original, the Japanese translations of English, Latin and Italian are by Claude; in this edition, the English wording of the Japanese, Latin and Italian sources is by Claude too. The inference column of the table of stages is what Claude inferred from Cook-Greuter's statements.
 
 ## Sources
 

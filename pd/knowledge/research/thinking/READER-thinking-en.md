@@ -1,6 +1,6 @@
 ---
 title: "What Is Thinking?"
-status: English edition of READER-thinking.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-thinking.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -67,13 +67,21 @@ It has not referred to one thing. This page put thirty-one questions to twenty d
 
 **This page places the candidate for the core of thinking in the mental activity that compares things, connects them, and moves toward a judgment or a solution. Twelve of the twenty definitions overlap here. How much is called thinking has a breadth: taken widely, it refers to everything that occurs in consciousness; taken narrowly, it refers to deliberately checking a belief against its grounds.**
 
-The first sentence takes, from the viewpoint of activity, judging, which appeared most often from antiquity until now, and comparing and connecting, adds searching and solving, which gather in the last fifty years (the group of representations in the head and problem solving), and provisionally places these at the core. Twelve of the twenty definitions mention at least one of these activities; the remaining eight mention none of them. It is not a core common to all twenty but the place where many of the definitions overlap. The breadth in the second sentence is the breadth Dewey wrote of in writing that there are no clear lines between the four senses. At the narrow end there are two uses, checking a belief against its grounds and carrying things on deliberately one at a time, so "deliberately" is added. The way of naming the place where one thinks has changed with the age, the soul, consciousness, the head and the brain, the body and outside the head, so it is not included in this definition.
+The first sentence takes, from the viewpoint of activity, judging, which appeared most often from antiquity until now, and comparing and connecting, adds searching and solving, which gather in the last fifty years (the group of representations in the head and problem solving), and provisionally places these at the core. Twelve of the twenty definitions mention at least one of these activities; the remaining eight mention none of them. It is not a core common to all twenty but the place where many of the definitions overlap.
+
+The breadth in the second sentence is the breadth Dewey wrote of in writing that there are no clear lines between the four senses. At the narrow end there are two uses, checking a belief against its grounds and carrying things on deliberately one at a time, so "deliberately" is added.
+
+The way of naming the place where one thinks has changed with the age, the soul, consciousness, the head and the brain, the body and outside the head, so it is not included in this definition.
 
 ## The Japanese *kangaeru* has the sense of comparing and examining
 
 <!--OPEN-->
 
-<a id="th-word"></a>The Japanese *kangaeru* (to think) was in old times also written *kamugafu*. The dictionary *Nihon kokugo daijiten* gives, as the first of the word's senses, comparing several things and examining them, taking them into account. Its earliest example is a reading (a Japanese reading attached to text in classical Chinese) attached to the Atsuta manuscript, one of the manuscripts of the *Nihon shoki* (a book completed in 720). The Atsuta manuscript was copied in the latter half of the 14th century and dedicated to Atsuta Shrine, and this reading is one attached to that manuscript. The ordinary sense of today, to consider a matter in an orderly way, to work one's head this way and that and judge, is listed after that. Besides these, questioning someone about a crime, and divining and judging good or bad fortune, were also senses of this word.
+<a id="th-word"></a>The Japanese *kangaeru* (to think) was in old times also written *kamugafu*. The dictionary *Nihon kokugo daijiten* gives, as the first of the word's senses, comparing several things and examining them, taking them into account.
+
+Its earliest example is a reading (a Japanese reading attached to text in classical Chinese) attached to the Atsuta manuscript, one of the manuscripts of the *Nihon shoki* (a book completed in 720). The Atsuta manuscript was copied in the latter half of the 14th century and dedicated to Atsuta Shrine, and this reading is one attached to that manuscript.
+
+The ordinary sense of today, to consider a matter in an orderly way, to work one's head this way and that and judge, is listed after that. Besides these, questioning someone about a crime, and divining and judging good or bad fortune, were also senses of this word.
 
 For example, when we compare the prices and goods of two shops and decide at which one to buy, we say that we "thought about it". The old sense was closer to this movement of comparing.
 
@@ -89,7 +97,9 @@ Sources: 『精選版 日本国語大辞典』 [Nihon kokugo daijiten, concise e
 
 <!--OPEN-->
 
-<a id="th-plato"></a>The ancient Greek philosopher Plato has Socrates speak as follows in the dialogue *Theaetetus*. Thinking is "the conversation which the soul holds with herself in considering of anything". The soul that is thinking appears to be just talking. It is "asking questions of herself and answering them, affirming and denying". And the point at which it no longer wavers and has settled on one thing is called the soul's "opinion". Socrates prefaces this passage by saying that he is speaking of something he himself does not understand well.
+<a id="th-plato"></a>The ancient Greek philosopher Plato has Socrates speak as follows in the dialogue *Theaetetus*. Thinking is "the conversation which the soul holds with herself in considering of anything". The soul that is thinking appears to be just talking. It is "asking questions of herself and answering them, affirming and denying". And the point at which it no longer wavers and has settled on one thing is called the soul's "opinion".
+
+Socrates prefaces this passage by saying that he is speaking of something he himself does not understand well.
 
 Plato's *Sophist* writes that thought and speech are the same, with the difference that "what is called thought is the unuttered conversation of the soul with herself". What flows through the lips as voice is speech. After that it also writes that "opinion is the end of thinking".
 
@@ -115,7 +125,9 @@ Sources: Plato, *Theaetetus* 189e–190a and *Sophist* 263e–264b (Jowett trans
 
 <!--OPEN-->
 
-<a id="th-aristotle"></a>Plato's student Aristotle, in Book 3 of *On the Soul*, wrote of thinking by setting it beside perceiving. If thinking is like perceiving, the thinking part of the soul must be able to receive the form of its object: "potentially identical in character with its object without being the object". Mind (*nous*) is "that whereby the soul thinks and judges", and Aristotle writes that before it thinks, mind is not yet any actual thing. The likeness given is a writing tablet on which nothing is written yet.
+<a id="th-aristotle"></a>Plato's student Aristotle, in Book 3 of *On the Soul*, wrote of thinking by setting it beside perceiving. If thinking is like perceiving, the thinking part of the soul must be able to receive the form of its object: "potentially identical in character with its object without being the object".
+
+Mind (*nous*) is "that whereby the soul thinks and judges", and Aristotle writes that before it thinks, mind is not yet any actual thing. The likeness given is a writing tablet on which nothing is written yet.
 
 Aristotle goes on to write that "the soul never thinks without an image". For the thinking soul, images work like the contents of perception.
 
@@ -131,9 +143,13 @@ Sources: Aristotle, *On the Soul*, Book 3, chapter 4, 429a–430a, and chapter 7
 
 <!--OPEN-->
 
-<a id="th-descartes"></a>The 17th-century French philosopher Descartes understood the self, the "I", as a "thinking thing" in a broad sense. In the second of the *Meditations*, Descartes asks what a thinking thing is, and answers that it is a thing that doubts, understands, affirms, denies, wills, refuses, and that also imagines and perceives. In the *Principles of Philosophy*, Descartes wrote: "By the word thought, I understand all that which so takes place in us that we of ourselves are immediately conscious of it". Not only understanding, willing and imagining, but also perceiving, Descartes continues, is here the same as thinking.
+<a id="th-descartes"></a>The 17th-century French philosopher Descartes understood the self, the "I", as a "thinking thing" in a broad sense. In the second of the *Meditations*, Descartes asks what a thinking thing is, and answers that it is a thing that doubts, understands, affirms, denies, wills, refuses, and that also imagines and perceives.
 
-The American psychologist James too, in *The Principles of Psychology* of 1890, writes of using the word thinking "for every form of consciousness indiscriminately". If one could say "it thinks" in English as one says "it rains", one would state the fact with the fewest assumptions; since one cannot, "we must simply say that thought goes on". James wrote that within each person's consciousness thought is felt as continuing without a seam, and flows like a river.
+In the *Principles of Philosophy*, Descartes wrote: "By the word thought, I understand all that which so takes place in us that we of ourselves are immediately conscious of it". Not only understanding, willing and imagining, but also perceiving, Descartes continues, is here the same as thinking.
+
+The American psychologist James too, in *The Principles of Psychology* of 1890, writes of using the word thinking "for every form of consciousness indiscriminately". If one could say "it thinks" in English as one says "it rains", one would state the fact with the fewest assumptions; since one cannot, "we must simply say that thought goes on".
+
+James wrote that within each person's consciousness thought is felt as continuing without a seam, and flows like a river.
 
 For example, when someone who has been gazing idly out of the window is asked, "What were you thinking about?", they may answer, "Nothing special, this and that." In this wide use, that idle time too counts as having been thinking. James's view of the stream is written of on the separate page "[The road to James](to-james-en.html)".
 
@@ -147,9 +163,13 @@ Sources: Descartes, *Meditations*, second meditation, and *Principles of Philoso
 
 <!--OPEN-->
 
-<a id="th-kant"></a>The 18th-century German philosopher Kant wrote of thinking as an activity that unites. In the *Prolegomena*, Kant separates the business of the senses, which is to intuit (to receive by seeing, hearing and so on), from that of the understanding, which is to think, and then writes that "thinking is uniting representations in one consciousness". Since uniting representations in one consciousness is judgment, Kant goes on, "Thinking therefore is the same as judging".
+<a id="th-kant"></a>The 18th-century German philosopher Kant wrote of thinking as an activity that unites.
 
-In the *Critique of Pure Reason*, Kant writes as follows of the relation between the faculty that receives and the faculty that thinks. "Thoughts without contents are empty, intuitions without concepts are blind". "The understanding cannot see, the senses cannot think". Only when the two are united does knowing arise. For all that, the share of each must not be mixed up; "they should always be carefully separated and distinguished". It is a way of writing in which the two can be told apart, and yet knowing arises only when they become one. A page that gathers things that can be told apart but not cut off from each other is "[What Is Funi (Nonduality)](nondual.html)" (in Japanese).
+In the *Prolegomena*, Kant separates the business of the senses, which is to intuit (to receive by seeing, hearing and so on), from that of the understanding, which is to think, and then writes that "thinking is uniting representations in one consciousness". Since uniting representations in one consciousness is judgment, Kant goes on, "Thinking therefore is the same as judging".
+
+In the *Critique of Pure Reason*, Kant writes as follows of the relation between the faculty that receives and the faculty that thinks. "Thoughts without contents are empty, intuitions without concepts are blind". "The understanding cannot see, the senses cannot think". Only when the two are united does knowing arise.
+
+For all that, the share of each must not be mixed up; "they should always be carefully separated and distinguished". It is a way of writing in which the two can be told apart, and yet knowing arises only when they become one. A page that gathers things that can be told apart but not cut off from each other is "[What Is Funi (Nonduality)](nondual.html)" (in Japanese).
 
 For example, when one looks at the sky and says, "That is a rain cloud", the gray mass that entered the eye and the concept "rain cloud" are united into one. If it only enters the eye, one does not know what cloud it is, and with only the words "rain cloud", one does not know which cloud is meant.
 
@@ -186,7 +206,9 @@ Sources: Kant, *Prolegomena*, §22 (Carus translation, *Kant's Prolegomena to An
 
 Having divided the four, Dewey writes that there are no sharp lines between these operations: "the different modes of thinking blend insensibly into one another". Dewey then defines thinking, for the purposes of this book, as the operation in which present facts suggest other facts, and lead one to believe the latter on the ground of the former.
 
-As an example, Dewey gives an elementary case of thinking, lying between carefully examining grounds and a stream of idle fancies. Someone walking on a warm day notices that the air has become cooler, thinks that it is probably going to rain, looks up and sees a dark cloud blocking the sun, and quickens their steps. The coolness of the air is being treated as something that shows rain. Picturing a human face in the shape of a cloud is the same in that one thing calls another to mind, but one does not even consider whether the face is really there. The two divide by whether one considers the connection between what is seen and what comes to mind, and treats what is seen as a ground for believing.
+As an example, Dewey gives an elementary case of thinking, lying between carefully examining grounds and a stream of idle fancies. Someone walking on a warm day notices that the air has become cooler, thinks that it is probably going to rain, looks up and sees a dark cloud blocking the sun, and quickens their steps. The coolness of the air is being treated as something that shows rain.
+
+Picturing a human face in the shape of a cloud is the same in that one thing calls another to mind, but one does not even consider whether the face is really there. The two divide by whether one considers the connection between what is seen and what comes to mind, and treats what is seen as a ground for believing.
 
 The passage in which Dewey places the origin of thinking in a difficulty, and calls coming up with a prospect of a solution the heart of inference, is looked at in "[What Is Hypothesis Thinking](hypothesis-thinking.html#仮説は困ったところから出てくる)" (in Japanese).
 
@@ -200,13 +222,21 @@ Sources: Dewey, *How We Think*, 1910, chapter 1, "What Is Thought?" (D. C. Heath
 
 <!--OPEN-->
 
-<a id="th-cogsci"></a>In the latter half of the twentieth century, research that sees the mind as a mechanism that processes information spread through psychology. Simon, an economist who was also a psychologist, introduces in the 1978 Nobel lecture the theory of problem solving built together with Newell. Solving a problem involves "very selective search through problem spaces that are often immense". Rules of thumb (heuristics) tend to lead that selection to promising places. The search stops when a solution that is satisfactory has been found.
+<a id="th-cogsci"></a>In the latter half of the twentieth century, research that sees the mind as a mechanism that processes information spread through psychology. Simon, an economist who was also a psychologist, introduces in the 1978 Nobel lecture the theory of problem solving built together with Newell.
 
-The psychologists Holyoak and Morrison begin chapter 1 of *The Oxford Handbook of Thinking and Reasoning* (2012) from the everyday use of words. To say that one thinks water is necessary for life states a belief, to say that Ann is sure to think of a solution goes into problem solving, and to ask what someone thinks asks for a judgment. When a person is lost in thought, thinking becomes like a field one walks through without aim. The two cite a study in which students and people of about the same age answered how words for the activities of the mind relate to one another (Rips and Conrad, 1989), and introduce its result that "thinking" was the topmost general term, extending over every other activity of the mind. They then placed a provisional definition: "Thinking is the systematic transformation of mental representations of knowledge to characterize actual or possible states of the world, often in service of goals." (Mental representations are depictions in the head that can be remade into other forms.)
+Solving a problem involves "very selective search through problem spaces that are often immense". Rules of thumb (heuristics) tend to lead that selection to promising places. The search stops when a solution that is satisfactory has been found.
+
+The psychologists Holyoak and Morrison begin chapter 1 of *The Oxford Handbook of Thinking and Reasoning* (2012) from the everyday use of words. To say that one thinks water is necessary for life states a belief, to say that Ann is sure to think of a solution goes into problem solving, and to ask what someone thinks asks for a judgment. When a person is lost in thought, thinking becomes like a field one walks through without aim.
+
+The two cite a study in which students and people of about the same age answered how words for the activities of the mind relate to one another (Rips and Conrad, 1989), and introduce its result that "thinking" was the topmost general term, extending over every other activity of the mind.
+
+They then placed a provisional definition: "Thinking is the systematic transformation of mental representations of knowledge to characterize actual or possible states of the world, often in service of goals." (Mental representations are depictions in the head that can be remade into other forms.)
 
 The two also write what this definition does not say. It does not say that thinking requires a human being or a being that feels. Thinking often appears to be a conscious activity, but there are also activities very like thinking that remain unconscious. Nor does it say that thinking is rational, optimal or wise.
 
-The psychology dictionary of the American Psychological Association (updated in 2018) also defines thinking as "cognitive behavior in which ideas, images, mental representations, or other hypothetical elements of thought are experienced or manipulated". Imagining, remembering, solving problems, daydreaming, free association and forming concepts are included too. The dictionary names two characteristics of thinking. One is that it cannot be seen directly from outside, and can only be inferred from actions or from the person's own reports. The other is that it appears to deal with symbols and representations in the mind, though their contents are not yet known and are debated.
+The psychology dictionary of the American Psychological Association (updated in 2018) also defines thinking as "cognitive behavior in which ideas, images, mental representations, or other hypothetical elements of thought are experienced or manipulated". Imagining, remembering, solving problems, daydreaming, free association and forming concepts are included too.
+
+The dictionary names two characteristics of thinking. One is that it cannot be seen directly from outside, and can only be inferred from actions or from the person's own reports. The other is that it appears to deal with symbols and representations in the mind, though their contents are not yet known and are debated.
 
 For example, when one lines up in the head what to bring on tomorrow's outing, deciding on an umbrella if it rains and a hat if it is fine, nothing can be seen from outside. But in the head, one is depicting how tomorrow may be, and remaking the list of things to bring to fit it.
 
@@ -220,9 +250,19 @@ Sources: Simon (1978) "Rational Decision-Making in Business Organizations", Nobe
 
 <!--OPEN-->
 
-<a id="th-extended"></a>Around the same time, research also appeared that looks at thinking by widening it to outside the head. The philosophers Clark and Chalmers begin their 1998 paper "The Extended Mind" with the question "Where does the mind stop and the rest of the world begin?" The two wrote that if, when we face some task, a part of the world works in a way that, were it done in the head, we would accept without hesitation as part of the cognitive process, then that part too is part of the cognitive process. The example they gave is a person (Otto) who, because of Alzheimer's disease, always carries a notebook in place of memory, writes down what has been learned, and lives by looking it up when needed. As conditions for the notebook to play the same role as memory, the two name that it is always at hand and used, that its contents can be reached without difficulty, that what is looked up is believed as it is, and so on. They also write: "Cognitive processes ain't (all) in the head!"
+<a id="th-extended"></a>Around the same time, research also appeared that looks at thinking by widening it to outside the head. The philosophers Clark and Chalmers begin their 1998 paper "The Extended Mind" with the question "Where does the mind stop and the rest of the world begin?"
 
-The psychologist Wilson, in a 2002 review, divided the claims of embodied cognition (the position that sees thinking as rooted in the interaction of the body with the world) into six: cognition is situated; it is under time pressure; the work of cognition is off-loaded onto the environment; the environment is part of the cognitive system; cognition is for action; and cognition away from the environment at hand is also based in the body. Wilson writes that these tend to be spoken of as if they were one view, but that the time has come to check them one by one. Wilson then writes that the first to third and the fifth are at least partly right, and that the fourth, the claim that the environment is part of the cognitive system, is "deeply problematic". The sixth, the claim that even when thinking of what is not here now we use mechanisms that grew up for sensation and bodily movement, Wilson sees as perhaps the best supported. Wilson also looks back and writes that, in early cognitive psychology, most theories of human thinking dealt with knowledge in the form of propositions (a form that can be said in sentences).
+The two wrote that if, when we face some task, a part of the world works in a way that, were it done in the head, we would accept without hesitation as part of the cognitive process, then that part too is part of the cognitive process.
+
+The example they gave is a person (Otto) who, because of Alzheimer's disease, always carries a notebook in place of memory, writes down what has been learned, and lives by looking it up when needed. As conditions for the notebook to play the same role as memory, the two name that it is always at hand and used, that its contents can be reached without difficulty, that what is looked up is believed as it is, and so on.
+
+They also write: "Cognitive processes ain't (all) in the head!"
+
+The psychologist Wilson, in a 2002 review, divided the claims of embodied cognition (the position that sees thinking as rooted in the interaction of the body with the world) into six: cognition is situated; it is under time pressure; the work of cognition is off-loaded onto the environment; the environment is part of the cognitive system; cognition is for action; and cognition away from the environment at hand is also based in the body.
+
+Wilson writes that these tend to be spoken of as if they were one view, but that the time has come to check them one by one. Wilson then writes that the first to third and the fifth are at least partly right, and that the fourth, the claim that the environment is part of the cognitive system, is "deeply problematic".
+
+The sixth, the claim that even when thinking of what is not here now we use mechanisms that grew up for sensation and bodily movement, Wilson sees as perhaps the best supported. Wilson also looks back and writes that, in early cognitive psychology, most theories of human thinking dealt with knowledge in the form of propositions (a form that can be said in sentences).
 
 For example, when one solves a multiplication with carrying not in the head but by writing on paper, the numbers on the paper play the role of remembering the results along the way. Wilson too gives counting on one's fingers, and calculating with paper and pencil, as examples of off-loading the work of cognition onto the environment.
 
@@ -236,11 +276,17 @@ Sources: Clark & Chalmers (1998) "[The Extended Mind](https://doi.org/10.1093/an
 
 <!--OPEN-->
 
-<a id="th-psychology"></a>In psychology, thinking has been dealt with within the study of cognition. One of the introductory university textbooks, *Psychology 2e* (OpenStax), writes in chapter 7, "Thinking and Intelligence": "Simply put, cognition is thinking, and it encompasses the processes associated with perception, knowledge, problem solving, judgment, language, and memory." The chapter is divided into six sections: what cognition is, language, problem solving, intelligence and creativity, how intelligence is measured, and the sources of intelligence. Rather than defining thinking as one activity, the textbook divides it into several activities and lines them up.
+<a id="th-psychology"></a>In psychology, thinking has been dealt with within the study of cognition. One of the introductory university textbooks, *Psychology 2e* (OpenStax), writes in chapter 7, "Thinking and Intelligence": "Simply put, cognition is thinking, and it encompasses the processes associated with perception, knowledge, problem solving, judgment, language, and memory."
 
-The section on problem solving names three ways of solving: trial and error, algorithms, and rules of thumb (heuristics). Trial and error is to keep trying different solutions until one works. An algorithm is a way of doing things that, if one follows fixed steps one by one, always arrives at the same answer. A rule of thumb is a shortcut that saves time and effort, and working backwards and dividing into small steps are given as examples. For example, when looking for a lost key, searching the whole house in order from one end is close to an algorithm, and "look first where I always put it" is a rule of thumb.
+The chapter is divided into six sections: what cognition is, language, problem solving, intelligence and creativity, how intelligence is measured, and the sources of intelligence. Rather than defining thinking as one activity, the textbook divides it into several activities and lines them up.
 
-The psychologist Kahneman, in the 2002 Nobel lecture, introduces the view of two systems at which research on judgment arrived. "The operations of System 1 are fast, automatic, effortless, associative, and difficult to control or modify. The operations of System 2 are slower, serial, effortful, and deliberately controlled". Kahneman also writes that the operations of System 1 resemble the operations of perception. The difference between these two systems may be read as overlapping with the difference between Dewey's first sense (what crosses the mind) and fourth sense (reflective thought). Research on judgment and choice is looked at in "[What Is Decision-Making](decision-making.html)" (in Japanese).
+The section on problem solving names three ways of solving: trial and error, algorithms, and rules of thumb (heuristics). Trial and error is to keep trying different solutions until one works. An algorithm is a way of doing things that, if one follows fixed steps one by one, always arrives at the same answer. A rule of thumb is a shortcut that saves time and effort, and working backwards and dividing into small steps are given as examples.
+
+For example, when looking for a lost key, searching the whole house in order from one end is close to an algorithm, and "look first where I always put it" is a rule of thumb.
+
+The psychologist Kahneman, in the 2002 Nobel lecture, introduces the view of two systems at which research on judgment arrived. "The operations of System 1 are fast, automatic, effortless, associative, and difficult to control or modify. The operations of System 2 are slower, serial, effortful, and deliberately controlled". Kahneman also writes that the operations of System 1 resemble the operations of perception.
+
+The difference between these two systems may be read as overlapping with the difference between Dewey's first sense (what crosses the mind) and fourth sense (reflective thought). Research on judgment and choice is looked at in "[What Is Decision-Making](decision-making.html)" (in Japanese).
 
 The beginning of the textbook's chapter asks whether "street smarts", the cleverness one picks up in the field, are also a kind of intelligence. How the abilities of the head have been divided and measured until now is looked at in "[Contents: Cognitive Abilities](cognitive-abilities-en.html)".
 
@@ -250,7 +296,7 @@ Sources: Spielman, Jenkins & Lovett (2020) *Psychology 2e*, OpenStax (CC BY-NC-S
 
 </details>
 
-## Why was the word thinking needed?
+## Why was the word thinking singled out?
 
 <!--OPEN-->
 
@@ -260,7 +306,9 @@ Sources: Spielman, Jenkins & Lovett (2020) *Psychology 2e*, OpenStax (CC BY-NC-S
 
 <!--OPEN-->
 
-<a id="th-stats"></a>The definitions seen in the chapters so far are counted by dividing them into twenty. Dewey's four senses and Kahneman's two systems are each counted separately, and the Japanese dictionaries are divided into the old sense and the present sense. For each one, whether it answers to thirty-one questions, such as where one thinks, what one uses to think and what one does by thinking, was written down, and definitions whose answers are alike were gathered. Setting the number of groups at seven and dividing gave the following groups. Seven is the number that this page, after trying from five to seven, saw as easy to read; it does not mean that there are seven boundaries on the side of the definitions. The names of the groups were given by Claude from the questions that stand out in each group. How they were made is placed at the end of the page, in "[How the division into groups was made](#th-method)".
+<a id="th-stats"></a>The definitions seen in the chapters so far are counted by dividing them into twenty. Dewey's four senses and Kahneman's two systems are each counted separately, and the Japanese dictionaries are divided into the old sense and the present sense. For each one, whether it answers to thirty-one questions, such as where one thinks, what one uses to think and what one does by thinking, was written down, and definitions whose answers are alike were gathered.
+
+Setting the number of groups at seven and dividing gave the following groups. Seven is the number that this page, after trying from five to seven, saw as easy to read; it does not mean that there are seven boundaries on the side of the definitions. The names of the groups were given by Claude from the questions that stand out in each group. How they were made is placed at the end of the page, in "[How the division into groups was made](#th-method)".
 
 <div class="tablefit cols-3">
 
@@ -322,7 +370,9 @@ Sources: Spielman, Jenkins & Lovett (2020) *Psychology 2e*, OpenStax (CC BY-NC-S
 <figcaption>A dendrogram of the twenty definitions. The further left the position where the lines join, the more alike the answers of the two definitions. The colors are the seven groups.</figcaption>
 </figure>
 
-Among the groups, some divide firmly and others do not. When the questions were chosen again and the calculation repeated, the definitions of the group of the body and outside the head fell into the same group in 86% of the runs on average, while the group of checking beliefs against their grounds stayed at 36%. One reason may be that Dewey's second sense (picturing what has not been directly seen), which is in this group, matched almost none of the questions. This page had not placed a question that corresponds to this sense.
+Among the groups, some divide firmly and others do not. When the questions were chosen again and the calculation repeated, the definitions of the group of the body and outside the head fell into the same group in 86% of the runs on average, while the group of checking beliefs against their grounds stayed at 36%.
+
+One reason may be that Dewey's second sense (picturing what has not been directly seen), which is in this group, matched almost none of the questions. This page had not placed a question that corresponds to this sense.
 
 Axes that divide the definitions were also looked for. When three axes were taken out in order of size, they explained 37% of the variation. Here only what comes at the two ends of the axes is looked at. The two ends of the three axes were as follows.
 
@@ -373,7 +423,9 @@ The cell for outside the head was given to definitions that write that outside t
 
 </div>
 
-The cells were given according to the rules for coding. The psychology dictionary was placed at "head and brain" because it writes of dealing with mental representations. The dictionary does not define the place. Kahneman's System 1 was placed at "images, perception" because Kahneman writes that the operations of System 1 resemble those of perception. Kahneman does not write that perception is used as a tool.
+The cells were given according to the rules for coding. The psychology dictionary was placed at "head and brain" because it writes of dealing with mental representations. The dictionary does not define the place.
+
+Kahneman's System 1 was placed at "images, perception" because Kahneman writes that the operations of System 1 resemble those of perception. Kahneman does not write that perception is used as a tool.
 
 <div class="tablefit cols-2">
 
@@ -414,7 +466,9 @@ The cells were given according to the rules for coding. The psychology dictionar
 
 </div>
 
-When the passages chosen here are lined up in order of year, the way of naming the place where one thinks is the soul in antiquity and consciousness in modern philosophy; from around 1900 the head and the brain stand out, and in the last 50 years the body and what is outside the head also appear. This is the order of twenty definitions, and does not measure the history of ideas of place itself. Among the tools, rules of thumb and outside tools appear only in the definitions of the last 50 years. Among the activities, judging appeared most often, from antiquity to the last 50 years. Searching and solving gather in the last 50 years.
+When the passages chosen here are lined up in order of year, the way of naming the place where one thinks is the soul in antiquity and consciousness in modern philosophy; from around 1900 the head and the brain stand out, and in the last 50 years the body and what is outside the head also appear. This is the order of twenty definitions, and does not measure the history of ideas of place itself.
+
+Among the tools, rules of thumb and outside tools appear only in the definitions of the last 50 years. Among the activities, judging appeared most often, from antiquity to the last 50 years. Searching and solving gather in the last 50 years.
 
 There are empty places too. Emotion, exchange with other people, and thinking as it is seen in Eastern thought were not put into the questions, so they do not appear in these tables. Nor can one see in these tables whether thinking can be fully divided from feeling, as at the boundary between *kangaeru* and *omou*.
 
@@ -422,17 +476,25 @@ There are empty places too. Emotion, exchange with other people, and thinking as
 
 <!--OPEN-->
 
-<a id="th-together"></a>When the uses so far are lined up, what is seen first is the difference in the breadth of the word. The widest is the use that refers to everything that occurs in consciousness (Descartes, James, Dewey's first). The narrowest is thought that checks beliefs against their grounds, and the activity carried on deliberately one at a time (Dewey's fourth, Kahneman's System 2). Between them are picturing what has not been seen, thinking in images, and judging.
+<a id="th-together"></a>When the uses so far are lined up, what is seen first is the difference in the breadth of the word.
+
+- The widest is the use that refers to everything that occurs in consciousness (Descartes, James, Dewey's first).
+- The narrowest is thought that checks beliefs against their grounds, and the activity carried on deliberately one at a time (Dewey's fourth, Kahneman's System 2).
+- Between them are picturing what has not been seen, thinking in images, and judging.
 
 This page sees no need to decide which definition is correct. As in the parable of the blind men and the elephant, in which people who cannot see touch separate places of an elephant and each says it is a different creature, every use touches one face of the activity of thinking.
 
 ### Judging appears most often
 
-As the tables of groups and viewpoints showed, what appears most often across the ages was judging. Kant wrote of judging as uniting representations in one consciousness. Seen that way, and counting comparing and connecting together with judging, ten of the twenty definitions corresponded to one or the other. "Comparing and examining" in the old Japanese sense, affirming and denying and settling on one thing in Plato, and one fact showing another in Dewey are also included. Whether this is a core common to thinking is this page's hypothesis, and neither appears in the remaining ten definitions.
+As the tables of groups and viewpoints showed, what appears most often across the ages was judging. Kant wrote of judging as uniting representations in one consciousness. Seen that way, and counting comparing and connecting together with judging, ten of the twenty definitions corresponded to one or the other.
+
+"Comparing and examining" in the old Japanese sense, affirming and denying and settling on one thing in Plato, and one fact showing another in Dewey are also included. Whether this is a core common to thinking is this page's hypothesis, and neither appears in the remaining ten definitions.
 
 ### Only in the head, or including the body and tools?
 
-In the last 50 years, how wide the place of thinking is has also been asked. There is the view that defines thinking as remaking representations in the head, and the view that includes the body and tools outside the head, such as a notebook. Aristotle's "the soul never thinks without an image" and the claim Wilson lists, that cognition away from what is at hand is also based in the body, may be read as overlapping across some two thousand years.
+In the last 50 years, how wide the place of thinking is has also been asked. There is the view that defines thinking as remaking representations in the head, and the view that includes the body and tools outside the head, such as a notebook.
+
+Aristotle's "the soul never thinks without an image" and the claim Wilson lists, that cognition away from what is at hand is also based in the body, may be read as overlapping across some two thousand years.
 
 ### Dividing, and not being able to divide fully, are written together
 
@@ -465,7 +527,9 @@ The application is on hold. Whether thinking can be seen as one process of the f
 
 <!--OPEN-->
 
-<a id="th-site"></a>In the diagram "[The flow of project design](../index.html?lang=en#pd-flow-title)" on HOME, this page is placed on the side of the head (information processing) in the stage of one's own processing. Right below it is "[Kesson-Driven Thinking](../ks/?lang=en)", which looks at a way of thinking and a stance of mind that takes a sense of lack or of something being off as its driving source. On the side of the mind in the same stage of processing is "[What Is Emotional Processing?](emotional-processing-en.html)", which looks at the repetition of receiving, sorting out and digesting feelings.
+<a id="th-site"></a>In the diagram "[The flow of project design](../index.html?lang=en#pd-flow-title)" on HOME, this page is placed on the side of the head (information processing) in the stage of one's own processing. Right below it is "[Kesson-Driven Thinking](../ks/?lang=en)", which looks at a way of thinking and a stance of mind that takes a sense of lack or of something being off as its driving source.
+
+On the side of the mind in the same stage of processing is "[What Is Emotional Processing?](emotional-processing-en.html)", which looks at the repetition of receiving, sorting out and digesting feelings.
 
 What in thinking is changed by the state of the body, by feelings and by the mind's defenses is lined up in "[How the Mind Shapes Thinking](mind-in-thinking.html)" (in Japanese).
 

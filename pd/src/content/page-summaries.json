@@ -2026,7 +2026,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Visible form is one side of design. In Japanese dictionaries, both giving form to things (ishō, 意匠) and planning can be seen as meanings of dezain (デザイン, design). The Sekai Daihyakka Jiten encyclopedia gives these two as the meanings of the English design. Tracing the history of the word leads back to Latin designare (to mark out and set limits; to point to) and to Italian disegno, as an idea held in the mind that has appeared in visible form. Design research, too, has discussed design as the work of conceiving and planning what does not yet exist. This page provisionally defines design as the work that lies behind both visible form and detailed planning, that is, the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead. The \"design\" of project design is used in this sense too."
+      "text": "It is not only visible form. In Japanese dictionaries, both giving form to things (ishō, 意匠) and planning can be seen as meanings of dezain (デザイン, design). The Sekai Daihyakka Jiten encyclopedia gives these two as the meanings of the English design. Tracing the history of the word leads back to Latin designare (to mark out and set limits; to point to) and to Italian disegno, as an idea held in the mind that has appeared in visible form. Design research, too, has discussed design as the work of conceiving and planning what does not yet exist. This page provisionally defines design, including both giving form and planning, as the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; also the proposal that results. What this site deals with is, within this, the design of projects; it does not deal with giving form (ishō)."
      }
     ]
    }
@@ -2990,7 +2990,7 @@
      },
      {
       "label": "Current answer",
-      "text": "What was read is seven guides: Disciplined Agile, ICB4, the Praxis Framework, Essence, PM², DS-120 and \"Creating a Project Charter\". The depth of the writing differed from guide to guide. Disciplined Agile defines psychological safety briefly and lists strategies for nurturing it. ICB4, without using this term, writes the conditions of a setting where people can state opinions, and indicators of behavior. Praxis places the term once, on its page about change, and writes of fear and weakness as causes of conflict and of teams stumbling. Essence places trust and openness among the items for checking the state a team has arrived at. PM² includes supporting closure of feelings at the end among the purposes of its closing phase. DS-120 writes, for the scene of interviewing people, what they want to avoid and so become less willing to talk. \"Creating a Project Charter\" has procedures for talking over expectations and values. What fits with the reading in \"What Is Psychological Safety\" is that they do not stop at not being punished, and that they place trust as the ground. How the protections of the mind work, how psychological safety wavers along the way, and how the same call sounds different to different people were not found within what was read."
+      "text": "What was read is seven guides: Disciplined Agile, ICB4, the Praxis Framework, Essence, PM², DS-120 and \"Creating a Project Charter\". The depth of the writing differed from guide to guide. Disciplined Agile defines psychological safety briefly and lists strategies for nurturing it. ICB4, without using this term, writes the conditions of a setting where people can state opinions, and indicators of behavior. Praxis places the term once, on its page about change, and writes of fear and weakness as causes of conflict and of teams stumbling. Essence places trust and openness among the items for checking the state a team has arrived at. PM² includes supporting emotional closure at the end among the purposes of its closing phase. DS-120 writes, for the scene of interviewing people, what it is they want to avoid that makes it hard for them to talk. \"Creating a Project Charter\" has procedures for talking over expectations and values. What fits with the reading in \"What Is Psychological Safety\" is that they do not stop at not being punished, and that they place trust as the ground. How the mind's protection works, how psychological safety wavers along the way, and how the same appeal is heard differently by different people were not found within what was read."
      }
     ]
    }
@@ -5146,7 +5146,7 @@
      },
      {
       "label": "How to read this page",
-      "text": "The marks on the last line of a passage: ◎ is where Claude read twice and judged the reading almost certain; ○ is where the framework could be read but some characters are uncertain. Both are Claude's readings, not proofreading by a person. Places where most of the reading is guesswork are not quoted on this page. In the transcriptions, ［？］ means that the character just before it is uncertain, 〓 is a character that could not be read, and … is a place that has been left out. 「メ」 copies an abbreviation that writes 「シテ」 (shite) as one character, and 「丁」 and 「ヿ」 copy abbreviations of 「事（こと）」 (koto, matter). “Frame 22, right page” gives the running number of the image of the manuscript (the frame) and whether it is the right or left page of the opening. The gists are Claude's summaries. The English is translated by Claude."
+      "text": "The marks on the last line of a passage: ◎ is where Claude read twice and judged the reading almost certain; ○ is where the framework could be read but some characters are uncertain. Both are Claude's readings, not proofreading by a person. Places where most of the reading is guesswork are not quoted on this page. In the transcriptions, ［？］ means that the character just before it is uncertain, 〓 is a character that could not be read, and … is a place that has been left out. 「メ」 copies an abbreviation that writes 「シテ」 (shite) as one character, and 「丁」 and 「ヿ」 copy abbreviations of 「事（こと）」 (koto, matter). 「氏」 copies an abbreviation that writes 「トモ（ドモ）」 (tomo, domo) as one character, and 「亊」 copies a variant form of the character 「事」. “Frame 22, right page” gives the running number of the image of the manuscript (the frame) and whether it is the right or left page of the opening. The gists are Claude's summaries. The English is translated by Claude."
      }
     ]
    }
@@ -6622,7 +6622,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 338 pages counted by the mark on each page: explanations of terms (pdTerm) 102, contents pages that guide (pdGuideMap) 30, how-to (pdPractice) 30; other: concept 30, task 2, reference 7. The most common types are all among the eleven types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
+      "text": "The three most common kinds are these: pages that explain terms, contents pages that guide, how-to pages. The rest (other), which fit none of the types added for this site, are few. Of the 338 pages counted by the mark on each page: explanations of terms (pdTerm) 102, contents pages that guide (pdGuideMap) 30, how-to (pdPractice) 30; other: concept 30, task 2, reference 7. The most common types are all among the twelve types specialized from the base types of DITA and added for this site (chapter \"Rereading: applying the DITA types to this site\")."
      }
     ]
    }
@@ -7176,11 +7176,11 @@
     "overview": [
      {
       "label": "Question",
-      "text": "What is project design, and where does it sit among the academic fields?"
+      "text": "Where is it best to start reading Project Design Theory, and what is where?"
      },
      {
       "label": "Current answer",
-      "text": "Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way of carrying it out. This page sees it as standing between management studies, industrial engineering and design studies. pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose."
+      "text": "First, the table below matches the definitions of five words. Next, the page looks at why words miss each other even when definitions are matched. What is where is lined up in the guide table. What project design is, and where it sits among the academic fields, is written in \"What Is Project Design?\" (in Japanese). pjdhiro sees that textbooks have dealt thoroughly with the definitions of words and with information processing, which connects input, processing and output to put work together. Yet even when definitions are matched, people can talk past each other. pjdhiro also sees that people have one more processing system, one for emotions. Perhaps people take words in a way that protects what they do not want to lose."
      },
      {
       "label": "Provisional definitions",

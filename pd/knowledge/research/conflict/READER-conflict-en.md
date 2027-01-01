@@ -1,6 +1,6 @@
 ---
 title: "What Is Conflict?"
-status: English edition of READER-conflict.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-conflict.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -139,6 +139,8 @@ Whether the opposition in front of one is people being at odds or something unse
 - **Bundle**: for example, a way of proceeding remains: first release something small and check it. That becomes the next field for the two.
 
 Things do not always move from the edge to the vortex. There are other places they may go: one side pushes through, one silently withdraws, or they split the difference and leave it there. What Follett calls compromise is shaving a little off each of the two wishes and rearranging them, so here it is seen separately from the vortex.
+
+There is also a place to go that hands a discrepancy over to an exchange of words (Claude's reading). It is put together in "[What Is Negotiation?](negotiation.html)" (in Japanese).
 
 ## What does conflict refer to within this site?
 

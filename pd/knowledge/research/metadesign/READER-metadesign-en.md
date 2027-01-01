@@ -1,6 +1,6 @@
 ---
 title: "What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake"
-status: English edition of READER-metadesign.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-metadesign.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -36,6 +36,8 @@ date: 2026-12-29
 
 </details>
 
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>On this page there are two ways of writing the same thing: the name of the procedure, "doing the metadesign flow", and the nested form in the fold under "How to do it". Choose from the context which to hand to the reader. The name of the procedure seems to suit readers who want to get going at once, and the nested form readers who want to know how it works.</li><li>When handing over only the name of the procedure, add the explanation "designing the method of design, and the way that method is made". To readers who do not know the word metadesign, the name alone does not convey what is in it.</li></ul></details>
+
 ## How can metadesign be provisionally defined?
 
 <!--OPEN-->
@@ -69,7 +71,9 @@ The first four rows are ones that Giaccardi lined up in a 2005 paper. The row fo
 
 Lined up, there appear to be two main directions: designing the way design proceeds, and designing environments in which users can design. Virilio's use differs from these two and is a warning about technology remaking people. The division into two is this page's arrangement.
 
-What Virilio feared was a neurological form of design that shapes human perceptual and cognitive systems through information processing. It is the living human being reorganized to fit the model of a machine. People do not design things; people themselves become the object of design. Giaccardi also reports that the biologist Maturana opposed this, and rejected seeing the way human beings change as a fixed course of events (Giaccardi, 2005, p. 5).
+What Virilio feared was a neurological form of design that shapes human perceptual and cognitive systems through information processing. It is the living human being reorganized to fit the model of a machine.
+
+People do not design things; people themselves become the object of design. Giaccardi also reports that the biologist Maturana opposed this, and rejected seeing the way human beings change as a fixed course of events (Giaccardi, 2005, p. 5).
 
 In the paper by Fischer and Giaccardi, the two directions overlap. The two authors also write that meta-design is a useful perspective for projects in which designing the design process is a main activity. At the end of the paper, they divide the meanings the word has gained in the course of its uses into three: designing design, designing together, and designing the "in-between".
 
@@ -87,7 +91,7 @@ Giaccardi writes that the word has raised confusion every time it is used. It ap
 
 In Japan, a special issue of the Japanese Society for the Science of Design outlined the word in 2011 (Mizuno, 2014).
 
-## Why was a separate word, metadesign, needed?
+## Why was the word metadesign singled out?
 
 <!--OPEN-->
 
@@ -194,7 +198,31 @@ What is alike is the form of moving the object one step back. It cannot be said 
 
 <!--OPEN-->
 
-- **Designing the way design proceeds**: take the way of proceeding, or the environment, as the object of design.
+- **Doing the metadesign flow**: designing the method of design, and the way that method is made.
+- **Having others design**: entrusting design to people or to AI.
+
+On this site, choosing the parts of a method one by one and putting them together is in "[Designing How a Project Proceeds](method-design-en.html)", and the way that method is made is in "[How the Project Design Flow Is Made](asis-tobe-loops-en.html)".
+
+<details id="md-as-class"><summary>More — the metadesign flow, written as a class</summary>
+
+Written in the borrowed form of a class in a program, metadesign can be seen to be nested. A class is a box that puts together what it has and what it does. What follows is a trial way of writing put together by Claude, not a program that runs.
+
+```
+Design
+  design(object)
+
+Metadesign
+  performer = a person
+  do_the_metadesign_flow()
+    design(the method of design)
+    design(the way that method is made)
+```
+
+On every line, what is being done is the same "design". What differs is the object in the parentheses. Put in a project, and it becomes ordinary project design. Put in the method of design, and it moves one step back. Put in the way that method is made, and it moves one more step back.
+
+The more levels there are in the nesting, the harder it becomes to tell which level is being talked about. So when actually proceeding, it is not called by its nested form but by a single name, "the metadesign flow".
+
+</details>
 
 How to proceed when entrusting design to people or to AI is in "[How to Have Others Design](letting-design-en.html)". The rest is 🚧 Under construction.
 
@@ -202,7 +230,9 @@ How to proceed when entrusting design to people or to AI is in "[How to Have Oth
 
 <!--OPEN-->
 
-<a id="md-stages"></a>A provisional definition was given at the beginning of this page, but reading the same definition does not mean that the same thing gets across. The phrases "design the way of proceeding" and "hand it over so that it can be remade" may sound like different things depending on the stage of development of the person receiving them. From here on is this page's conjecture. It is lined up, row by row, with the statements it is based on, by the developmental researcher Cook-Greuter. All the features of each stage are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".
+<a id="md-stages"></a>A provisional definition was given at the beginning of this page, but reading the same definition does not mean that the same thing gets across. The phrases "design the way of proceeding" and "hand it over so that it can be remade" may sound like different things depending on the stage of development of the person receiving them.
+
+From here on is this page's conjecture. It is lined up, row by row, with the statements it is based on, by the developmental researcher Cook-Greuter. All the features of each stage are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>".
 
 <div id="md-stages-table" data-peek-title="How &quot;metadesign&quot; is received">
 
@@ -212,7 +242,11 @@ How to proceed when entrusting design to people or to AI is in "[How to Have Oth
 
 If the ways of receiving it divide as in the table, then preparing an environment that users can remake does not mean that everyone will start remaking it. Some people want instructions, and some do not want others to correct their work. The way the person handing it over receives the word also changes how it is handed over.
 
+<details><summary>Sources</summary>
+
 Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (prepublication manuscript released by the author. Checked in the text). Page numbers are the printed pages of this manuscript.
+
+</details>
 
 ## Held questions
 
@@ -222,7 +256,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 - If the way design proceeds is to be designed, how is that way of proceeding designed? How far back is far enough?
 - When users do not want to become makers, does handing something over unfinished on purpose help them?
 
-## How this page was made
+## About this page
 
 This page was written by Claude at pjdhiro's request (2026-12-26). Claude read the text of the papers and checked them (where only some sections were read, the sources say so). In the Japanese original, the translations are by Claude. The pages and the versions read are given in the sources. The division of what metadesign has been said to be into two directions, the reading of the overlap with this site, the application to the five stages of creation, and the ways of receiving it at each stage are Claude's proposals. Claude is responsible for the text.
 

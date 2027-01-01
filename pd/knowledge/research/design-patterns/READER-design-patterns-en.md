@@ -1,6 +1,6 @@
 ---
 title: "What Is a Design Pattern?"
-status: English edition of READER-design-patterns.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-design-patterns.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -127,15 +127,17 @@ There are three statements that look as if they could be clues.
 
 <!--OPEN-->
 
-On this site, three kinds of talk about design patterns overlap.
-
-- **Arranging content:** This is about knowledge management. The writer uses them to decide the role of a page. A contents page is a Facade, and a page that connects a general concept or an outside theory is an Adapter.
-- **Programs:** This is about coding. The writer assembles pages and makes the screen work. The small pop-up window has the same form as Proxy.
-- **The theory and its methods:** This is about the reader consulting this site like a book of design patterns. The reader looks up names given to things that come up again and again, such as "[the shape of debt](shape-of-debt-en.html)".
-
-How to tell the three apart, with actual examples, is in "[Three viewpoints that are easily mixed up](site-design-patterns-en.html#sdp-views)".
+On this site, design patterns are used in talk about three things: arranging content, programs, and the theory and its methods. How to tell the three apart, with actual examples, is in "[Three viewpoints that are easily mixed up](site-design-patterns-en.html#sdp-views)".
 
 "[Design Patterns of Information Processing](information-processing-patterns-en.html)", which is under construction, is a page that looks for the patterns that appear many times in the information processing of people and projects. It is not an explanation of the 23 patterns.
+
+## How to do it
+
+<!--OPEN-->
+
+- **Applying**: apply a form that has a name to a situation that comes up again and again.
+
+How to apply them to a project is, form by form, in "[Facade](project-pattern-facade.html)" (in Japanese) and "[Adapter](project-pattern-adapter-en.html)". How to apply State is in "[State: writing the person and the present state separately](site-design-patterns-en.html#sdp-state)".
 
 ## How might it be received, depending on the stage of development?
 

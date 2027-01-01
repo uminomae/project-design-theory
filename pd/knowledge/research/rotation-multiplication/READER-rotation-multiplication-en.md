@@ -1,6 +1,6 @@
 ---
 title: What Is the Multiplication of Rotations?
-status: English edition of READER-rotation-multiplication.md, translated by Claude (2026-12-25) from the Japanese version last updated on 2026-12-26. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-rotation-multiplication.md, translated by Claude (2026-12-25, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-26
 ---
 
@@ -32,6 +32,18 @@ Multiplying a number by −1 or by i amounts to turning it around 0. How far it 
 </div>
 
 In the other readers, the words "imaginary axis" and "multiplying by i turns by 90 degrees" appear. This page explains, in order from the number line, the view that sees multiplication as rotation. No knowledge of Mathematics III (a Japanese high-school course) is needed.
+
+<details><summary>Key points — definition, this page's viewpoint, conditions under which it works</summary>
+
+🚧 Under construction.
+
+</details>
+
+## How can the multiplication of rotations be provisionally defined?
+
+<!--OPEN-->
+
+🚧 Under construction.
 
 ## Multiplying by −1 reverses the direction
 
@@ -83,7 +95,9 @@ The numbers with i (i, 2i, 3i, …) are lined up straight above 0, at right angl
 
 ### A slanted arrow is measured with cos
 
-Raise the arrow, and although its length is the same, the value measured on the real axis gets smaller. This value is found by length × cos(angle). cos (cosine) is the proportion of the length that remains on the real axis when one drops straight down to it from a slanted arrow. Since cos 90 degrees = 0, an arrow standing straight up is 0 on the real axis. For a refresher on cos and sin as the horizontal and vertical position of the tip of a turned rod, see the chapter on trigonometric ratios of "[What is an angle?](angle-rotation.html#ar-ratio)" (in Japanese).
+Raise the arrow, and although its length is the same, the value measured on the real axis gets smaller. This value is found by length × cos(angle). cos (cosine) is the proportion of the length that remains on the real axis when one drops straight down to it from a slanted arrow.
+
+Since cos 90 degrees = 0, an arrow standing straight up is 0 on the real axis. For a refresher on cos and sin as the horizontal and vertical position of the tip of a turned rod, see the chapter on trigonometric ratios of "[What is an angle?](angle-rotation.html#ar-ratio)" (in Japanese).
 
 ### It is similar to the height of a mountain on a map
 
@@ -131,6 +145,51 @@ As rotations of a solid, the answers of i × j and j × i (k and −k) stand for
 
 </details>
 
+## How has the multiplication of rotations been described until now?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Where did the term multiplication of rotations come from?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Why was the term multiplication of rotations singled out?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Fine points hidden in the shadow of the multiplication of rotations
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## What does the multiplication of rotations refer to within project design?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## How to do it
+
+<!--OPEN-->
+
+- **Multiplying by −1**: turning by 180 degrees and reversing the direction.
+- **Multiplying by i**: turning by 90 degrees.
+
+What to do in what order is 🚧 under construction.
+
+## Held questions
+
+<!--OPEN-->
+
+🚧 Under construction.
+
 ## Readers in which the words of this page appear
 
 <div class="reader-linkcards">
@@ -143,3 +202,15 @@ As rotations of a solid, the answers of i × j and j × i (k and −k) stand for
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Why Are Only 3 and 7 Special?</span><span class="reader-linkcard__sub">Looks at the number of people, using the different ways in which real numbers, complex numbers and quaternions turn.</span><span class="reader-linkcard__url">project-design-theory/reader/three-and-seven-en.html</span></span>
 </a>
 </div>
+
+## About this page
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Sources
+
+<!--OPEN-->
+
+🚧 Under construction.

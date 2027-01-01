@@ -1,6 +1,6 @@
 ---
 title: "What Is Falling?"
-status: English edition of READER-falling.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-falling.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -27,7 +27,7 @@ date: 2026-12-29
 |---|---|
 | Definition | Set from two angles: how it differs from Being and Doing, and its range within the stages of creation (see "Provisional definition" below) |
 | Neighboring words | What we do (Doing), what is happening (Being), becoming |
-| Where it is easily misread | Reading it as mere passivity, only having things done to one. Reading it as acting on impulse ("I went and did it") |
+| Where it is easily misread | Reading it as mere passivity, only having things done to one. Reading it as acting on impulse ("I went and did it"). Reading it as the same thing as the middle voice of grammar |
 
 </div>
 
@@ -43,6 +43,8 @@ date: 2026-12-29
 </div>
 
 On HOME and in "[What is project design](what-is-project-design.html#三つの視点と二つの順番)" (in Japanese), it is put briefly as "being drawn by something I want to call Love, so that it happens, with me as the place where it happens".
+
+**Falling is different from the middle voice.** Both words call to mind a movement that cannot be said outright to be either something one does or something done to one, so one is drawn to read them as overlapping. But the middle voice is a name given to a form of the verb (voice). Falling is the name this site gave to the movement described in the provisional definition above. Moreover, where the middle voice directs attention differs from one theory to another, and it has not settled into one definition. To keep the two apart is pjdhiro's view. How the middle voice has been defined is in "[What Is the Middle Voice?](middle-voice.html)" (in Japanese).
 
 ## How has Falling been described until now?
 
@@ -69,7 +71,9 @@ In *Dejitaru Daijisen* too, these two are divided into separate meanings. Fallin
 
 </div>
 
-The fever falling away (*okori ga ochiru*, waking from a state of being engrossed) has something close to acceptance. "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html)" (in Japanese) writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has left one before one noticed, that resembles the fever falling away. The same acceptance, spoken of from the side of what comes off, may be "falls away", and spoken of from the side of where one arrives, may be "falls into the belly" (Claude's reading).
+The fever falling away (*okori ga ochiru*, waking from a state of being engrossed) has something close to acceptance. "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html)" (in Japanese) writes of acceptance that has fallen into the belly as "even without telling oneself so, it has become so" (translated by Claude). When an attachment that one tried to let go of and could not has left one before one noticed, that resembles the fever falling away.
+
+The same acceptance, spoken of from the side of what comes off, may be "falls away", and spoken of from the side of where one arrives, may be "falls into the belly" (Claude's reading).
 
 In English too, the same "fall" is used: to fall in love, and to fall asleep.
 
@@ -85,7 +89,7 @@ There are also uses of *ochiru* that speak of missing out or of a drop in degree
 
 <!--OPEN-->
 
-It is the name of a third way of seeing, set beside what we do (Doing) and what is happening (Being). The reason the name was not made Becoming, in pjdhiro's view, is that the core is the part about being as if drawn in.
+It is the name of a third way of seeing, set beside what we do (Doing) and what is happening (Being). The reason the name was not made Becoming, in pjdhiro's view, is that the core is the part about being as if drawn in. pjdhiro also sees it as a way of keeping what comes to be of itself for a person at any stage (Falling in the strict sense) apart from what resembles becoming. How to say which Falling is meant is in "[Telling Falling Apart as "X Falling"](falling-names.html)" (in Japanese).
 In the Japanese title, *hikarete natte shimau koto* (引かれてなってしまうこと: being drawn in and coming to be so without meaning to), *hikarete* (being drawn in) carries the core, and *natte shimau* (coming to be so without meaning to) carries the side of becoming.
 
 ## Why was the word Falling needed?
@@ -171,9 +175,9 @@ The expression Falling, too, may sound like something different depending on the
 </a>
 </div>
 
-## How this page was made
+## About this page
 
-The definition, the way the name was given, and the states and stages in which Falling is easier to feel are pjdhiro's view. The three uses and the conjectures in the table of stages are Claude's proposals, and the table was conjectured from the statements in Cook-Greuter (2013). The expressions with *ochiru* were chosen by Claude from Japanese dictionaries, and the view that divides them by *ni* and *ga* is pjdhiro's. The rest was gathered from the public writing of this site.
+The definition, the way the name was given, keeping it apart from the middle voice, and the states and stages in which Falling is easier to feel are pjdhiro's view. The three uses and the conjectures in the table of stages are Claude's proposals, and the table was conjectured from the statements in Cook-Greuter (2013). The expressions with *ochiru* were chosen by Claude from Japanese dictionaries, and the view that divides them by *ni* and *ga* is pjdhiro's. The rest was gathered from the public writing of this site.
 
 ## Sources
 

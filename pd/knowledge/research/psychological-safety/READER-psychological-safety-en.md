@@ -377,7 +377,7 @@ The two can be written of separately, but they are not apart. The 1999 definitio
 
 Trust itself is looked at in Parts 4 and 5 of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-discern), side by side with expectation, faith, idealization, assurance and dependence, and attachment.
 
-A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Reading psychological safety through the four steps of interpersonal skills](psychological-safety-interpersonal-en.html) (under construction).
+A page that sets the chapters of this page against the four steps in a working definition of interpersonal skills, and finds trust placed on the side of the foundation, is [Connecting Psychological Safety to Interpersonal Skills](psychological-safety-interpersonal-en.html) (under construction).
 
 Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0b5726a8-443d-4629-9e75-736679b870fc.pdf) *Managing the risk of learning: Psychological safety in work teams*. HBS Working Paper 02-062 (checked in the text. pp.8–10) / [Terai, Morita & Yamagishi (2003)](https://doi.org/10.14966/jssp.KJ00004224827) p.173 (in Japanese) / [Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.6–7
 
@@ -386,6 +386,12 @@ Sources: [Edmondson (2002)](https://www.hbs.edu/ris/Publication%20Files/02-062_0
 In Part 4 we look at why workplace measures tend to miss the mark, one shift in how the term is received at a time.
 
 <!--/TURN-->
+
+## Applied to the five stages of creation
+
+<!--OPEN-->
+
+🚧 Under construction.
 
 <!--PART:Part 4|Why measures miss the mark-->
 
@@ -510,6 +516,8 @@ pjdhiro's view of metacognition and stages of development also appears in the se
 In 1991 Bohm and colleagues wrote a proposal for dialogue. What is placed at the core of dialogue is the suspension of thoughts, impulses and judgments. Suspension is said to be neither repressing reactions nor postponing them. It is bringing reactions, feelings and opinions out where they can be seen, within oneself and by others, and continuing to attend to them. They write that the movement of thought then tends to slow down, and that this may let us begin to sense the structure of what we would otherwise do automatically.
 
 Bohm and colleagues also touch on the difficulty of holding dialogue in existing organizations. In an organization, they write, there may be a fear of voicing thoughts that could be seen as criticism of those above or of the culture's norms. So dialogue in an organization would begin by exploring the suspicion and fear that taking part arouses. They do not use the term psychological safety. Suspension runs in the opposite direction from a defense that keeps one from feeling anxiety, and in asking us to notice our reactions it can be read as close to the view of metacognition above (Claude's reading).
+
+How guides to carrying out projects write of the conditions of a setting and ways of behaving is compared in "[How Far Do Project Guides Write About the Side of the Mind?](guides-mind-en.html)" (🚧 under construction).
 
 Sources: Bohm, Factor & Garrett (1991). *Dialogue — A Proposal* (checked in the text of a [copy](https://www.capacitie.org/content/dialogue/DialogueProposal.pdf) whose non-commercial distribution the authors permitted. Suspension: section "How to start a Dialogue"; fear in organizations: section "Dialogue in Existing Organizations")
 
