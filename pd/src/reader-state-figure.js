@@ -162,7 +162,8 @@ small.addEventListener('change', () => { if (shown) $('fig').innerHTML = fit(sho
 JSON.parse($('data').textContent).forEach(({ label, title, data }) => {
     const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-thumb', title });
     b.innerHTML = `<i aria-hidden="true">${wide(data)}</i><span></span>`;
-    b.querySelector('svg').setAttribute('viewBox', hasTouch(data) ? '690 90 560 502' : '690 26 580 520');   // 小さくても形が見えるよう、終わりの丸と目標の所だけを切り取る
+    const svg = b.querySelector('svg');
+    svg.setAttribute('viewBox', `${svg.viewBox.baseVal.width - 590} 26 580 520`);   // 小さくても形が見えるよう、終わりの丸と目標の所だけを切り取る
     b.lastChild.textContent = label;
     b.addEventListener('click', () => open(data, label));
     $('samples').append(b);

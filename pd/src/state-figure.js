@@ -202,13 +202,16 @@ function place(rows, spots, solid, thin, area) {
 /** 線の通り道を、小さな箱の並びにする */
 const along = (f, w) => Array.from({ length: 25 }, (_, i) => f(i / 24)).map(([x, y]) => [x - w, y - w, x + w, y + w]);
 
-const GOAL_X = 1205, GOAL_FIRST = 226, GOAL_TOP = 82, R = 42;
+const GOAL_FIRST = 226, GOAL_TOP = 82, R = 42;
 
-function layout(d, drop) {
-  const n = d.場面.length, ballY = 400 + drop, step = (1085 - 116) / (n - 1), moved = d.目標.あと != null;
-  const at = i => [116 + step * i, ballY];
+/** 場面の丸の横の位置。ふつうは等しい間。接点のある図は、場面の幅に合わせた位置を渡す */
+const evenly = n => ({ W: 1280, goalX: 1205, xs: Array.from({ length: n }, (_, i) => 116 + (1085 - 116) / (n - 1) * i) });
+
+function layout(d, drop, { W, goalX: GOAL_X, xs }) {
+  const n = d.場面.length, ballY = 400 + drop, moved = d.目標.あと != null;
+  const at = i => [xs[i], ballY], gap = i => xs[i + 1] - xs[i];   // i 番めの丸から、次の丸まで
   const goalOf = i => [GOAL_X, moved && i + 1 < d.目標.変わる場面 ? GOAL_FIRST : GOAL_TOP];
-  const solid = [[46, 94, 606, 266], [GOAL_X - R - 4, GOAL_TOP - R - 4, 1280, GOAL_TOP + R + 4]], thin = [[24, GOAL_TOP - 4, 34, ballY]], labels = [], lines = [];
+  const solid = [[46, 94, 606, 266], [GOAL_X - R - 4, GOAL_TOP - R - 4, W, GOAL_TOP + R + 4]], thin = [[24, GOAL_TOP - 4, 34, ballY]], labels = [], lines = [];
   solid.push(boxOf(GOAL_X - R - 12, GOAL_TOP - 12, [{ s: '目標・成果（To-Be）', size: 19 }], 'end'), boxOf(42, 292, [{ s: '現状と目標の差', size: 18 }, { s: '', size: 15 }], 'start'));
   if (moved) {
     solid.push([GOAL_X - 38, GOAL_FIRST - 38, GOAL_X + 38, GOAL_FIRST + 60], [GOAL_X - 6, GOAL_TOP + R, GOAL_X + 6, GOAL_FIRST - 34]);
@@ -217,8 +220,8 @@ function layout(d, drop) {
     labels.push(l); solid.push(l.box);
   }
   const names = d.場面.map((s, i) => {
-    const w = Math.min(step - 14, 210), [x, y] = at(i);
-    const edge = i === 0 ? 2 * (x - 26) : i === n - 1 ? 2 * (1262 - x) : w;
+    const w = Math.min(Math.min(i ? gap(i - 1) : Infinity, i < n - 1 ? gap(i) : Infinity) - 14, 210), [x, y] = at(i);
+    const edge = i === 0 ? 2 * (x - 26) : i === n - 1 ? 2 * (W - 18 - x) : w;
     const rows = [...(i === 0 ? [{ s: '現状（As-Is）', size: 16, color: INK }] : []),
       ...wrap(s.名, Math.min(w, edge), 16).map(q => ({ s: q, size: 16, color: INK, bold: true })), ...(s.添え ? wrap(s.添え, Math.min(w, edge), 15).map(q => ({ s: q, size: 15, color: MID })) : [])];
     solid.push([x - R - 3, y - R - 3, x + R + 3, y + R + 3], boxOf(x, y + R + 21, rows, 'middle'));
@@ -227,7 +230,7 @@ function layout(d, drop) {
   // はじめに線を全部置き、そのあとで字の場所を探す
   d.矢印.forEach((m, i) => {
     const [x, y] = at(i), [gx, gy] = goalOf(i), dist = Math.hypot(gx - x, gy - y), ux = (gx - x) / dist, uy = (gy - y) / dist;
-    const len = Math.min(step * .54, dist - 130), acts = m.能動 != null;
+    const len = Math.min(gap(i) * .54, 200, dist - 130), acts = m.能動 != null;
     const tip = acts ? [x + ux * len, y + uy * len] : [x + R * .72, y - R * .72];
     const [nx, ny] = at(i + 1), end = [nx - R * .72 - 3, ny - R * .72 - 3], change = m.動き === '変わっている';
     const mid = [(tip[0] + end[0]) / 2 + (acts ? 30 : 0), Math.min(tip[1], end[1]) - (acts ? 26 : 34)];
@@ -237,7 +240,7 @@ function layout(d, drop) {
     thin.push(...along(t => [0, 1].map(k => (1 - t) ** 2 * tip[k] + 2 * t * (1 - t) * mid[k] + t * t * end[k]), 5));
     m._ = { tip, mid, end, change, acts, x, y };
   });
-  const area = [36, 66, 1270, 490 + drop];
+  const area = [36, 66, W - 10, 490 + drop];
   const ups = [0, 12, 24, 36, 48, 60, 72, 84, 96, 108, 120];
   d.矢印.forEach((m, i) => {
     const { tip, change, acts, x, end } = m._;
@@ -252,14 +255,14 @@ function layout(d, drop) {
     const l = { ...place(rows, spots, solid, thin, area), color: RUST }; labels.push(l); solid.push(l.box);
     delete m._;
   });
-  return { at, names, lines, labels, cost: labels.reduce((s, l) => s + l.cost, 0), ballY, moved, drop };
+  return { at, names, lines, labels, cost: labels.reduce((s, l) => s + l.cost, 0), ballY, moved, drop, W, GOAL_X };
 }
 
 /** 重ならない置き方が見つかるまで、丸の段を少しずつ下げる。落ち着かなければ、いちばん重なりの少ないもの */
-function bestLayout(d) {
+function bestLayout(d, geo = evenly(d.場面.length)) {
   let best = null;
   for (let drop = 0; drop <= 200; drop += 20) {
-    const l = layout(d, drop);
+    const l = layout(d, drop, geo);
     if (!best || l.cost < best.cost) best = l;
     if (best.cost === 0) break;
   }
@@ -316,10 +319,16 @@ export const must = d => { const bad = check(d); if (bad.length) throw new Error
 let serial = 0;
 
 export function draw(input) {
-  const d = must(input), l = bestLayout(d), id = `sf${++serial}`, P = { i: `${id}i`, n: `${id}n`, r: `${id}r` };
-  const nameBottom = Math.max(...l.names.map(q => q.y + 19 * (q.rows.length - 1) + 8));
-  const table = tablePart(d, Math.max(506 + l.drop, Math.ceil(nameBottom) + 8)), H = Math.max(720, Math.ceil(table.bottom) + 16);
-  const o = [table.svg];
+  const d = must(input), g = gapPart(d);
+  const table = tablePart(d, Math.max(506 + g.drop, g.bottom + 8)), H = Math.max(720, Math.ceil(table.bottom) + 16);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 ${H}" font-family="${FONT}" role="img" aria-label="${esc(altOf(d))}"><rect width="1280" height="${H}" fill="${WHITE}"/>${g.defs}${[table.svg, ...g.body].join('\n')}</svg>`;
+}
+
+/** 左下の現状から、右上の目標へ向かう図の部分。接点のある図（state-figure-touch.js）も、これを上の段に使う */
+export function gapPart(d, geo) {
+  const l = bestLayout(d, geo), { GOAL_X } = l, id = `sf${++serial}`, P = { i: `${id}i`, n: `${id}n`, r: `${id}r` };
+  const bottom = Math.ceil(Math.max(...l.names.map(q => q.y + 19 * (q.rows.length - 1) + 8)));
+  const o = [];
   // 左上の凡例
   o.push(`<rect x="46" y="94" width="560" height="172" rx="10" fill="${PANEL}" stroke="${LINE}" stroke-width="1.5"/>`);
   [['能動', NAVY, '目標へ向けて、環境に働きかける', y => stroke(`M66,${y + 5} L122,${y - 7}`, NAVY, 8, '', P.n)],
@@ -343,7 +352,7 @@ export function draw(input) {
   o.push(text(GOAL_X - R - 12, GOAL_TOP - 12, '目標・成果（To-Be）', { size: 19, bold: true, anchor: 'end' }),
     text(42, 292, 'ギャップ', { size: 18, fill: MID, bold: true, anchor: 'start' }), text(42, 313, '現状と目標の差', { size: 15, fill: MID, anchor: 'start' }),
     text(28, 34, titleOf(d), { size: 23, bold: true, anchor: 'start' }), text(28, 58, LEAD, { size: 15, fill: MID, anchor: 'start' }));
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 ${H}" font-family="${FONT}" role="img" aria-label="${esc(altOf(d))}"><rect width="1280" height="${H}" fill="${WHITE}"/>${markers(id, { i: [MID, 16], n: [NAVY, 23], r: [RUST, 21] })}${o.join('\n')}</svg>`;
+  return { body: o, bottom, drop: l.drop, ballY: l.ballY, defs: markers(id, { i: [MID, 16], n: [NAVY, 23], r: [RUST, 21] }) };
 }
 
 /** 狭い版。上から下へ並べ、五つの値を場面ごとに添える */

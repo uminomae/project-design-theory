@@ -347,11 +347,12 @@ pjdhiro にとって、この制約は、数学の定理や物理の法則のよ
 
 買い物の記録は、Claude が作った例です。
 
-<figure class="glow-card reader-figure" id="psh-ryouri-fig" data-zoom data-zoom-title="『注文の多い料理店』：店との接点と、心の状態"><p class="fig-title"><b>『注文の多い料理店』：店との接点と、心の状態</b> <a class="info-i" href="#psh-ryouri-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-touch-ryouriten.svg" alt="二人の紳士の心の状態遷移（一日の単位）。上の段が接点、下の段が心の状態。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。目標は「何か食べる」から「遁げる」へ変わる。料理店との接点は 15 個。" width="1476" height="1052" loading="lazy"><img class="fig-narrow" src="../assets/img/state-touch-ryouriten-narrow.svg" alt="二人の紳士の心の状態遷移（一日の単位）。上の段が接点、下の段が心の状態。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。目標は「何か食べる」から「遁げる」へ変わる。料理店との接点は 15 個。" width="430" height="2668" loading="lazy"><figcaption>店との接点（やりとり）と、心の状態を、起きた順に並べた図。接点の書き方は <a href="https://cjml.no/">CJML</a> v3.0（© SINTEF）に倣い、記号を字に替え、心の状態を足した。この図は <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>。</figcaption></figure>
+<figure class="glow-card reader-figure" id="psh-ryouri-fig" data-zoom data-zoom-title="『注文の多い料理店』：店との接点と、心の状態"><p class="fig-title"><b>『注文の多い料理店』：店との接点と、心の状態</b> <a class="info-i" href="#psh-ryouri-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-touch-ryouriten.svg" alt="二人の紳士の心の状態遷移（一日の単位）。左下が現状、右上が目標・成果。下の段が接点。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。目標は「何か食べる」から「遁げる」へ変わる。料理店との接点は 15 個。" width="1620" height="1291" loading="lazy"><img class="fig-narrow" src="../assets/img/state-touch-ryouriten-narrow.svg" alt="二人の紳士の心の状態遷移（一日の単位）。左下が現状、右上が目標・成果。下の段が接点。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。目標は「何か食べる」から「遁げる」へ変わる。料理店との接点は 15 個。" width="430" height="2668" loading="lazy"><figcaption>目標へ向かう心の状態の下に、店との接点（やりとり）を、起きた順に並べた図。接点の書き方は <a href="https://cjml.no/">CJML</a> v3.0（© SINTEF）に倣い、記号を字に替え、心の状態を足した。この図は <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>。</figcaption></figure>
 
 <details id="psh-ryouri-reading" data-peek hidden><summary>この図の読み方</summary>
 
-- 丸と四角は、店との接点です。縁の色は、だれから始めたかを表します。
+- 上の段は、左下の現状から、右上の目標へ向かう心の状態です。
+- 下の段の丸と四角は、店との接点です。縁の色は、だれから始めたかを表します。太い横線は、一つの状態が続いた範囲です。
 - 接点のうち、店の予定から外れたものは、分けて書いてあります。どこまでが店の予定かは、札の並びから Claude が読みました。
 - 本人の言葉は、物語の原文です。
 - 心の状態は、Claude の読みです。診断でも、測った値でもありません。

@@ -176,7 +176,7 @@ test('二段の図に、接点・言葉・状態・五つの値・出どころ�
   for (const svg of [drawTouch(ryouri), drawNarrow(ryouri)]) {
     const all = texts(svg).join('');
     for (const t of touchesOf(ryouri)) { assert.ok(all.includes(t.名), t.名); assert.ok(all.includes(t.言葉), t.言葉); }
-    for (const w of [...PROPS, PLAN.failing, 'CC BY-SA 4.0', 'SINTEF', 'したこと', 'なったこと'].slice(0, svg.includes('viewBox="0 0 430') ? 8 : undefined)) assert.ok(all.includes(w), w);
+    for (const w of [...PROPS, PLAN.failing, 'CC BY-SA 4.0', 'SINTEF', '現状（As-Is）', '目標・成果（To-Be）', 'ギャップ'].slice(0, svg.includes('viewBox="0 0 430') ? 8 : undefined)) assert.ok(all.includes(w), w);
     assert.ok(all.includes(CREDIT));
   }
 });
