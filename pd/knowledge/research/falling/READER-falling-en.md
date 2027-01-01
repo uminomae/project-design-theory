@@ -44,7 +44,7 @@ date: 2026-12-29
 
 On HOME and in "[What Is Project Design?](what-is-project-design-en.html#three-viewpoints-and-two-orders)", it is put briefly as "being drawn by something I want to call Love, so that it happens, with me as the place where it happens".
 
-**Falling is different from the middle voice.** Both words call to mind a movement that cannot be said outright to be either something one does or something done to one, so one is drawn to read them as overlapping. But the middle voice is a name given to a form of the verb (voice). Falling is the name this site gave to the movement described in the provisional definition above. Moreover, where the middle voice directs attention differs from one theory to another, and it has not settled into one definition. To keep the two apart is pjdhiro's view. How the middle voice has been defined is in "[What Is the Middle Voice?](middle-voice.html)" (in Japanese).
+**Falling is different from the middle voice.** Both words call to mind a movement that cannot be said outright to be either something one does or something done to one, so one is drawn to read them as overlapping. But the middle voice is a name given to a form of the verb (voice). Falling is the name this site gave to the movement described in the provisional definition above. Moreover, where the middle voice directs attention differs from one theory to another, and it has not settled into one definition. To keep the two apart is pjdhiro's view. How the middle voice has been defined is in "[What Is the Middle Voice?](middle-voice-en.html)".
 
 ## How has Falling been described until now?
 

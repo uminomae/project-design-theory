@@ -130,6 +130,7 @@
 "intrinsic-motivation-misreadings-en": ["adapter", "Connecting Misreadings of Intrinsic Motivation to the Drive of Lack", "Seven misreadings and their source", 0],
 "judgment": ["concept", "判断力", ["一旦の定義", "現状分析力", "辞書の定義", "育ち方"], ["判断する", "判断してしまう"]],
 "judgment-ai-era": ["map", "AI 時代の判断力", "判断力と、意思決定のやり方と、デザイン方法のデザイン方法", 0],
+"judgment-ai-era-en": ["map", "Judgment in the Age of AI", "Judgment, how to make a decision, and the method of designing a design method", 0],
 "julia-potential-hs": ["own-lib", "起業家の進み方と、ジュリア集合の式", "高校生向けのやさしい解説", 0],
 "julia-potential-hs-en": ["own-lib", "How Entrepreneurs Move On, and the Julia Set Formula", "A simple explanation for high school students", 0],
 "julia-set": ["concept", "ジュリア集合", ["集まる点", "z² + c のとき", "一歩の形（z² + c）", "ひとつながりか粉かを決めるもの", "形が重なる相手"], []],

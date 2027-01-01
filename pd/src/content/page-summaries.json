@@ -3893,7 +3893,20 @@
      "label": "今の答え",
      "text": "三つは、同じ仕事を違う所から見たもの、と並べられそうです。判断力は、決めるときにもデザインするときにも働く力です。意思決定のやり方は、その力を使って、一つのことを決める手順です。いつもの手順では合わないことが続いたら、手順のほうを作り直します。それが、デザイン方法のデザイン方法です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Judgment in the Age of AI",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When thinking about judgment in the age of AI, how are judgment, how to make a decision, and the method of designing a design method connected?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The three could perhaps be lined up as the same work seen from different places. Judgment is an ability that comes into play both when making a decision and when designing. The way to make a decision is a procedure for using that ability to decide one thing. If the usual procedure keeps failing to fit the situation, the procedure itself is remade. That is the method of designing a design method."
+     }
+    ]
+   }
   },
   "reader/judgment.html": {
    "title": "判断力とは",
@@ -5356,7 +5369,26 @@
      "label": "今の答え",
      "text": "中動は、論によって定め方が大きく違い、一つの定義には定まりません。主語が過程の内にいること、主語が自分の行いから作用を受けること、主語と文の中のほかの名詞句が同じものだと示すこと、出来事を始める者と行き着く先がはっきり分かれていないことなど、目を向ける所が論ごとに異なります。どの動詞から定めるかでも分かれています。定め方どうしがどこで食い違うかは、まだ原典で見ている途中です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Middle Voice?",
+    "overview": [
+     {
+      "text": "The reader “What I Want to Call Love-Driven Development β” poses the question “Why do we try to become something different from what we were?” About this “try to become,” pjdhiro said the following."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I want to describe as nondual the passive thing of ending up so, and an activeness that is as if one were trying to become so, but it doesn't go well."
+     },
+     {
+      "label": "Question",
+      "text": "How has the middle voice, counted alongside the active and the passive, been defined? Why is there no single settled definition?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Definitions of the middle voice vary widely by theory, and no single definition has been settled on. Each theory looks at something different: that the subject is within the process, that the subject is affected by its own action, that the verb form marks the subject and another noun phrase in the sentence as the same thing, or that the one who initiates the event and its endpoint are not clearly distinguished. Theories also differ over which verbs to start from in defining the middle voice. Where the definitions disagree is still being examined in the original sources."
+     }
+    ]
+   }
   },
   "reader/mind-in-thinking.html": {
    "title": "思考は心理の影響を受けるのか",

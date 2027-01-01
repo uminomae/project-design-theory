@@ -12072,6 +12072,108 @@
       }
     },
     {
+      "id": "middle-voice-en-self-protective",
+      "word": "middle-voice-en",
+      "stage": "self-protective",
+      "text": "\"Neither something one set out to do nor something one was made to do\" may be received as a clever excuse. When one uses it oneself, it may also become a way of speaking that avoids taking the blame",
+      "basis": {
+        "items": [
+          "sp-causal",
+          "sp-def",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "middle-voice-en-conformist",
+      "word": "middle-voice-en",
+      "stage": "conformist",
+      "text": "A way of speaking that leaves it unclear whether one did it or had it done to one may be received as unsettling. The person may want someone above them to decide whose responsibility it is",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "middle-voice-en-expert",
+      "word": "middle-voice-en",
+      "stage": "expert",
+      "text": "The middle voice may be received as a matter of whether one knows the correct grammatical definition. On hearing that each theory defines it differently, the person may want to settle which one is right",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-auth",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "middle-voice-en-achiever",
+      "word": "middle-voice-en",
+      "stage": "achiever",
+      "text": "The middle voice may be received as an idea that blurs the responsibility for choosing one's own way forward. If it is useful, the person may take it up as a method for easing the strain of effort",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-oth-2",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "middle-voice-en-pluralist",
+      "word": "middle-voice-en",
+      "stage": "pluralist",
+      "text": "The middle voice may be received as the name of an important sense that lies outside the view that has divided things into active or passive",
+      "basis": {
+        "items": [
+          "pl-distrust",
+          "plu-emo-2",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "middle-voice-en-strategist",
+      "word": "middle-voice-en",
+      "stage": "strategist",
+      "text": "The middle voice may be received as a way of seeing that takes on both the side on which one moves things and the side on which one is moved",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-oth-2",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "middle-voice-en-construct-aware",
+      "word": "middle-voice-en",
+      "stage": "construct-aware",
+      "text": "It may be received that dividing things into active and passive is the doing of language. The person may see the same habit in the third name, the middle voice, as well",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "tm-ca",
+          "ca-futile"
+        ]
+      }
+    },
+    {
+      "id": "middle-voice-en-unitive",
+      "word": "middle-voice-en",
+      "stage": "unitive",
+      "text": "The middle voice may be received as one way of speaking of what is happening, before it divides into one who does and one who is done to",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
       "id": "holding-self-protective",
       "word": "holding",
       "stage": "self-protective",
@@ -26717,6 +26819,58 @@
         {
           "stage": "unitive",
           "reading": "middle-voice-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "middle-voice-en",
+      "page": "middle-voice-en",
+      "lang": "en",
+      "term": "\"The middle voice\"",
+      "title": "How \"the middle voice\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How the middle voice may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"middle voice\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about control and uncertainty, how people relate to rules, how they see themselves, and so on. The original source does not directly describe how the term middle voice is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the middle voice. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "middle-voice-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "middle-voice-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "middle-voice-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "middle-voice-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "middle-voice-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "middle-voice-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "middle-voice-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "middle-voice-en-unitive"
         }
       ],
       "kind": "test"

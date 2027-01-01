@@ -213,7 +213,7 @@ The following pages on this site bear on the question raised here. They cannot b
 <b>A closer look at judgment</b>
 
 - [What Is Judgment?](judgment.html) (in Japanese, under construction): A page that provisionally defines judgment as the ability to make decisions and design, then looks at it in terms of what is done.
-- [Judgment in the Age of AI](judgment-ai-era.html) (in Japanese, under construction): An entry page that sets out judgment, ways of making decisions and ways of designing design methods side by side.
+- [Judgment in the Age of AI](judgment-ai-era-en.html) (under construction): An entry page that sets out judgment, ways of making decisions and ways of designing design methods side by side.
 
 <b>Finding holes (how much is questioned and how much is checked)</b>
 

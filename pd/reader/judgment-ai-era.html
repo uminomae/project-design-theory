@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 judgment-ai-era-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <meta name="robots" content="noindex">
     <title>AI 時代の判断力 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/judgment-ai-era.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/judgment-ai-era.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/judgment-ai-era-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="AI 時代の判断力を考えるために、判断力、意思決定のやり方、デザイン方法のデザイン方法の三つのページを並べ、どこから読むかを案内する入口のページ（工事中）。企画の案を選ぶ一つの場面で、三つのつながりを見る。">
     <meta property="og:title" content="AI 時代の判断力">
@@ -93,6 +96,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="judgment-ai-era.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="judgment-ai-era-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -110,7 +117,7 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>AI 時代の判断力 <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>AI 時代の判断力 <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">判断力と、意思決定のやり方と、デザイン方法のデザイン方法</p>
             </header>
             <article class="reader-article prose-block">

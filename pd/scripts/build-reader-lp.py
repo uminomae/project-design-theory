@@ -138,6 +138,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 時代の判断力の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/judgment-ai-era/READER-judgment-ai-era-en.md",
+        ROOT / "scripts/reader-judgment-ai-era-en-template.html",
+        ROOT / "reader/judgment-ai-era-en.html",
+        "flow",
+    ),
+    (
         # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
         ROOT / "knowledge/research/unconscious/READER-unconscious.md",
         ROOT / "scripts/reader-unconscious-template.html",
@@ -2245,6 +2252,13 @@ PAGES = [
         ROOT / "knowledge/research/middle-voice/READER-middle-voice.md",
         ROOT / "scripts/reader-middle-voice-template.html",
         ROOT / "reader/middle-voice.html",
+        "flow",
+    ),
+    (
+        # 中動とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/middle-voice/READER-middle-voice-en.md",
+        ROOT / "scripts/reader-middle-voice-en-template.html",
+        ROOT / "reader/middle-voice-en.html",
         "flow",
     ),
     (
