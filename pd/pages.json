@@ -655,7 +655,10 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/insight-en.html"
+    "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html"
    ]
   },
   {
@@ -3664,6 +3667,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment.html",
     "https://uminomae.github.io/project-design-theory/reader/lack-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
@@ -6584,7 +6588,7 @@
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/leadership-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/leadership-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -8301,9 +8305,7 @@
    "ditaType": "pdTerm",
    "status": "draft",
    "version": null,
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
-   ],
+   "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -8344,6 +8346,7 @@
    "version": "1.001",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
    ],
@@ -15393,7 +15396,10 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
+    "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html"
    ]
   },
   {

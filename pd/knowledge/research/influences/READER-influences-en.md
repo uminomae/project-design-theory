@@ -27,13 +27,21 @@ This page introduces the theories and books that have influenced pjdhiro, one ca
 
 In a paper of 1917, Jung divided the unconscious into the personal unconscious, which comes from the individual's experience, and the collective unconscious, which is common to everyone.
 
-Jung posited the collective unconscious because fantasies that have no root in the individual's memory appear in the same form as the motifs of myths and legends. The example given is the two mothers. Many of the heroes of legend have two mothers, and Benvenuto Cellini too had a fantasy of double parentage. Jung writes that this fantasy does not rest on there actually having been two mothers; it is a widespread primordial image that belongs to the universal history of the human mind, and not to the range of the individual's recollections (p. 410).
+Jung posited the collective unconscious because fantasies that have no root in the individual's memory appear in the same form as the motifs of myths and legends. The example given is the two mothers. Many of the heroes of legend have two mothers, and Benvenuto Cellini too had a fantasy of double parentage.
 
-In the same passage Jung writes that both the fact that a certain legendary motif is found in the same form all over the world, and the fact that people whose minds are ill produce the same images and associations as are known from old manuscripts, can be explained by the possibility of inherited images. What is inherited is not the representations themselves but the possibility of representations (p. 410). The primordial images are humanity's oldest, most universal and deepest thoughts, and they are as much feelings as thoughts. Jung also writes that humanity has drawn its gods and devils from them (p. 411). Jung's view is that among the images that appear in the deep layers of the unconscious, there are some that take the same form as a motif of some myth or legend.
+Jung writes that this fantasy does not rest on there actually having been two mothers; it is a widespread primordial image that belongs to the universal history of the human mind, and not to the range of the individual's recollections (p. 410).
+
+In the same passage Jung writes that both the fact that a certain legendary motif is found in the same form all over the world, and the fact that people whose minds are ill produce the same images and associations as are known from old manuscripts, can be explained by the possibility of inherited images. What is inherited is not the representations themselves but the possibility of representations (p. 410).
+
+The primordial images are humanity's oldest, most universal and deepest thoughts, and they are as much feelings as thoughts. Jung also writes that humanity has drawn its gods and devils from them (p. 411). Jung's view is that among the images that appear in the deep layers of the unconscious, there are some that take the same form as a motif of some myth or legend.
 
 🚧 The theory of dreams is under construction.
 
+<details><summary>Sources</summary>
+
 Sources: Jung (1917) *Die Psychologie der unbewußten Prozesse*, English translation by Hecht, "The Psychology of the Unconscious Processes", in Long (ed.) *Collected Papers on Analytical Psychology*, 2nd ed. (1917; 1920 reprint), chapter 14 (full text checked, in translation: read in Hecht's English translation. The personal and the collective unconscious are in section 5, "The Personal and the Impersonal Unconscious", pp. 408–417; the two mothers and the primordial image, p. 410; gods and devils, p. 411. The copy is [Project Gutenberg #48225](https://www.gutenberg.org/ebooks/48225). In the public domain in the United States).
+
+</details>
 
 ### Hayao Kawai — myths, folktales and archetypes
 
@@ -85,19 +93,31 @@ Many of the theories so far have dealt with the suffering of the mind and with i
 
 ### Abraham Maslow — the hierarchy of needs
 
-Maslow arranged human needs in the order of physiological needs, safety, belongingness and love, esteem, and self-actualization (1943). The same paper also writes that this order is not fixed, and that in many of the normal people of the society Maslow calls "our society", many needs are partially satisfied at the same time. The history of the term self-actualization, and the theories that have placed acceptance at its core, are looked at in "[What is self-realization?](self-realization.html)" (in Japanese).
+Maslow arranged human needs in the order of physiological needs, safety, belongingness and love, esteem, and self-actualization (1943). The same paper also writes that this order is not fixed, and that in many of the normal people of the society Maslow calls "our society", many needs are partially satisfied at the same time.
+
+The history of the term self-actualization, and the theories that have placed acceptance at its core, are looked at in "[What is self-realization?](self-realization.html)" (in Japanese).
+
+<details><summary>Sources</summary>
 
 Sources: [Maslow (1943)](https://doi.org/10.1037/h0054346) *Psychological Review* 50(4):370–396 (checked in the full text; pp. 386, 388–389).
 
+</details>
+
 ### Martin Seligman and Mihaly Csikszentmihalyi — positive psychology
 
-In 2000 the two called for a positive psychology. Psychology after the Second World War, they write, had leaned toward dealing with pathology. They also write that the features that make life worth living, such as hope, wisdom, creativity and courage, have been overlooked, or explained as transformations of more authentic negative impulses. Positive psychology was conceived as a science that studies positive subjective experience, positive individual traits, and positive organizations and institutions. The same issue also carries a paper on self-determination theory, which deals with intrinsic motivation.
+In 2000 the two called for a positive psychology. Psychology after the Second World War, they write, had leaned toward dealing with pathology. They also write that the features that make life worth living, such as hope, wisdom, creativity and courage, have been overlooked, or explained as transformations of more authentic negative impulses.
+
+Positive psychology was conceived as a science that studies positive subjective experience, positive individual traits, and positive organizations and institutions. The same issue also carries a paper on self-determination theory, which deals with intrinsic motivation.
 
 Cook-Greuter's description of the stages, too, places beyond the conventional stages a stage of looking at the very frame called the self, and places the furthest stage (Unitive) in a tier beyond the ego, which is also called transpersonal.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think it can all be dealt with comprehensively in Greuter's adult development.
 
+<details><summary>Sources</summary>
+
 Sources: [Seligman & Csikszentmihalyi (2000)](https://doi.org/10.1037/0003-066X.55.1.5) *American Psychologist* 55(1):5–14 (checked in the full text of the copy placed at the center of Seligman's university; p. 5) / Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (prepublication version; checked in the full text; pp. 3–4, 6)
+
+</details>
 
 ## Management: Strategy
 

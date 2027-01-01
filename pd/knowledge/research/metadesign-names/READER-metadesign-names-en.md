@@ -1,6 +1,6 @@
 ---
 title: "Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What?"
-status: English edition of READER-metadesign-names.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-metadesign-names.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -94,7 +94,7 @@ What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asi
 
 </div>
 
-The first differs from the other two in what one acts on. When you do the designing yourself, you work on the thing being made. When you have others design, you work with the ones who design. You have to think about what to entrust, what to convey, how long to wait and at what point to judge, so a person who is good at design is not necessarily good at having others do it. The same holds when entrusting work to someone who reports to you. What one does when entrusting is set out in "[How to Have Others Design](letting-design-en.html)".
+The first differs from the other two in what one acts on. How they differ, and what one does when entrusting, are in "[How to Have Others Design](letting-design-en.html#lt-differ)".
 
 The three nest inside one another. Readers too, if they rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
 

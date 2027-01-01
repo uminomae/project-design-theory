@@ -1,6 +1,6 @@
 ---
 title: "What Is Nemawashi?"
-status: English edition of READER-nemawashi.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-nemawashi.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="nemawashi-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, taking up a question from pjdhiro, looks into original sources and explains the concept of <em>nemawashi</em> (根回し).</p>
 <p>Question: what does doing nemawashi involve?</p>
-<p>Answer for now: it is talking individually with the people involved before a formal decision, and building agreement beforehand. In this page's view, nemawashi can work to take in people's worries in advance, and it can also work to make opposition harder to bring into the open.</p>
+<p>Answer for now: it is talking individually with the people involved before a formal decision, and building agreement beforehand, and in this page's view it can work to take in people's worries in advance, and can also work to make opposition harder to bring into the open.</p>
 <p>Outline: the page first places a provisional definition, looks at how nemawashi has been described and at the history of the word, which was once a word for the care of trees, and then compares the nemawashi of trees with the nemawashi of people.</p>
 </div>
 

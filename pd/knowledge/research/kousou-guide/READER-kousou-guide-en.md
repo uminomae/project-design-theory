@@ -1,6 +1,6 @@
 ---
 title: "How to Do Kōsō (Conceiving)"
-status: English edition of READER-kousou-guide.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-kousou-guide.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="kg-gist"><span class="reader-lead__label">In short</span>
 <p>This is a page in the making, in which Claude, at pjdhiro's request, lists in seven steps what one does when conceiving, that is, when forming an image of something one is going to do.</p>
 <p>Question: when conceiving something one is going to do, what does one do, and in what order?</p>
-<p>Answer for now: the way from looking at the present to handing over to design is divided into seven steps. The detailed procedure for each step is 🚧 under construction.</p>
+<p>Answer for now: the way from looking at the present to handing over to design is divided into seven steps.</p>
 <p>Outline: the seven steps are set out in order, followed by what is different when conceiving within project design.</p>
 </div>
 
@@ -36,7 +36,7 @@ The numbers are an order for reading. When something is learned by taking action
 
 ### 2. Choose where to start — from a forecast, or from the means at hand
 
-<a id="kg-2"></a>Choose whether to start from a forecast of the market or from the means at hand. Research comparing the two ways of starting is in "[What Is *Kōsō* (Conceiving)?](kousou.html#事業の研究は構想の順番と確かさを問い直した)" (in Japanese), and how to start from the means at hand is in "[The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html)".
+<a id="kg-2"></a>Choose what to rely on as the place to start. In a business, the choice is whether to start from a forecast of the market or from the means at hand. Research comparing the two ways of starting is in "[What Is *Kōsō* (Conceiving)?](kousou.html#事業の研究は構想の順番と確かさを問い直した)" (in Japanese), and how to start from the means at hand is in "[The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html)".
 
 🚧 Under construction (the detailed procedure for this step)
 
@@ -54,7 +54,7 @@ The numbers are an order for reading. When something is learned by taking action
 
 ### 5. Make estimates — from the content of the plan, and from similar cases
 
-<a id="kg-5"></a>Make both an estimate from the content of the plan and an estimate from the results of similar cases. The research behind this is in "[What Is *Kōsō* (Conceiving)?](kousou.html#構想の陰に隠れる細かな事柄)" (in Japanese).
+<a id="kg-5"></a>When time or cost needs to be estimated, make both an estimate from the content of the plan and an estimate from the results of similar cases. The research behind this is in "[What Is *Kōsō* (Conceiving)?](kousou.html#構想の陰に隠れる細かな事柄)" (in Japanese).
 
 🚧 Under construction (the detailed procedure for this step)
 

@@ -101,7 +101,7 @@ James (1890), Chapter 10, pp.341 and 400–401 (psychclassics and the University
 
 <a id="tj-breath"></a>The noticing came not in the middle of shikan but one morning, just after waking.
 
-<strong>pjdhiro's experience (translated by Claude):</strong> I was hazy just after waking, and I heard the sound of dry breathing. I think that was me being absent.
+<strong>pjdhiro's experience (translated by Claude):</strong> I was hazy just after waking, and I heard a dry sound of breathing. I think that was the me being absent.
 
 <strong>pjdhiro's view (translated by Claude):</strong> An I without me; the I that is seen is not there. It could probably be called an experience in which one of the two, the I that sees and the I that is seen, was missing.
 
@@ -129,15 +129,15 @@ Why was the sound of breathing, which usually goes unheard, heard on this mornin
 
 On reading this passage, pjdhiro brought up their own experience of breathing.
 
-<strong>pjdhiro's experience (translated by Claude):</strong> I don't get this feeling. A related experience I have is that when I concentrate my awareness on my breathing, I can no longer hold my thoughts. It resembles the feeling when, just after waking, I try to remember the dream I was having, and it goes dim and spills away.
+<strong>pjdhiro's experience (translated by Claude):</strong> I don't understand this feeling. A related experience I have is that when I concentrate my awareness on my breathing, I can no longer keep hold of my thoughts. It resembles the feeling when, just after waking, I try to remember the dream I was having, and it goes dim and spills away.
 
 Research that measured what happens in the brain when attention is turned to breathing is looked at in “[The Sound of Breathing That Went Unheard](breath-filter-en.html#bf-predict)”.
 
-Besides James, breathing has been taken up in old languages that call breath and spirit by the same word, in Buddhist breath meditation, in yoga, in physiology, in phenomenology and elsewhere. A survey that lines up, field by field and in the words of the original texts, what breathing appears as the boundary between is “[As the Boundary Between What and What Has Breathing Been Taken Up?](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/breath/SURVEY-breath-boundaries-20261127.md)” (GitHub, in Japanese).
+Breathing has been taken up not only by James but also in old languages that call breath and spirit by the same word, in Buddhist breath meditation, in yoga, in physiology, in phenomenology and elsewhere. A survey that lines up, field by field and in the words of the original texts, which two things breathing appears as the boundary between is “[As the Boundary Between What and What Has Breathing Been Taken Up?](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/breath/SURVEY-breath-boundaries-20261127.md)” (GitHub, in Japanese).
 
-<details><summary>More — how does research write apart the kinds of experience without a me?</summary>
+<details><summary>More — how does research tell apart the kinds of experience without a me?</summary>
 
-In a 2017 paper, the philosopher Marie Guillot wrote that three different ideas are mixed together in what has been called the “subjective character” of experience: that the experience appears to me (for-me-ness), that I appear to myself through the experience (me-ness), and that the experience is presented as mine (mineness). The three are not the same idea, she holds, and at least the other two do not follow from the first. Drawing on the work of Alexandre Billon, Guillot writes the reports of depersonalization apart with these three terms: it may be that an experience does appear to the person and yet is not felt as their own, and that there is not even a sense that one exists.
+In a 2017 paper, the philosopher Marie Guillot wrote that three different ideas are mixed together in what has been called the “subjective character” of experience: that the experience appears to me (for-me-ness), that I appear to myself through the experience (me-ness), and that the experience is presented as mine (mineness). Guillot holds that the three are not the same idea and that, at the least, the other two do not follow from the first. Drawing on the work of Alexandre Billon, Guillot uses these three terms to tell apart what the reports of depersonalization describe: it may be that, in some cases, an experience does appear to the person and yet is not felt as their own, and there is not even a sense that one exists.
 
 The experience just after waking might be read as one in which the sound of breathing did appear (there was for-me-ness) but the I that is seen did not appear (there was no me-ness). This laying of one over the other is Claude's reading, not something Guillot wrote. What Guillot dealt with is reports of depersonalization, not experiences just after waking.
 
@@ -161,7 +161,7 @@ James too called I and Me “discriminated aspects”, and did not call them sep
 
 The subtitle of this page is “A warm sense of myself, and a dry sound of breathing”. pjdhiro sees where the warm feeling comes from as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong> For now, the side of the me was dry as seen from the I. That is my grounds for thinking that the I, by itself, gives rise to the warmth.
+<strong>pjdhiro's view (translated by Claude):</strong> For now, the side of the me was dry as seen from the I. That is my ground for thinking that the I, by itself, gives rise to the warmth.
 
 James also writes of warmth, within the way I and me bear on each other. Each thought is able to tell, out of the other thoughts, those that belong to its own ego. Those that belong have a “warmth and intimacy” about them. Those that do not are merely conceived, James writes, in a cold and foreign fashion ([p.331](../translations/william-james-self-ja.html#sp7), in Japanese). He also writes that the source of the warmth in the present self is either the feeling of the thinking itself, or the feeling of the body actually being there at this moment, or both (p.333). To sum it up in Claude's way, in James it is the present thought that feels the warmth, and what the warmth attaches to is the body and the past selves that this thought takes over as its own. James compared telling what is one's own to the owner of a herd picking out their cattle by the brand (pp.333–334). Common sense, using that analogy, answers back that a real owner is needed besides (pp.337–338). James replied, without setting up another owner, that the present thought itself is the owner ([pp.338–339](../translations/william-james-self-ja.html#sp11), in Japanese).
 
@@ -171,7 +171,7 @@ On reading how James wrote, pjdhiro went back to how to divide I and me.
 
 On the axis of the witness, the side that sees is taken as I. Whatever can be pointed to, thoughts and the thought of “I” as well, is all me. The experience in shikan in which what had been thought to be I went on separating into me looks as if it can be written on this axis. The axis looks the same as in James's way of dividing in 1892 (the side that knows is the I, the side that is known is the Me).
 
-What differs is how the I continues. James's I is a thought that is replaced at each moment, and he writes that, for the purposes of psychology, there is no need to think of it as an unchanging entity ([pp.400–401](../translations/william-james-self-ja.html#sp17), in Japanese). In James, the sense of being “the same I” comes from the warmth attached to the me, and from how it continues ([pp.334–335](../translations/william-james-self-ja.html#sp9), in Japanese; p.337).
+What differs is how the I continues. James's I is a thought that is replaced at each moment, and he writes that, for the purposes of psychology, there is no need to think of it as an unchanging entity ([pp.400–401](../translations/william-james-self-ja.html#sp17), in Japanese). In James, the sense of being “the same I” comes from the warmth and the continuity that attach to the me ([pp.334–335](../translations/william-james-self-ja.html#sp9), in Japanese; p.337).
 
 <a id="tj-witness"></a>pjdhiro places the sense of being “the same I” on the side that sees.
 
@@ -189,7 +189,7 @@ James (1890), Chapter 10, pp.331, 333–335, 337–339 and 400–401 ([Chapter 1
 
 <details><summary>A detour — Mead's I and me</summary>
 
-The sociologist and philosopher Mead also divided I and me. The way of dividing differs from James's. Mead's me is the organized social side, which has taken the attitudes of others into oneself. The I is the side that responds to it and that cannot be calculated beforehand. In James, the social self was one part of the Me; in Mead, the whole of the me is put together from society. On the point that the present I cannot be caught on the spot, the two look close (Mead, “I cannot turn around quick enough to catch myself.”; James, “the darkest in the whole series”). This closeness is Claude's reading.
+The sociologist and philosopher Mead also divided I and me. The way of dividing differs from James's. Mead's me is the organized social side, made by taking the attitudes of others into oneself. The I is the side that responds to it and that cannot be calculated beforehand. In James, the social self was one part of the Me; in Mead, the whole of the me is put together from society. On the point that the present I cannot be caught on the spot, the two look close (Mead, “I cannot turn around quick enough to catch myself.”; James, “the darkest in the whole series”). This closeness is Claude's reading.
 
 Mead's I and me is written of in one paragraph in the section on “I” and “me” of the reader “[What Is Funi (Nonduality)](nondual.html#nd-mead)” (in Japanese). The two are also set side by side in Chapter 7 of “[William James's “I and Me”, Read in the Original Texts](../translations/william-james-self-ja.html)” (in Japanese).
 

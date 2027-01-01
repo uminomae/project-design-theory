@@ -1,6 +1,6 @@
 ---
 title: "Contents: Abilities"
-status: English edition of READER-abilities.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-abilities.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -70,7 +70,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 
 <!--OPEN-->
 
-- [What Is Metacognition?](metacognition.html) (in Japanese) (updated from time to time): are looking at oneself and looking through the other person's eyes the same mental process?
+- [What Is Metacognition?](metacognition.html) (in Japanese) (updated from time to time): what does metacognition do?
 - [In the Age of AI, Which Skills Make the Difference?](capacity-after-ai.html) (in Japanese) (under construction): what relation can be seen between changes in tools and the skills that make the difference between people? In the age of AI, what looks likely to make the difference?
 
 Other pages that bear on how abilities are received and how they work are [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese), [What Are Developmental Stages?](developmental-stages-en.html), [Knowing the Whole from Its Vulnerabilities](via-vulnerability-en.html), [Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html) and [Kesson-Driven Thinking](../ks/) (in Japanese).

@@ -1,6 +1,6 @@
 ---
 title: "What Are the Kinds of Fear?"
-status: English edition of READER-protected-holes.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-protected-holes.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -95,7 +95,9 @@ Sources: The Enneagram Institute, "[How the Enneagram System Works](https://www.
 
 <!--OPEN-->
 
-This site has written about states of mind mainly through the stages of development. But even among people at the same stage, what they try to protect and how they protect it differ from person to person, and from situation to situation. With stages alone, that difference is hard to see. pjdhiro has used the nine steps of health for each type in Riso's Enneagram to judge how unhealthy a state is, and the course and the goal from there toward health (the words are in the card in the chapter "Ways of using it that pjdhiro pays attention to" of "What Is the Enneagram?").
+This site has written about states of mind mainly through the stages of development. But even among people at the same stage, what they try to protect and how they protect it differ from person to person, and from situation to situation. With stages alone, that difference is hard to see.
+
+pjdhiro has used the nine steps of health for each type in Riso's Enneagram to judge how unhealthy a state is, and the course and the goal from there toward health (the words are in the card in the chapter "Ways of using it that pjdhiro pays attention to" of "What Is the Enneagram?").
 
 The view called kinds of fear was singled out in order to add two things to the view through stages: what is being protected (type) and how strongly it is being protected (level).
 
@@ -130,7 +132,9 @@ Beneath the single phrase kinds of fear, there are a number of ways of dividing 
 
 </div>
 
-The three do not correspond one to one. Riso and Hudson, too, caution that their table lining up the types with personality disorders (the names of diagnoses in DSM-IV) is to be taken as a very rough approximation. This page does not use the names of disorders as diagnoses. It places them as names given to the most prominent vortex. As for disorders occurring together, pjdhiro sees this too through the same image of the sea: besides the most prominent vortex, there are many other vortices (the words are in the card in "[Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html#the-first-step-starts-from-the-classification-of-personality-disorders)").
+The three do not correspond one to one. Riso and Hudson, too, caution that their table lining up the types with personality disorders (the names of diagnoses in DSM-IV) is to be taken as a very rough approximation.
+
+This page does not use the names of disorders as diagnoses. It places them as names given to the most prominent vortex. As for disorders occurring together, pjdhiro sees this too through the same image of the sea: besides the most prominent vortex, there are many other vortices (the words are in the card in "[Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html#the-first-step-starts-from-the-classification-of-personality-disorders)").
 
 <details><summary>Sources</summary>
 
@@ -223,7 +227,7 @@ From here, the plan is to bring out the fear in each personality disorder, apply
 - [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): the image of the sea, and the view that combines stages and defenses
 - [Connecting ego development stages and personality to fear](fear-stages-personality-en.html): the list of the kinds of fear (the kinds of holes one wants to protect), and the sketch that connects four views by fear
 
-## How this page was made
+## About this page
 
 The title "What Are the Kinds of Fear?" (chosen by pjdhiro), the term holes one wants to protect and the image of the sea, the view that ties stages and types together by fear, and the reading of types and levels as states are pjdhiro's views. Riso and Hudson write that the levels move but that the basic type does not. The form that lines up the three ways of dividing, and the conjectures in the table of stages, are Claude's proposals. Only original sources whose text could be read were used. The descriptions of types and levels in Riso and Hudson 1996 have not been put in yet, because they will be put in after checking in the book.
 

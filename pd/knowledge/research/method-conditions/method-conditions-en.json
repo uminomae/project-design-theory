@@ -318,7 +318,7 @@
    "terms": "They separate planning (what is done, and in what order) from scheduling (when, and at what cost) (p.161). The sequence of jobs with no slack that runs from start to finish is called the critical path (p.163). Jobs are drawn as arrows, and a point where arrows meet is called an event: the moment at which certain jobs end and the next jobs begin (p.161).",
    "conditions": [
     {
-     "t": "Bringing the activities of many departments together toward one objective, in a large technical project, is treated as a major problem of management.",
+     "k": "goal", "t": "Bringing the activities of many departments together toward one objective, in a large technical project, is treated as a major problem of management.",
      "p": "p.160"
     },
     {

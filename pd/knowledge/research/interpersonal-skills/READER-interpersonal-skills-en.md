@@ -1,6 +1,6 @@
 ---
 title: "Contents: Interpersonal Skills"
-status: English edition of READER-interpersonal-skills.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-interpersonal-skills.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -167,6 +167,6 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 <a id="is-competency"></a>**Public frameworks of ability**<br>Which pages of this site deal with each item of Japan's Fundamental Competencies for Working Persons and of the OECD's social and emotional skills is in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese).
 
-<a id="is-leadership"></a>**Leadership**<br>The word leadership appears in several readers on this site. The word itself is looked at in "[What Is Leadership?](leadership-en.html)".
+<a id="is-leadership"></a>**Leadership**<br>The word leadership appears in several readers on this site. Which page to start reading from is in "[Contents: Leadership](leadership-guide.html)" (in Japanese).
 
 <a id="is-decision"></a>In situations that involve people, deciding also comes along. Deciding is dealt with in "[What Is Decision-Making?](decision-making.html)" (in Japanese).

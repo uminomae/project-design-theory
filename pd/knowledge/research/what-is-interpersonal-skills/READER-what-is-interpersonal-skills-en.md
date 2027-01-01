@@ -1,6 +1,6 @@
 ---
 title: "What Are Interpersonal Skills?"
-status: English edition of READER-what-is-interpersonal-skills.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-what-is-interpersonal-skills.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -9,7 +9,7 @@ date: 2026-12-29
 <div class="reader-lead glow-card" id="iw-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude answers a question from pjdhiro by following other pages and their sources, and explains the concept of interpersonal skills.</p>
 <p>Question: what have interpersonal skills (the abilities needed when getting along with people and dealing with one another) been called, and why do they matter?</p>
-<p>Answer for now: they have been called by names such as social intelligence and emotional intelligence, and are provisionally placed here as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing. Emotional processing, which runs alongside, changes how words and knowledge come across, so this page sees a need for the ability to handle both, not words alone.</p>
+<p>Answer for now: they have been called by names such as social intelligence and emotional intelligence, and are provisionally placed here as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing.</p>
 <p>Outline: the page starts from a provisional definition that divides what the person does into four, looks at the other names, the history of the term, why the term was cut out and the skills hidden in its shadow, goes on to the five stages of creation, examples of why the skills matter and how the term may be received at different stages of development, and ends with questions that have no answer yet.</p>
 </div>
 
@@ -90,7 +90,9 @@ The two kinds of processing in the definition look close in direction to the way
 
 <!--OPEN-->
 
-<a id="iw-names"></a>Interpersonal skills is not the term of a particular researcher but an everyday term. In research and education, the same area has been called by many names. This page places them as other names for interpersonal skills. What the outside names have measured and this page's provisional definition do not match completely. Where they do not match is in the table of the page that connects outside definitions to interpersonal skills, "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)".
+<a id="iw-names"></a>Interpersonal skills is not the term of a particular researcher but an everyday term. In research and education, the same area has been called by many names.
+
+This page places them as other names for interpersonal skills. What the outside names have measured and this page's provisional definition do not match completely. Where they do not match is in the table of the page that connects outside definitions to interpersonal skills, "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html#ia-across)".
 
 - Social intelligence: in 1920 the psychologist Thorndike placed it as the intelligence that deals with people, alongside the intelligence that deals with ideas and the intelligence that deals with things ("[As one form of cognitive ability: social intelligence](interpersonal-abilities-en.html#as-one-form-of-cognitive-ability-social-intelligence)").
 - Interpersonal intelligence and emotional intelligence: the interpersonal intelligence of Gardner's theory of multiple intelligences, and the emotional intelligence that Salovey and Mayer defined in 1990 as a part of social intelligence ("[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)").
@@ -98,7 +100,9 @@ The two kinds of processing in the definition look close in direction to the way
 
 Set beside the [provisional definition](#iw-definition), all of these definitions are the same in pointing to an intelligence or skill that the person has. Thorndike's social intelligence includes not only understanding people but also the side of dealing with them, so it looks close to this definition, which places the skills as the ability to interact with another person.
 
-There are also places where they differ. The psychologists Kihlstrom and Cantor write that there are many aspects of social cognition in which emotion is not much involved. Holding that emotional intelligence and social intelligence are not the same thing, the two also give the example that there is nothing particularly social about snake phobia. They also write, however, that emotions often arise in situations with people, and that the two resemble each other like members of a family. This provisional definition differs in direction from social intelligence as the two see it, in that it sees emotional processing as running alongside every exchange of words.
+There are also places where they differ. The psychologists Kihlstrom and Cantor write that there are many aspects of social cognition in which emotion is not much involved. Holding that emotional intelligence and social intelligence are not the same thing, the two also give the example that there is nothing particularly social about snake phobia.
+
+They also write, however, that emotions often arise in situations with people, and that the two resemble each other like members of a family. This provisional definition differs in direction from social intelligence as the two see it, in that it sees emotional processing as running alongside every exchange of words.
 
 CASEL's relationship skills include communicating clearly in their content. In addition to communicating, this provisional definition includes within the ability listening to how the other person received it and responding. The original sources for each are in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)".
 
@@ -108,19 +112,25 @@ Soft skills and non-cognitive skills are not other names but broader ones. They 
 
 <!--OPEN-->
 
-<a id="iw-origin"></a>The English phrase interpersonal skills was in use by August 1943 at the latest. It is in a paper on training to develop leaders by Lippitt, a researcher of groups. Lippitt wrote that research up to then had come to show that ordinary people too, if they acquire interpersonal skills, can take on the role of leader in various situations within a democratic culture.
+<a id="iw-origin"></a>The English phrase interpersonal skills was in use by August 1943 at the latest. It is in a paper on training to develop leaders by Lippitt, a researcher of groups.
+
+Lippitt wrote that research up to then had come to show that ordinary people too, if they acquire interpersonal skills, can take on the role of leader in various situations within a democratic culture.
 
 However, Lippitt also writes that real life is a place where it is hard to practice new styles of the skills. This is because every interaction is the real thing and cannot be done over. What Lippitt recommended was a method of trying things out by playing roles with fellow trainees. In a paper written with Zander the following year, too, the term is used as one of the things taught in the classroom.
 
 Whether there are earlier examples is not yet known. The journal in which Lippitt's paper appeared was searched by text from its first issue in 1937 up to this issue, and no earlier example was found. Other journals and books have not been fully searched.
 
-Around the same time, relating to people was spoken of as a skill in research on industry too. Mayo, known for research on people working in factories, divided skill into two in a book of 1945. They are technical skill, which deals with things, and social skill. Social skill was held to be the ability to receive what is communicated by people and to respond to their attitudes and ideas in such a way that they can take part comfortably in a common task.
+Around the same time, relating to people was spoken of as a skill in research on industry too. Mayo, known for research on people working in factories, divided skill into two in a book of 1945.
+
+They are technical skill, which deals with things, and social skill. Social skill was held to be the ability to receive what is communicated by people and to respond to their attitudes and ideas in such a way that they can take part comfortably in a common task.
 
 In Japan, the human relations theory of Mayo and others was introduced from the late 1940s, after the Second World War, and was used as a method for managing employees, as the management scholar Tetsuya Takahashi sums it up. Since when the Japanese phrase 人間関係のスキル (*ningen kankei no sukiru*, "skills of human relations") has been used has not yet been looked into on this page.
 
 In North America in the 1960s, people's growth and the development of interpersonal skills were encouraged in settings of therapy, education and training. The communication researchers Fialkoff and Pinchevski trace the origin of today's idea of communication skills to this current of the time.
 
-The theory of Watzlawick and colleagues, drawn on in stage 1 of the [provisional definition](#iw-definition), is also the work of the Palo Alto group of the same period, which the paper by the two takes up. According to them, this group saw communication as a system made by the people involved with one another. It is a different view from today's idea, which sees it as a skill that one person has. The two also write that what the word skill implies contradicts the view of this group, which sees communication as a whole and as circular.
+The theory of Watzlawick and colleagues, drawn on in stage 1 of the [provisional definition](#iw-definition), is also the work of the Palo Alto group of the same period, which the paper by the two takes up. According to them, this group saw communication as a system made by the people involved with one another. It is a different view from today's idea, which sees it as a skill that one person has.
+
+The two also write that what the word skill implies contradicts the view of this group, which sees communication as a whole and as circular.
 
 However, the two also write that the seeds of the move to the idea of skills were in the group's own work as well, as a tension between theory and practice.
 
@@ -130,7 +140,9 @@ However, the two also write that the seeds of the move to the idea of skills wer
 
 <a id="iw-why"></a>What Lippitt, who used the term interpersonal skills early on, was writing about was developing ordinary people so that they can take on the role of leader. Mayo, who called a nearby skill social skill, writes of a different reason. It is the view that the place where it used to grow had been lost.
 
-According to Mayo, apprentices in the past, while acquiring the skills of their trade, also learned to get along with their fellows. But it was never clearly named as something education needs. For this reason, Mayo writes, when technical change became fast, no one asked what would happen if social skill could not be maintained and developed. The people one worked with also came to change one after another.
+According to Mayo, apprentices in the past, while acquiring the skills of their trade, also learned to get along with their fellows. But it was never clearly named as something education needs.
+
+For this reason, Mayo writes, when technical change became fast, no one asked what would happen if social skill could not be maintained and developed. The people one worked with also came to change one after another.
 
 Universities taught technique, but did not provide anything to make up for the social side that had grown within the life of an apprentice. Mayo also writes that students are taught to speak logically, but are not taught that social skill begins with drawing out what people say and receiving it.
 
@@ -151,7 +163,9 @@ However, Mayo writes from a position that depicts the communities of the past an
 - **Expressing emotion**: conveying feelings, affection and fear while watching the other person's reaction.
 - **Organizing a gathering of people**: planning, deciding together, coordinating activities.
 
-Something with clear conventions, such as greeting, differs in nature from looking within oneself. Baird writes that basic manners could probably be measured, but that measuring skills such as looking within oneself would probably be extremely difficult. If only behavior visible to others is counted, the less visible side may drop out. In the [provisional definition](#iw-definition), looking within oneself belongs to the first ability, "Handling the relationship and emotional processing".
+Something with clear conventions, such as greeting, differs in nature from looking within oneself. Baird writes that basic manners could probably be measured, but that measuring skills such as looking within oneself would probably be extremely difficult.
+
+If only behavior visible to others is counted, the less visible side may drop out. In the [provisional definition](#iw-definition), looking within oneself belongs to the first ability, "Handling the relationship and emotional processing".
 
 Using the skills does not always mean being received well. Spitzberg reports that assertion, such as protecting one's own rights, though effective, tended to be received by the other side as not very likable and not very fitting. If one looks only at how it is received on the spot, telling an unwelcome truth would likewise count as something that did not go well.
 
@@ -181,17 +195,23 @@ In this view, the skills grow within the person, and are something the person ta
 
 <strong>pjdhiro's view (translated by Claude):</strong> Communication has, broadly, two sides. There is the side of words and information, caught with the ears and eyes, and the side of emotion, felt through the reactions of the mind.
 
-The [provisional definition](#iw-definition) placed these two sides as symbolic information processing and emotional processing, running side by side. Even if only the words are put in order, the other side remains. Emotional processing, which runs alongside, changes how words and knowledge come across. This is why this page sees it as important that each person acquires the ability to handle both. First, two examples show what happens and what the skills do there. After that, other examples are lined up. The pages where one can read in detail are gathered in the contents page "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-frame)".
+The [provisional definition](#iw-definition) placed these two sides as symbolic information processing and emotional processing, running side by side. Even if only the words are put in order, the other side remains. Emotional processing, which runs alongside, changes how words and knowledge come across.
+
+This is why this page sees it as important that each person acquires the ability to handle both. First, two examples show what happens and what the skills do there. After that, other examples are lined up. The pages where one can read in detail are gathered in the contents page "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-frame)".
 
 #### Knowledge is carried on trust in people
 
-People who receive knowledge have not checked all of it for themselves when they use it. They use it believing that experts or the people above them must know. This site gives the name trust in knowledge to the relationship in which, when knowledge passes from person to person, the person receiving believes the person conveying, and the person conveying is worthy of that trust ("[What is trust in knowledge?](knowledge-trust-en.html#kt-definition)"). Knowledge belongs to the processing that handles symbols, but from person to person it is carried by trust, which belongs to the side of the mind.
+People who receive knowledge have not checked all of it for themselves when they use it. They use it believing that experts or the people above them must know.
+
+This site gives the name trust in knowledge to the relationship in which, when knowledge passes from person to person, the person receiving believes the person conveying, and the person conveying is worthy of that trust ("[What is trust in knowledge?](knowledge-trust-en.html#kt-definition)"). Knowledge belongs to the processing that handles symbols, but from person to person it is carried by trust, which belongs to the side of the mind.
 
 There are times when only saying what is correct does not get across. Building up behavior worthy of trust day by day also becomes an ability to get knowledge across.
 
 #### The same words come across differently depending on who receives them
 
-The same words can be received by different people in entirely different meanings. One of the reasons, this page thinks, lies in the stage of development of the person receiving them. Knowledge too is taken in differently depending on the [stage of ego development](developmental-stages-en.html) of the person receiving it, and this may lead to misunderstanding the knowledge the other person speaks of. How words may be received at each stage is lined up in the contents page "[How words are misread by state of mind](mind-state-words.html)" (in Japanese), inferred from descriptions in developmental research.
+The same words can be received by different people in entirely different meanings. One of the reasons, this page thinks, lies in the stage of development of the person receiving them.
+
+Knowledge too is taken in differently depending on the [stage of ego development](developmental-stages-en.html) of the person receiving it, and this may lead to misunderstanding the knowledge the other person speaks of. How words may be received at each stage is lined up in the contents page "[How words are misread by state of mind](mind-state-words.html)" (in Japanese), inferred from descriptions in developmental research.
 
 How words come across may also change with what a person fears and what they feel they do not want to lose. How the other person reads things cannot be decided from outside. Even so, one can, from one's own side, expect that one's words will be read differently and check how they sounded.
 

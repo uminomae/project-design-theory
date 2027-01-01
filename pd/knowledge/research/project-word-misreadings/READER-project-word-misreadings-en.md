@@ -1,6 +1,6 @@
 ---
 title: "Where Do Project Words Get Misread?"
-status: English edition of READER-project-word-misreadings.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-project-word-misreadings.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -40,7 +40,9 @@ In the definitions lined up on the page for each word, the weight was put in dif
 
 </div>
 
-The two "may be taken this way" columns use words that appear in the text of the definitions. The organizations are compared by the definitions on their pages for general readers, and this is not the whole of their positions. The positions themselves can overlap; APM, for example, writes that objectives can be defined in terms of any of outputs, outcomes or benefits. The "where they diverge" column puts the difference between the two sides briefly, in this page's own wording.
+The two "may be taken this way" columns use words that appear in the text of the definitions. The organizations are compared by the definitions on their pages for general readers, and this is not the whole of their positions.
+
+The positions themselves can overlap; APM, for example, writes that objectives can be defined in terms of any of outputs, outcomes or benefits. The "where they diverge" column puts the difference between the two sides briefly, in this page's own wording.
 
 ## About this page
 

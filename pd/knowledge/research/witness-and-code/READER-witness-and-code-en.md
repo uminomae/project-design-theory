@@ -1,6 +1,6 @@
 ---
 title: "Connecting the Self to the Language of Computer Science"
-status: English edition of READER-witness-and-code.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-witness-and-code.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -98,7 +98,9 @@ This second interpreter is written in another language and takes care of the def
 
 ### Watanabe and Yonezawa
 
-<a id="wc-abclr"></a>ABCL/R (1988), by Takuo Watanabe and Akinori Yonezawa, put the same mechanism into a language of objects that run concurrently. Each object x has a meta-object ↑x. Since ↑x is also an object, there is also ↑↑x, and the tower becomes infinite. In the implementation, only the meta-objects that are touched are made (p.308). Smith's tower is built on top of one processor, whereas in ABCL/R there are as many towers as there are objects.
+<a id="wc-abclr"></a>ABCL/R (1988), by Takuo Watanabe and Akinori Yonezawa, put the same mechanism into a language of objects that run concurrently. Each object x has a meta-object ↑x. Since ↑x is also an object, there is also ↑↑x, and the tower becomes infinite.
+
+In the implementation, only the meta-objects that are touched are made (p.308). Smith's tower is built on top of one processor, whereas in ABCL/R there are as many towers as there are objects.
 
 In a tutorial of 1994, Watanabe writes in one sentence where the regress comes from (written in Japanese; the translation is Claude's).
 
@@ -129,7 +131,9 @@ The accounts in this chapter write about mechanisms by which a program reads and
 
 ### Smalltalk-80
 
-<a id="wc-smalltalk"></a>In Smalltalk-80 everything is an object, and objects receive messages and respond. Inside a method, the word self refers to the very receiver of that message (Goldberg & Robson 1983, p.50). A class is also an object, so there is a class of a class (a metaclass). A metaclass is also an object, so every metaclass is an instance of a class called Metaclass.
+<a id="wc-smalltalk"></a>In Smalltalk-80 everything is an object, and objects receive messages and respond. Inside a method, the word self refers to the very receiver of that message (Goldberg & Robson 1983, p.50).
+
+A class is also an object, so there is a class of a class (a metaclass). A metaclass is also an object, so every metaclass is an instance of a class called Metaclass.
 
 > "This is a point of circularity in the system—the metaclass of Metaclass must be an instance of Metaclass." (Goldberg & Robson 1983, p.270)
 
@@ -137,11 +141,15 @@ Following the levels leads to a loop: Metaclass is an instance of its own metacl
 
 ### Wand and Friedman
 
-<a id="wc-wand"></a>In 1986 Wand and Friedman rewrote Smith's tower without using reflection. Smith's explanation depended on reflective towers being understood already in the language that does the defining. The two write that this was precisely the feature they hoped to explain (p.2). They gather all the upper levels into one argument (a meta-continuation), and write the infinite tower as a single term by means of an expression that makes a fixed point (Y) (pp.2–3). In the conclusion they say that this account "does not employ reflection to explain reflection" (p.10).
+<a id="wc-wand"></a>In 1986 Wand and Friedman rewrote Smith's tower without using reflection. Smith's explanation depended on reflective towers being understood already in the language that does the defining. The two write that this was precisely the feature they hoped to explain (p.2).
+
+They gather all the upper levels into one argument (a meta-continuation), and write the infinite tower as a single term by means of an expression that makes a fixed point (Y) (pp.2–3). In the conclusion they say that this account "does not employ reflection to explain reflection" (p.10).
 
 ### The fixed-point theorem
 
-<a id="wc-fixpoint"></a>The fixed-point theorem of computability theory (Kleene's recursion theorem) shows that a program that computes a function referring to the program itself can always be found. The textbook of the Open Logic Project explains its consequence with a program that prints itself. Suppose the language has a function diag, which replaces x in a string with a quotation of the original string. Then the following one line is a program that prints itself (p.3).
+<a id="wc-fixpoint"></a>The fixed-point theorem of computability theory (Kleene's recursion theorem) shows that a program that computes a function referring to the program itself can always be found.
+
+The textbook of the Open Logic Project explains its consequence with a program that prints itself. Suppose the language has a function diag, which replaces x in a string with a quotation of the original string. Then the following one line is a program that prints itself (p.3).
 
 ```
 print(diag('print(diag(x))'))

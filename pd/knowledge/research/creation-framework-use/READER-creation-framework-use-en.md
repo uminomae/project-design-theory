@@ -1,6 +1,6 @@
 ---
 title: "How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps"
-status: English edition of READER-creation-framework-use.md, translated by Claude (2026-12-26) from the Japanese version last updated on 2026-12-25. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-creation-framework-use.md, translated by Claude (2026-12-26, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-28. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-26
 ---
 
@@ -18,7 +18,7 @@ date: 2026-12-26
 <p class="reader-lead"><span class="reader-lead__label">Question</span>How can you look at what is in front of you with five words, field, wave, edge, vortex and bundle, so that you see what is happening now, and where?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>pjdhiro sees the five stages as nested: they happen at various scales, one inside another. In this view, there are five stages within one thing, too, over a shorter time or in a narrower range. So you first set the scale of time and space at which you look. Within that range, you map what you see to the definitions of the five words. What is seen at a different scale is not mixed in, but treated as a separate range. You take the insight that arises, and write it down as the next question. That question becomes the next fluctuation (where a wave rises in the field).</p> <!--出どころ:発言 2026-12-21-->
+<p>pjdhiro sees the five stages as nested: they happen at various scales, one inside another. In this view, there are five stages within one thing, too, over a shorter time or in a narrower range. So you first set the scale of time and space at which you look. Within that range, you map what you see to the definitions of the five words. What is seen at a different scale is not mixed in, but treated as a separate range. You take the insight that arises, and write it down as the next question. That question becomes the next fluctuation (where a wave rises in the field).</p> 
 <p>The definition of the framework itself, and where it is used in an As-Is/To-Be analysis, are on the page “<a href="creation-framework-en.html">Current State Analysis Framework for Creation</a>”.</p>
 </div>
 
@@ -28,15 +28,15 @@ date: 2026-12-26
 
 <!--OPEN-->
 
-<a id="cfu-why"></a>When you look at what is in front of you with the five words, you sometimes notice what is happening now, and where. pjdhiro sees the aim of this framework as this insight giving rise to the next vortex (<a href="creation-framework-en.html#cf-five-stages" data-import="creation-framework-en.html#cf-five-stages-doc" data-import-title="Insight as a vortex">seeing insight as a vortex</a>). <!--出どころ:発言 2026-12-21-->
+<a id="cfu-why"></a>When you look at what is in front of you with the five words, you sometimes notice what is happening now, and where. pjdhiro sees the aim of this framework as this insight giving rise to the next vortex (<a href="creation-framework-en.html#cf-five-stages" data-import="creation-framework-en.html#cf-five-stages-doc" data-import-title="Insight as a vortex">seeing insight as a vortex</a>). 
 
-The steps start with setting the scale (<a href="creation-framework-en.html#cf-scale" data-import="creation-framework-en.html#cf-scale-doc" data-import-title="Scale and nesting">scale and nesting</a>). <!--出どころ:発言 2026-12-21-->
+The steps start with setting the scale (<a href="creation-framework-en.html#cf-scale" data-import="creation-framework-en.html#cf-scale-doc" data-import-title="Scale and nesting">scale and nesting</a>). 
 
 ## The three steps
 
 <!--OPEN-->
 
-<a id="cfu-steps"></a>There are three steps, taken in this order. Each time you look at one thing, you go once through steps 1 to 3. The person who takes the steps is the person doing the analysis.<!--出どころ:発言 2026-12-23-->
+<a id="cfu-steps"></a>There are three steps, taken in this order. Each time you look at one thing, you go once through steps 1 to 3. The person who takes the steps is the person doing the analysis.
 
 ### 1. Set the scale: time and space
 
@@ -154,7 +154,7 @@ The plot of “The Bremen Town Musicians” was checked against an English trans
 
 <a id="cfu-ai"></a>You can also have an AI read this page and use it. For example, you may want to look at what is in front of you with the five words, while checking together how to set the scale and how to set down the insight. What the AI should keep to in that case is in the fold below.
 
-When you paste an instruction into an AI project's instruction field (system prompt), you can use the following.<!--出どころ:decisions 2026-12-22-->
+When you paste an instruction into an AI project's instruction field (system prompt), you can use the following.
 
 > Refer to How to Use the Current State Analysis Framework for Creation ([https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html](https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html)) as the steps for looking at what is happening now, and where, in what is in front of me, with five words: field, wave, edge, vortex and bundle. Use the five words as defined on the page that defines the framework ([https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html](https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html)), and do not rephrase them. First set one scale of time and space, and put what is seen at a different scale into a separate range. Leave what fits none of the five words as not fitting. Do not use this as a tool for predicting what will happen next, and do not return solutions or advice for improvement.
 
@@ -188,7 +188,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 
 - Each reading in the table “[How this method might be read, depending on the reader's stage of development](#cfu-stages)” can be used as it is. Do not lean toward one reading and return it as the correct way to use the framework
 
-</details> <!--出どころ:発言 2026-12-21-->
+</details> 
 
 ## About this page
 

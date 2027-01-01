@@ -1,6 +1,6 @@
 ---
 title: "A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI"
-status: English edition of READER-love-trajectory.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-love-trajectory.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -216,7 +216,9 @@ Even while the blog was quiet, pjdhiro was at work in another place.
 
 <!--OPEN-->
 
-<a id="lt-check"></a>In October, pjdhiro remade a tool they had made with ChatGPT's GPTs in 2025: a tool that estimates the breadth of a person's perspective by the stages of adult development (the [screener](stages-screener-en.html)). When it was checked against the papers, the “developmental trajectory” that the earlier version had used as a mark of stage 6.5 turned out to be, in the papers, a feature of stage 4.5 (the developmental trajectories of oneself and of the other). The trajectory at 6.5 is the flow of the evolution of matter, life and mind. In deciding how to judge people who are in the middle of moving from one stage to another, pjdhiro says this.
+<a id="lt-check"></a>In October, pjdhiro remade a tool they had made with ChatGPT's GPTs in 2025: a tool that estimates the breadth of a person's perspective by the stages of adult development (the [screener](stages-screener-en.html)).
+
+When it was checked against the papers, the “developmental trajectory” that the earlier version had used as a mark of stage 6.5 turned out to be, in the papers, a feature of stage 4.5 (the developmental trajectories of oneself and of the other). The trajectory at 6.5 is the flow of the evolution of matter, life and mind. In deciding how to judge people who are in the middle of moving from one stage to another, pjdhiro says this.
 
 <strong>pjdhiro's judgment (translated by Claude):</strong> Delete the judgment of the transition period. It is better to treat it as a gradation and leave the judgment to the person.
 
@@ -236,7 +238,9 @@ Something pjdhiro had made before is checked against outside materials, and the 
 
 <strong>pjdhiro's restatement (translated by Claude):</strong> It was work that could also be described as: the app called me was a black box, and I coded its behavior and functions in a new language as quality tests.
 
-It is a way of putting it in which something whose inside cannot be seen is written in words, from its behavior and functions. Gravity, too, has been described in this same way, through how the things it moves behave (the fold “[Gravity has been described by the things it moves](ldd-concept-en.html#ldd-gravity-written)” of the concept page “Definition of Love-Driven Development”). When what was written in this way lined up, the name “Love-Driven Development”, which had been in public posts since 2025, looked fitting as a title for the whole. The name was given after the events.
+It is a way of putting it in which something whose inside cannot be seen is written in words, from its behavior and functions. Gravity, too, has been described in this same way, through how the things it moves behave (the fold “[Gravity has been described by the things it moves](ldd-concept-en.html#ldd-gravity-written)” of the concept page “Definition of Love-Driven Development”).
+
+When what was written in this way lined up, the name “Love-Driven Development”, which had been in public posts since 2025, looked fitting as a title for the whole. The name was given after the events.
 
 <details><summary>More — traces of November 2026</summary>
 

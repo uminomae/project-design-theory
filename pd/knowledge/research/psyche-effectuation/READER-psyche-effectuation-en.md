@@ -1,6 +1,6 @@
 ---
 title: "The Fine-Grained Knowledge It Takes to Put Effectuation into Practice"
-status: English edition of READER-psyche-effectuation.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-psyche-effectuation.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -18,7 +18,7 @@ date: 2026-12-29
 
 This column holds the fine-grained questions that come up when you actually try to act according to the principles of effectuation. The questions were set by this page. One of the source papers also has a table of questions for each principle of effectuation (Read et al. 2009, Table 1, p. 3), but this is not a copy of it.
 
-pjdhiro sees everyone as living like the entrepreneur of their own life.<!--出どころ:decisions 2026-12-14--> The word "business" in the questions can be read as any new attempt in life or work.
+pjdhiro sees everyone as living like the entrepreneur of their own life. The word "business" in the questions can be read as any new attempt in life or work.
 
 </details>
 
@@ -77,11 +77,13 @@ pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude looks
 
 <a id="pe-why"></a>The five principles of effectuation are principles of how to decide and act. What moves you to begin is not among the principles.
 
-The source paper did not overlook motives; it deliberately leaves them outside the analysis. It writes that the analysis places no constraint on motives (Sarasvathy & Dew 2005, p. 553). It also writes that the reason for making a commitment may be passion or conviction, or self-interest or enjoyment, and that the analysis needs no detailed assumptions about people's preferences or how clear their goals are (same paper, p. 554). Goals, it is also written, emerge from the varied imaginations and aspirations of the founders and the people they interact with (the Darden paper, p. 2).
+The source paper did not overlook motives; it deliberately leaves them outside the analysis. It writes that the analysis places no constraint on motives (Sarasvathy & Dew 2005, p. 553).
+
+It also writes that the reason for making a commitment may be passion or conviction, or self-interest or enjoyment, and that the analysis needs no detailed assumptions about people's preferences or how clear their goals are (same paper, p. 554). Goals, it is also written, emerge from the varied imaginations and aspirations of the founders and the people they interact with (the Darden paper, p. 2).
 
 This section sets out knowledge for checking the part left outside the principles of effectuation: what is moving you.
 
-In the reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-drift)", pjdhiro sees what moves the entrepreneur as remaining a mystery in the theory of effectuation.<!--出どころ:decisions 2026-12-14--> This is the part this site has been pursuing.
+In the reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-drift)", pjdhiro sees what moves the entrepreneur as remaining a mystery in the theory of effectuation. This is the part this site has been pursuing.
 
 <div class="tablefit cols-4 ks-stack">
 
@@ -115,7 +117,9 @@ In the reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-po
 
 <!--OPEN-->
 
-<a id="pe-loss"></a>Affordable Loss is the principle of not risking more than you can afford to lose. It is written that you decide it from what you already know about the money you have and your life (Sarasvathy & Dew 2005, pp. 554–555). It is also written that the amount you can stake is looked at in terms of emotion too, alongside money and time (Read et al. 2009, p. 3). How to estimate how much you can stake in terms of emotion is not written in the passages read.
+<a id="pe-loss"></a>Affordable Loss is the principle of not risking more than you can afford to lose. It is written that you decide it from what you already know about the money you have and your life (Sarasvathy & Dew 2005, pp. 554–555).
+
+It is also written that the amount you can stake is looked at in terms of emotion too, alongside money and time (Read et al. 2009, p. 3). How to estimate how much you can stake in terms of emotion is not written in the passages read.
 
 <div class="tablefit cols-4 ks-stack">
 
@@ -133,7 +137,9 @@ In the reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-po
 
 <!--OPEN-->
 
-<a id="pe-quilt"></a>Crazy Quilt is the principle of building partnerships early. Partners, it is written, are people who choose for themselves to join (Sarasvathy & Dew 2005, p. 556). Partners are not chosen by rating how valuable each person would be; what settles it is whether they have actually made a commitment. This is because, at the beginning, neither the other person's motives nor your own can be predicted in many cases (same paper, p. 557). It is also written that the people who join need to feel the goals as their own (emotional ownership) (the Darden paper, p. 8). How to look at the other person's mind before the commitment is not written in the passages read.
+<a id="pe-quilt"></a>Crazy Quilt is the principle of building partnerships early. Partners, it is written, are people who choose for themselves to join (Sarasvathy & Dew 2005, p. 556). Partners are not chosen by rating how valuable each person would be; what settles it is whether they have actually made a commitment.
+
+This is because, at the beginning, neither the other person's motives nor your own can be predicted in many cases (same paper, p. 557). It is also written that the people who join need to feel the goals as their own (emotional ownership) (the Darden paper, p. 8). How to look at the other person's mind before the commitment is not written in the passages read.
 
 <div class="tablefit cols-4 ks-stack">
 
@@ -186,9 +192,13 @@ In the reader "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-po
 
 <!--OPEN-->
 
-<a id="pe-causation"></a>Effectuation is paired with causation (causal logic), which plans from a goal. Even so, Sarasvathy writes that the two can work in an overlapping way within human reasoning (Sarasvathy 2001 (AMR), p. 245). The Darden paper writes that excellent entrepreneurs use both, and prefer effectual logic in the early stages of a new venture. It also writes that later stages need more causal logic, and that many entrepreneurs probably do not make that transition well (the Darden paper, p. 2).
+<a id="pe-causation"></a>Effectuation is paired with causation (causal logic), which plans from a goal. Even so, Sarasvathy writes that the two can work in an overlapping way within human reasoning (Sarasvathy 2001 (AMR), p. 245).
 
-So, when you actually do it, the following questions come up. When do you move to the way of doing things that predicts and plans? When and how do you use the analysis frameworks and the business plan found in the rows "What the situation is now" and "How to go forward" of the Pilot in the Plane table? As a rough guide to when to move, the paper writes of later stages, and of when the company has grown beyond a certain size (the Darden paper, pp. 2, 5). How to tell when that time has come is not written in the passages read.
+The Darden paper writes that excellent entrepreneurs use both, and prefer effectual logic in the early stages of a new venture. It also writes that later stages need more causal logic, and that many entrepreneurs probably do not make that transition well (the Darden paper, p. 2).
+
+So, when you actually do it, the following questions come up. When do you move to the way of doing things that predicts and plans? When and how do you use the analysis frameworks and the business plan found in the rows "What the situation is now" and "How to go forward" of the Pilot in the Plane table?
+
+As a rough guide to when to move, the paper writes of later stages, and of when the company has grown beyond a certain size (the Darden paper, pp. 2, 5). How to tell when that time has come is not written in the passages read.
 
 - **Pages that give a method**: The section "How to use them when putting together a way of proceeding" in "[When and How to Use Management Analysis Frameworks](method-frameworks-en.html)" has when and how to use the analysis frameworks. The section "How to place the plan" in "[Designing the Way Forward from Members' Developmental Stages](method-stages-en.html)" has what decides the amount of planning.
 - **Pages that explain the thinking**: The section "In what situations is it said to be useful?" in "[What Is Effectuation?](effectuation-en.html#ef-scope)" has when to use which of the two logics. The supplement to "[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html)" has the view that, if the future can be predicted, you draw the whole tree ahead and choose. "[What Is a Plan?](plan.html)" (in Japanese) has why plans are said to miss. "[Project Design Theory: Contents](susumekata-en.html)" has the names used to tell apart predictive, adaptive, and combinations of the two.
@@ -243,7 +253,7 @@ Effectuation gives the names of things to use as clues when deciding, but the pa
 
 #### Keep the person's words and the AI's explanation apart
 
-- Sentences of the form "pjdhiro sees …" are pjdhiro's own views. The other sentences are explanations written by Claude<!--出どころ:decisions 2026-12-14-->
+- Sentences of the form "pjdhiro sees …" are pjdhiro's own views. The other sentences are explanations written by Claude
 
 </details>
 

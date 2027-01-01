@@ -1,6 +1,6 @@
 ---
 title: "Contents: Cognitive Abilities"
-status: English edition of READER-cognitive-abilities.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-cognitive-abilities.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -39,6 +39,6 @@ How thinking and intelligence have been treated side by side is looked at in "[W
 
 - <a id="ca-gap"></a>[What Has Not Yet Been Measured in Cognitive Abilities](unmeasured-abilities-en.html) (under construction): confirms that the power to come up with hypotheses does not appear as the name of an ability in any of the literature read for the three pages above (intelligence, executive functions and working memory, and the ways of dividing that did not survive measurement). It then sets out, as a hypothesis, what kinds of mental workings the methods of measurement have picked up.
 
-## How this page was made
+## About this page
 
 <a id="ca-method"></a>This page is a guide that lines up, divided page by page, what Claude wrote from reading the original sources in answer to pjdhiro's question. The way the pages are lined up, and the one sentence that separates thinking and intelligence, are Claude's. The contents of "What Is Intelligence?", "What Is Ability: Executive Functions and Working Memory", "What Is Ability: Well-Known Ways of Dividing That Did Not Survive Measurement" and "What Has Not Yet Been Measured in Cognitive Abilities" were originally chapters of a single page, "How have cognitive abilities been divided up?"

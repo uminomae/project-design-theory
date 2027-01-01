@@ -43,7 +43,7 @@ At present, the writing and research are asked of Claude Opus 5.5 and 5.6. Until
 
 <!--OPEN-->
 
-<a id="ac-papers"></a>The readers on this site cite many papers and studies. While writing the reader on Love-Driven Development, pjdhiro said the following about what they are placed there for.
+<a id="ac-papers"></a>The readers on this site cite many papers and studies. While writing the reader on [Love-Driven Development](../reader/love-driven-dev-en.html), pjdhiro said the following about what they are placed there for.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not to prove a claim; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
 
@@ -117,6 +117,17 @@ For example, when you hand readers on this site to Claude or ChatGPT, it can be 
 </a>
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-self-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</span><span class="reader-linkcard__sub">One case of using the AI as a reading of the average person: the AI predicts one's way of judging first, and where it misses is written down as the outline of oneself.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable</span><span class="reader-linkcard__sub">The path of a year in which what AI had inflated was cut back against the originals and put into plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html</span></span>
+</a>
+</div>
+
+There is also a page that looks at pjdhiro's way as one viewpoint, set beside other people's research.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's Way, Set Beside Vibe to Code</span><span class="reader-linkcard__sub">Looks at pjdhiro's way beside the work of others who put into words, in dialogue with a generative AI, what has not yet become words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html</span></span>
 </a>
 </div>
 

@@ -35,7 +35,7 @@ The five words Nonaka uses, empathy, love, care, trust and the common good, look
 
 <a id="nh-seci"></a>Ikujiro Nonaka is a Japanese scholar of management who studied how new knowledge is born inside organizations such as companies.
 
-Drawing on the philosopher Polanyi's idea of tacit knowledge, Nonaka thought of knowledge as divided into two. One is knowledge that is hard to put into words and that one knows with one's body and from experience; it is called tacit knowledge. For example, reading an explanation of how to ride a bicycle does not make you able to ride one. The other is knowledge that can be written in words and formulas; it is called explicit knowledge. What is written in a textbook is an example.
+Drawing on the philosopher Polanyi's idea of tacit knowledge, Nonaka thought of knowledge as divided into two. One is knowledge that is hard to put into words and that one knows with one's body and from experience; it is called tacit knowledge. For example, reading an explanation of how to ride a bicycle does not make you able to ride one. The other is knowledge that can be written in words or formulas; it is called explicit knowledge. What is written in a textbook is an example.
 
 <strong>New knowledge is born while these two move back and forth between people, Nonaka thought.</strong>
 
@@ -43,7 +43,7 @@ Drawing on the philosopher Polanyi's idea of tacit knowledge, Nonaka thought of 
 
 <!--OPEN-->
 
-<a id="nh-spiral"></a>There are four ways of moving back and forth, and from their initials they are called SECI.
+<a id="nh-spiral"></a>There are four ways of moving back and forth, and from their initials they are called SECI (pronounced *seki*).
 
 <div class="tablefit">
 
@@ -94,7 +94,7 @@ Nonaka's theory of the process in which knowledge is born also includes a step o
 
 <!--OPEN-->
 
-<a id="nh-words"></a>When the five words Nonaka used, empathy, love, care, trust and the common good, are looked at with this view, all of them look as if they are written only from the embracing side, with the step of separating and colliding missing. <strong>When one reads the papers Nonaka gave as sources, and the books of the philosophers Nonaka cited or named, then on the side of those original works every one of the words could be read as embracing while including the step of separating.</strong>
+<a id="nh-words"></a>When the five words Nonaka used, empathy, love, care, trust and the common good, are looked at with this view, all of them look as if they are written only from the embracing side, with the step of separating and colliding missing. <strong>When the papers Nonaka gave as sources, and the books of the philosophers Nonaka cited or named, were read, every one of the words in those original works read as embracing while including the step of separating.</strong>
 
 <div class="tablefit">
 
@@ -103,8 +103,8 @@ Nonaka's theory of the process in which knowledge is born also includes a step o
 | Empathy | The feeling that the wall between people gets lower and they are directly connected | The distance: oneself and the other are different people, and one cannot reach directly into the other's mind |
 | Love | A base, nurtured between people, that gives birth to knowledge | That it works mixed with hatred and with the wish to destroy as well. That giving up one's own interest completely is not something one can do from the start |
 | Care | Thinking positively and avoiding negative feelings | Sharing bad feelings too. That the side that helps also has fear and trouble to bear |
-| Trust | Something to build first and make the base | Placing it while still holding what one does not know about the other. That it is not there from the start |
-| The common good | Making society better and making people happy | Drawing the line of whose good it is. The wavering by which good things, too, can harm people |
+| Trust | Something to build first and make the base | Placing trust while still holding what one does not know about the other. That it is not there from the start |
+| The common good | Making society better and making people happy | Drawing the line of whose good it is. The wavering that comes of good things, too, sometimes harming people |
 
 </div>
 
@@ -132,9 +132,9 @@ The 2000 paper asks of the middle managers who lead the places where knowledge i
 
 <a id="nh-shield"></a>For example, in explaining the step of putting tacit knowledge into words, Nonaka writes that a person goes beyond the boundary between the inside and the outside of the self by committing to the group and becoming one with the group. How do these words work? pjdhiro sees it like this. "Opportunistic" in the card refers to a stage of the mind that puts first taking what one wants and protecting oneself, and relates to people through winning and losing by power and will. "Expert" is also the name of a stage, one at which people want to be special and go on comparing themselves with others.
 
-<strong>pjdhiro's view (translated by Claude):</strong> In fact Nonaka is not wrong, and must be using it in the sense that the Expert should be integrated into the next stage. So it is fine as a slogan for a company president to use at a morning assembly. But if the superior's stage of ego development is opportunistic and the subordinate is an Expert, belonging to the group will be a pulling back. Even so, the superior's side can make the excuse that they are following Nonaka. This is the problem.
+<strong>pjdhiro's view (translated by Claude):</strong> In fact Nonaka is not wrong, and must be using it in the sense that the Expert should be integrated into the next stage. So it is fine as a slogan for a company president to use at a morning assembly. But if the superior is at the Opportunist stage of ego development and the subordinate is an Expert, belonging to the group will probably amount to being pulled back. Even so, the superior's side can make the excuse that they are following Nonaka. This is the problem.
 
-<strong>Depending on how the mind of the person using it has grown, the same "becoming one with the group" also becomes words that pull back people who pursue one thing deeply, or people who do not fit into the group.</strong> The side that pulls them back can also say that it is just as Nonaka says. This is because the words contain hardly any brake that would stop them from being read that way.
+<strong>Depending on how the mind of the person using it has grown, the same "becoming one with the group" can also become words that pull back people who pursue one thing deeply, or people who do not fit into the group.</strong> The side that pulls them back can also say that it is just as Nonaka says. This is because the words contain hardly any brake that would stop them from being read that way.
 
 ## The conditions that supported the words were narrow
 
@@ -144,7 +144,7 @@ The 2000 paper asks of the middle managers who lead the places where knowledge i
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think there is an aspect of adapting to the environment in Nonaka's theory: it was possible because it was the Showa era. Within the process of modernization from the Edo period, there was also the fact that the yen was cheap. There was probably also a mood of accepting defeat in the war, with individuals so cornered that they had to endure. Spiritual training was valued too. There was a foundation of ethics such as the martial arts and Zen, and an educational environment.
 
-Reading Nonaka's papers and other material, one can read that conditions such as employment in which people work long at one company (lifetime employment) also lay beneath the norms. That employment, though, is estimated to cover only about 20 percent of working people (one of the ways of estimating is the share of working people who were male regular employees at establishments with more than 500 people or at government offices, in 2003 [19.2%]. This figure is said to be for seeing whether the share has gone up or down). <strong>Seeing Nonaka's norms as having run on conditions narrower than "the whole of Japanese companies" does not contradict the material.</strong> When the conditions change, the same words may remain only as slogans.
+Reading Nonaka's papers and other material, one can read that conditions such as employment in which people work long at one company (lifetime employment) also lay beneath the norms. That employment, though, is estimated to cover only about 20 percent of working people (one of the ways of estimating is the share of working people who were male regular employees at establishments with more than 500 people or at government offices, in 2003 [19.2%]. This figure is said to be for seeing whether the share has gone up or down). <strong>Seeing Nonaka's norms as having run on conditions narrower than "all Japanese companies" does not contradict the material.</strong> When the conditions change, the same words may remain only as slogans.
 
 ## Knowledge is born even under immature protection
 
@@ -154,7 +154,7 @@ Reading Nonaka's papers and other material, one can read that conditions such as
 
 <strong>pjdhiro's view (translated by Claude):</strong> Even with immature defense mechanisms, some kind of knowledge creation holds. So as a whole it is vague, but it is not wrong.
 
-<strong>Nonaka's words make sense, each in their own way, to people at whatever stage read them, and that may be why many people have accepted them.</strong> The difference is whether one can tell at which stage's way of reading knowledge is being born now. If one can tell, one can use the same words again in the direction that moves things forward.
+<strong>Nonaka's words make sense, each in their own way, to people at whatever stage read them, and that may be why many people have accepted them.</strong> The difference is whether one can tell which stage's way of reading the words is giving birth to knowledge now. If one can tell, one can use the same words again in the direction that moves things forward.
 
 ## Have norms like those of running a family supported companies?
 

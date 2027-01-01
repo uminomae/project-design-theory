@@ -1,6 +1,6 @@
 ---
 title: "The Frame of Project Design"
-status: English edition of READER-theory-frame.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-theory-frame.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -51,7 +51,7 @@ Communication (symbolic information processing + emotional processing) and envir
 
 ### Principles of action
 
-- Accept diverse values
+- [Accept](acceptance.html) (in Japanese) diverse values
 - Achieve balance
 - Always adapt to the situation
 
@@ -61,7 +61,7 @@ Material conditions are organized on the basis of the *PMBOK Guide*, Seventh Edi
 
 ### Communication
 
-Symbolic information processing and emotional processing. The main focus is on emotion, as it is sensed through the reactions of the mind.
+[Symbolic information processing](symbolic-processing-en.html) and [emotional processing](emotional-processing-en.html). The main focus is on emotion, as it is sensed through the reactions of the mind.
 
 ## About this page
 

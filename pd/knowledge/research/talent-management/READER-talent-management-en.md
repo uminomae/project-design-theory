@@ -1,6 +1,6 @@
 ---
 title: "Talent Management, and the Readers of This Site"
-status: English edition of READER-talent-management.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-27. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-talent-management.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -55,7 +55,9 @@ Talent management is one of the skills that a World Economic Forum report lists 
 
 <a id="tm-scope"></a>The World Economic Forum's *Future of Jobs Report 2027* places talent management in the section of skills that will be core in 2032. However, the report gives no definition sentence for each skill.
 
-This page therefore borrows the definition of the skill "Management of Personnel Resources" set by O*NET, the occupational information of the U.S. Department of Labor. It borrows the definition on the footing that talent management in the report and this O*NET skill are close to each other. The definition reads: "Motivating, developing, and directing people as they work, identifying the best people for the job." This sentence was divided into the following four functions.
+This page therefore borrows the definition of the skill "Management of Personnel Resources" set by O*NET, the occupational information of the U.S. Department of Labor. It borrows the definition on the footing that talent management in the report and this O*NET skill are close to each other.
+
+The definition reads: "Motivating, developing, and directing people as they work, identifying the best people for the job." This sentence was divided into the following four functions.
 
 - **Identifying the right people**: identifying the people best suited to the job (hiring and placement).
 - **Developing people**: developing the people who work.

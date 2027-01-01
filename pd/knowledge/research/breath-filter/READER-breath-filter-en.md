@@ -23,7 +23,7 @@ Where is the sound of one's own breathing, which one does not usually hear, weak
 Inside the ear, the sound of breathing is kept at a distance by a tube that is usually closed (the Eustachian tube). In the brain, many studies write, the sensations that one's own movements give rise to have their results anticipated beforehand and arrive weakened. There are also researchers who think that much of the feeling of the body is put together from the brain's predictions about the state of the body. James wrote that the core of the me is the bodily existence felt to be present at the time. If so, on a morning when the working that anticipates the body's signals and adjusts them (the correction) had stopped, might the sound of breathing have arrived without being weakened and, at the same time, the me, whose core is the feeling of the body, not have appeared either? This is the hypothesis of this page.
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">Caution</span>This is an answer to a question raised from one person's naive experience; it is not a proof. The research is lined up as a foothold for explaining the experience. What the brain research cited here measured is responses and activity of the brain caught by instruments (one of the experiments on sound measured the response about 0.1 seconds after a sound), a different quantity from the loudness of the sound the person heard. The experience is what the person felt. Laying the two over each other is this page's hypothesis. The medical descriptions are there to line up the shapes of experience, and are not a diagnosis.</p>
+<p class="reader-lead"><span class="reader-lead__label">Caution</span>This is an answer to a question raised from one person's naive experience; it is not a proof. The research is lined up as a foothold for explaining the experience. What the brain research cited here measured is responses and activity of the brain caught by instruments (one of the experiments on sound measured the response about 0.1 seconds after a sound), a different quantity from the loudness of the sound the person heard. The experience is what the person felt. Laying the two over each other is this page's hypothesis. In the Japanese original, the translations of the English passages are by Claude. The medical descriptions are there to line up the shapes of experience, and are not a diagnosis.</p>
 
 ## Just after waking, the sound of breathing was heard
 
@@ -47,7 +47,7 @@ It was known from earlier research that the same touch is rated as less ticklish
 
 The same thing has been measured with sound. In 2005 Martikainen and colleagues compared the brain's auditory responses to a sound that people set off themselves by pressing a button and to the same sound coming from outside. The response about 0.1 seconds after the sound was weaker for the sound set off by oneself, by 24% on the left and 18% on the right (p.299). The response to one's own voice while speaking also becomes smaller than when one listens back to a recording of that voice (Ventura et al. 2009).
 
-The mechanism is explained as follows. When we move the body, the brain issues a command for the movement and also sends a copy of it to the side of sensation. From the copy, the side of sensation anticipates what sensation will come back. If the sensation that comes back matches what was anticipated, it is weakened as a result of one's own movement. In a 2008 review the neuroscientists Crapse and Sommer broadly called corollary discharge the signals sent from the side of movement to the processing of sensation that suppress or alter it, and gave examples from nematodes to primates. In the marmoset, a kind of monkey, the responses of many cells in the auditory part of the brain are suppressed from about 0.2 seconds before the animal vocalizes and all the while it is vocalizing (p.591).
+The mechanism is explained as follows. When we move the body, the brain issues a command for the movement and also sends a copy of it to the side of sensation. From the copy, the side of sensation anticipates what sensation will come back. If the sensation that comes back matches what was anticipated, it is taken to be the result of one's own movement and is weakened. In a 2008 review the neuroscientists Crapse and Sommer broadly called corollary discharge the signals sent from the side of movement to the processing of sensation that suppress or alter it, and gave examples from nematodes to primates. In the marmoset, a kind of monkey, the responses of many cells in the auditory part of the brain are suppressed from about 0.2 seconds before the animal vocalizes and all the while it is vocalizing (p.591).
 
 Breathing, too, is a movement of one's own that gives rise to sound. The research read here measures tickling, sounds set off by a button and one's own voice; it does not deal with the sound of breathing. That the sound of breathing is anticipated and weakened in the same way is this page's hypothesis.
 
@@ -72,7 +72,7 @@ Crapse, T. B., & Sommer, M. A. (2008). Corollary discharge across the animal kin
 
 Brown, H., Adams, R. A., Parees, I., Edwards, M., & Friston, K. (2013). Active inference, sensory attenuation and illusions. *Cognitive Processing* 14(4), 411–427. DOI [10.1007/s10339-013-0571-3](https://doi.org/10.1007/s10339-013-0571-3) ([Wayback record of the publisher's open-access pages that had been placed on the author's site](https://web.archive.org/web/20140802093650/http://www.fil.ion.ucl.ac.uk/~karl/Active%20inference%20sensory%20attenuation%20and%20illusions.pdf), copy of 2014-08-02. CC BY. Checked against the text: pp.411–413, 425).
 
-The summaries are by Claude.
+The summaries are by Claude. In the Japanese original, so are the translations.
 
 </details>
 
@@ -108,7 +108,7 @@ Mukerji, S., Windsor, A. M., & Lee, D. J. (2010). Auditory Brainstem Circuits Th
 
 Potter, D., Summerfelt, A., Gold, J., & Buchanan, R. W. (2006). Review of Clinical Correlates of P50 Sensory Gating Abnormalities in Patients with Schizophrenia. *Schizophrenia Bulletin* 32(4), 692–700. DOI [10.1093/schbul/sbj050](https://doi.org/10.1093/schbul/sbj050) ([full text at PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2632276/). Publisher's version. Checked against the text: sections "Introduction" and "P50 Paradigms"). "Sensory gating refers to the pre-attentional habituation of responses to repeated exposure to the same sensory stimulus."
 
-The summaries are by Claude.
+The summaries are by Claude. In the Japanese original, so are the translations.
 
 </details>
 
@@ -136,15 +136,15 @@ Barrett, L. F., & Simmons, W. K. (2015). Interoceptive predictions in the brain.
 
 Seth, A. K. (2013). Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Sciences* 17(11), 565–573. DOI [10.1016/j.tics.2013.09.007](https://doi.org/10.1016/j.tics.2013.09.007) ([publisher's version in the institutional repository of the University of Sussex](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf). CC BY. Checked against the text: pp.565, 567–569).
 
-The summaries are by Claude.
+The summaries are by Claude. In the Japanese original, so are the translations.
 
 </details>
 
 ## The core of the me is the feeling of the body
 
-<a id="bf-me"></a>So far, the view has been lined up that the body's signals are weakened by the anticipation of the ear and the brain, and rise to consciousness after being put together again. How, then, does that relate to the I that is seen (me)?
+<a id="bf-me"></a>So far, the view has been lined up that the body's signals are weakened in the ear and by the brain's anticipation, and rise to consciousness after being put together again. How, then, does that relate to the I that is seen (me)?
 
-One of those who used the word me distinctly, in the sense of the I that is seen, the I that is known, is the philosopher and psychologist William James (1842–1910). In the summary of the chapter on the self in *The Principles of Psychology* (1890), James wrote that the core of the "me" is always the bodily existence felt to be present at the time ([p.400](../translations/william-james-self-ja.html#sp16), in Japanese). In the same chapter he also writes that we feel the whole mass of our body all the while, and that this gives us an unceasing sense of existing as a person ([p.333](../translations/william-james-self-ja.html#sp8), in Japanese).
+One of those who used the word me distinctly, in the sense of the I that is seen, the I that is known, is the philosopher and psychologist William James (1842–1910). In the summary of the chapter on the self in *The Principles of Psychology* (1890), James wrote that the core of the "me" is always the bodily existence felt to be present at the time ([p.400](../translations/william-james-self-ja.html#sp16), in Japanese). In the same chapter he also writes that we feel the whole cubic mass of our body all the while, and that this gives us an unceasing sense of existing as a person ([p.333](../translations/william-james-self-ja.html#sp8), in Japanese).
 
 James also wrote that, when he observes his own inside carefully, the innermost feeling of self consists mainly of a collection of movements in the head or deep in the throat. He notes that this is so at least for one person, in his own case. Among them, he writes, the glottis stops the breath at every hesitation of thought and every feeling of aversion, and as soon as this passes opens at once and lets the air through, and he says that the feeling of the movement of that air is a strong element of the feeling of assent (p.301). It can be read that, for James, breathing was included in what lies closest to the me.
 
@@ -154,9 +154,9 @@ pjdhiro sees the experience just after waking through the following analogy.
 
 <strong>pjdhiro's analogy (translated by Claude):</strong> An I that only witnesses, like a ghost, with the body's signals cut off.
 
-pjdhiro's view, which places the side that sees as the witness (I) and holds that everything one can point a finger at goes into the me, is in the chapter "Living as a composite of I and me" of "[The Road to James](to-james-en.html#tj-composite)".
+pjdhiro's view, which places the side that sees as the witness (I) and holds that everything one can point to goes into the me, is in the chapter "Living as a composite of I and me" of "[The Road to James](to-james-en.html#tj-composite)".
 
-There are also researchers who put forward the hypothesis that prediction of the feeling of the body is involved in the feeling that one exists. In a 2012 paper Seth and colleagues put forward a model in which the feeling that oneself and the world are really there (the sense of presence) is tied to the errors in the signals from inside the body being successfully canceled by predictions from above. They hold that states of depersonalization arise from the precision of those predictions being pathologically low (section "Introduction"). In the description of the American Psychiatric Association that Seth and colleagues cite, chronic depersonalization is feeling detached from the movements of one's own mind, as if one were a person looking at them from outside (section "Depersonalization, derealization, and DPD"). What this model deals with as a clinical example is depersonalization that goes on for a long time; it has not looked into a single experience just after waking.
+There are also researchers who put forward the hypothesis that prediction of the feeling of the body is involved in the feeling that one exists. In a 2012 paper Seth and colleagues put forward a model in which the feeling that oneself and the world are really there (the sense of presence) is tied to the mismatches in the signals from inside the body being successfully canceled by top-down predictions. They hold that states of depersonalization arise from the precision of those predictions being pathologically low (section "Introduction"). In the description of the American Psychiatric Association that Seth and colleagues cite, chronic depersonalization is feeling detached from the movements of one's own mind, as if one were a person looking at them from outside (section "Depersonalization, derealization, and DPD"). What this model deals with as a clinical example is depersonalization that goes on for a long time; it has not looked into a single experience just after waking.
 
 <details><summary>On depersonalization — pjdhiro's words</summary>
 
@@ -172,7 +172,7 @@ James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, Chapter
 
 Seth, A. K., Suzuki, K., & Critchley, H. D. (2012). An interoceptive predictive coding model of conscious presence. *Frontiers in Psychology* 2, 395. DOI [10.3389/fpsyg.2011.00395](https://doi.org/10.3389/fpsyg.2011.00395) ([full text at Europe PMC](https://europepmc.org/articles/PMC3254200). Publisher's version. Checked against the text: abstract and sections "Introduction" and "Depersonalization, derealization, and DPD"). "The model associates presence with successful suppression by top-down predictions of informative interoceptive signals" (abstract). "disorders of presence (as in DPD) follow from pathologically imprecise interoceptive predictive signals" (Introduction). The authors write that the model is a proposal in a form that can be tested.
 
-The summaries are by Claude.
+The summaries are by Claude. In the Japanese original, so are the translations.
 
 </details>
 
@@ -192,12 +192,12 @@ From pjdhiro's conclusion that the correction of hearing was stopped, it may be 
 
 James's me has, besides the feeling of the body, a side that is decided between oneself and other people. James wrote that a person has as many social selves as there are people who recognize that person and hold an image of them in their minds ([p.294](../translations/william-james-self-ja.html#sp3), in Japanese). In a book of 1902 the sociologist Cooley wrote that people sense in imagination how they and their deeds appear in another's mind, and the judgment of that, and that feelings such as pride and shame well up from there; he called such a social self the "looking-glass self" (pp.151–152). What this page has looked at is the me on the side of the body's signals.
 
-Sources: James (1890), Chapter 10, p.294 (the same copy as in the fold of sources above). Cooley, C. H. (1902). *Human Nature and the Social Order*. New York: Charles Scribner's Sons, Chapter 5, pp.151–152 ([Cornell University holding at the Internet Archive](https://archive.org/details/cu31924032559316). Checked against the text). "A social self of this sort might be called the reflected or looking-glass self" (p.152).
+Sources: James (1890), Chapter 10, p.294 (the same copy as in the fold of sources above). Cooley, C. H. (1902). *Human Nature and the Social Order*. New York: Charles Scribner's Sons, Chapter 5, pp.151–152 ([Cornell University holding at the Internet Archive](https://archive.org/details/cu31924032559316). Checked against the text). "A social self of this sort might be called the reflected or looking-glass self" (p.152). In the Japanese original, the translation is by Claude.
 
 </details>
 
 ### What is not yet known
 
 - Why was the sound heard as "dry"? Are its arriving without being weakened and its being heard as dry the same thing?
-- Is it something that happens only just after waking? Is the same correction involved in the me separating from the I in shikan ("[What Is Shikan (Calming and Insight)](shikan.html)" (in Japanese)) ("[The Road to James](to-james-en.html#tj-shikan)")?
+- Is it something that happens only just after waking? Is the same correction involved when, in shikan ("[What Is Shikan (Calming and Insight)](shikan.html)" (in Japanese)), the me separates from the I ("[The Road to James](to-james-en.html#tj-shikan)")?
 - Is there research that has checked whether the sound of breathing itself is anticipated as one's own movement and weakened?

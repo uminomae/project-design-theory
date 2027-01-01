@@ -1,6 +1,6 @@
 ---
 title: "What Is a Gravity Well: What Happens When You Look Ever Closer?"
-status: English edition of READER-looking-closer.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-looking-closer.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -27,7 +27,9 @@ To see fine detail with a light microscope, one has to shine light of short wave
 
 <a id="lc-microscope"></a>To see something small in fine detail with a light microscope, one has to shine light of short wavelength. This is because the smallest detail that a microscope can tell apart is limited by the wavelength of the light (and by the angle over which the light is collected).
 
-In his 1927 paper, Heisenberg set out a thought experiment in which the position of an electron is measured with a gamma-ray microscope. When light strikes the electron, the electron recoils (the Compton effect) and its momentum is disturbed. The shorter the wavelength, the more finely the position is determined, but the change in momentum that the electron undergoes also grows by that much. Since the direction of the scattered light has a spread, the more finely the position is determined, the harder it becomes to pin down the momentum of the recoil. Heisenberg explained the uncertainty relation with this example of the microscope (it is not a proof of the general form).
+In his 1927 paper, Heisenberg set out a thought experiment in which the position of an electron is measured with a gamma-ray microscope. When light strikes the electron, the electron recoils (the Compton effect) and its momentum is disturbed.
+
+The shorter the wavelength, the more finely the position is determined, but the change in momentum that the electron undergoes also grows by that much. Since the direction of the scattered light has a spread, the more finely the position is determined, the harder it becomes to pin down the momentum of the recoil. Heisenberg explained the uncertainty relation with this example of the microscope (it is not a proof of the general form).
 
 Looking is also a matter of striking what is looked at with something. The finer the detail one tries to see, the greater the momentum of the light one shines, and the more the thing looked at changes.
 
@@ -39,11 +41,15 @@ Hilgevoord, J. & Uffink, J. "The Uncertainty Principle", *Stanford Encyclopedia 
 
 ## However far one divides, no bottom is found
 
-<a id="lc-size"></a>However finely the electron has been examined, no internal structure has been found in it. The Gabrielse group at Northwestern University introduces two ways of measuring that put an upper limit on the size of the electron. One starts from the agreement between precise measurements of the electron's magnetic moment and the prediction of theory, and puts an upper limit on the radius of the electron by assuming a model of its internal structure. The other searched for contact interactions in data from LEP, an accelerator in Europe, and probed for structure in the electron up to an energy scale of about 10 TeV; the group converts this sensitivity into a length and introduces the radius as smaller than 2×10<sup>−20</sup> meters. However many times one divides, no part has come out of which one could say "this is the core".
+<a id="lc-size"></a>However finely the electron has been examined, no internal structure has been found in it. The Gabrielse group at Northwestern University introduces two ways of measuring that put an upper limit on the size of the electron. One starts from the agreement between precise measurements of the electron's magnetic moment and the prediction of theory, and puts an upper limit on the radius of the electron by assuming a model of its internal structure.
+
+The other searched for contact interactions in data from LEP, an accelerator in Europe, and probed for structure in the electron up to an energy scale of about 10 TeV; the group converts this sensitivity into a length and introduces the radius as smaller than 2×10<sup>−20</sup> meters. However many times one divides, no part has come out of which one could say "this is the core".
 
 The proton, which is larger than the electron, does have parts inside. Yet the mass of the proton is not simply the sum of the masses of its parts. The mass of the proton is 938 MeV, and the mass of the valence quarks inside it (the three quarks that determine the proton's properties) is about 3 MeV each. Even the three together come to only about 1% of the proton.
 
-In one study that divided up the mass of the proton with lattice QCD (a method of solving the theory of quarks and gluons on a computer), the energy of the quarks was about 32%, the energy of the gluon field about 36%, a quarter of a quantum effect called the trace anomaly about 23%, and the term related to the masses of the quarks about 9% (the 9% uses a value from earlier research, and the 23% was derived from it and the sum rule, by which the parts add up to the whole mass). The result is that most of the mass of the proton comes not from the masses of the parts inside it but from the energy of the quarks and gluons and from quantum effects.
+In one study that divided up the mass of the proton with lattice QCD (a method of solving the theory of quarks and gluons on a computer), the energy of the quarks was about 32%, the energy of the gluon field about 36%, a quarter of a quantum effect called the trace anomaly about 23%, and the term related to the masses of the quarks about 9% (the 9% uses a value from earlier research, and the 23% was derived from it and the sum rule, by which the parts add up to the whole mass).
+
+The result is that most of the mass of the proton comes not from the masses of the parts inside it but from the energy of the quarks and gluons and from quantum effects.
 
 <details><summary>Sources</summary>
 
@@ -99,7 +105,11 @@ The fine-structure constant α, which expresses the strength of the electromagne
 
 In the view of decoherence, developed by Zeh (1970), Zurek (1981, 1982) and others, large things are never cut off from their surroundings (the environment). As a thing interacts with its surroundings, correlations with the surroundings form, and when one looks at the thing alone, the interference between the components of the superposition (coherence) becomes hard to see, and behavior that looks classical appears.
 
-The time until coherence is lost varies greatly with mass, temperature and how far apart the superposed positions are. In an example that Zurek estimated with a model in which a particle is coupled to a surrounding field (a heat bath), for a 1-gram object at room temperature in a superposition of two positions 1 centimeter apart, the time in which coherence is lost is about 10<sup>−40</sup> times the time over which motion is damped through interaction with the surroundings (the relaxation time). Even if the relaxation time is provisionally set at about the age of the universe (10<sup>17</sup> seconds), it is about 10<sup>−23</sup> seconds. For an electron, this time can be far longer than the time of events that happen at the size of an atom. Quantum or classical is not a choice between two that is decided by the kind of thing; it shifts with the degree of interaction with the surroundings.
+The time until coherence is lost varies greatly with mass, temperature and how far apart the superposed positions are.
+
+In an example that Zurek estimated with a model in which a particle is coupled to a surrounding field (a heat bath), for a 1-gram object at room temperature in a superposition of two positions 1 centimeter apart, the time in which coherence is lost is about 10<sup>−40</sup> times the time over which motion is damped through interaction with the surroundings (the relaxation time). Even if the relaxation time is provisionally set at about the age of the universe (10<sup>17</sup> seconds), it is about 10<sup>−23</sup> seconds.
+
+For an electron, this time can be far longer than the time of events that happen at the size of an atom. Quantum or classical is not a choice between two that is decided by the kind of thing; it shifts with the degree of interaction with the surroundings.
 
 <details><summary>Sources</summary>
 
