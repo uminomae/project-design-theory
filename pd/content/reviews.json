@@ -760,6 +760,15 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "decision-guide.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.017",
+        "model": "ChatGPT（GPT-6.2 Sol）"
+      }
+    ],
     "decision-making.html": [
       {
         "kind": "ai",

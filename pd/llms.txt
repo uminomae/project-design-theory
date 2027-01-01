@@ -125,9 +125,9 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 
 ### 意思決定のやり方
 - URL: https://uminomae.github.io/project-design-theory/reader/decision-guide.html
-- One-line: How do you make a decision, step by step? The page arranges this site's pages on decision-making into six moves: settle and notice, set out options, sense value, hold what still feels off, decide, and act and return. It does not promise the same decision or a good outcome, and some parts are still under construction and shown as such.
+- One-line: How do you make a decision, step by step? The page arranges this site's pages on decision-making into six moves: settle, notice and separate; look at the words received and at the other person; sense value on many axes; look at what still feels off; decide; act and take in what comes back. It does not promise the same decision or a good outcome, and some parts are still under construction and shown as such.
 - Status: updated over time (beta). Written by Claude; the links between the moves are provisional.
-- English version: https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html — "How to Make a Decision — Six Moves, from Before Deciding to After", translated by Claude (2026-12-29). The Japanese page may be newer.
+- English version: https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html — "How to Make a Decision — Six Moves, from Before Deciding to After", translated by Claude (2027-01-01). The Japanese page may be newer.
 
 ### プロジェクトの語は、どこで取り違えられるか
 - URL: https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html
