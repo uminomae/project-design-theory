@@ -71,3 +71,4 @@
 - site-history・site-history-2：棒の図は、字と読み上げの文も英語にした。「読み物と原典の訳のページ」＝pages of readers and of translations of original texts。
 - material-checklist・method-frameworks・creation-framework-patterns・guides-mind・project-pattern-adapter：creation-framework-patterns は日本語版をまだどこからもリンクしないので、英語版も同じにした（`unlinked_pages.py`）。日本の基準・告示の名は、原題に英語の意味を添えた。pjdhiro の言葉は新しい訳が二つある（material-checklist）。段階の表は、英語の表を `mind-state-words.json` に置いた。
 - fear-stages-personality・fear-stages-use・breath-filter・to-james・nonaka-complement-hs：fear-stages-personality の題は、日本語の題（恐れにつなぐ）に合わせ、先に訳してあった別のページの中の呼び名もそろえた。論文の題で日本語だけのものは、原題のまま置いた。
+- zen-circle-hs・julia-potential-hs・requirements-help・business-design-syllabus・design-flow：円相と起業家の問いの動く図は、図の中の字と知らせも英語にした。design-flow の共有画像は、英語の画面の図をそのまま撮った。requirements-help の標準の名は、英語の原題があるものは原題、日本の文書は原題に英語の意味を添えた。

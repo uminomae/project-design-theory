@@ -153,7 +153,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 These are the pages and records of the site that this page draws on. The numbers were counted from the repo's git records and from its rules and ledgers (in Japanese).
 
-- [The Flow of Project Design: a flow from the self, through the work, out to the environment](../reader/design-flow.html) (in Japanese)
+- [The Flow of Project Design: a flow from the self, through the work, out to the environment](../reader/design-flow-en.html)
 - [What I Want to Call Love-Driven Development β](../reader/love-driven-dev-en.html)
 - [How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site](ai-collab-en.html)
 - [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese)

@@ -212,7 +212,7 @@ Perhaps the message gets through more easily if, before putting it in other word
 
 <a id="ps-matome"></a><a id="ps-how"></a>This site deals with emotional processing in addition to information processing. It looks at the practice of project design from three viewpoints: Doing (what we do), Being (what is happening) and Falling (what we are drawn into becoming).
 
-The whole site is also brought together in a single flow diagram that starts from the self, passes through the work and goes out to the environment ("<a href="#ps-flow">The flow of project design</a>"; press it and it opens in a small window). There is also a page that holds the diagram and how to read it, "<a href="design-flow.html">Contents: The Flow of Project Design</a>" (in Japanese).
+The whole site is also brought together in a single flow diagram that starts from the self, passes through the work and goes out to the environment ("<a href="#ps-flow">The flow of project design</a>"; press it and it opens in a small window). There is also a page that holds the diagram and how to read it, "<a href="design-flow-en.html">Contents: The Flow of Project Design</a>".
 
 <figure id="ps-flow" class="ps-flow" data-peek data-peek-dock="Flow" data-peek-title="The flow of project design" hidden><div data-design-flow></div></figure>
 

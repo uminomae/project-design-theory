@@ -965,7 +965,7 @@
      },
      {
       "label": "Question",
-      "text": "This site's HOME has a diagram called the “design flow” (in Japanese), which draws the flow of project design. How, then, was this diagram itself made? And what does one change when one changes the way of making it?"
+      "text": "This site's HOME has a diagram called the “design flow”, which draws the flow of project design. How, then, was this diagram itself made? And what does one change when one changes the way of making it?"
      },
      {
       "label": "Current answer",
@@ -1156,7 +1156,26 @@
     {
      "text": "総論、特論の順に、ねらい・授業の説明・15 回の表を置きます。なぜそう組んだかは、あとの章に置きます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Love-Driven Development to a Course in Project Design",
+    "overview": [
+     {
+      "text": "This is a draft for discussion. It is not a course that is actually offered, and it has no connection with any university, faculty or existing subject. Claude has written out pjdhiro's thinking on what a course in jigyō kōsō (literally, conceiving an undertaking; the English name used for it is Project Design) would look like if it were put together from the top page of Project Design Theory and the reader “What I Want to Call Love-Driven Development β”. The readers in mind are first-year university students just out of high school. The aim is to complete it by the end of 2027."
+     },
+     {
+      "label": "Question",
+      "text": "Does Love-Driven Development contribute to undergraduate courses in jigyō kōsō, whose English name is Project Design?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Love-Driven Development corresponds to a special topic within the study of project design. If it is to be called a general course, an introduction to the range of the study and to the neighboring fields will probably also be needed: something that offers a wide field of view, to be the soil for understanding. In other words, a general course is one that looks widely over the whole of a study, and a special-topics course is one that looks deeply at one theme. So the courses were divided in two. The general course, “Project Design: General Course”, goes once around, like a journey, how far the study of project design looks. The special-topics course, “Love-Driven Development”, follows one way of seeing within it to the end, in the order of the reader."
+     },
+     {
+      "text": "The aim, the course description and the table of 15 sessions are set out first for the general course and then for the special-topics course. Why they were put together this way is placed in the later chapters."
+     }
+    ]
+   }
   },
   "reader/business-words.html": {
    "title": "Love駆動開発：事業の言葉を、心の言葉につなぐ",
@@ -1660,7 +1679,7 @@
      },
      {
       "label": "Current answer",
-      "text": "pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together. The content of the five words is the same as the five stages of creation set out in “Exploring Creation”. “Exploring Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same. In the flow of project design (in Japanese), this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too."
+      "text": "pjdhiro uses five words, field, wave, edge, vortex and bundle, to look at things. With these five words, you look at what is in front of you and grasp whether a fluctuation is rising now, whether things are colliding, or whether they are starting to come together. The content of the five words is the same as the five stages of creation set out in “Exploring Creation”. “Exploring Creation” holds the hypothesis that creation has stages, and the testing of it. This page uses the same five words to look at things on the ground. There are two uses, but the words are the same. In the flow of project design, this framework is used in the step “Analyze the current state”. The current state is analyzed again each time you act and receive feedback, so this framework is used again each time too."
      },
      {
       "text": "Where to use it. In an As-Is/To-Be analysis, this framework is used on the As-Is side. SWOT sorts strengths, weaknesses, opportunities and threats, and a gap analysis compares the current state with a desired one. This framework looks at where a movement is now: still calm, starting to differ, colliding, coming together, or settling into a form that lasts. More than one of these can be going on at once. In work meant to create new value, such as starting a business, it may help you see what is taking shape now. It does not measure value."
@@ -1912,7 +1931,19 @@
     {
      "text": "pjdhiro は、上の図を、横を自分と環境で分けただけの図と見ています。横の軸に沿った度合いも、縦の軸も決めていません。同じ流れを、より細かく描いた図を、下の畳みに置いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: The Flow of Project Design",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "This page brings the whole of this site together in a single flow diagram. The flow runs from the self (head, heart, and body) through the work (analyze, conceive, design, execute) out to the external environment. Green labels are pages on this site; click to open them. In the folds below the diagram, the same flow is shown through an analogy with a web server (as a plane diagram), and then laid directly over the circle of self–other and cognition."
+     },
+     {
+      "text": "pjdhiro sees the diagram above as one that only divides the horizontal direction into self and environment. No degree along the horizontal axis is decided, and no vertical axis either. Diagrams that draw the same flow in finer detail are placed in the folds below."
+     }
+    ]
+   }
   },
   "reader/design-patterns.html": {
    "title": "デザインパターンとは",
@@ -3560,7 +3591,20 @@
      "label": "今の答え",
      "text": "その一歩が式 z → z² + c に似ている、と pjdhiro は見立てました。この式をくり返すと、図の c では、点は散るもの・一点へ寄るもの・縁に残るものに分かれます。いろいろな c の縁に残る点の重なりを「私」、c を Love と呼びたいものと見ると、神・愛・美のポテンシャルも、その縁にあるのかもしれません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How Entrepreneurs Move On, and the Julia Set Formula",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Entrepreneurs seem to move on by repeating this: they try, go back if it does not work out, and when they find something, change the conditions and try again. If that one step resembles z → z² + c, the formula that draws a Julia set, where is the potential of God, love and beauty?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro's way of seeing is that this one step resembles the formula z → z² + c. When this formula is repeated, with the c of the figure, the points part into those that scatter, those that close in on one point and those that remain on the edge. If the overlap of the points that remain on the edges of various c's is seen as the \"I\", and c as what pjdhiro wants to call Love, the potential of God, love and beauty may also be on that edge."
+     }
+    ]
+   }
   },
   "reader/julia-potential.html": {
    "title": "起業家の漸化式と、ジュリア集合",
@@ -6008,7 +6052,20 @@
      "label": "今の答え",
      "text": "役立ちそうな所は、三つあります。要件定義の前に、何のために作るのかという構想を立てる所。望みを聞き、話し合う間に、人の心が動く所。組んだ進め方を、見直す所です。 どれも、標準が触れていないわけではありません。IPA の手引きは、良い構想が要ると書き、聞き方や合意の取り方まで示しています。IREB のシラバスは、進め方を場に合わせて組む手順を挙げています。読めた範囲で見当たりにくいのは、その奥の所です。湧いた構想がどう形になるか。望みを言えないとき、心に何が起きているか。組んだ進め方そのものを、いつ疑うか。このサイトは、おもにそこを書いています。 要件に何を書き、どう確かめ、どう管理するかは、標準に任せます。 つなぎは、まだ途中です。多くの標準では、続けて読むページを挙げただけで、中身の一つずつには触れていません。どこが🚧 工事中かは、どこまでつないだかに並べました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting the Standards of Requirements Definition to This Site",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "For requirements definition there are a number of standards and guides. Where does this site help the people who use them? Where is the boundary between the part the standards take care of and the part this site takes care of?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There are three places where it is likely to help: before requirements definition, where one does the conceiving (kōsō) of what the thing is made for; where something stirs in people's minds while wishes are heard and talked over; and where the way of proceeding one has put together is reviewed. It is not that the standards do not touch on any of these. IPA's guide writes that a good conception is needed, and goes as far as showing ways of listening and of reaching agreement. IREB's syllabus gives steps for putting together a way of proceeding to fit the setting. What is hard to find, within what could be read, is what lies behind that. How does a conception that has welled up take shape? What is happening in the mind when a person cannot say what they wish for? When does one doubt the very way of proceeding one has put together? This site writes mainly about that. What to write in requirements, how to check them and how to manage them are left to the standards. The connecting is still in progress. For many of the standards, the page only names pages to read next, and does not touch on the contents one by one. What is 🚧 under construction is lined up in How far has the connecting gone?"
+     }
+    ]
+   }
   },
   "reader/rotation-multiplication.html": {
    "title": "回転の掛け算とは",
@@ -6796,7 +6853,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (476 of the 485 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (481 of the 490 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -8110,7 +8167,20 @@
      "label": "今の答え",
      "text": "数学で言えるのは、巻きつけることはほかの底でもでき、縦と横の目盛は互いにそろったままだ、ということです。ただ、横の目盛の一つ分が、単位円の上を左回りに歩いた道のり 1 と同じになるのは、底が e のときだけです。e は 2.718… という限りのある数で、∞ の逆数ではありません。それでも、作り方の中に、いちばん大きいもの（無限の刻み）といちばん小さいもの（ゼロの一歩）が、向かい合ったまま入っている、と読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading the Zen Circle with High-School Math",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Euler's identity eiπ + 1 = 0 is a formula that writes \"going half a turn\" on the unit circle. Why, though it is a formula of a circle, does e, a number of growth, come out in it and do so much on the circle?"
+     },
+     {
+      "label": "Current answer",
+      "text": "What can be said in mathematics is that wrapping can be done with other bases too, and that the vertical and horizontal scales stay matched to each other. Only when the base is e, though, does one unit of the horizontal scale become the same as a distance of 1 walked counterclockwise along the unit circle. e is a finite number, 2.718…, and is not the reciprocal of ∞. Even so, it can be read that inside the way it is made, the largest thing (infinitely many steps) and the smallest thing (a step of zero) are contained, still facing each other."
+     }
+    ]
+   }
   },
   "translations/buckle-history-of-civilization-ja.html": {
    "title": "バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む",

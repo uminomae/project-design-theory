@@ -118,7 +118,7 @@ How long to hold it changes with the situation, and there is no right answer, as
 | What one wants to know | Page to read |
 |---|---|
 | The view that what did not turn out as expected is reflected in later decisions | [Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when) |
-| The flow back from carrying out to design and to analysis of the current state | [The Flow of Project Design](design-flow.html) (in Japanese) |
+| The flow back from carrying out to design and to analysis of the current state | [The Flow of Project Design](design-flow-en.html) |
 | That a failure looks different while one is in it and when one looks back on it | [The Direction of Time](no-road-ahead-en.html#nr-fail) |
 
 </div>

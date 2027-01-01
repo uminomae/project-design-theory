@@ -81,7 +81,7 @@ On this site, pjdhiro reviews what the AI has written, and the places where the 
 
 <a id="lt-6"></a>When the same mismatch appears again and again, do not only say it again to the other side; look at what was handed over. Search for what did not fit: how the scope was divided, the words of the aim, the level of detail, or the clues.
 
-On this site, clues such as how many times an error of the same type should occur before the way is looked at again are lined up in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)". Once it is corrected, entrust again. This going back and forth has the same shape as the loop in "[The Flow of Project Design](design-flow.html)" (in Japanese).
+On this site, clues such as how many times an error of the same type should occur before the way is looked at again are lined up in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)". Once it is corrected, entrust again. This going back and forth has the same shape as the loop in "[The Flow of Project Design](design-flow-en.html)".
 
 ## When the other side is a reader
 

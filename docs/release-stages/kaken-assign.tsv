@@ -16,6 +16,7 @@ page	breath-filter	10040 80030	reader/breath-filter.html	止観の体験・知�
 page	breath-filter-en	-	reader/breath-filter-en.html	英語版
 page	buckle-history-of-civilization-ja	01040 03010	translations/buckle-history-of-civilization-ja.html	対訳・統計の規則性
 page	business-design-syllabus	07060 09050	reader/business-design-syllabus.html	事業構想の授業
+page	business-design-syllabus-en	-	reader/business-design-syllabus-en.html	英語版
 page	capacity-after-ai	01080	reader/capacity-after-ai.html	道具と人の分担・労働・能力
 page	comprehension-debt-term	60050	reader/comprehension-debt-term.html	理解負債の語の定義と帰属（ソフトウェア開発）
 page	comprehension-debt-term-en	-	reader/comprehension-debt-term-en.html	英語版
@@ -207,6 +208,7 @@ page	rotation-multiplication	11010	reader/rotation-multiplication.html	数学 II
 page	rotation-multiplication-en	-	reader/rotation-multiplication-en.html	英語版
 page	shelf-ai-society	-	reader/shelf-ai-society.html	並び
 page	design-flow	-	reader/design-flow.html	図を一枚置いた道案内（HOME のデザインフローの図。中身は図のリンクが呼ぶ先のページの側）
+page	design-flow-en	-	reader/design-flow-en.html	英語版
 page	shelf-love	-	reader/shelf-love.html	並び
 page	shelf-mind	-	reader/shelf-mind.html	並び
 page	shelf-number	-	reader/shelf-number.html	並び
@@ -268,7 +270,9 @@ page	vibe-to-code-en	-	reader/vibe-to-code-en.html	英語版
 page	weismann-significance-of-sexual-reproduction-ja	45020 45010 01080	translations/weismann-significance-of-sexual-reproduction-ja.html	対訳
 page	william-james-self-ja	01040 01010 10010	translations/william-james-self-ja.html	対訳
 page	zen-circle-hs	01020 11020 12010	reader/zen-circle-hs.html	禅の円・高校の数学
+page	zen-circle-hs-en	-	reader/zen-circle-hs-en.html	英語版
 page	julia-potential-hs	12020 07060 01050	reader/julia-potential-hs.html	複素力学系・起業家・美（julia-potential の高校生向けの解説。章の並びが同じ）
+page	julia-potential-hs-en	-	reader/julia-potential-hs-en.html	英語版
 page	nonaka-complement-hs	07060	reader/nonaka-complement-hs.html	知識創造の論（nonaka-complement の高校生向けの解説）
 page	nonaka-complement-hs-en	-	reader/nonaka-complement-hs-en.html	英語版
 page	inseparable-abilities	01010 10040 80030	reader/inseparable-abilities.html	暗黙知・技能習得・身体化された認知・内受容・東洋の身体論（哲学・実験心理学・経営学の知識創造・体育学）
@@ -305,6 +309,7 @@ page	agile-en	-	reader/agile-en.html	英語版
 page	requirements-definition	-	reader/requirements-definition.html	要件定義という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	test-driven-development	-	reader/test-driven-development.html	テスト駆動開発という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	requirements-help	-	reader/requirements-help.html	要件定義の標準とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
+page	requirements-help-en	-	reader/requirements-help-en.html	英語版
 page	service-design-12	-	reader/service-design-12.html	サービス設計12箇条とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
 page	service-design-12-1	-	reader/service-design-12-1.html	やり方のページ（主に扱う小区分は置かない）
 page	service-design-12-2	-	reader/service-design-12-2.html	やり方のページ（主に扱う小区分は置かない）

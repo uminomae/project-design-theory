@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/requirements-help-en.html directly.
+  Source: knowledge/research/requirements-help/READER-requirements-help-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of requirements-help.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: requirements-help.html, "要件定義の標準を、このサイトにつなぐ") of "Connecting the Standards of Requirements Definition to This Site". A page that connects, standard by standard, where in requirements definition this site's project design helps. For ISO/IEC/IEEE 29148 (JIS X 0166), SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA's 17 articles, IPA's guides and the Digital Agency's DS-100, it lines up, within what could be read, how far they write about conceiving, hearing wishes and talking over, and putting together and reviewing the way of proceeding, and shows pages to read next. It also places the boundary between the parts, an example of going back and forth, and where this site does not help.
+  This page writes only about where the standards and this site join. The contents and versions of the standards are in requirements-definition.html (in Japanese). "Not found" refers only to what was read for this page; for ISO/IEC/IEEE 29148, BABOK and PMI only the public table of contents or introductory text was checked. There is no evidence that using this site makes requirements definition go well. For how to write a requirements document, go to the standards.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：要件定義の標準ごとに、このサイトのプロジェクトデザインとの境目とつなぎ先を表で並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="where it helps in requirements definition">
+    <meta name="pd-adapts-members" content="ISO/IEC/IEEE 29148（JIS X 0166） | SWEBOK（要求の章） | IREB CPRE | BABOK | PMI の実践ガイド | 共通フレーム | IPA の17ヶ条（2006 年） | IPA の手引き（2019 年・2026 年） | デジタル庁 DS-100 | reader/requirements-definition.html | reader/what-is-project-design.html">
+    <meta name="pd-adapts-ground" content="same-object | the standards and this site look at the same work of deciding, with the people involved, what is to be made; the standards look at what to do and what to write, and this site at how a conception wells up, how something stirs in people's minds and how a way of proceeding is made">
+    <title>Connecting the Standards of Requirements Definition to This Site | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/requirements-help.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A page that connects, standard by standard, where in requirements definition this site&#x27;s project design helps. For ISO/IEC/IEEE 29148 (JIS X 0166), SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA&#x27;s 17 articles, IPA&#x27;s guides and the Digital Agency&#x27;s DS-100, it lines up, within what could be read, how far they write about conceiving, hearing wishes and talking over, and putting together and reviewing the way of proceeding, and shows pages to read next. It also places the boundary between the parts, an example of going back and forth, and where this site does not help.">
+    <meta property="og:title" content="Connecting the Standards of Requirements Definition to This Site">
+    <meta property="og:description" content="A page that connects, standard by standard, where in requirements definition this site&#x27;s project design helps. For ISO/IEC/IEEE 29148 (JIS X 0166), SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA&#x27;s 17 articles, IPA&#x27;s guides and the Digital Agency&#x27;s DS-100, it lines up, within what could be read, how far they write about conceiving, hearing wishes and talking over, and putting together and reviewing the way of proceeding, and shows pages to read next. It also places the boundary between the parts, an example of going back and forth, and where this site does not help.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/requirements-help-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Connecting the Standards of Requirements Definition to This Site. A part in the middle joining two openings of different shapes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/requirements-help-en.png">
+    <meta name="twitter:title" content="Connecting the Standards of Requirements Definition to This Site">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Connecting the Standards of Requirements Definition to This Site",
+          "description": "A page that connects, standard by standard, where in requirements definition this site's project design helps. For ISO/IEC/IEEE 29148 (JIS X 0166), SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA's 17 articles, IPA's guides and the Digital Agency's DS-100, it lines up, within what could be read, how far they write about conceiving, hearing wishes and talking over, and putting together and reviewing the way of proceeding, and shows pages to read next. It also places the boundary between the parts, an example of going back and forth, and where this site does not help.",
+          "keywords": "requirements definition, requirements engineering, ISO/IEC/IEEE 29148, JIS X 0166, SWEBOK, IREB, BABOK, Common Frame, IPA, DS-100, conception, project design, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/requirements-help-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "requirements definition"}, {"@type": "Thing", "name": "project design"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. Raised the question"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/requirements-help.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="requirements-help.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="requirements-help-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: requirements-help.html, "要件定義の標準を、このサイトにつなぐ") of "Connecting the Standards of Requirements Definition to This Site". A page that connects, standard by standard, where in requirements definition this site's project design helps. For ISO/IEC/IEEE 29148 (JIS X 0166), SWEBOK, IREB CPRE, BABOK, PMI, the Common Frame, IPA's 17 articles, IPA's guides and the Digital Agency's DS-100, it lines up, within what could be read, how far they write about conceiving, hearing wishes and talking over, and putting together and reviewing the way of proceeding, and shows pages to read next. It also places the boundary between the parts, an example of going back and forth, and where this site does not help. This page writes only about where the standards and this site join. The contents and versions of the standards are in requirements-definition.html (in Japanese). "Not found" refers only to what was read for this page; for ISO/IEC/IEEE 29148, BABOK and PMI only the public table of contents or introductory text was checked. There is no evidence that using this site makes requirements definition go well. For how to write a requirements document, go to the standards. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/requirements-help/READER-requirements-help-en.md">the English manuscript on GitHub</a><br>
+                Note: The connecting to the standards is still in progress. Places not yet touched on are listed as 🚧 under construction in the chapter "How far has the connecting gone?" <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="requirements-help.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Connecting the Standards of Requirements Definition to This Site</h1>
+                <p class="reader-subtitle">Looking, standard by standard, at the boundary and at where each connects</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="rh-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude answers pjdhiro's question, connects the standards for requirements definition with this site's project design, and sets out, standard by standard, which part each takes care of.</p>
+<p>Question: where in requirements definition does this site help?</p>
+<p>Answer for now: it can be used where the conceiving (<em>kōsō</em>) is done, where something stirs in people's minds, and where the way of proceeding is reviewed, when thinking about what comes after the main points and steps that the standards have shown.</p>
+<p>Outline: the page looks at the boundary between the parts situation by situation, lines up where each standard connects, shows how far the connecting has gone, follows the going back and forth in one example, and places where this site does not help.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/requirements-help-en.png" width="1200" height="630" alt="Connecting the Standards of Requirements Definition to This Site. A part in the middle joining two openings of different shapes" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>For requirements definition there are a number of standards and guides. Where does this site help the people who use them? Where is the boundary between the part the standards take care of and the part this site takes care of?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>There are three places where it is likely to help: before requirements definition, where one does the conceiving (<em>kōsō</em>) of what the thing is made for; where something stirs in people's minds while wishes are heard and talked over; and where the way of proceeding one has put together is reviewed.</p>
+<p>It is not that the standards do not touch on any of these. IPA's guide writes that a good conception is needed, and goes as far as showing ways of listening and of reaching agreement. IREB's syllabus gives steps for putting together a way of proceeding to fit the setting. What is hard to find, within what could be read, is what lies behind that. How does a conception that has welled up take shape? What is happening in the mind when a person cannot say what they wish for? When does one doubt the very way of proceeding one has put together? This site writes mainly about that.</p>
+<p>What to write in requirements, how to check them and how to manage them are left to the standards.</p>
+<p>The connecting is still in progress. For many of the standards, the page only names pages to read next, and does not touch on the contents one by one. What is 🚧 under construction is lined up in <a href="#rh-progress">How far has the connecting gone?</a></p>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Handover notes for LLMs</summary><ul><li>The contents and versions of the standards are in "<a href="requirements-definition.html" hreflang="ja">What Is Requirements Definition?</a>" (in Japanese). This page writes only about where the standards and this site join.</li><li>"Not found" refers to what was read for this page. Do not read it as meaning that it is absent from the whole of the standard. For ISO/IEC/IEEE 29148, BABOK and PMI, only the public table of contents or introductory text has been checked.</li><li>There is no evidence that reading the pages of this site makes requirements definition go well. Pass on the pages it connects to as clues for thinking.</li><li>If you are asked how to write a requirements document, or about its form or items, point to the text of the standards, not to this site.</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="where-do-the-parts-of-the-standards-and-of-this-site-divide" open><summary><h2 class="sec-h2">Where do the parts of the standards and of this site divide?</h2></summary><div class="secbody">
+
+
+<p><a id="rh-border"></a>For example, suppose that a system is to be made from the wish "we want to handle inquiries faster". When one opens a standard, one learns whom to ask, what to write and how to check it.</p>
+<p>Even so, one may come to a stop. What the speed is for in the first place differs from person to person. When asked, people give only safe, noncommittal answers. The way of proceeding that was decided does not fit this team. Such places are lined up situation by situation.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>What the standards write</th>
+<th>What this site writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Situation">Before requirements definition: what it is made for</td>
+<td data-label="What the standards write">That conceiving and planning should be done first. That the purpose of the business should be confirmed. That the present state and the state ahead should be analyzed</td>
+<td data-label="What this site writes">What the word <em>kōsō</em> (conceiving) refers to, and how an image that has welled up is put together. What the methods of current state analysis look at, and what they do not</td>
+</tr>
+<tr>
+<td data-label="Situation">Drawing out and talking over</td>
+<td data-label="What the standards write">Whom to ask, and by which technique. Finding conflicts and resolving them. How to build a relationship of trust, and how the one who listens behaves</td>
+<td data-label="What this site writes">What is happening in people's minds when they cannot say, cannot hear or cannot give way. How the one who listens looks at their own mind</td>
+</tr>
+<tr>
+<td data-label="Situation">Writing, checking and managing</td>
+<td data-label="What the standards write">The kinds of requirements, how to write them, how to check them, and how to handle changes</td>
+<td data-label="What this site writes">Mainly not written about. Left to the standards</td>
+</tr>
+<tr>
+<td data-label="Situation">Making and reviewing the way of proceeding</td>
+<td data-label="What the standards write">The plan for the work of requirements definition. Steps and rough guides for choosing and putting together to fit the setting</td>
+<td data-label="What this site writes">How to put it together to suit how the members are doing. When to doubt the very method one has put together, and how to remake it</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>This division of situations was placed by this page. It is not the division of any of the standards.</p>
+<p>The boundary does not seem to be a single line drawn between the outside and the inside of the standards. Within the same situation, the standards take care of what one should do. This site takes care of what is happening at that time, and of how to review the way of doing things one has put together.</p>
+<p>Nor are the four situations each finished once, in order. While talking things over, what the thing is made for may waver. While writing, one may notice that the way of proceeding does not fit. This site calls the whole of this going back and forth <a href="what-is-project-design.html#pjd-definition">project design</a> (in Japanese). Requirements definition can be read as one of the places one passes through many times within it (this page's reading).</p>
+</div></details><details class="sec" id="where-each-standard-connects" open><summary><h2 class="sec-h2">Where each standard connects</h2></summary><div class="secbody">
+
+
+<p><a id="rh-table"></a>For the three places, how far the standards write is lined up standard by standard. What the standards cover, and their versions, are in the table of "<a href="requirements-definition.html#req-standards">What Is Requirements Definition?</a>" (in Japanese). How far guides to the way projects proceed write about the side of the mind is read and compared in "<a href="guides-mind-en.html">How Far Project Guides Write About the Mind</a>".</p>
+<div class="tablefit cols-5 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Standard</th>
+<th>Conceiving: what it is made for</th>
+<th>Mind: hearing wishes and talking over</th>
+<th>Making and reviewing the way of proceeding</th>
+<th>What to read next on this site</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Standard">ISO/IEC/IEEE 29148 (JIS X 0166)</td>
+<td data-label="Conceiving: what it is made for">The table of contents has a "business or mission analysis process"</td>
+<td data-label="Mind: hearing wishes and talking over">Cannot be checked from the public table of contents</td>
+<td data-label="Making and reviewing the way of proceeding">The table of contents has a "tailoring policy", for adjusting to fit the setting</td>
+<td data-label="What to read next on this site"><a href="kousou.html">What Is <em>Kōsō</em> (Conceiving)?</a> (in Japanese)<br><a href="method-design-en.html">Designing How a Project Proceeds</a></td>
+</tr>
+<tr>
+<td data-label="Standard">SWEBOK (the chapter on requirements)</td>
+<td data-label="Conceiving: what it is made for">Gives a technique of asking "why" again and again until one reaches the real problem</td>
+<td data-label="Mind: hearing wishes and talking over">Writes that many requirements have not been put into words.<br>For conflicts, gives the way of resolving them by talking.<br>In another chapter, names fear of failure and emotional state as things that hinder problem solving</td>
+<td data-label="Making and reviewing the way of proceeding">Holds that it is to be adjusted to fit the organization and the project</td>
+<td data-label="What to read next on this site"><a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a> (in Japanese)<br><a href="negotiation.html">What is negotiation?</a> (in Japanese)<br><a href="psychological-safety-en.html">What Is Psychological Safety</a></td>
+</tr>
+<tr>
+<td data-label="Standard">IREB CPRE</td>
+<td data-label="Conceiving: what it is made for">Places among its principles that it is not enough just to deliver what was wished for.<br>Names techniques for generating ideas</td>
+<td data-label="Mind: hearing wishes and talking over">Counts trust among the things that help shared understanding.<br>Includes values and relationships among the kinds of conflict</td>
+<td data-label="Making and reviewing the way of proceeding">Gives five steps for putting together a way to fit the setting.<br>One does not reuse an earlier success without reflecting on it</td>
+<td data-label="What to read next on this site"><a href="psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind</a><br><a href="conflict-en.html">What Is Conflict?</a><br><a href="asis-tobe-loops-en.html">How the Project Design Flow Is Made</a></td>
+</tr>
+<tr>
+<td data-label="Standard">BABOK</td>
+<td data-label="Conceiving: what it is made for">The table of contents has the present state, the future state and the strategy for change</td>
+<td data-label="Mind: hearing wishes and talking over">The table of contents has a chapter on elicitation and collaboration, and behavioral characteristics, communication skills and interaction skills</td>
+<td data-label="Making and reviewing the way of proceeding">The table of contents has planning of the approach</td>
+<td data-label="What to read next on this site"><a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a> (in Japanese)<br><a href="what-is-interpersonal-skills-en.html">What Are Interpersonal Skills?</a></td>
+</tr>
+<tr>
+<td data-label="Standard">PMI's practice guide</td>
+<td data-label="Conceiving: what it is made for">Cannot be checked from the introductory text</td>
+<td data-label="Mind: hearing wishes and talking over">Cannot be checked from the introductory text</td>
+<td data-label="Making and reviewing the way of proceeding">Says that it shows tasks, knowledge and skills</td>
+<td data-label="What to read next on this site"><a href="method-design-en.html">Designing How a Project Proceeds</a></td>
+</tr>
+<tr>
+<td data-label="Standard">Common Frame (<em>Kyōtsū Frame</em>, Japan)</td>
+<td data-label="Conceiving: what it is made for">Places in the planning process the work of conceiving</td>
+<td data-label="Mind: hearing wishes and talking over">Not found in the overview that was read</td>
+<td data-label="Making and reviewing the way of proceeding">Does not decide the development method.<br>Asks one to choose and rearrange tasks to fit the characteristics</td>
+<td data-label="What to read next on this site"><a href="kousou.html">What Is <em>Kōsō</em> (Conceiving)?</a> (in Japanese)<br><a href="method-conditions-en.html">Conditions for applying project methods</a></td>
+</tr>
+<tr>
+<td data-label="Standard">IPA's 17 articles (2006)</td>
+<td data-label="Conceiving: what it is made for">Asks that the policy and aims of the system be spread to everyone involved</td>
+<td data-label="Mind: hearing wishes and talking over">Places in Article 1 that the wishes of the ordering side and the side that makes it conflict.<br>Asks for agreement in substance, not in name</td>
+<td data-label="Making and reviewing the way of proceeding">Asks one not to go on while requirements are undecided.<br>Divides functions into stages to fit cost and delivery date</td>
+<td data-label="What to read next on this site"><a href="conflict-en.html">What Is Conflict?</a><br><a href="negotiation.html">What is negotiation?</a> (in Japanese)<br><a href="loss-first-en.html">Say first what will not be lost</a></td>
+</tr>
+<tr>
+<td data-label="Standard">IPA's guides (2019, 2026)</td>
+<td data-label="Conceiving: what it is made for">Write that without a good conception there is no good requirements definition.<br>Ask one to doubt the conditions one has been given</td>
+<td data-label="Mind: hearing wishes and talking over">Write that a relationship of trust is needed.<br>Also touch on ways of listening, workplaces that resist change, and the stages in which a team grows</td>
+<td data-label="Making and reviewing the way of proceeding">Write in detail about planning and monitoring (2019).<br>Change the depth according to scale and risk (2026)</td>
+<td data-label="What to read next on this site"><a href="loss-first-en.html">Say first what will not be lost</a><br><a href="trust-en.html">What Is Trust</a><br><a href="developmental-stages-en.html#the-same-words-are-received-differently-by-stage">What Are Developmental Stages?</a><br><a href="asis-tobe-loops-en.html">How the Project Design Flow Is Made</a></td>
+</tr>
+<tr>
+<td data-label="Standard">Digital Agency DS-100 (Japan)</td>
+<td data-label="Conceiving: what it is made for">Places planning of services and operations before requirements definition</td>
+<td data-label="Mind: hearing wishes and talking over">Its 12 principles of service design include starting from users' needs and paying attention to everyone involved</td>
+<td data-label="Making and reviewing the way of proceeding">To be used by adjusting it to the characteristics.<br>The project plan is revised at each stage</td>
+<td data-label="What to read next on this site"><a href="service-design-12.html">Connecting the 12 Principles of Service Design to This Site</a> (in Japanese)<br><a href="letting-design-en.html">How to Have Others Design</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Note — what was read</summary>
+
+<p>For SWEBOK, the chapter on requirements and the section on psychology in the chapter on professional practice (chapter 14) were read. For IREB, the text of the syllabus was read, and the whole was searched for the words emotion, fear, psychology and anxiety. For IPA's 2019 guide and the Digital Agency's DS-100, requirements definition and the chapters before it were read, and the rest was searched by words. For IPA's 2026 guide, the beginning of Part 1, the passage on tailoring and the section on eliciting requirements were read, and the rest was searched by words for the side of the mind. For IPA's 17 articles, the whole booklet was read. For the Common Frame, IPA's overview was read. For ISO/IEC/IEEE 29148, only the public table of contents of JIS X 0166; for BABOK, only the public table of contents; for PMI, only the public introductory text.</p>
+</details>
+
+<h3 id="isoiecieee-29148">ISO/IEC/IEEE 29148</h3>
+<p>The text of the standard has to be paid for, and this page has looked only at the public table of contents of JIS X 0166. The table of contents has a "business or mission analysis process" before the requirements of stakeholders are defined, and a "tailoring policy" in an annex.</p>
+<p>When there is no conception yet to hand to that analysis, "<a href="kousou.html">What Is <em>Kōsō</em> (Conceiving)?</a>" (in Japanese) is the entrance.</p>
+<h3 id="swebok">SWEBOK</h3>
+<p>The chapter on requirements includes a technique called 5-whys, in which one keeps asking "why" until one reaches the real problem behind a requirement. It also writes that many of the requirements of a product have not been put into words, or lie in information not yet collected. On conflicts, it holds that in many cases it is not wise for the engineer to decide alone, and gives the way of talking with those involved and agreeing.</p>
+<p>When deciding whether to look at a problem in the environment, the organization, the work or people's minds, "<a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a>" (in Japanese) lines up, method by method, what is looked at and what is not. When a discussion becomes tangled, "<a href="negotiation.html">What is negotiation?</a>" (in Japanese) sets the settlement of interests and the exchange of feelings side by side.</p>
+<p>The chapter on professional practice has a section on group dynamics and psychology. It names fear of failure, unconscious assumptions, the atmosphere of the workplace and the person's own emotional state as things that can hinder the ability to solve problems. This is about the side of the engineer. Why fear makes it harder to speak up is what "<a href="psychological-safety-en.html">What Is Psychological Safety</a>" goes on to.</p>
+<h3 id="ireb-cpre">IREB CPRE</h3>
+<p>The syllabus is a document that lines up what is to be learned. The eighth of its principles is the principle of innovation, that it is not enough just to deliver what was wished for. As techniques for generating ideas, it names brainstorming, design thinking and others. It also writes that resolving a conflict requires a deep understanding of the nature of the conflict and of the attitudes of those involved. Conflicts of values and conflicts of relationships are also included among the kinds.</p>
+<p>The syllabus names delight and being able to feel at ease as things to be delivered to those involved. How fear and anxiety work on a discussion was not found. When thinking about how to understand attitudes, "<a href="psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind</a>" and "<a href="conflict-en.html">What Is Conflict?</a>" are what comes next.</p>
+<p>On the way of proceeding, it recommends five steps in which one looks at the influencing factors before putting it together. It also writes that a way of doing things that went well before should not be reused without reflecting on it. When to doubt the way of doing things itself, and how to remake it, is dealt with in "<a href="asis-tobe-loops-en.html">How the Project Design Flow Is Made</a>".</p>
+<h3 id="babok">BABOK</h3>
+<p>This page has looked only at the public table of contents. The table of contents has chapters on strategy analysis and on elicitation and collaboration. Behavioral characteristics and interaction skills are also lined up as underlying abilities.</p>
+<p>As entrances, "<a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a>" (in Japanese) and "<a href="what-is-interpersonal-skills-en.html">What Are Interpersonal Skills?</a>" seem close.</p>
+<h3 id="pmis-practice-guide">PMI's practice guide</h3>
+<p>This page has looked only at the public introductory text.</p>
+<p>For Disciplined Agile, also from PMI, whose text was read, "<a href="guide-da.html">Finding Pages on This Site from PMI Disciplined Agile</a>" (in Japanese) has connections item by item.</p>
+<h3 id="the-common-frame">The Common Frame</h3>
+<p>Common Frame 2013 places "drafting a conception of the system" within the planning process. It is the work of conceiving new operations and a new system for solving the issues of the business. It is a framework that decides what is to be done, and does not decide development models or techniques. The overview shows how to choose and rearrange tasks to fit the characteristics of the organization or project.</p>
+<p>If one comes to a stop where it is written that a conception is to be formed, "<a href="kousou.html">What Is <em>Kōsō</em> (Conceiving)?</a>" (in Japanese) looks from several sides at how a conception wells up and comes to be put together. For how to choose methods when rearranging, "<a href="method-conditions-en.html">Conditions for applying project methods</a>" lines up, method by method, the settings each fits.</p>
+<h3 id="ipas-17-articles">IPA's 17 articles</h3>
+<p>In 2006, IPA's Software Engineering Center issued "17 principles for tackling the move to IT from the furthest upstream". It is a small booklet that shows, for the ordering side and the side that makes it, principles for thinking and acting. Each article writes what the ordering side does and what the contracted side does. What has been connected so far is the following six articles. The numbers are the original numbers.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>What the booklet writes</th>
+<th>What to read next on this site</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Article">Article 1<br>The wishes of users and vendors conflict</td>
+<td data-label="What the booklet writes">The side that uses the system wants to work out requirements at length and have the cost decided early. The side that makes it wishes for the opposite.<br>It asks that each know the other's responsibilities, duties and wishes</td>
+<td data-label="What to read next on this site"><a href="conflict-en.html">What Is Conflict?</a>: looks at the state in which movements in opposite directions stand side by side, undecided</td>
+</tr>
+<tr>
+<td data-label="Article">Article 4<br>Do not go on to the next process without agreement among the stakeholders</td>
+<td data-label="What the booklet writes">Confirming agreement is the work of the ordering side.<br>Both sides check that no one involved has been left out</td>
+<td data-label="What to read next on this site"><a href="nemawashi-en.html">What Is Nemawashi?</a>: talking with those involved before the public occasion</td>
+</tr>
+<tr>
+<td data-label="Article">Article 8<br>Making the policy and aims of the system known to all is the key to success</td>
+<td data-label="What the booklet writes">When the aims are not spread, each person thinks about requirements in their own way</td>
+<td data-label="What to read next on this site"><a href="kousou.html">What Is <em>Kōsō</em> (Conceiving)?</a> (in Japanese): when the words for the aims have not taken shape yet</td>
+</tr>
+<tr>
+<td data-label="Article">Article 10<br>The requirements document is the bible, to be returned to whenever anything happens</td>
+<td data-label="What the booklet writes">Agreement in substance, not agreement in name, is indispensable</td>
+<td data-label="What to read next on this site"><a href="meeting-en.html#mt-link">What Is a Meeting?</a>: what remains unsaid beneath voices of agreement</td>
+</tr>
+<tr>
+<td data-label="Article">Article 14<br>There can be no requirements definition that says "the same as now"</td>
+<td data-label="What the booklet writes">One looks not only into the functions but also into how the present system is being used</td>
+<td data-label="What to read next on this site"><a href="loss-first-en.html">Say first what will not be lost</a>: what does the person who says "the same as now" want to keep?</td>
+</tr>
+<tr>
+<td data-label="Article">Article 16<br>Functional requirements swell. Cost and delivery date hold them down</td>
+<td data-label="What the booklet writes">It separates the stage of freely generating ideas from the stage of narrowing them down</td>
+<td data-label="What to read next on this site"><a href="decision-stopping-en.html">Connecting Five Theories of Decision-Making to the Question of When to Stop</a>: deciding when to stop generating ideas</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: <a href="https://web.archive.org/web/20261116080128/https://www.ipa.go.jp/archive/publish/qv6pgp0000000xa0-att/000005109.pdf">IPA/SEC, 「超上流から攻める IT 化の原理原則17ヶ条」 [17 principles for tackling the move to IT from the furthest upstream]</a> (in Japanese; Articles 1, 4, 8, 10, 14 and 16). The names of the articles are the original names, in Claude's translation, and the contents were shortened by this page.</p>
+</details>
+
+<p><a id="rh-17-open"></a>The remaining eleven articles are 🚧 under construction. Where they connect has not been looked at yet.</p>
+<ul>
+<li>Article 2: An arrangement comes to hold through agreement and approval</li>
+<li>Article 3: Putting off the settling of requirements that decide the success or failure of the project is strictly forbidden</li>
+<li>Article 5: Estimating in several stages reduces the risks of both sides</li>
+<li>Article 6: The cost of bringing a system into being is not only software development</li>
+<li>Article 7: Give weight to life-cycle cost</li>
+<li>Article 9: Requirements definition is the responsibility of the ordering side</li>
+<li>Article 11: An excellent requirements document is one that sets out the development of the system precisely and in detail</li>
+<li>Article 12: Requirements that are not expressed are not realized in the system</li>
+<li>Article 13: Requirements that are not put into numbers are judged by different criteria from person to person</li>
+<li>Article 15: Requirements definition is defining a business system that is "usable"</li>
+<li>Article 17: Requirements definition carries accountability</li>
+</ul>
+<p>For example, when someone says "the same as now is fine", Article 14 asks the contracted side to ask again, "What are the present requirements in the first place?" The person who is asked again may feel blamed.</p>
+<p>Even if "the same as now" is not enough as a requirement, it can be taken as a sign that there is something the person does not want to lose (this page's reading). If one first confirms what is to be kept and then asks again, it may become easier to get into how the system is used.</p>
+<p>The booklet calls conflicting wishes "the beginning of misfortune", and asks both sides to know each other's. What happens in each person's mind when wishes collide was not found in the text that was read.</p>
+<h3 id="ipas-guides">IPA's guides</h3>
+<p>The 2019 guide writes, addressing senior management, "Without a good conception there is no good requirements definition", and asks that the conception be confirmed before going into requirements definition.</p>
+<p>The 2026 guide writes that one should not turn the conditions one has been given straight into requirements, but check, in the light of the purpose, whether that judgment or procedure is really needed. A clue for when to doubt not only the conditions but also the way of proceeding is in "<a href="asis-tobe-loops-en.html#atl-when">How the Project Design Flow Is Made</a>".</p>
+<p>They also touch on the side of people. The 2019 guide writes that workplaces resist large changes because people want to continue the work they are used to. It also introduces the stages in which a team is formed, by the psychologist Tuckman.</p>
+<p>As a means for when agreement does not move ahead, it names building a relationship of trust. It also recommends repeating questions and attentive listening, and visiting the other person many times and thinking together about their particular problems.</p>
+<p>What the person who wants to continue fears losing was not found within what was read. "<a href="loss-first-en.html">Say first what will not be lost</a>" and "<a href="trust-en.html">What Is Trust</a>" (both in Japanese) are clues for thinking about that.</p>
+<p>How differently the same question may sound to the other person can be compared in the tables of "<a href="mind-state-words.html">How Words Are Misread by State of Mind</a>" (in Japanese).</p>
+<h3 id="digital-agency-ds-100">Digital Agency DS-100</h3>
+<p>Before requirements definition there is a chapter on planning services and operations. The "attitude and viewpoint" of that chapter is the "12 principles of service design". It is mainly principles for how to make a service, and how to face people is also included. The readings, article by article, are lined up in "<a href="service-design-12.html">Connecting the 12 Principles of Service Design to This Site</a>" (in Japanese). It also asks one to grasp the present state and consider it with service design thinking.</p>
+<p>The guideline also asks that it not be applied uniformly but be adjusted to the characteristics of the project. For standing in the other person's position, being able to see how their way of receiving things differs from one's own is a clue.</p>
+<p>Beneath the same words "I'm fine" there can be different feelings, depending on the <a href="developmental-stages-en.html#the-same-words-are-received-differently-by-stage">stage of ego development</a>. What to hand over when planning or design is entrusted to the outside is in "<a href="letting-design-en.html">How to Have Others Design</a>". For the practical guidebook from the same Digital Agency, "<a href="guide-ds120.html">Finding Pages on This Site from the Digital Agency DS-120</a>" (in Japanese) has connections item by item.</p>
+</div></details><details class="sec" id="how-far-has-the-connecting-gone" open><summary><h2 class="sec-h2">How far has the connecting gone?</h2></summary><div class="secbody">
+
+
+<p><a id="rh-progress"></a>The aim is a way of connecting like "<a href="service-design-12-1.html">Putting Article 1 of the 12 Principles of Service Design into Practice</a>" (in Japanese). It starts from the original text of the article, lines up what to do in steps, and lets one open this site's ways of doing things from the places where one comes to a stop. For Article 1 the steps have been put together from start to finish, and those for Article 2 are being made now. Both are still under construction.</p>
+<p>The rest divides into places where pages to read next have been named and places not yet touched on.</p>
+<div class="tablefit cols-3 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Standard</th>
+<th>Where connections have been named</th>
+<th>🚧 Under construction: not yet touched on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Standard">ISO/IEC/IEEE 29148 (JIS X 0166)</td>
+<td data-label="Where connections have been named">The entrance to conceiving, and adjusting the way of proceeding</td>
+<td data-label="🚧 Under construction: not yet touched on">The text of the standard. Not read yet</td>
+</tr>
+<tr>
+<td data-label="Standard">SWEBOK (the chapter on requirements)</td>
+<td data-label="Where connections have been named">The technique of asking "why" again and again.<br>Conflicts resolved by talking.<br>Psychology on the side of the engineer</td>
+<td data-label="🚧 Under construction: not yet touched on">Where requirements come from, and the elicitation techniques one by one.<br>How to set priorities (only touched on in the example below).<br>How readily requirements change</td>
+</tr>
+<tr>
+<td data-label="Standard">IREB CPRE</td>
+<td data-label="Where connections have been named">Shared understanding and trust, and the principle of innovation.<br>Resolving conflicts.<br>The five steps for putting together a way of proceeding</td>
+<td data-label="🚧 Under construction: not yet touched on">Of the nine principles, the six other than shared understanding, innovation and disciplined work.<br>Where requirements come from, and the elicitation techniques one by one</td>
+</tr>
+<tr>
+<td data-label="Standard">BABOK</td>
+<td data-label="Where connections have been named">Only the entrance seen from the table of contents</td>
+<td data-label="🚧 Under construction: not yet touched on">The text. Not read yet</td>
+</tr>
+<tr>
+<td data-label="Standard">PMI's practice guide</td>
+<td data-label="Where connections have been named">Only the entrance seen from the introductory text</td>
+<td data-label="🚧 Under construction: not yet touched on">The text. Not read yet</td>
+</tr>
+<tr>
+<td data-label="Standard">Common Frame</td>
+<td data-label="Where connections have been named">Drafting the conception in planning.<br>Choosing and rearranging tasks</td>
+<td data-label="🚧 Under construction: not yet touched on">The contents of the requirements definition process</td>
+</tr>
+<tr>
+<td data-label="Standard">IPA's 17 articles</td>
+<td data-label="Where connections have been named">Six articles</td>
+<td data-label="🚧 Under construction: not yet touched on"><a href="#rh-17-open">The remaining eleven articles</a></td>
+</tr>
+<tr>
+<td data-label="Standard">IPA's guide (2019)</td>
+<td data-label="Where connections have been named">Conceiving, workplaces that resist change, the stages of a team, trust and attentive listening</td>
+<td data-label="🚧 Under construction: not yet touched on">The rest, one by one, of the problems and knacks when eliciting and analyzing business requirements (chapter 4).<br>The rest, one by one, from the start-up to the closing of requirements definition (chapter 6)</td>
+</tr>
+<tr>
+<td data-label="Standard">IPA's guide (2026)</td>
+<td data-label="Where connections have been named">Where the conditions one has been given are doubted.<br>Eliciting requirements</td>
+<td data-label="🚧 Under construction: not yet touched on">How requirements management changes in the age of AI (Part 2).<br>Modeling, rules and institutions, and taking root in the organization (Parts 3 to 5)</td>
+</tr>
+<tr>
+<td data-label="Standard">Digital Agency DS-100</td>
+<td data-label="Where connections have been named">The 12 principles of service design in the chapter on planning.<br>For Article 1, <a href="service-design-12-1.html">the steps have been put together from start to finish</a> (in Japanese).<br>The other articles are <a href="service-design-12.html#sd-stroke">drafts</a> (in Japanese), and the steps for Article 2 are being made now</td>
+<td data-label="🚧 Under construction: not yet touched on">The chapter on requirements definition (Part 3, chapter 5).<br>Chapter 5 of the <a href="guide-ds120.html">practical guidebook DS-120</a> (in Japanese), which explains the same chapter in detail, has not been connected yet either</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>How to write requirements, their form, how to check them and how to manage changes are not counted as under construction. They are left to the standards (<a href="#rh-not">Where this site does not help</a>).</p>
+</div></details><details class="sec" id="following-the-going-back-and-forth-in-one-example" open><summary><h2 class="sec-h2">Following the going back and forth in one example</h2></summary><div class="secbody">
+
+
+<p><a id="rh-example"></a>Let us return to the example "we want to handle inquiries faster". The way of using is to go ahead with the standards, open this site when one comes to a stop, and return to the standards again. The example was made by Claude.</p>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What happens</th>
+<th>Where one goes ahead with the standards</th>
+<th>Where one thinks with this site</th>
+<th>What one writes on returning to the standards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What happens">The meaning of "faster" differs from person to person</td>
+<td data-label="Where one goes ahead with the standards">Confirm and share the purpose (IPA)</td>
+<td data-label="Where one thinks with this site">Check whether people are looking at separate places of the same thing. <a href="blind-men-elephant.html">The Blind Men and the Elephant</a> (in Japanese)</td>
+<td data-label="What one writes on returning to the standards">Write, as the purpose, what the speed is for</td>
+</tr>
+<tr>
+<td data-label="What happens">A person at the inquiry desk says, "I'm not having any trouble as things are"</td>
+<td data-label="Where one goes ahead with the standards">Draw out the wishes of those involved (IREB, SWEBOK)</td>
+<td data-label="Where one thinks with this site">Think about what makes it hard to speak up, and what the person feels they would lose. <a href="psychological-safety-en.html">What Is Psychological Safety</a>, <a href="loss-first-en.html">Say first what will not be lost</a></td>
+<td data-label="What one writes on returning to the standards">Write the way of doing things they want to keep as one of the requirements</td>
+</tr>
+<tr>
+<td data-label="What happens">The words of the inquiry desk and of the department in charge do not match</td>
+<td data-label="Where one goes ahead with the standards">Make a glossary that aligns the meanings of words (IREB)</td>
+<td data-label="Where one thinks with this site">Place a table of correspondence between the two sets of words. <a href="project-pattern-adapter-en.html">A design pattern for projects: Adapter</a></td>
+<td data-label="What one writes on returning to the standards">Put the names and meanings of the categories into the glossary</td>
+</tr>
+<tr>
+<td data-label="What happens">People waver between adding requirements and closing the list to new ones</td>
+<td data-label="Where one goes ahead with the standards">Set priorities (SWEBOK, IPA)</td>
+<td data-label="Where one thinks with this site">Ask when to stop, when to decide and when to review. <a href="decision-stopping-en.html">Connecting Five Theories of Decision-Making to the Question of When to Stop</a></td>
+<td data-label="What one writes on returning to the standards">Write what is put off, and when it will be reviewed</td>
+</tr>
+<tr>
+<td data-label="What happens">The way of proceeding that was decided does not fit the team</td>
+<td data-label="Where one goes ahead with the standards">Put together a way of proceeding to fit the setting (IREB)</td>
+<td data-label="Where one thinks with this site">Put the parts of the way of proceeding together again to suit how the people are doing. <a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a></td>
+<td data-label="What one writes on returning to the standards">Correct the plan for requirements definition</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Every cell in the rightmost column returns to something the standards write. What was thought about on this site does not take the place of requirements. It is written into purposes, requirements, terms and plans, and takes a form that can be checked with other people.</p>
+</div></details><details class="sec" id="where-this-site-does-not-help" open><summary><h2 class="sec-h2">Where this site does not help</h2></summary><div class="secbody">
+
+
+<p><a id="rh-not"></a>For the following, this site is not enough. This is separate from being under construction; these are places left to outside materials.</p>
+<ul>
+<li><strong>How to write, form and items</strong>: for what to write in a requirements document, one needs to go to the standards and the official templates. The Digital Agency's DS-120 gives guidance to templates (<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf#page=198">PDF p. 198</a>, in Japanese).</li>
+<li><strong>How to check, and managing changes</strong>: for inspecting omissions and contradictions and for recording the links between requirements, there is accumulated work on the side of the standards and tools. The chapter on requirements in <a href="https://www.swebok.org/">SWEBOK</a> and chapter 6 of <a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">IREB's syllabus</a> are the entrances.</li>
+<li><strong>Contracts, laws and rules of a field</strong>: for public procurement and for the rules of fields concerned with safety, one needs to look at the text of each.</li>
+</ul>
+<p>There is also no record confirming that requirements definition goes well when the pages of this site are used. The pages on the side of the mind contain many examples from pjdhiro's practice and hypotheses based on research. They cannot be used as grounds for deciding what is in another person's mind.</p>
+</div></details><details class="sec" id="held-questions"><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+<ul>
+<li>What differs between requirements definition that used the pages of this site and requirements definition that did not?</li>
+<li>When the person who forms the conception and the person who defines the requirements are different, what of the conception remains without being conveyed?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+<p><a id="rh-method"></a>pjdhiro raised the large question. Claude wrote the side of the standards by reading the public texts, tables of contents and introductory texts. Dividing the places where it helps into three, the division of situations and where each standard connects are Claude's readings. In the Japanese original, the translations of the English materials are also Claude's. On this English page, the wording taken from Japanese materials, including the names of the 17 articles, is Claude's translation, and what the English materials write is given as a gist.</p>
+</div></details><details class="sec" id="sources" open><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+
+
+<p><a id="rh-sources"></a>The bibliographic details and links to the originals are gathered in the sources of "<a href="requirements-definition.html">What Is Requirements Definition?</a>" (in Japanese). Here only the places consulted for this page are written.</p>
+<ul>
+<li><strong>JIS X 0166:2021</strong> (ISO/IEC/IEEE 29148:2018): the table of contents in the public <a href="https://webdesk.jsa.or.jp/preview/pre_jis_x_00166_000_000_2021_j_ed10_ch.pdf">preview</a> (6.2, Annex C) (in Japanese)</li>
+<li><strong>SWEBOK Guide v4.0</strong>: chapter 1 (requirements not put into words 1-7, 5-whys 1-8, conflict 1-10), chapter 14 (group dynamics and psychology 14-9 to 14-10) (<a href="https://www.swebok.org/">official page</a>; <a href="https://mycourses.aalto.fi/pluginfile.php/2367766/mod_resource/content/3/swebok-v4.pdf">copy that was read</a>)</li>
+<li><strong>IREB CPRE Foundation Level Syllabus 3.3.0</strong>: shared understanding and trust p. 15, innovation and not reusing pp. 17–18, techniques for generating ideas pp. 33–34, conflict pp. 34–35, putting together a way of proceeding pp. 36–40 (<a href="https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf">official PDF</a>)</li>
+<li><strong>BABOK Guide v3</strong>: the table of contents of chapters 3, 4, 6 and 9 (<a href="https://www.iiba.org/knowledgehub/the-business-analysis-standard/">IIBA's public table of contents</a>)</li>
+<li><strong>PMI, <em>Requirements Management: A Practice Guide</em></strong>: <a href="https://web.archive.org/web/20261024015140/https://www.pmi.org/standards/requirements-management">introductory text</a></li>
+<li><strong>Common Frame 2013</strong>: 『共通フレーム 2013 の概説』 [Overview of Common Frame 2013], slides 9, 21 and 34–39 (<a href="https://web.archive.org/web/20260624174539/https://www.ipa.go.jp/archive/files/000027415.pdf">Wayback record</a>) (in Japanese)</li>
+<li><strong>IPA/SEC, 『超上流から攻める IT 化の原理原則17ヶ条』</strong> [17 principles for tackling the move to IT from the furthest upstream] (2006): Articles 1, 4, 8, 10, 14 and 16 (printed pp. 8–29; <a href="https://web.archive.org/web/20261116080128/https://www.ipa.go.jp/archive/publish/qv6pgp0000000xa0-att/000005109.pdf">Wayback record</a>) (in Japanese)</li>
+<li><strong>IPA, 『ユーザのための要件定義ガイド 第 2 版』</strong> [Guide to requirements definition for users, 2nd edition] (2019): resistance of workplaces p. 24, conception p. 42, confirming the purpose pp. 107–109, stages of a team and attentive listening pp. 247–249, visiting p. 258, when agreement does not move ahead pp. 314–315 (<a href="https://web.archive.org/web/20261124083002/https://www.ipa.go.jp/archive/publish/qv6pgp0000000wrt-att/000079352.pdf">Wayback record</a>) (in Japanese)</li>
+<li><strong>IPA, 『AI 時代の要求管理ハンドブック』</strong> [Handbook of requirements management in the age of AI] (2026): tailoring (page 16 of the PDF), section 1.4, section 2.2 (<a href="https://www.ipa.go.jp/digital/kaihatsu/rqr7mi000000f5up-att/req-mgmt-hb.pdf">official PDF</a>) (in Japanese)</li>
+<li><strong>Digital Agency DS-100</strong> (revised June 2026): tailoring p. 36, revising the project plan in stages p. 41, attitude and viewpoint, and planning pp. 49–51 (<a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/54d8725e/20260715_resources_standard_guidelines_guideline_01.pdf">official PDF</a>) (in Japanese)</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="requirements-definition.html" hreflang="ja">What Is Requirements Definition? (in Japanese)</a> ・
+                <a href="method-design-en.html">Designing How a Project Proceeds</a> ・
+                <a href="design-rules.html" hreflang="ja">Designing the method of project design (in Japanese)</a> ・
+                <a href="requirements-help.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -649,9 +649,8 @@
   {
    "id": "agile",
    "see": {
-    "href": "agile.html",
-    "label": "What Is Agile?",
-    "ja": true
+    "href": "agile-en.html",
+    "label": "What Is Agile?"
    },
    "name": "Agile methods (general term)",
    "en": "Agile software development",
@@ -810,9 +809,8 @@
   {
    "id": "scrum",
    "see": {
-    "href": "agile.html#ag-scrum",
-    "label": "“Where did the name Scrum come from?” in What Is Agile?",
-    "ja": true
+    "href": "agile-en.html#ag-scrum",
+    "label": "“Where did the name Scrum come from?” in What Is Agile?"
    },
    "name": "Scrum",
    "en": "",

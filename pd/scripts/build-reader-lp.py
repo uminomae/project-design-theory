@@ -1888,9 +1888,23 @@ PAGES = [
         "flow",
     ),
     (
+        # 禅の円を、高校の数学で読むの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/euler-unfolded/READER-zen-circle-hs-en.md",
+        ROOT / "scripts/reader-zen-circle-hs-en-template.html",
+        ROOT / "reader/zen-circle-hs-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/julia-potential/READER-julia-potential-hs.md",
         ROOT / "scripts/reader-julia-potential-hs-template.html",
         ROOT / "reader/julia-potential-hs.html",
+        "flow",
+    ),
+    (
+        # 起業家の進み方と、ジュリア集合の式の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/julia-potential/READER-julia-potential-hs-en.md",
+        ROOT / "scripts/reader-julia-potential-hs-en-template.html",
+        ROOT / "reader/julia-potential-hs-en.html",
         "flow",
     ),
     (
@@ -2167,6 +2181,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 要件定義の標準を、このサイトにつなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/requirements-help/READER-requirements-help-en.md",
+        ROOT / "scripts/reader-requirements-help-en-template.html",
+        ROOT / "reader/requirements-help-en.html",
+        "flow",
+    ),
+    (
         # サービス設計12箇条を、このサイトにつなぐ（工事中・アダプタ）。外の指針を条ごとにこのサイトへつなぐ（2026-12-27）
         ROOT / "knowledge/research/service-design-12/READER-service-design-12.md",
         ROOT / "scripts/reader-service-design-12-template.html",
@@ -2293,6 +2314,13 @@ PAGES = [
         ROOT / "knowledge/research/business-design-syllabus/READER-business-design-syllabus.md",
         ROOT / "scripts/reader-business-design-syllabus-template.html",
         ROOT / "reader/business-design-syllabus.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発を、事業構想の授業につなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/business-design-syllabus/READER-business-design-syllabus-en.md",
+        ROOT / "scripts/reader-business-design-syllabus-en-template.html",
+        ROOT / "reader/business-design-syllabus-en.html",
         "flow",
     ),
     (
@@ -2657,6 +2685,13 @@ PAGES = [
         ROOT / "knowledge/research/design-flow/READER-design-flow.md",
         ROOT / "scripts/reader-design-flow-template.html",
         ROOT / "reader/design-flow.html",
+        "flow",
+    ),
+    (
+        # プロジェクトデザインのフローの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/design-flow/READER-design-flow-en.md",
+        ROOT / "scripts/reader-design-flow-en-template.html",
+        ROOT / "reader/design-flow-en.html",
         "flow",
     ),
     (

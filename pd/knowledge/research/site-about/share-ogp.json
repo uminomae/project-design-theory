@@ -20,6 +20,7 @@
 "breath-filter": ["log", "聞こえていなかった呼吸の音", "意識に昇る前の補正と、me", 0],
 "breath-filter-en": ["log", "The Sound of Breathing That Had Not Been Heard", "The correction before something rises to consciousness, and the me", 0],
 "business-design-syllabus": ["adapter", "Love駆動開発を、事業構想の授業につなぐ", "事業構想の試案 — 総論と特論、それぞれ 15 回", 0],
+"business-design-syllabus-en": ["adapter", "Connecting Love-Driven Development to a Course in Project Design", "A proposal for project design (jigyō kōsō) — a general course and a special-topics course, 15 sessions each", 0],
 "business-words": ["adapter", "Love駆動開発：事業の言葉を、心の言葉につなぐ", "構想・心の言葉・価値創造 — Love駆動開発と呼びたいもの β から", 0],
 "c4-model": ["concept", "C4 モデル", ["段の分け方", "記号", "狙い", "補う図", "勧めること"], ["図を描く"]],
 "capacity-after-ai": ["own-lib", "AI の時代に、差になるスキルは何か", "判断力と、それを支える七つの力", 0],
@@ -124,6 +125,7 @@
 "judgment": ["concept", "判断力", ["一旦の定義", "現状分析力", "辞書の定義", "育ち方"], ["判断する", "判断してしまう"]],
 "judgment-ai-era": ["map", "AI 時代の判断力", "判断力と、意思決定のやり方と、デザイン方法のデザイン方法", 0],
 "julia-potential-hs": ["own-lib", "起業家の進み方と、ジュリア集合の式", "高校生向けのやさしい解説", 0],
+"julia-potential-hs-en": ["own-lib", "How Entrepreneurs Move On, and the Julia Set Formula", "A simple explanation for high school students", 0],
 "julia-set": ["concept", "ジュリア集合", ["集まる点", "z² + c のとき", "一歩の形（z² + c）", "ひとつながりか粉かを決めるもの", "形が重なる相手"], []],
 "just-feeling": ["concept", "ただ感じる", ["感じるもの", "足さないもの", "感じている私"], ["ただ感じる"]],
 "kaken-map": ["log", "科研費の審査区分で測った、このサイトの範囲", "", 0],
@@ -217,6 +219,7 @@
 "reasoning": ["concept", "推論", ["第一の切れ目", "広げる側の当て", "形", "類推の席"], ["推論する"]],
 "requirements-definition": ["concept", "要件定義", ["決めること", "入力", "出力", "書くものの区分", "日程と体制の置き場"], ["引き出す", "分析する", "書く", "確かめる", "管理する"]],
 "requirements-help": ["adapter", "要件定義の標準を、このサイトにつなぐ", "標準ごとに、境目とつなぎ先を見る", 0],
+"requirements-help-en": ["adapter", "Connecting the Standards of Requirements Definition to This Site", "Looking, standard by standard, at the boundary and at where each connects", 0],
 "rotation-multiplication": ["concept", "回転の掛け算", ["虚軸の上の点", "四元数の掛け算"], ["−1 を掛ける", "i を掛ける"]],
 "saintification": ["adapter", "聖人化：良い意味だけが残った言葉を集める", "内発的動機・共感・カリスマ・情熱・創造性・起業家", 0],
 "saintification-en": ["adapter", "Saintification: Words That Kept Only Their Good Meaning", "Intrinsic motivation, empathy, charisma, passion, creativity, entrepreneur", 0],
@@ -312,5 +315,6 @@
 "witness": ["concept", "目撃者", ["見るもの", "見られないこと", "見られるものとの関係"], []],
 "witness-and-code": ["adapter", "自己を、計算機科学の言葉につなぐ", "見る働きの置き場所と、見ることを見るのは何かの止め方で、計算の論を並べる", 0],
 "witness-and-code-en": ["adapter", "Connecting the Self to the Language of Computer Science", "Accounts from computing, compared by where they place the act of seeing and where they stop the regress that begins when one asks what sees the seeing", 0],
-"zen-circle-hs": ["own-lib", "禅の円を、高校の数学で読む", "e が円で大活躍するわけを、地球儀で探す", 0]
+"zen-circle-hs": ["own-lib", "禅の円を、高校の数学で読む", "e が円で大活躍するわけを、地球儀で探す", 0],
+"zen-circle-hs-en": ["own-lib", "Reading the Zen Circle with High-School Math", "Looking on a globe for why e does so much on the circle", 0]
 }

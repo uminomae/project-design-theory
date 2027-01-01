@@ -165,6 +165,9 @@
   "reader/breath-filter.html": [
    "instances"
   ],
+  "reader/business-design-syllabus-en.html": [
+   "interface"
+  ],
   "reader/business-design-syllabus.html": [
    "interface"
   ],
@@ -899,6 +902,9 @@
   ],
   "reader/requirements-definition.html": [
    "class"
+  ],
+  "reader/requirements-help-en.html": [
+   "interface"
   ],
   "reader/requirements-help.html": [
    "interface"

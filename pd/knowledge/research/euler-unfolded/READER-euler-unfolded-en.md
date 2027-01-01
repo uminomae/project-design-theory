@@ -11,7 +11,7 @@ date: 2026-12-29
 <p>Question: why does e, a number of growth, come out in a formula that goes half a turn round the unit circle?</p>
 <p>Answer for now: only when the base is e is the θ in e<sup>iθ</sup> itself the distance walked counterclockwise along the unit circle, and e comes to look like a number that translates between a ship's chart and the plane.</p>
 <p>Outline: the page starts from the likeness between the Zen circle and the unit circle, takes the quaternions as the foundation and goes down the levels of one and the same projection, looks at 0 and ∞, the ring of the number line, the one point where two rings overlap, and what e is, and comes back to the Zen circle.</p>
-<p>A version that follows the same path in the words of high school mathematics, one thing per step, is “<a href="zen-circle-hs.html" hreflang="ja">Reading the Zen circle with high-school math</a>” (in Japanese).</p>
+<p>A version that follows the same path in the words of high school mathematics, one thing per step, is “<a href="zen-circle-hs-en.html">Reading the Zen circle with high-school math</a>”.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -492,7 +492,7 @@ What gives rise to the direction at a right angle on the plane is not e but i. e
 
 <!--OPEN-->
 
-<a id="eo-circle"></a><span class="step-mark">View</span>Now that the pictures of the circle and of 0 and ∞ are all here, the page comes back to the Zen circle of the beginning. So far it has been talking about e and the unit circle, but the starting point was pjdhiro's feeling that the Zen circle looks like the unit circle. An explanation that reads this chapter in the words of high school mathematics only is “[Reading the Zen circle with high-school math](zen-circle-hs.html)” (in Japanese).
+<a id="eo-circle"></a><span class="step-mark">View</span>Now that the pictures of the circle and of 0 and ∞ are all here, the page comes back to the Zen circle of the beginning. So far it has been talking about e and the unit circle, but the starting point was pjdhiro's feeling that the Zen circle looks like the unit circle. An explanation that reads this chapter in the words of high school mathematics only is “[Reading the Zen circle with high-school math](zen-circle-hs-en.html)”.
 
 **0 and ∞ are two equal poles**
 
@@ -517,7 +517,7 @@ What gives rise to the direction at a right angle on the plane is not e but i. e
 <details><summary>More — in the words of mathematics</summary>
 
 - Multiply the number of steps n and the one step 1/n, and it is always 1. e = lim (1 + 1/n)<sup>n</sup> is the value that comes from dividing this 1 into n parts and piling them up while growing.
-- A shorter wording for high school students is in the paragraph “[e, standing between the two poles](zen-circle-hs.html#zh-aha)” of “Reading the Zen circle with high-school math” (in Japanese).
+- A shorter wording for high school students is in the paragraph “[e, standing between the two poles](zen-circle-hs-en.html#zh-aha)” of “Reading the Zen circle with high-school math” (in Japanese).
 
 </details>
 
@@ -848,7 +848,7 @@ With this way of counting, the points gathered by the iteration in reverse are c
 
 <!--OPEN-->
 
-<a id="eo-more"></a>That e<sup>iθ</sup> is a point going round a circle, and the five numbers of e<sup>iπ</sup> + 1 = 0, are on the separate page “[Euler's formula](euler-formula.html)” (in Japanese). An explanation that looks at the multiplication that turns, from −1 to i, one step at a time from the number line is in the reader “[What Is the Multiplication of Rotations?](rotation-multiplication-en.html)”. An explanation that follows the chapter on the Zen circle in the words of high school mathematics, with pictures and words, is “[Reading the Zen circle with high-school math](zen-circle-hs.html)” (in Japanese).
+<a id="eo-more"></a>That e<sup>iθ</sup> is a point going round a circle, and the five numbers of e<sup>iπ</sup> + 1 = 0, are on the separate page “[Euler's formula](euler-formula.html)” (in Japanese). An explanation that looks at the multiplication that turns, from −1 to i, one step at a time from the number line is in the reader “[What Is the Multiplication of Rotations?](rotation-multiplication-en.html)”. An explanation that follows the chapter on the Zen circle in the words of high school mathematics, with pictures and words, is “[Reading the Zen circle with high-school math](zen-circle-hs-en.html)”.
 
 The story of a circle being treated as if it were the truth also connects to the cloud in the circle in the reader on Julia sets (the cloud made inside the line of radius 2 by the overlapping points of the edges of the Julia sets of various c). The cloud in the circle, and the entrepreneur's recurrence relation, are in the page “[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-cloud)”.
 

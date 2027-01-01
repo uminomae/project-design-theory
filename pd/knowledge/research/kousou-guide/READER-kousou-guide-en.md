@@ -66,7 +66,7 @@ The numbers are an order for reading. When something is learned by taking action
 
 ### 7. Hand over to design — one can go back to any earlier step
 
-<a id="kg-7"></a>Hand the assembled image over to design. When something is learned while designing or while putting the design into practice, go back to an earlier step. How a project goes back is in the figure in "[Contents: The Flow of Project Design](design-flow.html)" (in Japanese).
+<a id="kg-7"></a>Hand the assembled image over to design. When something is learned while designing or while putting the design into practice, go back to an earlier step. How a project goes back is in the figure in "[Contents: The Flow of Project Design](design-flow-en.html)".
 
 🚧 Under construction (the detailed procedure for this step)
 

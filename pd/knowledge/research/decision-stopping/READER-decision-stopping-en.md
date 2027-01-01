@@ -91,7 +91,7 @@ It is a form in which the time to revisit is decided before acting. The policies
 
 "How long to hold on to the sense that something is off" is empty in every row. The five theories write about searching, recognizing, promising and keeping watch. Holding on to a sense that something is off, and keeping it as an open question, is not their main topic.
 
-On this site, holding is dealt with in "[What Is Holding (*hōji*)?](holding.html)" (in Japanese). How long to hold it changes with the situation, and there is no right answer, as pjdhiro sees it. Instead of deciding a time in advance, one acts, takes in what has come back from the environment, and returns to design or to the analysis of the current state. This loop is in "[Contents: The Flow of Project Design](design-flow.html)" (in Japanese).
+On this site, holding is dealt with in "[What Is Holding (*hōji*)?](holding.html)" (in Japanese). How long to hold it changes with the situation, and there is no right answer, as pjdhiro sees it. Instead of deciding a time in advance, one acts, takes in what has come back from the environment, and returns to design or to the analysis of the current state. This loop is in "[Contents: The Flow of Project Design](design-flow-en.html)".
 
 The two theories that have an answer to "When to revisit" are the ones that deal with planning work. One looks for the reason after a promise could not be kept. The other decides the condition for revisiting beforehand.
 

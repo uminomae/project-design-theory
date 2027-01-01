@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/julia-potential-hs-en.html directly.
+  Source: knowledge/research/julia-potential/READER-julia-potential-hs-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of julia-potential-hs.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: julia-potential-hs.html, "起業家の進み方と、ジュリア集合の式") of "How Entrepreneurs Move On, and the Julia Set Formula". A simple explanation for high school students that puts onto one page the thread of the reader "The Entrepreneur's Recurrence Relation, and Julia Sets", using the words of mathematics as little as possible. It sees how entrepreneurs move on as a nested depth-first search, writes it as a recurrence relation in which the result of one step becomes the start of the next, and applies it to z → z² + c, the formula that draws a Julia set. A movable figure shows points forming a vortex when moved forward and scattering to the edge (the Julia set) when followed back. It follows the question of the potential of God, love and beauty, the hypothesis that beauty may be close to the entrepreneur's energy, and the view that reads the cloud in the circle, the overlap of the edges of the various possible c's, as the "I". The application to the formula is written as a hypothesis (under construction).
+  It is called from the beginning of the reader "The Entrepreneur's Recurrence Relation, and Julia Sets" (julia-potential). How the points behave under z → z² + c is mathematical fact; that the overlap becomes a horizontally long cloud was checked by Claude's calculation. Placing z as the self in the brain, z² as the multiplication of self and self and c as what pjdhiro wants to call Love, and reading the cloud in the circle as the "I", are hypotheses, not claims of proof.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：pdInquiry：「起業家は、どう進んでいるように見えるか」から「最初の問いに戻る」まで、問いを立てて見立てを組み直す／動かす模型の concept：前へ打つ点・遡る点・円いっぱいに放った点を描く図（canvas）とその読み方。内側の topic：動かす模型の concept（図）">
+    <title>How Entrepreneurs Move On, and the Julia Set Formula | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/julia-potential-hs-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/julia-potential-hs.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/julia-potential-hs-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A simple explanation for high school students that puts onto one page the thread of the reader &quot;The Entrepreneur&#x27;s Recurrence Relation, and Julia Sets&quot;, using the words of mathematics as little as possible. It sees how entrepreneurs move on as a nested depth-first search, writes it as a recurrence relation in which the result of one step becomes the start of the next, and applies it to z → z² + c, the formula that draws a Julia set. A movable figure shows points forming a vortex when moved forward and scattering to the edge (the Julia set) when followed back. It follows the question of the potential of God, love and beauty, the hypothesis that beauty may be close to the entrepreneur&#x27;s energy, and the view that reads the cloud in the circle, the overlap of the edges of the various possible c&#x27;s, as the &quot;I&quot;. The application to the formula is written as a hypothesis (under construction).">
+    <meta property="og:title" content="How Entrepreneurs Move On, and the Julia Set Formula">
+    <meta property="og:description" content="A simple explanation for high school students that puts onto one page the thread of the reader &quot;The Entrepreneur&#x27;s Recurrence Relation, and Julia Sets&quot;, using the words of mathematics as little as possible. It sees how entrepreneurs move on as a nested depth-first search, writes it as a recurrence relation in which the result of one step becomes the start of the next, and applies it to z → z² + c, the formula that draws a Julia set. A movable figure shows points forming a vortex when moved forward and scattering to the edge (the Julia set) when followed back. It follows the question of the potential of God, love and beauty, the hypothesis that beauty may be close to the entrepreneur&#x27;s energy, and the view that reads the cloud in the circle, the overlap of the edges of the various possible c&#x27;s, as the &quot;I&quot;. The application to the formula is written as a hypothesis (under construction).">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/julia-potential-hs-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/julia-potential-hs-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="How Entrepreneurs Move On, and the Julia Set Formula. One spot of a contour map, seen enlarged">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/julia-potential-hs-en.png">
+    <meta name="twitter:title" content="How Entrepreneurs Move On, and the Julia Set Formula">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <style>
+    /* 図を一つだけ動かす（z → z² + c の前へ・逆に・たくさんの点）。色は読み物の紺と金 */
+    .jh-figure { display: grid; gap: 0.6rem; }
+    .jh-figure canvas { width: 100%; max-width: 560px; height: auto; aspect-ratio: 1 / 1; border-radius: 8px; background: #0f1628; display: block; margin: 0 auto; }
+    .jh-ctrl { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+    .jh-ctrl button { font: inherit; font-size: 0.9rem; border: 1px solid currentColor; background: transparent; color: inherit; border-radius: 999px; padding: 0.35rem 0.9rem; cursor: pointer; }
+    .jh-ctrl button[aria-pressed="true"] { background: rgba(233, 196, 106, 0.25); }
+    .jh-ctrl button:focus-visible { outline: 2px solid #e9c46a; outline-offset: 2px; }
+    .jh-cap { font-size: 0.92rem; min-height: 3.4em; margin: 0; }
+    .jh-legend { font-size: 0.82rem; opacity: 0.8; margin: 0; }
+    .jh-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: middle; margin-right: 4px; }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "How Entrepreneurs Move On, and the Julia Set Formula",
+          "description": "A simple explanation for high school students that puts onto one page the thread of the reader \"The Entrepreneur's Recurrence Relation, and Julia Sets\", using the words of mathematics as little as possible. It sees how entrepreneurs move on as a nested depth-first search, writes it as a recurrence relation in which the result of one step becomes the start of the next, and applies it to z → z² + c, the formula that draws a Julia set. A movable figure shows points forming a vortex when moved forward and scattering to the edge (the Julia set) when followed back. It follows the question of the potential of God, love and beauty, the hypothesis that beauty may be close to the entrepreneur's energy, and the view that reads the cloud in the circle, the overlap of the edges of the various possible c's, as the \"I\". The application to the formula is written as a hypothesis (under construction).",
+          "keywords": "entrepreneur, effectuation, depth-first search, recurrence relation, Julia set, complex numbers, beauty, Love-Driven Development, for high school students, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/julia-potential-hs-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/julia-potential-hs-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Julia set"}, {"@type": "Thing", "name": "recurrence relation"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. The words of the quoted views"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/julia-potential-hs.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="julia-potential-hs.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="julia-potential-hs-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: julia-potential-hs.html, "起業家の進み方と、ジュリア集合の式") of "How Entrepreneurs Move On, and the Julia Set Formula". A simple explanation for high school students that puts onto one page the thread of the reader "The Entrepreneur's Recurrence Relation, and Julia Sets", using the words of mathematics as little as possible. It sees how entrepreneurs move on as a nested depth-first search, writes it as a recurrence relation in which the result of one step becomes the start of the next, and applies it to z → z² + c, the formula that draws a Julia set. A movable figure shows points forming a vortex when moved forward and scattering to the edge (the Julia set) when followed back. It follows the question of the potential of God, love and beauty, the hypothesis that beauty may be close to the entrepreneur's energy, and the view that reads the cloud in the circle, the overlap of the edges of the various possible c's, as the "I". The application to the formula is written as a hypothesis (under construction). It is called from the beginning of the reader "The Entrepreneur's Recurrence Relation, and Julia Sets" (julia-potential). How the points behave under z → z² + c is mathematical fact; that the overlap becomes a horizontally long cloud was checked by Claude's calculation. Placing z as the self in the brain, z² as the multiplication of self and self and c as what pjdhiro wants to call Love, and reading the cloud in the circle as the "I", are hypotheses, not claims of proof. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/julia-potential/READER-julia-potential-hs-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="julia-potential-hs.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>How Entrepreneurs Move On, and the Julia Set Formula</h1>
+                <p class="reader-subtitle">A simple explanation for high school students</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="jh-gist"><span class="reader-lead__label">In short</span>
+<p>At pjdhiro's request, Claude follows on this page the thread of the reader "The Entrepreneur's Recurrence Relation, and Julia Sets", using one figure that moves and as few of the words of mathematics as possible.</p>
+<p>Question: if the entrepreneur's one step resembles the formula that draws a Julia set, where is the potential of God, love and beauty?</p>
+<p>Answer for now: if the overlap of the points that remain on the edges of various c's is seen as the "I", the potential of God, love and beauty may also be on that edge.</p>
+<p>Outline: the page starts from how entrepreneurs move on and from recurrence relations, applies meanings to the letters of the formula, looks at how following the formula forward gives a vortex and following it back gives an edge, and goes on to the field of God, love and beauty, and to the "I" that is held on the edge.</p>
+</div>
+
+<p>The original reader is the following page.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="julia-potential-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/julia-potential.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">The Entrepreneur's Recurrence Relation, and Julia Sets</span><span class="reader-linkcard__sub">A reader that applies the form that repeats the entrepreneur's one step to z → z² + c, the recurrence relation of Julia sets.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/julia-potential-en.html</span></span>
+</a>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/julia-potential-hs-en.png" width="1200" height="630" alt="How Entrepreneurs Move On, and the Julia Set Formula. One spot of a contour map, seen enlarged" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Entrepreneurs seem to move on by repeating this: they try, go back if it does not work out, and when they find something, change the conditions and try again. If that one step resembles <code>z → z² + c</code>, the formula that draws a Julia set, where is the potential of God, love and beauty?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>pjdhiro's way of seeing is that this one step resembles the formula <code>z → z² + c</code>. When this formula is repeated, with the <code>c</code> of the figure, the points part into those that scatter, those that close in on one point and those that remain on the edge. If the overlap of the points that remain on the edges of various <code>c</code>'s is seen as the "I", and <code>c</code> as what pjdhiro wants to call Love, the potential of God, love and beauty may also be on that edge.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-do-entrepreneurs-seem-to-move-on" open><summary><h2 class="sec-h2">How do entrepreneurs seem to move on?</h2></summary><div class="secbody">
+
+
+<p><a id="jh-dfs"></a>People who start something new do not have a map from the beginning. They try with what they have at hand, go back if it does not work out, and try another path. When you try out a new way of practicing in a school club, you may be moving on in a similar way.</p>
+<p>In programming, a shape in which forks in the road spread out like branches is called a "tree". A way of following it in which you go along one branch as far as you can, and if that does not work out go back to the fork just before and try the next branch, is called depth-first search (DFS). What happens, then, after you have followed one tree and found something? pjdhiro sees it like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> When you find something at the end of a DFS (depth-first search), I think that from there you change the conditions and parameters, and the next search begins on a different tree. A DFS is nested inside a DFS. It isn't that you do one DFS and your life is over, is it?</p>
+</blockquote>
+<p><strong>From the place where something was found, a search begins again on the next tree, with changed conditions.</strong> It is a form in which the next search is inside a search. One moves on while holding, as experience, even what did not work out, and on the way back brings all the experience so far together.</p>
+<p>About this way of keeping going without stopping, pjdhiro recalls the saying "doing business means never tiring of it" (<em>akinai wa akinai</em>). It is a play on words: in Japanese both "doing business" (商い) and "not getting tired of it" (飽きない) can be read <em>akinai</em>.</p>
+</div></details><details class="sec" id="the-result-of-one-step-becomes-the-start-of-the-next" open><summary><h2 class="sec-h2">The result of one step becomes the start of the next</h2></summary><div class="secbody">
+
+
+<p><a id="jh-rec"></a>A repetition in which a rule is applied to the previous result to give the next is called, in mathematics, a recurrence relation. For example, "double the previous number" goes 1, 2, 4, 8, ….</p>
+<p>Written in the simplest way, the entrepreneur's one step becomes the following repetition. It is a procedure pjdhiro wrote in imitation of the language of computers (pseudocode).</p>
+<pre><code>current_self = initial_self
+while continuing:
+  part_changed_by_meeting = meet_someone(current_self)
+  current_self = current_self + part_changed_by_meeting</code></pre>
+<p><strong>The current self plus the part that changed by meeting someone becomes the next self.</strong> Because the next value is decided from the previous value, it has the form of a recurrence relation.</p>
+</div></details><details class="sec" id="what-pjdhiro-wants-to-call-love-shifts-things-like-gravity" open><summary><h2 class="sec-h2">What pjdhiro wants to call Love shifts things, like gravity</h2></summary><div class="secbody">
+
+
+<p><a id="jh-drift"></a>Seeing this procedure, pjdhiro put their way of seeing like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> A recurrence relation is like an entrepreneur. What I want to call Love drifts, like gravity. That is like the recurrence relation of a Julia set.</p>
+</blockquote>
+<p>To drift is to be pushed by a current and shift little by little, as if floating. Just as gravity bends little by little the path along which things pass, <strong>the way of seeing is that what pjdhiro wants to call Love may be shifting the entrepreneur, at each step, in the same direction by the same amount.</strong></p>
+</div></details><details class="sec" id="trying-it-on-the-formula-that-draws-a-julia-set" open><summary><h2 class="sec-h2">Trying it on the formula that draws a Julia set</h2></summary><div class="secbody">
+
+
+<p><a id="jh-julia"></a>Let us put in, before the addition, one move, "multiply the current self by the current self", and replace what is added with something that pulls by the same amount at each step (what pjdhiro wants to call Love).</p>
+<pre><code>current_self = initial_self
+while continuing:
+  current_self = current_self × current_self + pull</code></pre>
+<p>Written in symbols, it is <code>z → z² + c</code>. Square the current <code>z</code>, add <code>c</code>, and make that the next <code>z</code>. <code>z</code> and <code>c</code> are each a number that can be shown as one point on a plane (a complex number). When a point is squared, its angle seen from the origin is doubled, and its distance from the origin is squared.</p>
+<p><strong>When this formula is repeated, the intricate shape that forms at the boundary between the points that scatter far away and the points that do not is the Julia set.</strong> This page calls this boundary the edge.</p>
+</div></details><details class="sec" id="applying-meanings-provisionally-to-the-letters-of-the-formula" open><summary><h2 class="sec-h2">Applying meanings, provisionally, to the letters of the formula</h2></summary><div class="secbody">
+
+
+<p><a id="jh-assign"></a>The following meanings are provisionally applied to the letters of the formula.</p>
+<div class="tablefit">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Letter of the formula</th>
+<th>Meaning provisionally applied</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Letter of the formula"><code>z</code></td>
+<td data-label="Meaning provisionally applied">The self in the entrepreneur's brain. Noticing and deciding are both included in the workings of that self</td>
+</tr>
+<tr>
+<td data-label="Letter of the formula"><code>z²</code></td>
+<td data-label="Meaning provisionally applied">The multiplication of self and self that happens in the brain</td>
+</tr>
+<tr>
+<td data-label="Letter of the formula"><code>+ c</code></td>
+<td data-label="Meaning provisionally applied">The force by which what pjdhiro wants to call Love, like gravity, pulls at each step in the same direction by the same amount</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p><strong>That <code>z</code> is placed as the self in the brain was decided from the squaring.</strong> This is because, for a self to be multiplied by a self, there have to be several selves inside the entrepreneur to be multiplied together.</p>
+</div></details><details class="sec" id="the-self-may-not-be-one" open><summary><h2 class="sec-h2">The self may not be one</h2></summary><div class="secbody">
+
+
+<p><a id="jh-self"></a>The view that the self is not one has a foothold in research on the brain. The neuroscientist Skipper and colleagues brought together 912 brain-imaging studies that looked into the self. When the processing related to the self was divided into 10 forms by how close the words of the studies' titles and abstracts were, there was no one place in the brain common to all the forms; Skipper and colleagues see processing related to the self as arising when systems scattered here and there in the brain combine, scene by scene (2026; a paper before peer review by specialists). Reading this, pjdhiro saw the squaring like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> The self is not single. If so, my image is that self and self collaborate creatively, as if squaring.</p>
+</blockquote>
+<p><strong>What comes of two selves being multiplied together does not come out of either one self alone.</strong> Self and self may collaborate and give birth, in the next step, to what does not come out of one.</p>
+</div></details><details class="sec" id="moved-forward-a-vortex-followed-back-an-edge" open><summary><h2 class="sec-h2">Moved forward, a vortex; followed back, an edge</h2></summary><div class="secbody">
+
+
+<p><a id="jh-fig"></a>Let us actually calculate. The <code>c</code> of the figure is a value chosen so that, near the one point the points close in on, they turn about 137.5° around that point at each step and close in by a factor of 0.97. 137.5° is an angle called the golden angle, the smaller of the two angles when one full round of a circle is divided by the golden ratio (about 1.618). It also comes out in the arrangement of sunflower seeds.</p>
+<figure class="glow-card reader-figure jh-figure"><canvas id="jh-cv" width="600" height="600" aria-label="A figure showing how the points placed by repeating z → z² + c forward swirl in a vortex and close in on one place; how the points followed back from there one step at a time scatter along an intricate boundary; and how points released all over a circle part into those that scatter and those that close in on one point, while the points placed on the edge remain on the edge"></canvas><div class="jh-ctrl" role="group" aria-label="Figure controls"><button type="button" id="jh-b-fwd">① Move forward</button><button type="button" id="jh-b-back">② Follow back</button><button type="button" id="jh-b-cloud">③ Release many points</button><button type="button" id="jh-b-reset">Start over</button></div><p class="jh-cap" id="jh-cap" aria-live="polite">Click "① Move forward", and the points given by repeating the formula from 0 are placed one by one.</p><p class="jh-legend" id="jh-legend"><span class="jh-dot" style="background:#e9c46a"></span>Points moved forward &emsp;<span class="jh-dot" style="background:#8fb3ff"></span>Points followed back</p></figure>
+
+<p>The points moved forward do not fly outside but swirl in a vortex and close in on one place. When the formula is followed back from the last point placed, at each stage the candidates for the one before split into two. This is because there are two square roots that undo the squaring, a plus and a minus. <strong>Follow back many stages, and most of the points scatter very near the edge, and the shape of the edge comes into view.</strong></p>
+</div></details><details class="sec" id="the-paths-that-could-have-been-may-be-lined-up-on-the-edge" open><summary><h2 class="sec-h2">The paths that could have been may be lined up on the edge</h2></summary><div class="secbody">
+
+
+<p><a id="jh-paths"></a>Though the formula is the same, the shape is entirely different depending on whether one moves forward or follows back. Looking at this figure, pjdhiro raised the following question.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's question (translated by Claude):</strong> What does the relation between the trajectory of this vortex and the Julia set mean? I want to read that by intuition.</p>
+</blockquote>
+<p>Applied to the entrepreneur, the points moved forward can be read as the traces of the self in the brain moving at each step, the single path actually taken. pjdhiro sees it that the entrepreneur moves on as if swirling in a vortex, and that, had they come by a different route, that vortex might have been a trajectory like a Julia set. <strong>Even though the path taken is one, when one goes back, countless other paths that could have been branch off, and they may be lined up on the edge.</strong></p>
+</div></details><details class="sec" id="isnt-something-like-a-julia-set-the-field-of-god-love-and-beauty" open><summary><h2 class="sec-h2">Isn't something like a Julia set the field of God, love and beauty?</h2></summary><div class="secbody">
+
+
+<p><a id="jh-q"></a>Beyond the single path the entrepreneur actually walks, there is an edge where the paths that could have been are lined up. From this way of seeing, pjdhiro raised the following question.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's question (translated by Claude):</strong> Isn't something like a Julia set the potential of God, love and beauty?</p>
+</blockquote>
+<p>Potential, in pjdhiro's words, is "a possibility, such that one wants to call it a field" (translated by Claude). It means something that has not yet taken shape but from which something can be born. <strong>The question is whether the field from which what drives the entrepreneur comes out might have a shape like an edge.</strong></p>
+</div></details><details class="sec" id="isnt-beauty-close-to-the-entrepreneurs-energy" open><summary><h2 class="sec-h2">Isn't beauty close to the entrepreneur's energy?</h2></summary><div class="secbody">
+
+
+<p><a id="jh-beauty"></a>Let us come closer to this question from the definition of beauty. In front of temples, churches, works of art and so on, one sometimes feels awe though they are beautiful. When they decided to come closer from the side of beauty, pjdhiro was also looking at where it would lead.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> Beauty may be close to the entrepreneur's energy.</p>
+</blockquote>
+<p>Might beauty come out of a place where beauty and dread are mixed together? Might the field it comes out of be the same as the field God and love come out of, the same in that it draws the heart? <strong>If so, what is there when an entrepreneur is attracted by something and begins to move, and what is there when one's heart is drawn to something beautiful, may be the same.</strong></p>
+</div></details><details class="sec" id="the-first-intuition-was-a-picture-of-many-points-moved-forward" open><summary><h2 class="sec-h2">The first intuition was a picture of many points moved forward</h2></summary><div class="secbody">
+
+
+<p><a id="jh-cloud"></a>Up to here, we have looked at the single path placed from the one starting point 0. Before the figure was drawn, pjdhiro had been picturing a different shape.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> At first I thought it would turn out to be something like convergence, what is left other than the energy that diverged and flew apart. Something like selection and survival.</p>
+</blockquote>
+<p><strong>This intuition looks like a picture in which, when many points are moved forward all at once, most scatter outside and do not remain, and what remains closes in on one point.</strong> Click "③ Release many points" in the figure, and points are released all over a circle of radius 2, points on the edge (blue) are placed as well, and all are moved forward at once.</p>
+</div></details><details class="sec" id="what-scatters-what-closes-in-and-what-remains-on-the-edge" open><summary><h2 class="sec-h2">What scatters, what closes in, and what remains on the edge</h2></summary><div class="secbody">
+
+
+<p><a id="jh-three"></a>Points that go beyond the circle scatter outside and do not come back. Even inside the circle, points that are outside the edge go beyond the circle within some number of steps. Points that fell inside the edge swirl in a vortex and close in on one point, but most of them never reach that one point, however many steps are taken. <strong>What remains, neither scattering nor closing in, is only the points that were on the edge.</strong> Many of the points of the edge are replaced by others at each step, while only the shape called the edge is kept.</p>
+</div></details><details class="sec" id="reading-the-cloud-of-the-overlapping-edges-of-various-cs-as-the-i" open><summary><h2 class="sec-h2">Reading the cloud of the overlapping edges of various c's as the "I"</h2></summary><div class="secbody">
+
+
+<p><a id="jh-me"></a>Looking at the figure in which released points scatter or remain, pjdhiro tried applying it like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> The one point they close in on, I might feel as the pull of Love. The boundary, the Julia set, I might feel as field, fluctuation and edge, and feel God or beauty there. Not the one point, but the circle of the range drawn with a radius as the synthesis of many points, may be me.</p>
+</blockquote>
+<p>What can go on remaining in the figure of a single <code>c</code> is only the points on the edge. Here, let it be placed that the value of <code>c</code> is not fixed to one, and that what is constant is the way of working, adding the same amount at each step. <strong>When the edges of the various possible <code>c</code>'s for which the points placed from 0 do not scatter are overlapped, a horizontally long shape like a cloud forms inside the circle of radius 2 (in the range Claude calculated by taking points, it reaches 2 horizontally and about 1.2 vertically from the origin). This cloud in the circle is read as the "I".</strong></p>
+</div></details><details class="sec" id="two-faces-of-love" open><summary><h2 class="sec-h2">Two faces of Love</h2></summary><div class="secbody">
+
+
+<p><a id="jh-love"></a>pjdhiro looks at what they want to call Love by dividing it into two places in the formula. <strong><code>c</code>, as the working that adds the same amount at each step, is the Love that is constant like gravity, and the one point that the points inside close in on is the Love that cannot be reached and yet attracts.</strong> The position of the one point closed in on is decided by <code>c</code> alone, so the relation seems to be that the constant Love is making the one point that cannot be reached.</p>
+</div></details><details class="sec" id="joining-three-stars-like-a-constellation" open><summary><h2 class="sec-h2">Joining three stars like a constellation</h2></summary><div class="secbody">
+
+
+<p><a id="jh-stars"></a>A single path, and many points. What had been seen through the two views, pjdhiro likens to a constellation.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> I may have gazed, as if making a constellation, at my projection, at my interpretation of the world, at what the thing called the unconscious, which I don't feel to be me, is feeling, and at what kind of structure the driving source I want to call Love has. Laying it over these three, the constant force called C, a trajectory like a vortex trying to converge on one place, and a certain one point that seems to attract that trajectory, as if I were feeling the whole, the universe, called the circle of the radius.</p>
+</blockquote>
+<p>All three stars are there in the formula: <code>c</code>, added by the same amount at each step; the trajectory placed from 0 that turns and closes in on one point; and the one point, decided by <code>c</code> alone, that most of what closes in never reaches (there is a single point being closed in on when <code>c</code> has a value like the one in the figure; depending on <code>c</code>, the points go around several points in order instead of one). <strong>The stars are there, and the lines of the constellation are drawn by the person who looks.</strong> In how the lines are drawn, the thoughts and feelings of the person who looks come out, and also movements of the mind that even they do not notice.</p>
+</div></details><details class="sec" id="the-i-is-barely-held-in-between" open><summary><h2 class="sec-h2">The "I" is barely held in between</h2></summary><div class="secbody">
+
+
+<p><a id="jh-between"></a>Between that whole and the three stars, how is the "I" there? pjdhiro sees it like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> The cloud is me, and outside the radius is the universe, the whole. The cloud called I can also be called what is other than "the outside universe, which is other than me". It is as if I am formed by something like atmospheric pressure called the universe. It is as if I exist between the energy that diverges and the energy that converges. I become what is other than that by what has diverged, and become what is other than that by what has converged; I am something like a moment barely held between things that are not me.</p>
+</blockquote>
+<p><strong>Neither what scattered outside nor what closed in on one point, but the overlap, over various <code>c</code>'s, of the points held on the edge between them may be the "I".</strong></p>
+</div></details><details class="sec" id="back-to-the-first-question" open><summary><h2 class="sec-h2">Back to the first question</h2></summary><div class="secbody">
+
+
+<p><a id="jh-back"></a>Isn't something like a Julia set the potential of God, love and beauty? The page has moved on from this question. <strong>What drives the entrepreneur may be two faces of Love: the force added by a constant working (<code>c</code>), and the point never reached that it makes.</strong> The Julia set is something like the name of a constellation given so as to gaze at that trajectory, and the potential of God, love and beauty may be a place felt on that edge.</p>
+<div class="reader-lead"><span class="reader-lead__label">A note for reading</span>
+<p>These are facts of mathematics: when <code>z → z² + c</code> is repeated with the <code>c</code> of the figure, the points moved forward from 0 close in on one point, and most of the points followed back from there scatter very near the edge; the points of the plane part into those that scatter, those that close in and those that remain on the edge; and when the edges of the various <code>c</code>'s for which the points placed from 0 do not scatter are overlapped, they stay within radius 2. That the overlap becomes a horizontally long cloud is something Claude checked by calculation. Placing <code>z</code> as the self in the brain, <code>z²</code> as the multiplication of self and self and <code>c</code> as what pjdhiro wants to call Love, seeing the edge as the potential of God, love and beauty, seeing beauty as close to the entrepreneur's energy, and reading the cloud in the circle as the "I" are hypotheses put forward from pjdhiro's way of seeing. It may look far-fetched, but pjdhiro sees it as something they want to make a foothold for widening thought by trying to fit things together.</p>
+</div>
+
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>The original reader: <a href="julia-potential-en.html">The Entrepreneur's Recurrence Relation, and Julia Sets</a>. The figures and text are put together by Claude.</li>
+<li>Research on the self: Skipper et al. (2026) "The self" as shifting coalitions of brain systems in a continuous configuration space (bioRxiv. A paper before peer review by specialists. <a href="https://doi.org/10.64898/2026.11.12.766263">Original</a>).</li>
+<li>Source for the mathematics: J. Milnor (1990) "<a href="https://arxiv.org/abs/math/9201272">Dynamics in One Complex Variable: Introductory Lectures</a>". Which sentence corresponds to which lemma is in the sources for each chapter of the original reader.</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="julia-potential-en.html">The Entrepreneur's Recurrence Relation, and Julia Sets</a> ・
+                <a href="julia-potential-hs.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script src="../src/julia-potential-hs-figure.js" defer></script>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

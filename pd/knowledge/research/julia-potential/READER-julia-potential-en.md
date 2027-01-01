@@ -13,7 +13,7 @@ date: 2026-12-29
 <p>Question: If the entrepreneur's one step resembles the formula of a Julia set, where in that formula is the potential of God, love and beauty?</p>
 <p>Answer for now: Suppose that in each step two selves within one person act on each other, as if multiplied together, and that what pjdhiro wants to call Love shifts the result by a constant force. Then the field of possibility may be something like the edge of a Julia set.</p>
 <p>Outline: The page starts by seeing the entrepreneur's action as a nested depth-first search and applies it to the recurrence relation of Julia sets. It then goes through the potential that comes into view when the formula is followed backward, and through beauty and the entrepreneur's energy, and finally rereads the formula from the initial intuition.</p>
-<p>There is also <a href="julia-potential-hs.html">an easy explanation for high-school students</a> (in Japanese), read while moving one figure.</p>
+<p>There is also <a href="julia-potential-hs-en.html">an easy explanation for high-school students</a>, read while moving one figure.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
