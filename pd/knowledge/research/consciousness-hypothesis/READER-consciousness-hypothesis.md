@@ -131,7 +131,7 @@
 | 図 1　脳内企業 | 予測の誤差は確かさで重みづけられ、確かな誤差ほど見立てを大きく直す（Seth & Tsakiris 2018）。経験で身につけた感情の予測は、確かになるほど自動の働きに移っていく（Solms 2019） | 図では、大きい差が意識に上がる。Hohwy（2012）は、上るのは誤差を最もよく減らす見立てで、閾値で選ぶ特別な仕組みは要らないかもしれないとする |
 | 図 2　意識のループ | 図は、差分がゼロのときを暗闇と書く。Hohwy（2012）は、驚きがすべて片づき、さらに感覚を取りに行くこともできなければ、その対象の知覚は止まるとする | Hohwy が書くのは対象の知覚で、見る側まで無くなるとは書いていない。図は視床を自己の位置とするが、Solms（2019）は意識の源を上部脳幹に置く |
 | 図 4　価値・意味・意 | 注意を、信号の確かさを見積もることとする論がある（Feldman & Friston 2010）。この論では、注意は入口の重みづけに当たる | 図は、入口の重みづけも、意味づけの途中のものも「価値」と呼ぶ。Feldman らの重みづけは確かさの見積もりで、良い・悪いの判断とは別のもの |
-| 図 5　円卓 | 選ばなかった写真を渡されても、多くの場合は気づかれず、選んだ理由が語られた、という実験がある（Petitmengin ら 2013 の紹介） | 同じ論文の実験では、選んだときのことを思い出す手助けを受けた回では、80% で入れ替えに気づいた。説明がいつも後から作られるとは言えない |
+| 図 5　円卓 | 選ばなかった写真を渡されても、多くの場合は気づかれず、選んだ理由が語られた、という実験がある（Petitmengin ら 2013 の紹介） | 同じ論文の実験では、選んだときのことを思い出す手助けを受けた回では、実験のあとの聞き取りまで含めて、80% で入れ替えに気づいたと判定された。写真をもう一度見た時点で気づいたのは 32% だった。説明がいつも後から作られるとは言えない |
 | 図 3・図 8　情動伝染 | 情動は、概念で分類されて、そのつど一つの事例として作られる、とする論がある（Barrett 2017）。脅威への脳の応答は、親しい相手の手を握ると弱まり、見知らぬ人の手では弱まらなかった（Coan ら 2017） | Barrett が書くのは情動の事例で、自己の束ではない。Coan らの実験は、親しい相手といて落ち着く場面を見ている。図 8 の、重要な相手が読めずに困惑する場面とは違う |
 | 図 7　自己インスタンス | 体をもつ自分である感じは、体を調え続けるための推論から生まれる、とする論がある（Seth & Tsakiris 2018） | いくつもの私から一つが採用される、とは書いていない。Metzinger（2020）は、目撃者の意識を、体験の面だけから、自我にかかわらない気づきと読む。それが図の「モニターする私」と同じものかは分からない |
 | 図 6　夢再入 | 意識の底に、ただ生きているという形の無い感じがあり、ほかの中身の足場になるかもしれない、とする論がある（Seth 2025）。図の「存在場」に近い | Seth の言う感じは、それ自体がもう意識の体験。図の疑似コードでは、存在場は意識ループを呼ぶ前にできる |
@@ -322,7 +322,7 @@
 - 図の置き場：[心と身体の間の仮説の図](https://github.com/uminomae/project-design-theory/tree/main/as/knowledge/hypothesis-figures)
 - Feldman, H., & Friston, K. J. (2010). Attention, uncertainty, and free-energy. *Frontiers in Human Neuroscience*, 4, 215. [DOI 10.3389/fnhum.2010.00215](https://doi.org/10.3389/fnhum.2010.00215)。引いた所：pp.1・17
 - Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology*, 3, 96. [DOI 10.3389/fpsyg.2012.00096](https://doi.org/10.3389/fpsyg.2012.00096)。引いた所：p.6
-- Petitmengin, C., Remillieux, A., Cahour, B., & Carter-Thomas, S. (2013). A gap in Nisbett and Wilson's findings? A first-person access to our cognitive processes. *Consciousness and Cognition*, 22(2), 654–669. [DOI 10.1016/j.concog.2013.02.004](https://doi.org/10.1016/j.concog.2013.02.004)。引いた所：著者稿の要旨と pp.4・15
+- Petitmengin, C., Remillieux, A., Cahour, B., & Carter-Thomas, S. (2013). A gap in Nisbett and Wilson's findings? A first-person access to our cognitive processes. *Consciousness and Cognition*, 22(2), 654–669. [DOI 10.1016/j.concog.2013.02.004](https://doi.org/10.1016/j.concog.2013.02.004)。引いた所：著者稿の要旨と pp.4・15、誌面の版の p.661
 - Barrett, L. F. (2017). The theory of constructed emotion: an active inference account of interoception and categorization. *Social Cognitive and Affective Neuroscience*, 12(1), 1–23. [DOI 10.1093/scan/nsw154](https://doi.org/10.1093/scan/nsw154)。引いた所：「The theory of constructed emotion」の節
 - Coan, J. A., Beckes, L., Gonzalez, M. Z., Maresh, E. L., et al. (2017). Relationship status and perceived support in the social regulation of neural responses to threat. *Social Cognitive and Affective Neuroscience*, 12(10), 1574–1583. [DOI 10.1093/scan/nsx091](https://doi.org/10.1093/scan/nsx091)。引いた所：要旨
 - Seth, A. K., & Tsakiris, M. (2018). Being a beast machine: The somatic basis of selfhood. *Trends in Cognitive Sciences*, 22(11), 969–981. [DOI 10.1016/j.tics.2018.08.008](https://doi.org/10.1016/j.tics.2018.08.008)。引いた所：採録稿の pp.5・11
