@@ -50,7 +50,7 @@
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.053 | 1.052 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | 1.039→1.052・01-01（+1） | - | 12-16・1.014（+39） | - | 83 行 |
 | `love-driven-dev-refs.html` | Love駆動開発の出典の目次 | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.030・12-25（+5） | - | - | 12-16・1.008（+27） | - | 1 行 |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.474 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+185） | - | - | 12-14・1.378（+96） | 12-29・1.464（+10） | 1883 行 |
-| `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.049 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+43） | 1.006→1.015・12-14（+34） | - | 12-13・1.015（+34） | 12-30・1.047（+2） | 4 行 |
+| `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.050 | 1.049 | 随時更新中（ベータ版） | ○ | 1.049・01-02（+1） | 1.006→1.015・12-14（+35） | - | 12-13・1.015（+35） | 12-30・1.047（+3） | ○ |
 | `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.013 | 1.012 | 随時更新中（ベータ版） | ○ | 1.012・01-01（+1） | - | - | 12-26・1.006（+8） | 12-30・1.009（+4） | ○ |
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.028 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+25） | 12-29・1.015（+13） | 25 行 |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.011 | = | 随時更新中（ベータ版） | ○ | 1.004・12-25（+7） | - | - | - | 12-29・1.009（+2） | 2 行 |
@@ -440,7 +440,7 @@
 | `loss-first-en.html` | Say First What Will Not Be Lost | = | Under construction | × | - | - | 1.012 | ○ |
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1883 行 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.029 | 1 行 |
-| `love-trajectory-en.html` | A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI | = | Updated over time (beta) | × | - | - | 1.047 | 4 行 |
+| `love-trajectory-en.html` | A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI | ≠ | Updated over time (beta) | × | - | - | 1.050 | ○ |
 | `man-en.html` | Reading Math Functions in the Style of Man Pages | = | Under construction | × | - | - | 1.045 | 2 行 |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | - | 1.040 | 3 行 |
 | `meeting-en.html` | What Is a Meeting? | = | Under construction | × | - | - | 1.020 | 23 行 |
@@ -475,7 +475,7 @@
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.112 | 1 行 |
 | `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
-| `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.045 | 7 行 |
+| `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.045 | 7 行 |
 | `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.016 | 2 行 |
 | `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
 | `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |

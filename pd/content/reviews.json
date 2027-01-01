@@ -2237,6 +2237,13 @@
         "model": "ChatGPT（GPT-6.2 Astra）",
         "base": "793557989180cf30ca0a80af15d0ae80d4716678",
         "base_version": "1.006"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "74719bc6eb3dde647f9982df0fd89e539dca9420",
+        "version": "1.049",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "man-en.html": [
