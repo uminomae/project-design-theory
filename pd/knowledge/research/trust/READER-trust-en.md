@@ -38,13 +38,15 @@ date: 2026-12-29
 
 <a id="tr-definition"></a>This page provisionally places trust as follows. Trust is a stance of the mind in which, amid uncertainty, one puts oneself in a position where the other person could hurt one, and still expects that they will act for one's good, or at least so as to do no harm.
 
-This definition was taken from the places where the theories seen in Part 1 overlap. Accepting a position in which the other person can hurt one is common to Baier, Levi and Stoker, Rousseau and colleagues, and others. The expectation that the other person will act for one's good, or at least so as to do no harm, appears in different wordings: optimism about goodwill (Jones), the expectation of encapsulated interests (Hardin), an estimate of probability (Gambetta), and positive expectations (Rousseau and colleagues). Simmel, Gambetta and Luhmann place uncertainty among the conditions of the situations in which trust is needed.
+This definition was taken from the places where the theories seen in Part 1 overlap. Accepting a position in which the other person can hurt one is common to Baier, Levi and Stoker, Rousseau and colleagues, and others.
+
+The expectation that the other person will act for one's good, or at least so as to do no harm, appears in different wordings: optimism about goodwill (Jones), the expectation of encapsulated interests (Hardin), an estimate of probability (Gambetta), and positive expectations (Rousseau and colleagues). Simmel, Gambetta and Luhmann place uncertainty among the conditions of the situations in which trust is needed.
 
 The places where theories divide were not put into the definition, and were left as the following questions.
 
 - **A state of mind, or behavior?** Rousseau and colleagues, and Lee and See, take trust as a state of mind or an attitude, and separate it from the behavior of entrusting or relying. Experiments in economics measure trust by behavior, namely the amount sent. In the experiments by Glaeser and colleagues, answers to the trust question used in social surveys were better at predicting how much people sent back than how much they sent. This result shows that trust measured by answers and trust measured by behavior do not necessarily point to the same thing.
 - **Calculation, or a leap?** Gambetta writes of trust as a level of probability, and Hardin as an expectation about interests. Simmel and Möllering write of an element that leaps beyond knowledge as something trust cannot do without.
-- **One particular person, or an arrangement?** Baier and Hardin look at the relationship between two people. Levi and Stoker also include institutions and the arrangements of society among those who are trusted. Luhmann separates confidence, toward arrangements, from trust, toward another person, and then discusses both.
+- **One particular person, or an arrangement?** Baier and Hardin look at the relationship between two people. Levi and Stoker also include institutions and the arrangements of society among those who are trusted. Luhmann writes that the large systems of the modern era depend on both confidence and trust.
 - **Upbringing, the other person, or the situation?** Erikson writes of a basic trust acquired at the very beginning of growing up. Simpson writes of trust that grows from situations of testing with a particular person. Lee and See write of trust that is fitted, situation by situation, to what the other is actually capable of.
 - **The boundary with *anshin***: The Japanese word *anshin* is used to translate words that point to different things depending on the theory. The *anshin* (assurance) of Yamagishi and colleagues is an expectation based on knowing that there is an arrangement of incentives not to betray. Luhmann's confidence is an expectation held without considering other choices. If both are read with the same word *anshin*, the two distinctions get mixed up.
 
@@ -62,7 +64,9 @@ On whether trust is a state of mind or behavior, however, the definition takes t
 
 Trust is an old theme of philosophy. Older writers discussed trust from two sides: keeping promises and one's word, and entrusting government to people.
 
-In the *Analects*, the disciple Zigong asks about government, and Confucius answers that it is to have enough food, to have enough arms, and to have the people hold this in *xin* (信). Asked which to give up if one had to go, Confucius gives up arms; asked which to give up next, Confucius gives up food, and says 自古皆有死，民無信不立 (since ancient times death has come to everyone, but if the people have no *xin*, nothing can stand) (the Yan Yuan chapter). *Xin* in the *Analects* is a word that often points to the virtue of not going against what one has said, and in this exchange it is also used in the sense of the people believing in the side that governs. It is not the same word as today's "trust" (*shinrai*).
+In the *Analects*, the disciple Zigong asks about government, and Confucius answers that it is to have enough food, to have enough arms, and to have the people hold this in *xin* (信). Asked which to give up if one had to go, Confucius gives up arms; asked which to give up next, Confucius gives up food, and says 自古皆有死，民無信不立 (since ancient times death has come to everyone, but if the people have no *xin*, nothing can stand) (the Yan Yuan chapter).
+
+*Xin* in the *Analects* is a word that often points to the virtue of not going against what one has said, and in this exchange it is also used in the sense of the people believing in the side that governs. It is not the same word as today's "trust" (*shinrai*).
 
 In the *Nicomachean Ethics*, Aristotle wrote of complete friendship between good people that the two cannot become friends until each has appeared lovable to the other and has been trusted (Book 8, chapter 3). In *On Duties*, Cicero wrote that the foundation of justice is good faith (*fides*), that is, keeping to what one has said and agreed, and being truthful (Book 1, section 23).
 
@@ -70,7 +74,9 @@ In the modern era, trust became a question about how the state and society come 
 
 In the second of the *Two Treatises of Government* (1689), Locke called the legislative power a power entrusted for certain ends (fiduciary power). If the legislators act against the trust placed in them, Locke writes, the trust is forfeited, and the power returns to the hands of those who gave it (section 149).
 
-In *A Treatise of Human Nature* (1739–40), Hume gave the parable of two farmers. Your corn is ripe today, and mine will be ripe tomorrow. If we lend each other a hand, both of us gain; but there is no goodwill between us, and neither can count on the other to return the favor, so each works alone and both lose their harvests. Hume writes of this lack as a lack of mutual confidence and security. Hume sees the verbal form of the promise as having been born to make up for it. A person who promises subjects themselves to the penalty of never being trusted again if they do not perform (Book 3, Part 2, section 5).
+In *A Treatise of Human Nature* (1739–40), Hume gave the parable of two farmers. Your corn is ripe today, and mine will be ripe tomorrow. If we lend each other a hand, both of us gain; but there is no goodwill between us, and neither can count on the other to return the favor, so each works alone and both lose their harvests.
+
+Hume writes of this lack as a lack of mutual confidence and security. Hume sees the verbal form of the promise as having been born to make up for it. A person who promises subjects themselves to the penalty of never being trusted again if they do not perform (Book 3, Part 2, section 5).
 
 ### In philosophy, the question was what has to be added to mere reliance for it to become trust
 
@@ -90,9 +96,13 @@ In a 2007 book Miranda Fricker discussed the harm of not giving trust. When a he
 
 Sociology has written of trust as what works so that people can keep dealing with one another without fully knowing how others will behave.
 
-In *Soziologie* (1908), Georg Simmel wrote that trust is a state midway between knowing and not knowing about a person. Trust is a hypothesis about future behavior, certain enough to serve as a basis for action. A person who knows everything has no need of trust, and a person who knows nothing cannot, in any reasonable way, even trust. In *Philosophie des Geldes* (The Philosophy of Money, 1900), Simmel writes that trust in a person is weakened inductive knowledge to which is added an element, hard to put into words, that resembles religious faith.
+In *Soziologie* (1908), Georg Simmel wrote that trust is a state midway between knowing and not knowing about a person. Trust is a hypothesis about future behavior, certain enough to serve as a basis for action. A person who knows everything has no need of trust, and a person who knows nothing cannot, in any reasonable way, even trust.
 
-In a 1988 paper Niklas Luhmann separated trust from another kind of expectation, confidence. Both are expectations that can be disappointed. Confidence is an expectation held without considering other choices, and when it fails one blames something outside. Trust is the expectation one has when one has chosen to engage first, and when it fails one regrets one's own choice. What separates the two is not probability, Luhmann writes, but whether the possibility of being disappointed depends on one's own choice.
+In *Philosophie des Geldes* (The Philosophy of Money, 1900), Simmel writes that trust in a person is weakened inductive knowledge to which is added an element, hard to put into words, that resembles religious faith.
+
+In a 1988 paper Niklas Luhmann separated trust from another kind of expectation, confidence. Both are expectations that can be disappointed.
+
+Confidence is an expectation held without considering other choices, and when it fails one blames something outside. Trust is the expectation one has when one has chosen to engage first, and when it fails one regrets one's own choice. What separates the two is not probability, Luhmann writes, but whether the possibility of being disappointed depends on one's own choice.
 
 In a paper in the same book, Diego Gambetta defined trust as a particular level of the subjective probability with which one estimates that the other will perform a particular action. Trust comes into question when that expectation bears on how one chooses one's own action before one can check the other's action, and when the other has the freedom to betray.
 
@@ -100,21 +110,29 @@ In a 2001 paper Guido Möllering took over Simmel's "element resembling faith" a
 
 In a 2000 review that surveyed research on political trust, Margaret Levi and Laura Stoker wrote that trust is something within a relationship. It is putting oneself in a position to be hurt by others (people, groups or institutions) who can harm one. Trust is seldom unconditional, and is given to particular others on particular matters.
 
-In a 1994 paper the social psychologists Toshio Yamagishi and Midori Yamagishi separated trust from assurance (*anshin*). Trust is an expectation of the other person's goodwill. Assurance is an expectation based on knowing that there is an arrangement of incentives such that the other person will not betray. Expecting something of a person who is inside an arrangement in which they would lose by betraying is assurance, not trust. The two authors thought that trust helps people go out from relationships of mutual commitment. On the experiment that Terai, Morita and Yamagishi (2003) carried out with this distinction, the paper writes that there is a strong possibility that many of the participants did not distinguish the assurance that a continuing relationship had been giving them from trust based on a judgment of the other person's character. This distinction is looked at in detail, from the side of *anshin*, in the concept page "[What Is *Anshin*?](anshin.html)" (in Japanese).
+In a 1994 paper the social psychologists Toshio Yamagishi and Midori Yamagishi separated trust from assurance (*anshin*). Trust is an expectation of the other person's goodwill. Assurance is an expectation based on knowing that there is an arrangement of incentives such that the other person will not betray. Expecting something of a person who is inside an arrangement in which they would lose by betraying is assurance, not trust.
+
+The two authors thought that trust helps people go out from relationships of mutual commitment. On the experiment that Terai, Morita and Yamagishi (2003) carried out with this distinction, the paper writes that there is a strong possibility that many of the participants did not distinguish the assurance that a continuing relationship had been giving them from trust based on a judgment of the other person's character. This distinction is looked at in detail, from the side of *anshin*, in the concept page "[What Is *Anshin*?](anshin.html)" (in Japanese).
 
 ### In the psychology of development and attachment, the question was where trust grows from
 
 The psychology of development and attachment has written of trust as a foundation acquired in growing up, before any expectation of a particular person.
 
-In *Childhood and Society* (1950), Erik Erikson placed the first task of a human life in the struggle between basic trust and basic mistrust. A baby can stay without great anxiety or anger even when the mother goes out of sight because, Erikson writes, she has become an inner certainty as well as an outer predictability. The general state of trust includes not only being able to rely on the sameness and continuity of those who provide care, but also being able to trust oneself. Erikson also writes that the amount of trust gained from the earliest experience seems to depend on the quality of the relationship with the mother rather than on quantities of food or shows of love.
+In *Childhood and Society* (1950), Erik Erikson placed the first task of a human life in the struggle between basic trust and basic mistrust. A baby can stay without great anxiety or anger even when the mother goes out of sight because, Erikson writes, she has become an inner certainty as well as an outer predictability.
 
-In a 2007 paper Jeffry Simpson summed up two views in research on trust. One is the view of trust as a tendency that differs from person to person, in how far one sees others in general as reliable (the view that came first in the research). The other is the view of trust toward a particular person with whom one is mutually dependent. Simpson draws the two as one process. By way of situations that test whether the other person will put one first even against their own interests, a perception of trust arises, and this leads to a feeling of being safe. Attachment theory and Erikson's theory, Simpson writes, stand on the premise that early trust becomes the foundation of adult relationships.
+The general state of trust includes not only being able to rely on the sameness and continuity of those who provide care, but also being able to trust oneself. Erikson also writes that the amount of trust gained from the earliest experience seems to depend on the quality of the relationship with the mother rather than on quantities of food or shows of love.
+
+In a 2007 paper Jeffry Simpson summed up two views in research on trust. One is the view of trust as a tendency that differs from person to person, in how far one sees others in general as reliable (the view that came first in the research). The other is the view of trust toward a particular person with whom one is mutually dependent. Simpson draws the two as one process.
+
+By way of situations that test whether the other person will put one first even against their own interests, a perception of trust arises, and this leads to a feeling of being safe. Attachment theory and Erikson's theory, Simpson writes, stand on the premise that early trust becomes the foundation of adult relationships.
 
 The secure base of attachment theory is looked at in the chapter "[How do attachment and trust differ?](#ldd-attach)" in Part 2 of this page.
 
 ### In organization theory, it was written of as the intention to accept vulnerability
 
-Organization theory has looked for a definition that can be used across fields. In a 1998 paper Denise Rousseau and colleagues surveyed research on trust in economics, psychology and sociology, and wrote, as a shared definition, that trust is a psychological state comprising the intention to accept vulnerability based on positive expectations of the intentions or behavior of another. Trust, they write, is neither a behavior such as cooperation nor a choice such as taking a risk. As the conditions under which trust arises, they name two: risk and interdependence.
+Organization theory has looked for a definition that can be used across fields. In a 1998 paper Denise Rousseau and colleagues surveyed research on trust in economics, psychology and sociology, and wrote, as a shared definition, that trust is a psychological state comprising the intention to accept vulnerability based on positive expectations of the intentions or behavior of another.
+
+Trust, they write, is neither a behavior such as cooperation nor a choice such as taking a risk. As the conditions under which trust arises, they name two: risk and interdependence.
 
 In a 1995 paper Daniel McAllister defined trust between people in organizations as the extent to which a person is confident in, and willing to act on the basis of, the words, actions and decisions of another. The roots of trust take two forms. One is cognition-based trust, which rests on good reasons concerning the other person's competence and responsibility. The other is affect-based trust, which rests on the emotional bonds of mutual care.
 
@@ -122,7 +140,9 @@ How trust differs from the psychological safety of a team is looked at in the ch
 
 ### In economics, trust was measured by the amount entrusted, and trustworthiness by the share returned
 
-Economics has measured trust by behavior. In a 2000 paper Edward Glaeser and colleagues used an experiment in which two people send money to each other, and measured the amount sent as trust, and the share of the amount received that was sent back as trustworthiness. They reported that the trust question used in general social surveys predicted a person's trustworthy behavior better than that person's trusting behavior. This result shows that trust as a state of mind and trust measured by behavior do not necessarily point to the same thing.
+Economics has measured trust by behavior. In a 2000 paper Edward Glaeser and colleagues used an experiment in which two people send money to each other, and measured the amount sent as trust, and the share of the amount received that was sent back as trustworthiness.
+
+They reported that the trust question used in general social surveys predicted a person's trustworthy behavior better than that person's trusting behavior. This result shows that trust as a state of mind and trust measured by behavior do not necessarily point to the same thing.
 
 The 1998 paper by Rousseau and colleagues sums up that economists tend to see trust as either based on calculation or based on institutions.
 
@@ -138,13 +158,17 @@ Trust when knowledge passes from person to person is looked at in detail in the 
 
 ### In research on the brain and body, substances that affect trust were sought
 
-Research on the brain and body has also looked for substances that affect trust. The best-known result is the 2005 report by Michael Kosfeld and colleagues that oxytocin given through the nose increased the amount entrusted in an experiment on entrusting money. However, a 2016 paper by Hasse Walum and colleagues, which re-examined research in this field, writes that, estimated from the effect sizes of meta-analyses, the statistical power of intranasal oxytocin studies on healthy people is about 16% on average (about 12% for clinical trials), and that many of the reported positive results are likely to be false positives.
+Research on the brain and body has also looked for substances that affect trust. The best-known result is the 2005 report by Michael Kosfeld and colleagues that oxytocin given through the nose increased the amount entrusted in an experiment on entrusting money.
+
+However, a 2016 paper by Hasse Walum and colleagues, which re-examined research in this field, writes that, estimated from the effect sizes of meta-analyses, the statistical power of intranasal oxytocin studies on healthy people is about 16% on average (about 12% for clinical trials), and that many of the reported positive results are likely to be false positives.
 
 The neural theory that looks at signals of safety from the side of the body is taken up in the chapter "Are the absence of threat and the presence of cues of safety the same?" of "[What Is Psychological Safety](psychological-safety-en.html)".
 
 ### In research on people and machines, it was written of as something to be fitted
 
-Research on people and machines has written of trust as something to be fitted to what the other is actually capable of, so that it is neither too much nor too little. In a 2004 paper John Lee and Katrina See defined trust as the attitude that the other (which may be a machine or a person) will help achieve one's goals in a situation of uncertainty and vulnerability. They separate the two: trust is an attitude, and reliance is a behavior. The changes that come from leaving things to AI are looked at in the concept page "[What Is Cognitive Surrender?](cognitive-surrender.html)" (in Japanese).
+Research on people and machines has written of trust as something to be fitted to what the other is actually capable of, so that it is neither too much nor too little. In a 2004 paper John Lee and Katrina See defined trust as the attitude that the other (which may be a machine or a person) will help achieve one's goals in a situation of uncertainty and vulnerability.
+
+They separate the two: trust is an attitude, and reliance is a behavior. The changes that come from leaving things to AI are looked at in the concept page "[What Is Cognitive Surrender?](cognitive-surrender.html)" (in Japanese).
 
 <details><summary>Sources</summary>
 
@@ -182,9 +206,11 @@ Original wording: "Fundamentum autem est iustitiae fides, id est dictorum conven
 
 <a id="tr-why"></a>Writers in sociology have discussed how trust works in settings where people live by relying on people and arrangements they do not know. The background against which the word trust came to be needed as a scholarly term can be read within that line of discussion.
 
-In *Philosophie des Geldes* (1900), Simmel wrote that the feeling of personal security that having money gives is perhaps the most condensed form of trust in the order of the state and society. A person who accepts money counts, without being able to make sure, on the state that issued it and on the strangers who will accept it next.
+In *Philosophie des Geldes* (1900), Simmel wrote that the feeling of being safe oneself that having money gives is perhaps the most condensed form of trust in the order of the state and society. A person who accepts money counts, without being able to make sure, on the state that issued it and on the strangers who will accept it next.
 
-In the 1988 paper Luhmann wrote that the large systems of the modern era (the economy, politics, law and so on) depend on both confidence and trust. A lack of confidence can lead to a lack of trust, Luhmann writes. When trust is lacking, the behavior that presupposes trust is shut out. However, Luhmann also writes that the withdrawal of trust is not an immediate and unavoidable result of a lack of confidence. Risk arises from decisions and actions. In this view, the more situations there are in which one engages by one's own choice, the more situations there are in which trust is needed.
+In the 1988 paper Luhmann wrote that the large systems of the modern era (the economy, politics, law and so on) depend on both confidence and trust. A lack of confidence can lead to a lack of trust, Luhmann writes. When trust is lacking, the behavior that presupposes trust is shut out.
+
+However, Luhmann also writes that the withdrawal of trust is not an immediate and unavoidable result of a lack of confidence. Risk arises from decisions and actions. In this view, the more situations there are in which one engages by one's own choice, the more situations there are in which trust is needed.
 
 In the 1994 paper Toshio Yamagishi and Midori Yamagishi thought that trust helps people go out from tight relationships of mutual commitment to opportunities outside. It helps when there are better opportunities for exchange outside the relationships in which an arrangement prevents betrayal (assurance, *anshin*).
 
@@ -204,7 +230,13 @@ The human mind has sources the person cannot see, and movements that protect its
 
 Part 4 of the page "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)" sees that the mind has sources the person cannot see, and that what looks threatening changes with the stage of development. From here, expectation, acceptance, anxiety, faith, idealization, reassurance and dependence, and attachment are grouped by viewpoint of theory and compared with trust. Why compare them? Can people, within themselves, tell trust apart from other feelings such as faith and expectation?
 
-For example, you may feel that you yourself know best whether you trust someone. Deborah Layton Blakey, who had been in charge of finances at the Peoples Temple, a religious group in the United States, wrote an affidavit in June 1978, right after leaving the group, appealing to the US government about the danger of a mass suicide at Jonestown in Guyana. In it she writes that she joined at 18 because she wanted to help people and wanted to bring discipline and self-control into her life. She also writes that when the leader, Jim Jones, said irrational things, she at first believed that he mostly knew they were irrational and was using them as a means of leading. At other times, she also writes, he seemed to be caught up in delusions of persecution. But as time went on, she goes on, Jones seemed to become completely irrational. What she was relying on may have been not the other himself so much as the picture of him that she had read in a good light. This reading looks close to the move, seen later in the chapter "[How do idealization and trust differ?](#ldd-idealize)", of choosing only the good side and enlarging it.
+For example, you may feel that you yourself know best whether you trust someone. Deborah Layton Blakey, who had been in charge of finances at the Peoples Temple, a religious group in the United States, wrote an affidavit in June 1978, right after leaving the group, appealing to the US government about the danger of a mass suicide at Jonestown in Guyana.
+
+In it she writes that she joined at 18 because she wanted to help people and wanted to bring discipline and self-control into her life. She also writes that when the leader, Jim Jones, said irrational things, she at first believed that he mostly knew they were irrational and was using them as a means of leading.
+
+At other times, she also writes, he seemed to be caught up in delusions of persecution. But as time went on, she goes on, Jones seemed to become completely irrational.
+
+What she was relying on may have been not the other himself so much as the picture of him that she had read in a good light. This reading looks close to the move, seen later in the chapter "[How do idealization and trust differ?](#ldd-idealize)", of choosing only the good side and enlarging it.
 
 pjdhiro sees the reason the word trust gets confused this way.
 
@@ -218,7 +250,9 @@ Some research has found that how far similar feelings can be told apart differs 
 
 </div>
 
-Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. The descriptions of each stage are also in [Part 2 of the separate page "What Are Developmental Stages?"](developmental-stages-en.html#how-feelings-are-put-into-words-changes-with-the-stage). And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in how far their ratings of the words for feelings on the same side, pleasant or unpleasant, rose and fell together from day to day; the more closely they moved together, the less the feelings were taken to be told apart (Barrett et al., 2001). However, this page has not yet come across research measuring whether trust itself can be told apart from similar feelings.
+Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. At the Strategist stage, it is written, people are likely to distinguish sadness, grief, regret, disappointment and others (p.69). The descriptions of each stage are also in [Part 2 of the separate page "What Are Developmental Stages?"](developmental-stages-en.html#how-feelings-are-put-into-words-changes-with-the-stage).
+
+And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in how far their ratings of the words for feelings on the same side, pleasant or unpleasant, rose and fell together from day to day; the more closely they moved together, the less the feelings were taken to be told apart (Barrett et al., 2001). However, this page has not yet come across research measuring whether trust itself can be told apart from similar feelings.
 
 When thinking about the flow of Part 4 of that page, pjdhiro said this about what is difficult in that part.
 
@@ -264,7 +298,9 @@ In a 1943 paper Maslow wrote that even after the needs for physiology, safety, l
 
 A word often mixed up with trust in everyday life is expectation. Is expectation a good thing, as something that moves projects?
 
-James Stockdale, a US Navy officer taken prisoner in the Vietnam War, was held in a prison camp from 1965 to 1973, with no date of release set. Later, asked by the management researcher Jim Collins who did not make it out alive, he answered that it was the optimists. They expected to be out by Christmas. When that failed, they set their expectation again on Easter, then on Thanksgiving, and died in despair. Stockdale himself, he says, never let go of the belief that he would get out in the end, while continuing to face the harsh reality of the present.
+James Stockdale, a US Navy officer taken prisoner in the Vietnam War, was held in a prison camp from 1965 to 1973, with no date of release set. Later, asked by the management researcher Jim Collins who did not make it out alive, he answered that it was the optimists. They expected to be out by Christmas. When that failed, they set their expectation again on Easter, then on Thanksgiving, and died in despair.
+
+Stockdale himself, he says, never let go of the belief that he would get out in the end, while continuing to face the harsh reality of the present.
 
 <a id="ldd-expect"></a><strong>pjdhiro's view (translated by Claude):</strong> Shinya Nitta poses the question "Is expectation bad?" and answers it. I agree from experience, and I think the kickoff comes after expectation is betrayed. After that, people despair, blame others, or accept.
 
@@ -276,7 +312,9 @@ pjdhiro gives this example of blaming others when expectations are not met in pr
 
 Seeing the other or a plan only in its good aspects is one of the places where *kōsō* (conceiving; called vision on that page) is easily misunderstood, and it is looked at in the section on vision of "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-vision)".
 
-The working notes of "What Is Consciousness" make a provisional arrangement that separates expectation and trust on two axes: the time they face and the content they contain. Expectation is a feeling facing ahead, picturing what will happen in the direction one hopes. In everyday language the two are mixed. pjdhiro sees expectation not as something that raises the accuracy of past experience or of estimates of probability, but as energy for taking action. The place where the image of expectation is betrayed looks as if it overlaps with the lack that is noticed through error against prediction, seen in "[What Is Lack?](lack-en.html#ldd-kesson)".
+The working notes of "What Is Consciousness" make a provisional arrangement that separates expectation and trust on two axes: the time they face and the content they contain. Expectation is a feeling facing ahead, picturing what will happen in the direction one hopes. In everyday language the two are mixed.
+
+pjdhiro sees expectation not as something that raises the accuracy of past experience or of estimates of probability, but as energy for taking action. The place where the image of expectation is betrayed looks as if it overlaps with the lack that is noticed through error against prediction, seen in "[What Is Lack?](lack-en.html#ldd-kesson)".
 
 pjdhiro says this about what the word trust is applied to.
 
@@ -318,7 +356,7 @@ Acceptance is not only something that turns toward the other person or reality a
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think self-acceptance is at the first position of self-actualization. You could also call it self-approval. You could also call it trust in oneself. Being convinced of oneself including what one cannot do and one's bad parts. That attitude has confidence. There is no pretense. A state that has accepted weakness. Because weakness is no longer being defended, there is also little anxiety. To be precise, anxiety does arise, but one can be with the anxiety. I think this is one definition of courage. I think it is one definition of reassurance.
 
-Maslow wrote that the need for self-actualization clearly emerges as the needs for physiology, safety, love and esteem come to be satisfied to some degree first, and also wrote that, about self-actualization, little is yet known either experimentally or clinically (1943). pjdhiro's view places at its start accepting oneself including what one cannot do and one's bad parts, and sees it both as trust in oneself and as one definition of reassurance. The healthy way of holding expectations just above and this self-acceptance are both described in words of self-confidence and reassurance. The history of the word self-actualization, and the theories that have placed accepting at the core of self-actualization, are looked at in "[What Is Self-Realization](self-realization.html)" (in Japanese). What the word self-acceptance has pointed to in each theory is in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese); what the acceptance of death, and the resignation after being betrayed, point to in their original theories is in "[What Is Acceptance?](acceptance.html#ac-death)" (in Japanese); and a rereading of them in the words of this site is in "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html)" (in Japanese).
+Maslow wrote that the need for self-actualization clearly emerges as the needs for physiology, safety, love and esteem come to be satisfied to some degree first, and also wrote that, about self-actualization, little is yet known either experimentally or clinically (1943). pjdhiro's view places at its start accepting oneself including what one cannot do and one's bad parts, and sees it both as trust in oneself and as one definition of reassurance. The healthy way of holding expectations just above and this self-acceptance are both described in words of self-confidence and reassurance. The history of the word self-actualization, and the theories that have placed accepting at the core of self-actualization, are looked at in "[What Is Self-Realization](self-realization.html)" (in Japanese). What the word self-acceptance has pointed to in each theory is in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese); what the acceptance of death points to in its original theory is in "[What Is Acceptance?](acceptance.html#ac-death)" (in Japanese); the resignation after being betrayed, which pjdhiro introduces, is in [another section of the same page](acceptance.html#ac-teinen) (in Japanese); and a rereading of them in the words of this site is in "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html)" (in Japanese).
 
 pjdhiro also sees as acceptance the place, in Klein's case seen in "Love-Driven Development: What shape does creation take?", where the loving side and the hating side come to be felt as belonging to one person who is not split apart ("[What shape does creation take?](ldd-creation-en.html)").
 
@@ -352,7 +390,11 @@ As seen in "[What Are Psychological Defense Mechanisms](defense-mechanisms.html)
 
 There is a study that measured, four times, the anxiety of 250 people who had a breast biopsy at three hospitals in Switzerland (2023): before the needle, after the needle, just before hearing the tissue results, and after hearing them. Looking at the median of the 250, anxiety was highest just before hearing the results, and lowest after hearing them. However, the anxiety of those who were told the result was malignant hardly went down.
 
-There is also a study that followed people for a year after a bad result became known (1992). It was of 135 people in Canada who sought a genetic test, before onset, for Huntington's disease. The comparison group, who went on without knowing the result, was made up of 23 people who had decided not to be tested and 17 people whose risk could not be re-estimated by the test; both had agreed to be followed for comparison. A year later, at the 12-month point, both those told they were likely to develop it and those told they were unlikely to had lower depression scores and higher well-being scores than those who still did not know the result. The authors see knowing the result, even when it is not good, as reducing uncertainty and giving a chance to make plans for the future. Anxiety seems at times to grow stronger where one is facing what is not yet known. However, the changes after hearing bad news differed with the content of the news and with what was measured.
+There is also a study that followed people for a year after a bad result became known (1992). It was of 135 people in Canada who sought a genetic test, before onset, for Huntington's disease. The comparison group, who went on without knowing the result, was made up of 23 people who had decided not to be tested and 17 people whose risk could not be re-estimated by the test; both had agreed to be followed for comparison.
+
+A year later, at the 12-month point, both those told they were likely to develop it and those told they were unlikely to had lower depression scores and higher well-being scores than those who still did not know the result. The authors see knowing the result, even when it is not good, as reducing uncertainty and giving a chance to make plans for the future.
+
+Anxiety seems at times to grow stronger where one is facing what is not yet known. However, the changes after hearing bad news differed with the content of the news and with what was measured.
 
 While thinking about where in the page "Love-Driven Development" to treat the anxiety of not being able to see ahead, pjdhiro said this.
 
@@ -362,9 +404,13 @@ On what anxiety is, pjdhiro cites one definition from the theory of the psychiat
 
 <strong>pjdhiro's view (translated by Claude):</strong> I like Shinya Nitta's definition: something like the dissociation that happens when returning from a state of psychological defense to facing reality.
 
-Nitta writes that "anxiety is precisely dissociation". Dissociation in Nitta's sense is a movement exactly opposite to the work that protects the mind (defense): the protection peels away, and the unpleasant self that had been protected comes out. In Nitta's explanation, when dissociation is still partly subject to defense and control, symptoms centered on anxiety come to the fore. Nitta writes that the two go back and forth, as "defense ⇔ dissociation", and writes of the movement of the protection peeling away as something everyone has. Read with this definition, anxiety wells up where the protection comes undone and one begins to face what one had not been looking at. The faith and idealization seen in this group are moves on the side of that protection.
+Nitta writes that "anxiety is precisely dissociation". Dissociation in Nitta's sense is a movement exactly opposite to the work that protects the mind (defense): the protection peels away, and the unpleasant self that had been protected comes out. In Nitta's explanation, when dissociation is still partly subject to defense and control, symptoms centered on anxiety come to the fore.
 
-Other theories have also defined anxiety. Freud wrote of it as a signal that gives warning of danger in advance, May as the apprehension arising when a value one holds essential to one's existence as a self is threatened, and Shoma Morita as the reverse side of the desire to live better. Many theories, like Nitta, separate anxiety from fear, write of it as something without a fixed object, and see anxiety as doing something important. How it relates to reassurance differs by theory. The side of attachment writes that coming close to and touching a person who responds can be a comfort, and Morita wrote that only by living in the mind that is always uneasy is there great reassurance.
+Nitta writes that the two go back and forth, as "defense ⇔ dissociation", and writes of the movement of the protection peeling away as something everyone has. Read with this definition, anxiety wells up where the protection comes undone and one begins to face what one had not been looking at. The faith and idealization seen in this group are moves on the side of that protection.
+
+Other theories have also defined anxiety. Freud wrote of it as a signal that gives warning of danger in advance, May as the apprehension arising when a value one holds essential to one's existence as a self is threatened, and Shoma Morita as the reverse side of the desire to live better.
+
+Many theories, like Nitta, separate anxiety from fear, write of it as something without a fixed object, and see anxiety as doing something important. How it relates to reassurance differs by theory. The side of attachment writes that coming close to and touching a person who responds can be a comfort, and Morita wrote that only by living in the mind that is always uneasy is there great reassurance.
 
 A page that starts from the definition of anxiety and lines up its difference from fear, the definitions of other theories, whether anxiety or protection comes first, whether one returns to protection or keeps facing, and how what anxiety faces differs by stage, is placed as the separate page "[What Is Anxiety](anxiety.html)" (in Japanese). The definitions of other theories are in its chapter "[How have other theories defined anxiety?](anxiety.html#ほかの論は不安をどう定義してきたか)" (in Japanese).
 
@@ -404,11 +450,23 @@ Sources: the page "[Dissociation theory](https://www.seishin-bunseki.jp/category
 
 The chapter "[How do expectation and trust differ?](#ldd-expect)" saw expectation as a feeling picturing what will happen in the direction one hopes. Hoping also enters into believing. How did psychoanalysis see a way of believing like faith?
 
-Harold Camping, who preached the Bible on American radio, declared that on 21 May 2011 Christ would come again and true believers would be taken up into heaven, and his network announced it to the world. Nothing happened on that day, nor on 21 October, which he had named as another important day. In November of that year, Camping wrote on the network's site that God had guided us to the two days, but that we had not understood the meaning of those days at all, and that he did not believe the Biblical calendar was wrong. This is a re-reading in which what failed was not the date, but how the date was taken. It was in March of the following year that Camping admitted he had been wrong about the timing, and wrote that the declaration had been an incorrect and sinful statement.
+Harold Camping, who preached the Bible on American radio, declared that on 21 May 2011 Christ would come again and true believers would be taken up into heaven, and his network announced it to the world. Nothing happened on that day, nor on 21 October, which he had named as another important day.
 
-<a id="ldd-faith"></a>Freud called a belief an illusion when, among its motives, the fulfilment of a wish comes to the fore (1927). Freud also wrote that an illusion is not the same as an error, and may later turn out right. What Freud separated was not whether what is believed is correct, but where the way of believing comes from. On that basis Freud wrote that an illusion does not seek confirmation of what it believes. In the same book Freud also writes that the wish-illusions of religion are accompanied by a move that does not acknowledge reality. It is one of the mind's defenses, which psychoanalysis has called denial (for its place among the levels, see the table on the separate page "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)", in Japanese). Camping's re-reading in November has the shape of this denial. When the failure is moved over to the side of a "meaning" that cannot be checked, what was believed can no longer fail. pjdhiro sees denial as found quite often, not only in matters of faith. By contrast, Stockdale in the chapter "[How do expectation and trust differ?](#ldd-expect)" did not let go of the belief that he would get out, and did not look away from the harsh reality.
+In November of that year, Camping wrote on the network's site that God had guided us to the two days, but that we had not understood the meaning of those days at all, and that he did not believe the Biblical calendar was wrong. This is a re-reading in which what failed was not the date, but how the date was taken. It was in March of the following year that Camping admitted he had been wrong about the timing, and wrote that the declaration had been an incorrect and sinful statement.
 
-Freud does not call faith by the name of a single defense. In the same book he places at the root of faith the helplessness of childhood, which arouses the wish for protection through love, and the father who has answered that wish. He writes that knowing the helplessness lasts throughout life leads people to keep holding that there is a more powerful father. He likens religion to a universal obsessional neurosis of humankind arising from the relation to the father, and immediately afterwards adds that this comparison does not exhaust what religion is. The move of picturing a more powerful father overlaps with idealization in the next chapter. But Freud's illusion is defined by where the way of believing comes from (a wish), while idealization is defined by what one looks at in the other (only the good side). This page does not treat the two as the same, and lines them up in the next chapter.
+<a id="ldd-faith"></a>Freud called a belief an illusion when, among its motives, the fulfilment of a wish comes to the fore (1927). Freud also wrote that an illusion is not the same as an error, and may later turn out right.
+
+What Freud separated was not whether what is believed is correct, but where the way of believing comes from. On that basis Freud wrote that an illusion does not seek confirmation of what it believes.
+
+In the same book Freud also writes that the wish-illusions of religion are accompanied by a move that does not acknowledge reality. It is one of the mind's defenses, which psychoanalysis has called denial (for its place among the levels, see the table on the separate page "[What Are Psychological Defense Mechanisms](defense-mechanisms.html#防衛の種類と水準)", in Japanese). Camping's re-reading in November has the shape of this denial.
+
+When the failure is moved over to the side of a "meaning" that cannot be checked, what was believed can no longer fail. pjdhiro sees denial as found quite often, not only in matters of faith. By contrast, Stockdale in the chapter "[How do expectation and trust differ?](#ldd-expect)" did not let go of the belief that he would get out, and did not look away from the harsh reality.
+
+Freud does not call faith by the name of a single defense. In the same book he places at the root of faith the helplessness of childhood, which arouses the wish for protection through love, and the father who has answered that wish.
+
+He writes that knowing the helplessness lasts throughout life leads people to keep holding that there is a more powerful father. He likens religion to a universal obsessional neurosis of humankind arising from the relation to the father, and immediately afterwards adds that this comparison does not exhaust what religion is.
+
+The move of picturing a more powerful father overlaps with idealization in the next chapter. But Freud's illusion is defined by where the way of believing comes from (a wish), while idealization is defined by what one looks at in the other (only the good side). This page does not treat the two as the same, and lines them up in the next chapter.
 
 This chapter does not settle on one meaning of trust. Whether people can tell trust apart from other feelings such as faith was seen in the chapter "[Why are feelings that resemble trust hard to tell apart?](#ldd-discern)".
 
@@ -438,7 +496,11 @@ To read the originals: Japanese translations are *Gensō no mirai / Bunka e no f
 
 Expectation is also a move of counting on the other as almighty, as seen in the chapter "[How do expectation and trust differ?](#ldd-expect)". Faith includes a way of believing in which the wish comes to the front, as seen in the chapter "[How do faith and trust differ?](#ldd-faith)". Both contain the move of choosing to see only the good side. Is seeing only the good side the same as trusting the other?
 
-In Act 3 of Shakespeare's *Othello*, the general Othello, right after seeing his wife Desdemona leave the room, says that when he no longer loves her, chaos will come again. What overturned an image that great were inventions by his subordinate Iago. Iago first tells a story that Cassio, asleep, called out to Desdemona in his sleep. Iago then says that he saw the lieutenant Cassio wipe his beard today with the lady's handkerchief. At that moment the handkerchief was in Iago's own hands. Hearing that, Othello says he has blown all his love away to heaven, and calls up black vengeance. Desdemona has betrayed nothing, and in the final act Othello loses that wife by his own hand. An image built only of good parts had no place to keep even one bad side, and invented stories turned over the whole image.
+In Act 3 of Shakespeare's *Othello*, the general Othello, right after seeing his wife Desdemona leave the room, says that when he no longer loves her, chaos will come again. What overturned an image that great were inventions by his subordinate Iago. Iago first tells a story that Cassio, asleep, called out to Desdemona in his sleep.
+
+Iago then says that he saw the lieutenant Cassio wipe his beard today with the lady's handkerchief. At that moment the handkerchief was in Iago's own hands. Hearing that, Othello says he has blown all his love away to heaven, and calls up black vengeance.
+
+Desdemona has betrayed nothing, and in the final act Othello loses that wife by his own hand. An image built only of good parts had no place to keep even one bad side, and invented stories turned over the whole image.
 
 On a page that made the five stages of creation into a diagram, pjdhiro named this move as a phenomenon to be especially careful of, and later restated it like this.
 
@@ -448,9 +510,15 @@ On the same day, pjdhiro went on like this.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I feel that even confident, idealistic policies have self-destruction through excessive "good".
 
-Psychoanalysis has called the movement of seeing the other as larger and higher than they really are idealization (Freud 1914). Klein tied it to the movement of selecting only the good aspects and seeing the opposite aspects split off, and counted idealization among the early moves that protect against anxiety, and at the same time wrote that it is part of normal development (1946). The infant holds the satisfying object and the frustrating object apart, and protects itself from the terrifying aspect by enlarging the good aspect. What pjdhiro's fixing of "good", Klein's idealization and Nitta's *ate* have in common is a movement of selecting and enlarging the good aspect and keeping the opposite side split off.
+Psychoanalysis has called the movement of seeing the other as larger and higher than they really are idealization (Freud 1914). Klein tied it to the movement of selecting only the good aspects and seeing the opposite aspects split off, and counted idealization among the early moves that protect against anxiety, and at the same time wrote that it is part of normal development (1946).
 
-Klein also writes that as the infant grows, the loved and hated aspects come to be felt as not so far apart as before. What wells up then is fear of loss, a strong sense of guilt and feelings close to mourning, and the urge to repair the one it feels it has harmed (reparation) comes to the fore. As anxiety weakens, Klein continues, the object is both less idealized and less terrifying. In Klein's writing, idealization forms one pair with persecutory fear. By enlarging the good aspect, idealization is bound up with the splitting that separates the good aspect from the bad. Anger is not included in how idealization is defined. But the split-off bad aspect does not vanish; it is held separately, as the image of a terrifying object. That is why idealization and terror grow stronger together and weaken together, and it can be read that when a single bad mark enters the good image, the object easily moves as a whole over to the terrifying side that had been split off. Othello's anger overlaps with this way of moving over.
+The infant holds the satisfying object and the frustrating object apart, and protects itself from the terrifying aspect by enlarging the good aspect. What pjdhiro's fixing of "good", Klein's idealization and Nitta's *ate* have in common is a movement of selecting and enlarging the good aspect and keeping the opposite side split off.
+
+Klein also writes that as the infant grows, the loved and hated aspects come to be felt as not so far apart as before. What wells up then is fear of loss, a strong sense of guilt and feelings close to mourning, and the urge to repair the one it feels it has harmed (reparation) comes to the fore. As anxiety weakens, Klein continues, the object is both less idealized and less terrifying.
+
+In Klein's writing, idealization forms one pair with persecutory fear. By enlarging the good aspect, idealization is bound up with the splitting that separates the good aspect from the bad. Anger is not included in how idealization is defined. But the split-off bad aspect does not vanish; it is held separately, as the image of a terrifying object.
+
+That is why idealization and terror grow stronger together and weaken together, and it can be read that when a single bad mark enters the good image, the object easily moves as a whole over to the terrifying side that had been split off. Othello's anger overlaps with this way of moving over.
 
 This page does not settle on one difference between idealization and trust. Set beside idealization, one aspect of trust comes into view. The working notes of "What Is Consciousness" take, as one of the axes for looking at trust, the side that sees only good outcomes and the side that holds good and bad together. On this axis, idealization is on the former side. Which side trust is on is not yet decided, since what trust is is still being searched for.
 
@@ -484,7 +552,11 @@ Idealization was a movement to protect oneself from anxiety. Then is the feeling
 
 ### The experiment with a cloth mother and infant monkeys
 
-There is a view that being able to stand on one's own feet without relying on others is the condition of adult relationships of trust, and that dependence is something to grow out of quickly. Harlow took infant monkeys from their mothers soon after birth, raised them beside a doll mother wrapped in cloth, and put them into an unfamiliar room in which unfamiliar objects had been placed (1958). When the cloth mother was there, the infant monkey first ran to her and clung to her, then, over repeated trials, came to leave her to go and examine the objects, come back to the mother again, and then go out into the unfamiliar world. When the cloth mother was not there, the infants often crouched and froze, and movements such as crying out, rocking the body and sucking a finger suddenly increased. It was when the cloth mother was there that they could go out to explore the unfamiliar room. In trials in which the cloth mother was covered with a transparent box so that she could not be touched, the infants still used the place beside the box as a base and examined the objects.
+There is a view that being able to stand on one's own feet without relying on others is the condition of adult relationships of trust, and that dependence is something to grow out of quickly. Harlow took infant monkeys from their mothers soon after birth, raised them beside a doll mother wrapped in cloth, and put them into an unfamiliar room in which unfamiliar objects had been placed (1958).
+
+When the cloth mother was there, the infant monkey first ran to her and clung to her, then, over repeated trials, came to leave her to go and examine the objects, come back to the mother again, and then go out into the unfamiliar world. When the cloth mother was not there, the infants often crouched and froze, and movements such as crying out, rocking the body and sucking a finger suddenly increased.
+
+It was when the cloth mother was there that they could go out to explore the unfamiliar room. In trials in which they were reunited with the cloth mother after being separated from her, the infants clung to her and hardly tried to leave. When the cloth mother was covered with a transparent box so that she could not be touched, they were at first perplexed, but before long used the box as a base and examined the objects.
 
 Because there is someone to return to, one can go out into unfamiliar places. Around the time of writing the companion page "Isn't love like gravity?", pjdhiro looked back on a year of working with AI like this, using [the image of the umbilical cord](gravity-love-en.html#gl-umbilical).
 
@@ -492,13 +564,21 @@ Because there is someone to return to, one can go out into unfamiliar places. Ar
 
 ### Winnicott on holding and dependence
 
-Winnicott wrote that the chief characteristic of infancy is dependence (1960). Wherever there is an infant there is always someone caring for it, and at first infant and care are one unit that cannot be separated. Winnicott called not only physically holding the infant but the whole of the provision surrounding the infant "holding", and wrote that it is reliable, not mechanically, but in a way that includes empathy for the other. Dependence is at first a dependence in which the infant is not even aware of the care, and later becomes a dependence aware of needing care. From there, Winnicott writes, as memories of care accumulate and a feeling of being able to rely on the environment (confidence) grows, the infant moves in the direction of managing without actual care.
+Winnicott wrote that the chief characteristic of infancy is dependence (1960). Wherever there is an infant there is always someone caring for it, and at first infant and care are one unit that cannot be separated.
+
+Winnicott called not only physically holding the infant but the whole of the provision surrounding the infant "holding", and wrote that it is reliable, not mechanically, but in a way that includes empathy for the other. Dependence is at first a dependence in which the infant is not even aware of the care, and later becomes a dependence aware of needing care.
+
+From there, Winnicott writes, as memories of care accumulate and a feeling of being able to rely on the environment (confidence) grows, the infant moves in the direction of managing without actual care.
 
 In Winnicott's way of writing, relying and being held is the foothold for the feeling of being able to rely. Dependence can be read as not written as something discarded before reaching trust. Reassurance and dependence and trust can be written as two, but may not be separable. Whether trust always comes from accumulation is not decided on this page.
 
 ### The same "reassurance" is also sought from a different need
 
-Maslow wrote of the need for safety as a need for a predictable, orderly, reliable world (1943). It includes preferring the familiar and the known, and, especially in some adults whose safety is threatened, looking for someone to protect one or a strong person to rely on. When, in the psychological safety section of the part on development, pjdhiro saw reassurance and safety sought in a spirit of self-protection or opportunism as a state like dependence through psychological defense mechanisms (the fold in the chapter of "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-words)"), it was reassurance of this side. Both kinds of reassurance are expressions of people always relying on something somewhere, and cannot be sorted into good and bad. Set side by side, the two kinds of reassurance look different in what they seek protection from.
+Maslow wrote of the need for safety as a need for a predictable, orderly, reliable world (1943). It includes preferring the familiar and the known, and, especially in some adults whose safety is threatened, looking for someone to protect one or a strong person to rely on.
+
+When, in the psychological safety section of the part on development, pjdhiro saw reassurance and safety sought in a spirit of self-protection or opportunism as a state like dependence through psychological defense mechanisms (the fold in the chapter of "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-words)"), it was reassurance of this side.
+
+Both kinds of reassurance are expressions of people always relying on something somewhere, and cannot be sorted into good and bad. Set side by side, the two kinds of reassurance look different in what they seek protection from.
 
 <details><summary>Sources</summary>
 
@@ -524,11 +604,19 @@ To read the originals: a Japanese translation of Winnicott's paper is in *Jōcho
 
 It was also said that holding a sense of something being off without resolving it right away ([holding, *hōji*](holding.html), in Japanese) is hard to sustain alone, and is supported by stable relationships. Then why can one keep holding it even when there is no one nearby?
 
-When one feels helpless, someone who is beside one and holds one's hand is a support. Then what about when the other person is not there? Eisenberger and colleagues gave heat pain to women who were in long-term relationships, while showing them photographs of their partner, of a stranger and of an object (2011). The relationships had lasted three and a half years on average, from nine months to thirteen years, and three of the women were married. While they were looking at their partner's photograph, the unpleasantness of the pain was reported as weaker than with the other photographs, and in trials with strong pain, activity in the brain regions involved in pain was also smaller. With the partner's photograph, compared with a stranger's, a region that works when receiving a signal that one is not in danger was more strongly active, and the longer the relationship had lasted, the more strongly it was active. The partner was not in the room. The authors read the partner's image as working as a safety signal. It can be read that what eased the pain was not the body in front of them but the partner who had come to live, over the years, inside the person who looked.
+When one feels helpless, someone who is beside one and holds one's hand is a support. Then what about when the other person is not there?
+
+Eisenberger and colleagues gave heat pain to women who were in long-term relationships, while showing them photographs of their partner, of a stranger and of an object (2011). The relationships had lasted three and a half years on average, from nine months to thirteen years, and three of the women were married.
+
+While they were looking at their partner's photograph, the unpleasantness of the pain was reported as weaker than with the other photographs, and in trials with strong pain, activity in the brain regions involved in pain was also smaller. With the partner's photograph, compared with a stranger's, a region that works when receiving a signal that one is not in danger was more strongly active, and the longer the relationship had lasted, the more strongly it was active.
+
+The partner was not in the room. The authors read the partner's image as working as a safety signal. It can be read that what eased the pain was not the body in front of them but the partner who had come to live, over the years, inside the person who looked.
 
 <a id="ldd-attach"></a><strong>pjdhiro's view (translated by Claude):</strong> Because there is someone one can trust "within". I think it's fine even if they are not physically there, even if they are dead. I think even the memory of one's mother from when one was small is fine.
 
-Attachment research has written that as children repeatedly experience their relationship with those who raise them, they come to hold that relationship as expectations about themselves and the other. Bowlby called the mental models of oneself and the other that give rise to these expectations internal working models. Internal working model is a term for a relationship remaining in the mind, and it works even when the other is not present. The accumulation includes not only experiences of feeling reassured but also experiences of not being responded to. Seeing trust as expectations accumulated through repetition like this is one aspect seen from the side of attachment research.
+Attachment research has written that as children repeatedly experience their relationship with those who raise them, they come to hold that relationship as expectations about themselves and the other. Bowlby called the mental models of oneself and the other that give rise to these expectations internal working models.
+
+Internal working model is a term for a relationship remaining in the mind, and it works even when the other is not present. The accumulation includes not only experiences of feeling reassured but also experiences of not being responded to. Seeing trust as expectations accumulated through repetition like this is one aspect seen from the side of attachment research.
 
 <details><summary>Sources</summary>
 
@@ -560,11 +648,19 @@ About the classification of emotions, pjdhiro speaks like this.
 
 <a id="ldd-emotion"></a><strong>pjdhiro's view (translated by Claude):</strong> As a classification of emotions, what is closest to a definition of Love in the narrow, positive sense is the emotion of trust
 
-Among theories that depict emotions as a small number of basic emotions and their mixtures is Plutchik's theory. In a 2001 paper Plutchik arranged eight basic emotions on a circle and wrote that two adjacent ones, when mixed, become another emotion. In that paper, love is a mixture of joy and acceptance. Acceptance is written as the emotion on meeting a member of one's group, and the word "trusting" is listed as a personality word derived from acceptance. On Plutchik's circle, what is close to trust is placed right next to love.
+Among theories that depict emotions as a small number of basic emotions and their mixtures is Plutchik's theory. In a 2001 paper Plutchik arranged eight basic emotions on a circle and wrote that two adjacent ones, when mixed, become another emotion.
 
-But there is more than one way to divide emotions, and what is being divided also differs from study to study. Plutchik's circle lines up words for emotions and the types of adaptation that correspond to them. Panksepp's table lines up the emotional systems (neural circuits) in the mammalian brain; in that table, love is placed as one of the emotions arising from the CARE system, and there is no system named trust. Looking at a table listing each researcher's basic emotions, several counted love as basic, but only Plutchik counted acceptance, and no one counted trust. Depending on the way of dividing and the layer being divided, the closeness of trust and love looks different. Which layers the word "emotion" has pointed to is in "[What Is Emotion](emotion.html#emo-meanings)" (in Japanese).
+In that paper, love is a mixture of joy and acceptance. Acceptance is written as the emotion on meeting a member of one's group, and the word "trusting" is listed as a personality word derived from acceptance. On Plutchik's circle, what is close to trust is placed right next to love.
 
-The "love" of the research read here is a narrower word than what the page "Love-Driven Development" wants to call Love. Even seen from the side of that narrow love, trust is not placed far away. On Plutchik's circle, love is a mixture that has acceptance, which is close to trust, as half of it. Fredrickson, who defined love as a brief moment in which three things overlap, sharing a pleasant emotion, caring for each other, and synchrony in bodily movements and responses, writes that as one experiences those moments repeatedly with the same person, trust is built. If each way of dividing is seen as touching part of the elephant ([the blind men and the elephant](blind-men-elephant.html), in Japanese), trust is not fixed in one place in the classification of emotions; it can be seen as pointed to from several places as something right beside love. The trust that pjdhiro saw as closest to Love in the narrow, positive sense is in such a place in the research's ways of dividing as well.
+But there is more than one way to divide emotions, and what is being divided also differs from study to study. Plutchik's circle lines up words for emotions and the types of adaptation that correspond to them. Panksepp's table lines up the emotional systems (neural circuits) in the mammalian brain; in that table, love is placed as one of the emotions arising from the CARE system, and there is no system named trust.
+
+Looking at a table listing each researcher's basic emotions, several counted love as basic, but only Plutchik counted acceptance, and no one counted trust. Depending on the way of dividing and the layer being divided, the closeness of trust and love looks different. Which layers the word "emotion" has pointed to is in "[What Is Emotion](emotion.html#emo-meanings)" (in Japanese).
+
+The "love" of the research read here is a narrower word than what the page "Love-Driven Development" wants to call Love. Even seen from the side of that narrow love, trust is not placed far away. On Plutchik's circle, love is a mixture that has acceptance, which is close to trust, as half of it.
+
+Fredrickson, who defined love as a brief moment in which three things overlap, sharing a pleasant emotion, caring for each other, and synchrony in bodily movements and responses, writes that as one experiences those moments repeatedly with the same person, trust is built.
+
+If each way of dividing is seen as touching part of the elephant ([the blind men and the elephant](blind-men-elephant.html), in Japanese), trust is not fixed in one place in the classification of emotions; it can be seen as pointed to from several places as something right beside love. The trust that pjdhiro saw as closest to Love in the narrow, positive sense is in such a place in the research's ways of dividing as well.
 
 <details class="pd-column"><summary>Switches of fight and flight, trust and aversion</summary>
 
@@ -664,17 +760,21 @@ Domination and submission, dependence, self-protection, acceptance, self-confide
 
 ### Seen by stage of development
 
-In Cook-Greuter's paper, what the word trust turns toward is written differently by stage. At the Self-protective stage, low trust and excessive wariness are written of. At the Rule-oriented stage, between Self-protective and Conformist, it is written that people come to trust the world more, because they are protected if they follow the rules. At the Pluralist stage, it is written that people rely on their own experience and sensations here and now. The word trust also appears in the explanations of the Achiever and Strategist stages. The descriptions, and how the word may be received as inferred from them, can be seen in the table "[How "trust" is received](#tr-stages)".
+In Cook-Greuter's paper, what the word trust turns toward is written differently by stage. At the Self-protective stage, low trust and excessive wariness are written of. At the Rule-oriented stage, between Self-protective and Conformist, it is written that people come to trust the world more, because they are protected if they follow the rules. At the Pluralist stage, it is written that people rely on their own experience and sensations here and now.
+
+The word trust also appears in the explanations of the Achiever and Strategist stages. The descriptions, and how the word may be received as inferred from them, can be seen in the table "[How "trust" is received](#tr-stages)".
 
 That what is called trust is written differently by stage can be read as in the same direction as pjdhiro's view that the word trust occurs in every kind of case depending on the subject's state.
 
 The side of reassurance connects to the table in the chapter "[What looks threatening, and how one protects oneself, changes with the stage](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)" of "What Are Developmental Stages?". If what it is threatening to lose differs, what brings reassurance should also look different. Reading from the table, at the Conformist stage being let into the group, at the Expert stage having one's expertise recognized, and at the Achiever stage being able to move forward may look close to reassurance.
 
-Whether similar feelings can be told apart also connects to the stages. In the table of the chapter "[Why are feelings that resemble trust hard to tell apart?](#ldd-discern)", telling apart fine differences between similar emotions came at later stages. Whether one can feel trust apart from expectation or faith may also differ by stage.
+Whether similar feelings can be told apart also connects to the stages. As seen in the chapter "[Why are feelings that resemble trust hard to tell apart?](#ldd-discern)", telling apart fine differences between similar emotions came at later stages. Whether one can feel trust apart from expectation or faith may also differ by stage.
 
 ### Seen by personality
 
-pjdhiro sees personality as something that can also be called the strength and tendencies of psychological defense ("[What Are Psychological Defense Mechanisms](defense-mechanisms.html#ldd-defense)", in Japanese). pjdhiro also gave justice, perfection, affection, value, creativity, knowledge, diversity, joy, power and peace as examples of objects for which one selects "good" and fixes it (the chapter "[How do idealization and trust differ?](#ldd-idealize)"). pjdhiro also offers the view of what each personality tends to take as its object (power, justice, peace and so on). The objects in which one readily places trust or reassurance may differ by personality.
+pjdhiro sees personality as something that can also be called the strength and tendencies of psychological defense ("[What Are Psychological Defense Mechanisms](defense-mechanisms.html#ldd-defense)", in Japanese). pjdhiro also gave justice, perfection, affection, value, creativity, knowledge, diversity, joy, power and peace as examples of objects for which one selects "good" and fixes it (the chapter "[How do idealization and trust differ?](#ldd-idealize)").
+
+pjdhiro also offers the view of what each personality tends to take as its object (power, justice, peace and so on). The objects in which one readily places trust or reassurance may differ by personality.
 
 ### Discrepancies that adding viewpoints brings into view
 
@@ -698,7 +798,7 @@ Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Developm
 
 <!--OPEN-->
 
-Applying the stages is on hold. There are theories that write of trust as a process, which can serve as material. Möllering writes of trust as a process of leaping from interpretation to expectation, and Simpson as a process that goes from situations of testing to a feeling of being safe.
+🚧 Under construction. <a id="tr-five"></a>What is shaken, and what comes into contact with what, before trust is born is not yet known. There are theories that write of trust as a process, which can serve as material. Möllering writes of trust as a process of leaping from interpretation to expectation, and Simpson as a process that goes from situations of testing to a feeling of being safe.
 
 ## What does trust point to within this site?
 
@@ -720,7 +820,7 @@ Applying the stages is on hold. There are theories that write of trust as a proc
 
 <!--OPEN-->
 
-- **To trust**: amid uncertainty, to put oneself in a position where the other person could hurt one.
+- **To trust**: amid uncertainty, expecting that the other person will do no harm, to put oneself in a position where the other person could hurt one.
 
 What to do in which order is 🚧 under construction.
 
@@ -743,7 +843,7 @@ What to do in which order is 🚧 under construction.
 - Are trust and distrust the two ends of a single axis, or separate things?
 - How far can people tell apart what they feel as trust from expectation, faith, idealization and dependence?
 
-## How this page was made
+## About this page
 
 Claude (Anthropic's AI) checked each field's definitions of trust against the original sources, and wrote this page by lining up only what had been confirmed by reading the texts. The page takes it that every theory touches one aspect of trust, and does not rank the theories. The provisional definition is a foothold taken from the places where the theories overlap, and will be revised as the research goes on. The chapters in Part 2 are copied from chapters of the page "Love-Driven Development", and the cards with pjdhiro's words are the ones quoted there.
 

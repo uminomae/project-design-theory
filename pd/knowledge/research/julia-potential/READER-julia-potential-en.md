@@ -127,7 +127,9 @@ function try(current_place):
 
 The possible moves are taken from the means at hand. What was tried, misses included, is held as experience. If the result is neither a miss nor something found, `try` is applied once more to the result that came out, and that branch is followed deeper. When something is found, the next `try` begins on a different tree with changed conditions. Because the single form (structure) called “try” is applied again and again, one wants to write it as a function that calls itself (recursion).
 
-Because this is post-order recursion, `gather` on the last line runs only after every `try` sent ahead has come back. The misses, and what was found on a different tree, are carried forward without deciding their meaning on the spot; on the way back they are gathered into one, as if picking up the threads of foreshadowing. It is a way of writing in which connections that could not be seen on the way ahead come into view when one returns from the far side. On a miss, go back to the next branch; when you find something, go on to the next tree; and each time you return, gather it up again. Continuing this without stopping is “never tiring of it”.
+Because this is post-order recursion, `gather` on the last line runs only after every `try` sent ahead has come back. The misses, and what was found on a different tree, are carried forward without deciding their meaning on the spot; on the way back they are gathered into one, as if picking up the threads of foreshadowing.
+
+It is a way of writing in which connections that could not be seen on the way ahead come into view when one returns from the far side. On a miss, go back to the next branch; when you find something, go on to the next tree; and each time you return, gather it up again. Continuing this without stopping is “never tiring of it”.
 
 <details><summary>More — keeping hold without hurrying to an answer (holding)</summary>
 
@@ -334,7 +336,9 @@ The foothold is a neuroscience preprint which holds that the brain's processing 
 
 <strong>pjdhiro's view (translated by Claude):</strong> The self is not single. If so, my image is that self and self collaborate creatively, as if squaring.
 
-If the self is not one, then the part in which two selves are multiplied with each other does not come out of either one of them alone. It can be read as self and self collaborating and giving birth, in the next step, to something that one alone would not produce. In the formula, if `z` is written as the overlap of two selves, `a + b`, the `2ab` in `(a + b)² = a² + 2ab + b²` corresponds to that part (“[Applying the multiplication of self and self to the formula](#jp-self-calc)”, inside the fold “A reading that was explored: Jung's ego and shadow” at the end of the chapter).
+If the self is not one, then the part in which two selves are multiplied with each other does not come out of either one of them alone. It can be read as self and self collaborating and giving birth, in the next step, to something that one alone would not produce.
+
+In the formula, if `z` is written as the overlap of two selves, `a + b`, the `2ab` in `(a + b)² = a² + 2ab + b²` corresponds to that part (“[Applying the multiplication of self and self to the formula](#jp-self-calc)”, inside the fold “A reading that was explored: Jung's ego and shadow” at the end of the chapter).
 
 From that placement, pjdhiro also sees the following.
 
@@ -411,7 +415,9 @@ Ikujiro Nonaka saw that within organizations, knowledge that is not in words and
 
 <b>Hypothesis: `c` is the gravity of what pjdhiro wants to call Love.</b> At each step, it pulls in the same direction by the same amount. What is constant is this way of working, adding the same amount at each step. The value of `c` itself is placed as not being fixed to one. The whole of the map of `c` (the Mandelbrot set) is the field of values that what pjdhiro wants to call Love can take (the chapter “[The “I” of the cloud in the circle may not be limited to entrepreneurs](#jp-general)” in Part 5).
 
-“[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)” is a reader that places what moves people and projects (the driving source) as what pjdhiro wants to call Love. pjdhiro placed that thing they want to call Love at the `c` of the recurrence relation. In terms of the tree in Part 1, it is what is added by the same amount every time, at each step of meeting people, noticing and making commitments. Its base is a view that asks how alike Love and gravity are in structure (the reader “[Isn't love like gravity?](gravity-love-en.html)”).
+“[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)” is a reader that places what moves people and projects (the driving source) as [what pjdhiro wants to call Love](ldd-love-en.html). pjdhiro placed that thing they want to call Love at the `c` of the recurrence relation.
+
+In terms of the tree in Part 1, it is what is added by the same amount every time, at each step of meeting people, noticing and making commitments. Its base is a view that asks how alike Love and gravity are in structure (the reader “[Isn't love like gravity?](gravity-love-en.html)”).
 
 <strong>pjdhiro's view (translated by Claude):</strong> Isn't love like gravity? Isn't that like c?
 
@@ -437,7 +443,9 @@ The mathematics of the formula itself is seen in the chapter “[Seen from mathe
 
 <!--OPEN-->
 
-<a id="jp-origin"></a>Let us apply the hypotheses placed in this part to calculation on the plane. Write `z = x + iy`, and assign `x` to the component that can be cognized and `y` to the component that cannot be cognized. Squared, it becomes `z² = (x² − y²) + 2ixy`, and into the cognizable component of the next step, the square of the component that cannot be cognized, `y²`, enters by being subtracted. What cannot be cognized may, while remaining unseen, be changing what is seen next. The working of the square can be seen by moving it by hand in the fold below.
+<a id="jp-origin"></a>Let us apply the hypotheses placed in this part to calculation on the plane. Write `z = x + iy`, and assign `x` to the component that can be cognized and `y` to the component that cannot be cognized. Squared, it becomes `z² = (x² − y²) + 2ixy`, and into the cognizable component of the next step, the square of the component that cannot be cognized, `y²`, enters by being subtracted.
+
+What cannot be cognized may, while remaining unseen, be changing what is seen next. The working of the square can be seen by moving it by hand in the fold below.
 
 
 <details><summary>More — moving the square by hand: the angle doubles, the distance is squared, and z and −z go to the same place (figure)</summary>
@@ -523,7 +531,9 @@ The first `c` of the figure, −0.79 + 0.13i, is inside the black shape of the m
 
 <!--OPEN-->
 
-<a id="jp-vortex"></a>The commonly seen picture of a Julia set takes the points of the plane one by one as starting points, repeats the formula, and colors them according to whether they fly far away (it can be seen in the fold at the end of the chapter). It is a picture of exhaustive search, trying every point. In this chapter, the values `z₀, z₁, z₂…` iterated forward from the single point 0 (red) are the trail of walking one path. When, from that one red point, the same formula is followed backward one stage at a time, the going back becomes a tree. It is a different tree from the search tree of Part 1, a tree in the backward direction. What comes into view when the two trees are lined up along the direction of time is in [What Is Time?: The Direction of Time — There Is No Road Ahead of Me](no-road-ahead-en.html#nr-back).
+<a id="jp-vortex"></a>The commonly seen picture of a Julia set takes the points of the plane one by one as starting points, repeats the formula, and colors them according to whether they fly far away (it can be seen in the fold at the end of the chapter). It is a picture of exhaustive search, trying every point. In this chapter, the values `z₀, z₁, z₂…` iterated forward from the single point 0 (red) are the trail of walking one path.
+
+When, from that one red point, the same formula is followed backward one stage at a time, the going back becomes a tree. It is a different tree from the search tree of Part 1, a tree in the backward direction. What comes into view when the two trees are lined up along the direction of time is in [What Is Time?: The Direction of Time — There Is No Road Ahead of Me](no-road-ahead-en.html#nr-back).
 
 <figure class="glow-card reader-figure jp-fig" id="jp-btree">
 <p class="jp-fig__title">The tree of going back: from the one red point, each stage splits into two, +√ and −√</p>
@@ -582,7 +592,9 @@ The first `c` of the tree figure, −0.79 + 0.13i, is in the bulb just to the le
 
 ### Forward, a vortex; going back, scattered to the boundary
 
-Moving forward, the red points close in little by little while turning around one place. This is the vortex. They close in on one point when `c` is inside the main body of the Mandelbrot set (the large heart shape); with the `c` of this figure, they turn as they close in, so it becomes a vortex (there are also `c`'s, such as `c` = 1/8, that close in without turning). The points keep closing in, but they do not stop. The one point they close in on is read, tentatively, not as a place of stopping but as a place that remains as a shape without going outside, even under repetition.
+Moving forward, the red points close in little by little while turning around one place. This is the vortex. They close in on one point when `c` is inside the main body of the Mandelbrot set (the large heart shape); with the `c` of this figure, they turn as they close in, so it becomes a vortex (there are also `c`'s, such as `c` = 1/8, that close in without turning).
+
+The points keep closing in, but they do not stop. The one point they close in on is read, tentatively, not as a place of stopping but as a place that remains as a shape without going outside, even under repetition.
 
 Going back, the path splits into two at each stage, and at about 8 stages the points scatter to the boundary, the Julia set. The path actually taken is only one of them.
 
@@ -596,7 +608,9 @@ Looking at this figure, pjdhiro raised the following question.
 
 <strong>pjdhiro's question (translated by Claude):</strong> What does the relation between the trajectory of this vortex and the Julia set mean? I want to read that by intuition.
 
-The red iterated forward is the trail of the self in the entrepreneur's brain shifting step by step, and can be read as the one path actually taken. Going back, there are two possible previous values at each stage. pjdhiro sees the entrepreneur as moving on as if drawing a vortex, and sees that, had they come by a different route, that vortex might have been a trajectory like a Julia set. The branches other than the thick red line may be paths that were not cognized, and they scatter to the boundary, the Julia set.
+The red iterated forward is the trail of the self in the entrepreneur's brain shifting step by step, and can be read as the one path actually taken. Going back, there are two possible previous values at each stage.
+
+pjdhiro sees the entrepreneur as moving on as if drawing a vortex, and sees that, had they come by a different route, that vortex might have been a trajectory like a Julia set. The branches other than the thick red line may be paths that were not cognized, and they scatter to the boundary, the Julia set.
 
 ### Reading it in the words of Love-Driven Development
 
@@ -657,7 +671,9 @@ What can be checked with the formula goes only as far as this: the shape of the 
 
 <strong>pjdhiro's view (translated by Claude):</strong> Beauty may be close to the entrepreneur's energy.
 
-This part states this hypothesis. Does beauty not come out of a place where beauty and fearfulness are mixed together? Is the field it comes out of not the same as the field God and love come out of, and does it not have a shape like a Julia set? If so, does the shape of the field of a project driven by love not also come from there, and does the same shape not appear at every size? If that is so, beauty may be close to the energy that drives the entrepreneur. There are leaps in between.
+This part states this hypothesis. Does beauty not come out of a place where beauty and fearfulness are mixed together? Is the field it comes out of not the same as the field God and love come out of, and does it not have a shape like a Julia set?
+
+If so, does the shape of the field of a project driven by love not also come from there, and does the same shape not appear at every size? If that is so, beauty may be close to the energy that drives the entrepreneur. There are leaps in between.
 
 <details><summary>More — where this hypothesis came from (the five stages of creation, and 30 fields of study)</summary>
 
@@ -781,9 +797,13 @@ What is borrowed is the part that lays the three over one source, the part that 
 
 <strong>pjdhiro's hypothesis (translated by Claude):</strong> If that hypothesis were self-similar at every scale, Julia sets would appear everywhere: in the field of the universe, in the background where light is excited, and so on. It is a hypothesis for why creation was reported in 30 domains.
 
-Self-similarity is the property that, when a part is enlarged, the same shape as the whole is seen. The boundary of the Julia set for the golden-angle `c` chosen on this page also goes on showing intricate patterns however much it is enlarged (there are also `c`'s for which no pattern appears when enlarged, like the circle of `c` = 0 and the line segment of `c` = −2). If the shape of the field of beauty, God and love is the same at every size, the same shape will appear everywhere, from something as large as the universe to the small movements of a person's mind. pjdhiro also sees the entrepreneur, the organization and society as fractal, with the minute psychological elements inside the entrepreneur similar in the same shape. It is a view in which, once something that fits is found at one size, it can be applied to and read at other sizes too.
+Self-similarity is the property that, when a part is enlarged, the same shape as the whole is seen. The boundary of the Julia set for the golden-angle `c` chosen on this page also goes on showing intricate patterns however much it is enlarged (there are also `c`'s for which no pattern appears when enlarged, like the circle of `c` = 0 and the line segment of `c` = −2).
 
-Within mathematics there are examples in which similar shapes also appear in other formulas. When the calculation that looks for the solutions of a cubic equation by Newton's method is lined up on a map by the number that moves the places of the solutions, copies of the Mandelbrot set appear on that map (Douady and Hubbard, 1985). However, the reason is not self-similarity under change of size. It is that a part of the repeated formula folds a disc-like region over two-to-one in the same way as `z² + c`. What resembles the hypothesis of this chapter goes only as far as the same shape appearing in another place. Details are on the concept page “[What Is the Julia Set](julia-set-en.html)”.
+If the shape of the field of beauty, God and love is the same at every size, the same shape will appear everywhere, from something as large as the universe to the small movements of a person's mind. pjdhiro also sees the entrepreneur, the organization and society as fractal, with the minute psychological elements inside the entrepreneur similar in the same shape. It is a view in which, once something that fits is found at one size, it can be applied to and read at other sizes too.
+
+Within mathematics there are examples in which similar shapes also appear in other formulas. When the calculation that looks for the solutions of a cubic equation by Newton's method is lined up on a map by the number that moves the places of the solutions, copies of the Mandelbrot set appear on that map (Douady and Hubbard, 1985).
+
+However, the reason is not self-similarity under change of size. It is that a part of the repeated formula folds a disc-like region over two-to-one in the same way as `z² + c`. What resembles the hypothesis of this chapter goes only as far as the same shape appearing in another place. Details are on the concept page “[What Is the Julia Set](julia-set-en.html)”.
 
 In the chapter “[Seeing the formula one step at a time, with numbers on the plane](#jp-sq)”, this page has seen the two-to-one that sends `z` and `−z` to one place. Since copies appearing in other formulas also come from the same two-to-one folding, the two may be connected at one place. This is Claude's reading, not something that has been confirmed.
 
@@ -808,7 +828,11 @@ What is borrowed is the form in which the whole enters into the part, and the vi
 
 If love is close to the entrepreneur's energy, this conclusion connects with the reader “[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)”. Love-Driven Development places what moves people and projects (the driving source) as what pjdhiro wants to call Love, and looks at how projects proceed. The question of this page is an attempt to see the shape of the field that this driving source comes out of as a Julia set.
 
-This page has provisionally placed `c` as the gravity of what pjdhiro wants to call Love, and has seen it as what pulls the self in the entrepreneur's brain at each step (the driving source). The chapter “[c pulls by the same amount at each step](#jp-drift)” touched on pjdhiro's view that in the theory of effectuation, what moves the entrepreneur remains a mystery. The hypothesis of this part is a view that tries placing, at that mystery, the same thing as beauty, God and love. When an entrepreneur is attracted by something and starts to move, what attracts may be the same as when the heart is drawn to something beautiful. The conclusion can be read that way. “In bodily sense, that is driven by something like God, beauty and love”, in the thread of the question in the chapter “[Are the driving source and the field not separate things?](#jp-idea)”, can be read as saying this conclusion from the side of the entrepreneur's bodily sense.
+This page has provisionally placed `c` as the gravity of what pjdhiro wants to call Love, and has seen it as what pulls the self in the entrepreneur's brain at each step (the driving source). The chapter “[c pulls by the same amount at each step](#jp-drift)” touched on pjdhiro's view that in the theory of effectuation, what moves the entrepreneur remains a mystery.
+
+The hypothesis of this part is a view that tries placing, at that mystery, the same thing as beauty, God and love. When an entrepreneur is attracted by something and starts to move, what attracts may be the same as when the heart is drawn to something beautiful. The conclusion can be read that way.
+
+“In bodily sense, that is driven by something like God, beauty and love”, in the thread of the question in the chapter “[Are the driving source and the field not separate things?](#jp-idea)”, can be read as saying this conclusion from the side of the entrepreneur's bodily sense.
 
 <!--TURN-->We approached the question from the side of beauty. Next, we read the same formula once more, from the shape pjdhiro had first pictured.<!--/TURN-->
 
@@ -816,7 +840,9 @@ This page has provisionally placed `c` as the gravity of what pjdhiro wants to c
 
 <!--PARTLEAD-->
 
-<a id="jp-again"></a>Parts 1 to 4 took the path along which the self in the entrepreneur's brain shifts step by step (the vortex) as the walk of the entrepreneur's mind, placed hypotheses, and explored the driving source, the field and beauty. That way of proceeding differed from the shape pjdhiro had first pictured, and pjdhiro had a sense of something being off. Part 5 reads the same formula `z → z² + c` once more, from that sense. First it places the framework and the conclusion, and then it checks the rows of the framework one by one.
+<a id="jp-again"></a>Parts 1 to 4 took the path along which the self in the entrepreneur's brain shifts step by step (the vortex) as the walk of the entrepreneur's mind, placed hypotheses, and explored the driving source, the field and beauty. That way of proceeding differed from the shape pjdhiro had first pictured, and pjdhiro had a sense of something being off.
+
+Part 5 reads the same formula `z → z² + c` once more, from that sense. First it places the framework and the conclusion, and then it checks the rows of the framework one by one.
 
 <!--/PARTLEAD-->
 
@@ -837,7 +863,13 @@ And then pjdhiro adds the following.
 From the side of this intuition, the formula was reread by iterating many points forward all at once, and summed up in the framework passage below. Claude wrote it, and pjdhiro answered that it sat right.
 
 <div class="reader-lead" id="jp-spine"><span class="reader-lead__label">The framework in one passage</span>
-The energy of the brain called the self is released, at each step, across the whole plane. What goes beyond a circle of a certain radius diverges and does not remain, and what falls inside closes in, turning, on a point it never reaches. That one point is the Love that cannot be reached and yet attracts, created by the Love that is constant like gravity (<code>c</code>), and it may be an other that cannot be confirmed, like the mother at the far end of the umbilical cord. The path iterated from the origin (0) also heads for that one point. What can go on remaining, without scattering or shrinking, is only what was on the edge that surrounds that one point; and when there are many possible <code>c</code>'s, their edge points overlap and form a cloud inside the circle of radius 2. That cloud-like circle may be the “I”. The edge is something <code>c</code> has created, and at the same time a place that goes on being there under repetition and gives birth to <code>z</code>; and from right beside every one of its points, a path leads out that connects to the one point.
+The energy of the brain called the self is released, at each step, across the whole plane. What goes beyond a circle of a certain radius diverges and does not remain, and what falls inside closes in, turning, on a point it never reaches.
+
+That one point is the Love that cannot be reached and yet attracts, created by the Love that is constant like gravity (<code>c</code>), and it may be an other that cannot be confirmed, like the mother at the far end of the umbilical cord. The path iterated from the origin (0) also heads for that one point.
+
+What can go on remaining, without scattering or shrinking, is only what was on the edge that surrounds that one point; and when there are many possible <code>c</code>'s, their edge points overlap and form a cloud inside the circle of radius 2.
+
+That cloud-like circle may be the “I”. The edge is something <code>c</code> has created, and at the same time a place that goes on being there under repetition and gives birth to <code>z</code>; and from right beside every one of its points, a path leads out that connects to the one point.
 </div>
 
 <a id="jp-spine-table"></a>The framework of this passage is lined up for each place in the formula. The middle column is the application to the intuition, placed provisionally. The right column is what is certain in the formula.
@@ -875,7 +907,9 @@ Where in the figure the rows of the table fall is drawn into an overview map. Th
 </figure>
 
 <div class="reader-lead"><span class="reader-lead__label">Conclusion (provisional)</span>
-Read from the side of the initial intuition, the “I” may be what is formed, inside the line of radius 2, as a horizontally long cloud, by the overlap of the edge points of the many possible parameters (<code>c</code>) (the cloud in the circle). Seen with one <code>c</code>, what can go on remaining is the edge points between scattering beyond the circle and shrinking to the one point, and the points keep being replaced. The one point that the edge surrounds may be the Love that cannot be reached and yet attracts, created by the Love that is constant like gravity (<code>c</code>). To put it in one phrase, in pjdhiro's words, “the being that I feel as I is something of the Julia set that what I want to call Love draws”.
+Read from the side of the initial intuition, the “I” may be what is formed, inside the line of radius 2, as a horizontally long cloud, by the overlap of the edge points of the many possible parameters (<code>c</code>) (the cloud in the circle). Seen with one <code>c</code>, what can go on remaining is the edge points between scattering beyond the circle and shrinking to the one point, and the points keep being replaced.
+
+The one point that the edge surrounds may be the Love that cannot be reached and yet attracts, created by the Love that is constant like gravity (<code>c</code>). To put it in one phrase, in pjdhiro's words, “the being that I feel as I is something of the Julia set that what I want to call Love draws”.
 </div>
 
 ### Restated in the analogy of the sea
@@ -884,11 +918,31 @@ Read from the side of the initial intuition, the “I” may be what is formed, 
 
 <strong>pjdhiro's view (translated by Claude):</strong> A vortex is better than the North Star. Because it gives birth to a viewpoint: a vortex may swirl because there is something at the center, but also because there is fluctuation around it. I want to say it is not at the center but in the surroundings. Rather than a cloud between divergence and convergence, a vortex is closer to me.
 
-The analogy of the sea is a way of seeing at the base of pjdhiro's theory, and pjdhiro makes it their basic viewpoint. “[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en#model-section)” sees creation in five stages (field, wave, edge, vortex, bundle). The field is a state like a stable sea before waves rise. The wave is the situation changing, with differences parting and facing each other. The edge is the border where different things meet and collide. The vortex is two things coming together as if they were one, even though they can be told apart. The bundle is a gathering that remains as a new form, and that in turn becomes the next field. The five stages look as if they go step by step, and also as if they happen at the same time. It cannot be said outright that they proceed in order, nor that all of them run in parallel.
+The analogy of the sea is a way of seeing at the base of pjdhiro's theory, and pjdhiro makes it their basic viewpoint. “[Exploring Creation](https://uminomae.github.io/project-design-theory/cs/?lang=en#model-section)” sees creation in five stages (field, wave, edge, vortex, bundle). 
 
-Let us restate the framework in this way of seeing. The cloud of starting points (the field of the universe) corresponds to the sea. Being released at each step, and dividing into what scatters beyond the circle and what remains, corresponds to waves rising and differences parting. The edge (the Julia set) is the border where the direction of scattering and the direction of closing in collide. The “I” (the cloud in the circle), restated in the analogy of the sea, may be a vortex that stands up, wound by the fluctuation of the edge. The card's “cloud between divergence and convergence” is the cloud of points that remain on the edge, not the cloud in the circle. The reading is that what makes the vortex swirl may be not the one point at the center but the fluctuation around it. What is certain in the formula is that the border of the place where the inside points close in (the place that does not go outside under repetition) is the edge, a gathering of points that neither scatter nor close in on that one point, and that `c` decides both the position of the one point they close in on and the shape of the edge.
+- The field is a state like a stable sea before waves rise.
+- The wave is the situation changing, with differences parting and facing each other.
+- The edge is the border where different things meet and collide.
+- The vortex is two things coming together as if they were one, even though they can be told apart.
+- The bundle is a gathering that remains as a new form, and that in turn becomes the next field.
 
-Two meanings overlap in the word vortex. One is the visible shape seen in the figure of Part 3, in which the points iterated forward close in on one point while turning (the vortex of the trajectory). The other is the vortex of the five stages of creation, a form kept while energy comes in and goes out. pjdhiro sees this one as close to what Prigogine called a dissipative structure (“[The course of the research](../cs/reader/research-history.html#仮説としての五段階)” (in Japanese)). For example, the flame of a candle goes on standing in the same shape only while wax and air come in, and heat, light and the burnt gases go out. The contents keep being replaced, and only the form is kept. The initial intuition's “while replacing the body's cells and its water … and all sorts of things, barely keeping the one point called ‘I’” looks as if it overlaps with a vortex like this flame. The vortex applied to the “I” is not the vortex of the trajectory but this one.
+The five stages look as if they go step by step, and also as if they happen at the same time. It cannot be said outright that they proceed in order, nor that all of them run in parallel.
+
+Let us restate the framework in this way of seeing. The cloud of starting points (the field of the universe) corresponds to the sea. Being released at each step, and dividing into what scatters beyond the circle and what remains, corresponds to waves rising and differences parting.
+
+The edge (the Julia set) is the border where the direction of scattering and the direction of closing in collide. The “I” (the cloud in the circle), restated in the analogy of the sea, may be a vortex that stands up, wound by the fluctuation of the edge.
+
+The card's “cloud between divergence and convergence” is the cloud of points that remain on the edge, not the cloud in the circle. The reading is that what makes the vortex swirl may be not the one point at the center but the fluctuation around it.
+
+What is certain in the formula is that the border of the place where the inside points close in (the place that does not go outside under repetition) is the edge, a gathering of points that neither scatter nor close in on that one point, and that `c` decides both the position of the one point they close in on and the shape of the edge.
+
+Two meanings overlap in the word vortex. One is the visible shape seen in the figure of Part 3, in which the points iterated forward close in on one point while turning (the vortex of the trajectory).
+
+The other is the vortex of the five stages of creation, a form kept while energy comes in and goes out. pjdhiro sees this one as close to what Prigogine called a dissipative structure (“[The course of the research](../cs/reader/research-history.html#仮説としての五段階)” (in Japanese)).
+
+For example, the flame of a candle goes on standing in the same shape only while wax and air come in, and heat, light and the burnt gases go out. The contents keep being replaced, and only the form is kept.
+
+The initial intuition's “while replacing the body's cells and its water … and all sorts of things, barely keeping the one point called ‘I’” looks as if it overlaps with a vortex like this flame. The vortex applied to the “I” is not the vortex of the trajectory but this one.
 
 The three analogies light the same framework from different directions.
 
@@ -972,7 +1026,13 @@ This can be checked with “Release only points on the edge” in the figure. Th
 
 ### The cloud in the circle appears because there are many c's
 
-In the figure of one `c`, the cloud in the circle does not appear. The points that remain with one `c` without closing in on the one point are on the edge of that `c`, and with the golden-angle `c` they reach, within the calculated range, only to about 1.41 from the origin. When `c` changes, both the shape of the edge and the position of the one point the edge surrounds change. “The cloud in the circle that may be the I (edges of many c's)” in the overview map takes 400 `c`'s that did not diverge within 500 steps and overlaps their edges. The points of the edges form a horizontally long cloud inside the line of radius 2. The cloud reaches at most 2 in the direction of the real axis (about 1.75 among the points taken here), 1.3 to 1.4 in the direction of 45°, and about 1.2 in the direction of the imaginary axis, and does not fill the circle of radius 2. Only two points touch the circle: the two ends, ±2, of the edge of `c = −2` (the line segment from −2 to 2). Radius 2 is not the shape of the cloud but the line the cloud cannot go beyond. The cloud is dense at around 0.75 to 1.25 from the origin, and thin in the middle and on the outside.
+In the figure of one `c`, the cloud in the circle does not appear. The points that remain with one `c` without closing in on the one point are on the edge of that `c`, and with the golden-angle `c` they reach, within the calculated range, only to about 1.41 from the origin. When `c` changes, both the shape of the edge and the position of the one point the edge surrounds change.
+
+“The cloud in the circle that may be the I (edges of many c's)” in the overview map takes 400 `c`'s that did not diverge within 500 steps and overlaps their edges. The points of the edges form a horizontally long cloud inside the line of radius 2.
+
+The cloud reaches at most 2 in the direction of the real axis (about 1.75 among the points taken here), 1.3 to 1.4 in the direction of 45°, and about 1.2 in the direction of the imaginary axis, and does not fill the circle of radius 2. Only two points touch the circle: the two ends, ±2, of the edge of `c = −2` (the line segment from −2 to 2).
+
+Radius 2 is not the shape of the cloud but the line the cloud cannot go beyond. The cloud is dense at around 0.75 to 1.25 from the origin, and thin in the middle and on the outside.
 
 With the formula that does not add `c`, `z → z²` (`c = 0`), all points closer to the origin than 1 close in on 0, and all points farther than 1 scatter. Only the points on the circle of radius 1 go on remaining; they stay at size 1 and turn, their angle doubling at each step. The edge is a single circle with neither intricacy nor shading, and does not become a cloud.
 
@@ -988,7 +1048,13 @@ On learning that the range reached by the points that remain with one `c` (1.41)
 
 <strong>pjdhiro's view (translated by Claude):</strong> It struck me as a vagueness of outline that could be put as 1.41 being the I in the narrow sense and 2 the I in the broad sense. I think it is hard to draw a clear-cut line between divergence and convergence. … Less quantum theory than something probabilistic, I suppose.
 
-With one `c`, which points scatter and which remain is decided by the starting point. The boundary is clear-cut, but it is finely intricate without end. When many `c`'s are taken, whether a point at a certain place remains without scattering changes with `c`. The darkness in “Filled Julia sets of many c's” in the overview map is the proportion in which the point at that place remains without scattering when `c` is taken uniformly. Near the origin it almost always remains, and the farther out, the harder it is to remain. This is the darkness of the inside surrounded by the edge (another potential, in the table row “The inside surrounded by the edge”). The shading of the cloud in the circle is separate from that: it is the density with which the edge points of the possible `c`'s overlap at that place. It is dense at around 0.75 to 1.25 from the origin, and thin in the middle and on the outside. The probability pjdhiro speaks of may be readable as this one, the overlap of the edges that could have been.
+With one `c`, which points scatter and which remain is decided by the starting point. The boundary is clear-cut, but it is finely intricate without end.
+
+When many `c`'s are taken, whether a point at a certain place remains without scattering changes with `c`. The darkness in “Filled Julia sets of many c's” in the overview map is the proportion in which the point at that place remains without scattering when `c` is taken uniformly. Near the origin it almost always remains, and the farther out, the harder it is to remain.
+
+This is the darkness of the inside surrounded by the edge (another potential, in the table row “The inside surrounded by the edge”). The shading of the cloud in the circle is separate from that: it is the density with which the edge points of the possible `c`'s overlap at that place.
+
+It is dense at around 0.75 to 1.25 from the origin, and thin in the middle and on the outside. The probability pjdhiro speaks of may be readable as this one, the overlap of the edges that could have been.
 
 <details><summary>More — the numbers when many c's are overlapped, and radius 2</summary>
 
@@ -1154,7 +1220,11 @@ After reading the cloud in the circle as the “I”, pjdhiro said they wanted t
 
 <strong>pjdhiro's view (translated by Claude):</strong> To add to what I mean by seeing the I objectively: I meant that I tried to think within the frame of mathematics, to close in on the I by something other than what I felt. That is a bit different from naive experience, this trying to fit it to a Julia set. Though I am steering the hypothesis so that it matches my bodily sense.
 
-The formula of a Julia set is one frame for closing in on the I with a tool different from what is felt. When that frame is applied to a person who is not an entrepreneur, the readings of the places in the formula hardly change. `z` is the selves in the brain, and `z²` is the multiplication of self and self. `c` is what pjdhiro wants to call Love; the way of working, adding the same amount at each step, is constant, and the value is not fixed to one. The one point inside is an other that cannot be reached and yet attracts, and the analogy of the mother at the far end of the umbilical cord may be closer to an image of people in general, who are all born from a mother, than to the entrepreneur. The edge and the points of the edge, the cloud of starting points, and scattering beyond the circle were not described in terms that apply only to entrepreneurs either.
+The formula of a Julia set is one frame for closing in on the I with a tool different from what is felt. When that frame is applied to a person who is not an entrepreneur, the readings of the places in the formula hardly change.
+
+`z` is the selves in the brain, and `z²` is the multiplication of self and self. `c` is what pjdhiro wants to call Love; the way of working, adding the same amount at each step, is constant, and the value is not fixed to one.
+
+The one point inside is an other that cannot be reached and yet attracts, and the analogy of the mother at the far end of the umbilical cord may be closer to an image of people in general, who are all born from a mother, than to the entrepreneur. The edge and the points of the edge, the cloud of starting points, and scattering beyond the circle were not described in terms that apply only to entrepreneurs either.
 
 ### What needs to be reread is what is inside one step
 
@@ -1162,7 +1232,11 @@ Parts 1 and 2 applied the one step to the repetition of meeting people, noticing
 
 ### The cloud in the circle does not appear in the figure of one c
 
-The chapter “[c pulls by the same amount at each step](#jp-drift)” in Part 2 placed what is constant as the way of working, adding the same amount at each step, and the value of `c` as not being fixed to one. The cloud in the circle appears only when the edges of many `c`'s are overlapped, and does not appear in the figure of one `c`. Drawn with one `c`, what comes out in the figure goes only as far as one edge and the range it reaches (1.41 for the golden-angle `c`). The vagueness of outline that pjdhiro put as 1.41 being the I in the narrow sense and 2 the I in the broad sense corresponds to this. The range drawn with one `c` is the I in the narrow sense, and the cloud in the circle, the overlap of the edges of the possible `c`'s, is the I in the broad sense. The many `c`'s are read as the `c`'s that could have been. The cloud in the circle is not the trajectory one `z` follows but the overlap of the edges that could have been, something like probability or possibility.
+The chapter “[c pulls by the same amount at each step](#jp-drift)” in Part 2 placed what is constant as the way of working, adding the same amount at each step, and the value of `c` as not being fixed to one. The cloud in the circle appears only when the edges of many `c`'s are overlapped, and does not appear in the figure of one `c`.
+
+Drawn with one `c`, what comes out in the figure goes only as far as one edge and the range it reaches (1.41 for the golden-angle `c`). The vagueness of outline that pjdhiro put as 1.41 being the I in the narrow sense and 2 the I in the broad sense corresponds to this. The range drawn with one `c` is the I in the narrow sense, and the cloud in the circle, the overlap of the edges of the possible `c`'s, is the I in the broad sense.
+
+The many `c`'s are read as the `c`'s that could have been. The cloud in the circle is not the trajectory one `z` follows but the overlap of the edges that could have been, something like probability or possibility.
 
 <details><summary>More — when c moves, the points of the edge are not kept</summary>
 
@@ -1172,7 +1246,9 @@ Whether the cloud in the circle could be read as the trajectory that one `z` fol
 
 ### Returned to the side of the driving source
 
-Returned to the side of the driving source, this reading becomes two things. One is that an entrepreneur's business, raising a family and being pulled toward knowledge can all be placed as manifestations of the same one step with different `c`'s. Asking what drives the entrepreneur widens, as it is, into asking what drives people to the projects of life, family and society. The other is that the “I” that I feel to be driven may not be something that can be drawn only within one person's driving source. If the driving source is looked for only inside one person, the “I” on the side of being driven goes out of sight.
+Returned to the side of the driving source, this reading becomes two things. One is that an entrepreneur's business, raising a family and being pulled toward knowledge can all be placed as manifestations of the same one step with different `c`'s. Asking what drives the entrepreneur widens, as it is, into asking what drives people to the projects of life, family and society.
+
+The other is that the “I” that I feel to be driven may not be something that can be drawn only within one person's driving source. If the driving source is looked for only inside one person, the “I” on the side of being driven goes out of sight.
 
 <details><summary>More — lining up theories of the ego and the self as different tools</summary>
 
@@ -1232,15 +1308,23 @@ We compare the two by the properties of waves, and try applying them to this pag
 - **Complex numbers**: at a zero whose real part is 1/2, `ρ = 1/2 + iγ`, it can be divided as `x^ρ = √x · x^{iγ}`. `√x` is the size, and `x^{iγ}` is the part that turns while staying at size 1.
 - **The unit circle and stereographic projection**: when the vertical line of real part 1/2 is mapped by `t = s/(s − 1)`, it becomes the unit circle with only 1 removed. Taking one point out of a circle and opening it into a line has the same form as stereographic projection. pjdhiro once likened the fact that, in the stereographic projection of quaternions, only the one point where the light is placed is not projected, to “a light cannot shine on itself” (the article “[Dialogue: dividing the indivisible universe and merging it — the nothing at the center, and the Bon dance](https://uminomae.github.io/pjdhiro/2025-05-14-dimension/)” (in Japanese)).
 
-The three clues also appear at the same places within the formula of this page. `√` is the power 1/2, and the real part 1/2 of the zeros appears in the size of the waves, `√x`. One stage of going back through a Julia set also subtracts `c` and then takes `√`. If `c = 0`, starting from anything other than 0 and repeating the going back, the size closes in on 1 and the points gather on the unit circle. With the `c` of this page, going back makes the shape of the edge (the Julia set) appear (the chapter “[Following the Julia set backward](#jp-back)”), and that edge, seen from outside, is a mapping of the unit circle.
+The three clues also appear at the same places within the formula of this page. `√` is the power 1/2, and the real part 1/2 of the zeros appears in the size of the waves, `√x`. One stage of going back through a Julia set also subtracts `c` and then takes `√`.
+
+If `c = 0`, starting from anything other than 0 and repeating the going back, the size closes in on 1 and the points gather on the unit circle. With the `c` of this page, going back makes the shape of the edge (the Julia set) appear (the chapter “[Following the Julia set backward](#jp-back)”), and that edge, seen from outside, is a mapping of the unit circle.
+
+<details><summary>Sources</summary>
 
 Sources: E. Bombieri "[Problems of the Millennium: the Riemann Hypothesis](https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf)" (the Clay Mathematics Institute's description of the problem; checked against the text). The statement of the Riemann hypothesis is on p.1, and its equivalence with the deviation in the number of primes on p.4. That the edge becomes a mapping of the unit circle is Theorem 17.3 (p.17-2) and Corollary 17.4 and Theorem 17.5 (p.17-3) of J. Milnor (1990) "[Dynamics in One Complex Variable: Introductory Lectures](https://arxiv.org/abs/math/9201272)". The mapping by `t = s/(s − 1)` was calculated by Claude.
+
+</details>
 
 ## The waves of the prime numbers, and the waves of a Julia set
 
 <!--OPEN-->
 
-<a id="jp-waves"></a>In both there are waves that turn. On the side of the prime numbers, each zero of the zeta function adds one wave to the way the primes line up. On the side of the Julia set, `z` turns at each step. The two waves are lined up property by property. In both columns, each cell is something certain in the formula (for the primes column, if the Riemann hypothesis is correct; the spacing of the zeros in the row “How the rule is seen” is a conjecture separate from the Riemann hypothesis, and not yet proved). The way the rows are lined up is a matching made to compare the two.
+<a id="jp-waves"></a>In both there are waves that turn. On the side of the prime numbers, each zero of the zeta function adds one wave to the way the primes line up. On the side of the Julia set, `z` turns at each step.
+
+The two waves are lined up property by property. In both columns, each cell is something certain in the formula (for the primes column, if the Riemann hypothesis is correct; the spacing of the zeros in the row “How the rule is seen” is a conjecture separate from the Riemann hypothesis, and not yet proved). The way the rows are lined up is a matching made to compare the two.
 
 <div class="tablefit cols-3">
 
@@ -1256,7 +1340,13 @@ Sources: E. Bombieri "[Problems of the Millennium: the Riemann Hypothesis](https
 
 Lined up, the difference between the two becomes clear. If the Riemann hypothesis is correct, the prime numbers can be read as a system in which all the waves are on the edge. A Julia set is a system in which the edge is thin and almost all points scatter or shrink. With the `c` of this page, when points were released evenly over the inside of the circle of radius 2, 84% scattered (the chapter “[What goes beyond the circle scatters, and the inside shrinks to one point](#jp-cast)”).
 
-Within Julia sets, there is also a place closest to the waves of the prime numbers. The `c` of this page was a value that turns by about 137.5° (the golden angle) around the one point and closes in by a factor of 0.97 each time. When this 0.97 is made 1 (`c` is roughly −0.391 + 0.587i), the points near the one point neither close in nor scatter, and keep turning around the one point. This is an example of the theorem that, when the angle of rotation is “hard to divide evenly”, like the golden ratio, a disc that simply keeps turning (a Siegel disc) forms around the one point. However, this is only when the factor at each step is exactly 1; if it is off even slightly, the points near the one point change to either closing in or moving away. Even when the factor is 1, for some angles no disc forms (`c = 1/4` and others). The waves of the prime numbers differ in that none of the waves, it is conjectured, is off.
+Within Julia sets, there is also a place closest to the waves of the prime numbers. The `c` of this page was a value that turns by about 137.5° (the golden angle) around the one point and closes in by a factor of 0.97 each time.
+
+When this 0.97 is made 1 (`c` is roughly −0.391 + 0.587i), the points near the one point neither close in nor scatter, and keep turning around the one point.
+
+This is an example of the theorem that, when the angle of rotation is “hard to divide evenly”, like the golden ratio, a disc that simply keeps turning (a Siegel disc) forms around the one point. However, this is only when the factor at each step is exactly 1; if it is off even slightly, the points near the one point change to either closing in or moving away.
+
+Even when the factor is 1, for some angles no disc forms (`c = 1/4` and others). The waves of the prime numbers differ in that none of the waves, it is conjectured, is off.
 
 <details><summary>Sources</summary>
 
@@ -1287,7 +1377,9 @@ When starting to think about this question, pjdhiro named three things, waves, t
 
 <strong>pjdhiro's view (translated by Claude):</strong> If complex numbers are involved, what is called the properties of waves comes out. In addition, if 1 on the real axis is special in the Riemann hypothesis, the unit circle may be involved. More important, there are things that can't be solved in a state with one dimension fewer (stereographic projection). With both Julia sets and prime numbers, when the dimensions are insufficient, you can't tell what it is about. Turning from that, in the mind and in social phenomena too, there may be something that can be derived by structural similarity.
 
-In mathematics, with one dimension too few, it is often less that something “cannot be solved” than that “why it is so cannot be seen”. The points of the edge on this page are one such case. Most of the points on the edge keep jumping irregularly without approaching the one point. But when one coordinate that is not drawn in the figure of the plane is added, the angle seen from outside, that jumping becomes a movement on the unit circle that merely doubles the angle at each step (the row “How the rule is seen” in the table above). The rule can be written in one line. Even so, when the angle keeps being doubled, a slight difference at the start spreads twofold at each step, so the destination cannot be read.
+In mathematics, with one dimension too few, it is often less that something “cannot be solved” than that “why it is so cannot be seen”. The points of the edge on this page are one such case. Most of the points on the edge keep jumping irregularly without approaching the one point.
+
+But when one coordinate that is not drawn in the figure of the plane is added, the angle seen from outside, that jumping becomes a movement on the unit circle that merely doubles the angle at each step (the row “How the rule is seen” in the table above). The rule can be written in one line. Even so, when the angle keeps being doubled, a slight difference at the start spreads twofold at each step, so the destination cannot be read.
 
 The way the prime numbers line up also looks irregular when seen on a single number line. When one direction, that of the complex numbers, is added, it comes to be seen as an overlap of waves that keep turning.
 
@@ -1311,7 +1403,9 @@ Laying the irregularity of the waves of the prime numbers over the brink-like ed
 
 <strong>pjdhiro's view (translated by Claude):</strong> The entrepreneur may walk with what is, at first glance, an irregularity like that of prime numbers, and yet, while catching the amplitude of the waves of the imaginary axis, in a balance that barely holds.
 
-Seen from outside, the entrepreneur's walk is irregular, like the way the prime numbers line up. At times it looks like childish detours or acting haphazardly, and at times like merely repeating the same thing with simple honesty (“[Doing business means never tiring of it](#jp-akinai)” in Part 1). But beneath that, the entrepreneur may be walking while sensing the size of the waves on the side that cannot be cognized (the imaginary axis). If the waves become too large, one scatters outward, and if they become too small, one shrinks to one point, so one moves along the edge between them, in a balance that barely holds.
+Seen from outside, the entrepreneur's walk is irregular, like the way the prime numbers line up. At times it looks like childish detours or acting haphazardly, and at times like merely repeating the same thing with simple honesty (“[Doing business means never tiring of it](#jp-akinai)” in Part 1).
+
+But beneath that, the entrepreneur may be walking while sensing the size of the waves on the side that cannot be cognized (the imaginary axis). If the waves become too large, one scatters outward, and if they become too small, one shrinks to one point, so one moves along the edge between them, in a balance that barely holds.
 
 
 ## Do beauty and awe appear at chosen places?
@@ -1324,11 +1418,21 @@ Seen from outside, the entrepreneur's walk is irregular, like the way the prime 
 
 That is so, and the shapes on this page are chosen twice.
 
-The first time is `c`. When `c` is chosen at random from within the circle of radius 2, for about 88% the Julia set is not in one connected piece but becomes a dust of uncountably many separate bits. Only for the remaining 12% or so, which fall in the Mandelbrot set, does it take a shape in one connected piece. The `c` of this page is chosen, even within that, in a thin band just inside the rim of the main body (the large heart shape) (the band where the factor of closing in on the one point at each step is 0.97 to 1, within 3% of the 1 at the rim, about 6% of the `c`'s that give a shape in one connected piece). The angle of turning was also chosen to be the golden angle, the same as for sunflower seeds (the chapter “[Does beauty come out of a place where it is mixed with fearfulness?](#jp-awe)” in Part 4). The end of the band, 1, is where the disc that keeps turning forms, seen in the chapter “[The waves of the prime numbers, and the waves of a Julia set](#jp-waves)”, and was the place closest to the waves of the prime numbers. That a shape came out that is beautiful and somehow makes one feel awe is also because it was chosen.
+The first time is `c`. When `c` is chosen at random from within the circle of radius 2, for about 88% the Julia set is not in one connected piece but becomes a dust of uncountably many separate bits. Only for the remaining 12% or so, which fall in the Mandelbrot set, does it take a shape in one connected piece.
 
-The second time is the starting point. Even when `c` is decided, if points of the plane are released at random, 84% scatter outward and the rest close in on the one point (the chapter “[What goes beyond the circle scatters, and the inside shrinks to one point](#jp-cast)” in Part 5). Irregular movement (chaos) happens only on the edge (the Julia set). With the `c` of this page, the edge has no area, so it practically never happens that a point released at random falls exactly on the edge. If chosen at random, it is normal to fall in a place without chaos.
+The `c` of this page is chosen, even within that, in a thin band just inside the rim of the main body (the large heart shape) (the band where the factor of closing in on the one point at each step is 0.97 to 1, within 3% of the 1 at the rim, about 6% of the `c`'s that give a shape in one connected piece).
 
-This page has read `c` as the force of what pjdhiro wants to call Love. The shape that makes one feel beauty and awe may have appeared because that force was chosen near the border between being and not being in one connected piece (the edge of the Mandelbrot set). There is also research arguing that the beauty of the Mandelbrot set lies at its boundary (the paper by Sacco et al. in the fold “Prior research — writings on what attracts, and on the shape of its field” in Part 4). Applied to what drives the entrepreneur, a walk that is beautiful and makes one feel awe may not be born from just any force, but only from places close to the border between a force that scatters and a force that merely closes in on one point. And it was also the side of the person looking, who feels the shape as beautiful, that chose that place. As in the conclusion (the chapter “[Tying three stars together and feeling the whole](#jp-close)”), where the lines of a constellation are drawn by the person looking, here too the projection of the person looking enters in.
+The angle of turning was also chosen to be the golden angle, the same as for sunflower seeds (the chapter “[Does beauty come out of a place where it is mixed with fearfulness?](#jp-awe)” in Part 4). The end of the band, 1, is where the disc that keeps turning forms, seen in the chapter “[The waves of the prime numbers, and the waves of a Julia set](#jp-waves)”, and was the place closest to the waves of the prime numbers. That a shape came out that is beautiful and somehow makes one feel awe is also because it was chosen.
+
+The second time is the starting point. Even when `c` is decided, if points of the plane are released at random, 84% scatter outward and the rest close in on the one point (the chapter “[What goes beyond the circle scatters, and the inside shrinks to one point](#jp-cast)” in Part 5).
+
+Irregular movement (chaos) happens only on the edge (the Julia set). With the `c` of this page, the edge has no area, so it practically never happens that a point released at random falls exactly on the edge. If chosen at random, it is normal to fall in a place without chaos.
+
+This page has read `c` as the force of what pjdhiro wants to call Love. The shape that makes one feel beauty and awe may have appeared because that force was chosen near the border between being and not being in one connected piece (the edge of the Mandelbrot set).
+
+There is also research arguing that the beauty of the Mandelbrot set lies at its boundary (the paper by Sacco et al. in the fold “Prior research — writings on what attracts, and on the shape of its field” in Part 4). Applied to what drives the entrepreneur, a walk that is beautiful and makes one feel awe may not be born from just any force, but only from places close to the border between a force that scatters and a force that merely closes in on one point.
+
+And it was also the side of the person looking, who feels the shape as beautiful, that chose that place. As in the conclusion (the chapter “[Tying three stars together and feeling the whole](#jp-close)”), where the lines of a constellation are drawn by the person looking, here too the projection of the person looking enters in.
 
 <details><summary>More — the proportions when c is chosen at random (calculation)</summary>
 
@@ -1370,13 +1474,19 @@ Sources: E. Bombieri "[Problems of the Millennium: the Riemann Hypothesis](https
 
 <!--OPEN-->
 
-<a id="jp-close"></a>This page has gazed in two ways at the points placed by iterating the same formula, `z → z² + c`. Parts 1 to 4 saw that values iterated forward from one starting point become a vortex closing in on one point, and that, going back, the branches scatter to the boundary; they read that boundary as the field from which what drives the entrepreneur comes out, and placed that beauty may be close to the entrepreneur's energy. Part 5 iterated many points forward all at once, and saw that they divide into those that scatter, those that close in on the one point never reached, and those that go on remaining on the edge. And it read the cloud in the circle, the horizontally long cloud that the edge points of many `c`'s form inside the line of radius 2, as the “I”.
+<a id="jp-close"></a>This page has gazed in two ways at the points placed by iterating the same formula, `z → z² + c`. Parts 1 to 4 saw that values iterated forward from one starting point become a vortex closing in on one point, and that, going back, the branches scatter to the boundary; they read that boundary as the field from which what drives the entrepreneur comes out, and placed that beauty may be close to the entrepreneur's energy.
+
+Part 5 iterated many points forward all at once, and saw that they divide into those that scatter, those that close in on the one point never reached, and those that go on remaining on the edge. And it read the cloud in the circle, the horizontally long cloud that the edge points of many `c`'s form inside the line of radius 2, as the “I”.
 
 pjdhiro likens what was in view through the two readings to a constellation.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I may have gazed, as if making a constellation, at my projection, at my interpretation of the world, at what the thing called the unconscious, which I don't feel to be me, is feeling, and at what kind of structure the driving source I want to call Love has. Laying it over these three, the constant force called C, a trajectory like a vortex trying to converge on one place, and a certain one point that seems to attract that trajectory, as if I were feeling the whole, the universe, called the circle of the radius.
 
-All three stars are there in the formula. `c` is added by the same amount at each step (the chapter “[c pulls by the same amount at each step](#jp-drift)”). The trajectory iterated from 0 closes in on the one point while turning (the chapter “[Iterated forward, the values make a vortex; going back, they make the shape of the Julia set](#jp-vortex)”). The one point is decided by `c` alone, and almost nothing that closes in on it reaches it in a finite number of steps (the chapter “[The one point inside may be the Love that cannot be reached and yet attracts](#jp-star)”). The circle of radius 2 is the border beyond which nothing comes back, for any `c` of size 2 or less. The cloud in the circle, the overlap of the edges of many `c`'s, fits, horizontally long, inside that line, and only two points, ±2, touch the line (the chapter “[Only what was on the edge can remain as a cloud in the circle](#jp-cloud)”).
+All three stars are there in the formula. `c` is added by the same amount at each step (the chapter “[c pulls by the same amount at each step](#jp-drift)”).
+
+The trajectory iterated from 0 closes in on the one point while turning (the chapter “[Iterated forward, the values make a vortex; going back, they make the shape of the Julia set](#jp-vortex)”). The one point is decided by `c` alone, and almost nothing that closes in on it reaches it in a finite number of steps (the chapter “[The one point inside may be the Love that cannot be reached and yet attracts](#jp-star)”).
+
+The circle of radius 2 is the border beyond which nothing comes back, for any `c` of size 2 or less. The cloud in the circle, the overlap of the edges of many `c`'s, fits, horizontally long, inside that line, and only two points, ±2, touch the line (the chapter “[Only what was on the edge can remain as a cloud in the circle](#jp-cloud)”).
 
 The stars are there, and the lines of the constellation are drawn by the person looking. In the way the lines are drawn, the projection of the person looking, and what the unconscious is feeling, come out. But that one cannot help drawing the lines may be because one is attracted to the distant one point. If pjdhiro, too, was gazing while attracted, like the trajectory of `z`, to the one point never reached, then the person looking is also within the same movement as the shape being looked at.
 
@@ -1384,7 +1494,9 @@ pjdhiro sees that projection as follows.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Projection happens. For better or worse. How to make use of it is what I'm doing this time, I suppose.
 
-Those who came before may have been doing the same thing. Seeking what one wants to call Love, with yearning, they used mathematics, physics and every kind of thing. Among these, one can surmise, they may have used projection too as one of the tools. What those who came before have placed at each of the person, the one point never reached, love, the driving source and the field of the universe is lined up from their writings in the reader “[What Is a Driving Source?: What has been seen as the driver of a life?](life-drivers.html#ld-spine)” (in Japanese).
+Those who came before may have been doing the same thing. Seeking what one wants to call Love, with yearning, they used mathematics, physics and every kind of thing.
+
+Among these, one can surmise, they may have used projection too as one of the tools. What those who came before have placed at each of the person, the one point never reached, love, the driving source and the field of the universe is lined up from their writings in the reader “[What Is a Driving Source?: What has been seen as the driver of a life?](life-drivers.html#ld-spine)” (in Japanese).
 
 How is the “I” there, between that whole and the three stars? pjdhiro sees it as follows.
 
@@ -1394,7 +1506,13 @@ pjdhiro speaks of the name given to this constellation as follows.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I saw the trajectory of z under the constellation name Julia set. As a psychological description: looking for Julia, feeling the distant one point, I was gazing with yearning, as if attracted. I suppose.
 
-To the question of the subtitle, “Is what drives the entrepreneur a potential of God, love and beauty, like a Julia set?”, this page answers as follows. What drives the entrepreneur may be two faces of Love: the constant force (`c`), and the one point never reached that it makes. What is constant is the way of working, adding the same amount at each step, and the value of `c` may not be fixed to one. The trajectory iterated from 0 takes a vortex-like shape that tries to close in on the one point (the vortex of the trajectory). Parts 1 to 4 read it as the path that the self in the entrepreneur's brain actually took, and Part 5 read it as the shape in which what is not I closes in on the one point. What has scattered outward is taken into the universe outside the circle. The “I” is barely held between things that are not I, as the horizontally long cloud (the cloud in the circle) that the edge points, which neither scattered nor closed in, form inside the line of radius 2 as they overlap across the many possible `c`'s. The Julia set is the name of a constellation, given so as to gaze at that trajectory, and the potential of God, love and beauty may be what is felt at the edge of that constellation. The conclusion of Part 4, “[Then love may be so too](#jp-entrepreneur)”, can be read here as the two faces of Love.
+To the question of the subtitle, “Is what drives the entrepreneur a potential of God, love and beauty, like a Julia set?”, this page answers as follows. What drives the entrepreneur may be two faces of Love: the constant force (`c`), and the one point never reached that it makes. What is constant is the way of working, adding the same amount at each step, and the value of `c` may not be fixed to one.
+
+The trajectory iterated from 0 takes a vortex-like shape that tries to close in on the one point (the vortex of the trajectory). Parts 1 to 4 read it as the path that the self in the entrepreneur's brain actually took, and Part 5 read it as the shape in which what is not I closes in on the one point.
+
+What has scattered outward is taken into the universe outside the circle. The “I” is barely held between things that are not I, as the horizontally long cloud (the cloud in the circle) that the edge points, which neither scattered nor closed in, form inside the line of radius 2 as they overlap across the many possible `c`'s.
+
+The Julia set is the name of a constellation, given so as to gaze at that trajectory, and the potential of God, love and beauty may be what is felt at the edge of that constellation. The conclusion of Part 4, “[Then love may be so too](#jp-entrepreneur)”, can be read here as the two faces of Love.
 
 <!--TURN-->We laid the two readings over each other and answered the question at the beginning. Finally, the hypotheses placed at each place in the formula are lined up in the two readings.<!--/TURN-->
 
@@ -1426,7 +1544,9 @@ The reading of Part 5 is lined up, for each place in the formula, in the [table]
 
 <b>One step (`→`): iterated forward, toward death, without going back.</b> The starting point, too, was not the single 0; many points were released all at once (the chapter “[The initial intuition, and the framework rebuilt from it](#jp-intuition)”).
 
-<b>The boundary: the place that remains between scattering and shrinking, and forms the cloud in the circle that may be the “I”.</b> Parts 1 to 4 read the boundary as the field from which what drives the entrepreneur comes out. Part 5 saw the edge as something `c` has created and also a place that gives birth to `z`, and read the horizontally long cloud (the cloud in the circle) that the points remaining there, neither scattering nor shrinking, form inside the line of radius 2, overlapping across the many possible `c`'s, as the “I” (the I in the broad sense; the range drawn with one `c` is the I in the narrow sense) (the chapter “[Only what was on the edge can remain as a cloud in the circle](#jp-cloud)”).
+<b>The boundary: the place that remains between scattering and shrinking, and forms the cloud in the circle that may be the “I”.</b> Parts 1 to 4 read the boundary as the field from which what drives the entrepreneur comes out.
+
+Part 5 saw the edge as something `c` has created and also a place that gives birth to `z`, and read the horizontally long cloud (the cloud in the circle) that the points remaining there, neither scattering nor shrinking, form inside the line of radius 2, overlapping across the many possible `c`'s, as the “I” (the I in the broad sense; the range drawn with one `c` is the I in the narrow sense) (the chapter “[Only what was on the edge can remain as a cloud in the circle](#jp-cloud)”).
 
 <b>`c`: two faces, the constant force and the one point never reached.</b> Love was placed as divided into the force that is constant like gravity (`c`) and the one point it creates, which cannot be reached and yet attracts (the chapter “[The one point inside may be the Love that cannot be reached and yet attracts](#jp-star)”).
 

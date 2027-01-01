@@ -10,7 +10,7 @@ date: 2027-01-01
 <p>This page, written by Claude at pjdhiro's request, describes how to use Adapter, one of the design patterns of software, as a way of designing how a project proceeds.</p>
 <p>Question: to connect people or knowledge whose words and ways of seeing differ, without rewriting either side, what should be designed?</p>
 <p>Answer for now: tell whether the two sides are looking at the same thing from different places, or whether separate things have the same shape; then place a table of correspondence in between, and check it on a small scale.</p>
-<p>Outline: it begins with why something is placed in between and what connects the two sides, looks at five steps, one example, an example from a real museum, and situations where Adapter is not enough, and ends with how the page may be read at each stage.</p>
+<p>Outline: it begins with why something is placed in between and what connects the two sides, looks at five steps, one example, a real example from a museum, and situations where Adapter is not enough, and ends with how the page may be read at each stage.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -19,7 +19,7 @@ date: 2027-01-01
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a <a href="design-patterns-en.html">design pattern</a> called Adapter.</p>
-<p>In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that writes what the words of one side correspond to on the other side.</p>
+<p>In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that shows what the words of one side correspond to on the other side.</p>
 <p>Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of <a href="blind-men-elephant.html" hreflang="ja">the blind men and the elephant</a> (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of <a href="structural-similarity-en.html">structural similarity</a>. If it is neither, the table cannot be made.</p>
 <p>Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through.</p>
 </div>
@@ -130,7 +130,7 @@ The manager says, "I want to make the lunchtime line shorter." The maker asks, "
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Step</th><th>In this example</th></tr></thead><tbody>
 <tr><td>1. Write down both sides</td><td>Manager: that the lunchtime line becomes shorter. Maker: a screen for orders, and a notice to the kitchen</td></tr>
-<tr><td>2. Look for the joint</td><td>The two are talking about lunchtime at the same restaurant (the blind men and the elephant). The movement of the restaurant and the system about to be made are separate things, but the order of receiving, making and handing over overlaps (structural similarity)</td></tr>
+<tr><td>2. Look for the joint</td><td>The two are talking about lunchtime at the same restaurant (the blind men and the elephant). The flow of work in the restaurant and the system about to be made are separate things, but the sequence of receiving, making and handing over overlaps (structural similarity)</td></tr>
 <tr><td>3. Make the table</td><td>The table below</td></tr>
 <tr><td>4. List what is left over</td><td>Customers who see the line and leave are not recorded as orders. Conversation with the regulars, too, has nothing to match it on the side of the system</td></tr>
 <tr><td>5. Pass something small through</td><td>Try it for the lunchtime of just one day. See whether the manager was able to look at the record and decide how to place people the next day</td></tr>
@@ -140,11 +140,11 @@ The table made in 3 is as follows.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>The manager's words</th><th>The maker's words</th></tr></thead><tbody>
 <tr><td>The line</td><td>The number of orders not yet taken</td></tr>
-<tr><td>We are short of hands</td><td>More orders are coming in than can be made in the same time</td></tr>
+<tr><td>We are short of hands</td><td>More orders are coming in than the number that can be prepared in the same time</td></tr>
 <tr><td>Calling out "It's ready!"</td><td>The notice that an order is done</td></tr>
 </tbody></table></div></div>
 
-The manager does not have to learn the terms for screens. The maker can think of "making the line shorter" by putting it as what is to be reduced. "Customers who see the line and leave", listed in 4, are missed if one looks only at the table. It becomes clear that another means is needed, such as having the people of the restaurant count how many stood in line.
+The manager does not have to learn the terms for screens. The maker can turn "making the line shorter" into the question of what is to be reduced, and think about that. "Customers who see the line and leave", listed in 4, are missed if one looks only at the table. It becomes clear that another means is needed, such as having the people of the restaurant count how many stood in line.
 
 ## A real example — a museum and its collectors
 
@@ -154,7 +154,7 @@ The manager does not have to learn the terms for screens. The maker can think of
 
 The director, Grinnell, laid down in detail how specimens were to be collected, how labels were to be written and how records were to be kept in the field. There was also a form of a fixed shape for collectors to fill in when they obtained an animal. Theory was not made the same.
 
-Even so, the information gathered by amateurs became something specialists could use for analysis. Star and Griesemer, who studied this case, write that what was made the same was not "what" or "why" but "how" (1989, pp. 406–407, 411).
+Even so, the information gathered by amateurs became something specialists could use for analysis. Star and Griesemer, who studied this case, write that what was made the same was not what was done or why, but how it was done (1989, pp. 406–407, 411).
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Role in Adapter</th><th>At the museum</th></tr></thead><tbody>
 <tr><td>The side that uses</td><td>Biologists who want information they can use for analysis</td></tr>
@@ -191,8 +191,8 @@ When fear is at work, too, a table alone may have difficulty reaching people. In
 On this site there are pages that connect arguments from other fields by a shape they share. They are examples of connecting not person and person but knowledge and knowledge.
 
 - [The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html): connects arguments whose words differ with a table of the same course of events
-- [Thinking About Structural Similarity from the Fundamental Theorem of Algebra](fundamental-theorem-of-algebra-analogy-en.html): provisionally matches the characters of mathematics to the question of driving sources. It also lists [the places that do not correspond](fundamental-theorem-of-algebra-analogy-en.html#where-it-does-not-apply)
-- [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html): connects an outside argument to the angles of this site
+- [Thinking About Structural Similarity from the Fundamental Theorem of Algebra](fundamental-theorem-of-algebra-analogy-en.html): provisionally matches the elements of a mathematical formula to the question of driving sources. It also lists [the places that do not correspond](fundamental-theorem-of-algebra-analogy-en.html#where-it-does-not-apply)
+- [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html): connects an outside argument to this site's way of cutting
 
 Where Adapter and the other patterns are found on this site is in "[Connecting This Site to Design Patterns](site-design-patterns-en.html)".
 
