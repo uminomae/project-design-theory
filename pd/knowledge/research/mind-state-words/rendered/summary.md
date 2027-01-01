@@ -1,4 +1,4 @@
-<details class="msw-word" data-yomi="あじゃいる" data-updated="2027-01-01" data-page="70" data-page-title="アジャイルとは" data-rows="8" data-basis="23"><summary><span class="msw-head">「アジャイル」の受け取られ方<span class="msw-meta">アジャイルとは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="あじゃいる" data-updated="2026-12-31" data-page="70" data-page-title="アジャイルとは" data-rows="8" data-basis="23"><summary><span class="msw-head">「アジャイル」の受け取られ方<span class="msw-meta">アジャイルとは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-agile" data-peek-title="「アジャイル」の受け取られ方">
 
@@ -33,7 +33,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="いしけってい" data-updated="2027-01-01" data-page="76" data-page-title="意思決定とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「意思決定」の受け取られ方<span class="msw-meta">意思決定とは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="いしけってい" data-updated="2026-12-31" data-page="76" data-page-title="意思決定とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「意思決定」の受け取られ方<span class="msw-meta">意思決定とは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-decision-making" data-peek-title="「意思決定」の受け取られ方">
 
@@ -68,7 +68,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="こうそう" data-updated="2027-01-01" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="こうそう" data-updated="2026-12-31" data-page="0" data-page-title="構想とは" data-rows="7" data-basis="25"><summary><span class="msw-head">「構想」の受け取られ方<span class="msw-meta">構想とは・7 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-kousou" data-peek-title="「構想」の受け取られ方">
 
@@ -100,7 +100,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しゅういのちから" data-updated="2027-01-01" data-page="43" data-page-title="「個人の能力と思われている周囲の力」とは" data-rows="8" data-basis="22"><summary><span class="msw-head">「周囲の力」の受け取られ方<span class="msw-meta">「個人の能力と思われている周囲の力」とは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="しゅういのちから" data-updated="2026-12-31" data-page="43" data-page-title="「個人の能力と思われている周囲の力」とは" data-rows="8" data-basis="22"><summary><span class="msw-head">「周囲の力」の受け取られ方<span class="msw-meta">「個人の能力と思われている周囲の力」とは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-surrounding-power" data-peek-title="「周囲の力」の受け取られ方">
 
@@ -135,7 +135,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="じひ" data-updated="2027-01-01" data-page="33" data-page-title="慈悲とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「慈悲」の受け取られ方<span class="msw-meta">慈悲とは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="じひ" data-updated="2026-12-31" data-page="33" data-page-title="慈悲とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「慈悲」の受け取られ方<span class="msw-meta">慈悲とは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-compassion" data-peek-title="「慈悲」の受け取られ方">
 
@@ -170,42 +170,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ちゅうい" data-updated="2027-01-01" data-page="78" data-page-title="注意とは" data-rows="8" data-basis="24"><summary><span class="msw-head">「注意」の受け取られ方<span class="msw-meta">注意とは・8 段階・最終更新 2027-01-01</span></span></summary>
-
-<div id="msw-word-attention" data-peek-title="「注意」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="attention.html">注意とは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 注意の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>「注意して」と言われることは、とがめられることや、だまされかけているという知らせとして受け取られるのかもしれない</li><li>注意は、つけこまれないように相手を見張ることに見えるのかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 講評は批判として受け取る</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-appear">16 服装や話し方で判断する</a>（p.32）</li></ul> | <ul class="cell-list"><li>注意は、怒られないように気をつけることとして受け取られるのかもしれない</li><li>周りの人が何を見ているかのほうへ、心が向きやすいのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul> | <ul class="cell-list"><li>注意は、細かな誤りを見落とさない力として受け取られるのかもしれない</li><li>気づかなかったと言われると、腕を疑われたように感じるのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>注意は、目標のために割り振る、限りのある資源として受け取られるのかもしれない</li><li>大事なことに集中し、ほかを切り捨てる工夫に目が向くのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | <ul class="cell-list"><li>何に注意が向くかは、育った文化や立場が決めてきたものとして受け取られるのかもしれない</li><li>いま自分の体や気持ちに何が起きているかへ、注意を向けたくなるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li></ul> | <ul class="cell-list"><li>自分の注意が何を選び、何を落としているかを、いくつもの見方と比べて確かめるものに見えるのかもしれない</li><li>強い気持ちに引かれたことも、手がかりとして読むのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-1">10 考えや気持ちの移ろい</a>（p.80）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>注意が向いたとたんに、名前を付け、良い悪いを決める癖のほうに、目が留まるのかもしれない</li><li>考えや気持ちが行き来するのを、見届けることに見えるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | <ul class="cell-list"><li>注意は、何かを選んで向けることというより、起きていることを、とらわれずに見届けることとして受け取られるのかもしれない</li><li>小さな一つのものに、全体を見るのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「注意」という語の受け取られ方を推測したものです。
-
-根拠には、人の見方・規則や正しさ・統制・感情の扱いなどの記述を使いました。原典が、注意という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
-
-推測の列は、同じ行の根拠を注意に当てた Claude の推測です。原典にこの形の表はありません。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="にんちのこうふく" data-updated="2027-01-01" data-page="55" data-page-title="認知の降伏とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「認知の降伏」の受け取られ方<span class="msw-meta">認知の降伏とは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="にんちのこうふく" data-updated="2026-12-31" data-page="55" data-page-title="認知の降伏とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「認知の降伏」の受け取られ方<span class="msw-meta">認知の降伏とは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-cognitive-surrender" data-peek-title="「認知の降伏」の受け取られ方">
 
@@ -240,7 +205,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ねまわし" data-updated="2027-01-01" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="ねまわし" data-updated="2026-12-31" data-page="21" data-page-title="根回しとは" data-rows="8" data-basis="18"><summary><span class="msw-head">「根回し」の受け取られ方<span class="msw-meta">根回しとは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-nemawashi" data-peek-title="「根回し」の受け取られ方">
 
@@ -275,42 +240,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="はんだんりょく" data-updated="2027-01-01" data-page="79" data-page-title="判断力とは" data-rows="8" data-basis="24"><summary><span class="msw-head">「判断力」の受け取られ方<span class="msw-meta">判断力とは・8 段階・最終更新 2027-01-01</span></span></summary>
-
-<div id="msw-word-judgment" data-peek-title="「判断力」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="judgment.html">判断力とは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 判断力の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>判断力は、損をせず、だまされない抜け目なさとして受け取られるのかもしれない</li><li>外れたときは、相手や運のせいに見えるのかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 講評は批判として受け取る</a>（p.31）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a>（p.31）</li></ul> | <ul class="cell-list"><li>判断力は、上の人が持っているものとして受け取られるのかもしれない</li><li>「判断力が足りない」と言われると、皆と違うことをした、と責められたように聞こえるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>（p.35）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>判断力は、専門の知識から正しい答えを出せることとして受け取られるのかもしれない</li><li>人の判断には、自分の基準に合わない所が目に入りやすいのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>判断力は、結果を出すための能力として受け取られるのかもしれない</li><li>調べ、測り、見直せば伸ばせるもの、と見えるのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | <ul class="cell-list"><li>だれの物差しで「正しく評価する」と言っているのかを、先に問いたくなるのかもしれない</li><li>判断することが、人を裁くことに近く感じられるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | <ul class="cell-list"><li>判断力は、合わない見方や両立しにくい価値を抱えたまま、見通しの限りの中で決めていく力として受け取られるのかもしれない</li><li>何を問いにするかも、判断のうちに入るのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | <ul class="cell-list"><li>判断する、という癖そのものに目が向くのかもしれない</li><li>確かだと感じる自分の判断も、組み立てては崩せるものの一つに見えるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | <ul class="cell-list"><li>良い・悪いと分ける前の所へ、目が向くのかもしれない</li><li>決めることも、ぶつかり合いを見届けることも、流れの中の一つとして受け取られるのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「判断力」という語の受け取られ方を推測したものです。
-
-根拠には、規則や正しさ・統制と不確かさ・組織などの記述を使いました。原典が、判断力という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
-
-推測の列は、同じ行の根拠を判断力に当てた Claude の推測です。原典にこの形の表はありません。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="び" data-updated="2027-01-01" data-page="51" data-page-title="美とは" data-rows="8" data-basis="20"><summary><span class="msw-head">「美」の受け取られ方<span class="msw-meta">美とは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="び" data-updated="2026-12-31" data-page="51" data-page-title="美とは" data-rows="8" data-basis="20"><summary><span class="msw-head">「美」の受け取られ方<span class="msw-meta">美とは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-beauty" data-peek-title="「美」の受け取られ方">
 
@@ -345,7 +275,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ふさいのかたち" data-updated="2027-01-01" data-page="71" data-page-title="負債の形とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「負債の形」の受け取られ方<span class="msw-meta">負債の形とは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="ふさいのかたち" data-updated="2026-12-31" data-page="71" data-page-title="負債の形とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「負債の形」の受け取られ方<span class="msw-meta">負債の形とは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-shape-of-debt" data-peek-title="「負債の形」の受け取られ方">
 
@@ -380,7 +310,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ゆるしとすくい" data-updated="2027-01-01" data-page="64" data-page-title="赦しと救いとは" data-rows="8" data-basis="23"><summary><span class="msw-head">「赦しと救い」の受け取られ方<span class="msw-meta">赦しと救いとは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="ゆるしとすくい" data-updated="2026-12-31" data-page="64" data-page-title="赦しと救いとは" data-rows="8" data-basis="23"><summary><span class="msw-head">「赦しと救い」の受け取られ方<span class="msw-meta">赦しと救いとは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-forgiveness-salvation" data-peek-title="「赦しと救い」の受け取られ方">
 
@@ -415,7 +345,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="ようけんていぎ" data-updated="2027-01-01" data-page="63" data-page-title="要件定義とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「要件定義」の受け取られ方<span class="msw-meta">要件定義とは・8 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="ようけんていぎ" data-updated="2026-12-31" data-page="63" data-page-title="要件定義とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「要件定義」の受け取られ方<span class="msw-meta">要件定義とは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-requirements-definition" data-peek-title="「要件定義」の受け取られ方">
 
@@ -450,7 +380,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="りーだーしっぷ" data-updated="2027-01-01" data-page="15" data-page-title="リーダーシップとは" data-rows="7" data-basis="17"><summary><span class="msw-head">「リーダーシップ」の受け取られ方<span class="msw-meta">リーダーシップとは・7 段階・最終更新 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="りーだーしっぷ" data-updated="2026-12-31" data-page="15" data-page-title="リーダーシップとは" data-rows="7" data-basis="17"><summary><span class="msw-head">「リーダーシップ」の受け取られ方<span class="msw-meta">リーダーシップとは・7 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-leadership" data-peek-title="「リーダーシップ」の受け取られ方">
 
@@ -713,6 +643,41 @@
 
 </details>
 
+<details class="msw-word" data-yomi="ちゅうい" data-updated="2026-12-30" data-page="78" data-page-title="注意とは" data-rows="8" data-basis="24"><summary><span class="msw-head">「注意」の受け取られ方<span class="msw-meta">注意とは・8 段階・最終更新 2026-12-30</span></span></summary>
+
+<div id="msw-word-attention" data-peek-title="「注意」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="attention.html">注意とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 注意の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a>（p.25）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li></ul> | <ul class="cell-list"><li>「注意して」と言われることは、とがめられることや、だまされかけているという知らせとして受け取られるのかもしれない</li><li>注意は、つけこまれないように相手を見張ることに見えるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 講評は批判として受け取る</a>（p.31）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-appear">16 服装や話し方で判断する</a>（p.32）</li></ul> | <ul class="cell-list"><li>注意は、怒られないように気をつけることとして受け取られるのかもしれない</li><li>周りの人が何を見ているかのほうへ、心が向きやすいのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 批判は人の全体への叱責</a>（p.37）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-right">16 物事を正しくする</a>（p.37）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-detail">24 細部に目が向く</a>（p.37）</li></ul> | <ul class="cell-list"><li>注意は、細かな誤りを見落とさない力として受け取られるのかもしれない</li><li>気づかなかったと言われると、腕を疑われたように感じるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 時間が過ぎていく切迫</a>（p.47）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>注意は、目標のために割り振る、限りのある資源として受け取られるのかもしれない</li><li>大事なことに集中し、ほかを切り捨てる工夫に目が向くのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 今ここの体験・感覚を頼る</a>（p.56）</li></ul> | <ul class="cell-list"><li>何に注意が向くかは、育った文化や立場が決めてきたものとして受け取られるのかもしれない</li><li>いま自分の体や気持ちに何が起きているかへ、注意を向けたくなるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 いくつもの見方を比べてまとめる</a>（p.66）</li></ul> | <ul class="cell-list"><li>自分の注意が何を選び、何を落としているかを、いくつもの見方と比べて確かめるものに見えるのかもしれない</li><li>強い気持ちに引かれたことも、手がかりとして読むのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-1">10 考えや気持ちの移ろい</a>（p.80）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li></ul> | <ul class="cell-list"><li>注意が向いたとたんに、名前を付け、良い悪いを決める癖のほうに、目が留まるのかもしれない</li><li>考えや気持ちが行き来するのを、見届けることに見えるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-grain">11 一粒の砂に世界を見る</a>（p.87）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 目標に執着しない</a>（p.88）</li></ul> | <ul class="cell-list"><li>注意は、何かを選んで向けることというより、起きていることを、とらわれずに見届けることとして受け取られるのかもしれない</li><li>小さな一つのものに、全体を見るのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「注意」という語の受け取られ方を推測したものです。
+
+根拠には、人の見方・規則や正しさ・統制・感情の扱いなどの記述を使いました。原典が、注意という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を注意に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="でざいん" data-updated="2026-12-30" data-page="6" data-page-title="デザインとは" data-rows="8" data-basis="64"><summary><span class="msw-head">「デザイン」の受け取られ方<span class="msw-meta">デザインとは・8 段階・最終更新 2026-12-30</span></span></summary>
 
 <div id="msw-word-susumekata-design" data-peek-title="「デザイン」の受け取られ方">
@@ -802,6 +767,41 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、人の見方・感情の扱い・規則や正しさの記述を拾い、番号と見出しで並べたものです。見出しは Claude が付けました。原典は、このページのやり方の受け取られ方を書いていません。著者は、構成への気づきの段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと断っています（p.74）。推測の列は、同じ行の根拠を、話を聞く場面に当てた Claude の推測です。例は、作ったものです。一つの段階の中にも、いくつもの受け取り方がありえます。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="はんだんりょく" data-updated="2026-12-30" data-page="79" data-page-title="判断力とは" data-rows="8" data-basis="24"><summary><span class="msw-head">「判断力」の受け取られ方<span class="msw-meta">判断力とは・8 段階・最終更新 2026-12-30</span></span></summary>
+
+<div id="msw-word-judgment" data-peek-title="「判断力」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="judgment.html">判断力とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 判断力の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 失敗に責任を感じない</a>（p.26）</li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a>（p.27）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>判断力は、損をせず、だまされない抜け目なさとして受け取られるのかもしれない</li><li>外れたときは、相手や運のせいに見えるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 講評は批判として受け取る</a>（p.31）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 波風を立てない</a>（p.31）</li><li><span class="cell-list__k">組織</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 上からの導きを期待する</a>（p.31）</li></ul> | <ul class="cell-list"><li>判断力は、上の人が持っているものとして受け取られるのかもしれない</li><li>「判断力が足りない」と言われると、皆と違うことをした、と責められたように聞こえるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>（p.35）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 唯一の正しいやり方</a>（pp.37–38）・<a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>判断力は、専門の知識から正しい答えを出せることとして受け取られるのかもしれない</li><li>人の判断には、自分の基準に合わない所が目に入りやすいのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 良い結果で報われる</a>（p.45）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 計画的に進め、見直す</a>（p.42）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 知識と測定と予測で統制する</a>（p.50）</li></ul> | <ul class="cell-list"><li>判断力は、結果を出すための能力として受け取られるのかもしれない</li><li>調べ、測り、見直せば伸ばせるもの、と見えるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 裁くことが少なくなる</a>（p.58）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 自分の見方も解釈の一つ</a>（p.59）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 どの見方も等しい</a>（p.53）</li></ul> | <ul class="cell-list"><li>だれの物差しで「正しく評価する」と言っているのかを、先に問いたくなるのかもしれない</li><li>判断することが、人を裁くことに近く感じられるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 統制できることの限界</a>（p.64）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 頼り合う二つの価値</a>（pp.66–67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 逆説と解けない問いを抱える</a>（p.71）</li></ul> | <ul class="cell-list"><li>判断力は、合わない見方や両立しにくい価値を抱えたまま、見通しの限りの中で決めていく力として受け取られるのかもしれない</li><li>何を問いにするかも、判断のうちに入るのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 感情の確かさを問い直す</a>（p.83）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 良い・悪いを判断する癖</a>（pp.80–81）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | <ul class="cell-list"><li>判断する、という癖そのものに目が向くのかもしれない</li><li>確かだと感じる自分の判断も、組み立てては崩せるものの一つに見えるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 営みの池の一滴</a>（p.88）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 源に区別は無い</a>（p.88）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 ぶつかり合いを見届ける</a>（p.88）</li></ul> | <ul class="cell-list"><li>良い・悪いと分ける前の所へ、目が向くのかもしれない</li><li>決めることも、ぶつかり合いを見届けることも、流れの中の一つとして受け取られるのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「判断力」という語の受け取られ方を推測したものです。
+
+根拠には、規則や正しさ・統制と不確かさ・組織などの記述を使いました。原典が、判断力という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を判断力に当てた Claude の推測です。原典にこの形の表はありません。
 
 </details>
 

@@ -89,9 +89,9 @@ function receive(raw) {
         return say('drawsay', `描けません（${bad[0]}）。もう一度「Claude に読ませる」を押すと、直しを頼めます。`, true);
     }
     fixing = null;
-    const text = story.value.trim(), lost = text && !urlOf(text) ? missingQuotes(d, text) : [];
+    const text = story.value.trim(), unseen = !text || urlOf(text), lost = unseen ? [] : missingQuotes(d, text);
     say('asksay', '');
-    say('drawsay', lost.length ? `文章に見つからない引用：「${lost.join('」「')}」` : '', Boolean(lost.length));
+    say('drawsay', lost.length ? `文章に見つからない引用：「${lost.join('」「')}」` : unseen ? '引用は、元の文章と照らしていません。' : '', Boolean(lost.length));
     $('back').value = '';   // 空にして、案内の字に戻す。次の回答を、そのまま貼れる
     $('asktext').hidden = true;
     main('ask');

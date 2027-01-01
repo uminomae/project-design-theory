@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 1186" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="メロスの心の状態遷移（一日の単位）"><rect width="430" height="1186" fill="#ffffff"/><defs><marker id="cfmnN" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cfmnR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><text x="12" y="28" font-size="18" fill="#0f172a" text-anchor="start" font-weight="700">メロスの心の状態遷移（一日の単位）</text>
 <text x="12" y="50" font-size="14" fill="#334155" text-anchor="start">上から下へ、目標に向かう</text>
 <circle cx="66" cy="110" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
-<text x="66" y="106" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">いつも</text>
-<text x="66" y="126" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">通り</text>
+<text x="66" y="97" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">いつも</text>
+<text x="66" y="116" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">通り</text>
+<text x="66" y="135" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">（仮）</text>
 <text x="120" y="88" font-size="14" fill="#334155" text-anchor="start">現状（As-Is）</text>
 <text x="120" y="110" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">歌って歩く</text>
 <text x="120" y="131" font-size="14" fill="#334155" text-anchor="start">ゆっくり歩こう</text>

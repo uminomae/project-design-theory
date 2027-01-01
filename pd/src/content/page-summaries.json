@@ -1226,7 +1226,7 @@
   "reader/compassion.html": {
    "title": "慈悲とは",
    "image": "assets/ogp/compassion.png",
-   "alt": "「慈悲」のクラスの箱。性質の名は、このサイトでの置き所・このサイトで向かう先・このサイトで渡すもの。働きの名は、楽を与える・苦を抜く",
+   "alt": "「慈悲」のクラスの箱。性質の名は、このサイトでの置き所・このサイトで向かう先・このサイトで渡すもの。働きの名は、思いやり・慈悲を持つ・楽を与える・苦を抜く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -1515,7 +1515,7 @@
     },
     {
      "label": "今の答え",
-     "text": "五つの段は、さまざまなスケールで入れ子になって起きる、と pjdhiro は見ています。一つの物事の中にも、もっと短い時間や狭い範囲の五つの段がある、という見方です。そこで、時間と空間のどのスケールで見るかを先に決めます。その範囲の中で、物事を五つの語の定義に当てはめます。違うスケールで見えたものは混ぜずに、別の範囲として扱います。生まれた気づきは、次の問いとして書き留めます。その問いが、次の揺らぎ（場に波が立つ所）になります。 枠そのものの定義は「創造の現状分析フレームワークとは」にあります。"
+     "text": "目の前の物事を五つの語で見ると、いまどこで何が起きているかに気づくことがあります。pjdhiro は、その気づきが次の渦を生むことを、この枠の狙いと見ています。 五つの段は、さまざまなスケールで入れ子になって起きる、と pjdhiro は見ています。一つの物事の中にも、もっと短い時間や狭い範囲の五つの段がある、という見方です。そこで、時間と空間のどのスケールで見るかを先に決めてから、五つの語に当てはめます。 枠そのものの定義は「創造の現状分析フレームワークとは」にあります。"
     }
    ],
    "en": {
@@ -1527,7 +1527,7 @@
      },
      {
       "label": "Current answer",
-      "text": "pjdhiro sees the five stages as nested: they happen at various scales, one inside another. In this view, there are five stages within one thing, too, over a shorter time or in a narrower range. So you first set the scale of time and space at which you look. Within that range, you map what you see to the definitions of the five words. What is seen at a different scale is not mixed in, but treated as a separate range. You take the insight that arises, and write it down as the next question. That question becomes the next fluctuation (where a wave rises in the field). The definition of the framework itself, and where it is used in an As-Is/To-Be analysis, are on the page “Current State Analysis Framework for Creation”."
+      "text": "When you look at what is in front of you with the five words, you sometimes notice what is happening now, and where. pjdhiro sees the aim of this framework as this insight giving rise to the next vortex. pjdhiro sees the five stages as nested: they happen at various scales, one inside another. In this view, there are five stages within one thing, too, over a shorter time or in a narrower range. So you first set the scale of time and space at which you look, and then map what you see to the five words. The definition of the framework itself, and where it is used in an As-Is/To-Be analysis, are on the page “Current State Analysis Framework for Creation”."
      }
     ]
    }
@@ -4743,7 +4743,7 @@
     },
     {
      "label": "今の答え",
-     "text": "このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法の系譜を見ると、計画を先に立てる工夫と、くり返して少しずつ作る工夫は早くから並んでいて、後から出た手法ほど良い、とは読めません。いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調査でも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、このページで読んだ論文の上では、まだ立っていません。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。関わる人とどう合意するか、進み具合を何で測るかも、進め方といっしょに決まります。そこで、手法の系譜から候補を知ったうえで、状況を環境と人の両方から見立て、部品ごとに組み合わせ、進めながら直す、と考えます。"
+     "text": "このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法の系譜を見ると、計画を先に立てる工夫と、くり返して少しずつ作る工夫は早くから並んでいて、後から出た手法ほど良い、とは読めません。いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調査でも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、このページで読んだ論文の上では、まだ立っていません。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。関わる人とどう合意するか、進み具合を何で測るかも、進め方といっしょに決まります。そこで、状況を環境と人の両方から見立て、手法の系譜から候補を知り、部品ごとに組み合わせ、進めながら直す、と考えます。"
     }
    ],
    "en": {
@@ -5983,7 +5983,7 @@
   "reader/self-other-boundary.html": {
    "title": "自他境界とは",
    "image": "assets/ogp/self-other-boundary.png",
-   "alt": "「自他境界」のクラスの箱。性質の名は、定義・見分け・育ち・柔らかさ・ぼやけやすい所・融け具合・相手の安全性・戻るまでの時間。働きの名は、内と外を分ける・分け合う・自分のものか、相手のものかを分ける",
+   "alt": "「自他境界」のクラスの箱。性質の名は、定義・見分け・育ち・柔らかさ・ぼやけやすい所・融け具合・相手の安全性・戻るまでの時間。働きの名は、自他境界を保つ・内と外を分ける・分け合う・自分のものか、相手のものかを分ける",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6853,7 +6853,7 @@
   "reader/state-figure-stable.html": {
    "title": "心の状態遷移を描く",
    "image": "assets/ogp/state-figure.png",
-   "alt": "「心の状態遷移を描く」の画面。左に物語の URL を入れる欄とボタン、右に『走れメロス』のメロスの心の状態遷移の図が出ている",
+   "alt": "「心の状態遷移を描く」の開発版の画面。左に物語の URL を入れる欄とボタン、右に『葬送のフリーレン』のフリーレンの心の状態遷移と、旅の仲間とのやりとりを二段に並べた図が出ている",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -6866,7 +6866,7 @@
   "reader/state-figure.html": {
    "title": "心の状態遷移を描く",
    "image": "assets/ogp/state-figure.png",
-   "alt": "「心の状態遷移を描く」の画面。左に物語の URL を入れる欄とボタン、右に『走れメロス』のメロスの心の状態遷移と、相手とのやりとりを二段に並べた図が出ている",
+   "alt": "「心の状態遷移を描く」の画面。左に物語の URL を入れる欄とボタン、右に『葬送のフリーレン』のフリーレンの心の状態遷移と、旅の仲間とのやりとりを二段に並べた図が出ている",
    "w": 1200,
    "h": 630,
    "overview": [
