@@ -104,7 +104,7 @@
 | `comprehension-debt-term.html` | 理解負債とは | 1.077 | = | 工事中 | × | 1.058・12-25（+19） | - | - | - | 12-29・1.070（+7） | 36 行 |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.286 | = | 工事中 | × | 1.014・12-02（+272） | - | 1.263・12-23（+23） | - | 12-30・1.278（+8） | - |
 | `conflict.html` | 葛藤とは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+7） | 1 行 |
-| `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.028 | 1.026 | 工事中 | × | 1.027・01-01（+1） | - | - | - | 12-30・1.022（+6） | - |
+| `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.029 | 1.026 | 工事中 | × | 1.027・01-01（+2） | - | - | - | 12-30・1.022（+7） | - |
 | `consciousness.html` | 意識の定義 | 1.026 | 1.023 | 工事中 | × | 1.024・01-01（+2） | - | - | - | 12-29・1.020（+6） | - |
 | `creation-definition-five-stages.html` | 創造の定義を、創造の5段階につなぐ | 1.011 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+2） | 16 行 |
 | `creation-definition.html` | 創造の定義 | 1.027 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+12） | 15 行 |
@@ -470,10 +470,10 @@
 | `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
 | `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.045 | 7 行 |
-| `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.016 | 2 行 |
-| `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
-| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
-| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
+| `site-game-world-en.html` | Connecting This Site to a Game World Model | ≠ | Under construction | × | - | - | 1.016 | 2 行 |
+| `site-grimoire-en.html` | Connecting This Site to a Grimoire | ≠ | Under construction | × | - | - | 1.048 | ○ |
+| `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | ≠ | Under construction | × | - | - | 1.033 | ○ |
+| `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | ≠ | Under construction | × | - | - | 1.022 | ○ |
 | `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.069 | 4 行 |
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |

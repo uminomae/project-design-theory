@@ -582,6 +582,14 @@
         "version": "1.027",
         "model": "ChatGPT（GPT-6.2 Sol）",
         "note": "神経現象学の方法の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "ff3a3f2367488e3d75ff0a69e5a76c0f0c9d4776",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "関係と信頼の記録との照らし合わせ（引いた研究の文だけ）"
       }
     ],
     "consciousness.html": [
