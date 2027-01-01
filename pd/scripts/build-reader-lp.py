@@ -1101,6 +1101,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI の時代に、差になるスキルは何かの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/capacity-after-ai/READER-capacity-after-ai-en.md",
+        ROOT / "scripts/reader-capacity-after-ai-en-template.html",
+        ROOT / "reader/capacity-after-ai-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/good-self-destruction/READER-good-self-destruction.md",
         ROOT / "scripts/reader-good-self-destruction-template.html",
         ROOT / "reader/good-self-destruction.html",
@@ -1326,6 +1333,13 @@ PAGES = [
         ROOT / "knowledge/research/state-loop-cases/READER-state-loop-cases.md",
         ROOT / "scripts/reader-state-loop-cases-template.html",
         ROOT / "reader/state-loop-cases.html",
+        "flow",
+    ),
+    (
+        # 二つの物語で、心の状態の移り変わりを見るの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/state-loop-cases/READER-state-loop-cases-en.md",
+        ROOT / "scripts/reader-state-loop-cases-en-template.html",
+        ROOT / "reader/state-loop-cases-en.html",
         "flow",
     ),
     (

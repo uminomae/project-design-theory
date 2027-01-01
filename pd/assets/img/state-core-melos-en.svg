@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="State transitions in Melos's mind (on the scale of a day). Walking and singing: As usual; Giving up at the foot of the pass: Protecting; Starting to run after drinking from the spring: Protecting; Running in the light of the setting sun: Holding. Confiding in his friend at the execution ground: the arrow for Changing. The values are the same as in the table below."><rect width="1280" height="720" fill="#ffffff"/><defs><marker id="cfm334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="cfm2e3a6e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="23" markerHeight="23" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="cfma04a2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="21" markerHeight="21" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><rect x="16" y="506" width="1248" height="205" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
+<rect x="1012" y="506" width="242" height="205" fill="#fbf1ec"/>
+<path d="M16,527 H1264" stroke="#c3ccd8"/>
+<path d="M16,548 H1264" stroke="#c3ccd8"/>
+<path d="M16,600 H1264" stroke="#c3ccd8"/>
+<path d="M16,637 H1264" stroke="#c3ccd8"/>
+<path d="M16,674 H1264" stroke="#c3ccd8"/>
+<rect x="46" y="94" width="560" height="144" rx="10" fill="#f8fafc" stroke="#c3ccd8" stroke-width="1.5"/>
+<path d="M66,123 L122,111" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cfm2e3a6e)"/>
+<text x="138" y="124" font-size="17" fill="#2e3a6e" text-anchor="start" font-weight="700">Doing</text>
+<text x="262" y="124" font-size="15.5" fill="#0f172a" text-anchor="start">Acting on the environment toward the goal</text>
+<path d="M66,144 Q104,136 118,159" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cfma04a2a)"/>
+<text x="138" y="156" font-size="17" fill="#a04a2a" text-anchor="start" font-weight="700">Falling</text>
+<text x="262" y="156" font-size="15.5" fill="#0f172a" text-anchor="start">Not chosen; it has happened once noticed</text>
+<path d="M66,176 Q104,168 118,191" fill="none" stroke="#a04a2a" stroke-width="8" stroke-dasharray="14 7" marker-end="url(#cfma04a2a)"/>
+<text x="138" y="188" font-size="17" fill="#a04a2a" text-anchor="start" font-weight="700">Changing</text>
+<text x="262" y="188" font-size="15.5" fill="#0f172a" text-anchor="start">The kind of Falling where the grip loosens</text>
+<circle cx="94" cy="214" r="14" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="138" y="220" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">State</text>
+<text x="262" y="220" font-size="15.5" fill="#0f172a" text-anchor="start">Name given to a combination of five properties</text>
+<path d="M158,384 L249,370" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cfm2e3a6e)"/>
+<path d="M253,370 Q321,344 332,382" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cfma04a2a)"/>
+<path d="M406,406 L467,392" fill="none" stroke="#2e3a6e" stroke-width="3" stroke-dasharray="3 6" marker-end="url(#cfm2e3a6e)"/>
+<path d="M471,392 Q547,356 567,382" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cfma04a2a)"/>
+<path d="M640,402 L710,381" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cfm2e3a6e)"/>
+<path d="M714,381 Q786,346 802,372" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cfma04a2a)"/>
+<path d="M867,377 L929,323" fill="none" stroke="#2e3a6e" stroke-width="8" marker-end="url(#cfm2e3a6e)"/>
+<path d="M933,323 Q1020,297 1052,339" fill="none" stroke="#a04a2a" stroke-width="8" stroke-dasharray="14 7" marker-end="url(#cfma04a2a)"/>
+<path d="M28,82 H1163" stroke="#334155" stroke-width="1.2" stroke-dasharray="2 6"/>
+<path d="M28,390 V85" stroke="#334155" stroke-width="2.5" marker-start="url(#cfm334155)" marker-end="url(#cfm334155)"/>
+<path d="M1205,190 V127" fill="none" stroke="#a04a2a" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#cfma04a2a)"/>
+<circle cx="116" cy="390" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="116" y="387" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
+<text x="116" y="405" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<circle cx="365" cy="415" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="365" y="421" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Protecting</text>
+<circle cx="600" cy="415" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="600" y="421" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Protecting</text>
+<circle cx="835" cy="405" r="42" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/>
+<text x="835" y="411" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">Holding</text>
+<circle cx="1085" cy="372" r="42" fill="#ffffff" stroke="#334155" stroke-width="3.5" stroke-dasharray="6 5"/>
+<text x="1085" y="378" font-size="17" fill="#334155" text-anchor="middle" font-weight="700">?</text>
+<circle cx="1205" cy="226" r="34" fill="#ffffff" stroke="#334155" stroke-width="3.5" stroke-dasharray="6 5"/>
+<text x="1205" y="214" font-size="14" fill="#334155" text-anchor="middle" font-weight="700">Show</text>
+<text x="1205" y="232" font-size="14" fill="#334155" text-anchor="middle" font-weight="700">good</text>
+<text x="1205" y="250" font-size="14" fill="#334155" text-anchor="middle" font-weight="700">faith</text>
+<circle cx="1205" cy="82" r="42" fill="#ffffff" stroke="#0f172a" stroke-width="3.5"/>
+<text x="1205" y="79" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700">Something</text>
+<text x="1205" y="97" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="700">larger</text>
+<text x="116" y="453" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Current state (As-Is)</text>
+<text x="116" y="472" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Walking and singing</text>
+<text x="116" y="491" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">“I'll walk slowly”</text>
+<text x="285" y="294" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="285" y="315" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Swimming, running</text>
+<text x="285" y="336" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Over the river, to the pass</text>
+<text x="297" y="270" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="297" y="291" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">His strength gives out</text>
+<text x="297" y="312" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">His knees buckle</text>
+<text x="365" y="478" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">At the foot of the pass</text>
+<text x="365" y="497" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">“Nothing matters anymore”</text>
+<text x="451" y="334" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="451" y="355" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Blank</text>
+<text x="451" y="376" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Dozing</text>
+<text x="481" y="314" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="481" y="335" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Hope arises</text>
+<text x="481" y="356" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">A sip of water</text>
+<text x="600" y="478" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">After the spring</text>
+<text x="600" y="497" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Pushes it away as a bad dream</text>
+<text x="710" y="323" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="710" y="344" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Running</text>
+<text x="710" y="365" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">To repay the trust</text>
+<text x="724" y="303" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="724" y="324" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Being drawn</text>
+<text x="724" y="345" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">For something larger</text>
+<text x="835" y="468" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">In the light of the setting sun</text>
+<text x="835" y="487" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">“The sun hasn't set yet”</text>
+<text x="913" y="237" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Doing</text>
+<text x="913" y="258" font-size="18" fill="#2e3a6e" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Confiding</text>
+<text x="913" y="279" font-size="15" fill="#2e3a6e" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">In his friend, at the execution ground</text>
+<text x="943" y="255" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Changing</text>
+<text x="943" y="276" font-size="18" fill="#a04a2a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The grip loosens</text>
+<text x="943" y="297" font-size="15" fill="#a04a2a" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">His friend accepts it</text>
+<text x="1085" y="435" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">After the execution ground</text>
+<text x="1085" y="454" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Cannot be read from the story</text>
+<text x="104" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">As usual</text>
+<text x="310" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Protecting</text>
+<text x="545" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Protecting</text>
+<text x="775" y="522" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Holding</text>
+<text x="1020" y="522" font-size="14" fill="#a04a2a" text-anchor="start" font-weight="700">→ Changing</text>
+<text x="26" y="542" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Fear</text>
+<text x="104" y="543" font-size="14" fill="#334155" text-anchor="start">Being unable to protect a self that could become a traitor (the same throughout)</text>
+<text x="26" y="579" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Grip</text>
+<text x="104" y="578" font-size="13" fill="#334155" text-anchor="start">Medium</text>
+<text x="310" y="571" font-size="13" fill="#334155" text-anchor="start">Strong. “Perhaps this is the fate</text>
+<text x="310" y="586" font-size="13" fill="#334155" text-anchor="start">appointed for me.”</text>
+<text x="545" y="571" font-size="13" fill="#334155" text-anchor="start">Still strong. “It was a bad dream.</text>
+<text x="545" y="586" font-size="13" fill="#334155" text-anchor="start">Forget it.”</text>
+<text x="775" y="564" font-size="13" fill="#334155" text-anchor="start">It no longer looks strong. “Whether I</text>
+<text x="775" y="578" font-size="13" fill="#334155" text-anchor="start">make it in time or not is beside the</text>
+<text x="775" y="594" font-size="13" fill="#334155" text-anchor="start">point.”</text>
+<text x="1020" y="578" font-size="13" fill="#334155" text-anchor="start">Loosens further. “I had a bad dream.”</text>
+<text x="26" y="624" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Tolerance</text>
+<text x="104" y="616" font-size="13" fill="#334155" text-anchor="start">He has room to spare again.</text>
+<text x="104" y="630" font-size="13" fill="#334155" text-anchor="start">“I'll walk slowly.”</text>
+<text x="310" y="623" font-size="13" fill="#334155" text-anchor="start">Runs out</text>
+<text x="545" y="616" font-size="13" fill="#334155" text-anchor="start">Water and sleep restore it. “I am</text>
+<text x="545" y="630" font-size="13" fill="#334155" text-anchor="start">trusted.”</text>
+<text x="775" y="616" font-size="13" fill="#334155" text-anchor="start">His body is nearly spent. Being</text>
+<text x="775" y="630" font-size="13" fill="#334155" text-anchor="start">trusted helps</text>
+<text x="1020" y="623" font-size="13" fill="#334155" text-anchor="start">Used up</text>
+<text x="26" y="660" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Pressure</text>
+<text x="104" y="660" font-size="13" fill="#334155" text-anchor="start">There is time before sunset</text>
+<text x="310" y="652" font-size="13" fill="#334155" text-anchor="start">Sunset and his friend's life. Goes</text>
+<text x="310" y="668" font-size="13" fill="#334155" text-anchor="start">beyond tolerance</text>
+<text x="545" y="652" font-size="13" fill="#334155" text-anchor="start">Sunset is approaching. Within</text>
+<text x="545" y="668" font-size="13" fill="#334155" text-anchor="start">tolerance, and he can run</text>
+<text x="775" y="652" font-size="13" fill="#334155" text-anchor="start">He is told it is too late. Even so, he</text>
+<text x="775" y="668" font-size="13" fill="#334155" text-anchor="start">can keep running</text>
+<text x="1020" y="652" font-size="13" fill="#334155" text-anchor="start">He made it in time and the pressure</text>
+<text x="1020" y="668" font-size="13" fill="#334155" text-anchor="start">has lifted</text>
+<text x="26" y="698" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">Support</text>
+<text x="104" y="697" font-size="13" fill="#334155" text-anchor="start">Not being made use of</text>
+<text x="310" y="697" font-size="13" fill="#334155" text-anchor="start">Not being made use of</text>
+<text x="545" y="697" font-size="13" fill="#334155" text-anchor="start">He drinks spring water</text>
+<text x="775" y="697" font-size="13" fill="#334155" text-anchor="start">“I run because I am trusted.”</text>
+<text x="1020" y="690" font-size="13" fill="#334155" text-anchor="start">He tells his friend, who accepts what</text>
+<text x="1020" y="704" font-size="13" fill="#334155" text-anchor="start">he tells him</text>
+<text x="1151" y="70" font-size="19" fill="#0f172a" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Goal or outcome (To-Be)</text>
+<text x="1205" y="279" font-size="15" fill="#334155" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Original goal</text>
+<text x="42" y="264" font-size="18" fill="#334155" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Gap</text>
+<text x="42" y="285" font-size="15" fill="#334155" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Current vs. goal</text>
+<text x="1189" y="144" font-size="15" fill="#a04a2a" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Falling</text>
+<text x="1189" y="165" font-size="18" fill="#a04a2a" text-anchor="end" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The goal changes</text>
+<text x="1189" y="186" font-size="15" fill="#a04a2a" text-anchor="end" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Drawn, it rises</text>
+<text x="28" y="34" font-size="23" fill="#0f172a" text-anchor="start" font-weight="700" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">State transitions in Melos's mind (on the scale of a day)</text>
+<text x="28" y="58" font-size="15" fill="#334155" text-anchor="start" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">The state changes while moving toward the goal at the upper right. The way the model is applied is Claude's reading</text></svg>

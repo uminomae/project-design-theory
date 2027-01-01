@@ -172,7 +172,7 @@ They also touch on the side of people. The 2019 guide writes that workplaces res
 
 As a means for when agreement does not move ahead, it names building a relationship of trust. It also recommends repeating questions and attentive listening, and visiting the other person many times and thinking together about their particular problems.
 
-What the person who wants to continue fears losing was not found within what was read. "[Say First What Will Not Be Lost](loss-first-en.html)" and "[What Is Trust](trust-en.html)" (both in Japanese) are clues for thinking about that.
+What the person who wants to continue fears losing was not found within what was read. "[Say First What Will Not Be Lost](loss-first-en.html)" and "[What Is Trust](trust-en.html)" are clues for thinking about that.
 
 How differently the same question may sound to the other person can be compared in the tables of "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese).
 

@@ -123,7 +123,7 @@ The form is also something that the one who looks has taken out. What remains wh
 |---|---|---|
 | [The Blind Men and the Elephant](blind-men-elephant-en.html) | One object is being looked at through several ways of seeing | <code>x → y₁, y₂, … , yₙ</code> |
 | Structural similarity | The same form is seen to overlap in separate objects | <code>x₁, x₂, … , xₙ → f</code> |
-| [Analogy](analogy-en.html) (*ruisui*, *anarojī*; in Japanese) | On the basis of points that are alike, inferring about one thing from what is known about another. The points that are alike may be on the surface or in the structure | <code>x₁ → x₂</code> |
+| [Analogy](analogy-en.html) (*ruisui*, *anarojī*) | On the basis of points that are alike, inferring about one thing from what is known about another. The points that are alike may be on the surface or in the structure | <code>x₁ → x₂</code> |
 
 </div>
 

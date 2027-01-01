@@ -127,7 +127,7 @@ When two people's readings do not agree, too, one may be looking at a remark mad
 
 ### Tracing it in one person
 
-How one person passes through the states is traced, using *Run, Melos!* and *Frieren: Beyond Journey's End* as examples, in "[Following the Changes of the Mind in Two Stories](state-loop-cases.html)" (in Japanese, under construction).
+How one person passes through the states is traced, using *Run, Melos!* and *Frieren: Beyond Journey's End* as examples, in "[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html)" (under construction).
 
 ## What moves a state?
 
@@ -186,7 +186,7 @@ This page sees the side of these conditions as mainly where the people around ca
 
 All of these are paths by which a state "may shift"; it is not said that it always shifts this way. The [figure of the named states](state-loop.html#五つの状態) (in Japanese) does not draw the path that goes back to protecting from "as usual" after the grip has loosened.
 
-The two that were added are the path from protecting straight to holding, and the path from being shaken straight back to "as usual". Both were seen in the one day of Melos ("[Following the Changes of the Mind in Two Stories](state-loop-cases.html#slc-melos)", in Japanese, under construction).
+The two that were added are the path from protecting straight to holding, and the path from being shaken straight back to "as usual". Both were seen in the one day of Melos ("[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html#slc-melos)", under construction).
 
 ### Being shaken
 
@@ -396,7 +396,7 @@ To try it in a situation of one's own, one can ask the following three questions
 2. Do the people nearby seem able to go on holding while shaken? Do they have enough time and rest?
 3. Among the things that may happen next, which can be checked?
 
-For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the Changes of the Mind in Two Stories](state-loop-cases.html)" (in Japanese, under construction) can be used. For choosing by what you want to know, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html)" (in Japanese, under construction).
+For looking at it as a continuation of current state analysis of the mind, and for writing out one case oneself, "[Seeing Movements of the Mind as State Transitions: My Way](psyche-asis-loop-en.html)" (under construction) can be used. For looking at examples that have been written out, "[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html)" (under construction) can be used. For choosing by what you want to know, there is "[The Fear-and-Grip State Transition Model: Contents](state-loop-guide.html)" (in Japanese, under construction).
 
 The same questions can also be handed over when consulting an AI. In that case, add "Do not settle on one state" and "Do not make up paths that are not written".
 

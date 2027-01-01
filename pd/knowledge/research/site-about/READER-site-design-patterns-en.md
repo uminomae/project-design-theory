@@ -362,7 +362,7 @@ The last row is where the two differ most. A program shifts as decided. The mind
 
 Strategy, whose shape is very similar, swaps ways of doing something that reach the same aim (<a href="https://www.cs.up.ac.za/cs/lmarshall/TDP/2014/Notes/L10_State.pdf">material from the University of Pretoria</a>, p. 7). In State, one state shifts to the next (<a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">material from Carnegie Mellon University</a>, slide 96). Strategy fits when the talk is about choosing a way of doing something, and State fits when the way of responding has come to change.
 
-The steps for drawing the figure oneself are in "[Six steps for drawing the movement of the mind](psyche-asis-loop-en.html#pal-draw)" (under construction), and examples applied to stories are in "[Following the Changes of the Mind in Two Stories](state-loop-cases.html)" (in Japanese, under construction).
+The steps for drawing the figure oneself are in "[Six steps for drawing the movement of the mind](psyche-asis-loop-en.html#pal-draw)" (under construction), and examples applied to stories are in "[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html)" (under construction).
 
 ### Strategy: reading several ways of doing something for the same purpose
 

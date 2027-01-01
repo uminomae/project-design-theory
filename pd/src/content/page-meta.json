@@ -201,6 +201,9 @@
   "reader/c4-model.html": [
    "class"
   ],
+  "reader/capacity-after-ai-en.html": [
+   "class"
+  ],
   "reader/capacity-after-ai.html": [
    "class"
   ],
@@ -1139,6 +1142,9 @@
   ],
   "reader/stages-defense.html": [
    "interface"
+  ],
+  "reader/state-loop-cases-en.html": [
+   "instances"
   ],
   "reader/state-loop-cases.html": [
    "instances"

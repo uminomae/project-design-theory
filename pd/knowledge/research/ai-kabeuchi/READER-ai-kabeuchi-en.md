@@ -197,7 +197,7 @@ In the tutor-AI arm, this drop largely disappeared (a table that sets this besid
 
 This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
 
-The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What Is Cognitive Surrender?](../reader/cognitive-surrender-en.html)" (under construction, in Japanese).
+The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What Is Cognitive Surrender?](../reader/cognitive-surrender-en.html)" (under construction).
 
 ### How to take it that AI makes mistakes
 

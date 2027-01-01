@@ -134,7 +134,7 @@ Saying “It's the search result that's wrong” without even checking is close 
 
 There are reasons why mistakes are hard to acknowledge. Schein listed losing power, self-esteem and face among the anxieties involved in learning something new. Edmondson writes that admitting a mistake carries the risk of appearing incompetent and losing face (“[What Is Psychological Safety](psychological-safety-en.html#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment)”). Neither writes about this in terms of acceptance. This page reads it as an example of how what is accepted can extend from the event of making a mistake to the fear of losing face.
 
-As long as the mistake remains unaccepted, it is probably hard to let go of what seemed to be the right answer and to begin putting things together again. Why this can make a difference when working with AI is explored in “[In the age of AI, which skills make the difference?](capacity-after-ai.html#鍵は受容か)” (in Japanese).
+As long as the mistake remains unaccepted, it is probably hard to let go of what seemed to be the right answer and to begin putting things together again. Why this can make a difference when working with AI is explored in “[In the age of AI, which skills make the difference?](capacity-after-ai-en.html#is-acceptance-the-key)”.
 
 ### <span class="toc-sec"></span>When an apology looks like an acknowledgment but serves as a defense
 
@@ -242,7 +242,7 @@ The matches with the scenes are Claude's reading.
 
 There are also places where the match fails. Klein writes that feelings of love well up when despair is at its deepest. No despair of that depth is visible in Frieren through episode 2.
 
-A diagram of this movement as a succession of states can be found in “[Following the Changes of the Mind in Two Stories](state-loop-cases.html#slc-frieren)” (in Japanese, under construction).
+A diagram of this movement as a succession of states can be found in “[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html#slc-frieren)” (under construction).
 
 </details>
 
@@ -318,7 +318,7 @@ Claude is responsible for the text of this page. The views that acceptance range
 - Cook-Greuter, S. R. (2013). *Nine Levels of Increasing Embrace in Ego Development*. [Copy of the version posted on the author's website](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf). Pages cited: p.50 (the Achiever's despondency), pp.55–56 (the shift in interest at the Pluralist stage)
 - hiro “About Acceptance: Discussion & Guide” (2023-09-10, in English). [pjdhiro.blogspot.com/2023/09/understanding-acceptance.html](https://pjdhiro.blogspot.com/2023/09/understanding-acceptance.html)
 - Klein, M. (1940). Mourning and its relation to manic-depressive states. The version read was the reprint in *Contributions to Psycho-Analysis 1921–1945* (1948, Hogarth Press), available as a [copy on the Internet Archive](https://archive.org/details/klein-1948-contributions). Pages cited in the reprint: p.319 and p.322 (triumph), p.328 (what painful experiences and mourning have in common, keeping the person who died in mind), pp.329–330 (how mourning proceeds in waves, the help of someone who shares the grief)
-- The articles used to check the scenes in *Frieren: Beyond Journey's End* are listed in the sources for “[Following the Changes of the Mind in Two Stories](state-loop-cases.html#slc-sources)” (in Japanese, under construction). The original work has not been read.
+- The articles used to check the scenes in *Frieren: Beyond Journey's End* are listed in the sources for “[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html#slc-sources)” (under construction). The original work has not been read.
 - The bibliographic details for Kübler-Ross, Stroebe and colleagues, Shinya Nitta, Hayes and colleagues, and Ryff are listed in the sources for “[What Is Acceptance?](acceptance.html#出典)” (in Japanese).
 - The bibliographic details for the definition of reality testing and the two ways of classifying escape are listed in the sources for the respective sections of “[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#dfm-reality)” (in Japanese).
 - The bibliographic details for Carveth, Klein, Figlio, and Schumann are listed in the sources for that chapter of “[What Are Forgiveness and Salvation?](forgiveness-salvation.html#fs-evade)” (in Japanese).

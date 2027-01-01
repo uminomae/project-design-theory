@@ -190,7 +190,7 @@ The differences between the report's rankings and this site's view are on other 
 
 - "[Newly noticed abilities](emerging-abilities.html#ea-wef)" (in Japanese): reads this report's growing and declining skills side by side with the names given in other research.
 - "[Love-Driven Development: Arranging the Input](ldd-input-en.html#ldd-skills2030)": the six skills where the zone of core skills in 2032 overlaps with the chapters of Love-Driven Development.
-- "[Which skills make the difference in the age of AI?](capacity-after-ai.html)" (in Japanese): names judgment and seven abilities that support it, drawing an analogy from the history of tools.
+- "[Which skills make the difference in the age of AI?](capacity-after-ai-en.html)": names judgment and seven abilities that support it, drawing an analogy from the history of tools.
 - "[The scope of this site, measured by public competency frameworks](competency-frameworks.html)" (in Japanese): matches pages of this site to the items of 11 frameworks, such as Japan's Fundamental Competencies for Working Persons and the OECD's social and emotional skills.
 
 </details>

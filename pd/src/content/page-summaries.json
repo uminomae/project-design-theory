@@ -1364,7 +1364,26 @@
     {
      "text": "道具は、決まった形でくり返せる量を引き受けてきました。そのたびに、人の差は、何を選ぶかへ移ってきたように見えます。AI は、文章や推論の下書きを作る量を引き受けます。人に残るのは、何を作り、何を選ぶかを決めることと、見えてきた誤りを受け止めて、次の判断を直すことではないかと考えます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "In the age of AI, which skills make the difference?",
+    "overview": [
+     {
+      "text": "The historical facts come from the materials listed under Sources. The interpretation that follows is this page's hypothesis."
+     },
+     {
+      "label": "Question",
+      "text": "Which skills are likely to make a difference between people in the age of AI? What can be inferred by analogy with the changes in tools so far?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Here are eight skills likely to make a difference. Judgment comes first, followed by seven abilities that support it."
+     },
+     {
+      "text": "Tools have taken on work that can be repeated in a fixed form. Each time, what makes the difference between people seems to have shifted toward what they choose. AI takes on the work of drafting texts and lines of reasoning. What may be left to people is deciding what to make and what to choose, taking in the mistakes that come to light and correcting the next judgment."
+     }
+    ]
+   }
   },
   "reader/cognitive-abilities.html": {
    "title": "頭脳の能力の目次",
@@ -7645,7 +7664,23 @@
     {
      "text": "自分で書き表すときの手順は「心の動きを、状態の移り変わりで見る（私の場合）」（工事中）にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Following the Changes of the Mind in Two Stories",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The same person may respond differently to the same question in the morning and in the evening. What comes into view when the changes in between are traced through a story?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The “fear-and-grip state transition model” (under construction) is one model that looks at movements of the mind through fear and the strength of the grip of protecting. When the model was applied to the two stories, every scene could be described with five values and a name for the state. Applying it also brought into view two paths that lead directly from one state to another, which were added to the model's table of paths. One goes straight from protecting to holding. The other goes straight from being shaken back to “as usual.” In Melos's case, the grip visibly loosened when he confided in his friend. In Frieren's case, it happened when she asked someone a question. Melos's grip had already ceased to look strong earlier, in the light of the setting sun. This reading comes from two cases, so it cannot be said to apply to every mind."
+     },
+     {
+      "text": "The steps for writing this out oneself are in “Seeing Movements of the Mind as State Transitions: My Way” (under construction)."
+     }
+    ]
+   }
   },
   "reader/state-loop-guide.html": {
    "title": "恐れと囚われの状態遷移モデルの目次",

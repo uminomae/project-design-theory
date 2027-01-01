@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 capacity-after-ai-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -42,6 +43,8 @@
     <title>AI の時代に、差になるスキルは何か | Project Design</title>
     <meta name="robots" content="noindex">
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/capacity-after-ai-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="AI の時代に差になりそうなスキルとして、判断力と、それを支える七つの力（問う・確かめる・手放して組み直す・受容・抱えておく・立て直す・その場に身を置く）を挙げ、過去の道具の変化（移動・記憶・書き写し・計算・検索）から類推した道すじをたどる読み物。道具が量を引き受けるたびに、差は何を選ぶかへ移ってきたように見える。AI で確かめる手間が下がると、自分の誤りも見えやすくなる。誤りを受け容れることが、次の判断を直す鍵になるのではないかと考える。">
     <meta property="og:title" content="AI の時代に、差になるスキルは何か">
@@ -88,6 +91,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="capacity-after-ai.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="capacity-after-ai-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

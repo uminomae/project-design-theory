@@ -549,6 +549,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/capacity-after-ai-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
@@ -2211,6 +2216,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/state-figure.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/state-loop-cases-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

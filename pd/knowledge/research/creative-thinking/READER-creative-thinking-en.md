@@ -134,7 +134,7 @@ Thinking that narrows ideas (convergent thinking) includes finding the weak poin
 
 This definition puts not only "generating" but also "evaluating" and "improving" into creative thinking. Creative thinking is not only the moment when a new idea occurs to you.
 
-<a id="ct-hypothesis"></a>Of these, the stage of "generating" can be read as the place of thinking that makes hypotheses: thinking that first sets up an explanation not yet confirmed and goes forward with it. Where Dewey and Peirce placed hypothesis in a line of thought, and what they wrote moves that thinking, is on "[仮説思考とは](hypothesis-thinking-en.html)" (What Is Hypothesis Thinking, in Japanese).
+<a id="ct-hypothesis"></a>Of these, the stage of "generating" can be read as the place of thinking that makes hypotheses: thinking that first sets up an explanation not yet confirmed and goes forward with it. Where Dewey and Peirce placed hypothesis in a line of thought, and what they wrote moves that thinking, is on "[What Is Hypothesis Thinking?](hypothesis-thinking-en.html)".
 
 <details><summary>More — key sentences of the original</summary>
 

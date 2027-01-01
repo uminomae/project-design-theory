@@ -21,6 +21,7 @@ page	buckle-history-of-civilization-ja	01040 03010	translations/buckle-history-o
 page	business-design-syllabus	07060 09050	reader/business-design-syllabus.html	事業構想の授業
 page	business-design-syllabus-en	-	reader/business-design-syllabus-en.html	英語版
 page	capacity-after-ai	01080	reader/capacity-after-ai.html	道具と人の分担・労働・能力
+page	capacity-after-ai-en	-	reader/capacity-after-ai-en.html	英語版
 page	comprehension-debt-term	60050	reader/comprehension-debt-term.html	理解負債の語の定義と帰属（ソフトウェア開発）
 page	comprehension-debt-term-en	-	reader/comprehension-debt-term-en.html	英語版
 page	comprehension-debt	60050 10020	reader/comprehension-debt.html	理解負債と技術的負債（ソフトウェア開発）・成人の発達（キーガンの隠れたカリキュラム）
@@ -502,6 +503,7 @@ page	leadership-names-en	-	reader/leadership-names-en.html	英語版
 page	falling-names	-	reader/falling-names.html	Falling を、「〇〇な Falling」に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	naive-tdd	-	reader/naive-tdd.html	「素朴なテスト駆動開発」のやり方（やり方・工事中。区分は中身が決まってから当てる）
 page	state-loop-cases	-	reader/state-loop-cases.html	二つの物語で、心の状態の移り変わりを見る（記録・工事中。区分は中身が決まってから当てる）
+page	state-loop-cases-en	-	reader/state-loop-cases-en.html	英語版
 page	state-figure	-	reader/state-figure.html	心の状態遷移を描く（道具。主に扱う小区分は置かない）
 page	project-pattern-state	-	reader/project-pattern-state.html	転送のページ（心の動きを、状態の移り変わりで見るへ）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）

@@ -71,7 +71,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 <!--OPEN-->
 
 - [What Is Metacognition?](metacognition.html) (in Japanese) (updated from time to time): what does metacognition do?
-- [In the age of AI, which skills make the difference?](capacity-after-ai.html) (in Japanese) (under construction): what relation can be seen between changes in tools and the skills that make the difference between people? In the age of AI, what looks likely to make the difference?
+- [In the age of AI, which skills make the difference?](capacity-after-ai-en.html) (under construction): what relation can be seen between changes in tools and the skills that make the difference between people? In the age of AI, what looks likely to make the difference?
 
 Other pages that bear on how abilities are received and how they work are [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese), [What Are Developmental Stages?](developmental-stages-en.html), [Knowing the Whole from Its Vulnerabilities](via-vulnerability-en.html), [Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html) and [Kesson-Driven Thinking](../ks/) (in Japanese).
 
