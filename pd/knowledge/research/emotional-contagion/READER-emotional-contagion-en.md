@@ -59,7 +59,7 @@ pjdhiro writes that what is important is not the strict definition of the term b
 
 <!--OPEN-->
 
-How emotional contagion has been defined in research (such as the 1993 definition by Hatfield and colleagues) is in "[Feelings passing from person to person: emotional contagion](empathy.html#em-contagion)" (in Japanese) of "What Is Empathy".
+How emotional contagion has been defined in research (such as the 1993 definition by Hatfield and colleagues) is in "[Feelings passing from person to person: emotional contagion](empathy-en.html#em-contagion)" of "What Is Empathy".
 
 🚧 Sorting this out on this page is under construction.
 

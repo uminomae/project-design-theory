@@ -27,7 +27,7 @@ date: 2027-01-01
 
 <!--OPEN-->
 
-<a id="emw-merge"></a>This is a state in which the boundary between oneself and the other person grows thin and one feels as if fusing with them. The other person's feelings well up as if they were one's own. It is not something one sets out to do but something one ends up in, and it is placed in the chapter “Falling” of “[What Is Empathy?](empathy.html#em-merge)” (in Japanese). Sometimes nothing wells up.
+<a id="emw-merge"></a>This is a state in which the boundary between oneself and the other person grows thin and one feels as if fusing with them. The other person's feelings well up as if they were one's own. It is not something one sets out to do but something one ends up in, and it is placed in the chapter “Falling” of “[What Is Empathy?](empathy-en.html#em-merge)”. Sometimes nothing wells up.
 
 **Note: how to melt in is not written here.** Even if there is a way to do it, it cannot yet be described in words. In pjdhiro's case, about all they can do is turn their attention to whether or not they are melting in.
 

@@ -217,7 +217,7 @@ The second is the enfolding side, of situations that undo protection. What Winni
 
 🚧 Under construction: cognitive behavioral therapy, empathic understanding and reverie will be written after reading and checking the full text of the sources.
 
-pjdhiro's words on what not-knowing points to are in “[What Is Empathy?](empathy.html#em-not-knowing)” (in Japanese).
+pjdhiro's words on what not-knowing points to are in “[What Is Empathy?](empathy-en.html#em-not-knowing)”.
 
 A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you, by layering the side that observes one's own mind as an object with the side that merges with the other person, is gathered in “People Side of Current State Analysis”.
 

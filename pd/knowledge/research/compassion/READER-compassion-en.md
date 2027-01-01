@@ -172,7 +172,7 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 
 <details><summary>More — sharing the other person's suffering, and being concerned for them</summary>
 
-<a id="cp-distress"></a>In 2014 the neuroscientist Singer and the psychologist Klimecki described two ways of responding that can follow from empathy with another's suffering. One is a way of responding in which one takes in too much of the suffering, finds it painful, and wants to withdraw from the situation to protect oneself. The other is compassion, a way of responding in which one does not share the other person's suffering but is concerned for them and acts out of a wish for their well-being. Its relation to empathy is in the chapter "[Sympathy and compassion: feeling for the other person](empathy.html#em-compassion)" (in Japanese) of "What Is Empathy".
+<a id="cp-distress"></a>In 2014 the neuroscientist Singer and the psychologist Klimecki described two ways of responding that can follow from empathy with another's suffering. One is a way of responding in which one takes in too much of the suffering, finds it painful, and wants to withdraw from the situation to protect oneself. The other is compassion, a way of responding in which one does not share the other person's suffering but is concerned for them and acts out of a wish for their well-being. Its relation to empathy is in the chapter "[Sympathy and compassion: feeling for the other person](empathy-en.html#em-compassion)" of "What Is Empathy".
 
 </details>
 

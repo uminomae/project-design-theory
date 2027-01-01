@@ -359,7 +359,7 @@ This site applies the same view to words one at a time, and makes tables that in
 - [How "trust" is received](trust-en.html#tr-stages)
 - [How "*kōsō*" (conceiving) is received](mind-state-words-en.html#msw-word-kousou)
 - [How "Let's raise psychological safety" sounds](psychological-safety-en.html#ps-stage-table)
-- [How "empathy" is received](mind-state-words.html#msw-word-empathy) (in Japanese)
+- [How "empathy" is received](mind-state-words-en.html#msw-word-empathy)
 - [How "emotion" is received](emotion-en.html#emo-stages)
 - [How "project" is received](project-en.html#pj-stages-project)
 - [How "plan" is received](plan-en.html#pl-stages)

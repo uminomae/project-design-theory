@@ -2971,7 +2971,7 @@
     "overview": [
      {
       "label": "Question",
-      "text": "When you are listening to a friend confide in you, sometimes your own chest grows tight as well. Sometimes you end up sinking together with them, and sometimes you can keep listening while feeling the pain. Both seem likely to be called empathy (in Japanese), but is the same thing happening?"
+      "text": "When you are listening to a friend confide in you, sometimes your own chest grows tight as well. Sometimes you end up sinking together with them, and sometimes you can keep listening while feeling the pain. Both seem likely to be called empathy, but is the same thing happening?"
      },
      {
       "label": "Current answer",
@@ -3013,7 +3013,38 @@
      "label": "今の答え",
      "text": "「共感」は、研究者のあいだでも、広くも狭くも定義されてきた語です。狭く取ると、相手と同じ形の感情を持ち、しかもそれが相手から来たと分かっている状態を指します。広く取ると、気持ちがうつることから、相手を思いやることまでを包みます。pjdhiro が扱いたい、相手と同じ状態になってしまう現象に近い心理学の名は「情動伝染」です。共感と呼びたい現象は、二人のあいだに渦のように湧くものとしても読め、同じ渦が、自分と相手の境の持ち方によって違う名前で呼ばれることが、誤解の一つの源になっている、と pjdhiro は見ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Empathy?",
+    "overview": [
+     {
+      "text": "The word “empathy” comes up again and again in the readers on this site. But tracing it back to the original sources reveals more than one word behind it. Seeing this, pjdhiro said the following."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): Sometimes the resolution of words is too low, and I feel there are a lot of misunderstandings."
+     },
+     {
+      "label": "Question",
+      "text": "What does the word “empathy” refer to? What word can be used for the phenomenon in which another person's feelings appear inside oneself with no distinction between self and other, and one ends up in the same state as the other person?"
+     },
+     {
+      "text": "pjdhiro describes the phenomenon they want to deal with this way."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I want to deal with emotional contagion, which might also be called sympathetic vibration or resonance. Ending up in exactly the same state. A phenomenon as if the unconscious had been copied."
+     },
+     {
+      "text": "In the same reader, when asked what they felt in the between of person and person, pjdhiro gave the following experience (“Love-Driven Development: What I Want to Call Love — held questions”)."
+     },
+     {
+      "text": "pjdhiro's experience (translated by Claude): Other people's feelings and viewpoints sometimes appear inside me, as if contagious, as if copied. Before I think it, it has already happened. For example, it isn't like looking at someone and thinking \"they look sad\"; without noticing, it has become \"I am sad\", and I notice afterward. It may be an illusion, but that's how I feel it. Atmosphere, or sensing, or empathy — as if there were something in the between of person and person."
+     },
+     {
+      "label": "Current answer",
+      "text": "Even among researchers, “empathy” is a word that has been defined both broadly and narrowly. Taken narrowly, it refers to a state in which one has an emotion of the same form as the other person's and knows that it came from the other person. Taken broadly, it covers everything from feelings passing from one person to another to caring about the other person. The name in psychology that comes close to the phenomenon pjdhiro wants to deal with, ending up in the same state as the other person, is “emotional contagion”. pjdhiro's view is that the phenomenon one wants to call empathy can also be read as something that wells up like a vortex between two people, and that one source of misunderstanding is that the same vortex is called by different names depending on how the boundary between oneself and the other person is held."
+     }
+    ]
+   }
   },
   "reader/enneagram.html": {
    "title": "エニアグラムとは",

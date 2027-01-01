@@ -57,7 +57,7 @@ The same three questions are put to every word. The table was put together by th
 - **Now**: in an article in 2017 the psychologist Konrath writes that today "we see empathy as morally good". The same article points out that the power to read people's feelings can also be used to manipulate them.
 - **Back to the original meaning**: "understanding another's feelings" and "acting for the other person" can be asked about separately.
 
-The history of the word is looked at in "[What Is Empathy](empathy.html#em-why-cut-out)" (in Japanese).
+The history of the word is looked at in "[What Is Empathy](empathy-en.html#em-why-cut-out)".
 
 ## Charisma
 
@@ -135,7 +135,7 @@ This page was written by Claude, taking up a question from pjdhiro. The choice o
 - Current use of creativity: Cropley, A. J. (2010). [The Dark Side of Creativity: What Is It?](https://www.cambridge.org/core/books/dark-side-of-creativity/dark-side-of-creativity-what-is-it/8DDAF93710E1135AB9DFC2D279FD8910) *The Dark Side of Creativity*, pp. 1–14 (checked against the text on pp. 1–3 of the [excerpt](https://assets.cambridge.org/97805211/39601/excerpt/9780521139601_excerpt.pdf) released by the publisher. That it is taken as almost self-evident, and the remark that it is overlooked, are on p. 1. The remark is cited from James, Clark, & Cropanzano (1999), p. 212, and that paper itself has not been read)
 - Original meaning of entrepreneur: Cantillon, R. (1755). [*Essai sur la nature du commerce en général*](https://fr.wikisource.org/wiki/Essai_sur_la_nature_du_commerce_en_g%C3%A9n%C3%A9ral/Texte_entier) (checked against the original text; Part One, Chapter 13: "les Gueux même & les Voleurs sont des Entrepreneurs de cette classe")
 - Current use of entrepreneur: Garmann Johnsen, C., & Sørensen, B. M. (2017). [Traversing the Fantasy of the Heroic Entrepreneur](https://research-api.cbs.dk/ws/files/57287236/christian_garmann_johnsen_traversing_the_fantasy_of_the_heroic_entrepreneur_acceptedversion.pdf). *International Journal of Entrepreneurial Behavior & Research* 23(2), 228–244 (checked against the authors' accepted version. Page numbers are those of the accepted version: that the idea remains widespread is on pp. 1–3 and 24, the religious story on p. 1)
-- Original meaning of empathy: the bibliographic details and original texts of Titchener (1909) and Lipps (1903) are in the sources of "[What Is Empathy](empathy.html)" (in Japanese).
+- Original meaning of empathy: the bibliographic details and original texts of Titchener (1909) and Lipps (1903) are in the sources of "[What Is Empathy](empathy-en.html)".
 - Current use of empathy: Konrath, S. (2017). [What's the Matter with Empathy?](https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy) *Greater Good Magazine* (checked against the text: "we see empathy as morally good")
 - Passion: Trudgill, P. (2024). [The language suffering from excess passion](https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion). *The New European* (checked against the text)
 - The bibliographic details of the papers by Deci, Csikszentmihalyi and Larson, Kwon and colleagues, and Vallerand and colleagues, and of the analysis of job postings, are in the sources of "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html)".

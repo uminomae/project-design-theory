@@ -268,7 +268,7 @@ In seeing everything from receiving to putting out as one flow, it is the same a
 | Frame | Group | Elements | Where to look in detail |
 |---|---|---|---|
 | Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan-en.html); [What Is a Signal?](signal-en.html) |
-| Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion?](emotional-contagion-en.html); [What Is Empathy](empathy.html#気持ちがうつる情動伝染) (in Japanese) |
+| Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion?](emotional-contagion-en.html); [What Is Empathy](empathy-en.html#feelings-passing-from-person-to-person-emotional-contagion) |
 | Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition-en.html); [What Is the Self-Other Boundary?](self-other-boundary-en.html) |
 | Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance-en.html); [What Is Holding (Hōji)?](holding-en.html) |
 | Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value?](value-en.html); [What Are Forgiveness and Salvation?](forgiveness-salvation-en.html) |
@@ -295,7 +295,7 @@ Emotional contagion is one person's emotion passing to another person naturally,
 
 <strong>pjdhiro's view (translated by Claude):</strong> What is important is not the strict definition of the term "emotional contagion" itself. What matters first is noticing that an exchange of emotions is actually taking place.
 
-How emotional contagion has been defined in research is in "[Feelings passing from person to person: emotional contagion](empathy.html#気持ちがうつる情動伝染)" (in Japanese) of "What Is Empathy". The content of the term for this stage is in "[What Is Emotional Contagion?](emotional-contagion-en.html)".
+How emotional contagion has been defined in research is in "[Feelings passing from person to person: emotional contagion](empathy-en.html#feelings-passing-from-person-to-person-emotional-contagion)" of "What Is Empathy". The content of the term for this stage is in "[What Is Emotional Contagion?](emotional-contagion-en.html)".
 
 </details>
 
@@ -323,7 +323,7 @@ Family psychology has given the name "differentiation of self" to something clos
 
 </div>
 
-Going from a place where one's own and other people's emotions are not separated to separating them, and sharing them after separating them, are in "[What Is the Self-Other Boundary?](self-other-boundary-en.html)". The view of empathy as feeling another person's emotions as if they were one's own without being drawn into them is in "[Keeping the 'as if': empathic understanding](empathy.html#かのようにを保つ共感的理解)" (in Japanese) of "What Is Empathy".
+Going from a place where one's own and other people's emotions are not separated to separating them, and sharing them after separating them, are in "[What Is the Self-Other Boundary?](self-other-boundary-en.html)". The view of empathy as feeling another person's emotions as if they were one's own without being drawn into them is in "[Keeping the 'as if': empathic understanding](empathy-en.html#empathic-understanding-which-keeps-the-as-if)" of "What Is Empathy".
 
 </details>
 

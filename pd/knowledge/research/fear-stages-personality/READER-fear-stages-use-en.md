@@ -37,7 +37,7 @@ This map is neither a diagnosis nor a yardstick for judging people. It is a clue
 
 The easier a map is to understand, the easier it is to fall into thinking that one has understood it. What one is protecting now is hard to see even for oneself. Taking anger as an example, pjdhiro sees that even the person who is angry may not know what that anger is protecting (the words are in the card of "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#what-weak-points-of-the-mind-does-defense-protect)").
 
-So using the map calls for the ability to look at the movements of one's own mind as an object ("[What Is Metacognition](metacognition-en.html)"), and for the skill of taking as a clue the feelings that well up in oneself toward the other person ("[What Is Empathy](empathy.html#共感は近くの現象とどう見分けるのか)" (in Japanese)). Like the view through the stages of development, this too is one of many viewpoints. Gaps in how types, levels and the names of disorders are received are looked at in "[What Are the Kinds of Fear?](protected-holes-en.html#gaps-in-how-it-is-received)".
+So using the map calls for the ability to look at the movements of one's own mind as an object ("[What Is Metacognition](metacognition-en.html)"), and for the skill of taking as a clue the feelings that well up in oneself toward the other person ("[What Is Empathy](empathy-en.html#how-is-empathy-told-apart-from-nearby-phenomena)"). Like the view through the stages of development, this too is one of many viewpoints. Gaps in how types, levels and the names of disorders are received are looked at in "[What Are the Kinds of Fear?](protected-holes-en.html#gaps-in-how-it-is-received)".
 
 ## Clues for using it
 

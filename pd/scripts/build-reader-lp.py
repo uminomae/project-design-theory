@@ -2460,6 +2460,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 共感とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/empathy/READER-empathy-en.md",
+        ROOT / "scripts/reader-empathy-en-template.html",
+        ROOT / "reader/empathy-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/metacognition/READER-metacognition.md",
         ROOT / "scripts/reader-metacognition-template.html",
         ROOT / "reader/metacognition.html",

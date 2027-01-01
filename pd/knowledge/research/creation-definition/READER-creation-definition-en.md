@@ -218,7 +218,7 @@ Which part of field, wave, edge, vortex and bundle the general definitions are l
 
 <a id="crd-site"></a>"Creation" on this site refers to the process by which things come into being, written in the five stages of field, wave, edge, vortex and bundle. The entrance is "[Exploring Creation](../cs/?lang=en)".
 
-This site has included self-renewal in creation too. "[Definition of Love-Driven Development](ldd-concept-en.html#checking-and-fixing-and-self-renewal)" holds that the stages of checking and fixing what was made are directed also at the person making it, and that this could perhaps be called the creation of the self as well. "[What Is Empathy?](empathy.html#境の揺らぎとわからなさの中で包むこと)" (in Japanese) has words of pjdhiro, who sees growth within empathy as creativity in the form of self-renewal.
+This site has included self-renewal in creation too. "[Definition of Love-Driven Development](ldd-concept-en.html#checking-and-fixing-and-self-renewal)" holds that the stages of checking and fixing what was made are directed also at the person making it, and that this could perhaps be called the creation of the self as well. "[What Is Empathy?](empathy-en.html#the-wavering-of-the-boundary-and-enfolding-amid-not-knowing)" has words of pjdhiro, who sees growth within empathy as creativity in the form of self-renewal.
 
 When it is to be read apart from creation in general, creation on this site can be called "creation that rises like a vortex between the waves". The names given to the general definitions are lined up in "[Connecting Definitions of Creation to the Five Stages of Creation](creation-definition-five-stages-en.html)".
 

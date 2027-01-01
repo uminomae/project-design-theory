@@ -227,7 +227,7 @@ pjdhiro sees empathy in this way.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Empathy may be a skill that one comes to master after passing through a phase that brings the discomfort of being invaded.
 
-This view does not place the disappearance of borders as the point empathy arrives at. It sees empathy as something one becomes able to handle after passing through the discomfort of the other coming into oneself. The difference between empathy and fusion is looked at on a separate page, "[What Is Empathy](empathy.html)" (in Japanese).
+This view does not place the disappearance of borders as the point empathy arrives at. It sees empathy as something one becomes able to handle after passing through the discomfort of the other coming into oneself. The difference between empathy and fusion is looked at on a separate page, "[What Is Empathy](empathy-en.html)".
 
 <details><summary>Backing — in the originals Nonaka cited</summary>
 
@@ -707,4 +707,4 @@ Of Ikujiro Nonaka's papers discussing knowledge creation (SECI, ba, the knowledg
 
 The eight papers: Nonaka 1994 ([DOI](https://doi.org/10.1287/orsc.5.1.14)) / Nonaka, Umemoto & Senoo 1996 ([DOI](https://doi.org/10.1016/0160-791X(96)00001-2)) / Nonaka, Toyama & Konno 2000 ([DOI](https://doi.org/10.1016/S0024-6301(99)00115-6)) / Nonaka, Toyama & Nagata 2000 ([DOI](https://doi.org/10.1093/icc/9.1.1)) / Nonaka & Toyama 2003 ([DOI](https://doi.org/10.1057/palgrave.kmrp.8500001)) / Nonaka & Toyama 2005 ([DOI](https://doi.org/10.1093/icc/dth058)) / Nonaka & von Krogh 2009 ([DOI](https://doi.org/10.1287/orsc.1080.0412)) / Nonaka & Takeuchi 2021 ([DOI](https://doi.org/10.1016/j.lrp.2021.102070))
 
-Related pages: [What I Want to Call Love-Driven Development β](love-driven-dev-en.html) (defenses and stages in Part 4) / [Love-Driven Development: Training and Practice](ldd-practice-en.html) / [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html) (the fold-out section on Nonaka's knowledge creation) / [What Is Empathy](empathy.html) (in Japanese) / [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) / [What Are Developmental Stages?](developmental-stages-en.html) / [What Is Psychological Safety](psychological-safety-en.html)
+Related pages: [What I Want to Call Love-Driven Development β](love-driven-dev-en.html) (defenses and stages in Part 4) / [Love-Driven Development: Training and Practice](ldd-practice-en.html) / [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html) (the fold-out section on Nonaka's knowledge creation) / [What Is Empathy](empathy-en.html) / [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) / [What Are Developmental Stages?](developmental-stages-en.html) / [What Is Psychological Safety](psychological-safety-en.html)

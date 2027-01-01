@@ -41,11 +41,11 @@ date: 2027-01-01
 
 <a id="emh-definition"></a>**“Empathy that melts in and holds” is empathy in which one melts deeply into the other person's feelings while the boundary between oneself and the other person also stays clear, and in which one goes on holding, without deciding, whatever cannot be said to belong to either.**
 
-This name was given to one ideal case taken out of “[empathy](empathy.html)” (in Japanese). How it was taken out, and how it differs from two similar forms, are in “[Connecting Empathy to “Empathy That Melts In and Holds”](empathy-names-en.html#emn-definition)”.
+This name was given to one ideal case taken out of “[empathy](empathy-en.html)”. How it was taken out, and how it differs from two similar forms, are in “[Connecting Empathy to “Empathy That Melts In and Holds”](empathy-names-en.html#emn-definition)”.
 
 Ideal here means that this site sets it as its goal for training.
 
-<a id="emh-own"></a>When other pages of this site use empathy in this sense, they call it by this name and not simply “to empathize”. What is commonly called “to empathize” is broad in meaning and [cannot be connected](empathy.html#em-own) (in Japanese) to the other pages as it stands, so this one was made by settling on a narrower meaning.<!--出どころ:発言 2026-12-31-->
+<a id="emh-own"></a>When other pages of this site use empathy in this sense, they call it by this name and not simply “to empathize”. What is commonly called “to empathize” is broad in meaning and [cannot be connected](empathy-en.html#em-own) to the other pages as it stands, so this one was made by settling on a narrower meaning.<!--出どころ:発言 2026-12-31-->
 
 The range that the word “empathy” points to differs from person to person. What someone calls simply “empathy” is sometimes the same as what is meant here. Which ways of using the word overlap with it, and where, is looked at in “[Is it the same as what is commonly called “empathy”?](empathy-names-en.html#emn-others)”.
 
@@ -62,13 +62,13 @@ The words used for the contents also have kinds of their own, and a breadth in w
 | Property of empathy | Contents in this empathy | The original concept, and which part of it is meant |
 |---|---|---|
 | What is received | An emotion that has passed over from the other person | [Emotional contagion](emotional-contagion-en.html#ec-definition). Used in the sense of this site's provisional definition: for the most part, passing over outside consciousness |
-| What becomes the same | An emotion of the same form as the other person's | [Emotion](emotion-en.html). “The same form” is wording from the definition of [empathy in the narrow sense](empathy.html#em-width) (in Japanese) |
+| What becomes the same | An emotion of the same form as the other person's | [Emotion](emotion-en.html). “The same form” is wording from the definition of [empathy in the narrow sense](empathy-en.html#em-width) |
 | Self-other boundary | Deeply melted. Telling apart is clear as well | How far the boundary melts, and telling apart, in the [self-other boundary](self-other-boundary-en.html#sb-two) |
 | What is placed beside it | Looking at what has welled up | [Shikan (stopping and seeing)](shikan-en.html#sk-pjdhiro). Not that of the sutras or of Zen, but pjdhiro's shikan. One looks at the difference from one's usual state |
 | What is placed beside it | Giving a name to one's own emotion | Within [metacognition](metacognition-en.html#mc-definition), [giving a name to an emotion](metacognition-en.html#mc-labeling) |
 | What is placed beside it | Checking against past experience | [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-merge), and the history of having gone on with shikan |
 | What is placed beside it | If one does not know, going on holding it | Within [holding (*hōji*)](holding-en.html#ho-two), the kind in which the person themselves carries an uncertainty. The provisional names are “[the holding of not knowing](holding-names-en.html#hon-wakaranasa)” and “[the holding of self and other](holding-names-en.html#hon-jita)” |
-| How it happens | Melting in is something one ends up in. One is checking whether it is happening | [Falling](falling-en.html). In “empathy”, [ending up melted in](empathy.html#em-merge) (in Japanese) |
+| How it happens | Melting in is something one ends up in. One is checking whether it is happening | [Falling](falling-en.html). In “empathy”, [ending up melted in](empathy-en.html#em-merge) |
 | The path it takes | 🚧 Under construction | [The unconscious](unconscious-en.html) |
 | How it grows | 🚧 Under construction | [Stages of ego development](developmental-stages-en.html) |
 
@@ -88,7 +88,7 @@ The page “What Is the Self-Other Boundary?” also has a [division into four](
 
 ### Past experience goes into “what is placed beside it”
 
-Past experience is the history of having gone on with shikan and “[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-merge)”. Comparing what has welled up with that history gives a clue for seeing whether it is different from usual. The details are in “[What Is Empathy?](empathy.html#em-history)” (in Japanese).
+Past experience is the history of having gone on with shikan and “[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-merge)”. Comparing what has welled up with that history gives a clue for seeing whether it is different from usual. The details are in “[What Is Empathy?](empathy-en.html#em-history)”.
 
 When no similar experience is found, one goes on holding it while still not knowing.
 
@@ -143,7 +143,7 @@ When a name is given to the ideal case, other kinds of empathy may come to look 
 
 <a id="emh-method"></a>**Do empathy that melts in and holds**: remember your usual self, check whether you are melting in, give a name to what has welled up, question once whose it is, and go on holding what remains undecided.
 
-The name says “do”, but melting in is not included in it. That is because melting in is [something one ends up in](empathy.html#em-merge) (in Japanese). What one does comes before melting in, and after having melted in.
+The name says “do”, but melting in is not included in it. That is because melting in is [something one ends up in](empathy-en.html#em-merge). What one does comes before melting in, and after having melted in.
 
 How to go about it is set out, as a draft of five steps, in “[How to Do “Empathy That Melts In and Holds”](empathy-holding-howto-en.html)”.
 
@@ -153,7 +153,7 @@ How to go about it is set out, as a draft of five steps, in “[How to Do “Emp
 
 <a id="emh-stages"></a>Two words, “empathy” and “holding”, are in this name. It can be inferred that both may be received in different directions, depending on the reader's stage of ego development.
 
-- **Empathy**: it can be taken as the power to read what the other person wants, as coming to feel the same as one's companions, or as a listening skill of taking in what someone says ([the table of empathy by stage](empathy.html#em-stage-table) (in Japanese))
+- **Empathy**: it can be taken as the power to read what the other person wants, as coming to feel the same as one's companions, or as a listening skill of taking in what someone says ([the table of empathy by stage](empathy-en.html#em-stage-table))
 - **Holding**: the one remark “let's keep it without giving an answer” can sound like evasion, like putting things off, or like something important that is still on its way ([the table of holding by stage](holding-en.html#how-might-it-be-received-depending-on-the-stage-of-development))
 
 So it seems better to assume that what comes to mind on hearing “empathy that melts in and holds” also differs from person to person. A table by stage for this name is 🚧 under construction.
@@ -171,4 +171,4 @@ Claude is responsible for the text of this page. The conditions of the empathy s
 
 ## Sources
 
-The original sources on empathy and the phenomena near it are in “[What Is Empathy?](empathy.html)” (in Japanese), and the diagram of how far the boundary melts is in “[What Is the Self-Other Boundary?](self-other-boundary-en.html)”.
+The original sources on empathy and the phenomena near it are in “[What Is Empathy?](empathy-en.html)”, and the diagram of how far the boundary melts is in “[What Is the Self-Other Boundary?](self-other-boundary-en.html)”.

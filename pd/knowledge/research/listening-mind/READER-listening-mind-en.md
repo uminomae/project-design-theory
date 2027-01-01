@@ -28,7 +28,7 @@ date: 2027-01-01
 
 <!--OPEN-->
 
-<a id="lm-empathy"></a>When people speak of “listening with empathy”, what they are pointing to differs from person to person. Some mean coming to feel the same as the other person. Others also include inferring how the other person feels (“[Empathy has been defined both broadly and narrowly](empathy.html#em-width)” (in Japanese)).
+<a id="lm-empathy"></a>When people speak of “listening with empathy”, what they are pointing to differs from person to person. Some mean coming to feel the same as the other person. Others also include inferring how the other person feels (“[Empathy has been defined both broadly and narrowly](empathy-en.html#em-width)”).
 
 What this page sets as its goal is one kind taken out from among these, “[empathy that melts in and holds](empathy-holding-en.html)”. It is empathy in which one melts deeply into the other person's feelings while the boundary between oneself and the other person also stays clear, and in which one goes on holding, without deciding, whatever cannot be said to belong to either.
 
@@ -82,13 +82,13 @@ Which of the small practices on this page can serve as clues to this empathy is 
 
 **When to use it**<br>When an unusual feeling arises only in the company of that particular person.
 
-**The view it is based on**<br>Another person's feelings <a href="empathy.html#気持ちがうつる情動伝染" data-peek-remote>sometimes pass over to oneself</a> (in Japanese) without one noticing.
+**The view it is based on**<br>Another person's feelings <a href="empathy-en.html#feelings-passing-from-person-to-person-emotional-contagion" data-peek-remote>sometimes pass over to oneself</a> without one noticing.
 
 <strong>pjdhiro's way (translated by Claude):</strong> When I am with other people and something irregular wells up only at that time, I make a point of doubting once whether it welled up from inside me or is something that has come in from the other person. Of course, there is no way to confirm it.<!--出どころ:発言 2026-12-23-->
 
 A review article in psychology writes that there are places that cannot be reached only by looking at one's own mind from within. As other ways, it gives the eyes of other people and looking at one's own behavior. However, neither is said to be easy ([Wilson & Dunn 2004](https://doi.org/10.1146/annurev.psych.55.090902.141954)).
 
-Some people have no sense of another person's feelings passing over to them. In that case, a starting point is to [think from the other person's standpoint and infer how they feel](empathy.html#相手の心を推し量る心の理論と視点取得) (in Japanese).
+Some people have no sense of another person's feelings passing over to them. In that case, a starting point is to [think from the other person's standpoint and infer how they feel](empathy-en.html#theory-of-mind-and-perspective-taking-which-infer-the-other-persons-mind).
 
 </details>
 
@@ -121,7 +121,7 @@ Some people have no sense of another person's feelings passing over to them. In 
 | [Draw close, then come back](#lm-return) | When you've gone too far into the other person's point of view, or the person has begun to look like just another case | — | [What Is the Self-Other Boundary?](self-other-boundary-en.html) |
 | [Stay together without knowing](#lm-unknown) | When neither you nor the other person knows what the problem is | — | [What Is Holding (Hōji)?](holding-en.html) |
 | [Make a place where the other person need not be on guard](#lm-ease) | When the other person becomes guarded | [Say First What Will Not Be Lost](loss-first-en.html) | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
-| [Judge when and how to respond](#lm-tact) | When you feel you've seen something and want to say it | — | [What Is Empathy](empathy.html) (in Japanese) |
+| [Judge when and how to respond](#lm-tact) | When you feel you've seen something and want to say it | — | [What Is Empathy](empathy-en.html) |
 
 </div>
 
@@ -139,7 +139,7 @@ Some people have no sense of another person's feelings passing over to them. In 
 
 **When to use it**<br>When you want to decide for the other person. When it feels painful and you want to pull away. Or, at the other extreme, when the other person begins to look like just another case.
 
-**The view it is based on**<br>The psychoanalyst Ferenczi wrote that the listener's mind <a href="empathy.html#寄ることと自分を見て判断することの揺れ" data-peek-remote>keeps moving back and forth</a> (in Japanese) between drawing close, looking at oneself, and making a judgment. The analogy is a rubber band that springs back after being stretched. Coming back differs from breaking the connection. It is a movement of <a href="self-other-boundary-en.html#dividing-and-sharing" data-peek-remote>dividing, and sharing</a>. When the distinction between oneself and the other person grows blurred, it can become painful enough to make one want to withdraw. Some research calls this empathic distress and distinguishes it from <a href="empathy.html#相手のために感じる同情と思いやり" data-peek-remote>the compassion felt for the other person</a> (in Japanese).
+**The view it is based on**<br>The psychoanalyst Ferenczi wrote that the listener's mind <a href="empathy-en.html#oscillating-between-drawing-close-and-looking-at-oneself-and-judging" data-peek-remote>keeps moving back and forth</a> between drawing close, looking at oneself, and making a judgment. The analogy is a rubber band that springs back after being stretched. Coming back differs from breaking the connection. It is a movement of <a href="self-other-boundary-en.html#dividing-and-sharing" data-peek-remote>dividing, and sharing</a>. When the distinction between oneself and the other person grows blurred, it can become painful enough to make one want to withdraw. Some research calls this empathic distress and distinguishes it from <a href="empathy-en.html#sympathy-and-compassion-feeling-for-the-other-person" data-peek-remote>the compassion felt for the other person</a>.
 
 </details>
 
@@ -157,7 +157,7 @@ Some people have no sense of another person's feelings passing over to them. In 
 
 **When to use it**<br>When the other person cannot say what is troubling them and you no longer know what to ask.
 
-**The view it is based on**<br>The listener may be <a href="empathy.html#em-not-knowing" data-peek-remote>experiencing the other person's not-knowing in the same way</a> (in Japanese). It does not necessarily mean that the way of listening was poor. If the not-knowing is <a href="holding-en.html#the-two-cases-of-holding" data-peek-remote>held</a> without being resolved right away, its outline sometimes comes into view. Holding it [isn't always a good thing](state-loop-en.html).
+**The view it is based on**<br>The listener may be <a href="empathy-en.html#em-not-knowing" data-peek-remote>experiencing the other person's not-knowing in the same way</a>. It does not necessarily mean that the way of listening was poor. If the not-knowing is <a href="holding-en.html#the-two-cases-of-holding" data-peek-remote>held</a> without being resolved right away, its outline sometimes comes into view. Holding it [isn't always a good thing](state-loop-en.html).
 
 </details>
 
@@ -193,7 +193,7 @@ Some people have no sense of another person's feelings passing over to them. In 
 
 **When to use it**<br>When you feel you've seen how the other person feels, as in "This person is embarrassed," and want to say it.
 
-**The view it is based on**<br>Ferenczi called the ability to decide when and in what form to say something “tact”, and wrote that <a href="empathy.html#寄ることと自分を見て判断することの揺れ" data-peek-remote>this is the ability to empathize</a> (in Japanese). A sense of having seen something does not guarantee that the impression is right. Treat the interpretation <a href="psyche-asis-en.html#matching-stops-at-clues" data-peek-remote>only as a clue</a>.
+**The view it is based on**<br>Ferenczi called the ability to decide when and in what form to say something “tact”, and wrote that <a href="empathy-en.html#oscillating-between-drawing-close-and-looking-at-oneself-and-judging" data-peek-remote>this is the ability to empathize</a>. A sense of having seen something does not guarantee that the impression is right. Treat the interpretation <a href="psyche-asis-en.html#matching-stops-at-clues" data-peek-remote>only as a clue</a>.
 
 </details>
 

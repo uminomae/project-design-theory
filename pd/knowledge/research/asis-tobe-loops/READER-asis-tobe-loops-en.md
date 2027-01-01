@@ -146,7 +146,7 @@ Making a design flow differs from shikan in the following places.
 
 <a id="atl-in-vortex"></a>The contrast is raised when telling what something is and putting it into words. It does not mean that the contrast should always be raised. pjdhiro sees experiencing from within the vortex, as if being drawn into it, as important too. At such times the field is rough. In contexts that involve other people, such as empathy in design thinking, or collaboration, that side becomes the important one.
 
-These two are not a matter of choosing one or the other. In pjdhiro's method for analyzing the current state of the mind there is a going back and forth: with an initialized mind, one merges into the other, comes back, and looks at one's own feelings and the other person's feelings separately (“[pjdhiro merges into the other](psyche-asis-en.html#pa-merge)”). That the words used inside the vortex differ from the words used after the vortex has gone is written about in “[What Is Empathy](empathy.html#渦の中の名前と渦が去ったあとの名前)” (in Japanese).
+These two are not a matter of choosing one or the other. In pjdhiro's method for analyzing the current state of the mind there is a going back and forth: with an initialized mind, one merges into the other, comes back, and looks at one's own feelings and the other person's feelings separately (“[pjdhiro merges into the other](psyche-asis-en.html#pa-merge)”). That the words used inside the vortex differ from the words used after the vortex has gone is written about in “[What Is Empathy](empathy-en.html#the-name-within-the-vortex-and-the-name-after-the-vortex-has-passed)”.
 
 ### Similar methods
 

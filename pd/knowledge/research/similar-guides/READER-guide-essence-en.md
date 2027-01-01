@@ -29,7 +29,7 @@ Among the sections of Essence, only those that have to do with the human mind ar
 | 8.2 Customer | **8.2.2.2**<br>Opportunity (p.27) | [What Is *Kōsō* (Conceiving)?](kousou-en.html)<br>[What Is Value?](value-en.html) |
 | 8.2 Customer | **8.2.3.1**<br>Explore Possibilities (p.32) | [Contents: Analyzing the Current State of a Project](situation-analysis-en.html) |
 | 8.2 Customer | **8.2.3.2**<br>Understand Stakeholder Needs (p.32) | [Say First What Will Not Be Lost](loss-first-en.html) |
-| 8.2 Customer | **8.2.4.1**<br>Stakeholder Representation (p.33) | [What Is Empathy](empathy.html) (in Japanese)<br>[What Is Negotiation?](negotiation-en.html) |
+| 8.2 Customer | **8.2.4.1**<br>Stakeholder Representation (p.33) | [What Is Empathy](empathy-en.html)<br>[What Is Negotiation?](negotiation-en.html) |
 | 8.3 Solution | **8.3.2.1**<br>Requirements (p.35) | [How Words Are Misread by State of Mind](mind-state-words-en.html) |
 | 8.3 Solution | **8.3.3.1**<br>Understand the Requirements (p.43) | [A Design Pattern for Projects: Adapter](project-pattern-adapter-en.html) |
 | 8.4 Endeavor | **8.4.2.1**<br>Team (p.49) | [What Is Trust](trust-en.html)<br>[What Is Psychological Safety](psychological-safety-en.html) |

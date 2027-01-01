@@ -19,9 +19,9 @@ date: 2027-01-01
 
 <!--OPEN-->
 
-- For the meaning of the word and related theories: [What Is Empathy?](empathy.html) (in Japanese) (under construction). The page sets out, from the original sources, how empathy has been defined.
+- For the meaning of the word and related theories: [What Is Empathy?](empathy-en.html) (under construction). The page sets out, from the original sources, how empathy has been defined.
 
-<div class="reader-branch"><b>What Is Empathy? (in Japanese)</b><a href="empathy.html#em-width">Empathy has been defined both broadly and narrowly</a><span>When empathy means different things to different people</span><a href="empathy.html#em-skill">How is empathy told apart from nearby phenomena?</a><span>When it is unclear whether this is empathy or getting drawn in</span><a href="empathy.html#em-kinds">Where do the kinds of empathy divide?</a><span>To see what kind of empathy is taking place</span><a href="empathy.html#em-misunderstanding">Where do misunderstandings arise?</a><span>When talk about empathy does not mesh with the other person's</span></div>
+<div class="reader-branch"><b>What Is Empathy?</b><a href="empathy-en.html#em-width">Empathy has been defined both broadly and narrowly</a><span>When empathy means different things to different people</span><a href="empathy-en.html#em-skill">How is empathy told apart from nearby phenomena?</a><span>When it is unclear whether this is empathy or getting drawn in</span><a href="empathy-en.html#em-kinds">Where do the kinds of empathy divide?</a><span>To see what kind of empathy is taking place</span><a href="empathy-en.html#em-misunderstanding">Where do misunderstandings arise?</a><span>When talk about empathy does not mesh with the other person's</span></div>
 
 ## Connect it to the words of this site
 

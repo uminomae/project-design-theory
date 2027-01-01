@@ -225,7 +225,7 @@ What else the paper says (its view of AI as a "probabilistic mirror", and how th
 
 <details><summary>What else the paper says</summary>
 
-The paper also calls AI a "probabilistic mirror". The AI does not [empathize](../reader/empathy.html) (in Japanese) and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words.
+The paper also calls AI a "probabilistic mirror". The AI does not [empathize](../reader/empathy-en.html) and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words.
 
 The experienced designers, after narrowing down to details, deliberately went back to vague words to search again, and even when they had the AI put forward options, they kept the deciding on their own side.
 

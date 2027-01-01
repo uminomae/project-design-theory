@@ -83,7 +83,7 @@ This is the place where emotion is received.
 | What happens | Concept |
 |---|---|
 | Another person's emotion passes over, mostly outside awareness | [What Is Emotional Contagion?](emotional-contagion-en.html) |
-| One feels what the other person is feeling as if it were one's own | [What Is Empathy](empathy.html) (in Japanese) |
+| One feels what the other person is feeling as if it were one's own | [What Is Empathy](empathy-en.html) |
 
 </div>
 

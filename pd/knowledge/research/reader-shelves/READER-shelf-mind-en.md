@@ -55,7 +55,7 @@ The growth of the mind and the differences between people (What Are Developmenta
 
 <!--OPEN-->
 
-- [What Is Empathy?](empathy.html) (in Japanese) (under construction): it lines up narrow and broad empathy, emotional contagion, theory of mind, sympathy and others by the definitions in the original sources.
+- [What Is Empathy?](empathy-en.html) (under construction): it lines up narrow and broad empathy, emotional contagion, theory of mind, sympathy and others by the definitions in the original sources.
     - [Connecting Empathy to “Empathy That Melts In and Holds”](empathy-names-en.html) (under construction): it looks, through six lines, at an empathy in which one melts deeply into the other person's feelings while the boundary between oneself and the other also stays clear.
     - [What Is “Empathy That Melts In and Holds”?](empathy-holding-en.html) (under construction): it looks at what that empathy is made of, for each property of “empathy”.
     - [How to Do “Empathy That Melts In and Holds”](empathy-holding-howto-en.html) (under construction): a proposal in five steps: check whether you have melted in, doubt whose feeling it is, and keep holding what cannot be decided.

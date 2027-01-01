@@ -192,7 +192,7 @@ When the side that sees is taken as the witness (I), everything that can be poin
 <a id="wt-shikan-empathy"></a>pjdhiro sees that what is called “I” is, looked at finely, separate things. The I that is doing *shikan* and the I that is empathizing are different.
 
 - **The one doing [*shikan*](shikan-en.html) is the I that is the witness.** The I that is the witness sees almost everything as an object. Being on the side that is seeing, it is in the position of a third person.
-- **The one doing the [empathizing](empathy.html) (in Japanese) is the I other than the witness.** Being on the side that is feeling, it is a party to what is happening.
+- **The one doing the [empathizing](empathy-en.html) is the I other than the witness.** Being on the side that is feeling, it is a party to what is happening.
 
 That the empathizing I does not include the witness is an assumption pjdhiro places. It comes from having defined the witness as the side that sees and does not itself become something that is seen.
 

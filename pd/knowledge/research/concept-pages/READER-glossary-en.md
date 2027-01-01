@@ -24,7 +24,7 @@ At present, 74 of the 117 terms have a provisional definition. Terms that do not
 - **[Design](design-en.html)**: Design is the work of coming up with something that does not yet exist, conceiving its shape and the path to it, and making decisions about it while considering, from many sides, what may happen further ahead; it is also the proposal that results.
 - **[*Kōsō* (conceiving)](kousou-en.html)**: *Kōsō* is the welling up of an image of what one is going to do and the gradual putting of that image into words or giving it form, or the image itself.
 - **[Emotion](emotion-en.html)**: 🚧 A provisional definition is under construction
-- **[Empathy](empathy.html)** (in Japanese): A provisional definition is in the chapter “[How can empathy be provisionally defined?](empathy.html#共感を一旦どう定義するか)” (in Japanese).
+- **[Empathy](empathy-en.html)** (in Japanese): A provisional definition is in the chapter “[How can empathy be provisionally defined?](empathy-en.html#how-can-empathy-be-provisionally-defined)”.
 - **[Psychological safety](psychological-safety-en.html)**: 🚧 A provisional definition is under construction
 - **[Project](project-en.html)**: A project is an undertaking carried out between a set beginning and end, toward a unique outcome and the value beyond it.
 - **[Project management](project-management-en.html)**: Project management is the practice of applying knowledge, techniques and people's abilities to an undertaking with a time limit, so as to obtain outcomes under agreed aims and conditions.

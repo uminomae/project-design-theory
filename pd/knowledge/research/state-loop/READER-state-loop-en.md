@@ -268,7 +268,7 @@ This page does not see resources as changing a state directly. It sees them as a
 
 One of the things that move a state was support. Where does support come from?
 
-When one is listening to a friend confide something, strong anxiety sometimes wells up in the listener too. "[What Is Empathy](empathy.html#名前ごとに聞く人の側で起きていること)" (in Japanese) looks separately at the movements that follow. Sometimes, pushed by the anxiety, the listener immediately piles on advice. Sometimes the listener goes on listening while holding the anxiety.
+When one is listening to a friend confide something, strong anxiety sometimes wells up in the listener too. "[What Is Empathy](empathy-en.html#what-is-happening-on-the-listeners-side-name-by-name)" looks separately at the movements that follow. Sometimes, pushed by the anxiety, the listener immediately piles on advice. Sometimes the listener goes on listening while holding the anxiety.
 
 Seen as state transitions, this becomes as follows.
 

@@ -30,7 +30,7 @@ Among the Steps of Part 3, only those that have to do with the human mind are li
 | Chapter 2 Managing the project | **Step.3-1**<br>Draw up the project plan document (PDF p.61) | [What Is a Plan?](plan-en.html) |
 | Chapter 2 Managing the project | **Step.4-1**<br>Monitor and verify the project (PDF p.75) | [By what to measure progress](method-design-en.html#by-what-to-measure-progress) |
 | Chapter 2 Managing the project | **Step.5-1**<br>Carry out the closing of the project (PDF p.79) | [Looking back](method-stages-en.html#looking-back) |
-| Chapter 4 Planning services and operations | **Step.3-2**<br>Understand the needs of users (PDF p.141) | [What Is Empathy](empathy.html) (in Japanese)<br>[What Is Emotion?](emotion-en.html) |
+| Chapter 4 Planning services and operations | **Step.3-2**<br>Understand the needs of users (PDF p.141) | [What Is Empathy](empathy-en.html)<br>[What Is Emotion?](emotion-en.html) |
 | Chapter 4 Planning services and operations | **Step.4-1**<br>Observe the work (PDF p.146) | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)<br>[What Is Psychological Safety](psychological-safety-en.html) |
 | Chapter 4 Planning services and operations | **Step.5-2**<br>Draw up a draft plan (PDF p.166) | [What Is Nemawashi?](nemawashi-en.html)<br>[What Is Negotiation?](negotiation-en.html) |
 | Chapter 4 Planning services and operations | **Step.6-1**<br>Choose a way of proceeding whose course is easy to correct (PDF p.178) | [What Is Agile?](agile-en.html) |

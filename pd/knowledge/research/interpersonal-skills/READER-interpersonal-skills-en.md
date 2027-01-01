@@ -52,8 +52,8 @@ Lined up here are pages about emotion, which moves alongside the exchange of inf
 - [What Is Metacognition?](metacognition-en.html): what it is to see what is inside oneself as an object. It looks separately at making oneself an object and at seeing from the other person's position.
 - The chapter "[How far can one see one's own emotions as an object? — stages of development](emotion-en.html#how-far-can-one-see-ones-own-emotions-as-an-object--the-stages-of-development)" of "What Is Emotion?" (in Japanese): looks at how the way of putting emotions into words changes with the stage of development.
 - [What Is Shikan?](shikan-en.html): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing out, one by one, what has arisen in it.
-- [What Is Empathy?](empathy.html) (in Japanese): lines up, by the definitions in the original sources, what has been called empathy and the words near it (emotional contagion, theory of mind, compassion, empathic understanding and so on).
-- The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): looks at words for coming closer to the other person not by feeling but by thinking.
+- [What Is Empathy?](empathy-en.html): lines up, by the definitions in the original sources, what has been called empathy and the words near it (emotional contagion, theory of mind, compassion, empathic understanding and so on).
+- The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy-en.html#em-tom)" of "What Is Empathy?" (in Japanese): looks at words for coming closer to the other person not by feeling but by thinking.
 - [What Is the Self-Other Boundary?](self-other-boundary-en.html): looks at telling one's own emotions apart from other people's.
 - [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html): one case of pjdhiro's way of looking at what state the mind of the person in front of one, or one's own mind, is in now.
 
@@ -111,8 +111,8 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Are the Kinds of Fear?](protected-holes-en.html): what the person receiving fears when they go into protection.
 - [What Is the Enneagram?](enneagram-en.html): the root fear and root wish for each type of person receiving.
 - [Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html): an exploration that tries connecting stages and personality types through the word fear.
-- [What Is Empathy?](empathy.html) (in Japanese): words that have pointed to sensing the other person's mind.
-- The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): words for coming closer to the other person by thinking.
+- [What Is Empathy?](empathy-en.html): words that have pointed to sensing the other person's mind.
+- The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy-en.html#em-tom)" of "What Is Empathy?" (in Japanese): words for coming closer to the other person by thinking.
 - [What Is Psychological Safety](psychological-safety-en.html): whether people on a team can say what they think.
 - The chapter "[How can trust in knowledge be provisionally defined?](knowledge-trust-en.html#kt-definition)" of "What Is Trust in Knowledge?": receiving knowledge by way of one's trust in the person who conveys it.
 

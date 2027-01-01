@@ -95,7 +95,7 @@ What is held here is a question in thought. From the outside, it might also look
 
 ### The case of empathy
 
-<a id="hon-empathy"></a>Holding comes up in [empathy](empathy.html) (in Japanese) when emotions or a sense of not knowing arise in oneself while listening to the other person.
+<a id="hon-empathy"></a>Holding comes up in [empathy](empathy-en.html) when emotions or a sense of not knowing arise in oneself while listening to the other person.
 
 One example is when strong anxiety also wells up in one's own chest while listening to a friend confide in one.
 
@@ -104,7 +104,7 @@ One example is when strong anxiety also wells up in one's own chest while listen
 | Point to consider | In empathy |
 |---|---|
 | Who | The mind of the person listening |
-| What | The other person's mind. What is present in the listener is [the emotion that arose](empathy.html#em-skill) (in Japanese) while with the other person. The feeling of reliving the other person's “I don't know” just as it is ([pjdhiro's view of the therapeutic setting](empathy.html#em-not-knowing) (in Japanese)). A feeling whose owner is not settled, whether one's own or the other person's |
+| What | The other person's mind. What is present in the listener is [the emotion that arose](empathy-en.html#em-skill) while with the other person. The feeling of reliving the other person's “I don't know” just as it is ([pjdhiro's view of the therapeutic setting](empathy-en.html#em-not-knowing)). A feeling whose owner is not settled, whether one's own or the other person's |
 | When | While listening. When it ends is not stated |
 | Where | Between oneself and the other person |
 | Why | To use what has arisen as a clue to understanding the other person |

@@ -87,7 +87,7 @@ In a study that Steinbeis introduces, among children 16 to 24 months old, those 
 
 In an experiment by Steinbeis and colleagues themselves, comparing children aged 7 to 13, the bias of being dragged along by one's own feelings and misreading the other person's was smaller the older the children were, and in another sample it was smaller in adults than in children aged 6 to 13.
 
-It seems one can say that separating self from other, starting from self and other not yet separated, has been seen in psychology as a distinction that grows in this way. The view that people are born in a state not separated from their caregiver, and the view that adults, too, waver between levels of awareness of themselves, are in the chapter “[The same vortex is called by different names](empathy.html#em-development)” (in Japanese) of “What Is Empathy?”.
+It seems one can say that separating self from other, starting from self and other not yet separated, has been seen in psychology as a distinction that grows in this way. The view that people are born in a state not separated from their caregiver, and the view that adults, too, waver between levels of awareness of themselves, are in the chapter “[The same vortex is called by different names](empathy-en.html#em-development)” of “What Is Empathy?”.
 
 pjdhiro, too, writes in the 2023 blog of a memory: when they were small and looked at the scenery while carried on their mother's back, where was “I”?
 
@@ -240,9 +240,9 @@ Sources: Mikulincer, M. & Shaver, P. R. (2003) "The attachment behavioral system
 
 <!--OPEN-->
 
-<a id="sb-empathy"></a>The self-other boundary is also related to misunderstandings of the word empathy. Of the same event, one person may say “I empathized” and another may call it “being drawn in”. That this discrepancy can be seen as coming from a difference in how the boundary between self and other is held is in the chapter “[Where do misunderstandings arise?](empathy.html#em-misunderstanding)” (in Japanese) of “What Is Empathy?”.
+<a id="sb-empathy"></a>The self-other boundary is also related to misunderstandings of the word empathy. Of the same event, one person may say “I empathized” and another may call it “being drawn in”. That this discrepancy can be seen as coming from a difference in how the boundary between self and other is held is in the chapter “[Where do misunderstandings arise?](empathy-en.html#em-misunderstanding)” of “What Is Empathy?”.
 
-pjdhiro says that a flexible self-other boundary can be given as a strength for handling empathy. The form for telling emotional contagion, projection, transference and countertransference apart from empathy, by what is happening on the side of the listener, is in the chapter “[How is empathy told apart from nearby phenomena?](empathy.html#em-skill)” (in Japanese) of “What Is Empathy?”.
+pjdhiro says that a flexible self-other boundary can be given as a strength for handling empathy. The form for telling emotional contagion, projection, transference and countertransference apart from empathy, by what is happening on the side of the listener, is in the chapter “[How is empathy told apart from nearby phenomena?](empathy-en.html#em-skill)” of “What Is Empathy?”.
 
 ## How to do it
 

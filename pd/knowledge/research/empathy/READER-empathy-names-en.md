@@ -15,7 +15,7 @@ date: 2027-01-01
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>When you are listening to a friend confide in you, sometimes your own chest grows tight as well. Sometimes you end up sinking together with them, and sometimes you can keep listening while feeling the pain. Both seem likely to be called <a href="empathy.html">empathy</a> (in Japanese), but is the same thing happening?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>When you are listening to a friend confide in you, sometimes your own chest grows tight as well. Sometimes you end up sinking together with them, and sometimes you can keep listening while feeling the pain. Both seem likely to be called <a href="empathy-en.html">empathy</a>, but is the same thing happening?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>That the other person's feelings well up in oneself is the same. What differs is whether one can tell whose feelings they are, and whether one can hold what one does not know while still not knowing it.</p>
@@ -30,11 +30,11 @@ date: 2027-01-01
 
 “Melting in” is the other person's feelings welling up as if they were one's own. “[Holding](holding-en.html)” (*hōji*) is going on keeping something without settling it right away.
 
-This name was taken out of the [kinds of empathy](empathy.html#em-kinds) (in Japanese) seen on the page “What Is Empathy?”. There are three descriptions close to it. All of them are theories written about the therapeutic setting.
+This name was taken out of the [kinds of empathy](empathy-en.html#em-kinds) seen on the page “What Is Empathy?”. There are three descriptions close to it. All of them are theories written about the therapeutic setting.
 
-- **[Empathic understanding that keeps the “as if”](empathy.html#em-as-if)** (in Japanese): feeling it as if it were one's own, without losing the “as if”
-- **[Drawing close, looking at oneself, and judging](empathy.html#em-skill)** (in Japanese): constantly going back and forth between drawing close to the other person and looking at oneself
-- **[Bearing the emotion that has welled up](empathy.html#em-skill)** (in Japanese): keeping the emotion that has been stirred up, without discharging it in action
+- **[Empathic understanding that keeps the “as if”](empathy-en.html#em-as-if)** (in Japanese): feeling it as if it were one's own, without losing the “as if”
+- **[Drawing close, looking at oneself, and judging](empathy-en.html#em-skill)** (in Japanese): constantly going back and forth between drawing close to the other person and looking at oneself
+- **[Bearing the emotion that has welled up](empathy-en.html#em-skill)** (in Japanese): keeping the emotion that has been stirred up, without discharging it in action
 
 What these three descriptions have in common is that the other person's emotion is welling up in oneself, and that one is trying to tell whose it is. To these, this site added going on holding what one does not know without deciding, and made them into one name. This way of putting them together is Claude's proposal.
 
@@ -54,21 +54,21 @@ The four columns on the right are properties of “empathy”, that is, items fo
 
 “Not written” means that it was not found within the range of the original sources cited. The three rows of the table are not ranked. There are also situations where inferring alone is enough.
 
-<a id="emn-generic"></a>“Inferring” and “a sense of oneness” introduce forms that have been spoken of in the world. “Empathy that melts in and holds” is a form that this site made on its own. What is commonly called “to empathize” is broad in meaning, and [how it moves changes with its contents](empathy.html#em-generic) (in Japanese). Unless it is settled in a narrower meaning, it cannot be connected to the other pages of this site. So a form was made in which the intended meaning is narrowed down by the properties in the table above, and within this site this is the one that is used.<!--出どころ:発言 2026-12-31-->
+<a id="emn-generic"></a>“Inferring” and “a sense of oneness” introduce forms that have been spoken of in the world. “Empathy that melts in and holds” is a form that this site made on its own. What is commonly called “to empathize” is broad in meaning, and [how it moves changes with its contents](empathy-en.html#em-generic). Unless it is settled in a narrower meaning, it cannot be connected to the other pages of this site. So a form was made in which the intended meaning is narrowed down by the properties in the table above, and within this site this is the one that is used.<!--出どころ:発言 2026-12-31-->
 
 ### Inferring
 
-<a id="emn-infer"></a>This is trying to understand, by thinking, what the other person is feeling. The same feeling is not welling up in oneself. It is when, listening to a friend, one understands that “it must be hard for them” but is not in pain oneself. A close term in research is [perspective taking](empathy.html#em-tom) (in Japanese).
+<a id="emn-infer"></a>This is trying to understand, by thinking, what the other person is feeling. The same feeling is not welling up in oneself. It is when, listening to a friend, one understands that “it must be hard for them” but is not in pain oneself. A close term in research is [perspective taking](empathy-en.html#em-tom).
 
 ### A sense of oneness
 
-<a id="emn-oneness"></a>This is becoming one with the other person and not noticing whose feeling it is. It is when one takes a friend's sadness to be one's own sadness. It refers to the [sense of oneness](empathy.html#em-identity) (in Japanese) that Scheler wrote of.
+<a id="emn-oneness"></a>This is becoming one with the other person and not noticing whose feeling it is. It is when one takes a friend's sadness to be one's own sadness. It refers to the [sense of oneness](empathy-en.html#em-identity) that Scheler wrote of.
 
 ### Empathy that melts in and holds
 
 <a id="emn-hold"></a>There are both melting in and making the boundary clear. It is when one's chest is tight and one is listening while thinking that this may be pain that came from one's friend. The two sometimes go on at the same time, and one sometimes goes back and forth between them. First melting in, and later coming back to a place where the boundary is clear, is also included in this name.
 
-Close to the form in which the two go on at the same time is Rogers's “[as if](empathy.html#em-as-if)” (in Japanese). It means feeling the other person's world as if it were one's own, without losing the “as if”.
+Close to the form in which the two go on at the same time is Rogers's “[as if](empathy-en.html#em-as-if)”. It means feeling the other person's world as if it were one's own, without losing the “as if”.
 
 ## Is it the same as what is commonly called “empathy”?
 
@@ -82,9 +82,9 @@ This site looks at what has been called “empathy” by dividing it into concep
 
 | What “empathy” is used to mean | Where they overlap | Where they do not overlap |
 |---|---|---|
-| [Empathy in the narrow sense](empathy.html#em-width) (in Japanese) (de Vignemont and Singer) | There is an emotion of the same form as the other person's, and one knows that it came from the other person | Going on holding what one does not know is not among the conditions |
-| [Empathy in the broad sense](empathy.html#em-width) (in Japanese) (Preston and de Waal) | It includes what begins from emotional contagion | It also takes in sympathy, in which one does not feel the same as the other person, and acts of helping. Emotional contagion alone, with no telling apart, also falls within it |
-| [Empathic understanding](empathy.html#em-as-if) (in Japanese) (Rogers) | One feels it as if it were one's own, without mistaking whose it is | The “as if” is never lost. The form in which telling apart is lost for a time and comes back later is not included |
+| [Empathy in the narrow sense](empathy-en.html#em-width) (de Vignemont and Singer) | There is an emotion of the same form as the other person's, and one knows that it came from the other person | Going on holding what one does not know is not among the conditions |
+| [Empathy in the broad sense](empathy-en.html#em-width) (Preston and de Waal) | It includes what begins from emotional contagion | It also takes in sympathy, in which one does not feel the same as the other person, and acts of helping. Emotional contagion alone, with no telling apart, also falls within it |
+| [Empathic understanding](empathy-en.html#em-as-if) (Rogers) | One feels it as if it were one's own, without mistaking whose it is | The “as if” is never lost. The form in which telling apart is lost for a time and comes back later is not included |
 | When someone cries together with another person and says “I empathized” | The other person's feelings are welling up in oneself | From those words alone, one cannot know whether they are telling whose feelings they are |
 
 </div>
@@ -95,7 +95,7 @@ So when one hears “empathy”, one first checks which range is meant. Nor is t
 
 <!--OPEN-->
 
-<a id="emn-ideal"></a>The page “What Is Empathy?” looks at various kinds of empathy by [several properties](empathy.html#em-kinds) (in Japanese).
+<a id="emn-ideal"></a>The page “What Is Empathy?” looks at various kinds of empathy by [several properties](empathy-en.html#em-kinds).
 
 “Empathy that melts in and holds” is one ideal case taken out from among them. When the conditions of the ideal case are applied to the properties of “empathy”, they come out as follows.
 
@@ -134,7 +134,7 @@ Ideal here means that this site sets it as its goal for training. It does not me
 | Depth of melting in | One stays hard and does not melt in | One melts in shallowly, and feels a faint copy of the other person's feelings | One melts in deeply. It is in balance with the boundary | How far the boundary melts, in the [self-other boundary](self-other-boundary-en.html#sb-two) |
 | Telling apart | One is mistaking whose it is. One takes what came from the other person to be one's own. The reverse also happens | Looking back later, one notices that it may have come from the other person | Both while melted in and after returning, one can clearly tell apart. What cannot be said to belong to either, one holds | Telling apart, in the [self-other boundary](self-other-boundary-en.html#sb-two) |
 | Giving a name to one's own emotion | One does not notice that it is welling up | One feels something hazy and unsettled, but no name comes | One can give it a name. When none comes, one can leave it without one | Giving a name to a feeling, in [metacognition](metacognition-en.html) |
-| Checking against past experience | There is nothing to compare with. Or one lays the pattern of an old relationship over the other person without noticing (close to [transference](empathy.html#em-skill) (in Japanese)) | One tries to recall whether it has happened before | While aware that one is checking against it, one can see whether it is a similar experience or something different from usual | [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-merge), and the history of having gone on with shikan |
+| Checking against past experience | There is nothing to compare with. Or one lays the pattern of an old relationship over the other person without noticing (close to [transference](empathy-en.html#em-skill)) | One tries to recall whether it has happened before | While aware that one is checking against it, one can see whether it is a similar experience or something different from usual | [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-merge), and the history of having gone on with shikan |
 | Carrying not knowing | One fills it right away with advice or an answer | One gives no answer, but comes to want it over with soon | One can be together with the other person while still not knowing | [“The holding of not knowing”](holding-names-en.html#hon-wakaranasa) |
 
 </div>
@@ -146,7 +146,7 @@ On the line of telling apart, going on holding what cannot be said to belong to 
 ### Read the lines in pairs
 
 - **Depth of melting in, and telling apart**: if it is only deep and there is no telling apart, it comes close to a sense of oneness, or to emotional contagion in which one has been drawn in.
-- **Past experience, and telling apart**: even if one has had a similar experience, it is not necessarily the same for the other person. Being convinced that one's own feeling is the other person's comes close to [projection](empathy.html#em-skill) (in Japanese).
+- **Past experience, and telling apart**: even if one has had a similar experience, it is not necessarily the same for the other person. Being convinced that one's own feeling is the other person's comes close to [projection](empathy-en.html#em-skill).
 - **Past experience, and not knowing**: when one checks and finds no similar experience, one comes to carry not knowing.
 
 The goal is not at the end of any one line. It is the place where there are both melting in deeply and a clear boundary.
@@ -171,7 +171,7 @@ Your friend may answer, “Not so much rushed as frustrated.” If you find that
 
 <!--OPEN-->
 
-<a id="emn-practice"></a>The other person's feelings welling up is not something one does by trying to; it is [ending up melted in](empathy.html#em-merge) (in Japanese). What, then, can be trained?
+<a id="emn-practice"></a>The other person's feelings welling up is not something one does by trying to; it is [ending up melted in](empathy-en.html#em-merge). What, then, can be trained?
 
 pjdhiro sees that [the I that is doing shikan and the I that is empathizing are different](witness-en.html#wt-shikan-empathy).<!--出どころ:発言 2026-12-25--> In terms of this way of dividing, melting in happens to the I that is feeling. And there is an I that is watching it.
 
@@ -204,4 +204,4 @@ Claude is responsible for the text of this page. The conditions of the empathy s
 
 ## Sources
 
-The original sources on empathy and the phenomena near it are in “[What Is Empathy?](empathy.html)” (in Japanese), and the diagram of how far the boundary melts is in “[What Is the Self-Other Boundary?](self-other-boundary-en.html)”.
+The original sources on empathy and the phenomena near it are in “[What Is Empathy?](empathy-en.html)”, and the diagram of how far the boundary melts is in “[What Is the Self-Other Boundary?](self-other-boundary-en.html)”.
