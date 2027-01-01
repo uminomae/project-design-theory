@@ -2681,10 +2681,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 自我の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-self-en.md",
+        ROOT / "scripts/reader-shelf-self-en-template.html",
+        ROOT / "reader/shelf-self-en.html",
+        "flow",
+    ),
+    (
         # HOME のモジュールの七つの並びに合わせた（2026-11-26・数と組織を数と回転・経営と組織に分け、私を見るを足した）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-number.md",
         ROOT / "scripts/reader-shelf-number-template.html",
         ROOT / "reader/shelf-number.html",
+        "flow",
+    ),
+    (
+        # 数と回転の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-number-en.md",
+        ROOT / "scripts/reader-shelf-number-en-template.html",
+        ROOT / "reader/shelf-number-en.html",
         "flow",
     ),
     (
@@ -2713,6 +2727,13 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-shelf-situation-analysis.md",
         ROOT / "scripts/reader-shelf-situation-analysis-template.html",
         ROOT / "reader/shelf-situation-analysis.html",
+        "flow",
+    ),
+    (
+        # 現状分析のやり方の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-situation-analysis-en.md",
+        ROOT / "scripts/reader-shelf-situation-analysis-en-template.html",
+        ROOT / "reader/shelf-situation-analysis-en.html",
         "flow",
     ),
     (
@@ -3158,6 +3179,13 @@ PAGES = [
         ROOT / "knowledge/research/knowledge-map/READER-knowledge-map.md",
         ROOT / "scripts/reader-knowledge-map-template.html",
         ROOT / "reader/knowledge-map.html",
+        "flow",
+    ),
+    (
+        # 間にある概念の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/knowledge-map/READER-knowledge-map-en.md",
+        ROOT / "scripts/reader-knowledge-map-en-template.html",
+        ROOT / "reader/knowledge-map-en.html",
         "flow",
     ),
     (

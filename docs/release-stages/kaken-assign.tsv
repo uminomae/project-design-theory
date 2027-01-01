@@ -233,10 +233,13 @@ page	design-flow-en	-	reader/design-flow-en.html	英語版
 page	shelf-love	-	reader/shelf-love.html	並び
 page	shelf-mind	-	reader/shelf-mind.html	並び
 page	shelf-number	-	reader/shelf-number.html	並び
+page	shelf-number-en	-	reader/shelf-number-en.html	英語版
 page	shelf-org	-	reader/shelf-org.html	並び
 page	shelf-project-patterns	-	reader/shelf-project-patterns.html	並び
 page	shelf-self	-	reader/shelf-self.html	並び
+page	shelf-self-en	-	reader/shelf-self-en.html	英語版
 page	shelf-situation-analysis	-	reader/shelf-situation-analysis.html	並び
+page	shelf-situation-analysis-en	-	reader/shelf-situation-analysis-en.html	英語版
 page	shelf-translations	-	reader/shelf-translations.html	並び
 page	emotional-processing	10010 10030	reader/emotional-processing.html	感情処理の流れ（情動伝染・心理的境界・受容）と、処理しきれないものの防衛（投影・行動化）
 page	emotional-processing-en	-	reader/emotional-processing-en.html	英語版
@@ -392,6 +395,7 @@ page	negotiation-en	-	reader/negotiation-en.html	英語版
 page	conflict	-	reader/conflict.html	葛藤とは（工事中の枠）
 page	conflict-en	-	reader/conflict-en.html	英語版
 page	knowledge-map	-	reader/knowledge-map.html	重要な概念を集めて分類しながら考える見取り（工事中。中身は呼ぶ先のページの側）
+page	knowledge-map-en	-	reader/knowledge-map-en.html	英語版
 page	debt	-	reader/debt.html	負債を貸し手と借り手の間の約束として見る概念（叩き台・工事中のため、区分は中身が入ってから当てる。候補は 07040 金融およびファイナンス・07080 会計学。図と詳しい読み方は理解負債の読み物の側）
 page	debt-en	-	reader/debt-en.html	英語版
 page	knowledge-trust	01010 10010 10030	reader/knowledge-trust.html	知識における依存と信頼（ハードウィグの認識論）・交換記憶と知識の共同体・認識の信頼（臨床心理）

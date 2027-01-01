@@ -94,3 +94,4 @@
 - defense-mechanisms・forgiveness-salvation：防衛は defense、「心の守り」は the mind's protection、弱り＝frailty、赦しにつまずく＝stumble at。赦しの原典の引用は英語の原文か公刊の英訳、親鸞と日蓮は原文のつづりを残した。
 - love-driven-dev ほか 15 枚（2027-01-01 の見直し）：親は、章の本文を子のページへ移した今の日本語版と同じ形にした。子へ移った章の古い目印は、移った先の英語版へ送る。公開していた前の英語版にだけあった章（防衛の章など）は、移った先の英語版で読める。gravity-love と three-and-seven の共有画像は日本語のまま。
 - nondual：題は What Is *Funi* (Nonduality)?。「不二」は funi のまま、「非二元」は nonduality。原典の引用は日本語の原文を残し、英訳を添えた。
+- knowledge-map・shelf-self・shelf-situation-analysis・shelf-number：目次の題は Contents: … の形。shelf-number は HOME では棚の見出しからつなぐ。

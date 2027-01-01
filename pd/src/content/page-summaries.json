@@ -4223,7 +4223,26 @@
     {
      "text": "🚧 工事中です。並べた概念の形は、まだ分けていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Concepts in Between",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The exploration on this site has grown by branching each time an interest was followed deeper. Where are the results of the exploration tied to one another?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There seem to be concepts that stand between several areas and connect the areas while leaving the distinction of each in place. This page calls them concepts in between. There are also hub-like concepts that are called from many pages."
+     },
+     {
+      "text": "This page is a place for gathering only the important concepts of this site and thinking about them while sorting them. The form is written down starting from those that could be sorted, and for those that cannot be sorted it is left blank."
+     },
+     {
+      "text": "🚧 Under construction. The forms of the concepts lined up here have not been sorted yet."
+     }
+    ]
+   }
   },
   "reader/knowledge-trust.html": {
    "title": "知への信頼とは",
@@ -7183,7 +7202,22 @@
     {
      "text": "数から問いを立てて仮説を探す読み物（なぜ 3 と 7 だけが特別なのか・オイラーの等式が、たたんだもの・代数学の基本定理から、構造の類似を考える）は、HOME のその他の探索に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Numbers and Rotation",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What comes into view when numbers are seen not only on a single number line but on a plane?"
+     },
+     {
+      "text": "This page is a list of modules that deal with ways of seeing numbers and with how physics draws things such as gravity. Many of them are prerequisite knowledge for reading other readers, or ways in to the complex plane. The pages on gravity are linked from the readers “Isn't love like gravity?” and “What I Want to Call Love-Driven Development”."
+     },
+     {
+      "text": "The readers that set up a question from numbers and look for a hypothesis (Why Are Only 3 and 7 Special?; What Euler's Identity Folded Up; Thinking About Structural Similarity from the Fundamental Theorem of Algebra) are lined up under Other Explorations on HOME."
+     }
+    ]
+   }
   },
   "reader/shelf-org.html": {
    "title": "経営学と金融の目次",
@@ -7234,7 +7268,19 @@
     {
      "text": "このページは、自我に関わるモジュールの並びです。自我がどう育つか、見る私と見られる私、自分と自分でないものの分かれ目、それを観る見方の順に並べます。一つずつ、単独で読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: The Ego",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How does what I feel to be “I” (the ego) grow, and from where, and how, can it be seen?"
+     },
+     {
+      "text": "This page is a list of modules that have to do with the ego. They are lined up in this order: how the ego grows; the watching I and the watched I; where oneself parts from what is not oneself; and ways of seeing that observe these. Each can be read on its own."
+     }
+    ]
+   }
   },
   "reader/shelf-situation-analysis.html": {
    "title": "現状分析のやり方の目次",
@@ -7253,7 +7299,22 @@
     {
      "text": "SWOT や PESTEL などの、ほかの手法も含めた案内は、プロジェクトの現状分析の目次にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Ways of Analyzing the Current State",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When looking at how a project is now, how can one see the way things are moving and the minds of the people involved?"
+     },
+     {
+      "text": "This page is a list of pages on ways of analyzing the current state. Each can be read on its own."
+     },
+     {
+      "text": "A guide that also takes in other methods, such as SWOT and PESTEL, is in Contents: Analyzing the Current State of a Project."
+     }
+    ]
+   }
   },
   "reader/shelf-translations.html": {
    "title": "原典の日本語訳の目次",

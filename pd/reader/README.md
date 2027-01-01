@@ -323,7 +323,9 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `shelf-mind.html` | `knowledge/research/reader-shelves/READER-shelf-mind.md`（心の動きの目次。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-love.html` | `knowledge/research/reader-shelves/READER-shelf-love.md`（Love と駆動源を見るページ（2026-11-26 に「Love と愛、創造」から改めた）。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-self.html` | `knowledge/research/reader-shelves/READER-shelf-self.md`（自我の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「私を見る」の見出しから張る・2026-11-26 に心の動きから分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
+| `shelf-self-en.html` | `knowledge/research/reader-shelves/READER-shelf-self-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-number.html` | `knowledge/research/reader-shelves/READER-shelf-number.md`（数と回転の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「数と回転」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
+| `shelf-number-en.html` | `knowledge/research/reader-shelves/READER-shelf-number-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-org.html` | `knowledge/research/reader-shelves/READER-shelf-org.md`（経営学と金融の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「経営学と金融」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-translations.html` | `knowledge/research/reader-shelves/READER-shelf-translations.md`（原典の日本語訳の目次。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `abilities.html` | `knowledge/research/reader-shelves/READER-abilities.md`（能力の目次。能力のジャンルの入口。思考とは・頭脳の能力は、どう分けられてきたか〔テストで測る能力＝一部〕・新しく注目されている能力・#206 の M5・M6〔工事中の名前と問い〕・メタ認知とは・AI の時代に、差になるスキルは何かを、題と答える問い一行で並べる。HOME の「モジュール」の小見出し「能力とは」から張る・pjdhiro 2026-11-26「能力という上位概念の下に思考がありますね」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
@@ -366,6 +368,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `what-to-use-when.html` | `knowledge/research/what-to-use-when/READER-what-to-use-when.md`（こんなときは・目次・2026-12-26・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `shelf-project-patterns.html` | `knowledge/research/reader-shelves/READER-shelf-project-patterns.md`（プロジェクトのデザインパターンの目次。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
 | `shelf-situation-analysis.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis.md`（現状分析のやり方の目次。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
+| `shelf-situation-analysis-en.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `project-guides.html` | `knowledge/research/similar-guides/READER-project-guides.md`（ほかのガイドと、このサイト - 目次・目次・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `guide-essence.html` | `knowledge/research/similar-guides/READER-guide-essence.md`（Essence から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表の Essence の行からつなぐ） | flow |
 | `guide-da.html` | `knowledge/research/similar-guides/READER-guide-da.md`（Disciplined Agile から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
@@ -452,6 +455,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `what-is-project-design-en.html` | `knowledge/research/what-is-project-design/READER-what-is-project-design-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `mind-in-thinking-en.html` | `knowledge/research/mind-in-thinking/READER-mind-in-thinking-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `consciousness-hypothesis-en.html` | `knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `knowledge-map-en.html` | `knowledge/research/knowledge-map/READER-knowledge-map-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

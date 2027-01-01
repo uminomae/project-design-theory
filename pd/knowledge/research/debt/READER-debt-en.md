@@ -224,7 +224,7 @@ Applying it is on hold. Whether debt can be seen as one process rising up from a
 
 <a id="db-site"></a>This site has been following the driving source of projects. If debt is leverage, one can ask why people go so far as to take on debt in order to move ahead. **This question is one side of the question of what moves a project.** The reader "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#cd-why)" (in Japanese) follows this question as a matter of comprehension debt and the growth of the mind.
 
-Debt is one of what this site calls concepts in between: concepts that stand among several things and connect them while keeping their distinctions. At present it is placed between accounting and finance (see: [Contents: Concepts in Between](knowledge-map.html) (in Japanese)).
+Debt is one of what this site calls concepts in between: concepts that stand among several things and connect them while keeping their distinctions. At present it is placed between accounting and finance (see: [Contents: Concepts in Between](knowledge-map-en.html)).
 
 ## How might it be received depending on the stage?
 
@@ -302,7 +302,7 @@ Technical debt, comprehension debt and debt that remains in the mind are names t
 - [What Is Comprehension Debt?](comprehension-debt-term-en.html): the definition and history of the term comprehension debt
 - [What Is the Shape of Debt?](shape-of-debt-en.html): borrows the promise called debt as an analogy and looks at what becomes of a gap that was put off
 - [Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html): applies the shape of debt to technical debt, management and organizational debt, ego development, comprehension debt and the innovator's dilemma, and lines them up in tables with the same columns
-- [Contents: Concepts in Between](knowledge-map.html) (in Japanese): a place for gathering this site's important concepts and thinking while sorting them
+- [Contents: Concepts in Between](knowledge-map-en.html): a place for gathering this site's important concepts and thinking while sorting them
 
 ## About this page
 
