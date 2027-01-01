@@ -38,7 +38,7 @@
 | `ai-ojt.html` | AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.061 | = | 随時更新中（ベータ版） | ○ | 1.060・12-31（+1） | - | - | - | - | - |
 | `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.041 | = | 随時更新中（ベータ版） | ○ | 1.038・01-01（+3） | - | - | 01-01・1.028（+14） | - | - |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | 12-30・1.040（+14） | 3 行 |
-| `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.053 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | - | - | 12-16・1.010（+43） | - | 63 行 |
+| `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.054 | 1.053 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+15） | 1.039→1.053・01-01（+1） | - | 12-16・1.010（+44） | - | 64 行 |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.036 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+10） | - | - | 12-22・1.010（+27） | 12-30・1.035（+1） | 69 行 |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.054 | = | 随時更新中（ベータ版） | ○ | 1.033・12-25（+21） | - | - | 12-22・1.006（+49） | 12-29・1.051（+3） | 94 行 |
 | `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.018 | 1.017 | 随時更新中（ベータ版） | ○ | 1.017・01-01（+1） | - | - | 12-26・1.006（+13） | 12-30・1.011（+7） | ○ |
@@ -47,7 +47,7 @@
 | `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+10） | - | - | 12-16・1.008（+29） | - | 42 行 |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.034 | = | 随時更新中（ベータ版） | ○ | 1.028・12-25（+6） | - | - | 12-16・1.010（+24） | - | 21 行 |
 | `ldd-unconscious.html` | Love駆動開発：信頼や愛の感じは、どこから来るのか | 1.033 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+6） | - | - | 12-16・1.008（+25） | - | 47 行 |
-| `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.052 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+13） | - | - | 12-16・1.014（+38） | - | 82 行 |
+| `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.053 | 1.052 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | 1.039→1.052・01-01（+1） | - | 12-16・1.014（+39） | - | 83 行 |
 | `love-driven-dev-refs.html` | Love駆動開発の出典の目次 | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.030・12-25（+5） | - | - | 12-16・1.008（+27） | - | 1 行 |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.474 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+185） | - | - | 12-14・1.378（+96） | 12-29・1.464（+10） | 1883 行 |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.049 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+43） | 1.006→1.015・12-14（+34） | - | 12-13・1.015（+34） | 12-30・1.047（+2） | 4 行 |
@@ -373,7 +373,7 @@
 | `asis-tobe-loops-en.html` | How the Project Design Flow Is Made — How to Make a Design Method, and When to Review It | = | Updated over time (beta) | × | - | - | 1.036 | 3 行 |
 | `beauty-en.html` | What Is Beauty? | = | Under construction | × | - | - | 1.051 | 53 行 |
 | `boundary-objects-ai-en.html` | Connecting the Theory of Boundary Objects to Settings of Work with AI | = | Under construction | × | - | - | 1.019 | 42 行 |
-| `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 | - | 1.003 | 63 行 |
+| `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.003 | 64 行 |
 | `c4-model-en.html` | What Is the C4 Model? | = | Under construction | × | - | - | 1.033 | 3 行 |
 | `cognitive-abilities-en.html` | Contents: Cognitive Abilities | = | Under construction | × | - | - | 1.051 | 1 行 |
 | `compassion-en.html` | What Is Compassion? | = | Under construction | × | - | - | 1.019 | 23 行 |
@@ -433,13 +433,13 @@
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 | - | 1.024 | 21 行 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 29 行 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 47 行 |
-| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 | - | 1.014 | 82 行 |
+| `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.014 | 83 行 |
 | `leadership-en.html` | What Is Leadership? | = | Under construction | × | - | - | 1.038 | 146 行 |
 | `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | = | Under construction | × | - | - | 1.005 | 5 行 |
 | `looking-closer-en.html` | What Is a Gravity Well: What Happens When You Look Ever Closer? | = | Under construction | × | - | - | 1.031 | 9 行 |
 | `loss-first-en.html` | Say First What Will Not Be Lost | = | Under construction | × | - | - | 1.012 | ○ |
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1883 行 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 | - | 1.029 | 1 行 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.029 | 1 行 |
 | `love-trajectory-en.html` | A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI | = | Updated over time (beta) | × | - | - | 1.047 | 4 行 |
 | `man-en.html` | Reading Math Functions in the Style of Man Pages | = | Under construction | × | - | - | 1.045 | 2 行 |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | - | 1.040 | 3 行 |

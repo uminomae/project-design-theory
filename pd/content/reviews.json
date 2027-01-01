@@ -371,6 +371,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.039",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.053",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.039"
       }
     ],
     "c4-model-en.html": [
@@ -1981,6 +1990,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.039",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.052",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.039"
       }
     ],
     "leadership-en.html": [

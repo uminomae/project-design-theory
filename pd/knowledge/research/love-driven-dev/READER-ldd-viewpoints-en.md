@@ -8,7 +8,7 @@ date: 2026-12-13
 <div class="reader-lead glow-card" id="ldv-gist"><span class="reader-lead__label">In short</span>
 <p>This page looks at the view of Love-Driven Development from the side of five fields. Claude has put together pjdhiro's view and set it beside the original sources.</p>
 <p>Question: Seen from other fields, where does the view of Love-Driven Development look close, and where does it look different?</p>
-<p>Answer for now: From all five, what looks close is turning first to relations and the field, before the finished form. Differences are starting to show as well.</p>
+<p>Answer for now: In education and computer science, what looks close is turning to how people relate, before the finished thing. In philosophy and Zen, it is seeing that what has been divided is not apart; in mathematics, that the boundary appears afterwards. Differences are starting to show as well. The comparison with Zen is still in progress.</p>
 <p>Outline: The page goes through education, computer science, philosophy, Zen and mathematics, and in each chapter sets that field's ideas beside this view.</p>
 </div>
 
@@ -147,7 +147,7 @@ In 2016, Colfer and Baldwin brought together 142 studies. Among studies describi
 
 Many of the four forms have until now been hard to build because the work was heavy. There are experiments in which tasks were finished faster with AI assistance. What they measured was the time taken for the task as a whole, but the work of reading and understanding and the work of writing and rewriting might also be lowered with AI.
 
-- One shared field: even if everyone sees the same thing, if the words and assumptions differ by department, it cannot be read. Open collaborative projects such as open source were also mostly software, and working directly on the code in progress required the knowledge to read and understand it. In a study that brought AI assistance into a customer support desk, those who improved most were the less experienced people. The authors read this as AI perhaps spreading the hard-to-put-into-words knowledge of skilled people to new people. If AI rephrases and summarizes, the range of people who can understand the work in progress might widen to beyond the specialty.
+- One shared field: even if everyone sees the same thing, if the words and assumptions differ by department, it cannot be read. The open collaborative projects that Colfer and Baldwin looked at were also mostly software, and working directly on the code in progress required the knowledge to read and understand it. In a study that brought AI assistance into a customer support desk, those who improved most were the less experienced people. The authors read this as AI perhaps spreading the hard-to-put-into-words knowledge of skilled people to new people. If AI rephrases and summarizes, the range of people who can understand the work in progress might widen to beyond the specialty.
 - Parts that are born and come apart, and seams that can be decided again: making parts and throwing them away, and changing the way of connecting and rewriting both sides, take the work of writing code. There is an experiment in which programmers using AI assistance finished the same task much faster. If the work of rewriting goes down, there is less reason to keep things in a form that cannot be moved once decided.
 - Records for learning, and notices visible to everyone: for everyone to learn what happened takes the work of reading and summarizing many records. Here too, AI seems able to lower the work of reading.
 
@@ -429,7 +429,7 @@ Chapter 48 of the *Laozi* says that those who learn increase day by day, and tho
 
 #### What comes up again and again in the three
 
-That the outline of words is not fixed, that what has been divided is not apart, and that knowing is not apart from action and long training: the next chapter looks at these three, which come up again and again in the three classics, through the viewpoint of Zen.
+That the outline of words is not fixed, that what has been divided is not apart, and that knowing is not apart from action and long training: these three come up again and again in the three classics. The next chapter lines up the words of Buddhism cited so far, as clues for thinking about them from the viewpoint of Zen.
 
 <details><summary>Sources</summary>
 
