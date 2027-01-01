@@ -5221,7 +5221,20 @@
      "label": "今の答え",
      "text": "このサイトでは、十のうちの一つを選びません。十の種類は、愛が取る形の名と見ます。「Love と呼びたいもの」は、その形を動かしているものの名です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Love to What I Want to Call Love",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In \"What Is Love?\", the accounts written about love were divided into ten kinds. Seeking, caring, and being captivated by someone are all called love. Then, when it is said that \"a project is moved by Love\", which of the ten is that Love?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site does not choose one of the ten. It sees the ten kinds as names of the forms love takes. \"What pjdhiro wants to call Love\" is the name of what moves those forms."
+     }
+    ]
+   }
   },
   "reader/love-driven-dev-refs.html": {
    "title": "Love駆動開発の出典の目次",
@@ -5322,7 +5335,20 @@
      "label": "今の答え",
      "text": "Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではありません。初期仏教の経典は、渇き（taṇhā）を苦が生じる元として挙げ、慈（mettā）を生きるものの幸いを願う心として書いています。西洋哲学では、欠けているものを求めるエロース、互いに善を願う友愛、神について言われるアガペーと、語ごとに書かれ方が違います。向ける先も、特定の一人から、すべての生きもの、神、自分、世界の成り立ちまで、原典ごとに違います。現代の心理学と神経科学は、愛を、愛着・情熱的な愛・三つの成分などに分けて調べてきました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Love?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Who has written about Love (愛, ai), when, under what names, and as what?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The words that have been translated as Love or as the Japanese ai (愛) are separate words in the original texts, and they are not all described as the same thing either. The early Buddhist scriptures name thirst (taṇhā) as the origin from which suffering arises, and write of loving-kindness (mettā) as the mind that wishes for the happiness of living beings. In Western philosophy the writing differs word by word: eros, which seeks what is lacking; friendship, in which people wish each other good; and agape, which is said of God. Where it is directed also differs from text to text, from one particular person to all living beings, God, oneself, and the way the world comes to be. Modern psychology and neuroscience have studied love by dividing it into attachment, passionate love, three components, and so on."
+     }
+    ]
+   }
   },
   "reader/love-trajectory.html": {
    "title": "私というアプリを、読めるようにした一年",
@@ -8090,7 +8116,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (576 of the 585 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (581 of the 590 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }

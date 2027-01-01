@@ -28,7 +28,7 @@ How can what I want to call Love be defined for now? The chapters that follow se
 
 The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them. pjdhiro is not confident enough to state flatly that this is Love, and that is why this site writes "what I want to call Love".
 
-The ten kinds lined up in "[What Is Love?](love-history.html#lh-kinds)" (in Japanese) are names of the forms love takes. What I want to call Love is not the name of a form; it points to what moves those forms. The difference between the two is written in "[Connecting Love to What I Want to Call Love](love-adapter.html)" (in Japanese).
+The ten kinds lined up in "[What Is Love?](love-history-en.html#lh-kinds)" are names of the forms love takes. What I want to call Love is not the name of a form; it points to what moves those forms. The difference between the two is written in "[Connecting Love to What I Want to Call Love](love-adapter-en.html)".
 
 pjdhiro sees trust and reassurance, too, as involved in this definition ("[What Is Trust](trust-en.html)" and "[What Is Anshin (Peace of Mind)?](anshin-en.html)").
 
@@ -253,7 +253,7 @@ This site sees what I want to call Love as the driving source of projects (the c
 Other pages that touch on what I want to call Love are these.
 
 - Isn't it like gravity? — "[Isn't love like gravity?](gravity-love-en.html)"
-- What other people have written as Love — "[What Is Love?](love-history.html)" (in Japanese)
+- What other people have written as Love — "[What Is Love?](love-history-en.html)"
 
 ## How to do it
 

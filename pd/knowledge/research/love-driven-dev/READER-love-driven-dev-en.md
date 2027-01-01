@@ -80,8 +80,8 @@ The words that have been translated as Japanese *ai* or English love were differ
 pjdhiro thinks that what is closest, for now, to what pjdhiro wants to call Love is what is in Peirce's "[evolution by creative love](peirce-love-abduction-en.html)".
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-history.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Love? (in Japanese)</span><span class="reader-linkcard__sub">Who called what Love, and when, lined up from the original sources in the order of Buddhism, Western philosophy, and modern dictionaries, psychology and neuroscience.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-history.html</span></span>
+<a class="reader-linkcard glow-link" href="love-history-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Love?</span><span class="reader-linkcard__sub">Who called what Love, and when, lined up from the original sources in the order of Buddhism, Western philosophy, and modern dictionaries, psychology and neuroscience.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-history-en.html</span></span>
 </a>
 </div>
 
@@ -97,7 +97,7 @@ What I want to call Love cannot be seen with the eyes. Part 2 looks at the invis
 
 <!--PARTLEAD-->
 
-Among the sources lined up in "[What Is Love?](love-history.html#lh-scope-as)" (in Japanese), there were some that wrote of Love not only as a human feeling but as a principle or force that moves the world: the working that gathers the four roots into one (Empedocles), and the love that moves the sun and the other stars (Dante). Love has also been written as if it worked even on the universe and on matter.
+Among the sources lined up in "[What Is Love?](love-history-en.html#lh-scope-as)", there were some that wrote of Love not only as a human feeling but as a principle or force that moves the world: the working that gathers the four roots into one (Empedocles), and the love that moves the sun and the other stars (Dante). Love has also been written as if it worked even on the universe and on matter.
 
 On the other hand, if we group under creation the coming into being of things, and their becoming different from what they were, similar structures are reported both in the domains of matter and in the domains of mind and society.
 
@@ -256,11 +256,11 @@ In Part 4, before going on to what I want to call Love, two questions are answer
 
 <!--PARTLEAD-->
 
-<a id="ldd-part4-premise"></a>"[What Is Love?](love-history.html)" (in Japanese) lined up what has been called Love. Looking at what was lined up, pjdhiro sees the feeling called Love as resembling feelings like trust and reassurance ("[Neighboring words: written about overlapping with trust and reassurance](love-history.html#lh-scope-trust)", in Japanese).
+<a id="ldd-part4-premise"></a>"[What Is Love?](love-history-en.html)" lined up what has been called Love. Looking at what was lined up, pjdhiro sees the feeling called Love as resembling feelings like trust and reassurance ("[Neighboring words: written about overlapping with trust and reassurance](love-history-en.html#lh-scope-trust)").
 
 On the side of research, too, Love has been written about overlapping with what are called trust and reassurance, sometimes mixed into a single word. In the classification of emotions, something close to trust is placed right next to love; in attachment research, the bond that has been called love is written in the word attachment, and attachment to a mate is said to come, in humans, with calm and security.
 
-Whether they look overlapping because they are similar, or because they are received mixed together, is not yet known. The research that has written of them as overlapping is lined up in "[What Is Love?](love-history.html#lh-scope-trust)" (in Japanese).
+Whether they look overlapping because they are similar, or because they are received mixed together, is not yet known. The research that has written of them as overlapping is lined up in "[What Is Love?](love-history-en.html#lh-scope-trust)".
 
 If they look overlapping, can a person, inside themselves, tell trust apart from feelings similar to it? Holding this question, Part 4 looks at trust and reassurance through their differences from similar things.
 
@@ -809,7 +809,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | Development as Love-Driven Development sees it, and its breadth (a chapter of Part 6, moved out) | [Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html) | Adapter |
 | How the word development has been written about in dictionaries and research (a chapter of Part 6, moved out and put together again as a concept page) | [What Is Development?](development-en.html) | Standard library |
 | With what people cut out the world: the two signals of survival and trust (a chapter of Part 3, moved out) | [Signals of Survival and Trust](survival-trust-signals-en.html) | Self-made library |
-| Who called what Love, and when (brought together with a chapter of Part 1) | [What Is Love?](love-history.html) (in Japanese) | Standard library |
+| Who called what Love, and when (brought together with a chapter of Part 1) | [What Is Love?](love-history-en.html) | Standard library |
 | What the ideas of management studies have seen as the driving source of projects, and how Love-Driven Development reads it (a chapter of Part 1 and a fold of Part 5, moved out) | [Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html) | Adapter |
 | What it is to feel that something is missing (a chapter of Part 3 and a fold of Part 5, moved out) | [What Is Lack?](lack-en.html) | Self-made library |
 | Where value is born (a chapter of Part 3, moved out) | [What Is Value?](value-en.html) | Self-made library |
@@ -897,7 +897,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 - [What Are Developmental Stages?](developmental-stages-en.html): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
 - [What Is Anshin (Peace of Mind)?](anshin-en.html): follows the history of the word *anshin* (reassurance), and in the second half compares it with the concepts of psychology that correspond to it.
 - [Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapasm.
-- [What Is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
+- [What Is Love?](love-history-en.html): lines up who called what Love, and when, from the full text of the original sources.
 - [What Is Intrinsic Motivation?](intrinsic-motivation-en.html): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.
 - [A Year of Making the App Called Me Readable](love-trajectory-en.html): follows pjdhiro's year until what I want to call Love-Driven Development came into being.
 

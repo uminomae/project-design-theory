@@ -2766,10 +2766,24 @@ PAGES = [
         "flow",
     ),
     (
+        # Love とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/love-history/READER-love-history-en.md",
+        ROOT / "scripts/reader-love-history-en-template.html",
+        ROOT / "reader/love-history-en.html",
+        "flow",
+    ),
+    (
         # Love を、Love と呼びたいものにつなぐ（アダプタ・工事中・noindex・2026-12-31・#303）
         ROOT / "knowledge/research/love-history/READER-love-adapter.md",
         ROOT / "scripts/reader-love-adapter-template.html",
         ROOT / "reader/love-adapter.html",
+        "flow",
+    ),
+    (
+        # Love を、Love と呼びたいものにつなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/love-history/READER-love-adapter-en.md",
+        ROOT / "scripts/reader-love-adapter-en-template.html",
+        ROOT / "reader/love-adapter-en.html",
         "flow",
     ),
     (

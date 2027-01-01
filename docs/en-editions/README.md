@@ -106,3 +106,4 @@
 - test-driven-development・emotion-history：シラバス・ベックの文は英語の原文。和田卓人の訳と解説は日本語の題のまま英訳を添えた。確かめられない三つの引用は引用符を外した（ベックの「再発見」、リッテルとウェバーの対の語、ジェームズとマラニョンの短い句）。
 - kousou・project-management：「構想」は働きを kōsō (conceiving)、できた考えを conception と訳す。辞書の語釈は日本語の題に読みを添えて英訳した。P2M の定義は Claude の訳と記した。
 - just-feeling・self-acceptance・inseparable-abilities：ただ感じる＝just feeling、現場力＝on-site capability (genba-ryoku)。念処経の一句は英訳を確かめられず間接の文にした。西田の引用は Claude の訳と記した。
+- love-history・love-adapter：歎異抄・愛語は日本語の原文を併記し、英訳は Claude の訳。孟子はレッグ訳、聖書・プラトン・スピノザなどは本文に記した英訳。「Love」と「愛」の使い分けは日本語版の分け方に合わせた。

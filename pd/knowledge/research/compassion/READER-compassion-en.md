@@ -74,7 +74,7 @@ Where compassion fits in the flow of emotional processing is on the following pa
 <details id="cp-checked" data-peek hidden><summary>How far this was checked</summary>
 
 - The *Visuddhimagga* was read not in the original Pali but in the English translation by Ñāṇamoli, which Claude put into Japanese for the Japanese original of this page.
-- For the *Dà zhìdù lùn* and the *Tannishō*, the page uses what was checked against the original text for "[What Is Love?](love-history.html#lh-karuna)" (in Japanese).
+- For the *Dà zhìdù lùn* and the *Tannishō*, the page uses what was checked against the original text for "[What Is Love?](love-history-en.html#lh-karuna)".
 - The papers by Goetz and colleagues and by Neff were read in the original.
 
 </details>
@@ -91,7 +91,7 @@ Compassion is also written of as something to be cultivated. First, one looks at
 
 <details><summary>More — giving ease and removing suffering (<em>Dà zhìdù lùn</em>)</summary>
 
-<a id="cp-daichido"></a>The *Dà zhìdù lùn* is a treatise of Mahayana Buddhism. It divides the two in this way: great *ji* (大慈) gives ease to all sentient beings, and great *hi* (大悲) removes the suffering of all sentient beings. It also divides them into three by what they arise toward: that directed at living beings, that which arises when one knows that those beings have no substance of their own, and that which sets up no object to be directed at. The original text is in the chapter "[The compassion of Mahayana: giving ease and removing suffering](love-history.html#lh-karuna)" (in Japanese) of "What Is Love".
+<a id="cp-daichido"></a>The *Dà zhìdù lùn* is a treatise of Mahayana Buddhism. It divides the two in this way: great *ji* (大慈) gives ease to all sentient beings, and great *hi* (大悲) removes the suffering of all sentient beings. It also divides them into three by what they arise toward: that directed at living beings, that which arises when one knows that those beings have no substance of their own, and that which sets up no object to be directed at. The original text is in the chapter "[The compassion of Mahayana: giving ease and removing suffering](love-history-en.html#lh-karuna)" of "What Is Love".
 
 </details>
 

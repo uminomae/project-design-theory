@@ -45,7 +45,7 @@ date: 2026-12-23
 
 Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](blind-men-elephant-en.html) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources (what moves a project) that management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
 
-The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "Love-Driven Development: What I Want to Call Love" looks at these two aspects alongside other aspects. Where it differs from what the world has called Love is looked at in "[Connecting Love to What I Want to Call Love](love-adapter.html)" (in Japanese).
+The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "Love-Driven Development: What I Want to Call Love" looks at these two aspects alongside other aspects. Where it differs from what the world has called Love is looked at in "[Connecting Love to What I Want to Call Love](love-adapter-en.html)".
 
 "[The answer of the second half](love-driven-dev-en.html#ldd-development-answer)" of the original reader places it this way: what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself.
 
