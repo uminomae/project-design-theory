@@ -1,7 +1,6 @@
 /* 「創造の現状分析を描く」だけの決まり。画面の形・色・字は state-figure.css（.sf-screen）のものを使う */
 .cf-range { box-sizing: border-box; width: 100%; min-height: var(--sf-tap); padding: 8px 12px; font: 400 var(--sf-fs-ui)/1.4 var(--sans); color: var(--sf-ink); background: var(--sf-paper); border: 1px solid var(--sf-line); border-radius: var(--sf-r); }
 .cf-range::placeholder { font-size: var(--sf-fs-text); }
-.sf-screen .sf-samples { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 /* 入れ子の分だけ縦に伸びる図なので、拡大は幅いっぱいにして縦に送る */
 .sf-screen .sf-zoom .sf-fig { overflow: auto; }
 .sf-screen .sf-zoom .sf-fig svg { height: auto; }

@@ -10,7 +10,8 @@ import { STAGES, SEEN, ORDERS, PLACES, check, draw, drawNarrow, missingQuotes, t
 const at = p => new URL(`../${p}`, import.meta.url);
 const read = p => readFile(at(p), 'utf8');
 const DIR = 'knowledge/research/creation-figure/';
-const NAMES = ['bremen', 'mingei', 'club'];
+// はじめの四つはページに置く見本。mingei は物語でない文、club は手がかりの足りない文の、試験だけの値
+const NAMES = ['melos', 'ryouriten', 'frieren', 'mitsui', 'mingei', 'club'];
 const samples = Object.fromEntries(await Promise.all(NAMES.map(async n => [n, JSON.parse(await read(`${DIR}samples/${n}.json`))])));
 const source = JSON.parse(await read(`${DIR}prompt.json`));
 const flat = lang => source[lang].map(p => [p.題, ...p.文].join('\n')).join('\n');
@@ -21,7 +22,7 @@ const pres = async p => [...(await read(p)).matchAll(/<pre[^>]*>([\s\S]*?)<\/pre
 
 test('見本は、どれも描ける値で、引用が元の文にある', async () => {
   for (const [n, d] of Object.entries(samples)) assert.deepEqual(check(d), [], n);
-  assert.deepEqual(missingQuotes(samples.club, await read(`${DIR}samples/club.txt`)), []);
+  for (const n of ['frieren', 'mitsui', 'club']) assert.deepEqual(missingQuotes(samples[n], await read(`${DIR}samples/${n}.txt`)), [], n);
   assert.equal(missingQuotes(samples.club, '別の文').length > 0, true);
 });
 
@@ -59,7 +60,7 @@ test('短い文は、URL を足してもリンクに収まる', () => {
 });
 
 test('描けない値を、どこが悪いか分かる文で返す', () => {
-  const has = (edit, word) => { const d = copy(samples.bremen); edit(d); const out = check(d); assert.ok(out.some(s => s.includes(word)), `${word}：${out}`); };
+  const has = (edit, word) => { const d = copy(samples.mingei); edit(d); const out = check(d); assert.ok(out.some(s => s.includes(word)), `${word}：${out}`); };
   has(d => { middle(d).段.場.読み = 'たぶん'; }, '場：読みは');
   has(d => { middle(d).出来事.length = 1; }, '出来事が 1 個');
   has(d => { middle(d).段.縁 = { ...middle(d).段.縁, 読み: '見える', 見えない所: null, 二つ: ['一つ'] }; }, '「二つ」の数');

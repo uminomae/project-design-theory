@@ -3106,12 +3106,13 @@
    "authorship": "claude-request",
    "ditaType": "task",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
-    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html"
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure.html"
    ]
   },
   {

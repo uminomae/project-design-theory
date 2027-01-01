@@ -173,7 +173,7 @@ small.addEventListener('change', () => { if (shown) $('fig').innerHTML = fit(sho
 
 // 見本。描いた図と取り違えないよう、小さな絵で並べ、図は窓の中だけで見せる
 for (const { label, title, data } of JSON.parse($('data').textContent)) {
-    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-thumb', title });
+    const b = Object.assign(document.createElement('button'), { type: 'button', className: 'sf-thumb', title: `${label}。${title}` });
     b.innerHTML = `<i aria-hidden="true">${draw(data)}</i><span></span>`;
     b.querySelector('svg').setAttribute('viewBox', '496 120 760 480');   // 小さくても形が見えるよう、帯の所だけを切り取る
     b.lastChild.textContent = label;

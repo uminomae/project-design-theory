@@ -47,6 +47,9 @@
 
 ## 見本の出典
 
-- グリム兄弟「ブレーメンの音楽師」矢崎源九郎訳（[青空文庫](https://www.aozora.gr.jp/cards/001091/card59847.html)）
-- 日本語版ウィキペディア「[民藝運動](https://ja.wikipedia.org/wiki/%E6%B0%91%E8%97%9D%E9%81%8B%E5%8B%95)」（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)）。見本の図の中の引用も、同じ条件です
-- 「消えた読書会」は、手がかりの足りない文章でどう描かれるかを見せるために、Claude が作った文です
+「[心の状態遷移を描く](state-figure.html)」と同じ四つの物語です。同じ話を、心の動きと、生まれ方の二つで見比べられます。
+
+- 太宰治「走れメロス」（[青空文庫](https://www.aozora.gr.jp/cards/000035/card1567.html)）。本文を読ませました
+- 宮沢賢治「注文の多い料理店」（[青空文庫](https://www.aozora.gr.jp/cards/000081/card43754.html)）。本文を読ませました
+- 『葬送のフリーレン』アニメ第1・2話。作品は見ていません。出来事を ciatr の[第1話](https://ciatr.jp/topics/326191)・[第2話](https://ciatr.jp/topics/326195)と [ABEMA TIMES](https://times.abema.tv/articles/-/10128620) の記事で確かめ、Claude が自分の言葉で書いた短い筋を読ませました
+- 『SLAM DUNK』の三井寿。作品は見ていません。出来事を ciatr の記事（[三井寿](https://ciatr.jp/topics/184359)・[木暮公延](https://ciatr.jp/topics/340815)）と[ダ・ヴィンチWeb](https://ddnavi.com/article/d585395/a/)で確かめ、同じように筋を書いて読ませました
