@@ -67,7 +67,7 @@ On the side of intersubjectivity, there is research that writes about the intera
 
 "Signals of survival and trust" is a name of convenience. Strictly speaking, pjdhiro sees them as perhaps the survival signals of fight and flight, and mental signals of pleasure and displeasure such as trust and disgust.
 
-On the research side, no division along exactly these two lines could be found. There is something close. It is research that places, beside the motive to protect the bodily self, a system for protecting oneself among people, concerned with evaluation by others and status (Dickerson and Kemeny 2004). This research also writes that the two use the same bodily response.
+On the research side, no division along exactly these two lines could be found. There is something close. It is research that places, beside the motive to protect the bodily self, a system for protecting oneself among people, concerned with evaluation by others and status (Dickerson and Kemeny 2004). This research notes that threats to physical safety can raise the hormone cortisol, and proposes that the system protecting the self among others is supported by the same response.
 
 Some research writes that disgust began as a function that protects the body by avoiding pathogens (Curtis et al. 2011). It can also be read as an example in which something placed on the side of the mental signals has grown from the side that protects the body.
 

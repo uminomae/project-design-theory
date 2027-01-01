@@ -3771,6 +3771,14 @@
         "version": "1.025",
         "model": "ChatGPT（GPT-6.2 Sol）",
         "note": "内受容と情動の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "b34ff7334fcdb5bb05fa4183d71018eee32307c1",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "信号の分け方の記録との照らし合わせ（引いた研究の文だけ）"
       }
     ],
     "susumekata-en.html": [
