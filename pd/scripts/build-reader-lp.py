@@ -2941,6 +2941,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サイトの評価の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-evaluation/READER-site-evaluation-en.md",
+        ROOT / "scripts/reader-site-evaluation-en-template.html",
+        ROOT / "reader/site-evaluation-en.html",
+        "flow",
+    ),
+    (
         # 教材としての評価チェックシート（工事中。docs/release-stages/material-criteria.md・pjdhiro 2026-11-28「ベータ版の評価チェックシートとしてはもう活用していきましょう」）
         ROOT / "knowledge/research/material-checklist/READER-material-checklist.md",
         ROOT / "scripts/reader-material-checklist-template.html",
@@ -3022,6 +3029,13 @@ PAGES = [
         ROOT / "knowledge/research/site-about/READER-uml-overview.md",
         ROOT / "scripts/reader-uml-overview-template.html",
         ROOT / "reader/uml-overview.html",
+        "flow",
+    ),
+    (
+        # UML 全体図 - 目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-uml-overview-en.md",
+        ROOT / "scripts/reader-uml-overview-en-template.html",
+        ROOT / "reader/uml-overview-en.html",
         "flow",
     ),
     (
@@ -3132,6 +3146,13 @@ PAGES = [
         ROOT / "knowledge/research/site-evaluation/READER-kaken-map.md",
         ROOT / "scripts/reader-kaken-map-template.html",
         ROOT / "reader/kaken-map.html",
+        "flow",
+    ),
+    (
+        # 科研費の審査区分で測った、このサイトの範囲の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-evaluation/READER-kaken-map-en.md",
+        ROOT / "scripts/reader-kaken-map-en-template.html",
+        ROOT / "reader/kaken-map-en.html",
         "flow",
     ),
     (
@@ -3964,6 +3985,7 @@ PAGES = [
 # scripts/release_map_markup.py が JSON から置き換える（数を手で書かない）
 RELEASE_MAPS = {
     "kaken-map.html": ("kaken", ROOT.parent / "docs/release-stages/kaken-map.json"),
+    "kaken-map-en.html": ("kaken", ROOT.parent / "docs/release-stages/kaken-map.json", ROOT.parent / "docs/release-stages/kaken-map-en.json"),  # 三つ目は英語の名と題
 }
 
 # スクリーナーのデータ（正本 JSON）。出力 HTML 名 → JSON。正本 MD の <!--SCREENER--> に
@@ -4805,7 +4827,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     body_md = re.sub(r"<!--正本:.*?-->\n?", "", body_md)
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
-        date_paths.append(str(rmap[1]))
+        date_paths += [str(p) for p in rmap[1:]]
     # 記事を束ねるガイドページ（2026-12-13）：カードの正本（JSON と並べた記事の HTML）の日付も見る
     import article_cards_markup
     if OUT.name in article_cards_markup.SHELVES:
@@ -4940,7 +4962,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     html = state_figure_markup.expand(html, SRC)[0]
     if rmap:
         # 章の畳み（fold_sections）のあとに差し込む。升目の button・details は後処理に通さない
-        html = release_map_markup.fill_maps(html, rmap[0], rmap_data, OUT.name)
+        html = release_map_markup.fill_maps(html, rmap[0], rmap_data, OUT.name,
+                                            json.loads(rmap[2].read_text(encoding="utf-8")) if len(rmap) > 2 else None)
     if "<!--CLAUDE-PROMPT-->" in html:
         if OUT.name not in SCREENER_DATA:
             sys.exit(f"ERROR: <!--CLAUDE-PROMPT--> needs a data source ({OUT.name})")

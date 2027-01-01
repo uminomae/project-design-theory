@@ -4267,7 +4267,23 @@
     {
      "text": "塗られた所と空いている所は、下の地図で見られます。測ったのは、触れているかどうか（範囲）だけです。その区分の研究として確かか、どれだけ深く扱っているかは、まだ測っていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Scope of This Site, Measured by KAKENHI Review Sections",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Which sections do the reader pages of this site touch in the review section table of KAKENHI (Grants-in-Aid for Scientific Research), run by Japan's Ministry of Education, Culture, Sports, Science and Technology?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Of the 296 finest sections in the table (Basic Sections), the reader pages of this site touch 44. One level up, of the 66 Medium-sized Sections they touch 19, and of the 13 largest, the Broad Sections, they touch 8."
+     },
+     {
+      "text": "The colored places and the empty places can be seen on the map below. What was measured is only whether a section is touched (the scope). Whether the content is sound as research in that section, and how deeply it is dealt with, have not been measured yet."
+     }
+    ]
+   }
   },
   "reader/knowledge-boundaries.html": {
    "title": "知識の境目とは",
@@ -7718,7 +7734,19 @@
     {
      "text": "pjdhiro は、このサイトを使う人が気にするのは、中身を客観的に評価できるかどうかだと考えています。だから、このサイトが自分で決めた基準でなく、外の基準で測ります。測るのは、件数や有無のように、数で示せるものです。どの項目や区分に当たるかは本文に照らして判定し、その判定の仕方も、それぞれのページに書いています。測った結果は、このサイトが優れていることを示すものではありません。どこまで届いていて、どこに届いていないかを示すものです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Evaluations of This Site",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "The yardsticks are outside standards and reports, issued by states, international organizations and other bodies. There are four results of measuring, and all of them are still in progress, being raised in quality while their content is checked again. Alongside them is one yardstick that this site made on the basis of public standards."
+     },
+     {
+      "text": "pjdhiro thinks that what people who use this site care about is whether its content can be evaluated objectively. That is why it is measured with outside standards and not with standards this site has set for itself. What is measured is what can be shown in numbers, such as counts and whether something is there or not. Which item or section applies is judged against the text, and how the judging is done is also written on each page. The results do not show that this site is excellent. They show how far it reaches, and where it does not reach."
+     }
+    ]
+   }
   },
   "reader/site-game-world.html": {
    "title": "このサイトを、ゲームワールドモデルにつなぐ",
@@ -7873,7 +7901,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (558 of the 567 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (564 of the 573 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -8823,7 +8851,16 @@
      "text": "このサイトの概念とやり方のページを、関係の線でつないだ一枚の図。目次や索引のように使い、言葉を選んでつながる相手をたどり、そのページを開ける。並べ方はボタンで選び、平面と三次元を切り替えられる。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "UML Overview Map - Contents",
+    "overview": [
+     {
+      "text": "One figure that connects this site's pages on concepts and methods with lines of relation. Use it like a table of contents or an index: choose a word, follow the words it is connected to, and open its page. The arrangement is chosen with buttons, and the figure can be switched between flat and three-dimensional."
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/uml.html": {
    "title": "UML とは",

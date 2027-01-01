@@ -137,6 +137,7 @@ page	james-substance-and-shadow-ja	01030 01040	translations/james-substance-and-
 page	julia-potential	12020 07060 01050	reader/julia-potential.html	複素力学系・起業家
 page	julia-potential-en	-	reader/julia-potential-en.html	英語版
 page	kaken-map	-	reader/kaken-map.html	測った結果（この地図そのもの）
+page	kaken-map-en	-	reader/kaken-map-en.html	英語版
 page	kolliker-darwinsche-schopfungstheorie-ja	45020 01080	translations/kolliker-darwinsche-schopfungstheorie-ja.html	対訳・発生学
 page	kronig-theorie-der-gase-ja	01080 13010	translations/kronig-theorie-der-gase-ja.html	対訳
 page	life-drivers	01010 01040 01030 01020	reader/life-drivers.html	哲学・宗教の駆動源の見方
@@ -259,6 +260,7 @@ page	witness-and-code-en	-	reader/witness-and-code-en.html	英語版
 page	material-checklist	-	reader/material-checklist.html	評価の物差し（教材としての評価チェックシート。測った結果ではない）
 page	material-checklist-en	-	reader/material-checklist-en.html	英語版
 page	site-evaluation	-	reader/site-evaluation.html	測った結果の並び
+page	site-evaluation-en	-	reader/site-evaluation-en.html	英語版
 page	soft-skills	10020	reader/soft-skills.html	非認知のスキルの呼び名と測り方（性格の測定・労働経済学）
 page	soft-skills-en	-	reader/soft-skills-en.html	英語版
 page	stages-defense	10030 10020	reader/stages-defense.html	段階と防衛
@@ -475,6 +477,7 @@ page	site-dita-en	-	reader/site-dita-en.html	英語版
 page	site-uml	-	reader/site-uml.html	このサイトを、UML で読む：論の概念と、ファイルと使われ方（「このサイトのページの種類」の子）
 page	site-uml-en	-	reader/site-uml-en.html	英語版
 page	uml-overview	-	reader/uml-overview.html	UML全体図（「このサイトを、UML で読む」の子・図だけのページ・並べ方をボタンで選ぶ・工事中）
+page	uml-overview-en	-	reader/uml-overview-en.html	英語版
 page	site-c4	-	reader/site-c4.html	このサイトを、C4 モデルで読む：何が何に入り、どこで動くか（「このサイトのページの種類」の子）
 page	site-c4-en	-	reader/site-c4-en.html	英語版
 page	site-grimoire	-	reader/site-grimoire.html	このサイトを魔導書で読む（「このサイトのページの種類」の子）

@@ -65,8 +65,8 @@ Among the four views of this site, the one that draws types and instances, "is a
 On concept pages and how-to pages, how the page relates to other pages is written with the mark "association". The "Contents: UML Overview Map" below is where these marks are made into lines and the classes are lined up in one figure. The rings and spherical shells of its layout are not in the notation of UML, so it is not counted as a UML diagram.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="uml-overview.html" hreflang="ja" data-uml-overview-peek>
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Contents: UML Overview Map (in Japanese)</span><span class="reader-linkcard__sub">See the same classes in figures rearranged for each view (under construction)</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview.html</span></span>
+<a class="reader-linkcard glow-link" href="uml-overview-en.html" data-uml-overview-peek>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML Overview Map - Contents</span><span class="reader-linkcard__sub">See the same classes in figures rearranged for each view (under construction)</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml-overview-en.html</span></span>
 </a>
 </div>
 
