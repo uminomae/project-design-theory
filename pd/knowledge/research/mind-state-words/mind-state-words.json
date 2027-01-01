@@ -19767,6 +19767,98 @@
       "example": "「分からない」に置いたまま、相手のそばにいる"
     },
     {
+      "id": "listening-mind-en-self-protective",
+      "word": "listening-mind-en",
+      "stage": "self-protective",
+      "text": "The practices may be read as a way to get hold of what the other person really thinks. The part about looking at one's own being shaken may seem like leaving oneself open, and is likely to be skipped",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      },
+      "example": "The person asks, \"So how do you find out the other person's weak points?\""
+    },
+    {
+      "id": "listening-mind-en-conformist",
+      "word": "listening-mind-en",
+      "stage": "conformist",
+      "text": "They may be read as manners for listening pleasantly. Admitting that irritation has welled up is likely to seem like something bad",
+      "basis": {
+        "items": [
+          "conf-iskill",
+          "conf-emo-1"
+        ]
+      },
+      "example": "The person answers, \"I am not irritated at all\""
+    },
+    {
+      "id": "listening-mind-en-expert",
+      "word": "listening-mind-en",
+      "stage": "expert",
+      "text": "They may be read as the steps of the correct way to listen. While listening, the person is also likely to want to correct mistakes in what the other person says",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-oth-3"
+        ]
+      },
+      "example": "The person memorizes all the small practices and tries to use them in order"
+    },
+    {
+      "id": "listening-mind-en-achiever",
+      "word": "listening-mind-en",
+      "stage": "achiever",
+      "text": "They may be read as a tool for getting better results from listening. The part about reflecting on one's inner life is familiar, and the person is also likely to want to move on quickly to the main points",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-self-1",
+          "ach-urgent"
+        ]
+      },
+      "example": "The person starts to sum up: \"So you have these three requests, right?\""
+    },
+    {
+      "id": "listening-mind-en-pluralist",
+      "word": "listening-mind-en",
+      "stage": "pluralist",
+      "text": "The part about relying on bodily sensations and feelings is likely to be familiar. The person is also likely to put their effort into staying close to the other person, with coming back left for later",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "pl-oth-5"
+        ]
+      },
+      "example": "The person stays with the other person's story for a long time, and notices the heaviness on the way home"
+    },
+    {
+      "id": "listening-mind-en-strategist",
+      "word": "listening-mind-en",
+      "stage": "strategist",
+      "text": "The person is likely to be able to read a strong feeling that has welled up as a clue. The wish to help the other person grow is also likely to come first, so that they overlook that the other person just wants to be listened to",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "st-recipient"
+        ]
+      },
+      "example": "The person asks, \"What did you come to see from that experience?\" and the other person falls silent"
+    },
+    {
+      "id": "listening-mind-en-construct-aware",
+      "word": "listening-mind-en",
+      "stage": "construct-aware",
+      "text": "The line that divides what is one's own from what is the other person's is also likely to look provisional. The person may question again even the certainty of the feeling that has welled up",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-emo-2"
+        ]
+      },
+      "example": "The person stays beside the other person, leaving it at \"I don't know\""
+    },
+    {
       "id": "attention-self-protective",
       "word": "attention",
       "stage": "self-protective",
@@ -20070,6 +20162,110 @@
       "word": "judgment",
       "stage": "unitive",
       "text": "良い・悪いと分ける前の所へ、目が向くのかもしれない。決めることも、ぶつかり合いを見届けることも、流れの中の一つとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-conflict",
+          "un-drop"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-self-protective",
+      "word": "judgment-en",
+      "stage": "self-protective",
+      "text": "Judgment may be received as the shrewdness not to lose out and not to be deceived. When it misses, it may look like the fault of the other person or of luck",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-def",
+          "sp-causal"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-conformist",
+      "word": "judgment-en",
+      "stage": "conformist",
+      "text": "Judgment may be received as something that those above have. Being told \"you lack judgment\" may sound like being blamed for having done something different from everyone else",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-feedback",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-expert",
+      "word": "judgment-en",
+      "stage": "expert",
+      "text": "Judgment may be received as being able to produce the right answer from specialist knowledge. In other people's judgments, the places that do not fit one's own standards may catch the eye easily",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-oth-1",
+          "ex-rules"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-achiever",
+      "word": "judgment-en",
+      "stage": "achiever",
+      "text": "Judgment may be received as an ability for producing results. It may look like something that can be improved by investigating, measuring and reviewing",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-pluralist",
+      "word": "judgment-en",
+      "stage": "pluralist",
+      "text": "The person may want to ask first by whose yardstick it is being said that something is \"evaluated correctly\". Judging may feel close to passing judgment on people",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-oth-3",
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-strategist",
+      "word": "judgment-en",
+      "stage": "strategist",
+      "text": "Judgment may be received as the power to go on deciding within the limits of what can be foreseen, while holding ways of seeing that do not fit together and values that are hard to reconcile. What to make into a question may also count as part of judgment",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-design",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-construct-aware",
+      "word": "judgment-en",
+      "stage": "construct-aware",
+      "text": "The person's eye may turn to the very habit of judging. Even a judgment of one's own that feels certain may look like one of the things that can be put together and taken apart",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-emo-2",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "judgment-en-unitive",
+      "word": "judgment-en",
+      "stage": "unitive",
+      "text": "The person's eye may turn to the place before things are divided into good and bad. Both deciding and watching a collision may be received as one of the things in the flow",
       "basis": {
         "items": [
           "un-names",
@@ -32994,6 +33190,54 @@
       "compact": true
     },
     {
+      "id": "listening-mind-en",
+      "page": "listening-mind-en",
+      "lang": "en",
+      "term": "\"Listening to someone\"",
+      "title": "How \"listening to someone\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "What is likely to happen when listening to someone and when reading these practices (inference)"
+      },
+      "notes": [
+        "The basis column picks out, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on how other people are seen, how feelings are handled, and rules and rightness, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the practices on this page are received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to situations of listening to someone. The examples are made up. Even within one stage there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "listening-mind-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "listening-mind-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "listening-mind-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "listening-mind-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "listening-mind-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "listening-mind-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "listening-mind-en-construct-aware",
+          "label": "Construct-aware / Ego-aware"
+        }
+      ],
+      "compact": true,
+      "kind": "test"
+    },
+    {
       "id": "attention",
       "page": "attention",
       "lang": "ja",
@@ -33147,6 +33391,58 @@
         {
           "stage": "unitive",
           "reading": "judgment-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "judgment-en",
+      "page": "judgment-en",
+      "lang": "en",
+      "term": "\"Judgment\"",
+      "title": "How \"judgment\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How judgment may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"judgment\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on rules and being right, control and uncertainty, organizations, and so on. The original source does not directly describe how the word judgment is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to judgment. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "judgment-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "judgment-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "judgment-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "judgment-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "judgment-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "judgment-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "judgment-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "judgment-en-unitive"
         }
       ],
       "kind": "test"

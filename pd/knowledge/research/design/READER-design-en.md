@@ -267,7 +267,7 @@ Which academic fields project design stands on is in "[What Is Project Design?](
 
 Design whose object is the method of design itself is treated separately in "[What Is Metadesign?](metadesign-en.html)".
 
-Seen as a succession of decisions, design also becomes another way of saying judgment ("[What Is Judgment?](judgment.html#jd-definition)" (in Japanese)).
+Seen as a succession of decisions, design also becomes another way of saying judgment ("[What Is Judgment?](judgment-en.html#jd-definition)").
 
 ## How to do it
 

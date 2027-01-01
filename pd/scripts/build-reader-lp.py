@@ -138,6 +138,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 判断力とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/judgment/READER-judgment-en.md",
+        ROOT / "scripts/reader-judgment-en-template.html",
+        ROOT / "reader/judgment-en.html",
+        "flow",
+    ),
+    (
         # 判断力・意思決定のやり方・デザイン方法のデザイン方法を並べる目次（2026-12-26）。アダプタに育つかもしれない
         ROOT / "knowledge/research/judgment-ai-era/READER-judgment-ai-era.md",
         ROOT / "scripts/reader-judgment-ai-era-template.html",
@@ -2710,6 +2717,13 @@ PAGES = [
         ROOT / "knowledge/research/listening-mind/READER-listening-mind.md",
         ROOT / "scripts/reader-listening-mind-template.html",
         ROOT / "reader/listening-mind.html",
+        "flow",
+    ),
+    (
+        # 話を聞いているあいだ、自分の心をどう保つかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/listening-mind/READER-listening-mind-en.md",
+        ROOT / "scripts/reader-listening-mind-en-template.html",
+        ROOT / "reader/listening-mind-en.html",
         "flow",
     ),
     (

@@ -2621,7 +2621,7 @@
     "https://uminomae.github.io/project-design-theory/reader/consciousness-en.html",
     "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/judgment.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
     "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
@@ -3222,7 +3222,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/judgment-ai-era-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/judgment.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/production-apparatus-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
@@ -4452,7 +4452,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/judgment.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment-en.html",
     "https://uminomae.github.io/project-design-theory/reader/lack-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
@@ -4754,7 +4754,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/judgment.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment-en.html",
     "https://uminomae.github.io/project-design-theory/reader/kousou-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html",
@@ -7692,7 +7692,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-names-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html"
    ]
   },
@@ -8706,7 +8706,7 @@
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
     "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/judgment.html"
+    "https://uminomae.github.io/project-design-theory/reader/judgment-en.html"
    ]
   },
   {
@@ -8732,6 +8732,43 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/judgment-en.html",
+   "path": "pd/reader/judgment-en.html",
+   "title": "What Is Judgment? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/judgment-ai-era-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/attention-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/consciousness-hypothesis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment-ai-era-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/value-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/judgment.html",
    "path": "pd/reader/judgment.html",
    "title": "判断力とは | Project Design",
@@ -8741,14 +8778,12 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/judgment-ai-era-en.html",
     "https://uminomae.github.io/project-design-theory/reader/judgment-ai-era.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -10937,6 +10972,45 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
+   "path": "pd/reader/listening-mind-en.html",
+   "title": "Keeping Your Own Mind While Listening | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/holding-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/anxiety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/just-feeling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/loss-first-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
    "path": "pd/reader/listening-mind.html",
    "title": "話を聞いているあいだ、自分の心をどう保つか | Project Design",
@@ -10946,17 +11020,14 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/empathy-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -12639,6 +12710,7 @@
     "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpretation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-set-en.html",
     "https://uminomae.github.io/project-design-theory/reader/just-feeling-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
@@ -12646,6 +12718,7 @@
     "https://uminomae.github.io/project-design-theory/reader/lack-en.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership-en.html",
     "https://uminomae.github.io/project-design-theory/reader/letting-design-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/meeting-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html",
     "https://uminomae.github.io/project-design-theory/reader/middle-voice-en.html",
@@ -14276,7 +14349,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
@@ -15907,7 +15980,7 @@
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/service-design-12-1.html",
@@ -20327,7 +20400,7 @@
     "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpretation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/judgment.html",
+    "https://uminomae.github.io/project-design-theory/reader/judgment-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-set-en.html",
     "https://uminomae.github.io/project-design-theory/reader/just-feeling-en.html",
@@ -20343,7 +20416,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership-en.html",
     "https://uminomae.github.io/project-design-theory/reader/life-drivers-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/listening-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/looking-closer-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-history-en.html",

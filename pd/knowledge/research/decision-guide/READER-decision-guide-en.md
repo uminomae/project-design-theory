@@ -19,7 +19,7 @@ date: 2026-12-29
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>First, settle oneself, notice that a wave has risen, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back.</p>
-<p>What the word decision-making points to is in "<a href="decision-making.html#dm-definition">What Is Decision-Making</a>" (in Japanese), and how it connects with the word judgment is in "<a href="judgment.html#jd-do">What Is Judgment?</a>" (in Japanese).</p>
+<p>What the word decision-making points to is in "<a href="decision-making.html#dm-definition">What Is Decision-Making</a>" (in Japanese), and how it connects with the word judgment is in "<a href="judgment-en.html#jd-do">What Is Judgment?</a>".</p>
 </div>
 
 ## The steps up to deciding, and after deciding

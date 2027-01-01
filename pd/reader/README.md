@@ -202,6 +202,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `service-design-12-1.html` | `knowledge/research/service-design-12/READER-service-design-12-1.md`（サービス設計12箇条の第1条を、実際にやる・2026-12-28・工事中・noindex・やり方。第1条の言葉を働きごとに分けた手順） |
 | `service-design-12-2.html` | `knowledge/research/service-design-12/READER-service-design-12-2.md`（サービス設計12箇条の第2条を、実際にやる・2026-12-28・工事中・noindex・やり方。分かったつもりの所に気づいてから、一件ずつ見る手順） |
 | `listening-mind.html` | `knowledge/research/listening-mind/READER-listening-mind.md`（話を聞いているあいだ、自分の心をどう保つか・2026-12-28・工事中・noindex・やり方。小さなやり方 `#lm-<名>` を、ほかのページから小窓で呼ぶ） |
+| `listening-mind-en.html` | `knowledge/research/listening-mind/READER-listening-mind-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `service12-lib.html` | `knowledge/research/pjdhiro-service12-lib/READER-service12-lib.md`（サービス設計12箇条で使う、小さなやり方・2026-12-28・工事中・noindex・やり方。中身の正本は同じフォルダーの JSON。条のページから小窓で呼ぶ） |
 | `service12-lib-en.html` | `knowledge/research/pjdhiro-service12-lib/READER-service12-lib-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `c4-model.html`・`uml.html`・`dita.html`・`knowledge-type.html` | `knowledge/research/{c4-model,uml,dita,knowledge-type}/READER-*.md`（C4 モデルとは・UML とは・DITA とは・ナレッジタイプとは・2026-12-17・工事中・noindex。四つの見方の概念ページ。目次は site-architecture.html、当てはめは site-*.html。HOME の棚「ページの種類の目次」の子に、当てはめの次に置く。ひな形 `scripts/reader-*-template.html`） | flow |
@@ -231,6 +232,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `attention.html` | `knowledge/research/attention/READER-attention.md`（注意とは・副題「意識の入り口で、何が起きているのか」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。「AI の時代に、差になるスキルは何か」の注意の節から分けて広げた。ひな形 `scripts/reader-attention-template.html`） |
 | `attention-en.html` | `knowledge/research/attention/READER-attention-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `judgment.html` | `knowledge/research/judgment/READER-judgment.md`（判断力とは・副題「意思決定とデザインをする力」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。ひな形 `scripts/reader-judgment-template.html`） |
+| `judgment-en.html` | `knowledge/research/judgment/READER-judgment-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `judgment-ai-era.html` | `knowledge/research/judgment-ai-era/READER-judgment-ai-era.md`（AI 時代の判断力・2026-12-26・工事中・noindex・枠だけ。目次。ひな形 `scripts/reader-judgment-ai-era-template.html`） |
 | `judgment-ai-era-en.html` | `knowledge/research/judgment-ai-era/READER-judgment-ai-era-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `unconscious.html` | `knowledge/research/unconscious/READER-unconscious.md`（無意識とは・副題「意識に上らずに動いている側」・2026-12-25・工事中・noindex。Love駆動開発の第四部の章「無意識とは、何か」を分けた標準ライブラリの概念ページ。ひな形 `scripts/reader-unconscious-template.html`） |

@@ -2129,7 +2129,7 @@
      },
      {
       "label": "Current answer",
-      "text": "First, settle oneself, notice that a wave has risen, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back. What the word decision-making points to is in \"What Is Decision-Making\" (in Japanese), and how it connects with the word judgment is in \"What Is Judgment?\" (in Japanese)."
+      "text": "First, settle oneself, notice that a wave has risen, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back. What the word decision-making points to is in \"What Is Decision-Making\" (in Japanese), and how it connects with the word judgment is in \"What Is Judgment?\"."
      }
     ]
    }
@@ -4331,7 +4331,20 @@
     {
      "text": "現状分析力 → 創造の現状分析フレームワーク"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Judgment?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When someone says, “From now on, it's judgment that matters,” what is there to do? What is judgment the ability to do?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The dictionary describes judgment as the ability to recognize things correctly and evaluate them. This explanation leaves open what a person must be able to do to have that ability. pjdhiro sees judgment as another way of saying decision-making and design. Taken this way, judgment can be broken down into things to do. There are three: discerning what kind of case is at hand, choosing, and creating options to choose from (the division into three is Claude's). When these are things to do, they can be demonstrated and practiced with examples."
+     }
+    ]
+   }
   },
   "reader/julia-potential-hs.html": {
    "title": "起業家の進み方と、ジュリア集合の式",
@@ -5301,7 +5314,20 @@
      "label": "今の答え",
      "text": "相手の揺れは、聞く側にも移ることがあります。聞く側が揺れを抱えていられれば、相手の支えになります。守りに回って急がせると、圧になります（「恐れと囚われの状態遷移モデルとは」）。 そこで、相手を動かそうとする前に、自分の側を見ます。全部を順に行う必要はありません。いま困っている所の一つを、表から選んで開けます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Keeping Your Own Mind While Listening",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "While listening, a sense of urgency may arise, or the other person's awkwardness may pass over to the listener. Acting without noticing this can lead to rushing into advice or arguing the other person into agreement. How can the listener come back before that happens?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The other person's being shaken sometimes passes over to the listener too. If the listener can go on holding while shaken, that becomes support for the other person. If the listener turns to protecting and hurries the other person, that becomes pressure (\"What Is the Fear-and-Grip State Transition Model?\"). So before trying to get the other person to act, look at your own side. There is no need to go through everything in order. One practice for the difficulty at hand can be selected from the table and opened."
+     }
+    ]
+   }
   },
   "reader/looking-closer.html": {
    "title": "重力の井戸とは：細かく見ていくと、何が起きるか",

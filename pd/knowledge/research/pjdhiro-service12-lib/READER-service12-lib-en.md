@@ -78,7 +78,7 @@ date: 2027-01-01
 
 <!--OPEN-->
 
-<a id="s12-listening"></a>How to keep one's own state of mind while listening to people is used outside the 12 principles too. It is placed separately in “[Keeping Your Own Mind While Listening](listening-mind.html)” (in Japanese), and opens from the page of an article in a pop-up window in the same way.
+<a id="s12-listening"></a>How to keep one's own state of mind while listening to people is used outside the 12 principles too. It is placed separately in “[Keeping Your Own Mind While Listening](listening-mind-en.html)”, and opens from the page of an article in a pop-up window in the same way.
 
 ## Held questions
 

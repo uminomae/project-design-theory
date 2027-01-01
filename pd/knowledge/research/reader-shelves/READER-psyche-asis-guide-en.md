@@ -48,7 +48,7 @@ People Side of Current State Analysis is pjdhiro's way of looking at the current
 
 <!--OPEN-->
 
-- To use the method while listening to someone: [Keeping Your Own Mind While Listening](listening-mind.html) (in Japanese) (under construction)
+- To use the method while listening to someone: [Keeping Your Own Mind While Listening](listening-mind-en.html) (under construction)
 - To use the method when starting a new business: [The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html) (updated from time to time)
 - To find out how to respond after the analysis: there is a chapter inside the page of the detailed explanation.
 

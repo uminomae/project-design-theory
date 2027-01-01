@@ -29,7 +29,7 @@ date: 2027-01-01
 
 | What to look at | Page | What it covers |
 |---|---|---|
-| Judgment | [What Is Judgment?](judgment.html) (in Japanese) | The page provisionally defines judgment as the ability to make decisions and design, and opens it up into things to do |
+| Judgment | [What Is Judgment?](judgment-en.html) | The page provisionally defines judgment as the ability to make decisions and design, and opens it up into things to do |
 | How to make a decision | [How to Make a Decision](decision-guide-en.html) | The page looks, in order, at what is done up to deciding on one thing |
 | The method of designing a design method | [How the Project Design Flow Is Made](asis-tobe-loops-en.html) | The page shows in figures how a design method itself is made and how it is remade |
 

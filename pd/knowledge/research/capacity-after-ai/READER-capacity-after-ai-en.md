@@ -47,7 +47,7 @@ Which skills are likely to make a difference between people in the age of AI? Wh
 
 <a id="ca-skills"></a>Here are the eight skills, each with a short example. Claude supplied all the examples. The names of the abilities and the order in which they appear are also this page's arrangement.
 
-**Judgment: Deciding what to make, what to choose and where to stop.** For example, suppose AI comes up with ten ideas for a project. A person decides which to choose, whether to choose none of them and revise the question itself, and when to stop generating ideas. This site provisionally defines judgment as the ability to make decisions and design (“[What Is Judgment?](judgment.html)” (in Japanese)).
+**Judgment: Deciding what to make, what to choose and where to stop.** For example, suppose AI comes up with ten ideas for a project. A person decides which to choose, whether to choose none of them and revise the question itself, and when to stop generating ideas. This site provisionally defines judgment as the ability to make decisions and design (“[What Is Judgment?](judgment-en.html)”).
 
 **The ability to question: Spotting where there might be a hole.** For example, a well-written report might give one pause over who counted the figures and when. A way of seeing the whole through its vulnerable points appears in “[Knowing the Whole from Its Vulnerabilities](via-vulnerability-en.html)”.
 
@@ -212,7 +212,7 @@ The following pages on this site bear on the question raised here. They cannot b
 
 <b>A closer look at judgment</b>
 
-- [What Is Judgment?](judgment.html) (in Japanese, under construction): A page that provisionally defines judgment as the ability to make decisions and design, then looks at it in terms of what is done.
+- [What Is Judgment?](judgment-en.html) (under construction): A page that provisionally defines judgment as the ability to make decisions and design, then looks at it in terms of what is done.
 - [Judgment in the Age of AI](judgment-ai-era-en.html) (under construction): An entry page that sets out judgment, ways of making decisions and ways of designing design methods side by side.
 
 <b>Finding holes (how much is questioned and how much is checked)</b>

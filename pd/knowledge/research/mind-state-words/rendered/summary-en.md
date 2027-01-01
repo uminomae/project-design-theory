@@ -103,7 +103,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="attention" data-updated="2027-01-01" data-page="72" data-page-title="What Is Attention?" data-rows="8" data-basis="24"><summary><span class="msw-head">How "attention" is received<span class="msw-meta">What Is Attention? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="attention" data-updated="2027-01-01" data-page="73" data-page-title="What Is Attention?" data-rows="8" data-basis="24"><summary><span class="msw-head">How "attention" is received<span class="msw-meta">What Is Attention? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-attention" data-peek-title="How &quot;attention&quot; is received">
 
@@ -903,6 +903,41 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
+<details class="msw-word" data-yomi="judgment" data-updated="2027-01-01" data-page="74" data-page-title="What Is Judgment?" data-rows="8" data-basis="24"><summary><span class="msw-head">How "judgment" is received<span class="msw-meta">What Is Judgment? · 8 stages · last updated 2027-01-01</span></span></summary>
+
+<div id="msw-word-judgment" data-peek-title="How &quot;judgment&quot; is received">
+
+<p class="msw-where"><span class="msw-where__k">On the page</span><a href="judgment-en.html">What Is Judgment?</a></p>
+
+<div class="tablefit ks-stack">
+
+| Stage | Source statements used as the basis (Cook-Greuter) (number and heading) | How judgment may be received (inference) |
+|---|---|---|
+| Self-protective | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 Not feeling responsible for failure</a> (p.26)</li><li><span class="cell-list__k">Anxiety and fear</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-preocc">14 Being dominated, manipulated, deceived</a> (p.27)</li><li><span class="cell-list__k">Defenses</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 Blaming others, and projection</a> (p.27)</li></ul> | Judgment may be received as the shrewdness not to lose out and not to be deceived. When it misses, it may look like the fault of the other person or of luck |
+| Conformist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-feedback">5 Taking feedback as criticism</a> (p.31)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-boat">14 Not making waves</a> (p.31)</li><li><span class="cell-list__k">Organizations</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-lead">25 Expecting direction from above</a> (p.31)</li></ul> | Judgment may be received as something that those above have. Being told "you lack judgment" may sound like being blamed for having done something different from everyone else |
+| Expert | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-1">1 Does it measure up to one’s own ideas and standards?</a> (p.35)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 One right way</a> (pp.37–38); <a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 Standing out by expert knowledge</a> (p.37)</li></ul> | Judgment may be received as being able to produce the right answer from specialist knowledge. In other people's judgments, the places that do not fit one's own standards may catch the eye easily |
+| Achiever | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 Rewarded by good results</a> (p.45)</li><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-tm-ach-2">14 Proceeding by plan, and reviewing</a> (p.42)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 Control through knowledge, measurement and prediction</a> (p.50)</li></ul> | Judgment may be received as an ability for producing results. It may look like something that can be improved by investigating, measuring and reviewing |
+| Pluralist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-3">5 Judging becomes less frequent</a> (p.58); <a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-4">6 One’s own view is one interpretation too</a> (p.59)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 All views seem equally valid</a> (p.53)</li></ul> | The person may want to ask first by whose yardstick it is being said that something is "evaluated correctly". Judging may feel close to passing judgment on people |
+| Strategist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 The limits of what can be controlled</a> (p.64); <a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-design">26 Two values that depend on each other</a> (pp.66–67); <a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-paradox">27 Holding paradoxes and questions that cannot be solved</a> (p.71)</li></ul> | Judgment may be received as the power to go on deciding within the limits of what can be foreseen, while holding ways of seeing that do not fit together and values that are hard to reconcile. What to make into a question may also count as part of judgment |
+| Construct-aware / Ego-aware | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 Questioning again the certainty of emotions</a> (p.83)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 The habit of judging good and bad</a> (pp.80–81)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 Taking apart what was just built</a> (p.83)</li></ul> | The person's eye may turn to the very habit of judging. Even a judgment of one's own that feels certain may look like one of the things that can be put together and taken apart |
+| Unitive | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-drop">10 A drop in the pool of life’s workings</a> (p.88)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-names">13 No distinctions at the source</a> (p.88)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-conflict">15 Witnessing conflicts</a> (p.88)</li></ul> | The person's eye may turn to the place before things are divided into good and bad. Both deciding and watching a collision may be received as one of the things in the flow |
+
+</div>
+
+<details class="msw-notes"><summary>About this table</summary>
+
+This table infers how the word "judgment" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).
+
+The statements used as the basis are those on rules and being right, control and uncertainty, organizations, and so on. The original source does not directly describe how the word judgment is received. The facet name at the head of the basis column shows which feature was used as the basis.
+
+The inference column is Claude's inference, applying the basis in the same row to judgment. The original source has no table of this form.
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="julia set" data-updated="2027-01-01" data-page="57" data-page-title="What Is the Julia Set?" data-rows="8" data-basis="20"><summary><span class="msw-head">How "Julia set" is received<span class="msw-meta">What Is the Julia Set? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-julia-set" data-peek-title="How &quot;Julia set&quot; is received">
@@ -1068,6 +1103,36 @@ This table infers how the word "lack" may be received, on the basis of the descr
 The basis uses statements about fear, how people see themselves, control and uncertainty, and so on. The original source does not directly describe how the word lack is received. The facet name at the head of the basis column shows which feature was used as the basis.
 
 The inference column is Claude's inference, applying the basis in the same row to lack. The original source has no table of this form.
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="listening to someone" data-updated="2027-01-01" data-page="72" data-page-title="Keeping Your Own Mind While Listening" data-rows="7" data-basis="15"><summary><span class="msw-head">How "listening to someone" is received<span class="msw-meta">Keeping Your Own Mind While Listening · 7 stages · last updated 2027-01-01</span></span></summary>
+
+<div id="msw-word-listening-mind" data-peek-title="How &quot;listening to someone&quot; is received">
+
+<p class="msw-where"><span class="msw-where__k">On the page</span><a href="listening-mind-en.html">Keeping Your Own Mind While Listening</a></p>
+
+<div class="tablefit ks-stack">
+
+| Stage | Source statements used as the basis (number and heading) | What is likely to happen when listening to someone and when reading these practices (inference) |
+|---|---|---|
+| Self-protective | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-1">1 If one understands others, one can get them to act as one likes</a> (p.25); <a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 The more one is known, the more one is taken advantage of</a> (p.26)</li></ul> | The practices may be read as a way to get hold of what the other person really thinks. The part about looking at one's own being shaken may seem like leaving oneself open, and is likely to be skipped |
+| Conformist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-iskill">3 Basic interpersonal skills</a> (p.30)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 Canceling out negative feelings</a> (p.33)</li></ul> | They may be read as manners for listening pleasantly. Admitting that irritation has welled up is likely to seem like something bad |
+| Expert | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-3">7 Adding an opinion to come out on top</a> (p.38)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 One right way</a> (pp.37–38)</li></ul> | They may be read as the steps of the correct way to listen. While listening, the person is also likely to want to correct mistakes in what the other person says |
+| Achiever | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 Reflecting on one’s inner life</a> (p.45); <a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 Putting feelings and motives to use for goals</a> (p.49)</li><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 The urgency of time passing</a> (p.47)</li></ul> | They may be read as a tool for getting better results from listening. The part about reflecting on one's inner life is familiar, and the person is also likely to want to move on quickly to the main points |
+| Pluralist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-oth-5">8 A growing capacity to empathize and accept</a> (p.60)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 Relying on here-and-now experience and sensation</a> (p.56)</li></ul> | The part about relying on bodily sensations and feelings is likely to be familiar. The person is also likely to put their effort into staying close to the other person, with coming back left for later |
+| Strategist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-recipient">9 May make light of what the receiver asks for</a> (p.69)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 Strong feelings as clues</a> (p.69)</li></ul> | The person is likely to be able to read a strong feeling that has welled up as a clue. The wish to help the other person grow is also likely to come first, so that they overlook that the other person just wants to be listened to |
+| Construct-aware / Ego-aware | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 Watching thoughts and feelings come and go</a> (p.82)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 Questioning again the certainty of emotions</a> (p.83)</li></ul> | The line that divides what is one's own from what is the other person's is also likely to look provisional. The person may question again even the certainty of the feeling that has welled up |
+
+</div>
+
+<details class="msw-notes"><summary>About this table</summary>
+
+The basis column picks out, from the stage-by-stage descriptions of Cook-Greuter (2013), statements on how other people are seen, how feelings are handled, and rules and rightness, and lines them up by number and heading. The headings were given by Claude. The original source does not write about how the practices on this page are received. The author cautions that the description of the Construct-aware stage is more provisional than those up to the Strategist, because few people are at that stage and it relies on a sentence-completion test (p.74). The inference column is Claude's inference, applying the basis in the same row to situations of listening to someone. The examples are made up. Even within one stage there can be many ways of receiving it.
 
 </details>
 

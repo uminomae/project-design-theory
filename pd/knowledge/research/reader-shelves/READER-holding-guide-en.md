@@ -50,7 +50,7 @@ These are all chapters in “Connecting Holding to ‘the Holding of X’” (in
 <!--OPEN-->
 
 - Looking, before deciding, at the sense that something is off that remains: [How to Make a Decision](decision-guide-en.html)
-- Keeping one's own mind while listening to someone: [Keeping Your Own Mind While Listening](listening-mind.html) (in Japanese)
+- Keeping one's own mind while listening to someone: [Keeping Your Own Mind While Listening](listening-mind-en.html)
 - Taking in an emotion that has arisen: [The Process of Emotional Processing](emotional-processing-mine-en.html)
 - Looking at movements of the mind in terms of transitions between states: [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)
 - A way of thinking that starts with lack: [Kesson-Driven Thinking](../ks/?lang=en)
