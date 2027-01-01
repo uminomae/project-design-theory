@@ -19,6 +19,7 @@ html.ldd-dark {
     --gold: #d2b47c;
     --navy: #aebcff;
     --coral: #e58a97;
+    --green: #7fd3a0;
     /* --white は「明るい面・明るい文字」に使われている。ダークでは逆の役になる */
     --white: #0b1020;
 
