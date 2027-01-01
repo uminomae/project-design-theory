@@ -234,7 +234,7 @@ How words are received differently depending on the stage of ego development and
 
 **The words in detail**<br>The words defined provisionally in this introduction are looked at in detail on their own pages, from the original sources to how they are received at different stages: "[What Is a Project?](project.html)" (in Japanese), "[What Is Project Management?](project-management.html)" (in Japanese), "[What Is a Plan?](plan.html)" (in Japanese) and "[What Is Design?](design-en.html)". What the word *kōsō* has referred to is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese).
 
-**Deciding and thinking**<br>How people decide is in "[What Is Decision-Making?](decision-making.html)" (in Japanese), and definitions of thinking are in "[What Is Thinking?](thinking-en.html)" and "[What Is Reasoning?](reasoning.html)" (in Japanese).
+**Deciding and thinking**<br>How people decide is in "[What Is Decision-Making?](decision-making.html)" (in Japanese), and definitions of thinking are in "[What Is Thinking?](thinking-en.html)" and "[What Is Reasoning?](reasoning-en.html)".
 
 **Management studies and finance**<br>The readers on management studies and finance are gathered in "[Contents: Management Studies and Finance](shelf-org.html)" (in Japanese).
 

@@ -14396,6 +14396,109 @@
       }
     },
     {
+      "id": "hypothesis-thinking-en-self-protective",
+      "word": "hypothesis-thinking-en",
+      "stage": "self-protective",
+      "text": "Stating a hypothesis may be received as handing over a weak point for which one will be blamed if it turns out wrong",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-causal",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis-thinking-en-conformist",
+      "word": "hypothesis-thinking-en",
+      "stage": "conformist",
+      "text": "A hypothesis may be received as something for those above to decide. Offering a guess of one's own may look like overstepping",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-instr",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis-thinking-en-expert",
+      "word": "hypothesis-thinking-en",
+      "stage": "expert",
+      "text": "A hypothesis may be received as an answer that has to be right. If it turns out wrong, the person may feel that their professional ability has been doubted",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-crit",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis-thinking-en-achiever",
+      "word": "hypothesis-thinking-en",
+      "stage": "achiever",
+      "text": "Hypothesis thinking may be received as a way of proceeding for reaching results quickly. Even if a hypothesis turns out wrong, the person may think it is enough to measure and correct it",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-trust"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis-thinking-en-pluralist",
+      "word": "hypothesis-thinking-en",
+      "stage": "pluralist",
+      "text": "It may be received that every hypothesis contains the viewpoint of the person who set it up. What is made into the question may matter more to the person",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-problem",
+          "pl-distrust"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis-thinking-en-strategist",
+      "word": "hypothesis-thinking-en",
+      "stage": "strategist",
+      "text": "A hypothesis may be received as a foothold that can be corrected as one goes, for moving where no answer can be had",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-paradox",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis-thinking-en-construct-aware",
+      "word": "hypothesis-thinking-en",
+      "stage": "construct-aware",
+      "text": "The mind's own habit of being unable not to set up hypotheses may be what catches the eye. A hypothesis, once made, may also look like something that may be taken apart as soon as it is made",
+      "basis": {
+        "items": [
+          "ca-dismantle",
+          "ca-rules",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "hypothesis-thinking-en-unitive",
+      "word": "hypothesis-thinking-en",
+      "stage": "unitive",
+      "text": "Hypotheses and not-understanding may both be seen through as one and the same movement",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-goal"
+        ]
+      }
+    },
+    {
       "id": "three-axes-self-protective",
       "word": "three-axes",
       "stage": "self-protective",
@@ -26557,6 +26660,58 @@
         {
           "stage": "unitive",
           "reading": "hypothesis-thinking-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "hypothesis-thinking-en",
+      "page": "hypothesis-thinking-en",
+      "lang": "en",
+      "term": "\"Hypothesis thinking\"",
+      "title": "How \"hypothesis thinking\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How hypothesis thinking may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"hypothesis thinking\" (<em>kasetsu shikō</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on control and uncertainty, how one sees oneself, how others are seen, and so on. The original source does not directly describe how the term hypothesis thinking is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to hypothesis thinking. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "hypothesis-thinking-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "hypothesis-thinking-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "hypothesis-thinking-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "hypothesis-thinking-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "hypothesis-thinking-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "hypothesis-thinking-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "hypothesis-thinking-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "hypothesis-thinking-en-unitive"
         }
       ],
       "kind": "test"

@@ -120,6 +120,9 @@
   "reader/agile.html": [
    "class"
   ],
+  "reader/analogy-en.html": [
+   "class"
+  ],
   "reader/analogy.html": [
    "class"
   ],
@@ -461,6 +464,9 @@
   ],
   "reader/human-information-processing.html": [
    "interface"
+  ],
+  "reader/hypothesis-thinking-en.html": [
+   "class"
   ],
   "reader/hypothesis-thinking.html": [
    "class"
@@ -908,6 +914,9 @@
   ],
   "reader/reading-directions.html": [
    "tests"
+  ],
+  "reader/reasoning-en.html": [
+   "class"
   ],
   "reader/reasoning.html": [
    "class"

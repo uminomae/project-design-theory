@@ -109,7 +109,7 @@ For example, when going over the answers to a test, one may ask in one's mind, "
 
 <a id="th-plato-line"></a>In Book 6 of the *Republic*, Plato likens knowing to four sections of a single line. At its conclusion, what the mind does in studies such as geometry is called not reason but understanding (*dianoia*). This is because geometry starts from what has been provisionally placed (hypotheses) and descends to a conclusion, and does not ascend to the principle before the hypotheses. Understanding, it writes, is intermediate between opinion and reason. The faculties of the soul are four, from the top: reason, understanding, conviction and the perception of shadows, and the clearness of each is held to correspond to the degree of truth of its objects.
 
-Within the same "thinking", the thinking that descends step by step from something provisionally placed to a conclusion, and the thinking that ascends to the principle before it, are placed separately. The forms of the thinking that leads step by step to a conclusion (deduction, induction, hypothesis, analogy) are looked at in "[What Is Reasoning](reasoning.html)" (in Japanese).
+Within the same "thinking", the thinking that descends step by step from something provisionally placed to a conclusion, and the thinking that ascends to the principle before it, are placed separately. The forms of the thinking that leads step by step to a conclusion (deduction, induction, hypothesis, analogy) are looked at in "[What Is Reasoning](reasoning-en.html)".
 
 Sources: Plato, *Republic*, Book 6, 511d–e (Jowett translation; checked against the text of [Book 6 in MIT's Internet Classics Archive](http://classics.mit.edu/Plato/republic.7.vi.html); "understanding and not reason, as being intermediate between opinion and reason", and the passage on the four faculties).
 
@@ -210,7 +210,7 @@ As an example, Dewey gives an elementary case of thinking, lying between careful
 
 Picturing a human face in the shape of a cloud is the same in that one thing calls another to mind, but one does not even consider whether the face is really there. The two divide by whether one considers the connection between what is seen and what comes to mind, and treats what is seen as a ground for believing.
 
-The passage in which Dewey places the origin of thinking in a difficulty, and calls coming up with a prospect of a solution the heart of inference, is looked at in "[What Is Hypothesis Thinking](hypothesis-thinking.html#仮説は困ったところから出てくる)" (in Japanese).
+The passage in which Dewey places the origin of thinking in a difficulty, and calls coming up with a prospect of a solution the heart of inference, is looked at in "[What Is Hypothesis Thinking](hypothesis-thinking-en.html#hypotheses-come-out-of-difficulty)".
 
 <details><summary>Sources</summary>
 
@@ -508,8 +508,8 @@ Thinking about thinking is in "[What Is Metacognition](metacognition.html)" (in 
 
 <a id="th-reasoning"></a>Within thinking, the activity that draws a conclusion from what is known is called reasoning. The psychology dictionary of the American Psychological Association defines reasoning as "thinking in which logical processes of an inductive or deductive character are used to draw conclusions from facts or premises". Reasoning is placed as one form of thinking.
 
-- [What Is Reasoning](reasoning.html) (in Japanese, under construction): into how many kinds has reasoning been counted? In what relation have deduction, induction, hypothesis (abduction) and analogy been placed?
-  - [What Is Analogy?](analogy.html) (in Japanese, under construction): how have analogy as one form of reasoning, and the act of overlaying the structures of distant things, been studied?
+- [What Is Reasoning](reasoning-en.html) (under construction): into how many kinds has reasoning been counted? In what relation have deduction, induction, hypothesis (abduction) and analogy been placed?
+  - [What Is Analogy?](analogy-en.html) (under construction): how have analogy as one form of reasoning, and the act of overlaying the structures of distant things, been studied?
 
 <details><summary>Sources</summary>
 

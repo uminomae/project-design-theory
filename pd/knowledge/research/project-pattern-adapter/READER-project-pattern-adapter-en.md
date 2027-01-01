@@ -83,7 +83,7 @@ There are two questions to check.
 
 ### 2. Look for the joint — the same thing, or the same shape?
 
-Tell whether the two sides are talking about the same thing, or whether separate things have the same shape ("[What is connecting the two sides?](#ppa-core)"). When they are separate things, compare not how they look or the words but the way things are connected. The working by which what is known on one side is carried over to the other, with the overlap as the clue, has been studied as analogy ("[What Is Analogy?](analogy.html)", in Japanese).
+Tell whether the two sides are talking about the same thing, or whether separate things have the same shape ("[What is connecting the two sides?](#ppa-core)"). When they are separate things, compare not how they look or the words but the way things are connected. The working by which what is known on one side is carried over to the other, with the overlap as the clue, has been studied as analogy ("[What Is Analogy?](analogy-en.html)").
 
 There are three questions to check.
 
@@ -228,8 +228,8 @@ These pages explain the two ways of seeing that connect the two sides, and the w
 <a class="reader-linkcard glow-link" href="structural-similarity-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Structural Similarity?</span><span class="reader-linkcard__sub">Between separate things, the way the parts are connected looks as if it overlaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="analogy.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Analogy? (in Japanese)</span><span class="reader-linkcard__sub">How research has spoken of the working that overlays relations between things far apart.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/analogy.html</span></span>
+<a class="reader-linkcard glow-link" href="analogy-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Analogy?</span><span class="reader-linkcard__sub">How research has spoken of the working that overlays relations between things far apart.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/analogy-en.html</span></span>
 </a>
 </div>
 

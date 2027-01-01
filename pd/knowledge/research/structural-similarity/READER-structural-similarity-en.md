@@ -19,7 +19,7 @@ date: 2026-12-29
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>Structural similarity refers, among the things called analogy, to those whose structures are similar. It means that the way parts are connected to one another, rather than a surface such as color or size, is seen to overlap between separate things. This page writes it as <code>x₁, x₂, … , xₙ → f</code>. Each x is one object, and f is the form that is seen to overlap.</p>
-<p>When one and the same object is looked at through several ways of seeing, that is the matter of "<a href="blind-men-elephant.html" hreflang="ja">The Blind Men and the Elephant</a>" (in Japanese). The history of the words for analogy and the research on it are in "<a href="analogy.html" hreflang="ja">What Is Analogy?</a>" (in Japanese).</p>
+<p>When one and the same object is looked at through several ways of seeing, that is the matter of "<a href="blind-men-elephant.html" hreflang="ja">The Blind Men and the Elephant</a>" (in Japanese). The history of the words for analogy and the research on it are in "<a href="analogy-en.html">What Is Analogy?</a>".</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions under which it works</summary>
@@ -60,7 +60,7 @@ For example, "[The shape of debt across code, management, mind and comprehension
 
 This site's structural similarity does not say anything as strong as mathematical isomorphism. It is a term that allows both places that overlap and places that do not.
 
-What the words *ruisui*, *anarojī* and *ruihi* (three Japanese words for analogy) have referred to is gathered in "[What Is Analogy?](analogy.html#an-word)" (in Japanese).
+What the words *ruisui*, *anarojī* and *ruihi* (three Japanese words for analogy) have referred to is gathered in "[What Is Analogy?](analogy-en.html#an-word)".
 
 ## Where did the term structural similarity come from?
 
@@ -123,7 +123,7 @@ The form is also something that the one who looks has taken out. What remains wh
 |---|---|---|
 | [The blind men and the elephant](blind-men-elephant.html) (in Japanese) | One object is being looked at through several ways of seeing | <code>x → y₁, y₂, … , yₙ</code> |
 | Structural similarity | The same form is seen to overlap in separate objects | <code>x₁, x₂, … , xₙ → f</code> |
-| [Analogy](analogy.html) (*ruisui*, *anarojī*; in Japanese) | On the basis of points that are alike, inferring about one thing from what is known about another. The points that are alike may be on the surface or in the structure | <code>x₁ → x₂</code> |
+| [Analogy](analogy-en.html) (*ruisui*, *anarojī*; in Japanese) | On the basis of points that are alike, inferring about one thing from what is known about another. The points that are alike may be on the surface or in the structure | <code>x₁ → x₂</code> |
 
 </div>
 
@@ -135,7 +135,7 @@ The form is also something that the one who looks has taken out. What remains wh
 
 <a id="ss-vs-analogy"></a>The question for telling them apart is: is it the surface that is alike, or the way of being connected? Only things whose way of being connected overlaps are called structural similarity. Things that are alike only on the surface may give a clue for an analogy, but they are not included in structural similarity.
 
-Some research uses the word analogy narrowly from the start. Gentner called analogy the kind of comparison in which mainly relations overlap, and separated it from that in which only appearance overlaps ("[What Is Analogy?](analogy.html#an-relation)", in Japanese). Structural similarity is a term close to this narrower use.
+Some research uses the word analogy narrowly from the start. Gentner called analogy the kind of comparison in which mainly relations overlap, and separated it from that in which only appearance overlaps ("[What Is Analogy?](analogy-en.html#an-relation)"). Structural similarity is a term close to this narrower use.
 
 ### <span class="toc-sec"></span>An example that is hard to divide — the shape of debt
 
@@ -221,6 +221,6 @@ Claude wrote this page, taking up pjdhiro's question. pjdhiro decided to single 
 - Seiichi Nambara and Masato Asahina (1965) "[ニコチン酸構造類似体としてのピリダジン化合物の微生物にたいする作用](https://www.jstage.jst.go.jp/article/vso/32/1/32_KJ00002904050/_article/-char/ja/)" [Action on microorganisms of pyridazine compounds as structural analogs of nicotinic acid], *Bitamin* [Vitamins], vol. 32, no. 1, p. 138 (in Japanese; abstract of a conference presentation; checked against the text)
 - Miyuki Hosono (2006) "[子どもの類推の発達 — 関係類似性に基づく推論](https://www.jstage.jst.go.jp/article/jjep1953/54/3/54_300/_article/-char/ja/)" [The development of children's analogy: inference based on relational similarity], *Kyōiku shinrigaku kenkyū* [Japanese Journal of Educational Psychology], vol. 54, no. 3, pp. 300–311 (in Japanese; checked against the text; the example of structural similarity is on p. 301, and the result for age 6 is in the abstract on p. 300)
 - [Cook-Greuter, S. R. (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making" (checked against the text of the prepublication version made public by the author; the page numbers in the table of stages are the printed pages of this version)
-- The bibliographic details of Gentner's paper are in the sources of "[What Is Analogy?](analogy.html#an-sources)" (in Japanese).
+- The bibliographic details of Gentner's paper are in the sources of "[What Is Analogy?](analogy-en.html#an-sources)".
 
 </details>

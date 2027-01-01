@@ -134,7 +134,7 @@ Thinking that narrows ideas (convergent thinking) includes finding the weak poin
 
 This definition puts not only "generating" but also "evaluating" and "improving" into creative thinking. Creative thinking is not only the moment when a new idea occurs to you.
 
-<a id="ct-hypothesis"></a>Of these, the stage of "generating" can be read as the place of thinking that makes hypotheses: thinking that first sets up an explanation not yet confirmed and goes forward with it. Where Dewey and Peirce placed hypothesis in a line of thought, and what they wrote moves that thinking, is on "[仮説思考とは](hypothesis-thinking.html)" (What Is Hypothesis Thinking, in Japanese).
+<a id="ct-hypothesis"></a>Of these, the stage of "generating" can be read as the place of thinking that makes hypotheses: thinking that first sets up an explanation not yet confirmed and goes forward with it. Where Dewey and Peirce placed hypothesis in a line of thought, and what they wrote moves that thinking, is on "[仮説思考とは](hypothesis-thinking-en.html)" (What Is Hypothesis Thinking, in Japanese).
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -235,11 +235,11 @@ What to do in what order is 🚧 under construction.
 
 <a id="ct-ldd"></a>The things Love-Driven Development may relate to, set out from here on, are all Claude's view, not things that have been confirmed.
 
-Love-Driven Development is pjdhiro's theory from naive personal experience, which sees what moves a project as "something I want to call Love". Here are two things it may relate to. How the drivers of hypothesis thinking relate to Love-Driven Development is on "[仮説思考とは](hypothesis-thinking.html#ht-ldd)" (in Japanese).
+Love-Driven Development is pjdhiro's theory from naive personal experience, which sees what moves a project as "something I want to call Love". Here are two things it may relate to. How the drivers of hypothesis thinking relate to Love-Driven Development is on "[仮説思考とは](hypothesis-thinking-en.html#ht-ldd)".
 
 <b>First: development that is not only carried forward by intention.</b> Love-Driven Development sees development not only as something carried forward by intention but also as a phenomenon of being developed by the self one is not aware of and by the surrounding environment ("[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)").
 
-Poincaré's unconscious work and Peirce's "Direct endeavor can achieve almost nothing" ("[仮説思考とは](hypothesis-thinking.html#ht-agapasm)", in Japanese) seem to write the same thing on the side of ideas.
+Poincaré's unconscious work and Peirce's "Direct endeavor can achieve almost nothing" ("[仮説思考とは](hypothesis-thinking-en.html#ht-agapasm)") seem to write the same thing on the side of ideas.
 
 <b>Second: the five stages of creation.</b> The five stages of creation that Love-Driven Development takes as its base (field, wave, edge, vortex, bundle; "[What shape does creation take?](ldd-creation-en.html)") and Wallas's four stages differ in number and in where they cut.
 

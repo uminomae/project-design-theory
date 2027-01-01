@@ -307,7 +307,7 @@ In the three papers read for this page, the word abduction itself does not appea
 
 Peirce also writes that, since retroduction does not give certainty, the hypothesis must be tested. Even so, he writes that every plank of the bridge by which science advances is first laid by retroduction. Those planks are, in his way of writing, the spontaneous conjectures of instinctive reason.
 
-"[What Is Hypothesis Thinking](hypothesis-thinking.html)" (in Japanese) looks at where this inference of making hypotheses falls within the general definition of creative thinking and the research on it, and at what writers have said drives the making of hypotheses.
+"[What Is Hypothesis Thinking](hypothesis-thinking-en.html)" looks at where this inference of making hypotheses falls within the general definition of creative thinking and the research on it, and at what writers have said drives the making of hypotheses.
 
 <details><summary>More — key sentences of the original</summary>
 

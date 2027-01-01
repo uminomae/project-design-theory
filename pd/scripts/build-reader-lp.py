@@ -786,6 +786,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 仮説思考とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/hypothesis-thinking/READER-hypothesis-thinking-en.md",
+        ROOT / "scripts/reader-hypothesis-thinking-en-template.html",
+        ROOT / "reader/hypothesis-thinking-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/creative-thinking/READER-creative-thinking.md",
         ROOT / "scripts/reader-creative-thinking-template.html",
         ROOT / "reader/creative-thinking.html",
@@ -1946,6 +1953,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 推論とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reasoning/READER-reasoning-en.md",
+        ROOT / "scripts/reader-reasoning-en-template.html",
+        ROOT / "reader/reasoning-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/nondual/READER-nondual.md",
         ROOT / "scripts/reader-nondual-template.html",
         ROOT / "reader/nondual.html",
@@ -2134,6 +2148,13 @@ PAGES = [
         ROOT / "knowledge/research/analogy/READER-analogy.md",
         ROOT / "scripts/reader-analogy-template.html",
         ROOT / "reader/analogy.html",
+        "flow",
+    ),
+    (
+        # 類推とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/analogy/READER-analogy-en.md",
+        ROOT / "scripts/reader-analogy-en-template.html",
+        ROOT / "reader/analogy-en.html",
         "flow",
     ),
     (

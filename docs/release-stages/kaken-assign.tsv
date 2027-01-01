@@ -7,6 +7,7 @@ page	about	-	reader/about.html	このサイトについての道案内（中身�
 page	abilities	-	reader/abilities.html	並びのページ（能力のジャンルの入口）
 page	abilities-en	-	reader/abilities-en.html	英語版
 page	analogy	80030 10040	reader/analogy.html	類推の構造写像・問題解決の転移
+page	analogy-en	-	reader/analogy-en.html	英語版
 page	angle-rotation	11020 12010 09040	reader/angle-rotation.html	角度・三角関数・学校の数学の順
 page	anshin	01020 01040 10010	reader/anshin.html	達磨安心・語の来歴・山岸の安心と信頼
 page	anxiety	10030 52030	reader/anxiety.html	新田（精神科医）の定義
@@ -70,6 +71,7 @@ page	creation-framework-en	-	reader/creation-framework-en.html	英語版
 page	creation-framework-use	-	reader/creation-framework-use.html	やり方のページ（主に扱う小区分は置かない）
 page	creation-framework-use-en	-	reader/creation-framework-use-en.html	英語版
 page	hypothesis-thinking	01010 01080	reader/hypothesis-thinking.html	仮説思考とは（ヒューウェル・パース・デューイ・アブダクションと仮説演繹法の言い方、駆動源）
+page	hypothesis-thinking-en	-	reader/hypothesis-thinking-en.html	英語版
 page	darwin-historical-sketch-ja	45020 01080	translations/darwin-historical-sketch-ja.html	対訳
 page	darwin-wallace-1858-ja	45020 01080	translations/darwin-wallace-1858-ja.html	対訳
 page	decision-making	07060 10040 07010	reader/decision-making.html	意思決定
@@ -207,6 +209,7 @@ page	rankine-mechanical-action-of-heat-ja	01080 19020	translations/rankine-mecha
 page	reading-directions	-	reader/reading-directions.html	道案内のページ（各ページの読み方の一覧。中身は呼ぶ先のページの側）
 page	reading-directions-en	-	reader/reading-directions-en.html	英語版
 page	reasoning	01010	reader/reasoning.html	推論の種類
+page	reasoning-en	-	reader/reasoning-en.html	英語版
 page	rotation-multiplication	11010	reader/rotation-multiplication.html	数学 III の前提
 page	rotation-multiplication-en	-	reader/rotation-multiplication-en.html	英語版
 page	shelf-ai-society	-	reader/shelf-ai-society.html	並び

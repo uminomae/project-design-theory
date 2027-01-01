@@ -112,13 +112,13 @@ Under fluid intelligence (Gf) are placed abilities that divide reasoning more na
 
 </div>
 
-In the right-hand column, this page has put briefly, in the names of the forms of reasoning, what the draft of definitions writes: that RG is deduction, and I is reasoning from cases to a rule. How deduction, induction, hypothesis and analogy have been divided is looked at in "[What Is Reasoning?](reasoning.html)" (in Japanese).
+In the right-hand column, this page has put briefly, in the names of the forms of reasoning, what the draft of definitions writes: that RG is deduction, and I is reasoning from cases to a rule. How deduction, induction, hypothesis and analogy have been divided is looked at in "[What Is Reasoning?](reasoning-en.html)".
 
 In a paper of 2023 looking back on thirty years of Carroll's arrangement, McGrew sets side by side factor analyses of two versions (WJ-R and WJ III) of the set of intelligence tests called the Woodcock–Johnson. There, what defined the fluid intelligence factor most strongly was the induction task (a task of finding a concept from examples).
 
 The verbal analogies task (questions of the kind "the relation between A and B is like the relation between C and D"), on the other hand, came out only weakly tied to fluid intelligence in Carroll's analysis of the WJ-R. In the original source this task is held from the start to be a test of verbal analogy that loads on both fluid and crystallized intelligence.
 
-A problem in the form of analogy may become representative of fluid intelligence when posed with figures, and lean toward the side of knowledge as well when posed with words. This is what this page has inferred from the results of this set of tests. The working that lays the structures of things far removed from each other one over the other is looked at in "[What Is Analogy?](analogy.html)" (in Japanese).
+A problem in the form of analogy may become representative of fluid intelligence when posed with figures, and lean toward the side of knowledge as well when posed with words. This is what this page has inferred from the results of this set of tests. The working that lays the structures of things far removed from each other one over the other is looked at in "[What Is Analogy?](analogy-en.html)".
 
 In the 2023 paper McGrew recommends seeing the theories of Cattell, Horn and Carroll not as one CHC theory but as a family of related "CHC theories". Of the three differences, the most conspicuous is, here too, whether g is given a place. The table of broad abilities also goes on being revised, for example with emotional intelligence newly added.
 

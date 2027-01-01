@@ -163,7 +163,7 @@ There are other methods that write the same two things. The first below is a met
 
 </div>
 
-The row on logical thinking follows a definition that pjdhiro gave to beginners in broad strokes, at the risk of being misunderstood. The strict ways of dividing inference are in “[What Is Reasoning](reasoning.html)” (in Japanese).
+The row on logical thinking follows a definition that pjdhiro gave to beginners in broad strokes, at the risk of being misunderstood. The strict ways of dividing inference are in “[What Is Reasoning](reasoning-en.html)”.
 
 pjdhiro sees “what?” and “why?” as enough for practical use, and design as what comes to need the description of relations other than reasons as well. Other relations include, for example, “is a kind of” and “is a part of”, and translation, as with an adapter.
 

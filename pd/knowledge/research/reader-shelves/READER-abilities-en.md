@@ -37,8 +37,8 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 
 - [Contents: Cognitive Abilities](cognitive-abilities-en.html) (under construction): how has what is counted as cognitive ability been divided up? How do thinking and intelligence differ? It is a guide to the following pages.
   - [What Is Thinking?](thinking-en.html) (under construction): what has the word "think" been used to point to, in the history of philosophy and in psychology?
-    - [What Is Reasoning?](reasoning.html) (in Japanese) (under construction): how many kinds of reasoning have been counted? How have deduction, induction, hypothesis (abduction) and analogy been placed in relation to one another?
-      - [What Is Analogy?](analogy.html) (in Japanese) (under construction): how has the mental process of mapping the structure of one thing onto that of another, distant thing been studied?
+    - [What Is Reasoning?](reasoning-en.html) (under construction): how many kinds of reasoning have been counted? How have deduction, induction, hypothesis (abduction) and analogy been placed in relation to one another?
+      - [What Is Analogy?](analogy-en.html) (under construction): how has the mental process of mapping the structure of one thing onto that of another, distant thing been studied?
   - [What Is Information Processing?](information-processing-en.html) (under construction): what does information processing point to? How do the processing of symbols and the processing of emotions bear on each other?
     - [Design Patterns of Information Processing](information-processing-patterns-en.html) (under construction): what patterns appear again and again in information processing?
   - [What Is Intelligence?](intelligence-structure-en.html) (under construction): in what ways have the scores of intelligence tests been sorted into groups? It looks at the general factor, fluid and crystallized intelligence, and CHC.
@@ -53,7 +53,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 <!--OPEN-->
 
 - [What Is Creative Thinking?](creative-thinking-en.html) (under construction): what does the term creative thinking point to? Through what process are new ideas born?
-  - [What Is Hypothesis Thinking?](hypothesis-thinking.html) (in Japanese) (under construction): how does the thinking that forms hypotheses relate to creative thinking, and what moves it?
+  - [What Is Hypothesis Thinking?](hypothesis-thinking-en.html) (under construction): how does the thinking that forms hypotheses relate to creative thinking, and what moves it?
 - [Definitions of Creation](creation-definition-en.html) (under construction): what does the word "creation" point to?
 - [What Is Decision-Making?](decision-making.html) (in Japanese) (under construction): what is one doing when one makes a decision? How do people actually decide?
 - The ability to apply a conjugate vector (under construction): what is the power to apply the reverse of a misalignment, in the direction and size that match it?

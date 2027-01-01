@@ -867,7 +867,27 @@
      "label": "注意",
      "text": "このページは、類推の研究を並べるもので、誰かの類推の力を測ったり比べたりするものではありません。英文の訳は Claude です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Analogy?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How has the working of laying the structures of distant things over one another been studied in psychology and cognitive science? Where does that working give rise to new hypotheses?"
+     },
+     {
+      "text": "The chapter “The seat of analogy changes with the way of counting” of “What Is Reasoning?” looked at where the classics of logic have placed analogy. Analogy had entered into every one of the forms, deduction, induction and hypothesis, and did not fit wholly into any. As a continuation, this page reads the research that took analogy out as one working. It is written by Claude from reading the original sources."
+     },
+     {
+      "label": "Current answer",
+      "text": "Since the 1980s, analogy has been studied as a working that lays over one another not the appearance of things but the relations between things. Gentner saw a system whose relations are connected by higher-order relations as more easily carried over. Holyoak and colleagues held that, besides structure, closeness of meaning and purpose also have an effect on what is laid over what. Hofstadter and colleagues turned their eyes to the side of perception, which decides what is seen as alike. In experiments it has been shown again and again that examples from distant domains are useful if used, yet are not easily recalled of one's own accord. When people compare two examples that can be used for the answer, more of them give the answer without a hint, and the authors see this as the common structure having been taken out and having become easier to recall. The ability to see relations grows stronger as children grow. In the task right after, the group that made answers to distant analogies gave more answers based on relations than the group that made answers to close analogies. Where hypotheses arise, analogy is placed as a working that puts out conjectures not yet checked. There are the examples of Maxwell and Kepler, and in observations of laboratory meetings, the analogies that formed hypotheses were mostly taken from domains neither too near nor too far. What has the word analogy referred to?: the history of the word, and its breadth, spanning both surface and structure. Analogy lays over one another not things but relations: Gentner's theory of structure mapping. What is laid over what is not decided by structure alone: the theory of multiple constraints, and the view from the side of perception. Distant examples are not easily recalled: experiments on solving problems, and the effect of comparing two examples. The ability to see relations grows, and changes with one's mental set: experiments on development, on the components of tasks and on mental set, and a view of it as a feature of human cognition. Where does analogy give rise to hypotheses?: Maxwell, Kepler, and observations of laboratory meetings. The working of laying structures over one another enters everywhere into thinking: the answer to the question, and how this connects to other pages."
+     },
+     {
+      "label": "Note",
+      "text": "This page lines up research on analogy. It does not measure or compare anyone's ability at analogy. In the Japanese original, the translations of English texts are by Claude."
+     }
+    ]
+   }
   },
   "reader/angle-rotation.html": {
    "title": "角度とは",
@@ -3236,7 +3256,26 @@
      "label": "今の答え",
      "text": "「仮説思考」という語は、経営の書き手が、情報が少ない段階から結論の見当を先に立てて仕事を進めるやり方を指して使ってきた語で、哲学・心理学では、仮説・アブダクション・仮説演繹法の語で言われてきました。仮説を立てる思考は、創造的思考の過程の中で、考えを思いつく段に当たる、と読めます。パースは、仮説を立てる推論を、探究の第一段階に置きました。その思考を何が動かすかは、論ごとに違う面が書かれています。疑い、困りごと、驚き、目的の無い遊び、失敗の続き、美の感覚、考えそのものへの引き寄せです。パースは、考えそのものへの引き寄せによって考えが育つ様式を、愛による発展と呼びました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Hypothesis Thinking?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the term hypothesis thinking refer to? How does it relate to creative thinking, and what is it that moves that thinking?"
+     },
+     {
+      "text": "When the definitions of creative thinking and the research on it were being looked into, pjdhiro asked the following."
+     },
+     {
+      "text": "pjdhiro's question (translated by Claude): Look into whether hypothesis thinking relates to creative thinking, too. Peirce seems likely to relate, through abduction. If so, the question of the driving source of hypothesis thinking also arises."
+     },
+     {
+      "label": "Current answer",
+      "text": "\"Hypothesis thinking\" (kasetsu shikō) is a term that Japanese writers on management have used for a way of working in which one sets up a guess at the conclusion first, from a stage when there is little information. In philosophy and psychology, the matter has been described with the words hypothesis, abduction and hypothetico-deductive method. Thinking that makes hypotheses can be read as corresponding, within the process of creative thinking, to the stage where ideas occur to one. Peirce placed the inference that makes hypotheses at the first stage of inquiry. As for what moves that thinking, each theory writes of a different face: doubt, difficulty, surprise, play without a purpose, a run of failures, the sense of beauty, and being drawn to the idea itself. Peirce called the mode in which thought grows by being drawn to the idea itself development by love."
+     }
+    ]
+   }
   },
   "reader/influences.html": {
    "title": "影響を受けた論",
@@ -6088,7 +6127,29 @@
      "label": "今の答え",
      "text": "読んだ論者の多くは、結論が前提から必ず出るかを、推論を分ける切れ目の一つにしています。アリストテレスは前提から「必ず出てくる」シュロギスモス（三段論法とも訳されます）を帰納から分け、パースは分析的か総合的かで分けました。カントは、まず間に立つ判断が要るかで直接と間接の推理に分け、そのあとで、結論に必然を与えるかで理性の推理と判断力の推理を分けました。いまの哲学の事典は、前提が結論を必ず支えるか、確からしくするだけかで分ける説明を、いくつかある案の一つとして紹介し、少なくとも入門向けの説明では分け方に合意は無い、と書いています。分け方が主に割れるのは、必ず出ない側です。この側は知識を広げる側とほぼ重なりますが、ぴったりとは重なりません。パースは、確からしくしか出ない演繹（袋の豆の 3 分の 2 が白いと分かっていれば、無作為に取った一握りも、おそらくおよそ 3 分の 2 が白い）も挙げています。ミルは、推論はふつう帰納と推理の二つと言われる、と紹介したうえで、その両方の基礎に、個別のことから個別のことへ進む推論を置きました。アリストテレスは『トピカ』で問答の議論をシュロギスモスと帰納に分け（『分析論前書』では、事例を尽くした帰納の結論は必ず成り立つとしています）、カントは必ず出ない側を帰納と類推に、パースは 1883 年の論文で、引くのが数えられるものか性質かで、帰納と仮説に分けました。数が二つにも三つにもなるのは、ここをどう切るかの違いです。類推の置き場はさらに割れ、帰納の一つ、あるいは完全な帰納に届かない議論（アリストテレス・ミル）、帰納と並ぶ一つ（カント）、三つの形の組み合わせ（パース）、事実についての推論すべての土台（ヒューム）と、互いに食い違います。必ず出る側にも異論があり、ミルは、三段論法の結論は前提に先に入っているという批判に、反論できないと認めました。 ここから、このページは次のように定めます（このページの読み）。推論とは、分かっていることから分かっていないことを引き出す働きです。その形を、このページでは、まず結論が前提から必ず出るかで二つに分けます。必ず出ない側は、何が似ていると当てにするかで分かれます。見ていない事例が見た事例に似ていること（帰納）、性質の合う説明が当たっていること（仮説）、似ている一つが別の一つに似ていること（類推）です。必ず出る側は前提の外へ出ず、広げる側はどれも「似ている」ことを当てにするので、どの形も、それだけでは結論を確かにしきれません。 推論は、いくつに数えられてきたか：二つ・三つの数え方と三段の分け方を、誰が、何を単位に数えたかで並べます。 四つの形を、何から何へ推論するかで並べる：このページが並べる四つの形を、何から何へ推論するかと、それだけでは何を確かにできないかで見ます。 演繹は、必ず出るが、前提の外へは出ない：アリストテレスの定義、三段論法と順に導くこととを分けて見たデカルト、ミルの「論点先取ではないか」という問いです。 帰納は、未来が過去に似ることを、事例では示せない：ヒュームの問いと、パースの「引く数を増やせば直っていく」という見方です。 仮説は、性質を引くので、厳密には数えられない：パースが仮説を帰納と見分けた所です。 類推の席は、数え方で変わる：五人が類推をどこに置いたかを並べます。 分けた形は、互いの中に見つかる：問いへの答えと、ほかのページへのつながりです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Reasoning?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Into how many kinds has reasoning been counted? Among them, in what relation have deduction, induction, hypothesis (abduction) and analogy been placed, and what can each not make certain by itself alone?"
+     },
+     {
+      "text": "When talking about how to sort out thinking and reasoning, in order to think about what creative thinking is, pjdhiro said the following."
+     },
+     {
+      "text": "pjdhiro's words (translated by Claude): There's a lot that isn't sorted out, but I want to separate things one by one, and in the end encompass them. To think about \"what is creative thinking?\", I want to gather what is generally trusted, such as thinking and reasoning. How it has been described until now."
+     },
+     {
+      "text": "Of these, this page looks at reasoning, from how it has been counted and described until now. The answer is written by Claude from reading the original sources."
+     },
+     {
+      "label": "Current answer",
+      "text": "Many of the authors read make whether the conclusion follows necessarily from the premises one of the cuts that divide reasoning. Aristotle separates from induction the syllogismos (also translated as syllogism), which \"follows of necessity\" from the premises, and Peirce divided by whether reasoning is analytic or synthetic. Kant first divided inferences into immediate and mediate by whether an intermediate judgment is needed, and then divided inferences of reason from inferences of the power of judgment by whether they give necessity to the conclusion. A present-day encyclopedia of philosophy introduces, as one of several proposals, the explanation that divides by whether the premises necessarily support the conclusion or only make it probable, and writes that, at least in explanations for beginners, there is no agreement on how to divide. Where the ways of dividing mainly split is the side on which the conclusion does not follow necessarily. This side nearly overlaps with the side that widens knowledge, but not exactly. Peirce also gives a deduction that yields only probability (if one knows that two thirds of the beans in a bag are white, then of a handful taken at random, too, probably about two thirds are white). Mill, after introducing that reasoning is commonly said to be of two kinds, induction and ratiocination, placed at the foundation of both an inference that goes from particulars to particulars. Aristotle, in the *Topics*, divided dialectical arguments into syllogismos and induction (in the *Prior Analytics* he holds that the conclusion of an induction that has gone through all the cases holds necessarily); Kant divided the side that does not follow necessarily into induction and analogy; and Peirce, in a paper of 1883, divided it into induction and hypothesis by whether what is drawn is numerable things or characters. That the number comes to be two or three is a difference in how this part is cut. The place of analogy splits further: one kind of induction, or an argument that does not amount to a complete induction (Aristotle, Mill); one that stands beside induction (Kant); a combination of the three forms (Peirce); the foundation of all reasoning about matters of fact (Hume). These do not agree with one another. There are objections to the side that follows necessarily, too: Mill acknowledged that he could not refute the criticism that the conclusion of a syllogism is already contained in its premises. From here, this page fixes the following (this page's reading). Reasoning is the working of drawing out, from what is known, what is not known. This page first divides its forms into two by whether the conclusion follows necessarily from the premises. The side that does not follow necessarily divides by what one counts on as being alike: that cases one has not seen are like the cases one has seen (induction), that an explanation whose characters fit is correct (hypothesis), and that one thing is like another (analogy). The side that follows necessarily does not go outside the premises, and every form on the side that widens counts on being \"alike\", so no form can, by itself alone, make its conclusion fully certain. Into how many kinds has reasoning been counted?: lines up the ways of counting two and three kinds, and the three-tier division, by who counted and by what unit. Lining up the four forms by what they reason from and to: looks at the four forms this page lines up by what each reasons from and to, and by what it cannot make certain by itself alone. Deduction follows necessarily, but does not go outside the premises: Aristotle's definition, Descartes, who saw the syllogism and deriving in order as separate, and Mill's question of whether it is not begging the question. Induction cannot show by cases that the future resembles the past: Hume's question, and Peirce's view that it corrects itself as more is drawn. Hypothesis draws characters, which cannot be strictly counted: where Peirce told hypothesis apart from induction. The seat of analogy changes with the way of counting: lines up where five authors placed analogy. The forms that were divided are found within one another: the answer to the question, and how this connects to other pages."
+     }
+    ]
+   }
   },
   "reader/requirements-definition.html": {
    "title": "要件定義とは",
@@ -7194,7 +7255,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Structural similarity refers, among the things called analogy, to those whose structures are similar. It means that the way parts are connected to one another, rather than a surface such as color or size, is seen to overlap between separate things. This page writes it as x₁, x₂, … , xₙ → f. Each x is one object, and f is the form that is seen to overlap. When one and the same object is looked at through several ways of seeing, that is the matter of \"The Blind Men and the Elephant\" (in Japanese). The history of the words for analogy and the research on it are in \"What Is Analogy?\" (in Japanese)."
+      "text": "Structural similarity refers, among the things called analogy, to those whose structures are similar. It means that the way parts are connected to one another, rather than a surface such as color or size, is seen to overlap between separate things. This page writes it as x₁, x₂, … , xₙ → f. Each x is one object, and f is the form that is seen to overlap. When one and the same object is looked at through several ways of seeing, that is the matter of \"The Blind Men and the Elephant\" (in Japanese). The history of the words for analogy and the research on it are in \"What Is Analogy?\"."
      }
     ]
    }

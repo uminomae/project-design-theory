@@ -429,6 +429,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/analogy-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/analogy.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
@@ -1041,6 +1046,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/human-information-processing.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1749,6 +1759,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/reasoning-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/reasoning.html</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
@@ -2065,7 +2080,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/structural-similarity-en.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

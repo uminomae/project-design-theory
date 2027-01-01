@@ -73,3 +73,4 @@
 - fear-stages-personality・fear-stages-use・breath-filter・to-james・nonaka-complement-hs：fear-stages-personality の題は、日本語の題（恐れにつなぐ）に合わせ、先に訳してあった別のページの中の呼び名もそろえた。論文の題で日本語だけのものは、原題のまま置いた。
 - zen-circle-hs・julia-potential-hs・requirements-help・business-design-syllabus・design-flow：円相と起業家の問いの動く図は、図の中の字と知らせも英語にした。design-flow の共有画像は、英語の画面の図をそのまま撮った。requirements-help の標準の名は、英語の原題があるものは原題、日本の文書は原題に英語の意味を添えた。
 - emotion・executive-functions・consciousness・intelligence-structure・unsupported-ability-models：段階の表は英語の表を `mind-state-words.json` に置いた（emotion・consciousness）。consciousness の翻訳語の歴史は、日本語の語と読みを残して英語の意味を添えた。
+- reasoning・analogy・hypothesis-thinking：「推測」は本文では conjecture、段階の表の列では inference。「構え」（直前の課題で変わるもの）は mental set、「近い類推・遠い類推」は close・distant analogies。hypothesis-thinking のやり方は、印でなく畳みで置いた。
