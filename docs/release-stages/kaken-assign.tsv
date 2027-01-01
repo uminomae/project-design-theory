@@ -65,6 +65,7 @@ page	wef-2027-skills-en	-	reader/wef-2027-skills-en.html	英語版
 page	talent-management	-	reader/talent-management.html	道案内（人材管理の四つの働きに、このサイトのページを当てた表）
 page	talent-management-en	-	reader/talent-management-en.html	英語版
 page	complex-plane	-	reader/complex-plane.html	目次のページ（複素数の法則十七）
+page	complex-plane-en	-	reader/complex-plane-en.html	英語版
 page	creative-thinking	10020 09010 01010	reader/creative-thinking.html	PISA の定義・創造性の心理
 page	creative-thinking-en	-	reader/creative-thinking-en.html	英語版（区分は日本語版に合わせる）
 page	creation-framework	-	reader/creation-framework.html	創造の五段階を現状分析に使う枠の定義（主に扱う小区分は置かない）
@@ -89,11 +90,13 @@ page	draper-intellectual-development-ja	03040 01030 01080	translations/draper-in
 page	emerging-abilities	09010 07030	reader/emerging-abilities.html	公的な能力の枠組み
 page	empathy	10010 10030 80030 01010	reader/empathy.html	共感
 page	euler-formula	12010	reader/euler-formula.html	複素数
+page	euler-formula-en	-	reader/euler-formula-en.html	英語版
 page	euler-unfolded	12010 11020 01020	reader/euler-unfolded.html	ステレオ投影
 page	euler-unfolded-en	-	reader/euler-unfolded-en.html	英語版
 page	orthogonal-axis-tools	12010 13010	reader/orthogonal-axis-tools.html	直交する軸の道具・自然対数の名の由来
 page	forgiveness-salvation	01030 01020	reader/forgiveness-salvation.html	キリスト教ほかの伝統
 page	fundamental-theorem-of-algebra	11010 12010	reader/fundamental-theorem-of-algebra.html	代数学の基本定理
+page	fundamental-theorem-of-algebra-en	-	reader/fundamental-theorem-of-algebra-en.html	英語版
 page	fundamental-theorem-of-algebra-analogy	11010	reader/fundamental-theorem-of-algebra-analogy.html	構造の類似
 page	fundamental-theorem-of-algebra-analogy-en	-	reader/fundamental-theorem-of-algebra-analogy-en.html	英語版
 page	gravity-love	16010 07060 01010	reader/gravity-love.html	重力
@@ -288,6 +291,7 @@ page	nonaka-complement-hs	07060	reader/nonaka-complement-hs.html	知識創造の
 page	nonaka-complement-hs-en	-	reader/nonaka-complement-hs-en.html	英語版
 page	inseparable-abilities	01010 10040 80030	reader/inseparable-abilities.html	暗黙知・技能習得・身体化された認知・内受容・東洋の身体論（哲学・実験心理学・経営学の知識創造・体育学）
 page	einstein-rosen-bridge	16010	reader/einstein-rosen-bridge.html	アインシュタイン＝ローゼン橋・解の延長・ER＝EPR（Claude の読み・2026-11-28）
+page	einstein-rosen-bridge-en	-	reader/einstein-rosen-bridge-en.html	英語版
 page	looking-closer	13010 16010	reader/looking-closer.html	電子の大きさ・コンプトン波長と対生成・デコヒーレンス（Claude の読み・2026-11-28）
 page	looking-closer-en	-	reader/looking-closer-en.html	英語版
 page	creation-definition	10020 01010	reader/creation-definition.html	創造・創造性の定義の分け方と語の来歴（Corazza・Kaufman と Beghetto・Rogers ほか。Claude の読み・2026-12-24）
@@ -460,6 +464,7 @@ page	project-word-misreadings-en	-	reader/project-word-misreadings-en.html	英�
 page	loss-first	10040	reader/loss-first.html	何が失われないかを先に伝える（やり方）
 page	loss-first-en	-	reader/loss-first-en.html	英語版
 page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目（カーライル）
+page	knowledge-boundaries-en	-	reader/knowledge-boundaries-en.html	英語版
 page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
 page	boundary-objects-en	-	reader/boundary-objects-en.html	英語版
 page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念（工事中。区分は中身が入ってから当てる）

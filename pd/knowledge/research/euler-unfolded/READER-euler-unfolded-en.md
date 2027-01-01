@@ -70,7 +70,7 @@ The explanations are written in words that can be read with high school mathemat
 
 <span class="step-mark">View</span>Where they look alike is something this page looks for from beginning to end. As a first clue, this page sees both as one ring with no ends.
 
-<span class="step-mark step-mark--math">In mathematics</span>The identity takes 1 half a turn round that ring to −1, and adds 1 there to make 0. The five numbers 0, 1, i, π and e fit into one movement on the ring. An explanation of each of the five numbers is on the separate page “[Euler's formula](euler-formula.html)” (in Japanese).
+<span class="step-mark step-mark--math">In mathematics</span>The identity takes 1 half a turn round that ring to −1, and adds 1 there to make 0. The five numbers 0, 1, i, π and e fit into one movement on the ring. An explanation of each of the five numbers is on the separate page “[Euler's formula](euler-formula-en.html)”.
 
 <details><summary>More — written with matrices, Euler's identity becomes −I + I = O</summary>
 
@@ -412,7 +412,7 @@ Where the steps are made finer without end is e<sup>iπ</sup> = −1. (1 + iπ/n
 - (1 + iπ/n)<sup>n</sup> comes closer to −1: at n = 4 it is about −2.32 + 1.20i, at n = 16 about −1.35 + 0.05i, at n = 64 about −1.08, and at n = 1000 about −1.005. The size of the number multiplied at one step is √(1 + π²/n²), a little larger than 1, so at each step it sticks out beyond the circle.
 - In general, (1 + iθ/n)<sup>n</sup> comes closer to e<sup>iθ</sup>. It is a limit of the same form as e = lim (1 + 1/n)<sup>n</sup>.
 - If the base is a positive number c, then c<sup>iθ</sup> = e<sup>iθ ln c</sup>, which moves on the unit circle at speed |ln c| (if c < 1 it goes the other way round, and if c = 1 it does not move).
-- The imaginary part of the logarithm log z of a complex number is the angle of z round 0 (the difference of some multiple of 2π is settled either by choosing one branch, or by counting on continuously along the path from the starting point; if counted on continuously, it is the angle turned). Only when the base is e is that angle (the distance along the unit circle) the imaginary part just as it is (if the base is a positive number c other than 1, it is θ/ln c; the fold-out section on e and “multiplying 1 + x/n n times” in the separate page “[Euler's formula](euler-formula.html)” (in Japanese)).
+- The imaginary part of the logarithm log z of a complex number is the angle of z round 0 (the difference of some multiple of 2π is settled either by choosing one branch, or by counting on continuously along the path from the starting point; if counted on continuously, it is the angle turned). Only when the base is e is that angle (the distance along the unit circle) the imaginary part just as it is (if the base is a positive number c other than 1, it is θ/ln c; the fold-out section on e and “multiplying 1 + x/n n times” in the separate page “[Euler's formula](euler-formula-en.html)”).
 
 </details>
 
@@ -848,8 +848,8 @@ With this way of counting, the points gathered by the iteration in reverse are c
 
 <!--OPEN-->
 
-<a id="eo-more"></a>That e<sup>iθ</sup> is a point going round a circle, and the five numbers of e<sup>iπ</sup> + 1 = 0, are on the separate page “[Euler's formula](euler-formula.html)” (in Japanese). An explanation that looks at the multiplication that turns, from −1 to i, one step at a time from the number line is in the reader “[What Is the Multiplication of Rotations?](rotation-multiplication-en.html)”. An explanation that follows the chapter on the Zen circle in the words of high school mathematics, with pictures and words, is “[Reading the Zen circle with high-school math](zen-circle-hs-en.html)”.
+<a id="eo-more"></a>That e<sup>iθ</sup> is a point going round a circle, and the five numbers of e<sup>iπ</sup> + 1 = 0, are on the separate page “[Euler's formula](euler-formula-en.html)”. An explanation that looks at the multiplication that turns, from −1 to i, one step at a time from the number line is in the reader “[What Is the Multiplication of Rotations?](rotation-multiplication-en.html)”. An explanation that follows the chapter on the Zen circle in the words of high school mathematics, with pictures and words, is “[Reading the Zen circle with high-school math](zen-circle-hs-en.html)”.
 
 The story of a circle being treated as if it were the truth also connects to the cloud in the circle in the reader on Julia sets (the cloud made inside the line of radius 2 by the overlapping points of the edges of the Julia sets of various c). The cloud in the circle, and the entrepreneur's recurrence relation, are in the page “[The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html#jp-cloud)”.
 
-Other mathematics in which complex numbers are involved is listed in the contents page “[Thinking on the complex plane](complex-plane.html)” (in Japanese).
+Other mathematics in which complex numbers are involved is listed in the contents page “[Thinking on the complex plane](complex-plane-en.html)”.

@@ -76,3 +76,4 @@
 - reasoning・analogy・hypothesis-thinking：「推測」は本文では conjecture、段階の表の列では inference。「構え」（直前の課題で変わるもの）は mental set、「近い類推・遠い類推」は close・distant analogies。hypothesis-thinking のやり方は、印でなく畳みで置いた。
 - self-realization・thinking-dispositions・soft-skills：森田正馬は Shoma Morita。辞書と古い文献の日本語の引用は、日本語を残して Claude の訳を添えた。「取り繕い」は making oneself look good。
 - project・blind-men-elephant・boundary-objects・subtraction-kinds：段階の表は英語の表を `mind-state-words.json` に置いた（project・blind-men-elephant）。辞書の用例は日本語の見出しを残した。
+- euler-formula・fundamental-theorem-of-algebra・complex-plane：動く図の英語の字は `pd/src/reader-microworlds.js` の `tr(日本語, 英語)` に置いた。「指数の形」は in exponential form。

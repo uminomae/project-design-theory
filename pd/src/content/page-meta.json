@@ -339,6 +339,9 @@
   "reader/effectuation.html": [
    "class"
   ],
+  "reader/einstein-rosen-bridge-en.html": [
+   "class"
+  ],
   "reader/einstein-rosen-bridge.html": [
    "class"
   ],
@@ -387,6 +390,9 @@
   "reader/enneagram.html": [
    "class"
   ],
+  "reader/euler-formula-en.html": [
+   "class"
+  ],
   "reader/euler-formula.html": [
    "class"
   ],
@@ -430,6 +436,9 @@
    "class"
   ],
   "reader/fundamental-theorem-of-algebra-analogy.html": [
+   "class"
+  ],
+  "reader/fundamental-theorem-of-algebra-en.html": [
    "class"
   ],
   "reader/fundamental-theorem-of-algebra.html": [
@@ -557,6 +566,9 @@
   ],
   "reader/kaken-map.html": [
    "results"
+  ],
+  "reader/knowledge-boundaries-en.html": [
+   "class"
   ],
   "reader/knowledge-boundaries.html": [
    "class"

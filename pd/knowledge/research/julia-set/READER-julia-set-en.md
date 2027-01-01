@@ -151,7 +151,7 @@ Even when <code>c</code> is added, it does not change that two are sent to one. 
 
 - [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html): a page that reads an entrepreneur's path in terms of the iteration of the formula <code>z → z² + c</code>
 - [An entrepreneur's path and the Julia set formula](julia-potential-hs-en.html): the same reading, put into a form that can be read with high school mathematics
-- [Contents: The Complex Plane](complex-plane.html) (in Japanese): it places the Julia set third among seventeen mathematical topics that involve complex numbers
+- [Contents: The Complex Plane](complex-plane-en.html): it places the Julia set third among seventeen mathematical topics that involve complex numbers
 - [Current State Analysis Framework for Creation](creation-framework-en.html): as one of the analogies, it is applied to the five words
 
 ## How might it be received, depending on the stage of development?

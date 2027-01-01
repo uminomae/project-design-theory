@@ -30,6 +30,7 @@
 "compassion": ["concept", "慈悲", ["このサイトでの置き所", "このサイトで向かう先", "このサイトで渡すもの"], ["楽を与える", "苦を抜く"]],
 "competency-frameworks": ["log", "公的な能力の枠組みで測った、このサイトの範囲", "", 0],
 "complex-plane": ["map", "複素平面の目次", "複素数が関わる、十七の法則", 0],
+"complex-plane-en": ["map", "Contents: The Complex Plane", "Seventeen laws in which complex numbers are involved", 0],
 "comprehension-debt": ["own-lib", "昔から積もった理解負債は、AI で清算されるのか", "なぜ、負債を負ってまで進むのか", 0],
 "comprehension-debt-term": ["concept", "理解負債", ["差", "早い使い方", "AI への当て方", "時間での言い方", "新しいもの", "量での言い方"], ["借りる", "返す", "手当てする"]],
 "conflict": ["concept", "葛藤", ["定義", "起きる所", "行き先"], ["葛藤する"]],

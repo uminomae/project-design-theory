@@ -2063,6 +2063,7 @@
    "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
@@ -2466,7 +2467,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
    ]
@@ -3042,6 +3043,31 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
+   "path": "pd/reader/complex-plane-en.html",
+   "title": "Contents: The Complex Plane | Project Design",
+   "lang": "en",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdCatalog",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-set-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/man-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html",
+    "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
    "path": "pd/reader/complex-plane.html",
    "title": "複素平面の目次 | Project Design",
@@ -3051,7 +3077,7 @@
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.067",
+   "version": "1.068",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
@@ -4203,7 +4229,7 @@
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
@@ -4600,6 +4626,23 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
+   "path": "pd/reader/einstein-rosen-bridge-en.html",
+   "title": "What Is an Einstein–Rosen Bridge? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdExplainer",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
    "path": "pd/reader/einstein-rosen-bridge.html",
    "title": "アインシュタイン＝ローゼン橋とは | Project Design",
@@ -4609,7 +4652,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5141,6 +5184,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
+   "path": "pd/reader/euler-formula-en.html",
+   "title": "What Is Euler's Formula? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdExplainer",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/beauty-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/man-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
    "path": "pd/reader/euler-formula.html",
    "title": "オイラーの式とは | Project Design",
@@ -5150,7 +5216,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.051",
+   "version": "1.052",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -5178,12 +5244,14 @@
    "ditaType": "pdInquiry",
    "status": "draft",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
-    "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
     "https://uminomae.github.io/project-design-theory/reader/man-en.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
@@ -5529,10 +5597,12 @@
    "ditaType": "pdInquiry",
    "status": "draft",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
-    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html"
    ]
   },
@@ -5559,6 +5629,27 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html",
+   "path": "pd/reader/fundamental-theorem-of-algebra-en.html",
+   "title": "What Is the Fundamental Theorem of Algebra? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdExplainer",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html",
    "path": "pd/reader/fundamental-theorem-of-algebra.html",
    "title": "代数学の基本定理とは | Project Design",
@@ -5568,7 +5659,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -5781,7 +5872,7 @@
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
+    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
     "https://uminomae.github.io/project-design-theory/reader/looking-closer-en.html",
@@ -7232,7 +7323,9 @@
    "ditaType": "pdInquiry",
    "status": "draft",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
@@ -7340,9 +7433,11 @@
    "ditaType": "pdTerm",
    "status": "draft",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
@@ -7588,6 +7683,23 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries-en.html",
+   "path": "pd/reader/knowledge-boundaries-en.html",
+   "title": "What Are Knowledge Boundaries? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
    "path": "pd/reader/knowledge-boundaries.html",
    "title": "知識の境目とは | Project Design",
@@ -7597,7 +7709,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -8357,7 +8469,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge.html",
+    "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well-en.html",
@@ -9342,10 +9454,12 @@
    "ditaType": "pdCatalog",
    "status": "draft",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
-    "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
     "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs-en.html"
@@ -10831,6 +10945,7 @@
    "version": "1.048",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
@@ -11134,7 +11249,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries-en.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings-en.html",
@@ -12367,7 +12482,8 @@
    "status": "draft",
    "version": null,
    "parents": [
-    "https://uminomae.github.io/project-design-theory/ks/"
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
@@ -13585,7 +13701,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns-en.html",
@@ -15647,7 +15763,7 @@
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries-en.html",
     "https://uminomae.github.io/project-design-theory/reader/kousou.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/loss-first-en.html",

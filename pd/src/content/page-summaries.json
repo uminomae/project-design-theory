@@ -1448,7 +1448,16 @@
      "text": "複素数が関わる有名な数学の法則十七（オイラーの式・代数学の基本定理・ジュリア集合・フーリエ変換・リーマンのゼータ関数・等角写像・量子力学の波動関数・留数定理・四元数・リーマン面・ポアンカレの円板・ニュートン法のフラクタル・ラプラス変換と z 変換・交流のフェーザ・ガウス整数・量子ビット・i の四つの向きと虚数四進法）を、分野で絞らずに並べ、中学の数学で読める言葉で一つずつ独立したページにしていく目次（工事中）。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Contents: The Complex Plane",
+    "overview": [
+     {
+      "text": "A contents page (under construction) that lines up seventeen well-known laws of mathematics in which complex numbers are involved (Euler's formula, the fundamental theorem of algebra, Julia sets, the Fourier transform, the Riemann zeta function, conformal maps, the wave function of quantum mechanics, the residue theor…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/comprehension-debt-term.html": {
    "title": "理解負債とは",
@@ -2262,7 +2271,20 @@
      "label": "今の答え",
      "text": "アインシュタインとローゼンは 1935 年、重力の方程式の解を、同じ形の二枚の「シート」が「橋」でつながった形に読み、粒子を表そうとしました。今の教科書では、ブラックホールの解を延ばせるところまで延ばすと、もう一つの外側の時空が現れ、二つは喉でしばらくつながってから離れます。喉はすぐに閉じ、人も光の信号も渡れません。これは、ずっとあり続けるブラックホールを理想化した解での話で、星がつぶれてできるブラックホールには現れません。2013 年には、この橋が量子のもつれと結びついている、という予想（ER＝EPR）が出されました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is an Einstein–Rosen Bridge?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is an Einstein–Rosen bridge? Why, though it connects, can it not be crossed?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In 1935 Einstein and Rosen read a solution of the equations of gravity as two \"sheets\" of the same form connected by a \"bridge\", and tried to represent particles by it. In today's textbooks, when the solution for a black hole is extended as far as it can be, another outside spacetime appears, and the two connect for a while through a throat and then part. The throat closes right away, and neither people nor light signals can cross. This holds for a solution that idealizes a black hole that has always existed, and it does not appear in black holes made by the collapse of stars. In 2013 a conjecture was put forward that this bridge is linked with quantum entanglement (ER = EPR)."
+     }
+    ]
+   }
   },
   "reader/emerging-abilities.html": {
    "title": "能力とは：新しく注目されている能力",
@@ -2573,7 +2595,26 @@
      "label": "今の答え",
      "text": "数直線の上では、同じ数を掛け続けると、数の大きさは、大きくなっていくか、0 に近づいていくか、変わらないかです。負の数を掛けると、0 をはさんで右と左を行き来します。数を平面まで広げると、0 からの距離が 1 の数は、掛け続けても大きくも小さくもならず、同じ角度ずつ回り続けます。オイラーの式は、数直線の上の掛け算では起きないこと（大きさを変えずに、裏返し以外の角度ずつ回り続けること）を、一つの式で見せる数学です。回る点の影を横と縦の軸に落とした二つの長さが cos θ と sin θ で、オイラーの式 eiθ = cos θ + i sin θ は、半径 1 の円の上を道のり θ だけ回った点を指数の形で書いたものです。θ を半周の π にすると eiπ + 1 = 0 になり、e・π・i・1・0 が一度ずつ出ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Euler's Formula?",
+    "overview": [
+     {
+      "text": "In a dialogue that was looking at the formulas of the complex plane in the light of human consciousness, pjdhiro said this."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I want to stop one-dimensional, number-line-like thinking."
+     },
+     {
+      "label": "Question",
+      "text": "What does Euler's formula express? What motion does it show that does not happen in multiplication on the number line?"
+     },
+     {
+      "label": "Current answer",
+      "text": "On the number line, when one goes on multiplying by the same number, the size of the number goes on growing, or draws near to 0, or does not change. When one multiplies by a negative number, it goes back and forth between right and left across 0. When numbers are widened to the plane, going on multiplying by a number whose distance from 0 is 1 makes things neither larger nor smaller, and goes on turning them by the same angle each time. Euler's formula is mathematics that shows, in one formula, what does not happen in multiplication on the number line (going on turning by an angle other than a flip each time, without changing size). The two lengths made by dropping the shadow of the turning point onto the horizontal and vertical axes are cos θ and sin θ, and Euler's formula eiθ = cos θ + i sin θ writes, in exponential form, the point that has turned a distance θ along a circle of radius 1. When θ is made π, half a circle, it becomes eiπ + 1 = 0, and e, π, i, 1 and 0 each appear once."
+     }
+    ]
+   }
   },
   "reader/euler-unfolded.html": {
    "title": "オイラーの等式が、たたんだもの",
@@ -2881,7 +2922,26 @@
      "label": "今の答え",
      "text": "x² + 1 = 0 には、数直線の上に答えがありません。2 乗した数は 0 より小さくならないので、1 を足すと 0 に届かないからです。数を平面まで広げると、0 の真上の i と、真下の −i の二つが答えになります。代数学の基本定理は、数直線だけで考えると答えが足りなくなることを、いちばん素朴な形で見せる数学です。方程式の答えを数直線の上だけで探すと、答えが無いことも、次数より少ないこともあります。x を n 回掛け合わせた項までを持つ方程式（n 次方程式）は、複素数の平面まで広げると、重なりも数えて、ちょうど n 個の答えを持ちます。これを代数学の基本定理と呼びます。答えを探すのに、平面より外の数は要りません。zⁿ = 1 では、答えが円の上を同じ角度ずつ回った所に並びます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Fundamental Theorem of Algebra?",
+    "overview": [
+     {
+      "text": "In a dialogue that was looking at the formulas of the complex plane in the light of human consciousness, pjdhiro said this."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I want to stop one-dimensional, number-line-like thinking."
+     },
+     {
+      "label": "Question",
+      "text": "When the answers of an equation are searched for only on the number line, there may not be enough of them. What does the fundamental theorem of algebra say about the number of answers?"
+     },
+     {
+      "label": "Current answer",
+      "text": "x² + 1 = 0 has no answer on the number line. A squared number does not become smaller than 0, so when 1 is added it does not reach 0. When numbers are widened to the plane, two become the answers: i, straight above 0, and −i, straight below. The fundamental theorem of algebra is mathematics that shows, in its plainest form, that thinking only with the number line leaves answers lacking. When the answers of an equation are searched for only on the number line, there may be no answer, or there may be fewer answers than the degree. An equation that has terms up to x multiplied together n times (an equation of degree n), once widened to the plane of complex numbers, has exactly n answers, counting overlaps. This is called the fundamental theorem of algebra. To look for the answers, no numbers beyond the plane are needed. With zⁿ = 1, the answers line up on a circle at places turned by the same angle each time."
+     }
+    ]
+   }
   },
   "reader/glossary.html": {
    "title": "用語集 - 目次",
@@ -3904,7 +3964,20 @@
      "label": "今の答え",
      "text": "経営学者のカーライルは、組織の中で知識が受け渡される境目を、込み入り方の違う三つに分けました。統語の境目・意味の境目・実用の境目です。込み入るにつれて、要る共通の知識は、共通の言葉、共通の意味、共通の利害と重くなり、当たり方も、知識を移す・訳す・作り変える、と変わります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Knowledge Boundaries?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What are knowledge boundaries?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The management scholar Carlile divided the boundaries at which knowledge is handed over within an organization into three that differ in how complex they are: the syntactic boundary, the semantic boundary and the pragmatic boundary. As they become more complex, the common knowledge needed grows heavier, from a common language to common meaning to common interests, and the approach changes too, from transferring knowledge to translating it to transforming it."
+     }
+    ]
+   }
   },
   "reader/knowledge-map.html": {
    "title": "間にある概念の目次",

@@ -1154,6 +1154,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 知識の境目とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/knowledge-boundaries/READER-knowledge-boundaries-en.md",
+        ROOT / "scripts/reader-knowledge-boundaries-en-template.html",
+        ROOT / "reader/knowledge-boundaries-en.html",
+        "flow",
+    ),
+    (
         # 境界物とは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/boundary-objects/READER-boundary-objects.md",
         ROOT / "scripts/reader-boundary-objects-template.html",
@@ -1798,6 +1805,13 @@ PAGES = [
         "flow",
     ),
     (
+        # アインシュタイン＝ローゼン橋とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge-en.md",
+        ROOT / "scripts/reader-einstein-rosen-bridge-en-template.html",
+        ROOT / "reader/einstein-rosen-bridge-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/looking-closer/READER-looking-closer.md",
         ROOT / "scripts/reader-looking-closer-template.html",
         ROOT / "reader/looking-closer.html",
@@ -1830,9 +1844,23 @@ PAGES = [
         "flow",
     ),
     (
+        # 複素平面の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/complex-plane/READER-complex-plane-en.md",
+        ROOT / "scripts/reader-complex-plane-en-template.html",
+        ROOT / "reader/complex-plane-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra.md",
         ROOT / "scripts/reader-fundamental-theorem-of-algebra-template.html",
         ROOT / "reader/fundamental-theorem-of-algebra.html",
+        "flow",
+    ),
+    (
+        # 代数学の基本定理とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra-en.md",
+        ROOT / "scripts/reader-fundamental-theorem-of-algebra-en-template.html",
+        ROOT / "reader/fundamental-theorem-of-algebra-en.html",
         "flow",
     ),
     (
@@ -1895,6 +1923,13 @@ PAGES = [
         ROOT / "knowledge/research/euler-formula/READER-euler-formula.md",
         ROOT / "scripts/reader-euler-formula-template.html",
         ROOT / "reader/euler-formula.html",
+        "flow",
+    ),
+    (
+        # オイラーの式とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/euler-formula/READER-euler-formula-en.md",
+        ROOT / "scripts/reader-euler-formula-en-template.html",
+        ROOT / "reader/euler-formula-en.html",
         "flow",
     ),
     (

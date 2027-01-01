@@ -172,7 +172,7 @@ Matching this to the roles in Adapter is this page's reading. The content of the
 
 <!--OPEN-->
 
-<a id="ppa-limits"></a>The reason two sides do not connect is not necessarily a difference of words. The management scholar Carlile divided the boundaries across which knowledge is passed within an organization into three (2004, pp. 5–7; "[What Are Knowledge Boundaries?](knowledge-boundaries.html)", in Japanese). The column on the right is this page's attempt at matching whether Adapter can be used.
+<a id="ppa-limits"></a>The reason two sides do not connect is not necessarily a difference of words. The management scholar Carlile divided the boundaries across which knowledge is passed within an organization into three (2004, pp. 5–7; "[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)"). The column on the right is this page's attempt at matching whether Adapter can be used.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>What differs</th><th>Carlile's way of dealing with it</th><th>Can Adapter be used?</th></tr></thead><tbody>
 <tr><td>Words</td><td>Transfer the knowledge</td><td>It can. Sometimes a list of words is enough</td></tr>

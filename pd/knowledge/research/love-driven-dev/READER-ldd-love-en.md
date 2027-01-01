@@ -167,7 +167,7 @@ By what logic the signal of trust wells up is not yet known. About what people c
 
 <strong>pjdhiro's estimate (translated by Claude):</strong> Maybe part of it is evaluating by similarity to the experience of reassurance. From when we were fetuses. When I do metacognition I feel that kind of stability. When only the one who observes remains, I feel something like a connection with others somewhere. Like a wormhole. Maybe the gap from that sense is used as the measure of a sense of something being off, or of good and bad. Beauty, goodness and so on.
 
-A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[What is the Einstein–Rosen bridge?](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love-en.html#gl-manager) of the sister reader "Isn't love like gravity?").
+A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[What is the Einstein–Rosen bridge?](einstein-rosen-bridge-en.html)"; it was set beside pjdhiro's image in [chapter 4](gravity-love-en.html#gl-manager) of the sister reader "Isn't love like gravity?").
 
 </details>
 

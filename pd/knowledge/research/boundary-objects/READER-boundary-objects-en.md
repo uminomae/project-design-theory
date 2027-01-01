@@ -143,7 +143,7 @@ Source: Star, S. L., & Griesemer, J. R. (1989). [Institutional Ecology, ‘Trans
 
 Boundary objects were later used in theories of knowledge in management studies too. The management scholar Carlile, in a theory that divides the boundaries of knowledge in organizations into three, writes that a company newly entering a market brings in new knowledge and new ways of handling the boundaries between fields.
 
-As examples of those ways of handling, Carlile gives boundary objects, alongside new ways of putting an organization together and shared methods (2004, p.15). Carlile's theory is on "[What Are Knowledge Boundaries?](knowledge-boundaries.html)" (in Japanese).
+As examples of those ways of handling, Carlile gives boundary objects, alongside new ways of putting an organization together and shared methods (2004, p.15). Carlile's theory is on "[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)".
 
 Papers that apply this view to cooperation with AI agents have also come out. Liu, in a paper not yet peer reviewed, read a group of AI agents, divided into roles such as planning, solving and reviewing, as the behavior of an organization.
 

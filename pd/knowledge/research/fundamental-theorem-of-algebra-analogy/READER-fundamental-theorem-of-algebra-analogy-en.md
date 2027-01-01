@@ -16,8 +16,8 @@ date: 2026-12-29
 The explanation of the mathematics itself is on the following page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="fundamental-theorem-of-algebra.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">The fundamental theorem of algebra (in Japanese)</span><span class="reader-linkcard__sub">An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting repeated ones.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html</span></span>
+<a class="reader-linkcard glow-link" href="fundamental-theorem-of-algebra-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is the Fundamental Theorem of Algebra?</span><span class="reader-linkcard__sub">An equation of degree n, once widened to the plane of complex numbers, has exactly n answers, counting repeated ones.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html</span></span>
 </a>
 </div>
 
@@ -43,7 +43,7 @@ That reader places the z of the formula as the self in the entrepreneur's brain,
 
 <strong>pjdhiro's view (translated by Claude):</strong> The self is not single. If so, my image is that self and self collaborate creatively, as if squaring.
 
-On top of this view, let us apply the elements of the fundamental theorem of algebra one by one. The middle column is what is certain in the formula, and is explained on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra.html)" (in Japanese). The right column is this page's hypothesis.
+On top of this view, let us apply the elements of the fundamental theorem of algebra one by one. The middle column is what is certain in the formula, and is explained on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra-en.html)". The right column is this page's hypothesis.
 
 <div class="tablefit cols-3 ks-stack">
 
@@ -141,4 +141,4 @@ Also, when one looks back on what one was driven by to come this far, the answer
 - When one goes back, two possible previous selves remain. What does it mean for a person that which of them it was cannot be decided?
 - Is there a working of the mind of which it can be said that three or more selves are multiplied together?
 
-The explanation of the mathematics is on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra.html)" (in Japanese), and the other mathematics in which complex numbers are involved is in "[Contents: The Complex Plane](complex-plane.html)" (in Japanese).
+The explanation of the mathematics is on the separate page "[The fundamental theorem of algebra](fundamental-theorem-of-algebra-en.html)", and the other mathematics in which complex numbers are involved is in "[Contents: The Complex Plane](complex-plane-en.html)".
