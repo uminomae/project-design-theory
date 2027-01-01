@@ -259,3 +259,15 @@ test('現在地の一文が、副題・説明文・i の窓の始めで同じ', 
     for (const key of ['name="description"', 'property="og:description"', 'name="twitter:description"']) assert.ok(page.includes(`<meta ${key} content="${now}です。`), key);
     assert.ok((await read('knowledge/research/state-figure/READER-state-figure.md')).includes(`\n${now}です。`));
 });
+
+test('デザインシステム：色・字の大きさ・角は頭の変数だけで、文書・図の定数と同じ', async () => {
+    const css = await read('src/styles/state-figure.css'), doc = await read('knowledge/research/state-figure/DESIGN-SYSTEM.md');
+    const head = css.match(/\.sf-screen \{\n([\s\S]*?)\n\}/)[0], rest = css.replace(head, '').replace(/\/\*[\s\S]*?\*\//g, '');
+    assert.deepEqual(rest.match(/#[0-9a-f]{3,6}\b(?=[;\s,)])/gi) ?? [], []);
+    assert.deepEqual(rest.match(/font(?:-size)?: (?:italic )?(?:\d{3} )?[\d.]+(?:rem|px|em)/g) ?? [], []);
+    assert.deepEqual(rest.match(/border-radius: (?!var|50%|0)[^;]+/g) ?? [], []);
+    const v = Object.fromEntries([...head.matchAll(/(--sf-[\w-]+): (#[0-9a-f]{6})/g)].map(m => [m[1], m[2]]));
+    for (const [k, c] of Object.entries(v)) assert.ok(doc.includes(`\`${k}\` | ${c} |`), k);
+    const js = await read('src/state-figure.js');
+    for (const k of ['ink', 'mid', 'paper', 'pale', 'act', 'fall', 'from-partner', 'from-self', 'from-other']) assert.ok(js.includes(`'${v[`--sf-${k}`]}'`), k);
+});
