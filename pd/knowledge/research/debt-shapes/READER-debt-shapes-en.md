@@ -24,7 +24,7 @@ date: 2026-12-29
 
 ## Comparing by content, not by name
 
-The name of debt has been handed on by analogy: from borrowing money to technical debt, and from technical debt to management debt and organizational debt on the side of running a company. That the names are similar is not proof that the shape is the same. How the name was handed on is traced in the section "If the names are similar, is the shape the same?" of "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#名が似ているから同じ形なのか)" (in Japanese).
+The name of debt has been handed on by analogy: from borrowing money to technical debt, and from technical debt to management debt and organizational debt on the side of running a company. That the names are similar is not proof that the shape is the same. How the name was handed on is traced in the section "If the names are similar, is the shape the same?" of "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html#is-it-the-same-shape-because-the-names-are-similar)".
 
 The shape on the side of the mind, on the other hand, does not have the name of debt. In ego development, the past remaining undigested has been called by many names, such as fixation and repression. The innovator's dilemma is not written about with the word debt either.
 
@@ -130,7 +130,7 @@ What follows is this site's reading. Reading down the columns, one may see three
 - Where they differ: where it builds up (code, organization, mind, the heads of the team, a company's resource allocation) and how it looks (friction, an invisible tax, outside awareness, hard to see, a rational choice)
 - What is closest to comprehension debt: what remained in ego development. In both, the gap is hard for the people themselves to see until it comes to the surface. In the innovator's dilemma, too, a company collapses while acting rationally. In all three the gap is not seen while things are running, and comes to the surface after it has grown
 
-How comprehension debt might be handled in the age of AI is the question taken up by "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html)" (in Japanese).
+How comprehension debt might be handled in the age of AI is the question taken up by "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html)".
 
 ## What does not fit
 
@@ -152,7 +152,7 @@ There are things that do not fit in the columns of the table.
 
 <!--OPEN-->
 
-This page was written by Claude at pjdhiro's request (2026-12-20). The content of the table and its columns was moved to this page from the chapter "What can be seen through the shape of debt?" of "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html)" (in Japanese), where it had been checked against the original sources. When it was moved, the rows and columns were swapped, so that each debt has one row. Reading them side by side, and the chapter "What comparing them shows", are this site's reading. Claude is responsible for the text.
+This page was written by Claude at pjdhiro's request (2026-12-20). The content of the table and its columns was moved to this page from the chapter "What can be seen through the shape of debt?" of "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html)", where it had been checked against the original sources. When it was moved, the rows and columns were swapped, so that each debt has one row. Reading them side by side, and the chapter "What comparing them shows", are this site's reading. Claude is responsible for the text.
 
 <details><summary>Sources</summary>
 

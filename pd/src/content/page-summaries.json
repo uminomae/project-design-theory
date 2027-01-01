@@ -1707,7 +1707,24 @@
      "label": "地図",
      "text": "問いごとの今の答えと、清算にどう効くかと、読む所です。問いの並びは、目次の並びと同じ順です。清算にどう効くかの列は、このページの読みです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Will AI Settle the Comprehension Debt Built Up over Time?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Will the comprehension debt that has been building up since long ago be settled by AI? And why have people gone forward in the first place, even to the point of taking on debt?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In pjdhiro's view, the settlement of the comprehension debt built up in each age may be carried out by AI. Settlement here includes not only paying back and being done, or winding up, but also the very foundation that the debt rested on being replaced. The gap was there before AI: Gorman, who used the term, also writes that the same thing has happened with old code, and that what is new is the scale (see What Is Comprehension Debt?). Debt has a side of paying back someday and a side for moving ahead: the same shape can be seen in technology, organizations and the mind, and also within a single person's life. What to look at is who bears the merits enjoyed and the risks. In the past, one sees many gaps that were stopped only after harm appeared, and many that were never closed: in the examples of technology lined up here, only some were closed by understanding catching up. In the four examples of misunderstandings that remained in common sense and institutions, it took from ten years to several decades until they were corrected. People take on debt because they want to move ahead, and are afraid because they have taken it on: in pjdhiro's view, desire and fear are two sides of the same debt. Which way AI works depends on how it is used and how the tool is made: a number of studies have come out finding that when work is left to AI, understanding is lower when people are later tested without AI. Settlement may be something great enough to break common sense: great enough that something like \"God is dead\" might happen, in pjdhiro's view. Even when a gap was found, nothing changed until people acted: with AI, gaps may become easier to find. In past examples, though, things went on as they were until people acted and changed the ways of doing things and the rules."
+     },
+     {
+      "label": "Map",
+      "text": "For each question, the current answer, how it bears on settlement, and where to read. The questions are in the same order as the table of contents. The column on how it bears on settlement is this page's reading."
+     }
+    ]
+   }
   },
   "reader/conflict.html": {
    "title": "葛藤とは",

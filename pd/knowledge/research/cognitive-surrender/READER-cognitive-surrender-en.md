@@ -179,7 +179,7 @@ Applying it is on hold. Whether cognitive surrender can be seen as one process o
 
 <!--OPEN-->
 
-<a id="cs-debt"></a>The reader “[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#cd-why)” (in Japanese) read comprehension debt as possibly a form of using the output of AI first while understanding is still lacking, and going ahead with the time to understand borrowed from the future. Then how is that borrowing happening inside the person using it?
+<a id="cs-debt"></a>The reader “[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html#cd-why)” read comprehension debt as possibly a form of using the output of AI first while understanding is still lacking, and going ahead with the time to understand borrowed from the future. Then how is that borrowing happening inside the person using it?
 
 Comprehension debt may be hard to see because part of the output of AI is being used while one is moved by it, without being able to treat it as something one can look at for oneself (object). This reading is a hypothesis that Claude tried applying.
 

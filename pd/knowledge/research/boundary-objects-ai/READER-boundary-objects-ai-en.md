@@ -154,7 +154,7 @@ Between research institutions and companies, the recombining of coalitions moved
 
 The third is comprehension debt. Being able to work while purposes and interpretations stay unaligned also means moving ahead with gaps in understanding left as they are. There may be both a side on which collaboration holds because the gaps remain, and a side on which the gaps pile up and become debt.
 
-To the question of "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html)" (in Japanese), boundary objects seem to connect as a means of working together with the gaps left in place.
+To the question of "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html)", boundary objects seem to connect as a means of working together with the gaps left in place.
 
 The fourth is the two axes of symbols and feeling. Boundary objects carry what is on the side of symbols: specimens, articles, records. In the museum, feelings such as passion, enjoyment and duty supported the work behind them.
 

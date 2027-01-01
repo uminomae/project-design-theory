@@ -85,7 +85,7 @@ The gap here is the distance between what there is now and what is needed. In th
 <tr><td>2015 (<a href="https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/">article</a>)</td><td>The entrepreneur Blank gives the name organizational debt to all the compromises about people and culture made to get things done quickly in the start-up days</td></tr>
 </tbody></table></div></div>
 
-How the name was handed on is traced in "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#名が似ているから同じ形なのか)" (in Japanese).
+How the name was handed on is traced in "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html#is-it-the-same-shape-because-the-names-are-similar)".
 
 ## Why was the term the shape of debt needed?
 
@@ -143,7 +143,7 @@ Applying the stages is on hold. Whether the shape of debt can be seen as one pro
 <!--OPEN-->
 
 - [Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html): lines up five gaps in tables with the same columns
-- [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#cd-shape) (in Japanese): looks at comprehension debt through this shape. pjdhiro's view is also there, in the chapter "[Is the Shape of Debt Everywhere?](comprehension-debt.html#cd-everywhere)" (in Japanese)
+- [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html#cd-shape): looks at comprehension debt through this shape. pjdhiro's view is also there, in the chapter "[Is the Shape of Debt Everywhere?](comprehension-debt-en.html#cd-everywhere)"
 - [Connecting This Site to Design Patterns](site-design-patterns-en.html#sdp-own): gives this page as one of the pages that put a name to something that comes up again and again
 
 ## How might it be received, depending on the stage of development?

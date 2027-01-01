@@ -2016,6 +2016,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 昔から積もった理解負債は、AI で清算されるのかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/comprehension-debt/READER-comprehension-debt-en.md",
+        ROOT / "scripts/reader-comprehension-debt-en-template.html",
+        ROOT / "reader/comprehension-debt-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/comprehension-debt-term/READER-comprehension-debt-term.md",
         ROOT / "scripts/reader-comprehension-debt-term-template.html",
         ROOT / "reader/comprehension-debt-term.html",

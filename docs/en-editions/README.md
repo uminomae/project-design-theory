@@ -110,7 +110,8 @@
 - ai-ojt：七つの手順の図（定義の図）は英語版に置かず、日本語版の図へ案内する。流れの図と輪の図は、組み立ての道具が日本語の図で上書きするので、印を外して英語の図を直に置いた。共有画像は英語の字で作り直した。
 - ai-use-2months：アプリの画面の画像は日本語のまま（アプリが日本語版だけのため。札に in Japanese）。『葬送のフリーレン』の台詞は日本語の題と出典を残し、英訳は Claude の訳。
 - life-drivers：日本語で約 15 万字の長いページ。原典の引用は本文に記した英語の原文・公刊の英訳。英訳が確かめられないものは Claude の訳と記した。題は「What Is a Driving Source? …」。
-- acceptance・ai-society：受容の定義の図は英語版に置かない。英語の原文が確かめられない引用は引用符を外した。ai-society-en は、そこへ送る comprehension-debt の英語版ができるまで、どこからもリンクしないページの表（unlinked_pages.py）に置く。
+- acceptance・ai-society：受容の定義の図は英語版に置かない。英語の原文が確かめられない引用は引用符を外した。
 - attention・shelf-love：「意」は intent（consciousness-hypothesis-en と同じ）。attendere の原義など、英語の原文が確かめられない引用は引用符を外した。Love と駆動源の目次は、HOME の棚の題から英語版へ送る。
 - judgment・listening-mind：カントの引用は、独語の原文に英訳を添えた。やり方の手順は shikan-en・holding-en・self-other-boundary-en と同じ文にそろえた。「溶け込んで、抱持する共感」は “empathy that melts in and holds”。
 - decision-making：日本語で約 11 万字。英語の原文の下にあった日本語訳の行（訳：）は、英語版では要らないので外した。ダーウィンとサイモンの短い引用のうち、英語の原文が確かめられないものは引用符を外した。
+- comprehension-debt：原典に英語の原文があるものは原文を引いた。日本の法令・判決・報告は、日本語の原文に Claude の訳を添えた。共有画像は英語の絵（comprehension-debt-en.png）。

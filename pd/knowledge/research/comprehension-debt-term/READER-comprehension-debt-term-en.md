@@ -107,7 +107,7 @@ Sources: Jeremy ([post on X by @jeremytwei](https://x.com/jeremytwei/status/2015
 
 </details>
 
-The page that looks for a gap of the same shape outside software (in management, the mind, stages of development and changes in society), and asks why people go forward even to the point of taking on debt, is [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html) (in Japanese).
+The page that looks for a gap of the same shape outside software (in management, the mind, stages of development and changes in society), and asks why people go forward even to the point of taking on debt, is [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html).
 
 The concept page that looks at "debt" itself, which the term comprehension debt borrows, as a promise between a lender and a borrower is [What Is Debt?](debt-en.html).
 
@@ -181,7 +181,7 @@ Sources: Goethe, "The Sorcerer's Apprentice" (Johann Wolfgang von Goethe, "Der Z
 
 <a id="cdt-site"></a>Comprehension debt is a term now used to refer to the danger of going ahead without understanding what AI has written (the term itself, as seen above, also appears in a 2017 paper). This site follows the term not only because it is a topic about AI.
 
-pjdhiro suspects that the essential problem may be that society stands on knowledge that has not been understood. pjdhiro also conjectures that ways of dealing with it must have been repeated since long ago. Examples from the past, and how they were dealt with at the time, are traced on the page "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html)" (in Japanese).
+pjdhiro suspects that the essential problem may be that society stands on knowledge that has not been understood. pjdhiro also conjectures that ways of dealing with it must have been repeated since long ago. Examples from the past, and how they were dealt with at the time, are traced on the page "[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html)".
 
 One more reason is that comprehension debt can be looked at in the way debt is looked at in finance.
 

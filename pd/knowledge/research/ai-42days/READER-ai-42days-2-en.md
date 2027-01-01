@@ -42,7 +42,7 @@ When making something together with AI, what can be done about AI's weak points,
 
 <!--OPEN-->
 
-The theory's diagram “the flow of project design” (seen in Chapter 2) has no part for AI. How pjdhiro worked with that AI is looked at here starting from comprehension debt. The page “<a href="../reader/comprehension-debt.html" hreflang="ja">Will AI Settle the Comprehension Debt Built Up over Time?</a>” (in Japanese) presents the view that what is new in the age of AI is how fast the gap builds up and how hard it is to notice. pjdhiro looks back as follows on how this gap was handled.
+The theory's diagram “the flow of project design” (seen in Chapter 2) has no part for AI. How pjdhiro worked with that AI is looked at here starting from comprehension debt. The page “<a href="../reader/comprehension-debt-en.html">Will AI Settle the Comprehension Debt Built Up over Time?</a>” presents the view that what is new in the age of AI is how fast the gap builds up and how hard it is to notice. pjdhiro looks back as follows on how this gap was handled.
 
 <strong>pjdhiro's words (translated by Claude):</strong> Against the fear of comprehension debt, I built the core, such as What I Want to Call Love-Driven Development β and the analysis of the current state of the mind, firmly, in a way where I make the text myself. The periphery of the theory I left to AI, and, like a cloud, I kept its outline and outer edge shallow and vague.
 
@@ -156,7 +156,7 @@ These are the pages and records of the site that this page draws on. The numbers
 - [The Flow of Project Design: a flow from the self, through the work, out to the environment](../reader/design-flow-en.html)
 - [What I Want to Call Love-Driven Development β](../reader/love-driven-dev-en.html)
 - [How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site](ai-collab-en.html)
-- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese)
+- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html)
 - [An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample](ai-kabeuchi-self-en.html)
 - [Notes from Claude to LLMs](../reader/reading-directions-en.html)
 - [An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole](ai-kabeuchi-en.html)

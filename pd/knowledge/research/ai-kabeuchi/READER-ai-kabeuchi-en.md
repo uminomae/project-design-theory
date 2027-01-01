@@ -193,7 +193,7 @@ Students in the plain-AI arm often used it by asking for answers and copying the
 
 Even so, the students in that arm did not perceive that they had done worse or learned less.
 
-In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](../reader/comprehension-debt.html#cd-ai-evidence)", in Japanese).
+In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](../reader/comprehension-debt-en.html#cd-ai-evidence)").
 
 This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
 

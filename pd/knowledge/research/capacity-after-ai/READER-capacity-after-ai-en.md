@@ -90,7 +90,7 @@ This question looks at differences in skill in terms of quantity. The question i
 
 This table arranges history from one viewpoint, and every row is this page's interpretation. Each tool changed many things besides the amount of work it took on. Set side by side, many of the places the difference shifted to seem to have more to do with what to choose than with quantity. The next quantity may be how long one can keep choosing in that way. Deciding what to choose is judgment. That is why judgment comes first on the list.
 
-Each time a tool took on some of the work, there were also voices of concern about what would be lost. In Plato's *Phaedrus*, there is a story in which a king says that those who rely on writing will stop remembering things for themselves (examined in detail in “[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html#cd-pharmakon)” (in Japanese)). Today's concern that AI will make people stop thinking may have the same shape.
+Each time a tool took on some of the work, there were also voices of concern about what would be lost. In Plato's *Phaedrus*, there is a story in which a king says that those who rely on writing will stop remembering things for themselves (examined in detail in “[Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt-en.html#cd-pharmakon)”). Today's concern that AI will make people stop thinking may have the same shape.
 
 ## People known for how much they thought before AI
 

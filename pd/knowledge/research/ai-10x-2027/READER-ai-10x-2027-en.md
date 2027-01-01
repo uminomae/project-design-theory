@@ -127,8 +127,8 @@ Gil writes that the debt (technical debt) of code written over the past 30 years
 There are things called debt besides technical debt. Comprehension debt is a term for the gap in which understanding does not keep up with what was made. The reader “Will AI Settle the Comprehension Debt Built Up over Time?” explores debts of the same shape, as far as debt in management and organizations, debt of the mind, and the debt of knowledge handed down over many generations.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html#cd-shape" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time?: What can be seen through the shape of debt? (in Japanese)</span><span class="reader-linkcard__sub">A chapter that considers whether technical debt, debt in management, debt of the mind and comprehension debt look like the same shape. The table that lines up five debts in the same columns is on another page. From here the reader goes on to explore as far as the settling of the debt of knowledge.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html#cd-shape</span></span>
+<a class="reader-linkcard glow-link" href="../reader/comprehension-debt-en.html#cd-shape">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time?: What can be seen through the shape of debt?</span><span class="reader-linkcard__sub">A chapter that considers whether technical debt, debt in management, debt of the mind and comprehension debt look like the same shape. The table that lines up five debts in the same columns is on another page. From here the reader goes on to explore as far as the settling of the debt of knowledge.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-en.html#cd-shape</span></span>
 </a>
 </div>
 
@@ -287,8 +287,8 @@ Gil writes that using AI to look into errors and fraud in scientific papers is h
 The item on looking into the errors of papers with AI connects with the question of the reader in Chapter 6. That reader writes that AI helps in searching for old records and checking them against today's explanations.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html#cd-settle" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time?: Will AI settle debts built up over generations? (in Japanese)</span><span class="reader-linkcard__sub">A chapter on the debt of knowledge that has been handed down in writing and print, and on AI helping to check it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html#cd-settle</span></span>
+<a class="reader-linkcard glow-link" href="../reader/comprehension-debt-en.html#cd-settle">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time?: Will AI settle debts built up over generations?</span><span class="reader-linkcard__sub">A chapter on the debt of knowledge that has been handed down in writing and print, and on AI helping to check it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-en.html#cd-settle</span></span>
 </a>
 </div>
 
@@ -389,8 +389,8 @@ For example, you might hand the URL or the manuscript of this page to Claude or 
 <a id="ks-links"></a>If you follow the pages in order from the reader on comprehension debt, the ways of seeing in this repo appear connected.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time? (in Japanese)</span><span class="reader-linkcard__sub">Two sides of debt, and the viewpoint of seeing it as a whole.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/comprehension-debt-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time?</span><span class="reader-linkcard__sub">Two sides of debt, and the viewpoint of seeing it as a whole.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-comprehension-debt-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay</span><span class="reader-linkcard__sub">A note that writes in detail where to borrow comprehension debt and where to repay it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html</span></span>
@@ -418,7 +418,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 These are the outside posts, and the site's pages and records, that this page draws on. The number of commits was counted from the git records of the repo.
 
 - [Elad Gil, “AI 10X acceleration in 2027” (X)](https://x.com/eladgil/status/2133665154470683001) and [the same text on Gil's own blog](https://blog.eladgil.com/p/ai-10x-in-2027)
-- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese)
+- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html)
 - [What Is a Plan?](../reader/plan-en.html)
 - [42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself](ai-42days-2-en.html)
 - [42 Days of AI Collaboration, the Record: Designing the Way to Design a Project](ai-42days-1-en.html)

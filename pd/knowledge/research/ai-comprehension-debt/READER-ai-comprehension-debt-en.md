@@ -37,7 +37,7 @@ When we team up with AI, the amount written exceeds the amount a person can read
 
 <a id="cd-stages"></a>The same comprehension debt is likely to be received differently depending on a person's stage of development. There are two tables of conjecture: <a href="../reader/comprehension-debt-term-en.html#cdt-stages-table" data-peek-remote>how the term "comprehension debt" is received</a>, and <a href="../reader/comprehension-debt-term-en.html#cdt-gap-stages-table" data-peek-remote>how the gap in which understanding does not keep up is handled</a>.
 
-The reader “[Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html)” (in Japanese) sees two sides in the word debt: the side of repaying someday, and the side of moving ahead. Borrowing lets one move on a larger scale than one's own capital allows. In exchange, a promise to repay remains.
+The reader “[Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html)” sees two sides in the word debt: the side of repaying someday, and the side of moving ahead. Borrowing lets one move on a larger scale than one's own capital allows. In exchange, a promise to repay remains.
 
 This note looks at comprehension debt as borrowing. What it asks is where to borrow, and where to repay.
 
@@ -46,7 +46,7 @@ This note looks at comprehension debt as borrowing. What it asks is where to bor
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
 | Call the gap between what was made and the understanding of it comprehension debt | — | [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html) |
-| See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) / [What Is Debt?](../reader/debt-en.html) |
+| See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html) / [What Is Debt?](../reader/debt-en.html) |
 
 </div>
 
@@ -78,7 +78,7 @@ On this site, the places where the debt of understanding is repaid and the place
 
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| See as a whole which debts to take on and which to repay | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) |
+| See as a whole which debts to take on and which to repay | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html) |
 | Repay in the core by writing it oneself, and borrow in the periphery by leaving it to AI | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html) |
 | Repay in the periphery in batches, with a review from time to time | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | — |
 
@@ -202,8 +202,8 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <a id="ks-links"></a>This way of working is connected with the other notes on this site, which is made with AI, and with the reader on comprehension debt.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time? (in Japanese)</span><span class="reader-linkcard__sub">A reader that traces the word and the form of comprehension debt through history and the mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/comprehension-debt-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time?</span><span class="reader-linkcard__sub">A reader that traces the word and the form of comprehension debt through history and the mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-10x-2027-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast</span><span class="reader-linkcard__sub">A test that holds this repo up against Elad Gil's forecast for 2027, in the order of the sections of the post.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027-en.html</span></span>
@@ -230,7 +230,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 The numbers and facts on this page were taken from the following pages of this site.
 
-- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese)
+- [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt-en.html)
 - [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html)
 - [What Is Debt?](../reader/debt-en.html)
 - [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html)
