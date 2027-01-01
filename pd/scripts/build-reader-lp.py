@@ -1106,6 +1106,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 自己実現とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/self-realization/READER-self-realization-en.md",
+        ROOT / "scripts/reader-self-realization-en-template.html",
+        ROOT / "reader/self-realization-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/psychological-well-being/READER-psychological-well-being.md",
         ROOT / "scripts/reader-psychological-well-being-template.html",
         ROOT / "reader/psychological-well-being.html",
@@ -2170,6 +2177,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 能力とは：思考を動かす構えと体力の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/thinking-dispositions/READER-thinking-dispositions-en.md",
+        ROOT / "scripts/reader-thinking-dispositions-en-template.html",
+        ROOT / "reader/thinking-dispositions-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/inseparable-abilities/READER-inseparable-abilities.md",
         ROOT / "scripts/reader-inseparable-abilities-template.html",
         ROOT / "reader/inseparable-abilities.html",
@@ -2179,6 +2193,13 @@ PAGES = [
         ROOT / "knowledge/research/soft-skills/READER-soft-skills.md",
         ROOT / "scripts/reader-soft-skills-template.html",
         ROOT / "reader/soft-skills.html",
+        "flow",
+    ),
+    (
+        # ソフトスキル・非認知能力とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/soft-skills/READER-soft-skills-en.md",
+        ROOT / "scripts/reader-soft-skills-en-template.html",
+        ROOT / "reader/soft-skills-en.html",
         "flow",
     ),
     (

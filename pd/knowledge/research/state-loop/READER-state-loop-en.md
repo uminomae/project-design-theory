@@ -154,7 +154,7 @@ The shape in which the path divides after being shaken can also be seen in separ
 <div><div class="tablefit cols-4 ks-stack"><table><thead><tr><th>Author</th><th>Where one is shaken</th><th>Where the path divides to</th><th>The condition that divides it</th></tr></thead><tbody>
 <tr><td>Schein (<a href="psychological-safety-en.html">What Is Psychological Safety</a>)</td><td>News arrives that goes against expectations</td><td>The entrance to change, or denial and defense</td><td>Whether there is enough psychological safety</td></tr>
 <tr><td>Rogers (<a href="anxiety.html">What Is Anxiety</a>, in Japanese)</td><td>One's image of oneself and one's experience disagree, and one becomes anxious</td><td>Whether a change of personality takes place</td><td>Whether six conditions of the relationship continue over a certain period</td></tr>
-<tr><td>Maslow (<a href="self-realization.html">What Is Self-Realization</a>, in Japanese)</td><td>There is anxiety about growing</td><td>Growing forward, or staying in safety</td><td>Which is greater, the delight or the anxiety</td></tr>
+<tr><td>Maslow (<a href="self-realization-en.html">What Is Self-Realization</a>)</td><td>There is anxiety about growing</td><td>Growing forward, or staying in safety</td><td>Which is greater, the delight or the anxiety</td></tr>
 </tbody></table></div></div>
 
 It was Claude who lined them up. It cannot be said that the three are saying the same thing.
@@ -384,7 +384,7 @@ These are subjects tried against the view. They are only seen as similar; it is 
 
 - **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html#謝っているように見えて守っているとき)", in Japanese).
 - **Holding is not always good.** If the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
-- **Tolerance is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions.html) (in Japanese).
+- **Tolerance is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions-en.html).
 
 ## Where can the fear-and-grip state transition model be used within this site?
 

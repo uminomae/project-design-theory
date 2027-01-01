@@ -154,7 +154,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 <a id="is-research"></a>What corresponds to interpersonal skills has been called by many names, and measured, in research and education.
 
 - [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html): a page that connects the definitions of researchers and institutions to interpersonal skills. It lines up, from the original sources, four views: social intelligence, emotional intelligence, skills for school and the workplace, and the properties of groups. Emotional intelligence is in the chapter "[As an intelligence that reads and uses emotions: emotional intelligence](interpersonal-abilities-en.html#as-an-intelligence-that-reads-and-uses-emotions-emotional-intelligence)" of the same page.
-- [What Are Soft Skills and Non-Cognitive Skills?](soft-skills.html) (in Japanese): looks at how what lies outside the cognitive abilities measured by tests has been named and measured.
+- [What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html): looks at how what lies outside the cognitive abilities measured by tests has been named and measured.
 - [Contents: Abilities](abilities-en.html): a list of the pages that have to do with abilities.
 
 ## When you come from another way in

@@ -106,7 +106,7 @@ They also write, however, that emotions often arise in situations with people, a
 
 CASEL's relationship skills include communicating clearly in their content. In addition to communicating, this provisional definition includes within the ability listening to how the other person received it and responding. The original sources for each are in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)".
 
-Soft skills and non-cognitive skills are not other names but broader ones. They are names that give a new label to what lies outside the cognitive abilities measured by tests, and they also include attitudes that do not involve relating to people, such as the power to see things through. Interpersonal skills correspond to the side of them that involves relating to people ("[What Are Soft Skills and Non-Cognitive Skills](soft-skills.html)", in Japanese).
+Soft skills and non-cognitive skills are not other names but broader ones. They are names that give a new label to what lies outside the cognitive abilities measured by tests, and they also include attitudes that do not involve relating to people, such as the power to see things through. Interpersonal skills correspond to the side of them that involves relating to people ("[What Are Soft Skills and Non-Cognitive Skills](soft-skills-en.html)").
 
 ## Where did the term interpersonal skills come from?
 

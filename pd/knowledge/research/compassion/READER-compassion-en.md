@@ -111,7 +111,7 @@ Compassion is also written of as something to be cultivated. First, one looks at
 
 <a id="cp-neff"></a>In 2003 the psychologist Neff discussed self-compassion. It is to open one's mind to one's own suffering without avoiding it or cutting it off, to wish to relieve it, and to be kind to oneself. Neff also writes that people are often harsher toward themselves than they are toward people who matter to them, or even toward strangers.
 
-Why directing compassion at oneself makes one able to see oneself clearly is looked at in the chapter "[Oneself recognizing oneself](self-realization.html#sr-recognition)" (in Japanese) of "What Is Self-Realization".
+Why directing compassion at oneself makes one able to see oneself clearly is looked at in the chapter "[Oneself recognizing oneself](self-realization-en.html#sr-recognition)" of "What Is Self-Realization".
 
 </details>
 

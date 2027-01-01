@@ -57,11 +57,11 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 - [Definitions of Creation](creation-definition-en.html) (under construction): what does the word "creation" point to?
 - [What Is Decision-Making?](decision-making.html) (in Japanese) (under construction): what is one doing when one makes a decision? How do people actually decide?
 - The ability to apply a conjugate vector (under construction): what is the power to apply the reverse of a misalignment, in the direction and size that match it?
-- [What Are Soft Skills and Non-Cognitive Skills?](soft-skills.html) (in Japanese) (under construction): how has research named, and tried to measure, what lies outside the cognitive abilities measured by tests?
+- [What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html) (under construction): how has research named, and tried to measure, what lies outside the cognitive abilities measured by tests?
 - [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html) (under construction): how have abilities for relating to people been divided and studied until now?
 - [What Are Interpersonal Skills?](what-is-interpersonal-skills-en.html) (updated from time to time): what have the abilities needed when getting along with people and dealing with one another been called, and why do they matter?
   - [Contents: Interpersonal Skills](interpersonal-skills-en.html) (under construction): where should one start reading the pages that deal with interpersonal skills?
-- [What Is Ability: The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions.html) (in Japanese) (under construction): when ability is there and yet does not work, why is that?
+- [What Is Ability: The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions-en.html) (under construction): when ability is there and yet does not work, why is that?
 - [What Is Ability: Where Thought, Psyche, and Bodily Knowing Cannot Be Separated](inseparable-abilities.html) (in Japanese) (under construction): what have the theories that see the workings of the head as impossible to cut off from the mind and the body said?
 - [What Is Ability: Abilities Newly Drawing Attention](emerging-abilities.html) (in Japanese) (under construction): besides what tests have measured, what has now begun to be called an ability? Why now?
 - [What Is the Power of the Surroundings Taken for Personal Ability?](surrounding-power-en.html) (under construction): might part of what one takes to be one's own power be the power of colleagues and the workplace?

@@ -95,7 +95,7 @@ Many of the theories so far have dealt with the suffering of the mind and with i
 
 Maslow arranged human needs in the order of physiological needs, safety, belongingness and love, esteem, and self-actualization (1943). The same paper also writes that this order is not fixed, and that in many of the normal people of the society Maslow calls "our society", many needs are partially satisfied at the same time.
 
-The history of the term self-actualization, and the theories that have placed acceptance at its core, are looked at in "[What is self-realization?](self-realization.html)" (in Japanese).
+The history of the term self-actualization, and the theories that have placed acceptance at its core, are looked at in "[What is self-realization?](self-realization-en.html)".
 
 <details><summary>Sources</summary>
 

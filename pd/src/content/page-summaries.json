@@ -6323,7 +6323,20 @@
      "label": "今の答え",
      "text": "自己実現の語は、19 世紀の英国のグリーンやブラッドリーの倫理説では、普遍的・絶対的な自我を、社会や全体との調和の中で実現することを指していました。20 世紀の心理学では、ゴールドスタインが、生き物が自分の本性を現実にする働きをこの語で呼び、マズローは 1943 年の論文で、それを人の基本的な欲求の一つに絞って使いました。pjdhiro は、弱さも悪さも不安も受け容れて自分を認めると、守りを外した自己が現れる、と見ています。心理学と臨床の論には、受け容れることを自己実現の大事な要素に置くもの、受け容れたあとに変化が起きるとするものがあります。受け容れることを自己実現の始まりに置くところと、そのあいだに守りがほどける段を置くところは、このページの仮説です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Self-Realization?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In self-realization, what is realized, and how?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In the ethical theories of Green and Bradley in nineteenth-century Britain, the word self-realization pointed to realizing a universal, absolute self in harmony with society and the whole. In twentieth-century psychology, Goldstein used the word for the working by which a living thing makes its own nature actual, and Maslow, in a paper of 1943, narrowed it to one of the basic human needs. (Goldstein and Maslow write self-actualization in English. In Japanese one word, jiko jitsugen, is used for both.) pjdhiro sees it this way: when one accepts weakness, badness and anxiety and acknowledges oneself, a self with its defenses taken off appears. Among theories in psychology and clinical practice, some place acceptance as an important element of self-realization, and some hold that change happens after acceptance. Placing acceptance at the beginning of self-realization, and placing between the two a step in which the defenses loosen, are hypotheses of this page."
+     }
+    ]
+   }
   },
   "reader/self-stage-circle.html": {
    "title": "能動・受動と Falling を、自他と認知の円に置く（試し）",
@@ -7057,7 +7070,33 @@
     {
      "text": "新しく注目されている能力.付け直し → ソフトスキル・非認知能力"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Soft Skills and Non-Cognitive Skills?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How has research named, and tried to measure, what lies outside the cognitive abilities measured by tests?"
+     },
+     {
+      "text": "This page is one of the pages on ability, and is called from “Contents: Abilities”. It began when the pages on the power to “think” were being lined up. Seeing that the names gathered included many names of abilities not limited to thinking, pjdhiro said the following."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): Under the higher-level concept of ability there is thinking, isn't there. It also includes the mind, the body and so on. Things like soft skills probably make up a high proportion. Things like intelligence tests are probably a subset."
+     },
+     {
+      "label": "Current answer",
+      "text": "What lies outside the cognitive abilities measured by tests has been given many names: soft skills, personality traits, non-cognitive skills, character, socio-emotional skills and others. Among them the widely used “non-cognitive” is a name that points from the side of the remainder, at what is thought not to be measured by intelligence tests or achievement tests. From among the very researchers who have used the name there are voices saying that, since hardly any human behavior is unrelated to cognition, this name breeds confusion. The core of the ways of measuring has been questionnaires in which people answer about themselves, and ratings by the people around them. To these was added a path that uses records of behavior, such as attendance and grades at school. When one tries to measure, one arrives at this problem: every way of measuring is the result of carrying out some task, and into many tasks enter cognitive abilities, other abilities and motivation, to degrees that differ from task to task. Scores on intelligence tests, too, move with motivation and rewards. Not only are the cognitive abilities measured by tests one part; it looks as if things outside the tests have also entered into the scores of those very tests. “Non-cognitive” is a name for what tests do not measure: how the names were given, and doubts about this name. What has been used to measure: questionnaires and ratings, tasks, and records of behavior. What happens when one measures: differing yardsticks, making oneself look good, and the direction of cause and result. Tests of cognitive abilities do not measure cognitive abilities alone either: what enters into the scores of intelligence tests. Back to the view of a “subset”: an answer to pjdhiro's view."
+     },
+     {
+      "label": "Note",
+      "text": "This page lines up what researchers have called these abilities and how they have measured them. It does not measure anyone's abilities or decide which abilities matter. In the Japanese original, the translations of English texts are by Claude."
+     },
+     {
+      "text": "What has begun to be called an ability now, and why now, are lined up in “What Is Ability: Abilities Newly Drawing Attention” (in Japanese), from original sources on the side of work, education and computing. The following chapters trace in turn how the names lined up there as renamings were given, and how they are measured."
+     }
+    ]
+   }
   },
   "reader/stage-descriptions.html": {
    "title": "クック＝グロイターの段階の記述",
@@ -7519,7 +7558,27 @@
      "label": "注意",
      "text": "このページは、研究者が何を言い、何を測ったかを並べるものです。誰かの構えや体力を測ったり、どうすれば力が働くかを勧めたりするものではありません。英文の訳は Claude によるものです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Ability? The Dispositions and Stamina That Set Thinking in Motion",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Why is it that, even when there is the power to think, it sometimes does not work? What dispositions, temperaments and states of the body have been seen as involved on the side that sets the power to work?"
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I think there was also something like the frame of mind and the stamina that make one think. In a vague form, like \"strength in the field\"."
+     },
+     {
+      "label": "Current answer",
+      "text": "\"Being able to\" and \"doing\" have been seen as separate: Dewey, and the consensus of experts on critical thinking. Noticing, turning toward, being able to: research that divided the disposition to think into three. Being bright and being disposed to think can be measured separately: actively open-minded thinking, and the tendency to like thinking. Dispositions to continue: grit, and the view that intelligence grows. Fatigue, sleep, being driven into a corner: the state of the body that supports the work of the head. What can be seen when they are lined up: an answer to the \"vague form, like 'strength in the field'\" that pjdhiro speaks of."
+     },
+     {
+      "label": "Note",
+      "text": "This page lines up what researchers have said and what they have measured. It is not for measuring anyone's dispositions or stamina, or for recommending how to make the power work. In the Japanese original, the translations from English are by Claude."
+     }
+    ]
+   }
   },
   "reader/thinking.html": {
    "title": "思考とは",
