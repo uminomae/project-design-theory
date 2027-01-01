@@ -266,6 +266,7 @@ page	project	07060	reader/project.html	プロジェクトの語の定義（PMI�
 page	project-en	-	reader/project-en.html	英語版
 page	project-management	07060	reader/project-management.html	プロジェクトマネジメントの語の定義（PMI・APM・AXELOS・P2M）と、進め方の選び方（予測型・適応型・仕立て）
 page	plan	07060	reader/plan.html	計画の語の定義（辞書・ブリタニカ・ミンツバーグ 1994）と、計画が外れるわけ（リッテルとウェバー 1973）、計画どおりに進まないことの記述（サッチマン・ミンツバーグとウォーターズ・ショーン・アジャイル宣言・プロジェクトの研究）
+page	plan-en	-	reader/plan-en.html	英語版
 page	society-stages	08010 10020	reader/society-stages.html	人類や社会の発達段階（社会進化・文明化の過程・宗教の象徴の進化と、成人の発達段階との結び方）
 page	society-stages-en	-	reader/society-stages-en.html	英語版
 page	stages-screener	10020	reader/stages-screener.html	スクリーナー（測定評価）
@@ -490,6 +491,7 @@ page	project-pattern-state-howto	-	reader/project-pattern-state-howto.html	プ�
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
 page	project-pattern-adapter-en	-	reader/project-pattern-adapter-en.html	英語版
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
+page	project-pattern-facade-en	-	reader/project-pattern-facade-en.html	英語版
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
 page	project-tdd-en	-	reader/project-tdd-en.html	英語版
 page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目次（行き先だけなので区分に当てない）

@@ -5790,7 +5790,24 @@
     {
      "text": "計画する() → 意思決定"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Plan?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is a plan?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Japanese dictionaries write that a plan (keikaku) is thinking out methods, order and so on in advance in order to do something, and also the content of that thinking. An encyclopedia writes that it is a combination of a goal and the main means or stages for reaching it. Mintzberg, who studied strategy in management, writes, as a narrow definition for the sake of argument, that planning is a formalized procedure that divides a process into clear steps. As reasons why plans miss, it has been given that changes in the environment cannot be predicted, and that the people concerned have not agreed on goals and means. It is also written that the problems of social planning are “wicked” problems that cannot be clearly defined. Psychology has shown that the estimates in plans tend to be too optimistic. The fact that things do not go according to plan has been written about separately in the interaction of people and machines, in the strategy of organizations, in architectural design, in software development and in research on projects. Taking these in, this page provisionally defines a plan as follows."
+     },
+     {
+      "label": "Provisional definition",
+      "text": "A plan is thinking out, before doing, what one aims at and the means and order for getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of plan."
+     }
+    ]
+   }
   },
   "reader/production-apparatus.html": {
    "title": "生産装置の変化",
@@ -5892,7 +5909,20 @@
      "label": "今の答え",
      "text": "ソフトウェアの設計には、込み入った中身の手前に、簡単な窓口を一つ置く方法があります。ファサードと呼ばれるデザインパターンです。 プロジェクトでは、この窓口に当たるものとして、いくつかの言葉を並べた目次を置けます。入口の言葉は、初めに決めるのではなく、中のことを線で結んでいくうちに見つかります。線が集まる所を手がかりに、しっくりくるものを選びます。 見つかった言葉を上に置き、残りをその下にぶら下げると、ツリーになります。ツリーに入りきらない横の線は、消さずにリンクとして残します。 入口があっても、中へじかに行く道は閉じません。使った人が迷った所は、言い直す所、結び直す所を教えてくれます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "A Design Pattern for Projects: Facade",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Inside a project, many things are tangled together. People who have just joined, or people from another department, do not know where to look first. To let even people who do not know everything inside get started, what kind of entrance should be made, how should it be written, and how should it be connected to the contents?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In software design there is a method of placing one simple window in front of complicated contents. It is a design pattern called Facade. In a project, what corresponds to this window can be a table of contents made of a few words. The words of the entrance are not decided at the start; they are found while joining the things inside with lines. With the places where lines gather as clues, one chooses what sits right. When the words that were found are put on top and the rest are hung below them, the result is a tree. Side lines that do not fit into the tree are not erased but kept as links. Even with an entrance, the paths that go straight inside are not closed. The places where users get lost show where to say things again and where to join things again."
+     }
+    ]
+   }
   },
   "reader/project-pattern-state-howto.html": {
    "title": "プロジェクトのデザインパターン：ステート",
@@ -5936,7 +5966,7 @@
      },
      {
       "label": "Current answer",
-      "text": "This site will call it “naive test-driven development.” Like the original test-driven development, it proceeds by checking one thing at a time. The difference is that human judgment answers whether something fits in place of a written test. One example is the way of finding the words of an entrance described in “A Design Pattern for Projects: Facade” (in Japanese)."
+      "text": "This site will call it “naive test-driven development.” Like the original test-driven development, it proceeds by checking one thing at a time. The difference is that human judgment answers whether something fits in place of a written test. One example is the way of finding the words of an entrance described in “A Design Pattern for Projects: Facade”."
      }
     ]
    }

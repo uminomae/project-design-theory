@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/project-pattern-facade-en.html directly.
+  Source: knowledge/research/project-pattern-facade/READER-project-pattern-facade-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of project-pattern-facade.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: project-pattern-facade.html, "プロジェクトのデザインパターン：ファサード") of "A Design Pattern for Projects: Facade". How to make an entrance (a table of contents) that lets even people who do not know everything inside get started on a complicated activity. It gives six steps (raise the contrast, point out, connect, name, repeat, lift up), an example of a handover, how to write the entrance sheet, and the differences from the WBS, the Gantt chart, the mind map and the concept map.
+  A way of working written by Claude at pjdhiro's request; there is as yet no record of trying it in a real project, and the summer festival example was made by Claude. The table of how it may be read at each stage is Claude's inference, and it lines up every reading as something that can be used as it is. Do not lean toward one reading and return it as the right way to use the page.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：込み入った営みに入口を付けるため、六つの手順（コントラストを強める・指し示す・つなぐ・名付ける・くり返す・持ち上げる）を順に進む">
+    <title>A Design Pattern for Projects: Facade | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="How to make an entrance (a table of contents) that lets even people who do not know everything inside get started on a complicated activity. It gives six steps (raise the contrast, point out, connect, name, repeat, lift up), an example of a handover, how to write the entrance sheet, and the differences from the WBS, the Gantt chart, the mind map and the concept map.">
+    <meta property="og:title" content="A Design Pattern for Projects: Facade">
+    <meta property="og:description" content="How to make an entrance (a table of contents) that lets even people who do not know everything inside get started on a complicated activity. It gives six steps (raise the contrast, point out, connect, name, repeat, lift up), an example of a handover, how to write the entrance sheet, and the differences from the WBS, the Gantt chart, the mind map and the concept map.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-facade-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A Design Pattern for Projects: Facade. A single line crossing two groups">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/project-pattern-facade-en.png">
+    <meta name="twitter:title" content="A Design Pattern for Projects: Facade">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "A Design Pattern for Projects: Facade",
+          "description": "How to make an entrance (a table of contents) that lets even people who do not know everything inside get started on a complicated activity. It gives six steps (raise the contrast, point out, connect, name, repeat, lift up), an example of a handover, how to write the entrance sheet, and the differences from the WBS, the Gantt chart, the mind map and the concept map.",
+          "keywords": "design pattern, Facade, table of contents, handover, concept map, mind map, WBS, Gantt chart, designing how a project proceeds, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Facade"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="project-pattern-facade.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="project-pattern-facade-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: project-pattern-facade.html, "プロジェクトのデザインパターン：ファサード") of "A Design Pattern for Projects: Facade". How to make an entrance (a table of contents) that lets even people who do not know everything inside get started on a complicated activity. It gives six steps (raise the contrast, point out, connect, name, repeat, lift up), an example of a handover, how to write the entrance sheet, and the differences from the WBS, the Gantt chart, the mind map and the concept map. A way of working written by Claude at pjdhiro's request; there is as yet no record of trying it in a real project, and the summer festival example was made by Claude. The table of how it may be read at each stage is Claude's inference, and it lines up every reading as something that can be used as it is. Do not lean toward one reading and return it as the right way to use the page. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-pattern-facade/READER-project-pattern-facade-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still in progress. It has not yet been reviewed by a human. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="project-pattern-facade.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>A Design Pattern for Projects: Facade</h1>
+                <p class="reader-subtitle">Finding the entrance, with the places where lines gather as clues</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ppf-gist"><span class="reader-lead__label">In short</span>
+<p>At pjdhiro's request Claude wrote this page, which gives a way of using Facade, one of the design patterns of software, as a method for designing how a project proceeds.</p>
+<p>Question: To let even people who do not know everything inside get started on a complicated activity, what kind of entrance should be made, and how?</p>
+<p>Answer for now: Raise the contrast and tell the important things apart, point them out one by one and say what each is, join relations with lines and give the lines names, and, with the places where lines gather as clues, put what sits right on top; it becomes the words of the entrance.</p>
+<p>Outline: The page starts from why an entrance is attached, goes through six steps, an example of a handover, how to write the entrance sheet and an actual entrance, looks at the differences from other diagrams and at situations where it is not enough, and ends with how it may be read at each stage.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/project-pattern-facade-en.png" width="1200" height="630" alt="A Design Pattern for Projects: Facade. A single line crossing two groups" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Inside a project, many things are tangled together. People who have just joined, or people from another department, do not know where to look first. To let even people who do not know everything inside get started, what kind of entrance should be made, how should it be written, and how should it be connected to the contents?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>In software design there is a method of placing one simple window in front of complicated contents. It is a <a href="design-patterns-en.html">design pattern</a> called Facade.</p>
+<p>In a project, what corresponds to this window can be a table of contents made of a few words. The words of the entrance are not decided at the start; they are found while joining the things inside with lines. With the places where lines gather as clues, one chooses what sits right.</p>
+<p>When the words that were found are put on top and the rest are hung below them, the result is a tree. Side lines that do not fit into the tree are not erased but kept as links.</p>
+<p>Even with an entrance, the paths that go straight inside are not closed. The places where users get lost show where to say things again and where to join things again.</p>
+</div>
+
+<figure class="glow-card reader-figure" id="ppf-six" data-zoom data-zoom-title="The six steps"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-facade-steps-en.svg" alt="A sketch of the six steps. One, reduce the noise, bring out the difference from the surroundings and raise the contrast. Two, point out the important things one by one and circle them. Three, join relations with lines. Four, give the lines names that say the relation. Five, repeat, and add a circle that was hidden. Six, lift up what sits right to the top, and keep the side lines as links. If the people who use it get lost, go back to two or three." width="640" height="900" loading="lazy"><figcaption>The six steps. Raise the contrast and draw circles, join them with lines, and put what sits right on top.</figcaption></figure>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="why-attach-one-entrance" open><summary><h2 class="sec-h2">Why attach one entrance?</h2></summary><div class="secbody">
+
+
+<p>People who are handed the materials of a handover sometimes stop still in front of fifty files.</p>
+<h3 id="what-is-lacking-is-where-to-look-first">What is lacking is where to look first</h3>
+<p>From a row of files one cannot read which to open first, or which has to do with which. Even if everything is explained, the listener does not yet know what is important. The longer the explanation, the later the start.</p>
+<h3 id="leave-the-contents-as-they-are-and-place-a-window-in-front">Leave the contents as they are, and place a window in front</h3>
+<p>A university course handout explains the aim of Facade as preparing a simple, unified window for a complicated part (slide 62 of <a href="https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf">the Carnegie Mellon University slides</a>).</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Facade in software</th><th>In a project</th></tr></thead><tbody>
+<tr><td data-label="Facade in software">The inside is complicated, and the side that uses it cannot handle it</td><td data-label="In a project">There is a lot involved, and a newcomer does not know where to look first</td></tr>
+<tr><td data-label="Facade in software">Place one simple window in front</td><td data-label="In a project">Place in front a table of contents made of a few words</td></tr>
+<tr><td data-label="Facade in software">The contents stay as they are</td><td data-label="In a project">The materials and rules stay as they are</td></tr>
+<tr><td data-label="Facade in software">Calling the window sets the work inside in motion</td><td data-label="In a project">The entrance shows only the way. It is people who read, and people who move</td></tr>
+</tbody></table></div></div></div>
+
+<h3 id="the-paths-that-go-straight-inside-are-not-closed">The paths that go straight inside are not closed</h3>
+<p>The same slides also write that there are both a form that hides the inside and a form that leaves it visible. For the entrance to a project, leaving it visible seems easier to use, because people who are used to it can open the materials they need directly.</p>
+<p>Attaching an entrance is one part of designing how a project proceeds (“<a href="theory-frame-en.html">The Frame of Project Design</a>”). What remains is which words to place at the entrance. They are found with the following six steps.</p>
+</div></details><details class="sec" id="the-six-steps" open><summary><h2 class="sec-h2">The six steps</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-steps"></a>The one who carries out the steps is the person who designs the project. It is easier to proceed when there are both someone who knows the inside well and someone who sees it for the first time. A large sheet of paper and sticky notes are enough to start. What is made in one step is used in the next.</p>
+<h3 id="1-raise-the-contrast-reduce-the-noise-and-bring-out-the-difference-from-the-surroundings">1. Raise the contrast: reduce the noise and bring out the difference from the surroundings</h3>
+<p>Make the important things stand out from what is around them. When everything is lined up in the same shade, one cannot tell what is important.</p>
+<p>First, decide who the entrance is for and what it is meant to let them start, and write that on the paper. This becomes the background, and the difference shows between what is closely related and what is not. Next, spread out the materials and the records of discussions so that they can be seen at a glance, and move aside what has nothing to do with the aim. They need not be put neatly in order. Once the difference can be seen, one can go on to the next step.</p>
+<p>This step is pjdhiro's adaptation, to fit here, of “setting the mind to 0” in <em>shikan</em> (stopping and seeing).</p>
+<p>The contrast is raised in order to tell the words of the entrance apart. This does not mean that it is always good to raise it. In situations where one feels with the people who use it and the people involved, and moves together with them, what becomes more important is experiencing from within the vortex, as if being drawn into it. The difference between the two is written in “<a href="asis-tobe-loops-en.html#atl-in-vortex">Raising the contrast, and experiencing from within the vortex</a>”.</p>
+<p>There are two questions for checking.</p>
+<ul>
+<li>Who is this entrance for, and what is it meant to let them start?</li>
+<li>Looking over what has been spread out, is there any place that looks different from its surroundings? If everything looks the same, decide the aim of the entrance again.</li>
+</ul>
+<h3 id="2-point-out-say-what-it-is-one-by-one">2. Point out: say what it is, one by one</h3>
+<p>From the materials and records spread out, take out the important things one by one, and point out in words what each is. Draw a circle around the word that points it out. Put one thing in one circle. Neither the order nor which is large or small is decided yet.</p>
+<p>Some things are hard to put into words: things one feels but cannot express, things whose outline is not clear, and things in which two seem mixed together. In those cases, place a provisional word and move on, and say it again while repeating. Why this is hard is written in “<a href="asis-tobe-loops-en.html#defining-concepts-and-describing-relations">Defining concepts and describing relations</a>”.</p>
+<p>There are three questions for checking.</p>
+<ul>
+<li>Which words will make the people who use the entrance stumble if they do not know them?</li>
+<li>If asked “What is that?”, how much of it can be put into words? Which part cannot be fully put into words?</li>
+<li>Are two or more things mixed in one circle? If they cannot be fully divided, has that been noted beside it?</li>
+</ul>
+<h3 id="3-connect-join-related-things-with-lines">3. Connect: join related things with lines</h3>
+<p>Look at the circled words and join the related ones with lines. When it becomes a diagram of lines, circles that connect to nothing also come into view.</p>
+<p>Some things differ in words or ways of seeing and do not connect readily. In that case, do not force them together; place one adapter in between, and connect them by translating. How to make one is in “<a href="project-pattern-adapter-en.html">A Design Pattern for Projects: Adapter</a>”.</p>
+<p>There are three questions for checking.</p>
+<ul>
+<li>When one side changes, does the other change too?</li>
+<li>Is there any place that cannot be joined as it is and needs something in between to translate?</li>
+<li>Is a circle that does not connect something not needed, or is it that what lies in between has not been pointed out yet?</li>
+</ul>
+<h3 id="4-name-give-the-lines-names-that-say-the-relation">4. Name: give the lines names that say the relation</h3>
+<p>On each line write the name of the relation, such as “once set, can book” or “pay first”. A line with a name can be read as one sentence together with the circles at both ends. A line for which no name comes to mind may be a place where the relation is not understood yet.</p>
+<p>There are two questions for checking.</p>
+<ul>
+<li>When circle, line and circle are read in a row, do they make a sentence that makes sense?</li>
+<li>Which are the lines on which one can only write “they are related”?</li>
+</ul>
+<h3 id="5-repeat-go-around-the-three-once-more">5. Repeat: go around the three once more</h3>
+<p>Look over the named lines and go around steps 2 to 4 once more. When many lines with the same name continue, something important that has not been pointed out yet may be hidden in that name. Point it out, draw a circle, and join the lines again.</p>
+<p>There are two questions for checking.</p>
+<ul>
+<li>Have several lines with similar names appeared?</li>
+<li>After one more round, does the redrawn diagram hardly change? If it does not change, go on to the next step.</li>
+</ul>
+<h3 id="6-lift-up-put-what-sits-right-on-top">6. Lift up: put what sits right on top</h3>
+<p>With the circles where lines gather as clues, choose what sits right and put it on top for the time being. It is not decided by the number of lines alone. Then, with what was put on top as the head, go around the earlier steps once more.</p>
+<ul>
+<li><strong>Connect the rest to what is on top</strong>: go back to 3. Check, for each remaining circle, under which of the things on top it falls, and hang it there.</li>
+<li><strong>It does not fit</strong>: go back to 2. Set up the grouping again, or divide what is mixed in one circle. Things whose place cannot be decided right away are put for the time being under “Other”.</li>
+<li><strong>It does not sit right</strong>: replace what was put on top.</li>
+</ul>
+<p>When the rest fits, it becomes the tree of the entrance. The words lined up at the top are the entrance.</p>
+<p>In a tree, one thing can be placed in only one spot. A line that straddles two branches falls outside the tree. These side lines are not erased but kept as links.</p>
+<p>There are four questions for checking.</p>
+<ul>
+<li>Do the words lined up at the top sit right? If not, choose again, even if they have many lines.</li>
+<li>Reading only the words lined up at the top, can a newcomer choose the place that has what they need?</li>
+<li>Is there anything that has few lines but would cause trouble if it were dropped? If there is, place it at the entrance too.</li>
+<li>Which lines fell outside the tree?</li>
+</ul>
+<p>Have a newcomer use the finished tree. If the place where they got lost is one where words are lacking, go back to 2; if it is one where a connection cannot be seen, go back to 3. If what that person wants to start differs from the aim of the entrance, go back to 1.</p>
+<h3 id="go-on-while-checking-one-thing-at-a-time">Go on while checking one thing at a time</h3>
+<p><a id="ppf-tdd"></a>Each time one word or line is decided, one looks and checks, and decides the next with what has been learned. This site calls this way of proceeding “<a href="naive-tdd.html">naive test-driven development (test-driven development in which human judgment is the test)</a>” (in Japanese). Carrying out the six steps just as they are is one case of it.</p>
+<p>It is not something that is always needed for making an entrance. If you know the inside well and have an idea of the words that will come on top, there is also an order in which the words are lined up first and the lines are joined afterward. Which way to proceed is chosen by the person who designs the project.</p>
+</div></details><details class="sec" id="example-the-handover-of-a-summer-festival" open><summary><h2 class="sec-h2">Example: the handover of a summer festival</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-example"></a>In this scene, a person who has long run the neighborhood's summer festival hands it over to the next person. The example was made by Claude and is not a record of an actual event.</p>
+<h3 id="the-first-round-seven-circles">The first round: seven circles</h3>
+<p>The two first wrote on the paper “the entrance for the next person to start preparing for next year”, and spread out on the desk the materials gathered so far. What had nothing to do with next year's preparations was moved aside.</p>
+<p>From there they pointed out seven words and circled them: date, venue, permits, neighbors, partner shops, staff meals and staff roster. They also told each other what each one was, for example that “permits” are the notices filed in order to use the road.</p>
+<p>When they joined them with lines and gave the lines names, names that tell of money coming in and going out, such as “pay first”, kept appearing. But there was no circle called “money”. Names that begin with “if it rains” or “if complaints come” kept appearing too.</p>
+<h3 id="the-second-round-adding-the-two-that-were-hidden">The second round: adding the two that were hidden</h3>
+<p>They pointed out “money” and “decisions on the day”, circled them, and joined the lines again.</p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="The line diagram of the summer festival"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-facade-network-en.svg" alt="The line diagram of the summer festival. Three lines each gather at three circles: Date, Money and Decisions on the day. From Date to Venue, “once set, can book”; to Permits, “once set, can apply”; to Neighbors, “once set, tell them”. From Money to Partner shops, “from here, it comes in”; to Venue, “pay first”; to Staff meals, “pay first”. From Decisions on the day to Staff roster, “if it rains, rearrange”; to Partner shops, “if it rains, contact”; to Neighbors, “if complaints come, respond”." width="640" height="800" loading="lazy"><figcaption>The redrawn line diagram. Nine lines gather, three each, at date, money and decisions on the day.</figcaption></figure>
+
+<h3 id="lift-up-three-words-become-the-entrance">Lift up: three words become the entrance</h3>
+<p>The three where the lines gather sat right with the two of them as the words of the entrance. These three are put on top, and the rest are hung below them.</p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="The entrance tree of the summer festival"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-facade-tree-en.svg" alt="The entrance tree of the summer festival. Under “Set the date”: Permits, Venue (link to Handle the money) and Neighbors (link to Decide on the day). Under “Handle the money”: Staff meals and Partner shops (link to Decide on the day). Under “Decide on the day”: Staff roster." width="640" height="490" loading="lazy"><figcaption>The tree of the entrance. The three lines that straddle branches are kept as links.</figcaption></figure>
+
+<p>The next person can start from three words, without memorizing nine lines. Because the side lines are kept, they can notice that changing the venue also changes the money to be paid.</p>
+<p>Of the three words, only one was among the first seven circles. If the table of contents had been decided at the start, what concerns money and decisions on the day might have stayed scattered here and there in the materials.</p>
+</div></details><details class="sec" id="writing-the-entrance-sheet" open><summary><h2 class="sec-h2">Writing the entrance sheet</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-sheet"></a>Once the tree is made, turn it into one sheet to hand to a newcomer. If words are only lined up, the newcomer cannot choose which to open.</p>
+<h3 id="there-are-five-things-to-write">There are five things to write</h3>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="An example of the entrance sheet"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-facade-sheet-en.svg" alt="An example of the entrance sheet for the summer festival. The numbers are: one, the entrance words; two, when to open it; three, where to go; four, the side links; five, the list of everything. Three boxes, “Set the date”, “Handle the money” and “Decide on the day”, are lined up, and at the very bottom is the list of materials." width="640" height="664" loading="lazy"><figcaption>The entrance sheet of the summer festival. The numbers correspond to the five below.</figcaption></figure>
+
+<ol type="1">
+<li><strong>The words of the entrance</strong>: let people choose by what they need to do now. “Handle the money” conveys what is done there better than “Money”.</li>
+<li><strong>When to open it</strong>: let people who do not know the inside match it against their own situation.</li>
+<li><strong>Where to go</strong>: write where the materials are kept, or whom to ask.</li>
+<li><strong>Side links</strong>: keep the relations that fell outside the tree. Write where they go together with the name of the line.</li>
+<li><strong>A list of everything</strong>: let people who are used to it go there directly.</li>
+</ol>
+<p>Explanations of the contents are not copied to the entrance. If they are copied, then when the contents change, only the entrance is left behind, out of date.</p>
+<h3 id="the-same-shape-in-different-settings">The same shape in different settings</h3>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Setting</th><th>What becomes the entrance</th><th>The contents it is tied to</th></tr></thead><tbody>
+<tr><td data-label="Setting">Meeting</td><td data-label="What becomes the entrance">Two or three lines, shown at the start, on what is to be decided today</td><td data-label="The contents it is tied to">Each of the materials, and the record of what was decided before</td></tr>
+<tr><td data-label="Setting">Long document</td><td data-label="What becomes the entrance">The list of questions on the first page</td><td data-label="The contents it is tied to">The chapters where the answers are written</td></tr>
+<tr><td data-label="Setting">Handover</td><td data-label="What becomes the entrance">One sheet lining up what to do</td><td data-label="The contents it is tied to">Procedures, records, and whom to ask</td></tr>
+</tbody></table></div></div></div>
+
+<p>This site's contents page “<a href="shelf-mind.html">Contents: Movements of the Mind</a>” (in Japanese) has the same shape. It adds just one sentence beside each title and leaves the text to the page it leads to.</p>
+</div></details><details class="sec" id="an-example-of-a-result-the-flow-of-project-design" open><summary><h2 class="sec-h2">An example of a result: the flow of project design</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-flow"></a>“<a href="design-flow-en.html">The Flow of Project Design</a>” is one diagram of what is happening at the same time inside a project.</p>
+<h3 id="four-words-serve-as-the-entrance">Four words serve as the entrance</h3>
+<p>“Conceive” is drawn in the diagram as if it were one process. In reality, many things are referred to and called up within it (“<a href="design-flow-en.html#how-to-read-the-diagram">How to read the diagram</a>”). The other three are the same.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Role in Facade</th><th>In the flow</th></tr></thead><tbody>
+<tr><td data-label="Role in Facade">The words of the entrance</td><td data-label="In the flow">Analyze the current state, conceive, design, carry out</td></tr>
+<tr><td data-label="Role in Facade">The complicated contents</td><td data-label="In the flow">What is referred to and called up within the four words</td></tr>
+<tr><td data-label="Role in Facade">The side lines</td><td data-label="In the flow">The arrows that go back from carrying out to designing, and to analyzing the current state</td></tr>
+<tr><td data-label="Role in Facade">The paths that go straight inside</td><td data-label="In the flow">The green labels in the diagram. Pressing one opens the overview of its page</td></tr>
+</tbody></table></div></div></div>
+
+<h3 id="people-can-talk-over-where-they-are-now">People can talk over where they are now</h3>
+<p>Without knowing everything inside, one can begin, with four words, to look at where one's own project is now. For example, in a meeting that talks only about how to make something, people can talk over whether to go back to “conceive”.</p>
+<p>Fitting this to the roles in Facade is this page's reading.</p>
+</div></details><details class="sec" id="comparing-forms-for-seeing-the-whole-on-one-sheet" open><summary><h2 class="sec-h2">Comparing forms for seeing the whole on one sheet</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-compare"></a>There are other forms, too, for seeing something complicated on one sheet. What things are lined up by differs from form to form.</p>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="Four forms for seeing the whole on one sheet"><img class="fig-compact fig-w30" src="../assets/img/project-pattern-facade-forms-en.svg" alt="Four forms for seeing the whole on one sheet. A WBS is a tree divided by what is made. A Gantt chart is bars lined up on an axis of time. A mind map is branches that spread outward from the center. A concept map is a diagram in which circles are joined by lines and the lines are given names." width="640" height="615" loading="lazy"><figcaption>The four forms. What things are lined up by differs.</figcaption></figure>
+
+<h3 id="when-the-way-of-lining-up-differs-what-can-be-seen-differs-too">When the way of lining up differs, what can be seen differs too</h3>
+<p>The columns on the right are this page's reading.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Form</th><th>What becomes easier to see</th><th>What becomes harder to see</th></tr></thead><tbody>
+<tr><td data-label="Form"><b>WBS</b> (work breakdown structure)</td><td data-label="What becomes easier to see">The scope of the work. Omissions and overlaps</td><td data-label="What becomes harder to see">The order, and relations that straddle branches</td></tr>
+<tr><td data-label="Form"><b>Gantt chart</b></td><td data-label="What becomes easier to see">The schedule and the actual progress</td><td data-label="What becomes harder to see">The relations among pieces of work</td></tr>
+<tr><td data-label="Form"><b>Mind map</b></td><td data-label="What becomes easier to see">The spread of ideas that come to mind</td><td data-label="What becomes harder to see">By what relation things are connected</td></tr>
+<tr><td data-label="Form"><b>Concept map</b></td><td data-label="What becomes easier to see">What is connected with what, and how</td><td data-label="What becomes harder to see">Timing and progress</td></tr>
+</tbody></table></div></div></div>
+
+<details class="acc"><summary>More — how the original sources explain the WBS, the Gantt chart and the mind map</summary>
+
+<h4 id="wbs">WBS</h4>
+<p>NASA's handbook defines the WBS as a product-oriented tree that lists all the products needed to accomplish the objective (2021, p.9). When it is put together well, costs and schedules can be added up from the bottom without assigning one piece of work to two or more elements (p.10). The order of the work is decided on the side of the schedule, which is made on the basis of the WBS (p.46).</p>
+<h4 id="gantt-chart">Gantt chart</h4>
+<p>Clark, who explained this chart in 1922, gives showing facts in their relation to time as its foremost working. One reason it is easy to read was that the lines do not cross one another (pp.3, 5). Since there are no crossing lines, in the form given in this book the relations among pieces of work do not appear in the chart.</p>
+<h4 id="mind-map">Mind map</h4>
+<p>Davies, who wrote a paper comparing them, sees the mind map as mainly a diagram of association. While it lets ideas spread without being bound to a form, Davies gives as a weakness that the kinds of connection are limited to simple association (2011, pages 3–4 of the copy).</p>
+</details>
+
+<h3 id="the-closest-is-the-concept-map">The closest is the concept map</h3>
+<p>Its form is close to steps 2 to 4 of the six. Novak and Cañas explain it as a diagram in which concepts are enclosed in circles or boxes and joined by lines, and words that express the relation are attached to those lines. They also write that it often takes three or more redrawings to reach a good map (2008, “Introduction” and “Constructing Good Concept Maps”).</p>
+<p>What differs is when one chooses what to put on top.</p>
+<ul>
+<li><strong>The way of the two authors</strong>: the question the map answers is decided first, the concepts are lined up in order from the most general, and then the lines are drawn.</li>
+<li><strong>The six steps</strong>: what to put on top is chosen after the lines are drawn.</li>
+</ul>
+<p>Deciding first the question the map answers is close to deciding the aim of the entrance in step 1. When one knows the inside well and has an idea of what will come on top, the order of the two authors may be faster.</p>
+<details class="acc"><summary>More — an example of a concept map used as an entrance</summary>
+
+<p>The example the two authors give is materials on NASA's exploration of Mars. They were made so that from one map named “Home” one could go to the maps below it and to various materials (“Capturing and Archiving Expert Knowledge”). Lines that join concepts far apart are called “cross-links”, and correspond to the side lines of step 6.</p>
+</details>
+
+<h3 id="hand-over-from-one-to-another-without-settling-on-one">Hand over from one to another, without settling on one</h3>
+<ul>
+<li>When bringing out ideas: a mind map</li>
+<li>When deciding the scope of the work after the entrance has been found: a WBS</li>
+<li>When putting together the schedule: a Gantt chart</li>
+</ul>
+</div></details><details class="sec" id="situations-where-facade-is-not-enough" open><summary><h2 class="sec-h2">Situations where Facade is not enough</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-limits"></a>An entrance does not reduce the contents. Sometimes it only makes them harder to see. In situations like the following, an entrance alone may not be enough.</p>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><thead><tr><th>Situation</th><th>What is likely to happen</th><th>What to do</th></tr></thead><tbody>
+<tr><td data-label="Situation">Someone reads only the entrance and feels they have understood</td><td data-label="What is likely to happen">They decide without knowing the complicated circumstances inside</td><td data-label="What to do">Write at the entrance the places to open before deciding</td></tr>
+<tr><td data-label="Situation">The contents have changed</td><td data-label="What is likely to happen">The words of the entrance and the contents disagree</td><td data-label="What to do">Whoever fixes the contents looks at the entrance too. Go around once, starting from what people who got lost say</td></tr>
+<tr><td data-label="Situation">What people want to start differs from reader to reader</td><td data-label="What is likely to happen">A single entrance fits no one</td><td data-label="What to do">Attach two entrances to the same contents</td></tr>
+<tr><td data-label="Situation">The words of the entrance do not get through to the other person</td><td data-label="What is likely to happen">They do not know which to choose</td><td data-label="What to do">Place a table of correspondence in between (“<a href="project-pattern-adapter-en.html">Adapter</a>”)</td></tr>
+<tr><td data-label="Situation">The contents are too tangled with one another</td><td data-label="What is likely to happen">Whichever entrance one goes in by, one ends up reading everything</td><td data-label="What to do">Before attaching an entrance, look again at how the inside is divided</td></tr>
+</tbody></table></div></div></div>
+
+<p>The first is especially hard to notice. When people go ahead feeling they have understood, the gap remains afterward (“<a href="comprehension-debt-term-en.html">What Is Comprehension Debt?</a>”).</p>
+</div></details><details class="sec" id="how-this-way-of-working-may-be-read-at-each-stage" open><summary><h2 class="sec-h2">How this way of working may be read at each stage</h2></summary><div class="secbody">
+
+
+<p><a id="ppf-stages"></a>Even when the same steps are handed over, what catches the eye is likely to differ from reader to reader. Here is how this way of working may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the reader “<a href="developmental-stages-en.html#how-are-the-stages-of-development-generally-divided" data-source-note="stage-names">What Are Developmental Stages?</a>”. The two columns on the right are Claude's inference. The reading at every stage can be used as it is.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>How it may be read</th>
+<th>What can be used with that reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Impulsive</td>
+<td data-label="How it may be read">Reads it as the fun of the moment: put circles around words, join them with lines, and a diagram takes shape</td>
+<td data-label="What can be used with that reading">Step 2 can be started just by circling the words that come to mind, without deciding order or size</td>
+</tr>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="How it may be read">Reads it as a means of getting hold of the entrance first, and moving the people and materials inside to one's own advantage</td>
+<td data-label="What can be used with that reading">“When to open it” and “Where to go” on the entrance sheet can be used as a memo for grasping where to look and whom to ask when in trouble</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="How it may be read">Reads the six steps as a set form to be followed in order. The entrance sheet looks like a table of contents that everyone follows</td>
+<td data-label="What can be used with that reading">If the words of the entrance are matched within the team, anyone can give a newcomer the same guidance</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="How it may be read">Reads it by whether it agrees with the definition of Facade in software, and whether the names of the lines are accurate</td>
+<td data-label="What can be used with that reading">The question of step 4 (when circle, line and circle are read in a row, do they make a sentence that makes sense?) can be used as a yardstick for checking the lines one by one</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="How it may be read">Reads it as a method for moving a handover or a start-up forward quickly and surely</td>
+<td data-label="What can be used with that reading">The five things to write on the entrance sheet can be used as a list of what to have ready before the next handover</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="How it may be read">Sees that if the person drawing differs, the places where lines gather may differ too, and reads every entrance as one way of seeing</td>
+<td data-label="What can be used with that reading">Diagrams drawn by people in different positions can be lined up and used as material for talking over whether to attach two entrances to the same contents</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="How it may be read">Reads the entrance, the tree, the side lines, and where the people who used it got lost, as one mechanism whose parts influence one another</td>
+<td data-label="What can be used with that reading">The line that goes back to 2 or 3 from the place where someone got lost can be used as a mechanism for continuing to fix the entrance even when the contents change</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware</td>
+<td data-label="How it may be read">Reads the circles, the lines and the names of the lines, all of them, as cuts that people have made. Along with what the entrance shows, the eye also goes to what it makes hard to see</td>
+<td data-label="What can be used with that reading">The first of the held questions (is the place where lines gather really an important place?) can be used as a question for looking at the entrance again while holding it open</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="How it may be read">While placing the entrance and the contents apart, takes both as appearances of one and the same activity</td>
+<td data-label="What can be used with that reading">It can be used as a way of seeing that watches over where the lines are gathering now, without hurrying to complete the entrance</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>Is the place where lines gather really an important place? Or is it a place that the person who drew them knows well?</li>
+<li>Up to how many words can an entrance have, for a newcomer still to be able to choose?</li>
+<li>When the person who made the entrance and the person who uses it join the lines differently, from whose diagram is it good to make the entrance?</li>
+</ul>
+</div></details><details class="sec" id="related-pages" open><summary><h2 class="sec-h2">Related pages</h2></summary><div class="secbody">
+
+
+<p>These are the pages on the other “design pattern for projects”, on the definition of a pattern, and on how patterns are used on this site.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="project-pattern-adapter-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/project-pattern-adapter-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Design Pattern for Projects: Adapter</span><span class="reader-linkcard__sub">A way of connecting people or knowledge with different words or ways of seeing, without rewriting either side.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="design-patterns-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is a Design Pattern?</span><span class="reader-linkcard__sub">A name given to a pair: a design problem met again and again, and the way of solving it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-patterns-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="site-design-patterns-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/site-design-patterns-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting This Site to Design Patterns</span><span class="reader-linkcard__sub">A list that lines up the 23 patterns from three viewpoints: organizing the content, the programs, and the theory and ways of doing things.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>Claude wrote this page at pjdhiro's request (2026-12-24). The core of the six steps, namely raise the contrast, point out, connect, name, repeat and lift up, is pjdhiro's. What to do when raising the contrast (write the aim of the entrance, spread out the materials, move aside what is unrelated), the questions for checking, the summer festival example, the five things to write on the entrance sheet, and the table of how it may be read at each stage were added by Claude, and there is as yet no record of trying them in a real project. The history of design patterns and the bibliographic details are in “<a href="design-patterns-en.html">What Is a Design Pattern?</a>”. Claude is responsible for the text.</p>
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Novak, J. D., &amp; Cañas, A. J. (2008). <a href="https://cmap.ihmc.us/docs/theory-of-concept-maps">The Theory Underlying Concept Maps and How to Construct and Use Them</a>. Technical Report IHMC CmapTools 2006-01 Rev 2008-01. Institute for Human and Machine Cognition. (Read in the version on the site of the authors' institute. Since it has no page numbers, places are shown by section name)</li>
+<li>Davies, M. (2011). <a href="https://doi.org/10.1007/s10734-010-9387-6">Concept mapping, mind mapping and argument mapping: what are the differences and do they matter?</a> <em>Higher Education</em>, 62(3), 279–301. (Read in <a href="https://web.archive.org/web/20240224195952/https://philarchive.org/archive/DAVCMM">a copy of the version placed on PhilArchive</a>)</li>
+<li>NASA (2021). <a href="https://www.nasa.gov/wp-content/uploads/2023/08/nasa-work-breakdown-structure-handbook.pdf">NASA Work Breakdown Structure (WBS) Handbook</a>. NASA/SP-20210023927.</li>
+<li>Clark, W. (1922). <a href="https://archive.org/details/cu31924004570853">The Gantt Chart: A Working Tool of Management</a>. New York: Ronald Press.</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="method-design-en.html">Designing How a Project Proceeds</a> ・
+                <a href="design-patterns-en.html">What Is a Design Pattern?</a> ・
+                <a href="project-pattern-facade.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

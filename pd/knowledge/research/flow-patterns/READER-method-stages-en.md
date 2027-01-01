@@ -203,7 +203,7 @@ Papers on methods have decided units of work by different yardsticks. Among iter
 
 ### How the plan is set
 
-By what to decide the amount of <a href="plan.html">planning</a> (in Japanese) is in Boehm's <a href="method-conditions-en.html#md-homeground-amount" data-peek-remote>way of comparing two risks</a>. Cynefin holds that in <a href="method-conditions-en.html#md-cynefin-complex" data-peek-remote>the complex domain</a> one makes small trials before acting. How the plan is set also includes preparing for what may happen.
+By what to decide the amount of <a href="plan-en.html">planning</a> is in Boehm's <a href="method-conditions-en.html#md-homeground-amount" data-peek-remote>way of comparing two risks</a>. Cynefin holds that in <a href="method-conditions-en.html#md-cynefin-complex" data-peek-remote>the complex domain</a> one makes small trials before acting. How the plan is set also includes preparing for what may happen.
 
 <!--WORD-TABLE:ms-keikaku-en-->
 

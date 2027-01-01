@@ -202,6 +202,7 @@
 "project-pattern-adapter": ["proc", "プロジェクトのデザインパターン：アダプター", "どちらも書き換えずに、つなぐ", 5],
 "project-pattern-adapter-en": ["proc", "A Design Pattern for Projects: Adapter", "Connecting without rewriting either side", 5],
 "project-pattern-facade": ["proc", "プロジェクトのデザインパターン：ファサード", "線が集まる所を手がかりに、入口を見つける", 6],
+"project-pattern-facade-en": ["proc", "A Design Pattern for Projects: Facade", "Finding the entrance, with the places where lines gather as clues", 6],
 "project-pattern-state": ["proc", "プロジェクトのデザインパターン：ステート", "人と、いまの状態を、分けて書く", 6],
 "project-pattern-state-howto": ["proc", "プロジェクトのデザインパターン：ステート", "動かせない所の手前を、設計する", 7],
 "project-tdd": ["adapter", "テスト駆動開発を、「素朴なテスト駆動開発」につなぐ", "人の判断がテストになる作り方に、名前を付ける", 0],

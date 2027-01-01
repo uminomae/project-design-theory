@@ -188,7 +188,7 @@ The application is on hold. Whether agile can be seen as one process of the five
 - [Designing How a Project Proceeds](method-design-en.html): in the overview for choosing a way of proceeding, agile methods are placed on the side of "repeating, and building little by little".
 - [Conditions for Applying Project Methods](method-conditions-en.html#md-agile): lines up, method by method, what kinds of settings agile methods, XP and Scrum have been found to fit.
 - [Designing the Way Forward from Members' Developmental Stages](method-stages-en.html): in the stages of deciding and of review, it draws on factors of a model of Scrum's effectiveness (team autonomy, continuous improvement).
-- [What Is a Plan?](plan.html) (in Japanese): places the manifesto's "Responding to change over following a plan" as one of the ways of seeing a plan.
+- [What Is a Plan?](plan-en.html): places the manifesto's "Responding to change over following a plan" as one of the ways of seeing a plan.
 - [What Is Requirements Definition?](requirements-definition-en.html#req-unknown): lines up, in the wording of standards, the way of handling requirements in agile, where they are decided little by little.
 - [What Is Project Management?](project-management.html) (in Japanese): the APM of the United Kingdom gives iterative (agile) as one of the types of a project's flow.
 - After the 1986 paper by Takeuchi and Nonaka, Nonaka wrote a theory of the creation of knowledge in organizations. That theory is read in "[Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For](nonaka-complement-en.html)".

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 664" font-family="Helvetica Neue, Arial, Noto Sans, sans-serif" role="img" aria-label="An example of the entrance sheet for the summer festival. The numbers are: one, the entrance words; two, when to open it; three, where to go; four, the side links; five, the list of everything. Three boxes, “Set the date”, “Handle the money” and “Decide on the day”, are lined up, and at the very bottom is the list of materials.">
+<rect x="0" y="0" width="640" height="664" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="72" y="50" font-size="22" fill="#2e3a6e" text-anchor="start" font-weight="700">Summer festival handover: where to look first</text>
+<rect x="66" y="74" width="560" height="192" rx="10" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<text x="84" y="112" font-size="25" fill="#2e3a6e" text-anchor="start" font-weight="700">Set the date</text>
+<text x="84" y="148" font-size="18" fill="#0f172a" text-anchor="start">Open when: there is talk of moving the day</text>
+<text x="84" y="180" font-size="18" fill="#0f172a" text-anchor="start">Go to: venue booking table, permit papers</text>
+<text x="84" y="212" font-size="18" fill="#b04050" text-anchor="start">→ Handle the money (venue: pay first)</text>
+<text x="84" y="244" font-size="18" fill="#b04050" text-anchor="start">→ Decide on the day (neighbors: if complaints come, respond)</text>
+<circle cx="38" cy="104" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="111" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="38" cy="141" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="148" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="38" cy="173" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="180" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="38" cy="205" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="212" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="66" y="280" width="560" height="160" rx="10" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<text x="84" y="318" font-size="25" fill="#2e3a6e" text-anchor="start" font-weight="700">Handle the money</text>
+<text x="84" y="354" font-size="18" fill="#0f172a" text-anchor="start">Open when: collecting, paying</text>
+<text x="84" y="386" font-size="18" fill="#0f172a" text-anchor="start">Go to: cash book, list of partner shops</text>
+<text x="84" y="418" font-size="18" fill="#b04050" text-anchor="start">→ Decide on the day (partner shops: if it rains, contact)</text>
+<rect x="66" y="454" width="560" height="128" rx="10" fill="#ffffff" stroke="#2e3a6e" stroke-width="2"/>
+<text x="84" y="492" font-size="25" fill="#2e3a6e" text-anchor="start" font-weight="700">Decide on the day</text>
+<text x="84" y="528" font-size="18" fill="#0f172a" text-anchor="start">Open when: it looks like rain, or complaints come</text>
+<text x="84" y="560" font-size="18" fill="#0f172a" text-anchor="start">Go to: staff roster, last year's person in charge</text>
+<rect x="66" y="596" width="560" height="52" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="84" y="630" font-size="21" fill="#334155" text-anchor="start" font-weight="700">List of all the materials</text>
+<circle cx="38" cy="622" r="14" fill="#8a7040" stroke="#8a7040" stroke-width="2.5"/>
+<text x="38" y="629" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+</svg>

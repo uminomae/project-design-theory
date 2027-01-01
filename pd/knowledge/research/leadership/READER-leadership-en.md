@@ -260,13 +260,13 @@ Applying them is on hold. It has not yet been judged whether leadership can be s
 - [Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#ldd-housekeeper): pjdhiro's experience concerning the image of those who lead
 - [Notes from Claude to LLMs](reading-directions-en.html#rd-project): the row on prediction and adaptation, among the words of development and business
 - [What is project management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese): the predictive, adaptive and combined types
-- [What is a plan?](plan.html#計画に従うことより変化への対応) (in Japanese): responding to change over following a plan
+- [What is a plan?](plan-en.html#responding-to-change-over-following-a-plan): responding to change over following a plan
 
-A person who leads within a project is seen here as holding both [project management](project-management.html#pm-definition) (in Japanese) and [a plan](plan.html#pl-definition) (in Japanese).
+A person who leads within a project is seen here as holding both [project management](project-management.html#pm-definition) (in Japanese) and [a plan](plan-en.html#pl-definition).
 
 **The manager's work**<br>Project management corresponds to this. An explanatory page by AXELOS describes project management as planning, delegating, monitoring and controlling, and adds to these drawing out the motivation of those involved ([original text](project-management.html), on a page in Japanese). The part about drawing out motivation overlaps with influencing people.
 
-**The manager's tool**<br>A plan corresponds to this. When what one aims for, and the means and order for getting there, have been thought out and set down before acting, they can be used to confirm with others where things are heading. When change happens, there is also a view that values [responding to change over following a plan](plan.html#計画に従うことより変化への対応) (in Japanese).
+**The manager's tool**<br>A plan corresponds to this. When what one aims for, and the means and order for getting there, have been thought out and set down before acting, they can be used to confirm with others where things are heading. When change happens, there is also a view that values [responding to change over following a plan](plan-en.html#responding-to-change-over-following-a-plan).
 
 ## How to do it
 

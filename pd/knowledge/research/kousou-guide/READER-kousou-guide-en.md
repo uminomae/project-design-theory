@@ -48,7 +48,7 @@ The numbers are an order for reading. When something is learned by taking action
 
 ### 4. Put the images together — point to them, connect them, name the connections
 
-<a id="kg-4"></a>Point, one by one, to the images you wrote down, connect them, and give the connections names. How to connect the images and how to name the connections are in "[A Design Pattern for Projects: Facade](project-pattern-facade.html)" (in Japanese).
+<a id="kg-4"></a>Point, one by one, to the images you wrote down, connect them, and give the connections names. How to connect the images and how to name the connections are in "[A Design Pattern for Projects: Facade](project-pattern-facade-en.html)".
 
 🚧 Under construction (the detailed procedure for this step)
 

@@ -867,6 +867,9 @@
   "reader/personality.html": [
    "class"
   ],
+  "reader/plan-en.html": [
+   "class"
+  ],
   "reader/plan.html": [
    "class"
   ],
@@ -883,6 +886,9 @@
    "operations"
   ],
   "reader/project-pattern-adapter.html": [
+   "operations"
+  ],
+  "reader/project-pattern-facade-en.html": [
    "operations"
   ],
   "reader/project-pattern-facade.html": [

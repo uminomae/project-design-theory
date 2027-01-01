@@ -137,7 +137,7 @@ On this site, design patterns are used in talk about three things: arranging con
 
 - **Applying**: apply a form that has a name to a situation that comes up again and again.
 
-How to apply them to a project is, form by form, in "[Facade](project-pattern-facade.html)" (in Japanese) and "[Adapter](project-pattern-adapter-en.html)". How to apply State is in "[State: writing the person and the present state separately](site-design-patterns-en.html#sdp-state)".
+How to apply them to a project is, form by form, in "[Facade](project-pattern-facade-en.html)" and "[Adapter](project-pattern-adapter-en.html)". How to apply State is in "[State: writing the person and the present state separately](site-design-patterns-en.html#sdp-state)".
 
 ## How might it be received, depending on the stage of development?
 

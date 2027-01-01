@@ -27,7 +27,7 @@ This page deals with how the project design flow is made. From here on, it is ca
 - The arrows on the right show where one goes after noticing the mismatch. If it remains after a fix, the level above is reviewed too. Noticing does not always mean that fixing begins.
 - The three levels are the three kinds of design this site deals with. 1 is [AI collaboration](../ai-collab/shelf-ai-collab-en.html), design with a computational view of the world. 2 is the project design flow, the ways and steps of conceiving, drawing up and designing. 3 is how the design flow is made, which creates that design flow. When one asks of a lower level “How is that done?”, the level above is the answer. The “[design flow](design-flow-en.html)” is the diagram of the flow of project design on this site's HOME.
 - 2.1 (the flow fixes the flow), inside 2 (the project design flow), was drawn nested because it does not go out to the level above but goes around within the same level. An example is improving the design flow by fixing its boxes, arrows and words.
-- “[Facade](project-pattern-facade.html)” (in Japanese) is originally a name used in software design. On this site it is the name for the following work: point out what matters one thing at a time, join the relations with lines, name the lines, repeat, and, using as a clue the things where many lines gather, choose what feels right and put it on top. pjdhiro gave this name afterward to 42 days of work (the article “[Connecting, in a Somewhat Object-Oriented Way, What I Wrote over 42 Days as If in One Stroke](https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html)”, in Japanese).
+- “[Facade](project-pattern-facade-en.html)” is originally a name used in software design. On this site it is the name for the following work: point out what matters one thing at a time, join the relations with lines, name the lines, repeat, and, using as a clue the things where many lines gather, choose what feels right and put it on top. pjdhiro gave this name afterward to 42 days of work (the article “[Connecting, in a Somewhat Object-Oriented Way, What I Wrote over 42 Days as If in One Stroke](https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html)”, in Japanese).
 - The + and − have not been confirmed by measurement. The small loop of 2.1 (the flow fixes the flow) shows going back and forth, not increase and decrease, so it has no + or −.
 
 </details>
@@ -126,7 +126,7 @@ pjdhiro sees cutting things out with words as corresponding to the “vortex” 
 
 In some cases things connect directly, and in others an adapter is placed in between and they are connected by translating and interpreting. Both are part of describing relations.
 
-The two are repeated, and, with the things where many lines gather as a clue, what feels right is put on top. For the rest, go back once more to connecting, and connect it to what is on top. If something does not fit, go back to pointing out. On this site this is called Facade, and the steps are in “[A Design Pattern for Projects: Facade](project-pattern-facade.html)” (in Japanese).
+The two are repeated, and, with the things where many lines gather as a clue, what feels right is put on top. For the rest, go back once more to connecting, and connect it to what is on top. If something does not fit, go back to pointing out. On this site this is called Facade, and the steps are in “[A Design Pattern for Projects: Facade](project-pattern-facade-en.html)”.
 
 ### Raising the contrast, and experiencing from within the vortex
 
@@ -200,7 +200,7 @@ This site has pages on philosophy and psychology. They can be read as being ther
 
 ### What has not been written yet
 
-- What one actually does when raising the contrast. One proposal is given in the [steps](project-pattern-facade.html#ppf-steps) of Facade (in Japanese).
+- What one actually does when raising the contrast. One proposal is given in the [steps](project-pattern-facade-en.html#ppf-steps) of Facade (in Japanese).
 - What, besides the condition above, makes it possible.
 
 ## An example: the Analyze box was missing

@@ -3762,6 +3762,99 @@
       }
     },
     {
+      "id": "susumekata-plan-en-self-protective",
+      "word": "susumekata-plan-en",
+      "stage": "self-protective",
+      "text": "What the person is doing now, or wants to do now, may feel more certain than arrangements for later. A plan may become a promise by which the other person binds them, or one by which they bind the other person",
+      "basis": {
+        "items": [
+          "tm-sp-2",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-plan-en-conformist",
+      "word": "susumekata-plan-en",
+      "stage": "conformist",
+      "text": "The person may want to hold on to what lies ahead as something already decided. News that things are not going to plan may be treated as if it had never been",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-plan-en-expert",
+      "word": "susumekata-plan-en",
+      "stage": "expert",
+      "text": "A plan may be received as a procedure written down accurately. A miss may be explained as a flaw in how it was written, or as the problem of someone who did not keep to it",
+      "basis": {
+        "items": [
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-plan-en-achiever",
+      "word": "susumekata-plan-en",
+      "stage": "achiever",
+      "text": "The person may easily take the premise that the future can be predicted. Following a plan made by someone else may feel like being pulled back",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-fear"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-plan-en-pluralist",
+      "word": "susumekata-plan-en",
+      "stage": "pluralist",
+      "text": "A plan may be received as a provisional agreement that brings everyone's voices together. At the extreme, the person may head toward nihilism: plans are no use anyway",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-plan-en-strategist",
+      "word": "susumekata-plan-en",
+      "stage": "strategist",
+      "text": "A plan may be received as a hypothesis, set up with its missing already counted in",
+      "basis": {
+        "items": [
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-plan-en-construct-aware",
+      "word": "susumekata-plan-en",
+      "stage": "construct-aware",
+      "text": "The person may hold a plan in brackets, as a story to use when it is needed. It may be hard to convey to those around them that they see it so",
+      "basis": {
+        "items": [
+          "ca-def",
+          "ca-main"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-plan-en-unitive",
+      "word": "susumekata-plan-en",
+      "stage": "unitive",
+      "text": "A plan may be received not as something that binds but as a guide for moving where it is needed",
+      "basis": {
+        "items": [
+          "un-goal"
+        ]
+      }
+    },
+    {
       "id": "susumekata-design-self-protective",
       "word": "susumekata-design",
       "stage": "self-protective",
@@ -20043,6 +20136,83 @@
         }
       ]
     },
+    "method-project-pattern-facade-en": {
+      "about": "method-project-pattern-facade の英語版（Claude の訳・2027-01-01）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "Reads it as the fun of the moment: put circles around words, join them with lines, and a diagram takes shape",
+          "use": "Step 2 can be started just by circling the words that come to mind, without deciding order or size"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Reads it as a means of getting hold of the entrance first, and moving the people and materials inside to one's own advantage",
+          "use": "“When to open it” and “Where to go” on the entrance sheet can be used as a memo for grasping where to look and whom to ask when in trouble"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Reads the six steps as a set form to be followed in order. The entrance sheet looks like a table of contents that everyone follows",
+          "use": "If the words of the entrance are matched within the team, anyone can give a newcomer the same guidance"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "Reads it by whether it agrees with the definition of Facade in software, and whether the names of the lines are accurate",
+          "use": "The question of step 4 (when circle, line and circle are read in a row, do they make a sentence that makes sense?) can be used as a yardstick for checking the lines one by one"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Reads it as a method for moving a handover or a start-up forward quickly and surely",
+          "use": "The five things to write on the entrance sheet can be used as a list of what to have ready before the next handover"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "Sees that if the person drawing differs, the places where lines gather may differ too, and reads every entrance as one way of seeing",
+          "use": "Diagrams drawn by people in different positions can be lined up and used as material for talking over whether to attach two entrances to the same contents"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "Reads the entrance, the tree, the side lines, and where the people who used it got lost, as one mechanism whose parts influence one another",
+          "use": "The line that goes back to 2 or 3 from the place where someone got lost can be used as a mechanism for continuing to fix the entrance even when the contents change"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "Reads the circles, the lines and the names of the lines, all of them, as cuts that people have made. Along with what the entrance shows, the eye also goes to what it makes hard to see",
+          "use": "The first of the held questions (is the place where lines gather really an important place?) can be used as a question for looking at the entrance again while holding it open"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "While placing the entrance and the contents apart, takes both as appearances of one and the same activity",
+          "use": "It can be used as a way of seeing that watches over where the lines are gathering now, without hurrying to complete the entrance"
+        }
+      ]
+    },
     "method-ai-ojt": {
       "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
       "page_check": "none",
@@ -21770,6 +21940,56 @@
         {
           "stage": "unitive",
           "reading": "susumekata-plan-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "susumekata-plan-en",
+      "page": "plan-en",
+      "lang": "en",
+      "term": "\"Plan\"",
+      "title": "How \"plan\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"plan\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column gives those statements that Cook-Greuter (2013) wrote for each stage (anxiety, fear, future time, rules and rightness, control and uncertainty, self and others, defense) from which the inference in the same row was made. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). The inference column is what this page inferred from the basis in the same row. Within one stage, too, there can be a number of ways of receiving it. For the Unitive stage, the original source names no main anxiety, so statements on other facets are given. On the Unitive stage, the author also notes that data are few and that several higher levels have probably been gathered into one stage (p.86).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-plan-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-plan-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-plan-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-plan-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-plan-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-plan-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-plan-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "susumekata-plan-en-unitive"
         }
       ],
       "kind": "test"

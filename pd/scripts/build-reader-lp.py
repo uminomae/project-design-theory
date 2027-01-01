@@ -1259,6 +1259,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：ファサードの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/project-pattern-facade/READER-project-pattern-facade-en.md",
+        ROOT / "scripts/reader-project-pattern-facade-en-template.html",
+        ROOT / "reader/project-pattern-facade-en.html",
+        "flow",
+    ),
+    (
         # テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・題は仮・工事中・noindex・2026-12-28）
         ROOT / "knowledge/research/project-tdd/READER-project-tdd.md",
         ROOT / "scripts/reader-project-tdd-template.html",
@@ -1602,6 +1609,13 @@ PAGES = [
         ROOT / "knowledge/research/plan/READER-plan.md",
         ROOT / "scripts/reader-plan-template.html",
         ROOT / "reader/plan.html",
+        "flow",
+    ),
+    (
+        # 計画とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/plan/READER-plan-en.md",
+        ROOT / "scripts/reader-plan-en-template.html",
+        ROOT / "reader/plan-en.html",
         "flow",
     ),
     (

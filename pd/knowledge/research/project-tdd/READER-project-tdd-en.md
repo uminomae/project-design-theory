@@ -19,7 +19,7 @@ date: 2027-01-01
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>This site will call it “naive test-driven development.” Like the original test-driven development, it proceeds by checking one thing at a time. The difference is that human judgment answers whether something fits in place of a written test.</p>
-<p>One example is the way of finding the words of an entrance described in “<a href="project-pattern-facade.html">A Design Pattern for Projects: Facade</a>” (in Japanese).</p>
+<p>One example is the way of finding the words of an entrance described in “<a href="project-pattern-facade-en.html">A Design Pattern for Projects: Facade</a>”.</p>
 </div>
 
 ## Defining “naive test-driven development”
@@ -131,7 +131,7 @@ The following fit none of the three and are also left out of the family of test-
 
 <!--OPEN-->
 
-<a id="ptd-facade"></a>“[A Design Pattern for Projects: Facade](project-pattern-facade.html)” (in Japanese) describes how to find the words of an entrance placed in front of a complicated activity. Each of the six steps comes with questions for checking. Words are pointed out, connected by lines, and the lines are given names. This is repeated, and words that sit right are placed at the entrance.
+<a id="ptd-facade"></a>“[A Design Pattern for Projects: Facade](project-pattern-facade-en.html)” describes how to find the words of an entrance placed in front of a complicated activity. Each of the six steps comes with questions for checking. Words are pointed out, connected by lines, and the lines are given names. This is repeated, and words that sit right are placed at the entrance.
 
 Which words will sit right cannot be written down beforehand. A person looks and decides, so this falls under “human judgment is the test” among the three. Along the way, some checks use questions decided in advance, such as whether there are any lines that can only be labeled “is related to.”
 

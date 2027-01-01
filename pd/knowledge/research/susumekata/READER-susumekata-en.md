@@ -40,7 +40,7 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 
 | Opening, development, turn, conclusion | On this page | To learn more |
 |---|---|---|
-| Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design.html) (in Japanese)・[What Is a Project?](project-en.html)・[What Is Project Management?](project-management.html) (in Japanese)・[What Is a Plan?](plan.html) (in Japanese)・[What Is Design?](design-en.html)・[What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese) |
+| Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design.html) (in Japanese)・[What Is a Project?](project-en.html)・[What Is Project Management?](project-management.html) (in Japanese)・[What Is a Plan?](plan-en.html)・[What Is Design?](design-en.html)・[What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese) |
 | Development: the textbooks are thorough | [The textbooks are thorough](#textbooks-are-rich) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html)・[What Is Decision-Making?](decision-making.html) (in Japanese)・[What Is Thinking?](thinking-en.html)・[Contents: Management Studies and Finance](shelf-org.html) (in Japanese) |
 | Turn: on the other hand, there is a concept that is not well understood, called communication | [On the other hand, there is a concept that is not well understood, called communication](#communication-not-well-understood)・[When someone follows the textbook and says "Let's start by reviewing how we proceed"](#lets-review-how-we-proceed) | [What Are Developmental Stages?](developmental-stages-en.html)・[What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese)・[What Is Anxiety?](anxiety.html) (in Japanese)・[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)・[What Are Boundary Objects?](boundary-objects-en.html) |
 | Conclusion: this site deals with that too | [What is where on this site](#ps-matome) | [Say First What Will Not Be Lost](loss-first-en.html)・[What Is Emotional Processing?](emotional-processing-en.html)・[What Is Psychological Safety?](psychological-safety-en.html)・[What Is *Anshin*?](anshin-en.html)・[What Is Empathy?](empathy.html) (in Japanese)・[What Is *Shikan*?](shikan-en.html)・[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What I Want to Call Love-Driven Development β](love-driven-dev-en.html) |
@@ -113,11 +113,11 @@ On the way of proceeding as well, PMI, APM and AXELOS all write that it is not f
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-plan"></a><span class="reader-lead__label">Provisional definition</span>A plan is thinking ahead, before acting, about what one aims for, by what means to get there and in what order; it is also the content of that thinking. A procedure formalized into steps is seen as one form of plan (the provisional definition in "<a href="plan.html#pl-definition">What Is a Plan?</a>" (in Japanese)).</p>
+<p class="reader-lead"><a id="ps-plan"></a><span class="reader-lead__label">Provisional definition</span>A plan is thinking ahead, before acting, about what one aims for, by what means to get there and in what order; it is also the content of that thinking. A procedure formalized into steps is seen as one form of plan (the provisional definition in "<a href="plan-en.html#pl-definition">What Is a Plan?</a>").</p>
 
 Dictionaries write that a plan is thinking about the method and order beforehand, and the content of that thinking. Mintzberg, who has studied strategy in management, defines planning narrowly, as a formalized procedure that breaks a process into clear steps. With the same word "plan", one person has in mind thinking ahead, and another a set procedure.
 
-Why plans fail, and how the fact that things do not go according to plan has been written about in research on the interaction of people and machines, organizational strategy, architectural design, software development and projects, are in "[What Is a Plan?](plan.html)" (in Japanese).
+Why plans fail, and how the fact that things do not go according to plan has been written about in research on the interaction of people and machines, organizational strategy, architectural design, software development and projects, are in "[What Is a Plan?](plan-en.html)".
 
 ## What is design?
 
@@ -135,7 +135,7 @@ Dictionaries give both ornamental design and purposeful planning and laying out 
 
 - **Designing a project**: the practice of project design. One conceives, designs and remakes the form and the way of proceeding. How to do it is in [Project design](what-is-project-design.html#やり方) (in Japanese).
 - **Managing**: the practice of project management. One applies knowledge, techniques and people's abilities to obtain outcomes. How to do it is in [Project management](project-management.html#やり方) (in Japanese).
-- **Planning**: before acting, one thinks out what one aims for and the means and order. How to do it is in [Plan](plan.html#やり方) (in Japanese).
+- **Planning**: before acting, one thinks out what one aims for and the means and order. How to do it is in [Plan](plan-en.html#how-to-do-it).
 - **Designing**: one decides what to make and how to proceed, with care for what lies further ahead. How to do it is in [Design](design-en.html#how-to-do-it).
 
 ## Why do people talk past each other with project words?
@@ -176,7 +176,7 @@ The clue for looking at emotional processing is the viewpoint of psychology, and
 
 The developmental researcher Cook-Greuter writes that what a concept means depends on the person who uses it and on how that person relates to the concept. That the way of relating to concepts differs by stage, and that people protect their present way of seeing when it is threatened, are in "[What Are Developmental Stages?](developmental-stages-en.html#the-meaning-of-a-concept-depends-on-the-person-who-uses-it)".
 
-How other writers have described people in different positions talking past each other is in "[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)" (Carlile) and "[What Are Boundary Objects?](boundary-objects-en.html)" (Star and Griesemer). A reading of the theory of boundary objects for settings where people work together with AI is in "[Connecting the Theory of Boundary Objects to Settings of Work with AI](boundary-objects-ai-en.html)". That the estimates in plans tend to be too optimistic, and the habits in how people behave when a plan fails, are in "[What Is a Plan?](plan.html#計画にも心のくせが絡む)" (in Japanese).
+How other writers have described people in different positions talking past each other is in "[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)" (Carlile) and "[What Are Boundary Objects?](boundary-objects-en.html)" (Star and Griesemer). A reading of the theory of boundary objects for settings where people work together with AI is in "[Connecting the Theory of Boundary Objects to Settings of Work with AI](boundary-objects-ai-en.html)". That the estimates in plans tend to be too optimistic, and the habits in how people behave when a plan fails, are in "[What Is a Plan?](plan-en.html#habits-of-mind-also-get-involved-in-plans)".
 
 </details>
 
@@ -191,7 +191,7 @@ How the other words dealt with in this introduction may be received at each stag
 - <a href="project-en.html#pj-stages-project" data-peek-remote>Project</a> ("[What Is a Project?](project-en.html#how-might-it-be-received-depending-on-the-stage)")
 - <a href="project-en.html#pj-stages-outcome" data-peek-remote>Outcome</a> (same chapter)
 - <a href="project-management.html#pm-stages" data-peek-remote>Project management</a> (in Japanese) ("[What Is Project Management?](project-management.html#段階によってどう受け取られうるか)" (in Japanese))
-- <a href="plan.html#pl-stages" data-peek-remote>Plan</a> (in Japanese) ("[What Is a Plan?](plan.html#段階によってどう受け取られうるか)" (in Japanese))
+- <a href="plan-en.html#pl-stages" data-peek-remote>Plan</a> ("[What Is a Plan?](plan-en.html#how-might-it-be-received-depending-on-the-stage-of-development)")
 - <a href="design-en.html#ds-stages" data-peek-remote>Design</a> ("[What Is Design?](design-en.html#how-might-it-be-received-depending-on-the-stage-of-development)")
 
 The features of every stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>". The main anxieties and defenses at each stage are in "[What Are Developmental Stages?](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)", and how the word *kōsō* (conceiving) is received and how the time ahead looks are in "[What Is *Kōsō* (Conceiving)?](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese).
@@ -232,7 +232,7 @@ How words are received differently depending on the stage of ego development and
 
 <details class="ps-sub" id="information-processing-side" open><summary>The information-processing side: what to carry forward, and how</summary>
 
-**The words in detail**<br>The words defined provisionally in this introduction are looked at in detail on their own pages, from the original sources to how they are received at different stages: "[What Is a Project?](project-en.html)", "[What Is Project Management?](project-management.html)" (in Japanese), "[What Is a Plan?](plan.html)" (in Japanese) and "[What Is Design?](design-en.html)". What the word *kōsō* has referred to is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese).
+**The words in detail**<br>The words defined provisionally in this introduction are looked at in detail on their own pages, from the original sources to how they are received at different stages: "[What Is a Project?](project-en.html)", "[What Is Project Management?](project-management.html)" (in Japanese), "[What Is a Plan?](plan-en.html)" and "[What Is Design?](design-en.html)". What the word *kōsō* has referred to is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese).
 
 **Deciding and thinking**<br>How people decide is in "[What Is Decision-Making?](decision-making.html)" (in Japanese), and definitions of thinking are in "[What Is Thinking?](thinking-en.html)" and "[What Is Reasoning?](reasoning-en.html)".
 
