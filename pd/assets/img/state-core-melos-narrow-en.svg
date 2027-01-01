@@ -2,8 +2,9 @@
 <text x="12" y="42" font-size="17" fill="#0f172a" text-anchor="start" font-weight="700">of a day)</text>
 <text x="12" y="61" font-size="14" fill="#334155" text-anchor="start">From top to bottom, toward the goal</text>
 <circle cx="66" cy="110" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3"/>
-<text x="66" y="107" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
-<text x="66" y="125" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<text x="66" y="102" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">As</text>
+<text x="66" y="118" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">usual</text>
+<text x="66" y="132" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700">(provisional)</text>
 <text x="120" y="88" font-size="14" fill="#334155" text-anchor="start">Current state (As-Is)</text>
 <text x="120" y="110" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">Walking and singing</text>
 <text x="120" y="131" font-size="14" fill="#334155" text-anchor="start">“I'll walk slowly”</text>

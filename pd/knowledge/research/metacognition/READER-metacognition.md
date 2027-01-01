@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、メタ認知という概念を解説しています。</p>
 <p>問い：メタ認知とは、何をすることでしょうか。</p>
 <p>今のところの答え：自分の考えや感情に気づき、それを対象として見ることです。</p>
-<p>骨格：一旦の定義から始め、これまでの言われ方、何の役に立つか、誤解されやすいところ、やり方へと進みます。</p>
+<p>骨格：一旦の定義から始め、これまでの言われ方、語の来歴、何の役に立つか、誤解されやすいところ、やり方、段階ごとの受け取られ方へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -63,6 +63,7 @@
 | 論 | 書かれていること |
 |---|---|
 | [フラベル](#mc-flavell)（心理学・1979） | 認知（覚える・分かる・考えるなどの頭の働き）についての知識と認知 |
+| [ベイカーとブラウン](#mc-baker)（読むことの心理学・1980） | 分かっていないことに気づいて、読む速さを落とし、手を打つ |
 | [キーガンの主体と客体](#mc-kegan)（発達心理学・2000） | 自分がそれと一体だったもの（主体）が、眺めて扱えるもの（客体）になる |
 | [pjdhiro の止観](#mc-pjdhiro)（自分の中を観ていく修行） | 自分の中に湧いたものを、心で指さしていく |
 
@@ -77,6 +78,16 @@
 <a id="mc-flavell"></a>発達心理学者のフラベルは、1979 年の論文を、子どもが自分の記憶をどれだけ見張れるかの研究から書き起こしています。そのうえで、こうした課題の結果から、幼い子どもは、認知の現象についての知識と認知、つまりメタ認知が限られていて、自分の記憶や理解を見張ることも比較的少ないことが示唆されてきた、と書きました。フラベルのメタ認知は、自分の認知だけでなく、人一般の認知や課題・方略についての知識も含む広い語です。このページは、そのうち、自分の考えに向く働きを取り、同じ見方を感情にも当てます。感情に当てるのは、フラベルではなく、このページです。
 
 フラベルが挙げる例は、身近なものです。自分は綴りより算数が得意だ、と思っていること。相手の言ったことが分かっていない、と急に感じること（p.906）。
+
+</details>
+
+<details><summary>詳しく — つまずきが、気づくきっかけになる（ベイカーとブラウン）</summary>
+
+<a id="mc-baker"></a>心理学者のベイカーとブラウンは、1980 年の報告で、読むときのメタ認知を、自分が分かっているかどうかを見張る働きから説明しました。慣れた読み手にとって、この見張りは、ふだんは意識に上りません。二人はブラウンの区別を引き、慣れた読み手は自動操縦のように読み進めていて、きっかけになる出来事が、分かっていないことを知らせる、と書きます（p.9）。
+
+きっかけの例は、二つ挙がっています。こうだろうと思っていたことが、外れそうだと気づいたとき。知らない概念が、放っておけないほど続いたとき。すると読み手は、読む速さを落とし、分からない所をはっきりさせることに、時間と手間を回します（p.10）。
+
+二人が書いているのは、本を読む場面です。
 
 </details>
 
@@ -107,7 +118,41 @@ pjdhiro は、止観で自分の中を観ていく作業を、こう説明して
 
 <details><summary>出典</summary>
 
-出典：Flavell (1979) "[Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry](https://doi.org/10.1037/0003-066X.34.10.906)", *American Psychologist* 34(10):906–911（ジョージア大学の授業の頁に置かれた[誌面の走査](https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf)で本文照合済。p.906 の「young children are quite limited in their knowledge and cognition about cognitive phenomena, or in their metacognition」）。／Kegan (2000) "What 'form' transforms? A constructive-developmental approach to transformative learning", Mezirow & Associates *Learning as Transformation*, Jossey-Bass（Illeris (ed.) (2009) *Contemporary Theories of Learning*, Routledge の第 3 章の再録で本文照合済。再録は、章の頭の紹介に「a slightly abridged version」とあるとおり、少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025 年 1 月 21 日〕。再録の版の p.45 の「That which is "object" we can look at, take responsibility for, reflect upon, exercise control over」「That which is "subject" we are run by, identified with, fused with, at the effect of」「We "have" object; we "are" subject」と、発達を「what was "subject" in our knowing becomes "object"」の過程とする段。2000 年の初出の版の頁は確かめていない）。
+出典：Flavell (1979) "[Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry](https://doi.org/10.1037/0003-066X.34.10.906)", *American Psychologist* 34(10):906–911（ジョージア大学の授業の頁に置かれた[誌面の走査](https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf)で本文照合済。p.906 の「young children are quite limited in their knowledge and cognition about cognitive phenomena, or in their metacognition」）。／Kegan (2000) "What 'form' transforms? A constructive-developmental approach to transformative learning", Mezirow & Associates *Learning as Transformation*, Jossey-Bass（Illeris (ed.) (2009) *Contemporary Theories of Learning*, Routledge の第 3 章の再録で本文照合済。再録は、章の頭の紹介に「a slightly abridged version」とあるとおり、少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025 年 1 月 21 日〕。再録の版の p.45 の「That which is "object" we can look at, take responsibility for, reflect upon, exercise control over」「That which is "subject" we are run by, identified with, fused with, at the effect of」「We "have" object; we "are" subject」と、発達を「what was "subject" in our knowing becomes "object"」の過程とする段。2000 年の初出の版の頁は確かめていない）。／Baker & Brown (1980) "[Metacognitive Skills and Reading](https://files.eric.ed.gov/fulltext/ED195932.pdf)", Technical Report No. 188, Center for the Study of Reading, University of Illinois（ERIC ED195932。報告書の走査で本文照合済。p.9 の「proceed merrily on automatic pilot, until a triggering event alerts him to a comprehension failure」と、p.10 のきっかけの二つの例）。
+
+</details>
+
+## メタ認知という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+<a id="mc-origin"></a>メタ認知は、英語の metacognition を日本語にした語です。英語では、先に「メタ記憶」（metamemory）という語が作られました。
+
+<div class="tablefit cols-2">
+
+| 年 | 語の動き |
+|---|---|
+| 1971 | フラベルが、記憶の発達の研究で「メタ記憶」という名を付ける |
+| 1975 | フラベルとウェルマンが、メタ記憶を、記憶についての知識と気づきと説明する。名は「メタ言語」（metalanguage）にならって付けた、と書く |
+| 1976 | フラベルが、メタ認知を、自分の認知の過程やその結果などについての知識、と書く。例の一つは、B より A を学ぶのに手こずっている、と気づくこと |
+| 1977 | ブラウンが、「メタ」の付く語が増えて戸惑う人に共感する、と書く。語を足すわけは、認知そのものから、自分の認知についての知識へ、重心が移ったことに置く |
+
+</div>
+
+メタ言語は、言葉について語るための言葉です。同じ形で、記憶についての知識がメタ記憶になり、認知についての知識がメタ認知になった、と読めます。ブラウンは、メタ認知の領域は見かけほど新しくない、とも書いています。勉強のしかたとして、前から扱われてきたことと似ているからです。
+
+🚧 日本語の「メタ認知」を、いつ、だれが使い始めたかは、まだ確かめていません。
+
+<details><summary>詳しく — 「メタ」の元の意味</summary>
+
+ギリシャ語の meta には「あとに」の意味があります。アリストテレスの『形而上学』（The Metaphysics）の名は、『自然学』のあとに置かれたことから付きました。それが、自然を超えたものの学、と受け取られ、「メタ」は、もとの学問より根本の問題を扱う学問に付くようになりました。1940 年ごろからは、メタ言語のように、基本の原理を扱うことを示すのにも広く使われた、とアロンソンは書いています。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：Flavell & Wellman (1975) "[Metamemory](https://files.eric.ed.gov/fulltext/ED115405.pdf)"、アメリカ心理学会の大会の発表（ERIC ED115405。原稿の走査で本文照合済。p.4 の「One of us has christened it "metamemory" (Flavell, 1971a), in analogy with "metalanguage."」）。／Brown (1977) "[Knowing when, where, and how to remember: A problem of metacognition](https://files.eric.ed.gov/fulltext/ED146562.pdf)", Technical Report No. 47, University of Illinois（ERIC ED146562。走査で本文照合済。pp.3–5）。／Aronson (2002) "[Meta-](https://pmc.ncbi.nlm.nih.gov/articles/PMC1122956/)", *BMJ* 324:1022（本文照合済）。1971 年の行は 1975 年の発表から、1976 年の行はブラウンの引用（フラベル 1976, p.232）から取りました。1971 年と 1976 年の原典は読めていないので、1976 年が最初の用例かどうかは、ここでは決めていません。訳は Claude です。
 
 </details>
 
@@ -179,6 +224,33 @@ pjdhiro は、止観で自分の中を観ていく作業を、こう説明して
 - <a id="mc-perspective"></a>**相手の立場に立って物事を見ること（他者視点取得）**：見ているのは相手の見え方で、自分の考えや感情ではない。
 <!--UML:distinct 他者視点取得 | 相手から見える物事を見る-->
 
+## 創造の5段階にあてはめると
+
+<!--CP:five-stages-->
+<!--OPEN-->
+
+<a id="mc-five"></a>メタ認知は、どのように生まれるのでしょうか。[キーガンの主体と客体](#mc-kegan)と、[ベイカーとブラウンの、つまずきのきっかけ](#mc-baker)の記述を、創造の5段階に並べてみます。
+
+Claude の見立て：メタ認知は「渦」に当たる、と読めるのではないか。考えや感情と一体になっていた自分と、眺められるようになった考えや感情とが出会う所から、現れるからです。
+
+- **場**：自分と、自分の考えや感情とが、まだ分かれて見えていません。考えずに、すらすらと進んでいます。
+- **波**：考えずに進めていたことが、つまずきで止まります。
+- **縁**：考えや感情と一体になって動かされている自分と、眺めて扱える物事になりかけた考えや感情とが、向かい合います。
+- **渦**：メタ認知は、自分の考えや感情を、対象として見ることです。
+- **束**：対象として見られるものが、少しずつ増えていきます。
+
+キーガンが書いたのは、年の単位で進む発達の話です。ベイカーとブラウンが書いたのは、本を読んでいる、その場の話です。時間の幅の違う二つを一つの流れに並べ、怒りに気づくような感情の場面にも同じ形を読んだのは、Claude です。
+
+<details><summary>出典 — 段を、どこから取ったか</summary>
+
+- **場**：「[主体だったものが、客体になる](#mc-kegan)」の段の、その中から見ているあいだは見えないこと。すらすらと進むようすは「[つまずきが、気づくきっかけになる](#mc-baker)」の段。ベイカーとブラウン（1980）p.9
+- **波**：同じ「つまずきが、気づくきっかけになる」の段。pp.9–10
+- **縁**：「[主体だったものが、客体になる](#mc-kegan)」の段。キーガン（2000）の再録の版 p.45
+- **渦**：[一旦の定義](#mc-definition)の文
+- **束**：「主体だったものが、客体になる」の段の、少しずつ客体になっていく過程。キーガン（2000）の再録の版 p.45
+
+</details>
+
 ## やり方
 
 <!--CP:howto-->
@@ -215,11 +287,20 @@ pjdhiro は、止観で自分の中を観ていく作業を、こう説明して
 
 </div>
 
+## 発達の段階によって、どう受け取られうるか
+
+<!--CP:stage-reception-->
+<!--OPEN-->
+
+<a id="mc-stages"></a>メタ認知という語は、心の発達の段階によって、違う向きで受け取られうると推測できます。「自分を対象として見てみましょう」という同じ一言が、責められたことにも、身に付ける技術にも、ふだんのありようにも聞こえうる、ということです。下の表は、段階ごとの原典の記述と、そこからの推測を一対にしたものです。
+
+<!--WORD-TABLE:metacognition-->
+
 ## 保持論点
 
 - 止観で、観る私と観られる私が同じになり、分けられなくなるところは、主体が客体になる動きの延長にあるのか、それとも別の動きなのか。
 
 <details><summary>出典の確かめ方</summary>
 
-このページは Claude が原典を読んで書いた要約です。「気持ちに、名前を付ける」の手順は、このページの中身をもとに Claude が書いた案です。英語の訳は Claude です。フラベル 1979 は授業の頁に置かれた誌面の走査で、キーガン 2000 は 2009 年の論集に再録された版の写しで読みました。キーガンの段は、2000 年の章を少し縮めて再録した版の頁で引いています。
+このページは Claude が原典を読んで書いた要約です。語の来歴と、段階ごとの受け取られ方の章は、2026-12-29 に足しました。「気持ちに、名前を付ける」の手順は、このページの中身をもとに Claude が書いた案です。英語の訳は Claude です。フラベル 1979 は授業の頁に置かれた誌面の走査で、キーガン 2000 は 2009 年の論集に再録された版の写しで、ベイカーとブラウン 1980 は報告書の走査で読みました。キーガンの段は、2000 年の章を少し縮めて再録した版の頁で引いています。
 </details>

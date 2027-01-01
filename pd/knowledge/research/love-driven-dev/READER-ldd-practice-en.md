@@ -9,7 +9,7 @@ date: 2026-12-23
 <p>Claude has put together pjdhiro's way of doing it on this page, which introduces how to train the mind and how to practice, from the view of Love-Driven Development.</p>
 <p>Question: Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance, and if not, how should one train the mind, and how should one practice?</p>
 <p>Answer for now: Holding something down can make one more caught by it, and pjdhiro knows what is happening in the mind, accepts weakness and badness, and processes emotions.</p>
-<p>Outline: After looking at what happens when one holds a thought down, through an experiment, the page divides practice into two sides, "knowing" and "accepting and processing", and looks at how pjdhiro does each.</p>
+<p>Outline: After looking at what happens when one holds a thought down, through an experiment, the page arranges the two sides of practice into four steps, and looks at how pjdhiro does each of "knowing" and "accepting and processing".</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -38,7 +38,11 @@ This page has been split off from the reader below, "What I Want to Call Love-Dr
 
 ### <span class="toc-sec"></span>Holding a thought down makes one more caught by it
 
-The words "training the mind" are sometimes used to mean holding down unpleasant thoughts and weakness and becoming able to stay unshaken. On what happens when one holds down a thought, there is an old observation and there are experiments in psychology. The writer Dostoevsky, in his 1863 travel essay *Winter Notes on Summer Impressions*, wrote that one should try setting oneself the task of not remembering the white bear, and one will see that the cursed thing comes to mind every minute. The psychologist Wegner and colleagues tested this by experiment in 1987. University students who were asked to speak aloud whatever came to mind for five minutes, not to think of a white bear, and to ring a bell if one came to mind, thought of the white bear on average more than once a minute, counting bells and speech. When they were then asked to try to think of the white bear, they thought of it more than people who had been asked from the start to try to think of it. Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought.
+The words "training the mind" are sometimes used to mean holding down unpleasant thoughts and weakness and becoming able to stay unshaken. On what happens when one holds down a thought, there is an old observation and there are experiments in psychology.
+
+The writer Dostoevsky, in his 1863 travel essay *Winter Notes on Summer Impressions*, wrote that one should try setting oneself the task of not remembering the white bear, and one will see that the cursed thing comes to mind every minute.
+
+The psychologist Wegner and colleagues tested this by experiment in 1987. University students who were asked to speak aloud whatever came to mind for five minutes, not to think of a white bear, and to ring a bell if one came to mind, thought of the white bear on average more than once a minute, counting bells and speech. When they were then asked to try to think of the white bear, they thought of it more than people who had been asked from the start to try to think of it. Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought.
 
 ### <span class="toc-sec"></span>The side of knowing and the side of accepting
 
@@ -59,11 +63,34 @@ The two things that pjdhiro named, in "[What Are Psychological Defense Mechanism
 
 The table gathers the two sides of practice and the pages to open for each side.
 
+### <span class="toc-sec"></span>Four steps
+
+<a id="ldp-steps"></a>This section divides the two sides into four steps. Steps 1 and 2 are the side of knowing, and steps 3 and 4 are the side of accepting and processing. Accepting applies to both 3 and 4, and works like a vessel that holds the two. The numbers give a rough order. Steps may overlap, and one may go back or skip one. After step 4, one returns to step 1 and continues.
+
+<div class="tablefit ks-stack">
+
+| Step | What to do | What to pass on | Question to check |
+|---|---|---|---|
+| 1　[Watch](#knowing--watching-the-mind-with-shikan-as-if-pointing-at-it) | Calm the movements of the mind. [Just feel](just-feeling-en.html) the thoughts and emotions that arise. Then point at them with the mind, as "that" (<a href="shikan-en.html#howto-calm" data-peek-remote>Calm the movements of the mind</a>, <a href="shikan-en.html#howto-observe" data-peek-remote>Observe things as they are</a>) | Thoughts and emotions that can now be seen as separate from oneself | Can they be seen without being held down? |
+| 2　[Know](#knowing--watching-the-mind-with-shikan-as-if-pointing-at-it) | In the light of psychological knowledge (the [unconscious](unconscious-en.html), the [mind's protection](defense-mechanisms-en.html) and so on), know what is happening in what was seen. Step 1 is needed first | A conjecture about what is happening | Is the conjecture being stated as certain? |
+| 3　[Loosen the protection](#accepting-and-processing) | Put oneself in a situation where one need not protect oneself, and loosen the mind's protection. Accept weakness and badness, too, as they are, without denying them | What has been accepted. What cannot be accepted yet | Is one trying to make it disappear through effort or endurance? |
+| 4　[Tell apart, and wrap](#accepting-and-processing) | Keep the [self-other boundary](self-other-boundary-en.html). Have consideration and [compassion](compassion-en.html). [Accept](acceptance.html) (in Japanese) | What has been divided and wrapped. What could not be fully processed and remains | Has it become only cutting off, or only mixing together? |
+
+</div>
+
+<details><summary>Note — how the table was put together</summary>
+
+Claude arranged the content of this page and the pages it links to into these four steps, and drew "What to pass on" and "Question to check" from it.
+
+</details>
+
 ### <span class="toc-sec"></span>Knowing — watching the mind with *shikan*, as if pointing at it
 
 The first is the side of knowing the mechanisms of one's own mind and what happens within it. With *shikan*, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work *shikan* is, together with pjdhiro's analogy, is gathered on the standalone page "[What is *shikan*?](shikan-en.html#sk-pjdhiro)". Psychological knowledge is what was seen in Part 4 of the original reader, "[How does the mind feel trust and reassurance?](love-driven-dev-en.html#ldd-part4-premise)", as the unconscious and the mechanisms of defense. The chapter on the unconscious is in "[What Is the Unconscious?](unconscious-en.html)", and the chapter on defense is "[The mind has mechanisms to protect itself](defense-mechanisms-en.html#ldd-defense)".
 
 How pjdhiro uses *shikan* as preparation before looking at another person's mind is in the chapter "[pjdhiro initializes the observer's mind — shikan](psyche-asis-en.html#pa-zero)" of the page on a way of doing it, "People Side of Current State Analysis". The order is to first watch what one is feeling and thinking, as if pointing at it, and then to handle what is happening as symbols and knowledge.
+
+pjdhiro was doing *shikan* not only when sitting but also within everyday actions. This is told in "People Side of Current State Analysis", in [the place where pjdhiro simply feels and checks](psyche-asis.html#pa-feel) (in Japanese).
 
 🚧 Under construction: when, where and how *shikan* is done as practice will be written here.
 
@@ -76,7 +103,7 @@ Output ([interpretation](interpretation-en.html), [compassion](compassion-en.htm
 
 What each of the six words in the brackets of input and processing (meditation, [emotional contagion](emotional-contagion-en.html), emotional [metacognition](metacognition.html) (in Japanese), psychological boundaries, [values](value-en.html), [acceptance](acceptance.html) (in Japanese)) does is explained in "Key points of emotion processing" on the same page. On this site, the concept page "[What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)" looks at this flow stage by stage.
 
-### <span class="toc-sec"></span>Accepting and processing — being, dividing
+### <span class="toc-sec"></span>Accepting and processing
 
 The second is the side of loosening the mind's protection, accepting one's weakness and badness, and processing emotions. The situations in which protection loosens are seen in the chapter "[In what situations does the mind's defense loosen?](defense-mechanisms-en.html#ldd-holding)" of the original reader, and acceptance in its chapter "[How do acceptance and trust differ?](love-driven-dev-en.html#how-do-acceptance-and-trust-differ)". pjdhiro sums up what they keep in mind when processing emotions as two things, in "My practice" on the same page "Emotion processing".
 
@@ -84,7 +111,13 @@ The second is the side of loosening the mind's protection, accepting one's weakn
 "Being": noticing what is in the mind and in thoughts. Just being, as it is.<br>
 "Dividing": dividing what is vague (making differences clear). Sharing (sharing, and wrapping up).
 
+"Being" (在る) generally refers to existing. In this card it is an older way of writing, and refers to what this site now calls "[just feeling](just-feeling-en.html)". "Dividing" (分ける) is keeping the self-other boundary, having consideration and compassion, and accepting. Both are pjdhiro's explanations.
+
 How pjdhiro responds by digesting, as if it were one's own, what was felt in a state like melting into the other person is in the chapter "[Related links: pages useful for responding](psyche-asis-en.html#pa-response)" of "People Side of Current State Analysis".
+
+### <span class="toc-sec"></span>A case
+
+<a id="ldp-case"></a>🚧 Under construction (following one story through the four steps)
 
 ### <span class="toc-sec"></span>Next — continuing to debug oneself
 

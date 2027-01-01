@@ -10,7 +10,7 @@ date: 2026-12-29
 <p>On this page Claude, at pjdhiro's request, has looked into papers on methods and writes about how a person who designs projects can choose and put together a way of proceeding to fit the situation.</p>
 <p>Question: how should a project's way of proceeding (its management method) be chosen and put together?</p>
 <p>Answer for now: read the situation from both the environment and the people, combine methods for each part of the way of proceeding, and adjust the combination while proceeding.</p>
-<p>Outline: the page gets to know the candidates through the lineage of methods and the view of combining them, reads the situation from the sides of the environment, the form of production, the people, agreement and measurement, and goes on to where frameworks of analysis are useful.</p>
+<p>Outline: the page first sets out four steps. After that it gets to know the candidates through the lineage of methods and the view of combining them, reads the situation from the sides of the environment, the form of production, the people, agreement and measurement, and goes on to where frameworks of analysis are useful.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,7 +18,7 @@ date: 2026-12-29
 <p class="reader-lead"><span class="reader-lead__label">Question</span>In project design, how should a project's way of proceeding (its management method) be chosen and put together?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-On this page, to design the way of proceeding means to choose, to fit the situation of that project, how the work is divided into units, what plans and rules it follows, and who decides; to put these together; and to adjust them while proceeding. The lineage of methods shows that ways of making the plan first and ways of repeating and building little by little stood side by side from early on, and it cannot be read as saying that later methods are better. Several papers recommend combining methods over keeping to a single one. In surveys, too, many workplaces were using combinations. But a reliable rule saying which combination suits which situation has not yet been established in the papers read for this page. Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions are some on the side of the environment, such as how easily requirements change, size, and whether high assurance is needed, and some on the side of the people, such as knowledge and skills, and collaboration. How to reach agreement with the people involved, and by what to measure progress, are also decided together with the way of proceeding. So the page thinks of it this way: get to know the candidates from the lineage of methods, then read the situation from both the environment and the people, combine part by part, and adjust while proceeding.
+On this page, to design the way of proceeding means to choose, to fit the situation of that project, how the work is divided into units, what plans and rules it follows, and who decides; to put these together; and to adjust them while proceeding. The lineage of methods shows that ways of making the plan first and ways of repeating and building little by little stood side by side from early on, and it cannot be read as saying that later methods are better. Several papers recommend combining methods over keeping to a single one. In surveys, too, many workplaces were using combinations. But a reliable rule saying which combination suits which situation has not yet been established in the papers read for this page. Many of the papers that put forward a method, or that studied one, write the conditions of the settings the method suits. Among those conditions are some on the side of the environment, such as how easily requirements change, size, and whether high assurance is needed, and some on the side of the people, such as knowledge and skills, and collaboration. How to reach agreement with the people involved, and by what to measure progress, are also decided together with the way of proceeding. So the page thinks of it this way: read the situation from both the environment and the people, get to know the candidates from the lineage of methods, combine part by part, and adjust while proceeding.
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
@@ -35,7 +35,30 @@ On this page, to design the way of proceeding means to choose, to fit the situat
 
 </details>
 
-If the way of doing things looked at from here on is compared to a class in programming and drawn as the operations that one class has, it becomes a figure; the figure is on the Japanese page only. The order from top to bottom there is the order of the chapters of this page. When actually doing it, reading the situation comes first.
+## Four steps
+
+<!--OPEN-->
+
+<a id="mg-steps"></a>This chapter divides designing the way of proceeding into four steps. The numbers give a rough order. Steps may overlap, and you may go back or skip one. Unlike the order of the chapters of this page, the steps begin with reading the situation. After step 4, you return to step 1 and continue.
+
+<div class="tablefit ks-stack">
+
+| Step | What to do | What to pass on | Question to check |
+|---|---|---|---|
+| 1　[Read the situation](#reading-the-situation) | Look at five sides: the environment, the form of production and the number of people, the people, agreement with the people involved, and how to measure progress. Do not decide on a method yet | A reading of each side. What is not yet known | Have you looked at both the environment and the people? Have you also looked at what might happen from here on? |
+| 2　[Get to know the candidates](#how-did-the-methods-come-about) | In the light of the sides you have read, read [the conditions of suitable settings written in papers on methods](method-conditions-en.html), and list the methods that look usable | Candidate methods, and the conditions of the settings each one suits | Are you assuming that later methods are better? |
+| 3　[Put it together part by part](#combining-without-choosing-a-single-pattern) | [Choose, part by part](method-stages-en.html), the length of the units, where to place the [plan](plan-en.html), how to show the rules, how to decide, how to attend to [anxiety](anxiety-en.html), and how to look back. Decide along with these how to remake agreement and how to measure progress | The way of proceeding for now, and why it was put together that way | Are you trying to keep to a single pattern throughout? |
+| 4　[Adjust while proceeding](#designing-the-way-of-proceeding-within-project-design) | Taking in the results of measurement and the checks with the people involved, rearrange the parts that do not fit | The adjusted way of proceeding. The changed situation | Is it decided who takes in the results of measurement, and how they respond? |
+
+</div>
+
+<details><summary>Note — how the table was put together</summary>
+
+Claude arranged the content of this page into these four steps, and drew "What to pass on" and "Question to check" from it.
+
+</details>
+
+If the same way of doing things is compared to a class in programming and drawn as the operations that one class has, it becomes a figure; the figure is on the Japanese page only. The order in the figure is the order of the chapters of this page.
 
 The pages of this site are written in <a href="uml-en.html">UML</a>, as one system whose parts connect to each other. The first figure is an outline version that draws only what connects directly to designing the way of proceeding. The next figure on the Japanese page is the full version, which starts from the same place and follows the connections through the whole site. It is a map of connections and not a UML diagram. The boxes and lines are drawn by machine from marks and links placed in the pages.
 
@@ -181,6 +204,12 @@ A page for a closer look: “<a href="method-frameworks-en.html">When and How to
 A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis-en.html">Contents: Analyzing the Current State of a Project</a>”
 
 A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides-en.html">Contents: Other Guides and This Site</a>”
+
+## A case
+
+<!--OPEN-->
+
+🚧 Under construction (following one story through the four steps)
 
 ## Held questions
 

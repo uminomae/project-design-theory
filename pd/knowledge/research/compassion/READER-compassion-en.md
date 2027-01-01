@@ -253,6 +253,7 @@ Its place in the flow of emotional processing is in the stage "[Output, and what
 
 <!--OPEN-->
 
+- **Have consideration and compassion**: toward both the other person and oneself, have the feeling of being moved by suffering and being concerned.
 - **Give ease**: as the side of *ji*, give ease.
 - **Remove suffering**: as the side of *hi*, remove suffering.
 

@@ -27,7 +27,9 @@ export function toCsv(d) {
     ...PROPS.map(p => [p, ...S.map(s => join(s[p]))]),
     ['次の場面へ：したこと', ...moves.map(m => (m?.能動 ? join(m.能動) : ''))],
     ['次の場面へ：なったこと', ...moves.map(m => (m ? join(m.なる) : ''))],
+    ['変わっている瞬間の値', ...moves.map(m => (m?.値 ? PROPS.map(p => `${p}：${join(m.値[p])}`).join('／') : ''))],
     ['目標', ...S.map((_, i) => (i === 0 ? d.目標.はじめ : d.目標.あと && i === d.目標.変わる場面 - 1 ? d.目標.あと : ''))],
+    ['人・問い・幅', ...S.map((_, i) => (i === 0 ? `${d.人}／${d.問い ?? ''}／${d.幅}` : ''))],
   ];
   return `\uFEFF${rows.map(r => r.map(cell).join(',')).join('\r\n')}\r\n`;   // 頭の印（BOM）は、Excel で字が化けないため
 }
@@ -35,7 +37,8 @@ export function toCsv(d) {
 const xml = s => String(s ?? '').replace(/[^\t\n\r\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu, '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const CHANNEL = { 電話: 'telephone', メール: 'email', 手紙: 'letter', 声: 'faceToFace' };   // ほかの形は、形式に当たる名が無い
 
-/** 接点が二つより少ないと形式に合わないので、null を返す */
+/** 本人の言葉は、やりとりの中身（message）に入れる。体験の欄は、本人が体験を述べた所か決められないので、空ける。
+ * 接点が二つより少ないと形式に合わないので、null を返す */
 export function toCjml(d) {
   if (touchesOf(d).length < 2) return null;
   const phase = d.場面.map((s, i) => `P${i + 1}_${s.名.replace(/[^\p{L}\p{N}]/gu, '')}`), all = touchesOf(d);
@@ -51,7 +54,7 @@ export function toCjml(d) {
         <initiator><refersTo actorIDref="${ID[t.から]}"/><initiatorLabel>${xml(t.名)}</initiatorLabel></initiator>
         <receiver><refersTo actorIDref="${t.から === '本人' ? 'partner' : 'person'}"/></receiver>
         <channel><channelName>${CHANNEL[t.形] ?? 'unknownChannel'}</channelName></channel>${t.言葉 ? `
-        <touchpointExperience><experienceDescription>${xml(t.言葉)}</experienceDescription></touchpointExperience>` : ''}
+        <message><messageContent>${xml(t.言葉)}</messageContent></message>` : ''}
         <comment>${xml(`形：${t.形}。心の状態：${nameOf(s)}${t.予定 === 'unread' ? '。予定かは読めない' : ''}`)}</comment>
       </actualCommunicationPoint>`;
   }));
@@ -61,7 +64,7 @@ export function toCjml(d) {
 <CJML version="2.0">
   <actualJourney>
     <journeyID>${xml(d.人)}</journeyID>
-    <journeyTitle>${xml(`${d.人}の道のりと、心の状態`)}</journeyTitle>
+    <journeyTitle>${xml(`${d.人}の道のりと、心の状態（文章からの読み）`)}</journeyTitle>
     <journeyShortSummary>${xml(`問い：${d.問い}。目標：${d.目標.はじめ}${d.目標.あと ? ` → ${d.目標.あと}` : ''}`)}</journeyShortSummary>
     <journeyPhases>
 ${d.場面.map((s, i) => `      <journeyPhase phaseID="${phase[i]}"><phaseName>${xml(s.名)}</phaseName><phaseDescription>${xml([`心の状態：${nameOf(s)}`, ...PROPS.map(p => `${p}：${join(s[p])}`)].join('／'))}</phaseDescription></journeyPhase>`).join('\n')}

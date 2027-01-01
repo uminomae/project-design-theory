@@ -60,7 +60,7 @@
 
 最終レビューの行と台帳は、三つのどれで受けたときも使う（2026-12-30）。手順は同じ：
 
-1. 指摘を直し、検査を通して commit したあとの版を、頭から巻末まで読んでもらう。commit していない原稿を見せたレビューは、版を指せないので台帳に足さない。
+1. 指摘を直し、検査を通して commit したあとの版を、頭から巻末まで読んでもらう。commit していない原稿を見せたレビューは、版を指せないので台帳に足さない。Fable に頼むときは、頼む前に `python3 -I scripts/check-review-ledger.py --asked-fable <ページ>.html` で頼んだことを残す（台帳の付け忘れを check.sh が知らせるため・2027-01-01）。
 2. 指摘を確かめて直したら、直しと同じ commit で台帳に足す：`python3 -I pd/scripts/review_log.py add <ページ>.html --ai "<モデルの正式名称>" --commit <見せた commit>`。名前は「ChatGPT（GPT-6.2 Astra）」「ChatGPT（GPT-6.2 Sol）」「Claude Fable 5.2」。工事中のページでは、状態の見直し（`--stage`。`docs/tools/chatgpt-review.md`）もする。
 3. ページを組み直し、帯の行が「まだ受けていません」のままでないかを、出来上がりで見る。
 

@@ -234,6 +234,7 @@ pjdhiro says that a flexible self-other boundary can be given as a strength for 
 
 <!--OPEN-->
 
+- **Keep the self-other boundary**: having felt a person's emotion, tell that it is an influence from that person, and when you are being drawn in, be conscious of how you take distance.
 - **Divide inside from outside**: divide the inside of the boundary from the outside.
 - **Share**: on the basis of having divided, share with one another.
 
