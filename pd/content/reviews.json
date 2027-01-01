@@ -584,6 +584,14 @@
         "version": "1.023",
         "model": "ChatGPT（GPT-6.2 Sol）",
         "note": "意識の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "bfdeee963f98bd4e24a376cde95393e4d1d2de26",
+        "version": "1.024",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "意識とメタ意識の記録との照らし合わせ（引いた研究の文だけ）"
       }
     ],
     "creation-definition-en.html": [
