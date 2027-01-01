@@ -63,7 +63,7 @@
 | `shelf-joushiki.html` | 「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す | 1.007 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-29・1.007（+1） | - | - |
 | `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.016 | = | 随時更新中（ベータ版） | ○ | 1.007・12-25（+9） | - | - | - | 12-29・1.011（+5） | ○ |
 | `state-figure-stable.html` | 心の状態遷移を描く（安定版） | 1.002 | = | 随時更新中（ベータ版） | ○ | - | - | - | - | - | - |
-| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.019 | 1.023 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+6） | - | - | 01-01・1.013（+7） | - | - |
+| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.023 | = | 随時更新中（ベータ版） | ○ | 1.013・01-01（+10） | - | - | 01-01・1.013（+11） | - | - |
 | `susumekata.html` | プロジェクトデザイン論の目次 | 1.193 | = | 随時更新中（ベータ版） | ○ | 1.166・12-25（+27） | - | - | 12-13・1.134（+59） | - | 6 行 |
 | `think-and-decide.html` | 私は、考えて決めているのか — 直感で決めるとき、働いているもの | 1.006 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-29・1.005（+2） | - | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.046 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-13・1.015（+31） | 12-30・1.044（+2） | 10 行 |
@@ -100,7 +100,7 @@
 | `capacity-after-ai.html` | AI の時代に、差になるスキルは何か | 1.055 | = | 工事中 | × | 1.009・12-02（+46） | - | - | - | 12-30・1.046（+9） | - |
 | `cognitive-abilities.html` | 頭脳の能力の目次 | 1.053 | = | 工事中 | × | 1.046・12-25（+7） | - | - | - | 12-29・1.051（+2） | 1 行 |
 | `cognitive-surrender.html` | 認知の降伏とは | 1.051 | = | 工事中 | × | 1.010・12-13（+41） | - | - | - | 12-29・1.042（+9） | - |
-| `compassion.html` | 慈悲とは | 1.029 | = | 工事中 | × | - | - | - | - | 12-29・1.023（+6） | 22 行 |
+| `compassion.html` | 慈悲とは | 1.030 | 1.029 | 工事中 | × | - | - | - | - | 12-29・1.023（+7） | 23 行 |
 | `competency-frameworks.html` | 公的な能力の枠組みで測った、このサイトの範囲 | 1.102 | 1.101 | 工事中 | × | 1.085・12-25（+17） | - | - | - | - | - |
 | `complex-plane.html` | 複素平面の目次 | 1.067 | = | 工事中 | × | 1.061・12-25（+6） | 1.026→1.037・12-14（+30） | - | - | 12-29・1.067 | - |
 | `comprehension-debt-term.html` | 理解負債とは | 1.077 | = | 工事中 | × | 1.058・12-25（+19） | - | - | - | 12-29・1.070（+7） | 36 行 |
@@ -195,7 +195,7 @@
 | `ldd-drivers.html` | Love駆動開発：経営学の駆動源を、この論につなぐ | 1.010 | = | 工事中 | × | - | - | - | - | - | 10 行 |
 | `ldd-input.html` | Love駆動開発：入力を整える | 1.037 | = | 工事中 | × | - | - | - | - | - | 52 行 |
 | `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.025 | = | 工事中 | × | - | - | - | - | - | 29 行 |
-| `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.010 | = | 工事中 | × | - | - | - | - | - | 8 行 |
+| `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.011 | 1.010 | 工事中 | × | - | - | - | - | - | 29 行 |
 | `leadership-guide.html` | リーダーシップの目次 | 1.001 | = | 工事中 | × | - | - | - | - | - | - |
 | `leadership-names.html` | リーダーシップを、能力・行動・現象に読み分ける | 1.007 | = | 工事中 | × | 1.002・12-31（+5） | - | - | - | - | - |
 | `leadership.html` | リーダーシップとは | 1.050 | = | 工事中 | × | - | - | - | - | 12-29・1.039（+11） | 146 行 |
@@ -212,7 +212,7 @@
 | `meeting.html` | 会議とは | 1.028 | = | 工事中 | × | - | - | - | - | 12-30・1.019（+9） | 23 行 |
 | `metacognition.html` | メタ認知とは | 1.069 | 1.066 | 随時更新中（ベータ版） | × | 1.010・12-03（+59） | 1.010→1.041・12-21（+28） | - | 11-22・1.004（+65） | - | - |
 | `method-conditions.html` | プロジェクト手法の適用条件 | 1.042 | = | 工事中 | × | 1.038・12-31（+4） | 1.014→1.035・12-21（+7） | - | - | - | 3 行 |
-| `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.052 | = | 工事中 | × | 1.008・12-10（+44） | 1.008→1.035・12-21（+17） | - | - | 12-29・1.050（+2） | 12 行 |
+| `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.053 | 1.052 | 工事中 | × | 1.008・12-10（+45） | 1.008→1.035・12-21（+18） | - | - | 12-29・1.050（+3） | 31 行 |
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.030 | = | 工事中 | × | 1.027・12-31（+3） | 1.003→1.026・12-21（+4） | - | - | - | - |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.063 | = | 工事中 | × | 1.055・12-31（+8） | 1.023→1.047・12-21（+16） | - | - | 12-30・1.056（+7） | 26 行 |
 | `middle-voice.html` | 中動とは | 1.047 | = | 工事中 | × | 1.018・12-13（+29） | - | - | 12-01・1.006（+41） | 12-29・1.041（+6） | - |
@@ -253,7 +253,7 @@
 | `requirements-help.html` | 要件定義の標準を、このサイトにつなぐ | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.014 | - |
 | `rotation-multiplication.html` | 回転の掛け算とは | 1.046 | = | 工事中 | × | 1.007・12-01（+39） | 1.007→1.018・12-14（+28） | - | - | 12-29・1.043（+3） | 27 行 |
 | `self-acceptance.html` | 自己受容とは | 1.018 | = | 工事中 | × | - | - | - | - | - | - |
-| `self-other-boundary.html` | 自他境界とは | 1.051 | = | 工事中 | × | 1.036・12-25（+15） | - | - | - | 12-29・1.047（+4） | - |
+| `self-other-boundary.html` | 自他境界とは | 1.052 | 1.051 | 工事中 | × | 1.036・12-25（+16） | - | - | - | 12-29・1.047（+5） | - |
 | `self-realization.html` | 自己実現とは | 1.067 | = | 随時更新中（ベータ版） | × | 1.012・12-02（+55） | 1.012→1.049・12-21（+18） | - | 11-28・1.010（+57） | 12-30・1.064（+3） | - |
 | `self-stage-circle.html` | 能動・受動と Falling を、自他と認知の円に置く（試し） | 1.079 | = | 工事中 | × | 1.047・12-14（+32） | - | - | 12-02・1.008（+71） | 12-29・1.076（+3） | - |
 | `service-design-12-1.html` | サービス設計12箇条の第1条を、実際にやる | 1.025 | = | 工事中 | × | - | - | - | - | 12-29・1.025 | - |
@@ -292,7 +292,7 @@
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.044 | = | 工事中 | × | 1.041・12-31（+3） | 1.011→1.037・12-21（+7） | - | - | - | 4 行 |
 | `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.006 | = | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.021 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+12） | - |
-| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.045 | 1.046 | 工事中 | × | - | - | - | - | - | 3 行 |
+| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.046 | = | 工事中 | × | - | - | - | - | - | 3 行 |
 | `structural-similarity.html` | 構造類似とは | 1.018 | 1.020 | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.047 | = | 工事中 | × | 1.008・12-02（+39） | 1.036→1.037・12-22（+10） | - | - | 12-29・1.043（+4） | - |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | 17 行 |
@@ -372,7 +372,7 @@
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 | - | 1.003 | 63 行 |
 | `c4-model-en.html` | What Is the C4 Model? | = | Under construction | × | - | - | 1.033 | 3 行 |
 | `cognitive-abilities-en.html` | Contents: Cognitive Abilities | = | Under construction | × | - | - | 1.051 | 1 行 |
-| `compassion-en.html` | What Is Compassion? | = | Under construction | × | - | - | 1.019 | 22 行 |
+| `compassion-en.html` | What Is Compassion? | = | Under construction | × | - | - | 1.019 | 23 行 |
 | `comprehension-debt-term-en.html` | What Is Comprehension Debt? | = | Under construction | × | - | - | 1.069 | 36 行 |
 | `conflict-en.html` | What Is Conflict? | = | Under construction | × | - | - | 1.017 | 1 行 |
 | `creation-definition-en.html` | Definitions of Creation | = | Under construction | × | - | - | 1.015 | 15 行 |
@@ -427,7 +427,7 @@
 | `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - | - | 1.024 | 52 行 |
 | `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | = | Under construction | × | - | - | 1.015 | 29 行 |
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 | - | 1.024 | 21 行 |
-| `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 8 行 |
+| `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 29 行 |
 | `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 47 行 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 | - | 1.014 | 82 行 |
 | `leadership-en.html` | What Is Leadership? | = | Under construction | × | - | - | 1.038 | 146 行 |
@@ -443,7 +443,7 @@
 | `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | = | Updated over time (beta) | × | - | - | 1.015 | 25 行 |
 | `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | = | Updated over time (beta) | × | - | - | 1.010 | 1 行 |
 | `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | 3 行 |
-| `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 12 行 |
+| `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 31 行 |
 | `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | = | Under construction | × | - | - | 1.056 | 26 行 |
 | `mintzberg-schools-en.html` | Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | = | Under construction | × | - | - | 1.042 | 63 行 |
 | `negative-capability-en.html` | What Is Negative Capability? | = | Under construction | × | - | - | 1.042 | 10 行 |
