@@ -29,6 +29,10 @@ def judge(hold,press):
     """囚われと、圧（耐性・支えと比べた大きさ）だけから、状態の名前を出す"""
     if hold=='強い': return '守っている'
     return {'小さい':'いつも通り','迫る':'揺れている','続くが、収まる':'抱えている'}.get(press)
+def name_of(v):
+    """場面の状態の名前。囚われの文が「仮」で始まるのは、守り方が見えず、圧が小さいので「中くらい」と仮に置いた場面"""
+    n=judge(*v['判定']); return n+'（仮）' if n and v['囚われ'].startswith('仮') else n
+def usual(n): return ['いつも','通り']+(['（仮）'] if n.endswith('（仮）') else [])
 WEIGHT=('ゆるい','中くらい','強い')
 def arrow_ok(q):
     """変わっている矢印は、囚われが前よりゆるみ、前後の場面の値とつながること"""
@@ -47,7 +51,7 @@ def cases():
     return D
 def draw(q):
     d=q['図']; P=d['id']; tab,arr=q['場面'],q['矢印']; scenes=shown(q); A=list(arr)[0]
-    name=[judge(*tab[s]['判定']) for s in scenes]
+    name=[name_of(tab[s]) for s in scenes]
     if len(scenes)+(1 if d.get('open') else 0)!=len(d['steps']): sys.exit('丸の数が、正本の場面の数と合わない')
     pa=lambda q,c,w,dash='':f'<path d="{q}" fill="none" stroke="{c}" stroke-width="{w}"'+(f' stroke-dasharray="{dash}"' if dash else '')+f' marker-end="url(#{P}{c[1:]})"/>'
     def ball(x,y,rows,c=INK,dash='',r=R,f="#eef2f7"):
@@ -55,7 +59,7 @@ def draw(q):
     L,B,T=[],[],[]; st=d['steps']
     for k,s in enumerate(st):
         x,y=s['at']
-        if k<len(scenes): n=name[k]; B+=ball(x,y,['いつも','通り'] if n=='いつも通り' else [n[:-2],n[-2:]])
+        if k<len(scenes): n=name[k]; B+=ball(x,y,usual(n) if n.startswith('いつも通り') else [n[:-2],n[-2:]])
         else: B+=ball(x,y,['？'],MID,'6 5',R,W)
         rows=([('現状（As-Is）',INK,16)] if k==0 else [])+[(s['scene'],INK,16)]+[(q,MID,15) for q in s['note']]
         T+=[t(x+s.get('ndx',0),y+R+21+19*i,q,z,c,z>15) for i,(q,c,z) in enumerate(rows)]
@@ -99,11 +103,11 @@ def draw(q):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="{FONT}" role="img" aria-label="{alt}"><rect width="1280" height="720" fill="{W}"/><defs>{ms}</defs>'+'\n'.join(C+L+B+T)+'</svg>'
 def narrow(q):
     """狭い版。上から下へ、丸と矢印だけを並べる（五つのプロパティは、図の下の表で読む）"""
-    d=q['図']; P=d['id']+'n'; scenes=shown(q); name=[judge(*q['場面'][s]['判定']) for s in scenes]; st=d['steps']; X=66; r=38; y=96; gap=226; b=[]
+    d=q['図']; P=d['id']+'n'; scenes=shown(q); name=[name_of(q['場面'][s]) for s in scenes]; st=d['steps']; X=66; r=38; y=96; gap=226; b=[]
     j=lambda v:''.join(v)
     b+=[t(12,28,d['title'],18,INK,True,'start',False),t(12,50,'上から下へ、目標に向かう',14,MID,False,'start',False)]
     for k,s in enumerate(st):
-        n=name[k] if k<len(scenes) else '？'; rows=['いつも','通り'] if n=='いつも通り' else [n] if n=='？' else [n[:-2],n[-2:]]
+        n=name[k] if k<len(scenes) else '？'; rows=usual(n) if n.startswith('いつも通り') else [n] if n=='？' else [n[:-2],n[-2:]]
         b.append(f'<circle cx="{X}" cy="{y+14}" r="{r}" fill="{"#eef2f7" if n!="？" else W}" stroke="{INK if n!="？" else MID}" stroke-width="3"'+(' stroke-dasharray="6 5"' if n=='？' else '')+'/>')
         b+=[t(X,y+20-9.5*(len(rows)-1)+19*i,v,16,INK,True,halo=False) for i,v in enumerate(rows)]
         if k==0: b.append(t(120,y-8,'現状（As-Is）',14,MID,False,'start',False))
@@ -125,7 +129,7 @@ def table(head,rows): return '<div><div class="tablefit ks-stack"><table><thead>
 def tables(D):
     o={'状態':table(['状態',*PROPS],[[f'<b>{k}</b>',*v.values()] for k,v in D['状態'].items()]+[[f'<b>{k}（矢印）</b>',*v.values()] for k,v in D['移り変わり'].items()])}
     for n,q in D['事例'].items():
-        rows=[[k,judge(*v['判定']),*(v[p] for p in PROPS[1:])] for k,v in q['場面'].items()]; k,v=next(iter(q['矢印'].items()))
+        rows=[[k,name_of(v),*(v[p] for p in PROPS[1:])] for k,v in q['場面'].items()]; k,v=next(iter(q['矢印'].items()))
         rows.insert(q['図']['arrowcol'],[k,'→ 変わっている',*(v[p] for p in PROPS[1:])]); o[n]=table(['場面','状態',*PROPS[1:]],rows)
     return o
 if __name__=='__main__':

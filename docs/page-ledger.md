@@ -62,8 +62,8 @@
 | `shelf-ai-collab.html` | AI協働のやり方の目次：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.030 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+4） | - | - | 12-20・1.023（+8） | - | 16 行 |
 | `shelf-joushiki.html` | 「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す | 1.007 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-29・1.007（+1） | - | - |
 | `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.016 | = | 随時更新中（ベータ版） | ○ | 1.007・12-25（+9） | - | - | - | 12-29・1.011（+5） | ○ |
-| `state-figure-stable.html` | 心の状態遷移を描く（安定版） | 1.001 | 1.002 | 随時更新中（ベータ版） | ○ | - | - | - | - | - | - |
-| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.018 | 1.023 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+5） | - | - | 01-01・1.013（+6） | - | - |
+| `state-figure-stable.html` | 心の状態遷移を描く（安定版） | 1.002 | = | 随時更新中（ベータ版） | ○ | - | - | - | - | - | - |
+| `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.019 | 1.023 | 随時更新中（ベータ版） | ○ | 1.013・01-01（+6） | - | - | 01-01・1.013（+7） | - | - |
 | `susumekata.html` | プロジェクトデザイン論の目次 | 1.193 | = | 随時更新中（ベータ版） | ○ | 1.166・12-25（+27） | - | - | 12-13・1.134（+59） | - | 6 行 |
 | `think-and-decide.html` | 私は、考えて決めているのか — 直感で決めるとき、働いているもの | 1.006 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-29・1.005（+2） | - | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.046 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-13・1.015（+31） | 12-30・1.044（+2） | 10 行 |
@@ -237,7 +237,7 @@
 | `project-management.html` | プロジェクトマネジメントとは | 1.043 | = | 工事中 | × | 1.003・12-12（+40） | - | - | - | 12-28・1.037（+6） | - |
 | `project-pattern-adapter.html` | プロジェクトのデザインパターン：アダプター | 1.013 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+1） | - |
 | `project-pattern-facade.html` | プロジェクトのデザインパターン：ファサード | 1.026 | = | 工事中 | × | - | - | - | - | 12-30・1.025（+1） | - |
-| `project-pattern-state-howto.html` | プロジェクトのデザインパターン：ステート | 1.007 | 1.008 | 工事中 | × | - | - | 1.001・12-30（+6） | - | - | - |
+| `project-pattern-state-howto.html` | プロジェクトのデザインパターン：ステート | 1.008 | = | 工事中 | × | - | - | 1.001・12-30（+7） | - | - | - |
 | `project-tdd.html` | テスト駆動開発を、「素朴なテスト駆動開発」につなぐ | 1.024 | = | 工事中 | × | 1.012・12-28（+12） | - | - | - | - | - |
 | `project.html` | プロジェクトとは | 1.042 | 1.044 | 工事中 | × | 1.005・12-12（+37） | - | - | - | 12-29・1.035（+7） | - |
 | `protected-holes.html` | 恐れの種類とは | 1.062 | = | 工事中 | × | 1.050・12-25（+12） | - | - | - | 12-29・1.058（+4） | 5 行 |
@@ -290,9 +290,9 @@
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.049 | = | 工事中 | × | 1.003・12-02（+46） | 1.003→1.034・12-21（+15） | - | - | 12-29・1.044（+5） | - |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像につなぐ | 1.060 | = | 工事中 | × | 1.030・12-14（+30） | - | - | - | 12-29・1.058（+2） | 2 行 |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.044 | = | 工事中 | × | 1.041・12-31（+3） | 1.011→1.037・12-21（+7） | - | - | - | 4 行 |
-| `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.005 | 1.006 | 工事中 | × | - | - | - | - | - | - |
+| `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.006 | = | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.021 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+12） | - |
-| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.044 | 1.046 | 工事中 | × | - | - | - | - | - | ○ |
+| `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.045 | 1.046 | 工事中 | × | - | - | - | - | - | 3 行 |
 | `structural-similarity.html` | 構造類似とは | 1.018 | 1.020 | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.047 | = | 工事中 | × | 1.008・12-02（+39） | 1.036→1.037・12-22（+10） | - | - | 12-29・1.043（+4） | - |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | 17 行 |
@@ -480,7 +480,7 @@
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
-| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | ≠ | Under construction | × | - | - | 1.044 | ○ |
+| `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.044 | 3 行 |
 | `structural-similarity-en.html` | What Is Structural Similarity? | = | Under construction | × | - | - | 1.016 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.007 | 17 行 |
 | `survival-trust-signals-en.html` | Signals of Survival and Trust | = | Under construction | × | - | - | 1.015 | 24 行 |

@@ -25,6 +25,7 @@ export const MAX_TOUCH = 16;
 export const CREDIT = '接点の書き方は、CJML v3.0（© SINTEF、CC BY-SA 4.0、cjml.no）に倣い、記号を字に替え、心の状態を足した。この図も CC BY-SA 4.0 とする';
 export const UNREAD = '読めない';
 export const NO_NAME = '名前が無い';
+export const TEMP_NAME = 'いつも通り（仮）';
 
 export const INK = '#0f172a', MID = '#334155', NAVY = '#2e3a6e', RUST = '#a04a2a', WHITE = '#ffffff';
 export const PALE = '#eef2f7', PANEL = '#f8fafc', LINE = '#c3ccd8', WARM = '#fbf1ec';
@@ -39,10 +40,12 @@ export function judge(hold, press) {
 
 const isText = v => typeof v === 'string' && v.trim() !== '';
 const isPair = v => Array.isArray(v) && v.length > 0 && v.length <= 2 && isText(v[0]) && v.every(s => typeof s === 'string');
-export const nameOf = s => judge(s.囚われ[0], s.圧[0]);
+/** 守り方もつらさの持ち方も見えず、圧が小さいので「中くらい」と仮に置いた場面。根拠の頭に「仮」と書いて渡される。ほかの判定の根拠には使わない（2027-01-01） */
+export const isTemp = s => s?.囚われ?.[0] === '中くらい' && /^仮/.test(s.囚われ[1] ?? '');
+export const nameOf = s => isTemp(s) ? TEMP_NAME : judge(s.囚われ[0], s.圧[0]);
 export const touchesOf = d => d.場面.flatMap(s => s.接点 ?? []);
 export const hasTouch = d => touchesOf(d).length > 0;
-const blank = s => s.恐れ === UNREAD && s.支え === UNREAD && ['囚われ', '耐性', '圧'].every(p => s[p][0] === UNREAD);
+const blank = s => s?.恐れ === UNREAD && s.支え === UNREAD && ['囚われ', '耐性', '圧'].every(p => s[p]?.[0] === UNREAD);
 
 function checkValues(at, v, out) {
   for (const p of PROPS) {
@@ -77,11 +80,13 @@ export function check(d) {
   if (!d || typeof d !== 'object' || Array.isArray(d)) return ['値の形が違う'];
   for (const k of ['人', '幅']) if (!isText(d[k])) out.push(`${k}が無い`);
   const scenes = Array.isArray(d.場面) ? d.場面 : [], moves = Array.isArray(d.矢印) ? d.矢印 : [];
-  if (scenes.length < 2 || scenes.length > MAX_SCENES) out.push(`場面が ${scenes.length} 個ある。2〜${MAX_SCENES} 個で描く`);
+  const most = MAX_SCENES + (blank(scenes.at(-1)) ? 1 : 0);   // 終わりの、全部が読めない場面は、数に入れない
+  if (scenes.length < 2 || scenes.length > most) out.push(`場面が ${scenes.length} 個ある。2〜${MAX_SCENES} 個で描く（終わりの、全部が読めない場面は数えない）`);
   if (moves.length !== scenes.length - 1) out.push(`矢印が ${moves.length} 本ある。場面の間の数（${Math.max(0, scenes.length - 1)}）と合わない`);
   scenes.forEach((s, i) => {
     if (!isText(s?.名)) out.push(`場面 ${i + 1}：名が無い`);
     checkValues(`場面 ${i + 1}`, s, out);
+    if (isTemp(s) && s.圧?.[0] !== '小さい') out.push(`場面 ${i + 1}：囚われを仮に置けるのは、圧が小さい場面だけ。ほかは「読めない」`);
   });
   checkTouches(d, scenes, out);
   moves.forEach((m, i) => {
@@ -91,9 +96,13 @@ export function check(d) {
     if (!['Falling', '変わっている'].includes(m?.動き)) out.push(`${at}：動きは「Falling」か「変わっている」`);
     if (m?.動き !== '変わっている') return;
     checkValues(at, m.値, out);
-    const w = LEVELS.囚われ, a = w.indexOf(scenes[i]?.囚われ?.[0]), b = w.indexOf(scenes[i + 1]?.囚われ?.[0]);
-    // 変わっているは、囚われがゆるむ動き。前後とも読めるのに、ゆるんでいなければ直してもらう
-    if (a >= 0 && b >= 0 && a < 3 && b < 3 && b >= a) out.push(`${at}：変わっているのに、囚われがゆるんでいない（${w[a]}→${w[b]}）`);
+    // 比べるのは、すぐ前の場面と、矢印の瞬間。次の場面は、読めるときだけ、強まり直していないかを見る
+    const w = LEVELS.囚われ, [a, now, b] = [scenes[i], m.値, scenes[i + 1]].map(s => w.indexOf(s?.囚われ?.[0])), no = w.indexOf(UNREAD);
+    if (a < 0 || now < 0) return;   // 決めた言葉に無いときは、上の検査が言う
+    if (a === no || now === no) out.push(`${at}：前の場面か、その瞬間の囚われが読めないので、変わっているとは言えない`);
+    else if (isTemp(scenes[i]) || isTemp(m.値)) out.push(`${at}：仮に置いた囚われを、変わっていることの根拠にしている。Falling にするか、根拠を書く`);
+    else if (now >= a) out.push(`${at}：変わっているのに、囚われがゆるんでいない（${w[a]}→${w[now]}）`);
+    else if (b !== no && !isTemp(scenes[i + 1]) && b > now) out.push(`${at}：変わっているのに、次の場面で囚われが強まっている（${w[now]}→${w[b]}）`);
   });
   const g = d.目標;
   if (!isText(g?.はじめ)) out.push('目標が無い');
@@ -138,6 +147,7 @@ export function wrap(text, max, size) {
 /** 丸の中に入る行に、語の切れ目で分ける。三行に入らないときは、長さをそろえて分ける */
 function ballRows(s, max) {
   if (s === 'いつも通り') return ['いつも', '通り'];
+  if (s === TEMP_NAME) return ['いつも', '通り', '（仮）'];
   if (s === NO_NAME) return ['名前が', '無い'];
   if (s === UNREAD) return ['？'];
   if (/^.{2,3}ている$/.test(s)) return [s.slice(0, -2), s.slice(-2)];
