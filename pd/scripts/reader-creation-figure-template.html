@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/creation-figure.html を直接編集しないでください。
+  正本:   knowledge/research/creation-figure/READER-creation-figure.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14a（アプリの形の画面）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  文章を自分の Claude に読ませると、そこで何がどう生まれてきたかを、場・波・縁・渦・束の五つの語で一枚の図にする道具です（工事中）。はじめに見た範囲から、小さい側と大きい側の入れ子もたどります。正解ではなく、一つの読みです。
+  しくみ：頼む文（ページの中の「Claude に渡る文の全文」）を読む人の Claude に送り、返った値（JSON）を貼り戻すと、ページのコードが図を描く。
+  五つの語の定義は creation-framework.html、やり方は creation-framework-use.html にある。解決策・助言・予測を出す道具ではない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja" data-site-bar-nofind data-site-bar-noask>
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="bin">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="other">
+    <meta name="pd-dita-type" content="task">
+    <meta name="pd-dita-note" content="読む：task：「使い方」の三つの手順をたどると、図が出る。reference：「図の見方」の表と「使う前に」">
+    <title>創造の現状分析を描く | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-figure.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="文章を自分の Claude に読ませると、そこで何がどう生まれてきたかを、場・波・縁・渦・束の五つの語で一枚の図にする道具です（工事中）。はじめに見た範囲から、小さい側と大きい側の入れ子もたどります。正解ではなく、一つの読みです。">
+    <meta property="og:title" content="創造の現状分析を描く">
+    <meta property="og:description" content="文章を自分の Claude に読ませると、そこで何がどう生まれてきたかを、場・波・縁・渦・束の五つの語で一枚の図にする道具です（工事中）。はじめに見た範囲から、小さい側と大きい側の入れ子もたどります。正解ではなく、一つの読みです。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/creation-figure.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="pd-og-figure" content="off">
+    <meta name="twitter:title" content="創造の現状分析を描く">
+    <meta name="twitter:description" content="文章を自分の Claude に読ませると、そこで何がどう生まれてきたかを、場・波・縁・渦・束の五つの語で一枚の図にする道具です（工事中）。はじめに見た範囲から、小さい側と大きい側の入れ子もたどります。正解ではなく、一つの読みです。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/state-figure.css">
+    <link rel="stylesheet" href="../src/styles/creation-figure.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "創造の現状分析を描く",
+          "description": "文章を自分の Claude に読ませると、そこで何がどう生まれてきたかを、場・波・縁・渦・束の五つの語で一枚の図にする道具です（工事中）。はじめに見た範囲から、小さい側と大きい側の入れ子もたどります。正解ではなく、一つの読みです。",
+          "keywords": "創造の現状分析フレームワーク, 場, 波, 縁, 渦, 束, 入れ子, スケール, 図, 道具, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/creation-figure.html",
+          "inLanguage": "ja",
+          "datePublished": "2027-01-01",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "創造の現状分析フレームワーク"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow sf-screen">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>文章を自分の Claude に読ませると、そこで何がどう生まれてきたかを、場・波・縁・渦・束の五つの語で一枚の図にする道具です（工事中）。はじめに見た範囲から、小さい側と大きい側の入れ子もたどります。正解ではなく、一つの読みです。五つの語の定義は creation-framework.html、やり方は creation-framework-use.html にあります。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <!-- 画面はアプリの形。文章は出さず、使い方・値の説明・断り・帯は i の窓（#sf-help）の畳みに入れる（2026-12-31） -->
+    <div id="content">
+        <main class="sf" id="sf">
+            <header class="reader-hero" id="overview">
+                <h1>創造の現状分析を描く</h1>
+                <span class="sf-beta">工事中</span>
+                <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
+                <p class="sf-sub">文章の中で、何がどう生まれてきたかを、場・波・縁・渦・束で一枚の図にするアプリ</p>
+            </header>
+            <p class="sf-off glow-card" id="sf-off">この画面は、JavaScript が動くときに使えます。手で見るやり方：<a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a></p>
+            <div class="sf-board" id="sf-tool" hidden>
+                <section class="sf-side glow-card" aria-label="文章を入れる">
+                    <div class="sf-in">
+                        <textarea id="sf-story" aria-label="文章か、URL" placeholder="文章か、URL（物語・言葉・仕事・物・自然など、何でも）"></textarea>
+                        <button class="sf-fill" id="sf-fill" type="button" data-text="ブレーメンの音楽師&#10;https://www.aozora.gr.jp/cards/001091/card59847.html">サンプルの URL を入れる</button>
+                    </div>
+                    <input class="cf-range" id="sf-range" type="text" maxlength="60" aria-label="見てほしい範囲（書かなくてもよい）" placeholder="見てほしい範囲（なくても可）">
+                    <a class="sf-btn is-primary" id="sf-ask" href="https://claude.ai/new" target="_blank" rel="noopener">Claude に読ませる<span aria-hidden="true"> ↗</span></a>
+                    <p class="sf-say" id="sf-asksay" role="status"></p>
+                    <textarea id="sf-asktext" rows="4" readonly hidden aria-label="Claude に送る文"></textarea>
+                    <div class="sf-next">
+                        <textarea id="sf-back" rows="2" aria-label="Claude の回答" placeholder="Claude の回答を貼り付けてください"></textarea>
+                        <button class="sf-btn" id="sf-draw" type="button">図にする</button>
+                        <p class="sf-say" id="sf-drawsay" role="status"></p>
+                    </div>
+                    <div class="sf-samples" id="sf-samples"><p>見本</p></div>
+                </section>
+                <section class="sf-stage" id="sf-stage" tabindex="-1" aria-label="図">
+                    <svg class="sf-ghost" id="sf-ghost" viewBox="0 0 800 420" aria-hidden="true"><g fill="none" stroke="var(--mute)" stroke-width="3" stroke-dasharray="9 8"><path d="M60 50H740M60 114H740M60 178H740M60 242H740M60 306H740M60 370H740"/><rect x="90" y="62" width="130" height="40" rx="8"/><rect x="200" y="126" width="180" height="40" rx="8"/><rect x="360" y="190" width="120" height="40" rx="8"/><rect x="430" y="254" width="180" height="40" rx="8"/><rect x="580" y="318" width="140" height="40" rx="8"/></g></svg>
+                    <div class="sf-tools" id="sf-tools" hidden><button class="sf-tool" id="sf-big" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg>拡大</button><details class="sf-menu" id="sf-menu"><summary class="sf-tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V15M7 11L12 16L17 11M4 20H20"/></svg>ダウンロード<span aria-hidden="true">▾</span></summary><div class="sf-list"><button type="button" id="sf-png">画像（PNG）<small>スライドや文書に貼る</small></button><button type="button" id="sf-save">図（SVG）<small>拡大しても粗くならない</small></button></div></details><button class="sf-tool" id="sf-reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12A7 7 0 1 0 8 6.300M8 2V7H3"/></svg>やり直す</button></div>
+                    <div class="sf-fig" id="sf-fig"></div>
+                </section>
+            </div>
+        </main>
+        <dialog class="sf-dialog sf-help" id="sf-help" aria-labelledby="sf-helpcap">
+            <div class="sf-bar"><span id="sf-helpcap">使い方と説明</span><button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            <details class="sec" id="sf-about"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE--><br>
+                注記：工事中です。図の形と読み方は、これから変わります。
+            </div>
+            <p>このページは、pjdhiro の依頼で、Claude が作りました（2027-01-01）。五つの語の定義は「<a href="creation-framework.html">創造の現状分析フレームワークとは</a>」から、見る順は「<a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a>」から取りました。入れ子を両側へたどる手順は、二つのページのスケールの見方を、Claude が手順の形にしたものです。見本の三つは、どれも Claude の読みです。</p>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="creation-framework.html">創造の現状分析フレームワークとは</a> ・
+                <a href="creation-framework-use.html">創造の現状分析フレームワーク（やり方）</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+            </div></details>
+            </article>
+        </dialog>
+        <dialog class="sf-dialog sf-zoom" id="sf-zoom">
+            <button class="sf-icon" type="button" data-close aria-label="閉じる" title="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button>
+            <div class="sf-fig" id="sf-zoomfig"></div>
+        </dialog>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+    <script type="module" src="../src/reader-creation-figure.js"></script>
+</body>
+</html>
