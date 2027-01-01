@@ -21,7 +21,8 @@ export const MAX_SCENES = 6;
 /** 接点：だれが始めたか（縁の色）と、相手の予定に照らしてどうだったか（CJML v3.0 の compliance の四つと、読めない）。五つの値は増やさない */
 export const FROM = { 相手: '#0f766e', 本人: '#c2570c', ほか: '#6d4aa3' };
 export const PLAN = { planned: '予定どおり', adhoc: '予定に無かった', missing: '起きなかった', failing: '成り立たなかった', unread: '予定かは読めない' };
-export const MAX_TOUCH = 16;
+/** 接点は、頼むときは 16 個まで。超えて届いても、30 個までは描いて知らせる（2027-01-01） */
+export const MAX_TOUCH = 16, MOST_TOUCH = 30;
 export const CREDIT = '接点の書き方は、CJML v3.0（© SINTEF、CC BY-SA 4.0、cjml.no）に倣い、記号を字に替え、心の状態を足した。この図も CC BY-SA 4.0 とする';
 export const UNREAD = '読めない';
 export const NO_NAME = '名前が無い';
@@ -70,9 +71,38 @@ function checkTouches(d, scenes, out) {
       if (t?.言葉 != null && typeof t.言葉 !== 'string') out.push(`${at}：言葉の形が違う`);
     });
   });
-  if (n > MAX_TOUCH) out.push(`接点が ${n} 個ある。合わせて ${MAX_TOUCH} 個までで描く`);
+  if (n > MOST_TOUCH) out.push(`接点が ${n} 個ある。くり返しをまとめて、合わせて ${MAX_TOUCH} 個までで描く`);
   if (n && !isText(d.相手)) out.push('接点があるのに、相手が無い');
 }
+
+/**
+ * 決まりから外れているが、読みを作らずに直せる所を直し、直したことを読める文で返す（2027-01-01）。
+ * 仮の置きまちがいは「読めない」に、根拠になる囚われが無い「変わっている」は Falling に。値は足さない。
+ */
+export function tidy(input) {
+  const d = structuredClone(input), notes = [];
+  const scenes = Array.isArray(d?.場面) ? d.場面 : [], moves = Array.isArray(d?.矢印) ? d.矢印 : [];
+  const names = [];
+  scenes.forEach((s, i) => {
+    if (!isTemp(s) || s.圧?.[0] === '小さい') return;
+    s.囚われ = [UNREAD, ''];
+    names.push(i + 1);
+  });
+  if (names.length) notes.push(`場面 ${names.join('・')} の囚われは、仮の置き方が決まりと違うので「読めない」にしました。`);
+  const falls = [];
+  moves.forEach((m, i) => {
+    if (m?.動き !== '変わっている') return;
+    if (![scenes[i], m.値].some(s => isTemp(s) || s?.囚われ?.[0] === UNREAD)) return;
+    m.動き = 'Falling';
+    delete m.値;
+    falls.push(i + 1);
+  });
+  if (falls.length) notes.push(`矢印 ${falls.join('・')} は、比べる囚われが読めないので「変わっている」を外しました。`);
+  const n = touchCount(scenes);
+  if (n > MAX_TOUCH && n <= MOST_TOUCH) notes.push(`接点が ${n} 個あり、図が横に長くなっています。`);
+  return { d, notes };
+}
+const touchCount = scenes => scenes.reduce((n, s) => n + (Array.isArray(s?.接点) ? s.接点.length : 0), 0);
 
 /** 図に描けない所を、読める文で返す。空なら描ける */
 export function check(d) {
