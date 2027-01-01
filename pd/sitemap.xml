@@ -115,12 +115,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/ldd-concept.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -256,6 +256,16 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/state-figure-stable.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/state-figure.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1115,7 +1125,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/kaken-map.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1170,7 +1180,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/lack.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1225,7 +1235,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/ldd-love.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1299,8 +1309,13 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/love-adapter.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/love-history.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1540,7 +1555,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1926,11 +1941,6 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/stages-screener.html</loc>
     <lastmod>2026-12-29</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/state-figure.html</loc>
-    <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

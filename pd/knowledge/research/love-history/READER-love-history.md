@@ -11,7 +11,7 @@ date: 2026-11-09
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、誰が何を Love と呼んだかを原典で並べて、Love という概念を解説しています。</p>
 <p>問い：Love は、誰に、何として書かれてきたのでしょうか。</p>
 <p>今のところの答え：原典を並べると、Love は一つの語でなく、渇き・育てる心・欲求・関係・神について言われるものなど、別々のものとして書かれてきました。</p>
-<p>骨格：仏教の流れと西洋哲学の流れを成立の順にたどり、辞書・心理学・神経科学を足して、Love の範囲と種類の表へと進みます。</p>
+<p>骨格：先に、「その愛は、何をしているか」で分けた十の種類を見ます。そのあと、仏教の流れと西洋哲学の流れを成立の順にたどり、辞書・心理学・神経科学を足して、Love の範囲と種類の表へと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -53,8 +53,6 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 並べてみると、ふだんの「好き」が分かれているように、Love や愛と訳されてきた言葉は、原典では別々の語で、何として書かれているかも一つではありません。苦の原因としての渇き、育てる心、欠けているものを求める欲求、互いに善を願う関係、「神は愛である」と神について言われるもの、自分を運ぶ重さ、喜びの一種、進化の様式、切望の状態、三つの成分の組み合わせ、というように書かれてきました。
 <!--UML:class Love-->
 <!--UML:wip プロパティ | 確認待ち-->
-<!--UML:wip メソッド | 確認待ち-->
-<!--UML:genset 何として書かれてきたか | 苦の原因としての渇き・育てる心・欠けているものを求める欲求・互いに善を願う関係・神について言われるもの・自分を運ぶ重さ・喜びの一種・進化の様式・切望の状態・三つの成分の組み合わせ-->
 <!--UML:constraint Love や愛と訳されてきた言葉を、原典で一つの語と読まない-->
 
 <!--FIGURE:love-history-definition-->
@@ -95,6 +93,110 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 </div>
 
 項目ごとに、出どころ、何を Love と呼んだか、Love を何として書いているか（感情、力、原理、関係、欠乏、徳、神 など）、鍵の文を表にしています。
+
+## その Love は、何をしているのか — 十の種類
+
+<!--OPEN-->
+
+<a id="lh-kinds"></a>同じ人に向けた愛でも、中身は同じとは限りません。子どもを心配することも、子どもに会いたくなることも、愛と呼ばれます。だれに向けるかだけでは、この違いが見えません。
+
+そこで、愛や Love を扱った論を 231 件集め（同じ論の重なりを含みます）、全部を並べてから、**その愛は、何をしているか**で分けると、十の種類になりました。分け方と十の名は Claude の案です。二つ以上にまたがる論もあり、数もこれで終わりではありません。
+
+<div class="tablefit ks-stack">
+
+| 種類 | 何をしているか | 代表の論 |
+|---|---|---|
+| [求める愛](#lh-k1) | 欠けているもの・欲しいものを、自分の側へ得ようとする | プラトンのエロース、渇愛、有島武郎 |
+| [とらわれる恋](#lh-k2) | 一人の相手に、心と注意を占められる | スタンダールの情熱の恋、湯顕祖の情、フィッシャーの魅惑 |
+| [気づかう愛](#lh-k3) | 相手のために善かれと願い、世話をする | 慈、隣人への愛、仁、トマスの友愛の愛 |
+| [なじんだ絆](#lh-k4) | 共に居るうちに育ち、離れると求め、居ると安らぐ | ボウルビィの愛着、ハーロウ、『孝経』の親しみ |
+| [あいだの愛](#lh-k5) | どちらか一人のものでなく、二人のあいだに生まれる | 三木清、モンテーニュの友情 |
+| [見いだす愛](#lh-k6) | 相手の値打ちや美しさを見て取り、喜ぶ | スピノザ、ライプニッツ |
+| [ささげる愛](#lh-k7) | 自分より大きいと見るものへ、自分を向け、渡す | アウグスティヌスの神への愛、バクティ |
+| [性の引き合い](#lh-k8) | 体が引き合い、交わりへ向かう | ジェームズの性の本能、ショーペンハウアー |
+| [世界を結ぶ愛](#lh-k9) | 人に限らず、物や生き物や世界を結び、生み、育てる | エンペドクレス、朱熹、パース |
+| [決まりとしての愛](#lh-k10) | 何を愛と呼び、どう愛するかを、社会や物語が形づくる | 折口信夫、スタンバーグの物語としての愛 |
+
+</div>
+
+<!--UML:genset 働き | 求める愛・とらわれる恋・気づかう愛・なじんだ絆・あいだの愛・見いだす愛・ささげる愛・性の引き合い・世界を結ぶ愛・決まりとしての愛-->
+
+十を一つずつ見ます。紛れやすい種類には、分かれ目を添えました。
+
+### 求める愛
+
+<a id="lh-k1"></a>[プラトン](#lh-plato)の『饗宴』でソクラテスは、エロースを、欠けているもの（[欠け](lack.html)）を求めることとして問います。[渇愛](#lh-tanha)も、楽しみや存在を求める渇きです。有島武郎は、自分の体験から、愛は与える本能でなく奪う本能だと書きました。小鳥を愛して世話をするときも、小鳥を自分の個性の中へ取り込んでいる、と見ます。
+<!--UML:attr 欠け | 「求める愛」の始まり。欠けているものを、求める-->
+<!--UML:assoc 欠け | 「求める愛」は、欠けているものを求めることとして書かれてきた | Love.欠け-->
+
+### とらわれる恋
+
+<a id="lh-k2"></a>スタンダールは、情熱の恋を熱病にたとえました。意志とは関わりなく生まれ、消えていきます。恋する人は、塩坑に入れた枝が結晶で覆われるように、相手に次々と新しい美点を見つけます。湯顕祖は、夢で会った人を思って死に、また生き返る娘を描き、情は、どこから起こるのか分からないまま深くなる、と書きました。
+
+「求める愛」との分かれ目は、手に入れば静まるか、得たかどうかに関わらず、その人のことで占められるか、です。
+
+### 気づかう愛
+
+<a id="lh-k3"></a>[慈](#lh-metta)は、生きるものの幸いを願う心です。[隣人への愛](#lh-agape)や[仁](#lh-ren)も、ここに入れました。トマス・アクィナスは、愛するとはだれかに善を願うことだとし、願う善いものへ向かう愛と、善を願う相手へ向かう愛を分けて、後の方を友愛の愛と呼びます。
+
+「求める愛」との分かれ目は、自分が得るためか、相手のためか、です。有島のように、相手のためと見える世話を、自分のためと読む論もあります。
+
+### なじんだ絆
+
+<a id="lh-k4"></a>[ボウルビィ](#lh-psychology)は、子の母への結びつきを、しがみつく、後を追うなどの反応から説明しました。ハーロウの実験では、子猿は、乳の出る針金の母でなく、柔らかい布の母にしがみついて過ごしました。『孝経』は、親への親しみが膝もとで生まれ、聖人はその親しみに因って愛を教える、と書いています。
+
+「気づかう愛」は見知らぬ人にも向けられますが、「なじんだ絆」は、共に居た相手とのあいだで育ちます。「とらわれる恋」が人を落ち着かなくさせるのに対し、こちらは、相手が居ると安らぎます。
+
+### あいだの愛
+
+<a id="lh-k5"></a>三木清は、愛は私にあるのでも相手にあるのでもなく、その間にある、と書きました。モンテーニュは、友との結びつきを、二つの魂が混ざり合い、継ぎ目が見つからないほどになることとして書いています。
+
+「なじんだ絆」との分かれ目は、一人ひとりの側に育つ結びつきを見ているか、二人のあいだにできた一つのものを見ているか、です。
+
+### 見いだす愛
+
+<a id="lh-k6"></a>[スピノザ](#lh-spinoza)は、愛を、外にある原因の観念を伴った喜びとします。ライプニッツは、愛することを、相手の完全さや幸いを喜ぶ側へ傾いていることとして書きました。相手の幸いが、自分の喜びの一部になります。
+
+「求める愛」との分かれ目は、自分のものにしたいか、相手がそうあることを喜ぶか、です。
+
+### ささげる愛
+
+<a id="lh-k7"></a>[アウグスティヌス](#lh-augustine)は、自分を軽んじるまでの神への愛が、神の国を作ったと書きます。ナーラダに帰せられるインドの経は、バクティを、極まった献身とします。それを得た人は満ち足りて、もう何も欲しがりません。
+
+「気づかう愛」との分かれ目は、相手に足りないものを渡すか、自分より大きいと見るものへ身を向けるか、です。
+
+### 性の引き合い
+
+<a id="lh-k8"></a>ジェームズは「Love」の見出しの下で性の衝動を扱い、教わらずにひとりでに働く本能の、いちばんはっきりした例としました。[ショーペンハウアー](#lh-spinoza)は、恋愛の根に、性の衝動を見ます。
+
+「とらわれる恋」とは重なります。[フィッシャー](#lh-neuro)は、性欲と、一人の候補に注意が集まる魅惑を、別の系として分けました。
+
+### 世界を結ぶ愛
+
+<a id="lh-k9"></a>[エンペドクレス](#lh-empedocles)の愛は、四つの根を一つに集める働きです。朱熹は、天地は物を生むことを心とし、人はその心を得て自分の心とする、と書きました。人の心では、それが、温かに人を愛し物を利する心になります。
+
+[パース](#lh-peirce)の創造的な愛も、宇宙の進化の様式としてここに入ります。ただしパースの愛は、相手を慈しんで育てる愛でもあるので、「気づかう愛」にもまたがります。
+
+ほかの種類との分かれ目は、人を主語にしなくても言えるか、です。
+
+### 決まりとしての愛
+
+<a id="lh-k10"></a>折口信夫は、万葉集などの古い恋の歌の多くを、恋の実感からでなく、神祭りの夜の歌の掛け合いから出たものと見ました。スタンバーグは、人は触れてきた多くの物語から、愛とは何か、どうあるべきかの物語を作り、それに合う相手を求める、と書きます。
+
+ほかの九つは、愛の中で人や世界がしていることを見ています。この種類は、その形を決めている側を見ています。
+
+### 十は、重なっている
+
+<a id="lh-kinds-overlap"></a>十は、別々の愛に付けた名札というより、一つの愛を見る十の向きです。『饗宴』のエロースは、欠けたものを求めることから始まり、段を上って、美そのものを見ることへ進みます。「求める愛」が「見いだす愛」へ移っていく、とも読めます。
+
+愛を、することとして書くか、なってしまうこととして書くかも、種類を分ける線にはなりませんでした。「気づかう愛」は、することとして、「とらわれる恋」と「なじんだ絆」は、なってしまうこととして書かれることが多めです。それでも、集めた論の中に、片方だけで書かれている種類はありませんでした。することは「[やり方](#lh-howto)」に、なってしまうことは「[Falling](#lh-falling)」に置いています。
+
+<details><summary>種類に入れなかった論</summary>
+
+- **いくつもの愛を並べた論**：[スタンバーグの三つの成分](#lh-psychology)や[フィッシャーの三つの系](#lh-neuro)は、一つの論が何種類もの愛を扱います。並べられた一つずつは、十のどれかに入ります。原典が立てた区別は「[種類](#lh-scope-kinds)」の表にあります。
+- **決められなかった論**：動物は愛せるのかを論じたものなど、三件あります。
+
+</details>
 
 ## Loveという語は、どこから来たか
 
@@ -762,7 +864,7 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 
 ### 種類 — 原典が立てている区別
 
-<a id="lh-scope-kinds"></a>原典が自分で立てている区別を、誰がどの文献で分けたかとともに並べます。区別の数は、二つから八つまであります。
+<a id="lh-scope-kinds"></a>このページがした分け方は「[十の種類](#lh-kinds)」にあります。ここでは、原典が自分で立てている区別を、誰がどの文献で分けたかとともに並べます。区別の数は、二つから八つまであります。
 
 エロース・フィリア・アガペーの三つを、一つの原典が並べて分けている例は、この表にありません。この表が主に扱ったのは、『饗宴』と『パイドロス』のエロース、『ニコマコス倫理学』のフィリア、新約聖書のアガペーです（『饗宴』179c にはフィリアの語も出て、『ニコマコス倫理学』もエロースに触れます）。『饗宴』と『パイドロス』に名詞のアガペーは出てきません。
 
@@ -847,9 +949,13 @@ Love や愛と訳されてきた言葉は、原典では別々の語で、何と
 
 <!--OPEN-->
 
+<a id="lh-howto"></a>
+
 - **愛する**：隣人を愛し、限りの無い心を育てる。何に向けるかは、原典ごとに違う。
 
 愛することを、することとして書いた原典から取りました。[マタイによる福音書 22 章](#lh-agape)は、隣人を自分のように愛することを掟として挙げ、[慈経](#lh-metta)は、すべての生きものに限りの無い心を育てよ、と説いています。
+
+「愛する」が何をすることなのかは、種類によって違います。「[気づかう愛](#lh-k3)」なら、相手のために善かれと願い、世話をすること。「[求める愛](#lh-k1)」なら、欠けているものを得ようとすること。種類ごとの中身は、「[その Love は、何をしているのか](#lh-kinds)」の章に書きました。
 
 どの順で何をするかは、🚧 工事中です。
 
@@ -859,9 +965,13 @@ Love には、なってしまう側もあります。次の章に分けて置き
 
 <!--OPEN-->
 
+<a id="lh-falling"></a>
+
 - **愛してしまう**：しようとしなくても、気づくと引き寄せられている。
 
 ここでは、なってしまう側（[Falling](falling.html)）を書いています。近い言い方には、愛を、自分を運ぶ重さとして書いた[アウグスティヌス](#lh-augustine)や、注意とエネルギーが相手の候補に集まる「魅惑」を書いた[フィッシャー](#lh-neuro)があります。どちらも、Falling という語を使っているわけではありません。
+
+何に引き寄せられるかも、種類によって違います。「[とらわれる恋](#lh-k2)」では一人の相手に、「[なじんだ絆](#lh-k4)」では共に居た相手に引き寄せられます。
 
 ## 保持論点
 
@@ -880,7 +990,7 @@ Love には、なってしまう側もあります。次の章に分けて置き
 
 ## 参照
 
-<a id="lh-refs"></a><a id="lh-status"></a>このページに載せた出典です（43 件。38 件は 2026-11-09、3 件は 2026-12-03、2 件は 2026-12-23 に足しました）。読んだ形の欄には、原文か訳か、誰が上げた写しかを書いています。
+<a id="lh-refs"></a><a id="lh-status"></a>このページに載せた出典です（56 件。38 件は 2026-11-09、3 件は 2026-12-03、2 件は 2026-12-23、13 件は 2026-12-31 に足しました）。読んだ形の欄には、原文か訳か、誰が上げた写しかを書いています。
 
 <div class="tablefit refs">
 
@@ -911,7 +1021,7 @@ Love には、なってしまう側もあります。次の章に分けて置き
 | 新約とアウグスティヌス | Matthew 22:37–39／John 13:34／1 Corinthians 13:4–13／1 John 4:8・16 | ギリシャ語 | [SBLGNT](https://sblgnt.com/)（[GitHub 版](https://github.com/LogosBible/SBLGNT)） |
 | 新約とアウグスティヌス | John 21:15–17 | 動詞の分布のみ | [SBLGNT](https://sblgnt.com/)（[GitHub 版](https://github.com/LogosBible/SBLGNT)） |
 | 新約とアウグスティヌス | Augustinus, *Confessiones* 13.9.10／*De doctrina christiana* 1.4.4・1.27.28／*In Epistolam Ioannis ad Parthos tractatus* 7.7–8／*De civitate Dei* 14.28・15.22 | ラテン語 | The Latin Library の[『告白』13](https://www.thelatinlibrary.com/augustine/conf13.shtml)・[『神の国』14](https://www.thelatinlibrary.com/augustine/civ14.shtml)・[15](https://www.thelatinlibrary.com/augustine/civ15.shtml)／augustinus.it の[『キリスト教の教え』1](https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_1_libro.htm)・[『ヨハネの手紙一講解』7](https://www.augustinus.it/latino/commento_lsg/omelia_07_testo.htm) |
-| 中世 | Thomas Aquinas, *Summa Theologiae* I–II, q.26, a.1 | 英訳 | [New Advent](https://www.newadvent.org/summa/2026.htm)（英国ドミニコ会の英訳・1920） |
+| 中世 | Thomas Aquinas, *Summa Theologiae* I–II, q.26, a.1・a.4 | 英訳 | [New Advent](https://www.newadvent.org/summa/2026.htm)（英国ドミニコ会の英訳・1920） |
 | 中世 | Dante, *Commedia*, Purgatorio 17.91–139・18.19–75, Paradiso 1.103–141・33.145（山川丙三郎訳） | 原文 | Digital Dante の[煉獄篇 17](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-17/)・[18](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-18/)・[天国篇 1](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-1/)・[33](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/)／青空文庫の[『浄火』](https://www.aozora.gr.jp/cards/000961/card42184.html)・[『天堂』](https://www.aozora.gr.jp/cards/000961/card4820.html) |
 | 近代以降の哲学 | Spinoza, *Ethica* III def. aff. 6・III P13 schol.・V P32 cor.–P36（Elwes 訳） | 原文 | la.wikisource の[第三部](https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum)・[第五部](https://la.wikisource.org/wiki/Ethica/Pars_quinta_-_De_potentia_intellectus_seu_de_libertate_humana)／[Gutenberg #3800](https://www.gutenberg.org/ebooks/3800) |
 | 近代以降の哲学 | Schopenhauer, *Die Welt als Wille und Vorstellung* II, Kap. 44（Haldane & Kemp 訳） | 訳 | [Gutenberg #40868](https://www.gutenberg.org/ebooks/40868) |
@@ -927,6 +1037,19 @@ Love には、なってしまう側もあります。次の章に分けて置き
 | 心理学 | Fredrickson, B. L. (2016) Love: Positivity resonance as a fresh, evidence-based perspective on an age-old topic. *Handbook of Emotions*（第 4 版） | 著者の研究室のサイトにある刊行前の原稿・p.3 | [peplab.web.unc.edu](https://peplab.web.unc.edu/wp-content/uploads/sites/18901/2019/06/Fredrickson2016ChapteronLoveforHandbookofEmotions.pdf) |
 | 神経科学 | Fisher, H. E. (1998) *Human Nature* 9(1):23 | 著者サイトの写し・pp.23–24 | [helenfisher.com](https://helenfisher.com/downloads/articles/10lustattraction.pdf) |
 | 神経科学 | Acevedo, B. P. et al. (2012) *SCAN* 7(2):145 | 原文 | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362/) |
+| 日本と中国 | 『今文孝経』士章・聖治章 | 原文 | [zh.wikisource](https://zh.wikisource.org/wiki/今文孝經) |
+| 日本と中国 | 朱熹「仁説」『晦庵先生朱文公文集』巻六十七（四部叢刊本） | 原文 | [zh.wikisource](https://zh.wikisource.org/wiki/晦庵先生朱文公文集_(四部叢刊本)/卷第六十七) |
+| 日本と中国 | 湯顕祖『牡丹亭』題詞（1598） | 原文 | [zh.wikisource](https://zh.wikisource.org/wiki/牡丹亭) |
+| 日本と中国 | 有島武郎『惜みなく愛は奪う』（1920） | 原文 | [青空文庫](https://www.aozora.gr.jp/cards/000025/card1144.html) |
+| 日本と中国 | 折口信夫「古代生活に見えた恋愛」（1926） | 原文 | [青空文庫](https://www.aozora.gr.jp/cards/000933/card46950.html) |
+| 日本と中国 | 三木清『人生論ノート』「希望について」 | 原文 | [青空文庫](https://www.aozora.gr.jp/cards/000218/card1914.html) |
+| インド | *Nârada Sûtra: An Inquiry into Love*, sūtra 2・4–5（Sturdy 訳 1896） | 訳 | [Internet Archive](https://archive.org/details/nradastraaninqu00sturgoog) |
+| 近代以降の哲学 | Montaigne, *Essais* I.28 « De l’amitié » | 原文 | [fr.wikisource](https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_28) |
+| 近代以降の哲学 | Leibniz, *New Essays Concerning Human Understanding* II.20（Langley 訳 1896, pp.167–168） | 訳 | [Internet Archive](https://archive.org/details/newessaysconcern00leibuoft) |
+| 現代の恋愛 | Stendhal, *On Love* 第 1・2・5 章（英訳 1915） | 訳 | [Internet Archive](https://archive.org/details/onlove01sten) |
+| 心理学 | James, W. (1890) *The Principles of Psychology* II, ch.24 | 原文 | [Classics in the History of Psychology](http://psychclassics.yorku.ca/James/Principles/prin24.htm) |
+| 心理学 | Harlow, H. F. (1958) The nature of love. *American Psychologist* 13 | 原文 | [Classics in the History of Psychology](http://psychclassics.yorku.ca/Harlow/love.htm) |
+| 心理学 | Sternberg, R. J. (2013) Searching for love. *The Psychologist* | 原文 | [英国心理学会](https://www.bps.org.uk/psychologist/searching-love) |
 | 精神分析と分類 | APA, "What are Personality Disorders?"（2024）／PID-5 成人版（2013） | 原文 | [APA の公開ページ](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)・[PID-5（成人版）](https://www.psychiatry.org/getContentAsset/594673a6-1b9b-4298-8b52-c4c652c4a4e2/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/APA-DSM5TR-ThePersonalityInventoryForDSM5FullVersionAdult?language=en) |
 | 精神分析と分類 | WHO, ICD-11 CDDR (2024) 6D10–6D11, pp.553–559 | 原文 | [WHO CDDR 2024](https://iris.who.int/server/api/core/bitstreams/dcf73611-9e0f-4d5c-85f6-85a58b0da6de/content) |
 
