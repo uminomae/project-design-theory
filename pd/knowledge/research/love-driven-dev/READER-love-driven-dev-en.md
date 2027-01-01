@@ -368,7 +368,7 @@ This site applies the same view to words one at a time, and makes tables that in
 - [How "project management" is received](mind-state-words.html#msw-word-susumekata-pm) (in Japanese)
 - [How "Falling" (being drawn in and coming to be so without meaning to) is received](falling-en.html#fal-stages)
 
-Tables of the same form for other words are gathered in "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese), where they can be sorted by date of last update, in Japanese syllabary order and so on.
+Tables of the same form for other words are gathered in "[How Words Are Misread by State of Mind](mind-state-words-en.html)", where they can be sorted by date of last update, in Japanese syllabary order and so on.
 
 <details><summary>Sources</summary>
 

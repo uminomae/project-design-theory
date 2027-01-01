@@ -111,7 +111,7 @@ As entrances, "[Contents: Analyzing the Current State of a Project](situation-an
 
 This page has looked only at the public introductory text.
 
-For Disciplined Agile, also from PMI, whose text was read, "[Finding Pages on This Site from PMI Disciplined Agile](guide-da.html)" (in Japanese) has connections item by item.
+For Disciplined Agile, also from PMI, whose text was read, "[Finding Pages on This Site from PMI Disciplined Agile](guide-da-en.html)" has connections item by item.
 
 ### The Common Frame
 
@@ -174,7 +174,7 @@ As a means for when agreement does not move ahead, it names building a relations
 
 What the person who wants to continue fears losing was not found within what was read. "[Say First What Will Not Be Lost](loss-first-en.html)" and "[What Is Trust](trust-en.html)" are clues for thinking about that.
 
-How differently the same question may sound to the other person can be compared in the tables of "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese).
+How differently the same question may sound to the other person can be compared in the tables of "[How Words Are Misread by State of Mind](mind-state-words-en.html)".
 
 ### Digital Agency DS-100
 
@@ -182,7 +182,7 @@ Before requirements definition there is a chapter on planning services and opera
 
 The guideline also asks that it not be applied uniformly but be adjusted to the characteristics of the project. For standing in the other person's position, being able to see how their way of receiving things differs from one's own is a clue.
 
-Beneath the same words "I'm fine" there can be different feelings, depending on the [stage of ego development](developmental-stages-en.html#the-same-words-are-received-differently-by-stage). What to hand over when planning or design is entrusted to the outside is in "[How to Have Others Design](letting-design-en.html)". For the practical guidebook from the same Digital Agency, "[Finding Pages on This Site from the Digital Agency DS-120](guide-ds120.html)" (in Japanese) has connections item by item.
+Beneath the same words "I'm fine" there can be different feelings, depending on the [stage of ego development](developmental-stages-en.html#the-same-words-are-received-differently-by-stage). What to hand over when planning or design is entrusted to the outside is in "[How to Have Others Design](letting-design-en.html)". For the practical guidebook from the same Digital Agency, "[Finding Pages on This Site from the Digital Agency DS-120](guide-ds120-en.html)" has connections item by item.
 
 ## How far has the connecting gone?
 
@@ -205,7 +205,7 @@ The rest divides into places where pages to read next have been named and places
 | IPA's 17 articles | Six articles | [The remaining eleven articles](#rh-17-open) |
 | IPA's guide (2019) | Conceiving, workplaces that resist change, the stages of a team, trust and attentive listening | The rest, one by one, of the problems and knacks when eliciting and analyzing business requirements (chapter 4).<br>The rest, one by one, from the start-up to the closing of requirements definition (chapter 6) |
 | IPA's guide (2026) | Where the conditions one has been given are doubted.<br>Eliciting requirements | How requirements management changes in the age of AI (Part 2).<br>Modeling, rules and institutions, and taking root in the organization (Parts 3 to 5) |
-| Digital Agency DS-100 | The 12 principles of service design in the chapter on planning.<br>For Article 1, [the steps have been put together from start to finish](service-design-12-1.html) (in Japanese).<br>The other articles are [drafts](service-design-12.html#sd-stroke) (in Japanese), and the steps for Article 2 are being made now | The chapter on requirements definition (Part 3, chapter 5).<br>Chapter 5 of the [practical guidebook DS-120](guide-ds120.html) (in Japanese), which explains the same chapter in detail, has not been connected yet either |
+| Digital Agency DS-100 | The 12 principles of service design in the chapter on planning.<br>For Article 1, [the steps have been put together from start to finish](service-design-12-1.html) (in Japanese).<br>The other articles are [drafts](service-design-12.html#sd-stroke) (in Japanese), and the steps for Article 2 are being made now | The chapter on requirements definition (Part 3, chapter 5).<br>Chapter 5 of the [practical guidebook DS-120](guide-ds120-en.html), which explains the same chapter in detail, has not been connected yet either |
 
 </div>
 

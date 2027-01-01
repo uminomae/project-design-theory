@@ -168,7 +168,7 @@ Even so, people at work on real projects often say that "things don't go the way
 
 **What this page covers**<br>Emotional processing here means looking at a person as if they were an information-processing device, as a system that processes emotions. It treats as one flow everything from receiving an emotion (input), through noticing it, telling one's own emotions apart from other people's and accepting that the emotion is there (processing), to letting it out (output). This view of the flow is pjdhiro's. pjdhiro also sees that what cannot be fully processed leaks out in forms such as projection and acting out. pjdhiro's view is that the places where talking does not get the message through lie within this processing system. The flow of emotional processing and its six elements are in "[What Is Emotional Processing?](emotional-processing-en.html)".
 
-The clue for looking at emotional processing is the viewpoint of psychology, and above all research on development. What the developmental researcher Cook-Greuter writes is in "[What Are Developmental Stages?](developmental-stages-en.html)", and the conjectures based on it are in "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese). The next section points the way to them.
+The clue for looking at emotional processing is the viewpoint of psychology, and above all research on development. What the developmental researcher Cook-Greuter writes is in "[What Are Developmental Stages?](developmental-stages-en.html)", and the conjectures based on it are in "[How Words Are Misread by State of Mind](mind-state-words-en.html)". The next section points the way to them.
 
 </details>
 
@@ -182,7 +182,7 @@ How other writers have described people in different positions talking past each
 
 <details class="ps-sub" id="lets-review-how-we-proceed" open><summary>When someone follows the textbook and says "Let's start by reviewing how we proceed"</summary>
 
-Books on methods write that the way of proceeding is something to be chosen to fit the circumstances ([What Is Project Management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese)). When someone does just that and says "Let's start by reviewing how we proceed", how might it sound at each stage of ego development, and what would people need to know will not be lost before they can listen? This is under the words "<a href="mind-state-words.html#msw-word-susumekata-minaoshi" data-peek-remote>Let's start by reviewing how we proceed</a>" (in Japanese) in "[How Words Are Misread by State of Mind](mind-state-words.html)" (in Japanese).
+Books on methods write that the way of proceeding is something to be chosen to fit the circumstances ([What Is Project Management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese)). When someone does just that and says "Let's start by reviewing how we proceed", how might it sound at each stage of ego development, and what would people need to know will not be lost before they can listen? This is under the words "<a href="mind-state-words.html#msw-word-susumekata-minaoshi" data-peek-remote>Let's start by reviewing how we proceed</a>" (in Japanese) in "[How Words Are Misread by State of Mind](mind-state-words-en.html)".
 
 <details><summary>Applying the features of the stages to other words</summary>
 
@@ -224,7 +224,7 @@ This site's way of seeing (conceiving the way of proceeding as if nested, and th
 
 How words are received differently depending on the stage of ego development and the state of mind is in the following three places. Each opens in a small window when pressed.
 
-- The stage tables for the words of this introduction and for other words, lined up word by word: "<a href="mind-state-words.html#msw-body" data-peek-remote>How Words Are Misread by State of Mind</a>" (in Japanese)
+- The stage tables for the words of this introduction and for other words, lined up word by word: "<a href="mind-state-words-en.html#msw-body" data-peek-remote>How Words Are Misread by State of Mind</a>"
 - The meanings of truth and feedback at each stage: "<a href="developmental-stages-en.html#the-same-words-are-received-differently-by-stage" data-peek-remote data-peek-title="The same word is received differently at different stages (What Are Developmental Stages?)">The same word is received differently at different stages</a>" (What Are Developmental Stages?)
 - Trust and *anshin* (reassurance): "<a href="trust-en.html#how-does-the-look-of-trust-and-anshin-change-with-stage-and-personality" data-peek-remote data-peek-title="How do trust and anshin look different depending on stage and personality? (What Is Trust?)">How do trust and *anshin* look different depending on stage and personality?</a>" (What Is Trust?)
 

@@ -82,7 +82,7 @@ If what arrives from the lower layers changes, thoughts change too. The analogy 
 | Emotions | What one chooses. What one is spared having to choose | [What Is Decision-Making?](decision-making.html#dm-emotion) (in Japanese) |
 | The mind's protection | What one thinks for | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 | Personality | One's usual way of reading events | [What Is Personality?](personality-en.html#pe-defense-view) |
-| Stage of development | What one can make an object of thought. How words are taken | [What Are Developmental Stages?](developmental-stages-en.html); [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese) |
+| Stage of development | What one can make an object of thought. How words are taken | [What Are Developmental Stages?](developmental-stages-en.html); [How Words Are Misread by State of Mind](mind-state-words-en.html) |
 | Trust | What one checks, and what one takes in without checking | [What Is Trust](trust-en.html#ldd-discern); [What Is Trust in Knowledge?](knowledge-trust-en.html) |
 
 </div>

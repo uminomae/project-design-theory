@@ -180,7 +180,7 @@ A page for a closer look: “<a href="method-frameworks-en.html">When and How to
 
 A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis-en.html">Contents: Analyzing the Current State of a Project</a>”
 
-A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides.html">Contents: Other Guides and This Site</a>” (in Japanese)
+A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides-en.html">Contents: Other Guides and This Site</a>”
 
 ## Held questions
 

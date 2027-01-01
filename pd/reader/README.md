@@ -115,6 +115,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `susumekata-en.html` | `knowledge/research/susumekata/READER-susumekata-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `kousou.html` | `knowledge/research/kousou/READER-kousou.md`（構想とは・2026-11-28。これまでの言われ方〔辞書・漱石・事業の研究〕→ 一旦の定義 → 発達段階ごとの読み〔推測〕→ 照らし合わせた面 → 駆動源が分かるまで分からない） | flow（トップと同じ Menu。随時更新中（ベータ版）。検索の対象の外＝noindex） |
 | `mind-state-words.html` | `knowledge/research/mind-state-words/READER-mind-state-words.md`（心の状態で誤解される言葉の目次・2026-12-02・#236。表は `mind-state-words.json` から `<!--MIND-STATE-SUMMARY-->` に差し込み、言葉ごとに畳む〔根拠と推測の三列の表と特記事項〕。段階の特徴（段階ごとに面の箇条。表にしない）も、このページの `<!--STAGE-FEATURES-->` に差し込み、`#stage-features` を小窓で開く。中身の `#msw-body` を、ほかのページから小窓〔`data-peek-remote`〕で開く） | flow（トップと同じ Menu。**工事中＝noindex**） |
+| `mind-state-words-en.html` | `knowledge/research/mind-state-words/READER-mind-state-words-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `self-stage-circle.html` | `knowledge/research/self-stage-circle/READER-self-stage-circle.md`（能動・受動と Falling を、自他と認知の円に置く（試し）・2026-12-02。図は `src/self-stage-circle.js`〔CSS は `src/styles/self-stage-circle.css`〕が `data-self-stage-circle` の中に描く。発達段階とはにも同じ図を埋め込む） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `self-stage-circle-en.html` | `knowledge/research/self-stage-circle/READER-self-stage-circle-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `design.html` | `knowledge/research/design/READER-design.md`（デザインとは・2026-11-29・工事中・noindex。辞書の意匠と計画 → 語の来歴〔designare・ヴァザーリの disegno〕→ デザインの研究〔ブキャナン 1992〕→ 一旦の定義 → 照らし合わせた面 → プロジェクトデザインの「デザイン」。意匠と計画の両方を含む標準の説明として置き、このサイトでは意匠を扱わない。2026-12-07・#246 で、概論の章「デザインとは」にあって無かった五つの流れの原典〔サイモン・全米科学アカデミー・ショーン・クロス・ドルスト〕と、段階による受け取られ方の表を移した） |
@@ -372,13 +373,21 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `shelf-situation-analysis.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis.md`（現状分析のやり方の目次。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
 | `shelf-situation-analysis-en.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `project-guides.html` | `knowledge/research/similar-guides/READER-project-guides.md`（ほかのガイドと、このサイト - 目次・目次・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `project-guides-en.html` | `knowledge/research/similar-guides/READER-project-guides-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `guide-essence.html` | `knowledge/research/similar-guides/READER-guide-essence.md`（Essence から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表の Essence の行からつなぐ） | flow |
+| `guide-essence-en.html` | `knowledge/research/similar-guides/READER-guide-essence-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `guide-da.html` | `knowledge/research/similar-guides/READER-guide-da.md`（Disciplined Agile から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-da-en.html` | `knowledge/research/similar-guides/READER-guide-da-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `guide-icb4.html` | `knowledge/research/similar-guides/READER-guide-icb4.md`（ICB4 から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-icb4-en.html` | `knowledge/research/similar-guides/READER-guide-icb4-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `guide-praxis.html` | `knowledge/research/similar-guides/READER-guide-praxis.md`（Praxis Framework から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-praxis-en.html` | `knowledge/research/similar-guides/READER-guide-praxis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `guide-pm2.html` | `knowledge/research/similar-guides/READER-guide-pm2.md`（PM² から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-pm2-en.html` | `knowledge/research/similar-guides/READER-guide-pm2-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `guide-ds120.html` | `knowledge/research/similar-guides/READER-guide-ds120.md`（DS-120 から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-ds120-en.html` | `knowledge/research/similar-guides/READER-guide-ds120-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `guide-charter.html` | `knowledge/research/similar-guides/READER-guide-charter.md`（「プロジェクト憲章の作成」から引く、このサイトの目次・目次・2026-12-24・工事中・noindex。「ほかのガイドと、このサイト - 目次」の表からつなぐ） | flow |
+| `guide-charter-en.html` | `knowledge/research/similar-guides/READER-guide-charter-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `debt-shapes.html` | `knowledge/research/debt-shapes/READER-debt-shapes.md`（技術・経営・心・理解の負債を、負債の形につなぐ・アダプタ・2026-12-20・工事中・noindex。技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマを同じ七つの欄で並べる。清算のページの比べる表を移した） |
 | `../joushiki/think-and-decide.html` | `knowledge/research/joushiki/READER-think-and-decide.md` | flow |
 | `../joushiki/good-intentions.html` | `knowledge/research/joushiki/READER-good-intentions.md` | flow |

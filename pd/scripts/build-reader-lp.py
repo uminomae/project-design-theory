@@ -1644,6 +1644,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の状態で誤解される言葉の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/mind-state-words/READER-mind-state-words-en.md",
+        ROOT / "scripts/reader-mind-state-words-en-template.html",
+        ROOT / "reader/mind-state-words-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/design/READER-design.md",
         ROOT / "scripts/reader-design-template.html",
         ROOT / "reader/design.html",
@@ -1758,10 +1765,24 @@ PAGES = [
         "flow",
     ),
     (
+        # ほかのガイドと、このサイト - 目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-project-guides-en.md",
+        ROOT / "scripts/reader-project-guides-en-template.html",
+        ROOT / "reader/project-guides-en.html",
+        "flow",
+    ),
+    (
         # Essence から引く、このサイトの目次：ガイドの目次から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-essence.md",
         ROOT / "scripts/reader-guide-essence-template.html",
         ROOT / "reader/guide-essence.html",
+        "flow",
+    ),
+    (
+        # Essence から引く、このサイトの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-guide-essence-en.md",
+        ROOT / "scripts/reader-guide-essence-en-template.html",
+        ROOT / "reader/guide-essence-en.html",
         "flow",
     ),
     (
@@ -1772,10 +1793,24 @@ PAGES = [
         "flow",
     ),
     (
+        # Disciplined Agile から引く、このサイトの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-guide-da-en.md",
+        ROOT / "scripts/reader-guide-da-en-template.html",
+        ROOT / "reader/guide-da-en.html",
+        "flow",
+    ),
+    (
         # ICB4 から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-icb4.md",
         ROOT / "scripts/reader-guide-icb4-template.html",
         ROOT / "reader/guide-icb4.html",
+        "flow",
+    ),
+    (
+        # ICB4 から引く、このサイトの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-guide-icb4-en.md",
+        ROOT / "scripts/reader-guide-icb4-en-template.html",
+        ROOT / "reader/guide-icb4-en.html",
         "flow",
     ),
     (
@@ -1786,10 +1821,24 @@ PAGES = [
         "flow",
     ),
     (
+        # Praxis Framework から引く、このサイトの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-guide-praxis-en.md",
+        ROOT / "scripts/reader-guide-praxis-en-template.html",
+        ROOT / "reader/guide-praxis-en.html",
+        "flow",
+    ),
+    (
         # PM² から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-pm2.md",
         ROOT / "scripts/reader-guide-pm2-template.html",
         ROOT / "reader/guide-pm2.html",
+        "flow",
+    ),
+    (
+        # PM² から引く、このサイトの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-guide-pm2-en.md",
+        ROOT / "scripts/reader-guide-pm2-en-template.html",
+        ROOT / "reader/guide-pm2-en.html",
         "flow",
     ),
     (
@@ -1800,10 +1849,24 @@ PAGES = [
         "flow",
     ),
     (
+        # DS-120 から引く、このサイトの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-guide-ds120-en.md",
+        ROOT / "scripts/reader-guide-ds120-en-template.html",
+        ROOT / "reader/guide-ds120-en.html",
+        "flow",
+    ),
+    (
         # 「プロジェクト憲章の作成」から引く、このサイトの目次：ガイドの項目から、このサイトの当たるページへつなぐ目次（工事中・noindex・2026-12-24・#285）
         ROOT / "knowledge/research/similar-guides/READER-guide-charter.md",
         ROOT / "scripts/reader-guide-charter-template.html",
         ROOT / "reader/guide-charter.html",
+        "flow",
+    ),
+    (
+        # 「プロジェクト憲章の作成」から引く、このサイトの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/similar-guides/READER-guide-charter-en.md",
+        ROOT / "scripts/reader-guide-charter-en-template.html",
+        ROOT / "reader/guide-charter-en.html",
         "flow",
     ),
     (

@@ -3252,7 +3252,15 @@
     {
      "text": "ユーザー向けガイドの項目のうち、人の心に関わるものを挙げます。ワークの手順と時間配分は、ガイドに任せます。ほかのガイドは「ほかのガイドと、このサイト - 目次」に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Finding Pages on This Site from the MIC Project Charter Guide",
+    "overview": [
+     {
+      "text": "Among the items of the guide for users, those that have to do with the human mind are listed. The steps of the workshops and how to divide the time are left to the guide. Other guides are lined up in \"Other Guides and This Site: Contents\"."
+     }
+    ]
+   }
   },
   "reader/guide-da.html": {
    "title": "Disciplined Agile から引く、このサイトの目次",
@@ -3264,7 +3272,15 @@
     {
      "text": "読めた二頁（約束と目標の一覧）のうち、人の心に関わる項目だけを挙げます。ほかの項目は Disciplined Agile に任せます。ほかのガイドは「ほかのガイドと、このサイト - 目次」に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Finding Pages on This Site from PMI Disciplined Agile",
+    "overview": [
+     {
+      "text": "Out of the two pages that could be read (the list of promises and the list of process goals), only the items that have to do with the human mind are listed. The other items are left to Disciplined Agile. Other guides are lined up in \"Other Guides and This Site: Contents\"."
+     }
+    ]
+   }
   },
   "reader/guide-ds120.html": {
    "title": "DS-120 から引く、このサイトの目次",
@@ -3277,7 +3293,16 @@
      "text": "デジタル庁の標準ガイドライン実践ガイドブック DS-120 の Stepごとに、続きを読めるこのサイトのページを並べた目次です。体制・計画書・利用者のニーズ・現場の観察・定着などの Step から、合意・計画・共感・防衛・動機などのページへつなぎます。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Finding Pages on This Site from the Digital Agency DS-120",
+    "overview": [
+     {
+      "text": "A contents page that lines up, for each Step of DS-120, the practice guidebook to the standard guideline of Japan's Digital Agency, the pages of this site where one can read on. From the Steps on structure, the plan document, users' needs, observing the work, taking root and others, it connects to pages on agreement,…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "reader/guide-essence.html": {
    "title": "Essence から引く、このサイトの目次",
@@ -3289,7 +3314,15 @@
     {
      "text": "Essence の節のうち、人の心に関わるものだけを挙げます。ほかの節は Essence に任せます。ほかのガイドは「ほかのガイドと、このサイト - 目次」に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Finding Pages on This Site from OMG Essence",
+    "overview": [
+     {
+      "text": "Among the sections of Essence, only those that have to do with the human mind are listed. The other sections are left to Essence. Other guides are lined up in \"Other Guides and This Site: Contents\"."
+     }
+    ]
+   }
   },
   "reader/guide-icb4.html": {
    "title": "ICB4 から引く、このサイトの目次",
@@ -3301,7 +3334,15 @@
     {
      "text": "ICB4 の 29 の要素のうち、人の心に関わるものだけを挙げます。ほかの要素は ICB4 に任せます。ほかのガイドは「ほかのガイドと、このサイト - 目次」に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Finding Pages on This Site from IPMA ICB4",
+    "overview": [
+     {
+      "text": "Among the 29 elements of ICB4, only those that have to do with the human mind are listed. The other elements are left to ICB4. Other guides are lined up in \"Other Guides and This Site: Contents\"."
+     }
+    ]
+   }
   },
   "reader/guide-pm2.html": {
    "title": "PM² から引く、このサイトの目次",
@@ -3313,7 +3354,15 @@
     {
      "text": "PM² の概要の版の節のうち、人の心に関わるものだけを挙げます。ほかの節と、詳しい PM² ガイドの本体は、PM² に任せます。ほかのガイドは「ほかのガイドと、このサイト - 目次」に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Finding Pages on This Site from the European Commission PM²",
+    "overview": [
+     {
+      "text": "Among the sections of the overview edition of PM², only those that have to do with the human mind are listed. The other sections, and the full PM² Guide with its details, are left to PM². Other guides are lined up in \"Other Guides and This Site: Contents\"."
+     }
+    ]
+   }
   },
   "reader/guide-praxis.html": {
    "title": "Praxis Framework から引く、このサイトの目次",
@@ -3325,7 +3374,15 @@
     {
      "text": "読んだ八つの頁を挙げます。Praxis の項目には番号が無いので、名から元の頁へ進めます。ほかの項目は Praxis に任せます。ほかのガイドは「ほかのガイドと、このサイト - 目次」に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Finding Pages on This Site from the Praxis Framework",
+    "overview": [
+     {
+      "text": "The eight pages that were read are listed here. The topics of Praxis have no numbers, so each name leads to the original page. The other topics are left to Praxis. Other guides are lined up in \"Other Guides and This Site: Contents\"."
+     }
+    ]
+   }
   },
   "reader/guides-mind.html": {
    "title": "プロジェクトのガイドは、心の側をどこまで書いているか",
@@ -5544,7 +5601,26 @@
     {
      "text": "原典の記述段階の特徴（面ごと）言葉の表の根拠受け取られ方（推測）"
     }
-   ]
+   ],
+   "en": {
+    "title": "How Words Are Misread by State of Mind",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Why is the same word received as something different by different people?"
+     },
+     {
+      "text": "The reader pages on this site see one of the sources in the state of mind of the person who receives the word. How the same word comes across may change with what a person fears and what they feel they do not want to lose."
+     },
+     {
+      "label": "Current answer",
+      "text": "When the tables for each word are read against one another stage by stage, people at the same stage may receive many words by drawing them toward what people at that stage do not want to lose. For example, in the three tables for \"trust\", \"meetings\" and \"comprehension debt\", the Conformist rows lean toward remaining one of the companions, the Expert rows toward the sureness of one's skill and standards, and the Achiever rows toward goals and prospects. Every row is a conjecture from the original source's descriptions of the stages."
+     },
+     {
+      "text": "Descriptions in the original sourceFeatures of the stages (by facet)Basis in the word tablesHow words are received (inference)"
+     }
+    ]
+   }
   },
   "reader/mintzberg-schools.html": {
    "title": "ミンツバーグの学派を、駆動源と創造の流れにつなぐ",
@@ -6119,7 +6195,20 @@
      "label": "今の答え",
      "text": "本文を読めたガイドを七つ並べました。進め方をプロジェクトに合わせて選び、途中で直すことは、多くのガイドが書いています。人の感情や関係に目を向けることも、いくつかのガイドにあります。どちらも、このサイトと重なる所です。 このサイトは、ほかのガイドを補うものとして置いています。選択肢の一覧・体制と様式・能力の指標・状態を確かめる項目などは、ほかのガイドが持っています。このサイトは、大人の心の発達の段階についての記述をよりどころに、進め方の部品を組む案を置き、感情や防衛のページへつなげています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Other Guides and This Site: Contents",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Apart from this site, what guides are there that people who put together a project's way of proceeding can use? What does each of them have in common with this site, and where does it differ?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Seven guides whose text could be read are lined up. Many of the guides write of choosing a way of proceeding to fit the project and correcting it along the way. Several of them also turn their eyes to people's feelings and relationships. Both are places where they overlap with this site. This site is offered as something that supplements the other guides. Lists of options, governance and templates, indicators of competence, items for checking the state of things and so on are held by the other guides. This site rests on descriptions of the stages of development of the adult mind, places a proposal for putting together the parts of the way of proceeding, and connects it to pages on feelings and defenses."
+     }
+    ]
+   }
   },
   "reader/project-management.html": {
    "title": "プロジェクトマネジメントとは",
@@ -7744,7 +7833,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (541 of the 550 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (558 of the 567 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -7882,7 +7971,7 @@
     "title": "Cook-Greuter's Stage Descriptions",
     "overview": [
      {
-      "text": "In a 2013 paper, Cook-Greuter, a researcher of adult development, writes for each stage of ego development what a person at that stage feels, what they fear, and how they tend to behave. This page sums up the features of each stage briefly in Claude's own sentences, and guides the reader by numbers and short headings to the page of the paper where each topic is found. Neither the text of the paper nor a translation of it is given here, so the content is to be read on the pages of the original. Only one item, under \"Time\" for the Achiever, is from a page of O'Fallon's 2020 paper. The tables of words in \"How Words Are Misread by State of Mind\" (in Japanese) use these numbers to show which descriptions each reading of a word rests on."
+      "text": "In a 2013 paper, Cook-Greuter, a researcher of adult development, writes for each stage of ego development what a person at that stage feels, what they fear, and how they tend to behave. This page sums up the features of each stage briefly in Claude's own sentences, and guides the reader by numbers and short headings to the page of the paper where each topic is found. Neither the text of the paper nor a translation of it is given here, so the content is to be read on the pages of the original. Only one item, under \"Time\" for the Achiever, is from a page of O'Fallon's 2020 paper. The tables of words in \"How Words Are Misread by State of Mind\" use these numbers to show which descriptions each reading of a word rests on."
      }
     ]
    }
@@ -9075,7 +9164,7 @@
      },
      {
       "label": "Current answer",
-      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two terms refer to the same area, but what they contain does not match completely. This page provisionally defines interpersonal skills as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\"). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\", in Japanese). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\")."
+      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two terms refer to the same area, but what they contain does not match completely. This page provisionally defines interpersonal skills as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\"). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\"). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\")."
      }
     ]
    }

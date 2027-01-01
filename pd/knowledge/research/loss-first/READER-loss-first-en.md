@@ -69,7 +69,7 @@ These are clues for noticing what the other person fears and telling them what w
 
 How words are received differently depending on the stage of ego development and the state of mind is in the following three places. Each opens in a small window when pressed.
 
-- The tables of stages for the words of the introduction to project design (project, outcome, project management, plan, design), and for *kōsō* (conceiving), debt, psychological safety and empathy, set out word by word: "<a href="mind-state-words.html#msw-body" data-peek-remote>Contents: How Words Are Misread by State of Mind</a>" (in Japanese)
+- The tables of stages for the words of the introduction to project design (project, outcome, project management, plan, design), and for *kōsō* (conceiving), debt, psychological safety and empathy, set out word by word: "<a href="mind-state-words-en.html#msw-body" data-peek-remote>Contents: How Words Are Misread by State of Mind</a>"
 - What truth and feedback mean at each stage: "<a href="developmental-stages-en.html#the-same-words-are-received-differently-by-stage" data-peek-remote data-peek-title="The same words are received differently by stage (What Are Developmental Stages?)">The same words are received differently by stage</a>" (What Are Developmental Stages?)
 - Trust and *anshin*: "<a href="trust-en.html#how-does-the-look-of-trust-and-anshin-change-with-stage-and-personality" data-peek-remote data-peek-title="How do trust and anshin look different by stage and personality? (What Is Trust?)">How do trust and *anshin* look different by stage and personality?</a>" (What Is Trust?)
 

@@ -96,3 +96,5 @@
 - nondual：題は What Is *Funi* (Nonduality)?。「不二」は funi のまま、「非二元」は nonduality。原典の引用は日本語の原文を残し、英訳を添えた。
 - knowledge-map・shelf-self・shelf-situation-analysis・shelf-number：目次の題は Contents: … の形。shelf-number は HOME では棚の見出しからつなぐ。
 - shelf-project-patterns・shelf-ai-society・shelf-translations：ほかの棚への一覧のうち、英語版の無い棚は日本語版へ張った。英語版ができたら張り直す。
+- guide-essence・guide-icb4・guide-charter・guide-pm2・guide-praxis・guide-da・guide-ds120・project-guides：手引きの用語（way of working など）は、その手引きの英語の用語。日本の手引き二つの題は日本語のまま置き、英訳を添えた。
+- mind-state-words：言葉の表は、英語版の表のある言葉だけを、英語のつづりの順で並べられる（道具は stage_table_markup.py の MIND-STATE-SUMMARY-EN）。英語版のページが増えると、組み直しで増える。畳みの目印（#msw-word-…）は日本語版と同じ。

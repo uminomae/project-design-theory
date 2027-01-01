@@ -144,7 +144,7 @@ The words of "Main concern", too, were given by Claude on the basis of the descr
 <a class="reader-linkcard glow-link" href="stage-descriptions-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Cook-Greuter's Stage Descriptions</span><span class="reader-linkcard__sub">A page that guides one through the same descriptions of Cook-Greuter 2013 as this figure, from the Impulsive stage (2) on, by a short summary of each stage and by headings and pages for each facet</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">How Words Are Misread by State of Mind (in Japanese)</span><span class="reader-linkcard__sub">Tables that, on the basis of those descriptions, line up stage by stage how each word may be received</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<a class="reader-linkcard glow-link" href="mind-state-words-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How Words Are Misread by State of Mind</span><span class="reader-linkcard__sub">Tables that, on the basis of those descriptions, line up stage by stage how each word may be received</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words-en.html</span></span>
 </a>
 </div>

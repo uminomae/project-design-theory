@@ -37,6 +37,7 @@ page	kousou	10020 07060	reader/kousou.html	構想の語と成人の自我発達�
 page	kousou-guide	-	reader/kousou-guide.html	やり方のページ（主に扱う小区分は置かない）
 page	kousou-guide-en	-	reader/kousou-guide-en.html	英語版
 page	mind-state-words	10020	reader/mind-state-words.html	成人の自我発達（段階ごとの不安・おそれ・抑うつの記述を心の状態ごとに並べる）
+page	mind-state-words-en	-	reader/mind-state-words-en.html	英語版
 page	self-stage-circle	10020	reader/self-stage-circle.html	成人の自我発達（段階ごとの自己の記述を円に置いた試しの図）
 page	self-stage-circle-en	-	reader/self-stage-circle-en.html	英語版
 page	design	80010	reader/design.html	デザインの語の来歴と、デザインの研究（ブキャナン 1992 の四つの領域・構想と計画）
@@ -536,13 +537,21 @@ page	design-words	-	reader/design-words.html	デザインルールとかデザ�
 page	design-rules	-	reader/design-rules.html	プロジェクトデザインの方法のデザイン（目次・工事中。区分は当てない）
 page	what-to-use-when	-	reader/what-to-use-when.html	こんなときは（困りごとからやり方を逆引きする目次・工事中。区分は当てない）
 page	project-guides	-	reader/project-guides.html	プロジェクトの設計に使えるガイドを並べた案内（工事中。研究の区分には当てない）
+page	project-guides-en	-	reader/project-guides-en.html	英語版
 page	guide-essence	-	reader/guide-essence.html	OMG の Essence の目次から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-essence-en	-	reader/guide-essence-en.html	英語版
 page	guide-da	-	reader/guide-da.html	PMI の Disciplined Agile の約束と目標から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-da-en	-	reader/guide-da-en.html	英語版
 page	guide-icb4	-	reader/guide-icb4.html	IPMA の能力の基準 ICB4 の要素から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-icb4-en	-	reader/guide-icb4-en.html	英語版
 page	guide-praxis	-	reader/guide-praxis.html	Praxis Framework の人に関わる項目から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-praxis-en	-	reader/guide-praxis-en.html	英語版
 page	guide-pm2	-	reader/guide-pm2.html	欧州委員会の PM² 概要（2026 年）の節から、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-pm2-en	-	reader/guide-pm2-en.html	英語版
 page	guide-ds120	-	reader/guide-ds120.html	デジタル庁の標準ガイドライン実践ガイドブック DS-120 の Stepから、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-ds120-en	-	reader/guide-ds120-en.html	英語版
 page	guide-charter	-	reader/guide-charter.html	総務省の実践ガイド「プロジェクト憲章の作成」のワークから、このサイトのページへつなぐ案内（工事中。研究の区分には当てない）
+page	guide-charter-en	-	reader/guide-charter-en.html	英語版
 page	debt-shapes	60050 07060 10020	reader/debt-shapes.html	負債の形を、技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマに当てる
 page	debt-shapes-en	-	reader/debt-shapes-en.html	英語版
 page	boundary-objects-ai	07060 80010	reader/boundary-objects-ai.html	境界物の論を、研究機関・Wikipedia・AI エージェントのチームに当てる

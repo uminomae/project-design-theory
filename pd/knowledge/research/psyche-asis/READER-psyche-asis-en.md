@@ -378,7 +378,7 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 - [What Is Anxiety: returning to protection, or continuing to face it](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese)
 - [What Is Emotional Processing?](emotional-processing-en.html#ep-flow-table)
 - [What Is Trust in Knowledge?](knowledge-trust-en.html)
-- [How words are misunderstood depending on the state of the mind](mind-state-words.html) (in Japanese)
+- [How words are misunderstood depending on the state of the mind](mind-state-words-en.html)
 
 There are more pages that help, beyond those above. They can be followed from the guide [Interpersonal skills](interpersonal-skills-en.html).
 

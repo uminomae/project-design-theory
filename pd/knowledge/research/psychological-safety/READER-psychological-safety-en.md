@@ -120,7 +120,7 @@ The people who make and push measures and rules are also at some stage. The tabl
 
 <!--WORD-TABLE:psychological-safety-en-policy-->
 
-Other words can be seen in [How words are misread depending on the state of mind](mind-state-words.html#msw-word-psychological-safety) (in Japanese).
+Other words can be seen in [How words are misread depending on the state of mind](mind-state-words-en.html#msw-word-psychological-safety).
 
 At the Conformist stage, rules are something to follow without question, and things are divided into right and wrong. At the Expert stage, one's own way looks like the only right way. Whichever of these stages the people pushing a measure are at, the measure can be read as tending to take the shape of a single "right answer." At the Pluralist stage the direction reverses: every view is to be treated as equal. In groups that give everyone's voice an equal opportunity, Cook-Greuter writes, this can go so far that no one dares to take the lead and decide.
 
