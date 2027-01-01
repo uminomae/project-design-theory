@@ -105,3 +105,4 @@
 - emerging-abilities・production-apparatus：日本の答申・報告書の名は、日本語の題に英訳を角括弧で添えた。production-apparatus の「束」は bundle。
 - test-driven-development・emotion-history：シラバス・ベックの文は英語の原文。和田卓人の訳と解説は日本語の題のまま英訳を添えた。確かめられない三つの引用は引用符を外した（ベックの「再発見」、リッテルとウェバーの対の語、ジェームズとマラニョンの短い句）。
 - kousou・project-management：「構想」は働きを kōsō (conceiving)、できた考えを conception と訳す。辞書の語釈は日本語の題に読みを添えて英訳した。P2M の定義は Claude の訳と記した。
+- just-feeling・self-acceptance・inseparable-abilities：ただ感じる＝just feeling、現場力＝on-site capability (genba-ryoku)。念処経の一句は英訳を確かめられず間接の文にした。西田の引用は Claude の訳と記した。

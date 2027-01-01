@@ -3868,7 +3868,30 @@
     {
      "text": "見方 → 思考"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Ability? Where Thought, Psyche, and Bodily Knowing Cannot Be Separated",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What have theories that see the workings of the head as inseparable from the mind or the body said? Where among them do the things called \"tacit knowledge\" and \"on-site capability\" (genba-ryoku, 現場力) fit?"
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I think sensation, psyche, and thought go together as a set, ☯️ (yin and yang), so it's hard to separate them."
+     },
+     {
+      "label": "Current answer",
+      "text": "Theories that have looked at the workings of the head without separating them from the mind or the body span philosophy, psychology, cognitive science, research on skill, and Eastern theories of the body. None of these theories confines \"thinking\" to the head alone. Each places it in the back-and-forth with the body, with feeling, and with the situation one is in. This page sets out six facets. They are knowledge that cannot be put into words, skill and wisdom that grow through experience, the mind at work in the body and the world, thinking from a feeling, emotion and the sense of the inside of the body, and training the mind and body together through spiritual practice. Tacit knowledge is the name for the first of these. In research on skill, it has been used as knowledge of how to do things, and in the workplace as the knowledge that supports the skills of experienced people. On-site capability is used in Japanese workplaces as the name of a strength. The official documents examined here say it is difficult to give the term a single definition, and then offer a provisional one. Knowing more than can be put into words: Polanyi's tacit knowing. From rules to acting on a view of the situation as a whole: the Dreyfus brothers' stages of skill and Aristotle's practical wisdom. The mind works in the body and the world: research on embodied cognition. Thinking from felt meaning: Gendlin's felt sense. Emotion and the sense of the inside of the body: research on interoception. Training the mind and body together through spiritual practice: Eastern theories of the body. Where do tacit knowledge and on-site capability fit?: research that tries to measure them and how the terms are used in the workplace. Lining up the facets that cannot be separated: a list of the six facets and links to other pages on abilities."
+     },
+     {
+      "label": "Note",
+      "text": "This page sets out what each theory has said. It does not decide which theory is right. The division into six facets and their arrangement are this page's own. In the Japanese original, the translations from English are by Claude."
+     },
+     {
+      "text": "The theory that extends \"thinking\" to tools outside the head, such as paper and notebooks (the extended mind), and a review of six views of embodied cognition are in \"What Is Thinking?\"."
+     }
+    ]
+   }
   },
   "reader/insight.html": {
    "title": "洞察とは",
@@ -4331,7 +4354,20 @@
     {
      "text": "感じるもの → 感情"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Just Feeling?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The soles of the feet are touching the floor. There may be a slight heaviness in the chest. What is one doing when one is \"just feeling\" that? How does it differ from noticing or accepting?"
+     },
+     {
+      "label": "Current answer",
+      "text": "A feeling is already being felt before it has a name. One goes on feeling it without naming it \"sadness\", deciding whether it is good or bad, or trying to make it go away. This page calls that \"just feeling\" (provisional definition). Writers in philosophy, Buddhism and psychology have described something close to this, each with a different purpose (how it has been described). Confirming that one is feeling something and pointing to it come next, on the side of shikan. The two follow on from each other and cannot be separated (where just feeling meets shikan)."
+     }
+    ]
+   }
   },
   "reader/kaken-map.html": {
    "title": "科研費の審査区分で測った、このサイトの範囲",
@@ -6902,7 +6938,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Ryff saw earlier research on happiness as having measured psychological well-being mainly by how good or bad a person felt and how satisfied they were with life. She then drew six facets from the overlap among theories of self-actualization, the fully functioning person, individuation, maturity, development across the lifespan, and mental health. These were self-acceptance (in Japanese), positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth. A national survey supported a model with a single factor above the six facets. There is also criticism that the facets overlap too much to separate into six."
+      "text": "Ryff saw earlier research on happiness as having measured psychological well-being mainly by how good or bad a person felt and how satisfied they were with life. She then drew six facets from the overlap among theories of self-actualization, the fully functioning person, individuation, maturity, development across the lifespan, and mental health. These were self-acceptance, positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth. A national survey supported a model with a single factor above the six facets. There is also criticism that the facets overlap too much to separate into six."
      }
     ]
    }
@@ -7164,7 +7200,20 @@
      "label": "今の答え",
      "text": "ありのままの自分を受け入れることを指しますが、どこまでを含めるかは論ごとに違います（これまでの言われ方）。このサイトは、見かけや頭の中だけのものでなく、腹に落ちている自己受容を思い描いています（一旦の定義）。それは、このサイトが「成熟した受容」と呼ぶものと、多くの所で重なります（重なる所と、ずれる所）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Self-Acceptance?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word \"self-acceptance\" refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It refers to accepting oneself as one is, but how much that includes differs from one account to another (How it has been described). What this site has in mind is not self-acceptance in appearance only or only in the head, but self-acceptance that has sunk in (Provisional definition). This overlaps in many places with what this site calls \"mature acceptance\" (Where they overlap and where they diverge)."
+     }
+    ]
+   }
   },
   "reader/self-other-boundary.html": {
    "title": "自他境界とは",

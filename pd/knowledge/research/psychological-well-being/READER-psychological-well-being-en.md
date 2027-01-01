@@ -22,7 +22,7 @@ What did Ryff draw the six facets from, and how did she identify them? Do they r
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 Ryff saw earlier research on happiness as having measured psychological well-being mainly by how good or bad a person felt and how satisfied they were with life.
 
-She then drew six facets from the overlap among theories of self-actualization, the fully functioning person, individuation, maturity, development across the lifespan, and mental health. These were <a href="self-acceptance.html">self-acceptance</a> (in Japanese), positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth.
+She then drew six facets from the overlap among theories of self-actualization, the fully functioning person, individuation, maturity, development across the lifespan, and mental health. These were <a href="self-acceptance-en.html">self-acceptance</a>, positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth.
 
 A national survey supported a model with a single factor above the six facets. There is also criticism that the facets overlap too much to separate into six.
 </div>
@@ -105,7 +105,7 @@ On p.720, the 1995 paper cites Ryff's 1989 paper as the first test of the six fa
 
 In Ryff and Keyes's definition, people who score high on self-acceptance recognize and accept many aspects of themselves, including good and bad qualities (1995). Those who score low are dissatisfied with themselves, troubled by certain personal qualities, and wish they were different from who they are now.
 
-In her 2014 review, Ryff again describes self-acceptance as accepting oneself, including knowledge of oneself and awareness of one's own limitations. How theories other than Ryff's have described self-acceptance is covered in “[What Is Self-Acceptance?](self-acceptance.html)” (in Japanese).
+In her 2014 review, Ryff again describes self-acceptance as accepting oneself, including knowledge of oneself and awareness of one's own limitations. How theories other than Ryff's have described self-acceptance is covered in “[What Is Self-Acceptance?](self-acceptance-en.html)”.
 
 That the definition includes accepting the bad aspects of oneself without cutting them off is the point that the page What Is Self-Realization? looks at alongside Jung and Ellis.
 

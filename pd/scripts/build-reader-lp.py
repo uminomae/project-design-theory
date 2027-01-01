@@ -2568,6 +2568,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 能力とは：思考・心理・身体知が分けられないところの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/inseparable-abilities/READER-inseparable-abilities-en.md",
+        ROOT / "scripts/reader-inseparable-abilities-en-template.html",
+        ROOT / "reader/inseparable-abilities-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/soft-skills/READER-soft-skills.md",
         ROOT / "scripts/reader-soft-skills-template.html",
         ROOT / "reader/soft-skills.html",
@@ -3901,10 +3908,24 @@ PAGES = [
         "flow",
     ),
     (
+        # ただ感じるとはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/just-feeling/READER-just-feeling-en.md",
+        ROOT / "scripts/reader-just-feeling-en-template.html",
+        ROOT / "reader/just-feeling-en.html",
+        "flow",
+    ),
+    (
         # 自己受容とは（標準ライブラリ・工事中）。見かけだけのものと、腹に落ちたものの違いを見る（2026-12-26）
         ROOT / "knowledge/research/self-acceptance/READER-self-acceptance.md",
         ROOT / "scripts/reader-self-acceptance-template.html",
         ROOT / "reader/self-acceptance.html",
+        "flow",
+    ),
+    (
+        # 自己受容とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/self-acceptance/READER-self-acceptance-en.md",
+        ROOT / "scripts/reader-self-acceptance-en-template.html",
+        ROOT / "reader/self-acceptance-en.html",
         "flow",
     ),
     (

@@ -11923,6 +11923,109 @@
       }
     },
     {
+      "id": "self-acceptance-en-self-protective",
+      "word": "self-acceptance-en",
+      "stage": "self-protective",
+      "text": "Self-acceptance may be received as declaring flatly that one is not at fault. Admitting weakness may look like an opening that others can take advantage of",
+      "basis": {
+        "items": [
+          "sp-def",
+          "sp-oth-2",
+          "sp-causal"
+        ]
+      }
+    },
+    {
+      "id": "self-acceptance-en-conformist",
+      "word": "self-acceptance-en",
+      "stage": "conformist",
+      "text": "Self-acceptance may be received as approving of the self that everyone accepts. Sides that seem unlikely to be accepted may be hard to see even for oneself",
+      "basis": {
+        "items": [
+          "conf-main-3",
+          "conf-oth-4",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "self-acceptance-en-expert",
+      "word": "self-acceptance-en",
+      "stage": "expert",
+      "text": "Self-acceptance may be received as something like being soft on a self that falls short. The shame of not reaching \"how one ought to be\" may come first",
+      "basis": {
+        "items": [
+          "exp-emo-1",
+          "ex-oth-6",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "self-acceptance-en-achiever",
+      "word": "self-acceptance-en",
+      "stage": "achiever",
+      "text": "Self-acceptance may be received as a state of mind to be kept in order so as to produce results. It may be hard to reconcile with guilt toward the self that does not reach the ideal",
+      "basis": {
+        "items": [
+          "ach-dep",
+          "ach-self-1",
+          "ach-def"
+        ]
+      }
+    },
+    {
+      "id": "self-acceptance-en-pluralist",
+      "word": "self-acceptance-en",
+      "stage": "pluralist",
+      "text": "Self-acceptance may be received as feeling, just as they are, the many conflicting sides within oneself. The person may at times become all the more unsure which is the true self",
+      "basis": {
+        "items": [
+          "pl-parts",
+          "pl-dep-c",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "self-acceptance-en-strategist",
+      "word": "self-acceptance-en",
+      "stage": "strategist",
+      "text": "Self-acceptance may be received as taking oneself on as one person who has both good sides and troublesome sides. A feeling that one must realize oneself further may at times remain",
+      "basis": {
+        "items": [
+          "str-emo-1",
+          "str-emo-4",
+          "st-main-2"
+        ]
+      }
+    },
+    {
+      "id": "self-acceptance-en-construct-aware",
+      "word": "self-acceptance-en",
+      "stage": "construct-aware",
+      "text": "The very division into the self that accepts and the self that is accepted may begin to bother the person",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "tm-ca",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "self-acceptance-en-unitive",
+      "word": "self-acceptance-en",
+      "stage": "unitive",
+      "text": "Self-acceptance may be received not as something done with effort but as one's way of being now, without trying to change oneself",
+      "basis": {
+        "items": [
+          "un-self-2",
+          "un-self-1"
+        ]
+      }
+    },
+    {
       "id": "vulnerability-self-protective",
       "word": "vulnerability",
       "stage": "self-protective",
@@ -13247,6 +13350,108 @@
       "word": "just-feeling",
       "stage": "unitive",
       "text": "ただ感じることは、特別に取り組むことでなく、とらわれずに見届けている、ふだんのありようとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-goal"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-self-protective",
+      "word": "just-feeling-en",
+      "stage": "self-protective",
+      "text": "Just feeling may be received as leaving oneself open to attack. Once something is felt, moving at once or throwing it at the other person may come first",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "tm-sp",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-conformist",
+      "word": "just-feeling-en",
+      "stage": "conformist",
+      "text": "Just feeling may be received as feeling only the feelings one is allowed to feel. When anger or dislike wells up, the person may treat it as not being felt",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-expert",
+      "word": "just-feeling-en",
+      "stage": "expert",
+      "text": "Just feeling may be received as a technique with a correct way of doing it. While meaning to feel, the person may be thinking up explanations of what was felt",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "exp-emo-3",
+          "exp-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-achiever",
+      "word": "just-feeling-en",
+      "stage": "achiever",
+      "text": "Just feeling may be received as a method that is useful for concentration and results. When no effect can be seen, it may seem a waste of time",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-urgent",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-pluralist",
+      "word": "just-feeling-en",
+      "stage": "pluralist",
+      "text": "Just feeling may be received as touching one's true self, something surer than the head",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-body-1",
+          "pl-distrust"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-strategist",
+      "word": "just-feeling-en",
+      "stage": "strategist",
+      "text": "Just feeling may be received as tasting even painful feelings as they are, and taking in what they have to tell",
+      "basis": {
+        "items": [
+          "str-emo-3",
+          "str-emo-2",
+          "str-body-1"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-construct-aware",
+      "word": "just-feeling-en",
+      "stage": "construct-aware",
+      "text": "The person's interest may turn toward noticing the self that is adding something even while saying \"just\"",
+      "basis": {
+        "items": [
+          "ca-emo-2",
+          "ca-self-1",
+          "ca-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "just-feeling-en-unitive",
+      "word": "just-feeling-en",
+      "stage": "unitive",
+      "text": "Just feeling may be received not as something specially worked on but as one's ordinary way of being, seeing things through without being gripped",
       "basis": {
         "items": [
           "un-self-1",
@@ -28375,6 +28580,58 @@
       "kind": "test"
     },
     {
+      "id": "self-acceptance-en",
+      "page": "self-acceptance-en",
+      "lang": "en",
+      "term": "\"Self-acceptance\"",
+      "title": "How \"self-acceptance\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How self-acceptance may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"self-acceptance\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on how one sees oneself, ways of protecting oneself, the handling of emotion, and so on. The original source does not directly describe how the word self-acceptance is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to self-acceptance. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "self-acceptance-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "self-acceptance-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "self-acceptance-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "self-acceptance-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "self-acceptance-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "self-acceptance-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "self-acceptance-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "self-acceptance-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "vulnerability",
       "page": "vulnerability",
       "lang": "ja",
@@ -29053,6 +29310,58 @@
         {
           "stage": "unitive",
           "reading": "just-feeling-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "just-feeling-en",
+      "page": "just-feeling-en",
+      "lang": "en",
+      "term": "\"Just feeling\"",
+      "title": "How \"just feeling\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How just feeling may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the words \"just feeling\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on the handling of emotion, ways of protecting oneself, how one sees oneself, and so on. The original source does not directly describe how the words \"just feeling\" are received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to just feeling. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "just-feeling-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "just-feeling-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "just-feeling-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "just-feeling-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "just-feeling-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "just-feeling-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "just-feeling-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "just-feeling-en-unitive"
         }
       ],
       "kind": "test"

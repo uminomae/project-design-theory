@@ -229,7 +229,7 @@ In the philosophy chapter of "What I Want to Call Love-Driven Development", pjdh
 
 These pages of this site draw on the book.
 
-- [What is just feeling?](just-feeling.html#jf-pure) (in Japanese, under construction): reads pure experience and "just feeling" as pointing to the same place, except for how subject and object are spoken of.
+- [What is just feeling?](just-feeling-en.html#jf-pure) (under construction): reads pure experience and "just feeling" as pointing to the same place, except for how subject and object are spoken of.
 - [Subject and object part later](ldd-viewpoints-en.html#ldd-pure-experience): looks at it side by side with James's pure experience.
 - [What is nonduality?](nondual-en.html#nd-nishida): looks at it as experience before it is divided in two.
 

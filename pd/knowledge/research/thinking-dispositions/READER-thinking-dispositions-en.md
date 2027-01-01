@@ -192,7 +192,7 @@ It seems possible to read that, in whether the power to think works, the parts o
 
 Besides the sides lined up here, the ways in which the mind protects itself, and the stages of the growth of the mind, may come into how thoughts are received. These are in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)" and "[What Are Developmental Stages?](developmental-stages-en.html)"; the working of looking at one's own thinking oneself is in "[What Is Metacognition?](metacognition.html)" (in Japanese); and one of the sources of the feeling of working on something is in "[What Is Intrinsic Motivation?](intrinsic-motivation-en.html)".
 
-Theories that have seen the workings of the head as inseparable from the mind and the body are in "[What Is Ability? Where Thought, Psyche, and Bodily Knowing Cannot Be Separated](inseparable-abilities.html)" (in Japanese), and the abilities for relating to people are in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)".
+Theories that have seen the workings of the head as inseparable from the mind and the body are in "[What Is Ability? Where Thought, Psyche, and Bodily Knowing Cannot Be Separated](inseparable-abilities-en.html)", and the abilities for relating to people are in "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)".
 
 ## Where did the term dispositions and stamina that set thinking in motion come from?
 

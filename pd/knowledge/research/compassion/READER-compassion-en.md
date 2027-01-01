@@ -270,7 +270,7 @@ It can be inferred that the word compassion (*jihi*) may be received in differen
 
 <!--OPEN-->
 
-- Where do compassion directed at oneself and accepting oneself ("[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese)) part ways?
+- Where do compassion directed at oneself and accepting oneself ("[What Is Self-Acceptance?](self-acceptance-en.html)") part ways?
 - When one cannot help as one would wish, what becomes of compassion?
 
 ## About this page

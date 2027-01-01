@@ -290,7 +290,7 @@ On the other hand, names for forms of reasoning hardly appear at all. As an educ
 
 In Japan, supplementary material to the Central Council for Education's 2016 report includes a draft setting out the relationship between examples of mathematics problems and qualities and abilities. It lists “the ability to reason logically (induction, analogy, deduction)” as one of the abilities to be developed. In research on work, Deming includes inductive and deductive reasoning among the indicators of what work involves, but does not use them as names for abilities.
 
-The term for reasoning that comes up with a hypothesis (abduction) appeared in none of the original sources read for this page. How forms of reasoning have been classified is covered in “[What Is Reasoning?](reasoning-en.html)”. Dispositions of the mind are covered in “[What Is Ability? The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions-en.html)”. Where the head, mind and body cannot be fully separated is covered in “[What Is Ability? Where Thought, Psyche, and Bodily Knowing Cannot Be Separated](inseparable-abilities.html)” (in Japanese).
+The term for reasoning that comes up with a hypothesis (abduction) appeared in none of the original sources read for this page. How forms of reasoning have been classified is covered in “[What Is Reasoning?](reasoning-en.html)”. Dispositions of the mind are covered in “[What Is Ability? The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions-en.html)”. Where the head, mind and body cannot be fully separated is covered in “[What Is Ability? Where Thought, Psyche, and Bodily Knowing Cannot Be Separated](inseparable-abilities-en.html)”.
 
 <details><summary>Sources</summary>
 

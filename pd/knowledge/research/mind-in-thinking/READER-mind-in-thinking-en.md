@@ -48,7 +48,7 @@ They are written separately, but this does not mean that they can be cut apart. 
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think sensation, mind and thinking are a set, ☯️ (yin and yang), so they are hard to divide.
 
-(“[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities.html)” (in Japanese))
+(“[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities-en.html)”)
 
 ## Thinking moves on top of the mind
 
@@ -133,7 +133,7 @@ pjdhiro sees that even something that could not be called trust when seen by oth
 
 - **It narrows down the options**: in Damasio's hypothesis, without signals tied to emotion, every option looks nearly equal, deciding becomes slow, and one errs more easily.
 - **It selects thoughts**: the mathematician Poincaré placed the hypothesis that, of the combinations the unconscious makes, only those that touch the sense of beauty come up to consciousness (“[What Is Creative Thinking?](creative-thinking-en.html#ct-incubation)”).
-- **It lets one know before words**: the philosopher Gendlin wrote about a method of making new words from a bodily feeling that something is different (“[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities.html#ia-felt)” (in Japanese)).
+- **It lets one know before words**: the philosopher Gendlin wrote about a method of making new words from a bodily feeling that something is different (“[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities-en.html#ia-felt)”).
 
 One cannot always tell, while feeling it, a feeling that helps from a feeling that clouds. A sense of unease may be telling of danger, or may be tracing an old fear. Even so, it does not seem possible to say that thoughts get better if everything of the mind is taken out.
 
@@ -377,6 +377,6 @@ Of the research, only the main points were placed. James's text was read in the 
 - Cook-Greuter, S. R. (2013). [Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf). Used here: p.3
 - Dadomo, H., et al. (2016). Schema Therapy for Emotional Dysregulation: Theoretical Implication and Clinical Applications. *Frontiers in Psychology*, 7, 1987. [DOI 10.3389/fpsyg.2016.01987](https://doi.org/10.3389/fpsyg.2016.01987)
 - MacCormack, J. K., & Lindquist, K. A. (2019). Feeling hangry? When hunger is conceptualized as emotion. *Emotion*, 19(2), 301–319. [DOI 10.1037/emo0000422](https://doi.org/10.1037/emo0000422). Used here: Study 3
-- The bibliographic details of Aesop's “The Fox and the Grapes” and of Gendlin are in “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)” and “[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities.html#ia-felt)” (in Japanese)
+- The bibliographic details of Aesop's “The Fox and the Grapes” and of Gendlin are in “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)” and “[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities-en.html#ia-felt)”
 
 </details>

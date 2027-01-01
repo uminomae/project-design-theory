@@ -286,6 +286,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `thinking-dispositions.html` | `knowledge/research/thinking-dispositions/READER-thinking-dispositions.md`（思考を動かす構えと体力・副題「考える力が働くかを左右する、気づき・向かう気持ち・続けること・体の状態」・2026-11-26・工事中・noindex・#208 の A3。「できる」と「する」・気づく／向かう／できる・頭の良さと別に測れる構え・続ける構え・疲れと眠りと追い込まれ・並べて見えること。テンプレートは `scripts/reader-thinking-dispositions-template.html`） |
 | `thinking-dispositions-en.html` | `knowledge/research/thinking-dispositions/READER-thinking-dispositions-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `inseparable-abilities.html` | `knowledge/research/inseparable-abilities/READER-inseparable-abilities.md`（思考・心理・身体知が分けられないところ・副題「言葉にできない知・身体で覚える技・感じから考えること」・2026-11-26・工事中・noindex・#208 の A2。ポランニーの暗黙知・ドレイファス兄弟の技能習得の五段階とアリストテレスの実践知・エナクションとグラウンデッド認知・ジェンドリンのフェルトセンス・内受容と感情・湯浅の東洋の身体論を六つの面に並べ、暗黙知を測る試み〔米陸軍研究所の報告〕・野中の暗黙知と形式知・ものづくり白書の技術と技能から、暗黙知と現場力の位置を見る。テンプレートは `scripts/reader-inseparable-abilities-template.html`） |
+| `inseparable-abilities-en.html` | `knowledge/research/inseparable-abilities/READER-inseparable-abilities-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `soft-skills.html` | `knowledge/research/soft-skills/READER-soft-skills.md`（ソフトスキル・非認知能力とは・副題「テストの外を、どう名づけ、どう測ろうとしてきたか」・2026-11-26・工事中・noindex・#208 の A4。「非認知」という残りの側からの呼び名と、それへの疑い・質問紙と評定〔ビッグファイブ〕・課題の枠組み・ふるまいの記録で測る道・参照のずれ・取り繕い・原因と結果の向き・知能検査の点数に入り込むやる気とご褒美・「サブセット」の見方への答え。調べの記録は同じディレクトリの `README.md`） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `soft-skills-en.html` | `knowledge/research/soft-skills/READER-soft-skills-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `interpersonal-abilities.html` | `knowledge/research/interpersonal-abilities/READER-interpersonal-abilities.md`（人と関わる力・副題「知能・感情・技能・集まりの、四つの見方から」・2026-11-26・工事中・noindex・#208 の A5。社会的知能〔ソーンダイク 1920・測る試み〕・情動知能〔サロベイとメイヤー 1990〕・知識の見方〔キールストロムとキャンター〕・CASEL と OECD 2021 の技能と性格の特性・集団の知能〔ウーリーら 2010・リードルら 2021〕・相手の心を推し量る働き〔共感とは・メタ認知とはへ〕・並べて見えること。調べの記録は同ディレクトリ `README.md`） | flow（トップと同じ Menu。**工事中・noindex**） |
@@ -486,6 +487,8 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `witness-en.html` | `knowledge/research/witness/READER-witness-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `about-en.html` | `knowledge/research/site-about/READER-about-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `ai-10x-2027-en.html` | `knowledge/research/ai-10x-2027/READER-ai-10x-2027-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
+| `just-feeling-en.html` | `knowledge/research/just-feeling/READER-just-feeling-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `self-acceptance-en.html` | `knowledge/research/self-acceptance/READER-self-acceptance-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

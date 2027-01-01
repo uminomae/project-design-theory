@@ -1,4 +1,4 @@
-<details class="msw-word" data-yomi="agile" data-updated="2027-01-01" data-page="63" data-page-title="What Is Agile?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "agile" is received<span class="msw-meta">What Is Agile? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="agile" data-updated="2027-01-01" data-page="65" data-page-title="What Is Agile?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "agile" is received<span class="msw-meta">What Is Agile? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-agile" data-peek-title="How &quot;agile&quot; is received">
 
@@ -68,7 +68,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="beauty" data-updated="2027-01-01" data-page="44" data-page-title="What Is Beauty?" data-rows="8" data-basis="20"><summary><span class="msw-head">How "beauty" is received<span class="msw-meta">What Is Beauty? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="beauty" data-updated="2027-01-01" data-page="46" data-page-title="What Is Beauty?" data-rows="8" data-basis="20"><summary><span class="msw-head">How "beauty" is received<span class="msw-meta">What Is Beauty? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-beauty" data-peek-title="How &quot;beauty&quot; is received">
 
@@ -138,7 +138,7 @@ The author writes that the descriptions of the last two stages (Construct-aware 
 
 </details>
 
-<details class="msw-word" data-yomi="c4 model" data-updated="2027-01-01" data-page="59" data-page-title="What Is the C4 Model?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "C4 model" is received<span class="msw-meta">What Is the C4 Model? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="c4 model" data-updated="2027-01-01" data-page="61" data-page-title="What Is the C4 Model?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "C4 model" is received<span class="msw-meta">What Is the C4 Model? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-c4-model" data-peek-title="How &quot;C4 model&quot; is received">
 
@@ -173,7 +173,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="cognitive surrender" data-updated="2027-01-01" data-page="48" data-page-title="What Is Cognitive Surrender?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "cognitive surrender" is received<span class="msw-meta">What Is Cognitive Surrender? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="cognitive surrender" data-updated="2027-01-01" data-page="50" data-page-title="What Is Cognitive Surrender?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "cognitive surrender" is received<span class="msw-meta">What Is Cognitive Surrender? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-cognitive-surrender" data-peek-title="How &quot;cognitive surrender&quot; is received">
 
@@ -308,7 +308,7 @@ The basis column lines up, in short form, the anxieties and fears Cook-Greuter (
 
 </details>
 
-<details class="msw-word" data-yomi="development" data-updated="2027-01-01" data-page="35" data-page-title="What Is Development?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "development" is received<span class="msw-meta">What Is Development? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="development" data-updated="2027-01-01" data-page="36" data-page-title="What Is Development?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "development" is received<span class="msw-meta">What Is Development? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-development" data-peek-title="How &quot;development&quot; is received">
 
@@ -343,7 +343,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="dita" data-updated="2027-01-01" data-page="60" data-page-title="What Is DITA?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "DITA" is received<span class="msw-meta">What Is DITA? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="dita" data-updated="2027-01-01" data-page="62" data-page-title="What Is DITA?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "DITA" is received<span class="msw-meta">What Is DITA? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-dita" data-peek-title="How &quot;DITA&quot; is received">
 
@@ -378,7 +378,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="effectuation" data-updated="2027-01-01" data-page="62" data-page-title="What Is Effectuation?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "effectuation" is received<span class="msw-meta">What Is Effectuation? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="effectuation" data-updated="2027-01-01" data-page="64" data-page-title="What Is Effectuation?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "effectuation" is received<span class="msw-meta">What Is Effectuation? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-effectuation" data-peek-title="How &quot;effectuation&quot; is received">
 
@@ -483,7 +483,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="emotional processing" data-updated="2027-01-01" data-page="50" data-page-title="What Is Emotional Processing?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "emotional processing" is received<span class="msw-meta">What Is Emotional Processing? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="emotional processing" data-updated="2027-01-01" data-page="52" data-page-title="What Is Emotional Processing?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "emotional processing" is received<span class="msw-meta">What Is Emotional Processing? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-emotional-processing" data-peek-title="How &quot;emotional processing&quot; is received">
 
@@ -518,7 +518,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="enneagram" data-updated="2027-01-01" data-page="65" data-page-title="What Is the Enneagram?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "Enneagram" is received<span class="msw-meta">What Is the Enneagram? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="enneagram" data-updated="2027-01-01" data-page="67" data-page-title="What Is the Enneagram?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "Enneagram" is received<span class="msw-meta">What Is the Enneagram? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-enneagram" data-peek-title="How &quot;Enneagram&quot; is received">
 
@@ -553,7 +553,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="forgiveness and salvation" data-updated="2027-01-01" data-page="57" data-page-title="What Are Forgiveness and Salvation?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "forgiveness and salvation" is received<span class="msw-meta">What Are Forgiveness and Salvation? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="forgiveness and salvation" data-updated="2027-01-01" data-page="59" data-page-title="What Are Forgiveness and Salvation?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "forgiveness and salvation" is received<span class="msw-meta">What Are Forgiveness and Salvation? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-forgiveness-salvation" data-peek-title="How &quot;forgiveness and salvation&quot; is received">
 
@@ -588,7 +588,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="gravity well" data-updated="2027-01-01" data-page="51" data-page-title="What Is a Gravity Well" data-rows="8" data-basis="23"><summary><span class="msw-head">How "gravity well" is received<span class="msw-meta">What Is a Gravity Well · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="gravity well" data-updated="2027-01-01" data-page="53" data-page-title="What Is a Gravity Well" data-rows="8" data-basis="23"><summary><span class="msw-head">How "gravity well" is received<span class="msw-meta">What Is a Gravity Well · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-gravity-well" data-peek-title="How &quot;gravity well&quot; is received">
 
@@ -623,7 +623,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="holding" data-updated="2027-01-01" data-page="37" data-page-title="What Is Holding (Hōji)?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "holding" is received<span class="msw-meta">What Is Holding (Hōji)? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="holding" data-updated="2027-01-01" data-page="38" data-page-title="What Is Holding (Hōji)?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "holding" is received<span class="msw-meta">What Is Holding (Hōji)? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-holding" data-peek-title="How &quot;holding&quot; is received">
 
@@ -658,7 +658,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="hypothesis thinking" data-updated="2027-01-01" data-page="52" data-page-title="What Is Hypothesis Thinking?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "hypothesis thinking" is received<span class="msw-meta">What Is Hypothesis Thinking? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="hypothesis thinking" data-updated="2027-01-01" data-page="54" data-page-title="What Is Hypothesis Thinking?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "hypothesis thinking" is received<span class="msw-meta">What Is Hypothesis Thinking? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-hypothesis-thinking" data-peek-title="How &quot;hypothesis thinking&quot; is received">
 
@@ -693,7 +693,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="illuminating with three axes" data-updated="2027-01-01" data-page="53" data-page-title="What Is Illuminating with Three Axes?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "illuminating with three axes" is received<span class="msw-meta">What Is Illuminating with Three Axes? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="illuminating with three axes" data-updated="2027-01-01" data-page="55" data-page-title="What Is Illuminating with Three Axes?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "illuminating with three axes" is received<span class="msw-meta">What Is Illuminating with Three Axes? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-three-axes" data-peek-title="How &quot;illuminating with three axes&quot; is received">
 
@@ -728,7 +728,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="information processing" data-updated="2027-01-01" data-page="49" data-page-title="What Is Information Processing?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "information processing" is received<span class="msw-meta">What Is Information Processing? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="information processing" data-updated="2027-01-01" data-page="51" data-page-title="What Is Information Processing?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "information processing" is received<span class="msw-meta">What Is Information Processing? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-information-processing" data-peek-title="How &quot;information processing&quot; is received">
 
@@ -763,7 +763,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="insight" data-updated="2027-01-01" data-page="40" data-page-title="What Is Insight?" data-rows="8" data-basis="21"><summary><span class="msw-head">How "insight" is received<span class="msw-meta">What Is Insight? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="insight" data-updated="2027-01-01" data-page="42" data-page-title="What Is Insight?" data-rows="8" data-basis="21"><summary><span class="msw-head">How "insight" is received<span class="msw-meta">What Is Insight? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-insight" data-peek-title="How &quot;insight&quot; is received">
 
@@ -833,7 +833,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="julia set" data-updated="2027-01-01" data-page="54" data-page-title="What Is the Julia Set?" data-rows="8" data-basis="20"><summary><span class="msw-head">How "Julia set" is received<span class="msw-meta">What Is the Julia Set? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="julia set" data-updated="2027-01-01" data-page="56" data-page-title="What Is the Julia Set?" data-rows="8" data-basis="20"><summary><span class="msw-head">How "Julia set" is received<span class="msw-meta">What Is the Julia Set? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-julia-set" data-peek-title="How &quot;Julia set&quot; is received">
 
@@ -868,7 +868,42 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="knowledge type" data-updated="2027-01-01" data-page="61" data-page-title="What Is a Knowledge Type?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "knowledge type" is received<span class="msw-meta">What Is a Knowledge Type? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="just feeling" data-updated="2027-01-01" data-page="41" data-page-title="What Is Just Feeling?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "just feeling" is received<span class="msw-meta">What Is Just Feeling? · 8 stages · last updated 2027-01-01</span></span></summary>
+
+<div id="msw-word-just-feeling" data-peek-title="How &quot;just feeling&quot; is received">
+
+<p class="msw-where"><span class="msw-where__k">On the page</span><a href="just-feeling-en.html">What Is Just Feeling?</a></p>
+
+<div class="tablefit ks-stack">
+
+| Stage | Source statements used as the basis (Cook-Greuter) (number and heading) | How just feeling may be received (inference) |
+|---|---|---|
+| Self-protective | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 The more one is known, the more one is taken advantage of</a> (p.26)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-emo-1">6 Projecting feelings outward</a> (p.26)</li><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-tm-sp">8 A person of action</a> (pp.24–25)</li></ul> | Just feeling may be received as leaving oneself open to attack. Once something is felt, moving at once or throwing it at the other person may come first |
+| Conformist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 Canceling out negative feelings</a> (p.33); <a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-2">11 Voicing simple feelings that count as “acceptable”</a> (p.34)</li></ul> | Just feeling may be received as feeling only the feelings one is allowed to feel. When anger or dislike wells up, the person may treat it as not being felt |
+| Expert | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-2">11 The task of noticing suppressed feelings</a> (p.37); <a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 Leaning to the extreme of reasoning</a> (pp.38–39)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 One right way</a> (pp.37–38)</li></ul> | Just feeling may be received as a technique with a correct way of doing it. While meaning to feel, the person may be thinking up explanations of what was felt |
+| Achiever | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 Putting feelings and motives to use for goals</a> (p.49)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 Rewarded by good results</a> (p.45)</li><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-urgent">16 The urgency of time passing</a> (p.47)</li></ul> | Just feeling may be received as a method that is useful for concentration and results. When no effect can be seen, it may seem a waste of time |
+| Pluralist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 Relying on here-and-now experience and sensation</a> (p.56); <a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-body-1">12 The connection of body and mind</a> (p.57)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-distrust">16 Hard to trust common sense and reasoning</a> (p.55)</li></ul> | Just feeling may be received as touching one's true self, something surer than the head |
+| Strategist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-3">15 Painful feelings become easier to bear</a> (p.68); <a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 Strong feelings as clues</a> (p.69); <a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-body-1">17 Attuned to sensations and emotions</a> (p.69)</li></ul> | Just feeling may be received as tasting even painful feelings as they are, and taking in what they have to tell |
+| Construct-aware / Ego-aware | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 Watching thoughts and feelings come and go</a> (p.82)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-1">10 The shifting of thoughts and feelings</a> (p.80); <a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-emo-2">12 Questioning again the certainty of emotions</a> (p.83)</li></ul> | The person's interest may turn toward noticing the self that is adding something even while saying "just" |
+| Unitive | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 Watching without getting caught up in it</a> (pp.86–87)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-goal">14 Not attached to goals</a> (p.88)</li></ul> | Just feeling may be received not as something specially worked on but as one's ordinary way of being, seeing things through without being gripped |
+
+</div>
+
+<details class="msw-notes"><summary>About this table</summary>
+
+This table infers how the words "just feeling" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).
+
+The statements used as the basis are those on the handling of emotion, ways of protecting oneself, how one sees oneself, and so on. The original source does not directly describe how the words "just feeling" are received. The facet name at the head of the basis column shows which feature was used as the basis.
+
+The inference column is Claude's inference, applying the basis in the same row to just feeling. The original source has no table of this form.
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="knowledge type" data-updated="2027-01-01" data-page="63" data-page-title="What Is a Knowledge Type?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "knowledge type" is received<span class="msw-meta">What Is a Knowledge Type? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-knowledge-type" data-peek-title="How &quot;knowledge type&quot; is received">
 
@@ -1071,7 +1106,7 @@ The basis column shows those of the statements Cook-Greuter (2013) wrote for eac
 
 </details>
 
-<details class="msw-word" data-yomi="personality" data-updated="2027-01-01" data-page="46" data-page-title="What Is Personality?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "personality" is received<span class="msw-meta">What Is Personality? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="personality" data-updated="2027-01-01" data-page="48" data-page-title="What Is Personality?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "personality" is received<span class="msw-meta">What Is Personality? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-personality" data-peek-title="How &quot;personality&quot; is received">
 
@@ -1232,7 +1267,7 @@ The basis column gives those statements that Cook-Greuter (2013) wrote for each 
 
 </details>
 
-<details class="msw-word" data-yomi="quantum field theory" data-updated="2027-01-01" data-page="55" data-page-title="What Is Quantum Field Theory?" data-rows="8" data-basis="17"><summary><span class="msw-head">How "quantum field theory" is received<span class="msw-meta">What Is Quantum Field Theory? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="quantum field theory" data-updated="2027-01-01" data-page="57" data-page-title="What Is Quantum Field Theory?" data-rows="8" data-basis="17"><summary><span class="msw-head">How "quantum field theory" is received<span class="msw-meta">What Is Quantum Field Theory? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-quantum-field-theory" data-peek-title="How &quot;quantum field theory&quot; is received">
 
@@ -1267,7 +1302,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="requirements definition" data-updated="2027-01-01" data-page="56" data-page-title="What Is Requirements Definition?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "requirements definition" is received<span class="msw-meta">What Is Requirements Definition? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="requirements definition" data-updated="2027-01-01" data-page="58" data-page-title="What Is Requirements Definition?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "requirements definition" is received<span class="msw-meta">What Is Requirements Definition? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-requirements-definition" data-peek-title="How &quot;requirements definition&quot; is received">
 
@@ -1302,7 +1337,42 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="shadow" data-updated="2027-01-01" data-page="68" data-page-title="What Is the Shadow (Jung)?" data-rows="8" data-basis="24"><summary><span class="msw-head">How "shadow" is received<span class="msw-meta">What Is the Shadow (Jung)? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="selfacceptance" data-updated="2027-01-01" data-page="34" data-page-title="What Is Self-Acceptance?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "self-acceptance" is received<span class="msw-meta">What Is Self-Acceptance? · 8 stages · last updated 2027-01-01</span></span></summary>
+
+<div id="msw-word-self-acceptance" data-peek-title="How &quot;self-acceptance&quot; is received">
+
+<p class="msw-where"><span class="msw-where__k">On the page</span><a href="self-acceptance-en.html">What Is Self-Acceptance?</a></p>
+
+<div class="tablefit ks-stack">
+
+| Stage | Source statements used as the basis (Cook-Greuter) (number and heading) | How self-acceptance may be received (inference) |
+|---|---|---|
+| Self-protective | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 The more one is known, the more one is taken advantage of</a> (p.26)</li><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-causal">9 Not feeling responsible for failure</a> (p.26)</li><li><span class="cell-list__k">Defenses</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 Blaming others, and projection</a> (p.27)</li></ul> | Self-acceptance may be received as declaring flatly that one is not at fault. Admitting weakness may look like an opening that others can take advantage of |
+| Conformist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 Worth that depends on others’ approval</a> (p.34)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 Canceling out negative feelings</a> (p.33)</li><li><span class="cell-list__k">Anxiety and fear</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-main-3">23 Losing the accepted self</a> (p.34)</li></ul> | Self-acceptance may be received as approving of the self that everyone accepts. Sides that seem unlikely to be accepted may be hard to see even for oneself |
+| Expert | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-oth-6">5 Wanting to be accepted for being special</a> (p.37); <a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-crit">6 Criticism as a rebuke to the whole person</a> (p.37)</li><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-1">13 Shoulds, shame and guilt</a> (p.39)</li></ul> | Self-acceptance may be received as something like being soft on a self that falls short. The shame of not reaching "how one ought to be" may come first |
+| Achiever | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 Reflecting on one’s inner life</a> (p.45)</li><li><span class="cell-list__k">Anxiety and fear</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-dep">23 Guilt at having fallen short of one’s ideals</a> (p.50)</li><li><span class="cell-list__k">Defenses</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-def">26 Intellectualization, rationalization, keeping the shadow down</a> (p.49)</li></ul> | Self-acceptance may be received as a state of mind to be kept in order so as to produce results. It may be hard to reconcile with guilt toward the self that does not reach the ideal |
+| Pluralist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-1">10 Relying on here-and-now experience and sensation</a> (p.56)</li><li><span class="cell-list__k">Anxiety and fear</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-parts">21 The differing parts within oneself</a> (p.58); <a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-dep-c">24 Unable to find a way to define oneself</a> (p.58)</li></ul> | Self-acceptance may be received as feeling, just as they are, the many conflicting sides within oneself. The person may at times become all the more unsure which is the true self |
+| Strategist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-1">14 Ambivalent feelings are natural</a> (p.67); <a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-4">19 Accepting everything as it is: still under way</a> (p.70)</li><li><span class="cell-list__k">Anxiety and fear</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-main-2">31 Unable to actualize oneself</a> (p.72)</li></ul> | Self-acceptance may be received as taking oneself on as one person who has both good sides and troublesome sides. A feeling that one must realize oneself further may at times remain |
+| Construct-aware / Ego-aware | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 Watching thoughts and feelings come and go</a> (p.82)</li><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 Time and the ego, too, are constructs</a> (p.73)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-rules">15 The habit of judging good and bad</a> (pp.80–81)</li></ul> | The very division into the self that accepts and the self that is accepted may begin to bother the person |
+| Unitive | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 Watching without getting caught up in it</a> (pp.86–87); <a href="stage-descriptions-en.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-2">3 Accepting oneself, too, without trying to change</a> (pp.87–88)</li></ul> | Self-acceptance may be received not as something done with effort but as one's way of being now, without trying to change oneself |
+
+</div>
+
+<details class="msw-notes"><summary>About this table</summary>
+
+This table infers how the word "self-acceptance" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).
+
+The statements used as the basis are those on how one sees oneself, ways of protecting oneself, the handling of emotion, and so on. The original source does not directly describe how the word self-acceptance is received. The facet name at the head of the basis column shows which feature was used as the basis.
+
+The inference column is Claude's inference, applying the basis in the same row to self-acceptance. The original source has no table of this form.
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="shadow" data-updated="2027-01-01" data-page="70" data-page-title="What Is the Shadow (Jung)?" data-rows="8" data-basis="24"><summary><span class="msw-head">How "shadow" is received<span class="msw-meta">What Is the Shadow (Jung)? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-shadow" data-peek-title="How &quot;shadow&quot; is received">
 
@@ -1337,7 +1407,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="signal" data-updated="2027-01-01" data-page="42" data-page-title="What Is a Signal?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "signal" is received<span class="msw-meta">What Is a Signal? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="signal" data-updated="2027-01-01" data-page="44" data-page-title="What Is a Signal?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "signal" is received<span class="msw-meta">What Is a Signal? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-signal" data-peek-title="How &quot;signal&quot; is received">
 
@@ -1372,7 +1442,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="signals of survival and trust" data-updated="2027-01-01" data-page="47" data-page-title="Signals of Survival and Trust" data-rows="8" data-basis="23"><summary><span class="msw-head">How "signals of survival and trust" is received<span class="msw-meta">Signals of Survival and Trust · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="signals of survival and trust" data-updated="2027-01-01" data-page="49" data-page-title="Signals of Survival and Trust" data-rows="8" data-basis="23"><summary><span class="msw-head">How "signals of survival and trust" is received<span class="msw-meta">Signals of Survival and Trust · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-survival-trust-signals" data-peek-title="How &quot;signals of survival and trust&quot; is received">
 
@@ -1407,7 +1477,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="symbolic information processing" data-updated="2027-01-01" data-page="43" data-page-title="What Is Symbolic Information Processing?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "symbolic information processing" is received<span class="msw-meta">What Is Symbolic Information Processing? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="symbolic information processing" data-updated="2027-01-01" data-page="45" data-page-title="What Is Symbolic Information Processing?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "symbolic information processing" is received<span class="msw-meta">What Is Symbolic Information Processing? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-symbolic-processing" data-peek-title="How &quot;symbolic information processing&quot; is received">
 
@@ -1442,7 +1512,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="testdriven development" data-updated="2027-01-01" data-page="67" data-page-title="What Is Test-Driven Development?" data-rows="7" data-basis="14"><summary><span class="msw-head">How “test-driven development” is received<span class="msw-meta">What Is Test-Driven Development? · 7 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="testdriven development" data-updated="2027-01-01" data-page="69" data-page-title="What Is Test-Driven Development?" data-rows="7" data-basis="14"><summary><span class="msw-head">How “test-driven development” is received<span class="msw-meta">What Is Test-Driven Development? · 7 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-test-driven-development" data-peek-title="How “test-driven development” is received">
 
@@ -1505,7 +1575,7 @@ No row is placed for the Impulsive stage, because no statement that could be tie
 
 </details>
 
-<details class="msw-word" data-yomi="the middle voice" data-updated="2027-01-01" data-page="36" data-page-title="What Is the Middle Voice?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "the middle voice" is received<span class="msw-meta">What Is the Middle Voice? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="the middle voice" data-updated="2027-01-01" data-page="37" data-page-title="What Is the Middle Voice?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "the middle voice" is received<span class="msw-meta">What Is the Middle Voice? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-middle-voice" data-peek-title="How &quot;the middle voice&quot; is received">
 
@@ -1540,7 +1610,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="the power of the surroundings" data-updated="2027-01-01" data-page="38" data-page-title="What Is the Power of the Surroundings Taken for Personal Ability?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "the power of the surroundings" is received<span class="msw-meta">What Is the Power of the Surroundings Taken for Personal Ability? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="the power of the surroundings" data-updated="2027-01-01" data-page="39" data-page-title="What Is the Power of the Surroundings Taken for Personal Ability?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "the power of the surroundings" is received<span class="msw-meta">What Is the Power of the Surroundings Taken for Personal Ability? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-surrounding-power" data-peek-title="How &quot;the power of the surroundings&quot; is received">
 
@@ -1575,7 +1645,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="the shape of debt" data-updated="2027-01-01" data-page="64" data-page-title="What Is the Shape of Debt?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "the shape of debt" is received<span class="msw-meta">What Is the Shape of Debt? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="the shape of debt" data-updated="2027-01-01" data-page="66" data-page-title="What Is the Shape of Debt?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "the shape of debt" is received<span class="msw-meta">What Is the Shape of Debt? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-shape-of-debt" data-peek-title="How &quot;the shape of debt&quot; is received">
 
@@ -1610,7 +1680,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="time" data-updated="2027-01-01" data-page="45" data-page-title="What Is Time?" data-rows="8" data-basis="21"><summary><span class="msw-head">How "time" is received<span class="msw-meta">What Is Time? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="time" data-updated="2027-01-01" data-page="47" data-page-title="What Is Time?" data-rows="8" data-basis="21"><summary><span class="msw-head">How "time" is received<span class="msw-meta">What Is Time? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-time" data-peek-title="How &quot;time&quot; is received">
 
@@ -1645,7 +1715,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="uml" data-updated="2027-01-01" data-page="58" data-page-title="What Is UML?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "UML" is received<span class="msw-meta">What Is UML? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="uml" data-updated="2027-01-01" data-page="60" data-page-title="What Is UML?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "UML" is received<span class="msw-meta">What Is UML? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-uml" data-peek-title="How &quot;UML&quot; is received">
 
@@ -1680,7 +1750,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="unconscious" data-updated="2027-01-01" data-page="41" data-page-title="What Is the Unconscious?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "unconscious" is received<span class="msw-meta">What Is the Unconscious? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="unconscious" data-updated="2027-01-01" data-page="43" data-page-title="What Is the Unconscious?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "unconscious" is received<span class="msw-meta">What Is the Unconscious? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-unconscious" data-peek-title="How &quot;unconscious&quot; is received">
 
@@ -1715,7 +1785,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="value" data-updated="2027-01-01" data-page="39" data-page-title="What Is Value?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "value" is received<span class="msw-meta">What Is Value? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="value" data-updated="2027-01-01" data-page="40" data-page-title="What Is Value?" data-rows="8" data-basis="22"><summary><span class="msw-head">How "value" is received<span class="msw-meta">What Is Value? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-value" data-peek-title="How &quot;value&quot; is received">
 
@@ -1750,7 +1820,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="vulnerability" data-updated="2027-01-01" data-page="34" data-page-title="What Is Vulnerability" data-rows="8" data-basis="23"><summary><span class="msw-head">How "vulnerability" is received<span class="msw-meta">What Is Vulnerability · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="vulnerability" data-updated="2027-01-01" data-page="35" data-page-title="What Is Vulnerability" data-rows="8" data-basis="23"><summary><span class="msw-head">How "vulnerability" is received<span class="msw-meta">What Is Vulnerability · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-vulnerability" data-peek-title="How &quot;vulnerability&quot; is received">
 
@@ -1785,7 +1855,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="witness" data-updated="2027-01-01" data-page="66" data-page-title="What Is the Witness?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "witness" is received<span class="msw-meta">What Is the Witness? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="witness" data-updated="2027-01-01" data-page="68" data-page-title="What Is the Witness?" data-rows="8" data-basis="23"><summary><span class="msw-head">How "witness" is received<span class="msw-meta">What Is the Witness? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-witness" data-peek-title="How &quot;witness&quot; is received">
 

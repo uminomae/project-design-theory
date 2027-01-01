@@ -266,7 +266,7 @@ This alone does not settle where it falls. The original account is in “[Self-a
 
 Sometimes a person has accepted the event but goes on blaming themselves for having brought it about. There is a range of depths when acceptance is directed toward oneself too. It extends from acknowledging in one's head “This is the kind of person I am” to the point where there is no need to hide one's weaknesses.
 
-<a id="acn-self"></a>On this site, self-acceptance is included in mature acceptance only when it is defined as “a state of accepting one's weaknesses and being able to be with anxiety even when it arises.” Ryff's account does not go as far as including the ability to be with anxiety. The range of ways self-acceptance has been described is in “[What Is Self-Acceptance?](self-acceptance.html)” (in Japanese), and what happens beyond that is in “[What Is Self-Realization?](self-realization-en.html)”.
+<a id="acn-self"></a>On this site, self-acceptance is included in mature acceptance only when it is defined as “a state of accepting one's weaknesses and being able to be with anxiety even when it arises.” Ryff's account does not go as far as including the ability to be with anxiety. The range of ways self-acceptance has been described is in “[What Is Self-Acceptance?](self-acceptance-en.html)”, and what happens beyond that is in “[What Is Self-Realization?](self-realization-en.html)”.
 
 ### Giving up
 
