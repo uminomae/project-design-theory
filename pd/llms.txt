@@ -143,9 +143,9 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 
 ### 人間関係のスキルとは
 - URL: https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html
-- One-line: What have interpersonal skills (the abilities needed to get along and engage with people) been called, and why do they matter? A concept page that sets other names (social intelligence, emotional intelligence, relationship skills) beside the broader soft skills and non-cognitive skills, provisionally defines interpersonal skills as the abilities that let words and information reach others through a path of relationship and feeling and be received as appropriate and trustworthy (four stages: the relationship frames the content; the receiver reads it; the other person judges it within the setting; trust arises).
+- One-line: What have interpersonal skills (the abilities needed to get along and engage with people) been called, and why do they matter? A concept page that sets other names (social intelligence, emotional intelligence, relationship skills) beside the broader soft skills and non-cognitive skills, provisionally defines interpersonal skills as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing (divided into four abilities; what happens between the two people is described separately in four stages: the relationship frames the content; the receiver reads it; the other person judges it within the relationship and time; trust arises).
 - Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
-- English version: https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills-en.html — "What Are Interpersonal Skills?", translated by Claude (2026-12-29). The Japanese page may be newer.
+- English version: https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills-en.html — "What Are Interpersonal Skills?", translated by Claude (2027-01-01). The Japanese page may be newer.
 
 ### 心理的安全性とは
 - URL: https://uminomae.github.io/project-design-theory/reader/psychological-safety.html
