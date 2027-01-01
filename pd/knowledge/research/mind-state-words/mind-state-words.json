@@ -7022,6 +7022,90 @@
       }
     },
     {
+      "id": "mind-in-thinking-en-self-protective",
+      "word": "mind-in-thinking-en",
+      "stage": "self-protective",
+      "text": "It may sound as if someone is reading what lies behind their thoughts. At times it may also look like a means: if one knows the other person's mind, one can move the other person's thoughts too",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-en-conformist",
+      "word": "mind-in-thinking-en",
+      "stage": "conformist",
+      "text": "It may sound like a caution that improper feelings have got mixed into their thoughts. It may be received as something that often happens to other people, rather than as something about themselves",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-feedback"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-en-expert",
+      "word": "mind-in-thinking-en",
+      "stage": "expert",
+      "text": "It may be received as meaning that those who are influenced are the people who do not think by reasoning. When it is turned on themselves, it may sound as if the rightness of their thinking has been doubted as a whole",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-en-achiever",
+      "word": "mind-in-thinking-en",
+      "stage": "achiever",
+      "text": "It may be received as something that can be put in order once one knows about it. The person may look into their own feelings, reduce the influence, and try to connect that to good results",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-en-pluralist",
+      "word": "mind-in-thinking-en",
+      "stage": "pluralist",
+      "text": "It may be received as something they can nod to, close to their own experience. At times it may also be received as meaning that, since every thought has come out of that person's mind and body, one cannot decide which is certain",
+      "basis": {
+        "items": [
+          "plu-emo-2",
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-en-strategist",
+      "word": "mind-in-thinking-en",
+      "stage": "strategist",
+      "text": "It may be received as a matter of looking at what strong feelings are telling one, and using them together with reasoned thought",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "str-body-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-in-thinking-en-construct-aware",
+      "word": "mind-in-thinking-en",
+      "stage": "construct-aware",
+      "text": "Thoughts and feelings may both look like things that repeat the same patterns while shifting. At times it may instead be the words that divide thinking from the mind that are questioned again",
+      "basis": {
+        "items": [
+          "ca-emo-1",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
       "id": "ku-self-protective",
       "word": "ku",
       "stage": "self-protective",
@@ -8656,6 +8740,102 @@
       "word": "mind-body-between",
       "stage": "unitive",
       "text": "「心」も「身体」も「間」も、境の無い所に人が引いた区切りとして受け取られるのかもしれない。区切りは、通じ合うために要るものとして、そのまま使われるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-self-protective",
+      "word": "mind-body-between-en",
+      "stage": "self-protective",
+      "text": "Rather than being seen as a between, it may be received as one lump of a condition, such as feeling unwell or being angry. The eye may go less to the gates and loops of the diagrams than to whose fault the present condition is and how to feel better",
+      "basis": {
+        "items": [
+          "sp-emo-2",
+          "sp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-conformist",
+      "word": "mind-body-between-en",
+      "stage": "conformist",
+      "text": "It may be received through sayings often heard around them, such as that one's mood is bright when one's body is in good shape. Even when a feeling that is hard for others to accept shows in the body, the person may find it hard to speak of it as their own",
+      "basis": {
+        "items": [
+          "conf-emo-2",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-expert",
+      "word": "mind-body-between-en",
+      "stage": "expert",
+      "text": "Body may be kept as body and feeling as feeling, and it may be received as a question of which explanation of the mechanism is correct. The diagrams may look like something to check for correctness by the standards of one's own specialty",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-achiever",
+      "word": "mind-body-between-en",
+      "stage": "achiever",
+      "text": "It may be received as a link of cause and effect that can be measured and verified. Once the mechanism is known, it may look like something with which to put one's physical condition and feelings in order and make use of them for one's goals",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-pluralist",
+      "word": "mind-body-between-en",
+      "stage": "pluralist",
+      "text": "It may be received as a connection felt here and now, rather than as a mechanism to be explained. Being close to the person's own experience that feelings, thoughts and bodily sensations influence one another, a diagram divided into parts may look too divided",
+      "basis": {
+        "items": [
+          "plu-emo-2",
+          "plu-body-1"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-strategist",
+      "word": "mind-body-between-en",
+      "stage": "strategist",
+      "text": "It may be received as something to approach from both sides, from feeling and from reasoning step by step. The diagrams may become one of the clues for looking at what strong feelings are telling one",
+      "basis": {
+        "items": [
+          "str-body-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-construct-aware",
+      "word": "mind-body-between-en",
+      "stage": "construct-aware",
+      "text": "The state of the body may be received as news as reliable as thought. On the other hand, both the words that divide mind from body and the diagrams that draw the between may look like things put together by people, and the person may want to take them apart as soon as they are drawn",
+      "basis": {
+        "items": [
+          "ca-body-1",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "mind-body-between-en-unitive",
+      "word": "mind-body-between-en",
+      "stage": "unitive",
+      "text": "“Mind”, “body” and “between” may all be received as divisions that people have drawn where there is no border. The divisions may be used just as they are, as something needed for understanding one another",
       "basis": {
         "items": [
           "uni-emo-2",
@@ -24153,6 +24333,53 @@
       "kind": "test"
     },
     {
+      "id": "mind-in-thinking-en",
+      "page": "mind-in-thinking-en",
+      "lang": "en",
+      "term": "\"Thinking is influenced by the mind\"",
+      "title": "How \"thinking is influenced by the mind\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"thinking is influenced by the mind\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column picks out, from the explanations Cook-Greuter (2013) gives for each stage, the places that touch on how feelings are handled, how criticism is received and how certainty is seen; Claude translated them and lined them up. The original source has no table of this form. The inference column is Claude's inference, applying the basis in the same row to this way of putting it. Within one stage, too, there can be a number of ways of receiving it.",
+        "The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "mind-in-thinking-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "mind-in-thinking-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "mind-in-thinking-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "mind-in-thinking-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "mind-in-thinking-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "mind-in-thinking-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "mind-in-thinking-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "ku",
       "page": "heart-sutra",
       "lang": "ja",
@@ -25025,6 +25252,58 @@
         {
           "stage": "unitive",
           "reading": "mind-body-between-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "mind-body-between-en",
+      "page": "consciousness-hypothesis-en",
+      "lang": "en",
+      "term": "\"Between mind and body\"",
+      "title": "How \"between mind and body\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"between mind and body\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column picks out, from the explanations Cook-Greuter (2013) gives for each stage, the places that touch on how bodily sensations, feelings and thoughts are handled, and lines them up by number and heading. The headings were given by Claude. The original source has no table of this form. The inference column is Claude's inference, applying the basis in the same row to the words \"between mind and body\".",
+        "It is at the Pluralist stage (the Individualist form, p.57) that the original source names the connection of body and mind. In the explanations of the Conformist, Expert and Achiever stages no place was found that names the connection of body and mind, so statements on how feelings are handled and how things are verified were used as the basis.",
+        "The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "mind-body-between-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "mind-body-between-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "mind-body-between-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "mind-body-between-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "mind-body-between-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "mind-body-between-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "mind-body-between-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "mind-body-between-en-unitive"
         }
       ],
       "kind": "test"

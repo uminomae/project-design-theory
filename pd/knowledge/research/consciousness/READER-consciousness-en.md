@@ -153,7 +153,7 @@ Sources: the end of the chapter "Qiwulun" (齊物論) of the *Zhuangzi* ([Chines
 
 <a id="cn-site"></a>"[What Is Consciousness?](../as/)" (in Japanese) is the entrance page for following consciousness. This site's hypotheses are placed separately on the following two pages.
 
-- [Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis.html) (in Japanese): looks, in eight figures, at a conjecture about what is happening between mind and body
+- [Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis-en.html): looks, in eight figures, at a conjecture about what is happening between mind and body
 - [Signals of Survival and Trust](survival-trust-signals-en.html): looks, from two signals, at what people use to cut out the world
 
 ## How to do it

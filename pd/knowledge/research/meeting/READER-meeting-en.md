@@ -169,7 +169,7 @@ The steps for looking at things with the five words, and an example that follows
 
 - **As a mechanism for processing emotions**: "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)" places meetings alongside nemawashi, negotiation and [conflict](conflict-en.html). They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
 - **As a place where problems and solutions meet**: "[What Is Decision-Making](decision-making.html#dm-garbage)" (in Japanese) looks at a theory of organizations in which problems, solutions and people come flowing in separately and meet in a meeting.
-- **As an analogy for consciousness**: the figure in "[Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis.html#ch-fig-1)" (in Japanese) likens the brain to a company and depicts the seat of consciousness as a meeting room.
+- **As an analogy for consciousness**: the figure in "[Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis-en.html#ch-fig-1)" likens the brain to a company and depicts the seat of consciousness as a meeting room.
 
 Of these three, the definition on this page applies to the first two. The meeting room in the third is an analogy.
 

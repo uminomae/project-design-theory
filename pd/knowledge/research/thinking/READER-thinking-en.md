@@ -531,7 +531,7 @@ The application is on hold. Whether thinking can be seen as one process of the f
 
 On the side of the mind in the same stage of processing is "[What Is Emotional Processing?](emotional-processing-en.html)", which looks at the repetition of receiving, sorting out and digesting feelings.
 
-What in thinking is changed by the state of the body, by feelings and by the mind's defenses is lined up in "[Is Thinking Influenced by the Mind?](mind-in-thinking.html)" (in Japanese).
+What in thinking is changed by the state of the body, by feelings and by the mind's defenses is lined up in "[Is Thinking Influenced by the Mind?](mind-in-thinking-en.html)".
 
 ## How to do it
 

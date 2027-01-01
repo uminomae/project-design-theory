@@ -447,6 +447,8 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `situation-analysis-en.html` | `knowledge/research/flow-patterns/READER-situation-analysis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `acceptance-names-en.html` | `knowledge/research/acceptance-names/READER-acceptance-names-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `what-is-project-design-en.html` | `knowledge/research/what-is-project-design/READER-what-is-project-design-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
+| `mind-in-thinking-en.html` | `knowledge/research/mind-in-thinking/READER-mind-in-thinking-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `consciousness-hypothesis-en.html` | `knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

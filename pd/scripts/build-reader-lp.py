@@ -3434,6 +3434,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 思考は心理の影響を受けるのかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/mind-in-thinking/READER-mind-in-thinking-en.md",
+        ROOT / "scripts/reader-mind-in-thinking-en-template.html",
+        ROOT / "reader/mind-in-thinking-en.html",
+        "flow",
+    ),
+    (
         # 創造的心理とは（工事中）。新しいものが生まれるまでの間の心の状態を見る自作ライブラリの概念ページ（2026-12-25）
         ROOT / "knowledge/research/creative-mind/READER-creative-mind.md",
         ROOT / "scripts/reader-creative-mind-template.html",
@@ -3445,6 +3452,13 @@ PAGES = [
         ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis.md",
         ROOT / "scripts/reader-consciousness-hypothesis-template.html",
         ROOT / "reader/consciousness-hypothesis.html",
+        "flow",
+    ),
+    (
+        # 心と身体の間の仮説の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis-en.md",
+        ROOT / "scripts/reader-consciousness-hypothesis-en-template.html",
+        ROOT / "reader/consciousness-hypothesis-en.html",
         "flow",
     ),
     (

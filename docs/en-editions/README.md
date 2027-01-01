@@ -90,3 +90,4 @@
 - falling-names・holding-names・naive-tdd：三つの Falling の名は仮の名。「〜になってしまう」は one ends up in、抱持は holding（*hōji*）。
 - leadership-guide・holding-guide・tdd-guide・psyche-asis-guide：目次のページの題は「Contents: …」か「…: Contents」（日本語の題の順のまま）。章へのリンクの字は、章の見出しの字を引くか、中身を一言で書く。
 - judgment-ai-era・middle-voice：中動態は the middle voice。文法の例文（梵語・ギリシャ語）は原文を残し、意味を英語で添えた。
+- mind-in-thinking・consciousness-hypothesis：仮説の図 8 枚は pjdhiro の図の画像で、題だけを英語で添えた。「私」と「我」はどちらも the I になるので、(私)・(我) を添えて分けた。「場」は、この二枚では place。

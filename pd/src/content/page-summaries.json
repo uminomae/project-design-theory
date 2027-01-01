@@ -1644,7 +1644,20 @@
     {
      "text": "上るもの → 信号"
     }
-   ]
+   ],
+   "en": {
+    "title": "Hypotheses on What Lies Between Mind and Body",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is happening between mind and body? The page looks, through figures, at what comes before a signal rises to consciousness and what comes after."
+     },
+     {
+      "label": "Current answer",
+      "text": "The figures draw consciousness as a place that signals, once selected, come up to. From what has come up it is decided what to do, and the result goes back into the next observation. The I, too, is not drawn as something settled as one from the start. There are many candidates for the I, and one of them comes out to the surface as action or speech. These are pjdhiro's hypotheses, not confirmed facts. They will go on changing."
+     }
+    ]
+   }
   },
   "reader/consciousness.html": {
    "title": "意識の定義",
@@ -5405,7 +5418,20 @@
      "label": "今の答え",
      "text": "このサイトは、思考を、体や心の信号の上で動くものとして見ています。思考に届くのは、信号や感情が処理された結果で、その途中は本人に見えにくいようです。考えることそのものが、心を守るために使われることもあります。 影響は、妨げになるだけではありません。選ぶものを絞り、考えの始まりにもなります。影響を無くすより、気づくことのほうに、できることがありそうです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Is Thinking Influenced by the Mind?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Knowledge is carried from person to person on trust, which is on the side of the mind (“What Is Trust in Knowledge?”). Then how is thinking, which uses that knowledge, connected with the mind? Even when the same person thinks about the same thing, different answers can come out on a day when they are hungry and on a day when they are calm."
+     },
+     {
+      "label": "Current answer",
+      "text": "This site sees thinking as something that moves on top of the signals of the body and the mind. What reaches thinking is the result of processing signals and emotions, and what happens on the way seems hard for the person to see. Thinking itself is sometimes used to protect the mind. The influence is not only a hindrance. It narrows down what to choose, and also becomes the beginning of a thought. There seems to be more that can be done on the side of noticing the influence than on the side of getting rid of it."
+     }
+    ]
+   }
   },
   "reader/mind-state-words.html": {
    "title": "心の状態で誤解される言葉の目次",

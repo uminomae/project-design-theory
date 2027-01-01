@@ -225,7 +225,7 @@ Sources: Akutagawa Ryūnosuke (芥川龍之介), 「蜘蛛の糸」 (The Spider'
 
 <!--OPEN-->
 
-<a id="st-site"></a>They are one of the hypotheses that "[What Is Consciousness](../as/?lang=en)" follows. The definition of the word consciousness is in "[Definition of Consciousness](consciousness-en.html)", and a conjecture about what is happening between mind and body is in "[Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis.html)" (in Japanese).
+<a id="st-site"></a>They are one of the hypotheses that "[What Is Consciousness](../as/?lang=en)" follows. The definition of the word consciousness is in "[Definition of Consciousness](consciousness-en.html)", and a conjecture about what is happening between mind and body is in "[Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis-en.html)".
 
 The page "What I Want to Call Love-Driven Development β" places these two signals at the entrance to looking at how the driving source is felt inside the person ("[People cut out the world with signals of survival and trust](love-driven-dev-en.html#people-cut-out-the-world-with-signals-of-survival-and-trust)").
 
