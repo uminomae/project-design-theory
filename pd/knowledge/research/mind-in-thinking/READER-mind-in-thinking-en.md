@@ -80,7 +80,7 @@ If what arrives from the lower layers changes, thoughts change too. The analogy 
 |---|---|---|
 | The state of the body | The breadth one can think in. How the other person looks | [What Is Ability? The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions-en.html#td-body); [Signals of Survival and Trust](survival-trust-signals-en.html#ldd-body) |
 | Emotions | What one chooses. What one is spared having to choose | [What Is Decision-Making?](decision-making.html#dm-emotion) (in Japanese) |
-| The mind's protection | What one thinks for | [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese) |
+| The mind's protection | What one thinks for | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 | Personality | One's usual way of reading events | [What Is Personality?](personality-en.html#pe-defense-view) |
 | Stage of development | What one can make an object of thought. How words are taken | [What Are Developmental Stages?](developmental-stages-en.html); [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese) |
 | Trust | What one checks, and what one takes in without checking | [What Is Trust](trust-en.html#ldd-discern); [What Is Trust in Knowledge?](knowledge-trust-en.html) |
@@ -147,7 +147,7 @@ pjdhiro gives two things that are important for the mind to grow.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think two things are important for mental growth: active things that point at the mind, like cognitive behavioral therapy, shikan or metacognition; and being in situations that undo defense, like empathy and relationships of trust. So much so that I think those two alone are enough.
 
-(an excerpt from “[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#ldd-holding)” (in Japanese))
+(an excerpt from “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#ldd-holding)”)
 
 Placed on thinking, it might become the following (it was Claude who placed it).
 
@@ -377,6 +377,6 @@ Of the research, only the main points were placed. James's text was read in the 
 - Cook-Greuter, S. R. (2013). [Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf). Used here: p.3
 - Dadomo, H., et al. (2016). Schema Therapy for Emotional Dysregulation: Theoretical Implication and Clinical Applications. *Frontiers in Psychology*, 7, 1987. [DOI 10.3389/fpsyg.2016.01987](https://doi.org/10.3389/fpsyg.2016.01987)
 - MacCormack, J. K., & Lindquist, K. A. (2019). Feeling hangry? When hunger is conceptualized as emotion. *Emotion*, 19(2), 301–319. [DOI 10.1037/emo0000422](https://doi.org/10.1037/emo0000422). Used here: Study 3
-- The bibliographic details of Aesop's “The Fox and the Grapes” and of Gendlin are in “[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)” (in Japanese) and “[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities.html#ia-felt)” (in Japanese)
+- The bibliographic details of Aesop's “The Fox and the Grapes” and of Gendlin are in “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)” and “[Where thought, psyche, and bodily knowing cannot be separated](inseparable-abilities.html#ia-felt)” (in Japanese)
 
 </details>

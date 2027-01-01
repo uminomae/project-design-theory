@@ -69,7 +69,7 @@ Sources: Riso, D. R., & Hudson, R. (1996) (checked in the text. It can be read f
 
 In explanations of the Enneagram, each of the nine types is introduced as having a root fear and a root desire ("basic fear" and "basic desire" in the original, by Alexander and Schnipke). The table for each type is in "[What Is the Enneagram?](enneagram-en.html#what-has-been-said-of-the-enneagram-until-now)".
 
-Perry's Defense Mechanism Rating Scales distinguish the levels of defense by what the mind is protected from and how. That ordering is in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#守りたい心の弱点には体系がある)" (in Japanese).
+Perry's Defense Mechanism Rating Scales distinguish the levels of defense by what the mind is protected from and how. That ordering is in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#the-weak-points-one-wants-to-protect-have-a-system)".
 
 <details><summary>Sources</summary>
 
@@ -223,7 +223,7 @@ From here, the plan is to bring out the fear in each personality disorder, apply
 
 - [What Is Personality?](personality-en.html): an overview of the ways of seeing personality
 - [What Is the Enneagram?](enneagram-en.html): the nine types and the table of root fears, and the names of Riso's levels
-- [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): the levels of defense, and the ways of dividing by type and by how strong the defense is
+- [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): the levels of defense, and the ways of dividing by type and by how strong the defense is
 - [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): the image of the sea, and the view that combines stages and defenses
 - [Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html): the list of the kinds of fear (the kinds of holes one wants to protect), and the sketch that connects four views by fear
 

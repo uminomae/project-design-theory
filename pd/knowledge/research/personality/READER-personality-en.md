@@ -51,7 +51,7 @@ The dictionary of psychology of the American Psychological Association defines p
 
 Personality is seen as a whole in movement, shaped by many things: heredity and constitution, upbringing, identification with the people and groups close by, the values and roles of a culture, and major experiences and relationships. The entry also says that theories differ in how they explain structure and development, but agree that personality is one of the things that determine behavior.
 
-Within “lasting” in the dictionary's definition one can find the side of pjdhiro's view that “the same pattern of processing seems to run in similar situations” (this page's reading). The relation between defense and personality is looked at in the chapter “Personality can also be called the tendency of defense” of [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#性格は防衛の傾向とも言える) (in Japanese).
+Within “lasting” in the dictionary's definition one can find the side of pjdhiro's view that “the same pattern of processing seems to run in similar situations” (this page's reading). The relation between defense and personality is looked at in the chapter “Personality can also be called the tendency of defense” of [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#personality-can-also-be-called-the-tendency-of-defense).
 
 <details><summary>Sources</summary>
 
@@ -93,7 +93,7 @@ The shape of the traits for each disorder was mostly as the theory predicted. Fo
 
 On the other hand, there were notable exceptions, and even among the results that were as predicted, some depended on the instrument used for measuring. For example, obsessive-compulsive personality disorder had a positive relation with the lower-level traits of conscientiousness, but this result, the authors write, was almost limited to studies that measured the disorder with the MCMI-III or the SNAP.
 
-The view from the psychoanalytic current that lines up types on levels of severity of personality is looked at in the chapter “Levels of severity, and the types lined up on them” of [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#重さの水準とその上に並ぶ型) (in Japanese).
+The view from the psychoanalytic current that lines up types on levels of severity of personality is looked at in the chapter “Levels of severity, and the types lined up on them” of [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#levels-of-severity-and-the-types-lined-up-on-them).
 
 <details><summary>Sources</summary>
 
@@ -288,7 +288,7 @@ Sources: [Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455
 
 <details><summary>PDM — the line of connecting, and the line of defining oneself</summary>
 
-The second edition of the diagnostic manual on the psychoanalytic side (PDM) looks at personality by both the level of organization and the style (type). The view by levels is looked at in [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#重さの水準とその上に並ぶ型) (in Japanese). Here the page looks at Blatt's model of “two polarities”, which entered into the view of types.
+The second edition of the diagnostic manual on the psychoanalytic side (PDM) looks at personality by both the level of organization and the style (type). The view by levels is looked at in [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#levels-of-severity-and-the-types-lined-up-on-them). Here the page looks at Blatt's model of “two polarities”, which entered into the view of types.
 
 In this model, the development of the mind goes forward with two lines supporting each other.
 
@@ -372,7 +372,7 @@ There are also places that are not yet understood.
 
 | Page | Which part of personality it looks at |
 |---|---|
-| [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#性格は防衛の傾向とも言える) (in Japanese) | How one protects. It sees personality as the strength and tendencies of defense |
+| [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#personality-can-also-be-called-the-tendency-of-defense) | How one protects. It sees personality as the strength and tendencies of defense |
 | [What Are the Kinds of Fear?](protected-holes-en.html#how-are-the-stages-of-development-and-personality-connected-by-fear) | What one protects. It sees the types of personality as differences in the weak places (holes) one wants to protect |
 | [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html#when-the-mind-is-likened-to-the-sea-holes-rocks-and-vortices-can-be-seen) | How the two are connected. It sees the holes, the rocks that protect them, and the vortices and bundles of currents born there, in one image |
 | [People Side of Current State Analysis](psyche-asis-en.html#pa-81) | How to use it. It matches events against personality, and takes this as a clue to what is being protected |

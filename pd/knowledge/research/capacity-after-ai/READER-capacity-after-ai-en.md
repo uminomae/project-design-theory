@@ -187,7 +187,7 @@ If so, the measures of the mind's capacity that make a difference may be the fol
 Among these, why is it hard to take in one's own mistakes?
 
 - Because admitting a mistake feels like losing self-respect or face: This comes from research on organizations by Schein and Edmondson (“[What Is Psychological Safety](psychological-safety-en.html#scheins-1995-two-anxieties)”).
-- Because the mind moves to protect itself: The act of protecting oneself is not in itself a bad thing. Still, the firmer the mind's protection, the harder it is to accept a mistake (“[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)” (in Japanese)).
+- Because the mind moves to protect itself: The act of protecting oneself is not in itself a bad thing. Still, the firmer the mind's protection, the harder it is to accept a mistake (“[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)”).
 
 AI may reduce the effort it takes to find mistakes. Even so, the pain felt when one's own mistake comes into view is something no one else can carry.
 
@@ -222,7 +222,7 @@ The following pages on this site bear on the question raised here. They cannot b
 
 <b>Recognizing the workings of protection (how much of one's own error one can take in)</b>
 
-- [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): A page that looks at how the mind protects itself in terms of what it protects itself from and how it does so.
+- [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): A page that looks at how the mind protects itself in terms of what it protects itself from and how it does so.
 - [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): How ways of protecting oneself show up differently at different stages of the mind's development.
 - [What Are Developmental Stages?](developmental-stages-en.html): Why do different people take the same words to mean different things?
 - [What Is Anxiety](anxiety.html) (in Japanese): Anxiety as a feeling that arises where protection falls away.

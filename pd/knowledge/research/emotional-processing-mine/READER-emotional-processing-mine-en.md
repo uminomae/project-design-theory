@@ -115,7 +115,7 @@ This is the place where the emotion received changes form inside the mind.
 
 | What happens | Concept |
 |---|---|
-| The mind's protection loosens | [Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある) (in Japanese) |
+| The mind's protection loosens | [Defenses sometimes loosen](defense-mechanisms-en.html#defense-sometimes-loosens) |
 | Weakness and badness, too, are accepted as things that are there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Self-Acceptance?](self-acceptance.html) (in Japanese); [Reading Kinds of Acceptance by Depth](acceptance-names-en.html) |
 | One goes on holding the not-knowing and the discomfort, as they are | [What Is Holding (Hōji)?](holding-en.html); [What Is Anxiety](anxiety.html) (in Japanese) |
 | What was pointed at as "that" (ソレ, *sore*) and divided off is wrapped, as if bundled together, and becomes a concept | — |
@@ -130,7 +130,7 @@ This is the place where the emotion received changes form inside the mind.
 
 | What happens | Concept |
 |---|---|
-| Badness is forgiven and weakness is saved | [What Are Forgiveness and Salvation?](forgiveness-salvation.html) (in Japanese) |
+| Badness is forgiven and weakness is saved | [What Are Forgiveness and Salvation?](forgiveness-salvation-en.html) |
 | Value is sensed from intricate movements of the mind | [What Is Value?](value-en.html) |
 | 🚧 Under construction (where one can tell that it has been digested) | — |
 
@@ -163,7 +163,7 @@ This is the place where the emotion that has been processed, and the emotion tha
 
 | What happens | Concept |
 |---|---|
-| It leaks out as projection and acting out | [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese) |
+| It leaks out as projection and acting out | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 | It accumulates | 🚧 Under construction |
 
 </div>

@@ -149,7 +149,7 @@ Kegan sees the form of knowing as a balance of subject and object. An object is 
 
 Taking in without checking, confidence staying high even when errors are mixed in, and not noticing the shift may also be readable as movements of the mind's protection. What the experiments measured is differences between groups, and overlaying the mind's protection is this page's reading.
 
-Denial, which does not acknowledge a part of reality, and idealization, which sees only the good side and sees it as larger than it is, are looked at in [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese). That one may be relying on something else while, inside oneself, it still feels like trust is looked at in the chapter “[Why are feelings similar to trust hard to tell apart?](trust-en.html#ldd-discern)” of “What Is Trust?”.
+Denial, which does not acknowledge a part of reality, and idealization, which sees only the good side and sees it as larger than it is, are looked at in [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html). That one may be relying on something else while, inside oneself, it still feels like trust is looked at in the chapter “[Why are feelings similar to trust hard to tell apart?](trust-en.html#ldd-discern)” of “What Is Trust?”.
 
 Shaw and Nave do not write of this tendency in terms of defense, and neither does Osmani. Overlaying the two here is this page's own application.
 

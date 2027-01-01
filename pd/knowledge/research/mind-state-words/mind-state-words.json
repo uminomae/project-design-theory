@@ -16742,6 +16742,109 @@
       }
     },
     {
+      "id": "forgiveness-salvation-en-self-protective",
+      "word": "forgiveness-salvation-en",
+      "stage": "self-protective",
+      "text": "Forgiving may be received as giving up on getting even and taking a loss. Being forgiven may look like being put in the other person's debt",
+      "basis": {
+        "items": [
+          "sp-def",
+          "sp-oth-1",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "forgiveness-salvation-en-conformist",
+      "word": "forgiveness-salvation-en",
+      "stage": "conformist",
+      "text": "Forgiveness may be received as a rule that a good person keeps. Feelings of still being angry may easily be treated as if they were not there",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-emo-1",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "forgiveness-salvation-en-expert",
+      "word": "forgiveness-salvation-en",
+      "stage": "expert",
+      "text": "Whether one can forgive may be received as something decided by who was right. As long as the mistake is not admitted, there may seem to be no reason to forgive",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-oth-1",
+          "exp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "forgiveness-salvation-en-achiever",
+      "word": "forgiveness-salvation-en",
+      "stage": "achiever",
+      "text": "Forgiveness may be received as a choice for putting the past in order and moving forward. At times the person may feel guilty about being slow to forgive",
+      "basis": {
+        "items": [
+          "ach-dep",
+          "ach-emo-1",
+          "ach-self-1"
+        ]
+      }
+    },
+    {
+      "id": "forgiveness-salvation-en-pluralist",
+      "word": "forgiveness-salvation-en",
+      "stage": "pluralist",
+      "text": "It may be received that feelings of being unable to forgive, too, each have their reasons. The person may be concerned about whom the words that ask for forgiveness are making put up with things",
+      "basis": {
+        "items": [
+          "pl-oth-5",
+          "pl-rules-2",
+          "pl-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "forgiveness-salvation-en-strategist",
+      "word": "forgiveness-salvation-en",
+      "stage": "strategist",
+      "text": "It may be received starting from the point that oneself, too, can be on the side that hurts and on the side that is hurt. The person may see that the feeling of being unable to forgive and the feeling of wanting to forgive may be there together",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "str-emo-1",
+          "str-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "forgiveness-salvation-en-construct-aware",
+      "word": "forgiveness-salvation-en",
+      "stage": "construct-aware",
+      "text": "The division into the one who forgives and the one who is forgiven may look like something one's own mind has made. The person may see that a wound can also become a path to being deeply with others",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-oth-5",
+          "ca-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "forgiveness-salvation-en-unitive",
+      "word": "forgiveness-salvation-en",
+      "stage": "unitive",
+      "text": "Before forgiving or not forgiving, what happened and the people who are there may be accepted just as they are",
+      "basis": {
+        "items": [
+          "un-self-2",
+          "un-conflict"
+        ]
+      }
+    },
+    {
       "id": "uml-self-protective",
       "word": "uml",
       "stage": "self-protective",
@@ -29409,6 +29512,58 @@
         {
           "stage": "unitive",
           "reading": "forgiveness-salvation-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "forgiveness-salvation-en",
+      "page": "forgiveness-salvation-en",
+      "lang": "en",
+      "term": "\"Forgiveness and salvation\"",
+      "title": "How \"forgiveness and salvation\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How forgiveness and salvation may be received (inference)"
+      },
+      "notes": [
+        "This table infers, on the basis of the descriptions of the stages in Cook-Greuter (2013), how the term \"forgiveness and salvation\" may be received.",
+        "For the basis, statements on how people are seen, how people protect themselves, how emotions are handled, and so on were used. The original source does not directly state how the term \"forgiveness and salvation\" is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to forgiveness and salvation. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "forgiveness-salvation-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "forgiveness-salvation-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "forgiveness-salvation-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "forgiveness-salvation-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "forgiveness-salvation-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "forgiveness-salvation-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "forgiveness-salvation-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "forgiveness-salvation-en-unitive"
         }
       ],
       "kind": "test"

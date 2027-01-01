@@ -345,7 +345,7 @@ The third is an example in which how the same person looks shifts from someone t
 
 <details><summary>Note — how to read the table</summary>
 
-What is in the table is Claude's inference, not something confirmed by research. The "protecting" row took as its clue a defense that sees the good side and the bad side separately ([idealization and devaluation](defense-mechanisms.html), in Japanese). It is not a table that divides people into four types, but a table of states that the same person moves among.
+What is in the table is Claude's inference, not something confirmed by research. The "protecting" row took as its clue a defense that sees the good side and the bad side separately ([idealization and devaluation](defense-mechanisms-en.html)). It is not a table that divides people into four types, but a table of states that the same person moves among.
 
 </details>
 

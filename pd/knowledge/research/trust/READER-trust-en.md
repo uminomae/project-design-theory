@@ -344,7 +344,7 @@ The previous chapter saw that after an expectation is betrayed, people despair, 
 
 <strong>pjdhiro's view (translated by Claude):</strong> Kübler-Ross's "acceptance of death" sets the psychological changes of the dying as five stages: "denial", "anger", "bargaining", "depression", "acceptance". I think this fits quite well for "acceptance" other than of death too. And a person named Shinya Nitta holds that recovery from social withdrawal proceeds "expectation", "conceit", "meddling", "being betrayed", "resignation". Anger produces withdrawal. In bargaining, predictions of the future such as anticipation and wariness come in. When betrayed, one becomes depressed. Acceptance is achieved by giving up, by letting go. I think the two are similar.
 
-The move from "being betrayed" to "resignation" in Nitta's sequence that pjdhiro cites corresponds to acceptance, among the three that follow a betrayed expectation (despair, blaming others, acceptance). pjdhiro later restated what these two sequences point to from the side of expectation and defense (on levels of defense, see the table in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準)", in Japanese).
+The move from "being betrayed" to "resignation" in Nitta's sequence that pjdhiro cites corresponds to acceptance, among the three that follow a betrayed expectation (despair, blaming others, acceptance). pjdhiro later restated what these two sequences point to from the side of expectation and defense (on levels of defense, see the table in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense)").
 
 <strong>pjdhiro's view (translated by Claude):</strong> Expectation is useful when starting to move, but it often ends in disappointment, and one is let down. But from there one sets out toward acceptance. I think this means psychological defense loosening and moving toward mature defense.
 
@@ -378,7 +378,7 @@ To read the originals: Maslow's paper can be read in full in York University's C
 
 <!--LENS:Viewpoint 2|Anxiety, and faith and idealization, seen from the viewpoint of psychological defense mechanisms-->
 
-As seen in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese), the mind has moves that protect it from anxiety and pain, and psychoanalysis has called them defense mechanisms. Freud wrote of religious ideas from the side of wishes arising from human helplessness (1927), and Klein counts idealization among the early moves that protect against anxiety (1946). In the three chapters that follow, we first look at what anxiety is, then at faith and idealization from the side of the moves that protect one's own weakness and the anxiety that wells up there.
+As seen in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)", the mind has moves that protect it from anxiety and pain, and psychoanalysis has called them defense mechanisms. Freud wrote of religious ideas from the side of wishes arising from human helplessness (1927), and Klein counts idealization among the early moves that protect against anxiety (1946). In the three chapters that follow, we first look at what anxiety is, then at faith and idealization from the side of the moves that protect one's own weakness and the anxiety that wells up there.
 
 <!--/LENS-->
 
@@ -458,7 +458,7 @@ In November of that year, Camping wrote on the network's site that God had guide
 
 What Freud separated was not whether what is believed is correct, but where the way of believing comes from. On that basis Freud wrote that an illusion does not seek confirmation of what it believes.
 
-In the same book Freud also writes that the wish-illusions of religion are accompanied by a move that does not acknowledge reality. It is one of the mind's defenses, which psychoanalysis has called denial (for its place among the levels, see the table on the separate page "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準)", in Japanese). Camping's re-reading in November has the shape of this denial.
+In the same book Freud also writes that the wish-illusions of religion are accompanied by a move that does not acknowledge reality. It is one of the mind's defenses, which psychoanalysis has called denial (for its place among the levels, see the table on the separate page "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense)"). Camping's re-reading in November has the shape of this denial.
 
 When the failure is moved over to the side of a "meaning" that cannot be checked, what was believed can no longer fail. pjdhiro sees denial as found quite often, not only in matters of faith. By contrast, Stockdale in the chapter "[How do expectation and trust differ?](#ldd-expect)" did not let go of the belief that he would get out, and did not look away from the harsh reality.
 
@@ -540,7 +540,7 @@ To read the originals: Klein's paper is in *Merani Kurain chosakushū 4: Mōsōt
 
 <!--LENS:Viewpoint 3|Reassurance, dependence and attachment, seen from the viewpoint of theories of the mother–child relationship-->
 
-Winnicott and Bowlby wrote, from the relationship between an infant and the person who cares for it, about what people count on and by what they feel protected. These are theories on the side that loosens protection, like empathy and holding ("[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛はゆるむことがある)", in Japanese). In the two chapters that follow, reassurance and dependence, and attachment, are seen from the side of this relationship.
+Winnicott and Bowlby wrote, from the relationship between an infant and the person who cares for it, about what people count on and by what they feel protected. These are theories on the side that loosens protection, like empathy and holding ("[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#defense-sometimes-loosens)"). In the two chapters that follow, reassurance and dependence, and attachment, are seen from the side of this relationship.
 
 <!--/LENS-->
 
@@ -680,9 +680,9 @@ About evil and weakness, and forgiveness and salvation, in the figure, pjdhiro s
 
 In Shinya Nitta's original text, apology is at the core of the ring of forgiveness (the processing of anger), and gratitude is written as the state of mind when a dying person's apologetic self and grandiose self work at the same time (in the passage dealing with dying people). The grandiose self is a self that appears on the side of the ring of salvation (the processing of misery).
 
-Forgiveness and salvation are words that religion has taken as its theme from the start. In the Christian tradition there is a way of writing that treats sin as an illness in need of a physician; Augustine, for example, writes in two layers of releasing someone without charging them with the sin (forgiveness) and of healing, over time, the weakness that remains even after being forgiven (salvation). Kierkegaard calls despair a sickness of the spirit, and, leaving aside the case of not being aware of having a self, divides despair in the strict sense into two forms: the weakness of not willing to be oneself, and the defiance of willing to be oneself by one's own power. There are also traditions that write apology and forgiveness as a pair (the Pali Canon, Maimonides), and a tradition that places the response of the one saved in gratitude (the *Tannishō*). In more detail, these are read side by side with Nitta's theory on the separate page "[What Are Forgiveness and Salvation?](forgiveness-salvation.html)" (in Japanese).
+Forgiveness and salvation are words that religion has taken as its theme from the start. In the Christian tradition there is a way of writing that treats sin as an illness in need of a physician; Augustine, for example, writes in two layers of releasing someone without charging them with the sin (forgiveness) and of healing, over time, the weakness that remains even after being forgiven (salvation). Kierkegaard calls despair a sickness of the spirit, and, leaving aside the case of not being aware of having a self, divides despair in the strict sense into two forms: the weakness of not willing to be oneself, and the defiance of willing to be oneself by one's own power. There are also traditions that write apology and forgiveness as a pair (the Pali Canon, Maimonides), and a tradition that places the response of the one saved in gratitude (the *Tannishō*). In more detail, these are read side by side with Nitta's theory on the separate page "[What Are Forgiveness and Salvation?](forgiveness-salvation-en.html)".
 
-The movement by which the mind protects itself from anxiety and pain (defense) is looked at in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese). The side of loosening the guard, accepting one's own weakness and evil, and processing emotions is seen in the chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)" of "Love-Driven Development: Training and Practice".
+The movement by which the mind protects itself from anxiety and pain (defense) is looked at in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)". The side of loosening the guard, accepting one's own weakness and evil, and processing emotions is seen in the chapter "[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)" of "Love-Driven Development: Training and Practice".
 
 </details>
 
@@ -772,7 +772,7 @@ Whether similar feelings can be told apart also connects to the stages. As seen 
 
 ### Seen by personality
 
-pjdhiro sees personality as something that can also be called the strength and tendencies of psychological defense ("[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#ldd-defense)", in Japanese). pjdhiro also gave justice, perfection, affection, value, creativity, knowledge, diversity, joy, power and peace as examples of objects for which one selects "good" and fixes it (the chapter "[How do idealization and trust differ?](#ldd-idealize)").
+pjdhiro sees personality as something that can also be called the strength and tendencies of psychological defense ("[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#ldd-defense)"). pjdhiro also gave justice, perfection, affection, value, creativity, knowledge, diversity, joy, power and peace as examples of objects for which one selects "good" and fixes it (the chapter "[How do idealization and trust differ?](#ldd-idealize)").
 
 pjdhiro also offers the view of what each personality tends to take as its object (power, justice, peace and so on). The objects in which one readily places trust or reassurance may differ by personality.
 

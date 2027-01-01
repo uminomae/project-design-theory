@@ -127,7 +127,7 @@ This process of individuation in Jung was also what led pjdhiro to this view.
 
 <strong>pjdhiro's experience (translated by Claude):</strong> The time I noticed self-realization and self-acceptance in a way that sank in was when I learned of Jung's process of individuation. Together with the psychological defense mechanisms of psychoanalytic theory, it gave me a hint. The experience came first, and those phenomena were described accurately and in detail.
 
-The order is this: the view was not made by reading theories; rather, the descriptions of Jung's process of individuation, and of the workings by which the mind protects itself (defense mechanisms), gave names to an experience that had come first. The workings of defense themselves are looked at in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese).
+The order is this: the view was not made by reading theories; rather, the descriptions of Jung's process of individuation, and of the workings by which the mind protects itself (defense mechanisms), gave names to an experience that had come first. The workings of defense themselves are looked at in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)".
 
 The psychologist Ryff drew out six aspects of a good state of mind from the overlap of theories that had discussed self-actualization, individuation, full functioning and optimal development. One of them is self-acceptance. A person high in self-acceptance, Ryff writes, acknowledges and accepts multiple aspects of themselves, including good and bad qualities. Which theories the six aspects were drawn from is looked at in "[What Is Psychological Well-Being?](psychological-well-being-en.html)". What the term self-acceptance has pointed to in theories other than Ryff's is looked at in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese).
 
@@ -135,7 +135,7 @@ The psychotherapist Ellis wrote that one can choose to accept oneself unconditio
 
 What Jung, Ryff and Ellis share is that what is accepted includes not only the good parts but also the bad and weak ones. In this view, to accept a self from which the bad parts have been cut off is not to have accepted. Here even the form of the words is close to pjdhiro's "accepting weakness, and badness".
 
-The words of traditions that have tried to handle one's own badness and weakness without relying on defenses are looked at in "[What Are Forgiveness and Salvation?](forgiveness-salvation.html)" (in Japanese).
+The words of traditions that have tried to handle one's own badness and weakness without relying on defenses are looked at in "[What Are Forgiveness and Salvation?](forgiveness-salvation-en.html)".
 
 <details><summary>Sources</summary>
 
@@ -253,7 +253,7 @@ In a review that brought together 39 studies of adolescents, authenticity genera
 
 For the order accept → the defenses loosen → the self appears, there are theories pointing in the same direction both in clinical practice and in experiment. However, what Rogers and Beisser write goes only as far as saying that when one accepts, one changes. Placing between the two a step in which the defenses loosen is this page's view.
 
-Also, what Sherman and Cohen had people affirm was not weakness itself but their own worth in a place other than the weakness. Whether accepting weakness itself loosens the defenses in the same way has not yet been checked. The workings of defense themselves are looked at in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese).
+Also, what Sherman and Cohen had people affirm was not weakness itself but their own worth in a place other than the weakness. Whether accepting weakness itself loosens the defenses in the same way has not yet been checked. The workings of defense themselves are looked at in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)".
 
 <details><summary>Sources</summary>
 

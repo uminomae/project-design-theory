@@ -213,7 +213,7 @@ This arrangement was made by Claude from reading the descriptions in the origina
 
 <a id="nk-empathy"></a>The first is empathy. The yardstick is two chapters of Part 4 of Love-Driven Development.
 
-The chapter "[Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある)" (in Japanese) of "What Are Psychological Defense Mechanisms?" takes the way of listening that Rogers, of client-centered therapy, called empathy (listening carefully to what the other says, and returning it slightly reworded) as an example of the side that undoes the mind's protection and embraces. It then sees that mental growth needs not only the embracing side but also a side that points to what is there: observing one's own mind as an object. The chapter writes of these two, in pjdhiro's words, as "separation and inclusion".
+The chapter "[Defenses sometimes loosen](defense-mechanisms-en.html#defense-sometimes-loosens)" of "What Are Psychological Defense Mechanisms?" takes the way of listening that Rogers, of client-centered therapy, called empathy (listening carefully to what the other says, and returning it slightly reworded) as an example of the side that undoes the mind's protection and embraces. It then sees that mental growth needs not only the embracing side but also a side that points to what is there: observing one's own mind as an object. The chapter writes of these two, in pjdhiro's words, as "separation and inclusion".
 
 "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)" looks, through psychoanalytic theories (Freud's transference, Klein's object relations, Jung's archetypes), at how some part of what a person feels toward another comes not from the other in front of them but from patterns already within the person.
 
@@ -290,7 +290,7 @@ Nonaka, I., Toyama, R. & Konno, N. (2000) ([DOI](https://doi.org/10.1016/S0024-6
 
 <!--OPEN-->
 
-<a id="nk-care"></a>The third is care. The yardstick is the same as for empathy, the chapter "[Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある)" (in Japanese) of "What Are Psychological Defense Mechanisms?".
+<a id="nk-care"></a>The third is care. The yardstick is the same as for empathy, the chapter "[Defenses sometimes loosen](defense-mechanisms-en.html#defense-sometimes-loosens)" of "What Are Psychological Defense Mechanisms?".
 
 That chapter looks at the embracing side of situations that undo protection through the "holding" of Winnicott, a pediatrician and psychoanalyst. Winnicott used that name not only for holding the body but for the whole of the provision surrounding an infant, and wrote of it as something that can be counted on, though not in the way of a machine: it can be counted on in a way that includes empathy for the other.
 
@@ -409,7 +409,7 @@ The previous part saw that the steps missing from the five words are all on the 
 
 <a id="nk-mind"></a>Why do theories of management not turn out as they say? The yardstick is the chapters in Part 4 of Love-Driven Development that set out premises about the mind.
 
-The page "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese) sees the movements by which the mind protects itself from anxiety and pain (defense mechanisms) as coping reactions that work where the person cannot see them and that cannot be chosen. In this view, the leanings called personality are also the strength and tendency of that protection.
+The page "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)" sees the movements by which the mind protects itself from anxiety and pain (defense mechanisms) as coping reactions that work where the person cannot see them and that cannot be chosen. In this view, the leanings called personality are also the strength and tendency of that protection.
 
 The chapter "[What looks threatening, and how one protects oneself, changes with the stage](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)" of "What Are Developmental Stages?" looks, through stages of development, at how the same event looks like a threat to one person and does not to another. The detail and complexity a person can handle differ from stage to stage.
 
@@ -421,7 +421,7 @@ When that had been confirmed, pjdhiro gave this as the reason Love-Driven Develo
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think the reason I wrote so much, in such detail, in the psychology part is that misunderstanding there has a large effect. For living one's life, shallow explanatory articles are enough for quantum theory and relativity, and one's judgment does not go wrong; and the findings of management studies are overflowing in services such as consulting. On the other hand, what makes a fatal difference is the stages of ego development and defense mechanisms, where both how things are taken and how they are interpreted become the exact opposite. If anything, it feels as though psychoanalytic theory and developmental theory are what I had no choice but to explore, because Nonaka does not explain them.
 
-Detailed explanations of defense mechanisms and the stages of development are on the separate pages "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese) and "[What Are Developmental Stages?](developmental-stages-en.html)".
+Detailed explanations of defense mechanisms and the stages of development are on the separate pages "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)" and "[What Are Developmental Stages?](developmental-stages-en.html)".
 
 <details><summary>More — even when a reading from a lower stage is applied, it still makes sense</summary>
 
@@ -635,7 +635,7 @@ So the points to watch out for when aiming for Nonaka's ideal lie not in looking
 |---|---|---|
 | Do the words have brakes? | Whether it still makes sense when the word is replaced with a reading from an earlier stage (fusion, meddling, idealization or expectation, the values of a faction) | [What looks threatening, and how one protects oneself, changes with the stage](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage) |
 | Is there a step of separating? | Whether only the embracing side is left. Whether what has dropped out is the side where the mind does not go as one wishes | [What shape does creation take?](ldd-creation-en.html) |
-| From whose stage are they read? | Whether the direction of the words and the stage of the person using them match. Whether, even when they are used to pull people back, one can still say it is just as the ideal says | [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese) |
+| From whose stage are they read? | Whether the direction of the words and the stage of the person using them match. Whether, even when they are used to pull people back, one can still say it is just as the ideal says | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 | Do they face the same way as their sources? | Whether the sources attached to the words say the same thing. Whether they write the opposite | (Checking against the originals Nonaka cited) |
 | Are the conditions written? | Whether the conditions under which the norm holds (employment continuing, people sharing some of the same work, and so on) are written together with the norm. Whose way of working, and of what time, those conditions belong to | [Love-Driven Development: What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html) |
 | Is the problem answered with a mechanism? | Whether the answer to the problem consists only of past examples and a hoped-for picture | The fold-out section "[profit, and the question of the long term](business-words-en.html#ldd-profit)" in the chapter on the words of business |
@@ -707,4 +707,4 @@ Of Ikujiro Nonaka's papers discussing knowledge creation (SECI, ba, the knowledg
 
 The eight papers: Nonaka 1994 ([DOI](https://doi.org/10.1287/orsc.5.1.14)) / Nonaka, Umemoto & Senoo 1996 ([DOI](https://doi.org/10.1016/0160-791X(96)00001-2)) / Nonaka, Toyama & Konno 2000 ([DOI](https://doi.org/10.1016/S0024-6301(99)00115-6)) / Nonaka, Toyama & Nagata 2000 ([DOI](https://doi.org/10.1093/icc/9.1.1)) / Nonaka & Toyama 2003 ([DOI](https://doi.org/10.1057/palgrave.kmrp.8500001)) / Nonaka & Toyama 2005 ([DOI](https://doi.org/10.1093/icc/dth058)) / Nonaka & von Krogh 2009 ([DOI](https://doi.org/10.1287/orsc.1080.0412)) / Nonaka & Takeuchi 2021 ([DOI](https://doi.org/10.1016/j.lrp.2021.102070))
 
-Related pages: [What I Want to Call Love-Driven Development β](love-driven-dev-en.html) (defenses and stages in Part 4) / [Love-Driven Development: Training and Practice](ldd-practice-en.html) / [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html) (the fold-out section on Nonaka's knowledge creation) / [What Is Empathy](empathy.html) (in Japanese) / [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese) / [What Are Developmental Stages?](developmental-stages-en.html) / [What Is Psychological Safety](psychological-safety-en.html)
+Related pages: [What I Want to Call Love-Driven Development β](love-driven-dev-en.html) (defenses and stages in Part 4) / [Love-Driven Development: Training and Practice](ldd-practice-en.html) / [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html) (the fold-out section on Nonaka's knowledge creation) / [What Is Empathy](empathy.html) (in Japanese) / [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) / [What Are Developmental Stages?](developmental-stages-en.html) / [What Is Psychological Safety](psychological-safety-en.html)

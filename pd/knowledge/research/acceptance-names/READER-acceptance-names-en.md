@@ -60,13 +60,13 @@ pjdhiro sees a gradation in acceptance, from simply having no choice but to acce
 
 </div>
 
-<strong>Denial:</strong> This is a defense that keeps what happened from being acknowledged as something that happened. Research on defenses places it at an immature level (the table in “[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準)” (in Japanese)). If it continues without reality being faced, the cost grows.
+<strong>Denial:</strong> This is a defense that keeps what happened from being acknowledged as something that happened. Research on defenses places it at an immature level (the table in “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense)”). If it continues without reality being faced, the cost grows.
 
 Still, many people probably think “That can't be true” when they hear unexpected news. Kübler-Ross also placed denial first among the five stages on the way to acceptance of death. The problem is staying there.
 
 <strong>Escaping reality:</strong> This is a defense that keeps one from looking at something one vaguely knows. Unlike in denial, there is some awareness of what happened. Here too, the longer it continues, the harder it becomes to take action.
 
-Stepping away is not always bad. Research distinguishes two kinds of escape, one that seeks pleasant feelings and one that suppresses troubling thoughts or feelings (“[Escape can take two directions](defense-mechanisms.html#dfm-escape)” (in Japanese)). Escaping reality as described on this page is closer to the latter. If there is a return after stepping away, it might be called rest.
+Stepping away is not always bad. Research distinguishes two kinds of escape, one that seeks pleasant feelings and one that suppresses troubling thoughts or feelings (“[Escape can take two directions](defense-mechanisms-en.html#dfm-escape)”). Escaping reality as described on this page is closer to the latter. If there is a return after stepping away, it might be called rest.
 
 <strong>Reluctant acknowledgment:</strong> Reality is acknowledged. But the feelings have not accepted it. It is accepted because there is no choice but to accept it. In a broad sense, this too can be called acceptance. The next step can also be taken from here.
 
@@ -80,7 +80,7 @@ In a 2023 article in English, pjdhiro wrote of acceptance as moving from “it c
 
 What separates denial and escape from reality from acceptance? It is whether what happened can be seen as something that happened.
 
-This ability is called reality testing. The psychiatrist Kernberg's definition and the paper that cites it can be found in “[Reality testing is the ability to distinguish what is inside the mind from what is outside it](defense-mechanisms.html#dfm-reality)” (in Japanese).
+This ability is called reality testing. The psychiatrist Kernberg's definition and the paper that cites it can be found in “[Reality testing is the ability to distinguish what is inside the mind from what is outside it](defense-mechanisms-en.html#dfm-reality)”.
 
 Reality testing is therefore a foundation of health and the entry point to acceptance. Yet that alone is insufficient to say that someone is healthy. A person who says “It can't be helped. But I can't accept it” can see reality too. In Kernberg's model as well, reality testing is one of the aspects examined in looking at how the personality functions.
 
@@ -100,7 +100,7 @@ The first movement can lead to the second. As long as the frustration is treated
 
 This site calls acceptance at the deep end, where it has sunk in, “mature acceptance.” It means taking in reality without distortion when things do not go as one wishes, and being able to be with anxiety even when it arises.
 
-The word “mature” comes from the levels of the mind's protection. At the mature level of defense, stress is taken in without distortion, one's own limits are acknowledged, and help is sought when available (the table in “[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準)” (in Japanese)). Acceptance is absent from the list of defenses in that table. On this page the term means acceptance when the mind's protection is working at that level.
+The word “mature” comes from the levels of the mind's protection. At the mature level of defense, stress is taken in without distortion, one's own limits are acknowledged, and help is sought when available (the table in “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense)”). Acceptance is absent from the list of defenses in that table. On this page the term means acceptance when the mind's protection is working at that level.
 
 <a id="acn-needs"></a>This site takes the view that mature acceptance requires four things: feeling, pointing out what has welled up, accumulated experience, and a supportive environment or relationships. How much of each is needed varies. For acceptance in the broad sense, the four are helpful. Acceptance is sometimes possible even in their absence or without clear awareness of them. Pointing things out is covered in “[What Is Shikan (Stopping and Seeing)?](shikan-en.html)”, and support in “[What Is Holding (Hōji)?](holding-en.html#ho-support)”.
 
@@ -146,11 +146,11 @@ pjdhiro thinks an apology might be defined as the healthy working of the mind's 
 - <strong>Self-punishment is at work:</strong> “It's all my fault. I'm a terrible person.” The apologies continue. This is read as avoiding the feeling of guilt by blaming oneself.
 - <strong>Manic defenses are at work:</strong> This is the “Okay, let's move on” in the first example. The reading here is that only the outward form of something resembling reparation appears, while the hurt caused to the other person and the sadness remain denied.
 
-Claude made this distinction and set the three side by side. The psychoanalytic accounts and the experiments on how apologies are made that underlie it can be found in “[Words of apology can also serve to avoid guilt](forgiveness-salvation.html#fs-evade)” (in Japanese). Along the gradation, an apology in which forgiveness is at work moves from where feelings are stirring toward where acceptance has sunk in. The other two may look from the outside like a deep acknowledgment. In their avoidance of guilt, they can be read as close to denial.
+Claude made this distinction and set the three side by side. The psychoanalytic accounts and the experiments on how apologies are made that underlie it can be found in “[Words of apology can also serve to avoid guilt](forgiveness-salvation-en.html#fs-evade)”. Along the gradation, an apology in which forgiveness is at work moves from where feelings are stirring toward where acceptance has sunk in. The other two may look from the outside like a deep acknowledgment. In their avoidance of guilt, they can be read as close to denial.
 
 A possible clue is whether attention is directed toward the other person. Can the speaker talk about what was wrong? Can they ask what trouble it caused the other person? Does anything change the next time? The experiments on apologies can be read as suggesting that when people's sense of their own worth is unthreatened, they find it easier to apologize without defending themselves.
 
-Still, a cheerful apology does not always signal a defense, and the way something is said once is insufficient to decide. The movement of defending oneself is not bad either. It may be protecting the mind from pain that is still too much to bear. The difference between guilt and shame is explored in “[What Are Forgiveness and Salvation?](forgiveness-salvation.html#罪悪感は謝罪へ向かい恥は避ける反応を生む)” (in Japanese).
+Still, a cheerful apology does not always signal a defense, and the way something is said once is insufficient to decide. The movement of defending oneself is not bad either. It may be protecting the mind from pain that is still too much to bear. The difference between guilt and shame is explored in “[What Are Forgiveness and Salvation?](forgiveness-salvation-en.html#guilt-turns-toward-apology-and-shame-gives-rise-to-avoidance)”.
 
 ## Matching six terms to the gradation
 
@@ -320,6 +320,6 @@ Claude is responsible for the text of this page. The views that acceptance range
 - Klein, M. (1940). Mourning and its relation to manic-depressive states. The version read was the reprint in *Contributions to Psycho-Analysis 1921–1945* (1948, Hogarth Press), available as a [copy on the Internet Archive](https://archive.org/details/klein-1948-contributions). Pages cited in the reprint: p.319 and p.322 (triumph), p.328 (what painful experiences and mourning have in common, keeping the person who died in mind), pp.329–330 (how mourning proceeds in waves, the help of someone who shares the grief)
 - The articles used to check the scenes in *Frieren: Beyond Journey's End* are listed in the sources for “[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html#slc-sources)” (under construction). The original work has not been read.
 - The bibliographic details for Kübler-Ross, Stroebe and colleagues, Shinya Nitta, Hayes and colleagues, and Ryff are listed in the sources for “[What Is Acceptance?](acceptance.html#出典)” (in Japanese).
-- The bibliographic details for the definition of reality testing and the two ways of classifying escape are listed in the sources for the respective sections of “[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#dfm-reality)” (in Japanese).
-- The bibliographic details for Carveth, Klein, Figlio, and Schumann are listed in the sources for that chapter of “[What Are Forgiveness and Salvation?](forgiveness-salvation.html#fs-evade)” (in Japanese).
+- The bibliographic details for the definition of reality testing and the two ways of classifying escape are listed in the sources for the respective sections of “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#dfm-reality)”.
+- The bibliographic details for Carveth, Klein, Figlio, and Schumann are listed in the sources for that chapter of “[What Are Forgiveness and Salvation?](forgiveness-salvation-en.html#fs-evade)”.
 - The bibliographic details and the pages read for Schein (1995) and Edmondson (1999) are listed in the sources for that chapter of “[What Is Psychological Safety](psychological-safety-en.html#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment)”.

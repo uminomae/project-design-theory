@@ -111,7 +111,7 @@ What separates the states is the strength of the grip and the size of the pressu
 
 The names are landmarks, not clear dividing lines. pjdhiro sees a state not as switching suddenly at a certain point but as shifting while the proportions change little by little. pjdhiro sees having two states half and half as [conflict](conflict-en.html). So when it is hard to settle on one, one looks at which two states one is between, and which of them one is closer to.
 
-Protecting is not a bad state. "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)" (in Japanese) sees protecting not as a sign of illness but as a coping response.
+Protecting is not a bad state. "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)" sees protecting not as a sign of illness but as a coping response.
 
 ### Before giving a name, decide the span of time
 
@@ -138,7 +138,7 @@ How one person passes through the states is traced, using *Run, Melos!* and *Fri
 <div><div class="tablefit ks-stack"><table><thead><tr><th>What moves it</th><th>The side on which the grip tightens</th><th>The side on which the grip loosens</th></tr></thead><tbody>
 <tr><td><b>Pressure</b> (outside): the load that the environment puts on the mind</td><td>It goes beyond tolerance. Words arrive that touch the weak spot one wants to protect</td><td>It decreases and comes within tolerance</td></tr>
 <tr><td><b>Tolerance</b> (inside): the power to hold up</td><td>It decreases through tiredness or poor condition. When fixation is strong, <a href="developmental-stages-en.html#fixation-and-regression-even-when-the-stages-have-advanced-one-may-return-to-an-earlier-place">one tends to return to an earlier place</a></td><td>Physical strength returns. One can tell oneself and others apart. With <a href="shikan-en.html"><i>shikan</i></a> (stopping and seeing; in Japanese), one can notice what has welled up. The people and experiences that remain in the mind also have an effect</td></tr>
-<tr><td><b>Support</b> (outside): resources that are outside, such as people and opportunities</td><td>There is none. Or there is, but one cannot make use of it</td><td>There is someone who listens with empathy. One confides in someone and relies on them. One can get meals and rest (<a href="defense-mechanisms.html#防衛はゆるむことがある">defenses sometimes loosen</a>, in Japanese)</td></tr>
+<tr><td><b>Support</b> (outside): resources that are outside, such as people and opportunities</td><td>There is none. Or there is, but one cannot make use of it</td><td>There is someone who listens with empathy. One confides in someone and relies on them. One can get meals and rest (<a href="defense-mechanisms-en.html#defense-sometimes-loosens">defenses sometimes loosen</a>)</td></tr>
 </tbody></table></div></div>
 
 What is counted under pressure and tolerance is in "[Split into factors](psyche-asis-en.html#pa-load)". In that chapter support is written about as part of tolerance; in the chapter "[Look at the dynamics](psyche-asis-en.html#pa-axes)" it is listed as one of the factors.
@@ -202,7 +202,7 @@ This is the place where one can stay shaken without going back to protecting. No
 
 ### Changing — the grip loosens
 
-While one is holding, the grip sometimes begins to loosen. The chapter "[Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある)" (in Japanese) gives two sides: the side that points to what is in the mind and the side that enfolds it. The first is noticing what has welled up in one's own mind, as if pointing it out to oneself. The second is being in a situation in which one does not have to protect oneself.
+While one is holding, the grip sometimes begins to loosen. The chapter "[Defenses sometimes loosen](defense-mechanisms-en.html#defense-sometimes-loosens)" gives two sides: the side that points to what is in the mind and the side that enfolds it. The first is noticing what has welled up in one's own mind, as if pointing it out to oneself. The second is being in a situation in which one does not have to protect oneself.
 
 The course of loosening seems to show in the depth of acceptance as well. From "It can't be helped. But I can't accept it", through a place where one feels frustration and sadness, it [sinks in](acceptance-names-en.html#from-escaping-reality-to-having-it-sink-in) until one feels "It is all right as it is". It does not go straight ahead but moves back and forth. When it will sink in cannot be decided.
 
@@ -296,7 +296,7 @@ Besides people, things have effects too. It does not seem that things directly d
 <tr><td>Money, when the amount one is willing to lose was decided in advance</td><td>Even if one try does not work out, one can try the next thing and go on holding</td><td><a href="effectuation-en.html">Effectuation</a></td></tr>
 <tr><td>Time to spare</td><td>One can be nearby and give support</td><td><a href="nonaka-complement-en.html">A page that reads Nonaka's theory</a></td></tr>
 <tr><td>An approaching deadline</td><td>There is an explanation that the team closes up and it becomes hard to reopen the discussion</td><td><a href="psychological-safety-en.html#stages-of-psychological-safety">What Is Psychological Safety</a></td></tr>
-<tr><td>Meals and rest</td><td>They work on the side where the protection comes undone</td><td><a href="defense-mechanisms.html">What Are Psychological Defense Mechanisms</a> (in Japanese)</td></tr>
+<tr><td>Meals and rest</td><td>They work on the side where the protection comes undone</td><td><a href="defense-mechanisms-en.html">What Are Psychological Defense Mechanisms</a></td></tr>
 </tbody></table></div></div>
 
 Even the same thing works differently depending on what it looks like a sign of. Money becomes a condition for surviving, and it also becomes a sign of one's position among people.

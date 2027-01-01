@@ -94,7 +94,7 @@ The example the dictionary quotes is from a novel of the Meiji era. How the word
 
 | Nearby word | Where it differs | In detail |
 |---|---|---|
-| Being held | Seen from the side that is held by another person or by an environment. It leads to the mind's protection loosening | [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#ldd-holding) (in Japanese) |
+| Being held | Seen from the side that is held by another person or by an environment. It leads to the mind's protection loosening | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#ldd-holding) |
 | Negative capability | Refers to the quality of being able to be in uncertainty. Keats's letter has no word for holding or bearing | [What Is Negative Capability?](negative-capability-en.html#nc-reading) |
 | Noticing | Knowing that a signal has risen. Continuing to hold it comes after that | [The layers of signals](../ks/signal-layers.html#sl-h2) (in Japanese) |
 

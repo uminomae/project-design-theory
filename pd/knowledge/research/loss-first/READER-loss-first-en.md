@@ -41,7 +41,7 @@ Then how? That is what this site deals with. The next chapter gives the clues.
 
 | Clue | Pages that describe how to do it | Pages that describe how to think about it |
 |---|---|---|
-| Working back from how people defend themselves to what they are protecting | — | [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese) |
+| Working back from how people defend themselves to what they are protecting | — | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 | Guessing common fears from the features of the stages | [Breadth-of-View Screener](stages-screener-en.html) | [What Are Developmental Stages?](developmental-stages-en.html) |
 | Building relationships in which one can feel reassured | — | [What Is Psychological Safety?](psychological-safety-en.html)・[What Is Anxiety?](anxiety.html) (in Japanese)・[What Is *Anshin*?](anshin-en.html) |
 | Training oneself through *shikan* (stopping and seeing) | — | [What Is *Shikan*?](shikan-en.html) |
@@ -55,7 +55,7 @@ The table gathers, clue by clue, the links in the section below.
 
 These are clues for noticing what the other person fears and telling them what will not be lost. Emotional processing itself is in "[What Is Emotional Processing?](emotional-processing-en.html)".
 
-**Working back from how people defend themselves to what they are protecting**<br>Protections such as denial, rationalization and blaming others can be seen from outside. A protection that can be seen is a clue for thinking about what the other person is protecting. However, both telling which kind of protection it is and reading what is being protected require knowing enough about that person. The kinds of defense are in "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準)" (in Japanese), and how they appear to the people around that person is on the same page, in "[How immature defenses appear to the people around the person](defense-mechanisms.html#未熟な防衛は周りの人にどう現れるか)" (in Japanese).
+**Working back from how people defend themselves to what they are protecting**<br>Protections such as denial, rationalization and blaming others can be seen from outside. A protection that can be seen is a clue for thinking about what the other person is protecting. However, both telling which kind of protection it is and reading what is being protected require knowing enough about that person. The kinds of defense are in "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense)", and how they appear to the people around that person is on the same page, in "[How immature defenses appear to the people around the person](defense-mechanisms-en.html#how-do-immature-defenses-appear-to-the-people-around)".
 
 **Guessing common fears from the features of the stages**<br>The main anxieties and defenses at each stage are set out in "What Are Developmental Stages?", under "[What looks threatening, and how one protects oneself, changes with the stage](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)". The breadth of one's own view can be checked with the "[Breadth-of-View Screener](stages-screener-en.html)".
 

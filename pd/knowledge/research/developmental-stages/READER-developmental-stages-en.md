@@ -370,7 +370,7 @@ Reading the table from top to bottom, the main anxiety from Conformist to Plural
 
 At Self-protective the main anxiety is written as being eliminated, at Strategist as not being able to live by one's potential or one's cherished principles, and at the Construct-aware stage as being understood by hardly anyone. In this view, the differences in what looks threatening and how one protects oneself lie on the side of the details and complexity one can handle, that is, of what one can take as an object and what one still sees the world through (Claude's reading).
 
-Defenses are not written of only as something bad (for the nature of defenses, see "[What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛は心が自分を守る不随意の動き)", in Japanese). Cook-Greuter writes that the greater the threat feels, the more people may harden their current view (p.9).
+Defenses are not written of only as something bad (for the nature of defenses, see "[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#defense-is-an-involuntary-movement-by-which-the-mind-protects-itself)"). Cook-Greuter writes that the greater the threat feels, the more people may harden their current view (p.9).
 
 It is written that, on the whole, the later the stage, the less need there is for defensive moves (p.9). At the same time, it is also written that narcissistic tendencies appear at every stage (p.10). A stage without defenses is not depicted here either.
 
@@ -378,7 +378,7 @@ The page that looks at stages and defenses crossed with each other is [Reading e
 
 <details><summary>More — the levels of defense, and the organizations one is drawn to</summary>
 
-The names used for the levels of defense ("immature" for fantasy and projection, "mature" for suppression and sublimation) are Vaillant's. Cook-Greuter writes that Vaillant was the first to look at defenses as means of coping, and wrote of the defenses preferred along the path of ego development (p.9). The levels of defense as a whole are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms?](defense-mechanisms.html#防衛の種類と水準) (in Japanese).
+The names used for the levels of defense ("immature" for fantasy and projection, "mature" for suppression and sublimation) are Vaillant's. Cook-Greuter writes that Vaillant was the first to look at defenses as means of coping, and wrote of the defenses preferred along the path of ego development (p.9). The levels of defense as a whole are in the chapter "Kinds and levels of defense" of [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#kinds-and-levels-of-defense).
 
 For some stages, Cook-Greuter also writes of the organizations people are drawn to. People at the Conformist stage are said to seek acceptance and protection by something large, and to be drawn to organizations with a clear identity and hierarchy, and to the military with its command and control (p.34). Some engineers, bureaucrats and members of various professions are said to fit in with the Expert stage (p.39). These are descriptions of what people are drawn to, and do not confirm that organizations work well in those combinations.
 
@@ -398,7 +398,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 <details class="ps-sub" id="when-threatened-one-protects-ones-current-view"><summary>When threatened, one protects one's current view</summary>
 
-**Defense**<br>The mind has ways of protecting itself from anxiety and pain, and these are called defenses ("[What Are Psychological Defense Mechanisms?](defense-mechanisms.html)", in Japanese). Cook-Greuter writes that when their current mechanism of meaning-making is disturbed, people tend to deny what disturbs it, or not to look at it, in order to stay safely within what they know. As examples of psychological defenses, Cook-Greuter gives denial, projection and rationalization. It is also written, on the other hand, that defenses are indispensable for survival and for coping with stress (p.9).
+**Defense**<br>The mind has ways of protecting itself from anxiety and pain, and these are called defenses ("[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)"). Cook-Greuter writes that when their current mechanism of meaning-making is disturbed, people tend to deny what disturbs it, or not to look at it, in order to stay safely within what they know. As examples of psychological defenses, Cook-Greuter gives denial, projection and rationalization. It is also written, on the other hand, that defenses are indispensable for survival and for coping with stress (p.9).
 
 **Loevinger's text**<br>Loevinger, as cited by Cook-Greuter (from p.4 of the book written with Hy), writes that the ego keeps its stability, its identity and its coherence by selecting observations that do not fit its current state and shutting them out, and also grants that what is coherent to one person is meaningless words to another (p.9 of Cook-Greuter).
 

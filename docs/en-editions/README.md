@@ -91,3 +91,4 @@
 - leadership-guide・holding-guide・tdd-guide・psyche-asis-guide：目次のページの題は「Contents: …」か「…: Contents」（日本語の題の順のまま）。章へのリンクの字は、章の見出しの字を引くか、中身を一言で書く。
 - judgment-ai-era・middle-voice：中動態は the middle voice。文法の例文（梵語・ギリシャ語）は原文を残し、意味を英語で添えた。
 - mind-in-thinking・consciousness-hypothesis：仮説の図 8 枚は pjdhiro の図の画像で、題だけを英語で添えた。「私」と「我」はどちらも the I になるので、(私)・(我) を添えて分けた。「場」は、この二枚では place。
+- defense-mechanisms・forgiveness-salvation：防衛は defense、「心の守り」は the mind's protection、弱り＝frailty、赦しにつまずく＝stumble at。赦しの原典の引用は英語の原文か公刊の英訳、親鸞と日蓮は原文のつづりを残した。

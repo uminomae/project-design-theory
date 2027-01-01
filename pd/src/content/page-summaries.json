@@ -2095,7 +2095,32 @@
     {
      "text": "同じ自己愛性が、三つの水準に挙がっています。同じ型が、軽くも重くも現れる、という並べ方です。水準と型の並びは、クラーキン、カリゴール、ソウィスロの 2020 年の論文（Table 1）によります。様子の列は、論文を読んだ Claude が自分の文で書いた要約で、訳ではありません。並べ方は、カーンバーグの対象関係論のモデルから来ています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Psychological Defense Mechanisms?",
+    "overview": [
+     {
+      "text": "Whenever one thinks about psychological safety, anxiety or personality, the movement by which the mind protects itself (defense) comes up. pjdhiro sees what has been learned about it as follows."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I think it is an accumulation of findings that is roughly like the backbone of psychoanalytic theory."
+     },
+     {
+      "label": "Question",
+      "text": "From what, and how, does the mind protect itself?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Defense is a movement that protects the mind from anxiety and pain. Most of it is involuntary and hard to see for the person using it, but it also includes movements that consciously set something aside, such as suppression. What it protects from includes being punished or abandoned, feelings of shame and powerlessness, and unacceptable wishes. The ways of protecting line up from immature levels, which distort reality to a large degree, to mature levels, which take it in without distorting it. Research on personality has used the leanings in these ways of protecting as one of the clues for seeing the severity and the type of a personality."
+     },
+     {
+      "text": "Let us look at a table that lines up on one sheet the severity and the types of personality, which came up at the end of the current answer. Researchers in the psychoanalytic tradition have lined up the pathology of personality by dividing it into levels of severity and the types that appear on them. The following table is one of these."
+     },
+     {
+      "text": "The same narcissistic type is given at three levels. This is a way of lining up in which the same type can appear in both mild and severe forms. The lineup of levels and types follows the 2020 paper by Clarkin, Caligor and Sowislo (Table 1). The column on what it looks like is a summary that Claude, having read the paper, wrote in its own sentences; it is not a translation. The way it is lined up comes from Kernberg's object relations theory model."
+     }
+    ]
+   }
   },
   "reader/design-flow.html": {
    "title": "プロジェクトデザインのフローの目次",
@@ -2982,7 +3007,32 @@
      "label": "今の答え",
      "text": "キリスト教の伝統は、罪を、裁く的としてより、医者の要る病として扱ってきました。そして、赦すことと癒すことを、二つに分けて書いてきました。罪は、相手に負わせずに放たれます。これが赦しです。赦されたあとにも弱りが残り、それが時間をかけて癒されていきます。これが救いの側です。病の根としては、自分の力で自分を保とうとすることと、弱かった自分を認めないことが、名指されてきました。pjdhiro の「罪と赦し、恥（弱さ）と救い」の二本立ては、この二つの層と重なって読めます。違いは「癒す」の置き場で、伝統の言い方では、癒されるのは悪よりも弱りの側です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Forgiveness and Salvation?",
+    "overview": [
+     {
+      "text": "People come to want to hide their own badness and weakness behind the mind's protection. In a published piece, pjdhiro writes as follows."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I suppose there is a project called life, whose development is driven by sin and forgiveness, shame (weakness) and salvation. (From “Dialogue: ‘trees of the forest’, the Wood Wide Web, and the yin-yang fractal of ‘the blue mountains are constantly walking’”, in Japanese)"
+     },
+     {
+      "label": "Question",
+      "text": "When that badness and weakness are dealt with without relying on the mind's protection, what is happening in the mind? How have the traditions that took forgiveness and salvation as their theme written about it?"
+     },
+     {
+      "text": "Forgiveness and salvation are words that religion has taken as its theme from the start. pjdhiro sees what the two words point to in this way."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I think Christian salvation and forgiveness refer to leading the root of the illness of the spirit in a healthy direction."
+     },
+     {
+      "label": "Current answer",
+      "text": "The Christian tradition has treated sin less as a target of judgment than as an illness that needs a physician. And it has written of forgiving and healing as two separate things. Sin is released without being charged to the person. This is forgiveness. Even after being forgiven, frailty remains, and it is healed over time. This is the side of salvation. As the root of the illness, two things have been named: trying to keep oneself up by one's own power, and not acknowledging the self that was weak. pjdhiro's pairing of “sin and forgiveness, shame (weakness) and salvation” can be read as overlapping with these two layers. The difference lies in where “healing” is placed: in the traditions' way of speaking, what is healed is the side of frailty rather than badness."
+     }
+    ]
+   }
   },
   "reader/fundamental-theorem-of-algebra-analogy.html": {
    "title": "代数学の基本定理から、構造の類似を考える",
@@ -7561,7 +7611,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (535 of the 544 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (541 of the 550 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -8892,7 +8942,7 @@
      },
      {
       "label": "Current answer",
-      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two terms refer to the same area, but what they contain does not match completely. This page provisionally defines interpersonal skills as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\"). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\", in Japanese). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\", in Japanese)."
+      "text": "What corresponds to interpersonal skills has been called by many names, such as social intelligence, emotional intelligence and relationship skills. Soft skills is a broader name that includes them. Interpersonal skills is an everyday term. When this site refers together to what outside research has measured under separate names, such as social intelligence, interpersonal intelligence, emotional intelligence, relationship skills and collaboration, it says abilities for relating to people. The two terms refer to the same area, but what they contain does not match completely. This page provisionally defines interpersonal skills as an ability, acquired by each person, to interact with another person while handling both symbolic information processing and emotional processing (provisional definition). This page sees them as important because communication is not made of symbolic information processing alone. Emotional processing, which runs alongside, changes how words and knowledge come across. Putting the words in order is not enough, and each person needs the ability to handle both. For example, knowledge flows on trust in the person who conveys it (\"What is trust in knowledge?\"). Also, even with the same words or knowledge, the way they are taken in changes with the stage of ego development of the person receiving them, and this may lead to misunderstanding (\"How words are misread by state of mind\", in Japanese). There are other examples. One is that emotions a person cannot fully process come out in behavior, and the people around are troubled (\"What Are Psychological Defense Mechanisms\")."
      }
     ]
    }

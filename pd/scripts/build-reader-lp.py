@@ -229,6 +229,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心理的防衛機制とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/defense-mechanisms/READER-defense-mechanisms-en.md",
+        ROOT / "scripts/reader-defense-mechanisms-en-template.html",
+        ROOT / "reader/defense-mechanisms-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/developmental-stages/READER-developmental-stages.md",
         ROOT / "scripts/reader-developmental-stages-template.html",
         ROOT / "reader/developmental-stages.html",
@@ -575,6 +582,13 @@ PAGES = [
         ROOT / "knowledge/research/forgiveness-salvation/READER-forgiveness-salvation.md",
         ROOT / "scripts/reader-forgiveness-salvation-template.html",
         ROOT / "reader/forgiveness-salvation.html",
+        "flow",
+    ),
+    (
+        # 赦しと救いとはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/forgiveness-salvation/READER-forgiveness-salvation-en.md",
+        ROOT / "scripts/reader-forgiveness-salvation-en-template.html",
+        ROOT / "reader/forgiveness-salvation-en.html",
         "flow",
     ),
     (
