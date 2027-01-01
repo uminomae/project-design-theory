@@ -2,6 +2,7 @@
 # 訳した・日本語版に合わせ直したときに python3 scripts/en-editions.py stamp <ページ> で足す（手で書かない）。中身を読むのは git show <blob の番号>
 # 「履歴から」の行は 2026-12-29 に git の履歴から引いた：ページに書いた版か、英語版を足した commit を起点に、日英を同じ commit で直した所まで進めた。その先の英語版だけの直しで日本語版に追いついた分は、拾えていないことがある
 abilities	0ad70ebb0cbebdf4a6cf2a8a167337cb33f6420d	1.068	2027-01-01
+acceptance-names	2f49af0d8cb1370a82fba82e52865bb5b018ffa5	1.016	2027-01-01
 agile	5408fe021715cf855daad1f6f25811a610cbc270	1.023	2027-01-01
 ai-42days-1	bdbe4a573f735e06102df31dd9703add65c6a6cb	1.026	2027-01-01
 ai-42days-2	14497f922c6e6e6eab1a2d6fe1584afe4dc71dcd	1.018	2027-01-01
@@ -12,6 +13,7 @@ ai-comprehension-debt	aae99e0c1f7e3a3c3d1583ac8aa21d6e07b31cdc	1.042	2027-01-01
 ai-kabeuchi	152a99dd9c17f437742d67863de3034b270cf685	1.076	2027-01-01
 ai-kabeuchi-self	d55b068d76f68ad5f5be119ab192d6a641cf6c8d	1.052	2027-01-01
 analogy	d3e8db121b00af49e91164895180e5fbd66c19ae	1.048	2027-01-01
+anshin	3682c7c545c166f4f73e512d3c64cdf285e97ddc	1.060	2027-01-01
 asis-tobe-loops	65808e7eb538ff47ff7c3b0befca38a64615c8d0	1.054	2027-01-01
 beauty	adbb751b1004790a549ad246336b669a38e62c52	1.060	2027-01-01
 blind-men-elephant	abca9ef4dc447f6860dbb93a304cc781c825ed79	1.021	2027-01-01
@@ -99,6 +101,7 @@ ldd-practice	7974960d0a439276b1d125a00942cebee82a5123	1.007	2026-12-23	履歴か
 ldd-unconscious	17d19a1d192388b368131c58f9d3491cb155626f	1.001	2026-12-13	履歴から：英語版を足した commitが起点
 ldd-viewpoints	3064d168d7a87c1a5da5a629421f68af10c47319	1.014	2026-12-16	履歴から：英語版を足した commitが起点
 leadership	127c668adecb26f9faa31cb10fa43eb2b98c4186	1.050	2027-01-01
+leadership-names	83b24beca435c71e8db238d9d58fb93054edcc3a	1.008	2027-01-01
 letting-design	92e658ddf1727cc7b6ebb2ec651a17e958818f21	1.009	2027-01-01
 looking-closer	5297980d0faf24e69c4145684ee43f661e22819f	1.035	2027-01-01
 loss-first	503d455a0e31d1c223e6a8e9d35bd8deace05141	1.012	2026-12-29

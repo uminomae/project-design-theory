@@ -179,7 +179,7 @@ Judge et al. measured leadership in two parts. One is whether a person is viewed
 
 In the table of Dinh et al. as well, of the 117 articles that used trait theories, 11 studied traits alone, and the remaining 106 studied them together with other theories (2014, p.13 of the author's manuscript).
 
-The names this site uses to say which one is meant, an ability, an action or a phenomenon, are placed in "[リーダーシップを、能力・行動・現象に読み分ける](leadership-names.html)" (Reading leadership as an ability, an action or a phenomenon; in Japanese).
+The names this site uses to say which one is meant, an ability, an action or a phenomenon, are placed in "[リーダーシップを、能力・行動・現象に読み分ける](leadership-names-en.html)" (Reading leadership as an ability, an action or a phenomenon; in Japanese).
 
 ## Where did the word leadership come from?
 
@@ -286,7 +286,7 @@ Leadership also has a side that one ends up in. It is placed separately, in the 
 
 What is written here is the side one ends up in ([Falling](falling-en.html)). Seeing this side in leadership is pjdhiro's view.<!--出どころ:発言 2026-12-30-->
 
-The side of influencing people is in "Influence people", under "How to do it" above. The coming into line itself is dealt with in "[現象としてのリーダーシップ](leadership-names.html#現象としてのリーダーシップ)" (Leadership as a phenomenon; in Japanese).
+The side of influencing people is in "Influence people", under "How to do it" above. The coming into line itself is dealt with in "[現象としてのリーダーシップ](leadership-names-en.html#leadership-as-phenomenon)" (Leadership as a phenomenon; in Japanese).
 
 ## How might it be received, depending on the stage of development?
 
@@ -357,7 +357,7 @@ Which way the "protecting" row leans seems likely to change also with [what the 
 
 Behavior and how the leader looks could be seen as moving each other through "the state of the people around". When someone looks like a leader to you, your own state as the one looking is a clue, along with that person's behavior.
 
-Being seen as a leader can have mixed into it not only trust but also [idealization](trust-en.html#ldd-idealize), which sees only the good side large. Telling the two apart connects to the two questions in "[リーダーに見える人と、動かしている人](leadership-names.html#ldn-seen-moving)" (The person who looks like a leader, and the person who is moving things; in Japanese).
+Being seen as a leader can have mixed into it not only trust but also [idealization](trust-en.html#ldd-idealize), which sees only the good side large. Telling the two apart connects to the two questions in "[リーダーに見える人と、動かしている人](leadership-names-en.html#ldn-seen-moving)" (The person who looks like a leader, and the person who is moving things; in Japanese).
 
 ## Held questions
 

@@ -776,7 +776,20 @@
      "label": "今の答え",
      "text": "起きたことを認めるだけなら、感情は追いついていなくてもできます。その先に、悔しさや悲しみを感じる所があり、さらに深く、言い聞かせなくてもそうなっている所があります。 この幅に合わせると、同じ「受容」でも、着いた所を指すもの、そこへ向かう道を指すもの、どこかまでは言っていないものがある、と読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Kinds of Acceptance by Depth",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What happens when what has been called “acceptance” is read from a single viewpoint?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It is possible simply to acknowledge what happened even when the feelings have yet to catch up. Beyond that comes a point where frustration and sadness are felt. Deeper still, there is a point where it has become so without having to tell oneself. Seen across this range, “acceptance” can be read as pointing in some cases to the place reached, in others to the way there, and in still others as leaving open where along the range it falls."
+     }
+    ]
+   }
   },
   "reader/acceptance.html": {
    "title": "受容とは",
@@ -936,7 +949,26 @@
      "label": "今の答え",
      "text": "安心という語は、辞典では、仏教では禅の達磨が初めて用いたとされ、浄土の教えでは信じて定まる心を指しました。日常では「気がかりが無く落ち着く」の意味で使われます。いまは、社会の仕組みを語るときにも使われます。後半では、安心にあたる心理学の概念と比べます。並べてみると、何が安心を支えているかが、出典ごとに違って見えます。同じ安心が、向き合うための足場にもなり、向き合わずに済むための守りにもなる、と読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Anshin (Peace of Mind)?",
+    "overview": [
+     {
+      "text": "pjdhiro's question (translated by Claude): What is anshin?"
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): I think the definition of the word anshin is vague. It's a word that often leads to misunderstandings, so it might be worth looking into it more deeply."
+     },
+     {
+      "label": "Question",
+      "text": "Does anshin always point to the same thing?"
+     },
+     {
+      "label": "Current answer",
+      "text": "According to dictionaries, the Zen monk Bodhidharma was the first to use the word anshin in Buddhism. In Pure Land teachings it pointed to a mind that settles through faith. In everyday usage it means “being calm and free of worries.” Today it is also used when talking about the arrangements of society. The second half of the page compares it with concepts in psychology that correspond to anshin. When the sources are lined up, what supports anshin looks different in each one. The same anshin, it can be read, becomes both a foothold for facing something and a protection that lets one get by without facing it."
+     }
+    ]
+   }
   },
   "reader/anxiety.html": {
    "title": "不安とは",
@@ -4546,7 +4578,20 @@
      "label": "今の答え",
      "text": "一つめは、一人の人が持つ能力の話です。二つめは、人に向けてする行動の話です。三つめは、人の集まりに起きた現象の話です。このサイトでは、「〇〇としてのリーダーシップ」と、頭に付けて言い分けます。 三つは、そろって見えることも、ずれることもあります。能力があっても行動しない場面、行動しても周りが動かない場面、だれがしたとも言えないのに動きがそろう場面があるからです。 語の一般の使われ方と、論の種類は「リーダーシップとは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Reading Leadership Apart as Ability, Action and Phenomenon",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "“That person has leadership skills.” “I'd like someone to take on leadership.” “Leadership was shown in that situation.” The same word seems to refer to different things. What is each of these about?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The first is about an ability one person has. The second is about an action directed toward others. The third is about a phenomenon that occurred in a group of people. This site distinguishes them by saying “leadership as …” and naming which one is meant. The three sometimes seem to line up and sometimes diverge. There are situations where someone has the ability but takes no action, where someone acts but those around them do not move, and where actions come into alignment even though it is impossible to say who brought that about. “What Is Leadership?” covers the general use of the word and the different kinds of theories."
+     }
+    ]
+   }
   },
   "reader/leadership.html": {
    "title": "リーダーシップとは",

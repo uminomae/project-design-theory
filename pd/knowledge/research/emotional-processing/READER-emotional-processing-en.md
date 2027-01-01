@@ -339,7 +339,7 @@ The content of the term for this stage is in "[What Is Value](value-en.html)".
 
 In this stage, one does not deny the emotion and accepts that the emotion is there. This becomes a way toward accepting, in one's emotions too, the reality that has happened. pjdhiro sees acceptance as having sides that resemble resignation and endurance, but also sees that being together with the emotion calms the mind and becomes a foundation for building trust and confidence.
 
-The content of the term for this stage is in "[What Is Acceptance?](acceptance.html)" (in Japanese). Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese), and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html)" (in Japanese).
+The content of the term for this stage is in "[What Is Acceptance?](acceptance.html)" (in Japanese). Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance.html)" (in Japanese), and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names-en.html)".
 
 </details>
 
@@ -416,7 +416,7 @@ The two columns can be read as not flowing separately but crossing at the double
 
 - Why people talk past each other with project words even when the definitions are matched: "[Project Design Theory: Contents](susumekata-en.html#communication-not-well-understood)"
 - The emotion that arises when one cannot see ahead: "[What Is Anxiety](anxiety.html)" (in Japanese)
-- Whether *anshin* (reassurance) loosens the protection or hardens it: "[What is *anshin*?](anshin.html)" (in Japanese)
+- Whether *anshin* (reassurance) loosens the protection or hardens it: "[What is *anshin*?](anshin-en.html)"
 - Whether people in a team can say what they think: "[What Is Psychological Safety?](psychological-safety-en.html)"
 - What has been grouped together as abilities for relating to people: "[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)"
 - The central reader of this site: "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)"

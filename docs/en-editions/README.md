@@ -82,3 +82,4 @@
 - requirements-definition・what-is-service-design-12・service12-lib：行政の文書の名は日本語の題に英語の訳を添えた。service12-lib の部品の英語は `pjdhiro-service12-lib-en.json`（`service12_lib_markup.py` が読む）。
 - debt・cognitive-surrender：負債の図の英語の字は `cd-debt-figure.js`・`cd-debt-3d.js` の `tr(日本語, 英語)`。債務者は debtor、債権者は creditor。クラス図の目印（`#fig-debt-definition`）へのリンクは、英語版に図が無いので日本語版のまま。
 - situation-analysis・project-tdd・psychological-well-being：project-tdd の「入口の言葉」は entrance。psychological-well-being の面の名は原典の語（positive relations with others など）。
+- anshin・leadership-names・acceptance-names：安心は本文で *anshin*、山岸の語は assurance (*anshin*)。辞書と報告書の引用は日本語の題を残して Claude の訳を添えた。

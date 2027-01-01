@@ -1834,6 +1834,51 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
+   "path": "pd/reader/acceptance-names-en.html",
+   "title": "Reading Kinds of Acceptance by Depth | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-realization-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-en.html"
+   ],
+   "adapts": {
+    "hub": "Where does that kind of acceptance fall in depth?",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
+     "https://uminomae.github.io/project-design-theory/reader/trust.html",
+     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
+     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
+     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html"
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "The single word acceptance can point to the place reached, the way there, or something whose place is left open. These uses are read in terms of a gradation of depth."
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
    "path": "pd/reader/acceptance-names.html",
    "title": "受容と呼ばれるものを、深さのグラデーションにつなぐ | Project Design",
@@ -1843,7 +1888,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2078,6 +2123,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
+   "path": "pd/reader/anshin-en.html",
+   "title": "What Is Anshin (Peace of Mind)? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/anshin.html",
    "path": "pd/reader/anshin.html",
    "title": "安心とは | Project Design",
@@ -2087,11 +2155,10 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.059",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -4889,10 +4956,10 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/agile-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/compassion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -4935,7 +5002,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/compassion-en.html",
@@ -5396,7 +5463,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-names.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
@@ -5919,7 +5986,7 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
     "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-well-en.html",
@@ -7043,7 +7110,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict-en.html",
@@ -8831,7 +8898,7 @@
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/leadership-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/leadership-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
@@ -8882,6 +8949,38 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/leadership-names-en.html",
+   "path": "pd/reader/leadership-names-en.html",
+   "title": "Reading Leadership Apart as Ability, Action and Phenomenon | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/leadership-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/surrounding-power-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html"
+   ],
+   "adapts": {
+    "hub": "Use a name to specify which kind of leadership is meant",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
+     "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "The single word leadership refers to distinct things: an individual's ability, an action directed toward others, and a phenomenon that occurs in a group. Names are given to distinguish these meanings."
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/leadership-names.html",
    "path": "pd/reader/leadership-names.html",
    "title": "リーダーシップを、能力・行動・現象に読み分ける | Project Design",
@@ -8891,7 +8990,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/leadership-guide.html",
@@ -9148,7 +9247,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
@@ -9224,7 +9323,7 @@
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
     "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -11751,7 +11850,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
@@ -15700,7 +15799,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict-en.html",
@@ -16055,7 +16154,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai-en.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
@@ -16708,9 +16807,9 @@
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
-    "https://uminomae.github.io/project-design-theory/reader/anshin.html",
+    "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",

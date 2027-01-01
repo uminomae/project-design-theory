@@ -10144,6 +10144,107 @@
       }
     },
     {
+      "id": "anshin-en-self-protective",
+      "word": "anshin-en",
+      "stage": "self-protective",
+      "text": "Anshin may be received as being on the stronger side and not being taken advantage of. Told \"don't worry\", the person may brace themselves, wondering whether they are being deceived",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "anshin-en-conformist",
+      "word": "anshin-en",
+      "stage": "conformist",
+      "text": "Anshin may be received as following the rules and being accepted by everyone. It may be saying that one is anxious that feels like making waves",
+      "basis": {
+        "items": [
+          "ro-trust",
+          "conf-main",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "anshin-en-expert",
+      "word": "anshin-en",
+      "stage": "expert",
+      "text": "Anshin may be received as having checked in the right way and being able to say that there is no mistake. An \"it's all right\" that gives no grounds may make the person more unsettled instead",
+      "basis": {
+        "items": [
+          "ex-main-3",
+          "ex-rules",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "anshin-en-achiever",
+      "word": "anshin-en",
+      "stage": "achiever",
+      "text": "Anshin may be received as having measured, formed an outlook and got what lies ahead under control. At times, feeling at ease may seem to weaken the power to move forward",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-control",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "anshin-en-pluralist",
+      "word": "anshin-en",
+      "stage": "pluralist",
+      "text": "Anshin may be received as a feeling of the here and now that differs from person to person. Words that promise everyone the same anshin may sound doubtful",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "pl-rules",
+          "pl-distrust"
+        ]
+      }
+    },
+    {
+      "id": "anshin-en-strategist",
+      "word": "anshin-en",
+      "stage": "strategist",
+      "text": "Anshin may be received as being able to stay calm even while things that cannot go as one wishes remain",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox",
+          "str-trust-emo"
+        ]
+      }
+    },
+    {
+      "id": "anshin-en-construct-aware",
+      "word": "anshin-en",
+      "stage": "construct-aware",
+      "text": "The wish for anshin itself may come into view as a habit of trying to fill not-knowing with words. Interest may turn to watching through to the end the feelings that go back and forth between anshin and anxiety",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "anshin-en-unitive",
+      "word": "anshin-en",
+      "stage": "unitive",
+      "text": "Anshin may be received not as something to gain and protect, but as the way one is now, watching what is happening without being caught by it",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-goal"
+        ]
+      }
+    },
+    {
       "id": "compassion-self-protective",
       "word": "compassion",
       "stage": "self-protective",
@@ -25255,6 +25356,58 @@
         {
           "stage": "unitive",
           "reading": "anshin-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "anshin-en",
+      "page": "anshin-en",
+      "lang": "en",
+      "term": "\"Anshin\"",
+      "title": "How \"anshin\" (peace of mind) is received",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How anshin may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"anshin\" (peace of mind) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about the stance toward uncertainty, ways of protecting oneself, how people see themselves and others, and so on. The original source does not directly describe how the word anshin is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to anshin. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "anshin-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "anshin-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "anshin-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "anshin-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "anshin-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "anshin-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "anshin-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "anshin-en-unitive"
         }
       ],
       "kind": "test"

@@ -1143,7 +1143,7 @@ Aspects of reassurance touched:
 - The need for safety: reassurance as a need for a predictable, orderly, reliable world (Maslow).
 - Reassurance as protection: pjdhiro sees reassurance and safety sought in a spirit of self-protection or opportunism as a state like dependence through psychological defense mechanisms.
 - Someone within: pjdhiro sees one's being able to hold a sense of something being off even with no one nearby as because there is someone one can trust within.
-- The history of the word *anshin* (reassurance) is on the separate page "[What is anshin?](anshin.html)" (in Japanese; 🚧 under construction).
+- The history of the word *anshin* (reassurance) is on the separate page "[What is anshin?](anshin-en.html)" (🚧 under construction).
 
 Trust and reassurance can be written as two, but may not be separable. With either, taking only one aspect overlooks another.
 
@@ -1953,7 +1953,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [What are psychological defense mechanisms?](defense-mechanisms.html) (in Japanese): looks at the mind's moves to protect itself, by what it protects against and how.
 - [What is personality?](personality.html) (in Japanese): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
 - [What are developmental stages?](developmental-stages-en.html): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
-- [What is anshin?](anshin.html) (in Japanese): follows the word *anshin* (reassurance) in the order of its history.
+- [What is anshin?](anshin-en.html): follows the word *anshin* (reassurance) in the order of its history.
 - [Peirce's creative love, and abduction](peirce-love-abduction-en.html): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
 - [What is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
 - [What is intrinsic motivation?](intrinsic-motivation-en.html): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.

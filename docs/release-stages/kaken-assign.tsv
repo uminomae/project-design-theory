@@ -10,6 +10,7 @@ page	analogy	80030 10040	reader/analogy.html	類推の構造写像・問題解�
 page	analogy-en	-	reader/analogy-en.html	英語版
 page	angle-rotation	11020 12010 09040	reader/angle-rotation.html	角度・三角関数・学校の数学の順
 page	anshin	01020 01040 10010	reader/anshin.html	達磨安心・語の来歴・山岸の安心と信頼
+page	anshin-en	-	reader/anshin-en.html	英語版
 page	anxiety	10030 52030	reader/anxiety.html	新田（精神科医）の定義
 page	beauty	01050	reader/beauty.html	美学
 page	beauty-en	-	reader/beauty-en.html	英語版
@@ -418,6 +419,7 @@ page	psyche-asis-loop-en	-	reader/psyche-asis-loop-en.html	英語版
 page	self-acceptance	-	reader/self-acceptance.html	自己受容の概念ページ（標準ライブラリ・工事中。読者に出すと決まってから区分を当てる）
 page	just-feeling	-	reader/just-feeling.html	ただ感じるの概念ページ（標準ライブラリ・工事中の下書き。読者に出すと決まってから区分を当てる）
 page	acceptance-names	-	reader/acceptance-names.html	「受容」の一語を、自作の用語で読み分けるアダプタ（工事中・読者に出すと決まってから区分を当てる）
+page	acceptance-names-en	-	reader/acceptance-names-en.html	英語版
 page	surrounding-power	-	reader/surrounding-power.html	「個人の能力と思われている周囲の力」を定義する概念（工事中。区分は読者に出すと決まってから当てる）
 page	surrounding-power-en	-	reader/surrounding-power-en.html	英語版
 page	interpretation	-	reader/interpretation.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
@@ -490,6 +492,7 @@ page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴�
 page	project-tdd-en	-	reader/project-tdd-en.html	英語版
 page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目次（行き先だけなので区分に当てない）
 page	leadership-names	-	reader/leadership-names.html	リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
+page	leadership-names-en	-	reader/leadership-names-en.html	英語版
 page	falling-names	-	reader/falling-names.html	Falling を、「〇〇な Falling」に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	naive-tdd	-	reader/naive-tdd.html	「素朴なテスト駆動開発」のやり方（やり方・工事中。区分は中身が決まってから当てる）
 page	state-loop-cases	-	reader/state-loop-cases.html	二つの物語で、心の状態の移り変わりを見る（記録・工事中。区分は中身が決まってから当てる）

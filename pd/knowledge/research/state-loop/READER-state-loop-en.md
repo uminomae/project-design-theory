@@ -204,7 +204,7 @@ This is the place where one can stay shaken without going back to protecting. No
 
 While one is holding, the grip sometimes begins to loosen. The chapter "[Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある)" (in Japanese) gives two sides: the side that points to what is in the mind and the side that enfolds it. The first is noticing what has welled up in one's own mind, as if pointing it out to oneself. The second is being in a situation in which one does not have to protect oneself.
 
-The course of loosening seems to show in the depth of acceptance as well. From "It can't be helped. But I can't accept it", through a place where one feels frustration and sadness, it [sinks in](acceptance-names.html#現実逃避から腹に落ちるまで) (in Japanese) until one feels "It is all right as it is". It does not go straight ahead but moves back and forth. When it will sink in cannot be decided.
+The course of loosening seems to show in the depth of acceptance as well. From "It can't be helped. But I can't accept it", through a place where one feels frustration and sadness, it [sinks in](acceptance-names-en.html#from-escaping-reality-to-having-it-sink-in) until one feels "It is all right as it is". It does not go straight ahead but moves back and forth. When it will sink in cannot be decided.
 
 ### Going back
 
@@ -373,7 +373,7 @@ A project is something that is remade while it moves forward. This view was plac
 These are subjects tried against the view. They are only seen as similar; it is not said that they follow the same law. Places where nothing is written were left as "empty".
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>Subject</th><th>Shaken</th><th>Protecting</th><th>Holding</th><th>Changing (the loosening movement)</th></tr></thead><tbody>
-<tr><td><a href="acceptance-names.html#現実逃避から腹に落ちるまで">Acceptance</a> (in Japanese)</td><td>Feeling frustration and sadness</td><td>Denying it, trying not to see it</td><td>Feeling it, and noticing it as if pointing it out to oneself</td><td>It has sunk in deeply</td></tr>
+<tr><td><a href="acceptance-names-en.html#from-escaping-reality-to-having-it-sink-in">Acceptance</a></td><td>Feeling frustration and sadness</td><td>Denying it, trying not to see it</td><td>Feeling it, and noticing it as if pointing it out to oneself</td><td>It has sunk in deeply</td></tr>
 <tr><td><a href="asis-tobe-loops-en.html#when-to-review-the-method-itself">Reviewing the way of doing things</a></td><td>It does not sit right</td><td>Going on while it does not fit</td><td>Holding the sense that something is off, as a question</td><td>Reviewing the way of doing things and fixing it</td></tr>
 <tr><td><a href="trust-en.html">When expectations are betrayed</a></td><td>Despairing</td><td>Blaming others</td><td>Empty</td><td>Accepting</td></tr>
 <tr><td><a href="debt-shapes-en.html">A gap that was put off</a></td><td>It comes to the surface under pressure</td><td>Putting it off</td><td>Empty</td><td>Taking the trouble to remake it</td></tr>
@@ -382,7 +382,7 @@ These are subjects tried against the view. They are only seen as similar; it is 
 
 ### Points that are easy to mistake
 
-- **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html#謝っているように見えて守っているとき)", in Japanese).
+- **A state cannot be decided by looking from outside.** Sometimes a person looks as if they are admitting something and is in fact protecting ("[Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names-en.html#when-an-apology-looks-like-an-acknowledgment-but-serves-as-a-defense)").
 - **Holding is not always good.** If the pressure is beyond what one can bear, protecting oneself or moving away may be needed.
 - **Tolerance is not read as a picture of a container that empties as it is used.** The theory that sees willpower as one resource that decreases with use was reported, in a replication by 23 laboratories, to have [an effect close to zero, if there is one at all](thinking-dispositions-en.html).
 

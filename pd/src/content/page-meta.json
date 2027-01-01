@@ -108,6 +108,9 @@
   "reader/about.html": [
    "class"
   ],
+  "reader/acceptance-names-en.html": [
+   "interface"
+  ],
   "reader/acceptance-names.html": [
    "interface"
   ],
@@ -127,6 +130,9 @@
    "class"
   ],
   "reader/angle-rotation.html": [
+   "class"
+  ],
+  "reader/anshin-en.html": [
    "class"
   ],
   "reader/anshin.html": [
@@ -677,6 +683,9 @@
   ],
   "reader/leadership-en.html": [
    "class"
+  ],
+  "reader/leadership-names-en.html": [
+   "interface"
   ],
   "reader/leadership-names.html": [
    "interface"

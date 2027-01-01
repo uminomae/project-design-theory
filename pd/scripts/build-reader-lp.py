@@ -577,6 +577,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 安心とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/anshin/READER-anshin-en.md",
+        ROOT / "scripts/reader-anshin-en-template.html",
+        ROOT / "reader/anshin-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/peirce-love-abduction/READER-peirce-love-abduction.md",
         ROOT / "scripts/reader-peirce-love-abduction-template.html",
         ROOT / "reader/peirce-love-abduction.html",
@@ -1277,6 +1284,13 @@ PAGES = [
         ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
         ROOT / "scripts/reader-leadership-names-template.html",
         ROOT / "reader/leadership-names.html",
+        "flow",
+    ),
+    (
+        # リーダーシップを、能力・行動・現象に読み分けるの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/leadership-names/READER-leadership-names-en.md",
+        ROOT / "scripts/reader-leadership-names-en-template.html",
+        ROOT / "reader/leadership-names-en.html",
         "flow",
     ),
     (
@@ -3506,6 +3520,13 @@ PAGES = [
         ROOT / "knowledge/research/acceptance-names/READER-acceptance-names.md",
         ROOT / "scripts/reader-acceptance-names-template.html",
         ROOT / "reader/acceptance-names.html",
+        "flow",
+    ),
+    (
+        # 受容と呼ばれるものを、深さのグラデーションにつなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/acceptance-names/READER-acceptance-names-en.md",
+        ROOT / "scripts/reader-acceptance-names-en-template.html",
+        ROOT / "reader/acceptance-names-en.html",
         "flow",
     ),
     (

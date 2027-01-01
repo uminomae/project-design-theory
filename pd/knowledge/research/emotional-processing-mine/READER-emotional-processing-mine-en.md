@@ -116,7 +116,7 @@ This is the place where the emotion received changes form inside the mind.
 | What happens | Concept |
 |---|---|
 | The mind's protection loosens | [Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある) (in Japanese) |
-| Weakness and badness, too, are accepted as things that are there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Self-Acceptance?](self-acceptance.html) (in Japanese); [Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names.html) (in Japanese) |
+| Weakness and badness, too, are accepted as things that are there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Self-Acceptance?](self-acceptance.html) (in Japanese); [Connecting What Is Called Acceptance to a Gradient of Depth](acceptance-names-en.html) |
 | One goes on holding the not-knowing and the discomfort, as they are | [What Is Holding (*hōji*)](holding-en.html); [What Is Anxiety](anxiety.html) (in Japanese) |
 | What was pointed at as "that" (ソレ, *sore*) and divided off is wrapped, as if bundled together, and becomes a concept | — |
 
