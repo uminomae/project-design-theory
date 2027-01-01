@@ -1284,6 +1284,15 @@
         "base_version": "1.005"
       }
     ],
+    "good-intentions.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.003",
+        "model": "ChatGPT（GPT-6.2 Sol）"
+      }
+    ],
     "good-self-destruction-en.html": [
       {
         "kind": "ai",
@@ -3389,6 +3398,15 @@
         "commit": "19c4a958d8f35390a46355dc39bd048bd109ec87",
         "version": "1.005",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "shelf-joushiki.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.007",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "shelf-love.html": [
