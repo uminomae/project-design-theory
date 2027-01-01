@@ -12,9 +12,10 @@
 <path d="M101.0,200 H121.0 M112.0,194 L121.0,200 L112.0,206" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#1-分かったつもりの所に気づく" aria-label="「1. 分かったつもりの所に気づく」の章へ"><title>「1. 分かったつもりの所に気づく」の章へ</title>
 <rect x="123.0" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="210.3" y="184.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
-<text class="uml-link__name" x="210.3" y="206.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">分かったつもりの所</text>
-<text class="uml-link__name" x="210.3" y="228.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">に気づく()</text>
+<text class="uml-link__name" x="210.3" y="171.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1.</text>
+<text class="uml-link__name" x="210.3" y="193.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">分かったつもりの所</text>
+<text class="uml-link__name" x="210.3" y="215.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">に気づく()</text>
+<text x="210.3" y="247.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M297.5,200 H317.5 M308.5,194 L317.5,200 L308.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -23,8 +24,9 @@
 <path d="M415.5,200 H435.5 M426.5,194 L435.5,200 L426.5,206" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#2-現場で一件ずつ見る" aria-label="「2. 現場で、一件ずつ見る」の章へ"><title>「2. 現場で、一件ずつ見る」の章へ</title>
 <rect x="437.5" y="141.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="524.8" y="195.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. 現場で、</text>
-<text class="uml-link__name" x="524.8" y="217.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">一件ずつ見る()</text>
+<text class="uml-link__name" x="524.8" y="182.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. 現場で、</text>
+<text class="uml-link__name" x="524.8" y="204.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">一件ずつ見る()</text>
+<text x="524.8" y="247.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M612.0,200 H632.0 M623.0,194 L632.0,200 L623.0,206" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="168.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -33,9 +35,10 @@
 <path d="M730.0,200 H752.0 V291.0 H84 V382 H121.0 M112.0,376 L121.0,382 L112.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#3-平均に隠れた一件を数字で探す" aria-label="「3. 平均に隠れた一件を、数字で探す」の章へ"><title>「3. 平均に隠れた一件を、数字で探す」の章へ</title>
 <rect x="123.0" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="210.3" y="366.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
-<text class="uml-link__name" x="210.3" y="388.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">平均に隠れた一件</text>
-<text class="uml-link__name" x="210.3" y="410.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">を、数字で探す()</text>
+<text class="uml-link__name" x="210.3" y="353.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3.</text>
+<text class="uml-link__name" x="210.3" y="375.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">平均に隠れた一件</text>
+<text class="uml-link__name" x="210.3" y="397.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">を、数字で探す()</text>
+<text x="210.3" y="429.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M297.5,382 H317.5 M308.5,376 L317.5,382 L308.5,388" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="319.5" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
@@ -44,9 +47,10 @@
 <path d="M415.5,382 H435.5 M426.5,376 L435.5,382 L426.5,388" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#4-課題を見えるようにし原因をたどる" aria-label="「4. 課題を見えるようにし、原因をたどる」の章へ"><title>「4. 課題を見えるようにし、原因をたどる」の章へ</title>
 <rect x="437.5" y="323.0" width="174.5" height="118" rx="22" fill="#f8fafc" stroke="#2e3a6e" stroke-width="2.2"/>
-<text class="uml-link__name" x="524.8" y="366.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
-<text class="uml-link__name" x="524.8" y="388.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">課題を見えるように</text>
-<text class="uml-link__name" x="524.8" y="410.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">し、原因をたどる()</text>
+<text class="uml-link__name" x="524.8" y="353.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4.</text>
+<text class="uml-link__name" x="524.8" y="375.1" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">課題を見えるように</text>
+<text class="uml-link__name" x="524.8" y="397.2" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">し、原因をたどる()</text>
+<text x="524.8" y="429.8" font-size="16" text-anchor="middle" fill="#64748b">問い 2</text>
 </a>
 <path d="M612.0,382 H632.0 M623.0,376 L632.0,382 L623.0,388" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="634.0" y="350.0" width="96.0" height="64" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
