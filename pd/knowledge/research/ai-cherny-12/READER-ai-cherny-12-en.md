@@ -230,8 +230,8 @@ For example, you might hand this page and the original posts to Claude or ChatGP
 <a class="reader-linkcard glow-link" href="ai-10x-2027.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast (in Japanese)</span><span class="reader-linkcard__sub">A note that holds the repo, section by section, against investor Elad Gil's forecast of what is ahead.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="ai-42days-3.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration Against the Design Flow: Testing the Theory's Claims on the Trail and Looking Again from Other Viewpoints (in Japanese)</span><span class="reader-linkcard__sub">A note that holds the claims of this site's theory against the trail of 42 days of work.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-42days-3-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints</span><span class="reader-linkcard__sub">A note that holds the claims of this site's theory against the trail of 42 days of work.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3-en.html</span></span>
 </a>
 </div>
 

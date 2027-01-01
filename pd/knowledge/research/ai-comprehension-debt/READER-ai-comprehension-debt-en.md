@@ -33,7 +33,7 @@ When we team up with AI and make things fast, how should we manage the gap that 
 
 When we team up with AI, the amount written exceeds the amount a person can read. Between November 7 and December 17, the number of pages on this site, counting its own articles and its translations of original texts, rose from 13 to 198. The main writer is Claude. A gap opens in which the understanding of the person who made something cannot keep up with what was made. This gap is called <a href="../reader/comprehension-debt-term-en.html">comprehension debt</a>.
 
-<details><summary>Note — where the numbers come from</summary><p>The page counts are in the note “<a href="ai-42days-1.html" hreflang="ja">42 days of AI collaboration, the record</a>” (in Japanese).</p></details>
+<details><summary>Note — where the numbers come from</summary><p>The page counts are in the note “<a href="ai-42days-1-en.html">42 days of AI collaboration, the record</a>”.</p></details>
 
 <a id="cd-stages"></a>The same comprehension debt is likely to be received differently depending on a person's stage of development. There are two tables of conjecture: <a href="../reader/comprehension-debt-term-en.html#cdt-stages-table" data-peek-remote>how the term "comprehension debt" is received</a>, and <a href="../reader/comprehension-debt-term-en.html#cdt-gap-stages-table" data-peek-remote>how the gap in which understanding does not keep up is handled</a>.
 
@@ -70,7 +70,7 @@ The borrowing in the periphery is repaid in batches from time to time. The revie
 
 This division also shows in the number of revisions. The Love-Driven Development reader, which is part of the core, was revised 355 times between November 9 and 23. For many pages in the periphery, the revisions that touched only that page are clustered around the day the page was added and in the periods of review.
 
-<details><summary>Note — where the numbers come from</summary><p>The periods of review by an outside AI and the numbers of revisions were counted from the history of the repo by the note “<a href="ai-42days-2.html" hreflang="ja">Use AI's weak points and write the core yourself</a>” (in Japanese).</p></details>
+<details><summary>Note — where the numbers come from</summary><p>The periods of review by an outside AI and the numbers of revisions were counted from the history of the repo by the note “<a href="ai-42days-2-en.html">Use AI's weak points and write the core yourself</a>”.</p></details>
 
 On this site, the places where the debt of understanding is repaid and the places where it is taken on are kept apart as core and periphery.
 
@@ -79,8 +79,8 @@ On this site, the places where the debt of understanding is repaid and the place
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
 | See as a whole which debts to take on and which to repay | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) |
-| Repay in the core by writing it oneself, and borrow in the periphery by leaving it to AI | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html) |
-| Repay in the periphery in batches, with a review from time to time | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | — |
+| Repay in the core by writing it oneself, and borrow in the periphery by leaving it to AI | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html) |
+| Repay in the periphery in batches, with a review from time to time | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | — |
 
 </div>
 
@@ -134,7 +134,7 @@ Claude reads this as showing that the places where much human judgment is needed
 
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| Match the records to places in the flow and count the mismatch rate | [Use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese) | — |
+| Match the records to places in the flow and count the mismatch rate | [Use AI's weak points and write the core yourself](ai-42days-2-en.html) | — |
 | See from the mismatch rate where much human judgment is needed | — | — |
 
 </div>
@@ -208,8 +208,8 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <a class="reader-linkcard glow-link" href="ai-10x-2027.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI collaboration status test: a one-person repo with Claude Code against Gil's 2027 forecast (in Japanese)</span><span class="reader-linkcard__sub">A test that holds this repo up against Elad Gil's forecast for 2027, in the order of the sections of the post.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="ai-42days-2.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 days of AI collaboration, the approach: use AI's weak points and write the core yourself (in Japanese)</span><span class="reader-linkcard__sub">How core and periphery are divided, and how the work divides between AI and person as seen in the counts of the records.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-42days-2-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself</span><span class="reader-linkcard__sub">How core and periphery are divided, and how the work divides between AI and person as seen in the counts of the records.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The overall approach: writing down where judgments differed and turning rules into mechanisms.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
@@ -234,5 +234,5 @@ The numbers and facts on this page were taken from the following pages of this s
 - [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html)
 - [What is debt?](../reader/debt.html) (in Japanese)
 - [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html)
-- [42 days of AI collaboration, the approach: use AI's weak points and write the core yourself](ai-42days-2.html) (in Japanese)
+- [42 days of AI collaboration, the approach: use AI's weak points and write the core yourself](ai-42days-2-en.html)
 - [AI collaboration status test: a one-person repo with Claude Code against Gil's 2027 forecast](ai-10x-2027.html) (in Japanese)

@@ -43,7 +43,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 <a id="lt-1"></a>First, separate the work to entrust from what one keeps for oneself. When this site was made with AI, pjdhiro wrote the core of the theory personally and entrusted the periphery to AI.
 
-How easy it was to entrust differed by the kind of work. When the records of 42 days of work were counted, the rate at which the AI's recommendation and pjdhiro's judgment diverged was roughly 15% for the work of executing and 71% for the work of conceiving the project ("[42 Days of AI Collaboration, the Approach](../ai-collab/ai-42days-2.html)", in Japanese). This is a single case, so it cannot be said that the rates would be the same in other projects.
+How easy it was to entrust differed by the kind of work. When the records of 42 days of work were counted, the rate at which the AI's recommendation and pjdhiro's judgment diverged was roughly 15% for the work of executing and 71% for the work of conceiving the project ("[42 Days of AI Collaboration, the Approach](../ai-collab/ai-42days-2-en.html)"). This is a single case, so it cannot be said that the rates would be the same in other projects.
 
 ### 2. Hand over the aim and the scope — what it is for, and how far
 

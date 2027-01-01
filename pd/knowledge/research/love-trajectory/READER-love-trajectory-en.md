@@ -255,7 +255,7 @@ It is a way of putting it in which something whose inside cannot be seen is writ
 
 In work done to make things readable, it was pjdhiro who changed. What pjdhiro pursued on purpose and what grew without being intended overlap within the same year. Love-Driven Development also uses the word “development” for things that change like this, without being intended (“[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)”). This year is one example of it.
 
-The work after this, from the merging of four sites into one on 7 November 2026, is followed in “[The history of this site](../ai-collab/site-history.html)” (in Japanese).
+The work after this, from the merging of four sites into one on 7 November 2026, is followed in “[The history of this site](../ai-collab/site-history-en.html)”.
 
 ## The materials of this page
 

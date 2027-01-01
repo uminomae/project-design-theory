@@ -203,6 +203,20 @@
         }
       ]
     },
+    "ai-42days-1-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not settle it: whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading.",
+        "Keep it apart from Claude's reading: how things are placed on the flow diagram and on viewpoints, how the periods are divided, and how the records are counted are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards marked \"pjdhiro's words (translated by Claude):\" are pjdhiro's own words, and the other sentences are Claude's explanation.",
+        "Do not fold the readings at each stage into one: how it is read changes with the reader's stage (the section at the end is under construction).",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#ks-ai"
+        }
+      ]
+    },
     "ai-42days-2.html": {
       "lang": "ja",
       "items": [
@@ -213,6 +227,20 @@
         "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-42days-2-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not settle it: whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading.",
+        "Keep it apart from Claude's reading: how things are placed on the flow diagram and on viewpoints, how the periods are divided, and how the records are counted are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards marked \"pjdhiro's words (translated by Claude):\" are pjdhiro's own words, and the other sentences are Claude's explanation.",
+        "Do not fold the readings at each stage into one: how it is read changes with the reader's stage (the section at the end is under construction).",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
           "href": "#ks-ai"
         }
       ]
@@ -245,6 +273,20 @@
         "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ks-ai"
+        }
+      ]
+    },
+    "ai-42days-3-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not settle it: whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading.",
+        "Keep it apart from Claude's reading: how things are placed on the flow diagram and on viewpoints, how the periods are divided, and how the records are counted are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards marked \"pjdhiro's words (translated by Claude):\" are pjdhiro's own words, and the other sentences are Claude's explanation.",
+        "Do not fold the readings at each stage into one: how it is read changes with the reader's stage (the section at the end is under construction).",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
           "href": "#ks-ai"
         }
       ]

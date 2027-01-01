@@ -42,11 +42,20 @@
   "ai-collab/ai-10x-2027.html": [
    "results"
   ],
+  "ai-collab/ai-42days-1-en.html": [
+   "instances"
+  ],
   "ai-collab/ai-42days-1.html": [
    "instances"
   ],
+  "ai-collab/ai-42days-2-en.html": [
+   "operations"
+  ],
   "ai-collab/ai-42days-2.html": [
    "operations"
+  ],
+  "ai-collab/ai-42days-3-en.html": [
+   "results"
   ],
   "ai-collab/ai-42days-3.html": [
    "results"
@@ -84,7 +93,13 @@
   "ai-collab/ai-ojt.html": [
    "operations"
   ],
+  "ai-collab/site-history-2-en.html": [
+   "instances"
+  ],
   "ai-collab/site-history-2.html": [
+   "instances"
+  ],
+  "ai-collab/site-history-en.html": [
    "instances"
   ],
   "ai-collab/site-history.html": [

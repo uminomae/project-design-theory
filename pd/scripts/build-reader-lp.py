@@ -956,6 +956,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインするの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-1-en.md",
+        ROOT / "scripts/reader-ai-42days-1-en-template.html",
+        ROOT / "ai-collab/ai-42days-1-en.html",
+        "flow",
+    ),
+    (
         # AI と 42 日の事例 2／3（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-2.md",
         ROOT / "scripts/reader-ai-42days-2-template.html",
@@ -963,10 +970,24 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書くの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-2-en.md",
+        ROOT / "scripts/reader-ai-42days-2-en-template.html",
+        ROOT / "ai-collab/ai-42days-2-en.html",
+        "flow",
+    ),
+    (
         # AI と 42 日の事例 3／3（分類「AI 協働のやり方」のノート・カテゴリ テスト・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-3.md",
         ROOT / "scripts/reader-ai-42days-3-template.html",
         ROOT / "ai-collab/ai-42days-3.html",
+        "flow",
+    ),
+    (
+        # AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直すの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-3-en.md",
+        ROOT / "scripts/reader-ai-42days-3-en-template.html",
+        ROOT / "ai-collab/ai-42days-3-en.html",
         "flow",
     ),
     (
@@ -2199,10 +2220,24 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトの歩み：一つにまとめてからの一か月の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-history/READER-site-history-en.md",
+        ROOT / "scripts/reader-site-history-en-template.html",
+        ROOT / "ai-collab/site-history-en.html",
+        "flow",
+    ),
+    (
         # このサイトの歩みの二つ目（12-07 から・更新中・工事中・日本語だけ・2026-12-17）
         ROOT / "knowledge/research/site-history/READER-site-history-2.md",
         ROOT / "scripts/reader-site-history-2-template.html",
         ROOT / "ai-collab/site-history-2.html",
+        "flow",
+    ),
+    (
+        # このサイトの歩み：12 月 7 日からの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-history/READER-site-history-2-en.md",
+        ROOT / "scripts/reader-site-history-2-en-template.html",
+        ROOT / "ai-collab/site-history-2-en.html",
         "flow",
     ),
     (

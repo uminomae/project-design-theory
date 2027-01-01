@@ -41,7 +41,24 @@
      "label": "注意",
      "text": "pjdhiro の実践の一事例です。フローの図への当て方と、時期の分け方は、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "42 Days of AI Collaboration, the Record: Designing the Way to Design a Project",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When the method for designing a project was itself designed with AI over 42 days, what took shape, and in what order?"
+     },
+     {
+      "label": "Current answer",
+      "text": "What was being made (the pages of the site) and how it was made (the rules and checks for making the pages) were fixed side by side, at the same time. The design documents, the rules and the diagram of the whole took shape later, alongside the work. The way of making was divided into parts, namely rules, checks and page types, and has been put together to the point where it can be drawn in UML (a set notation for drawing how a program is put together)."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case from pjdhiro's practice. How things are placed on the flow diagram and how the periods are divided are Claude's reading. The quotation cards are pjdhiro's words; the other sentences are written by Claude."
+     }
+    ]
+   }
   },
   "ai-collab/ai-42days-2.html": {
    "title": "AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く",
@@ -62,7 +79,24 @@
      "label": "注意",
      "text": "pjdhiro の実践の一事例です。記録の数え方と、エフェクチュエーションの原則への当て方は、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When making something together with AI, what can be done about AI's weak points, and about the gap that opens when understanding cannot keep up with the speed of making (comprehension debt)?"
+     },
+     {
+      "label": "Current answer",
+      "text": "AI has weak points: it reads things in an average way, its predictions miss, and it repeats the same errors. The site's notes on AI collaboration write about six ways in which those weak points were turned to use. Comprehension debt was handled by having pjdhiro write the core of the theory themselves and leaving the periphery to AI. When the session records are counted, it can be read that Claude's recommendations mostly went through in writing, in checking against things, and in gathering errors into types and fixing them. In deciding what to take as the scope, how to put it together and where to place it, pjdhiro's judgment often diverged."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case from pjdhiro's practice. How the records are counted and how the principles of effectuation are applied are Claude's reading. The quotation cards are pjdhiro's words; the other sentences are written by Claude."
+     }
+    ]
+   }
   },
   "ai-collab/ai-42days-3.html": {
    "title": "AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す",
@@ -83,7 +117,24 @@
      "label": "注意",
      "text": "pjdhiro の実践の一事例です。テストの判定と、視点の当て方は、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How does the trail of the 42 days look when seen from the theory's claims, from the flow diagram, and from other viewpoints?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When the theory's claims were held against the trail of the 42 days, no claim failed. But many of the claims were written while looking at this work, so it is a test that is hard to fail. When what was made in git is set down onto the flow diagram and other viewpoints are layered on it, the trail shows what is made and how it is made being fixed at the same time, while the way of doing things was divided into parts and carried to the point where it can be drawn as diagrams."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case from pjdhiro's practice. The verdicts of the test and how the viewpoints are applied are Claude's reading. The quotation cards are pjdhiro's words; the other sentences are written by Claude."
+     }
+    ]
+   }
   },
   "ai-collab/ai-cherny-12.html": {
    "title": "AI 協働状況のテスト：一人の repo の作業を、Claude Code を作った Boris Cherny の 12 項目に照らす",
@@ -383,7 +434,18 @@
     {
      "text": "12 月 17 日までの 11 日で、読み物と原典の訳のページは 133 本から 198 本になりました。英語版を増やし、ページの種類を設計し、作業の決まりを見直しました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The History of This Site: From December 7",
+    "overview": [
+     {
+      "text": "This page briefly follows the work on this site from December 7, 2026, through events and numbers. It is added to at each break in the work."
+     },
+     {
+      "text": "In the 11 days up to December 17, the pages of readers and of translations of original texts grew from 133 to 198. English editions were added, the types of pages were designed, and the rules of the work were looked over again."
+     }
+    ]
+   }
   },
   "ai-collab/site-history.html": {
    "title": "このサイトの歩み：一つにまとめてからの一か月",
@@ -398,7 +460,18 @@
     {
      "text": "そこから 12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどります。書き手の主力は Claude Opus 5.5 で、読み物と原典の訳のページは 13 本から 133 本になりました。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The History of This Site: The First Month After Merging into One",
+    "overview": [
+     {
+      "text": "This site began on November 7, 2026, when a site that had been divided into four was merged into one."
+     },
+     {
+      "text": "This page briefly follows the first month of work from then to December 6, through events and numbers. The main writer was Claude Opus 5.5, and the pages of readers and of translations of original texts grew from 13 to 133."
+     }
+    ]
+   }
   },
   "as/": {
    "title": "意識とは",

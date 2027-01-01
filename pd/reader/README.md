@@ -255,7 +255,9 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `love-trajectory.html` | `knowledge/research/love-trajectory/READER-love-trajectory.md`（私というアプリを、読めるようにした一年・#109。Love駆動開発が生まれるまでの pjdhiro の一年を、章ごとの pjdhiro の言葉と、当時の公開の投稿や記録へのリンクでたどる。Love駆動開発の巻末の「一年の軌跡」から独立させた。骨格は `knowledge/research/love-driven-dev/PLAN-trajectory-page-20261110.md`） |
 | `love-trajectory-en.html` | `knowledge/research/love-trajectory/READER-love-trajectory-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `site-history.html` | `knowledge/research/site-history/READER-site-history.md`（このサイトの歩み：一つにまとめてからの一か月・2026-12-17・工事中・noindex・日本語だけ。11-07〜12-06 の作業を出来事と量で短くたどる記録。AI協働のやり方 ノート集・about・love-trajectory から指す。ひな形 `scripts/reader-site-history-template.html`） |
+| `site-history-en.html` | `knowledge/research/site-history/READER-site-history-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `site-history-2.html` | `knowledge/research/site-history/READER-site-history-2.md`（このサイトの歩み：12 月 7 日から・2026-12-17・工事中・noindex・日本語だけ・更新中。12-07 からの作業を出来事と量で短くたどり、区切りごとに書き足す。ひな形 `scripts/reader-site-history-2-template.html`） |
+| `site-history-2-en.html` | `knowledge/research/site-history/READER-site-history-2-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `management-drivers.html` | `knowledge/research/management-drivers/READER-management-drivers.md`（経営学の考え方は、どこまで効くか。七つの駆動源の考え方を、よく効く場面と、正解として広げたときの取り違えで見る。Love駆動開発の「経営学が見てきた七つの駆動源」の章の詳しくを切り出したもの） | flow（トップと同じ Menu。**工事中＝noindex**。noindex を外すときは sitemap・llms.txt へ。Love駆動開発の七つの駆動源の章からリンク） |
 | `management-drivers-en.html` | `knowledge/research/management-drivers/READER-management-drivers-en.md`（英語版・2026-12-25。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `mintzberg-schools.html` | `knowledge/research/mintzberg-schools/READER-mintzberg-schools.md`（ミンツバーグの学派を、駆動源と創造の流れにつなぐ。戦略形成の十の学派に、Love駆動開発の側から駆動源と創造の流れの二つのスライスを重ねる） | flow（トップと同じ Menu。**工事中＝noindex**。Love駆動開発と経営学の考え方は、どこまで効くかからリンク） |
@@ -371,6 +373,9 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `structural-similarity-en.html` | `knowledge/research/structural-similarity/READER-structural-similarity-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `survival-trust-signals-en.html` | `knowledge/research/survival-trust-signals/READER-survival-trust-signals-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `witness-and-code-en.html` | `knowledge/research/witness-and-code/READER-witness-and-code-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `ai-42days-1-en.html` | `knowledge/research/ai-42days/READER-ai-42days-1-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `ai-42days-2-en.html` | `knowledge/research/ai-42days/READER-ai-42days-2-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `ai-42days-3-en.html` | `knowledge/research/ai-42days/READER-ai-42days-3-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 
