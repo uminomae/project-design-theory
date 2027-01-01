@@ -111,7 +111,7 @@ This way of defining it was taken from the definition on the page "[Love-Driven 
 | What pjdhiro wants to call Love | [What Is <i>Kōsō</i> (Conceiving)?](kousou-en.html) | To look at where conceiving springs from, from the driving source that comes before it |
 | What pjdhiro wants to call Love | [What Is Lack?](lack-en.html) | To consider why a person ends up, passively, feeling a lack |
 | What pjdhiro wants to call Love | [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html) | To posit something that draws in the same direction at every step |
-| Love | [What Is a Driving Source? What Have Life's Driving Sources Been Seen As?](life-drivers.html) (in Japanese) | To look at how love is written about by each speaker in the *Symposium* |
+| Love | [What Is a Driving Source? What Have Life's Driving Sources Been Seen As?](life-drivers-en.html) | To look at how love is written about by each speaker in the *Symposium* |
 | Love | [What Is Compassion?](compassion-en.html) | To check the wording of the original texts that teach compassion |
 
 </div>

@@ -941,6 +941,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 駆動源とは：人生の駆動源は、何として見られてきたかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/life-drivers/READER-life-drivers-en.md",
+        ROOT / "scripts/reader-life-drivers-en-template.html",
+        ROOT / "reader/life-drivers-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/to-james/READER-to-james.md",
         ROOT / "scripts/reader-to-james-template.html",
         ROOT / "reader/to-james.html",

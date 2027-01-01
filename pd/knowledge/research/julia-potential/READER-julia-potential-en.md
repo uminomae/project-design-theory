@@ -1496,7 +1496,7 @@ pjdhiro sees that projection as follows.
 
 Those who came before may have been doing the same thing. Seeking what one wants to call Love, with yearning, they used mathematics, physics and every kind of thing.
 
-Among these, one can surmise, they may have used projection too as one of the tools. What those who came before have placed at each of the person, the one point never reached, love, the driving source and the field of the universe is lined up from their writings in the reader “[What Is a Driving Source?: What has been seen as the driver of a life?](life-drivers.html#ld-spine)” (in Japanese).
+Among these, one can surmise, they may have used projection too as one of the tools. What those who came before have placed at each of the person, the one point never reached, love, the driving source and the field of the universe is lined up from their writings in the reader “[What Is a Driving Source?: What has been seen as the driver of a life?](life-drivers-en.html#ld-spine)”.
 
 How is the “I” there, between that whole and the three stars? pjdhiro sees it as follows.
 

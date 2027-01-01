@@ -52,7 +52,7 @@
     { "x": 638, "y": 52, "s": 11, "href": "reader/love-driven-dev.html", "hrefEn": "reader/love-driven-dev-en.html", "ja": "Love駆動開発↗", "en": "Love-Driven Dev↗" },
     { "x": 650, "y": 82, "s": 13, "w": 700, "a": "middle", "key": "driver", "ja": "駆動源", "en": "Driving source" },
     { "x": 650, "y": 117, "s": 9, "a": "middle", "href": "reader/shelf-love.html", "ja": "Love と駆動源の目次↗", "en": "Love and driving sources↗" },
-    { "x": 723, "y": 82, "s": 10, "href": "reader/life-drivers.html", "ja": "人生の駆動源↗", "en": "Life drivers↗" },
+    { "x": 723, "y": 82, "s": 10, "href": "reader/life-drivers.html", "hrefEn": "reader/life-drivers-en.html", "ja": "人生の駆動源↗", "en": "Life drivers↗" },
 
     { "x": 26, "y": 60, "s": 14, "w": 700, "key": "self", "ja": "自分", "en": "Self" },
     { "x": 64, "y": 60, "s": 11, "href": "as/", "ja": "意識とは（as）↗", "en": "Consciousness (as)↗" },
