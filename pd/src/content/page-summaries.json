@@ -7812,11 +7812,11 @@
     },
     {
      "label": "今の答え",
-     "text": "報告が挙げる 16 のスキルのうち、主題にしたページがあるのは 12 です。残る四つ（顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンス）には、近くを扱うページだけがあります。"
+     "text": "選んだ 16 のスキルのうち、主題にしたページがあるのは 12 です。残る四つ（顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンス）には、近くを扱うページだけがあります。"
     },
     {
      "label": "注意",
-     "text": "報告は雇用主の見込みです。どのページを当てるかは Claude の読みで、測ったのは、扱うページがあるかだけです。教材の効き目は測っていません。"
+     "text": "報告は、主に大きな企業の経営層の見込みです。どのページを当てるかは Claude の読みで、測ったのは、扱うページがあるかだけです。教材の効き目は測っていません。"
     }
    ],
    "en": {
@@ -7828,11 +7828,11 @@
      },
      {
       "label": "Current answer",
-      "text": "Of the 16 skills the report lists, 12 have pages devoted to them. The other four (customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance) have only pages on something near them."
+      "text": "Of the 16 skills chosen, 12 have pages devoted to them. The other four (customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance) have only pages on something near them."
      },
      {
       "label": "Note",
-      "text": "The report gives employers' expectations. Which pages match is Claude's reading, and what was measured is only whether there is a page that covers each skill. How well the pages work as learning material was not measured."
+      "text": "The report gives the expectations of senior executives, mainly at large companies. Which pages match is Claude's reading, and what was measured is only whether there is a page that covers each skill. How well the pages work as learning material was not measured."
      }
     ]
    }

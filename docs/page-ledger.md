@@ -67,7 +67,7 @@
 | `susumekata.html` | プロジェクトデザイン論の目次 | 1.193 | = | 随時更新中（ベータ版） | ○ | 1.166・12-25（+27） | - | - | 12-13・1.134（+59） | - | 6 行 |
 | `think-and-decide.html` | 私は、考えて決めているのか — 直感で決めるとき、働いているもの | 1.006 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-29・1.005（+2） | - | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.046 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-13・1.015（+31） | 12-30・1.044（+2） | 10 行 |
-| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | 1.061 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-28・1.055（+6） | 12-30・1.057（+4） | 220 行 |
+| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | 1.062 | 1.061 | 随時更新中（ベータ版） | ○ | 1.061・01-01（+1） | - | - | 12-28・1.055（+7） | 12-30・1.057（+5） | ○ |
 | `what-is-interpersonal-skills.html` | 人間関係のスキルとは | 1.045 | = | 随時更新中（ベータ版） | ○ | 1.021・12-25（+24） | - | - | - | 12-29・1.041（+4） | 21 行 |
 | `what-is-project-design.html` | プロジェクトデザインとは — 語の使われ方と、一つの定義 | 1.025 | = | 随時更新中（ベータ版） | ○ | 1.010・12-25（+15） | - | - | 12-20・1.004（+22） | 12-29・1.023（+2） | - |
 | `who-moves-first.html` | 私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき | 1.004 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-29・1.004（+1） | - | - |
@@ -506,7 +506,7 @@
 | `vibe-to-code-en.html` | pjdhiro's Way, Set Beside Vibe to Code | = | Updated over time (beta) | × | - | - | 1.044 | 10 行 |
 | `vulnerability-en.html` | What Is Vulnerability | = | Under construction | × | - | - | 1.018 | 5 行 |
 | `vulnerability-questions-en.html` | Questions for Looking at Vulnerability, and Where to Use Them | = | Under construction | × | - | - | 1.014 | 4 行 |
-| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | = | Updated over time (beta) | ○ | 12-28 | - | 1.003 | 220 行 |
+| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site: 16 Skills from the Future of Jobs Report 2027 | ≠ | Updated over time (beta) | ○ | 12-28 | - | 1.062 | ○ |
 | `what-is-interpersonal-skills-en.html` | What Are Interpersonal Skills? | = | Updated over time (beta) | × | - | - | 1.040 | 21 行 |
 | `witness-and-code-en.html` | Connecting the Self to the Language of Computer Science | = | Under construction | × | - | - | 1.016 | 8 行 |
 | `ai-cherny-12-en.html` | AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It | = | Polishing, content settled | × | - | - | 1.015 | 4 行 |

@@ -4234,6 +4234,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "wef-2027-skills.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.061",
+        "model": "ChatGPT（GPT-6.2 Sol）"
+      }
+    ],
     "weismann-significance-of-sexual-reproduction-ja.html": [
       {
         "kind": "ai",
