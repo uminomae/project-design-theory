@@ -1075,6 +1075,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI協働の構想：二か月やってみたら、できそうなことが見えてきたの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-use-2months/READER-ai-use-2months-en.md",
+        ROOT / "scripts/reader-ai-use-2months-en-template.html",
+        ROOT / "ai-collab/ai-use-2months-en.html",
+        "flow",
+    ),
+    (
         # AI 協働状況のテスト（分類「AI 協働のやり方」のノート・カテゴリ テスト・随時更新中・2026-12-19。12-20 に検索に出した）。日本語だけ
         ROOT / "knowledge/research/ai-10x-2027/READER-ai-10x-2027.md",
         ROOT / "scripts/reader-ai-10x-2027-template.html",

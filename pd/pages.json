@@ -993,6 +993,33 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months-en.html",
+   "path": "pd/ai-collab/ai-use-2months-en.html",
+   "title": "Conceiving AI Collaboration: After Two Months of Trying It Out, What Might Be Possible Came into View | Project Design",
+   "lang": "en",
+   "knowledgeType": "other",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
+   "status": "beta",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-ojt-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metadesign-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-figure.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-cases-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html",
    "path": "pd/ai-collab/ai-use-2months.html",
    "title": "AI で判断を言葉にする — AI協働の構想：二か月やってみたら | プロジェクトデザイン",
@@ -1002,7 +1029,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdRecord",
    "status": "beta",
-   "version": "1.040",
+   "version": "1.041",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -1043,6 +1070,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-ojt-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html"

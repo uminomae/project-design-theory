@@ -413,7 +413,16 @@
      "text": "AI に、人の判断のしかたを書けるのか。自分の判断を言葉にし、AI と手順書にした二か月と、これからの構想を、経営者やプロジェクト管理者に向けて紹介します。物語から心の動きを読むアプリの試作、Love駆動開発への拡張、進め方を途中で直すことまで。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Conceiving AI Collaboration: After Two Months of Trying It Out, What Might Be Possible Came into View",
+    "overview": [
+     {
+      "text": "Can the way a person makes judgments be written down for AI? This article introduces, for business executives and project managers, two months of putting one's own judgments into words and turning them into procedures with AI, and what is conceived from here. It covers a prototype app that reads the movements of the m…"
+     }
+    ],
+    "from": "description"
+   }
   },
   "ai-collab/shelf-ai-collab.html": {
    "title": "AI協働のやり方の目次",

@@ -1359,7 +1359,7 @@ export const TRANSLATIONS = {
     "shelfItem.ai42days2": "<a href=\"./ai-collab/ai-42days-2-en.html\" hreflang=\"en\">42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself</a>",
     "shelfItem.ai42days3": "<a href=\"./ai-collab/ai-42days-3-en.html\" hreflang=\"en\">42 Days of AI Collaboration Against the Design Flow: Testing the Theory on the Trail, and Looking Again from Other Viewpoints</a>",
     "shelfItem.aiOjt": "<a href=\"./ai-collab/ai-ojt-en.html\" hreflang=\"en\">On-the-Job Training for AI: A Seven-Week Case Study of Putting the Facade Pattern Way of Working into Words</a>",
-    "shelfItem.aiUse2months": "<a href=\"./ai-collab/ai-use-2months.html\">Envisioning work with AI: after two months of trying, what we might be able to do is coming into view (in Japanese)</a>",
+    "shelfItem.aiUse2months": "<a href=\"./ai-collab/ai-use-2months-en.html\" hreflang=\"en\">Conceiving AI Collaboration: After Two Months of Trying It Out, What Might Be Possible Came into View</a>",
     "shelfItem.ai10x2027": "<a href=\"./ai-collab/ai-10x-2027-en.html\" hreflang=\"en\">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast</a>",
     "shelfItem.aiCherny12": "<a href=\"./ai-collab/ai-cherny-12-en.html\" hreflang=\"en\">AI Collaboration Status Test: A One-Person Repo Against the 12 Ways Boris Cherny, Creator of Claude Code, Uses It</a>",
     "shelfItem.aiComprehensionDebt": "<a href=\"./ai-collab/ai-comprehension-debt-en.html\" hreflang=\"en\">AI and Comprehension Debt: See as a Whole Where to Borrow and Where to Repay</a>",
