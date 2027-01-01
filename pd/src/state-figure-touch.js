@@ -7,7 +7,7 @@
 import { FROM, PLAN, CREDIT, INK, MID, WHITE, LINE, PANEL, FONT, esc, text, stroke, wrap, widthOf, altOf, must, quoted, touchesOf, tablePart, gapPart } from './state-figure.js';
 
 const LEFT = 104, RIGHT = 130, COL = 74, MIN = 166, R = 25, RED = '#b91c1c', GAP = 3;
-const isOff = t => t.予定 === 'adhoc' || t.予定 === 'failing';
+export const isOff = t => ['adhoc', 'missing', 'failing'].includes(t.予定);   // 予定から外れた段に置くもの。画面と書き出しで同じ（cjml-state/README.md の表）
 
 /** 行の数を増やさずに、行の長さをそろえて折る。終わりの行に一字だけ残さない */
 function even(s, max, size) {

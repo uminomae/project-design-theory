@@ -5,6 +5,7 @@
  * 形式の調べと、落ちるものは pd/knowledge/research/cjml-state/README.md の「書き出し」にある。
  */
 import { PROPS, PLAN, nameOf, touchesOf } from './state-figure.js';
+import { isOff } from './state-figure-touch.js';
 
 const join = (a, mark = '。') => (Array.isArray(a) ? a : [a]).filter(Boolean).join(mark);
 const who = (d, t) => ({ 相手: d.相手, 本人: d.人, ほか: 'ほかの者' })[t.から];
@@ -42,7 +43,7 @@ export function toCjml(d) {
   const actor = (tag, id, name) => `<${tag} actorID="${id}"><actorName>${xml(name)}</actorName></${tag}>`;
   let n = 0;
   const points = d.場面.flatMap((s, i) => (s.接点 ?? []).map(t => {
-    const off = t.予定 === 'adhoc' || t.予定 === 'failing';   // CJML Editor は、番号の頭の D を見て、予定から外れた段に置く
+    const off = isOff(t);   // CJML Editor は、番号の頭の D を見て、予定から外れた段に置く
     return `<actualCommunicationPoint>
         <touchpointID>${off ? 'D' : 'T'}${++n}</touchpointID>
         <belongsTo phaseIDref="${phase[i]}"/>${t.予定 === 'unread' ? '' : `

@@ -184,7 +184,7 @@ test('ページの「ほかの道具へ渡す」のとおり、表は 1 行目�
     assert.deepEqual(all(/<initiatorLabel>([^<]*)</g), touchesOf(d).map(t => t.名));
     // 予定は CJML の言葉のまま渡し、読めないものは書かない。番号の頭の D は、CJML Editor が外れた段に置く印
     assert.deepEqual(all(/<compliance>(\w+)</g), touchesOf(d).map(t => t.予定).filter(p => p !== 'unread'));
-    assert.equal(all(/<touchpointID>(D)/g).length, touchesOf(d).filter(t => ['adhoc', 'failing'].includes(t.予定)).length);
+    assert.equal(all(/<touchpointID>(D)/g).length, touchesOf(d).filter(t => ['adhoc', 'missing', 'failing'].includes(t.予定)).length);
     const names = all(/phaseID="([^"]+)"/g);
     assert.ok(new Set(names).size === d.場面.length && all(/phaseIDref="([^"]+)"/g).every(r => names.includes(r)));
   }
@@ -270,4 +270,24 @@ test('デザインシステム：色・字の大きさ・角は頭の変数だ�
     for (const [k, c] of Object.entries(v)) assert.ok(doc.includes(`\`${k}\` | ${c} |`), k);
     const js = await read('src/state-figure.js');
     for (const k of ['ink', 'mid', 'paper', 'pale', 'act', 'fall', 'from-partner', 'from-self', 'from-other']) assert.ok(js.includes(`'${v[`--sf-${k}`]}'`), k);
+});
+
+test('予定から外れた段に置くのは、adhoc・missing・failing。画面と CJML形式で同じ', async () => {
+    const { isOff } = await import('../src/state-figure-touch.js'), { toCjml: out } = await import('../src/state-figure-export.js');
+    assert.deepEqual(Object.keys(PLAN).filter(k => isOff({ 予定: k })), ['adhoc', 'missing', 'failing']);
+    const d = JSON.parse(await read('knowledge/research/state-figure/sample-mitsui.json'));
+    const off = out(d).match(/<touchpointID>D\d+/g).length;
+    assert.equal(off, touchesOf(d).filter(isOff).length);
+});
+
+test('文章に URL が混じっても、文章を捨てない。題と URL だけなら URL を読む', async () => {
+    const src = await read('src/reader-state-figure.js');
+    const urlOf = new Function(`${src.match(/const URL_IN = .*/)[0]}\n${src.match(/const urlOf = .*/)[0]}\nreturn urlOf;`)();
+    assert.equal(urlOf('葬送のフリーレン第１話\nhttps://example.com/a'), 'https://example.com/a');
+    assert.equal(urlOf(`${'受付で待たされて、画面のとおりに進めたのに戻されました。'.repeat(4)}https://example.com/a`), undefined);
+});
+
+test('入れた文章の入ったリンクを、アクセス解析に渡さない（開発版・安定版）', async () => {
+    for (const f of ['src/reader-state-figure.js', 'src/state-figure-stable/reader-state-figure.js'])
+        assert.match(await read(f), /\$\('ask'\)\.addEventListener\('click', \(event\) => \{\n\s+event\.stopPropagation\(\);/, f);
 });

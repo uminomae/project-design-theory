@@ -3678,6 +3678,15 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "state-figure.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "2802ce4565e130e0b80501daec3dd8266335ac0d",
+        "version": "1.013",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "state-loop-en.html": [
       {
         "kind": "ai",

@@ -44,6 +44,7 @@ function copy(text) {
 
 // 頼む文と物語を入れたリンクで開き、貼る手間を無くす。長い文章でリンクに収まらないときだけ、文章をコピーして、貼ってもらう
 $('ask').addEventListener('click', (event) => {
+    event.stopPropagation();   // リンクには入れた文章が入る。アクセス解析（GA4 の外部クリックの計測）が document で拾って送るので、そこまで届かせない
     const text = story.value.trim();
     if (!text && !fixing) {
         event.preventDefault();

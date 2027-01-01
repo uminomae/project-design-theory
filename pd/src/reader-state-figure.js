@@ -19,7 +19,8 @@ const FROM_URL = 'Open this URL and read it to the end; what is written there is
 const NEW = 'https://claude.ai/new';
 const URL_MAX = 11700;   // この長さのリンクで、終わりまで届いた（pd/scripts/ask_claude_markup.py）。日本語は一字が九字分になるので、頼む文は英語
 const FIX = (bad) => `次の所が、図に描けません。値の読みは変えず、形を直して、JSON の全体を返してください。囚われの動きが合わないときは、文章に戻って読み直してください。\n- ${bad.join('\n- ')}`;
-const urlOf = (text) => (text.length < 400 ? text.match(URL_IN)?.[0] : undefined);   // 短い書き込みの中の URL は、読む先と見る
+// URL に作品の題を添えただけのときに、URL を読む先と見る。文章の中に URL が混じるときは、文章のほうを読む
+const urlOf = (text) => (text.replace(URL_IN, '').trim().length <= 60 ? text.match(URL_IN)?.[0] : undefined);
 
 // スマートフォンでは、Claude へ移っているあいだに、この画面が読み直されることがある。同じタブの中だけに覚えておく
 const keep = (o) => { try { if (o) sessionStorage.setItem('sf', JSON.stringify(o)); else sessionStorage.removeItem('sf'); } catch { /* 覚えられない画面では、覚えない */ } };
@@ -47,6 +48,7 @@ function copy(text) {
 
 // 頼む文と物語を入れたリンクで開き、貼る手間を無くす。長い文章でリンクに収まらないときだけ、文章をコピーして、貼ってもらう
 $('ask').addEventListener('click', (event) => {
+    event.stopPropagation();   // リンクには入れた文章が入る。アクセス解析（GA4 の外部クリックの計測）が document で拾って送るので、そこまで届かせない
     const text = story.value.trim();
     if (!text && !fixing) {
         event.preventDefault();
