@@ -260,7 +260,7 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 
 <!--OPEN-->
 
-<a id="pjdhiro-looks-at-the-dynamics--three-axes"></a><a id="pjdhiro-models-with-three-axes--psychodynamics"></a><a id="pa-axes"></a>The fifth is looking at the dynamics. Dynamics here (psychodynamics) means the movement that arises as many forces struggle with one another in the mind.<!--出どころ:decisions 2026-12-28--> This view looks at how the mind moves when force falls on the factors separated in the previous step. The dynamics are split into factors, and seen through their combination.<!--出どころ:decisions 2026-12-28-->
+<a id="pjdhiro-looks-at-the-dynamics--three-axes"></a><a id="pjdhiro-models-with-three-axes--psychodynamics"></a><a id="pa-axes"></a>The fifth is looking at the dynamics. Dynamics here (psychodynamics) means the movement within the mind or between people as a number of forces struggle with one another.<!--出どころ:decisions 2026-12-28--> This view looks at how the mind moves when force falls on the factors separated in the previous step. The dynamics are split into factors, and seen through their combination.<!--出どころ:decisions 2026-12-28-->
 
 ### Which dynamics are being looked at
 

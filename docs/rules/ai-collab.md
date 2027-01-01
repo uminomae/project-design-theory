@@ -18,6 +18,7 @@ AI協働のやり方のノート（`pd/ai-collab/` のページ）と、それ�
 - **詳細は、ガイド文を付けてリンク先か畳みに入れる**：出典の照合・経緯・例の並び・脇の論は本文に入れず、何がそこにあるかを言う一文を付けて、リンクのカードか畳みに入れる（`structure.md` の「入れ物の型」を、ノートでは必ず当てる）。
 - **どのノートにも同じ形で出る部品は畳む**：巻末の節「AI がこのページを使うとき」は、章題と導入の一文を開いたまま、中身（いつ使うか・一つに丸めない・何を返すか・本人の言葉と AI の説明を分ける）を閉じた畳み「AI に守ってほしいこと」に入れる。「このサイトの書き方」（pjdhiro が問い、Claude が調べて答える）は、正本の「AI協働の進め方」のほかのノートでは、本文に一文を残して畳みに入れる。ほかのノートへ移る入口（関連するページの、ノート集のカード）は畳まない（2026-12-14）。
 - **働く条件の節には、道具を必ず書く**：「この使い方が働く条件」は、状況（どんな時に働き、働かないか）が工事中でも、そのやり方が動く道具（Claude Code・GitHub・Cloudflare など）と、それぞれの役を表で先に書く（pjdhiro 2026-12-19）。
+- **段階ごとの読まれ方の章と、「LLM への申し送り事項」の畳みは置かない**：`structure.md`「やり方の紹介のページ」のうち、この二つはノートに当てない。LLM 向けのことは、巻末の「AI がこのページを使うとき」にまとめ、その章は「出典」のあと、いちばん最後に置く（2026-12-31）。目印（`pd-page-subject`）と `llm-handover.json` の行も置かない。前からあるノートで、段階の章に中身があるものは、一枚ずつ決める。語や事柄の受け止められ方は、概念ページの表を小窓で呼び出す（見本：理解負債のノートの 1 章）。
 - **「AI がこのページを使うとき」の導入は一文**：導入は「このページは、AI に読ませて使うこともできます。」の一文と i の印にし、使い方の例は i の小窓（`<details id="ks-ai-howto" data-peek hidden>`）に入れる（pjdhiro 2026-12-19）。守ってほしいことの畳みはそのまま。
 - **本文から別のページへは、カードで渡す**：本文の文の中にリンクを埋めず、ページの名を文で言い、段の後にリンクのカード（`reader-linkcards`）を置く（pjdhiro 2026-12-19）。巻末の「関連するページ」のカードとは別に置いてよい。
 - **カードの形は、どのノートも一つにそろえる**：行き先の og:image・題・説明の一文・URL の行を持つカードを、左から字下げして並べる（pjdhiro 2026-12-30）。正本 md には、題・説明・URL だけを `reader-linkcards` の包みで書く。画像と字下げの型（`reader-linkcards--indent`）は、組むときに `pd/scripts/linkcard_thumbs.py` が入れ、`--check` が、欠けたカードと画像の食い違いを止める。og:image の無い行き先は、字だけになる。
@@ -62,4 +63,4 @@ AI協働のやり方のノート（`pd/ai-collab/` のページ）と、それ�
 - 見本のノートの字数・章・段落の長さ：`writing.md` の見本の表（ノートの行）。
 - ノートごとの決め：`decisions.md` の各ノートの行。
 - 検索に出すノートの物差し（題・説明文ほか）：`docs/seo-pages.md`。
-- ノート集のカードの正本：`pd/knowledge/research/reader-shelves/ai-collab-articles.json`（並べる記事とカテゴリの名の一覧）。ページごとのカテゴリは、そのページの head の `<meta name="pd-ai-collab-categories">`（空白で区切り、いくつでも・2026-12-19）。新しいノートは、`build-reader-lp.py` の PAGES・カードの正本・HOME の棚（`pd/index.html`・`site-data.mjs`）・申し送り（`method-pages/llm-handover.json`）・科研の表（`docs/release-stages/kaken-assign.tsv`）に足す。
+- ノート集のカードの正本：`pd/knowledge/research/reader-shelves/ai-collab-articles.json`（並べる記事とカテゴリの名の一覧）。ページごとのカテゴリは、そのページの head の `<meta name="pd-ai-collab-categories">`（空白で区切り、いくつでも・2026-12-19）。新しいノートは、`build-reader-lp.py` の PAGES・カードの正本・HOME の棚（`pd/index.html`・`site-data.mjs`）・科研の表（`docs/release-stages/kaken-assign.tsv`）に足す。

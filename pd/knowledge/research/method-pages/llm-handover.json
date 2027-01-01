@@ -196,7 +196,7 @@
         "結論づけない：42 日の作業が設計だったかどうかは、pjdhiro の問いとして置いています。AI の読みで結論づけないでください。",
         "Claude の読みと分ける：フローの図や視点への当て方、時期の分け方、記録の数え方は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の言葉：」のカードが本人の言葉で、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
           "href": "#ks-ai"
@@ -210,7 +210,7 @@
         "結論づけない：42 日の作業が設計だったかどうかは、pjdhiro の問いとして置いています。AI の読みで結論づけないでください。",
         "Claude の読みと分ける：フローの図や視点への当て方、時期の分け方、記録の数え方は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の言葉：」のカードが本人の言葉で、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
           "href": "#ks-ai"
@@ -235,18 +235,6 @@
         }
       ]
     },
-    "ai-use-2months.html": {
-      "lang": "ja",
-      "items": [
-        "一事例として読む：二つの物語の読みと、物語の一節・作り話の書類で二回ずつ試した結果です。どの会社でも同じ結果になる証拠や、勧める方法として読まないでください。",
-        "判定として使わない：人の心の読みは推測です。診断や人の評価に使わず、本人に確かめる問いを用意するところまでにとどめてください。",
-        "本人の言葉と Claude の説明を分ける：pjdhiro の名前を添えたカードが本人の言葉で、ほかの文は Claude の説明です。",
-        {
-          "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
-          "href": "#ks-ai"
-        }
-      ]
-    },
     "ai-42days-3.html": {
       "lang": "ja",
       "items": [
@@ -254,7 +242,7 @@
         "結論づけない：42 日の作業が設計だったかどうかは、pjdhiro の問いとして置いています。AI の読みで結論づけないでください。",
         "Claude の読みと分ける：フローの図や視点への当て方、時期の分け方、記録の数え方は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の言葉：」のカードが本人の言葉で、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
           "href": "#ks-ai"
@@ -294,7 +282,7 @@
         "未来を言い切らない：先の見立ては、当てるためでなく、構えを置くために読んでいます。AI の読みで、未来を言い切らないでください。",
         "Claude の読みと分ける：見立ての項目を repo に当てた読みと、7 章の S 字の重ね・10 章の三つの好みの整理は、Claude の読みです。",
         "本人の言葉と Claude の説明を分ける：本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude の説明です。",
-        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。",
+        "段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります。",
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
           "href": "#ks-ai"
@@ -309,8 +297,8 @@
         "負債の形は読みとして読む：元手・借り・返す力の形での組み直しは、Claude の読みです。",
         "本人の見方と Claude の説明を分ける：「と pjdhiro は見ています」の文が本人の見方で、ほかの文は Claude の説明です。",
         {
-          "text": "段階ごとの読みを一つに丸めない：節「[[段階によって、このやり方はどう読まれるか]]」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。",
-          "href": "#cd-stages"
+          "text": "段階ごとの受け止められ方を一つに丸めない：「[[理解負債とは]]」の二つの表は、発達の段階ごとの受け止められ方の推測です。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。",
+          "href": "../reader/comprehension-debt-term.html#cdt-stages"
         },
         {
           "text": "いつ使うか・何を返すかは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
@@ -326,8 +314,8 @@
         "Read the form of debt as a reading: recasting it in terms of own capital, borrowing and the capacity to repay is Claude's reading.",
         "Keep pjdhiro's views apart from Claude's explanation: the quoted cards are pjdhiro's own words, translated by Claude. In the text around them, sentences that say \"in pjdhiro's view\" or \"pjdhiro's view is\" are Claude's summaries of pjdhiro's views, and the other sentences are Claude's explanation.",
         {
-          "text": "Do not merge the readings by stage into one: the table in the section \"[[How this way of working may be read at each stage]]\" lines up how the page may be read at each stage of development and what can be used with that reading as it is. Every reading is placed as something that can be used as it is. Do not lean toward one reading, or divide them into right readings and errors.",
-          "href": "#cd-stages"
+          "text": "Do not merge the readings by stage into one: the two tables in \"[[What Is Comprehension Debt?]]\" are conjectures about how it may be received at each stage of development. Do not lean toward one reading, or divide them into right readings and errors.",
+          "href": "../reader/comprehension-debt-term-en.html#cdt-stages"
         },
         {
           "text": "When to use it and what to return are in the section at the end, \"[[When an AI uses this page]]\".",

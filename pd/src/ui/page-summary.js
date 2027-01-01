@@ -8,7 +8,7 @@
 // 使い手は二つ：
 //   1. デザインフローの図（design-flow.js）：図のリンクを押すと、まずこの小窓（図のページ・pjdhiro の言葉の札・素朴体験の短い形は図の側が渡す）。
 //   2. リンクカード（.reader-linkcard）：カードの右上の隅に「概要」のボタンを置き、押すとこの小窓。カードそのものは今どおり行き先へ移る
-//      （2026-12-22・判断のページ「カードの隅に概要のボタン」）。置くのは reader-menu.js（カードのあるページだけ読み込む）。
+//      （2026-12-22・判断のページ「カードの隅に概要のボタン」）。data-psum-card を付けたカードだけは、カードそのものを押しても小窓が開く（2026-12-31）。置くのは reader-menu.js（カードのあるページだけ読み込む）。
 // JavaScript の無い画面と <dialog> の無い画面では、ボタンを置かず、カードと図のリンクはふつうに移る。
 
 const SUMMARY_URL = new URL('../content/page-summaries.json', import.meta.url);
@@ -219,5 +219,15 @@ export function mountLinkcardSummaries(root = document) {
                 .catch((error) => console.error(error));
         });
         wrap.append(button);
+        /* data-psum-card の付いたカードは、カードそのものを押しても概要の小窓を開く。新しいタブで開く操作は、そのまま通す */
+        if (card.hasAttribute('data-psum-card')) {
+            card.setAttribute('aria-haspopup', 'dialog');
+            card.addEventListener('click', (event) => {
+                if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                openPageSummary({ href: card.getAttribute('href'), opener: card, title: name })
+                    .catch((error) => { console.error(error); location.href = card.href; });
+            });
+        }
     }
 }

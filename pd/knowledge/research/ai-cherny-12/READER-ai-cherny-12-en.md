@@ -184,18 +184,6 @@ The three that were copied run on the following tools.
 
 For the check for places left unfixed, what it should find could be decided because errors had been recorded by kind. Where there is no such record, the start would be to write down the errors that keep recurring.
 
-## How this way of working may be read at each stage
-
-<!--OPEN-->
-
-<a id="bc-stages"></a>Here is how this way of working may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the article "<a href="../reader/developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>". The two columns on the right are Claude's conjecture. The reading at every stage can be used as it is.
-
-<div class="tablefit cols-3">
-
-<!--STAGE-TABLE:method-ai-cherny-12-en-->
-
-</div>
-
 ## When an AI uses this page
 
 <!--OPEN-->

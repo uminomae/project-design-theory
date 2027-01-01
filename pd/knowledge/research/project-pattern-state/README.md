@@ -3,7 +3,7 @@
 2026-12-30 に、中身をほかのページへ移して、やめた。`pd/reader/project-pattern-state.html` は、手で書いた転送のページ。このフォルダーには、いまも使う正本と、戻さない決めを残す。
 
 - `state-core.json`：物語の事例の値と、図の言葉の正本。直したら `python3 -I pd/scripts/build-state-core-svg.py` で、図と、`state-loop`・`state-loop-cases` の CORE の印の間の表を書き直す。手では直さない。`--check` で食い違いを見る
-- `ask-state.txt`：Claude に渡す文（`psyche-asis-loop` のボタン。`pd/scripts/ask_claude_markup.py` が組む）。もとの手順は `docs/tools/state-judge-prompt.md`
+- `ask-state.txt`：Claude に渡す文（2027-01-01 に `psyche-asis-loop` のボタンを `state-figure` への入口に替えたので、いまはどのページにも出していない。値の見分け方の控え）。もとの手順は `docs/tools/state-judge-prompt.md`
 - `RECORD-kept-parts.md`：移し先の決まっていない部分（AI との協働の記録・ほかのパターンとの組み方）
 - 図「人と、いまの状態を分ける」：`pd/scripts/build-project-pattern-state-svg.py`（`site-design-patterns` の `#sdp-state` に置く）
 - 段階の表：`mind-state-words.json` の `method-project-pattern-state`（`psyche-asis-loop` に置く）

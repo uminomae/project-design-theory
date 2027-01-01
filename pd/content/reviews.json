@@ -155,6 +155,20 @@
         "commit": "5fcc285b00a13a0f221f2ecab1572cd2052fda2d",
         "version": "1.006",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "ecdbd849b995f6bb94738698fe2209c4eb734f7b",
+        "version": "1.024",
+        "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "616a059cb78466a388dc2373352e97b387d3cf80",
+        "version": "1.038",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "analogy.html": [
@@ -3662,6 +3676,15 @@
         "commit": "6422565c92d14850ed50eab01d79c50d6beb6849",
         "version": "1.041",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "state-figure.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "2802ce4565e130e0b80501daec3dd8266335ac0d",
+        "version": "1.013",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "state-loop-en.html": [

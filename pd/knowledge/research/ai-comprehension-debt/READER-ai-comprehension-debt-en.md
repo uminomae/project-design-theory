@@ -35,6 +35,8 @@ When we team up with AI, the amount written exceeds the amount a person can read
 
 <details><summary>Note — where the numbers come from</summary><p>The page counts are in the note “<a href="ai-42days-1.html" hreflang="ja">42 days of AI collaboration, the record</a>” (in Japanese).</p></details>
 
+<a id="cd-stages"></a>The same comprehension debt is likely to be received differently depending on a person's stage of development. There are two tables of conjecture: <a href="../reader/comprehension-debt-term-en.html#cdt-stages-table" data-peek-remote>how the term "comprehension debt" is received</a>, and <a href="../reader/comprehension-debt-term-en.html#cdt-gap-stages-table" data-peek-remote>how the gap in which understanding does not keep up is handled</a>.
+
 The reader “[Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html)” (in Japanese) sees two sides in the word debt: the side of repaying someday, and the side of moving ahead. Borrowing lets one move on a larger scale than one's own capital allows. In exchange, a promise to repay remains.
 
 This note looks at comprehension debt as borrowing. What it asks is where to borrow, and where to repay.
@@ -156,18 +158,6 @@ There is no correct ratio for how far to borrow. In pjdhiro's view, it differs b
 There are also conditions of the situation. In pjdhiro's view, this site is a personal repo, not many people read it yet, and it is not routine work that calls for reproducibility. That is why pjdhiro can work without fearing comprehension debt and apply the leverage of understanding (borrowing to move on a larger scale than one's own capital allows) to the full.
 
 In a setting with many people reading, in a repo shared with others, or in work that needs the same result every time, more people pay when something goes wrong. There, it may be necessary to borrow less and repay in more places. How far this applies has not been checked yet.
-
-## How this way of working may be read at each stage
-
-<!--OPEN-->
-
-<a id="cd-stages"></a>Here is how this way of working may be read at each stage of development, and what can be used with that reading as it is. The names of the stages follow the table in the reader “<a href="../reader/developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>”. The two columns on the right are Claude's conjecture. The reading at any stage can be used as it is.
-
-<div class="tablefit cols-3">
-
-<!--STAGE-TABLE:method-ai-comprehension-debt-en-->
-
-</div>
 
 ## When an AI uses this page
 

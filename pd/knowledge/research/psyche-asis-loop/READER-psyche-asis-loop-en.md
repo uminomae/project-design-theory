@@ -1,6 +1,6 @@
 ---
 title: "Seeing Movements of the Mind as State Transitions: My Way"
-status: English edition of READER-psyche-asis-loop.md, translated by Claude (2026-12-29, brought up to date on 2026-12-30) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-psyche-asis-loop.md, translated by Claude (2026-12-29, brought up to date on 2026-12-31) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -10,10 +10,10 @@ date: 2026-12-29
 <p>This page gives steps for thinking about where the present state of a mind, as seen with pjdhiro's method for analyzing the current state of the mind, may move next. The steps were put together by Claude as a proposal.</p>
 <p>Question: which changes move the present state of the mind, and how does it move?</p>
 <p>Answer for now: write what was seen with the method as five values, fear, grip, tolerance, pressure and support, and look at whether tolerance and support are enough for the pressure. Choosing one value that may change makes it possible to think about where the state may shift next.</p>
-<p>Outline: the page first shows, in a table, how to write what was seen as the five values, then goes on to four steps for looking at one scene and to seven short steps for when one is in a hurry. It ends with six steps for lining up scenes and drawing one case as a figure, a way to get help from Claude, and the situations that this way of writing does not cover well.</p>
+<p>Outline: the page first shows, in a table, how to write what was seen as the five values, then goes on to four steps for looking at one scene and to seven short steps for when one is in a hurry. After six steps for lining up scenes and drawing one case as a figure, a way to get help from Claude, and the situations that this way of writing does not cover well, it ends with how readers at different stages of development may read it.</p>
 </div>
 
-The basis is the following two pages. This page is used as a continuation of the method's fifth view, "Look at the dynamics". Dynamics here means the movement that arises as many forces struggle with one another in the mind.
+The basis is the following two pages. This page is used as a continuation of the method's fifth view, "Look at the dynamics". Dynamics here means the movement within the mind or between people as a number of forces struggle with one another.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
@@ -116,7 +116,7 @@ There are six places to write. The content of each is left to the detailed pages
 <tr><td><b>Present state</b></td><td>What is swapped</td><td>Which of those fears is showing, and how strong the grip is. To tell states apart, look with the <a href="#pal-core">five properties</a>, which add tolerance, pressure and support. The names are as usual (in casual Japanese, <i>futsū</i>), shaken, protecting, and holding. The movement in which the grip goes on loosening is written on an arrow as "changing"</td><td><a href="state-loop-en.html">What Is the Fear-and-Grip State Transition Model?</a>, <a href="defense-mechanisms.html">What Are Psychological Defense Mechanisms</a> (in Japanese), <a href="holding.html">What Is Holding</a> (in Japanese)</td></tr>
 <tr><td><b>Same question</b></td><td>The measure for comparing the ways of responding in each state</td><td>A question or event that comes up again and again, such as "Will I be in time?" or "Shall I go on?"</td><td>Step 2 of the <a href="#pal-draw">six steps</a></td></tr>
 <tr><td><b>Way of responding</b></td><td>What the person says, does, or finds themselves doing in that state</td><td>Words, movements of the hands, falling silent, being drawn</td><td><a href="../content/experiments/emotion-sphere.html">What drives emotions to move</a> (in Japanese)</td></tr>
-<tr><td><b>Trigger</b></td><td>What changed in between</td><td>Among the five properties, the one whose value moved: pressure (the load on the mind), tolerance (the power to hold up), support (making use of outside resources) and so on. Besides these, what draws the person, and noticing. Being drawn arises in between, so it is written under the way of responding as well. If it is known, also the resource that moved it</td><td><a href="state-loop-en.html#sl-causes">What moves a state?</a></td></tr>
+<tr><td><b>Trigger</b></td><td>What changed in between</td><td>Among the five properties, the one whose value moved: pressure (the load on the mind), tolerance (the power to hold up), support (outside resources such as people and opportunities) and so on. Besides these, what draws the person, and noticing. Being drawn arises in between, so it is written under the way of responding as well. If it is known, also the resource that moved it</td><td><a href="state-loop-en.html#sl-causes">What moves a state?</a></td></tr>
 <tr><td><b>Where it may shift</b></td><td>The states it may go to from there</td><td>Do not settle on one; two or more</td><td><a href="state-loop-en.html#sl-paths">By what paths does it shift?</a></td></tr>
 </tbody></table></div></div>
 
