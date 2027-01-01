@@ -161,6 +161,8 @@ This step is only for looking at another person's mind. When looking at one's ow
 - First merge, and feel from the other's side
 - Later return, and look at one's own feelings and the other's feelings separately
 - Being able to return after merging is one part of tolerance ("how far one can separate oneself from others", in [what makes up tolerance](#pa-load))
+- Even if there is a way to do the merging itself, it cannot yet be put into words. In pjdhiro's case, what one can do is about as much as paying attention to whether one has merged
+- Whether this merging is called empathy depends on how broadly the word is used ([What Is Empathy?](empathy-en.html#em-width)). Empathy that has both merging deeply and a clear boundary between oneself and the other person is on a page of its own: [What Is “Empathy That Melts In and Holds”?](empathy-holding-en.html)
 
 ## pjdhiro matches events against personality and development — with the Enneagram as the axis
 
