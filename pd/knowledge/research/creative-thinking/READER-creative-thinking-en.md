@@ -4,7 +4,7 @@
 <div class="reader-lead glow-card" id="ct-gist"><span class="reader-lead__label">In short</span>
 <p>This page is Claude's answer to pjdhiro's question, researched in the sources; it explains the concept of creative thinking, and at the end sets out what Love-Driven Development may relate to.</p>
 <p>Question: What does creative thinking point to, and by what process are new ideas born?</p>
-<p>Answer for now: Creative thinking has been defined as the ability to generate, evaluate and improve new, useful ideas, and it has been written that ideas are born also while you are not working on them.</p>
+<p>Answer for now: There is no single settled definition, but PISA 2022 defines it as the ability to generate, evaluate and improve new, useful ideas, and it has also been written that ideas are born while you are not working on them.</p>
 <p>Outline: The page starts from the history of the definitions, goes on to creative thinking as a work skill, the ability to generate, evaluate and improve ideas, and ideas born while you are not working on them, and closes with how it relates to Love-Driven Development.</p>
 </div>
 
@@ -30,7 +30,7 @@ PISA 2022, an international assessment of students, defines creative thinking as
 
 </details>
 
-A guide to the separate pages that look at thinking, reasoning and the abilities of the mind one at a time is in "[What has been counted as the abilities of the brain](cognitive-abilities-en.html)". The list of pages on abilities is in "[What Are Abilities?](abilities-en.html)".
+A guide to the separate pages that look at thinking, reasoning and the abilities of the mind one at a time is in "[Contents: Cognitive Abilities](cognitive-abilities-en.html)". The list of pages on abilities is in "[Contents: Abilities](abilities-en.html)".
 
 <!--PART:Part 1|The definition of creative thinking, and the research on it-->
 
@@ -56,7 +56,11 @@ A guide to the separate pages that look at thinking, reasoning and the abilities
 
 </div>
 
-Set side by side, the definitions seem to divide into those that speak of an ability of a person (Guilford, Boden, the World Economic Forum), those that speak of a process (Torrance, the APA dictionary, the two encyclopaedias), and one that speaks of producing something (Amabile) (Claude's reading). Torrance writes that creativity has usually been defined in terms of either a process or a product, and at times in terms of a kind of personality or environmental condition. Though they divide in this way, many of the definitions pair novelty with a second condition: being useful, valuable or appropriate. PISA writes that it set creative thinking narrower than creativity, aligned with the everyday "little c" creativity.
+Set side by side, the definitions seem to divide into those that speak of an ability of a person (Guilford, Boden, the World Economic Forum), those that speak of a process (Torrance, the APA dictionary, the two encyclopaedias), and one that speaks of producing something (Amabile) (Claude's reading).
+
+Torrance writes that creativity has usually been defined in terms of either a process or a product, and at times in terms of a kind of personality or environmental condition.
+
+Though they divide in this way, many of the definitions pair novelty with a second condition: being useful, valuable or appropriate. PISA writes that it set creative thinking narrower than creativity, aligned with the everyday "little c" creativity.
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -76,15 +80,31 @@ Sources: Guilford, J. P. (1950) "[Creativity](https://doi.org/10.1037/h0063487)"
 
 </details>
 
+## Where did the term creative thinking come from?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
+## Why was the term creative thinking singled out?
+
+<!--OPEN-->
+
+🚧 Under construction.
+
 ## Creative thinking as a work skill
 
 <!--OPEN-->
 
-<a id="ct-wef"></a>The World Economic Forum, in its report *Future of Jobs Report 2027*, shows the skills that will be core in 2032, from a survey of employers around the world. They are skills for which both the share of employers who consider them core today and the expected net increase in their use by 2032 are above the median of all the skills. Creative thinking is one of them. Among the employers surveyed (from May to September 2026, mainly companies with 500 or more employees), 42% consider creative thinking core in 2027. That puts it fifth, after AI literacy; AI, automation and data application; agility, flexibility and resilience; and analytical and systems thinking. It is also named as a skill that is hard to hire for, after the two AI skills.
+<a id="ct-wef"></a>The World Economic Forum, in its report *Future of Jobs Report 2027*, shows the skills that will be core in 2032, from a survey of employers around the world. They are skills for which both the share of employers who consider them core today and the expected net increase in their use by 2032 are above the median of all the skills. Creative thinking is one of them.
+
+Among the employers surveyed (from May to September 2026, mainly companies with 500 or more employees), 42% consider creative thinking core in 2027. That puts it fifth, after AI literacy; AI, automation and data application; agility, flexibility and resilience; and analytical and systems thinking. It is also named as a skill that is hard to hire for, after the two AI skills.
 
 The report divides skills into five domains, and creative thinking falls in the domain of "human-centric skills". How the domains are divided, and how the report describes this one, are set out in the guide page's "[What skills did the report list?](wef-2027-skills-en.html#wf-report)". In the text, it also groups creative thinking with analytical and systems thinking and calls them "cognitive skills".
 
-The report also, for the first time, builds into its main body the paths for moving from shrinking jobs to growing ones. Applying the expected change in skills up to 2032, it estimates that, of the 138 paths for which there is data, creative thinking narrows the skill gap between the job before the move and the job after it on 29 paths. Together with analytical and systems thinking (32) and curiosity and lifelong learning (31), it is one of the three big skills that narrow the gap. This is an estimate combining employers' expectations with the skill ratings of a US occupational database (O*NET). What it counts is pairs of jobs, not numbers of people.
+The report also, for the first time, builds into its main body the paths for moving from shrinking jobs to growing ones. Applying the expected change in skills up to 2032, it estimates that, of the 138 paths for which there is data, creative thinking narrows the skill gap between the job before the move and the job after it on 29 paths.
+
+Together with analytical and systems thinking (32) and curiosity and lifelong learning (31), it is one of the three big skills that narrow the gap. This is an estimate combining employers' expectations with the skill ratings of a US occupational database (O*NET). What it counts is pairs of jobs, not numbers of people.
 
 How the core skills of 2032 overlap with the chapters of Love-Driven Development is set out in the page "Love-Driven Development: Arranging the Input", in "[Overlap with the skills needed from now on (World Economic Forum)](ldd-input-en.html#ldd-skills2030)". There, creative thinking is read as overlapping with the chapter on the five stages of creation.
 
@@ -108,7 +128,9 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 Suppose, for example, you list as many uses for a paper clip as you can. How many you list, and how widely the uses you list spread across different kinds, belong to the ability to widen ideas. Finding the weak points in what you listed and fixing them belongs to the ability to narrow ideas.
 
-PISA's explanation separates these two. Thinking that widens ideas (divergent thinking) includes the number of ideas and the difference between ideas. Thinking that narrows ideas (convergent thinking) includes finding the weak points of ideas and fixing them. Whether an idea is new and useful is judged by whether it fits the situation and by how rarely it appears in other people's answers.
+PISA's explanation separates these two. Thinking that widens ideas (divergent thinking) includes the number of ideas and the difference between ideas.
+
+Thinking that narrows ideas (convergent thinking) includes finding the weak points of ideas and fixing them. Whether an idea is new and useful is judged by whether it fits the situation and by how rarely it appears in other people's answers.
 
 This definition puts not only "generating" but also "evaluating" and "improving" into creative thinking. Creative thinking is not only the moment when a new idea occurs to you.
 
@@ -136,17 +158,31 @@ Sources: OECD (2023) "PISA 2022 Creative Thinking assessment" (slides from a NEQ
 
 ## Ideas are born while you are not working on them
 
-<a id="ct-incubation"></a>The French mathematician Henri Poincaré looked back on his own discoveries in the chapter "Mathematical Discovery" of his 1908 book *Science and Method*. Trying to show that there could be no functions like those he later called Fuchsian functions, he sat at his desk every day for two weeks, for an hour or two each time, and got nothing. One evening, contrary to his habit, he drank black coffee and could not sleep; ideas rose in crowds and combined, and by morning he had shown that one class of those functions existed. After that, he worked out consciously how to express those functions as the quotient of two series, and then set off on a trip to join a geological excursion organized by the School of Mines. The events of the trip made him forget his mathematical work. In the town he went to, at the moment he put his foot on the step of an omnibus, the idea came to him, in a form that seemed to have no connection with his earlier thoughts, that the transformations of those functions were the same as those of non-Euclidean geometry. He writes that he did not check it then, went on with his conversation, and checked it after he got home.
+<a id="ct-incubation"></a>The French mathematician Henri Poincaré looked back on his own discoveries in the chapter "Mathematical Discovery" of his 1908 book *Science and Method*. Trying to show that there could be no functions like those he later called Fuchsian functions, he sat at his desk every day for two weeks, for an hour or two each time, and got nothing.
+
+One evening, contrary to his habit, he drank black coffee and could not sleep; ideas rose in crowds and combined, and by morning he had shown that one class of those functions existed. After that, he worked out consciously how to express those functions as the quotient of two series, and then set off on a trip to join a geological excursion organized by the School of Mines.
+
+The events of the trip made him forget his mathematical work. In the town he went to, at the moment he put his foot on the step of an omnibus, the idea came to him, in a form that seemed to have no connection with his earlier thoughts, that the transformations of those functions were the same as those of non-Euclidean geometry. He writes that he did not check it then, went on with his conversation, and checked it after he got home.
 
 Poincaré saw such sudden ideas as a sign of long unconscious work that had gone before. And he writes that unconscious work bears fruit only when conscious work comes before it and after it. His view is that efforts which bore no fruit for days, and which seemed to be entirely on the wrong road, had set the unconscious machine in motion.
 
-Poincaré also writes that discovery consists in not making useless combinations, and that it is discernment, selection. He puts forward the hypothesis that, of the combinations the unconscious makes, the only ones that rise into consciousness are those that touch a special sense of beauty known to mathematicians. Poincaré himself notes that this is only a hypothesis. How the sense of beauty has been written about elsewhere is gathered in "[What Is Beauty?](beauty-en.html#bt-sieve)".
+Poincaré also writes that discovery consists in not making useless combinations, and that it is discernment, selection. He puts forward the hypothesis that, of the combinations the unconscious makes, the only ones that rise into consciousness are those that touch a special sense of beauty known to mathematicians.
 
-The English political scientist Graham Wallas, in his 1926 book *The Art of Thought*, drew on the words of the physicist Helmholtz and on Poincaré's account and gave names to four stages in the process by which a new idea is formed: "preparation", in which the problem is investigated in all directions; "incubation", in which you are not consciously thinking about the problem; "illumination", which takes together the appearance of the happy idea and the mental events just before it and at the same time; and "verification", in which the idea is tested and put into shape. He then writes that, in the everyday stream of thought, the four stages overlap one another across different problems.
+Poincaré himself notes that this is only a hypothesis. How the sense of beauty has been written about elsewhere is gathered in "[What Is Beauty?](beauty-en.html#bt-sieve)".
+
+The English political scientist Graham Wallas, in his 1926 book *The Art of Thought*, drew on the words of the physicist Helmholtz and on Poincaré's account and gave names to four stages in the process by which a new idea is formed.
+
+They are "preparation", in which the problem is investigated in all directions; "incubation", in which you are not consciously thinking about the problem; "illumination", which takes together the appearance of the happy idea and the mental events just before it and at the same time; and "verification", in which the idea is tested and put into shape. He then writes that, in the everyday stream of thought, the four stages overlap one another across different problems.
 
 Research using experiments with problems that require [insight](insight-en.html) looks at impasses and at how they are broken. An impasse arises when a problem keeps failing to be solved with the view that comes from past experience. The researchers set up the hypothesis that an impasse is broken by a change in how the problem is seen, and, in experiments with matchstick arithmetic problems, obtained results that fit it.
 
-The stage while you are not working on it does not always bear fruit. Poincaré, too, writes that a sudden illumination sometimes does not stand up to later verification. Riso and Hudson, in their 1996 book on the personality typology called the Enneagram, write about how the type that lives toward art and beauty (Type Four) comes to stop bearing fruit. When energy is spent on creating the moods in which inspiration is supposed to come, the work of making becomes sporadic, and the part of creating that happens only in the imagination begins to grow. Further along, they write, brilliant poetry, music and novels pour from the imagination, as long as no attempt is made to write them down. This looks like the reverse side of what Poincaré wrote, that unconscious work bears fruit only when conscious work comes before and after it. This way of setting them side by side is Claude's reading.
+The stage while you are not working on it does not always bear fruit. Poincaré, too, writes that a sudden illumination sometimes does not stand up to later verification.
+
+Riso and Hudson, in their 1996 book on the personality typology called the Enneagram, write about how the type that lives toward art and beauty (Type Four) comes to stop bearing fruit.
+
+When energy is spent on creating the moods in which inspiration is supposed to come, the work of making becomes sporadic, and the part of creating that happens only in the imagination begins to grow. Further along, they write, brilliant poetry, music and novels pour from the imagination, as long as no attempt is made to write them down.
+
+This looks like the reverse side of what Poincaré wrote, that unconscious work bears fruit only when conscious work comes before and after it. This way of setting them side by side is Claude's reading.
 
 <details><summary>More — key sentences of the original</summary>
 
@@ -183,6 +219,16 @@ Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25
 
 </details>
 
+## How to do it
+
+<!--OPEN-->
+
+- **Generate ideas**: move toward new, useful ideas.
+- **Evaluate ideas**: judge the ideas generated.
+- **Improve ideas**: revise the ideas generated.
+
+What to do in what order is 🚧 under construction.
+
 <!--PART:Part 2|How it relates to Love-Driven Development-->
 
 ## What Love-Driven Development may relate to
@@ -191,9 +237,13 @@ Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25
 
 Love-Driven Development is pjdhiro's theory from naive personal experience, which sees what moves a project as "something I want to call Love". Here are two things it may relate to. How the drivers of hypothesis thinking relate to Love-Driven Development is on "[仮説思考とは](hypothesis-thinking.html#ht-ldd)" (in Japanese).
 
-<b>First: development that is not only carried forward by intention.</b> Love-Driven Development sees development not only as something carried forward by intention but also as a phenomenon of being developed by the self one is not aware of and by the surrounding environment ("[How It Sees Development](ldd-development-en.html#ldd-development)"). Poincaré's unconscious work and Peirce's "Direct endeavor can achieve almost nothing" ("[仮説思考とは](hypothesis-thinking.html#ht-agapasm)", in Japanese) seem to write the same thing on the side of ideas.
+<b>First: development that is not only carried forward by intention.</b> Love-Driven Development sees development not only as something carried forward by intention but also as a phenomenon of being developed by the self one is not aware of and by the surrounding environment ("[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)").
 
-<b>Second: the five stages of creation.</b> The five stages of creation that Love-Driven Development takes as its base (field, wave, edge, vortex, bundle; "[What shape does creation take?](love-driven-dev-en.html#what-shape-does-creation-take)") and Wallas's four stages differ in number and in where they cut. Even so, the order in which, after a long swaying of preparation and incubation, one idea suddenly comes together may look as if it overlaps with the order in which waves rise, different things meet at an edge, and they come together as a vortex.
+Poincaré's unconscious work and Peirce's "Direct endeavor can achieve almost nothing" ("[仮説思考とは](hypothesis-thinking.html#ht-agapasm)", in Japanese) seem to write the same thing on the side of ideas.
+
+<b>Second: the five stages of creation.</b> The five stages of creation that Love-Driven Development takes as its base (field, wave, edge, vortex, bundle; "[What shape does creation take?](ldd-creation-en.html)") and Wallas's four stages differ in number and in where they cut.
+
+Even so, the order in which, after a long swaying of preparation and incubation, one idea suddenly comes together may look as if it overlaps with the order in which waves rise, different things meet at an edge, and they come together as a vortex.
 
 Whether reading Love-Driven Development builds the skill of creative thinking has not been confirmed.
 

@@ -424,6 +424,14 @@ In the five stages, a fluctuation is where a wave rises in the field. (The defin
 
 How to actually look with the framework is on the how-to page, “[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)”.
 
+## How to do it
+
+<!--OPEN-->
+
+- **Look with the five words**: look at what is in front of you with the five words, and grasp what is happening now.
+
+The order in which to look is on the page “[How to Use the Current State Analysis Framework for Creation](creation-framework-use-en.html)”.
+
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
@@ -470,7 +478,7 @@ Source: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://
 - Is fitting everything a strength of the framework, or its looseness? In what form will things that do not fit be found?
 - Does the structure of creation have five stages? As the exploration goes on, how will the words of the framework change?
 
-## How this page was made
+## About this page
 
 Claude wrote the sentence of the definition, and pjdhiro judged that this sentence would do. pjdhiro chose the name. Both were done in Japanese; the English is Claude's translation. As for the works cited in the chapter on cautions, Claude read and checked the section “WHY A FRAMEWORK?” of McGinnis and Ostrom (2014), the text of Gale et al. (2013), and chapter 4 of Wallas (1926).
 
