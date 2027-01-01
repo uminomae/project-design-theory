@@ -3779,6 +3779,14 @@
         "version": "1.025",
         "model": "ChatGPT（GPT-6.2 Sol）",
         "note": "信号の分け方の記録との照らし合わせ（引いた研究の文だけ）"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "2bc15c8b3e89e40ae4354789c4d14071e4bf95ef",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "間主観性の信号の記録との照らし合わせ（引いた研究の文だけ）"
       }
     ],
     "susumekata-en.html": [
