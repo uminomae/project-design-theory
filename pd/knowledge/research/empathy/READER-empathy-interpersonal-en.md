@@ -1,10 +1,10 @@
 ---
-title: "Reading Empathy Through the Four Stages of Interpersonal Skills"
-status: English edition of READER-empathy-interpersonal.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Empathy to Interpersonal Skills"
+status: English edition of READER-empathy-interpersonal.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Reading Empathy Through the Four Stages of Interpersonal Skills
+# Connecting Empathy to Interpersonal Skills
 
 <div class="reader-lead glow-card" id="ei-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude answers a question from pjdhiro, connects "What Is Empathy", which explains empathy, with the four stages of interpersonal skills, and uses the terms of empathy to look again at abilities for relating to people.</p>
@@ -25,7 +25,7 @@ date: 2026-12-29
 <p>The stage with no matching chapter is the stage of trust. The word trust does not appear in "What Is Empathy". How empathy leads to trust is left as an open question, to be developed in "What Is Empathy" rather than on this page.</p>
 </div>
 
-The page that reads the same four stages from the side of trust is "[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html)", and the page that reads them from the side of psychological safety is "[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html)".
+The page that reads the same four stages from the side of trust is "[Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html)", and the page that reads them from the side of psychological safety is "[Connecting Psychological Safety to Interpersonal Skills](psychological-safety-interpersonal-en.html)".
 
 ## "What Is Empathy" looks from the side that senses feelings
 
@@ -35,7 +35,7 @@ The page that reads the same four stages from the side of trust is "[Reading Tru
 
 <blockquote>It is the state in which, by seeing or imagining the other person's feelings, one has feelings of the same form as the other person's, and knows that they came from the other person. (The provisional definition in "<a href="empathy.html#em-definition">What Is Empathy</a>" (in Japanese); translated by Claude)</blockquote>
 
-The subject of this definition is the side that senses the other person's feelings. "What Is Trust", which is read in "[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html)", is written from the side of the other person, who receives. "What Is Psychological Safety", which is read in "[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html)", is written from the side of the person speaking.
+The subject of this definition is the side that senses the other person's feelings. "What Is Trust", which is read in "[Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html)", is written from the side of the other person, who receives. "What Is Psychological Safety", which is read in "[Connecting Psychological Safety to Interpersonal Skills](psychological-safety-interpersonal-en.html)", is written from the side of the person speaking.
 
 Empathy is not limited to one side or the other. In the interactions of interpersonal skills, the person receiving reads the words while sensing the feelings of the person delivering them, and the person delivering chooses words while sensing the feelings of the person receiving them. The chapters of "What Is Empathy" can be read as describing what is at work in either person.
 
@@ -65,6 +65,6 @@ The chapter "[Empathic understanding, which keeps the 'as if'](empathy.html#em-a
 
 No answer to this question is added on this page; it is left as an open question to be developed in "What Is Empathy". When chapters are added to "What Is Empathy", the cells of this table will point to them too.
 
-## How this page was made
+## About this page
 
 <a id="ei-method"></a>This page was written by Claude, in answer to a question from pjdhiro, from reading "What Is Empathy" and "What Are Interpersonal Skills?". No original sources were newly read. The cells contain only what is written in "What Is Empathy", and the sources are in the sources of each of its chapters. The way it is applied to the four stages, and the reading of which side "What Is Empathy" looks from, are Claude's.

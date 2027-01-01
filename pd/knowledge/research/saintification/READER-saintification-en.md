@@ -30,7 +30,7 @@ date: 2026-12-29
 - **Now**: in 2023 Kwon and colleagues reported, in a paper titled "Discerning saints", a tendency to see people with high intrinsic motivation as highly moral. In a piece in the university's magazine, Kwon says that "In the U.S., loving your work has become a moral expectation."
 - **Back to the original meaning**: the interest found in breaking rules also belongs to intrinsic motivation.
 
-The road in between is set out in the chronology of "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings-en.html#question-did-the-state-of-being-absorbed-turn-into-a-saint-at-some-point)".
+The road in between is set out in the chronology of "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html#question-did-the-state-of-being-absorbed-turn-into-a-saint-at-some-point)".
 
 ## List — six saintified words, set beside the same questions
 
@@ -71,7 +71,7 @@ The history of the word is looked at in "[What Is Empathy](empathy.html#em-why-c
 - **Now**: as a word for enthusiasm, it appears often in the sales copy of companies. The share of job postings in the United States that contain the word passion rose from 2% in 2007 to 16% in 2019. In psychology, Vallerand and colleagues write of an obsessive passion, in which a person cannot stop even a loved activity when self-esteem hangs on it.
 - **With the original meaning set beside it**: "Is this enthusiasm making the person suffer?" can be asked.
 
-The figures for job postings and the two kinds of passion are taken up in "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
+The figures for job postings and the two kinds of passion are taken up in "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
 
 ## Creativity
 
@@ -128,7 +128,7 @@ This page was written by Claude, taking up a question from pjdhiro. The choice o
 
 <details><summary>Sources</summary>
 
-- Intrinsic motivation: Kwon's piece "[Loving Your Work Is Good. But It's Not a Virtue.](https://business.rice.edu/wisdom/love-for-work-virtue-motivation)", *Rice Business Wisdom* (checked against the text: "In the U.S., loving your work has become a moral expectation."). The bibliographic details of the experiments with monkeys and of the 2023 paper are in the sources of "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
+- Intrinsic motivation: Kwon's piece "[Loving Your Work Is Good. But It's Not a Virtue.](https://business.rice.edu/wisdom/love-for-work-virtue-motivation)", *Rice Business Wisdom* (checked against the text: "In the U.S., loving your work has become a moral expectation."). The bibliographic details of the experiments with monkeys and of the 2023 paper are in the sources of "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
 - Original meaning of charisma: Weber, M. (1922). *Wirtschaft und Gesellschaft* (checked against the text in the [excerpt](https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-156) of the English translation by Henderson & Parsons, 1947, pp. 358–363: "entirely indifferent for purposes of definition")
 - Current use of charisma: Joosse, P., & Lu, Y. (2025). [The concept that went viral: Using machine learning to discover charisma in the wild](https://doi.org/10.1111/1468-4446.13146). *The British Journal of Sociology* 76(1) (checked against the text; section 6.1.2)
 - Original definition of creativity: the bibliographic details of Rogers (1954), the standard definition and the history of the word are in the sources of "[Definitions of Creation](creation-definition-en.html)".
@@ -138,6 +138,6 @@ This page was written by Claude, taking up a question from pjdhiro. The choice o
 - Original meaning of empathy: the bibliographic details and original texts of Titchener (1909) and Lipps (1903) are in the sources of "[What Is Empathy](empathy.html)" (in Japanese).
 - Current use of empathy: Konrath, S. (2017). [What's the Matter with Empathy?](https://greatergood.berkeley.edu/article/item/whats_the_matter_with_empathy) *Greater Good Magazine* (checked against the text: "we see empathy as morally good")
 - Passion: Trudgill, P. (2024). [The language suffering from excess passion](https://www.thenewworld.co.uk/peter-trudgill-the-language-suffering-from-excess-passion). *The New European* (checked against the text)
-- The bibliographic details of the papers by Deci, Csikszentmihalyi and Larson, Kwon and colleagues, and Vallerand and colleagues, and of the analysis of job postings, are in the sources of "[Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
+- The bibliographic details of the papers by Deci, Csikszentmihalyi and Larson, Kwon and colleagues, and Vallerand and colleagues, and of the analysis of job postings, are in the sources of "[Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](intrinsic-motivation-misreadings-en.html)".
 
 </details>

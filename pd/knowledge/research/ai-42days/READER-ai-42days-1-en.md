@@ -142,7 +142,7 @@ The pages that give those explanations were born scattered over the whole 42 day
 
 <details><summary>Table: the days on which the pages that clear up misunderstandings were born</summary>
 
-<table><tr><th>Date</th><th>Page or section</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages-en.html">What Are Developmental Stages?</a> (from the earlier repo)</td></tr><tr><td>11-09</td><td>The section “What looks threatening changes with the stage of development” in Love-Driven Development</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense-en.html">Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea</a> and <a href="../reader/metacognition.html" hreflang="ja">What Is Metacognition</a> (in Japanese)</td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html" hreflang="ja">How Words Are Misread by State of Mind</a> (in Japanese)</td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust-en.html">What Is Trust in Knowledge?</a> and <a href="../reader/cognitive-surrender.html" hreflang="ja">What Is Cognitive Surrender?</a> (in Japanese)</td></tr><tr><td>12-11</td><td><a href="../reader/trust-en.html">What Is Trust</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words-en.html">Love-Driven Development: Where Are the Words of Business Misunderstood?</a></td></tr><tr><td>12-17</td><td>The section on how this way of doing things is read at each stage, in Love-Driven Development</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings-en.html">Misreadings of Intrinsic Motivation, Read Through the Drive of Lack</a></td></tr></table>
+<table><tr><th>Date</th><th>Page or section</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages-en.html">What Are Developmental Stages?</a> (from the earlier repo)</td></tr><tr><td>11-09</td><td>The section “What looks threatening changes with the stage of development” in Love-Driven Development</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense-en.html">Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea</a> and <a href="../reader/metacognition.html" hreflang="ja">What Is Metacognition</a> (in Japanese)</td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html" hreflang="ja">How Words Are Misread by State of Mind</a> (in Japanese)</td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust-en.html">What Is Trust in Knowledge?</a> and <a href="../reader/cognitive-surrender.html" hreflang="ja">What Is Cognitive Surrender?</a> (in Japanese)</td></tr><tr><td>12-11</td><td><a href="../reader/trust-en.html">What Is Trust</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words-en.html">Love-Driven Development: Where Are the Words of Business Misunderstood?</a></td></tr><tr><td>12-17</td><td>The section on how this way of doing things is read at each stage, in Love-Driven Development</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings-en.html">Connecting Misreadings of Intrinsic Motivation to the Drive of Lack</a></td></tr></table>
 
 </details>
 
@@ -335,7 +335,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">A list of notes on how pjdhiro and an AI have worked together in the project of building the site for Project Design Theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: Contents</span><span class="reader-linkcard__sub">A list of notes on how pjdhiro and an AI have worked together in the project of building the site for Project Design Theory.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
 </a>
 </div>
 
@@ -354,14 +354,14 @@ These are the pages and records of the site that this page draws on. The numbers
 - [The History of This Site: The First Month After Merging into One](site-history-en.html)
 - [The History of This Site: From December 7](site-history-2-en.html)
 - [What Are Developmental Stages?](../reader/developmental-stages-en.html)
-- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](../reader/stages-defense-en.html)
+- [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](../reader/stages-defense-en.html)
 - [What Is Metacognition](../reader/metacognition.html) (in Japanese)
 - [How Words Are Misread by State of Mind](../reader/mind-state-words.html) (in Japanese)
 - [What Is Trust in Knowledge?](../reader/knowledge-trust-en.html)
 - [What Is Cognitive Surrender?](../reader/cognitive-surrender.html) (in Japanese)
 - [What Is Trust](../reader/trust-en.html)
 - [Love-Driven Development: Where Are the Words of Business Misunderstood?](../reader/business-words-en.html)
-- [Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](../reader/intrinsic-motivation-misreadings-en.html)
+- [Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](../reader/intrinsic-motivation-misreadings-en.html)
 - [Designing How a Project Proceeds](../reader/method-design-en.html)
 - [How to Analyze the Current State of a Project](../reader/situation-analysis.html) (in Japanese)
 - [People Side of Current State Analysis: Five Views of the Mind (one case from pjdhiro's practice)](../reader/psyche-asis-en.html)

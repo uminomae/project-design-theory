@@ -1,10 +1,10 @@
 ---
-title: "The Shape of Debt Across Code, Management, Mind and Comprehension"
-status: English edition of READER-debt-shapes.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt"
+status: English edition of READER-debt-shapes.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# The Shape of Debt Across Code, Management, Mind and Comprehension
+# Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt
 
 <div class="reader-lead glow-card" id="ds-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, applies the shape of debt to five gaps that go by different names, and compares them.</p>
@@ -28,7 +28,9 @@ The name of debt has been handed on by analogy: from borrowing money to technica
 
 The shape on the side of the mind, on the other hand, does not have the name of debt. In ego development, the past remaining undigested has been called by many names, such as fixation and repression. The innovator's dilemma is not written about with the word debt either.
 
-So this page sets the content, not the names, in the same columns. What the columns share is the shape of debt. The shape itself is explained in "[What Is the Shape of Debt?](shape-of-debt-en.html)", while looking at one example from a company. "[What Is Debt?](debt.html)" (in Japanese) provisionally defines debt as something in which the borrower receives first and promises to hand over a fixed amount later ("[How can debt be provisionally defined?](debt.html#負債を一旦どう定義するか)" (in Japanese)). This page checks, with the same columns, whether the shape of that promise can also be seen in gaps with different names.
+So this page sets the content, not the names, in the same columns. What the columns share is the shape of debt. The shape itself is explained in "[What Is the Shape of Debt?](shape-of-debt-en.html)", while looking at one example from a company.
+
+"[What Is Debt?](debt.html)" (in Japanese) provisionally defines debt as something in which the borrower receives first and promises to hand over a fixed amount later ("[How can debt be provisionally defined?](debt.html#負債を一旦どう定義するか)" (in Japanese)). This page checks, with the same columns, whether the shape of that promise can also be seen in gaps with different names.
 
 ## The list — five debts lined up in the same columns
 
@@ -64,9 +66,13 @@ The place where the gap builds up is in the code (M.-A. Storey 2026, Ahmad 2026)
 
 ## Management and organizational debt
 
-In an article of 2012, Horowitz wrote that, as with technical debt, an expedient short-term decision makes one take on an expensive long-term consequence. In the example of putting two people in one job, decisions slow down and no one is clearly responsible, both tend to get worse with time, and the debt is paid all at once with the hard decision of settling on one person. In the example of not building a system for evaluation, the gap comes to the surface as an invisible tax. Horowitz also writes that if it is taken on without being accounted for, it leads in time to management bankruptcy.
+In an article of 2012, Horowitz wrote that, as with technical debt, an expedient short-term decision makes one take on an expensive long-term consequence. In the example of putting two people in one job, decisions slow down and no one is clearly responsible, both tend to get worse with time, and the debt is paid all at once with the hard decision of settling on one person.
 
-In an article of 2015, Blank wrote of organizational debt as all the compromises about people and culture made in the start-up days to "just get it done". Blank writes that it can turn a growing company into chaos, that in the example of a company that was adding people rapidly it would come sooner than they imagined unless they planned to sell the company soon, and that, as technical debt is paid back by refactoring, an organization too is remade to pay it back.
+In the example of not building a system for evaluation, the gap comes to the surface as an invisible tax. Horowitz also writes that if it is taken on without being accounted for, it leads in time to management bankruptcy.
+
+In an article of 2015, Blank wrote of organizational debt as all the compromises about people and culture made in the start-up days to "just get it done".
+
+Blank writes that it can turn a growing company into chaos, that in the example of a company that was adding people rapidly it would come sooner than they imagined unless they planned to sell the company soon, and that, as technical debt is paid back by refactoring, an organization too is remade to pay it back.
 
 Both Horowitz and Blank write of this as something that happens when a new company is growing large.
 
@@ -74,11 +80,17 @@ Both Horowitz and Blank write of this as something that happens when a new compa
 
 The row of ego development is not the wording of a single account; the form in which the past remains undigested is applied column by column from the text of several people.
 
-In a two-part paper of 1984, the thinker Ken Wilber wrote that at each stage the self identifies with that stage, and lets go of that identification when it goes on to the next. When the self holds on to what it should let go of, Wilber calls it fixation; when it splits something off before digesting it, repression. If either happens, the pathology peculiar to that stage appears. The side that was split off is placed outside awareness. As a way of paying back, Wilber gives, as the aim of uncovering techniques, bringing the side that was split off back into awareness and building it back into the central self. Wilber also gives, as one of the aims of psychotherapy, releasing the part that had stopped, layer by layer if necessary, and returning it to the march of development.
+In a two-part paper of 1984, the thinker Ken Wilber wrote that at each stage the self identifies with that stage, and lets go of that identification when it goes on to the next. When the self holds on to what it should let go of, Wilber calls it fixation; when it splits something off before digesting it, repression. If either happens, the pathology peculiar to that stage appears. The side that was split off is placed outside awareness.
 
-In a paper of 1956, the psychologist Maslow wrote that deficiency needs that have not been met have the power to hold a person back and make them return. A child fixates there, or goes back, only when the next step brings frustration, failure, disapproval or ridicule. Maslow also writes that staying in rigid defenses and safety measures cuts off the road to growth. Neurosis, Maslow holds, keeps itself going.
+As a way of paying back, Wilber gives, as the aim of uncovering techniques, bringing the side that was split off back into awareness and building it back into the central self. Wilber also gives, as one of the aims of psychotherapy, releasing the part that had stopped, layer by layer if necessary, and returning it to the march of development.
 
-In a paper of 2013, Cook-Greuter, a researcher of ego development, writes that under stress people use an earlier stage or go back to it. In a lecture of 1946, the psychologist Rogers writes of the process of accepting the parts of oneself that had been shut out and remaking one's idea of oneself. Rogers does not use the word fixation.
+In a paper of 1956, the psychologist Maslow wrote that deficiency needs that have not been met have the power to hold a person back and make them return. A child fixates there, or goes back, only when the next step brings frustration, failure, disapproval or ridicule.
+
+Maslow also writes that staying in rigid defenses and safety measures cuts off the road to growth. Neurosis, Maslow holds, keeps itself going.
+
+In a paper of 2013, Cook-Greuter, a researcher of ego development, writes that under stress people use an earlier stage or go back to it.
+
+In a lecture of 1946, the psychologist Rogers writes of the process of accepting the parts of oneself that had been shut out and remaking one's idea of oneself. Rogers does not use the word fixation.
 
 In the column "How it is paid back" of the table, descriptions that correspond to building the split-off side back into the self, and to returning the part that had stopped to the march of development, were lined up. The stages themselves are explained in "[What Are Developmental Stages?](developmental-stages-en.html)".
 
@@ -86,7 +98,9 @@ In the column "How it is paid back" of the table, descriptions that correspond t
 
 In an article of 2026, Osmani writes of comprehension debt as the gap between the amount of code in a system and the amount that people understand. This site reads it as the gap that builds up when the speed at which people understand code does not keep up with the speed at which it is made. Where the term came from, and how it was used before AI, are looked at in "[What Is Comprehension Debt?](comprehension-debt-term-en.html)".
 
-In a paper of 2026, Ahmad writes that comprehension debt builds up in the heads of the team and in shared understanding, and builds up when understanding lags behind the growth of the code. It is hard to see while the tests keep passing, and does not come to the surface until a situation asks for more understanding than there is (Osmani 2026, Ahmad 2026). Gorman writes that the speed of generation accelerates the gap (2025). The gap comes to the surface when people change code that the AI tools cannot change. At that time one ends up paying the time to understand before working on it (Gorman 2025).
+In a paper of 2026, Ahmad writes that comprehension debt builds up in the heads of the team and in shared understanding, and builds up when understanding lags behind the growth of the code. It is hard to see while the tests keep passing, and does not come to the surface until a situation asks for more understanding than there is (Osmani 2026, Ahmad 2026).
+
+Gorman writes that the speed of generation accelerates the gap (2025). The gap comes to the surface when people change code that the AI tools cannot change. At that time one ends up paying the time to understand before working on it (Gorman 2025).
 
 To the column "What happens if it cannot be paid back", Naur's paper of 1985 was applied. It is the view that a program cannot be separated from the people who hold its theory, and that when the team that holds the theory dissolves, the program dies too. A dead program may go on running and giving useful results; its death shows when requests for change can no longer be answered well.
 
@@ -100,9 +114,13 @@ They can also be looked at separately. Ahmad 2026 distinguishes them, writing th
 
 This row is not an explanation written with the word debt. It is Christensen's explanation of disruptive innovation, applied to the same columns as a trial.
 
-Christensen writes that the speed of technological progress almost always overtakes the speed at which customers can make use of it. To where the gap builds up, the descriptions of a company's mechanism for allocating resources and of its motivation to move upmarket were applied. To how it builds up, the description of satisfying the most important customers and going on investing where profits are most attractive was applied. Letting go of the low end of the market is written of as a rational choice with large gains.
+Christensen writes that the speed of technological progress almost always overtakes the speed at which customers can make use of it. To where the gap builds up, the descriptions of a company's mechanism for allocating resources and of its motivation to move upmarket were applied.
 
-The time when a new product that has gained a foothold at the low end of the market improves and reaches what more demanding customers ask for was read as the time when the gap comes to the surface. Christensen writes that when an attacker has used these forces, the leading companies of the industry have so far almost always been toppled. The description that corresponds to the way of paying back is that established companies that want to capture the growth do so from within an autonomous business with a different cost structure.
+To how it builds up, the description of satisfying the most important customers and going on investing where profits are most attractive was applied. Letting go of the low end of the market is written of as a rational choice with large gains.
+
+The time when a new product that has gained a foothold at the low end of the market improves and reaches what more demanding customers ask for was read as the time when the gap comes to the surface. Christensen writes that when an attacker has used these forces, the leading companies of the industry have so far almost always been toppled.
+
+The description that corresponds to the way of paying back is that established companies that want to capture the growth do so from within an autonomous business with a different cost structure.
 
 ## What comparing them shows
 

@@ -200,7 +200,7 @@ They seem to part on about three points: whether the change has to show outwardl
 
 <!--OPEN-->
 
-Which part of field, wave, edge, vortex and bundle the general definitions are looking at is lined up in "[Telling Definitions of Creation and the Five Stages Apart by Name](creation-definition-five-stages-en.html#cdf-map)".
+Which part of field, wave, edge, vortex and bundle the general definitions are looking at is lined up in "[Connecting Definitions of Creation to the Five Stages of Creation](creation-definition-five-stages-en.html#cdf-map)".
 
 ## What does creation refer to within this site?
 
@@ -210,7 +210,7 @@ Which part of field, wave, edge, vortex and bundle the general definitions are l
 
 This site has included self-renewal in creation too. "[Definition of Love-Driven Development](ldd-concept-en.html#checking-and-fixing-and-self-renewal)" holds that the stages of checking and fixing what was made are directed also at the person making it, and that this could perhaps be called the creation of the self as well. "[What Is Empathy?](empathy.html#境の揺らぎとわからなさの中で包むこと)" (in Japanese) has words of pjdhiro, who sees growth within empathy as creativity in the form of self-renewal.
 
-When it is to be read apart from creation in general, creation on this site can be called "creation that rises like a vortex between the waves". The names given to the general definitions are lined up in "[Telling Definitions of Creation and the Five Stages Apart by Name](creation-definition-five-stages-en.html)".
+When it is to be read apart from creation in general, creation on this site can be called "creation that rises like a vortex between the waves". The names given to the general definitions are lined up in "[Connecting Definitions of Creation to the Five Stages of Creation](creation-definition-five-stages-en.html)".
 
 ## How to do it
 

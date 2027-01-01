@@ -380,7 +380,7 @@ The two columns can be read as not flowing separately but crossing at the double
 <a id="ep-practice"></a>What to do, and what pjdhiro actually does, are placed separately on two pages.
 
 - The structure from taking in an emotion that has arisen to passing it on, and where actions fall in it: "[The Process of Emotional Processing](emotional-processing-mine-en.html)" (🚧 Under construction)
-- Looking at the present state of one's own or another person's mind (one case in practice, based on this theory): "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)". A short summary is "[People Side of Current State Analysis: Contents Page](psyche-asis-summary-en.html)"
+- Looking at the present state of one's own or another person's mind (one case in practice, based on this theory): "[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)". A short summary is "[People Side of Current State Analysis: Summary](psyche-asis-summary-en.html)"
 
 </details>
 

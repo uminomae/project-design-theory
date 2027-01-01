@@ -1,10 +1,10 @@
 ---
-title: "Reading Math Functions in the Style of Man Pages"
-status: English edition of READER-man.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Math Functions to the Style of Man Pages"
+status: English edition of READER-man.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Reading Math Functions in the Style of Man Pages
+# Connecting Math Functions to the Style of Man Pages
 
 <div class="reader-lead glow-card" id="man-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, connects functions in mathematics with the way man pages (the manuals for computer commands) are written, and makes a manual entry for each function.</p>
@@ -55,7 +55,9 @@ When a function is written in the form of a manual entry, default values that ar
 
 <a id="man-exp"></a>This is the exponential function for complex numbers. Euler's identity, e<sup>iπ</sup> + 1 = 0, corresponds to the single line saying that when iπ is put into this function, −1 is returned.
 
-This entry takes the form of additions to something that came before. What came before is content written, in separate places, in the longer explanations of mathematical libraries and textbooks (Exp in the Wolfram Language, man exp(3) in C, textbooks of complex analysis and so on). To that was added what was unfolded on the page "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)". <span class="help-add">The colored lines</span> are the additions.
+This entry takes the form of additions to something that came before. What came before is content written, in separate places, in the longer explanations of mathematical libraries and textbooks (Exp in the Wolfram Language, man exp(3) in C, textbooks of complex analysis and so on).
+
+To that was added what was unfolded on the page "[What Euler's identity folded up](euler-unfolded-en.html#eo-help)". <span class="help-add">The colored lines</span> are the additions.
 
 <pre class="help-doc" id="man-exp-doc"><b>exp(z)</b>
   Takes a complex number z and returns e to the power z.

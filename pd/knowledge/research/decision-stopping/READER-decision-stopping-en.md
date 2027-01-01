@@ -1,10 +1,10 @@
 ---
-title: "When to Stop Looking, Decide, and Revisit: Five Theories of Decision-Making"
-status: English edition of READER-decision-stopping.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Five Theories of Decision-Making to the Question of When to Stop"
+status: English edition of READER-decision-stopping.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# When to Stop Looking, Decide, and Revisit: Five Theories of Decision-Making
+# Connecting Five Theories of Decision-Making to the Question of When to Stop
 
 <div class="reader-lead glow-card" id="dst-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, at pjdhiro's request, connects "How to Make a Decision" with five theories, and rereads the five theories through four questions from "How to Make a Decision".</p>
@@ -89,7 +89,9 @@ It is a form in which the time to revisit is decided before acting. The policies
 
 <a id="dst-gaps"></a>From here on is this site's reading.
 
-"How long to hold on to the sense that something is off" is empty in every row. The five theories write about searching, recognizing, promising and keeping watch. Holding on to a sense that something is off, and keeping it as an open question, is not their main topic. On this site, holding is dealt with in "[What Is Holding (*hōji*)?](holding.html)" (in Japanese). How long to hold it changes with the situation, and there is no right answer, as pjdhiro sees it. Instead of deciding a time in advance, one acts, takes in what has come back from the environment, and returns to design or to the analysis of the current state. This loop is in "[Contents: The Flow of Project Design](design-flow.html)" (in Japanese).
+"How long to hold on to the sense that something is off" is empty in every row. The five theories write about searching, recognizing, promising and keeping watch. Holding on to a sense that something is off, and keeping it as an open question, is not their main topic.
+
+On this site, holding is dealt with in "[What Is Holding (*hōji*)?](holding.html)" (in Japanese). How long to hold it changes with the situation, and there is no right answer, as pjdhiro sees it. Instead of deciding a time in advance, one acts, takes in what has come back from the environment, and returns to design or to the analysis of the current state. This loop is in "[Contents: The Flow of Project Design](design-flow.html)" (in Japanese).
 
 The two theories that have an answer to "When to revisit" are the ones that deal with planning work. One looks for the reason after a promise could not be kept. The other decides the condition for revisiting beforehand.
 

@@ -259,7 +259,7 @@ pjdhiro sees the direction in which the same drive flows as differing from perso
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="intrinsic-motivation-misreadings-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Misreadings of Intrinsic Motivation, Read Through the Drive of Lack</span><span class="reader-linkcard__sub">Untangles seven common misunderstandings by lining up three things: the words of the theory that serve as footing, what is written in the original sources, and the view of Love-Driven Development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting Misreadings of Intrinsic Motivation to the Drive of Lack</span><span class="reader-linkcard__sub">Untangles seven common misunderstandings by lining up three things: the words of the theory that serve as footing, what is written in the original sources, and the view of Love-Driven Development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings-en.html</span></span>
 </a>
 </div>
 

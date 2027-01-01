@@ -105,7 +105,7 @@ Sources: [Seligman & Csikszentmihalyi (2000)](https://doi.org/10.1037/0003-066X.
 
 ### Henry Mintzberg and others — *Strategy Safari* (1st edition)
 
-Mintzberg lined up the theories of how strategy is made in ten schools. The book places the poem of the blind men and the elephant at its beginning, and compares strategy formation to the elephant and those who discuss it to the people who cannot see. Each school is looked at in detail in [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html).
+Mintzberg lined up the theories of how strategy is made in ten schools. The book places the poem of the blind men and the elephant at its beginning, and compares strategy formation to the elephant and those who discuss it to the people who cannot see. Each school is looked at in detail in [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html).
 
 🚧 pjdhiro's impression is under construction.
 

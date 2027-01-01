@@ -25,9 +25,9 @@ Interpersonal skills is an everyday term. When this site refers together to what
 
 The following three look at which parts of the pages on nearby concepts match the four stages in the provisional definition.
 
-- [Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html): looks from the side that receives words and trusts.
-- [Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html): looks from the side that puts words out.
-- [Reading Empathy Through the Four Stages of Interpersonal Skills](empathy-interpersonal-en.html): looks from the side that senses the other person's feelings.
+- [Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html): looks from the side that receives words and trusts.
+- [Connecting Psychological Safety to Interpersonal Skills](psychological-safety-interpersonal-en.html): looks from the side that puts words out.
+- [Connecting Empathy to Interpersonal Skills](empathy-interpersonal-en.html): looks from the side that senses the other person's feelings.
 
 ## How can the pages be grouped, starting from why the skills matter?
 
@@ -70,7 +70,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms.html) (in Japanese): looks at the movements by which the mind protects itself, by what it protects itself from and how it does so.
 - [What Are the Kinds of Fear?](protected-holes-en.html): looks at what the mind fears when it goes into protection, as differences in the weak places it tries to protect.
-- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html): looks at how, when the stage differs, what the mind tries to protect and its way of protecting show up differently.
+- [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): looks at how, when the stage differs, what the mind tries to protect and its way of protecting show up differently.
 - [What Is Anxiety?](anxiety.html) (in Japanese): looks at anxiety as something that wells up where protection comes off.
 
 #### The same words come across differently depending on who receives them
@@ -119,7 +119,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 #### Agreeing: bringing different ideas closer together
 
 - [What Is the Self-Other Boundary?](self-other-boundary.html) (in Japanese): separating one's own emotions and the other person's.
-- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html): that what the mind tries to protect, and its way of protecting, show up differently depending on the stage.
+- [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): that what the mind tries to protect, and its way of protecting, show up differently depending on the stage.
 - [What Is a Meeting?](meeting-en.html): an occasion where deciding and the movement of the participants' emotions proceed side by side (🚧 under construction).
 - [What Is Nemawashi?](nemawashi-en.html): talking with people one by one before the formal decision (🚧 under construction).
 - [What Is Negotiation?](negotiation.html) (in Japanese): talking over and settling wishes and interests that do not match (🚧 under construction).

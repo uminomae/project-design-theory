@@ -81,7 +81,7 @@ Sources: [Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.
 
 <!--OPEN-->
 
-The holes one wants to protect come from an image in which pjdhiro likened the mind to the sea. In this image, there are holes one wants to protect in the field of the mind; the water strikes the rocks of defense that protect the holes, and vortices and bundles of currents arise; and these are what is called personality. pjdhiro's words are in the card at the head of "[Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html#when-the-mind-is-likened-to-the-sea-holes-rocks-and-vortices-can-be-seen)".
+The holes one wants to protect come from an image in which pjdhiro likened the mind to the sea. In this image, there are holes one wants to protect in the field of the mind; the water strikes the rocks of defense that protect the holes, and vortices and bundles of currents arise; and these are what is called personality. pjdhiro's words are in the card at the head of "[Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html#when-the-mind-is-likened-to-the-sea-holes-rocks-and-vortices-can-be-seen)".
 
 The holes are at the bottom of the sea and cannot be seen. What can be seen is the vortices that appear when the water strikes the rocks. The term "Levels of Development", used for seeing how strong the protection is, comes from a view that Riso worked out with Hudson.
 
@@ -130,7 +130,7 @@ Beneath the single phrase kinds of fear, there are a number of ways of dividing 
 
 </div>
 
-The three do not correspond one to one. Riso and Hudson, too, caution that their table lining up the types with personality disorders (the names of diagnoses in DSM-IV) is to be taken as a very rough approximation. This page does not use the names of disorders as diagnoses. It places them as names given to the most prominent vortex. As for disorders occurring together, pjdhiro sees this too through the same image of the sea: besides the most prominent vortex, there are many other vortices (the words are in the card in "[Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html#the-first-step-starts-from-the-classification-of-personality-disorders)").
+The three do not correspond one to one. Riso and Hudson, too, caution that their table lining up the types with personality disorders (the names of diagnoses in DSM-IV) is to be taken as a very rough approximation. This page does not use the names of disorders as diagnoses. It places them as names given to the most prominent vortex. As for disorders occurring together, pjdhiro sees this too through the same image of the sea: besides the most prominent vortex, there are many other vortices (the words are in the card in "[Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html#the-first-step-starts-from-the-classification-of-personality-disorders)").
 
 <details><summary>Sources</summary>
 
@@ -220,7 +220,7 @@ From here, the plan is to bring out the fear in each personality disorder, apply
 - [What Is Personality](personality.html) (in Japanese): an overview of the ways of seeing personality
 - [What Is the Enneagram?](enneagram-en.html): the nine types and the table of root fears, and the names of Riso's levels
 - [What Are Psychological Defense Mechanisms](defense-mechanisms.html) (in Japanese): the levels of defense, and the ways of dividing by type and by how strong the defense is
-- [Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html): the image of the sea, and the view that combines stages and defenses
+- [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): the image of the sea, and the view that combines stages and defenses
 - [Connecting ego development stages and personality to fear](fear-stages-personality-en.html): the list of the kinds of fear (the kinds of holes one wants to protect), and the sketch that connects four views by fear
 
 ## How this page was made

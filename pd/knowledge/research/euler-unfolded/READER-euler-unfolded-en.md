@@ -595,9 +595,9 @@ On hearing this, pjdhiro asked the following.
 
 <span class="step-mark step-mark--math">In mathematics</span>Libraries for mathematics, too, have a function exp that calculates e<sup>z</sup>, and it comes with a manual entry (help). How thick the contents are varies from library to library. Python's cmath.exp has just one line. NumPy's exp has an explanation that divides a complex number into size and phase, and an example with a figure. Exp in the Wolfram Language goes as far as listing the period, applications and common pitfalls.
 
-A manual entry for exp, in which what this page has made visible is added to the contents often written in such thicker entries, is placed in “[Reading Math Functions in the Style of Man Pages](man-en.html#man-exp)”. <span class="help-add">The colored lines</span> are where what this page has made visible (the axis of rotation, the order of multiplication, the turner that comes back after two rounds, on a sphere, read as a map, and others) was added.
+A manual entry for exp, in which what this page has made visible is added to the contents often written in such thicker entries, is placed in “[Connecting Math Functions to the Style of Man Pages](man-en.html#man-exp)”. <span class="help-add">The colored lines</span> are where what this page has made visible (the axis of rotation, the order of multiplication, the turner that comes back after two rounds, on a sphere, read as a map, and others) was added.
 
-<p class="man-import-wrap"><a class="man-import" href="man-en.html#man-exp" data-import="man-en.html#man-exp-doc" data-import-title="The manual entry for exp(z), from Reading Math Functions in the Style of Man Pages">Open the manual entry for exp</a></p>
+<p class="man-import-wrap"><a class="man-import" href="man-en.html#man-exp" data-import="man-en.html#man-exp-doc" data-import-title="The manual entry for exp(z), from Connecting Math Functions to the Style of Man Pages">Open the manual entry for exp</a></p>
 
 <span class="step-mark">View</span>Most of the added lines are things that, as long as exp is used only on the plane, cause no trouble if left unwritten. They are left out in the one line of Euler's identity too. Take it to three dimensions, and what was left out comes out in the formula of the quaternions: the axis as an argument, and the order and the two rounds as the form of the formula. exp can be used with the uncolored lines alone, but why it comes out that way, and how to use it outside the plane, are written in the colored lines.
 
@@ -606,7 +606,7 @@ A manual entry for exp, in which what this page has made visible is added to the
 - The explanation (docstring) of Python 3's `cmath.exp` is the one line “Return the exponential value e\*\*z.” (checked with the Python at hand).
 - The explanation of NumPy's `exp` is in the source, [ufunc_docstrings.py](https://github.com/numpy/numpy/blob/main/numpy/_core/code_generators/ufunc_docstrings.py). In its Notes, it divides a complex input into e^a and e^{ib}, describes e^{ib} = cos b + i sin b as a function of size 1 whose phase is periodic, and gives an example that draws the size and phase on the complex plane.
 - [Exp](https://reference.wolfram.com/language/ref/Exp.html) of the Wolfram Language has sections on rewriting to Euler's formula, the period of 2πi, applications (differential equations, probability and statistics, and others), and common pitfalls.
-- The manual entry for exp in “Reading Math Functions in the Style of Man Pages” is not a copy of these, but a fresh summary of the contents that are often written.
+- The manual entry for exp in “Connecting Math Functions to the Style of Man Pages” is not a copy of these, but a fresh summary of the contents that are often written.
 
 </details>
 

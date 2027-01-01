@@ -1,10 +1,10 @@
 ---
-title: "Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea"
-status: English edition of READER-stages-defense.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea"
+status: English edition of READER-stages-defense.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea
+# Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea
 
 <div class="reader-lead glow-card" id="sd-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude sums up pjdhiro's view, and connects psychological defense mechanisms and the stages of ego development on a single image that likens the mind to the sea.</p>
@@ -75,7 +75,9 @@ The name of a disorder is read not as a diagnosis but as a name for the most pro
 
 ### The explanation of the kinds of holes is on the page on fear
 
-At first this page provisionally set up the kinds of holes one wants to protect, for the ten types of DSM-5, with the descriptions of fear and defense in the chapters of the medical textbook StatPearls as clues. How far a chapter writes what is being protected against differs from chapter to chapter, and the chapter on the antisocial type has no sentence on what is being protected against. The explanation of the kinds of holes has now been brought together in "[Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html#when-the-four-views-are-connected-by-fear-the-holes-one-wants-to-protect-gather-into-these-kinds)". There, the fears described for each stage of development, Enneagram type, personality disorder and level of defense are counted afresh, with those labels set aside. Both the kinds and the way of counting them are a provisional foothold for taking the theory forward. They are neither a division that has been checked nor a division settled in this field of study.
+At first this page provisionally set up the kinds of holes one wants to protect, for the ten types of DSM-5, with the descriptions of fear and defense in the chapters of the medical textbook StatPearls as clues. How far a chapter writes what is being protected against differs from chapter to chapter, and the chapter on the antisocial type has no sentence on what is being protected against.
+
+The explanation of the kinds of holes has now been brought together in "[Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html#when-the-four-views-are-connected-by-fear-the-holes-one-wants-to-protect-gather-into-these-kinds)". There, the fears described for each stage of development, Enneagram type, personality disorder and level of defense are counted afresh, with those labels set aside. Both the kinds and the way of counting them are a provisional foothold for taking the theory forward. They are neither a division that has been checked nor a division settled in this field of study.
 
 ## When the stage differs, does the same hole appear differently?
 

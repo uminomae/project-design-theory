@@ -377,7 +377,7 @@ Being seen as a leader can have mixed into it not only trust but also [idealizat
 
 <a id="ld-related"></a>To choose among the related pages by what you want to know, there is "[リーダーシップの目次](leadership-guide.html)" (Contents: Leadership; in Japanese). The word leadership also appears on the following pages.
 
-- [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html): a paper that follows the formation of strategy as the intertwining of three forces, environment, leadership and organization
+- [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html): a paper that follows the formation of strategy as the intertwining of three forces, environment, leadership and organization
 - [Aiming for Ikujiro Nonaka's ideal: what to watch out for](nonaka-complement-en.html): a paper on SECI, *ba* and leadership
 - [What Is Psychological Safety](psychological-safety-en.html): the stage of development of those who lead and the transformation of organizations (Rooke and Torbert)
 - [Contents: Interpersonal Skills](interpersonal-skills-en.html#is-leadership): as one of the abilities for relating to people
@@ -386,7 +386,7 @@ Being seen as a leader can have mixed into it not only trust but also [idealizat
 <a id="ld-site-people"></a>Views on understanding people and influencing them are on the following pages.
 
 - [What Are Developmental Stages](developmental-stages-en.html): looks, from the stages of adult development, at why the same words are received by different people in different meanings
-- [People Side of Current State Analysis: Contents Page](psyche-asis-summary-en.html): one case from pjdhiro's practice, which looks at the present state of a person's mind by laying five views over one another (initialize, merge, match, split into factors, look at the dynamics). Within the current state analysis of project design, it is the part that corresponds to interpersonal skills
+- [People Side of Current State Analysis: Summary](psyche-asis-summary-en.html): one case from pjdhiro's practice, which looks at the present state of a person's mind by laying five views over one another (initialize, merge, match, split into factors, look at the dynamics). Within the current state analysis of project design, it is the part that corresponds to interpersonal skills
 - [Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)](self-stage-circle.html) (in Japanese): a trial figure that places on one circle the difference between active (doing), passive (having something done to one) and Falling (being drawn in and coming to be so without meaning to), and switches to how it looks at each stage of development
 - [What Is Intrinsic Motivation?](intrinsic-motivation-en.html): looks, in the original sources, at common misunderstandings of the theory of motivation that wells up from within
 - [What I Want to Call Love-Driven Development β](love-driven-dev-en.html): a reader that thinks about what drives people to begin a project. The part that checks it against the WEF's skills ([the skills that overlap](ldd-input-en.html#ldd-skills2030)) also touches on leadership and social influence

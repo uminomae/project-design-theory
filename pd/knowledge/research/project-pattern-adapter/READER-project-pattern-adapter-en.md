@@ -190,9 +190,9 @@ When fear is at work, too, a table alone may have difficulty reaching people. In
 
 On this site there are pages that connect arguments from other fields by a shape they share. They are examples of connecting not person and person but knowledge and knowledge.
 
-- [The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html): connects arguments whose words differ with a table of the same course of events
+- [Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html): connects arguments whose words differ with a table of the same course of events
 - [Thinking About Structural Similarity from the Fundamental Theorem of Algebra](fundamental-theorem-of-algebra-analogy-en.html): provisionally matches the elements of a mathematical formula to the question of driving sources. It also lists [the places that do not correspond](fundamental-theorem-of-algebra-analogy-en.html#where-it-does-not-apply)
-- [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html): connects an outside argument to this site's way of cutting
+- [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html): connects an outside argument to this site's way of cutting
 
 Where Adapter and the other patterns are found on this site is in "[Connecting This Site to Design Patterns](site-design-patterns-en.html)".
 

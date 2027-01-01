@@ -1,11 +1,11 @@
 ---
 <!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json（日本語版の決まり。この英語の短い版も、訳す入れ物の行に従う）-->
-title: "People Side of Current State Analysis: Contents Page"
-status: English edition of READER-psyche-asis-summary.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+title: "People Side of Current State Analysis: Summary"
+status: English edition of READER-psyche-asis-summary.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
-# People Side of Current State Analysis: Contents Page
+# People Side of Current State Analysis: Summary
 
 <div class="reader-lead glow-card" id="pas-gist"><span class="reader-lead__label">In short</span>
 <p>This page is a quick reference to the figures and tables of the method for analyzing the current state of the mind used in project design (pjdhiro's view, put together by Claude), so that entrepreneurs and executives, and the consultants who support them, can refer to them when they look at the current state of mind of the people involved, and at their own, in an As-Is/To-Be analysis.</p>

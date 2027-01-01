@@ -935,7 +935,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
    "path": "pd/ai-collab/shelf-ai-collab-en.html",
-   "title": "Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | Project Design",
+   "title": "Ways of Collaborating with AI: Contents from the project of building a theory of project design | Project Design",
    "lang": "en",
    "knowledgeType": "map",
    "knowledgePlace": "src",
@@ -954,7 +954,8 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2-en.html",
-    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-en.html"
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html"
    ]
   },
   {
@@ -3173,7 +3174,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages-en.html",
    "path": "pd/reader/creation-definition-five-stages-en.html",
-   "title": "Telling Definitions of Creation and the Five Stages Apart by Name | Project Design",
+   "title": "Connecting Definitions of Creation to the Five Stages of Creation | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -3498,7 +3499,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
    "path": "pd/reader/debt-shapes-en.html",
-   "title": "The Shape of Debt Across Code, Management, Mind and Comprehension | Project Design",
+   "title": "Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -3769,7 +3770,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
    "path": "pd/reader/decision-stopping-en.html",
-   "title": "When to Stop Looking, Decide, and Revisit: Five Theories of Decision-Making | Project Design",
+   "title": "Connecting Five Theories of Decision-Making to the Question of When to Stop | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -4730,7 +4731,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal-en.html",
    "path": "pd/reader/empathy-interpersonal-en.html",
-   "title": "Reading Empathy Through the Four Stages of Interpersonal Skills | Project Design",
+   "title": "Connecting Empathy to Interpersonal Skills | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -6737,7 +6738,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings-en.html",
    "path": "pd/reader/intrinsic-motivation-misreadings-en.html",
-   "title": "Misreadings of Intrinsic Motivation, Read Through the Drive of Lack | Project Design",
+   "title": "Connecting Misreadings of Intrinsic Motivation to the Drive of Lack | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -8997,7 +8998,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/man-en.html",
    "path": "pd/reader/man-en.html",
-   "title": "Reading Math Functions in the Style of Man Pages | Project Design",
+   "title": "Connecting Math Functions to the Style of Man Pages | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -10036,7 +10037,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
    "path": "pd/reader/mintzberg-schools-en.html",
-   "title": "Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation | Project Design",
+   "title": "Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -11185,7 +11186,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary-en.html",
    "path": "pd/reader/psyche-asis-summary-en.html",
-   "title": "People Side of Current State Analysis: Contents Page | Project Design",
+   "title": "People Side of Current State Analysis: Summary | Project Design",
    "lang": "en",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
@@ -11505,7 +11506,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety-interpersonal-en.html",
    "path": "pd/reader/psychological-safety-interpersonal-en.html",
-   "title": "Reading Psychological Safety Through the Four Stages of Interpersonal Skills | Project Design",
+   "title": "Connecting Psychological Safety to Interpersonal Skills | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -14602,7 +14603,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html",
    "path": "pd/reader/stages-defense-en.html",
-   "title": "Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | Project Design",
+   "title": "Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -15752,7 +15753,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal-en.html",
    "path": "pd/reader/trust-interpersonal-en.html",
-   "title": "Reading Trust Through the Four Stages of Interpersonal Skills | Project Design",
+   "title": "Connecting Trust to Interpersonal Skills | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -16366,7 +16367,9 @@
    "ditaType": "concept",
    "status": "beta",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",

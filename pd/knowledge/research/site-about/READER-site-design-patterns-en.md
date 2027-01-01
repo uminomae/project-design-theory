@@ -59,7 +59,7 @@ The 23 patterns are lined up by three viewpoints. The difference is who uses the
 
 <!--OPEN-->
 
-<a id="sdp-views"></a>The three columns of the list are easily mixed up. How to tell them apart is followed here with two connected pages. They are "[What Is the Shape of Debt?](shape-of-debt-en.html)" and "[The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html)". How these two came to be is followed in order.
+<a id="sdp-views"></a>The three columns of the list are easily mixed up. How to tell them apart is followed here with two connected pages. They are "[What Is the Shape of Debt?](shape-of-debt-en.html)" and "[Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt](debt-shapes-en.html)". How these two came to be is followed in order.
 
 ### Dividing, and connecting (①)
 

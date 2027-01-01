@@ -813,7 +813,7 @@ Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Developm
 - The page "[Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For](nonaka-complement-en.html)": the chapter on whether trust is something to build first lines up Nonaka's view, which puts the trust of the team first, with a view that sees trust after an expectation has failed.
 - The guide page "[Contents: Interpersonal Skills](interpersonal-skills-en.html)": it lines up the pages to read for each example of why interpersonal skills matter.
 - The concept page "[What Are Interpersonal Skills?](what-is-interpersonal-skills-en.html#is-why)": it thinks about why human relationships matter from the view that information and knowledge are carried through people's emotions and trust.
-- "[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html)": it applies the chapters of this page to the four stages in the provisional definition of interpersonal skills (under construction).
+- "[Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html)": it applies the chapters of this page to the four stages in the provisional definition of interpersonal skills (under construction).
 - The concept page "[What Is Cognitive Surrender?](cognitive-surrender.html)" (in Japanese): it looks at experiments that examined the tendency to follow wrong answers from AI, and at Osmani's view that as trust grows, the way one leaves things to AI changes without one noticing.
 
 ## How to do it

@@ -229,9 +229,9 @@ What to do in what order is 🚧 Under construction.
 <!--OPEN-->
 
 - How are interpersonal skills acquired, and how far do they grow with practice?
-- What is needed on the side of the person who is judged by the other to be worthy of trust ("[Reading Trust Through the Four Stages of Interpersonal Skills](trust-interpersonal-en.html#ti-gap)")?
-- How does trust grow out of a setting where people can speak ("[Reading Psychological Safety Through the Four Stages of Interpersonal Skills](psychological-safety-interpersonal-en.html#pi-gap)")?
-- How does having one's feelings sensed lead to trust on the part of the other person ("[Reading Empathy Through the Four Stages of Interpersonal Skills](empathy-interpersonal-en.html#ei-gap)")?
+- What is needed on the side of the person who is judged by the other to be worthy of trust ("[Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html#ti-gap)")?
+- How does trust grow out of a setting where people can speak ("[Connecting Psychological Safety to Interpersonal Skills](psychological-safety-interpersonal-en.html#pi-gap)")?
+- How does having one's feelings sensed lead to trust on the part of the other person ("[Connecting Empathy to Interpersonal Skills](empathy-interpersonal-en.html#ei-gap)")?
 
 ## About this page
 
