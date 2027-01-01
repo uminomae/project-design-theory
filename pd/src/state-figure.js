@@ -91,9 +91,12 @@ export function check(d) {
     if (!['Falling', '変わっている'].includes(m?.動き)) out.push(`${at}：動きは「Falling」か「変わっている」`);
     if (m?.動き !== '変わっている') return;
     checkValues(at, m.値, out);
-    const w = LEVELS.囚われ, a = w.indexOf(scenes[i]?.囚われ?.[0]), b = w.indexOf(scenes[i + 1]?.囚われ?.[0]);
-    // 変わっているは、囚われがゆるむ動き。前後とも読めるのに、ゆるんでいなければ直してもらう
-    if (a >= 0 && b >= 0 && a < 3 && b < 3 && b >= a) out.push(`${at}：変わっているのに、囚われがゆるんでいない（${w[a]}→${w[b]}）`);
+    // 比べるのは、すぐ前の場面と、矢印の瞬間。次の場面は、読めるときだけ、強まり直していないかを見る
+    const w = LEVELS.囚われ, [a, now, b] = [scenes[i], m.値, scenes[i + 1]].map(s => w.indexOf(s?.囚われ?.[0])), no = w.indexOf(UNREAD);
+    if (a < 0 || now < 0) return;   // 決めた言葉に無いときは、上の検査が言う
+    if (a === no || now === no) out.push(`${at}：前の場面か、その瞬間の囚われが読めないので、変わっているとは言えない`);
+    else if (now >= a) out.push(`${at}：変わっているのに、囚われがゆるんでいない（${w[a]}→${w[now]}）`);
+    else if (b !== no && b > now) out.push(`${at}：変わっているのに、次の場面で囚われが強まっている（${w[now]}→${w[b]}）`);
   });
   const g = d.目標;
   if (!isText(g?.はじめ)) out.push('目標が無い');

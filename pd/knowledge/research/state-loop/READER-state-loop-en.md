@@ -97,6 +97,8 @@ The fifth name, **changing**, points to the movement in which the grip goes on l
 
 This table divides the column "Pressure, against tolerance and support" in the table above into separate values. The three words strong, medium and loose are rough guides for looking quickly. They are not for diagnosing people.
 
+Sometimes a text or a conversation does not show how someone is protecting themselves. If the pressure is small, put "medium", on the view that the everyday protection is there. If the pressure is large, write "cannot be read".
+
 <div><div class="tablefit ks-stack"><table><thead><tr><th>State</th><th>Fear</th><th>Grip</th><th>Tolerance</th><th>Pressure</th><th>Support</th></tr></thead><tbody>
 <tr><td><b>As usual</b></td><td>Present</td><td>Medium or loose</td><td>Enough</td><td>Small; stays within tolerance</td><td>Either way</td></tr>
 <tr><td><b>Shaken</b></td><td>Present</td><td>Medium or loose</td><td>Only just enough</td><td>Presses close to the limit of tolerance</td><td>Only just enough, together with tolerance</td></tr>
@@ -203,6 +205,8 @@ This is the place where one can stay shaken without going back to protecting. No
 ### Changing — the grip loosens
 
 While one is holding, the grip sometimes begins to loosen. The chapter "[Defenses sometimes loosen](defense-mechanisms.html#防衛はゆるむことがある)" (in Japanese) gives two sides: the side that points to what is in the mind and the side that enfolds it. The first is noticing what has welled up in one's own mind, as if pointing it out to oneself. The second is being in a situation in which one does not have to protect oneself.
+
+Where the grip has only loosened, we do not yet call it "Changing". We use the name when the person can also be seen admitting something, or taking in a person or an event. In Melos, the grip no longer looks strong in the light of the setting sun. What is read as "Changing" comes after that, where he opens up to his friend.
 
 The course of loosening seems to show in the depth of acceptance as well. From "It can't be helped. But I can't accept it", through a place where one feels frustration and sadness, it [sinks in](acceptance-names.html#現実逃避から腹に落ちるまで) (in Japanese) until one feels "It is all right as it is". It does not go straight ahead but moves back and forth. When it will sink in cannot be decided.
 

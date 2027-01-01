@@ -101,6 +101,10 @@ test('五つのプロパティが欠けたら描かない。ゆるんでいな�
   }
   const 値 = scene('', 'ゆるい', '小さい');
   assert.ok(check(story([scene('一', 'ゆるい', '小さい'), scene('二', '強い', '超える')], [fall({ 動き: '変わっている', 値 })])).some(s => s.includes('ゆるんでいない')));
+  // 比べるのは、すぐ前の場面と、矢印の瞬間。次が読めなくても引けるが、次で強まっていれば返す
+  const change = (前, 瞬間, 次) => check(story([scene('一', 前, '小さい'), scene('二', 次, '小さい')], [fall({ 動き: '変わっている', 値: scene('', 瞬間, '小さい') })]));
+  for (const ok of [['強い', '中くらい', 'ゆるい'], ['強い', '中くらい', '中くらい'], ['中くらい', 'ゆるい', '読めない']]) assert.deepEqual(change(...ok), [], ok.join('→'));
+  for (const [set, w] of [[['中くらい', '中くらい', 'ゆるい'], 'ゆるんでいない'], [['中くらい', '強い', 'ゆるい'], 'ゆるんでいない'], [['強い', 'ゆるい', '強い'], '強まっている'], [['読めない', 'ゆるい', 'ゆるい'], '言えない'], [['強い', '読めない', 'ゆるい'], '言えない']]) assert.ok(change(...set).some(s => s.includes(w)), set.join('→'));
   for (const bad of [null, [], {}, { 描けない: 'わけ' }, story([scene('一', '弱い', '小さい')], [])]) assert.ok(check(bad).length);
 });
 
@@ -125,6 +129,18 @@ test('Claude に渡す文は、図の部品と同じ言葉で頼む', async () =
   const ask = await read(`${DIR}ask-figure.txt`);
   LEVELS.囚われ.slice(0, 3).concat(LEVELS.耐性.slice(0, 3), LEVELS.圧.slice(0, 4), PROPS, ['読めない', 'Falling', '変わっている', '変わる場面', '静か']).forEach(w => assert.ok(ask.includes(w), w));
   assert.ok(ask.trimEnd().endsWith('【読む文章】'));
+});
+
+test('頼む文の出力の例は、JSON として読め、場面を一つ足せば図に描ける', async () => {
+  for (const f of ['ask-figure.txt', 'ask-figure-link.txt', 'ask-touch-link.txt']) {
+    const text = await read(`${DIR}${f}`), from = text.search(/^\{\s*"人"/m), d = JSON.parse(text.slice(from, text.indexOf(']\n}', from) > 0 ? text.indexOf(']\n}', from) + 3 : text.indexOf('}]}\n', from) + 3));
+    d.場面.push(structuredClone(d.場面[0]));
+    d.場面[1].囚われ = ['ゆるい', ''];
+    d.目標.変わる場面 = 2;
+    if (!Object.keys(d.矢印[0].値).length) d.矢印[0].値 = structuredClone(d.場面[1]);   // 長さの余りが無い文は、値の中身を省き「場面と同じ形」と書く
+    for (const p of ['恐れ', '支え']) d.矢印[0].値[p] ||= '字';
+    assert.deepEqual(check(d), [], f);
+  }
 });
 
 test('試作とサイトのページの一覧は、値の言葉も状態の名前も、コードと同じ', async () => {
@@ -185,6 +201,12 @@ test('ページの「ほかの道具へ渡す」のとおり、表は 1 行目�
     // 予定は CJML の言葉のまま渡し、読めないものは書かない。番号の頭の D は、CJML Editor が外れた段に置く印
     assert.deepEqual(all(/<compliance>(\w+)</g), touchesOf(d).map(t => t.予定).filter(p => p !== 'unread'));
     assert.equal(all(/<touchpointID>(D)/g).length, touchesOf(d).filter(t => ['adhoc', 'missing', 'failing'].includes(t.予定)).length);
+    // 本人の言葉は、やりとりの中身に入れ、体験の欄には入れない
+    assert.equal(all(/<(messageContent)>/g).length, touchesOf(d).filter(t => t.言葉).length);
+    assert.ok(!x.includes('touchpointExperience'));
+    const row = k => rows.find(r => r[0] === k);
+    assert.ok(row('人・問い・幅')[1].startsWith(`${d.人}／`));
+    d.矢印.forEach((m, i) => assert.equal(Boolean(row('変わっている瞬間の値')[i + 1]), m.動き === '変わっている'));
     const names = all(/phaseID="([^"]+)"/g);
     assert.ok(new Set(names).size === d.場面.length && all(/phaseIDref="([^"]+)"/g).every(r => names.includes(r)));
   }
