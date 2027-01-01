@@ -3185,6 +3185,13 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.283",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "74719bc6eb3dde647f9982df0fd89e539dca9420",
+        "version": "1.325",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "psyche-dynamics-en.html": [

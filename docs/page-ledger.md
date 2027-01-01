@@ -55,7 +55,7 @@
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.028 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+25） | 12-29・1.015（+13） | 25 行 |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.011 | = | 随時更新中（ベータ版） | ○ | 1.004・12-25（+7） | - | - | - | 12-29・1.009（+2） | 2 行 |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.050 | = | 随時更新中（ベータ版） | ○ | 1.038・12-25（+12） | - | 1.009・12-13（+41） | 12-22・1.037（+14） | 12-29・1.045（+5） | 1 行 |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.325 | = | 随時更新中（ベータ版） | ○ | 1.283・12-25（+42） | - | 1.214・12-13（+111） | 12-22・1.270（+56） | - | 6 行 |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.326 | 1.325 | 随時更新中（ベータ版） | ○ | 1.325・01-02（+1） | - | 1.214・12-13（+112） | 12-22・1.270（+57） | - | 27 行 |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.091 | = | 随時更新中（ベータ版） | ○ | 1.079・12-25（+12） | - | - | 12-16・1.038（+54） | 12-29・1.089（+2） | 11 行 |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.086 | = | 随時更新中（ベータ版） | ○ | 1.075・12-25（+11） | - | - | 12-13・1.045（+41） | 12-29・1.084（+2） | 1 行 |
 | `saintification.html` | 聖人化：良い意味だけが残った言葉を集める | 1.015 | 1.014 | 随時更新中（ベータ版） | ○ | 1.014・01-01（+1） | - | - | 12-26・1.009（+7） | 12-29・1.013（+2） | ○ |
@@ -458,7 +458,7 @@
 | `peirce-love-abduction-en.html` | Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love | = | Under construction | × | - | - | 1.075 | 40 行 |
 | `project-word-misreadings-en.html` | Where Do Project Words Get Misread? | = | Updated over time (beta) | × | - | - | 1.009 | 2 行 |
 | `protected-holes-en.html` | What Are the Kinds of Fear? | = | Under construction | × | - | - | 1.058 | 5 行 |
-| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | = | Updated over time (beta) | ○ | 12-22 | - | 1.320 | 6 行 |
+| `psyche-asis-en.html` | People Side of Current State Analysis: Five Views of the Mind | ≠ | Updated over time (beta) | ○ | 12-22 | - | 1.320 | 27 行 |
 | `psyche-asis-loop-en.html` | Seeing Movements of the Mind as State Transitions: My Way | = | Under construction | × | - | - | 1.047 | 9 行 |
 | `psyche-asis-summary-en.html` | People Side of Current State Analysis: Contents Page | = | Updated over time (beta) | × | - | - | 1.045 | 1 行 |
 | `psyche-dynamics-en.html` | What Are Psychodynamics? | = | Under construction | × | - | - | 1.025 | ○ |
