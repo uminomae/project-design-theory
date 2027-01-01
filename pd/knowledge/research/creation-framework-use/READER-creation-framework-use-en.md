@@ -64,7 +64,7 @@ If something fits no stage, leave it as not fitting.
 
 ### 3. Set down the insight: toward the next fluctuation
 
-<a id="cfu-insight"></a>Write down the insight that arose from looking with the five words, in the form of the next question. That question becomes the next fluctuation. A fluctuation is where a wave rises in the field.
+<a id="cfu-insight"></a>Here the thing looked at shifts, from the matter itself to what happened in the person who looked at it. Write down the insight that arose from looking with the five words, in the form of the next question. That question becomes the next fluctuation. A fluctuation is where a wave rises in the field.
 
 **Questions to check**
 
@@ -97,22 +97,22 @@ In the forest at night, the four hungry animals come upon a house where robbers 
 | 1. Scale: what goes into a separate range | What happens between the donkey and its master, because it is at a narrower scale. |
 | 2. Five words: field | Each of the four has been kept in its own home. The donkey carried sacks of grain to the mill, and the dog hunted. Being kept as long as you are useful to people is the usual state. |
 | 2. Five words: wave | That usual state gives way. The donkey, the dog and the cat can no longer do their work, and the rooster is about to be made into soup for guests. The four leave home and head for Bremen. |
-| 2. Five words: edge | The window of the robbers' house. Outside are the four, with nowhere good to sleep. Inside are robbers around a table of good food. The four talk over how to drive the robbers out. |
-| 2. Five words: vortex | The dog gets on the donkey, the cat on the dog, and the rooster on the cat. The four are still a donkey, a dog, a cat and a rooster, and they are also one ghost. |
+| 2. Five words: edge | The window of the robbers' house. Outside are the four, who were about to spend the night in the forest. Inside are robbers around a table of good food. The four talk over how to drive the robbers out. |
+| 2. Five words: vortex | The dog gets on the donkey, the cat on the dog, and the rooster on the cat. When the four cry out at once, the robbers think a ghost has come. The four are still a donkey, a dog, a cat and a rooster, and to the robbers they are also one ghost. |
 | 2. Five words: bundle | Living together has become the next usual state (the next field). Whether it affects and is affected by other vortices cannot be seen within this range. |
-| 2. Five words: what does not fit | The four never reach Bremen, and never become town musicians. Which stage the first aim now belongs to cannot be decided. It is left as not fitting. |
-| 3. Insight | What the four gained was not the band of musicians they had aimed for, but a life that came of joining forces on the way. |
+| 2. Five words: what does not fit | The four never reach Bremen. Yet they make their music together, and at the end the story calls them “the four musicians of Bremen”. Which stage the first aim now belongs to cannot be decided. It is left as not fitting. |
+| 3. Insight | What the four gained was not the work in the town of Bremen they had aimed for, but a life that came of joining forces on the way. |
 | 3. The next fluctuation | The question: on the way to your aim, what is already beginning to take shape? When you look at something in front of you, you take it as a new range, and look with this question in mind. |
 
 </div>
 
 ### Time and scale change what you see
 
-**What you see when you follow it in time.** If you look only at the scene where the four are stacked up, you see an amusing shape. If you follow the story in time, you see that the shape began with animals leaving home one by one, each having lost its place. You also see that after the shape came apart, their life together remained.
+**What you see when you follow it in time.** If you look only at the scene where the four are stacked up, you see an amusing shape. If you follow the story in time, you see that the shape began with the donkey leaving home after losing its place, and with the others joining the journey one by one. You also see that after the shape came apart, their life together remained.
 
 **What you see when you change the scale.** If you look only at what is between the donkey and its master, the edge is where a master who wants to be rid of the donkey and a donkey who wants to live collide. At the scale of the four, the same leaving is the wave that starts the journey. If you look without setting the scale, these two get mixed.
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="Change the scale, and the same leaving fits a different word"><img src="../assets/img/creation-framework-use-scale-en.svg" alt="A figure showing that the same leaving is a wave in the wider range and an edge in the narrower one. The wider range is the journey of the four. Field: each is kept in its own home. Wave: losing their place, they leave home. Edge: they come to the window of the robbers&#x27; house. Vortex: stacked up, they look like one ghost. Bundle: their life together remains. The narrower range is between the donkey and its master. The edge is where a master who wants to be rid of the donkey and a donkey who wants to live collide." width="1200" height="590" loading="lazy" style="max-width:100%;height:auto"><figcaption>The same leaving is a wave when you look at the journey of the four, and an edge when you look between the donkey and its master. This example does not map the other four words in the narrower range.</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="Change the scale, and the same leaving fits a different word"><img src="../assets/img/creation-framework-use-scale-en.svg" alt="A figure showing that the same leaving is a wave in the wider range and an edge in the narrower one. The wider range is the journey of the four. Field: each is kept in its own home. Wave: losing their place, they leave home. Edge: they come to the window of the robbers&#x27; house. Vortex: stacked up, they look like one ghost. Bundle: their life together remains. The narrower range is between the donkey and its master. The edge is where a master who wants to be rid of the donkey and a donkey who wants to live collide." width="1200" height="590" loading="lazy" style="max-width:100%;height:auto"><figcaption>The same leaving is a wave when you look at the journey of the four, and an edge when you look between the donkey and its master. This example does not map the other four words in the narrower range. The bundle in the wider range does not show whether this vortex and others are affecting each other.</figcaption></figure>
 
 <a id="cfu-cases"></a>Analogies that look at various fields with the five words are set out in “[How it fits different fields](creation-framework-en.html#cf-range)” on the page that defines the framework.
 
@@ -180,7 +180,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 
 <!--OPEN-->
 
-<a id="cfu-where"></a>On this site, these two pages call on this method.
+<a id="cfu-where"></a>Here are two examples of pages on this site that use this method.
 
 - [Connecting the twelve articles of service design to this site](service-design-12.html) (in Japanese): uses step 1 to set the range to look at.
 - [What Is a Meeting?](meeting-en.html): sends readers here for the steps and the example.

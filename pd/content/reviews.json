@@ -646,6 +646,13 @@
         "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
         "version": "1.026",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "74719bc6eb3dde647f9982df0fd89e539dca9420",
+        "version": "1.036",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "creation-framework.html": [
