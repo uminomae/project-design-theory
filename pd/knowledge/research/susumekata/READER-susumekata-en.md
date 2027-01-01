@@ -93,7 +93,7 @@ What is designed, why even the way of proceeding is designed, how this differs f
 
 <p class="reader-lead"><a id="ps-project"></a><span class="reader-lead__label">Provisional definition</span>A project is an undertaking carried out between a set beginning and end, toward a unique outcome and the value beyond it. It is also seen as a way of organizing in which people come together temporarily for that purpose, and as a plan made in advance (the provisional definition in "<a href="project.html#pj-definition">What Is a Project?</a>" (in Japanese)).</p>
 
-When the definitions and characteristics given by project management organizations (PMI, APM, AXELOS and others) are set side by side, three things are common to them: being unique, being temporary, and being directed toward an outcome. They part on two points. One is how far along the outcome is taken to lie (in the thing that is made, in what comes about through it and what is gained, or in value). The other is what a project is seen as (an undertaking that is carried out, an organization that comes together temporarily, or a plan made in advance). Seeing it as a temporary organization is the view in research that the management scholar Bakker brought together in a review article. Seeing it as a plan made in advance is how Japanese dictionaries put it.
+When the definitions and characteristics given by project management organizations (PMI, APM, AXELOS and others) are set side by side, three things are common to them: being unique, being temporary, and being directed toward an outcome. They part on two points. One is how far along the outcome is taken to lie (in the thing that is made, in what comes about through it and what is gained, or in value). The other is what a project is seen as (an undertaking that is carried out, an organization that comes together temporarily, or a plan made in advance). Seeing it as a temporary organization is the view in the glossary of PRINCE2, the method of AXELOS, and in research that the management scholar Bakker brought together in a review article. Seeing it as a plan made in advance is how Japanese dictionaries put it.
 
 With the same word "project", one person may have in mind the work to be done, another the organization of the people who have gathered, and another the plan made in advance. This is where people easily talk past each other. The original wording and sources of the definitions by the organizations and dictionaries, and the research on temporary organizations, are in "[What Is a Project?](project.html)" (in Japanese).
 
@@ -130,6 +130,8 @@ Dictionaries give both ornamental design and purposeful planning and laying out 
 ## How to do it
 
 <!--OPEN-->
+
+These are the four practices, and where their how-to is placed. On some of those pages the step-by-step procedure is still under construction.
 
 - **Designing a project**: the practice of project design. One conceives, designs and remakes the form and the way of proceeding. How to do it is in [Project design](what-is-project-design.html#やり方) (in Japanese).
 - **Managing**: the practice of project management. One applies knowledge, techniques and people's abilities to obtain outcomes. How to do it is in [Project management](project-management.html#やり方) (in Japanese).
@@ -216,7 +218,7 @@ The whole site is also brought together in a single flow diagram that starts fro
 
 <a id="ps-pmbok-interpersonal"></a>**Where can one read about the abilities for relating to people (interpersonal skills)?**<br>The pages that deal with the abilities for relating to people are lined up, according to this site's way of seeing, in "[Contents: Interpersonal Skills](interpersonal-skills-en.html)". The parts that correspond to section 2.2.4.4, Interpersonal Skills, of the PMBOK Guide, seventh edition, can also be reached from there.
 
-This site's way of seeing (conceiving the way of proceeding as if nested, and the three viewpoints) and its connection with what the developmental psychologist Kegan described as a curriculum for adults are in "[What Is Project Design?](what-is-project-design.html#進め方そのものをデザインする)" (in Japanese). The case of this site itself, which has changed the form of what it makes and its way of proceeding, is in "[The case of this site](what-is-project-design.html#事例このサイトも形と進め方が変わった)" (in Japanese) on the same page.
+This site's way of seeing (conceiving the way of proceeding as if nested, and the three viewpoints) and the hypothesis that what the developmental psychologist Kegan described as a curriculum for adults may also be within its scope, are in "[What Is Project Design?](what-is-project-design.html#進め方そのものをデザインする)" (in Japanese). The case of this site itself, which has changed the form of what it makes and its way of proceeding, is in "[The case of this site](what-is-project-design.html#事例このサイトも形と進め方が変わった)" (in Japanese) on the same page.
 
 <details id="ps-word-misreadings"><summary>How might other words be received?</summary>
 

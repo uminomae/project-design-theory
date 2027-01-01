@@ -40,7 +40,7 @@
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | 12-30・1.040（+14） | 3 行 |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.054 | 1.053 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+15） | 1.039→1.053・01-01（+1） | - | 12-16・1.010（+44） | - | 64 行 |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.036 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+10） | - | - | 12-22・1.010（+27） | 12-30・1.035（+1） | 69 行 |
-| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.054 | = | 随時更新中（ベータ版） | ○ | 1.033・12-25（+21） | - | - | 12-22・1.006（+49） | 12-29・1.051（+3） | 94 行 |
+| `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.055 | 1.054 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+22） | 1.032→1.054・01-01（+1） | - | 12-22・1.006（+50） | 12-29・1.051（+4） | 99 行 |
 | `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.018 | 1.017 | 随時更新中（ベータ版） | ○ | 1.017・01-01（+1） | - | - | 12-26・1.006（+13） | 12-30・1.011（+7） | ○ |
 | `good-intentions.html` | 私は、良くしようとして、壊していないか — 良かれと思ってしたことが、裏目に出るとき | 1.004 | 1.003 | 随時更新中（ベータ版） | ○ | 1.003・01-01（+1） | - | - | 12-29・1.003（+2） | - | - |
 | `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.037 | 1.036 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+11） | 1.026→1.035・01-01（+2） | - | 12-21・1.002（+36） | - | 41 行 |
@@ -61,15 +61,15 @@
 | `saintification.html` | 聖人化：良い意味だけが残った言葉を集める | 1.015 | 1.014 | 随時更新中（ベータ版） | ○ | 1.014・01-01（+1） | - | - | 12-26・1.009（+7） | 12-29・1.013（+2） | ○ |
 | `shelf-ai-collab.html` | AI協働のやり方の目次：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.030 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+4） | - | - | 12-20・1.023（+8） | - | 16 行 |
 | `shelf-joushiki.html` | 「私の常識を疑ってみる」の目次 — 当たり前だと思っていることを、一つの問いから見直す | 1.007 | = | 随時更新中（ベータ版） | ○ | 1.007・01-01 | - | - | 12-29・1.007（+1） | - | - |
-| `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.016 | = | 随時更新中（ベータ版） | ○ | 1.007・12-25（+9） | - | - | - | 12-29・1.011（+5） | ○ |
+| `stage-descriptions.html` | クック＝グロイターの段階の記述 | 1.017 | 1.016 | 随時更新中（ベータ版） | ○ | 1.007・12-25（+10） | 1.007→1.016・01-01（+1） | - | - | 12-29・1.011（+6） | ○ |
 | `state-figure-stable.html` | 心の状態遷移を描く（安定版） | 1.003 | = | 随時更新中（ベータ版） | ○ | - | - | - | - | - | - |
 | `state-figure.html` | 心の状態遷移を描く — カスタマージャーニーと深層心理を一枚にするアプリ | 1.024 | = | 随時更新中（ベータ版） | ○ | 1.013・01-01（+11） | - | - | 01-01・1.013（+12） | - | - |
-| `susumekata.html` | プロジェクトデザイン論の目次 | 1.193 | = | 随時更新中（ベータ版） | ○ | 1.166・12-25（+27） | - | - | 12-13・1.134（+59） | - | 6 行 |
+| `susumekata.html` | プロジェクトデザイン論の目次 | 1.194 | 1.193 | 随時更新中（ベータ版） | ○ | 1.166・12-25（+28） | 1.166→1.193・01-01（+1） | - | 12-13・1.134（+60） | - | 9 行 |
 | `think-and-decide.html` | 私は、考えて決めているのか — 直感で決めるとき、働いているもの | 1.007 | 1.006 | 随時更新中（ベータ版） | ○ | 1.006・01-01（+1） | - | - | 12-29・1.005（+3） | - | - |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.046 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+7） | - | - | 12-13・1.015（+31） | 12-30・1.044（+2） | 10 行 |
 | `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 — 『仕事の未来レポート2027』の 16 を、伸びる順に | 1.062 | 1.061 | 随時更新中（ベータ版） | ○ | 1.061・01-01（+1） | - | - | 12-28・1.055（+7） | 12-30・1.057（+5） | ○ |
 | `what-is-interpersonal-skills.html` | 人間関係のスキルとは | 1.046 | 1.045 | 随時更新中（ベータ版） | ○ | 1.045・01-01（+1） | - | - | - | 12-29・1.041（+5） | ○ |
-| `what-is-project-design.html` | プロジェクトデザインとは — 語の使われ方と、一つの定義 | 1.025 | = | 随時更新中（ベータ版） | ○ | 1.010・12-25（+15） | - | - | 12-20・1.004（+22） | 12-29・1.023（+2） | - |
+| `what-is-project-design.html` | プロジェクトデザインとは — 語の使われ方と、一つの定義 | 1.026 | 1.025 | 随時更新中（ベータ版） | ○ | 1.010・12-25（+16） | 1.010→1.025・01-01（+1） | - | 12-20・1.004（+23） | 12-29・1.023（+3） | - |
 | `who-moves-first.html` | 私が動くから、周りは動くのか — 自分が動けば周りも動く、と思えるとき | 1.005 | 1.004 | 随時更新中（ベータ版） | ○ | 1.004・01-01（+1） | - | - | 12-29・1.004（+2） | - | - |
 
 ## 読み物（noindex）
@@ -381,7 +381,7 @@
 | `conflict-en.html` | What Is Conflict? | = | Under construction | × | - | - | 1.017 | 1 行 |
 | `creation-definition-en.html` | Definitions of Creation | = | Under construction | × | - | - | 1.015 | 15 行 |
 | `creation-definition-five-stages-en.html` | Telling Definitions of Creation and the Five Stages Apart by Name | = | Under construction | × | - | - | 1.009 | 16 行 |
-| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | - | 1.042 | 94 行 |
+| `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | ≠ | Updated over time (beta) | ○ | 12-26 | - | 1.042 | 99 行 |
 | `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | = | Updated over time (beta) | ○ | 12-26 | - | 1.034 | 69 行 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 | - | 1.057 | 167 行 |
 | `debt-shapes-en.html` | The Shape of Debt Across Code, Management, Mind and Comprehension | = | Under construction | × | - | - | 1.017 | 18 行 |
@@ -481,14 +481,14 @@
 | `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
 | `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
 | `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.069 | 4 行 |
-| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
+| `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | ≠ | Updated over time (beta) | × | - | - | 1.017 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
 | `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.044 | 4 行 |
 | `structural-similarity-en.html` | What Is Structural Similarity? | = | Under construction | × | - | - | 1.016 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.007 | 17 行 |
 | `survival-trust-signals-en.html` | Signals of Survival and Trust | = | Under construction | × | - | - | 1.015 | 24 行 |
-| `susumekata-en.html` | Project Design Theory: Contents | = | Updated over time (beta) | × | - | - | 1.184 | 6 行 |
+| `susumekata-en.html` | Project Design Theory: Contents | ≠ | Updated over time (beta) | × | - | - | 1.184 | 9 行 |
 | `symbolic-processing-en.html` | What Is Symbolic Information Processing? | = | Under construction | × | - | - | 1.016 | 19 行 |
 | `talent-management-en.html` | Talent Management, and the Readers of This Site | = | Under construction | × | - | - | 1.029 | 2 行 |
 | `theory-frame-en.html` | The Frame of Project Design | = | Under construction | × | - | - | 1.013 | 2 行 |

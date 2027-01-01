@@ -272,7 +272,7 @@ A stage at which one sets oneself up as different from others through the knowle
 
 <details class="acc stage-features__fold" id="stage-features-achiever" data-peek-title="Achiever"><summary>Achiever</summary>
 
-A stage at which one moves toward goals of one’s own choosing, through repeated planning and review. What others say and what goes on inside oneself both become clues to be used for the goals. Not being able to proceed as one wishes weighs heavily. (pp.41–50)
+A stage at which one moves toward goals of one’s own choosing, through repeated planning and review. What others say and what goes on inside oneself both become clues to be used for the goals. One feels guilt at not fulfilling one’s goals, and fears losing control and autonomy. (pp.41–50)
 
 <div class="sf-aspect" id="sf-achiever-other" data-peek-title="Achiever › Self and others">
 
@@ -354,7 +354,7 @@ A stage at which one moves toward goals of one’s own choosing, through repeate
 
 <details class="acc stage-features__fold" id="stage-features-pluralist" data-peek-title="Pluralist"><summary>Pluralist</summary>
 
-A stage at which one notices that one’s accustomed view is one of many, and attention turns to one’s own way of feeling and to differences from setting to setting. To the extent that many voices are valued, it becomes hard to decide and to have something to stand on. (pp.53–61)
+A stage at which one notices that one’s accustomed view is one of many, and attention turns to one’s own way of feeling and to differences from setting to setting. Many voices are valued. When treating every opinion with the same weight goes too far, a group may become unable to decide. (pp.53–61)
 
 <div class="sf-aspect" id="sf-pluralist-other" data-peek-title="Pluralist › Self and others">
 

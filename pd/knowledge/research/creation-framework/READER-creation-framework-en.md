@@ -172,13 +172,13 @@ An example that follows the steps is on the how-to page, “[How to Use the Curr
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="Video: Fertilization (Nucleus Medical Media, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>” (Nucleus Medical Media, YouTube). An animation of human fertilization at the scale of cells, 5 min 42 s</figcaption></figure>
 
 - Range looked at: from human sperm heading for the egg, to one sperm and one egg fusing and the egg's membrane changing.
-- Where it does not come together: in mice, sperm lacking Izumo1 (first called Izumo), a protein on the surface of the sperm, pass through the zona pellucida and reach the egg, but cannot fuse with it. Eggs lacking Juno do not fuse with normal sperm either.
+- Where it does not come together: in mice, sperm lacking the protein Izumo1 (first called Izumo) pass through the zona pellucida and reach the egg, but cannot fuse with it. Eggs lacking Juno do not fuse with normal sperm either.
 
 <details><summary>Seen in the five words — field, wave, edge, vortex, bundle</summary>
 
 - Field: the egg in the fallopian tube. The egg is wrapped in a layer of cells called the corona radiata and, inside it, the zona pellucida.
 - Wave: about 300 million sperm enter the vagina and head for the cervix, the uterus and the fallopian tubes. Most die on the way, and only a few dozen reach the egg.
-- Edge: the sperm passes through the corona radiata and binds to receptors on the zona pellucida. Enzymes are released from the acrosome in its head, and it burrows into the zona pellucida and attaches to the egg's membrane. In mice, Izumo1, a protein on the surface of the sperm, and Juno, a protein on the surface of the egg, are known to recognize each other.
+- Edge: the sperm passes through the corona radiata and binds to receptors on the zona pellucida. Enzymes are released from the acrosome in its head, and it burrows into the zona pellucida and attaches to the egg's membrane. In mice, Izumo1, a protein that appears on the surface of the sperm after the enzymes are released, and Juno, a protein on the surface of the egg, are known to recognize each other.
 - Vortex: the membranes of the sperm and the egg fuse, and the egg draws the sperm inside. The two cells become one cell (the zygote), but within it the genetic materials of the sperm and the egg do not mix; they can be told apart as two pronuclei with 23 chromosomes each. The two pronuclei move toward each other. In mice, the maternal and paternal genomes stay apart even in the first division that follows.
 - Bundle: the video shows that, after the membranes fuse, the egg's membrane changes so that other sperm can no longer attach, and the zona pellucida hardens too. In the mouse paper, Juno quickly disappears from the egg's membrane after fusion. The authors see this as a candidate for the mechanism by which the membrane prevents fusion with further sperm.
 
@@ -284,7 +284,7 @@ Original sources: Hegel (1807), *Phenomenology of Spirit*, preface ([1907 editio
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/FBeALt3rxEA" title="Video: Quantum Field Theory (Fermilab, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=FBeALt3rxEA">Quantum Field Theory</a>” (Fermilab, YouTube). Don Lincoln, a physicist at Fermilab, talks for five and a half minutes about the view of particles as waves of a field</figcaption></figure>
 
 - Range looked at: the electron field, spread through all of space.
-- Condition under which this explanation holds: a spin-1/2 field is quantized in a different way from a spin-0 field. If it is quantized in the same way, the energy has no lower bound and the theory does not hold together.
+- Condition under which this explanation holds: a spin-1/2 field is quantized in a different way from a spin-0 field. If the rules for a spin-0 field are used, problems arise, such as the energy having no lower bound, and the theory does not hold together.
 
 <details><summary>Seen in the five words — field, wave, edge, vortex, bundle</summary>
 
@@ -304,7 +304,7 @@ Original sources: [David Tong's lecture notes “Quantum Field Theory” (Univer
 
 ### <span class="toc-sec"></span><a id="cf-julia"></a>7. Julia sets: repeating one formula on the plane of complex numbers
 
-<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="Video: Folding a Circle into a Julia Set #2 (Karl Sims, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>” (Karl Sims, YouTube). Folding a circle again and again with the inverse formula <code>z = ±√(z − c)</code> gives the shape of a Julia set. The two answers of the square root, <code>+</code> and <code>−</code>, fold the shape by laying two copies together. In this video, <code>c</code> changes at each step; below, one <code>c</code> is kept fixed (<a href="https://www.karlsims.com/julia.html">the author's explanation</a>)</figcaption></figure>
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/-V8HnG9XB2g" title="Video: Folding a Circle into a Julia Set #2 (Karl Sims, YouTube)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: “<a href="https://www.youtube.com/watch?v=-V8HnG9XB2g">Folding a Circle into a Julia Set #2</a>” (Karl Sims, YouTube). Folding a circle again and again with the inverse formula <code>z = ±√(z − c)</code>, keeping the same <code>c</code>, brings it close to the shape of a Julia set. The two answers of the square root, <code>+</code> and <code>−</code>, fold the shape by laying two copies together. In this video, however, <code>c</code> changes at each fold; below, one <code>c</code> is kept fixed (<a href="https://www.karlsims.com/julia.html">the author's explanation</a>)</figcaption></figure>
 
 - Range looked at: on the plane of complex numbers, fix one `c`, and repeat squaring the value and adding `c`.
 - Where it does not come together: values that start outside the set of starting points whose values do not fly far away (the filled Julia set) fly far away and do not remain in the shape.
@@ -334,7 +334,7 @@ Original source: [Milnor (1990)](https://arxiv.org/abs/math/9201272) (Theorem 3.
 
 - Field: Prigogine explains that, below the critical value, small flows that depart from the average state may arise but are damped and disappear.
 - Wave: once the temperature gradient exceeds a certain value, some fluctuations grow.
-- Edge: buoyancy contends with the viscosity and heat conduction that hold it back (Rayleigh's model). The layer Bénard experimented on was a thin layer with an open upper surface, and its conditions differ from this model. Once the value is exceeded, if the initial disturbances are small enough, the pattern of disturbance that grows fastest becomes dominant.
+- Edge: buoyancy contends with the viscosity and heat conduction that hold it back (Rayleigh's model). In this model, once the temperature gradient exceeds the dividing value, if the initial disturbances are small enough, the pattern of disturbance that grows fastest becomes dominant. The layer Bénard experimented on was a thin layer with an open upper surface, and its conditions differ from this model.
 - Vortex: the grown fluctuation becomes an order sustained by the exchange of energy with the outside, and the layer divides into cells.
 - Bundle: a network of irregular polygons slowly approaches one of regular hexagons, as long as the conditions are kept uniform and constant (a tendency reported in Bénard's experiments).
 

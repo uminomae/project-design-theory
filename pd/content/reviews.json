@@ -676,6 +676,15 @@
         "commit": "6e27b908da4e5696120d5fcd4a5805f7ff552d2e",
         "version": "1.033",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.054",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "1da5682687d64b8c399a2bef41fa95820f92ef17",
+        "base_version": "1.032"
       }
     ],
     "creative-thinking.html": [
@@ -3743,6 +3752,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.007",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.016",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.007"
       }
     ],
     "stages-defense-en.html": [
@@ -3900,6 +3918,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.166",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.193",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.166"
       }
     ],
     "symbolic-processing-en.html": [
@@ -4336,6 +4363,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.010",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.010"
       }
     ],
     "who-moves-first.html": [

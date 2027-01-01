@@ -6766,14 +6766,14 @@
    "title": "クック＝グロイターの段階の記述",
    "overview": [
     {
-     "text": "成人の発達の研究者クック＝グロイターは、2013 年の論文で、自我の発達の段階ごとに、その段階の人が何を感じ、何をおそれ、どう振る舞いやすいかを書いています。このページは、段階ごとの特徴を Claude の文で短くまとめ、どの話が論文のどの頁にあるかを、番号と短い見出しで案内します。論文の文や訳は載せていないので、中身は原典の頁で読めます。達成者の先の時間の一つだけは、オファロンの 2020 年の論文の頁です。「心の状態で誤解される言葉の目次」の言葉の表は、この番号で根拠を指しています。"
+     "text": "成人の発達の研究者クック＝グロイターは、2013 年の論文で、自我の発達の段階ごとに、その段階の人が何を感じ、何をおそれ、どう振る舞いやすいかを書いています。このページは、段階ごとの特徴を Claude の文で短くまとめ、どの話が論文のどの頁にあるかを、番号と短い見出しで案内します。論文の文章や、その訳は載せていません。中身は原典の頁で読めます。達成者の「先の時間」のうち 12 番だけは、オファロンの 2020 年の論文の頁です。「心の状態で誤解される言葉の目次」の言葉の表は、この番号で根拠を指しています。"
     }
    ],
    "en": {
     "title": "Cook-Greuter's Stage Descriptions",
     "overview": [
      {
-      "text": "In a 2013 paper, Cook-Greuter, a researcher of adult development, writes for each stage of ego development what a person at that stage feels, what they fear, and how they tend to behave. This page sums up the features of each stage briefly in Claude's own sentences, and guides the reader by numbers and short headings to the page of the paper where each topic is found. Neither the text of the paper nor a translation of it is given here, so the content is to be read on the pages of the original. Only one item, under \"Time\" for the Achiever, is from a page of O'Fallon's 2020 paper. The tables of words in \"How Words Are Misread by State of Mind\" (in Japanese) use these numbers to show which descriptions each reading of a word rests on."
+      "text": "In a 2013 paper, Cook-Greuter, a researcher of adult development, writes for each stage of ego development what a person at that stage feels, what they fear, and how they tend to behave. This page sums up the features of each stage briefly in Claude's own sentences, and guides the reader by numbers and short headings to the page of the paper where each topic is found. Neither the text of the paper nor a translation of it is given here, so the content is to be read on the pages of the original. Only item 12, under \"Time\" for the Achiever, is from a page of O'Fallon's 2020 paper. The tables of words in \"How Words Are Misread by State of Mind\" (in Japanese) use these numbers to show which descriptions each reading of a word rests on."
      }
     ]
    }
@@ -7880,7 +7880,7 @@
     },
     {
      "label": "今の答え",
-     "text": "プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。PMI も、プロジェクトマネジメントの説明で、予測型や適応型のような進め方を場面に合わせて選び、仕立てる、と書いています。進め方を作り直していく点で、プロジェクトデザインの主張はそれと同じです。プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。心理学が示してきた見積もりの甘さや、外れたときの振る舞いのくせも視野に入れて、経営学・経営工学・デザイン学の間に立つ、と見ています。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。"
+     "text": "プロジェクトデザインは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。プロジェクトマネジメントの団体 PMI も、予測型や適応型のような進め方を場面に合わせて選び、仕立てる、と書いています。進め方を事情に合わせて選ぶ点で、プロジェクトデザインの主張はそれと重なります。プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。心理学が示してきた見積もりの甘さや、外れたときの振る舞いのくせも視野に入れます。このサイトは、この営みが経営学・経営工学・デザイン学の間に立つと見て、 Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。"
     },
     {
      "text": "対象 → プロジェクト"
