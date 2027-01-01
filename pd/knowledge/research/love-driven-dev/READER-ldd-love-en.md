@@ -28,6 +28,10 @@ How can what I want to call Love be defined for now? The chapters that follow se
 
 The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them. pjdhiro is not confident enough to state flatly that this is Love, and that is why this site writes "what I want to call Love".
 
+The ten kinds lined up in "[What Is Love?](love-history.html#lh-kinds)" (in Japanese) are names of the forms love takes. What I want to call Love is not the name of a form; it points to what moves those forms. The difference between the two is written in "[Connecting Love to What I Want to Call Love](love-adapter.html)" (in Japanese).
+
+pjdhiro sees trust and reassurance, too, as involved in this definition ("[What Is Trust](trust-en.html)" and "[What Is Anshin (Peace of Mind)?](anshin-en.html)").
+
 Seeing this as the driving source (what moves a project), the name that points to this driving source together with the structures and processes it gives rise to is [Love-Driven Development](ldd-concept-en.html#ldd-definition).
 
 ## Where did the wording "what I want to call Love" come from?
@@ -106,13 +110,15 @@ This page calls this sense "the stability of being connected without confirming"
 
 Though one cannot see ahead, why does stability well up rather than anxiety? The sister reader "Isn't love like gravity?" lines up three threads on why it is stability rather than anxiety ([chapter 4](gravity-love-en.html#gl-manager)). What cannot be seen is not because something is missing but because one is riding on it. Stability comes not from knowing but from being connected. Not seeing ahead becomes anxiety when one sees what lies ahead as other; if one is not cut off, the unseen ahead becomes the side one belongs to. These three are an arrangement that used first-person reports as material, not a proof. In this picture, the one connected to is not seen and has not been confirmed.
 
-The dividing line changes from person to person, and even within the same person from time to time, and both may be welling up within one person. At the stage of bearing the anxiety of not seeing ahead without filling it, it can be read that the signal of survival is still sounding and the signal of trust is holding it down. pjdhiro sees wondering what it would be if something welled up in a place where the signal is zero as the noticing of kesson (the chapter "[When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson)" of the original reader). In the research looked at here, there is not yet an index for measuring from outside which is welling up and telling them apart.
+The dividing line changes from person to person, and even within the same person from time to time, and both may be welling up within one person. At the stage of bearing the anxiety of not seeing ahead without filling it, it can be read that the signal of survival is still sounding and the signal of trust is holding it down. pjdhiro sees wondering what it would be if something welled up in a place where the signal is zero as the noticing of kesson (the chapter "[When signals and thoughts part, one feels a lack](lack-en.html#ldd-kesson)" of the original reader). In the research looked at here, there is not yet an index for measuring from outside which is welling up and telling them apart.
 
 </details>
 
 <details><summary>More — experiments measuring connection lowering the response to unseeable threat</summary>
 
-<a id="ldd-love-handhold"></a>Some research holds that under the uncertainty of not seeing ahead, the stress response is not born after something happens, but is working from the start. Only while one feels safe is that response held down (Brosschot, Verkuil and Thayer 2018). Under the condition that, once a cue appeared, people were shown that there was a 20% chance of an electric shock, while they waited not knowing whether it would come, holding a husband's hand weakened the brain's threat-related responses. Within this experiment, which selected couples high in marital satisfaction, the higher the quality of the relationship, the more the responses in some regions weakened (Coan, Schaefer and Davidson 2006). That holding hands weakens the brain's response to unseeable threat was shown in an experiment with 16 married women.
+<a id="ldd-love-handhold"></a>Some research holds that under the uncertainty of not seeing ahead, the stress response is not born after something happens, but is working from the start. Only while one feels safe is that response held down (Brosschot, Verkuil and Thayer 2018).
+
+Under the condition that, once a cue appeared, people were shown that there was a 20% chance of an electric shock, while they waited not knowing whether it would come, holding a husband's hand weakened the brain's threat-related responses. Within this experiment, which selected couples high in marital satisfaction, the higher the quality of the relationship, the more the responses in some regions weakened (an experiment with 16 married women; Coan, Schaefer and Davidson 2006).
 
 However, in these experiments the person whose hand is held is present in the room and actually touching one's hand. Stability when the other cannot be seen is looked at in the next fold (see also: ["What Is Consciousness"](https://uminomae.github.io/project-design-theory/as/)).
 
@@ -120,19 +126,19 @@ However, in these experiments the person whose hand is held is present in the ro
 
 <details><summary>More — can the stability of being connected without confirming be measured?</summary>
 
-<a id="ldd-love-measure"></a>In the hand-holding experiment, the person whose hand was held was present in the room and actually touching one's hand. Then has the stability of being connected to someone unseen been measured? In part, it has.
+<a id="ldd-love-measure"></a>Then has the stability of being connected to someone unseen been measured? In part, it has.
 
-Attachment research has seen people as holding, in their minds, images of others they can rely on. When words representing threat are shown below the level of consciousness, images of attachment figures who are not in front of them become more accessible. There are also experiments in which having people call that image to mind improves mood and compassion. From such results, the authors see that even with someone unseen, an image in the mind can bring reassurance, at least for a time.
+Attachment research has seen people as holding, in their minds, images of others they can rely on.
+
+Mikulincer, Gillath and Shaver (2002) showed that presenting words representing threat too fast to reach consciousness makes mental images (representations) of attachment figures more accessible. This effect occurred only for attachment figures, and replicated across changes of task and experiment. Shaver and Mikulincer (2008) summarize that having people call to mind supportive attachment figures improves mood, compassion and tolerance toward outgroups, and that this also occurs in insecurely attached people. The authors see that, even with someone unseen, just evoking, below consciousness, the image of an attachment figure being there may bring reassurance, at least for a time.
 
 However, what has been measured is the effect of images of others who can be named. There are also experiments that measured something close to an other given no name. When people were asked to record, moment by moment, how strongly they felt an invisible presence while watching footage of magnificent nature, the sense lasted from beginning to end, and afterward it was felt not as an agent like a god or Buddha, but as something like the air enveloping nature.
 
 <a id="ldd-fujin"></a><strong>pjdhiro's view (translated by Claude):</strong> I express this by applying the word Fūjin, the wind god.
 
-The other is an experiment that exposed people to words suggesting the sacred, without their noticing that this was a manipulation. In a task of rearranging sentences, words such as spirit, divine and sacred were mixed in. The words could be read, but people did not notice that they were a manipulation related to the later task. Then the brain-wave response was measured when people made errors on a subsequent task. This response is held to be linked to bracing against one's own errors. In people who believe in God, this response became smaller. In people who do not, it became larger instead. The authors conclude that for believers, religion may soften anxious responses to one's own errors.
+The other is an experiment that exposed people to words suggesting the sacred, without their noticing that this was a manipulation. The brain-wave response when people made errors on a subsequent task became smaller in people who believe in God, and became larger instead in people who do not. The procedures of the two experiments are in the next fold.
 
 In both experiments the other was not visible and was given no name. However, the nature-footage experiment produced the sense by showing a grand landscape, and did not measure stability itself. In the sacred-words experiment, the response softened only in people who already believed in God. pjdhiro's image of the top of the head being connected to something by something like an umbilical cord (the fold in the chapter "[What comes into view when Love is laid over gravity?](love-driven-dev-en.html#ldd-center)") is a stability of connection with an other who cannot be named, welling up where there is neither landscape nor teaching. This lies outside the two experiments.
-
-Mikulincer, Gillath and Shaver (2002) showed that presenting words representing threat too fast to reach consciousness makes mental images (representations) of attachment figures more accessible. This effect occurred only for attachment figures, and replicated across changes of task and experiment. Shaver and Mikulincer (2008) summarize that having people call to mind supportive attachment figures improves mood, compassion and tolerance toward outgroups, and that this also occurs in insecurely attached people. That is, even just evoking, below consciousness, the image of an attachment figure being there may bring reassurance, at least for a time.
 
 <aside id="ldd-fujin-listening" class="reader-listening glow-card" aria-labelledby="ldd-fujin-listening-title">
   <h3 id="ldd-fujin-listening-title" class="reader-listening__title">Listen along</h3>
@@ -149,7 +155,7 @@ Takano and Nomura (2023) showed 80 university students (77 were analysed) two tw
 
 pjdhiro expresses this sense, and its being felt as "not a substance, something like the air enveloping nature", with the word Fūjin ([main text](#ldd-fujin)). What pjdhiro has pointed to with the word Fūjin appears in other writings of pjdhiro's. When overlaying salvation and forgiveness on the *Wind God and Thunder God* screens, pjdhiro wrote of the Fūjin side: "a vessel of acceptance that enfolds like the wind, the healing of forgiveness. With an ambiguity like superposition. Like a square root." When writing about the difference between intelligence and wisdom, as what is orthogonal to the Thunder God's "power to divide", pjdhiro wrote: "It encompasses survival and money, the mind and trust. Roundness. Fūjin's. Ambiguous. Cannot be divided, makes things undividable", and also: "the power I most want to gain through meditation. Fūjin's." When writing about the subtle signals of the body, pjdhiro wrote: "Of acceptance. The base of trust. Wabi-sabi. A power that enfolds like the wind. Of inclusion." (all translated by Claude)
 
-Inzlicht and Tullett (2010) mixed words such as spirit, divine and sacred into a sentence-rearranging task (confirming in a debriefing afterwards that people had not noticed this as a manipulation), and measured a brain-wave component (the error-related negativity) when people made errors on a subsequent task. In people who believe in God this response became smaller, and in people who do not, it became larger instead. It is an experiment in which the brain's response changed even though the other was not shown, not named, and the person did not notice the manipulation. However, the response softened on the side of those who believe in God; on the side of those who do not, it went the opposite way.
+Inzlicht and Tullett (2010) mixed words such as spirit, divine and sacred into a sentence-rearranging task. The words could be read, but a debriefing afterwards confirmed that people had not noticed this as a manipulation. What was measured is a brain-wave component (the error-related negativity) when people made errors on a subsequent task, which is held to be linked to bracing against one's own errors. In people who believe in God this response became smaller, and in people who do not, it became larger instead. It is an experiment in which the brain's response changed even though the other was not shown, not named, and the person did not notice the manipulation. However, the response softened on the side of those who believe in God; on the side of those who do not, it went the opposite way. The authors conclude that for believers, religion may soften anxious responses to one's own errors.
 
 Zilcha-Mano, Mikulincer and Shaver (2012) had dog or cat owners do a difficult task and compared blood pressure under three conditions: the pet in the room; the pet not in the room but called to mind by writing about it; and, with the pet not in the room, writing about an acquaintance one is not close to. With blood pressure before the task controlled for, blood pressure during the task was lower both in the group with the pet present and in the group that called it to mind than in the group that wrote about the acquaintance, and no difference was seen between those two groups. However, in people with a strong tendency to keep a distance from their pet (avoidance), this difference was not seen. This shows that the body's response changes even with an unseen other, but the other is one's own pet, a nameable other confirmed through daily responsiveness. The review by Mikulincer and Shaver (2020) writes that symbolic figures such as God, the Buddha or the Virgin Mary can also be a safe haven and a secure base. However, it also writes that for insecure people such a figure is merely a reflection of the person's own relational patterns, not an other who overturns those patterns through responsiveness.
 
@@ -159,7 +165,7 @@ In meditation research, there is a study that asked experts to experience the pr
 
 ### Making the stability a measure
 
-<a id="ldd-love-scale"></a>The body receives this stability, and gaps from it, as signals. The gaps are felt as a sense of something being off, or as a lack (the chapter "[When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson)"). pjdhiro sees it as possible that this sense of stability is being used as the measure by which things are evaluated.
+<a id="ldd-love-scale"></a>The body receives this stability, and gaps from it, as signals. The gaps are felt as a sense of something being off, or as a lack (the chapter "[When signals and thoughts part, one feels a lack](lack-en.html#ldd-kesson)"). pjdhiro sees it as possible that this sense of stability is being used as the measure by which things are evaluated.
 
 <details><summary>More — a measure that tells of a gap</summary>
 
@@ -203,11 +209,9 @@ Each analogy is one aspect of what it points to, and what the field or the great
 
 🚧 Under construction.
 
-## What does what I want to call Love point to within this site?
+## That is the driving source of projects
 
 <!--OPEN-->
-
-### That is the driving source of projects
 
 Then what does what I want to call Love correspond to in a project? The original reader, "[What I Want to Call Love-Driven Development](love-driven-dev-en.html)", starts from the following question.
 
@@ -215,9 +219,17 @@ Then what does what I want to call Love correspond to in a project? The original
 
 Even starting from the picture that first there are goals and plans, and people move along them, going through the aspects seen so far, the answer takes another form.
 
-People move when they feel that something is missing. That missingness is usually called deficiency or needs. As seen in the section "[Making the stability a measure](#ldd-love-scale)", the body receives, as signals, the stability of connection and the gap from it. The gap is felt as a lack, and people are moved by that lack. pjdhiro sees it this way: "I think the words deficiency and needs are also this." The driving source of projects may be this lack. pjdhiro says this lack "means the gap between Love and me". If so, people may be part of the field I want to call Love, and inside its distortion. Not only business but life and family, too, are each a project.
+People move when they feel that something is missing. That missingness is usually called deficiency or needs. As seen in the section "[Making the stability a measure](#ldd-love-scale)", the body receives, as signals, the stability of connection and the gap from it. The gap is felt as a lack, and people are moved by that lack. pjdhiro sees it this way: "I think the words deficiency and needs are also this."
 
-(See also: [When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson), [Is being itself the source?](#ldd-love-being) in the open questions of this page)
+The driving source of projects may be this lack. pjdhiro says this lack "means the gap between Love and me". If so, people may be part of the field I want to call Love, and inside its distortion. Not only business but life and family, too, are each a project.
+
+(See also: [When signals and thoughts part, one feels a lack](lack-en.html#ldd-kesson), [Is being itself the source?](#ldd-love-being) in the open questions of this page)
+
+## What does what I want to call Love point to within this site?
+
+<!--OPEN-->
+
+This site sees what I want to call Love as the driving source of projects (the chapter "[That is the driving source of projects](#ldd-conclusion)").
 
 ### Placing the four explorations on the picture of the gravity well
 
@@ -231,8 +243,8 @@ People move when they feel that something is missing. That missingness is usuall
 | Kesson-Driven Thinking | A logic in which 0 and a value coexist | The center is read as 0 in cognition, yet the body receives the size of the hollow |
 | What Is Consciousness | Two axes for evaluating the hollow | People may be able to evaluate the hollow only up to the two axes of survival and trust. The signal of trust wants to name the hollow Love. It is hard to ignore the signal and pursue survival alone; one ends up going on as if drawn into the hollow |
 | Exploring Creation | From the hollow to a vortex arising | The hollow becomes the driving source, orbits (vortices) are born and become a form (a bundle). The driving source and its result |
-| The ideas of management studies (those lined up in "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)") | Descriptions of what is orbiting | The people, intentions, plans, decisions and actions orbiting around |
-| Vision | | Where in this picture it is placed is not yet known (the section on vision in the chapter "[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)") |
+| The ideas of management studies (those lined up in "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html#ldr-seven)") | Descriptions of what is orbiting | The people, intentions, plans, decisions and actions orbiting around |
+| Vision | | Where in this picture it is placed is not yet known (the section on vision in "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-vision)") |
 
 </div>
 
@@ -242,6 +254,26 @@ Other pages that touch on what I want to call Love are these.
 
 - Isn't it like gravity? — "[Isn't love like gravity?](gravity-love-en.html)"
 - What other people have written as Love — "[What Is Love?](love-history.html)" (in Japanese)
+
+## How to do it
+
+<!--OPEN-->
+
+- **Doing what I want to call Love**: what it is to do this is not yet decided.
+
+The name is provisional. If a word such as "loving" or "moving" were applied, an interpretation of what it is would get into the name. So a name that holds no interpretation was placed. As the content becomes clearer, the name will stay as it is, and the content will be rewritten.
+
+🚧 Under construction.
+
+## Falling
+
+<!--OPEN-->
+
+- **Ending up doing what I want to call Love**: without trying to, one is drawn, and notices that one is already doing it. The gap from oneself may be felt as a lack.
+
+What is written here is the side of being drawn in and coming to be so without meaning to ([Falling](falling-en.html#fal-definition)). Falling is what feels to the person like something happening, and looks to others like something the person is doing. The wording "ending up doing" holds both. This name, too, is provisional.
+
+The two names do not sort events into two. A parent woken by crying in the middle of the night picks the child up. For the parent, the body may have been moving before they noticed. It can also be said that they decided to get up and got up. The two are placed side by side so that the same night can be seen from either side.
 
 ## How it may be received at different stages of development
 
@@ -277,7 +309,7 @@ The two can hold at the same time (a picture like a planet orbiting the sun whil
 
 <details><summary>More — looking at the place before division without dividing it</summary>
 
-<a id="ldd-love-good-evil"></a>In working on a mechanism for processing emotions, the yardsticks of good and bad gradually came off ("[From emotion processing to what is not two](love-driven-dev-en.html#ldd-shingyo)" in the background of the original reader). From there, pjdhiro holds the following question.
+<a id="ldd-love-good-evil"></a>In working on a mechanism for processing emotions, the yardsticks of good and bad gradually came off ("[From emotion processing to what is not two](love-trajectory-en.html#ldd-shingyo)" in the background of the original reader). From there, pjdhiro holds the following question.
 
 <strong>pjdhiro's question (translated by Claude):</strong> Might there be no good and bad, no rationality?
 
@@ -316,7 +348,7 @@ Claude reads the two experiences as follows. Both happen where the division betw
 
 <!--OPEN-->
 
-The chapters of this page are the five chapters of Part 6 of the reader "What I Want to Call Love-Driven Development β" and the three folds of its chapter "What is still not known", moved and rearranged in the order of a concept page. The context around them can be read in the original reader.
+The chapters of this page are the chapters of Part 5 of the reader "What I Want to Call Love-Driven Development β" and the three folds of its chapter "What is still not known", moved and rearranged in the order of a concept page. The context around them can be read in the original reader.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-en.html">

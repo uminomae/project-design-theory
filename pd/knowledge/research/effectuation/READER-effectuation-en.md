@@ -209,7 +209,7 @@ The fitting is on hold. Whether effectuation can be seen as one process of the f
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">The Fine-Grained Knowledge It Takes to Put Effectuation into Practice</span><span class="reader-linkcard__sub">A guide that lines up the fine-grained knowledge one finds lacking when actually doing it, and where on this site it can be found.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ldd-drivers-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: What Has Management Studies Seen as the Driving Source?</span><span class="reader-linkcard__sub">A table that lines up ways of thinking in management studies by what they have seen as the driving source. Effectuation is in the row of ways of thinking that place the driving source in the entrepreneur's mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory</span><span class="reader-linkcard__sub">A table that lines up ways of thinking in management studies by what they have seen as the driving source. Effectuation is in the row of ways of thinking that place the driving source in the entrepreneur's mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="julia-potential-en.html#jp-effectuation">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">The Entrepreneur's Recurrence Relation, and Julia Sets: Supplement: other views in management studies that see decision-making as a tree</span><span class="reader-linkcard__sub">The place that sets the way effectuation proceeds as a nested depth-first search, moving ahead while walking through the tree.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/julia-potential-en.html#jp-effectuation</span></span>
@@ -259,7 +259,7 @@ It can be inferred that the word effectuation may be received in different direc
 - [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html)
 - [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html)
 - [What Is Kōsō (Conceiving)](kousou.html) (in Japanese)
-- [Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html)
+- [Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html)
 
 ## The originals, and an order for reading them
 

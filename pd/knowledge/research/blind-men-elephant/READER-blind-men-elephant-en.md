@@ -164,7 +164,7 @@ It is Claude who read the meeting of one question with the one place touched as 
 
 These words are placed on "[Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html)". It is a page that rearranges the ten schools of strategy by two ways of cutting.
 
-- **As a stance for lining up theories**: "[Love-Driven Development: What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html#ldd-blind-elephant)" divides the ideas of management studies into seven and lines them up, and sees every one of them as touching one side of what moves a project.
+- **As a stance for lining up theories**: "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html#ldd-blind-elephant)" divides the ideas of management studies into seven and lines them up, and sees every one of them as touching one side of what moves a project.
 - **As a stance for research**: "[An AI Sounding Board for Research](../ai-collab/ai-kabeuchi-en.html)" is one example of trying to see the shape of the whole by laying the theories gathered with AI over one another, one side at a time.
 
 When the ways of seeing that have been lined up are received with one question, their differences become easier to compare. Written as a formula it is <code>x → y₁, … , yₙ → a</code>, where a is the question. The page on reading from fear puts to the four ways of seeing the questions of what one fears, how one protects oneself, and what can be seen when the protection is heavy.

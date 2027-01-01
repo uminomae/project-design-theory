@@ -257,7 +257,7 @@ When what was written in this way lined up, the name “Love-Driven Development�
 
 <strong>pjdhiro's look back (translated by Claude):</strong> I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.
 
-In work done to make things readable, it was pjdhiro who changed. What pjdhiro pursued on purpose and what grew without being intended overlap within the same year. Love-Driven Development also uses the word “development” for things that change like this, without being intended (“[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)”). This year is one example of it.
+In work done to make things readable, it was pjdhiro who changed. What pjdhiro pursued on purpose and what grew without being intended overlap within the same year. Love-Driven Development also uses the word “development” for things that change like this, without being intended (“[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development)”). This year is one example of it.
 
 The work after this, from the merging of four sites into one on 7 November 2026, is followed in “[The history of this site](../ai-collab/site-history-en.html)”.
 

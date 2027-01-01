@@ -128,7 +128,7 @@ Source: Stanovich, K. E., & West, R. F. ([1997](https://doi.org/10.1037/0022-066
 
 In 2007 the psychologist Duckworth and colleagues defined grit as perseverance and passion for long-term goals. In their report, grit had no positive relation with IQ, and was strongly related to conscientiousness among the Big Five factors of personality.
 
-How to read the definition of grit, and the endurance at its core, is in the entry on GRIT in "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#grit)".
+How to read the definition of grit, and the endurance at its core, is in the entry on GRIT in "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#grit)".
 
 The psychologist Dweck and colleagues examined the difference between seeing intelligence as something that grows and seeing it as something fixed. In a report of 2007, estimating from the scores for the view of intelligence at the time of entering junior high school, the mathematics grades of pupils with a strong tendency to see intelligence as growing went up over two years, while the grades of pupils with a strong tendency to see it as fixed were almost flat.
 

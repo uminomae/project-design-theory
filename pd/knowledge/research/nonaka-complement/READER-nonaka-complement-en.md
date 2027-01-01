@@ -29,7 +29,7 @@ The page used as the yardstick is "[What I Want to Call Love-Driven Development 
 
 <details><summary>The chapters of Love-Driven Development used as the yardstick</summary>
 
-The following chapters of Love-Driven Development were used as the yardstick. The chapter that lines up ways of thinking in management studies by what they see as the driving source ("[Love-Driven Development: What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html)"). The chapter that looks at the shape in which things are born as five stages that pass through collision ("[What shape does creation take?](ldd-creation-en.html)"). The chapters of Part 4, which look at the mind's protection and the stages of development. The chapter that does not limit what pjdhiro wants to call Love to its good side ("[What is what I want to call Love not?](ldd-love-en.html#ldd-love-not)"). The chapter that looks at how words of the mind are received in the workplace ("[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html)"). And the chapter on how to train the mind ("[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)").
+The following chapters of Love-Driven Development were used as the yardstick. The chapter that lines up ways of thinking in management studies by what they see as the driving source ("[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html)"). The chapter that looks at the shape in which things are born as five stages that pass through collision ("[What shape does creation take?](ldd-creation-en.html)"). The chapters of Part 4, which look at the mind's protection and the stages of development. The chapter that does not limit what pjdhiro wants to call Love to its good side ("[What is what I want to call Love not?](ldd-love-en.html#ldd-love-not)"). The chapter that looks at how words of the mind are received in the workplace ("[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html)"). And the chapter on how to train the mind ("[How does one train it, how does one practice?](ldd-practice-en.html#ldd-practice)").
 
 </details>
 
@@ -96,7 +96,7 @@ Nonaka, I. (1994). A Dynamic Theory of Organizational Knowledge Creation. *Organ
 
 <a id="nk-driver"></a>If a spiral is drawn, what is turning it? Love-Driven Development directs this question at the ways of thinking in management studies as a whole.
 
-The page "[Love-Driven Development: What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html)" has a table that divides representative ways of thinking into seven by what they see as the driving source, and puts Nonaka's theory of knowledge creation in the row "What a group shares", for sharing norms, culture and purpose. The situation in which that row is written of as working is "Right as long as the group is open and what is shared keeps arising".
+The page "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html)" has a table that divides representative ways of thinking into seven by what they see as the driving source, and puts Nonaka's theory of knowledge creation in the row "What a group shares", for sharing norms, culture and purpose. The situation in which that row is written of as working is "Right as long as the group is open and what is shared keeps arising".
 
 Every way of thinking works well in the situations it fits, but when they are laid over one another, each is touching one part of the elephant and something is still missing. That is the view of that page.
 
@@ -147,7 +147,7 @@ Nonaka, I. (1994) ([DOI](https://doi.org/10.1287/orsc.5.1.14); the copy is in th
 
 The chapter "[Why was the term Love-Driven Development cut out?](ldd-concept-en.html#ldd-what)" of the concept page "Definition of Love-Driven Development" takes the groupings used until now, moving people by goals, by motivation or by a vision, and looks one step further for why those things arise. The driving source is what lies still further behind purpose and motivation: what pjdhiro wants to call Love.
 
-"[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)" places the question of whether the work of business development is really something that can be intended, controlled and done consciously.
+"[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development)" places the question of whether the work of business development is really something that can be intended, controlled and done consciously.
 
 Nonaka's theory, too, places the power to give birth to knowledge in people's inner thoughts and feelings. It also writes that the future does not come as planned, that new things are born out of contradiction and fluctuation, and that subject and object are not divided from the beginning but come to be divided within their involvement. In placing what drives inside people, and in seeing that things cannot all be moved by plans, the two are looking at the same place.
 
@@ -215,7 +215,7 @@ This arrangement was made by Claude from reading the descriptions in the origina
 
 The chapter "[Defenses sometimes loosen](defense-mechanisms-en.html#defense-sometimes-loosens)" of "What Are Psychological Defense Mechanisms?" takes the way of listening that Rogers, of client-centered therapy, called empathy (listening carefully to what the other says, and returning it slightly reworded) as an example of the side that undoes the mind's protection and embraces. It then sees that mental growth needs not only the embracing side but also a side that points to what is there: observing one's own mind as an object. The chapter writes of these two, in pjdhiro's words, as "separation and inclusion".
 
-"[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)" looks, through psychoanalytic theories (Freud's transference, Klein's object relations, Jung's archetypes), at how some part of what a person feels toward another comes not from the other in front of them but from patterns already within the person.
+"[Love-Driven Development: Where Do the Feelings of Trust and Love Come From?](ldd-unconscious-en.html)" looks, through psychoanalytic theories (Freud's transference, Klein's object relations, Jung's archetypes), at how some part of what a person feels toward another comes not from the other in front of them but from patterns already within the person.
 
 In Nonaka's text, empathy is written of as something that lowers the borders between people and passes on knowledge. The 2000 paper writes that people empathize with colleagues and customers, and that this lowers the walls between people. The 2021 paper introduces the philosopher Husserl as having called the mechanism of empathy "pairing", and goes on to say that when two people become paired, the narrow egoism that separates them disappears and they feel as if they are directly connected.
 
@@ -364,7 +364,7 @@ Nonaka, I. (1994) ([DOI](https://doi.org/10.1287/orsc.5.1.14); pp.24, 29) / von 
 
 <a id="nk-common-good"></a>The fifth is the common good. The yardstick is one place each on two pages split off from Love-Driven Development.
 
-The fold-out section "[profit, and the question of the long term](business-words-en.html#ldd-profit)" on the page "Love-Driven Development: Where are the words of business misunderstood?" writes that once Love-Driven Development is understood, one sees that what is held to be good is a correct answer with conditions attached, and places pjdhiro's question of whether, even if "making a profit is good", it is so even at the cost of killing the long term.
+The fold-out section "[profit, and the question of the long term](business-words-en.html#ldd-profit)" on the page "Love-Driven Development: Connecting the Words of Business to the Words of the Mind" writes that once Love-Driven Development is understood, one sees that what is held to be good is a correct answer with conditions attached, and places pjdhiro's question of whether, even if "making a profit is good", it is so even at the cost of killing the long term.
 
 "[What I want to call Love: open questions](ldd-love-en.html#ldd-love-good-evil)" places, still as a question, whether good and bad, and rationality, are judgments made on an axis of thinking and deciding, and whether that yardstick may not apply to the driving source in the first place.
 
@@ -439,7 +439,7 @@ When Claude applied those readings to Nonaka's text, there were almost no senten
 
 The chapter "[How do idealization and trust differ?](trust-en.html#ldd-idealize)" sees the movement of choosing only the good side and cutting off the opposite side as what psychoanalysis calls idealization. In that chapter pjdhiro, citing Nonaka's "three excesses" as an example, sees self-destruction through excessive "good" as happening around various things that look like "the right answer": people readily judge the swing to the opposite side as "bad", and choose and fix only the "good".
 
-The chapter "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html)" sees that words of management that bear on the mind, even when the theory writes of them as matters of groups and relationships, tend to be received in the workplace as abilities or qualities inside a person, and to become things to be developed, measured and drawn out.
+The chapter "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html)" sees that words of management that bear on the mind, even when the theory writes of them as matters of groups and relationships, tend to be received in the workplace as abilities or qualities inside a person, and to become things to be developed, measured and drawn out.
 
 Nonaka's text, too, has words of that shape. Explaining externalization (the step of putting tacit knowledge into words), the 2000 paper writes that a person transcends the inner and outer boundaries of the self by committing to the group and becoming one with the group.
 
@@ -571,7 +571,7 @@ When Nonaka's text was set against the table of the stages of adult development,
 
 <!--OPEN-->
 
-<a id="nk-family"></a>The second reason it has gone well is the shape of the norms. Love-Driven Development does not limit projects to business, but looks at them so as to include the projects of life and of family (the table of breadth in "[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-scope)"). By that yardstick, pjdhiro points out that Nonaka's norms have the same shape as the norms of running a family.
+<a id="nk-family"></a>The second reason it has gone well is the shape of the norms. Love-Driven Development does not limit projects to business, but looks at them so as to include the projects of life and of family (the table of breadth in "[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development-scope)"). By that yardstick, pjdhiro points out that Nonaka's norms have the same shape as the norms of running a family.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think it is a way of thinking that sits well as the management of a family. Nobody is fired; everyone together, down to the generation of the descendants. A family has norms like Nonaka's theory. Children are not disowned and driven out. One does not divorce one's wife and dismiss her. How the rooms and the garden of the house are used is also decided dynamically, as needed, and not by mechanical allotment. It is not run by rules alone. I don't think it is a bad way of thinking. My guess is that the Showa era was something like protecting the *oie* (the household) as it had been up to the Edo period.
 
@@ -637,7 +637,7 @@ So the points to watch out for when aiming for Nonaka's ideal lie not in looking
 | Is there a step of separating? | Whether only the embracing side is left. Whether what has dropped out is the side where the mind does not go as one wishes | [What shape does creation take?](ldd-creation-en.html) |
 | From whose stage are they read? | Whether the direction of the words and the stage of the person using them match. Whether, even when they are used to pull people back, one can still say it is just as the ideal says | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 | Do they face the same way as their sources? | Whether the sources attached to the words say the same thing. Whether they write the opposite | (Checking against the originals Nonaka cited) |
-| Are the conditions written? | Whether the conditions under which the norm holds (employment continuing, people sharing some of the same work, and so on) are written together with the norm. Whose way of working, and of what time, those conditions belong to | [Love-Driven Development: What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html) |
+| Are the conditions written? | Whether the conditions under which the norm holds (employment continuing, people sharing some of the same work, and so on) are written together with the norm. Whose way of working, and of what time, those conditions belong to | [Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html) |
 | Is the problem answered with a mechanism? | Whether the answer to the problem consists only of past examples and a hoped-for picture | The fold-out section "[profit, and the question of the long term](business-words-en.html#ldd-profit)" in the chapter on the words of business |
 | Is there worth in separating? | Whether worth is placed on the movements of deepening into a specialty and of not fitting in with the group | [What shape does creation take?](ldd-creation-en.html) (March's exploration and exploitation) |
 | For whom is it comfortable? | Whether being comfortable for people who can stay unchanged has become the reason for support | [How do idealization and trust differ?](trust-en.html#ldd-idealize) |

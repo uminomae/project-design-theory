@@ -93,7 +93,7 @@ Money looks like a condition for staying alive. Yet what pjdhiro thought they we
 
 <details><summary>More — the earlier view of "misapplication"</summary>
 
-The page "[What Is Consciousness](../as/?lang=en)" used to hold that much suffering arises from a misapplication, trying to solve a problem of trust with achievement in survival. This is now read again as one of the situations in which the two are mistaken for each other. In business, [the question of profit and the long term](business-words-en.html#ldd-profit) in "Love-Driven Development: Where are the words of business misunderstood?" is an example.
+The page "[What Is Consciousness](../as/?lang=en)" used to hold that much suffering arises from a misapplication, trying to solve a problem of trust with achievement in survival. This is now read again as one of the situations in which the two are mistaken for each other. In business, [the question of profit and the long term](business-words-en.html#ldd-profit) in "Love-Driven Development: Connecting the Words of Business to the Words of the Mind" is an example.
 
 </details>
 

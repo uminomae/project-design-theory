@@ -59,7 +59,7 @@ Whether it is good or bad is not included in the definition either.
 
 **Theory of organizations: a single fact, neither good nor bad.** In a book of 1924, Mary Parker Follett wrote that if we could look at social conflict as neither good nor bad, but simply a fact, our thinking would make great strides. Follett gives four places where things may go after interests have come to face each other: one side submits of its own accord, the two struggle and one side wins, they compromise, or they integrate. Follett separated the last two: compromise only rearranges the material there already is, while integration makes something new.
 
-**Research on teams: the effect differs with what the conflict is about.** A review of 2012 divides conflict in teams into three: about relationships, about the content of the work, and about the way of proceeding with the work. The link with performance differed among these three. The detailed results are in "[Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#conflict)".
+**Research on teams: the effect differs with what the conflict is about.** A review of 2012 divides conflict in teams into three: about relationships, about the content of the work, and about the way of proceeding with the work. The link with performance differed among these three. The detailed results are in "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#conflict)".
 
 Though what they look at differs, they have in common that things facing in opposite directions are at work without separating from each other.
 
@@ -154,7 +154,7 @@ This site places conflict neither as something that must not happen nor as somet
 
 In the "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)", conflict is placed alongside meetings, nemawashi and negotiation. They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
 
-How cognitive dissonance differs from conflict is in the section on conflict in "[Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#conflict)".
+How cognitive dissonance differs from conflict is in the section on conflict in "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#conflict)".
 
 ## Falling
 

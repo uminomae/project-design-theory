@@ -147,7 +147,7 @@ Dreams told after waking are easily distorted or forgotten, and that has been a 
 
 <a id="un-in-site"></a>On this site, the word unconscious is used in the following places.
 
-- [Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html): lines up theories holding that some of the feelings of trust and love come from patterns the person is not conscious of.
+- [Love-Driven Development: Where Do the Feelings of Trust and Love Come From?](ldd-unconscious-en.html): lines up theories holding that some of the feelings of trust and love come from patterns the person is not conscious of.
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): the movements by which the mind protects itself from anxiety and pain are held to happen without the person being conscious of them.
 - [What Is the Shadow (Jung)?](shadow-en.html): the word with which Jung named the side of oneself that one does not notice. It is something within the unconscious, and it seems it can also be called one of the workings of the unconscious. In the five stages of creation, when the unconscious is seen as the field, it corresponds to the [wave (fluctuation)](shadow-en.html#sh-five).
 

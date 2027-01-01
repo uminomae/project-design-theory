@@ -91,7 +91,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Trust](trust-en.html): looks at trust as a stance of the mind in which, amid uncertainty, one lets oneself be vulnerable to the other person, expecting that they will do no harm.
 - [What Is *Anshin*?](anshin-en.html): looks at how *anshin* (reassurance) becomes both a foothold for loosening protection and a working that hardens it.
 - [What Is Psychological Safety](psychological-safety-en.html): looks at whether people on a team can say what they think, from the viewpoint of anxiety and defense.
-- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?": tell trust apart from similar feelings such as expectation, faith and idealization.
+- "[Love-Driven Development: Where Do the Feelings of Trust and Love Come From?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?": tell trust apart from similar feelings such as expectation, faith and idealization.
 
 </div>
 
@@ -142,7 +142,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Is Symbolic Information Processing?](symbolic-processing-en.html): processing on the side of symbols, which runs alongside emotional processing.
 - [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html): the movements by which the mind protects itself.
 - [What Is *Anshin*?](anshin-en.html): *anshin*, which becomes both a foothold for loosening protection and a working that hardens it.
-- "[Love-Driven Development: What is the unconscious?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?": trust, and similar feelings such as expectation, faith and idealization.
+- "[Love-Driven Development: Where Do the Feelings of Trust and Love Come From?](ldd-unconscious-en.html)", and the chapter "[Why are feelings that resemble trust hard to tell apart?](trust-en.html#why-are-feelings-that-resemble-trust-hard-to-tell-apart)" of "What Is Trust?": trust, and similar feelings such as expectation, faith and idealization.
 - The chapter "[What outlines do trust and *anshin* show?](trust-en.html#what-outlines-do-trust-and-reassurance-show)" of "What Is Trust?", and the chapter "[How do trust and psychological safety differ?](psychological-safety-en.html#how-do-trust-and-psychological-safety-differ)" of "What Is Psychological Safety": where trust, *anshin* and psychological safety can be written about separately.
 
 </div>

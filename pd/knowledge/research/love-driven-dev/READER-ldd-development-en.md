@@ -1,5 +1,5 @@
 ---
-title: Love-Driven Development: How It Sees Development
+title: Love-Driven Development: Connecting the Word “Development” to This Theory
 issue: #277
 status: English edition of READER-ldd-development.md, translated by Claude (2026-12-23) from the Japanese version 1.005. Where the chapters already had an English translation in READER-love-driven-dev-en.md, that wording is used. The UML marks and the figure that connects the two views stay on the Japanese page only. Links to pages without an English edition go to the same chapter of the English reader where there is one, and otherwise to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-23
@@ -75,7 +75,9 @@ This page includes in development both what is moved along intentionally and wha
 
 The "development" of this page places the driving source in what I want to call Love, and places people inside that field. Moving things along intentionally is included both in the dictionary's "development" and in this page's. The difference is whether one sees the part moved along intentionally as the whole of development, or as a part people have been able to take out of the whole.
 
-### How broad is development as this page uses it?
+## How broad is development as this page uses it?
+
+<!--OPEN-->
 
 <a id="ldd-development-scope"></a>The breadth of development as this page uses it is laid out in six: who, what, when, where, why and how.
 
@@ -100,7 +102,7 @@ After reading this section, pjdhiro posed this question.
 
 <a id="ldd-grow-age"></a><strong>pjdhiro's view (translated by Claude):</strong> To begin with, have we been able to grow intentionally? All the time since we were born. Even as adults, we learn from raising children, learn from customers' complaints, and keep growing without intending to, and then age without wanting to.
 
-The body receives signals, feelings move, relationships between people change, and the field fluctuates. pjdhiro sees force majeure and events not well understood piling up there too. In the chapter "[Fine points in the shadow of Love-Driven Development](ldd-concept-en.html#ldd-four)" of "Definition of Love-Driven Development", it is written that something invisible keeps moving beneath the vision even after it is put into words.
+The body receives signals, feelings move, relationships between people change, and the field fluctuates. pjdhiro sees force majeure and events not well understood piling up there too. In the chapter "[Fine points in the shadow of Love-Driven Development](ldd-concept-en.html#ldd-four-sides)" of "Definition of Love-Driven Development", it is written that something invisible keeps moving beneath the vision even after it is put into words.
 
 </details>
 
@@ -180,7 +182,7 @@ Within the name "Love-Driven Development", the driving source is [what I want to
 
 <!--OPEN-->
 
-This page moves and rearranges the passages on how Love-Driven Development sees development, from the chapter "What does development point to?" in Part 7 of the reader "What I Want to Call Love-Driven Development β". In the English edition, the passages on dictionaries and strategy research remain in the original reader; in Japanese they are in the concept page "[What Is Development?](development-en.html)".
+This page moves and rearranges the passages on how Love-Driven Development sees development, from the chapter "What does development point to?" in Part 6 of the reader "What I Want to Call Love-Driven Development β". The passages on dictionaries, on the history of the word and on strategy research were moved to the concept page "[What Is Development?](development-en.html)".
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-en.html">

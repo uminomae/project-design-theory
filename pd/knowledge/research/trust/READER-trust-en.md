@@ -310,7 +310,7 @@ pjdhiro gives this example of blaming others when expectations are not met in pr
 
 <a id="ldd-uncertain-practice"></a><strong>pjdhiro's view (translated by Claude):</strong> I think this is the cause of being told that the word business conception, or the concept of project design, is not as useful as one expects, or being sneered at with "that's not a vision, it's a delusion". I think it is an example of blaming others when "expectation" is not met in practice.
 
-Seeing the other or a plan only in its good aspects is one of the places where *kōsō* (conceiving; called vision on that page) is easily misunderstood, and it is looked at in the section on vision of "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-vision)".
+Seeing the other or a plan only in its good aspects is one of the places where *kōsō* (conceiving; called vision on that page) is easily misunderstood, and it is looked at in the section on vision of "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-vision)".
 
 The working notes of "What Is Consciousness" make a provisional arrangement that separates expectation and trust on two axes: the time they face and the content they contain. Expectation is a feeling facing ahead, picturing what will happen in the direction one hopes. In everyday language the two are mixed.
 
@@ -576,7 +576,7 @@ In Winnicott's way of writing, relying and being held is the foothold for the fe
 
 Maslow wrote of the need for safety as a need for a predictable, orderly, reliable world (1943). It includes preferring the familiar and the known, and, especially in some adults whose safety is threatened, looking for someone to protect one or a strong person to rely on.
 
-When, in the psychological safety section of the part on development, pjdhiro saw reassurance and safety sought in a spirit of self-protection or opportunism as a state like dependence through psychological defense mechanisms (the fold in the chapter of "[Love-Driven Development: Where are the words of business misunderstood?](business-words-en.html#ldd-words)"), it was reassurance of this side.
+When, in the psychological safety section of the part on development, pjdhiro saw reassurance and safety sought in a spirit of self-protection or opportunism as a state like dependence through psychological defense mechanisms (the fold in the chapter of "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-words)"), it was reassurance of this side.
 
 Both kinds of reassurance are expressions of people always relying on something somewhere, and cannot be sorted into good and bad. Set side by side, the two kinds of reassurance look different in what they seek protection from.
 
@@ -722,7 +722,7 @@ The chapters so far looked at trust and reassurance from the four viewpoints of 
 
 Aspects of trust touched:
 
-- The side of its sources: some of the feeling of trust comes not only from the person in front of one, but from patterns one is not conscious of (Freud, Klein, Jung; the chapter "[Where do the feelings of trust and love come from?](ldd-unconscious-en.html#ldd-source)" of "Love-Driven Development: What is the unconscious?").
+- The side of its sources: some of the feeling of trust comes not only from the person in front of one, but from patterns one is not conscious of (Freud, Klein, Jung; the chapter "[Where do the feelings of trust and love come from?](ldd-unconscious-en.html#ldd-source)" of "Love-Driven Development: Where Do the Feelings of Trust and Love Come From?").
 - Difference from expectation: expectation is the movement in which a self trying to be perfect counts on the other as omnipotent; trust, Shinya Nitta writes, wells up when the other supports one's fragility, and is born from relationships of mutual help.
 - The side of acceptance: pjdhiro also calls self-acceptance trust in oneself, and sees it as the attitude of being convinced of oneself including what one cannot do and one's bad parts (the chapter "[How do acceptance and trust differ?](#how-do-acceptance-and-trust-differ)").
 - Difference from faith: a way of believing in which the fulfilment of a wish comes to the fore (illusion) does not seek confirmation of what it believes, Freud writes.

@@ -89,7 +89,7 @@ pjdhiro likens the way development proceeds to depth-first search.
 
 <strong>pjdhiro's view (translated by Claude):</strong> The image is like a depth-first search algorithm. I think there is something like exhaustive search that assumes misses. It isn't perfect.
 
-It is the form of going on to a dead end, coming back, and searching for the next path ("[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when)"). In words, too, the core term of Love-Driven Development is left vague as what pjdhiro wants to call Love, and the words that point to it are likened to a finger pointing at the moon ([the parable of the finger pointing at the moon](ldd-concept-en.html#ldd-finger)). On the other hand, the instructions given to Claude are put into words in fine detail. A term held vague and sentences narrowed down finely seem to stand side by side within the same work.
+It is the form of going on to a dead end, coming back, and searching for the next path ("[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development-when)"). In words, too, the core term of Love-Driven Development is left vague as what pjdhiro wants to call Love, and the words that point to it are likened to a finger pointing at the moon ([the parable of the finger pointing at the moon](ldd-concept-en.html#ldd-finger)). On the other hand, the instructions given to Claude are put into words in fine detail. A term held vague and sentences narrowed down finely seem to stand side by side within the same work.
 
 ### Having the AI put out proposals, and leaving the final decision to people
 

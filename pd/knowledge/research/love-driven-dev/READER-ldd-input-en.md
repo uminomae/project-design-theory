@@ -9,7 +9,7 @@ date: 2026-12-23
 <p>This page introduces a way of checking the words and numbers one has received, from the view of Love-Driven Development. Claude has put together pjdhiro's way of doing it.</p>
 <p>Question: How should the words used within development be checked?</p>
 <p>Answer for now: Before applying theories or instructions, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves.</p>
-<p>Outline: The page starts from what it is to check words without cutting them off from the field, looks at where design comes in when giving something form, looks at what changes when the input is arranged and how that depends on the user and their position, and then at what this view is good for, in what situations it is useful, and how it may be read at each stage of development.</p>
+<p>Outline: The page starts from what it is to check words without cutting them off from the field, looks at where design comes in when giving something form, looks at what changes when the input is arranged and how that depends on the user and their position, and then at what this view is good for, in what situations it is useful, where it overlaps with the skills needed from now on, when it comes alive, and how it may be read at each stage of development.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -38,15 +38,15 @@ Then how should the words used within development be checked?
 
 <a id="ldd-screen"></a>In pjdhiro's view, vision, the words of the mind, and value are all names given to vortices born from the field, and vortices cannot be cut off from the field. It can be read that misunderstanding arises where they are cut off and handled like parts inside people or products. The same name may also reach people as different things depending on the developmental stage of the person receiving it ("[The same word is received differently at different stages](developmental-stages-en.html#the-same-words-are-received-differently-by-stage)"). So this page checks the words used within development before applying theories or instructions. pjdhiro sees Love-Driven Development as something that arranges the words and numbers received before thinking and deciding (the input), a sieve that asks whether one is treating vortices as vortices. In this sieve, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves.
 
-The situations for checking fall into three: when checking the words one has received ("[Where are the words of business misunderstood?](business-words-en.html)"), when giving something form ("[Where does design come in?](#ldd-design-field)"), and what changes when one checks and how far it works ("[What changes when the input is arranged?](#ldd-effects)"). The first is on a separate page. It deals with words used in business and management settings, so it limits the discussion to business. The other two are chapters of this page; they take examples from business, but the discussion is not limited to business. What this view is good for and in what situations it is useful are looked at together in this page's chapter "[What is this view good for, and in what situations is it useful?](#ldd-use)".
+The situations for checking fall into three: when checking the words one has received ("[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html)"), when giving something form ("[Where does design come in?](#ldd-design-field)"), and what changes when one checks and how far it works ("[What changes when the input is arranged?](#ldd-effects)"). The first is on a separate page. It deals with words used in business and management settings, so it limits the discussion to business. The other two are chapters of this page; they take examples from business, but the discussion is not limited to business. What this view is good for and in what situations it is useful are looked at together in this page's chapter "[What is this view good for, and in what situations is it useful?](#ldd-use)".
 
 <div class="tablefit cols-3">
 
 | Situation for checking | Pages that write the way of doing it | Pages that write the way of thinking |
 |---|---|---|
-| Checking the words one has received | — | [Where are the words of business misunderstood?](business-words-en.html) / [What Are Developmental Stages?](developmental-stages-en.html#the-same-words-are-received-differently-by-stage) |
-| Giving something form | — | [What shape does creation take?](ldd-creation-en.html) / [Peirce's creative love, and abduction](peirce-love-abduction-en.html#pa-design) |
-| What changes when one checks, and how far it works | — | [Where are the words of business misunderstood?](business-words-en.html#ldd-words) / [How do expectation and trust differ?](love-driven-dev-en.html#ldd-expect) |
+| Checking the words one has received | — | [Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html) / [What Are Developmental Stages?](developmental-stages-en.html#the-same-words-are-received-differently-by-stage) |
+| Giving something form | — | [What shape does creation take?](ldd-creation-en.html) / [Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html#pa-design) |
+| What changes when one checks, and how far it works | — | [Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-words) / [How do expectation and trust differ?](love-driven-dev-en.html#ldd-expect) |
 
 </div>
 
@@ -62,7 +62,7 @@ When we hear the word design, we picture the work of a maker shaping a form accu
 
 <a id="ldd-design-field"></a><strong>pjdhiro's view (translated by Claude):</strong> Recognizing value and creating are both the work of design. That work is there in a project's vision, in its design and in its way of working.
 
-On this site, value is seen as something felt in the consciousness of the one who receives ("[Value is born in the consciousness of the one who receives](love-driven-dev-en.html#ldd-value)"), and creation as vortices being born from the fluctuations of a field ("[What shape does creation take?](ldd-creation-en.html)"). If so, what the work called design engages with is both what is given form (the vortex) and the field in which it is born and received.
+On this site, value is seen as something felt in the consciousness of the one who receives ("[Value is born in the consciousness of the one who receives](value-en.html#ldd-value)"), and creation as vortices being born from the fluctuations of a field ("[What shape does creation take?](ldd-creation-en.html)"). If so, what the work called design engages with is both what is given form (the vortex) and the field in which it is born and received.
 
 In the story of the Tube map, the map is the vortex. The people looking for where to change lines, and the stations they are in, are the field. Engaging with the field means working with attention not only to the thing given form, but also to the circumstances and relationships around it, and the oppositions and fluctuations in them. Even so, vortices are not always born as one wishes.
 
@@ -84,7 +84,7 @@ Claude reads reading the report and going to the site as giving different things
 
 <details><summary>More — on the making side too, not looking only at the vortices producing results</summary>
 
-Next, the field on the making side. The value creation section of "[Where are the words of business misunderstood?](business-words-en.html#ldd-creation)" read the person who makes as one vortex in the field too. pjdhiro's experience cited in "[Definition of Love-Driven Development: What begins to move before a vision is put into words](ldd-concept-en.html#ldc-before)" (it seems as if I am trying to make it, but it is born as if the field were swirling into a vortex) was about the results of design and vision. pjdhiro also saw that looking only at the vortex called the individual tends to make one take lightly the field and the oppositions and fluctuations in it. About people and organizations that produce results, pjdhiro says this.
+Next, the field on the making side. The value creation section of "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-creation)" read the person who makes as one vortex in the field too. pjdhiro's experience cited in "[Definition of Love-Driven Development: What begins to move before a vision is put into words](ldd-concept-en.html#ldc-before)" (it seems as if I am trying to make it, but it is born as if the field were swirling into a vortex) was about the results of design and vision. pjdhiro also saw that looking only at the vortex called the individual tends to make one take lightly the field and the oppositions and fluctuations in it. About people and organizations that produce results, pjdhiro says this.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I sometimes see people or organizations that seem to reproduce "producing results in any environment". It might be genius, might be the strength to see things through, might be chance, or they might only be pretending to be able to reproduce it. I often think there could be more viewpoints on "producing results".
 
@@ -101,13 +101,13 @@ Talk of design often brings up ways of thinking that carry the name "thinking", 
 - **Logical thinking**: spoken of as a way of thinking that traces the connection from grounds to conclusions. In chapter 1 of *How We Think* (1910), the philosopher Dewey called "reflective thought" the active, persistent and careful consideration of a belief in the light of the grounds that support it and the further conclusions to which it tends.
 - **Process thinking**: a way of thinking that sees things not as a collection of static individuals but as processes of becoming. The "Process Philosophy" entry of the *Stanford Encyclopedia of Philosophy* writes that it is a philosophy based on the premise that being is dynamic and that the dynamic nature of being should be the primary focus of any account of reality. The same entry also writes that Western metaphysics has long described reality as a collection of static individuals.
 - **Systems thinking**: a way of thinking that looks at the relations between parts, and at the whole, rather than at the parts. The "What is Systems Thinking?" entry of the Systems Engineering Body of Knowledge (SEBoK), citing Senge, writes of it as a discipline for seeing wholes, a framework for seeing interrelationships rather than things. The same entry also writes that there are many examples where drawing the boundaries of scope or time too narrowly solves the present problem but creates the same or a larger problem elsewhere or later.
-- **Design thinking**: IDEO's page describes design thinking as a human-centered approach to solving complex problems, in the form of bringing together what is desirable for people, what is viable for the organization, and what is technically feasible. Design thinking is also placed in the table of the separate page "[How far do the ideas of management studies work?](management-drivers-en.html#design-thinking)". An attempt to look at design thinking from the inference Peirce called abduction (inference that goes back from a surprising fact to a hypothesis that explains it) is on the separate page "[Peirce's creative love, and abduction](peirce-love-abduction-en.html#pa-design)" (🚧 under construction).
+- **Design thinking**: IDEO's page describes design thinking as a human-centered approach to solving complex problems, in the form of bringing together what is desirable for people, what is viable for the organization, and what is technically feasible. Design thinking is also placed in the table of the separate page "[How far do the ideas of management studies work?](management-drivers-en.html#design-thinking)". An attempt to look at design thinking from the inference Peirce called abduction (inference that goes back from a surprising fact to a hypothesis that explains it) is on the separate page "[Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html#pa-design)" (🚧 under construction).
 
 A piece of work that thought about "rules" on the side of design is Baldwin and Clark's *Design Rules, Vol. 1: The Power of Modularity* (2000). Clark was then dean of Harvard Business School. In a conversation the same year, the two named IBM's System/360, launched in the early 1960s, as the first modular family of computers: the parts of the computer could be designed independently by separate specialist teams, and as long as they followed a set of design rules decided in advance, they worked as one when connected.
 
 As long as the rules are followed, what the designers of other parts need not see can be changed freely. The two call this "hidden design parameters". Baldwin also says that such modularity does not arise by chance but has to be designed in. Knowing the rules, anyone can make parts that work in the system. The two name as a major event in the growth of Silicon Valley that after System/360, designers of disk drives left IBM one after another to start their own companies and compete with compatible devices.
 
-Read in this page's words, design rules look closer to arrangements on the side of the field where vortices arise than to the vortices that are each part. pjdhiro likens a year of their own work to [refactoring into modules](love-driven-dev-en.html#ldd-my-app).
+Read in this page's words, design rules look closer to arrangements on the side of the field where vortices arise than to the vortices that are each part. pjdhiro likens a year of their own work to [refactoring into modules](love-trajectory-en.html#ldd-my-app).
 
 Then what moves thinking itself? In the same chapter 1, Dewey placed the origin of thinking in some perplexity, confusion or doubt. He also wrote that thinking is not a case of spontaneous combustion, that there is something that occasions it. pjdhiro sees it this way.
 
@@ -117,7 +117,7 @@ Then what moves thinking itself? In the same chapter 1, Dewey placed the origin 
 
 <!--REF:Philosophy-->
 
-Sources: Dewey (1910) *[How We Think](https://www.gutenberg.org/ebooks/37423)*, Chapter I (full text checked against the public-domain D. C. Heath 1910 edition on Project Gutenberg; sections 1 and 4 of chapter 1) / Seibt (2022) "[Process Philosophy](https://plato.stanford.edu/entries/process-philosophy/)", *Stanford Encyclopedia of Philosophy* (full text of the public entry checked; the opening section) / Adcock, Wells & Lawson (2026) "[What is Systems Thinking?](https://sebokwiki.org/wiki/Systems_Thinking_Overview)", *SEBoK* (full text checked against the version of the public entry as of 2026-10-17 (revision 79415); section Thoughts on Systems Thinking; the entry was retitled "Systems Thinking Overview" and rewritten that same month, and the present version no longer has this section; Senge's wording is this entry's quotation from Senge 2006, pp.68–69) / IDEO "[Design thinking](https://designthinking.ideo.com/)" (full text of the page IDEO publishes checked) / Baldwin & Clark (2000) "[More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry](https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry)", *HBS Working Knowledge*, 2000-09-25 (a conversation introducing their book *Design Rules, Vol. 1*; full text checked against the page HBS publishes; the book itself has not been read)
+Sources: Dewey (1910) *[How We Think](https://www.gutenberg.org/ebooks/37423)*, Chapter I (full text checked against the public-domain D. C. Heath 1910 edition on Project Gutenberg; sections 1 and 4 of chapter 1) / Seibt (2022) "[Process Philosophy](https://plato.stanford.edu/entries/process-philosophy/)", *Stanford Encyclopedia of Philosophy* (full text of the public entry checked; the opening section) / Adcock, Wells & Lawson (2026) "[What is Systems Thinking?](https://sebokwiki.org/wiki/Systems_Thinking_Overview)", *SEBoK* (full text checked against the version of the public entry as of 2026-10-17 (revision 79415); section Thoughts on Systems Thinking; the entry was retitled "Systems Thinking Overview" and rewritten that same month, and the present version no longer has this section; Senge's wording is this entry's quotation from Senge 2006, pp.68–69) / IDEO "[Design thinking](https://designthinking.ideo.com/)" (full text of the page IDEO publishes checked) / Baldwin & Clark (2000) "[More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry](https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry)", *HBS Working Knowledge*, 2000-09-25 (a conversation introducing their book *Design Rules, Vol. 1*; full text checked against the page HBS publishes).
 
 </details>
 
@@ -151,7 +151,7 @@ pjdhiro sees the effects of arranging the input as, at a light estimate, of two 
 
 <details><summary>More — (1) analysis becomes sharper (looking on two axes, using several ways of seeing)</summary>
 
-<a id="ldd-use-1"></a>As viewpoints and dimensions increase, what was seen as a single row of numbers comes to be seen as a plane. pjdhiro sees understanding and expressive power changing as much as a number line becoming a plane. In the view of Love-Driven Development, [the two signals of survival and trust](love-driven-dev-en.html#ldd-signals), and [the imaginary axis](love-driven-dev-en.html#ldd-kesson), one more axis standing at right angles, correspond to those added axes.
+<a id="ldd-use-1"></a>As viewpoints and dimensions increase, what was seen as a single row of numbers comes to be seen as a plane. pjdhiro sees understanding and expressive power changing as much as a number line becoming a plane. In the view of Love-Driven Development, [the two signals of survival and trust](survival-trust-signals-en.html#ldd-signals), and [the imaginary axis](lack-en.html#ldd-kesson), one more axis standing at right angles, correspond to those added axes.
 
 Management practice also has tools for looking with more axes. In 1970, Henderson, founder of the Boston Consulting Group, divided products into four by the two axes of market growth rate and (relative) market share, and called them cash cows, stars, question marks and pets. The balance of a combination of businesses, invisible with a single yardstick such as growth alone or profit alone, becomes visible.
 
@@ -220,7 +220,7 @@ Whether taking others' perspectives is good changes, in pjdhiro's view, with whi
 
 In consciousness research, metacognition is written of as a higher-order process that takes cognition as its object (Overgaard and Sandberg, 2012): the work of looking at what one is thinking as an object of thought.
 
-Research on adult development writes that what at one stage one sees from within and cannot take as an object comes to be seen as an object at the next stage. O'Fallon defines a stage as a perspective, and counts it by which person-perspective one can take (2020, p.18; the chapter "[What looks threatening changes with the stage of development](love-driven-dev-en.html#ldd-stages)" of the original reader). One's own thoughts and values, too, are invisible while one sees from within them, and become visible when they become objects. One's self, too, gradually comes to be seen as an object in this transition.
+Research on adult development writes that what at one stage one sees from within and cannot take as an object comes to be seen as an object at the next stage. O'Fallon defines a stage as a perspective, and counts it by which person-perspective one can take (2020, p.18; the chapter "[What looks threatening changes with the stage of development](developmental-stages-en.html#ldd-stages)" of the original reader). One's own thoughts and values, too, are invisible while one sees from within them, and become visible when they become objects. One's self, too, gradually comes to be seen as an object in this transition.
 
 What comes to be seen as an object at each stage is laid out, summarized from the descriptions of O'Fallon and Barta, in the table "What can and cannot be taken as an object" in [What Are Developmental Stages?](developmental-stages-en.html#what-can-and-cannot-be-taken-as-an-object). Picking out what concerns others' perspectives and how oneself appears: at 2.0, how oneself appears from the other; at 2.5, the other's feelings; at 3.0, oneself seen from a little distance; at 4.0, oneself thinking, and that one's values were formed by upbringing and culture; at 4.5, how the other sees oneself, and one's own meaning-making mechanism, come to be seen as objects.
 
@@ -242,7 +242,7 @@ Sources: [Overgaard & Sandberg (2012)](https://doi.org/10.1098/rstb.2011.0425) "
 
 <details><summary>More — others: being able to give consideration to qualitative matters (when only what is easy to measure is measured)</summary>
 
-<a id="ldd-use-4"></a>One becomes less likely to miss what does not show up in numbers. The original reader saw that values on [the imaginary axis](love-driven-dev-en.html#ldd-kesson) are read as 0 on the symbols. Value bearing on trust, and value made of as many axes as there are adjectives, are also easily dropped when put into numbers.
+<a id="ldd-use-4"></a>One becomes less likely to miss what does not show up in numbers. The original reader saw that values on [the imaginary axis](lack-en.html#ldd-kesson) are read as 0 on the symbols. Value bearing on trust, and value made of as many axes as there are adjectives, are also easily dropped when put into numbers.
 
 In a 1976 paper, the social psychologist Campbell wrote, as a tendency seen at least in the US, that the more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor. The moment things are put into numbers, what does not fit into numbers goes outside the watch.
 
@@ -280,7 +280,7 @@ pjdhiro likens Love-Driven Development to test code.
 
 <strong>pjdhiro's view (translated by Claude):</strong> It's one of many pieces of test code. There are things my theory can break down. Like clearing up misunderstandings. It differs with the user's cognitive level and personality too. There is such a thing as fit.
 
-As the quotation says, how it works changes with the cognitive level and personality of the person using it. As written about the people who make, in the value creation section of the chapter "[Where are the words of business misunderstood?](business-words-en.html#ldd-creation)", the person using it can also be seen as one vortex. Those who use it are not necessarily managers or those who give instructions.
+As the quotation says, how it works changes with the cognitive level and personality of the person using it. As written about the people who make, in the value creation section of the chapter "[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-creation)", the person using it can also be seen as one vortex. Those who use it are not necessarily managers or those who give instructions.
 
 </details>
 
@@ -319,13 +319,17 @@ pjdhiro says that readers who have heard this far will probably ask the followin
 
 <a id="ldd-use"></a><strong>pjdhiro's question (translated by Claude):</strong> So what's it good for? How do you use it?
 
-In work and in society, many ways of doing things come up in conversation: reproducibility, best practices, formulas for success, business plans. Hearing such words, one comes to think that a useful way of thinking is the shape of a way of doing things that worked, and that if one copies that shape, it will work the same way elsewhere. The physicist Feynman, in a talk given at the 1974 commencement of the California Institute of Technology, told of people on islands in the South Seas, called the cargo cult. As Feynman tells it, during the war airplanes landed on the islands and brought a great deal of goods. Wanting the same thing to happen again, the people built something like a runway, lit fires along its sides, made a man sit in a wooden hut, fitted him with wooden headphones and bamboo antennas, and waited for the airplanes. The form was perfect, yet no airplanes landed, Feynman says. Feynman made this an image of science that follows the rules and forms of research but is missing something essential. In ways of working too, the same thing can happen if, before copying a shape that worked, one does not check in what situation that shape worked.
+In work and in society, many ways of doing things come up in conversation: reproducibility, best practices, formulas for success, business plans. Hearing such words, one comes to think that a useful way of thinking is the shape of a way of doing things that worked, and that if one copies that shape, it will work the same way elsewhere.
 
-The use of this view is to check what one has received before applying theories or instructions. This was applied to checking words one has received ("[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)") and to giving something form (this page's "[Where does design come in?](#ldd-design-field)"), and what changes when one checks was looked at in this page's "[What changes when the input is arranged?](#ldd-effects)".
+The physicist Feynman, in a talk given at the 1974 commencement of the California Institute of Technology, told of people on islands in the South Seas, called the cargo cult. As Feynman tells it, during the war airplanes landed on the islands and brought a great deal of goods. Wanting the same thing to happen again, the people built something like a runway, lit fires along its sides, made a man sit in a wooden hut, fitted him with wooden headphones and bamboo antennas, and waited for the airplanes. The form was perfect, yet no airplanes landed, Feynman says.
+
+Feynman made this an image of science that follows the rules and forms of research but is missing something essential. In ways of working too, the same thing can happen if, before copying a shape that worked, one does not check in what situation that shape worked.
+
+The use of this view is to check what one has received before applying theories or instructions. This was applied to checking words one has received ("[Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-vision)") and to giving something form (this page's "[Where does design come in?](#ldd-design-field)"), and what changes when one checks was looked at in this page's "[What changes when the input is arranged?](#ldd-effects)".
 
 ### Situations where it is seen as useful
 
-<a id="ldd-scenes"></a>The ideas of management studies and project management each have situations where they work well. The table in "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)" lined up representative ideas together with the situations where they are effective. Lining up in what situations and under what conditions this view is useful makes the difference from them easier to see. pjdhiro sees the situations where it is useful as follows.
+<a id="ldd-scenes"></a>The ideas of management studies and project management each have situations where they work well. The table in "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html#ldr-seven)" lined up representative ideas together with the situations where they are effective. Lining up in what situations and under what conditions this view is useful makes the difference from them easier to see. pjdhiro sees the situations where it is useful as follows.
 
 <strong>pjdhiro's view (translated by Claude):</strong> I think it is a viewpoint useful to those who commission projects. Also, for example, when one wants to process the emotion of anxiety in a mature form that is not defense (impatience or evading responsibility).
 
@@ -333,7 +337,11 @@ pjdhiro also sees situations where it is useful for readers outside Japan.
 
 <strong>pjdhiro's view (translated by Claude):</strong> For people in cultures other than Japan who are interested in Zen, I think it would be useful as a different viewpoint. People interested in meditation or mindfulness, for example.
 
-The first is the situation of the side that commissions a project. The second is the situation in which, when anxiety wells up, one wants to process the emotion without relying on the protections of impatience or evading responsibility. The view that anxiety is not something to erase was seen in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" of the original reader, and the mechanisms of protection in its chapter "[The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)". The third that pjdhiro named is the situation in which people in cultures other than Japan who are interested in Zen, meditation or mindfulness come across this view as a different viewpoint. The places where the original reader cited words of Zen and Buddhism are lined up in the chapter "[Seen from Zen](ldd-viewpoints-en.html#ldd-zen)" of "Love-Driven Development: Seen from five viewpoints".
+The first is the situation of the side that commissions a project. The second is the situation in which, when anxiety wells up, one wants to process the emotion without relying on the protections of impatience or evading responsibility.
+
+The view that anxiety is not something to erase was seen in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" of the original reader, and the mechanisms of protection in its chapter "[The mind has mechanisms to protect itself](defense-mechanisms-en.html#ldd-defense)".
+
+The third that pjdhiro named is the situation in which people in cultures other than Japan who are interested in Zen, meditation or mindfulness come across this view as a different viewpoint. The places where the original reader cited words of Zen and Buddhism are lined up in the chapter "[Seen from Zen](ldd-viewpoints-en.html#ldd-zen)" of "Love-Driven Development: Seen from five viewpoints".
 
 The fourth is the situation of making decisions.
 
@@ -349,13 +357,13 @@ Then what about what one takes as value when deciding? pjdhiro sees the characte
 
 <strong>pjdhiro's view (translated by Claude):</strong> As my character, I keep an eye on both the for-profit and the non-profit. I have finance and accounting as a foundation. Also, I make project decisions as if pushing multi-axis values, like a radar chart, in the z direction. My sense of values about value may be a little multi-axis.
 
-Finance and accounting are tools that measure value with the yardstick of money. What deciding by the yardstick of money alone can break was seen in "[Profit and the long-term question](business-words-en.html#ldd-profit)" of "Where are the words of business misunderstood?". In the public post "[A 60/40 portfolio for life](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)" (in Japanese), pjdhiro also writes that "for-profit and non-profit are difficult", and sees hints of the right answer in an uncorrelated direction, like an imaginary axis.
+Finance and accounting are tools that measure value with the yardstick of money. What deciding by the yardstick of money alone can break was seen in "[Profit and the long-term question](business-words-en.html#ldd-profit)" of "Love-Driven Development: Connecting the Words of Business to the Words of the Mind". In the public post "[A 60/40 portfolio for life](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)" (in Japanese), pjdhiro also writes that "for-profit and non-profit are difficult", and sees hints of the right answer in an uncorrelated direction, like an imaginary axis.
 
 🚧 Under construction: cases and images that support this fourth situation will be added. What this view brings in each situation, and how it differs from the effective situations lined up in that table, will also be written.
 
 ### In communication
 
-<a id="ldd-communication"></a>As for communication, pjdhiro sees the way of seeing the present state of one's own mind or of the person in front of you as Love-driven communication. A case of it is gathered in "People Side of Current State Analysis".<!--出どころ:付箋 i20261212040447hpy-->
+<a id="ldd-communication"></a>As for communication, pjdhiro sees the way of seeing the present state of one's own mind or of the person in front of you as Love-driven communication. A case of it is gathered in "People Side of Current State Analysis".
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis-en.html">
@@ -364,9 +372,21 @@ Finance and accounting are tools that measure value with the yardstick of money.
 </a>
 </div>
 
-### Overlap with the skills needed from now on (World Economic Forum)
+<details><summary>Sources</summary>
 
-<a id="ldd-skills2030"></a>The World Economic Forum, in its report *[Future of Jobs Report 2027](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)* (December 2026), showed the skills that will be core in 2032, from a survey of employers around the world: skills that many employers already consider core today, and that many employers also expect to be used more by 2032. The skills the report's text names in this section are AI literacy; AI, automation and data application; agility, flexibility and resilience; creative thinking; analytical and systems thinking; leadership and social influence; collaboration; and curiosity and lifelong learning. Positioned closer to the centre of the section are cybersecurity and networks; quality and risk management; talent management; business ethics and governance; motivation and self-awareness; and active listening and empathy.
+<!--REF:Physics and the history of science-->
+
+Sources: R. P. Feynman (1974) "Cargo Cult Science", *Engineering and Science* 37(7) (the talk at the 1974 commencement of the California Institute of Technology). Full text checked against [the text](https://calteches.library.caltech.edu/51/2/CargoCult.htm) in the archive of the university's magazine. The runway and the fires, the wooden hut and the wooden headphones, the bamboo antennas, the form is perfect ("The form is perfect."), the planes do not land, and following the rules and forms of research while missing something essential ("they follow all the apparent precepts and forms of scientific investigation, but they're missing something essential") are in a passage in the middle of the talk.
+
+</details>
+
+## Overlap with the skills needed from now on (World Economic Forum)
+
+<!--OPEN-->
+
+<a id="ldd-skills2030"></a>The World Economic Forum, in its report *[Future of Jobs Report 2027](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)* (December 2026), showed the skills that will be core in 2032, from a survey of employers around the world: skills that many employers already consider core today, and that many employers also expect to be used more by 2032.
+
+The skills the report's text names in this section are AI literacy; AI, automation and data application; agility, flexibility and resilience; creative thinking; analytical and systems thinking; leadership and social influence; collaboration; and curiosity and lifelong learning. Positioned closer to the centre of the section are cybersecurity and networks; quality and risk management; talent management; business ethics and governance; motivation and self-awareness; and active listening and empathy.
 
 The previous edition, *[The Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/)* (2025), also had a figure built on the same idea, "Core skills in 2030". Looking at that figure, pjdhiro wrote the following.
 
@@ -375,10 +395,10 @@ The previous edition, *[The Future of Jobs Report 2025](https://www.weforum.org/
 Of the skills in this section of the 2027 report, the six whose topics overlap with the chapters of Love-Driven Development are the following. Whether reading it makes one acquire the skill has not been checked.
 
 - Motivation and self-awareness: emotional metacognition, which watches one's own feelings as an object ("[Why are feelings similar to trust hard to tell apart?](love-driven-dev-en.html#ldd-discern)"), and watching the inside of oneself through *shikan* ("[What is *shikan*?](shikan-en.html)") (the page "[Training and Practice](ldd-practice-en.html#ldd-practice)").
-- Agility, flexibility and resilience: the passage that sees resilience not only as a person's own strength but as a flow of recovery that happens after adversity together with support from those around ("[Resilience](business-words-en.html#ldd-resilience)"), and this chapter's second situation (processing anxiety without relying on protections).
+- Agility, flexibility and resilience: the passage that sees resilience not only as a person's own strength but as a flow of recovery that happens after adversity together with support from those around ("[Resilience](business-words-en.html#ldd-resilience)"), and the second of the "[Situations where it is seen as useful](#ldd-scenes)" (processing anxiety without relying on protections).
 - Curiosity and lifelong learning: pjdhiro's view of continuing to debug oneself ("[Definition of Love-Driven Development: Checking and fixing, and self-renewal](ldd-concept-en.html#ldd-debug)").
-- Analytical and systems thinking: in the report this is one item, but here it is read as two workings: cutting things apart and making them clear, and seeing from several axes so as to wrap up what was cut apart (this chapter's fourth situation).
-- Creative thinking: the shape things take when they come into being ("[What shape does creation take?](ldd-creation-en.html)"). The general definitions and research on creative thinking are lined up on a separate page, "[What is creative thinking?](creative-thinking-en.html)", and its relation to the thinking that forms hypotheses on "[仮説思考とは](hypothesis-thinking-en.html)".
+- Analytical and systems thinking: in the report this is one item, but here it is read as two workings: cutting things apart and making them clear, and seeing from several axes so as to wrap up what was cut apart (the fourth of the "[Situations where it is seen as useful](#ldd-scenes)").
+- Creative thinking: the shape things take when they come into being ("[What shape does creation take?](ldd-creation-en.html)"). The general definitions and research on creative thinking are lined up on a separate page, "[What is creative thinking?](creative-thinking-en.html)", and its relation to the thinking that forms hypotheses on "[What Is Hypothesis Thinking?](hypothesis-thinking-en.html)".
 - Active listening and empathy: the passage that sees the way of listening that Rogers called empathy (listening carefully to what the other person says, and giving it back slightly rephrased) as one of the situations in which protection loosens ("[In what situations does the mind's defense loosen?](love-driven-dev-en.html#in-what-situations-does-the-minds-defense-loosen)" in the original reader).
 
 For readers who want to know, beyond the chapters of Love-Driven Development, which page of this site corresponds to each of the report's 16 skills (including those with none), there is a guide page, "[Skills required in 2032, and the readers of this site](wef-2027-skills-en.html)".
@@ -403,13 +423,19 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 </details>
 
-Of the rest, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management (on the word leadership, see "[What Is Leadership?](leadership-en.html)").
+Of the rest of the skills in this section of the report, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management (on the word leadership, see "[What Is Leadership?](leadership-en.html)").
 
-### Useful when one's way of working and the situation do not match
+## Useful when one's way of working and the situation do not match
 
-pjdhiro also sees that it is not needed in every kind of work. There are businesses that make a profit even when one moves without thinking, on bare desire for control, and there are areas that go well without knowing this view. This view comes alive when the situation that one's way of doing things presupposes and the situation in front of one are out of line. As in the table of "[What has management studies seen as the driving source?](ldd-drivers-en.html#ldd-management)", every idea has situations where it works. pjdhiro sees that in work that delivers fixed things to fixed customers, the current way tends to work as it is, while in work where the other side is broad and what they want is hard to read, misalignment tends to happen.
+<!--OPEN-->
 
-To show where this view stands using well-known words, what is near it is the discussion of Teal organizations. Frederic Laloux, in his 2014 book *Reinventing Organizations*, lined up the forms of organizations as stages. Laloux wrote that later stages are better read not as better but as more complex ways of dealing with the world, and held that every stage has situations it fits well. Laloux described moving on to Teal as gaining distance from one's own ego and making smaller the desires to control, to look good and to fit in. He also wrote that there are two ways of living: from fear and scarcity, and from trust and abundance.
+pjdhiro also sees that it is not needed in every kind of work. There are businesses that make a profit even when one moves without thinking, on bare desire for control, and there are areas that go well without knowing this view. This view comes alive when the situation that one's way of doing things presupposes and the situation in front of one are out of line.
+
+As in the table of "[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html#ldr-seven)", every idea has situations where it works. pjdhiro sees that in work that delivers fixed things to fixed customers, the current way tends to work as it is, while in work where the other side is broad and what they want is hard to read, misalignment tends to happen.
+
+To show where this view stands using well-known words, what is near it is the discussion of Teal organizations. Frederic Laloux, in his 2014 book *Reinventing Organizations*, lined up the forms of organizations as stages. Laloux wrote that later stages are better read not as better but as more complex ways of dealing with the world, and held that every stage has situations it fits well.
+
+Laloux described moving on to Teal as gaining distance from one's own ego and making smaller the desires to control, to look good and to fit in. He also wrote that there are two ways of living: from fear and scarcity, and from trust and abundance.
 
 It was read as near because these two ways of living point in a direction close to what the original reader has called "[signals of survival and trust](love-driven-dev-en.html#people-cut-out-the-world-with-signals-of-survival-and-trust)", and because the view that every stage has situations it fits overlaps with the view, in the paragraph above, that every idea has situations where it works.
 
@@ -431,7 +457,9 @@ Sources: Laloux, F. (2014) *Reinventing Organizations* (Japanese translation 『
 
 </details>
 
-### How this way of doing it may be read, stage by stage
+## How this way of doing it may be read, stage by stage
+
+<!--OPEN-->
 
 <a id="ldd-reading-stages"></a>Here is how this way of doing it may be read at each stage of development, and what can be used as it is, with that reading. The names of the stages follow the table in the reader "<a href="developmental-stages-en.html#how-are-the-stages-of-development-generally-divided">What are developmental stages?</a>". The two columns on the right are Claude's inference. The reading at every stage can be used as it is.
 
@@ -440,13 +468,5 @@ Sources: Laloux, F. (2014) *Reinventing Organizations* (Japanese translation 『
 <!--STAGE-TABLE:method-ldd-input-en-->
 
 </div>
-
-<details><summary>Sources</summary>
-
-<!--REF:Physics and the history of science-->
-
-Sources: R. P. Feynman (1974) "Cargo Cult Science", *Engineering and Science* 37(7) (the talk at the 1974 commencement of the California Institute of Technology). Full text checked against [the text](https://calteches.library.caltech.edu/51/2/CargoCult.htm) in the archive of the university's magazine. The runway and the fires, the wooden hut and the wooden headphones, the bamboo antennas, the form is perfect ("The form is perfect."), the planes do not land, and following the rules and forms of research while missing something essential ("they follow all the apparent precepts and forms of scientific investigation, but they're missing something essential") are in a passage in the middle of the talk.
-
-</details>
 
 <!--REFS-PAGE:ldd-input-en.html-->

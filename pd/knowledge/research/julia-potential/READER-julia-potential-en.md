@@ -243,7 +243,7 @@ Simon's organism stops searching once it finds a path that satisfies it well eno
 
 <details><summary>More — changing things rather than searching and choosing (Sarasvathy and Dew)</summary>
 
-Sarasvathy and Dew later saw new markets as being born from changing the realities at hand (transformation), rather than from searching through all possible markets and choosing (search and selection) (2005). The picture in which the next tree stands up from what was found looks as if it overlaps with this view of transformation too. In Love-Driven Development as well, pjdhiro includes coming undone, moving away and coming back in development, and puts that image in terms of depth-first search (“[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development-when)”).
+Sarasvathy and Dew later saw new markets as being born from changing the realities at hand (transformation), rather than from searching through all possible markets and choosing (search and selection) (2005). The picture in which the next tree stands up from what was found looks as if it overlaps with this view of transformation too. In Love-Driven Development as well, pjdhiro includes coming undone, moving away and coming back in development, and puts that image in terms of depth-first search (“[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development-when)”).
 </details>
 
 What comes into view when these three trees are lined up again along the direction of time, past, now and future, is seen in [What Is Time?: The Direction of Time — There Is No Road Ahead of Me](no-road-ahead-en.html#nr-search).
@@ -433,7 +433,7 @@ As for why gravity, pjdhiro speaks from the number of signs.
 
 Electric force has a direction of attraction and a direction of repulsion, but mass, the source of gravity, has only one sign as far as is known. The place in the formula that corresponds to a single sign is seen as this: `c` is always added and never subtracted. Even when a value carries a −, as in `c` = −1 or −0.8 + 0.16i, that only shows the direction of the pull (left or down), and at each step the same amount is added in that direction.
 
-In Love-Driven Development, pjdhiro sees the same drive as drifting in the direction of what is called results, in the direction of money, honor and power, and in the direction of things that do not turn into money, such as knowledge and descendants. Every direction is seen not as good or evil but as an equal manifestation (a view quoted in “[Love-Driven Development: What Has Management Studies Seen as the Driving Source?](ldd-drivers-en.html#ldd-drift)”). In the formula, too, there are no good values and bad values of `c`. A different `c` only leaves a different shape.
+In Love-Driven Development, pjdhiro sees the same drive as drifting in the direction of what is called results, in the direction of money, honor and power, and in the direction of things that do not turn into money, such as knowledge and descendants. Every direction is seen not as good or evil but as an equal manifestation (a view quoted in “[Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory](ldd-drivers-en.html#ldd-drift)”). In the formula, too, there are no good values and bad values of `c`. A different `c` only leaves a different shape.
 
 </details>
 

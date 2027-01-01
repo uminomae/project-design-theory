@@ -1297,7 +1297,7 @@
     }
    ],
    "en": {
-    "title": "Love-Driven Development: Where are the words of business misunderstood?",
+    "title": "Love-Driven Development: Connecting the Words of Business to the Words of the Mind",
     "overview": [
      {
       "label": "Question",
@@ -4445,10 +4445,17 @@
     "title": "Love-Driven Development: What shape does creation take?",
     "overview": [
      {
-      "text": "An outline of the five stages of creation (field, wave, edge, vortex, bundle) and the image of the sea; five cases reported across 30 academic fields where a similar shape appears (dissipative structures in physics, sexual reproduction and chemical oscillation in biochemistry, psychology, romantic love, innovation and…"
+      "label": "Question",
+      "text": "Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Through what kind of flow do things come into being?"
+     },
+     {
+      "label": "Current answer",
+      "text": "\"Exploring Creation\" holds that creation proceeds field → wave → edge → vortex → bundle. Phenomena that can be read alongside this shape are in the records of many domains (it is Claude who read them side by side). What produces the waves until something swirls into a vortex — that is, the driving source — is not asked there."
+     },
+     {
+      "text": "This page is the chapter \"What shape does creation take?\" of Part 2 of the reader below, \"What I Want to Call Love-Driven Development β\", moved to a separate page. The surrounding context can be read on the original page."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/ldd-development.html": {
@@ -4468,7 +4475,7 @@
     }
    ],
    "en": {
-    "title": "Love-Driven Development: How It Sees Development",
+    "title": "Love-Driven Development: Connecting the Word “Development” to This Theory",
     "overview": [
      {
       "label": "Question",
@@ -4498,7 +4505,7 @@
     }
    ],
    "en": {
-    "title": "Love-Driven Development: What Has Management Studies Seen as the Driving Source?",
+    "title": "Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory",
     "overview": [
      {
       "label": "Question",
@@ -4596,10 +4603,17 @@
     "title": "Love-Driven Development: How far does it resemble physics in structure?",
     "overview": [
      {
-      "text": "How far what is felt in the mind and the shapes physics describes share the same structure: the four explorations and the shapes of physics (the gravity well, the phase of waves, observation, fluctuations of a field), the mind as an interpreting device, and whether quantum effects work in nerves (unsettled). A chapter…"
+      "label": "Question",
+      "text": "How far do what is felt in the mind and the shapes that physics draws have the same structure?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Each of the four explorations seems to overlap with a shape of physics. The driving source and kesson are shapes in which something unseen decides a movement that is seen. Awareness and creation are shapes in which what has been separated and named cannot, from the start, be cut apart. Whether it is the same law is left before the point of checking."
+     },
+     {
+      "text": "This page is the chapter \"How far does it resemble physics in structure?\" of Part 2 of the reader below, \"What I Want to Call Love-Driven Development β\", moved to a separate page. The surrounding context can be read on the original page."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/ldd-practice.html": {
@@ -4656,13 +4670,20 @@
     }
    ],
    "en": {
-    "title": "Love-Driven Development: What is the unconscious?",
+    "title": "Love-Driven Development: Where Do the Feelings of Trust and Love Come From?",
     "overview": [
      {
-      "text": "Is the human mind made the way its owner thinks? pjdhiro's view, the words of psychology about the unconscious, and where the feelings of trust and love come from (transference, object relations, archetypes). Two chapters of Part 4 of \"What I Want to Call Love-Driven Development β\", moved to their own page."
+      "label": "Question",
+      "text": "People come to trust someone, or to like someone. Is that feeling born each time from looking at the person in front of them?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Psychoanalysis has written that some of the feelings of trust and love come not only from the person in front of one, but also from patterns already within oneself. The patterns that Freud, Klein and Jung describe each differ."
+     },
+     {
+      "text": "This page is the chapter \"Where do the feelings of trust and love come from?\" of Part 4 of the reader below, \"What I Want to Call Love-Driven Development β\", moved to a separate page. The word unconscious, which it takes as its premise, is explained in \"What Is the Unconscious?\". The surrounding context can be read on the original page."
      }
-    ],
-    "from": "description"
+    ]
    }
   },
   "reader/ldd-viewpoints.html": {
@@ -4694,7 +4715,7 @@
       "text": "The closeness and the differences are all Claude's readings. Looking alike does not count as grounds for this view. Education: methods of learning from one another work on the form of relations in the classroom before the content taught. Computer science: a finished system has been seen as copying how the people who make it communicate. Philosophy: there are currents that do not cut knowing off from doing, and currents that do not first divide the knower from the known. Each current also has places that look different. Zen: the words saying that two things, though divided and named, are not apart look close. Organizing the teachings and setting them side by side is not written yet. Mathematics: in a repeated formula, a boundary appears without being drawn first. The difference is that the fixed number in the formula receives nothing from the moving point. In this view, field and vortex affect each other."
      },
      {
-      "text": "This page is the chapters \"Seen from education\", \"Seen from computer science\", \"Seen from philosophy\", \"Seen from Zen\", \"Seen from mathematics\" of Part 8 of the reader below, \"What I Want to Call Love-Driven Development β\", moved to a separate page. The surrounding context can be read on the original page."
+      "text": "This page is the chapter \"Seen from five viewpoints (education, computer science, philosophy, Zen, mathematics)\" of Part 7 of the reader below, \"What I Want to Call Love-Driven Development β\", moved to a separate page. The surrounding context can be read on the original page."
      }
     ]
    }
@@ -5137,7 +5158,7 @@
       "text": "This page's assessment is that each of the 21 ways of thinking lined up in the seven divisions works in situations that suit it. When one way of thinking is treated as the right answer that works in every situation, misreadings arise in the situations where it does not work. For example, shareholder value maximization works when decisions about gathering and allocating resources are made with a single yardstick; when it is spread, and the profit figures are taken to reflect all of a company's workings, things that do not easily show up in numbers, such as trust and motivation, drop out of the decision."
      },
      {
-      "text": "\"Love-Driven Development: What Has Management Studies Seen as the Driving Source?\" lined up representative ways of thinking in a table of seven rows, by the difference in driving source. This page takes those ways of thinking out one at a time and looks, in one table for each division, at the situations where each works well and at the misreadings likely to arise when it is spread as the right answer that works in every situation. The way the tables are divided, and the content of the two columns, are Claude's arrangement."
+      "text": "\"Love-Driven Development: Connecting the Driving Sources of Management Studies to This Theory\" lined up representative ways of thinking in a table of seven rows, by the difference in driving source. This page takes those ways of thinking out one at a time and looks, in one table for each division, at the situations where each works well and at the misreadings likely to arise when it is spread as the right answer that works in every situation. The way the tables are divided, and the content of the two columns, are Claude's arrangement."
      }
     ]
    }
@@ -8351,7 +8372,7 @@
       "text": "How many people should a team have? When that is viewed through the mathematical glasses called \"rotation\", why do only 3 people and 7 people look special?"
      },
      {
-      "text": "What you can take away from this page: The best number cannot be stated. What does come into view is that each number of people \"works\" in a different way. Three people come together quickly and do not easily deadlock. Five is a compromise between speed and variety. Seven can bundle varied specialties without a hub. To choose the number of people is to choose this \"way of working\": that is the view you can take away. Even if mathematics is not your strong point, you can follow the page through its analogies."
+      "text": "What you can take away from this page: The best number cannot be stated. But when they are placed in the view of rotation, each number of people looks as if it \"works\" in a different way. The supposition is that 3 people is a form that does not easily deadlock, 5 is between speed and variety, and 7 is a form that can bundle varied specialties without a hub. This is not a result confirmed in human teams. To choose the number of people is to choose this \"way of working\": that is the view you can take away. Even if mathematics is not your strong point, you can follow the page through its analogies."
      },
      {
       "text": "The main thread of this reader is an inquiry that asks about 3 and 7, with the reading that sees the field as the real axis and persons as imaginary axes. The answers are the following three, and the details of the checking are in §7."
@@ -8360,7 +8381,7 @@
       "text": "Background: why this was thought about. Each time pjdhiro formed a team, they felt that it runs smoothly with 3 people and becomes heavy past 7, and around the same time they also came to feel that, while making something, two kinds of felt sense flow in the body: the sense of \"quantity\" (the sense of the material) and the sense of \"coherence\" (the sense of the mental). The starting point is: don't these two have the same shape? pjdhiro sees consciousness as something like a vector and emotion as something like its energy, and thought that, if so, it might be possible to write it with the mathematics of rotation (details in §0)."
      },
      {
-      "text": "In addition, \"Another view: even or odd?\" near the end looks at \"even or odd\", from the different angle of bipartiteness (a lens separate from the main thread)."
+      "text": "In addition, \"Part II: Even or odd? — from the view of matrices\" looks at \"even or odd\", from the different angle of bipartiteness (a lens separate from the main thread)."
      },
      {
       "text": "This reader is a record of what pjdhiro asked Claude and what Claude answered. Claude writes the text. pjdhiro's own words (experience, questions, views, impressions) are quoted in the form \"pjdhiro's …:\", translated by Claude."
@@ -8369,7 +8390,7 @@
       "text": "Below, this summary is checked one point at a time. The management phrase \"not addition, but multiplication\" is taken up as the multiplication of rotations, and the steps of number (ℝ→ℂ→ℍ→𝕆) are followed in order. The central question is \"why only 3 and 7?\"."
      },
      {
-      "text": "The other aim is to try looking at separate subjects, teams, consciousness and relationships, together through the one view called \"rotation\". Mathematical explanations continue along the way, but the knowledge itself is not the purpose; they are preparation for using this view. Once the preparation is done, the same subjects begin to look a little different."
+      "text": "The other aim is to try looking at separate subjects, teams and the relationships between the people in them, together through the one view called \"rotation\". Mathematical explanations continue along the way, but the knowledge itself is not the purpose; they are preparation for using this view. Once the preparation is done, the same subjects begin to look a little different."
      }
     ]
    }

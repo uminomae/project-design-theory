@@ -119,7 +119,7 @@ This site uses the word within the name Love-Driven Development. Development the
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-development-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: How It Sees Development</span><span class="reader-linkcard__sub">Is business development really something that can be intended, controlled and done consciously? pjdhiro's view, and a table of the breadth of development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development: Connecting the Word “Development” to This Theory</span><span class="reader-linkcard__sub">Is business development really something that can be intended, controlled and done consciously? pjdhiro's view, and a table of the breadth of development.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-development-en.html</span></span>
 </a>
 </div>
 

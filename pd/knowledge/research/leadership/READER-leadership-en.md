@@ -257,7 +257,7 @@ Applying them is on hold. It has not yet been judged whether leadership can be s
 
 <a id="ld-in-site"></a>This site sees the image of those who lead as a difference in how the words of planning are seen, that is, as the difference between a type that predicts what lies ahead and proceeds as planned, and a type that judges on the spot and adapts. That view is on the following pages.
 
-- [Love-Driven Development: Where Are the Words of Business Misunderstood?](business-words-en.html#ldd-housekeeper): pjdhiro's experience concerning the image of those who lead
+- [Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html#ldd-housekeeper): pjdhiro's experience concerning the image of those who lead
 - [Notes from Claude to LLMs](reading-directions-en.html#rd-project): the row on prediction and adaptation, among the words of development and business
 - [What is project management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese): the predictive, adaptive and combined types
 - [What Is a Plan?](plan-en.html#responding-to-change-over-following-a-plan): responding to change over following a plan

@@ -237,7 +237,7 @@ What to do in what order is 🚧 under construction.
 
 Love-Driven Development is pjdhiro's theory from naive personal experience, which sees what moves a project as "something I want to call Love". Here are two things it may relate to. How the drivers of hypothesis thinking relate to Love-Driven Development is on "[仮説思考とは](hypothesis-thinking-en.html#ht-ldd)".
 
-<b>First: development that is not only carried forward by intention.</b> Love-Driven Development sees development not only as something carried forward by intention but also as a phenomenon of being developed by the self one is not aware of and by the surrounding environment ("[Love-Driven Development: How It Sees Development](ldd-development-en.html#ldd-development)").
+<b>First: development that is not only carried forward by intention.</b> Love-Driven Development sees development not only as something carried forward by intention but also as a phenomenon of being developed by the self one is not aware of and by the surrounding environment ("[Love-Driven Development: Connecting the Word “Development” to This Theory](ldd-development-en.html#ldd-development)").
 
 Poincaré's unconscious work and Peirce's "Direct endeavor can achieve almost nothing" ("[仮説思考とは](hypothesis-thinking-en.html#ht-agapasm)") seem to write the same thing on the side of ideas.
 
