@@ -891,6 +891,13 @@ PAGES = [
         "flow",
     ),
     (
+        # ジェームズに辿り着くまでの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/to-james/READER-to-james-en.md",
+        ROOT / "scripts/reader-to-james-en-template.html",
+        ROOT / "reader/to-james-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/vibe-to-code/READER-vibe-to-code.md",
         ROOT / "scripts/reader-vibe-to-code-template.html",
         ROOT / "reader/vibe-to-code.html",
@@ -1685,6 +1692,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 聞こえていなかった呼吸の音の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/breath-filter/READER-breath-filter-en.md",
+        ROOT / "scripts/reader-breath-filter-en-template.html",
+        ROOT / "reader/breath-filter-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/shikan/READER-shikan.md",
         ROOT / "scripts/reader-shikan-template.html",
         ROOT / "reader/shikan.html",
@@ -1883,6 +1897,13 @@ PAGES = [
         ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement-hs.md",
         ROOT / "scripts/reader-nonaka-complement-hs-template.html",
         ROOT / "reader/nonaka-complement-hs.html",
+        "flow",
+    ),
+    (
+        # やさしく読む 野中の知識創造の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/nonaka-complement/READER-nonaka-complement-hs-en.md",
+        ROOT / "scripts/reader-nonaka-complement-hs-en-template.html",
+        ROOT / "reader/nonaka-complement-hs-en.html",
         "flow",
     ),
     (
@@ -2675,10 +2696,24 @@ PAGES = [
         "flow",
     ),
     (
+        # 自我の発達段階と性格を、恐れにつなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-personality-en.md",
+        ROOT / "scripts/reader-fear-stages-personality-en-template.html",
+        ROOT / "reader/fear-stages-personality-en.html",
+        "flow",
+    ),
+    (
         # 恐れの見取りを、使うときに確かめること。fear-stages-personality の第三部（診断ではない・使うときの手がかり・言葉の聞こえ方・研究）を分けたもの（2026-12-17・ナレッジタイプ test）
         ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-use.md",
         ROOT / "scripts/reader-fear-stages-use-template.html",
         ROOT / "reader/fear-stages-use.html",
+        "flow",
+    ),
+    (
+        # 恐れの見取りを、使うときに確かめることの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-use-en.md",
+        ROOT / "scripts/reader-fear-stages-use-en-template.html",
+        ROOT / "reader/fear-stages-use-en.html",
         "flow",
     ),
     (
@@ -4028,7 +4063,7 @@ def claude_prompt_en(data_path: Path) -> str:
 
 # 仮定・仮説の番号（A1・H1 ほか）を、人の読む本文で呼ばないページ（writing.md §6-5・pjdhiro 2026-12-13）。
 # 番号と名前の対応は、雛形の LLM 向けの案内と機械可読要約にだけ置く。見出しと要点の表にも出さない（2026-12-13）
-NO_SYMBOL_PAGES = {"fear-stages-personality.html"}
+NO_SYMBOL_PAGES = {"fear-stages-personality.html", "fear-stages-personality-en.html"}
 
 
 def check_no_symbols(html: str, src_name: str) -> None:
@@ -4048,7 +4083,7 @@ def link_assumption_phrases(html: str, src_name: str) -> str:
     for m in re.finditer(r'<h([24]) id="([^"]+)"[^>]*>(.*?)</h\1>', html, flags=re.S):
         if m.group(1) == "2":
             t = re.sub(r"<[^>]+>", "", m.group(3))
-            kind = "A" if t.endswith("（仮定）") else "H" if t.endswith("（仮説）") else None
+            kind = "A" if t.endswith(("（仮定）", "(assumptions)")) else "H" if t.endswith(("（仮説）", "(hypotheses)")) else None
             n = 0
         elif kind:
             n += 1
@@ -4057,10 +4092,13 @@ def link_assumption_phrases(html: str, src_name: str) -> str:
         sys.exit(f"ERROR: 仮定・仮説の見出しが 13 でない（{src_name}・{len(heads)}）")
     # 読んですぐ、このページが置いている仮定・仮説と分かるように、リンクに小さな札を添え、小窓の題にも同じ語を付ける（pjdhiro 2026-12-13）
     kind_of = {"A": "このページの仮定", "H": "このページの仮説"}
+    en = src_name.endswith("-en.md")
+    if en:
+        kind_of = {"A": "assumption of this page", "H": "hypothesis of this page"}
     for key, hid in heads.items():
         m = re.search(f'<h4 id="{re.escape(hid)}">(.*?)</h4>', html, flags=re.S)
         name = htmllib.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
-        t = htmllib.escape(f"{kind_of[key[0]]}：{name}", quote=True)
+        t = htmllib.escape(f"{kind_of[key[0]].capitalize()}: {name}" if en else f"{kind_of[key[0]]}：{name}", quote=True)
         html = html.replace(f'<h4 id="{hid}">', f'<h4 id="{hid}" data-peek data-peek-title="{t}">', 1)
 
     def link(m: re.Match) -> str:

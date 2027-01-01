@@ -1116,7 +1116,24 @@
      "label": "注意",
      "text": "一人の素朴な体験から立てた問いへの答えで、論証ではありません。研究は、体験を説明する足場として並べています。ここで引いた脳の研究が測ったのは、装置で捉えた脳の応答や活動で（音の実験の一つは、音が鳴って約 0.1 秒後の応答）、本人に聞こえた音の大きさとは別の量です。体験は、本人が感じたものです。二つを重ねるのは、このページの仮説です。英語の文の訳は Claude の訳です。医学の記述は、体験の形を並べるためのもので、診断ではありません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Sound of Breathing That Had Not Been Heard",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Where is the sound of one's own breathing, which one does not usually hear, weakened? And how does that relate to the I that is seen (me)?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Inside the ear, the sound of breathing is kept at a distance by a tube that is usually closed (the Eustachian tube). In the brain, many studies write, the sensations that one's own movements give rise to have their results anticipated beforehand and arrive weakened. There are also researchers who think that much of the feeling of the body is put together from the brain's predictions about the state of the body. James wrote that the core of the me is the bodily existence felt to be present at the time. If so, on a morning when the working that anticipates the body's signals and adjusts them (the correction) had stopped, might the sound of breathing have arrived without being weakened and, at the same time, the me, whose core is the feeling of the body, not have appeared either? This is the hypothesis of this page."
+     },
+     {
+      "label": "Caution",
+      "text": "This is an answer to a question raised from one person's naive experience; it is not a proof. The research is lined up as a foothold for explaining the experience. What the brain research cited here measured is responses and activity of the brain caught by instruments (one of the experiments on sound measured the response about 0.1 seconds after a sound), a different quantity from the loudness of the sound the person heard. The experience is what the person felt. Laying the two over each other is this page's hypothesis. The medical descriptions are there to line up the shapes of experience, and are not a diagnosis."
+     }
+    ]
+   }
   },
   "reader/business-design-syllabus.html": {
    "title": "Love駆動開発を、事業構想の授業につなぐ",
@@ -2600,7 +2617,20 @@
      "label": "今の答え",
      "text": "このページは、四つの見方が、同じ心の海の別の所を見ているのではないか、と仮に置いています。ここでいう恐れは、心が無意識に守ろうとする弱いところ（守りたい穴）のようなものです。性格の型は、どの穴をいちばん強く守るかの違いとして読みます。パーソナリティ障害の名は、守りが重いときにいちばん目立つ現れの呼び名として読みます。発達の段階は、穴があるかないかより、穴のまわりで何が脅威に見えるかを変えるのかもしれません。守りの重さ（リソとハドソンの「発達のレベル」）は日々動き、重くなるほど、型の根の恐れが振る舞いの前に出てくるのかもしれません。四つの見方のそれぞれに、何を恐れるか・どう守るか・守りが重いと何が見えるか、の三つを同じ順で問うと、見方ごとに厚く書いている所が違うように、このページには見えます。どれも確かめていない仮説です。原典に書かれていることと、このページの組み立てを分けて書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Ego Development Stages and Personality to Fear",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When the vague word fear is taken as the knot, how do the stages of development, personality, personality disorders and defense mechanisms look connected?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This page provisionally assumes that the four views may be looking at different parts of the same sea of the mind. Fear here means something like a weak place that the mind unconsciously tries to protect (a hole one wants to protect). The types of personality are read as differences in which hole is protected most strongly. The names of personality disorders are read as names for what shows itself most prominently when the protection is heavy. The stages of development may change what looks like a threat around the holes, rather than whether there is a hole. The heaviness of the protection (Riso and Hudson's \"Levels of Development\") moves from day to day, and the heavier it gets, the more the root fear of the type may come out in front of behavior. When the same three questions are put to each of the four views in the same order (what is feared, how one protects oneself, and what can be seen when the protection is heavy), it looks to this page as if each view writes thickly about a different place. All of these are hypotheses that have not been checked. What is written in the original sources and what this page has put together are written separately."
+     }
+    ]
+   }
   },
   "reader/fear-stages-use.html": {
    "title": "恐れの見取りを、使うときに確かめること",
@@ -2617,7 +2647,20 @@
      "label": "今の答え",
      "text": "使う前に、見取りは診断でも人を判定する物差しでもない、と置きます。使うときは、強い反応が触れた穴を仮に置き、同じ場面での守りの重さの変わり方を見て、見立ては仮説のまま持ちます。言葉がすれ違うときは、穴の種類ごとの聞こえ方を手がかりにします。仮説を確かめる研究は工事中です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Checks for Using the Map of Fear",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When one uses the map of fear for one's own judgment, what should be checked?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Before using it, one sets down that the map is neither a diagnosis nor a yardstick for judging people. When using it, one provisionally places which hole a strong reaction touched, looks at how the heaviness of the protection changes in the same situation, and keeps holding the reading as a hypothesis. When words pass each other by, one takes as a clue how they sound for each kind of hole. The research that checks the hypotheses is under construction."
+     }
+    ]
+   }
   },
   "reader/forgiveness-salvation.html": {
    "title": "赦しと救いとは",
@@ -5168,7 +5211,20 @@
      "label": "今の答え",
      "text": "野中の使う共感・愛・ケア・信頼・共通善の五つの言葉には、ぶつかり合いと、心が自分を守る動きの話が抜けているように見えます。だから同じ言葉が、使う人の心の育ち方しだいで、逆の向きにも働くのかもしれません。注意点は、野中を否定することでなく、言葉の足りない所を見つけて補うことにある、というのが答えです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Nonaka's Knowledge Creation, an Easy Read",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Ikujiro Nonaka, a scholar of management, thought that new knowledge is born from the thoughts and feelings inside people, and spreads by going around between people. When aiming for that ideal, what should one watch out for?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The five words Nonaka uses, empathy, love, care, trust and the common good, look as if two things are missing from them: collision, and the movements by which the mind protects itself. That may be why the same words can also work in the opposite direction, depending on how the mind of the person using them has grown. The answer is that the point to watch out for lies not in denying Nonaka but in finding where the words fall short and supplying what is missing."
+     }
+    ]
+   }
   },
   "reader/nonaka-complement.html": {
    "title": "野中郁次郎の理想を目指すとき、どこに気をつけるか",
@@ -5558,7 +5614,7 @@
      },
      {
       "label": "Current answer",
-      "text": "This page sees the two as perhaps connected by fear. Fear here means something like a weak place that the mind unconsciously tries to protect (a hole one wants to protect). The stages of development are an ordering of what one can look at as an object. The types of personality are differences in which hole is protected. The list of the kinds of fear, and the sketch that connects the two by fear, are gathered in \"Reading ego development stages and personality from fear\" (in Japanese). How strongly the hole is being protected is seen through Riso and Hudson's \"Levels of Development\". A combination of type and level is read not as a kind of person but as a present state."
+      "text": "This page sees the two as perhaps connected by fear. Fear here means something like a weak place that the mind unconsciously tries to protect (a hole one wants to protect). The stages of development are an ordering of what one can look at as an object. The types of personality are differences in which hole is protected. The list of the kinds of fear, and the sketch that connects the two by fear, are gathered in \"Connecting ego development stages and personality to fear\". How strongly the hole is being protected is seen through Riso and Hudson's \"Levels of Development\". A combination of type and level is read not as a kind of person but as a present state."
      }
     ]
    }
@@ -6880,7 +6936,7 @@
      },
      {
       "label": "Current answer",
-      "text": "No answer has been reached yet. That the same kind of hole may appear differently when the stage differs is a provisional reading of Claude's, a question that has not been checked. This question, and the kinds of holes one wants to protect, will be checked in \"Reading Ego Development Stages and Personality from Fear\" (in Japanese). 🚧 Under construction."
+      "text": "No answer has been reached yet. That the same kind of hole may appear differently when the stage differs is a provisional reading of Claude's, a question that has not been checked. This question, and the kinds of holes one wants to protect, will be checked in \"Connecting Ego Development Stages and Personality to Fear\". 🚧 Under construction."
      }
     ]
    }
@@ -7462,7 +7518,30 @@
      "label": "注意",
      "text": "一人の素朴な体験の記録で、論証ではありません。ジェームズの文は、体験を説明する足場として並べています。体験が正しいことの証しにはしていません。ジェームズの文の訳は Claude の訳です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Road to James",
+    "overview": [
+     {
+      "text": "What kind of experience this page is about is placed here in pjdhiro's own words."
+     },
+     {
+      "text": "pjdhiro's experience (translated by Claude): It is still a noticing that came only once. There is also what has built up from my naive experiences until now, but it was the first time I felt a meaning in it."
+     },
+     {
+      "label": "Question",
+      "text": "How is the distinction between I and me felt in the body?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Just after waking, there was an experience in which only the sound of breathing was heard, while the I that is seen (me) was not there. From this pjdhiro noticed that they live as a composite of I and me. The bodily sense for now is that it is the I that gives rise to the warmth, and that the side of the me was dry as seen from the I. James wrote of I and Me not as separate things but as two aspects that have been discriminated. pjdhiro sees the axis that divides the two as easy to understand when the side that sees is placed as the witness."
+     },
+     {
+      "label": "Note",
+      "text": "This is a record of one person's naive experience, not a demonstration. James's writings are set beside it as scaffolding for explaining the experience. They are not used as proof that the experience is right. In the quotations of James, the words are those of the original."
+     }
+    ]
+   }
   },
   "reader/trust-interpersonal.html": {
    "title": "信頼を、人間関係のスキルにつなぐ",

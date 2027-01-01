@@ -159,6 +159,9 @@
   "reader/boundary-objects.html": [
    "class"
   ],
+  "reader/breath-filter-en.html": [
+   "instances"
+  ],
   "reader/breath-filter.html": [
    "instances"
   ],
@@ -387,8 +390,14 @@
   "reader/falling.html": [
    "class"
   ],
+  "reader/fear-stages-personality-en.html": [
+   "interface"
+  ],
   "reader/fear-stages-personality.html": [
    "interface"
+  ],
+  "reader/fear-stages-use-en.html": [
+   "tests"
   ],
   "reader/fear-stages-use.html": [
    "tests"
@@ -1094,6 +1103,9 @@
   ],
   "reader/time.html": [
    "class"
+  ],
+  "reader/to-james-en.html": [
+   "instances"
   ],
   "reader/to-james.html": [
    "instances"

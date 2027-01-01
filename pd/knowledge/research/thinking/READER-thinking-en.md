@@ -135,7 +135,7 @@ Sources: Aristotle, *On the Soul*, Book 3, chapter 4, 429a–430a, and chapter 7
 
 The American psychologist James too, in *The Principles of Psychology* of 1890, writes of using the word thinking "for every form of consciousness indiscriminately". If one could say "it thinks" in English as one says "it rains", one would state the fact with the fewest assumptions; since one cannot, "we must simply say that thought goes on". James wrote that within each person's consciousness thought is felt as continuing without a seam, and flows like a river.
 
-For example, when someone who has been gazing idly out of the window is asked, "What were you thinking about?", they may answer, "Nothing special, this and that." In this wide use, that idle time too counts as having been thinking. James's view of the stream is written of on the separate page "[The road to James](to-james.html)" (in Japanese).
+For example, when someone who has been gazing idly out of the window is asked, "What were you thinking about?", they may answer, "Nothing special, this and that." In this wide use, that idle time too counts as having been thinking. James's view of the stream is written of on the separate page "[The road to James](to-james-en.html)".
 
 <details><summary>Sources</summary>
 

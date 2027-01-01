@@ -11,7 +11,7 @@ date: 2026-12-29
 <p>Question: when aiming for Ikujiro Nonaka's ideal of knowledge creation, what should one watch out for?</p>
 <p>Answer for now: five words (empathy, love, care, trust, the common good) are written only from their good side. When using them, supply the missing step of telling things apart and brakes against misreading, and check the conditions that supported the words.</p>
 <p>Outline: the page reads Nonaka's ideal of knowledge creation and looks at where the five words fall short. It then follows the reasons things do not turn out that way, and the reasons they go well even so, and moves on to the points to watch out for.</p>
-<p>There is also a commentary that says it over again briefly and simply for high school students: <a href="nonaka-complement-hs.html">Nonaka's Knowledge Creation, an Easy Read</a> (in Japanese).</p>
+<p>There is also a commentary that says it over again briefly and simply for high school students: <a href="nonaka-complement-hs-en.html">Nonaka's Knowledge Creation, an Easy Read</a>.</p>
 </div>
 
 <p>If this review is likened to a white-hat hacker's vulnerability assessment, it comes out like this.</p>

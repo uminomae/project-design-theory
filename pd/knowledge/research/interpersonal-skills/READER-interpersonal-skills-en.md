@@ -80,7 +80,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [What Are Developmental Stages?](developmental-stages-en.html): looks, from the stages of adult development, at why the same words are received by different people in different meanings.
 - [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese): lines up in tables how words such as empathy, psychological safety and emotion may be received at each stage.
 - [What Is the Enneagram?](enneagram-en.html): looks at the nine types, and at the root fear and root wish of each type, by what psychological research has said about them.
-- [Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html) (in Japanese): an exploratory note that tries connecting stages of development and personality types through the word fear.
+- [Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html): an exploratory note that tries connecting stages of development and personality types through the word fear.
 
 #### Knowledge is carried on trust in people
 
@@ -110,7 +110,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 - [How Words Are Misread by State of Mind](mind-state-words.html) (in Japanese): tables that infer, word by word, how each may be received at each stage.
 - [What Are the Kinds of Fear?](protected-holes-en.html): what the person receiving fears when they go into protection.
 - [What Is the Enneagram?](enneagram-en.html): the root fear and root wish for each type of person receiving.
-- [Reading Ego Development Stages and Personality from Fear](fear-stages-personality.html) (in Japanese): an exploration that tries connecting stages and personality types through the word fear.
+- [Connecting Ego Development Stages and Personality to Fear](fear-stages-personality-en.html): an exploration that tries connecting stages and personality types through the word fear.
 - [What Is Empathy?](empathy.html) (in Japanese): words that have pointed to sensing the other person's mind.
 - The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): words for coming closer to the other person by thinking.
 - [What Is Psychological Safety](psychological-safety-en.html): whether people on a team can say what they think.

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 随時更新中のページ。index する（2026-12-09 に noindex を外し、sitemap.xml・llms.txt の検索に出す節に入れた。探索中のノートだが検索に出す例外。docs/rules/decisions.md）
+  - 英語版 fear-stages-personality-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -58,6 +59,8 @@
     <meta name="robots" content="noindex" data-scope="search-out">
     <title>自我の発達段階と性格を、恐れにつなぐ | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="発達の段階・性格の型・パーソナリティ障害・心理的防衛機制を、恐れ（心が無意識に守ろうとする弱いところ＝守りたい穴のようなもの）という曖昧な語でつないでみる探索中のノート。先に仮定（A1〜A6）と仮説（H1〜H7）を置き、それぞれに出どころと外れたと見るときを添える。その上で、型はどの穴を守るかの違い、守りの重さ（リソの発達のレベル）は日々動く、障害の名はいちばん目立つ渦の呼び名、段階は穴のまわりで何が脅威に見えるかを変える、という暫定の見取りを組む。診断ではなく、現場で自分の判断に使う手がかり。">
     <meta property="og:title" content="自我の発達段階と性格を、恐れにつなぐ">
@@ -104,6 +107,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="fear-stages-personality.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="fear-stages-personality-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

@@ -2409,6 +2409,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/breath-filter-en.html",
+   "path": "pd/reader/breath-filter-en.html",
+   "title": "The Sound of Breathing That Had Not Been Heard | Project Design",
+   "lang": "en",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/to-james-en.html",
+    "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
    "path": "pd/reader/breath-filter.html",
    "title": "聞こえていなかった呼吸の音 | Project Design",
@@ -2418,7 +2436,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.039",
+   "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
@@ -4180,7 +4198,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/kousou.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
@@ -4584,7 +4602,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/interpretation-en.html",
@@ -4834,7 +4852,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-en.html",
     "https://uminomae.github.io/project-design-theory/reader/personality.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html"
@@ -5071,6 +5089,46 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
+   "path": "pd/reader/fear-stages-personality-en.html",
+   "title": "Connecting Ego Development Stages and Personality to Fear | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
+   "status": "beta",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html"
+   ],
+   "adapts": {
+    "hub": "The three questions put from the side of fear",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
+     "パーソナリティ障害の名",
+     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+     "https://uminomae.github.io/project-design-theory/reader/protected-holes.html"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "It is provisionally assumed that the four views (stages of development, types of personality, personality disorders and defense mechanisms) are looking at different parts of the same sea of the mind"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
    "path": "pd/reader/fear-stages-personality.html",
    "title": "自我の発達段階と性格を、恐れにつなぐ | Project Design",
@@ -5080,10 +5138,9 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.058",
+   "version": "1.059",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
    ],
    "calls": [
@@ -5113,6 +5170,29 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
+   "path": "pd/reader/fear-stages-use-en.html",
+   "title": "Checks for Using the Map of Fear | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html",
    "path": "pd/reader/fear-stages-use.html",
    "title": "恐れの見取りを、使うときに確かめること | Project Design",
@@ -5122,7 +5202,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -6494,7 +6574,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities-en.html",
@@ -10278,10 +10358,27 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs.html",
+    "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs-en.html",
+   "path": "pd/reader/nonaka-complement-hs-en.html",
+   "title": "Nonaka's Knowledge Creation, an Easy Read | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/nonaka-complement-en.html"
    ]
   },
   {
@@ -10294,7 +10391,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.039",
+   "version": "1.040",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -10908,7 +11005,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/personality.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html"
@@ -11272,7 +11369,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/good-self-destruction-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
@@ -11611,7 +11708,7 @@
     "https://uminomae.github.io/project-design-theory/reader/nondual.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html",
-    "https://uminomae.github.io/project-design-theory/reader/to-james.html",
+    "https://uminomae.github.io/project-design-theory/reader/to-james-en.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/value-en.html",
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability-en.html",
@@ -12991,7 +13088,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy-en.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-en.html",
@@ -14511,7 +14608,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html"
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html"
    ],
    "adapts": {
     "hub": "The image of the sea",
@@ -15375,7 +15472,7 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-in-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/nondual.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning.html",
-    "https://uminomae.github.io/project-design-theory/reader/to-james.html"
+    "https://uminomae.github.io/project-design-theory/reader/to-james-en.html"
    ]
   },
   {
@@ -15553,6 +15650,27 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/to-james-en.html",
+   "path": "pd/reader/to-james-en.html",
+   "title": "The Road to James | Project Design",
+   "lang": "en",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/breath-filter-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/gravity-love-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/nondual.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/to-james.html",
    "path": "pd/reader/to-james.html",
    "title": "ジェームズに辿り着くまで | Project Design",
@@ -15562,7 +15680,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdRecord",
    "status": "beta",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"

@@ -13,6 +13,7 @@ page	anxiety	10030 52030	reader/anxiety.html	新田（精神科医）の定義
 page	beauty	01050	reader/beauty.html	美学
 page	beauty-en	-	reader/beauty-en.html	英語版
 page	breath-filter	10040 80030	reader/breath-filter.html	止観の体験・知覚
+page	breath-filter-en	-	reader/breath-filter-en.html	英語版
 page	buckle-history-of-civilization-ja	01040 03010	translations/buckle-history-of-civilization-ja.html	対訳・統計の規則性
 page	business-design-syllabus	07060 09050	reader/business-design-syllabus.html	事業構想の授業
 page	capacity-after-ai	01080	reader/capacity-after-ai.html	道具と人の分担・労働・能力
@@ -255,6 +256,7 @@ page	thomson-heat-ja	01080 19020 30030	translations/thomson-heat-ja.html	対訳
 page	three-and-seven	11010 07060	reader/three-and-seven.html	可除代数・チームの大きさ
 page	three-and-seven-en	-	reader/three-and-seven-en.html	英語版
 page	to-james	01010	reader/to-james.html	I と me・ジェームズ
+page	to-james-en	-	reader/to-james-en.html	英語版
 page	via-vulnerability	01080 10030 51010 60070	reader/via-vulnerability.html	病理から全体を知る方法
 page	via-vulnerability-en	-	reader/via-vulnerability-en.html	英語版
 page	vulnerability	60070	reader/vulnerability.html	脆弱性の語を定義する概念（言われ方の章は NIST の情報セキュリティの定義）
@@ -268,6 +270,7 @@ page	william-james-self-ja	01040 01010 10010	translations/william-james-self-ja.
 page	zen-circle-hs	01020 11020 12010	reader/zen-circle-hs.html	禅の円・高校の数学
 page	julia-potential-hs	12020 07060 01050	reader/julia-potential-hs.html	複素力学系・起業家・美（julia-potential の高校生向けの解説。章の並びが同じ）
 page	nonaka-complement-hs	07060	reader/nonaka-complement-hs.html	知識創造の論（nonaka-complement の高校生向けの解説）
+page	nonaka-complement-hs-en	-	reader/nonaka-complement-hs-en.html	英語版
 page	inseparable-abilities	01010 10040 80030	reader/inseparable-abilities.html	暗黙知・技能習得・身体化された認知・内受容・東洋の身体論（哲学・実験心理学・経営学の知識創造・体育学）
 page	einstein-rosen-bridge	16010	reader/einstein-rosen-bridge.html	アインシュタイン＝ローゼン橋・解の延長・ER＝EPR（Claude の読み・2026-11-28）
 page	looking-closer	13010 16010	reader/looking-closer.html	電子の大きさ・コンプトン波長と対生成・デコヒーレンス（Claude の読み・2026-11-28）
@@ -348,7 +351,9 @@ page	enneagram	-	reader/enneagram.html	エニアグラムの九つの型・研�
 page	enneagram-en	-	reader/enneagram-en.html	英語版
 page	cognitive-surrender	-	reader/cognitive-surrender.html	AI の出力を確かめないまま受け取る傾向（認知の降伏）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	fear-stages-personality	-	reader/fear-stages-personality.html	恐れを結び目に段階と性格をつなぐ探索中のノート（区分は中身が固まってから当てる）
+page	fear-stages-personality-en	-	reader/fear-stages-personality-en.html	英語版
 page	fear-stages-use	-	reader/fear-stages-use.html	恐れの見取りを使うときに確かめること（fear-stages-personality の第三部を分けたもの。区分は親に合わせる）
+page	fear-stages-use-en	-	reader/fear-stages-use-en.html	英語版
 page	psyche-asis	-	reader/psyche-asis.html	pjdhiro の心の現状分析のやり方を並べる素朴体験論（工事中のため、区分は中身が固まってから当てる）
 page	psyche-asis-en	-	reader/psyche-asis-en.html	英語の短い版（区分は日本語版に合わせる）
 page	psyche-asis-guide	-	reader/psyche-asis-guide.html	心の現状分析手法の目次（行き先だけなので区分に当てない）

@@ -394,7 +394,7 @@ Apart from the stage, which is one's usual way of seeing, O'Fallon calls the pos
 
 pjdhiro sees states as moving back and forth regardless of the stage of development. pjdhiro also sees that, even if the stage roughly fits, there are differences from person to person. As one of those differences, pjdhiro sees a difference in the kind of fear, arising from fixation, which is itself also related to temperament. pjdhiro does not look at it in a frame in which people at the same stage protect themselves in the same way and return in the same way.
 
-The note that places this view as a hypothesis, that the kind of fear has an effect on differences in how one returns, and sets it beside types of personality and the severity of protection, is "[Reading ego development stages and personality from fear](fear-stages-personality.html)" (in Japanese).
+The note that places this view as a hypothesis, that the kind of fear has an effect on differences in how one returns, and sets it beside types of personality and the severity of protection, is "[Connecting ego development stages and personality to fear](fear-stages-personality-en.html)".
 
 <!--REF:Psychology-->
 

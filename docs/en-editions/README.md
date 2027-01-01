@@ -70,3 +70,4 @@
 - ai-42days-1・ai-42days-2・ai-42days-3：互いにリンクするので一度に足した。流れの図は、図の中の字も英語で描き直した（`ai-42days-flow-*-en.svg`）。共有画像は、日本語版と同じ絵を英語の題で描いた。
 - site-history・site-history-2：棒の図は、字と読み上げの文も英語にした。「読み物と原典の訳のページ」＝pages of readers and of translations of original texts。
 - material-checklist・method-frameworks・creation-framework-patterns・guides-mind・project-pattern-adapter：creation-framework-patterns は日本語版をまだどこからもリンクしないので、英語版も同じにした（`unlinked_pages.py`）。日本の基準・告示の名は、原題に英語の意味を添えた。pjdhiro の言葉は新しい訳が二つある（material-checklist）。段階の表は、英語の表を `mind-state-words.json` に置いた。
+- fear-stages-personality・fear-stages-use・breath-filter・to-james・nonaka-complement-hs：fear-stages-personality の題は、日本語の題（恐れにつなぐ）に合わせ、先に訳してあった別のページの中の呼び名もそろえた。論文の題で日本語だけのものは、原題のまま置いた。

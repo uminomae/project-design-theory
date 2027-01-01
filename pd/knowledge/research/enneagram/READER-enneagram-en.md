@@ -349,8 +349,8 @@ The view that crosses types with levels to look again at the present state of mi
 <a class="reader-linkcard glow-link" href="protected-holes-en.html#where-do-stages-of-ego-development-and-levels-of-development-riso-differ">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Are the Kinds of Fear?: Where do "stages of ego development" and "Levels of Development (Riso)" differ?</span><span class="reader-linkcard__sub">Crosses types with levels to look again at the present state of mind. It also has a table of the differences between "stages of ego development" and "Levels of Development (Riso)"</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes-en.html#where-do-stages-of-ego-development-and-levels-of-development-riso-differ</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="fear-stages-personality.html#掛け合わせて見る三つのページ" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Reading ego development stages and personality from fear: three pages that combine these views (in Japanese)</span><span class="reader-linkcard__sub">Uses the resemblance between types and disorders, and the view of levels, as a foothold for connecting them through fear</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
+<a class="reader-linkcard glow-link" href="fear-stages-personality-en.html#three-pages-that-look-at-things-by-crossing-them">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting Ego Development Stages and Personality to Fear: Three pages that look at things by crossing them</span><span class="reader-linkcard__sub">Uses the resemblance between types and disorders, and the view of levels, as a foothold for connecting them through fear</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html#three-pages-that-look-at-things-by-crossing-them</span></span>
 </a>
 </div>
 
