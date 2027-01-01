@@ -68,7 +68,7 @@ $('ask').addEventListener('click', (event) => {
     if (copy(body)) return say('asksay', '長いので、文章をコピーしました。Claude の入力欄の終わりに貼ってください。');
     say('asksay', '長いので、下の文をコピーして、Claude の入力欄の終わりに貼ってください。', true);
 });
-// 「やりとりも読む」を選んだときは、接点の読み取り方を足した、別の頼む文を渡す
+// 「やりとりも読む」（はじめから選んである）のときは、接点の読み取り方を足した、別の頼む文を渡す
 const asked = () => $($('touch').checked ? 'prompt-touch' : 'prompt').textContent;
 for (const box of [story, $('touch')]) box.addEventListener('input', () => { fixing = null; say('asksay', ''); main('ask'); });
 
@@ -173,7 +173,7 @@ $('tool').hidden = false;
 const last = kept();
 if (last) {
     story.value = last.story ?? '';
-    $('touch').checked = Boolean(last.touch);
+    $('touch').checked = last.touch !== false;   // はじめから選んである。外したときだけ、外したまま戻す
     if (last.value && !check(last.value).length) show(last.value); else main('draw');
 }
 // 説明の章を指すリンクで来たときは、窓を開いて、その章を見せる
