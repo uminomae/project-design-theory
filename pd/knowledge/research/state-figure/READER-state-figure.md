@@ -134,4 +134,6 @@ pjdhiro は、文章から心の動きを読む手順（アルゴリズム）を
 
 この文の終わりに、入れた URL か文章が付きます。Claude を開くリンクには長さの限りがあり、日本語は一字が九字分になるので、英語で書いています。
 
+値に迷ったときの見分け方は、長くてリンクに入りません。[詳しい手順](https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/state-figure/ask-detail.txt)を別に置き、Claude に開いて読むよう頼みます。Claude が開けないときは、下の文だけで読みます。
+
 <!--STATE-FIGURE-->

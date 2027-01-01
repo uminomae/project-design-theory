@@ -180,6 +180,14 @@ test('試作とサイトのページの一覧は、値の言葉も状態の名�
   }
 });
 
+test('詳しい手順は、二つのリンクの文から同じ公開の URL で呼ばれ、決めた言葉だけで書いてある', async () => {
+  const url = 'https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/state-figure/ask-detail.txt';
+  for (const f of ['ask-figure-link.txt', 'ask-touch-link.txt']) assert.ok((await read(`${DIR}${f}`)).includes(`First open ${url} `), f);
+  const detail = await read(`${DIR}ask-detail.txt`);
+  for (const w of [...PROPS, ...LEVELS.囚われ, ...LEVELS.圧, '変わっている', 'Falling', '頼む文に従います']) assert.ok(detail.includes(w), w);
+  assert.ok((await read(`${DIR}READER-state-figure.md`)).includes(url));
+});
+
 test('リンクに入れる英語の文は、決めた言葉を全部持ち、URL を付けても長さの限りに収まる', async () => {
   const link = (await read(`${DIR}ask-figure-link.txt`)).trim(), js = await read('src/reader-state-figure.js');
   for (const w of [...PROPS, ...Object.values(LEVELS).flat(), '人', '問い', '幅', '目標', 'はじめ', 'あと', '変わる場面', '変わり方', '場面', '名', '添え', '矢印', '能動', '静か', '動き', 'なる', '値', 'Falling', '変わっている', '描けない']) assert.ok(link.includes(w), w);

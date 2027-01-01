@@ -108,7 +108,7 @@
     <div id="content">
         <main class="sf" id="sf">
             <header class="reader-hero" id="overview">
-                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
+                <h1>心の状態遷移を描く <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
                 <span class="sf-beta">随時更新中</span>
                 <nav class="sf-ver" aria-label="版の切り替え"><a href="state-figure-stable.html">安定版</a><a href="state-figure.html" aria-current="page">開発版</a></nav>
                 <button class="sf-i" id="sf-info" type="button" aria-label="使い方と説明" title="使い方と説明"><i aria-hidden="true">i</i></button>
@@ -271,11 +271,14 @@
 <p>pjdhiro は、文章から心の動きを読む手順（アルゴリズム）を作ることに集中しています。画面の動きの試験と直しは、Claude に任せています。いろいろな文章を、同じ五つの値と状態の名前で、より精密に読めるように、包括的な一つの手順として見直していきます。</p>
 </div></details><details class="sec" id="claude-に渡す文"><summary><h2 class="sec-h2">Claude に渡す文</h2></summary><div class="secbody">
 <p>この文の終わりに、入れた URL か文章が付きます。Claude を開くリンクには長さの限りがあり、日本語は一字が九字分になるので、英語で書いています。</p>
+<p>値に迷ったときの見分け方は、長くてリンクに入りません。<a href="https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/state-figure/ask-detail.txt">詳しい手順</a>を別に置き、Claude に開いて読むよう頼みます。Claude が開けないときは、下の文だけで読みます。</p>
 <pre class="sf-prompt" id="sf-prompt">（心の状態遷移の図の頼み文です。答えは日本語です）
 
 Read [STORY] below: how ONE person&#x27;s state of mind moves from scene to scene. Reply with the JSON of [OUTPUT] in one code block, then below it exactly this line, nothing else:
 上の値をコピーして、元の画面の「図にする」の欄に貼り付けてください。
-Write every value in plain Japanese. The receiver draws a figure from the values. This is one reading, not a diagnosis.
+Write every value in plain Japanese. The receiver draws a figure from the values.
+
+[DETAIL] First open https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/state-figure/ask-detail.txt and read it to the end: my guide for this task. If you cannot, go on without it. This text wins over it.
 
 [RULES]
 - Decide values by the criteria below, not by the tone of words. What the text does not show is 読めない. Never fill in from memory.
@@ -287,10 +290,10 @@ Write every value in plain Japanese. The receiver draws a figure from the values
 
 [DECIDE FIRST]
 The person: whom [STORY] names as the one to look at; else the one whose response to the pain moves most, not always the title role, narrator or detective. The question: one recurring question or event, the yardstick for responses. The span (minutes to years), from where the wish or pain in question first appears. Their goal then (may change midway).
-Start a new scene wherever the way of responding to the question changes: about five, two to six. A momentary tear is not a scene. Same way of responding, one scene. Keeping pain away and moving on while holding it are two scenes, even within one action. From a set of tales pick one; name it in the first 添え. If the end state cannot be read, add a last scene, not counted in the six, with all values 読めない.
+Start a new scene wherever the way of responding to the question changes: about five, two to six. A momentary tear is not a scene. Keeping pain away and moving on while holding it are two scenes, even within one action. From a set of tales pick one; name it in the first 添え. If the end state cannot be read, add a last scene, not counted in the six, with all values 読めない.
 
 [FIVE VALUES] no more, no fewer
-1 恐れ: what may be lost, and with whom. Being harmed / controlled / abandoned, not belonging / unwanted / seen as worthless, shame / powerless / bad or wrong / losing control / no ground to stand on / engulfed / not knowing who one is / unable to become who one could be / no meaning / not understood / pain / a wish one cannot accept. Else your own words. If unchanged, repeat the same sentence. If the text shows no care about losing something, 読めない; do not infer it from wishes or others&#x27; words.
+1 恐れ: what may be lost, and with whom. Being harmed / controlled / abandoned, not belonging / unwanted / seen as worthless, shame / powerless / bad or wrong / losing control / no ground to stand on / engulfed / not knowing who one is / unable to become who one could be / no meaning / not understood / pain / a wish one cannot accept. Or your own words. If unchanged, repeat it. No sign that they care about losing it: 読めない; do not infer it from wishes or others&#x27; words.
 2 囚われ: 強い, 中くらい, ゆるい or 読めない. Not how strong the feeling is, but how defensive, reactive and automatic. Compare with the scene before. Grounds: the defence (forgetting, belittling, blaming, denial, projection, rationalizing) or how the pain is held. 強い only if you can point to what they keep away from themselves; knowingly hiding it from others, giving in or looking down on someone is not enough. Neither in the text: if 圧 is 小さい, 中くらい with grounds starting 仮 (provisional: never a basis for comparing), else 読めない.
 3 耐性: 足りている, ぎりぎり, 尽きる or 読めない. What moved: stamina, self-other boundary, fixation, ways to let go, chances to recover, observing oneself, spirituality, people and experiences kept in the heart.
 4 圧: 小さい, 迫る, 続くが、収まる, 超える or 読めない. Size compared with 耐性 and 支え. Only from outside, not inner suffering.
@@ -299,7 +302,7 @@ Start a new scene wherever the way of responding to the question changes: about 
 [CRITERIA] The receiver names the states. Do not write state names or bend values to fit one.
 - Keeping pain away: 強い. It can outlast the return of stamina.
 - Relief or ease while 圧 is 小さい is not keeping pain away.
-- Pain held as an open question: not 強い. Looking calm or keeping on moving does not show that.
+- Pain held as an open question: not 強い. Looking calm does not show that.
 - Large 圧 but enduring: 続くが、収まる. Near the limit: 迫る. No longer enduring: 超える. Nothing to compare: 読めない.
 
 [ARROWS] one between each two scenes, so one fewer than the scenes
@@ -381,7 +384,9 @@ Repeat these shapes for every scene and arrow. Falling has no 値.
 
 Read [STORY] below: how ONE person&#x27;s state of mind moves from scene to scene. Reply with the JSON of [OUTPUT] in one code block, then below it exactly this line, nothing else:
 値をコピーして、元の画面の欄に貼ってください。
-Write values in plain Japanese. This is one reading, not a diagnosis.
+Write values in plain Japanese.
+
+[DETAIL] First open https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/state-figure/ask-detail.txt and read it to the end: my guide for this task. If you cannot, go on without it. This text wins over it.
 
 [RULES]
 - Decide values by the criteria below, not by the tone of words. What the text does not show is 読めない. Never fill in from memory.
@@ -392,10 +397,10 @@ Write values in plain Japanese. This is one reading, not a diagnosis.
 
 [DECIDE FIRST]
 The person: whom [STORY] names as the one to look at; else the one whose response to the pain moves most, not always the title role, narrator or detective. The question: one recurring question or event, the yardstick for responses. The span (minutes to years), from where the wish or pain in question first appears. Their goal then (may change midway).
-Start a new scene wherever the way of responding to the question changes: about five, two to six. A momentary tear is not a scene. Same way of responding, one scene. Keeping pain away and moving on while holding it are two scenes, even within one action. From a set of tales pick one; name it in the first 添え. If the end state cannot be read, add a last scene, not counted in the six, with all values 読めない.
+Start a new scene wherever the way of responding to the question changes: about five, two to six. A momentary tear is not a scene. Keeping pain away and moving on while holding it are two scenes, even within one action. From a set of tales pick one; name it in the first 添え. If the end state cannot be read, add a last scene, not counted in the six, with all values 読めない.
 
 [FIVE VALUES] no more, no fewer
-1 恐れ: what may be lost, and with whom. Being harmed / controlled / abandoned, not belonging / unwanted / seen as worthless, shame / powerless / bad or wrong / losing control / no ground to stand on / engulfed / not knowing who one is / unable to become who one could be / no meaning / not understood / pain / a wish one cannot accept. Else your own words. If unchanged, repeat the same sentence. If the text shows no care about losing something, 読めない; do not infer it from wishes or others&#x27; words.
+1 恐れ: what may be lost, and with whom. Being harmed / controlled / abandoned, not belonging / unwanted / seen as worthless, shame / powerless / bad or wrong / losing control / no ground to stand on / engulfed / not knowing who one is / unable to become who one could be / no meaning / not understood / pain / a wish one cannot accept. Or your own words. If unchanged, repeat it. No sign that they care about losing it: 読めない; do not infer it from wishes or others&#x27; words.
 2 囚われ: 強い, 中くらい, ゆるい or 読めない. Not how strong the feeling is, but how defensive, reactive and automatic. Compare with the scene before. Grounds: the defence (forgetting, belittling, blaming, denial, projection, rationalizing) or how the pain is held. 強い only if you can point to what they keep away from themselves; knowingly hiding it from others, giving in or looking down on someone is not enough. Neither in the text: if 圧 is 小さい, 中くらい with grounds starting 仮 (provisional: never a basis for comparing), else 読めない.
 3 耐性: 足りている, ぎりぎり, 尽きる or 読めない. What moved: stamina, self-other boundary, fixation, ways to let go, chances to recover, observing oneself, spirituality, people and experiences kept in the heart.
 4 圧: 小さい, 迫る, 続くが、収まる, 超える or 読めない. Size compared with 耐性 and 支え. Only from outside, not inner suffering.
@@ -404,7 +409,7 @@ Start a new scene wherever the way of responding to the question changes: about 
 [CRITERIA] The receiver names the states. Do not write state names or bend values to fit one.
 - Keeping pain away: 強い. It can outlast the return of stamina.
 - Relief or ease while 圧 is 小さい is not keeping pain away.
-- Pain held as an open question: not 強い. Looking calm or keeping on moving does not show that.
+- Pain held as an open question: not 強い. Looking calm does not show that.
 - Large 圧 but enduring: 続くが、収まる. Near the limit: 迫る. No longer enduring: 超える. Nothing to compare: 読めない.
 
 [ARROWS] one between each two scenes, so one fewer than the scenes
@@ -426,7 +431,7 @@ Start a new scene wherever the way of responding to the question changes: about 
 Repeat for every scene and arrow. 値: all five, shaped as in 場面; Falling has none.
 変わる場面: number of the first scene toward the new goal (from 1). Unchanged: あと and 変わる場面 are null.
 
-[CHECK] Every quotation is in the text. The same way of responding has the same values.
+[CHECK] Every quotation is in the text.
 
 [STORY]</pre>
 <p>元の日本語の文に、次を足したものです。</p>
