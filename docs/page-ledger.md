@@ -39,7 +39,7 @@
 | `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.040 | = | 随時更新中（ベータ版） | ○ | 1.038・01-01（+2） | - | - | 01-01・1.028（+13） | - | - |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | 12-30・1.040（+14） | 3 行 |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.053 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | - | - | 12-16・1.010（+43） | - | 63 行 |
-| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+9） | - | - | 12-22・1.010（+26） | 12-30・1.035 | 1 行 |
+| `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.036 | 1.035 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+10） | - | - | 12-22・1.010（+27） | 12-30・1.035（+1） | 69 行 |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.054 | = | 随時更新中（ベータ版） | ○ | 1.033・12-25（+21） | - | - | 12-22・1.006（+49） | 12-29・1.051（+3） | 94 行 |
 | `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.017 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+12） | 12-30・1.011（+6） | 1 行 |
 | `good-intentions.html` | 私は、良くしようとして、壊していないか — 良かれと思ってしたことが、裏目に出るとき | 1.003 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-29・1.003（+1） | - | - |
@@ -378,7 +378,7 @@
 | `creation-definition-en.html` | Definitions of Creation | = | Under construction | × | - | - | 1.015 | 15 行 |
 | `creation-definition-five-stages-en.html` | Telling Definitions of Creation and the Five Stages Apart by Name | = | Under construction | × | - | - | 1.009 | 16 行 |
 | `creation-framework-en.html` | Current State Analysis Framework for Creation: Seeing What Is Taking Shape in Five Words | = | Updated over time (beta) | ○ | 12-26 | - | 1.042 | 94 行 |
-| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | = | Updated over time (beta) | ○ | 12-26 | - | 1.034 | 1 行 |
+| `creation-framework-use-en.html` | How to Use the Current State Analysis Framework for Creation: Seeing What Is Happening Now, and Where, in Three Steps | ≠ | Updated over time (beta) | ○ | 12-26 | - | 1.034 | 69 行 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 | - | 1.057 | 167 行 |
 | `debt-shapes-en.html` | The Shape of Debt Across Code, Management, Mind and Comprehension | = | Under construction | × | - | - | 1.017 | 18 行 |
 | `decision-circle-en.html` | Seeing the Act of Deciding with a Circle and Two Axes (Provisional Idea 1) | = | Under construction | × | - | - | 1.004 | ○ |
