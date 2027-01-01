@@ -938,7 +938,7 @@ What is certain in the formula is that the border of the place where the inside 
 
 Two meanings overlap in the word vortex. One is the visible shape seen in the figure of Part 3, in which the points iterated forward close in on one point while turning (the vortex of the trajectory).
 
-The other is the vortex of the five stages of creation, a form kept while energy comes in and goes out. pjdhiro sees this one as close to what Prigogine called a dissipative structure (“[The course of the research](../cs/reader/research-history.html#仮説としての五段階)” (in Japanese)).
+The other is the vortex of the five stages of creation, a form kept while energy comes in and goes out. pjdhiro sees this one as close to what Prigogine called a dissipative structure (“[The course of the research](../cs/reader/research-history-en.html#the-five-stages-as-a-hypothesis)”).
 
 For example, the flame of a candle goes on standing in the same shape only while wax and air come in, and heat, light and the burnt gases go out. The contents keep being replaced, and only the form is kept.
 

@@ -444,7 +444,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-en.html",
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-en.html",
@@ -808,7 +808,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/about-en.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
@@ -1452,13 +1452,8 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
-    "https://uminomae.github.io/project-design-theory/cs/sources.html",
-    "https://uminomae.github.io/project-design-theory/reader/creation-definition-five-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/creation-definition.html",
-    "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+    "https://uminomae.github.io/project-design-theory/cs/sources.html"
    ]
   },
   {
@@ -1476,6 +1471,32 @@
    "calls": []
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html",
+   "path": "cs/reader/creative-drivers-en.html",
+   "title": "What Drives Creation? (under construction) | Exploring Creation",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
+    "https://uminomae.github.io/project-design-theory/reader/beauty-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html",
+    "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
    "path": "cs/reader/creative-drivers.html",
    "title": "創造の駆動源は何？（工事中） | 創造の探索",
@@ -1487,7 +1508,6 @@
    "status": "draft",
    "version": null,
    "parents": [
-    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
@@ -1546,6 +1566,26 @@
    "calls": []
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/cs/reader/research-history-en.html",
+   "path": "cs/reader/research-history-en.html",
+   "title": "How the Research Has Gone: Where the Five Stages of Creation Came From, and How They Have Been Examined | Exploring Creation",
+   "lang": "en",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html",
+    "https://uminomae.github.io/project-design-theory/cs/sources.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-creation-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
    "path": "cs/reader/research-history.html",
    "title": "調査の経緯：創造の五段階は、どこから来て、どう調べられてきたか | 創造の探索",
@@ -1566,6 +1606,25 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html",
+   "path": "cs/reader/wave-vortex-en.html",
+   "title": "Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”? | Exploring Creation",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/quantum-field-theory-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
    "path": "cs/reader/wave-vortex.html",
    "title": "波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか | 創造の探索",
@@ -1578,7 +1637,6 @@
    "version": null,
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
@@ -3486,8 +3544,8 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
-    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
-    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/analogy-en.html",
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
@@ -4087,8 +4145,7 @@
    "status": "draft",
    "version": "1.011",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/cs/"
+    "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
@@ -4119,7 +4176,6 @@
    "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -4372,7 +4428,6 @@
    "version": "1.087",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -8457,6 +8512,7 @@
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when-en.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-love-en.html",
@@ -9367,7 +9423,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history-en.html",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/beauty-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
@@ -10341,7 +10397,7 @@
     "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
@@ -11821,7 +11877,7 @@
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/anshin-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
@@ -11971,7 +12027,6 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",
-    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -13969,6 +14024,7 @@
     "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
@@ -14297,7 +14353,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
@@ -17922,6 +17978,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex-en.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",

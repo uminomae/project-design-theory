@@ -81,7 +81,7 @@ Each of [the blind men in the parable](../reader/blind-men-elephant-en.html) is 
 
 Seen this way, a miss in an AI's answer is not in itself a reason to throw the answer away. One does not decide on one answer; one lines it up with other sides and looks.
 
-An example of actually lining up theories from many fields in this way is the "[Research history](../cs/reader/research-history.html)" of Exploring Creation (in Japanese).
+An example of actually lining up theories from many fields in this way is the "[How the Research Has Gone: Where the Five Stages of Creation Came From, and How They Have Been Examined](../cs/reader/research-history-en.html)" of Exploring Creation.
 
 ### Papers too are placed as scaffolding for viewpoints
 
@@ -302,8 +302,8 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <a id="kb-links"></a>This page is cut out from the following pages.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../cs/reader/research-history.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Research History: Where the Five Stages of Creation Came From, and How They Have Been Examined (in Japanese)</span><span class="reader-linkcard__sub">How theories from 30 fields were gathered with AI, lined up as sides, and checked again against the original sources.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/research-history.html</span></span>
+<a class="reader-linkcard glow-link" href="../cs/reader/research-history-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Research Has Gone: Where the Five Stages of Creation Came From, and How They Have Been Examined</span><span class="reader-linkcard__sub">How theories from 30 fields were gathered with AI, lined up as sides, and checked again against the original sources.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/research-history-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>

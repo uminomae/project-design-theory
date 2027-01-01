@@ -125,7 +125,7 @@ pjdhiro lays this flow over the stages of creation.
 
 <a id="pa-bundle"></a><strong>pjdhiro's view (translated by Claude):</strong> In terms of the stages of creation, the bundle as the flow that follows the vortex is both stability and a path toward stagnation.
 
-The five stages of creation are field, wave, edge, vortex and bundle. In terms of the situation, these are stability, change, collision, integration and a new stability ([Research history](../cs/reader/research-history.html#仮説としての五段階) (in Japanese) at [Exploring Creation](../cs/?lang=en)).
+The five stages of creation are field, wave, edge, vortex and bundle. In terms of the situation, these are stability, change, collision, integration and a new stability ([How the Research Has Gone: Where the Five Stages of Creation Came From, and How They Have Been Examined](../cs/reader/research-history-en.html#the-five-stages-as-a-hypothesis) at [Exploring Creation](../cs/?lang=en)).
 
 The point where words are born at a later stage can be read as corresponding to the vortex. Services that explain things gather those words into a flow and deliver them to many people. The bundle is a new stability, so the satisfaction is genuine and the flow continues for a long time. Precisely because it is stable, the flow repeats the same reading and also moves toward stagnation.
 

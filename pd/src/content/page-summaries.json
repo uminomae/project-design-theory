@@ -640,7 +640,16 @@
      "text": "創造は、何に動かされて起きるのか。「創造の探索」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "What Drives Creation?",
+    "overview": [
+     {
+      "text": "What moves creation to happen? After the form that the five stages of “Exploring Creation” describe, this reader looks at the driving source of creation from the inner side of a person, in the aspects of psychology, thinking and sensing. Under construction."
+     }
+    ],
+    "from": "description"
+   }
   },
   "cs/reader/five-stages.html": {
    "title": "創造の5段階 — 現在の定義",
@@ -667,7 +676,16 @@
      "text": "創造の五段階（場・波・縁・渦・束）は、pjdhiro の体験から来た仮説です。30 の分野に広げた調べ、原典の収集、一つずつの照合し直しまで、仮説がどう確かめられてきたかをたどります。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "How the Research Has Gone: Where the Five Stages of Creation Came From, and How They Have Been Examined",
+    "overview": [
+     {
+      "text": "The five stages of creation (field, wave, edge, vortex, bundle) are a hypothesis that came from pjdhiro’s own experience. This page follows how the hypothesis has been examined, from research spread over 30 fields, through the collecting of original sources, to re-checking the theories one by one."
+     }
+    ],
+    "from": "description"
+   }
   },
   "cs/reader/wave-vortex.html": {
    "title": "波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか",
@@ -676,7 +694,16 @@
      "text": "「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるのかを確かめる読み物。実証・解釈・推測を混ぜずに刻む。"
     }
    ],
-   "from": "description"
+   "from": "description",
+   "en": {
+    "title": "Vortices Between the Waves: Is the Universe Made of “Things” or of “Flow”?",
+    "overview": [
+     {
+      "text": "A reader that checks how far physics and the history of ideas support the intuition that “the universe is made of phenomena like vortices in the sea”, marking off what is verified, what is interpretation and what is conjecture without mixing them."
+     }
+    ],
+    "from": "description"
+   }
   },
   "cs/sources.html": {
    "title": "原典の台帳（材料の論文）",

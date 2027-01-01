@@ -35,6 +35,10 @@ PAGES = {
     "wave-vortex": "evidence/themes/TH-001-wave-vortex-ontology/READER-wave-vortex.md",
     "research-history": "evidence/themes/TH-002-research-history/READER-research-history.md",
     "creative-drivers": "evidence/themes/TH-003-creative-drivers/READER-creative-drivers.md",
+    # 英語版（#296）。名は日本語版の名に -en を付ける。組があるページだけ、日英の行き来を出す
+    "wave-vortex-en": "evidence/themes/TH-001-wave-vortex-ontology/READER-wave-vortex-en.md",
+    "research-history-en": "evidence/themes/TH-002-research-history/READER-research-history-en.md",
+    "creative-drivers-en": "evidence/themes/TH-003-creative-drivers/READER-creative-drivers-en.md",
 }
 PAGE_KEYS = ["title", "description", "h1", "subtitle", "issue", "banner", "footer", "role", "dita_type", "dita_note"]
 

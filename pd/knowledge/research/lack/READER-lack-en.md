@@ -131,7 +131,7 @@ This is the place to read the book by Riso and Hudson touched on in this page yo
 
 </div>
 
-A reading of the same chapter from the side of what drives creation is in the Exploring Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "What Is the Enneagram?".
+A reading of the same chapter from the side of what drives creation is in the Exploring Creation reader "[What Drives Creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers-en.html#cd-self-search)". What kind of classification the Enneagram is is summarized in "What Is the Enneagram?".
 
 </details>
 
