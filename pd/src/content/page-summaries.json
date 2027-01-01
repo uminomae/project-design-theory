@@ -1573,7 +1573,20 @@
      "label": "今の答え",
      "text": "創造の現状分析フレームワークは、物事が生まれる動きを、場・波・縁・渦・束の五つの語で見る、pjdhiro の思考の枠組みです。このうちの縁は、異質なものが出会い、ぶつかる境目を指します。 設計で困っている所には、「変えたい、けれど、変えたくない」のような、ぶつかりがあります。それを縁として一文で書くと、パターンを探す手がかりになります。 見つけたパターンが合うかどうかは、渦で確かめます。ぶつかった二つが、見分けられるまま、一つとして働くかを見ます。 ガンマたち四人がまとめた 23 のパターンは、プログラムの設計のためのものです。このページでは、資料や目次のような情報の整理にも、同じ見方を当ててみます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Using the Current State Analysis Framework for Creation: Design Patterns for Information",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "A design pattern gives a name to a pair: a design problem met again and again, and a way of solving it. Even if one remembers the names, the names do not tell which of them fits the trouble in front of one. How can one search for a pattern from the side of the trouble?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The Current State Analysis Framework for Creation is pjdhiro's framework of thinking, which looks at the movement by which things come into being with five words: field, wave, edge, vortex and bundle. Of these, the edge points to the border where different things meet and collide. Where one is stuck in a design, there is a collision, such as \"I want to change it, but I do not want to change it\". Writing it as an edge, in one sentence, gives a clue for finding a pattern. Whether the pattern found fits is checked with the vortex. One looks at whether the two that collided work as one while remaining distinguishable. The 23 patterns brought together by Gamma and three others are for the design of programs. This page tries applying the same way of seeing to organizing information as well, such as documents and tables of contents."
+     }
+    ]
+   }
   },
   "reader/creation-framework-use.html": {
    "title": "創造の現状分析フレームワーク（やり方）",
@@ -2924,7 +2937,20 @@
      "label": "今の答え",
      "text": "読んだのは、Disciplined Agile・ICB4・Praxis Framework・Essence・PM²・DS-120・「プロジェクト憲章の作成」の七つです。書かれた深さは、ガイドごとに違いました。Disciplined Agile は、心理的安全性を短く定義し、育てる手立てを挙げています。ICB4 は、この語を使わずに、意見を言える場の条件と、行動の指標を書いています。Praxis は、変革の頁に語を一度置き、恐れや弱みを、対立やチームのつまずきの因として書いています。Essence は、チームが着いた状態を確かめる項目に、信頼と率直さを置いています。PM² は、終わりに気持ちの区切りを支えることを、終結の段階の目的に入れています。DS-120 は、聞き取りの場面で、人が何を避けたくて話しにくくなるかを書いています。「プロジェクト憲章の作成」は、期待と価値観を話し合う手順を持っています。 「心理的安全性とは」の読みとは、罰せられないことだけで終わらせない所や、信頼を土台に置く所が合います。心の守りがどう働くか、心理的安全性が途中でどう揺れるか、同じ呼びかけが人によってどう違って聞こえるかは、読んだ範囲では見当たりませんでした。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How Far Do Project Guides Write About the Side of the Mind?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In guides on how to run projects, words such as \"psychological safety\", \"trust\" and \"fear of conflict\" appear. Are those words placed there as names only? Or are their meaning, how to behave, and why things turn out that way written as well?"
+     },
+     {
+      "label": "Current answer",
+      "text": "What was read is seven guides: Disciplined Agile, ICB4, the Praxis Framework, Essence, PM², DS-120 and \"Creating a Project Charter\". The depth of the writing differed from guide to guide. Disciplined Agile defines psychological safety briefly and lists strategies for nurturing it. ICB4, without using this term, writes the conditions of a setting where people can state opinions, and indicators of behavior. Praxis places the term once, on its page about change, and writes of fear and weakness as causes of conflict and of teams stumbling. Essence places trust and openness among the items for checking the state a team has arrived at. PM² includes supporting closure of feelings at the end among the purposes of its closing phase. DS-120 writes, for the scene of interviewing people, what they want to avoid and so become less willing to talk. \"Creating a Project Charter\" has procedures for talking over expectations and values. What fits with the reading in \"What Is Psychological Safety\" is that they do not stop at not being punished, and that they place trust as the ground. How the protections of the mind work, how psychological safety wavers along the way, and how the same call sounds different to different people were not found within what was read."
+     }
+    ]
+   }
   },
   "reader/heart-sutra.html": {
    "title": "般若心経とは",
@@ -4571,7 +4597,20 @@
      "label": "今の答え",
      "text": "まだ、どのページにも当てていないので、答えはありません。見るための道具として、十の観点と五つの記号のチェックシートを叩き台で作りました。公的な基準（教科書の検定基準と、講座・課程の指定・認定の基準）を土台にし、そのまま使えない所を、このサイトが独自に直しました。直した所はこのサイトの独自の基準で、公的な基準そのものではありません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "A Checklist for Evaluating This Site's Pages as Teaching Material",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Are the pages of this site suitable as teaching material for training the Fundamental Competencies for Working Persons?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The checklist has not yet been applied to any page, so there is no answer. As a tool for looking, a checklist of ten viewpoints and five marks was made as a draft to work from. It is based on public standards (the authorization standards for textbooks, and the standards for designating and recognizing courses and programs), and where they could not be used as they are, this site changed them on its own. The changed parts are this site's own standards, not the public standards themselves."
+     }
+    ]
+   }
   },
   "reader/meeting.html": {
    "title": "会議とは",
@@ -4767,7 +4806,20 @@
      "label": "今の答え",
      "text": "このページが照らした枠組みの原典は、組織・業績・市場のどこを見るかを定めていました。照らした中で、使ったときの効き目を実験で確かめたのは一本で、結果は判断を誤らせる向きでした。ほかは、原典の確かめ方、理論の予測の検証、手順の試み、原則と業績の結びつきのメタ分析、批判を引いた総説でした。そこで、枠組みは、進め方を決める前と進めている途中に、状況の見立てに見落としが無いかを点検するために使い、結論は、手法の論文が書いた条件と、その現場の様子で確かめる、という案をこのページは置きます。この使い方そのものを確かめた論文は、まだ見つけていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "When and How to Use the Analytical Frameworks of Management Studies",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When reading the situation of a project, when and how should the analytical frameworks of management studies be used?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The original sources of the frameworks this page checked settle which parts of an organization, its performance or its market to look at. Among those checked, only one paper tested by experiment the effect of using a framework, and its result was in the direction of misleading judgment. The others were the way an original source checked itself, a test of a theory's predictions, a trial of a procedure, a meta-analysis of the link between principles and performance, and a review citing criticisms. So this page sets out the following idea: use frameworks, before deciding the way of proceeding and while proceeding, to check whether anything has been overlooked in reading the situation, and confirm the conclusions with the conditions written in the papers on methods and with how things are in the place itself. No paper that tested this way of using them has been found yet."
+     }
+    ]
+   }
   },
   "reader/method-stages.html": {
    "title": "メンバーの自我の発達段階から、進め方をデザインする",
@@ -5364,7 +5416,20 @@
      "label": "今の答え",
      "text": "ソフトウェアの設計には、口の形が違うものの間に部品を一つ入れて、両方をそのまま使えるようにする方法があります。アダプターと呼ばれるデザインパターンです。 プロジェクトでは、この部品に当たるものとして、対応の表を置けます。片方の言葉が、もう片方の何に当たるかを書いた表です。 表を支えているのは、二つの見方です。両側が、同じ一つのものを違う所から見ているなら、群盲象を評す、の形です。別々のものの間で、つながり方が重なって見えるなら、構造類似の形です。どちらでもなければ、表は作れません。 つながっても、出てきた答えが正しいとは限りません。当たらない所を挙げ、小さく通して確かめるところまでが、このやり方です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "A Design Pattern for Projects: Adapter",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "People whose words and ways of seeing differ gather in a project. Sometimes one also wants to borrow knowledge from another field. To connect them without rewriting either side, what should be designed?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a design pattern (in Japanese) called Adapter. In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that writes what the words of one side correspond to on the other side. Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of the blind men and the elephant (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of structural similarity (in Japanese). If it is neither, the table cannot be made. Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through."
+     }
+    ]
+   }
   },
   "reader/project-pattern-facade.html": {
    "title": "プロジェクトのデザインパターン：ファサード",

@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 creation-framework-patterns-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdPractice：設計の困りごとに合うデザインパターンを探すため、見る範囲を決める・縁を一文で書く・表を引く・渦で確かめる・気づきを置く、の五つの手順を順に進む">
     <title>創造の現状分析フレームワークの使い方：情報のデザインパターン | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="設計で困ったときに、いま何と何がぶつかっているかを五つの語（場・波・縁・渦・束）で見て、合いそうなデザインパターンを探すやり方。五つの手順と二つの例、GoF の 23 のパターンを困りごとから引く表を置いています。">
@@ -85,6 +88,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="creation-framework-patterns.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="creation-framework-patterns-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

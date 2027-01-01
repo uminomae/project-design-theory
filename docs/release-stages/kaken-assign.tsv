@@ -224,6 +224,7 @@ page	witness	01020	reader/witness.html	目撃者（sākṣin）の語の来歴�
 page	witness-and-code	60010 60050 61030 61050	reader/witness-and-code.html	反射の塔と不動点（ソフトウェア・情報学基礎論）・自己の模型（知能情報学・知能ロボティクス）
 page	witness-and-code-en	-	reader/witness-and-code-en.html	英語版
 page	material-checklist	-	reader/material-checklist.html	評価の物差し（教材としての評価チェックシート。測った結果ではない）
+page	material-checklist-en	-	reader/material-checklist-en.html	英語版
 page	site-evaluation	-	reader/site-evaluation.html	測った結果の並び
 page	soft-skills	10020	reader/soft-skills.html	非認知のスキルの呼び名と測り方（性格の測定・労働経済学）
 page	stages-defense	10030 10020	reader/stages-defense.html	段階と防衛
@@ -231,8 +232,10 @@ page	stages-defense-en	-	reader/stages-defense-en.html	英語版
 page	method-design	07060 60050	reader/method-design.html	どの管理手法を採るかの総論（組織の形を環境に合わせる組織論の流れ・プロジェクトの手法の系譜・組み合わせる見方・状況の見立て・経営学の分析の枠組みの使いどころ）
 page	method-design-en	-	reader/method-design-en.html	英語版
 page	method-frameworks	07060 60050	reader/method-frameworks.html	経営学の分析の枠組み（7S・バランスト・スコアカード・ブルーオーシャン・BCG マトリクス・PESTEL・破壊的な技術・ジョブ理論・エフェクチュエーション）の原典と検証の論文を並べ、プロジェクトの状況の見立ての点検に使う使い方
+page	method-frameworks-en	-	reader/method-frameworks-en.html	英語版
 page	situation-analysis	07060	reader/situation-analysis.html	現状分析の手法（PESTEL・ファイブフォース・7S・SWOT・プロダクト・ポートフォリオ）を、何を見るかで分けて並べ、SWOT の成り立ちを史料の論文で確かめ、心理の現状分析の一事例へつなぐ
 page	guides-mind	07060 60050 10010	reader/guides-mind.html	プロジェクトの管理のガイドが、心理的安全性・信頼をどこまで書いているか（経営学・ソフトウェア・社会心理学）
+page	guides-mind-en	-	reader/guides-mind-en.html	英語版
 page	method-stages	07060 60050 10020	reader/method-stages.html	プロジェクトの管理手法の論文（CPM・アジャイルの実証・合う場）と、成人の発達段階の記述を並べた部品の組み方
 page	method-stages-en	-	reader/method-stages-en.html	英語版
 page	method-conditions	07060 60050	reader/method-conditions.html	プロジェクトの管理手法（CPM・クリティカルチェーン・アジャイル・スクラム・カンバン・リーン・ハイブリッド）とその選び方の枠組み（合う場・カネヴィン・厄介な問題）の適用条件を、論文の記述で並べたもの
@@ -439,6 +442,7 @@ page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念
 page	shape-of-debt-en	-	reader/shape-of-debt-en.html	英語版
 page	project-pattern-state-howto	-	reader/project-pattern-state-howto.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が決まってから当てる）
 page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェクトのデザインパターン：アダプター（やり方・工事中。区分は中身が入ってから当てる）
+page	project-pattern-adapter-en	-	reader/project-pattern-adapter-en.html	英語版
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
 page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目次（行き先だけなので区分に当てない）
@@ -449,6 +453,7 @@ page	state-loop-cases	-	reader/state-loop-cases.html	二つの物語で、心の
 page	state-figure	-	reader/state-figure.html	心の状態遷移を描く（道具。主に扱う小区分は置かない）
 page	project-pattern-state	-	reader/project-pattern-state.html	転送のページ（心の動きを、状態の移り変わりで見るへ）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
+page	creation-framework-patterns-en	-	reader/creation-framework-patterns-en.html	英語版
 page	asis-tobe-loops	80010	reader/asis-tobe-loops.html	As-Is/To-Be の線の途中でずれに気づく点と三つの輪の図・デザインの方法の作り方
 page	asis-tobe-loops-en	-	reader/asis-tobe-loops-en.html	英語版
 page	design-words	-	reader/design-words.html	デザインルールとかデザインパターンとか、言葉をどう使い分けるの？（言葉の一覧・工事中。区分は当てない）

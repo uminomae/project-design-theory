@@ -1189,6 +1189,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：アダプターの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/project-pattern-adapter/READER-project-pattern-adapter-en.md",
+        ROOT / "scripts/reader-project-pattern-adapter-en-template.html",
+        ROOT / "reader/project-pattern-adapter-en.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：ファサード（やり方・工事中・noindex・2026-12-24）
         ROOT / "knowledge/research/project-pattern-facade/READER-project-pattern-facade.md",
         ROOT / "scripts/reader-project-pattern-facade-template.html",
@@ -1249,6 +1256,13 @@ PAGES = [
         ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md",
         ROOT / "scripts/reader-creation-framework-patterns-template.html",
         ROOT / "reader/creation-framework-patterns.html",
+        "flow",
+    ),
+    (
+        # 創造の現状分析フレームワークの使い方：情報のデザインパターンの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/creation-framework-patterns/READER-creation-framework-patterns-en.md",
+        ROOT / "scripts/reader-creation-framework-patterns-en-template.html",
+        ROOT / "reader/creation-framework-patterns-en.html",
         "flow",
     ),
     (
@@ -1537,6 +1551,13 @@ PAGES = [
         ROOT / "knowledge/research/flow-patterns/READER-method-frameworks.md",
         ROOT / "scripts/reader-method-frameworks-template.html",
         ROOT / "reader/method-frameworks.html",
+        "flow",
+    ),
+    (
+        # 経営学の分析の枠組みを、いつ・どう使うかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/flow-patterns/READER-method-frameworks-en.md",
+        ROOT / "scripts/reader-method-frameworks-en-template.html",
+        ROOT / "reader/method-frameworks-en.html",
         "flow",
     ),
     (
@@ -2174,6 +2195,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのガイドは、心の側をどこまで書いているかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/guides-mind/READER-guides-mind-en.md",
+        ROOT / "scripts/reader-guides-mind-en-template.html",
+        ROOT / "reader/guides-mind-en.html",
+        "flow",
+    ),
+    (
         # 共感を、人間関係のスキルにつなぐ（工事中・アダプタ）。概念ページ「共感とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
         ROOT / "knowledge/research/empathy/READER-empathy-interpersonal.md",
         ROOT / "scripts/reader-empathy-interpersonal-template.html",
@@ -2406,6 +2434,13 @@ PAGES = [
         ROOT / "knowledge/research/material-checklist/READER-material-checklist.md",
         ROOT / "scripts/reader-material-checklist-template.html",
         ROOT / "reader/material-checklist.html",
+        "flow",
+    ),
+    (
+        # 教材としての評価チェックシートの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/material-checklist/READER-material-checklist-en.md",
+        ROOT / "scripts/reader-material-checklist-en-template.html",
+        ROOT / "reader/material-checklist-en.html",
         "flow",
     ),
     (

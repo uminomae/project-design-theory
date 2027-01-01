@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://uminomae.github.io/project-design-theory/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://uminomae.github.io/project-design-theory/assets/ogp/design-flow.png</image:loc>
@@ -450,7 +450,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -604,6 +604,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
@@ -735,7 +740,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/effectuation-en.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -951,6 +956,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/guide-praxis.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/guides-mind-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1354,6 +1364,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/material-checklist-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/material-checklist.html</loc>
     <lastmod>2026-12-29</lastmod>
     <priority>0.5</priority>
@@ -1395,11 +1410,16 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/method-design-en.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/method-design.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
@@ -1554,8 +1574,13 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1625,7 +1650,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1840,7 +1865,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

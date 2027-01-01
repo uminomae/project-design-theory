@@ -23,6 +23,7 @@ conflict	649a1b567fbd3d9dd12353c3747718f5115afd0c	1.017	2026-12-29
 creation-definition	c3e66a1aef19acb184b08db7ff4a70a17b764b03	1.015	2026-12-29
 creation-definition-five-stages	d726a0635ebd4b3b1d7434d603cff8da5b9b95da	1.009	2026-12-29
 creation-framework	0d6c2ea48936be486a4b46f7727e04f776b7a11e	1.042	2026-12-27	履歴から：英語版を足した commitが起点
+creation-framework-patterns	4a8d2de75c082f0524459de3ec05277109e1cc97	1.003	2027-01-01
 creation-framework-use	d856eebce80c38ca7f7616e456e01b8ee84c0e51	1.034	2026-12-27	履歴から：英語版を足した commitが起点
 creative-thinking	2f6ccb63e30dcd860f8efa5cbe2592bcbdaa9da3	1.057	2026-12-18	履歴から：英語版を足した commitが起点
 debt-shapes	c0687f485ba0ade6405053bb71ee55a67d887c98	1.017	2026-12-29
@@ -46,6 +47,7 @@ fundamental-theorem-of-algebra-analogy	32a96e4bd291372b0e748ba32ff631a941ca69de	
 good-self-destruction	4082471f462fbdcf7ffde1eb8aa5b77f3cde9cfb	1.038	2026-12-29
 gravity-love	285223fe04e4599afcd2d6f6afafb68311b957b8	-	2026-12-26	履歴から：日英を同じ commit で直した所。手書きの HTML が正本
 gravity-well	4ef87768ee4faaca0972b0dfa0a0cfc2f881cca9	1.059	2026-12-29
+guides-mind	91f1cc506257ec0a89482a77d5c9e3724f026635	1.006	2027-01-01
 heart-sutra	17969d94bd182878bfaf6628c056a396665baba0	1.039	2026-12-29
 human-information-processing	05a951dccad7a33628dafe46f23daab8684b6579	1.013	2026-12-29
 influences	991e201c8ebfbefa5907e44a82fef04b36d7cab9	1.041	2026-12-27	履歴から：英語版を足した commitが起点
@@ -83,11 +85,13 @@ love-driven-dev-refs	b776f2d3a971d0aba86388262f268134fe614b60	1.029	2026-12-23	�
 love-trajectory	b54f19909ca431e4cbd3b60dcd19e955807577b3	1.047	2026-12-29
 man	cbfc711d5491bb6959e95b2167b69490a43440e6	1.045	2026-12-29
 management-drivers	6c6e0d4cd01096d8a7db9006e5c1e7b671cfcf97	1.040	2026-12-26	履歴から：英語版を足した commitが起点
+material-checklist	e75ced03d9896b1d8b6b850d306eeb8a4183d657	1.034	2027-01-01
 meeting	bf62069fa02aaf5cd8aa7dfab93e61d6f67dd4d6	1.020	2026-12-29
 metadesign	64e61847f5881c217b6126621afc0df6f045470f	1.015	2026-12-29
 metadesign-names	2ddeb3cb52845588e613879aa140534158d06faf	1.010	2026-12-29
 method-conditions	12ace63706b185f61b5d9a457cc0c9b2fe040cda	1.039	2026-12-29
 method-design	c26b480c3892806f7dae9a26cd86ce55766f75b1	1.049	2026-12-29
+method-frameworks	b8b6513bea5ee942026307429ee8a65eb2e2d514	1.031	2027-01-01
 method-stages	6e0b6a8aaa85604d3362d5a79b8eae0696c8db33	1.056	2026-12-29
 mintzberg-schools	02cb3ae933d028b3ac660af5b2afc7c736993b9f	1.042	2026-12-25	履歴から：英語版を足した commitが起点
 negative-capability	3ebea7e502c2beb30e14a58c8712d6f8f88faf79	1.042	2026-12-29
@@ -96,6 +100,7 @@ ninja-mind	dc9613cf92739207c0f0964ebd8cd21037613199	1.025	2026-12-29
 no-road-ahead	7b00cc950dacaf4e2ab17a846a7f9878a86aa809	1.060	2026-12-29
 nonaka-complement	9fff1c57a9c9aca825f624722fa76432512f86d0	1.077	2026-12-29
 peirce-love-abduction	7a1a36d2fcfc79758adbf33dab0c5c8158e2730d	1.075	2026-12-29
+project-pattern-adapter	78f82b4f9ee2ac1a3612aa06a06d0f97161b8c36	1.014	2027-01-01
 project-word-misreadings	31863c0577bd591bc3e28f055e23511ab1fa3845	1.009	2026-12-29
 protected-holes	0bdf8929a1df5fadc452bf11aabcc199d36aaf95	1.058	2026-12-29
 psyche-asis	16c6781c598a7e5ea31e3c9f2784457d9b414f07	1.320	2026-12-31

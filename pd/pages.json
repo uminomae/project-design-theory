@@ -2135,7 +2135,7 @@
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-input-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
@@ -3270,6 +3270,20 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns-en.html",
+   "path": "pd/reader/creation-framework-patterns-en.html",
+   "title": "Using the Current State Analysis Framework for Creation: Design Patterns for Information | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": []
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-patterns.html",
    "path": "pd/reader/creation-framework-patterns.html",
    "title": "創造の現状分析フレームワークの使い方：情報のデザインパターン | Project Design",
@@ -3279,7 +3293,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [],
    "calls": []
   },
@@ -4299,7 +4313,7 @@
     "https://uminomae.github.io/project-design-theory/reader/kousou.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/saintification-en.html"
@@ -5754,6 +5768,45 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/guides-mind-en.html",
+   "path": "pd/reader/guides-mind-en.html",
+   "title": "How Far Do Project Guides Write About the Side of the Mind? | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+   ],
+   "adapts": {
+    "hub": "How far each writes about the side of the mind",
+    "members": [
+     "Disciplined Agile（PMI）",
+     "ICB4（IPMA）",
+     "Praxis Framework",
+     "Essence（OMG）",
+     "PM²（欧州委員会）",
+     "DS-120（デジタル庁）",
+     "プロジェクト憲章の作成（総務省）",
+     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"
+    ],
+    "ground": {
+     "kind": "same-object",
+     "note": "It is read that the guides and &quot;What Is Psychological Safety&quot; speak of the same thing, whether people can state opinions and errors in a setting of work, the guides looking at the conditions of the setting and ways of behaving and this site at the workings of fear and protection"
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
    "path": "pd/reader/guides-mind.html",
    "title": "プロジェクトのガイドは、心の側をどこまで書いているか | Project Design",
@@ -5763,7 +5816,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html"
@@ -8957,6 +9010,22 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/material-checklist-en.html",
+   "path": "pd/reader/material-checklist-en.html",
+   "title": "A Checklist for Evaluating This Site's Pages as Teaching Material | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
    "path": "pd/reader/material-checklist.html",
    "title": "教材としての評価チェックシート | Project Design",
@@ -8966,7 +9035,7 @@
    "authorship": "claude-own",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
@@ -9248,9 +9317,9 @@
     "https://uminomae.github.io/project-design-theory/reader/design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/guides-mind.html",
+    "https://uminomae.github.io/project-design-theory/reader/guides-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
@@ -9580,6 +9649,22 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html",
+   "path": "pd/reader/method-frameworks-en.html",
+   "title": "When and How to Use the Analytical Frameworks of Management Studies | Project Design",
+   "lang": "en",
+   "knowledgeType": "test",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/method-design.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
    "path": "pd/reader/method-frameworks.html",
    "title": "経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | プロジェクトデザイン",
@@ -9589,7 +9674,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
@@ -10561,6 +10646,35 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
+   "path": "pd/reader/project-pattern-adapter-en.html",
+   "title": "A Design Pattern for Projects: Adapter | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/analogy.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
+    "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-design-patterns.html",
+    "https://uminomae.github.io/project-design-theory/reader/structural-similarity.html",
+    "https://uminomae.github.io/project-design-theory/reader/theory-frame.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
    "path": "pd/reader/project-pattern-adapter.html",
    "title": "プロジェクトのデザインパターン：アダプター | Project Design",
@@ -10570,7 +10684,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -11173,7 +11287,7 @@
     "https://uminomae.github.io/project-design-theory/reader/life-drivers.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability-en.html",
     "https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html",
@@ -12885,7 +12999,7 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop-en.html",

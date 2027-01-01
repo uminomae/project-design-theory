@@ -15318,6 +15318,83 @@
         }
       ]
     },
+    "method-project-pattern-adapter-en": {
+      "about": "method-project-pattern-adapter の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "As a table that quickly takes away the frustration of not being understood",
+          "use": "Step 1 can be started just by writing one's own words and the other person's words, without thinking of how to rephrase them"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "As a means of getting hold of the other side's words first and getting one's own request through",
+          "use": "It can be used as a memo for grasping, before the exchange, what the other side needs to have in hand in order to go on to the next thing (a question of step 1)"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "As a rule that makes everyone's words the same and does away with misunderstandings",
+          "use": "When everyone holds the table as one and the same thing, then if there is a disagreement they can look at the table and check before blaming anyone"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "By whether the words on the left and right are matched accurately, and whether it agrees with the definition of Adapter in software",
+          "use": "The question of step 4, which lists the places that do not correspond, can be used as a yardstick for checking how rough the table is"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "As a method for moving quickly and surely toward results with people in different positions",
+          "use": "The way of proceeding in step 5, trying just one case, seeing whether it agreed with what actually happened and correcting the table, can be put into a work plan as it is"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "Picks up the point that the words of neither side are rewritten, and reads it as a way of valuing both ways of seeing equally",
+          "use": "Whether the people of the two sides can each recognize their own words (a question of step 3) can be used as material for talking over whether the table leans to one side"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "Reads the table of correspondence as part of a relation between people that takes in not only words but also interests and fears",
+          "use": "The table of the three boundaries (in “Situations where Adapter is not enough”) can be used as a clue for telling whether to place a table or to talk first"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "Reads the words on the left and right, and also the division into the same thing or separate things, as cuts that people have made",
+          "use": "When the same example can be read both as the blind men and the elephant and as structural similarity, it can be used as a clue for lining up both tables without settling on one"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "Takes the two sides as appearances of what was one activity from the start, and sees the table as something placed in between for a while",
+          "use": "It can be used as a way of seeing that watches over how the words of the two sides change, without hurrying to decide the first of the held questions (how long it is good to keep the table in between)"
+        }
+      ]
+    },
     "method-project-pattern-state": {
       "about": "やり方のページが段階ごとにどう読まれそうか。二つの列は Claude の推測で、言葉の受け取られ方（words）とは別の組。まとめのページには出さない",
       "page_check": "none",

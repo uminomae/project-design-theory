@@ -225,7 +225,7 @@ The fine-grained knowledge for actually doing it is in "[The Fine-Grained Knowle
 
 - [What Is Decision-Making](decision-making.html) (in Japanese): a concept page that looks at how deciding has been described in research
 - [How Far Do the Ideas of Management Studies Work?](management-drivers-en.html)
-- [When and How to Use the Analytical Frameworks of Management Studies](method-frameworks.html) (in Japanese)
+- [When and How to Use the Analytical Frameworks of Management Studies](method-frameworks-en.html)
 - [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html)
 - [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html)
 - [What Is Kōsō (Conceiving)](kousou.html) (in Japanese)

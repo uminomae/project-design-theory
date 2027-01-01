@@ -228,6 +228,9 @@
   "reader/creation-framework-en.html": [
    "class"
   ],
+  "reader/creation-framework-patterns-en.html": [
+   "operations"
+  ],
   "reader/creation-framework-patterns.html": [
    "operations"
   ],
@@ -413,6 +416,9 @@
   ],
   "reader/gravity-well.html": [
    "class"
+  ],
+  "reader/guides-mind-en.html": [
+   "interface"
   ],
   "reader/guides-mind.html": [
    "interface"
@@ -672,6 +678,9 @@
   "reader/management-drivers.html": [
    "tests"
   ],
+  "reader/material-checklist-en.html": [
+   "tests"
+  ],
   "reader/material-checklist.html": [
    "tests"
   ],
@@ -707,6 +716,9 @@
   ],
   "reader/method-design.html": [
    "operations"
+  ],
+  "reader/method-frameworks-en.html": [
+   "tests"
   ],
   "reader/method-frameworks.html": [
    "tests"
@@ -788,6 +800,9 @@
   ],
   "reader/project-management.html": [
    "class"
+  ],
+  "reader/project-pattern-adapter-en.html": [
+   "operations"
   ],
   "reader/project-pattern-adapter.html": [
    "operations"

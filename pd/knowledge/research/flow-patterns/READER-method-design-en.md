@@ -122,7 +122,7 @@ Papers on methods name conditions of people in rows of tables and in reports. Cy
 
 A page for a closer look: “<a href="method-stages-en.html">Designing the Way Forward from Members' Developmental Stages</a>” (it puts forward an idea for putting together the parts of the way of proceeding from the side of the people)
 
-A page that reads seven guides to ways of proceeding side by side, by how they write about a setting in which people can voice opinions: “<a href="guides-mind.html">How Far Project Guides Write About the Mind</a>” (in Japanese; under construction)
+A page that reads seven guides to ways of proceeding side by side, by how they write about a setting in which people can voice opinions: “<a href="guides-mind-en.html">How Far Project Guides Write About the Mind</a>”
 
 ### How to reach agreement with the people involved
 
@@ -148,7 +148,7 @@ The choice of a way of proceeding also changes what progress is measured by. Pat
 - **Measuring the difference from the plan in money**: earned value is a way of measuring delay and overspending by setting side by side the value of the work planned, the value of the work finished, and the cost spent. A paper of case studies writes that the results of earlier research on its effectiveness are divided (Bryde and colleagues, 2018, p.1 of the author manuscript). When the two cases were compared, the indicators showed problems from a very early stage even in the project that failed. A large part of the difference between the success and failure of the two projects lay in how the commissioning side responded to the indicators (p.19 of the author manuscript). The authors write that, if designed and operated correctly, it appears to work on problems arising from the divergence of interests between the commissioning side and the contracted side, while cautioning that with two cases the result cannot be generalized widely (p.27 of the author manuscript).
 - **Whether a difference is variation or something abnormal cannot be told from the indicator alone**: one paper points out that earned value alone cannot tell whether a departure from the plan is variation within the expected range that the project had from the start, or is due to an unexpected event. That paper depicted the uncertainty of a project by simulation and showed, with one example, a means of telling them apart (Acebes and colleagues, 2015, p.2 of the copy).
 - **Indicators for patterns that repeat and build**: in case studies of two companies developing with agile, in which indicators of the process were introduced and used, the basic factors were that data could be obtained and that the indicators fitted the way development proceeded (Ram and colleagues, 2019, p.1 of the copy). The paper writes that for the indicators to be used over a long time, effort should be put into having them trusted (p.10 of the copy). Only two companies were studied (p.9 of the copy).
-- **Not measuring by money alone**: management studies also has <a href="method-frameworks.html#mf-bsc" data-peek-remote>a framework that measures performance from four viewpoints</a> (in Japanese): finance, customers, business processes, and learning and growth.
+- **Not measuring by money alone**: management studies also has <a href="method-frameworks-en.html#mf-bsc" data-peek-remote>a framework that measures performance from four viewpoints</a>: finance, customers, business processes, and learning and growth.
 
 In reading the situation, one looks at what is to be called progress (the difference from the plan, what has been made and checked, the satisfaction of the people involved), and at who receives the measured result and how they respond.
 
@@ -162,9 +162,9 @@ Sources: [Bryde, Unterhitzenberger and Joby (2018)](https://doi.org/10.1016/j.ij
 
 <!--OPEN-->
 
-When reading a situation, the frameworks of analysis of management studies (7S, the BCG matrix and so on) may come to mind. Within the range consulted, the original sources of the frameworks set out where in a situation to look. Only one paper had tested by experiment the effect of using one, and its result was that <a href="method-frameworks.html#mf-bcg" data-peek-remote>the group shown the BCG matrix chose the less profitable option more often than the group not shown it</a> (in Japanese). The idea of using the frameworks as tools for checking what has been overlooked is on the next page.
+When reading a situation, the frameworks of analysis of management studies (7S, the BCG matrix and so on) may come to mind. Within the range consulted, the original sources of the frameworks set out where in a situation to look. Only one paper had tested by experiment the effect of using one, and its result was that <a href="method-frameworks-en.html#mf-bcg" data-peek-remote>the group shown the BCG matrix chose the less profitable option more often than the group not shown it</a>. The idea of using the frameworks as tools for checking what has been overlooked is on the next page.
 
-A page for a closer look: “<a href="method-frameworks.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (in Japanese; it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
+A page for a closer look: “<a href="method-frameworks-en.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (in Japanese; it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
 
 A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a>” (in Japanese)
 
