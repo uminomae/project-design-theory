@@ -512,6 +512,7 @@ page	naive-tdd-en	-	reader/naive-tdd-en.html	英語版
 page	state-loop-cases	-	reader/state-loop-cases.html	二つの物語で、心の状態の移り変わりを見る（記録・工事中。区分は中身が決まってから当てる）
 page	state-loop-cases-en	-	reader/state-loop-cases-en.html	英語版
 page	state-figure	-	reader/state-figure.html	心の状態遷移を描く（道具。主に扱う小区分は置かない）
+page	state-figure-stable	-	reader/state-figure-stable.html	心の状態遷移を描くの安定版（道具。主に扱う小区分は置かない）
 page	project-pattern-state	-	reader/project-pattern-state.html	転送のページ（心の動きを、状態の移り変わりで見るへ）
 page	creation-framework-patterns	-	reader/creation-framework-patterns.html	創造の現状分析フレームワークの使い方：情報のデザインパターン（やり方・工事中。区分は中身が固まってから当てる）
 page	creation-framework-patterns-en	-	reader/creation-framework-patterns-en.html	英語版
@@ -540,3 +541,4 @@ page	blind-men-elephant	01020 01010	reader/blind-men-elephant.html	仏典のた�
 page	blind-men-elephant-en	-	reader/blind-men-elephant-en.html	英語版
 page	saintification	10010 01010	reader/saintification.html	内発的動機と、良い意味だけが残った六つの言葉のつなぎ（Claude の読み・2026-12-24）
 page	saintification-en	-	reader/saintification-en.html	英語版
+page	love-adapter	-	reader/love-adapter.html	Love を、Love と呼びたいものにつなぐ（アダプタ・工事中。区分は中身が決まってから当てる）

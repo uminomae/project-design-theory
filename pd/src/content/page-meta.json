@@ -729,6 +729,9 @@
   "reader/loss-first.html": [
    "operations"
   ],
+  "reader/love-adapter.html": [
+   "interface"
+  ],
   "reader/love-driven-dev-en.html": [
    "class"
   ],

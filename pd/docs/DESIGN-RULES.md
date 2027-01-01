@@ -374,6 +374,8 @@ pjdhiro 指示（2026-10-24、ものの見方の広さスクリーナーの対�
 - 印に字を使わない。工事中・閉じるなど、絵だけで分かるものは絵（24×24 の線の SVG）にし、名前を `aria-label` と `title` に持たせる。右上の共通の部品も絵だけの形にする。主な操作と、絵だけでは行き先の分からないボタン（見本の小さな絵・青空文庫）は、短い字を残す。絵だけでは働きの分からないボタン（拡大・ダウンロード・やり直す）にも字を添え、こちらは枠を付けず、小さくして目立たせない。貼る欄には、何を貼るかを薄い字で書いておく。図の拡大は、窓の端まで使い、題の帯を重ねない。やり直しに要るボタンは、途中で隠さない
 - PC の幅は一画面に収め、左に入れる所、右に結果。900px 以下は縦に積む
 - 文責などの帯・版は窓の中。冒頭の「ざっくりいうと」・概要・目次・「ページの先頭へ」は置かない
+- 右上の共通の部品は ☰ だけにできる（`<html data-site-bar-nofind data-site-bar-noask>`・2027-01-01）
+- 「心の状態遷移を描く」だけの色・字・間・部品の決まりは `knowledge/research/state-figure/DESIGN-SYSTEM.md`（2027-01-01）
 - 実装：`scripts/reader-state-figure-template.html`・`src/styles/state-figure.css`・`src/reader-state-figure.js`
 
 ## 15. 右下の「ページの先頭へ」（`.page-top`・2026-12-01・#222）
@@ -538,7 +540,7 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 | 地 | 本文の上に重なるページ（HOME 以外）は、四つの後ろに淡い地を一枚敷く（`.site-bar--plate`） | 同上 |
 | Menu の中身 | `site-data.mjs` の `getMenuItems` の一つ。スライドの項目は HOME だけ（窓が HOME にしか無い） | 同上 |
 | JA/EN | repo の全ページで同じ決まり（2026-12-19）。英語版があるかは、日本語のページの head のメタデータ `<link rel="alternate" hreflang="ja">`・`hreflang="en"` の対が持つ（正本）。英語版のページにも同じ対を置く。対があるページには必ず JA/EN を出し、無いページには出さない。別のファイルの対は、雛形の `.lang-toggle` のリンクがあればそれを、無ければ頭の部品がメタデータから作る（`data-site-bar-lang="link"` は要らない）。ページの中で言語を替えるページは `<html data-site-bar-lang="query">`（`?lang=en` を付け替える）。英語版のファイルと alternate の対・JA/EN の行き先の食い違いは `scripts/check-lang-toggle.py` が見る | 同上・`scripts/check-lang-toggle.py` |
-| サイト内を探す | wiki を除く全ページ（wiki は Quartz の検索）。HOME は `#find-modal`、ほかは `<dialog>`。中は `ui/site-find.js` | 同上 |
+| サイト内を探す | wiki と、アプリの形の画面（§14a。Claude に質問する も置かない）を除く全ページ（wiki は Quartz の検索）。HOME は `#find-modal`、ほかは `<dialog>`。中は `ui/site-find.js` | 同上 |
 | JavaScript の無い画面 | 働かないボタンを出さない | HOME は `<noscript>`、ほかは JS が作る |
 
 どこから入るか：HOME は `index.html` の静的な HTML に `.site-bar` を付ける（動きは `app.js`）。読み物と訳は `reader-menu.js` が `site-bar.js` を読み、雛形の `.top-bar` を整えて使う。`.top-bar` の無いページは `site-bar.js` の `<script type="module">` を置けば作る。

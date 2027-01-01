@@ -233,7 +233,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="state-figure.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移を描く</span><span class="reader-linkcard__sub">物語の URL か文章を入れると、心の動きが一枚の図になる（工事中）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-figure.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態遷移を描く</span><span class="reader-linkcard__sub">物語の URL か文章を入れると、心の動きが一枚の図になる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-figure.html</span></span>
 </a>
 </div>
 

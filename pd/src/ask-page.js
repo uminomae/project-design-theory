@@ -151,6 +151,7 @@ function makeTrigger(extraClass) {
 
 // 置く。もう置いてあれば何もしない（wiki は頁を移るたびに呼ぶ）
 export function mountAskPage() {
+    if (document.documentElement.hasAttribute('data-site-bar-noask')) return; // 使う画面（アプリの形）では置かない（DESIGN-RULES §14a）
     if (document.querySelector('.ask-page__trigger')) return;
     const readerMenu = document.querySelector('.top-bar [data-menu-toggle]');
     const navToggler = document.querySelector('#kesson-topbar .navbar-toggler');

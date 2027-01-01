@@ -223,7 +223,7 @@ States and stages do not correspond one to one. The state sometimes changes with
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="state-figure.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Drawing the State Transitions of the Mind (in Japanese)</span><span class="reader-linkcard__sub">Put in the URL of a story, or a piece of writing, and the movement of the mind becomes one figure (under construction).</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-figure.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Drawing the State Transitions of the Mind (in Japanese)</span><span class="reader-linkcard__sub">Put in the URL of a story, or a piece of writing, and the movement of the mind becomes one figure.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/state-figure.html</span></span>
 </a>
 </div>
 
