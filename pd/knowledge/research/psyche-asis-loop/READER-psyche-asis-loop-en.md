@@ -238,7 +238,7 @@ At first it is easier to try it with a story. How to use it, and what to know be
 - **You want to give a name to the combination of values:** "[Giving names to states](state-loop-en.html#five-states)" (under construction) shows how to tell apart the states "as usual", "shaken", "protecting" and "holding".
 - **You want to see the movement in the example of a story:** go to "[Following the changes of the mind in two stories](state-loop-cases.html)" (in Japanese; under construction). What follows for Melos is in the chapter "[*Run, Melos!*](state-loop-cases.html#slc-melos)" of that page. It is placed on the figure of the current state, the goal and the outcome (As-Is/To-Be analysis).
 
-Other methods of current state analysis can be looked over in "[Contents: Analyzing the Current State of a Project](situation-analysis.html)" (in Japanese).
+Other methods of current state analysis can be looked over in "[Contents: Analyzing the Current State of a Project](situation-analysis-en.html)".
 
 ## Situations this way of writing does not cover well
 

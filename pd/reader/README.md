@@ -107,6 +107,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `self-realization.html` | `knowledge/research/self-realization/READER-self-realization.md`（自己実現とは・2026-11-28。語の来歴と、自己実現を「ありのままの自己が現実に現れること」と見る pjdhiro の見方を支える論。本文で確かめていない論は「調査中の論」の章に分けて置く） | flow（トップと同じ Menu。随時更新中（ベータ版）。index する） |
 | `self-realization-en.html` | `knowledge/research/self-realization/READER-self-realization-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `psychological-well-being.html` | `knowledge/research/psychological-well-being/READER-psychological-well-being.md`（心理的ウェルビーイングとは・2026-11-28。リフの六つの面が、どの理論の重なりから取り出されたかと、六つに分かれるかの確かめと批判。自己実現とはのリフの段から呼ぶ独立ページ） | flow（トップと同じ Menu。**工事中＝noindex**） |
+| `psychological-well-being-en.html` | `knowledge/research/psychological-well-being/READER-psychological-well-being-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `susumekata.html` | `knowledge/research/susumekata/READER-susumekata.md`（プロジェクトデザイン概論・2026-11-29・#218。題は初め「プロジェクトデザインの進め方」。学部生向けの概論。プロジェクト・プロジェクトマネジメント〔PMI〕・デザインの研究・心理学・科研費の審査区分を一次ソースでたどり、その重なる所にプロジェクトデザインを置く。このサイトの見方は「プロジェクトデザインとは」の章に、そうと分かる形で置く。モジュールは詳しく知りたい人の行き先として添える。HOME の「進め方」の節から各章へリンクする） | flow（トップと同じ Menu。**pjdhiro が見るまで noindex**。BreadcrumbList と Article〔hasPart に章〕の JSON-LD） |
 | `susumekata-en.html` | `knowledge/research/susumekata/READER-susumekata-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `kousou.html` | `knowledge/research/kousou/READER-kousou.md`（構想とは・2026-11-28。これまでの言われ方〔辞書・漱石・事業の研究〕→ 一旦の定義 → 発達段階ごとの読み〔推測〕→ 照らし合わせた面 → 駆動源が分かるまで分からない） | flow（トップと同じ Menu。随時更新中（ベータ版）。検索の対象の外＝noindex） |
@@ -331,6 +332,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-state.html` | 生成物でない転送のページ（2026-12-30）。中身を分けて移した先（手順は psyche-asis-loop.html、例は state-loop-cases.html など）へ、章の id ごとに送る。noindex・canonical は psyche-asis-loop.html |  |
 | `project-tdd.html` | `knowledge/research/project-tdd/READER-project-tdd.md`（テスト駆動開発を、「素朴なテスト駆動開発」につなぐ・アダプタ・題は仮・2026-12-28・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `project-tdd-en.html` | `knowledge/research/project-tdd/READER-project-tdd-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `naive-tdd.html` | `knowledge/research/naive-tdd/READER-naive-tdd.md`（「素朴なテスト駆動開発」のやり方・やり方・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `creation-framework-patterns.html` | `knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md`（創造の現状分析フレームワークの使い方：情報のデザインパターン・やり方・2026-12-26・工事中・noindex。HOME にも、ほかのページにもリンクを置かない） | flow |
 | `creation-framework-patterns-en.html` | `knowledge/research/creation-framework-patterns/READER-creation-framework-patterns-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
@@ -422,6 +424,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `boundary-objects-en.html` | `knowledge/research/boundary-objects/READER-boundary-objects-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `knowledge-boundaries-en.html` | `knowledge/research/knowledge-boundaries/READER-knowledge-boundaries-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `negotiation-en.html` | `knowledge/research/negotiation/READER-negotiation-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `situation-analysis-en.html` | `knowledge/research/flow-patterns/READER-situation-analysis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

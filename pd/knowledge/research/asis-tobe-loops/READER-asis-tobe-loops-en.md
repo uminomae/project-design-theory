@@ -229,8 +229,8 @@ What one does as a matter of course may be hard to notice as missing just by loo
 <a class="reader-linkcard glow-link" href="design-rules.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing the Method of Project Design (in Japanese)</span><span class="reader-linkcard__sub">A contents page that gathers what is used when making a method and when making it over again.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-rules.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="situation-analysis.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">How to Analyze the Current State of a Project (in Japanese)</span><span class="reader-linkcard__sub">A list of methods for analyzing the current state, including As-Is/To-Be analysis.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+<a class="reader-linkcard glow-link" href="situation-analysis-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Contents: Analyzing the Current State of a Project</span><span class="reader-linkcard__sub">A list of methods for analyzing the current state, including As-Is/To-Be analysis.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="method-design-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds</span><span class="reader-linkcard__sub">A way of designing how to proceed, itself, alongside what is being made.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design-en.html</span></span>
@@ -249,6 +249,6 @@ This page was written by Claude at pjdhiro's request (2026-12-24; rebuilt the ne
 
 <details><summary>Sources</summary>
 
-The sources for the history of As-Is/To-Be analysis are in “[How to Analyze the Current State of a Project](situation-analysis.html#sa-asis-tobe)” (in Japanese).
+The sources for the history of As-Is/To-Be analysis are in “[How to Analyze the Current State of a Project](situation-analysis-en.html#sa-asis-tobe)”.
 
 </details>

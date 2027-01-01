@@ -5840,7 +5840,20 @@
      "label": "今の答え",
      "text": "このサイトでは、「素朴なテスト駆動開発」と呼ぶことにします。もとのテスト駆動開発とは、一つずつ確かめて進む所が同じです。違うのは、書いたテストの代わりに、人の判断が、合うか合わないかを答える所です。 「プロジェクトのデザインパターン：ファサード」に書いた、入口の言葉の見つけ方が、その例です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Test-Driven Development to “Naive Test-Driven Development”",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Test-driven development (in Japanese) was originally a term for making programs. For addition on a calculator, a test is written beforehand that says “Enter 2 and 3 and the result is 5,” and the program is made to pass it. When giving handover materials the words of their entrance, it is impossible to write down in advance which words will fit. Even so, each choice can be checked and made again if it does not sit right. What should this way of proceeding be called?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site will call it “naive test-driven development.” Like the original test-driven development, it proceeds by checking one thing at a time. The difference is that human judgment answers whether something fits in place of a written test. One example is the way of finding the words of an entrance described in “A Design Pattern for Projects: Facade” (in Japanese)."
+     }
+    ]
+   }
   },
   "reader/project-word-misreadings.html": {
    "title": "プロジェクトの語は、どこで取り違えられるか",
@@ -6201,7 +6214,20 @@
      "label": "今の答え",
      "text": "リフは、それまでの幸福の研究が、気分の良し悪しや生活への満足を主な物差しにして、心のよい状態を測ってきた、と見ました。 そこで、自己実現・十分に機能する人・個性化・成熟・生涯の発達・心の健康を論じた理論が重なるところから、自己受容・他者とのよい関係・自律・環境を扱う力・人生の目的・人としての成長の六つを取り出しました。 全国調査では、六つの面の上に一つの因子が立つ形が支持されましたが、面どうしが重なりすぎて六つに分かれない、という批判もあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Psychological Well-Being?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What did Ryff draw the six facets from, and how did she identify them? Do they really separate into six distinct facets?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Ryff saw earlier research on happiness as having measured psychological well-being mainly by how good or bad a person felt and how satisfied they were with life. She then drew six facets from the overlap among theories of self-actualization, the fully functioning person, individuation, maturity, development across the lifespan, and mental health. These were self-acceptance (in Japanese), positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth. A national survey supported a model with a single factor above the six facets. There is also criticism that the facets overlap too much to separate into six."
+     }
+    ]
+   }
   },
   "reader/quantum-field-theory.html": {
    "title": "場の量子論とは",
@@ -7254,7 +7280,20 @@
      "label": "今の答え",
      "text": "照らした手法は、どれも、現状の一部を見るためのものでした。PESTEL は環境の形（ファイブフォースは工事中）、7S は組織の中、業務の流れの As-Is 分析は今の作業の流れ、BCG のプロダクト・ポートフォリオは出した製品が市場でどうなっているか、SWOT は自分の側と環境を突き合わせたものを見ます。 人の心の状態は、どれも見ません。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。 見た今の姿は、As-Is/To-Be のように、ありたい姿と並べて差を見ると、構想へ渡せます。流れの図の作業に当てれば、As-Is が現状の分析、To-Be が構想、差を埋めるのが設計です。 この使い方そのものを確かめた論文は、まだ見つけていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Analyzing the Current State of a Project",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When analyzing the current state of a project, which method should be used to look at which part?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Each of the methods examined was meant to look at part of the current state. PESTEL looks at the shape of the environment (Five Forces is under construction). 7S looks inside the organization. As-Is analysis of business processes looks at the current flow of work. BCG's product portfolio looks at how products already released are doing in the market. SWOT looks at what comes into view when one's own side is set against the environment. None of them looks at the state of people's minds. So this page proposes grouping and listing the methods by what they look at and checking what the current analysis leaves out. The current state as observed can be handed over to the work of conceiving the project by putting it alongside where one wants to be and looking at the gap, as in As-Is/To-Be. In terms of the work in the flow diagram, As-Is is analyzing the current state, To-Be is conceiving the project, and closing the gap is designing it. No paper that has tested this use itself has been found yet."
+     }
+    ]
+   }
   },
   "reader/society-stages.html": {
    "title": "自我の発達段階とは：人類や社会に、発達段階はあるのか",

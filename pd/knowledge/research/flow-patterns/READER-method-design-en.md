@@ -178,7 +178,7 @@ Only one paper had tested by experiment the effect of using one, and its result 
 
 A page for a closer look: “<a href="method-frameworks-en.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
 
-A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a>” (in Japanese)
+A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis-en.html">Contents: Analyzing the Current State of a Project</a>”
 
 A page that sets guides issued by other organizations and government offices beside this site: “<a href="project-guides.html">Contents: Other Guides and This Site</a>” (in Japanese)
 

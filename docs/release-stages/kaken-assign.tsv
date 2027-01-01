@@ -29,6 +29,7 @@ page	good-self-destruction-en	-	reader/good-self-destruction-en.html	英語版
 page	self-realization	10030 01010	reader/self-realization.html	自己受容と防衛（森田・ACT・ベイサー）・倫理説の自己実現の語
 page	self-realization-en	-	reader/self-realization-en.html	英語版
 page	psychological-well-being	10030 10010	reader/psychological-well-being.html	リフの六つの面の出どころ（マズロー・ロジャーズ・ユングほか）・心のよい状態の測りと因子の構造の批判
+page	psychological-well-being-en	-	reader/psychological-well-being-en.html	英語版
 page	kousou	10020 07060	reader/kousou.html	構想の語と成人の自我発達（時間と未来の扱い）・事業の構想
 page	kousou-guide	-	reader/kousou-guide.html	やり方のページ（主に扱う小区分は置かない）
 page	kousou-guide-en	-	reader/kousou-guide-en.html	英語版
@@ -251,6 +252,7 @@ page	method-design-en	-	reader/method-design-en.html	英語版
 page	method-frameworks	07060 60050	reader/method-frameworks.html	経営学の分析の枠組み（7S・バランスト・スコアカード・ブルーオーシャン・BCG マトリクス・PESTEL・破壊的な技術・ジョブ理論・エフェクチュエーション）の原典と検証の論文を並べ、プロジェクトの状況の見立ての点検に使う使い方
 page	method-frameworks-en	-	reader/method-frameworks-en.html	英語版
 page	situation-analysis	07060	reader/situation-analysis.html	現状分析の手法（PESTEL・ファイブフォース・7S・SWOT・プロダクト・ポートフォリオ）を、何を見るかで分けて並べ、SWOT の成り立ちを史料の論文で確かめ、心理の現状分析の一事例へつなぐ
+page	situation-analysis-en	-	reader/situation-analysis-en.html	英語版
 page	guides-mind	07060 60050 10010	reader/guides-mind.html	プロジェクトの管理のガイドが、心理的安全性・信頼をどこまで書いているか（経営学・ソフトウェア・社会心理学）
 page	guides-mind-en	-	reader/guides-mind-en.html	英語版
 page	method-stages	07060 60050 10020	reader/method-stages.html	プロジェクトの管理手法の論文（CPM・アジャイルの実証・合う場）と、成人の発達段階の記述を並べた部品の組み方
@@ -485,6 +487,7 @@ page	project-pattern-adapter	-	reader/project-pattern-adapter.html	プロジェ�
 page	project-pattern-adapter-en	-	reader/project-pattern-adapter-en.html	英語版
 page	project-pattern-facade	-	reader/project-pattern-facade.html	プロジェクトのデザインパターン：ファサード（やり方・工事中。区分は中身が入ってから当てる）
 page	project-tdd	-	reader/project-tdd.html	テスト駆動開発を、「素朴なテスト駆動開発」につなぐ（アダプタ・工事中。区分は中身が決まってから当てる）
+page	project-tdd-en	-	reader/project-tdd-en.html	英語版
 page	leadership-guide	-	reader/leadership-guide.html	リーダーシップの目次（行き先だけなので区分に当てない）
 page	leadership-names	-	reader/leadership-names.html	リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）
 page	falling-names	-	reader/falling-names.html	Falling を、「〇〇な Falling」に読み分ける（アダプタ・工事中。区分は中身が決まってから当てる）

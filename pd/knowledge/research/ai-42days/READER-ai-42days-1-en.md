@@ -186,7 +186,7 @@ While the work was being held up to the light with outside eyes, the words for w
 
 On December 9, the diagram “the flow of project design”, seen at the beginning, was drawn.
 
-The next day, December 10, the page “<a href="../reader/situation-analysis.html" hreflang="ja">How to Analyze the Current State of a Project</a>” (in Japanese) was rewritten in the words of the diagram. Looking at the present state (As-Is) was matched to “analyzing the current state”, drawing the state one aims for (To-Be) to “conceiving”, and closing the gap to “designing”.
+The next day, December 10, the page “<a href="../reader/situation-analysis-en.html">How to Analyze the Current State of a Project</a>” was rewritten in the words of the diagram. Looking at the present state (As-Is) was matched to “analyzing the current state”, drawing the state one aims for (To-Be) to “conceiving”, and closing the gap to “designing”.
 
 In the 4 days of December 10–13, the page “<a href="../reader/psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind</a>” was changed 238 times. In terms of the flow diagram, this page falls where one “analyzes the current state” of the mind side of “the self”. This page is also a continuation of the words quoted in Chapter 2, “I also had to explain things that are not only symbol processing by the brain”. pjdhiro speaks of it as follows.
 
@@ -363,7 +363,7 @@ These are the pages and records of the site that this page draws on. The numbers
 - [Love-Driven Development: Where Are the Words of Business Misunderstood?](../reader/business-words-en.html)
 - [Connecting Misreadings of Intrinsic Motivation to the Drive of Lack](../reader/intrinsic-motivation-misreadings-en.html)
 - [Designing How a Project Proceeds](../reader/method-design-en.html)
-- [How to Analyze the Current State of a Project](../reader/situation-analysis.html) (in Japanese)
+- [How to Analyze the Current State of a Project](../reader/situation-analysis-en.html)
 - [People Side of Current State Analysis: Five Views of the Mind (one case from pjdhiro's practice)](../reader/psyche-asis-en.html)
 - [How Far Do the Ideas of Management Studies Work?](../reader/management-drivers-en.html)
 - [What Is Emotional Processing?](../reader/emotional-processing-en.html)

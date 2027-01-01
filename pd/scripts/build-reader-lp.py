@@ -1126,6 +1126,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心理的ウェルビーイングとはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/psychological-well-being/READER-psychological-well-being-en.md",
+        ROOT / "scripts/reader-psychological-well-being-en-template.html",
+        ROOT / "reader/psychological-well-being-en.html",
+        "flow",
+    ),
+    (
         # プロジェクトデザインとは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/what-is-project-design/READER-what-is-project-design.md",
         ROOT / "scripts/reader-what-is-project-design-template.html",
@@ -1249,6 +1256,13 @@ PAGES = [
         ROOT / "knowledge/research/project-tdd/READER-project-tdd.md",
         ROOT / "scripts/reader-project-tdd-template.html",
         ROOT / "reader/project-tdd.html",
+        "flow",
+    ),
+    (
+        # テスト駆動開発を、「素朴なテスト駆動開発」につなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/project-tdd/READER-project-tdd-en.md",
+        ROOT / "scripts/reader-project-tdd-en-template.html",
+        ROOT / "reader/project-tdd-en.html",
         "flow",
     ),
     (
@@ -1629,6 +1643,13 @@ PAGES = [
         ROOT / "knowledge/research/flow-patterns/READER-situation-analysis.md",
         ROOT / "scripts/reader-situation-analysis-template.html",
         ROOT / "reader/situation-analysis.html",
+        "flow",
+    ),
+    (
+        # プロジェクトの現状分析の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/flow-patterns/READER-situation-analysis-en.md",
+        ROOT / "scripts/reader-situation-analysis-en-template.html",
+        ROOT / "reader/situation-analysis-en.html",
         "flow",
     ),
     (
