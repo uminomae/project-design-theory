@@ -5350,7 +5350,20 @@
      "label": "今の答え",
      "text": "交渉は、一人だけでは決められないことについて、望みや利害の食い違う人どうしが、話し合って取り決めることです（一旦の定義）。怒りや喜びは、相手がどこまで譲れるかを読む手がかりにもなります。言葉のやりとりの中で、食い違いに付いた感情も扱われている、とこのページは見立てています（利害の取り決めと、感情のやりとり）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Negotiation?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is it that one does when one negotiates?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Negotiation is people whose wishes and interests are at odds talking over, and settling, something that none of them can decide alone (provisional definition). Anger and happiness also become clues for reading how far the other person can concede. Within the exchange of words, this page conjectures, the emotions attached to the differences are being handled too (settling interests and exchanging emotions)."
+     }
+    ]
+   }
   },
   "reader/nemawashi.html": {
    "title": "根回しとは",
@@ -6435,7 +6448,24 @@
      "label": "注意",
      "text": "「自他境界」「心理的境界」は、このページでは pjdhiro の言葉として使います。心理学で一つに決まった用語ではありません。研究の語（自他の区別など）は、近い所を書いた別の語として並べます。英語で書かれた pjdhiro の文の訳と、図の読みは Claude によります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is the Self-Other Boundary?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is the self-other boundary? Starting from where one's own and other people's emotions are not separated, how does one go about separating them?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The self-other boundary is telling one's own emotions apart from other people's, and pjdhiro places it at the stage of “processing” in emotional processing. Other people's feelings sometimes pass over into oneself without one being conscious of it. The state of ending up acting without knowing whose feelings they are is what pjdhiro calls “self and other not yet separated” (jita mibunri). In psychology it is written that one of the conditions of empathy is that a distinction between self and other is added to the sharing of feelings. It is also written that this distinction grows during childhood, and that when it cannot be kept, one tends to turn toward one's own distress rather than toward the other person. pjdhiro writes of dividing as a movement made twice: dividing inside from outside, and then sharing. pjdhiro's diagram sets down that what happens divides into four, by the combination of how far the boundary melts and whether one can feel safe being with that other person. In attachment research, too, there is a result that some people tend to see self and others as similar and some tend to see them as different. Family psychology has given the name “differentiation of self” to something close to the degree to which one tells oneself and the other apart while staying connected (it also has an inner side, separating emotion and intellect)."
+     },
+     {
+      "label": "Note",
+      "text": "On this page, “self-other boundary” (jita kyōkai) and “psychological boundary” (shinriteki kyōkai) are used as pjdhiro's words. They are not terms with a single settled meaning in psychology. Words from research (such as self–other distinction) are lined up as separate words that write of something close by. The translations of what pjdhiro wrote in English (in the Japanese original) and the readings of the diagram are by Claude."
+     }
+    ]
+   }
   },
   "reader/self-realization.html": {
    "title": "自己実現とは",
@@ -7189,7 +7219,20 @@
      "label": "今の答え",
      "text": "社会の変化を書いた論には、分離と包摂に似て見える所があります。社会学者のロバート・ベラーは、宗教の古い形は新しい形と共に残り、しばしばその中にも残る、と書きました。そこに包摂との共通点を見るのは、Claude の読みです。けれども、個人と社会が同じ順に段階をたどるかについては、論者によって答えが違い、個人の発達のモデルを社会の進化にそのまま使うことを誤りと呼んだ論者もいます。今回読んだ原典からは、同じ順だとは言えません。pjdhiro は、動きの形だけでなく段階の並びも、細胞と組織のような関係で、個人と社会にくり返しているのではないか、という仮説を持っています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are the Stages of Ego Development? Do Humanity and Societies Have Developmental Stages?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Do the separation and inclusion that happen in the mind of an individual (a movement of dividing, and of holding what came before while keeping it) also happen in gatherings such as humanity and societies? If they do, is even the order of the stages repeated in the individual and in society?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Theories that describe changes in societies have points that look like separation and inclusion. The sociologist Robert Bellah wrote that old forms of religion remain together with new forms, and often remain within them too. To see in that something in common with inclusion is Claude's reading. But on whether individuals and societies go through stages in the same order, the answers differ from author to author, and there are authors who called it an error to use a model of individual development as it is for the evolution of society. From the original sources read this time, one cannot say that the order is the same. pjdhiro holds the hypothesis that not only the form of the movement but also the order of the stages may be repeated in the individual and in society, in a relation like that of cells and tissue."
+     }
+    ]
+   }
   },
   "reader/soft-skills.html": {
    "title": "ソフトスキル・非認知能力とは",

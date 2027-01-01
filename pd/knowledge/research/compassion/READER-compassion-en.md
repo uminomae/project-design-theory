@@ -185,7 +185,7 @@ Looking only at how the words were formed, *ji* comes from being a friend, and c
 ### <span class="toc-sec"></span>Where the views divide, depending on the theory
 
 - **Whether one shares the suffering**: there is also a way of speaking that calls the compassion of the Buddha *dōtai no daihi* (同体の大悲, "great compassion of one body"), in which the suffering of living beings is one's own suffering (*Nihon Dai-hyakka Zensho*).
-- **The barrier between oneself and the other**: the *Visuddhimagga* teaches [breaking down the barriers](#cp-boundary). In psychology, Goetz and colleagues write that the distinction between self and other ("[What is the self-other boundary?](self-other-boundary.html)" (in Japanese)) is indispensable. The two may be referring to different things.
+- **The barrier between oneself and the other**: the *Visuddhimagga* teaches [breaking down the barriers](#cp-boundary). In psychology, Goetz and colleagues write that the distinction between self and other ("[What is the self-other boundary?](self-other-boundary-en.html)") is indispensable. The two may be referring to different things.
 - **How far it can be extended**: Buddhist treatises write of [extending it to all living things](#cp-range). Goetz and colleagues see it as changing with such things as how close the other person is.
 
 <details><summary>More — breaking down barriers, and having a distinction</summary>

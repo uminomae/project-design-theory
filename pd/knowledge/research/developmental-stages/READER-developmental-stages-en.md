@@ -43,7 +43,7 @@ Research on adult development has described the stages as differences in what on
 
 </details>
 
-Stages are one of many viewpoints for looking at the mind. Fitting a person to a table of stages does not make the mind understandable like a procedure. The stages dealt with here are those after becoming an adult. The stages of child development (such as the forms of operations of thought) are not dealt with. The chapter on fixation and regression, however, touches on the form in which stages from childhood remain within an adult. Whether there is also something that can be called stages in collectives such as humanity or society is looked at in [Do humanity and societies have developmental stages?](society-stages.html) (in Japanese). A tool for checking one's own way of seeing is the [Breadth-of-View Screener](stages-screener-en.html).
+Stages are one of many viewpoints for looking at the mind. Fitting a person to a table of stages does not make the mind understandable like a procedure. The stages dealt with here are those after becoming an adult. The stages of child development (such as the forms of operations of thought) are not dealt with. The chapter on fixation and regression, however, touches on the form in which stages from childhood remain within an adult. Whether there is also something that can be called stages in collectives such as humanity or society is looked at in [Do humanity and societies have developmental stages?](society-stages-en.html). A tool for checking one's own way of seeing is the [Breadth-of-View Screener](stages-screener-en.html).
 
 <!--PART:Part 1|What stages of development are (the ground common to every viewpoint)-->
 

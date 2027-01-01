@@ -1463,6 +1463,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 交渉とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/negotiation/READER-negotiation-en.md",
+        ROOT / "scripts/reader-negotiation-en-template.html",
+        ROOT / "reader/negotiation-en.html",
+        "flow",
+    ),
+    (
         # 葛藤とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
         ROOT / "knowledge/research/conflict/READER-conflict.md",
         ROOT / "scripts/reader-conflict-template.html",
@@ -1579,6 +1586,13 @@ PAGES = [
         ROOT / "knowledge/research/society-stages/READER-society-stages.md",
         ROOT / "scripts/reader-society-stages-template.html",
         ROOT / "reader/society-stages.html",
+        "flow",
+    ),
+    (
+        # 自我の発達段階とは：人類や社会に、発達段階はあるのかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/society-stages/READER-society-stages-en.md",
+        ROOT / "scripts/reader-society-stages-en-template.html",
+        ROOT / "reader/society-stages-en.html",
         "flow",
     ),
     (
@@ -1784,6 +1798,13 @@ PAGES = [
         ROOT / "knowledge/research/self-other-boundary/READER-self-other-boundary.md",
         ROOT / "scripts/reader-self-other-boundary-template.html",
         ROOT / "reader/self-other-boundary.html",
+        "flow",
+    ),
+    (
+        # 自他境界とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/self-other-boundary/READER-self-other-boundary-en.md",
+        ROOT / "scripts/reader-self-other-boundary-en-template.html",
+        ROOT / "reader/self-other-boundary-en.html",
         "flow",
     ),
     (

@@ -140,7 +140,7 @@ Whether the opposition in front of one is people being at odds or something unse
 
 Things do not always move from the edge to the vortex. There are other places they may go: one side pushes through, one silently withdraws, or they split the difference and leave it there. What Follett calls compromise is shaving a little off each of the two wishes and rearranging them, so here it is seen separately from the vortex.
 
-There is also a place to go that hands a discrepancy over to an exchange of words (Claude's reading). It is put together in "[What Is Negotiation?](negotiation.html)" (in Japanese).
+There is also a place to go that hands a discrepancy over to an exchange of words (Claude's reading). It is put together in "[What Is Negotiation?](negotiation-en.html)".
 
 ## What does conflict refer to within this site?
 

@@ -79,7 +79,7 @@ pjdhiro writes of having had, at the scene of recovery work after the Great East
 
 <!--OPEN-->
 
-pjdhiro writes on the blog that when emotional contagion overlaps with a state in which the boundary between self and others is vague (the two are not yet separate), workings of the mind such as empathy and value judgment arise. The boundary between self and others is in "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese).
+pjdhiro writes on the blog that when emotional contagion overlaps with a state in which the boundary between self and others is vague (the two are not yet separate), workings of the mind such as empathy and value judgment arise. The boundary between self and others is in "[What Is the Self-Other Boundary?](self-other-boundary-en.html)".
 
 pjdhiro also writes that this process has something in common with projective identification in psychoanalysis (part of one's own emotion is pushed onto the other person, and the one who receives it feels it as their own).
 

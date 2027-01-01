@@ -8005,6 +8005,103 @@
       }
     },
     {
+      "id": "negotiation-en-self-protective",
+      "word": "negotiation-en",
+      "stage": "self-protective",
+      "text": "Negotiation may be received as getting hold first of what the other person wants, and moving them as one likes. Having one's own wishes known may feel like having power taken over one",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-en-conformist",
+      "word": "negotiation-en",
+      "stage": "conformist",
+      "text": "Negotiation may be received as something one wants to avoid, because it might break the relationship. Rather than saying what one wishes, one may go along with what the other person seems to wish",
+      "basis": {
+        "items": [
+          "conf-oth-3",
+          "conf-boat",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-en-expert",
+      "word": "negotiation-en",
+      "stage": "expert",
+      "text": "Negotiation may be received as getting the correctness of one's own proposal accepted. Conceding may feel like admitting to not knowing, or to weakness",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-main-4"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-en-achiever",
+      "word": "negotiation-en",
+      "stage": "achiever",
+      "text": "Negotiation may be received as one of the means of reaching the goal. The person may take an interest in the other person's feelings and motives, and consider whether they can be put to use for the goal",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-en-pluralist",
+      "word": "negotiation-en",
+      "stage": "pluralist",
+      "text": "Negotiation may be received as different ways of seeing meeting each other. The person may hesitate to gather up differences and set them aside, or to press their own way of seeing on others",
+      "basis": {
+        "items": [
+          "pl-diff",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-en-strategist",
+      "word": "negotiation-en",
+      "stage": "strategist",
+      "text": "Negotiation may be received as handling two values that oppose and depend on each other, without letting go of either. The person may also accept the other person's own way of resolving things",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-oth-7"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-en-construct-aware",
+      "word": "negotiation-en",
+      "stage": "construct-aware",
+      "text": "What each side says may look like a meaning made in that person's own way. The person may accept what the other side says while also seeing its limits",
+      "basis": {
+        "items": [
+          "ca-oth-2",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "negotiation-en-unitive",
+      "word": "negotiation-en",
+      "stage": "unitive",
+      "text": "Negotiation may be received as speaking plainly where it is needed, without being caught up in the arrangements. The person may not ask the other person to be someone different from who they are now",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-oth-1"
+        ]
+      }
+    },
+    {
       "id": "nemawashi-self-protective",
       "word": "nemawashi",
       "stage": "self-protective",
@@ -23713,6 +23810,58 @@
         {
           "stage": "unitive",
           "reading": "negotiation-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "negotiation-en",
+      "page": "negotiation-en",
+      "lang": "en",
+      "term": "\"Negotiation\"",
+      "title": "How \"negotiation\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How negotiation may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"negotiation\" (<em>kōshō</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The Self-protective and Achiever rows are based on statements that directly describe how the other person's wishes and feelings are handled. The other rows use statements about how people relate to others, how they protect themselves, how they decide, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to negotiation. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "negotiation-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "negotiation-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "negotiation-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "negotiation-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "negotiation-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "negotiation-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "negotiation-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "negotiation-en-unitive"
         }
       ],
       "kind": "test"

@@ -103,7 +103,7 @@ This is the place where the emotion received changes form inside the mind.
 |---|---|
 | One becomes able to see what has arisen as an object | [What Is Metacognition](metacognition.html) (in Japanese) |
 | The emotion is given a name | [Naming emotions, and how finely to tell them apart](metacognition.html#mc-labeling) (in Japanese) |
-| One's own emotion and the emotion that came from another person separate | [What is the self-other boundary?](self-other-boundary.html) (in Japanese) |
+| One's own emotion and the emotion that came from another person separate | [What is the self-other boundary?](self-other-boundary-en.html) |
 
 </div>
 

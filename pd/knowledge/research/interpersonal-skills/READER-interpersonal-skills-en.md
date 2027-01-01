@@ -54,14 +54,14 @@ Lined up here are pages about emotion, which moves alongside the exchange of inf
 - [What Is Shikan?](shikan-en.html): looks, through the original texts and pjdhiro's words, at the practice of calming the mind and pointing out, one by one, what has arisen in it.
 - [What Is Empathy?](empathy.html) (in Japanese): lines up, by the definitions in the original sources, what has been called empathy and the words near it (emotional contagion, theory of mind, compassion, empathic understanding and so on).
 - The chapter "[Theory of mind and perspective-taking, which infer the other person's mind](empathy.html#em-tom)" of "What Is Empathy?" (in Japanese): looks at words for coming closer to the other person not by feeling but by thinking.
-- [What Is the Self-Other Boundary?](self-other-boundary.html) (in Japanese): looks at telling one's own emotions apart from other people's.
+- [What Is the Self-Other Boundary?](self-other-boundary-en.html): looks at telling one's own emotions apart from other people's.
 - [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html): one case of pjdhiro's way of looking at what state the mind of the person in front of one, or one's own mind, is in now.
 
 <a id="is-conflict"></a>Meetings, *nemawashi*, negotiation and conflict were placed here on Claude's conjecture that they might be read as mechanisms by which an organization processes emotions.
 
 - [What Is a Meeting?](meeting-en.html): looks at how deciding and the movement of emotions proceed side by side within one meeting (🚧 under construction).
 - [What Is Nemawashi?](nemawashi-en.html): looks at where the care given before a tree is moved and the talks held before a meeting are alike (🚧 under construction).
-- [What Is Negotiation?](negotiation.html) (in Japanese): looks at how settling interests and exchanging emotions proceed together (🚧 under construction).
+- [What Is Negotiation?](negotiation-en.html): looks at how settling interests and exchanging emotions proceed together (🚧 under construction).
 - [What Is Conflict?](conflict-en.html): looks at how conflict within the mind and opposition between people are connected (🚧 under construction).
 
 #### The workings of the mind's protection change how information is received
@@ -118,11 +118,11 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Agreeing: bringing different ideas closer together
 
-- [What Is the Self-Other Boundary?](self-other-boundary.html) (in Japanese): separating one's own emotions and the other person's.
+- [What Is the Self-Other Boundary?](self-other-boundary-en.html): separating one's own emotions and the other person's.
 - [Connecting Ego Development Stages and Defense Mechanisms to the Image of the Sea](stages-defense-en.html): that what the mind tries to protect, and its way of protecting, show up differently depending on the stage.
 - [What Is a Meeting?](meeting-en.html): an occasion where deciding and the movement of the participants' emotions proceed side by side (🚧 under construction).
 - [What Is Nemawashi?](nemawashi-en.html): talking with people one by one before the formal decision (🚧 under construction).
-- [What Is Negotiation?](negotiation.html) (in Japanese): talking over and settling wishes and interests that do not match (🚧 under construction).
+- [What Is Negotiation?](negotiation-en.html): talking over and settling wishes and interests that do not match (🚧 under construction).
 - [What Is Conflict?](conflict-en.html): the connection between conflict within the mind and opposition between people (🚧 under construction).
 - The chapter "[From one person's ability to a property of groups](interpersonal-abilities-en.html#from-one-persons-ability-to-a-property-of-groups)" of "Connecting Research on Abilities for Relating to People with Interpersonal Skills": research in which how well a group performed was linked with how evenly people took turns speaking, with social sensitivity, and with the process of collaboration.
 

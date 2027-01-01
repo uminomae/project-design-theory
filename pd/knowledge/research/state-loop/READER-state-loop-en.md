@@ -284,7 +284,7 @@ Let us try applying the names of the states to teams and organizations as well.
 
 When one person puts their anxiety into words, the field sometimes moves. When the field is avoiding awkwardness, the one person stops speaking up.
 
-However, whether a group may be seen as if it were one large person is not settled. There is [pjdhiro's hypothesis](nonaka-complement-en.html) that the same shape repeats in the entrepreneur, the organization and society. There is also [a theory](society-stages.html) (in Japanese) that the individual and the group are not similar but stand in a relation of complementing each other.
+However, whether a group may be seen as if it were one large person is not settled. There is [pjdhiro's hypothesis](nonaka-complement-en.html) that the same shape repeats in the entrepreneur, the organization and society. There is also [a theory](society-stages-en.html) that the individual and the group are not similar but stand in a relation of complementing each other.
 
 ### Time, money, the body, information
 

@@ -38,7 +38,7 @@ date: 2026-12-29
 |---|---|---|
 | Settle | [The Process of Emotional Processing: settling](emotional-processing-mine-en.html#epm-1) | The analogy of a quiet sea surface is in "[What Is Shikan](shikan-en.html#sk-pjdhiro)" |
 | Notice | [The Process of Emotional Processing: noticing](emotional-processing-mine-en.html#epm-2) | Emotions that pass over from other people are in "[What Is Emotional Contagion](emotional-contagion-en.html)", and the signals received in "[What Is a Signal](signal-en.html)" |
-| Separate | [The Process of Emotional Processing: dividing and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary.html)" (in Japanese) |
+| Separate | [The Process of Emotional Processing: dividing and knowing](emotional-processing-mine-en.html#epm-3) | "[What Is Metacognition](metacognition.html)" (in Japanese) and "[What Is the Self-Other Boundary?](self-other-boundary-en.html)" |
 
 </div>
 

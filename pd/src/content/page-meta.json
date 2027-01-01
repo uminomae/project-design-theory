@@ -804,6 +804,9 @@
   "reader/negative-capability.html": [
    "class"
   ],
+  "reader/negotiation-en.html": [
+   "class"
+  ],
   "reader/negotiation.html": [
    "class"
   ],
@@ -969,6 +972,9 @@
   "reader/self-acceptance.html": [
    "class"
   ],
+  "reader/self-other-boundary-en.html": [
+   "class"
+  ],
   "reader/self-other-boundary.html": [
    "class"
   ],
@@ -1067,6 +1073,9 @@
   ],
   "reader/site-uml.html": [
    "interface"
+  ],
+  "reader/society-stages-en.html": [
+   "class"
   ],
   "reader/society-stages.html": [
    "class"

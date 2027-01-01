@@ -269,7 +269,7 @@ In seeing everything from receiving to putting out as one flow, it is the same a
 |---|---|---|---|
 | Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan-en.html); [What Is a Signal](signal-en.html) |
 | Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion](emotional-contagion-en.html); [What Is Empathy](empathy.html#気持ちがうつる情動伝染) (in Japanese) |
-| Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition.html) (in Japanese); [What is the self-other boundary?](self-other-boundary.html) (in Japanese) |
+| Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition.html) (in Japanese); [What is the self-other boundary?](self-other-boundary-en.html) |
 | Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Holding (*hōji*)](holding-en.html) |
 | Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value](value-en.html); [What Are Forgiveness and Salvation](forgiveness-salvation.html) (in Japanese) |
 | Output | Passing on | Interpretation and compassion. Putting out the emotion after processing | [What Is Interpretation](interpretation-en.html); [What Is Compassion](compassion-en.html) |
@@ -319,11 +319,11 @@ Psychological boundaries are the ability to distinguish one's own emotions from 
 
 <div id="ep-bowen" data-peek-title="What Is Emotional Processing? — from the stage of psychological boundaries">
 
-Family psychology has given the name "differentiation of self" to something close to the form in which one separates oneself from others and still stays connected. The account of the research is in "[Separate while connected: differentiation of self](self-other-boundary.html#sb-bowen)" (in Japanese) of "What is the self-other boundary?".
+Family psychology has given the name "differentiation of self" to something close to the form in which one separates oneself from others and still stays connected. The account of the research is in "[Separate while connected: differentiation of self](self-other-boundary-en.html#sb-bowen)" of "What is the self-other boundary?".
 
 </div>
 
-Going from a place where one's own and other people's emotions are not separated to separating them, and sharing them after separating them, are in "[What is the self-other boundary?](self-other-boundary.html)" (in Japanese). The view of empathy as feeling another person's emotions as if they were one's own without being drawn into them is in "[Keeping the 'as if': empathic understanding](empathy.html#かのようにを保つ共感的理解)" (in Japanese) of "What Is Empathy".
+Going from a place where one's own and other people's emotions are not separated to separating them, and sharing them after separating them, are in "[What is the self-other boundary?](self-other-boundary-en.html)". The view of empathy as feeling another person's emotions as if they were one's own without being drawn into them is in "[Keeping the 'as if': empathic understanding](empathy.html#かのようにを保つ共感的理解)" (in Japanese) of "What Is Empathy".
 
 </details>
 

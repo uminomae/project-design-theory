@@ -132,7 +132,7 @@ It is also possible to see the voices at the edge only as obstacles to getting t
 
 <a id="nw-site"></a>This site takes up nemawashi as one of the situations of interpersonal skills.
 
-- **As a mechanism that processes emotions**: the "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)" places nemawashi alongside [meetings](meeting-en.html), [negotiation](negotiation.html) (in Japanese) and [conflict](conflict-en.html). They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
+- **As a mechanism that processes emotions**: the "[Contents: Interpersonal Skills](interpersonal-skills-en.html#is-conflict)" places nemawashi alongside [meetings](meeting-en.html), [negotiation](negotiation-en.html) and [conflict](conflict-en.html). They are lined up on the reading that the four might be read as mechanisms by which an organization processes emotions.
 - **The link with the flow of receiving emotions**: "[What Is Emotional Processing](emotional-processing-en.html)" looks at the flow in which emotions are received, sorted out and digested. The third side on this page corresponds to the case where that receiving is done one person at a time, before the meeting.
 
 ## How to do it
