@@ -74,6 +74,6 @@ The following pages deal with the flow of work and with shifts in the state of a
 - Designing, in a project, how to respond for each state: [A Design Pattern for Projects: State](project-pattern-state-howto.html) (in Japanese) (under construction)
 - Writing the flow of work with boxes and arrows: [Contents: The Flow of Project Design](design-flow-en.html)
 
-<div class="reader-branch"><b>What Is Project Management? (in Japanese)</b><a href="project-management.html#進め方はどう選ぶとされているか">How is the way of proceeding said to be chosen?</a><span>Choosing a way of proceeding to fit the situation</span></div>
+<div class="reader-branch"><b>What Is Project Management?</b><a href="project-management-en.html#how-is-the-way-of-proceeding-said-to-be-chosen">How is the way of proceeding said to be chosen?</a><span>Choosing a way of proceeding to fit the situation</span></div>
 
 <div class="reader-branch"><b>Current State Analysis Framework for Creation</b><a href="creation-framework-en.html#cf-midpoint">The midpoint of a team</a><span>A team with a deadline changes its way of proceeding halfway</span></div>

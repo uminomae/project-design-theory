@@ -26,7 +26,7 @@ Among the sections of Essence, only those that have to do with the human mind ar
 | Area | Section of Essence | Pages to read on this site |
 |---|---|---|
 | 8.2 Customer | **8.2.2.1**<br>Stakeholders (p.23) | [How to reach agreement with the people involved](method-design-en.html#how-to-reach-agreement-with-the-people-involved)<br>[What Is Nemawashi?](nemawashi-en.html) |
-| 8.2 Customer | **8.2.2.2**<br>Opportunity (p.27) | [What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese)<br>[What Is Value?](value-en.html) |
+| 8.2 Customer | **8.2.2.2**<br>Opportunity (p.27) | [What Is *Kōsō* (Conceiving)?](kousou-en.html)<br>[What Is Value?](value-en.html) |
 | 8.2 Customer | **8.2.3.1**<br>Explore Possibilities (p.32) | [Contents: Analyzing the Current State of a Project](situation-analysis-en.html) |
 | 8.2 Customer | **8.2.3.2**<br>Understand Stakeholder Needs (p.32) | [Say First What Will Not Be Lost](loss-first-en.html) |
 | 8.2 Customer | **8.2.4.1**<br>Stakeholder Representation (p.33) | [What Is Empathy](empathy.html) (in Japanese)<br>[What Is Negotiation?](negotiation-en.html) |

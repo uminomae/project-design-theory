@@ -1678,6 +1678,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 構想とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/kousou/READER-kousou-en.md",
+        ROOT / "scripts/reader-kousou-en-template.html",
+        ROOT / "reader/kousou-en.html",
+        "flow",
+    ),
+    (
         # まとめのページ（#236）。表は mind-state-words.json から <!--MIND-STATE-SUMMARY--> に差し込む。
         # 中身の #msw-body を、ほかのページから小窓（reader-peek.js の data-peek-remote）で開く
         ROOT / "knowledge/research/mind-state-words/READER-mind-state-words.md",
@@ -1722,6 +1729,13 @@ PAGES = [
         ROOT / "knowledge/research/project-management/READER-project-management.md",
         ROOT / "scripts/reader-project-management-template.html",
         ROOT / "reader/project-management.html",
+        "flow",
+    ),
+    (
+        # プロジェクトマネジメントとはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/project-management/READER-project-management-en.md",
+        ROOT / "scripts/reader-project-management-en-template.html",
+        ROOT / "reader/project-management-en.html",
         "flow",
     ),
     (

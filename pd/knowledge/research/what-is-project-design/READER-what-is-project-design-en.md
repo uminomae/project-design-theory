@@ -21,7 +21,7 @@ date: 2027-01-01
 Project design is the practice not only of conceiving, designing and carrying out a project, but also of conceiving and designing the very way it proceeds. PMI too, in its explanation of project management, writes that ways of proceeding such as predictive and adaptive are chosen and tailored to fit the setting. In remaking the way of proceeding, what project design claims is the same. Project design sees everything that becomes a problem for a project to go well as something it deals with. It also takes into view what psychology has shown: that estimates tend to be too optimistic, and that people have habits in how they behave when things miss. In this view it stands between management studies, industrial engineering and design studies. This site looks at this practice from three viewpoints: Doing (what is done), Being (what is happening) and Falling (being drawn in and coming to be so without meaning to).
 </div>
 
-The terms of the provisional definitions ([project](project-en.html), [project management](project-management.html) (in Japanese), [plan](plan-en.html) and [design](design-en.html)), and what is where on the site, are in “[Project Design Theory: Contents](susumekata-en.html)”.
+The terms of the provisional definitions ([project](project-en.html), [project management](project-management-en.html), [plan](plan-en.html) and [design](design-en.html)), and what is where on the site, are in “[Project Design Theory: Contents](susumekata-en.html)”.
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
 
@@ -35,7 +35,7 @@ The terms of the provisional definitions ([project](project-en.html), [project m
 
 <p class="reader-lead"><a id="pjd-definition"></a><span class="reader-lead__label">pjdhiro's provisional definition</span>Project design is the practice of conceiving, designing and, while moving forward, remaking the form of a project and the very way it proceeds. “Form” here does not mean how it looks; it means how the project is made up.</p>
 
-The diagram “[The flow of project design](../index.html?lang=en#pd-flow-title)” on HOME draws the work of this practice as four things: analyzing the current state, conceiving, designing and carrying out. The views used for analyzing the current state are in “[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)” and “[Current State Analysis Framework for Creation](creation-framework-en.html)”, and the workings of conceiving and designing are in “[What Is *Kōsō* (Conceiving)?](kousou.html)” (in Japanese) and “[What Is Design?](design-en.html)”.
+The diagram “[The flow of project design](../index.html?lang=en#pd-flow-title)” on HOME draws the work of this practice as four things: analyzing the current state, conceiving, designing and carrying out. The views used for analyzing the current state are in “[People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html)” and “[Current State Analysis Framework for Creation](creation-framework-en.html)”, and the workings of conceiving and designing are in “[What Is *Kōsō* (Conceiving)?](kousou-en.html)” and “[What Is Design?](design-en.html)”.
 
 <details id="pjd-definition-versions"><summary>Versions of this definition</summary>
 
@@ -241,7 +241,7 @@ This site itself is also a project in which the form of what is made, and the wa
 <!--OPEN-->
 
 - **Analyze the current state**: look at the present with the People Side of Current State Analysis and the Current State Analysis Framework for Creation. How to do it is in [People Side of Current State Analysis](psyche-asis-en.html) and [Current State Analysis Framework for Creation](creation-framework-en.html#how-to-do-it).
-- **Conceive**: conceive the form of the project and the way it proceeds. How to do it is in [conceiving](kousou.html#やり方) (in Japanese).
+- **Conceive**: conceive the form of the project and the way it proceeds. How to do it is in [conceiving](kousou-en.html#how-to-do-it).
 - **Design**: with the working of design, decide the form and the way of proceeding. How to do it is in [design](design-en.html#how-to-do-it).
 - **Carry out**: while moving forward, remake the form and the way of proceeding. How to do it is 🚧 under construction.
 

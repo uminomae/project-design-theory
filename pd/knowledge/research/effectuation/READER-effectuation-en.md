@@ -258,7 +258,7 @@ It can be inferred that the word effectuation may be received in different direc
 - [When and How to Use the Analytical Frameworks of Management Studies](method-frameworks-en.html)
 - [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html)
 - [The Entrepreneur's Recurrence Relation, and Julia Sets](julia-potential-en.html)
-- [What Is Kōsō (Conceiving)](kousou.html) (in Japanese)
+- [What Is Kōsō (Conceiving)](kousou-en.html)
 - [Love-Driven Development: Connecting the Words of Business to the Words of the Mind](business-words-en.html)
 
 ## The originals, and an order for reading them

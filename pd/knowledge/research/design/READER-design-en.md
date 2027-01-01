@@ -239,7 +239,7 @@ This is the side of Vasari's disegno. The visible lines appear as an idea held i
 
 ### As the work of conceiving and planning what does not yet exist
 
-This is the side of the example of designare and of Buchanan's theory. As one draws beforehand the outline of a city not yet built, one puts together beforehand the shape of, and the path to, something that does not yet exist. On this side, conceiving and designing appear to overlap. How the Japanese word *kōsō* (conceiving) has been received is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese). The work, in developing information systems, of writing out before design what the thing to be made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition-en.html)".
+This is the side of the example of designare and of Buchanan's theory. As one draws beforehand the outline of a city not yet built, one puts together beforehand the shape of, and the path to, something that does not yet exist. On this side, conceiving and designing appear to overlap. How the Japanese word *kōsō* (conceiving) has been received is in "[What Is *Kōsō* (Conceiving)?](kousou-en.html)". The work, in developing information systems, of writing out before design what the thing to be made has to satisfy is looked at in "[What Is Requirements Definition?](requirements-definition-en.html)".
 
 ### As caring for many sides, further ahead
 
@@ -281,7 +281,7 @@ What to do in what order is 🚧 Under construction.
 
 <!--OPEN-->
 
-The same word "design" may sound like different things depending on the stage of development of the person who receives it. From here on is this page's inference. The statements of the developmental researcher Cook-Greuter that were used as its basis are placed row by row, one pair to a row. The features of each stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>"; how the word *kōsō* (conceiving) is received is in "[What Is *Kōsō* (Conceiving)?](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese); and how the view that the same word is received differently at different stages bears on talk about projects is in the chapter "Why do people talk past each other with project words?" of "[Project Design Theory: Contents](susumekata-en.html#ps-words)".
+The same word "design" may sound like different things depending on the stage of development of the person who receives it. From here on is this page's inference. The statements of the developmental researcher Cook-Greuter that were used as its basis are placed row by row, one pair to a row. The features of each stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>"; how the word *kōsō* (conceiving) is received is in "[What Is *Kōsō* (Conceiving)?](kousou-en.html#how-might-kōsō-be-received-depending-on-the-stage-of-ego-development)"; and how the view that the same word is received differently at different stages bears on talk about projects is in the chapter "Why do people talk past each other with project words?" of "[Project Design Theory: Contents](susumekata-en.html#ps-words)".
 
 <div id="ds-stages" data-peek-title="How &quot;design&quot; is received">
 

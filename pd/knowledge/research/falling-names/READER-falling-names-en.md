@@ -78,7 +78,7 @@ Avoid “come to do …” in the rephrasing. This would bring in habits and imp
 
 | Concept and method | Name assigned | What the text says |
 |---|---|---|
-| “Ending up welling up” in [conceiving](kousou.html) (in Japanese) | Similar to becoming | The page says that images well up even without one's trying. “Conceiving” means putting it together after it wells up. These are two different movements |
+| “Ending up welling up” in [conceiving](kousou-en.html) | Similar to becoming | The page says that images well up even without one's trying. “Conceiving” means putting it together after it wells up. These are two different movements |
 | “Surrendering” in [cognitive surrender](cognitive-surrender-en.html) | Similar to becoming, can also become active with awareness | In one experiment, the proportion of incorrect outputs rejected rose when there was a reward for a correct answer and feedback on whether each answer was right or wrong |
 | “Defending” in [psychological defense mechanisms](defense-mechanisms-en.html) | Similar to becoming, can also become active with awareness | The description includes consciously setting something aside, as in suppression. Whether one and the same defense becomes something that can be chosen once it is noticed remains unverified here |
 | “Changing” in [how the production apparatus changes](production-apparatus-en.html) | None | This is a shift on the side of society, not a movement of one person's self |

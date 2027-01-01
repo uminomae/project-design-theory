@@ -54,7 +54,7 @@ Love-Driven Development asks where, why and how vision arises (the chapter "[Wha
 
 In the terms of the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-expect)", expectation rides on the image of the future that a vision holds. This may be where vision moves people. Whether that image foresees what lies ahead or is maintained to protect oneself from anxiety is hard to tell apart from the content of the image alone.
 
-pjdhiro's view on the word business conception being called disappointing is in the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-uncertain-practice)". How the word vision (*kōsō*) itself is written in dictionaries and research, and how it may be received differently at different developmental stages, is looked at in "[What is vision?](kousou.html)" (in Japanese).
+pjdhiro's view on the word business conception being called disappointing is in the chapter "[How do expectation and trust differ?](love-driven-dev-en.html#ldd-uncertain-practice)". How the word vision (*kōsō*) itself is written in dictionaries and research, and how it may be received differently at different developmental stages, is looked at in "[What is vision?](kousou-en.html)".
 
 <details class="pd-column"><summary>If we had called it understood with the atom</summary>
 

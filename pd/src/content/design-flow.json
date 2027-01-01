@@ -98,7 +98,7 @@
     { "x": 650, "y": 500, "s": 12, "sEn": 11, "w": 700, "a": "middle", "key": "execute", "ja": "実行する", "en": "Execute" },
     { "x": 658, "y": 523, "s": 9, "a": "middle", "o": 0.85, "ja": "入れ子<br>（フローで、フローを直す）", "en": "Nesting: the flow<br>improves the flow" },
     { "x": 591, "y": 474, "s": 9, "a": "end", "ja": "フィードバック・<br>改善", "en": "Feedback /<br>improvement" },
-    { "x": 590, "y": 414, "s": 10, "a": "end", "href": "reader/kousou.html", "ja": "構想とは↗", "en": "Conceiving↗" },
+    { "x": 590, "y": 414, "s": 10, "a": "end", "href": "reader/kousou.html", "hrefEn": "reader/kousou-en.html", "ja": "構想とは↗", "en": "Conceiving↗" },
     { "x": 590, "y": 428, "s": 10, "a": "end", "href": "reader/design.html", "hrefEn": "reader/design-en.html", "ja": "デザインとは↗", "en": "Design↗" },
     { "x": 745, "y": 176, "s": 11, "w": 600, "a": "middle", "ja": "入力", "en": "Input" },
     { "x": 656, "y": 215, "s": 11, "key": "request", "ja": "要求", "en": "Request" },
@@ -109,7 +109,7 @@
     { "x": 761, "y": 490, "s": 9, "a": "middle", "o": 0.85, "key": "outcome", "ja": "アウトカム", "en": "Outcomes" },
     { "x": 650, "y": 580, "s": 9, "a": "middle", "ja": "環境適応（経営学・PMBOK など）", "en": "Adaptation (management, PMBOK)" },
     { "x": 650, "y": 595, "s": 10, "a": "middle", "href": "reader/shelf-org.html", "ja": "経営学と金融の目次↗", "en": "Management studies and finance↗" },
-    { "x": 650, "y": 610, "s": 10, "a": "middle", "href": "reader/project-management.html", "ja": "プロジェクトマネジメントとは↗", "en": "Project management↗" },
+    { "x": 650, "y": 610, "s": 10, "a": "middle", "href": "reader/project-management.html", "hrefEn": "reader/project-management-en.html", "ja": "プロジェクトマネジメントとは↗", "en": "Project management↗" },
 
     { "x": 828, "y": 64, "s": 13, "sEn": 8, "w": 700, "a": "middle", "key": "env", "ja": "外部・<br>環境", "en": "External /<br>environment" },
 

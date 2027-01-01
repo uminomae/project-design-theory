@@ -1439,6 +1439,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/kousou-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/kousou-guide-en.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
@@ -1901,6 +1906,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/project-guides.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/project-management-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

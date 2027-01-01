@@ -44,7 +44,7 @@ The three sections below follow these distinctions.
 
 <!--OPEN-->
 
-- To find out what someone leading a project does: [What Is Project Management?](project-management.html) (in Japanese) (under construction). The workings of planning, entrusting, watching over, and bringing out motivation appear in it.
+- To find out what someone leading a project does: [What Is Project Management?](project-management-en.html) (under construction). The workings of planning, entrusting, watching over, and bringing out motivation appear in it.
 - To check with others where everyone is headed: [What Is a Plan?](plan-en.html) (under construction). The page also lists the reasons why plans miss.
 - To get a broad view of ways of relating to others: [Contents: Interpersonal Skills](interpersonal-skills-en.html) (under construction). The pages can also be chosen by purpose, such as communicating, reaching agreement, or helping others grow.
 

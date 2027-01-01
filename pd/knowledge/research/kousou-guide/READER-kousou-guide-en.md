@@ -19,7 +19,7 @@ date: 2026-12-29
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>Look at the present, and choose where to start. Write down the images that come to mind, put them together, estimate, look at where the images come from, and hand over to design. There are also cases where conceiving is not needed.</p>
-<p>What the word <i>kōsō</i> (conceiving) points to is in "<a href="kousou.html#構想を一旦どう定義するか">What Is <i>Kōsō</i> (Conceiving)?</a>" (in Japanese).</p>
+<p>What the word <i>kōsō</i> (conceiving) points to is in "<a href="kousou-en.html#how-can-conceiving-be-provisionally-defined">What Is <i>Kōsō</i> (Conceiving)?</a>".</p>
 </div>
 
 ## The procedure
@@ -36,7 +36,7 @@ The numbers are an order for reading. When something is learned by taking action
 
 ### 2. Choose where to start — from a forecast, or from the means at hand
 
-<a id="kg-2"></a>Choose what to rely on as the place to start. In a business, the choice is whether to start from a forecast of the market or from the means at hand. Research comparing the two ways of starting is in "[What Is *Kōsō* (Conceiving)?](kousou.html#事業の研究は構想の順番と確かさを問い直した)" (in Japanese), and how to start from the means at hand is in "[The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html)".
+<a id="kg-2"></a>Choose what to rely on as the place to start. In a business, the choice is whether to start from a forecast of the market or from the means at hand. Research comparing the two ways of starting is in "[What Is *Kōsō* (Conceiving)?](kousou-en.html#business-research-questioned-the-order-and-certainty-of-conceiving)", and how to start from the means at hand is in "[The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html)".
 
 🚧 Under construction (the detailed procedure for this step)
 
@@ -54,13 +54,13 @@ The numbers are an order for reading. When something is learned by taking action
 
 ### 5. Make estimates — from the content of the plan, and from similar cases
 
-<a id="kg-5"></a>When time or cost needs to be estimated, make both an estimate from the content of the plan and an estimate from the results of similar cases. The research behind this is in "[What Is *Kōsō* (Conceiving)?](kousou.html#構想の陰に隠れる細かな事柄)" (in Japanese).
+<a id="kg-5"></a>When time or cost needs to be estimated, make both an estimate from the content of the plan and an estimate from the results of similar cases. The research behind this is in "[What Is *Kōsō* (Conceiving)?](kousou-en.html#fine-points-hidden-in-the-shadow-of-conceiving)".
 
 🚧 Under construction (the detailed procedure for this step)
 
 ### 6. Look at where the image comes from — without settling on one answer
 
-<a id="kg-6"></a>Look at whether the image comes from looking ahead, or is being held on to out of fear. Do not settle on just one of the two. Both sides are in "[What Is *Kōsō* (Conceiving)?](kousou.html#叡智として心の守りとして行動の先として)" (in Japanese), and holding something without settling it is in the fourth move of "[How to Make a Decision](decision-guide-en.html#dg-4)".
+<a id="kg-6"></a>Look at whether the image comes from looking ahead, or is being held on to out of fear. Do not settle on just one of the two. Both sides are in "[What Is *Kōsō* (Conceiving)?](kousou-en.html#as-wisdom-as-the-minds-protection-and-as-something-that-comes-at-the-end-of-action)", and holding something without settling it is in the fourth move of "[How to Make a Decision](decision-guide-en.html#dg-4)".
 
 🚧 Under construction (the detailed procedure for this step)
 

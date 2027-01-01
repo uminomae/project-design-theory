@@ -62,7 +62,7 @@ It is placed here as one of the concepts in between, standing between being ther
 - [What Is Decision-Making?](decision-making.html) (in Japanese): from 13 pages
 - [What Is Personality?](personality-en.html): from 13 pages
 - [What Is Emotional Processing?](emotional-processing-en.html): from 12 pages
-- [What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese): from 11 pages
+- [What Is *Kōsō* (Conceiving)?](kousou-en.html): from 11 pages
 - [What Is Thinking?](thinking-en.html): from 11 pages
 - [What Is Anshin (Peace of Mind)?](anshin-en.html): from 10 pages
 - [What Is Reasoning?](reasoning-en.html): from 10 pages
@@ -79,7 +79,7 @@ It is placed here as one of the concepts in between, standing between being ther
 - [What Are Forgiveness and Salvation?](forgiveness-salvation-en.html): from 7 pages
 - [What Is the Self-Other Boundary?](self-other-boundary-en.html): from 6 pages
 - [What Is a Gravity Well](gravity-well-en.html): from 6 pages
-- [What Is Project Management?](project-management.html) (in Japanese): from 6 pages
+- [What Is Project Management?](project-management-en.html): from 6 pages
 - [What Are the Kinds of Fear?](protected-holes-en.html): from 6 pages
 
 <details><summary>Concept pages called from 5 pages or fewer</summary>

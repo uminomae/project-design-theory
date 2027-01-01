@@ -2372,6 +2372,101 @@
       }
     },
     {
+      "id": "kousou-en-self-protective",
+      "word": "kousou-en",
+      "stage": "self-protective",
+      "text": "It may be grasped less as putting together a frame for what lies ahead than as a means of not being swallowed up by the person in front of one",
+      "basis": {
+        "items": [
+          "tm-sp-2",
+          "sp-main"
+        ]
+      }
+    },
+    {
+      "id": "kousou-en-conformist",
+      "word": "kousou-en",
+      "stage": "conformist",
+      "text": "Kōsō may be received just as it is, as the storyline laid out in the group one belongs to. Not going along with it may feel like being cut off from one's fellows",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "tm-conf-2",
+          "conf-main",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "kousou-en-expert",
+      "word": "kousou-en",
+      "stage": "expert",
+      "text": "Kōsō may be grasped as a line of thought drawn with one's own skill and correctness. When it is set beside other people's, theirs may look like a threat to its certainty",
+      "basis": {
+        "items": [
+          "tm-ex",
+          "ex-main",
+          "ex-main-2",
+          "ex-main-3"
+        ]
+      }
+    },
+    {
+      "id": "kousou-en-achiever",
+      "word": "kousou-en",
+      "stage": "achiever",
+      "text": "Kōsō in the dictionary sense (a framework of the content and the means of realizing it) may become the word that is most natural to use. It may be grasped as an image that protects the sense of control, of moving things forward by one's own hand, and as long as the image is mistaken for reality, the person may get by without touching the fear of losing that control",
+      "basis": {
+        "items": [
+          "tm-ach",
+          "tm-ach-2",
+          "tm-ach-3",
+          "ach-dep",
+          "ach-fear"
+        ]
+      }
+    },
+    {
+      "id": "kousou-en-pluralist",
+      "word": "kousou-en",
+      "stage": "pluralist",
+      "text": "The image becomes something provisional about what lies ahead and cannot be known. Forming a kōsō may itself at times be avoided as a move back into the competition",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-text",
+          "pl-dep-a"
+        ]
+      }
+    },
+    {
+      "id": "kousou-en-strategist",
+      "word": "kousou-en",
+      "stage": "strategist",
+      "text": "It can be read as a form of holding an image once more, having seen that the future cannot be known. A large kōsō may be grasped as an image for confirming that one is living in line with one's principles",
+      "basis": {
+        "items": [
+          "tm-st",
+          "st-main",
+          "st-main-3",
+          "st-main-4"
+        ]
+      }
+    },
+    {
+      "id": "kousou-en-construct-aware",
+      "word": "kousou-en",
+      "stage": "construct-aware",
+      "text": "Kōsō is seen as a story people have made. Seeing it that way may be tied to the fear of not being understood by others",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-main",
+          "ca-main-2"
+        ]
+      }
+    },
+    {
       "id": "susumekata-self-protective",
       "word": "susumekata",
       "stage": "self-protective",
@@ -3756,6 +3851,96 @@
       "word": "susumekata-pm",
       "stage": "unitive",
       "text": "急がずに見守り、要るところで手を入れる営み、と受け取るかもしれない。周りからは、とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わっていないように見えるかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-aloof"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-self-protective",
+      "word": "susumekata-pm-en",
+      "stage": "self-protective",
+      "text": "It may look like being watched and tied down",
+      "basis": {
+        "items": [
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-conformist",
+      "word": "susumekata-pm-en",
+      "stage": "conformist",
+      "text": "It may be received as the role of a person who gives clear instructions",
+      "basis": {
+        "items": [
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-expert",
+      "word": "susumekata-pm-en",
+      "stage": "expert",
+      "text": "It may be received as a system of correct procedures and techniques. When things do not go well, it may look like the fault of people who do not keep to the procedures",
+      "basis": {
+        "items": [
+          "ex-eff",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-achiever",
+      "word": "susumekata-pm-en",
+      "stage": "achiever",
+      "text": "It may be received as a mechanism for managing progress and getting to the goal",
+      "basis": {
+        "items": [
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-pluralist",
+      "word": "susumekata-pm-en",
+      "stage": "pluralist",
+      "text": "The person may feel uncomfortable with the role of controlling, and avoid deciding",
+      "basis": {
+        "items": [
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-strategist",
+      "word": "susumekata-pm-en",
+      "stage": "strategist",
+      "text": "It may be received as the practice of tailoring to the situation",
+      "basis": {
+        "items": [
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-construct-aware",
+      "word": "susumekata-pm-en",
+      "stage": "construct-aware",
+      "text": "One of the frames made by people. The person may use it in brackets",
+      "basis": {
+        "items": [
+          "ca-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-pm-en-unitive",
+      "word": "susumekata-pm-en",
+      "stage": "unitive",
+      "text": "It may be received as the practice of watching over without hurry and stepping in where needed. To those around, especially people at the Expert and Achiever stages, the person may look as if they are not sufficiently involved in the goals and concerns that people share",
       "basis": {
         "items": [
           "un-goal",
@@ -23165,6 +23350,56 @@
       "kind": "test"
     },
     {
+      "id": "kousou-en",
+      "page": "kousou-en",
+      "lang": "en",
+      "term": "\"Kōsō\" (conceiving)",
+      "title": "How \"kōsō\" (conceiving) is received",
+      "heads": {
+        "basis": "Source statements used as the basis",
+        "reading": "How kōsō may be received (inference)"
+      },
+      "notes": [
+        "That the same word is received as something different depending on the stage of development of the person receiving it is a basic hypothesis behind the articles on this site (the chapter “The same words are received differently by stage” in “<a href=\"developmental-stages-en.html#the-same-words-are-received-differently-by-stage\" data-peek-remote>What Are Developmental Stages?</a>”). Cook-Greuter, too, writes that the relationship to almost any concept can be shown to differ along the developmental path, and gives time as one of the examples (2013, p.10). This table applies that hypothesis to the word kōsō and infers from research on adult development. It is not something the researchers wrote about the word kōsō.",
+        "The basis column lines up, from the stage-by-stage descriptions of Cook-Greuter (2013), those that concern the time ahead and those on anxiety and fear, with the names of facets. Only the Achiever row also includes a description from O'Fallon (2020). The inference column is Claude's inference, applying the basis in the same row to kōsō. Cook-Greuter writes of anxiety and fear under different headings depending on the stage: “main anxiety”, “depression”, “fear”. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "kousou-en-self-protective",
+          "label": "Self-protective (the opportunist type)"
+        },
+        {
+          "stage": "conformist",
+          "reading": "kousou-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "kousou-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "kousou-en-achiever",
+          "label": "Achiever (around 3.5 in the stage numbers of O'Fallon's STAGES)"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "kousou-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "kousou-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "kousou-en-construct-aware",
+          "label": "Construct-aware (Ego-aware)"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "susumekata",
       "page": "what-is-project-design",
       "lang": "ja",
@@ -23567,6 +23802,56 @@
         {
           "stage": "unitive",
           "reading": "susumekata-pm-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "susumekata-pm-en",
+      "page": "project-management-en",
+      "lang": "en",
+      "term": "\"Project management\"",
+      "title": "How \"project management\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"project management\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column gives those statements that Cook-Greuter (2013) wrote for each stage (anxiety, fear, future time, rules and rightness, control and uncertainty, self and others, defense) from which the inference in the same row was made. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). The inference column is what this page inferred from the basis in the same row. Within one stage, too, there can be a number of ways of receiving it. For the Unitive stage, the original source names no main anxiety, so statements on other facets are given.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-pm-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-pm-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-pm-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-pm-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-pm-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-pm-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-pm-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "susumekata-pm-en-unitive"
         }
       ],
       "kind": "test"

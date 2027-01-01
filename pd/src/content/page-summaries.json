@@ -4526,7 +4526,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Look at the present, and choose where to start. Write down the images that come to mind, put them together, estimate, look at where the images come from, and hand over to design. There are also cases where conceiving is not needed. What the word kōsō (conceiving) points to is in \"What Is Kōsō (Conceiving)?\" (in Japanese)."
+      "text": "Look at the present, and choose where to start. Write down the images that come to mind, put them together, estimate, look at where the images come from, and hand over to design. There are also cases where conceiving is not needed. What the word kōsō (conceiving) points to is in \"What Is Kōsō (Conceiving)?\"."
      }
     ]
    }
@@ -4549,7 +4549,20 @@
     {
      "text": "始め方 → エフェクチュエーション"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Kōsō (Conceiving)?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is conceiving? Does the word refer to the same thing for everyone?"
+     },
+     {
+      "label": "Current answer",
+      "text": "pjdhiro sees a conception as something that wells up, something they are inclined to liken to a vortex in the sea. When what wells up is put together in words or given form, it becomes a conception one can tell others about. This page provisionally defines *kōsō* as “an image of what one is going to do welling up and gradually being put into words or given form, or the image itself.” The same word, *kōsō*, may point to a different facet for each listener. Accounts of adult developmental stages describe differences between stages in how the time ahead is treated. The word *kōsō* may come across to one person as a path to a destination and to another as a story someone has put together. pjdhiro also sees it as possible that where a conception wells up from and why will remain unknown until the driving source at work before it is understood (on this site, “what pjdhiro wants to call Love”)."
+     }
+    ]
+   }
   },
   "reader/lack.html": {
    "title": "欠けとは",
@@ -6382,7 +6395,24 @@
      "label": "一旦の定義",
      "text": "プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Project Management?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is project management?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When the definitions given by professional organizations and the owners of methodologies are set side by side (PMI, APM, AXELOS and P2M, which PMAJ promotes), they all aim at meeting the project's requirements or objectives. APM specifies that this is to be done within agreed parameters. They differ on what is applied. Some definitions speak of applying knowledge, skills, tools and techniques, or processes and methods. Others describe the work of planning, delegating, monitoring and motivating those involved, or the practical ability to put together a team and obtain outcomes. PMI, APM and AXELOS write that the way of proceeding is not fixed to a single one and is to be chosen and tailored to the project. On that basis, this page provisionally defines project management as follows."
+     },
+     {
+      "label": "Provisional definition",
+      "text": "Project management is the practice of applying knowledge, techniques and people's abilities to an undertaking with a time limit, so as to obtain outcomes under agreed aims and conditions."
+     }
+    ]
+   }
   },
   "reader/project-pattern-adapter.html": {
    "title": "プロジェクトのデザインパターン：アダプター",
@@ -8011,7 +8041,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (570 of the 579 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (576 of the 585 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }

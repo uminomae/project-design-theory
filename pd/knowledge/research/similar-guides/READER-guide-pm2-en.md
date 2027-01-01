@@ -29,7 +29,7 @@ Among the sections of the overview edition of PM², only those that have to do w
 | 2 Projects | **2.5**<br>Agile management (p.9) | [What Is Agile?](agile-en.html) |
 | 3 PM² as a whole | **3.5**<br>Mindsets (p.17) | [What Is Metacognition](metacognition.html) (in Japanese)<br>[Looking back](method-stages-en.html#looking-back) |
 | 3 PM² as a whole | **3.6**<br>Tailoring (p.19) | [Designing How a Project Proceeds](method-design-en.html)<br>[Conditions for Applying Project Methods](method-conditions-en.html) |
-| 4 Phases | **4.1**<br>Initiating (p.21) | [What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese)<br>[Contents: Analyzing the Current State of a Project](situation-analysis-en.html) |
+| 4 Phases | **4.1**<br>Initiating (p.21) | [What Is *Kōsō* (Conceiving)?](kousou-en.html)<br>[Contents: Analyzing the Current State of a Project](situation-analysis-en.html) |
 | 4 Phases | **4.2**<br>Planning (p.24) | [What Is a Plan?](plan-en.html)<br>[How to reach agreement with the people involved](method-design-en.html#how-to-reach-agreement-with-the-people-involved) |
 | 4 Phases | **4.4**<br>Closing (p.33) | [What Is Emotional Processing?](emotional-processing-en.html)<br>[Looking back](method-stages-en.html#looking-back) |
 | 5 Monitor & Control | **5**<br>The whole chapter (p.37) | [By what to measure progress](method-design-en.html#by-what-to-measure-progress) |

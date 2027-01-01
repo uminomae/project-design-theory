@@ -31,7 +31,7 @@ Out of the two pages that could be read (the list of promises and the list of pr
 | Promise | **6**<br>Keep workloads within capacity | [What Is Psychological Well-Being?](psychological-well-being-en.html) |
 | Promise | **7**<br>Improve continuously | [Looking back](method-stages-en.html#looking-back) |
 | Process goal: Inception | **Form Team** | [What Is Trust](trust-en.html) |
-| Process goal: Inception | **Develop Common Vision** | [What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese)<br>[How to reach agreement with the people involved](method-design-en.html#how-to-reach-agreement-with-the-people-involved) |
+| Process goal: Inception | **Develop Common Vision** | [What Is *Kōsō* (Conceiving)?](kousou-en.html)<br>[How to reach agreement with the people involved](method-design-en.html#how-to-reach-agreement-with-the-people-involved) |
 | Process goal: Construction | **Address Changing Stakeholder Needs** | [How to reach agreement with the people involved](method-design-en.html#how-to-reach-agreement-with-the-people-involved) |
 | Process goal: Ongoing | **Grow Team Members** | [Talent Management, and the Readers of This Site](talent-management-en.html)<br>[What Are Developmental Stages?](developmental-stages-en.html) |
 | Process goal: Ongoing | **Evolve WoW**<br>Keep changing the way of working | [Putting together the parts of the way of proceeding from the descriptions of the stages](method-stages-en.html#putting-together-the-parts-of-the-way-of-proceeding-from-the-descriptions-of-the-stages)<br>[Conditions for Applying Project Methods](method-conditions-en.html) |

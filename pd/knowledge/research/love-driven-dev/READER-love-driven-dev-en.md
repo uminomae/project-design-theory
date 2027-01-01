@@ -357,7 +357,7 @@ This site applies the same view to words one at a time, and makes tables that in
 
 - [How "Love" is received](mind-state-words.html#msw-word-love) (in Japanese)
 - [How "trust" is received](trust-en.html#tr-stages)
-- [How "*kōsō*" (conceiving) is received](mind-state-words.html#msw-word-kousou) (in Japanese)
+- [How "*kōsō*" (conceiving) is received](mind-state-words-en.html#msw-word-kousou)
 - [How "Let's raise psychological safety" sounds](psychological-safety-en.html#ps-stage-table)
 - [How "empathy" is received](mind-state-words.html#msw-word-empathy) (in Japanese)
 - [How "emotion" is received](emotion-en.html#emo-stages)
@@ -365,7 +365,7 @@ This site applies the same view to words one at a time, and makes tables that in
 - [How "plan" is received](plan-en.html#pl-stages)
 - [How "design" is received](design-en.html#ds-stages)
 - [How "project design" is received](what-is-project-design-en.html#ps-stages)
-- [How "project management" is received](mind-state-words.html#msw-word-susumekata-pm) (in Japanese)
+- [How "project management" is received](mind-state-words-en.html#msw-word-susumekata-pm)
 - [How "Falling" (being drawn in and coming to be so without meaning to) is received](falling-en.html#fal-stages)
 
 Tables of the same form for other words are gathered in "[How Words Are Misread by State of Mind](mind-state-words-en.html)", where they can be sorted by date of last update, in Japanese syllabary order and so on.
@@ -639,7 +639,7 @@ In the provisional definition, Love-Driven Development is pjdhiro's naive first-
 
 The frame used for the analysis is in "[Current State Analysis Framework for Creation](creation-framework-en.html)", and how pjdhiro looks at the present state of a person's mind is in "[People Side of Current State Analysis](psyche-asis-en.html)". Coping has the side of receiving the emotions that arise ("[What Is Emotional Processing?](emotional-processing-en.html)") and the side of deciding what to do ("[What Is Decision-Making?](decision-making.html)", in Japanese).
 
-[Conceiving](kousou.html) (*kōsō*, in Japanese; what has been conceived is also called a vision on this page) appears in both the analysis and the coping. [A vision that welled up without one trying to conceive it](kousou.html#falling) (in Japanese) is analyzed as one of the phenomena that are happening. [Putting together](kousou.html#やり方) (in Japanese) the image that has welled up into words and shapes, when it is needed, is on the side of coping.
+[Conceiving](kousou-en.html) (*kōsō*, in Japanese; what has been conceived is also called a vision on this page) appears in both the analysis and the coping. [A vision that welled up without one trying to conceive it](kousou-en.html#falling) is analyzed as one of the phenomena that are happening. [Putting together](kousou-en.html#how-to-do-it) the image that has welled up into words and shapes, when it is needed, is on the side of coping.
 
 🚧 A definition that bundles the answer of the first half and the answer of the second half has not been written yet.
 
@@ -716,7 +716,7 @@ Trying to hold a thought down can make one more caught by it. pjdhiro sees pract
 <!--OPEN-->
 
 - **Analyze**: look at the phenomena happening in a project, at visions that have welled up, and at the present state of a person's mind (the Current State Analysis Framework for Creation, and People Side of Current State Analysis). How to do it is in [Current State Analysis Framework for Creation](creation-framework-en.html#how-to-do-it) and [People Side of Current State Analysis](psyche-asis-en.html).
-- **Cope**: receive the emotions that arise (emotional processing), decide what to do (decision-making), and, when it is needed, conceive. How to do it is in [emotional processing](emotional-processing-en.html#how-to-do-it), [decision-making](decision-making.html#やり方) (in Japanese) and [conceiving](kousou.html#やり方) (in Japanese).
+- **Cope**: receive the emotions that arise (emotional processing), decide what to do (decision-making), and, when it is needed, conceive. How to do it is in [emotional processing](emotional-processing-en.html#how-to-do-it), [decision-making](decision-making.html#やり方) (in Japanese) and [conceiving](kousou-en.html#how-to-do-it).
 
 ## What is still not known
 

@@ -28,7 +28,7 @@ Among the items of the guide for users, those that have to do with the human min
 | 1 What a charter is | **Why**<br>Sharing the "Why" and the "values" (p.8) | [What Is Intrinsic Motivation?](intrinsic-motivation-en.html) |
 | 2 How to run the workshops | **Preparation**<br>An environment where opinions are easy to put forward (p.12) | [What Is Psychological Safety](psychological-safety-en.html) |
 | 2 How to run the workshops | **Preparation**<br>Keeping divergence and convergence in mind (p.13) | [What Is Creative Thinking?](creative-thinking-en.html) |
-| 2 How to run the workshops | **Workshop 1**<br>Discussing the goal of the project (p.14) | [What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese)<br>[Contents: Analyzing the Current State of a Project](situation-analysis-en.html) |
+| 2 How to run the workshops | **Workshop 1**<br>Discussing the goal of the project (p.14) | [What Is *Kōsō* (Conceiving)?](kousou-en.html)<br>[Contents: Analyzing the Current State of a Project](situation-analysis-en.html) |
 | 2 How to run the workshops | **Workshop 2**<br>Discussing the project story (p.20) | [What Is a Plan?](plan-en.html) |
 | 2 How to run the workshops | **Workshop 3**<br>Checking what each expects of the others (p.24) | [What Is Trust](trust-en.html)<br>[How Words Are Misread by State of Mind](mind-state-words-en.html) |
 | 2 How to run the workshops | **Workshop 4**<br>Aligning values (p.30) | [What Is Value?](value-en.html)<br>[How to reach agreement with the people involved](method-design-en.html#how-to-reach-agreement-with-the-people-involved) |

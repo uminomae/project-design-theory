@@ -310,7 +310,7 @@ Within this site, it is connected with the following pages.
 - [Connecting the Standards of Requirements Definition to This Site](requirements-help-en.html) (under construction): lines up, standard by standard, how far each one's scope goes and the pages that can be read next. Places not yet touched on are listed as 🚧 under construction in [How far has the connecting gone?](requirements-help-en.html#rh-progress)
 - [Connecting the 12 Principles of Service Design to This Site](service-design-12-en.html) (under construction): rereads the twelve articles in the Digital Agency's chapter on planning in the words of this site.
 - [What Is a Project?](project-en.html): looks at the undertaking with a time limit to which requirements definition gives form.
-- [What is project management?](project-management.html) (in Japanese): in PMI's definition, meeting the requirements of the project is where it is headed.
+- [What is project management?](project-management-en.html): in PMI's definition, meeting the requirements of the project is where it is headed.
 - [What Is a Plan?](plan-en.html): looks at the side of schedule and arrangements, and at why plans go off.
 - [What Is Design?](design-en.html): looks at the working of deciding the shape of, and the path to, something that does not yet exist.
 

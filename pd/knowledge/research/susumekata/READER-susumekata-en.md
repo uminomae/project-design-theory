@@ -40,7 +40,7 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 
 | Opening, development, turn, conclusion | On this page | To learn more |
 |---|---|---|
-| Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design-en.html)・[What Is a Project?](project-en.html)・[What Is Project Management?](project-management.html) (in Japanese)・[What Is a Plan?](plan-en.html)・[What Is Design?](design-en.html)・[What Is *Kōsō* (Conceiving)?](kousou.html) (in Japanese) |
+| Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design-en.html)・[What Is a Project?](project-en.html)・[What Is Project Management?](project-management-en.html)・[What Is a Plan?](plan-en.html)・[What Is Design?](design-en.html)・[What Is *Kōsō* (Conceiving)?](kousou-en.html) |
 | Development: the textbooks are thorough | [The textbooks are thorough](#textbooks-are-rich) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html)・[What Is Decision-Making?](decision-making.html) (in Japanese)・[What Is Thinking?](thinking-en.html)・[Contents: Management Studies and Finance](shelf-org.html) (in Japanese) |
 | Turn: on the other hand, there is a concept that is not well understood, called communication | [On the other hand, there is a concept that is not well understood, called communication](#communication-not-well-understood)・[When someone follows the textbook and says "Let's start by reviewing how we proceed"](#lets-review-how-we-proceed) | [What Are Developmental Stages?](developmental-stages-en.html)・[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)・[What Is Anxiety?](anxiety-en.html)・[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)・[What Are Boundary Objects?](boundary-objects-en.html) |
 | Conclusion: this site deals with that too | [What is where on this site](#ps-matome) | [Say First What Will Not Be Lost](loss-first-en.html)・[What Is Emotional Processing?](emotional-processing-en.html)・[What Is Psychological Safety?](psychological-safety-en.html)・[What Is *Anshin*?](anshin-en.html)・[What Is Empathy?](empathy.html) (in Japanese)・[What Is *Shikan*?](shikan-en.html)・[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What I Want to Call Love-Driven Development β](love-driven-dev-en.html) |
@@ -103,11 +103,11 @@ With the same word "project", one person may have in mind the work to be done, a
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-pm"></a><span class="reader-lead__label">Provisional definition</span>Project management is the practice of applying knowledge, techniques and people's abilities to an undertaking with a time limit, so as to obtain outcomes under agreed aims and conditions (the provisional definition in "<a href="project-management.html#pm-definition">What Is Project Management?</a>" (in Japanese)).</p>
+<p class="reader-lead"><a id="ps-pm"></a><span class="reader-lead__label">Provisional definition</span>Project management is the practice of applying knowledge, techniques and people's abilities to an undertaking with a time limit, so as to obtain outcomes under agreed aims and conditions (the provisional definition in "<a href="project-management-en.html#pm-definition">What Is Project Management?</a>").</p>
 
 The definitions given by the organizations and systems that have brought practical knowledge together into a body (PMI, APM, AXELOS, and P2M, which is promoted by PMAJ) have in common that they are directed toward meeting requirements or purposes and obtaining outcomes. They part on what is applied. PMI and APM put forward the application of knowledge and techniques; AXELOS and P2M put forward the working of bringing people together, delegating to them and drawing out their motivation.
 
-On the way of proceeding as well, PMI, APM and AXELOS all write that it is not fixed to a single one but is something to be chosen and tailored to the project. PMI, for example, names three: the predictive type, which proceeds on a detailed initial plan; the adaptive type, which makes things repeatedly and adjusts to change; and a combination of the two. The original wording and sources of the organizations' definitions, and how the way of proceeding is chosen, are in "[What Is Project Management?](project-management.html)" (in Japanese).
+On the way of proceeding as well, PMI, APM and AXELOS all write that it is not fixed to a single one but is something to be chosen and tailored to the project. PMI, for example, names three: the predictive type, which proceeds on a detailed initial plan; the adaptive type, which makes things repeatedly and adjusts to change; and a combination of the two. The original wording and sources of the organizations' definitions, and how the way of proceeding is chosen, are in "[What Is Project Management?](project-management-en.html)".
 
 ## What is a plan?
 
@@ -134,7 +134,7 @@ Dictionaries give both ornamental design and purposeful planning and laying out 
 <!--OPEN-->
 
 - **Designing a project**: the practice of project design. One conceives, designs and remakes the form and the way of proceeding. How to do it is in [Project design](what-is-project-design-en.html#how-to-do-it).
-- **Managing**: the practice of project management. One applies knowledge, techniques and people's abilities to obtain outcomes. How to do it is in [Project management](project-management.html#やり方) (in Japanese).
+- **Managing**: the practice of project management. One applies knowledge, techniques and people's abilities to obtain outcomes. How to do it is in [Project management](project-management-en.html#how-to-do-it).
 - **Planning**: before acting, one thinks out what one aims for and the means and order. How to do it is in [Plan](plan-en.html#how-to-do-it).
 - **Designing**: one decides what to make and how to proceed, with care for what lies further ahead. How to do it is in [Design](design-en.html#how-to-do-it).
 
@@ -146,7 +146,7 @@ Dictionaries give both ornamental design and purposeful planning and laying out 
 
 <details class="ps-sub" id="textbooks-are-rich" open><summary>The textbooks are thorough</summary>
 
-What has been set out up to here is definitions written by books on methods such as the PMBOK Guide, by dictionaries and encyclopedias, and by researchers. It is, so to speak, textbook knowledge. The books on methods go as far as how to choose the way of proceeding ([What Is Project Management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese)).
+What has been set out up to here is definitions written by books on methods such as the PMBOK Guide, by dictionaries and encyclopedias, and by researchers. It is, so to speak, textbook knowledge. The books on methods go as far as how to choose the way of proceeding ([What Is Project Management?](project-management-en.html#how-is-the-way-of-proceeding-said-to-be-chosen)).
 
 **Information processing**<br>pjdhiro sees communication in projects as divided into symbolic information processing and emotional processing. What this introduction calls information processing is the symbolic side (the wide sense that takes in both is in "[What Is Information Processing?](information-processing-en.html)", and the symbolic side is in "[What Is Symbolic Information Processing?](symbolic-processing-en.html)"). It means connecting input, processing and output, and linking pieces of work together as in a process diagram. Gantt charts, which show the schedule of the work, and the WBS (work breakdown structure), which divides up the scope of the work, are placed on this side too. pjdhiro sees that this is also the side that textbooks have dealt with in detail.
 
@@ -182,7 +182,7 @@ How other writers have described people in different positions talking past each
 
 <details class="ps-sub" id="lets-review-how-we-proceed" open><summary>When someone follows the textbook and says "Let's start by reviewing how we proceed"</summary>
 
-Books on methods write that the way of proceeding is something to be chosen to fit the circumstances ([What Is Project Management?](project-management.html#進め方はどう選ぶとされているか) (in Japanese)). When someone does just that and says "Let's start by reviewing how we proceed", how might it sound at each stage of ego development, and what would people need to know will not be lost before they can listen? This is under the words "<a href="mind-state-words.html#msw-word-susumekata-minaoshi" data-peek-remote>Let's start by reviewing how we proceed</a>" (in Japanese) in "[How Words Are Misread by State of Mind](mind-state-words-en.html)".
+Books on methods write that the way of proceeding is something to be chosen to fit the circumstances ([What Is Project Management?](project-management-en.html#how-is-the-way-of-proceeding-said-to-be-chosen)). When someone does just that and says "Let's start by reviewing how we proceed", how might it sound at each stage of ego development, and what would people need to know will not be lost before they can listen? This is under the words "<a href="mind-state-words.html#msw-word-susumekata-minaoshi" data-peek-remote>Let's start by reviewing how we proceed</a>" (in Japanese) in "[How Words Are Misread by State of Mind](mind-state-words-en.html)".
 
 <details><summary>Applying the features of the stages to other words</summary>
 
@@ -190,11 +190,11 @@ How the other words dealt with in this introduction may be received at each stag
 
 - <a href="project-en.html#pj-stages-project" data-peek-remote>Project</a> ("[What Is a Project?](project-en.html#how-might-it-be-received-depending-on-the-stage)")
 - <a href="project-en.html#pj-stages-outcome" data-peek-remote>Outcome</a> (same chapter)
-- <a href="project-management.html#pm-stages" data-peek-remote>Project management</a> (in Japanese) ("[What Is Project Management?](project-management.html#段階によってどう受け取られうるか)" (in Japanese))
+- <a href="project-management-en.html#pm-stages" data-peek-remote>Project management</a> ("[What Is Project Management?](project-management-en.html#how-might-it-be-received-depending-on-the-stage-of-development)")
 - <a href="plan-en.html#pl-stages" data-peek-remote>Plan</a> ("[What Is a Plan?](plan-en.html#how-might-it-be-received-depending-on-the-stage-of-development)")
 - <a href="design-en.html#ds-stages" data-peek-remote>Design</a> ("[What Is Design?](design-en.html#how-might-it-be-received-depending-on-the-stage-of-development)")
 
-The features of every stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>". The main anxieties and defenses at each stage are in "[What Are Developmental Stages?](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)", and how the word *kōsō* (conceiving) is received and how the time ahead looks are in "[What Is *Kōsō* (Conceiving)?](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)" (in Japanese).
+The features of every stage as a whole are in "<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>". The main anxieties and defenses at each stage are in "[What Are Developmental Stages?](developmental-stages-en.html#what-looks-threatening-and-how-one-protects-oneself-changes-with-the-stage)", and how the word *kōsō* (conceiving) is received and how the time ahead looks are in "[What Is *Kōsō* (Conceiving)?](kousou-en.html#how-might-kōsō-be-received-depending-on-the-stage-of-ego-development)".
 
 </details>
 
@@ -232,7 +232,7 @@ How words are received differently depending on the stage of ego development and
 
 <details class="ps-sub" id="information-processing-side" open><summary>The information-processing side: what to carry forward, and how</summary>
 
-**The words in detail**<br>The words defined provisionally in this introduction are looked at in detail on their own pages, from the original sources to how they are received at different stages: "[What Is a Project?](project-en.html)", "[What Is Project Management?](project-management.html)" (in Japanese), "[What Is a Plan?](plan-en.html)" and "[What Is Design?](design-en.html)". What the word *kōsō* has referred to is in "[What Is *Kōsō* (Conceiving)?](kousou.html)" (in Japanese).
+**The words in detail**<br>The words defined provisionally in this introduction are looked at in detail on their own pages, from the original sources to how they are received at different stages: "[What Is a Project?](project-en.html)", "[What Is Project Management?](project-management-en.html)", "[What Is a Plan?](plan-en.html)" and "[What Is Design?](design-en.html)". What the word *kōsō* has referred to is in "[What Is *Kōsō* (Conceiving)?](kousou-en.html)".
 
 **Deciding and thinking**<br>How people decide is in "[What Is Decision-Making?](decision-making.html)" (in Japanese), and definitions of thinking are in "[What Is Thinking?](thinking-en.html)" and "[What Is Reasoning?](reasoning-en.html)".
 
