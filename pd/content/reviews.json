@@ -260,6 +260,15 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "asis-tobe-loops.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-02",
+        "commit": "e98dc634edcaf50b90f5f98599fe753e59ac1463",
+        "version": "1.054",
+        "model": "ChatGPT（GPT-6.2 Sol）"
+      }
+    ],
     "attention.html": [
       {
         "kind": "ai",

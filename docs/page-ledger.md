@@ -37,7 +37,7 @@
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.076 | = | 随時更新中（ベータ版） | ○ | 1.062・12-25（+14） | - | - | 12-14・1.016（+60） | - | 69 行 |
 | `ai-ojt.html` | AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.061 | = | 随時更新中（ベータ版） | ○ | 1.060・12-31（+1） | - | - | - | - | - |
 | `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.041 | = | 随時更新中（ベータ版） | ○ | 1.038・01-01（+3） | - | - | 01-01・1.028（+14） | - | - |
-| `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | 12-30・1.040（+14） | 3 行 |
+| `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.055 | 1.054 | 随時更新中（ベータ版） | ○ | 1.054・01-02（+1） | - | - | 12-26・1.029（+27） | 12-30・1.040（+15） | 20 行 |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.054 | 1.053 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+15） | 1.039→1.053・01-01（+1） | - | 12-16・1.010（+44） | - | 64 行 |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.037 | 1.036 | 随時更新中（ベータ版） | ○ | 1.036・01-01（+1） | - | - | 12-22・1.010（+28） | 12-30・1.035（+2） | ○ |
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.055 | 1.054 | 随時更新中（ベータ版） | ○ | 1.033・12-25（+22） | 1.032→1.054・01-01（+1） | - | 12-22・1.006（+50） | 12-29・1.051（+4） | 99 行 |
@@ -370,7 +370,7 @@
 |---|---|---|---|---|---|---|---|---|
 | `abilities-en.html` | Contents: Abilities | = | Under construction | × | - | - | 1.066 | 1 行 |
 | `agile-en.html` | What Is Agile? | = | Under construction | × | - | - | 1.017 | 14 行 |
-| `asis-tobe-loops-en.html` | How the Project Design Flow Is Made — How to Make a Design Method, and When to Review It | = | Updated over time (beta) | × | - | - | 1.036 | 3 行 |
+| `asis-tobe-loops-en.html` | How the Project Design Flow Is Made — How to Make a Design Method, and When to Review It | ≠ | Updated over time (beta) | × | - | - | 1.036 | 20 行 |
 | `beauty-en.html` | What Is Beauty? | = | Under construction | × | - | - | 1.051 | 53 行 |
 | `boundary-objects-ai-en.html` | Connecting the Theory of Boundary Objects to Settings of Work with AI | = | Under construction | × | - | - | 1.019 | 42 行 |
 | `business-words-en.html` | Love-Driven Development: Where are the words of business misunderstood? | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.003 | 64 行 |

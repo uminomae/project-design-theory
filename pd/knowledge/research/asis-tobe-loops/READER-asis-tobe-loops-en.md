@@ -27,7 +27,7 @@ This page deals with how the project design flow is made. From here on, it is ca
 - The arrows on the right show where one goes after noticing the mismatch. If it remains after a fix, the level above is reviewed too. Noticing does not always mean that fixing begins.
 - The three levels are the three kinds of design this site deals with. 1 is [AI collaboration](../ai-collab/shelf-ai-collab-en.html), design with a computational view of the world. 2 is the project design flow, the ways and steps of envisioning, drawing up and designing. 3 is how the design flow is made, which creates that design flow. When one asks of a lower level “How is that done?”, the level above is the answer. The “[design flow](design-flow.html)” (in Japanese) is the diagram of the flow of project design on this site's HOME.
 - 2.1 (the flow fixes the flow), inside 2 (the project design flow), was drawn nested because it does not go out to the level above but goes around within the same level. An example is improving the design flow by fixing its boxes, arrows and words.
-- “[Facade](project-pattern-facade.html)” (in Japanese) is originally a name used in software design. On this site it is the name for the following work: point out what matters one thing at a time, join the relations with lines, name the lines, repeat, and, using as a clue the things where many lines gather, choose what feels right and put it on top. pjdhiro gave this name afterward to 42 days of work (the article “[Connecting, in a Somewhat Object-Oriented Way, What I Wrote over 42 Days as If in One Stroke](https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html)”, in Japanese).
+- “[Facade](project-pattern-facade.html)” (in Japanese) is originally a name used in software design. On this site it is the name for the following work: point out what matters one thing at a time, join the relations with lines, name the lines, repeat, and, using as a clue the things where many lines gather, choose what feels right and put it on top. pjdhiro gave this name afterward to the work of connecting and arranging what had been written over 42 days (the article “[Connecting, in a Somewhat Object-Oriented Way, What I Wrote over 42 Days as If in One Stroke](https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html)”, in Japanese).
 - The + and − have not been confirmed by measurement. The small loop of 2.1 (the flow fixes the flow) shows going back and forth, not increase and decrease, so it has no + or −.
 
 </details>
@@ -53,7 +53,7 @@ The three levels in the diagram at the top differ in where one makes the fix aft
 
 3 (how the design flow is made) is easiest to see the first time, when there is no design flow yet. There is not yet a design flow to use for fixing, so one [creates](https://uminomae.github.io/project-design-theory/cs/) (in Japanese) with the way of making alone.
 
-To move to the level above, one needs to notice that the same mismatch has happened before. A short written record of what was fixed earlier makes this easier to notice.
+When the same mismatch remains after a fix, or one notices that it has happened before, that is a clue for moving to the level above. A short written record of what was fixed earlier makes this easier to notice.
 
 ### When to review the method itself
 
@@ -72,9 +72,9 @@ Handing over only “review it when a problem occurs” does not start a review 
 
 </div>
 
-In the work of making this site with AI, the first clue has been made a rule. When the same type of error has occurred more than three times, a proposal is made not to fix the text but to fix the mechanism for checking or the order of the work. The fourth is, for now, judged by pjdhiro.
+In the work of making this site with AI, the first clue has been made a rule by carrying it over to the way errors are counted. Similar errors are counted by type, and when errors of the same type have recurred more than three times, a proposal is made not to fix the text but to fix the mechanism for checking or the order of the work. The fourth is, for now, judged by pjdhiro.
 
-What can be written down and handed over goes only as far as the clues for noticing. How long to keep a sense that something is off, and when to move on to a review, change with the situation, and pjdhiro sees no right answer to this. What comes after that is taken up by the loop in “[The Flow of Project Design](design-flow.html)” (in Japanese). Feedback comes back on what was put out into the environment; in response, the design is fixed, and the current state is analyzed again as well. This loop is run until the problem is solved.
+What can be written down and handed over goes only as far as the clues for noticing. How long to keep a sense that something is off, and when to move on to a review, change with the situation, and pjdhiro sees no right answer to this. What comes after that is taken up by the loop in “[The Flow of Project Design](design-flow.html)” (in Japanese). Feedback comes back on what was put out into the environment; in response, the design is fixed, and the current state is analyzed again as well. When a project is solving a problem, this loop is run until the problem is solved.
 
 What other theories have written about the time to review is set out in “[When to Stop Looking, Decide, and Revisit](decision-stopping-en.html)”.
 
@@ -132,11 +132,11 @@ The two are repeated, and, with the things where many lines gather as a clue, wh
 
 <a id="atl-field"></a>Pointing out overlaps with pjdhiro's shikan (stopping and seeing). In shikan, pjdhiro watches the thoughts and feelings that have welled up as if pointing at them with the mind (“[What Is Shikan](shikan.html#sk-pjdhiro)”, in Japanese). What takes the most work is cutting out something that was one with oneself so that it can be pointed at as “that” (“[People Side of Current State Analysis](psyche-asis.html#pa-oo)”, in Japanese).
 
-Making a design flow differs from shikan in the following places.
+Making a design flow differs from pjdhiro's shikan in the following places. “Set the mind to 0” does not mean emptying the mind, but calming it so that small changes can be noticed.
 
 <div class="tablefit ks-stack">
 
-| Where to look | Shikan | When making a design flow |
+| Where to look | pjdhiro's shikan | When making a design flow |
 |---|---|---|
 | How to begin | Set the mind to 0, because on a calm sea surface even a small whitecap can be noticed | “Raise the contrast”. Reduce the noise and bring out the difference from the surroundings, so that the vortex is easier to see. If the difference can be seen, the field does not have to be in order |
 | What is put in order | The mind | The space between what is pointed out and its surroundings |
@@ -150,7 +150,7 @@ These two are not a matter of choosing one or the other. In pjdhiro's method for
 
 ### Similar methods
 
-There are other methods that write the same two things. The first below is a method of thinking, and the other three are methods for designing software and computers.
+There are other methods that write the same two things. The first below is a method of thinking, and the other three are methods for designing software and computers. Which part corresponds to which of the two was sorted out by Claude.
 
 <div class="tablefit cols-3">
 
@@ -215,7 +215,7 @@ Why, then, was it not there from the start?
 
 <strong>pjdhiro's view (translated by Claude):</strong> Things often get left out because they are too much taken for granted. When you are writing out a process. I suspect it is the same for all of you.
 
-What one does as a matter of course may be hard to notice as missing just by looking at the diagram. In this example, the page to be connected was there first, and what was missing came into view because there was no box to connect it to. In terms of the diagram of making, one stopped at “Connect”, went back to “Point out”, and added a box.
+What one does as a matter of course may be hard to notice as missing just by looking at the diagram. If it happened as pjdhiro recalls, the page to be connected was there first, and what was missing came into view because there was no box to connect it to. In terms of the diagram of making, it can be read as an example of stopping at “Connect”, going back to “Point out”, and adding a box.
 
 ## Held questions
 
@@ -249,6 +249,6 @@ This page was written by Claude at pjdhiro's request (2026-12-24; rebuilt the ne
 
 <details><summary>Sources</summary>
 
-The sources for the history of As-Is/To-Be analysis are in “[How to Analyze the Current State of a Project](situation-analysis.html#sa-asis-tobe)” (in Japanese).
+The sources for the idea of looking at the difference between the current state and where one wants to be, and for methods of redesigning the flow of work, are in “[How to Analyze the Current State of a Project](situation-analysis.html#sa-asis-tobe)” (in Japanese).
 
 </details>
