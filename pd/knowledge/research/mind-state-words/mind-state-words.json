@@ -3224,6 +3224,95 @@
       }
     },
     {
+      "id": "susumekata-project-en-self-protective",
+      "word": "susumekata-project-en",
+      "stage": "self-protective",
+      "text": "It may look like a frame someone has set up to use them. They may get on board if there is a share in it for them, and keep their distance if not",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-project-en-conformist",
+      "word": "susumekata-project-en",
+      "stage": "conformist",
+      "text": "It may be received as the very team they belong to. Its end may feel like losing the place where they belong",
+      "basis": {
+        "items": [
+          "conf-main"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-project-en-expert",
+      "word": "susumekata-project-en",
+      "stage": "expert",
+      "text": "It may be received as a setting in which to show their skill",
+      "basis": {
+        "items": [
+          "ex-main"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-project-en-achiever",
+      "word": "susumekata-project-en",
+      "stage": "achiever",
+      "text": "It may be received as an undertaking that heads toward a goal, whose way ahead can be read and which can be carried along as foreseen",
+      "basis": {
+        "items": [
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-project-en-pluralist",
+      "word": "susumekata-project-en",
+      "stage": "pluralist",
+      "text": "It may be received as a setting for a process in which people relate to one another",
+      "basis": {
+        "items": [
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-project-en-strategist",
+      "word": "susumekata-project-en",
+      "stage": "strategist",
+      "text": "It may be received as one trial within a larger flow",
+      "basis": {
+        "items": [
+          "st-history"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-project-en-construct-aware",
+      "word": "susumekata-project-en",
+      "stage": "construct-aware",
+      "text": "It may be received as something that appears depending on how the boundaries are drawn",
+      "basis": {
+        "items": [
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-project-en-unitive",
+      "word": "susumekata-project-en",
+      "stage": "unitive",
+      "text": "It may be received as one of the activities of now, which includes past and future",
+      "basis": {
+        "items": [
+          "un-time"
+        ]
+      }
+    },
+    {
       "id": "susumekata-outcome-self-protective",
       "word": "susumekata-outcome",
       "stage": "self-protective",
@@ -3309,6 +3398,98 @@
       "word": "susumekata-outcome",
       "stage": "unitive",
       "text": "届くことに執着せず、要るところで動いた結果として受け取るかもしれない",
+      "basis": {
+        "items": [
+          "un-goal"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-self-protective",
+      "word": "susumekata-outcome-en",
+      "stage": "self-protective",
+      "text": "It may be measured by what comes back to them. If it does not come, they may feel that someone took it or got in the way",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-conformist",
+      "word": "susumekata-outcome-en",
+      "stage": "conformist",
+      "text": "Being recognized by the people above and by everyone may feel like the outcome. An outcome that did not come may be told only by its good side",
+      "basis": {
+        "items": [
+          "conf-main-2",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-expert",
+      "word": "susumekata-outcome-en",
+      "stage": "expert",
+      "text": "It may be measured by soundness of workmanship and by quality rather than by whether it is used",
+      "basis": {
+        "items": [
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-achiever",
+      "word": "susumekata-outcome-en",
+      "stage": "achiever",
+      "text": "It may be measured by goals achieved and by numbers. The places that were not reached may be left unlooked at",
+      "basis": {
+        "items": [
+          "ach-fear-2",
+          "ach-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-pluralist",
+      "word": "susumekata-outcome-en",
+      "stage": "pluralist",
+      "text": "It may be seen through its meaning for each of the people involved rather than through results. An outcome that is only numbers may look like being pulled back into competition",
+      "basis": {
+        "items": [
+          "pl-dep-a"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-strategist",
+      "word": "susumekata-outcome-en",
+      "stage": "strategist",
+      "text": "It may be seen through change over the long run. What could not be fulfilled may be reframed in a positive way",
+      "basis": {
+        "items": [
+          "st-history",
+          "st-def"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-construct-aware",
+      "word": "susumekata-outcome-en",
+      "stage": "construct-aware",
+      "text": "It may be seen as one narrative about who calls what an outcome. Things that may or may not sprout may also be counted among outcomes",
+      "basis": {
+        "items": [
+          "ca-seeds"
+        ]
+      }
+    },
+    {
+      "id": "susumekata-outcome-en-unitive",
+      "word": "susumekata-outcome-en",
+      "stage": "unitive",
+      "text": "It may be received as the result of having moved where needed, without attachment to reaching it",
       "basis": {
         "items": [
           "un-goal"
@@ -9112,6 +9293,101 @@
       "word": "blind-men-elephant",
       "stage": "unitive",
       "text": "違う答えがぶつかっていることを、解いたり打ち消したりせずに、見届けるだけでよいこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-self-protective",
+      "word": "blind-men-elephant-en",
+      "stage": "self-protective",
+      "text": "It may sound like words said in order to get above one: \"You can see only a part.\" Different answers may look like the claims of an enemy",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-conformist",
+      "word": "blind-men-elephant-en",
+      "stage": "conformist",
+      "text": "It may be received as an admonition not to make waves by insisting on one's own answer. The person may feel that they want someone who knows the whole elephant to teach them the right answer",
+      "basis": {
+        "items": [
+          "conf-boat",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-expert",
+      "word": "blind-men-elephant-en",
+      "stage": "expert",
+      "text": "It may be received as saying that those who see only a part are the other people. The point that one's own answer, too, is one of many answers may easily be missed",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-achiever",
+      "word": "blind-men-elephant-en",
+      "stage": "achiever",
+      "text": "It may be received as a way of proceeding: if one listens to other people's answers too and gathers them, the whole elephant will be understood. The point that places no one has touched yet remain may be hard to take in",
+      "basis": {
+        "items": [
+          "ach-trust",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-pluralist",
+      "word": "blind-men-elephant-en",
+      "stage": "pluralist",
+      "text": "It may be received as saying that every answer is equally right. While making room for every voice, the person may hesitate to compare the answers and choose",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-strategist",
+      "word": "blind-men-elephant-en",
+      "stage": "strategist",
+      "text": "It may be received as a way of seeing for comparing and gathering up the differences in the places touched, and making out which to use. The person may allow in advance for discrepancies remaining even after they are gathered up",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-construct-aware",
+      "word": "blind-men-elephant-en",
+      "stage": "construct-aware",
+      "text": "The very way of putting it, that there is one elephant, may be questioned again as something made by people. The person may begin to doubt their own answer, too, from the point where it seemed certain",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "blind-men-elephant-en-unitive",
+      "word": "blind-men-elephant-en",
+      "stage": "unitive",
+      "text": "It may be received as something in which it is enough to witness that different answers are clashing, without resolving or cancelling it out",
       "basis": {
         "items": [
           "un-conflict"
@@ -20555,6 +20831,56 @@
       "kind": "test"
     },
     {
+      "id": "susumekata-project-en",
+      "page": "project-en",
+      "lang": "en",
+      "term": "\"Project\"",
+      "title": "How \"project\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"project\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column shows those of the statements Cook-Greuter (2013) wrote for each stage (anxiety and fear, time ahead, rules and rightness, control and uncertainty, self and others, defenses) that were the source of the inference in the same row. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). The inference column is this page's inference from the basis in the same row. Within one stage, too, there can be a number of ways of receiving it. For the Unitive stage the original source names no main anxiety, so statements on other facets are included.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-project-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-project-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-project-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-project-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-project-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-project-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-project-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "susumekata-project-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "susumekata-outcome",
       "page": "project",
       "lang": "ja",
@@ -20601,6 +20927,56 @@
         {
           "stage": "unitive",
           "reading": "susumekata-outcome-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "susumekata-outcome-en",
+      "page": "project-en",
+      "lang": "en",
+      "term": "\"Outcome\"",
+      "title": "How \"outcome\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"outcome\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column shows those of the statements Cook-Greuter (2013) wrote for each stage (anxiety and fear, time ahead, rules and rightness, control and uncertainty, self and others, defenses) that were the source of the inference in the same row. The division into facets shown in parentheses was added by this site. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74). The inference column is this page's inference from the basis in the same row. Within one stage, too, there can be a number of ways of receiving it. For the Unitive stage the original source names no main anxiety, so statements on other facets are included.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-outcome-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-outcome-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-outcome-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-outcome-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-outcome-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-outcome-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-outcome-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "susumekata-outcome-en-unitive"
         }
       ],
       "kind": "test"
@@ -23943,6 +24319,58 @@
         {
           "stage": "unitive",
           "reading": "blind-men-elephant-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "blind-men-elephant-en",
+      "page": "blind-men-elephant-en",
+      "lang": "en",
+      "term": "\"The blind men and the elephant\"",
+      "title": "How \"the blind men and the elephant\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How \"the blind men and the elephant\" may be received (inference)"
+      },
+      "notes": [
+        "The basis column picks out, from the explanations Cook-Greuter (2013) gives for each stage, the statements on how people are seen, on rules and correctness, and on control and uncertainty, and lines them up with numbers and headings. The headings were added by Claude. The original source does not write about how the phrase \"the blind men and the elephant\" is received. The inference column is Claude's inference, applying the basis in the same row to a situation in which, where opinions are divided, someone says, \"It's the blind men and the elephant, isn't it?\" Even within one stage there can be several ways of receiving it.",
+        "No row is placed for the Impulsive stage, because no statement that could be tied to this phrase could be chosen for it. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "blind-men-elephant-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "blind-men-elephant-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "blind-men-elephant-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "blind-men-elephant-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "blind-men-elephant-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "blind-men-elephant-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "blind-men-elephant-en-construct-aware",
+          "label": "Construct-aware (Ego-aware)"
+        },
+        {
+          "stage": "unitive",
+          "reading": "blind-men-elephant-en-unitive"
         }
       ],
       "kind": "test"

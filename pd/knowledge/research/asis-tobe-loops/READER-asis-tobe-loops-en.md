@@ -167,7 +167,7 @@ The row on logical thinking follows a definition that pjdhiro gave to beginners 
 
 pjdhiro sees “what?” and “why?” as enough for practical use, and design as what comes to need the description of relations other than reasons as well. Other relations include, for example, “is a kind of” and “is a part of”, and translation, as with an adapter.
 
-pjdhiro sees UML, object orientation, modularization and process thinking each as one side of the matter, as with [the blind men and the elephant](blind-men-elephant.html) (in Japanese; under construction). On that basis, pjdhiro made the flow in their own way and used these as one means of checking it. pjdhiro's conclusion after doing so was that what all of them were pointing to was defining concepts and describing relations.
+pjdhiro sees UML, object orientation, modularization and process thinking each as one side of the matter, as with [the blind men and the elephant](blind-men-elephant-en.html). On that basis, pjdhiro made the flow in their own way and used these as one means of checking it. pjdhiro's conclusion after doing so was that what all of them were pointing to was defining concepts and describing relations.
 
 ### How this differs from 2 (the project design flow)
 

@@ -20,7 +20,7 @@ date: 2027-01-01
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a <a href="design-patterns-en.html">design pattern</a> called Adapter.</p>
 <p>In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that shows what the words of one side correspond to on the other side.</p>
-<p>Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of <a href="blind-men-elephant.html" hreflang="ja">the blind men and the elephant</a> (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of <a href="structural-similarity-en.html">structural similarity</a>. If it is neither, the table cannot be made.</p>
+<p>Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of <a href="blind-men-elephant-en.html">the blind men and the elephant</a>. If the way things are connected looks as if it overlaps between separate things, it is the shape of <a href="structural-similarity-en.html">structural similarity</a>. If it is neither, the table cannot be made.</p>
 <p>Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through.</p>
 </div>
 
@@ -49,7 +49,7 @@ Project design takes as its object not only the content of a project but also th
 
 <a id="ppa-core"></a>A table of correspondence does not work just by lining up two sets of words. There has to be a reason why the left and the right may be put in the same row. That reason can be thought of in two parts.
 
-**The blind men and the elephant: looking at the same thing from different places.** In this story about one elephant, the person who touched a leg says it is like a pillar, and the person who touched an ear says it is like a winnowing basket ("[The Blind Men and the Elephant](blind-men-elephant.html)", in Japanese). The answers differ, but there is one elephant. If the people of the shop and the people who make programs are talking about lunchtime at the same shop, it is this shape.
+**The blind men and the elephant: looking at the same thing from different places.** In this story about one elephant, the person who touched a leg says it is like a pillar, and the person who touched an ear says it is like a winnowing basket ("[The Blind Men and the Elephant](blind-men-elephant-en.html)"). The answers differ, but there is one elephant. If the people of the shop and the people who make programs are talking about lunchtime at the same shop, it is this shape.
 
 **Structural similarity: separate things have the same shape.** What builds up in code and what remains in the mind are separate things. Even so, the course of events, in which gaps that were put off build up and come to the surface in situations of pressure, looks as if it overlaps ("[What Is Structural Similarity?](structural-similarity-en.html)"). When one wants to borrow the knowledge of one field in another, it is this shape.
 
@@ -166,7 +166,7 @@ There are also places that differ from Adapter. The collectors had to learn the 
 
 Making the way of doing things the same was not enough, and other means too were needed for people in different positions to work together (p. 408). The two authors call these boundary objects.
 
-Matching this to the roles in Adapter is this page's reading. The content of the paper is in "[What Are Boundary Objects?](boundary-objects.html)" (in Japanese).
+Matching this to the roles in Adapter is this page's reading. The content of the paper is in "[What Are Boundary Objects?](boundary-objects-en.html)".
 
 ## Situations where Adapter is not enough
 
@@ -222,8 +222,8 @@ Where Adapter and the other patterns are found on this site is in "[Connecting T
 These pages explain the two ways of seeing that connect the two sides, and the working by which an overlap is carried over through them.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="blind-men-elephant.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">The Blind Men and the Elephant (in Japanese)</span><span class="reader-linkcard__sub">People who have touched separate places of one object hold different answers.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant.html</span></span>
+<a class="reader-linkcard glow-link" href="blind-men-elephant-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">The Blind Men and the Elephant</span><span class="reader-linkcard__sub">People who have touched separate places of one object hold different answers.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="structural-similarity-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Structural Similarity?</span><span class="reader-linkcard__sub">Between separate things, the way the parts are connected looks as if it overlaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity-en.html</span></span>

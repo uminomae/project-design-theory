@@ -227,7 +227,7 @@ That analogy has no independent seat in the division into three forms may be bec
 
 This page places analogy as a working that does not fit wholly into any of the three forms and cannot be cut apart from any of them (this page's reading). The "resemblance of relations" that Mill introduced may be close to the structural similarity pjdhiro speaks of.
 
-Why structural similarity is given a separate name from analogy is on "[What Is Structural Similarity?](structural-similarity-en.html)", and the case where people touch different places of one and the same object and their answers divide is on "[The Blind Men and the Elephant](blind-men-elephant.html)" (in Japanese). How the working of laying the structures of distant things over one another has been studied in psychology and cognitive science is looked at on the separate page "[What Is Analogy?](analogy-en.html)".
+Why structural similarity is given a separate name from analogy is on "[What Is Structural Similarity?](structural-similarity-en.html)", and the case where people touch different places of one and the same object and their answers divide is on "[The Blind Men and the Elephant](blind-men-elephant-en.html)". How the working of laying the structures of distant things over one another has been studied in psychology and cognitive science is looked at on the separate page "[What Is Analogy?](analogy-en.html)".
 
 <details><summary>More — key sentences of the original</summary>
 

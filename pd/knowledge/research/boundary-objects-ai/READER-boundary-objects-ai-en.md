@@ -26,7 +26,7 @@ date: 2026-12-29
 
 At the opening of their paper, Star and Griesemer write that scientific work requires many people in different positions, and that it also requires cooperation. They then say that they present, as a model, how one group managed this tension (Star & Griesemer 1989, p.387).
 
-That group was the Museum of Vertebrate Zoology at the University of California, Berkeley. Boundary objects themselves are explained in detail in "[What Are Boundary Objects?](boundary-objects.html)" (in Japanese).
+That group was the Museum of Vertebrate Zoology at the University of California, Berkeley. Boundary objects themselves are explained in detail in "[What Are Boundary Objects?](boundary-objects-en.html)".
 
 Because it is written as a model, the museum can be replaced by another setting in the reading. This page chooses three papers that applied the theory of boundary objects, and lines them up in the same columns as the museum. The three are the collaboration of research institutions and companies, the making of Wikipedia articles, and a group of AI agents. The last row is this site itself.
 

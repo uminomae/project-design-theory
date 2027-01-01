@@ -165,6 +165,6 @@ Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivas
 
 <!--REF:Words and dictionaries-->
 
-Sources: *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10; in Japanese). The originals behind the definitions of project and plan are in the sources of "[What Is a Project?](project.html)" (in Japanese) and "[What Is a Plan?](plan.html)" (in Japanese).
+Sources: *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10; in Japanese). The originals behind the definitions of project and plan are in the sources of "[What Is a Project?](project-en.html)" and "[What Is a Plan?](plan.html)" (in Japanese).
 
 </details>

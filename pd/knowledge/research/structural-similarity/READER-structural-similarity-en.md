@@ -19,7 +19,7 @@ date: 2026-12-29
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>Structural similarity refers, among the things called analogy, to those whose structures are similar. It means that the way parts are connected to one another, rather than a surface such as color or size, is seen to overlap between separate things. This page writes it as <code>x₁, x₂, … , xₙ → f</code>. Each x is one object, and f is the form that is seen to overlap.</p>
-<p>When one and the same object is looked at through several ways of seeing, that is the matter of "<a href="blind-men-elephant.html" hreflang="ja">The Blind Men and the Elephant</a>" (in Japanese). The history of the words for analogy and the research on it are in "<a href="analogy-en.html">What Is Analogy?</a>".</p>
+<p>When one and the same object is looked at through several ways of seeing, that is the matter of "<a href="blind-men-elephant-en.html">The Blind Men and the Elephant</a>". The history of the words for analogy and the research on it are in "<a href="analogy-en.html">What Is Analogy?</a>".</p>
 </div>
 
 <details><summary>Key points — definition, this page's viewpoint, conditions under which it works</summary>
@@ -121,7 +121,7 @@ The form is also something that the one who looks has taken out. What remains wh
 
 | Term | What it refers to | Form |
 |---|---|---|
-| [The blind men and the elephant](blind-men-elephant.html) (in Japanese) | One object is being looked at through several ways of seeing | <code>x → y₁, y₂, … , yₙ</code> |
+| [The blind men and the elephant](blind-men-elephant-en.html) | One object is being looked at through several ways of seeing | <code>x → y₁, y₂, … , yₙ</code> |
 | Structural similarity | The same form is seen to overlap in separate objects | <code>x₁, x₂, … , xₙ → f</code> |
 | [Analogy](analogy-en.html) (*ruisui*, *anarojī*; in Japanese) | On the basis of points that are alike, inferring about one thing from what is known about another. The points that are alike may be on the surface or in the structure | <code>x₁ → x₂</code> |
 

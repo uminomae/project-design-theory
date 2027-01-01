@@ -75,3 +75,4 @@
 - emotion・executive-functions・consciousness・intelligence-structure・unsupported-ability-models：段階の表は英語の表を `mind-state-words.json` に置いた（emotion・consciousness）。consciousness の翻訳語の歴史は、日本語の語と読みを残して英語の意味を添えた。
 - reasoning・analogy・hypothesis-thinking：「推測」は本文では conjecture、段階の表の列では inference。「構え」（直前の課題で変わるもの）は mental set、「近い類推・遠い類推」は close・distant analogies。hypothesis-thinking のやり方は、印でなく畳みで置いた。
 - self-realization・thinking-dispositions・soft-skills：森田正馬は Shoma Morita。辞書と古い文献の日本語の引用は、日本語を残して Claude の訳を添えた。「取り繕い」は making oneself look good。
+- project・blind-men-elephant・boundary-objects・subtraction-kinds：段階の表は英語の表を `mind-state-words.json` に置いた（project・blind-men-elephant）。辞書の用例は日本語の見出しを残した。

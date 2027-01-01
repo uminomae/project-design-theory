@@ -258,7 +258,7 @@ When thinking about the flow of Part 4 of that page, pjdhiro said this about wha
 
 <strong>pjdhiro's view (translated by Claude):</strong> The problem is a matter of the degree of emotional metacognition, like: can one tell trust, faith and expectation apart?
 
-Emotional metacognition is watching one's own emotions as objects. Even if they are hard to separate inside the person, what can be told apart from outside can be lined up. The chapters that follow take up the similar feelings grouped by viewpoint of psychological theory, and line up where they can be told apart from trust from outside. Each theory, like one of [the blind men describing the elephant](blind-men-elephant.html) (in Japanese), touches one aspect of the elephant. Each time the viewpoint changes, another aspect of trust and reassurance comes into view.
+Emotional metacognition is watching one's own emotions as objects. Even if they are hard to separate inside the person, what can be told apart from outside can be lined up. The chapters that follow take up the similar feelings grouped by viewpoint of psychological theory, and line up where they can be told apart from trust from outside. Each theory, like one of [the blind men describing the elephant](blind-men-elephant-en.html), touches one aspect of the elephant. Each time the viewpoint changes, another aspect of trust and reassurance comes into view.
 
 <details><summary>Sources</summary>
 
@@ -660,7 +660,7 @@ The "love" of the research read here is a narrower word than what the page "Love
 
 Fredrickson, who defined love as a brief moment in which three things overlap, sharing a pleasant emotion, caring for each other, and synchrony in bodily movements and responses, writes that as one experiences those moments repeatedly with the same person, trust is built.
 
-If each way of dividing is seen as touching part of the elephant ([the blind men and the elephant](blind-men-elephant.html), in Japanese), trust is not fixed in one place in the classification of emotions; it can be seen as pointed to from several places as something right beside love. The trust that pjdhiro saw as closest to Love in the narrow, positive sense is in such a place in the research's ways of dividing as well.
+If each way of dividing is seen as touching part of the elephant ([the blind men and the elephant](blind-men-elephant-en.html)), trust is not fixed in one place in the classification of emotions; it can be seen as pointed to from several places as something right beside love. The trust that pjdhiro saw as closest to Love in the narrow, positive sense is in such a place in the research's ways of dividing as well.
 
 <details class="pd-column"><summary>Switches of fight and flight, trust and aversion</summary>
 
@@ -718,7 +718,7 @@ The aspects seen from the four viewpoints are overlaid to line up the outlines o
 
 <!--OPEN-->
 
-The chapters so far looked at trust and reassurance from the four viewpoints of self-actualization, psychological defense mechanisms, theories of the mother–child relationship and the classification of emotions, lining them up with expectation, acceptance, faith, idealization, dependence and attachment. Here, we answer what trust is and what reassurance is. The answer is not a single definition but an outline lining up the aspects touched so far, like [the blind men describing the elephant](blind-men-elephant.html) (in Japanese).
+The chapters so far looked at trust and reassurance from the four viewpoints of self-actualization, psychological defense mechanisms, theories of the mother–child relationship and the classification of emotions, lining them up with expectation, acceptance, faith, idealization, dependence and attachment. Here, we answer what trust is and what reassurance is. The answer is not a single definition but an outline lining up the aspects touched so far, like [the blind men describing the elephant](blind-men-elephant-en.html).
 
 Aspects of trust touched:
 

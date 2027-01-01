@@ -762,7 +762,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -2008,7 +2008,7 @@
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking-en.html",
@@ -2170,7 +2170,7 @@
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-24-one-stroke-42days.html",
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
@@ -2320,6 +2320,30 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
+   "path": "pd/reader/blind-men-elephant-en.html",
+   "title": "The Blind Men and the Elephant | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/human-information-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-drivers-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-physics-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/structural-similarity-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
    "path": "pd/reader/blind-men-elephant.html",
    "title": "群盲象を評すとは | Project Design",
@@ -2329,7 +2353,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html",
@@ -2368,7 +2392,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
-    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term-en.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html"
@@ -2429,6 +2453,25 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
+   "path": "pd/reader/boundary-objects-en.html",
+   "title": "What Are Boundary Objects? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
    "path": "pd/reader/boundary-objects.html",
    "title": "境界物とは | Project Design",
@@ -2438,7 +2481,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4321,7 +4364,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ldd-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
-    "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
    ]
   },
@@ -8135,7 +8178,7 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-en.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept-en.html",
@@ -9707,8 +9750,8 @@
     "https://uminomae.github.io/project-design-theory/reader/method-frameworks-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
-    "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html"
@@ -10092,7 +10135,7 @@
     "https://uminomae.github.io/project-design-theory/reader/method-conditions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/method-design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
-    "https://uminomae.github.io/project-design-theory/reader/project.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-en.html",
     "https://uminomae.github.io/project-design-theory/reader/saintification-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/time-en.html"
@@ -10979,6 +11022,25 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/project-en.html",
+   "path": "pd/reader/project-en.html",
+   "title": "What Is a Project? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/requirements-definition.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/project-guides.html",
    "path": "pd/reader/project-guides.html",
    "title": "ほかのガイドと、このサイト - 目次 | プロジェクトデザイン",
@@ -11066,8 +11128,8 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/analogy-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
-    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
@@ -11239,8 +11301,8 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management.html",
-    "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html"
    ]
   },
@@ -11279,7 +11341,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.042",
+   "version": "1.043",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -12021,7 +12083,7 @@
     "https://uminomae.github.io/project-design-theory/reader/no-road-ahead-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nondual.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html",
+    "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds-en.html",
     "https://uminomae.github.io/project-design-theory/reader/to-james-en.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
     "https://uminomae.github.io/project-design-theory/reader/value-en.html",
@@ -12091,7 +12153,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/analogy-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/intelligence-structure-en.html",
@@ -12177,7 +12239,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
@@ -14501,7 +14563,7 @@
     "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture-en.html",
     "https://uminomae.github.io/project-design-theory/reader/structural-similarity-en.html"
@@ -14642,7 +14704,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
     "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
@@ -15354,7 +15416,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/analogy-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy-en.html",
@@ -15395,6 +15457,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds-en.html",
+   "path": "pd/reader/subtraction-kinds-en.html",
+   "title": "What Is Subtraction? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdExplainer",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html",
    "path": "pd/reader/subtraction-kinds.html",
    "title": "引き算とは | Project Design",
@@ -15404,7 +15484,7 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.047",
+   "version": "1.048",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
@@ -15556,7 +15636,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/design-en.html",
@@ -15574,9 +15654,9 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management.html",
     "https://uminomae.github.io/project-design-theory/reader/project-word-misreadings-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/project.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/reasoning-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
@@ -16210,7 +16290,7 @@
     "https://uminomae.github.io/project-design-theory/reader/acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
-    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -17019,7 +17099,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
-    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",

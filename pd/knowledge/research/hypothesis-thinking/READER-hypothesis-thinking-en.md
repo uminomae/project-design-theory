@@ -331,7 +331,7 @@ How ideas being born while one is not working on them overlaps with the five sta
 
 - **Set up an explanation first**: think forward, using an explanation that is not yet confirmed as a clue.
 
-What to do, and in what order, is 🚧 under construction. Only the following way of doing it is placed here first, in short form. The reasons are in the other chapters of this page. The sentences are a proposal that Claude cut out from the content of this page.
+What to do, and in what order, is 🚧 under construction. Only the following way of doing it is placed here first, in short form. The reasons are in the other chapters of this page. The sentences are a proposal that Claude drew up from the content of this page.
 
 <details class="ps-sub" id="howto-place" data-peek><summary>Set down a conjecture as a hypothesis</summary><ol><li>Write down one thing you are troubled by, or do not understand.</li><li>Write a conjecture that seems able to explain it, in the form &quot;If …&quot;.</li><li>Write what should be seen if that is so.</li><li>After looking, decide whether to accept it, throw it away or rewrite it.</li></ol><p><strong>What stays in hand</strong><br>The hypothesis, and where to go and look in order to check it.</p></details>
 

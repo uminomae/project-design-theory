@@ -367,6 +367,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 引き算とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/subtraction-kinds/READER-subtraction-kinds-en.md",
+        ROOT / "scripts/reader-subtraction-kinds-en-template.html",
+        ROOT / "reader/subtraction-kinds-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation.md",
         ROOT / "scripts/reader-intrinsic-motivation-template.html",
         ROOT / "reader/intrinsic-motivation.html",
@@ -1154,6 +1161,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 境界物とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/boundary-objects/READER-boundary-objects-en.md",
+        ROOT / "scripts/reader-boundary-objects-en-template.html",
+        ROOT / "reader/boundary-objects-en.html",
+        "flow",
+    ),
+    (
         # 境界物の論を、AI と働く場につなぐ（アダプタ・工事中・noindex・2026-12-20）
         ROOT / "knowledge/research/boundary-objects-ai/READER-boundary-objects-ai.md",
         ROOT / "scripts/reader-boundary-objects-ai-template.html",
@@ -1527,6 +1541,13 @@ PAGES = [
         ROOT / "knowledge/research/project/READER-project.md",
         ROOT / "scripts/reader-project-template.html",
         ROOT / "reader/project.html",
+        "flow",
+    ),
+    (
+        # プロジェクトとはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/project/READER-project-en.md",
+        ROOT / "scripts/reader-project-en-template.html",
+        ROOT / "reader/project-en.html",
         "flow",
     ),
     (
@@ -2135,6 +2156,13 @@ PAGES = [
         ROOT / "knowledge/research/blind-men-elephant/READER-blind-men-elephant.md",
         ROOT / "scripts/reader-blind-men-elephant-template.html",
         ROOT / "reader/blind-men-elephant.html",
+        "flow",
+    ),
+    (
+        # 群盲象を評すとはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/blind-men-elephant/READER-blind-men-elephant-en.md",
+        ROOT / "scripts/reader-blind-men-elephant-en-template.html",
+        ROOT / "reader/blind-men-elephant-en.html",
         "flow",
     ),
     (

@@ -252,12 +252,14 @@ page	method-stages-en	-	reader/method-stages-en.html	英語版
 page	method-conditions	07060 60050	reader/method-conditions.html	プロジェクトの管理手法（CPM・クリティカルチェーン・アジャイル・スクラム・カンバン・リーン・ハイブリッド）とその選び方の枠組み（合う場・カネヴィン・厄介な問題）の適用条件を、論文の記述で並べたもの
 page	method-conditions-en	-	reader/method-conditions-en.html	英語版
 page	project	07060	reader/project.html	プロジェクトの語の定義（PMI・APM・AXELOS・英国政府の共通用語集・辞書）と、一時的な組織の研究（バッカー 2010）
+page	project-en	-	reader/project-en.html	英語版
 page	project-management	07060	reader/project-management.html	プロジェクトマネジメントの語の定義（PMI・APM・AXELOS・P2M）と、進め方の選び方（予測型・適応型・仕立て）
 page	plan	07060	reader/plan.html	計画の語の定義（辞書・ブリタニカ・ミンツバーグ 1994）と、計画が外れるわけ（リッテルとウェバー 1973）、計画どおりに進まないことの記述（サッチマン・ミンツバーグとウォーターズ・ショーン・アジャイル宣言・プロジェクトの研究）
 page	society-stages	08010 10020	reader/society-stages.html	人類や社会の発達段階（社会進化・文明化の過程・宗教の象徴の進化と、成人の発達段階との結び方）
 page	stages-screener	10020	reader/stages-screener.html	スクリーナー（測定評価）
 page	stages-screener-en	-	reader/stages-screener-en.html	英語版
 page	subtraction-kinds	11010 12010	reader/subtraction-kinds.html	引き算の種類
+page	subtraction-kinds-en	-	reader/subtraction-kinds-en.html	英語版
 page	thinking	01010 01040 10040 80030	reader/thinking.html	思考とは（「考える」の語）
 page	thinking-en	-	reader/thinking-en.html	英語版
 page	thinking-definitions	-	reader/thinking-definitions.html	転送のページ（思考とはへ）
@@ -459,6 +461,7 @@ page	loss-first	10040	reader/loss-first.html	何が失われないかを先に�
 page	loss-first-en	-	reader/loss-first-en.html	英語版
 page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目（カーライル）
 page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
+page	boundary-objects-en	-	reader/boundary-objects-en.html	英語版
 page	shape-of-debt	-	reader/shape-of-debt.html	負債の形を定義する概念（工事中。区分は中身が入ってから当てる）
 page	shape-of-debt-en	-	reader/shape-of-debt-en.html	英語版
 page	project-pattern-state-howto	-	reader/project-pattern-state-howto.html	プロジェクトのデザインパターン：ステート（やり方・工事中。区分は中身が決まってから当てる）
@@ -497,5 +500,6 @@ page	stage-descriptions-en	-	reader/stage-descriptions-en.html	英語版
 page	structural-similarity	01010 80030	reader/structural-similarity.html	同型・形式的な類比・類推との違い（Claude の読み・2026-12-24）
 page	structural-similarity-en	-	reader/structural-similarity-en.html	英語版
 page	blind-men-elephant	01020 01010	reader/blind-men-elephant.html	仏典のたとえの語られ方・見方の並べ方（Claude の読み・2026-12-24）
+page	blind-men-elephant-en	-	reader/blind-men-elephant-en.html	英語版
 page	saintification	10010 01010	reader/saintification.html	内発的動機と、良い意味だけが残った六つの言葉のつなぎ（Claude の読み・2026-12-24）
 page	saintification-en	-	reader/saintification-en.html	英語版

@@ -150,6 +150,9 @@
   "reader/beauty.html": [
    "class"
   ],
+  "reader/blind-men-elephant-en.html": [
+   "class"
+  ],
   "reader/blind-men-elephant.html": [
    "class"
   ],
@@ -158,6 +161,9 @@
   ],
   "reader/boundary-objects-ai.html": [
    "interface"
+  ],
+  "reader/boundary-objects-en.html": [
+   "class"
   ],
   "reader/boundary-objects.html": [
    "class"
@@ -828,6 +834,9 @@
   "reader/production-apparatus.html": [
    "class"
   ],
+  "reader/project-en.html": [
+   "class"
+  ],
   "reader/project-management.html": [
    "class"
   ],
@@ -1072,6 +1081,9 @@
    "class"
   ],
   "reader/structural-similarity.html": [
+   "class"
+  ],
+  "reader/subtraction-kinds-en.html": [
    "class"
   ],
   "reader/subtraction-kinds.html": [

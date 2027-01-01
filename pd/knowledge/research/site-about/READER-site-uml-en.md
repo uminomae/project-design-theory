@@ -58,7 +58,7 @@ It is a class diagram. A solid line with a white triangle is "is a kind of" (Gen
 
 This site is read as a model of the concepts of the theory. One concept is one class, and a concept page gives it form. A how-to page writes the content of an operation of that class; an adapter writes a promise (interface) and the views that fulfill it; test code writes the constraints before a promise is used; and a record writes the instances at each time.
 
-The promise of an adapter can hold a question applied to one thing (<a href="blind-men-elephant.html">The Blind Men and the Elephant</a>, in Japanese), or a shape seen to overlap in separate things (<a href="structural-similarity-en.html">structural similarity</a>). In both cases the figure has the same form.
+The promise of an adapter can hold a question applied to one thing (<a href="blind-men-elephant-en.html">The Blind Men and the Elephant</a>), or a shape seen to overlap in separate things (<a href="structural-similarity-en.html">structural similarity</a>). In both cases the figure has the same form.
 
 Among the four views of this site, the one that draws types and instances, "is a kind of", and behavior (operations) separately is the UML view. "Is a part of" (the relation of whole and part) is drawn only for what the text gives as stages or elements. An example is the stages of processing in "<a href="emotional-processing.html#fig-emotional-processing-definition">What Is Emotional Processing?</a>" (in Japanese).
 

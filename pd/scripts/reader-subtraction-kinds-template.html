@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。本人の確認が済んだら外し、sitemap.xml・llms.txt に入れる
+  - 英語版 subtraction-kinds-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -41,6 +42,8 @@
     <meta name="robots" content="noindex">
     <title>引き算とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/subtraction-kinds.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/subtraction-kinds-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="一本の数直線の上の引き算では 0 と出る差や、出てこない差を測る、九つの引き算の前提知識。二乗した姿の差 a²−b²＝(a+b)(a−b) と二つの根が重なる 0（根）、一周しても戻らない角度と 720 度（√ の根）、微分（変わり方）、大きさの差と差の大きさ（向き）、符号付きの面積と位相のずれ（打ち消し合い）、同じ所に戻っても向きが変わるホロノミー（道）、掛ける順番の差である交換子（順番）、集合の差（中身）を順に説明する。">
     <meta property="og:title" content="引き算とは">
@@ -87,6 +90,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="subtraction-kinds.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="subtraction-kinds-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">

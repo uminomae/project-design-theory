@@ -1068,7 +1068,20 @@
      "label": "今の答え",
      "text": "群盲象を評すは、一頭の象の別々の所に触れた人たちが、違う答えを言い合う話です。このページは、これを「一つの対象に、いくつもの見方がある」形として読み、x → y₁, y₂, … , yₙ と書きます。x が象、y が一人ずつの答えです。 この形で読めるのは、みなが同じ x に触れているときです。対象が別々なのに形だけが似ているときは、「構造類似」のほうの話になります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "The Blind Men and the Elephant",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "About one thing, different people sometimes give different answers. Are the differences someone's mistake? Or are they differences in the place each has touched?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The blind men and the elephant is a story in which people who touched different places of one elephant tell one another their different answers. This page reads it as the form \"one object, several ways of seeing\", and writes it as x → y₁, y₂, … , yₙ. x is the elephant, and each y is one person's answer. It can be read in this form when everyone is touching the same x. When the objects are separate and only the form is alike, that is the matter of \"structural similarity\"."
+     }
+    ]
+   }
   },
   "reader/boundary-objects-ai.html": {
    "title": "境界物の論を、AI と働く場につなぐ",
@@ -1115,7 +1128,20 @@
      "label": "今の答え",
      "text": "スターとグリーズマーは、カリフォルニア大学バークレー校の脊椎動物学博物館の立ち上げ（1907〜39 年）を調べました。館長、資金を出した後援者、素人の採集家、わな猟師、大学の管理者は、それぞれ違うものを求めていました。それでも事業が回ったわけを、二人は、やり方をそろえることと、境界物を作ることの二つで説明しています（1989 年、pp.392, 402）。 境界物は、いくつもの立場にまたがって住み、それぞれの求める情報を満たします。使う側の事情に合わせて変わるほど柔らかく、場所をまたいで同じものと分かるほど丈夫です（p.393）。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Are Boundary Objects?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Why can people whose positions and purposes differ run one undertaking without having reached agreement?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Star and Griesemer studied the founding of the Museum of Vertebrate Zoology at the University of California, Berkeley (1907–39). The director, the patron who gave the money, the amateur collectors, the trappers and the university administrators each wanted something different. The two authors explain why the undertaking ran all the same by two things: standardizing methods, and making boundary objects (1989, pp.392, 402). Boundary objects live across several positions and meet the need for information that each of them has. They are flexible enough to change with the circumstances of those who use them, and robust enough to be recognized as the same thing from place to place (p.393)."
+     }
+    ]
+   }
   },
   "reader/breath-filter.html": {
    "title": "聞こえていなかった呼吸の音",
@@ -5635,7 +5661,7 @@
      },
      {
       "label": "Current answer",
-      "text": "In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a design pattern called Adapter. In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that shows what the words of one side correspond to on the other side. Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of the blind men and the elephant (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of structural similarity. If it is neither, the table cannot be made. Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through."
+      "text": "In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a design pattern called Adapter. In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that shows what the words of one side correspond to on the other side. Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of the blind men and the elephant. If the way things are connected looks as if it overlaps between separate things, it is the shape of structural similarity. If it is neither, the table cannot be made. Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through."
      }
     ]
    }
@@ -5740,7 +5766,24 @@
      "label": "一旦の定義",
      "text": "プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is a Project?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What is a project?"
+     },
+     {
+      "label": "Current answer",
+      "text": "When the definitions of project management bodies are set beside the features AXELOS lists, three things are common: being unique, being temporary, and heading toward an outcome. Where they part is how far ahead the outcome is placed (what is made; what happens because of it and what is gained; value) and what a project is seen as (an undertaking carried out, an organization that comes together temporarily, a plan made in advance). When people picture different things with the same word, they easily talk past each other. Taking this into account, this page provisionally defines a project as follows."
+     },
+     {
+      "label": "Provisional definition",
+      "text": "A project is an undertaking carried out between a set beginning and end, toward a unique outcome and the value beyond it. It is also seen as a way of organizing in which people come together temporarily for that purpose, and as a plan made in advance."
+     }
+    ]
+   }
   },
   "reader/protected-holes.html": {
    "title": "恐れの種類とは",
@@ -6997,7 +7040,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (481 of the 490 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (496 of the 505 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }
@@ -7294,7 +7337,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Structural similarity refers, among the things called analogy, to those whose structures are similar. It means that the way parts are connected to one another, rather than a surface such as color or size, is seen to overlap between separate things. This page writes it as x₁, x₂, … , xₙ → f. Each x is one object, and f is the form that is seen to overlap. When one and the same object is looked at through several ways of seeing, that is the matter of \"The Blind Men and the Elephant\" (in Japanese). The history of the words for analogy and the research on it are in \"What Is Analogy?\"."
+      "text": "Structural similarity refers, among the things called analogy, to those whose structures are similar. It means that the way parts are connected to one another, rather than a surface such as color or size, is seen to overlap between separate things. This page writes it as x₁, x₂, … , xₙ → f. Each x is one object, and f is the form that is seen to overlap. When one and the same object is looked at through several ways of seeing, that is the matter of \"The Blind Men and the Elephant\". The history of the words for analogy and the research on it are in \"What Is Analogy?\"."
      }
     ]
    }
@@ -7320,7 +7363,23 @@
     {
      "text": "ほかの形 → 角度"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Subtraction?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "With what kind of subtraction can one measure a difference that comes out as 0 in subtraction on a single number line, or a difference that does not come out at all?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In mathematics there are, besides ordinary subtraction, subtractions that take the difference in other ways, and this page looks at nine. Even when the difference of the squared forms is 0, the original numbers may be apart, as two different roots. When x is turned on a circle that encloses 0, its root does not come back after one turn, and comes back after two. Even when the difference of values is 0, the way of changing measured by the derivative may differ. Even when the difference of sizes is 0, if the directions differ the size of the difference remains. There may be area even when the definite integral is 0, and two waves that vanish when added are both there. A direction may have changed even when one is back at the same place, and there are numbers for which the difference made by swapping the order of multiplication (the commutator) does not become 0. The difference of sets keeps what is different, even when the difference of numbers is 0."
+     },
+     {
+      "text": "Ordinary subtraction takes the difference of two numbers on a single number line. The answer is one number, and if it is 0 one reads that there is no difference. Mathematics also has other forms of subtraction. This page looks at nine subtractions that measure a difference that comes out as 0 in subtraction on a single number line, or that does not come out at all. The first three are subtractions that bear on the chapters of Kesson-Driven Thinking. No knowledge of Mathematics III (an advanced mathematics course in Japanese high schools) is needed. If the imaginary axis and i are new to you, it will be easier to follow if you first read \"What Is the Multiplication of Rotations?\"."
+     }
+    ]
+   }
   },
   "reader/surrounding-power.html": {
    "title": "「個人の能力と思われている周囲の力」とは",
