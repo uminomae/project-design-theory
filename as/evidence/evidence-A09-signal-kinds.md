@@ -75,7 +75,7 @@ status: reviewed
 | 9. 道徳の嫌悪とその批判（Chapman ら 2009、Rozin ら 2009、Royzman & Kurzban 2011、Landy & Goodwin 2015） | 三人称：不公平な提案に、苦い味や汚い写真と同じ表情の筋が動く。論評。メタ分析：たまたま感じた嫌悪が道徳の判断を強めるか | 実験（16〜27 人）、論評 2 本、メタ分析（50 の研究）。見送り（効果は小さく、偏りを補うと消える） | 怒りが混ざっている（Rozin ら）。表情を内側の状態の読み出しとみる前提への批判（Royzman & Kurzban、要旨）。補正後の効果 d = -.01（Landy & Goodwin） | c | ― | ― | 本文照合済（Chapman ら・Rozin ら・Landy & Goodwin）・要旨照合済（Royzman & Kurzban） |
 | 11. オキシトシンと信頼（Kosfeld ら 2005、Walum ら 2016、Nave ら 2015、Declerck ら 2020） | 三人称：鼻からのオキシトシンで、信頼ゲームの預け入れが増えるか | 実験（群ごとに 29 人）、方法の批判の総説、批判の総説（要旨まで）、事前登録の追試（要旨まで）。見送り | 追試で効果なし（Declerck ら、要旨）。研究の検出力は平均 16%（Walum ら） | d | ― | ― | 本文照合済（Kosfeld ら・Walum ら）・要旨照合済（2 本） |
 | 12. 人の評価の二つの次元（Jones ら 2021、Abele & Wojciszke 2007、Abele ら 2016、Oosterhof & Todorov 2008、Fiske ら 2007） | 三人称：顔の印象の評定の次元（信頼できそうか・強そうか）。人を描く語の次元（共同性・作動性） | 41 か国の追試（11,570 人）、質問紙の研究 4 つ、文化を越えた調査（1,808 人）、元の研究と総説（要旨まで）。経験則 | 次元を直交させないと地域の違いが出る（Jones ら）。二つの次元はそれぞれ二つの面に分かれる（Abele ら 2016） | d・f | ― | ― | 本文照合済（3 本）・要旨照合済（2 本） |
-| 13. 社会的な自己の保存（Dickerson & Kemeny 2004、Dickerson, Gruenewald & Kemeny 2004） | メタ分析：実験室のストレス課題で、人に評価される条件と、どうにもできない条件でコルチゾールが上がる | メタ分析（208 の研究）、研究の総説（要旨まで）。実証済み（実験室の短い課題の範囲） | 新しさや一般のストレスで説明できないかを著者自身が検討している。コルチゾールは全部のストレスに応じるわけではない | e | 3 | ― | 本文照合済（授業の写しの出版社の版）・要旨照合済（1 本） |
+| 13. 社会的な自己の保存（Dickerson & Kemeny 2004、Dickerson, Gruenewald & Kemeny 2004）と、その批判（Bosch ら 2009、Woody ら 2018、Craw ら 2021） | メタ分析：実験室のストレス課題で、人に評価される条件と、どうにもできない条件でコルチゾールが上がる | メタ分析（208 の研究）、研究の総説（要旨まで）。実証済み（実験室の短い課題の範囲） | 人に見られると体の反応が全般に強まるのであって、コルチゾールに特有ではない、という反論がある（Bosch ら 2009）。評価のある課題でもコルチゾールが上がらなかった実験がある（Craw ら 2021） | e | 3 | ― | 本文照合済（授業の写しの出版社の版・著者稿・OA）・要旨照合済（2 本） |
 | 14. 三つの系で書く論（Gilbert 2009・2014、Depue & Morrone-Strupinsky 2005） | 理論：脅威と守り・欲求と興奮・満ち足りと安らぎの三つの感情の調整の系。親和を、主体的な外向性と別の特性として書く | 臨床の見取り図（著者が「heuristic」と書く）、神経行動の模型と論評。仮説 | 親和を作動性から切り離すと、つながりの葛藤が見えなくなる、という論評（Brown & Brown） | e・f | 3 | ― | 本文照合済（Gilbert 2009・Depue & Morrone-Strupinsky）・要旨照合済（Gilbert 2014） |
 | 15. 動機と次元の数（Kenrick ら 2010、Fontaine ら 2007） | 理論：進化の機能から基本の動機を七つほどに並べ直す。感情の語の意味の次元 | 理論の総説、調査（要旨まで）。仮説 | 数は、目標を数えるか系を数えるかで変わる、と著者自身が書く | f | ― | ― | 本文照合済（Kenrick ら）・要旨照合済（Fontaine ら） |
 
@@ -445,7 +445,7 @@ status: reviewed
 
 **問いとの関わり**：問い d について、信頼できそうかの速い評価は、顔の印象の研究で測られ、強さの評価と並ぶ二つの次元の一つとして書かれます。研究の「trustworthiness」「warmth」は他者の印象の次元で、分け方の「信頼」と同じものとは書けません。Oosterhof & Todorov と Fiske らは、どちらも、相手が害をなす意図を持つか（価・温かさ）と、害をなす力があるか（強さ・有能さ）の二つで書きます。他者の評価の次元が、相手が身を守る上で危ないかどうかの判断として書かれている所です。問い f について、二つの次元で書く論と、四つの面に分ける論、分析の方法で数が変わるという追試が並んでいます。
 
-### 13. 社会的な自己の保存（Dickerson & Kemeny 2004、Dickerson, Gruenewald & Kemeny 2004）
+### 13. 社会的な自己の保存と、その批判（Dickerson & Kemeny 2004、Dickerson, Gruenewald & Kemeny 2004、Bosch ら 2009、Woody ら 2018、Craw ら 2021）
 
 **要旨**：Dickerson & Kemeny（2004）は、実験室の心理的なストレス課題でコルチゾールを測った 208 の研究のメタ分析で、課題がどうにもできないものであるときと、人に否定的に評価されうるものであるときに、コルチゾールが上がることを示しました。どちらの条件もそろう課題で、反応が最も大きく、戻るのが最も遅かった、と書きます。体の自己を守る動機と同じように、社会的な自己（人からの評価や地位）を守る動機と、それを支える生物学の系（社会的な自己の保存の系）がある、と提案します。Dickerson, Gruenewald & Kemeny（2004）は、社会的な自己への脅威への中心の情動を恥とし、恥とともに炎症の物質とコルチゾールが増えると書きます（要旨）。
 
@@ -453,8 +453,11 @@ status: reviewed
 
 - Dickerson, S. S., & Kemeny, M. E. (2004). Acute stressors and cortisol responses: A theoretical integration and synthesis of laboratory research. *Psychological Bulletin*, 130(3), 355–391. DOI 10.1037/0033-2909.130.3.355（Crossref と一致）。読んだ版：ウィスコンシン大学の精神医学の授業の頁に置かれた出版社の版（誌名・巻号・頁・DOI が見える）https://www.psychiatry.wisc.edu/courses/Nitschke/seminar/dickerson_kemeny_metaanalysis%202004%20psych%20bull.pdf 。読んだ頁：pp.355–358、p.368、p.381。
 - Dickerson, S. S., Gruenewald, T. L., & Kemeny, M. E. (2004). When the social self is threatened: Shame, physiology, and health. *Journal of Personality*, 72(6), 1191–1216. DOI 10.1111/j.1467-6494.2004.00295.x（Crossref と一致）。要旨を Europe PMC（PubMed 15509281）で読みました。有料です。
+- Bosch, J. A., de Geus, E. J. C., Carroll, D., Goedhart, A. D., Anane, L. A., Veldhuizen van Zanten, J. J., Helmerhorst, E. J., & Edwards, K. M. (2009). A general enhancement of autonomic and cortisol responses during social evaluative threat. *Psychosomatic Medicine*, 71(8), 877–885. DOI 10.1097/PSY.0b013e3181baef05（Crossref と一致）。読んだ版：PMC の著者稿の全文 https://pmc.ncbi.nlm.nih.gov/articles/PMC4414334/ 。誌面の頁が無いので、節で控えました（要旨・序・方法・考察）。
+- Woody, A., Hooker, E. D., Zoccola, P. M., & Dickerson, S. S. (2018). Social-evaluative threat, cognitive load, and the cortisol and cardiovascular stress response. *Psychoneuroendocrinology*, 97, 149–155. DOI 10.1016/j.psyneuen.2018.07.009（Crossref と一致）。要旨を PubMed（30029158）で読みました。有料です。
+- Craw, O. A., Smith, M. A., & Wetherell, M. A. (2021). Manipulating levels of socially evaluative threat and the impact on anticipatory stress reactivity. *Frontiers in Psychology*, 12, 622030. DOI 10.3389/fpsyg.2021.622030（Crossref と一致）。出版社の OA の全文を節で控えました（実験 1・2 の結果と考察）。
 
-**照合の状態**：本文照合済（授業の頁に置かれた出版社の版。権利は確かめていない）・要旨照合済（Dickerson, Gruenewald & Kemeny）。
+**照合の状態**：本文照合済（授業の頁に置かれた出版社の版。権利は確かめていない／Bosch らは PMC の著者稿／Craw らは出版社の OA）・要旨照合済（Dickerson, Gruenewald & Kemeny、Woody ら）。
 
 **研究の型と厚み**：メタ分析（208 の研究）です。実験室の短い課題の範囲で、人に評価される条件とどうにもできない条件がコルチゾールを上げることは、実証済みと言えます。社会的な自己の保存の系という理論は、仮説です。
 
@@ -465,8 +468,15 @@ status: reviewed
 - 結果は「contradict the belief that cortisol is responsive to all types of stressors」（p.355、要旨）。
 - コルチゾールを脅威の始まりから 21〜40 分で測った研究のほうが、効果が大きかった（p.368）。
 - 恥は社会的な自己への脅威への「a key emotional response」で、一般の苦しさの状態は体の変化と関連しなかった（Dickerson, Gruenewald & Kemeny、要旨）。
+- 批判の側：「SET determines the magnitude, rather than the pattern, of physiological activation」（Bosch ら、要旨。SET は人に評価される脅威）。
 
-**批判と追試**：著者自身が、課題がただ一般にストレスが強いだけ、という別の説明を検討し、人に評価されどうにもできない課題がほかより苦しいと評定されたわけではないことから退けています（p.381）。新しさの影響も、くり返しの研究で検討しています（同）。この領域では、理論への批判の論文は探していません。
+**批判と追試**：著者自身が、課題がただ一般にストレスが強いだけ、という別の説明を検討し、人に評価されどうにもできない課題がほかより苦しいと評定されたわけではないことから退けています（p.381）。新しさの影響も、くり返しの研究で検討しています（同）。外からの批判と、そのあとの実験は、次の三つを読みました。
+
+- Bosch ら（2009）は、61 人の学生に、見る人がいない・1 人・4 人のどれかで、人前で話す課題をしてもらいました。見る人が増えると、コルチゾールだけでなく、心拍と交感神経の働きも同じように強まりました。著者たちは、評価の脅威が決めるのは反応の型でなく大きさで、コルチゾールは、強い課題でなければ動きにくいだけかもしれない、と書きます（閾値のモデル。著者自身が仮の提案とする）。恥とコルチゾールの関連は見られませんでしたが、人数が少ないので慎重に読むべきだ、とも書きます。
+- Woody ら（2018、要旨まで）は、142 人の学生で、評価の有無と、頭の負荷の高低を分けました。コルチゾールを上げたのは評価の側で、負荷の効果は見られませんでした。「課題が難しいだけ」という別の説明には不利な結果です。著者の一人は、もとの理論の提唱者です。心臓と血管の反応も評価で強まっていて、この点は Bosch らの結果と同じ向きです。
+- Craw ら（2021）は、コンピューターで答えを打ち込む課題を、評価する人と向き合ってしてもらいました。39 人の実験でも、続く実験でも、コルチゾールは上がりませんでした。不安と心拍は上がりました。著者たちは、人前で話すことが課題に無かったためではないか、と推測しています。
+
+三つを合わせると、人に評価される場面で体の反応が強まることは支えられます。その反応が、社会的な自己を守る系に特有のものだとは、まだ言えません。批判の論文を網羅して探したわけではありません。
 
 **一人称と三人称**：コルチゾール（三人称）が中心で、苦しさの評定や恥の報告（一人称）を並べます。一般の苦しさの報告は体の変化と結びつかず、恥という特定の情動の報告は結びついた、と書きます（Dickerson, Gruenewald & Kemeny、要旨）。
 
@@ -793,6 +803,6 @@ status: reviewed
 
 - Plutchik（2001）：有料（出版社と JSTOR の購読者向け）。出版社の頁の冒頭の段と図の説明までです。Plutchik（1980）は書籍で、Internet Archive は貸出だけでした。
 - Declerck ら（2020）・Fontaine ら（2007）・Oosterhof & Todorov（2008）：無料の写し（チューリッヒ大学の機関リポジトリ・ジュネーブ大学の機関リポジトリ・PMC）がありますが、確認画面を返すホストなので取りに行っていません。要旨までです。
-- McNaughton & Corr（2004）・Corr（2004）・Oaten ら（2009）・Royzman & Kurzban（2011）・Nave ら（2015）・Fiske ら（2007）・Dickerson, Gruenewald & Kemeny（2004）・Gilbert（2014）・von Dawans ら（2012）：有料で、無料で読める写しは見つかりませんでした。要旨までです。
+- McNaughton & Corr（2004）・Corr（2004）・Oaten ら（2009）・Royzman & Kurzban（2011）・Nave ら（2015）・Fiske ら（2007）・Dickerson, Gruenewald & Kemeny（2004）・Gilbert（2014）・von Dawans ら（2012）・Woody ら（2018）：有料で、無料で読める写しは見つかりませんでした。要旨までです。
 - Rozin & Fallon（1987）：有料で、要旨もどの経路でも取れませんでした。未照合です。
 - Elliot（2006）：有料で、要旨も取れなかったので、論から外しました。
