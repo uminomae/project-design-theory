@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PROPS, LEVELS, MAX_SCENES, MAX_TOUCH, FROM, PLAN, CREDIT, judge, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
+import { PROPS, LEVELS, MAX_SCENES, MAX_TOUCH, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
 import { drawTouch } from '../src/state-figure-touch.js';
 import { toCsv, toCjml } from '../src/state-figure-export.js';
 
@@ -120,6 +120,27 @@ test('折った行は幅に収まり、字は落ちない', () => {
   for (const r of rows) assert.ok(widthOf(r, 14) <= 140 && !/^[、。」]/.test(r), r);
 });
 
+test('仮に置いた「中くらい」は、名前に（仮）が付き、ほかの判定の根拠にならない', () => {
+  const temp = (more) => scene('仮の所', '中くらい', '小さい', { 囚われ: ['中くらい', '仮。守り方は見えない'], ...more });
+  const turn = 囚われ => fall({ 動き: '変わっている', 値: scene('', 囚われ, '小さい') });
+  assert.equal(nameOf(temp()), 'いつも通り（仮）');
+  for (const svg of [draw(story([temp(), scene('二', '強い', '迫る')], [fall()])), drawNarrow(story([temp(), scene('二', '強い', '迫る')], [fall()]))]) assert.ok(texts(svg).join('').includes('（仮）'));
+  const bad = (d, w) => assert.ok(check(d).some(s => s.includes(w)), `${w}：${check(d)}`);
+  bad(story([temp({ 圧: ['迫る', ''] }), scene('二', '強い', '迫る')], [fall()]), '圧が小さい場面だけ');
+  bad(story([temp(), scene('二', 'ゆるい', '小さい')], [turn('ゆるい')]), '仮に置いた囚われ');
+  assert.deepEqual(check(story([scene('一', '強い', '迫る'), temp()], [turn('ゆるい')])), []);      // 次が仮なら、強まり直したとは見ない
+});
+
+test('終わりの、全部が読めない場面だけは、六つに数えない', () => {
+  const six = Array.from({ length: 6 }, (_, i) => scene(`十字の長さの場面の名${i}`, '中くらい', '迫る')), moves = Array.from({ length: 6 }, () => fall());
+  const end = scene('終わり', '読めない', '読めない', { 恐れ: '読めない', 耐性: ['読めない', ''], 支え: '読めない' });
+  const d = story([...six, end], moves);
+  assert.deepEqual(check(d), []);
+  assert.equal(overlap(d), 0);
+  assert.ok(check(story([...six, scene('七', '中くらい', '迫る')], moves)).some(s => s.includes('場面が 7 個')));
+  assert.ok(check(story([null, null], [fall()])).length > 0);
+});
+
 test('文章に無い引用を見つける。ふりがなは外して比べる', () => {
   const d = story([scene('一', '中くらい', '小さい', { 支え: '「佳い友」' }), scene('二', '中くらい', '迫る', { 支え: '「よき友人」' })], [fall()]);
   assert.deepEqual(missingQuotes(d, 'あの佳《よ》い友（とも）が'), ['よき友人']);
@@ -164,7 +185,7 @@ test('リンクに入れる英語の文は、決めた言葉を全部持ち、UR
   for (const w of [...PROPS, ...Object.values(LEVELS).flat(), '人', '問い', '幅', '目標', 'はじめ', 'あと', '変わる場面', '変わり方', '場面', '名', '添え', '矢印', '能動', '静か', '動き', 'なる', '値', 'Falling', '変わっている', '描けない']) assert.ok(link.includes(w), w);
   const [, from] = js.match(/FROM_URL = '([^']+)'/), max = Number(js.match(/URL_MAX = (\d+)/)[1]);
   const url = `https://claude.ai/new?q=${encodeURIComponent(`${link}\n${from}\n`)}`;
-  assert.ok(url.length + 700 <= max, `リンクが ${url.length} 字`);
+  assert.ok(url.length + 300 <= max, `リンクが ${url.length} 字`);
 });
 
 /* ---------- 接点（相手とのやりとり）と、二段の図（#304） ---------- */

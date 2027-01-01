@@ -97,7 +97,9 @@ The fifth name, **changing**, points to the movement in which the grip goes on l
 
 This table divides the column "Pressure, against tolerance and support" in the table above into separate values. The three words strong, medium and loose are rough guides for looking quickly. They are not for diagnosing people.
 
-Sometimes a text or a conversation does not show how someone is protecting themselves. If the pressure is small, put "medium", on the view that the everyday protection is there. If the pressure is large, write "cannot be read".
+Sometimes a text or a conversation does not show how someone is protecting themselves. If the pressure is small, put "medium" provisionally, on the view that the everyday protection is there, and add "(provisional)" to the name of the state. A provisional value is not used as grounds for saying that something changed. If the pressure is large, write "cannot be read".
+
+The grip is called "strong" only when the text or the conversation shows what the person has pushed away from themselves. Knowingly hiding something from others, or giving in to someone, is not enough by itself.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th>State</th><th>Fear</th><th>Grip</th><th>Tolerance</th><th>Pressure</th><th>Support</th></tr></thead><tbody>
 <tr><td><b>As usual</b></td><td>Present</td><td>Medium or loose</td><td>Enough</td><td>Small; stays within tolerance</td><td>Either way</td></tr>
