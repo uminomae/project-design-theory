@@ -37,7 +37,7 @@ Among the sections of Essence, only those that have to do with the human mind ar
 | 8.4 Endeavor | **8.4.2.3**<br>Way-of-Working (p.57) | [Designing How a Project Proceeds](method-design-en.html)<br>[Putting together the parts of the way of proceeding from the descriptions of the stages](method-stages-en.html#putting-together-the-parts-of-the-way-of-proceeding-from-the-descriptions-of-the-stages) |
 | 8.4 Endeavor | **8.4.3.1**<br>Prepare to do the Work (p.61) | [What Is Intrinsic Motivation?](intrinsic-motivation-en.html) |
 | 8.4 Endeavor | **8.4.3.3**<br>Support the Team (p.62) | [Care for anxiety](method-stages-en.html#care-for-anxiety)<br>[Looking back](method-stages-en.html#looking-back) |
-| 8.4 Endeavor | **8.4.4.1**<br>Leadership (p.63) | [What Is Leadership?](leadership-en.html)<br>[What Is Decision-Making](decision-making.html) (in Japanese) |
+| 8.4 Endeavor | **8.4.4.1**<br>Leadership (p.63) | [What Is Leadership?](leadership-en.html)<br>[What Is Decision-Making](decision-making-en.html) |
 
 </div>
 

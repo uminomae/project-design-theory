@@ -57,13 +57,13 @@ This page puts these four to five theories that deal with deciding or planning. 
 
 Simon started from the premise that people do not know all the options and have to search for them. When an option that meets the level one is looking for (the level of aspiration) is found, one stops searching there and chooses it. Simon called this way of choosing satisficing (the 1978 lecture, p.356).
 
-In this theory, stopping looking and deciding are one continuous step. The level of aspiration is said to rise in an environment with many good options and to fall in a harsh one. More is in "[What Is Decision-Making?](decision-making.html#dm-simon)" (in Japanese).
+In this theory, stopping looking and deciding are one continuous step. The level of aspiration is said to rise in an environment with many good options and to fall in a harsh one. More is in "[What Is Decision-Making?](decision-making-en.html#dm-simon)".
 
 ## In decision-making on the scene
 
 Klein and colleagues interviewed fire commanders. In many of the situations they asked about, the commanders did not compare options. They recognized the situation as a familiar type and took an action that fits that type.
 
-If there is time, one imagines carrying out the first option. If it does not look likely to work, one modifies the option or moves on to the next (Klein 1993). This is a check made before acting, so "When to revisit", which comes after acting, was left empty. More is in "[What Is Decision-Making?](decision-making.html#dm-klein)" (in Japanese).
+If there is time, one imagines carrying out the first option. If it does not look likely to work, one modifies the option or moves on to the next (Klein 1993). This is a check made before acting, so "When to revisit", which comes after acting, was left empty. More is in "[What Is Decision-Making?](decision-making-en.html#dm-klein)".
 
 ## In effectuation
 

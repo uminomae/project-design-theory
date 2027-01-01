@@ -2099,7 +2099,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Provisional Idea 1 likens what people can see to the shadow that falls on the horizontal axis of a circle, and what they cannot see to the vertical component. When one decides, the shadow remains and the vertical component is thrown away. Suppose, the idea goes, that the sense that something is off tells us the amount that will be thrown away. The meaning of the term decision-making and the research on it are in \"What Is Decision-Making\" (in Japanese)."
+      "text": "Provisional Idea 1 likens what people can see to the shadow that falls on the horizontal axis of a circle, and what they cannot see to the vertical component. When one decides, the shadow remains and the vertical component is thrown away. Suppose, the idea goes, that the sense that something is off tells us the amount that will be thrown away. The meaning of the term decision-making and the research on it are in \"What Is Decision-Making\"."
      }
     ]
    }
@@ -2129,7 +2129,7 @@
      },
      {
       "label": "Current answer",
-      "text": "First, settle oneself, notice that a wave has risen, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back. What the word decision-making points to is in \"What Is Decision-Making\" (in Japanese), and how it connects with the word judgment is in \"What Is Judgment?\"."
+      "text": "First, settle oneself, notice that a wave has risen, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back. What the word decision-making points to is in \"What Is Decision-Making\", and how it connects with the word judgment is in \"What Is Judgment?\"."
      }
     ]
    }
@@ -2149,7 +2149,20 @@
      "label": "今の答え",
      "text": "意思決定は、辞書では、選択肢から一つを選ぶことです。研究は、人が実際にどう決めているか、組織の中で何が起きているかを調べるうちに、見る範囲を、選ぶ一瞬からその前と後へ、そして体・組織・状況のほうへ広げてきました。後から出た論も、前の論を捨ててはおらず、測るための物差しや、考えの出発点として残しています。人は、選択肢を全部は知らないまま十分によいところで止め、言い表し方や近道の判断に左右され、慣れた場では比べずに状況の型を見分けて決めている、と報告されてきました。感情と体の信号が決め方を助けるという仮説もあります。組織の決定は、一人の選択としてだけでなく、手順や駆け引きや、問題と解の流れの合流からも出てきます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Decision-Making?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does decision-making involve? How do people actually make decisions? When something is decided in an organization, what happens there?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In the dictionary, decision-making means choosing one of several options. In studying how people actually make decisions and what happens in organizations, researchers have broadened their view from the moment of choice to what comes before and after it, and to the body, the organization, and the situation. Later theories have not thrown away the earlier ones, either. They have kept them as yardsticks for measurement or as starting points for thinking. It has been reported that people stop at something good enough without knowing all the options, that they are swayed by wording and by shortcuts in judgment, and that in familiar settings they decide by recognizing the pattern of the situation without comparing options. There is also a hypothesis that emotions and signals from the body help with decision-making. A decision in an organization can come from one person's choice, from procedures or bargaining, or from the meeting of streams of problems and solutions."
+     }
+    ]
+   }
   },
   "reader/decision-stopping.html": {
    "title": "意思決定の五つの論を、止め時の問いにつなぐ",

@@ -35,7 +35,7 @@ Among the Steps of Part 3, only those that have to do with the human mind are li
 | Chapter 4 Planning services and operations | **Step.5-2**<br>Draw up a draft plan (PDF p.166) | [What Is Nemawashi?](nemawashi-en.html)<br>[What Is Negotiation?](negotiation-en.html) |
 | Chapter 4 Planning services and operations | **Step.6-1**<br>Choose a way of proceeding whose course is easy to correct (PDF p.178) | [What Is Agile?](agile-en.html) |
 | Chapter 4 Planning services and operations | **Step.7-2**<br>Share what has been defined with the people concerned (PDF p.182) | [How Words Are Misread by State of Mind](mind-state-words-en.html) |
-| Chapter 7 Design and development | **Step.3-2-B**<br>Make the procedure for decision-making clear (PDF p.327) | [What Is Decision-Making](decision-making.html) (in Japanese)<br>[How to decide](method-stages-en.html#how-to-decide) |
+| Chapter 7 Design and development | **Step.3-2-B**<br>Make the procedure for decision-making clear (PDF p.327) | [What Is Decision-Making](decision-making-en.html)<br>[How to decide](method-stages-en.html#how-to-decide) |
 | Chapter 8 Operation and improvement | **Step.3-1**<br>Give staff continuing education (PDF p.388) | [Talent Management, and the Readers of This Site](talent-management-en.html) |
 | Chapter 8 Operation and improvement | **Step.3-2**<br>Reaching out to users is necessary for adoption (PDF p.389) | [What Is Intrinsic Motivation?](intrinsic-motivation-en.html)<br>[Say First What Will Not Be Lost](loss-first-en.html) |
 

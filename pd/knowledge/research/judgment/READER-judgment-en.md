@@ -103,7 +103,7 @@ The *Critique of Pure Reason* also likens examples to a baby walker (Gängelwage
 
 **Whether the cues are reliable.** In a 2009 paper, Kahneman and Klein gave two conditions for skilled intuition to develop. One is a regular environment in which the cues are reliable. The other is sufficient opportunity to practice. They also wrote that a person's feeling of certainty is an unreliable indicator of whether the judgment is correct.
 
-All of these are examined in detail in “[What Is Decision-Making?](decision-making.html)” (in Japanese).
+All of these are examined in detail in “[What Is Decision-Making?](decision-making-en.html)”.
 
 ## How can judgment be provisionally defined?
 
@@ -113,7 +113,7 @@ All of these are examined in detail in “[What Is Decision-Making?](decision-ma
 
 **Judgment is the ability to make decisions and design.**
 
-Decision-making is choosing one of the possible courses of action (“[What Is Decision-Making?](decision-making.html#dm-definition)”, in Japanese). On this site, design is the work of coming up with something that does not yet exist, conceiving it, and making decisions about it while considering, from many sides, what may happen further ahead (“[What Is Design?](design-en.html)”). The two are described separately, but they proceed together. pjdhiro sees design as a succession of judgments. Decisions are made repeatedly in the course of design. Sometimes new options are created in the course of deciding.
+Decision-making is choosing one of the possible courses of action (“[What Is Decision-Making?](decision-making-en.html#dm-definition)”). On this site, design is the work of coming up with something that does not yet exist, conceiving it, and making decisions about it while considering, from many sides, what may happen further ahead (“[What Is Design?](design-en.html)”). The two are described separately, but they proceed together. pjdhiro sees design as a succession of judgments. Decisions are made repeatedly in the course of design. Sometimes new options are created in the course of deciding.
 
 This definition does not restate the whole of Kant's account of judgment. *精選版 日本国語大辞典* [Selected Edition of the Dictionary of the Japanese Language] explains that Kant's account of judgment also includes the ability to judge what is beautiful and whether nature fits a purpose.
 
@@ -202,7 +202,7 @@ Some things are still unknown.
 - Taking in the emotion that arises and changing it: [What Is Emotional Processing?](emotional-processing-en.html)
 - Sensing value in the intricate movements of the mind: [What Is Value?](value-en.html)
 - Seeing one's own way of looking at things as an object: [What Is Metacognition?](metacognition.html) (in Japanese)
-- Choosing: [What Is Decision-Making?](decision-making.html) (in Japanese)
+- Choosing: [What Is Decision-Making?](decision-making-en.html)
 - Continuing to decide while creating: [What Is Design?](design-en.html) and [Contents: The Flow of Project Design](design-flow-en.html)
 
 The pages are listed in reading order. In practice, these things may occur in a different order or together. pjdhiro sees decision-making and design as using these same parts.
@@ -230,7 +230,7 @@ The pages are listed in reading order. In practice, these things may occur in a 
 ## About this page
 
 
-Claude wrote this page based on pjdhiro's view. For Kant's two books, Claude read the relevant passages in the original German. Claude did not read the books in full. The dictionaries were checked on publicly available pages. The texts of the National Academy of Sciences report and the works by Simon and by Kahneman and Klein were checked during the research for “[What Is Decision-Making?](decision-making.html)” (in Japanese). The translations are by Claude.
+Claude wrote this page based on pjdhiro's view. For Kant's two books, Claude read the relevant passages in the original German. Claude did not read the books in full. The dictionaries were checked on publicly available pages. The texts of the National Academy of Sciences report and the works by Simon and by Kahneman and Klein were checked during the research for “[What Is Decision-Making?](decision-making-en.html)”. The translations are by Claude.
 
 ## Sources
 

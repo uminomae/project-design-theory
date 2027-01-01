@@ -270,7 +270,7 @@ Sources: [Barrett, L. F. (2006)](https://doi.org/10.1111/j.1745-6916.2006.00003.
 
 In this view, imagining an option brings up a marker of the bodily state associated with it. The marker helps with choosing, for example by ruling out poor options early on. Damasio writes that signals from bodily markers can work with or without conscious awareness.
 
-The connection between choosing and emotion is also covered in “[What Is Decision-Making?](decision-making.html)” (in Japanese).
+The connection between choosing and emotion is also covered in “[What Is Decision-Making?](decision-making-en.html)”.
 
 <details><summary>More — A reexamination of the task cited in support of the hypothesis</summary>
 

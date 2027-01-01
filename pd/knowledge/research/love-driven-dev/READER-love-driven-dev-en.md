@@ -637,7 +637,7 @@ After that, supposing the reasoning is understood, it leads to the chapters of p
 
 In the provisional definition, Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.
 
-The frame used for the analysis is in "[Current State Analysis Framework for Creation](creation-framework-en.html)", and how pjdhiro looks at the present state of a person's mind is in "[People Side of Current State Analysis](psyche-asis-en.html)". Coping has the side of receiving the emotions that arise ("[What Is Emotional Processing?](emotional-processing-en.html)") and the side of deciding what to do ("[What Is Decision-Making?](decision-making.html)", in Japanese).
+The frame used for the analysis is in "[Current State Analysis Framework for Creation](creation-framework-en.html)", and how pjdhiro looks at the present state of a person's mind is in "[People Side of Current State Analysis](psyche-asis-en.html)". Coping has the side of receiving the emotions that arise ("[What Is Emotional Processing?](emotional-processing-en.html)") and the side of deciding what to do ("[What Is Decision-Making?](decision-making-en.html)").
 
 [Conceiving](kousou-en.html) (*kōsō*, in Japanese; what has been conceived is also called a vision on this page) appears in both the analysis and the coping. [A vision that welled up without one trying to conceive it](kousou-en.html#falling) is analyzed as one of the phenomena that are happening. [Putting together](kousou-en.html#how-to-do-it) the image that has welled up into words and shapes, when it is needed, is on the side of coping.
 
@@ -716,7 +716,7 @@ Trying to hold a thought down can make one more caught by it. pjdhiro sees pract
 <!--OPEN-->
 
 - **Analyze**: look at the phenomena happening in a project, at visions that have welled up, and at the present state of a person's mind (the Current State Analysis Framework for Creation, and People Side of Current State Analysis). How to do it is in [Current State Analysis Framework for Creation](creation-framework-en.html#how-to-do-it) and [People Side of Current State Analysis](psyche-asis-en.html).
-- **Cope**: receive the emotions that arise (emotional processing), decide what to do (decision-making), and, when it is needed, conceive. How to do it is in [emotional processing](emotional-processing-en.html#how-to-do-it), [decision-making](decision-making.html#やり方) (in Japanese) and [conceiving](kousou-en.html#how-to-do-it).
+- **Cope**: receive the emotions that arise (emotional processing), decide what to do (decision-making), and, when it is needed, conceive. How to do it is in [emotional processing](emotional-processing-en.html#how-to-do-it), [decision-making](decision-making-en.html#how-to-do-it) and [conceiving](kousou-en.html#how-to-do-it).
 
 ## What is still not known
 

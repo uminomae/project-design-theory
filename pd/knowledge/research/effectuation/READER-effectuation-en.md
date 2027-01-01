@@ -130,7 +130,7 @@ In Japanese it is written in katakana as エフェクチュエーション (*efe
 
 The same page gives examples of the decisions dealt with in business school classrooms (pricing, market research, hiring), and writes that beneath almost all of them lies the assumption that the main artifacts of the business setting already exist. The estimate is that decisions involved in creating firms, markets and economies are hardly dealt with in the curriculum (p. 243).
 
-<a id="ef-simon"></a>Behind the idea is the work of Herbert Simon. The 2009 marketing paper writes: "Effectuation research was inspired by Simon's work and was developed in close collaboration with him" (p. 2). Simon's work, which reconsidered what rationality is in light of the limits of the human mind, is looked at in "[What Is Decision-Making](decision-making.html#dm-simon)" (in Japanese).
+<a id="ef-simon"></a>Behind the idea is the work of Herbert Simon. The 2009 marketing paper writes: "Effectuation research was inspired by Simon's work and was developed in close collaboration with him" (p. 2). Simon's work, which reconsidered what rationality is in light of the limits of the human mind, is looked at in "[What Is Decision-Making](decision-making-en.html#dm-simon)".
 
 The 2001 paper names, from the research on bounded rationality, the side that shows biases and errors (Tversky and Kahneman, and others), and then, citing the research of Gigerenzer and others, sums up that this does not mean that those who decide are irrational: "the evidence suggests that within certain bounds, decision makers use heuristics and inductive logics that often lead to very effective decisions" (p. 252).
 
@@ -253,7 +253,7 @@ It can be inferred that the word effectuation may be received in different direc
 
 <a id="ef-related"></a>The word effectuation also appears on the following pages.
 
-- [What Is Decision-Making](decision-making.html) (in Japanese): a concept page that looks at how deciding has been described in research
+- [What Is Decision-Making](decision-making-en.html): a concept page that looks at how deciding has been described in research
 - [How Far Do the Ideas of Management Studies Work?](management-drivers-en.html)
 - [When and How to Use the Analytical Frameworks of Management Studies](method-frameworks-en.html)
 - [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html)

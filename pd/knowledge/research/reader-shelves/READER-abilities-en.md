@@ -55,7 +55,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 - [What Is Creative Thinking?](creative-thinking-en.html) (under construction): what does the term creative thinking point to? Through what process are new ideas born?
   - [What Is Hypothesis Thinking?](hypothesis-thinking-en.html) (under construction): how does the thinking that forms hypotheses relate to creative thinking, and what moves it?
 - [Definitions of Creation](creation-definition-en.html) (under construction): what does the word "creation" point to?
-- [What Is Decision-Making?](decision-making.html) (in Japanese) (under construction): what is one doing when one makes a decision? How do people actually decide?
+- [What Is Decision-Making?](decision-making-en.html) (under construction): what is one doing when one makes a decision? How do people actually decide?
 - The ability to apply a conjugate vector (under construction): what is the power to apply the reverse of a misalignment, in the direction and size that match it?
 - [What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html) (under construction): how has research named, and tried to measure, what lies outside the cognitive abilities measured by tests?
 - [Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html) (under construction): how have abilities for relating to people been divided and studied until now?

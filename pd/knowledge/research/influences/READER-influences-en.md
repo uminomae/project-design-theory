@@ -189,7 +189,7 @@ Bibliography: the revised and expanded Japanese edition, supervised by Shumpeita
 
 As pjdhiro remembers it, this was the first book read on setting out to study decision theory.
 
-In the lecture for the 1978 Nobel Prize in economics, Simon quotes from this book the words that decision making is the heart of administration. The content of the lecture is looked at in [What is decision-making?](decision-making.html#dm-simon) (in Japanese).
+In the lecture for the 1978 Nobel Prize in economics, Simon quotes from this book the words that decision making is the heart of administration. The content of the lecture is looked at in [What is decision-making?](decision-making-en.html#dm-simon).
 
 🚧 The edition pjdhiro read, and pjdhiro's impression, are under construction.
 

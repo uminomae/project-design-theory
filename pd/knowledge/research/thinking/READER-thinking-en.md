@@ -286,7 +286,7 @@ For example, when looking for a lost key, searching the whole house in order fro
 
 The psychologist Kahneman, in the 2002 Nobel lecture, introduces the view of two systems at which research on judgment arrived. "The operations of System 1 are fast, automatic, effortless, associative, and difficult to control or modify. The operations of System 2 are slower, serial, effortful, and deliberately controlled". Kahneman also writes that the operations of System 1 resemble the operations of perception.
 
-The difference between these two systems may be read as overlapping with the difference between Dewey's first sense (what crosses the mind) and fourth sense (reflective thought). Research on judgment and choice is looked at in "[What Is Decision-Making](decision-making.html)" (in Japanese).
+The difference between these two systems may be read as overlapping with the difference between Dewey's first sense (what crosses the mind) and fourth sense (reflective thought). Research on judgment and choice is looked at in "[What Is Decision-Making](decision-making-en.html)".
 
 The beginning of the textbook's chapter asks whether "street smarts", the cleverness one picks up in the field, are also a kind of intelligence. How the abilities of the head have been divided and measured until now is looked at in "[Contents: Cognitive Abilities](cognitive-abilities-en.html)".
 

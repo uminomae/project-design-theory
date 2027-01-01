@@ -2378,6 +2378,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 意思決定とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/decision-making/READER-decision-making-en.md",
+        ROOT / "scripts/reader-decision-making-en-template.html",
+        ROOT / "reader/decision-making-en.html",
+        "flow",
+    ),
+    (
         # 決めることを、円と二つの軸で見る（仮案１）。自作ライブラリ（own-lib・工事中・#293・2026-12-25）
         ROOT / "knowledge/research/decision-circle/READER-decision-circle.md",
         ROOT / "scripts/reader-decision-circle-template.html",

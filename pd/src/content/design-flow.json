@@ -75,7 +75,7 @@
     { "x": 200, "y": 346, "s": 10, "a": "end", "o": 0.7, "ja": "（活動）", "en": "(activities)" },
     { "x": 200, "y": 452, "s": 13, "w": 600, "a": "end", "o": 0.7, "key": "out", "ja": "出力", "en": "Output" },
     { "x": 200, "y": 466, "s": 10, "a": "end", "o": 0.7, "ja": "（産出）", "en": "(outputs)" },
-    { "x": 200, "y": 481, "s": 10, "a": "end", "href": "reader/decision-making.html", "ja": "意思決定とは↗", "en": "Decision-making↗" },
+    { "x": 200, "y": 481, "s": 10, "a": "end", "href": "reader/decision-making.html", "hrefEn": "reader/decision-making-en.html", "ja": "意思決定とは↗", "en": "Decision-making↗" },
     { "x": 420, "y": 179, "s": 11, "a": "middle", "key": "event", "ja": "変化・イベント", "en": "Change / event" },
     { "x": 420, "y": 202, "s": 10, "a": "middle", "o": 0.85, "ja": "身体や神経の信号", "en": "Body and nerve signals" },
     { "x": 340, "y": 228, "s": 10, "href": "reader/shikan.html", "hrefEn": "reader/shikan-en.html", "ja": "止観とは↗", "en": "Shikan↗" },

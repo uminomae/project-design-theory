@@ -59,7 +59,7 @@ It is placed here as one of the concepts in between, standing between being ther
 - [What Is Empathy?](empathy.html) (in Japanese): from 18 pages
 - [What Is Psychological Safety?](psychological-safety-en.html): from 17 pages
 - [What Is Creative Thinking?](creative-thinking-en.html): from 13 pages
-- [What Is Decision-Making?](decision-making.html) (in Japanese): from 13 pages
+- [What Is Decision-Making?](decision-making-en.html): from 13 pages
 - [What Is Personality?](personality-en.html): from 13 pages
 - [What Is Emotional Processing?](emotional-processing-en.html): from 12 pages
 - [What Is *Kōsō* (Conceiving)?](kousou-en.html): from 11 pages

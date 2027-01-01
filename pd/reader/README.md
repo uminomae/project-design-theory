@@ -303,6 +303,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `nondual.html` | `knowledge/research/nondual/READER-nondual.md`（不二（非二元）とは・2026-11-18。題は最初「見分けられるのに、切り離せないもの」で、同じ日に改めた。二つが見分けられるのに切り離せない〔非二元さ〕を表したものを、分野ごとに集めて随時追記していくページ。流れと形・生き物・自分という過程・ことばと芸術・西洋の思想・東洋と日本の古典の部に例を置き、巻末で創造の五段階の縁と渦の表に並べ直し、なじまなかった例を置く。照合の状態と追記の決まりは同ディレクトリ `README.md`。どこから参照されてもよい独立した読み物） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `nondual-en.html` | `knowledge/research/nondual/READER-nondual-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `decision-making.html` | `knowledge/research/decision-making/READER-decision-making.md`（意思決定とは・#176・2026-11-18。第一部＝語の定義・規範の理論〔ベルヌーイ・ラムジー・サヴェッジ・ナイト〕・反例〔アレ・エルズバーグ〕、第二部＝サイモンの満足化・カーネマンとトヴェルスキー・二つの思考と批判・クラインの現場の決め方・感情と体、第三部＝アリソン・ゴミ箱モデル・選ぶことの前と外、第四部＝面の表） |
+| `decision-making-en.html` | `knowledge/research/decision-making/READER-decision-making-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `decision-circle.html` | `knowledge/research/decision-circle/READER-decision-circle.md`（決めることを、円と二つの軸で見る（仮案１）・2026-12-25・工事中・noindex・#293。もとは意思決定とはの巻末の章。仮の案で、定義は意思決定とはが受け持つ） | flow（トップと同じ Menu。**工事中＝noindex**） |
 | `decision-circle-en.html` | `knowledge/research/decision-circle/READER-decision-circle-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `decision-guide.html` | `knowledge/research/decision-guide/READER-decision-guide.md`（意思決定のやり方・2026-12-25・随時更新中・#293。部品のページを六つの動きの順に並べる、やり方のページ。漏れは工事中のまま見せる） | flow（トップと同じ Menu） |

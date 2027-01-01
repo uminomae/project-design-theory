@@ -113,3 +113,4 @@
 - acceptance・ai-society：受容の定義の図は英語版に置かない。英語の原文が確かめられない引用は引用符を外した。ai-society-en は、そこへ送る comprehension-debt の英語版ができるまで、どこからもリンクしないページの表（unlinked_pages.py）に置く。
 - attention・shelf-love：「意」は intent（consciousness-hypothesis-en と同じ）。attendere の原義など、英語の原文が確かめられない引用は引用符を外した。Love と駆動源の目次は、HOME の棚の題から英語版へ送る。
 - judgment・listening-mind：カントの引用は、独語の原文に英訳を添えた。やり方の手順は shikan-en・holding-en・self-other-boundary-en と同じ文にそろえた。「溶け込んで、抱持する共感」は “empathy that melts in and holds”。
+- decision-making：日本語で約 11 万字。英語の原文の下にあった日本語訳の行（訳：）は、英語版では要らないので外した。ダーウィンとサイモンの短い引用のうち、英語の原文が確かめられないものは引用符を外した。

@@ -150,7 +150,7 @@ Lining up the three as examples of "the power of the surroundings", and dividing
 ### What this page does not say
 
 - **It does not say that the environment is everything.** In the research on star analysts, too, the person's own past performance was a guide to later performance.
-- **It does not include here the environment growing ability.** For example, Kahneman and Klein write that an expert's intuition does not grow without two things: an environment regular enough for its patterns to be predictable, and enough opportunity to learn them ("[What Is Decision-Making?](decision-making.html)" (in Japanese)). Intuition that has grown is already the person's own ability.
+- **It does not include here the environment growing ability.** For example, Kahneman and Klein write that an expert's intuition does not grow without two things: an environment regular enough for its patterns to be predictable, and enough opportunity to learn them ("[What Is Decision-Making?](decision-making-en.html)"). Intuition that has grown is already the person's own ability.
 - **The quiz experiment was carried out with students of one university.** The questioners themselves did not rate themselves as especially knowledgeable. Ross and colleagues, too, write that one should not generalize hastily from this result.
 - **This page cannot show how much of it is the power of the surroundings.** It seems likely to differ with the work and with the person.
 
@@ -190,7 +190,7 @@ The view that sees being calm at all times not as an ability but from the presen
 There is no page yet that uses this term within its argument. The pages related to it are the following five.
 
 - [Contents: Abilities](abilities-en.html): the way in to the pages that have to do with abilities. It leads to this page from its opening explanation of "ability" in a dictionary and an encyclopedia
-- [What Is Decision-Making?](decision-making.html) (in Japanese): in what environment skilled intuition grows
+- [What Is Decision-Making?](decision-making-en.html): in what environment skilled intuition grows
 - [What Is Psychological Safety](psychological-safety-en.html): how news is received when safety is lacking
 - [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html): looks not at a person's character or ability but at the present state and the field around it
 - [What Is Leadership?](leadership-en.html): looks at leadership not as the nature of the one person who leads but as something at work between the person who leads and the group
@@ -229,5 +229,5 @@ This page has not looked into the whole of the theories on ability and environme
 
 - Star analysts: an interview with the two authors in Working Knowledge of Harvard Business School, [The Key to Managing Stars? Think Team](https://www.library.hbs.edu/working-knowledge/the-key-to-managing-stars-think-team) (14 May 2007; checked against the text. The Japanese in the original page is Claude's translation. The study by the two is [Groysberg & Lee (2008)](https://doi.org/10.1002/job.558) "The effect of colleague quality on top performance: the case of security analysts" *Journal of Organizational Behavior* 29(8), 1123–1144. This page was checked against the interview, not the paper).
 - The quiz experiment: Ross, L. D., Amabile, T. M., & Steinmetz, J. L. (1977) "[Social Roles, Social Control, and Biases in Social-Perception Processes](https://doi.org/10.1037/0022-3514.35.7.485)" *Journal of Personality and Social Psychology* 35(7), 485–494 (checked against the text in a publicly available copy. How the roles were decided is on p.486, the number of correct answers on p.488, the answerers' ratings on p.489, the written quiz on p.490 [questioners 7.75, answerers 7.71, out of 15], and the ratings by those who watched and the "fundamental attribution error" on p.491. The Japanese in the original page is Claude's translation).
-- Skilled intuition: [Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526. The copy that was read and the pages are in the sources of "[What Is Decision-Making?](decision-making.html)" (in Japanese).
+- Skilled intuition: [Kahneman & Klein (2009)](https://doi.org/10.1037/a0016755) "Conditions for intuitive expertise: A failure to disagree", *American Psychologist* 64(6), 515–526. The copy that was read and the pages are in the sources of "[What Is Decision-Making?](decision-making-en.html)".
 - Psychological safety: [Schein (1995)](https://hdl.handle.net/1721.1/2581) *Organizational and managerial culture as a facilitator or inhibitor of organizational transformation*. MIT Sloan Working Paper 3831 (checked in the text. Defense and everyday news on p.6, psychological safety on pp.6–7. The same as in the sources of "[What Is Psychological Safety](psychological-safety-en.html)").

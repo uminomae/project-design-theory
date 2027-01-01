@@ -19,7 +19,7 @@ date: 2026-12-29
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>First, settle oneself, notice that a wave has risen, and separate what is one's own from what came from another person. Look at the words received and at the other person, consider what was seen in the light of values on many axes, and look at any remaining sense that something is off. After that, decide, act, and take in what comes back.</p>
-<p>What the word decision-making points to is in "<a href="decision-making.html#dm-definition">What Is Decision-Making</a>" (in Japanese), and how it connects with the word judgment is in "<a href="judgment-en.html#jd-do">What Is Judgment?</a>".</p>
+<p>What the word decision-making points to is in "<a href="decision-making-en.html#dm-definition">What Is Decision-Making</a>", and how it connects with the word judgment is in "<a href="judgment-en.html#jd-do">What Is Judgment?</a>".</p>
 </div>
 
 ## The steps up to deciding, and after deciding
@@ -102,7 +102,7 @@ How long to hold it changes with the situation, and there is no right answer, as
 
 | What one wants to know | Page to read |
 |---|---|
-| The definition behind this way of putting it, and research on ways of deciding | [What Is Decision-Making](decision-making.html#dm-definition) (in Japanese) |
+| The definition behind this way of putting it, and research on ways of deciding | [What Is Decision-Making](decision-making-en.html#dm-definition) |
 | A way of deciding beforehand how much one can afford to lose | [The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](psyche-effectuation-en.html#pe-loss) |
 
 </div>

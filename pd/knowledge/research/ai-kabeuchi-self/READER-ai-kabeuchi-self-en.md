@@ -218,7 +218,7 @@ What surprised Claude was that the analysis had changed even how the one analyzi
 
 <a id="ks-limits"></a>From here on is what Claude read from this site's material.
 
-- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in [decision-making](../reader/decision-making.html) (in Japanese) ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
+- **It takes time**: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in [decision-making](../reader/decision-making-en.html) ("[People Side of Current State Analysis](../reader/psyche-asis-en.html#pa-train)"). The document of ways of judging, too, is grown a little in each round of work.
 - **Keep predictions and misses where they can be read later**: unless the prediction is written first and the misses are written down, there is nothing to compare. In pjdhiro's case, changes to the documents remain in the git history, and the course of the year can also be traced through blog posts.
 - **It relies on the baseline being close to the average**: the use rests on the AI's first reading being close to most people's reading. With another AI, or a model from another time, the way it misses may change.
 - **Keep the deciding on the person's side**: the AI's answers and outside measures are clues for reading yourself. What to keep or drop and how to read yourself are decided by the person.

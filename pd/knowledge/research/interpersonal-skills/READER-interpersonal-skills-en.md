@@ -128,7 +128,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 #### Deciding: choosing amid uncertainty
 
-- [What Is Decision-Making?](decision-making.html) (in Japanese): a page that looks at deciding itself.
+- [What Is Decision-Making?](decision-making-en.html): a page that looks at deciding itself.
 - [What Is Negative Capability?](negative-capability-en.html): being able to stay in uncertainty without hurrying to an answer.
 - [What Is Holding (Hōji)?](holding-en.html): carrying and keeping the sense that something is off as a question, without processing it at once.
 - [What Is Anxiety?](anxiety-en.html): seeing anxiety not as something to erase but as something that wells up where protection comes off.
@@ -169,4 +169,4 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 <a id="is-leadership"></a>**Leadership**<br>The word leadership appears in several readers on this site. Which page to start reading from is in "[Contents: Leadership](leadership-guide-en.html)".
 
-<a id="is-decision"></a>In situations that involve people, deciding also comes along. Deciding is dealt with in "[What Is Decision-Making?](decision-making.html)" (in Japanese).
+<a id="is-decision"></a>In situations that involve people, deciding also comes along. Deciding is dealt with in "[What Is Decision-Making?](decision-making-en.html)".

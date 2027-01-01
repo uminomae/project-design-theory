@@ -19675,6 +19675,109 @@
       }
     },
     {
+      "id": "decision-making-en-self-protective",
+      "word": "decision-making-en",
+      "stage": "self-protective",
+      "text": "Decision-making may be received as a matter of who holds the power. It may look like quickly taking whichever benefits oneself right now",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-rules",
+          "sp-things"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-en-conformist",
+      "word": "decision-making-en",
+      "stage": "conformist",
+      "text": "Decision-making may be received as something done by those above or by the rules. On being told to decide for oneself, the person may want to know first what everyone else will do",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-instr",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-en-expert",
+      "word": "decision-making-en",
+      "stage": "expert",
+      "text": "Decision-making may be received as producing the right answer by the right procedure. In other people's ways of deciding, the places that lack grounds may catch the eye first",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-right",
+          "ex-detail"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-en-achiever",
+      "word": "decision-making-en",
+      "stage": "achiever",
+      "text": "Decision-making may be received as comparing the options in the light of a goal and taking responsibility for the result. It may seem that by investigating and measuring one can get closer to a good decision",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-control-2"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-en-pluralist",
+      "word": "decision-making-en",
+      "stage": "pluralist",
+      "text": "Decision-making may be received as an occasion for checking whose voices are missing. Deciding on one thing may feel like cutting off the other ways of seeing, and it may become hard to decide",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-rules-2",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-en-strategist",
+      "word": "decision-making-en",
+      "stage": "strategist",
+      "text": "Decision-making may be received as listening to a number of ways of seeing and then taking it on within a limited view of what lies ahead. Whom to involve may also be one of the things to be decided",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-lead-2",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-en-construct-aware",
+      "word": "decision-making-en",
+      "stage": "construct-aware",
+      "text": "The way the options are lined up, and where the line is drawn for saying that something has been decided, may also look like frames made by people. Even after deciding, the person may see that not knowing remains",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-uncert",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "decision-making-en-unitive",
+      "word": "decision-making-en",
+      "stage": "unitive",
+      "text": "Decision-making may be received less as one person choosing than as one of the things that go on happening in the flow. There may be a direction one aims for, without holding fast to it",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-drop"
+        ]
+      }
+    },
+    {
       "id": "listening-mind-self-protective",
       "word": "listening-mind",
       "stage": "self-protective",
@@ -33136,6 +33239,58 @@
         {
           "stage": "unitive",
           "reading": "decision-making-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "decision-making-en",
+      "page": "decision-making-en",
+      "lang": "en",
+      "term": "\"Decision-making\"",
+      "title": "How \"decision-making\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How decision-making may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"decision-making\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on rules and being right, control and uncertainty, organizations, and so on. The original source does not directly describe how the word decision-making is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to decision-making. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "decision-making-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "decision-making-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "decision-making-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "decision-making-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "decision-making-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "decision-making-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "decision-making-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "decision-making-en-unitive"
         }
       ],
       "kind": "test"

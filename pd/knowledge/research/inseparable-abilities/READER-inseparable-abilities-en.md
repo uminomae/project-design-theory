@@ -151,7 +151,7 @@ The same paper reports that when the ability to sense heartbeats was measured in
 
 In a 2013 paper, the neuroscientist Anil Seth put forward the hypothesis that "emotional content is determined by active inference on the likely internal and external causes of changes in the physiological condition of the body". In this view, the brain's inference about what caused the heart to beat faster determines the content of the emotion.
 
-The neuroscientist Antonio Damasio's "somatic marker hypothesis" has addressed whether emotions and signals from the body help with decision-making. The hypothesis and objections to it are in "[What Is Decision-Making?](decision-making.html#dm-emotion)" (in Japanese).
+The neuroscientist Antonio Damasio's "somatic marker hypothesis" has addressed whether emotions and signals from the body help with decision-making. The hypothesis and objections to it are in "[What Is Decision-Making?](decision-making-en.html#dm-emotion)".
 
 <details><summary>Sources</summary>
 
@@ -225,7 +225,7 @@ Yet it seems that something like the mental readiness or stamina pjdhiro speaks 
 
 Lined up like this, the term on-site capability looks as if it points to at least two things together. The white paper attributed the difficulty of giving the term a single clear definition to the wide range of places that can count as workplaces. Another reason may be that the term was handy for referring collectively to things that cannot be separated, without dividing them up. This is this page's hypothesis.
 
-Research by Klein and others on how people working under time pressure actually make decisions is covered in "[What Is Decision-Making?](decision-making.html#dm-klein)" (in Japanese).
+Research by Klein and others on how people working under time pressure actually make decisions is covered in "[What Is Decision-Making?](decision-making-en.html#dm-klein)".
 
 <details><summary>Sources</summary>
 
