@@ -3862,6 +3862,15 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "think-and-decide.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.006",
+        "model": "ChatGPT（GPT-6.2 Sol）"
+      }
+    ],
     "thinking-dispositions.html": [
       {
         "kind": "ai",
@@ -4221,6 +4230,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.010",
         "model": "Claude Fable 5.2"
+      }
+    ],
+    "who-moves-first.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.004",
+        "model": "ChatGPT（GPT-6.2 Sol）"
       }
     ],
     "william-james-self-ja.html": [
