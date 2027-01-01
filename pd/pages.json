@@ -5690,6 +5690,7 @@
    "status": "draft",
    "version": null,
    "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
@@ -5746,6 +5747,7 @@
    "version": null,
    "parents": [
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/guide-icb4-en.html",
     "https://uminomae.github.io/project-design-theory/reader/guide-pm2-en.html",
@@ -5941,6 +5943,35 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
+   "path": "pd/reader/empathy-guide-en.html",
+   "title": "Empathy: Contents | Project Design",
+   "lang": "en",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/empathy-guide.html",
    "path": "pd/reader/empathy-guide.html",
    "title": "共感の目次 | Project Design",
@@ -5950,10 +5981,9 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
    ],
    "calls": [
@@ -5972,6 +6002,70 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
+   "path": "pd/reader/empathy-holding-en.html",
+   "title": "What Is “Empathy That Melts In and Holds”? | Project Design",
+   "lang": "en",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/glossary-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/unconscious-en.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html",
+   "path": "pd/reader/empathy-holding-howto-en.html",
+   "title": "How to Do “Empathy That Melts In and Holds” | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html",
    "path": "pd/reader/empathy-holding-howto.html",
    "title": "「溶け込んで、抱持する共感」のやり方 | Project Design",
@@ -5981,11 +6075,10 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/empathy-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
    ],
    "calls": [
@@ -6011,15 +6104,12 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/empathy-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/glossary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -6055,6 +6145,7 @@
    "status": "draft",
    "version": null,
    "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
    ],
    "calls": [
@@ -6112,6 +6203,50 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/empathy-names-en.html",
+   "path": "pd/reader/empathy-names-en.html",
+   "title": "Connecting Empathy to “Empathy That Melts In and Holds” | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-names-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/ldd-practice-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/listening-mind-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-en.html"
+   ],
+   "adapts": {
+    "hub": "Turning toward the other person's feelings",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html",
+     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+     "https://uminomae.github.io/project-design-theory/reader/holding.html"
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "The single word empathy points both to cases where the boundary has grown faint and to cases where it is clear, so the empathy set as the goal is given a name to tell them apart."
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/empathy-names.html",
    "path": "pd/reader/empathy-names.html",
    "title": "共感を、「溶け込んで、抱持する共感」につなぐ | Project Design",
@@ -6121,11 +6256,10 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.011",
+   "version": "1.012",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/empathy-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
    ],
    "calls": [
@@ -6170,6 +6304,7 @@
    "version": "1.096",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy-guide.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -6898,7 +7033,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
@@ -7948,6 +8083,7 @@
    "status": "draft",
    "version": null,
    "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind-en.html"
    ],
    "calls": [
@@ -11276,6 +11412,7 @@
    "status": "draft",
    "version": null,
    "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide-en.html",
@@ -11288,8 +11425,8 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
@@ -14645,6 +14782,7 @@
    "status": "beta",
    "version": null,
    "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-guide-en.html",
@@ -15883,6 +16021,7 @@
    "status": "draft",
    "version": null,
    "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map-en.html",
@@ -16722,10 +16861,10 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-holding.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
@@ -17377,6 +17516,7 @@
    "version": null,
    "parents": [
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map-en.html",
@@ -19498,7 +19638,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/effectuation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-mine-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
@@ -20892,7 +21032,7 @@
     "https://uminomae.github.io/project-design-theory/reader/emotion-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy-holding.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",

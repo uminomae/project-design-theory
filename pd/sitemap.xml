@@ -969,8 +969,23 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/empathy-guide-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/empathy-guide.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/empathy-holding-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -991,6 +1006,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/empathy-names-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

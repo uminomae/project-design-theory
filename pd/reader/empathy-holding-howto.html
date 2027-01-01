@@ -6,6 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 英語版 empathy-holding-howto-en.html（Claude の訳・2027-01-01・noindex）と hreflang で結ぶ。直したら、同じ作業で英語版も合わせる
 -->
 <!--
   ============================================================================
@@ -39,6 +40,8 @@
     <meta name="pd-dita-note" content="読む：pdPractice：目標に置く共感に近づくため、五つの手順（覚えておく・溶け込んでいるかを確かめる・名を付ける・一度疑う・持ち続ける）を、おおよその順で進む">
     <title>「溶け込んで、抱持する共感」のやり方 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/empathy-holding-howto-en.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="「溶け込んで、抱持する共感」に近づくための、手順の案のページ（工事中）。いつもの自分を覚えておく、溶け込んでいるかを確かめる、湧いたものに名を付ける、だれのものかを一度疑う、決まらないものを持ち続ける、の五つです。溶け込むこと自体は、なってしまうこととして見ていて、やり方はまだ記述できていません。">
@@ -91,6 +94,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="empathy-holding-howto.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="empathy-holding-howto-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -108,7 +115,7 @@
                 注記：まだ途中のページです。手順は案で、事例と「使う前に」は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>「溶け込んで、抱持する共感」のやり方 <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>「溶け込んで、抱持する共感」のやり方 <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">溶け込んでいるかを確かめ、見分ける、五つの手順</p>
             </header>
             <article class="reader-article prose-block">

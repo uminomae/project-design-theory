@@ -56,10 +56,10 @@ The growth of the mind and the differences between people (What Are Developmenta
 <!--OPEN-->
 
 - [What Is Empathy?](empathy.html) (in Japanese) (under construction): it lines up narrow and broad empathy, emotional contagion, theory of mind, sympathy and others by the definitions in the original sources.
-    - [Connecting Empathy to “Empathy That Melts In and Holds”](empathy-names.html) (in Japanese) (under construction): it looks, through six lines, at an empathy in which one melts deeply into the other person's feelings while the boundary between oneself and the other also stays clear.
-    - [What Is “Empathy That Melts In and Holds”?](empathy-holding.html) (in Japanese) (under construction): it looks at what that empathy is made of, for each property of “empathy”.
-    - [How to Do “Empathy That Melts In and Holds”](empathy-holding-howto.html) (in Japanese) (under construction): a proposal in five steps: check whether you have melted in, doubt whose feeling it is, and keep holding what cannot be decided.
-    - [Empathy: Contents](empathy-guide.html) (in Japanese) (under construction): you choose which page to read from situations where you wonder whether it is empathy, or from what you want to know.
+    - [Connecting Empathy to “Empathy That Melts In and Holds”](empathy-names-en.html) (under construction): it looks, through six lines, at an empathy in which one melts deeply into the other person's feelings while the boundary between oneself and the other also stays clear.
+    - [What Is “Empathy That Melts In and Holds”?](empathy-holding-en.html) (under construction): it looks at what that empathy is made of, for each property of “empathy”.
+    - [How to Do “Empathy That Melts In and Holds”](empathy-holding-howto-en.html) (under construction): a proposal in five steps: check whether you have melted in, doubt whose feeling it is, and keep holding what cannot be decided.
+    - [Empathy: Contents](empathy-guide-en.html) (under construction): you choose which page to read from situations where you wonder whether it is empathy, or from what you want to know.
 - [What Is Just Feeling?](just-feeling-en.html) (under construction): it looks, beside the ways original texts put it, at feeling what has arisen just as it is, without adding a name or a judgment and without trying to change it.
 - [The Fear-and-Grip State Transition Model: Contents](state-loop-guide-en.html) (under construction): it shows where to start reading about why the same person's way of responding changes: from the meaning of the words, from cases, or from the steps for writing it down.
 - [What Is Intrinsic Motivation?](intrinsic-motivation-en.html) (under construction): it takes up common misunderstandings of intrinsic motivation one at a time, and looks at them through the definition in the original sources and through the way Love-Driven Development sees things.

@@ -429,6 +429,12 @@
   "reader/emotional-processing.html": [
    "class"
   ],
+  "reader/empathy-holding-en.html": [
+   "class"
+  ],
+  "reader/empathy-holding-howto-en.html": [
+   "operations"
+  ],
   "reader/empathy-holding-howto.html": [
    "operations"
   ],
@@ -439,6 +445,9 @@
    "interface"
   ],
   "reader/empathy-interpersonal.html": [
+   "interface"
+  ],
+  "reader/empathy-names-en.html": [
    "interface"
   ],
   "reader/empathy-names.html": [

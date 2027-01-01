@@ -30,11 +30,11 @@ date: 2027-01-01
 
 <a id="lm-empathy"></a>When people speak of “listening with empathy”, what they are pointing to differs from person to person. Some mean coming to feel the same as the other person. Others also include inferring how the other person feels (“[Empathy has been defined both broadly and narrowly](empathy.html#em-width)” (in Japanese)).
 
-What this page sets as its goal is one kind taken out from among these, “[empathy that melts in and holds](empathy-holding.html)” (in Japanese). It is empathy in which one melts deeply into the other person's feelings while the boundary between oneself and the other person also stays clear, and in which one goes on holding, without deciding, whatever cannot be said to belong to either.
+What this page sets as its goal is one kind taken out from among these, “[empathy that melts in and holds](empathy-holding-en.html)”. It is empathy in which one melts deeply into the other person's feelings while the boundary between oneself and the other person also stays clear, and in which one goes on holding, without deciding, whatever cannot be said to belong to either.
 
 One does not always aim for that. There are also situations where inferring how the other person feels is enough.
 
-Which of the small practices on this page can serve as clues to this empathy is set out in “[How to Do “Empathy That Melts In and Holds”](empathy-holding-howto.html)” (in Japanese).
+Which of the small practices on this page can serve as clues to this empathy is set out in “[How to Do “Empathy That Melts In and Holds”](empathy-holding-howto-en.html)”.
 
 ## Looking at one's own mind
 
@@ -45,7 +45,7 @@ Which of the small practices on this page can serve as clues to this empathy is 
 | Small practice | When to use it | Page describing the practice | Page describing the thinking behind it |
 |---|---|---|---|
 | [Look for a departure from your usual calm](#lm-still) | Before meeting someone. Or when something arises | [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html#pa-zero) | [What Is Shikan (Stopping and Seeing)?](shikan-en.html) |
-| [Question once whose feeling it is](#lm-whose) | When a feeling arises that is different from usual | — | [What Is “Empathy That Melts In and Holds”?](empathy-holding.html) (in Japanese) |
+| [Question once whose feeling it is](#lm-whose) | When a feeling arises that is different from usual | — | [What Is “Empathy That Melts In and Holds”?](empathy-holding-en.html) |
 | [Check whether you're going on the defensive](#lm-own-guard) | When you feel the urge to rush into an explanation or offer advice | [Checks for Using the Map of Fear](fear-stages-use-en.html) | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
 
 </div>

@@ -2849,7 +2849,16 @@
      "label": "問い",
      "text": "人の話を聞いていて、自分まで苦しくなることがあります。これは共感なのか、巻き込まれているのか。それを知りたいとき、どのページから読めばよいのでしょうか。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Empathy: Contents",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Listening to someone talk can sometimes leave one in distress too. Is this empathy, or is one getting drawn in? Which page is a good place to start reading to find out?"
+     }
+    ]
+   }
   },
   "reader/empathy-holding-howto.html": {
    "title": "「溶け込んで、抱持する共感」のやり方",
@@ -2866,7 +2875,20 @@
      "label": "今の答え",
      "text": "会う前に、いつもの自分の具合を覚えておきます。聞いているあいだは、溶け込んでいるかを確かめます。何かが湧いたら、名を付けて、だれのものかを一度疑います。決められないものは、決めずに持ったまま聞きます。 全部を行う必要はありません。いま困っている所の手順だけを使えます。 「溶け込んで、抱持する共感」が何を指すかは、「「溶け込んで、抱持する共感」とは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Do “Empathy That Melts In and Holds”",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When listening to someone has left one in distress too, what can one do to keep listening without simply sinking together with them?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Before meeting, remember the condition of your usual self. While listening, check whether you are melting in. When something wells up, give it a name and question once whose it is. What you cannot decide, hold undecided as you listen. There is no need to do all of it. You can use only the step for the point where you are having trouble now. What “empathy that melts in and holds” refers to is in “What Is “Empathy That Melts In and Holds”?”."
+     }
+    ]
+   }
   },
   "reader/empathy-holding.html": {
    "title": "「溶け込んで、抱持する共感」とは",
@@ -2883,7 +2905,20 @@
      "label": "今の答え",
      "text": "三つがそろっています。相手から移ってきた感情が、自分の中に湧いていること。それがだれのものかを、見分けられること。分からないものは、決めずに持ち続けられることです。（プロパティごとの中身）"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is “Empathy That Melts In and Holds”?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "While you were listening to a friend, your own chest grew tight too. Even so, there are times when you can keep listening while thinking that this pain may have come from your friend. What is present at such a time?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Three things are present. An emotion that has passed over from the other person is welling up in oneself. One can tell whose it is. What one does not know, one can go on holding without deciding. (The contents of each property)"
+     }
+    ]
+   }
   },
   "reader/empathy-interpersonal.html": {
    "title": "共感を、人間関係のスキルにつなぐ",
@@ -2930,7 +2965,20 @@
      "label": "今の答え",
      "text": "相手の気持ちが自分の中に湧く所は、同じです。違うのは、その気持ちがだれのものかを見分けられているか、分からないものを分からないまま持っていられるかです。 このサイトでは、後のほうを「溶け込んで、抱持する共感」と呼びます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Empathy to “Empathy That Melts In and Holds”",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When you are listening to a friend confide in you, sometimes your own chest grows tight as well. Sometimes you end up sinking together with them, and sometimes you can keep listening while feeling the pain. Both seem likely to be called empathy (in Japanese), but is the same thing happening?"
+     },
+     {
+      "label": "Current answer",
+      "text": "That the other person's feelings well up in oneself is the same. What differs is whether one can tell whose feelings they are, and whether one can hold what one does not know while still not knowing it. On this site, the latter of the two is called “empathy that melts in and holds”."
+     }
+    ]
+   }
   },
   "reader/empathy.html": {
    "title": "共感とは",
