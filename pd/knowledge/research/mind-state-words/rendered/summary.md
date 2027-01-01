@@ -1,3 +1,38 @@
+<details class="msw-word" data-yomi="めたにんち" data-updated="2027-01-01" data-page="80" data-page-title="メタ認知とは" data-rows="8" data-basis="23"><summary><span class="msw-head">「メタ認知」の受け取られ方<span class="msw-meta">メタ認知とは・8 段階・最終更新 2027-01-01</span></span></summary>
+
+<div id="msw-word-metacognition" data-peek-title="「メタ認知」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="metacognition.html">メタ認知とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | メタ認知の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>（p.26）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-emo-1">6 気持ちを外へ投影する</a>（p.26）</li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a>（p.27）</li></ul> | <ul class="cell-list"><li>「自分を見てみて」と言われると、責められている、弱みを認めさせられる、と受け取られるのかもしれない</li><li>気持ちは自分の中でなく、相手のせいで起きたこととして見えるのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-oth-4">8 人に認められることにかかる値打ち</a>（p.34）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-1">10 否定的な気持ちを打ち消す</a>（p.33）・<a href="stage-descriptions.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-emo-2">11 「受け入れられる」気持ちを言う</a>（p.34）</li></ul> | <ul class="cell-list"><li>メタ認知は、みんなから浮いていないかを確かめることとして受け取られるのかもしれない</li><li>いてほしくない気持ちに気づくと、無かったことにするのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-self-1">2 自分を対象として見始める</a>（p.35）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-exp-emo-3">12 極端に理屈に寄る</a>（pp.38–39）</li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-auth">17 専門の知識で際立つ</a>（p.37）</li></ul> | <ul class="cell-list"><li>メタ認知は、正しく身に付ける技術として受け取られるのかもしれない</li><li>自分を見ているつもりで、自分について理屈で説明しているのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-self-1">4 自分の内を省みる</a>（p.45）・<a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-oth-2">7 気持ちや動機を目標に生かす</a>（p.49）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-control">20 統制できる度合いを高く見る</a>（p.48）</li></ul> | <ul class="cell-list"><li>メタ認知は、目標に届くために、自分の考え方のくせを見つけて直すこととして受け取られるのかもしれない</li><li>成果につながらない気づきは、後回しになるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-1">1 文化を見る側へ移る</a>（p.55）・<a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-self-2">2 自分の信じることを吟味する</a>（p.55）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-plu-emo-2">11 気持ちと考えと体の感覚</a>（p.57）</li></ul> | <ul class="cell-list"><li>メタ認知は、自分の見方が、育った文化の中で形づくられたと気づくこととして受け取られるのかもしれない</li><li>考えだけでなく、体の感覚にも目が向くのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-self-1">4 広がった気づき</a>（p.64）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-1">14 両価的な気持ちは自然</a>（p.67）・<a href="stage-descriptions.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-str-emo-2">16 強い気持ちは手がかり</a>（p.69）</li></ul> | <ul class="cell-list"><li>メタ認知は、相反する気持ちを持つ自分を、そのまま見ていることとして受け取られるのかもしれない</li><li>強い気持ちを、自分を知る手がかりとして読むのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-self-1">3 考えや気持ちの行き来を見届ける</a>（p.82）</li><li><span class="cell-list__k">先の時間</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 時間も自我も構成物</a>（p.73）</li><li><span class="cell-list__k">統制と不確かさ</span><a href="stage-descriptions.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-dismantle">18 建てたそばから崩す</a>（p.83）</li></ul> | <ul class="cell-list"><li>見ている自分も、言葉で組み立てたものとして受け取られるのかもしれない</li><li>見ることを、またその外から見ようとして、きりがないと感じるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-un-self-1">1 とらわれずに見届ける</a>（pp.86–87）</li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#stage-features-unitive" data-peek-remote data-peek-mark="sf-uni-emo-2">9 境の無い所に境を作る</a>（p.88）</li></ul> | メタ認知は、わざわざすることではなく、とらわれずに見届けている、ふだんのありようとして受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「メタ認知」という語の受け取られ方を推測したものです。
+
+根拠には、自分の見方・感情の扱い・守り方などの記述を使いました。専門家・達成者・構成への気づき・ユニティブの行は、自分の内をどう見るかをじかに述べた記述も根拠にしています。ただし、原典が、メタ認知という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠をメタ認知に当てた Claude の推測です。原典にこの形の表はありません。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="あじゃいる" data-updated="2026-12-31" data-page="70" data-page-title="アジャイルとは" data-rows="8" data-basis="23"><summary><span class="msw-head">「アジャイル」の受け取られ方<span class="msw-meta">アジャイルとは・8 段階・最終更新 2026-12-31</span></span></summary>
 
 <div id="msw-word-agile" data-peek-title="「アジャイル」の受け取られ方">

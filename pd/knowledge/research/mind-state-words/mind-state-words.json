@@ -14282,6 +14282,109 @@
           "un-drop"
         ]
       }
+    },
+    {
+      "id": "metacognition-self-protective",
+      "word": "metacognition",
+      "stage": "self-protective",
+      "text": "「自分を見てみて」と言われると、責められている、弱みを認めさせられる、と受け取られるのかもしれない。気持ちは自分の中でなく、相手のせいで起きたこととして見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-emo-1",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-conformist",
+      "word": "metacognition",
+      "stage": "conformist",
+      "text": "メタ認知は、みんなから浮いていないかを確かめることとして受け取られるのかもしれない。いてほしくない気持ちに気づくと、無かったことにするのかもしれない",
+      "basis": {
+        "items": [
+          "conf-oth-4",
+          "conf-emo-1",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-expert",
+      "word": "metacognition",
+      "stage": "expert",
+      "text": "メタ認知は、正しく身に付ける技術として受け取られるのかもしれない。自分を見ているつもりで、自分について理屈で説明しているのかもしれない",
+      "basis": {
+        "items": [
+          "ex-self-1",
+          "ex-auth",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-achiever",
+      "word": "metacognition",
+      "stage": "achiever",
+      "text": "メタ認知は、目標に届くために、自分の考え方のくせを見つけて直すこととして受け取られるのかもしれない。成果につながらない気づきは、後回しになるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-oth-2",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-pluralist",
+      "word": "metacognition",
+      "stage": "pluralist",
+      "text": "メタ認知は、自分の見方が、育った文化の中で形づくられたと気づくこととして受け取られるのかもしれない。考えだけでなく、体の感覚にも目が向くのかもしれない",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-self-2",
+          "plu-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-strategist",
+      "word": "metacognition",
+      "stage": "strategist",
+      "text": "メタ認知は、相反する気持ちを持つ自分を、そのまま見ていることとして受け取られるのかもしれない。強い気持ちを、自分を知る手がかりとして読むのかもしれない",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "str-emo-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-construct-aware",
+      "word": "metacognition",
+      "stage": "construct-aware",
+      "text": "見ている自分も、言葉で組み立てたものとして受け取られるのかもしれない。見ることを、またその外から見ようとして、きりがないと感じるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "tm-ca",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "metacognition-unitive",
+      "word": "metacognition",
+      "stage": "unitive",
+      "text": "メタ認知は、わざわざすることではなく、とらわれずに見届けている、ふだんのありようとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "uni-emo-2"
+        ]
+      }
     }
   ],
   "tables": {
@@ -23076,6 +23179,59 @@
         {
           "stage": "unitive",
           "reading": "judgment-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "metacognition",
+      "page": "metacognition",
+      "lang": "ja",
+      "term": "メタ認知",
+      "yomi": "めたにんち",
+      "title": "「メタ認知」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "メタ認知の受け取られ方（推測）"
+      },
+      "notes": [
+        "この表は、クック＝グロイター（2013 年）の段階の記述を根拠に、「メタ認知」という語の受け取られ方を推測したものです。",
+        "根拠には、自分の見方・感情の扱い・守り方などの記述を使いました。専門家・達成者・構成への気づき・ユニティブの行は、自分の内をどう見るかをじかに述べた記述も根拠にしています。ただし、原典が、メタ認知という語の受け取られ方をじかに述べているわけではありません。根拠の列の頭にある面の名が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠をメタ認知に当てた Claude の推測です。原典にこの形の表はありません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "metacognition-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "metacognition-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "metacognition-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "metacognition-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "metacognition-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "metacognition-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "metacognition-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "metacognition-unitive"
         }
       ],
       "kind": "test"
