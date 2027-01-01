@@ -3421,7 +3421,19 @@
     {
      "text": "いまは 117 語のうち 74 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Glossary",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "This page puts the terms defined on this site's concept pages into one list. For each term it places the “provisional definition” from the concept page. For terms whose definition is at the head of the page, its first sentence is quoted. For terms whose definition is in a chapter, a link to that chapter is placed. The detailed definitions, and how each term has been described until now, are on the respective concept pages."
+     },
+     {
+      "text": "At present, 74 of the 117 terms have a provisional definition. Terms that do not have one yet are marked “🚧 under construction”."
+     }
+    ]
+   }
   },
   "reader/good-self-destruction.html": {
    "title": "良いの自滅",
@@ -7784,7 +7796,19 @@
     {
      "text": "並べたページの多くは、Love駆動開発と呼びたいものの章から呼んでいます。一つずつ、単独で読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Movements of the Mind",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the mind respond to, how does it protect itself, and how does it move?"
+     },
+     {
+      "text": "Many of the pages lined up here are linked from the chapters of What I Want to Call Love-Driven Development β. Each can be read on its own."
+     }
+    ]
+   }
   },
   "reader/shelf-number.html": {
    "title": "数と回転の目次",
@@ -7837,7 +7861,22 @@
     {
      "text": "チームの大きさを数で見る読み物（なぜ 3 と 7 だけが特別なのか）は、HOME のその他の探索に並べています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Management Studies and Finance",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How have terms to do with projects been defined? What comes into view when the ideas of management are seen from the viewpoint of driving sources?"
+     },
+     {
+      "text": "This page is a list of modules that deal with the definitions of terms to do with projects and with the ways of seeing of management studies and finance. Each can be read on its own."
+     },
+     {
+      "text": "The reader that looks at the size of a team through numbers (Why Are Only 3 and 7 Special?) is lined up under Other Explorations on HOME."
+     }
+    ]
+   }
   },
   "reader/shelf-project-patterns.html": {
    "title": "プロジェクトのデザインパターンの目次",

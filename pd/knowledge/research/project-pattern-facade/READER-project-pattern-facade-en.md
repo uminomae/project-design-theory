@@ -199,7 +199,7 @@ Explanations of the contents are not copied to the entrance. If they are copied,
 <tr><td>Handover</td><td>One sheet lining up what to do</td><td>Procedures, records, and whom to ask</td></tr>
 </tbody></table></div></div>
 
-This site's contents page “[Contents: Movements of the Mind](shelf-mind.html)” (in Japanese) has the same shape. It adds just one sentence beside each title and leaves the text to the page it leads to.
+This site's contents page “[Contents: Movements of the Mind](shelf-mind-en.html)” has the same shape. It adds just one sentence beside each title and leaves the text to the page it leads to.
 
 ## An example of a result: the flow of project design
 

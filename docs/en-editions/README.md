@@ -115,3 +115,4 @@
 - judgment・listening-mind：カントの引用は、独語の原文に英訳を添えた。やり方の手順は shikan-en・holding-en・self-other-boundary-en と同じ文にそろえた。「溶け込んで、抱持する共感」は “empathy that melts in and holds”。
 - decision-making：日本語で約 11 万字。英語の原文の下にあった日本語訳の行（訳：）は、英語版では要らないので外した。ダーウィンとサイモンの短い引用のうち、英語の原文が確かめられないものは引用符を外した。
 - comprehension-debt：原典に英語の原文があるものは原文を引いた。日本の法令・判決・報告は、日本語の原文に Claude の訳を添えた。共有画像は英語の絵（comprehension-debt-en.png）。
+- glossary・shelf-mind・shelf-org：目次三枚は日本語版と行ごとにそろえた。HOME の棚の題から英語版へ送る。用語集は、英語版の無い語だけ日本語版へ送る。

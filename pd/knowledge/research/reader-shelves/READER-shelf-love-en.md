@@ -21,7 +21,7 @@ Some of the pages are called from the chapters of [What I Want to Call Love-Driv
 
 The readers that set up a question and look for a hypothesis (Isn't love like gravity?; The Entrepreneur's Recurrence Relation, and Julia Sets; Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love; What Is Time?: The Direction of Time — There Is No Road Ahead of Me) are lined up under [Other Explorations](../index.html?lang=en#questions) on HOME. The physics pages used by “Isn't love like gravity?” (What Is a Gravity Well? and others) are lined up in [Contents: Numbers and Rotation](shelf-number-en.html).
 
-The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese), [Contents: Problems of the AI Society](shelf-ai-society-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
+The other lists are [Contents: Movements of the Mind](shelf-mind-en.html), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org-en.html), [Contents: Problems of the AI Society](shelf-ai-society-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
 
 ## What has been called Love
 

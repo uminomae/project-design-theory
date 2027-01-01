@@ -344,6 +344,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `business-design-syllabus.html` | `knowledge/research/business-design-syllabus/READER-business-design-syllabus.md`（Love駆動開発を、事業構想の授業につなぐ — 総論と特論の試案。事業構想の授業を、総論〔学の輪郭を、見方の道具を持ってかんたんな順に一周する〕と特論〔Love駆動開発を読み物の順にたどる〕の二本に組むとしたらという pjdhiro の思案を、それぞれ 15 回とシラバス文の形で置く。現実の講義ではない） | flow（トップと同じ Menu。**工事中＝noindex**。noindex を外すときは sitemap・llms.txt へ。HOME の「問い」からリンク） |
 | `business-design-syllabus-en.html` | `knowledge/research/business-design-syllabus/READER-business-design-syllabus-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-mind.html` | `knowledge/research/reader-shelves/READER-shelf-mind.md`（心の動きの目次。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
+| `shelf-mind-en.html` | `knowledge/research/reader-shelves/READER-shelf-mind-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-love.html` | `knowledge/research/reader-shelves/READER-shelf-love.md`（Love と駆動源を見るページ（2026-11-26 に「Love と愛、創造」から改めた）。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-love-en.html` | `knowledge/research/reader-shelves/READER-shelf-love-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-self.html` | `knowledge/research/reader-shelves/READER-shelf-self.md`（自我の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「私を見る」の見出しから張る・2026-11-26 に心の動きから分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
@@ -351,6 +352,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `shelf-number.html` | `knowledge/research/reader-shelves/READER-shelf-number.md`（数と回転の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「数と回転」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-number-en.html` | `knowledge/research/reader-shelves/READER-shelf-number-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-org.html` | `knowledge/research/reader-shelves/READER-shelf-org.md`（経営学と金融の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「経営学と金融」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
+| `shelf-org-en.html` | `knowledge/research/reader-shelves/READER-shelf-org-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-translations.html` | `knowledge/research/reader-shelves/READER-shelf-translations.md`（原典の日本語訳の目次。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-translations-en.html` | `knowledge/research/reader-shelves/READER-shelf-translations-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `abilities.html` | `knowledge/research/reader-shelves/READER-abilities.md`（能力の目次。能力のジャンルの入口。思考とは・頭脳の能力は、どう分けられてきたか〔テストで測る能力＝一部〕・新しく注目されている能力・#206 の M5・M6〔工事中の名前と問い〕・メタ認知とは・AI の時代に、差になるスキルは何かを、題と答える問い一行で並べる。HOME の「モジュール」の小見出し「能力とは」から張る・pjdhiro 2026-11-26「能力という上位概念の下に思考がありますね」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
@@ -506,6 +508,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `ai-ojt-en.html` | `knowledge/research/ai-ojt/READER-ai-ojt-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `ai-use-2months-en.html` | `knowledge/research/ai-use-2months/READER-ai-use-2months-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `acceptance-en.html` | `knowledge/research/acceptance/READER-acceptance-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `glossary-en.html` | `knowledge/research/concept-pages/READER-glossary-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

@@ -88,7 +88,7 @@
     { "x": 334, "y": 278, "s": 10, "href": "reader/emotional-processing.html", "hrefEn": "reader/emotional-processing-en.html", "ja": "感情処理とは↗", "en": "Emotional processing↗" },
     { "x": 334, "y": 291, "s": 10, "href": "reader/anxiety.html", "hrefEn": "reader/anxiety-en.html", "ja": "不安とは↗", "en": "Anxiety↗" },
     { "x": 334, "y": 304, "s": 10, "href": "reader/defense-mechanisms.html", "hrefEn": "reader/defense-mechanisms-en.html", "ja": "心理的防衛機制とは↗", "en": "Defense mechanisms↗" },
-    { "x": 334, "y": 317, "s": 10, "href": "reader/shelf-mind.html", "ja": "心の動きの目次↗", "en": "Movements of the mind↗" },
+    { "x": 334, "y": 317, "s": 10, "href": "reader/shelf-mind.html", "hrefEn": "reader/shelf-mind-en.html", "ja": "心の動きの目次↗", "en": "Movements of the mind↗" },
     { "x": 334, "y": 330, "s": 10, "href": "reader/psychological-safety.html", "hrefEn": "reader/psychological-safety-en.html", "ja": "心理的安全性とは↗", "en": "Psychological safety↗" },
 
     { "x": 650, "y": 551, "s": 12, "sEn": 11, "w": 700, "a": "middle", "key": "work", "ja": "作業", "en": "Work" },
@@ -108,7 +108,7 @@
     { "x": 761, "y": 478, "s": 9, "a": "middle", "o": 0.85, "key": "outputs", "ja": "アウトプット", "en": "Outputs" },
     { "x": 761, "y": 490, "s": 9, "a": "middle", "o": 0.85, "key": "outcome", "ja": "アウトカム", "en": "Outcomes" },
     { "x": 650, "y": 580, "s": 9, "a": "middle", "ja": "環境適応（経営学・PMBOK など）", "en": "Adaptation (management, PMBOK)" },
-    { "x": 650, "y": 595, "s": 10, "a": "middle", "href": "reader/shelf-org.html", "ja": "経営学と金融の目次↗", "en": "Management studies and finance↗" },
+    { "x": 650, "y": 595, "s": 10, "a": "middle", "href": "reader/shelf-org.html", "hrefEn": "reader/shelf-org-en.html", "ja": "経営学と金融の目次↗", "en": "Management studies and finance↗" },
     { "x": 650, "y": 610, "s": 10, "a": "middle", "href": "reader/project-management.html", "hrefEn": "reader/project-management-en.html", "ja": "プロジェクトマネジメントとは↗", "en": "Project management↗" },
 
     { "x": 828, "y": 64, "s": 13, "sEn": 8, "w": 700, "a": "middle", "key": "env", "ja": "外部・<br>環境", "en": "External /<br>environment" },

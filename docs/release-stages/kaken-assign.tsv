@@ -253,9 +253,11 @@ page	design-flow-en	-	reader/design-flow-en.html	英語版
 page	shelf-love	-	reader/shelf-love.html	並び
 page	shelf-love-en	-	reader/shelf-love-en.html	英語版
 page	shelf-mind	-	reader/shelf-mind.html	並び
+page	shelf-mind-en	-	reader/shelf-mind-en.html	英語版
 page	shelf-number	-	reader/shelf-number.html	並び
 page	shelf-number-en	-	reader/shelf-number-en.html	英語版
 page	shelf-org	-	reader/shelf-org.html	並び
+page	shelf-org-en	-	reader/shelf-org-en.html	英語版
 page	shelf-project-patterns	-	reader/shelf-project-patterns.html	並び
 page	shelf-project-patterns-en	-	reader/shelf-project-patterns-en.html	英語版
 page	shelf-self	-	reader/shelf-self.html	並び
@@ -530,6 +532,7 @@ page	design-patterns-en	-	reader/design-patterns-en.html	英語版
 page	knowledge-type	-	reader/knowledge-type.html	ナレッジタイプを定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
 page	knowledge-type-en	-	reader/knowledge-type-en.html	英語版
 page	glossary	-	reader/glossary.html	概念ページの語と一旦の定義の並び（中身は呼ぶ先のページの側）
+page	glossary-en	-	reader/glossary-en.html	英語版
 page	convergent-pointing	-	reader/convergent-pointing.html	転送のページ（三つの軸で照らすとはへ）
 page	what-is-project-design	07060 80010	reader/what-is-project-design.html	プロジェクトデザインとは（定義・語の使われ方・このサイトの見方）
 page	what-is-project-design-en	-	reader/what-is-project-design-en.html	英語版

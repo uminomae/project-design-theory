@@ -2926,6 +2926,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の動きの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-mind-en.md",
+        ROOT / "scripts/reader-shelf-mind-en-template.html",
+        ROOT / "reader/shelf-mind-en.html",
+        "flow",
+    ),
+    (
         # 独立ページを束ねる並び（付箋帳 i20261119004012n6t・2026-11-19）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-love.md",
         ROOT / "scripts/reader-shelf-love-template.html",
@@ -2972,6 +2979,13 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-shelf-org.md",
         ROOT / "scripts/reader-shelf-org-template.html",
         ROOT / "reader/shelf-org.html",
+        "flow",
+    ),
+    (
+        # 経営学と金融の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-org-en.md",
+        ROOT / "scripts/reader-shelf-org-en-template.html",
+        ROOT / "reader/shelf-org-en.html",
         "flow",
     ),
     (
@@ -3113,6 +3127,13 @@ PAGES = [
         ROOT / "knowledge/research/concept-pages/READER-glossary.md",
         ROOT / "scripts/reader-glossary-template.html",
         ROOT / "reader/glossary.html",
+        "flow",
+    ),
+    (
+        # 用語集 - 目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/concept-pages/READER-glossary-en.md",
+        ROOT / "scripts/reader-glossary-en-template.html",
+        ROOT / "reader/glossary-en.html",
         "flow",
     ),
     (

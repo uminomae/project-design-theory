@@ -17,7 +17,7 @@ date: 2027-01-01
 
 This page is a list of pages that deal with the problems happening in the AI society and the problems that may happen from now on. Each can be read on its own.
 
-The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love-en.html), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
+The other lists are [Contents: Movements of the Mind](shelf-mind-en.html), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love-en.html), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
 
 ## Problems of the AI society
 

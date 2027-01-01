@@ -19,7 +19,7 @@ This page is a list of modules that deal with ways of seeing numbers and with ho
 
 The readers that set up a question from numbers and look for a hypothesis (Why Are Only 3 and 7 Special?; What Euler's Identity Folded Up; Thinking About Structural Similarity from the Fundamental Theorem of Algebra) are lined up under [Other Explorations](../index.html?lang=en#questions) on HOME.
 
-The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese), [Contents: Problems of the AI Society](shelf-ai-society-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
+The other lists are [Contents: Movements of the Mind](shelf-mind-en.html), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love-en.html), [Contents: Management Studies and Finance](shelf-org-en.html), [Contents: Problems of the AI Society](shelf-ai-society-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
 
 ## The complex plane and rotation
 

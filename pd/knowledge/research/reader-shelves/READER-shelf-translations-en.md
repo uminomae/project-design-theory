@@ -17,7 +17,7 @@ date: 2027-01-01
 
 This page is a list of pages that translate original texts into Japanese, whole or in part, paragraph by paragraph. At the center is Peirce's paper “Evolutionary Love” (1893). The translation is placed first, and the original wording is in a fold for each paragraph (the page that lines up only key sentences shows the original wording above the translation). None of the translations has been reviewed by a human yet.
 
-The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love-en.html), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese) and [Contents: Problems of the AI Society](shelf-ai-society-en.html).
+The other lists are [Contents: Movements of the Mind](shelf-mind-en.html), [Contents: The Ego](shelf-self-en.html), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love-en.html), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org-en.html) and [Contents: Problems of the AI Society](shelf-ai-society-en.html).
 
 ## Peirce's papers
 

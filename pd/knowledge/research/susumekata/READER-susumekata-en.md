@@ -41,7 +41,7 @@ Perhaps the message gets through more easily if, before repeating the explanatio
 | Opening, development, turn, conclusion | On this page | To learn more |
 |---|---|---|
 | Opening: what has been said so far | [What is project design?](#ps-intro)・[What is a project?](#ps-project)・[What is project management?](#ps-pm)・[What is a plan?](#ps-plan)・[What is design?](#ps-design) | [What Is Project Design?](what-is-project-design-en.html)・[What Is a Project?](project-en.html)・[What Is Project Management?](project-management-en.html)・[What Is a Plan?](plan-en.html)・[What Is Design?](design-en.html)・[What Is *Kōsō* (Conceiving)?](kousou-en.html) |
-| Development: the textbooks are thorough | [The textbooks are thorough](#textbooks-are-rich) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html)・[What Is Decision-Making?](decision-making-en.html)・[What Is Thinking?](thinking-en.html)・[Contents: Management Studies and Finance](shelf-org.html) (in Japanese) |
+| Development: the textbooks are thorough | [The textbooks are thorough](#textbooks-are-rich) | [Where Do Project Words Get Misread?](project-word-misreadings-en.html)・[What Is Decision-Making?](decision-making-en.html)・[What Is Thinking?](thinking-en.html)・[Contents: Management Studies and Finance](shelf-org-en.html) |
 | Turn: on the other hand, there is a concept that is not well understood, called communication | [On the other hand, there is a concept that is not well understood, called communication](#communication-not-well-understood)・[When someone follows the textbook and says "Let's start by reviewing how we proceed"](#lets-review-how-we-proceed) | [What Are Developmental Stages?](developmental-stages-en.html)・[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)・[What Is Anxiety?](anxiety-en.html)・[What Are Knowledge Boundaries?](knowledge-boundaries-en.html)・[What Are Boundary Objects?](boundary-objects-en.html) |
 | Conclusion: this site deals with that too | [What is where on this site](#ps-matome) | [Say First What Will Not Be Lost](loss-first-en.html)・[What Is Emotional Processing?](emotional-processing-en.html)・[What Is Psychological Safety?](psychological-safety-en.html)・[What Is *Anshin*?](anshin-en.html)・[What Is Empathy?](empathy.html) (in Japanese)・[What Is *Shikan*?](shikan-en.html)・[Connecting Research on Abilities for Relating to People with Interpersonal Skills](interpersonal-abilities-en.html)・[What I Want to Call Love-Driven Development β](love-driven-dev-en.html) |
 
@@ -236,7 +236,7 @@ How words are received differently depending on the stage of ego development and
 
 **Deciding and thinking**<br>How people decide is in "[What Is Decision-Making?](decision-making-en.html)", and definitions of thinking are in "[What Is Thinking?](thinking-en.html)" and "[What Is Reasoning?](reasoning-en.html)".
 
-**Management studies and finance**<br>The readers on management studies and finance are gathered in "[Contents: Management Studies and Finance](shelf-org.html)" (in Japanese).
+**Management studies and finance**<br>The readers on management studies and finance are gathered in "[Contents: Management Studies and Finance](shelf-org-en.html)".
 
 </details>
 
@@ -249,6 +249,6 @@ The central reader of this site is "[What I Want to Call Love-Driven Development
 - Situations in which people outside Japan who are interested in Zen, meditation or mindfulness meet it as a different viewpoint
 - Situations of making decisions
 
-The situations where it is useful are lined up in "[Arranging the Input](ldd-input-en.html#ldd-scenes)". The readers that look at the movements of the mind are gathered in "[Contents: Movements of the Mind](shelf-mind.html)" (in Japanese).
+The situations where it is useful are lined up in "[Arranging the Input](ldd-input-en.html#ldd-scenes)". The readers that look at the movements of the mind are gathered in "[Contents: Movements of the Mind](shelf-mind-en.html)".
 
 </details>
