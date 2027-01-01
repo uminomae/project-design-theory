@@ -19,7 +19,6 @@
 
 <!--UML:class 溶け込んで、抱持する共感-->
 <!--UML:wip プロパティ | 通り道・育ちが、まだ決まっていない-->
-<!--UML:wip メソッド | 確認待ち-->
 
 <!--FIGURE:empathy-holding-definition-->
 

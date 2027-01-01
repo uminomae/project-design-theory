@@ -15,9 +15,9 @@
 <p class="fig-title"><b>「溶け込んで、抱持する共感」のクラス図</b> <a class="info-i" href="#fig-empathy-holding-definition-props" aria-label="「溶け込んで、抱持する共感」のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-holding-definition" data-zoom data-zoom-title="「溶け込んで、抱持する共感」のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 679" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「溶け込んで、抱持する共感」のクラスがあります。性質は、「受け取るもの」（相手から移ってきた感情）、「同じになるもの」（相手と同じ形の感情）、「自他境界」（深く融けている。見分けも、はっきりしている）、「起こり方」（溶け込むことは、なってしまう）、「隣に置くもの」（止観・メタ認知・抱持と、過去の経験）です。メソッドは、「溶け込んで、抱持する共感をする」（溶け込んでいるかを確かめ、だれのものかを一度疑い、決まらないものを持ち続ける）です。つながりの線が、「心の現状分析手法」（pjdhiro が人と関わる事例）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。未完成の印が、プロパティの欄（通り道・育ちが、まだ決まっていない）、メソッドの欄（確認待ち）に付いています。">
-<rect width="1440" height="679" fill="#ffffff"/>
-<rect x="565.4" y="110" width="549.2" height="499" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 643" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「溶け込んで、抱持する共感」のクラスがあります。性質は、「受け取るもの」（相手から移ってきた感情）、「同じになるもの」（相手と同じ形の感情）、「自他境界」（深く融けている。見分けも、はっきりしている）、「起こり方」（溶け込むことは、なってしまう）、「隣に置くもの」（止観・メタ認知・抱持と、過去の経験）です。メソッドは、「溶け込んで、抱持する共感をする」（溶け込んでいるかを確かめ、だれのものかを一度疑い、決まらないものを持ち続ける）です。つながりの線が、「心の現状分析手法」（pjdhiro が人と関わる事例）へ伸びます。満たす約束の interface は、「段階の受け取られ方」です。創造の5段階（工事中）は、注釈に状態を書いています。未完成の印が、プロパティの欄（通り道・育ちが、まだ決まっていない）に付いています。">
+<rect width="1440" height="643" fill="#ffffff"/>
+<rect x="565.4" y="110" width="549.2" height="463" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="840" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">溶け込んで、抱持する共感</text>
 <rect x="565.4" y="24" width="150" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="640.4" y="41" font-size="13" text-anchor="middle" fill="#334155">«artifact»</text>
@@ -27,8 +27,6 @@
 <line x1="565.4" y1="178" x2="1114.6" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <rect x="566.9" y="468" width="546.2" height="34.5" fill="#fff1c2"/>
 <text x="583.4" y="492" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：通り道・育ちが、まだ決まっていない</text>
-<rect x="566.9" y="573" width="546.2" height="34.5" fill="#fff1c2"/>
-<text x="583.4" y="597" font-size="17" text-anchor="start" fill="#0f172a">🚧 未完成：確認待ち</text>
 <a class="uml-link" href="#共感のプロパティごとに中身を見る" aria-label="性質「受け取るもの」の章へ"><title>性質「受け取るもの」の章へ</title>
 <rect class="uml-link__hit" x="571.4" y="185" width="537.2" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="583.4" y="219" font-size="19" text-anchor="start" fill="#0f172a">受け取るもの = 相手から移ってきた感情</text>
