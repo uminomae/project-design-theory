@@ -3763,6 +3763,16 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "survival-trust-signals.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "918032f4b52f451511de77cb130a777c13c3ae89",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "内受容と情動の記録との照らし合わせ（引いた研究の文だけ）"
+      }
+    ],
     "susumekata-en.html": [
       {
         "kind": "ai",

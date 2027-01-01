@@ -20,7 +20,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | = | 12-25 |
+| HOME `pd/index.html` | - | ○ | ≠ | 12-25 |
 | 創造の探索 `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | ≠ | 12-16 |
@@ -36,7 +36,7 @@
 | `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.052 | = | 随時更新中（ベータ版） | ○ | 1.041・12-25（+11） | - | - | 12-14・1.007（+45） | - | 27 行 |
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.076 | = | 随時更新中（ベータ版） | ○ | 1.062・12-25（+14） | - | - | 12-14・1.016（+60） | - | 69 行 |
 | `ai-ojt.html` | AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.061 | = | 随時更新中（ベータ版） | ○ | 1.060・12-31（+1） | - | - | - | - | - |
-| `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.038 | 1.039 | 随時更新中（ベータ版） | ○ | 1.024・01-01（+14） | - | - | 01-01・1.028（+11） | - | - |
+| `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.038 | 1.040 | 随時更新中（ベータ版） | ○ | 1.024・01-01（+14） | - | - | 01-01・1.028（+11） | - | - |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | 12-30・1.040（+14） | 3 行 |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.053 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | - | - | 12-16・1.010（+43） | - | 63 行 |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+9） | - | - | 12-22・1.010（+26） | 12-30・1.035 | 1 行 |
@@ -234,12 +234,12 @@
 | `project-management.html` | プロジェクトマネジメントとは | 1.043 | = | 工事中 | × | 1.003・12-12（+40） | - | - | - | 12-28・1.037（+6） | - |
 | `project-pattern-adapter.html` | プロジェクトのデザインパターン：アダプター | 1.013 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+1） | - |
 | `project-pattern-facade.html` | プロジェクトのデザインパターン：ファサード | 1.026 | = | 工事中 | × | - | - | - | - | 12-30・1.025（+1） | - |
-| `project-pattern-state-howto.html` | プロジェクトのデザインパターン：ステート | 1.005 | = | 工事中 | × | - | - | 1.001・12-30（+4） | - | - | - |
+| `project-pattern-state-howto.html` | プロジェクトのデザインパターン：ステート | 1.005 | 1.007 | 工事中 | × | - | - | 1.001・12-30（+4） | - | - | - |
 | `project-tdd.html` | テスト駆動開発を、「素朴なテスト駆動開発」につなぐ | 1.024 | = | 工事中 | × | 1.012・12-28（+12） | - | - | - | - | - |
 | `project.html` | プロジェクトとは | 1.042 | = | 工事中 | × | 1.005・12-12（+37） | - | - | - | 12-29・1.035（+7） | - |
 | `protected-holes.html` | 恐れの種類とは | 1.062 | = | 工事中 | × | 1.050・12-25（+12） | - | - | - | 12-29・1.058（+4） | 5 行 |
 | `psyche-asis-guide.html` | 心の現状分析手法の目次 | 1.003 | = | 工事中 | × | - | - | - | - | - | - |
-| `psyche-asis-loop.html` | 心の動きを、状態の移り変わりで見る（私の場合） | 1.048 | = | 工事中 | × | - | - | 1.022・12-28（+26） | - | - | 9 行 |
+| `psyche-asis-loop.html` | 心の動きを、状態の移り変わりで見る（私の場合） | 1.048 | 1.049 | 工事中 | × | - | - | 1.022・12-28（+26） | - | - | 9 行 |
 | `psyche-dynamics.html` | 力動とは | 1.025 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `psychological-safety-interpersonal.html` | 心理的安全性を、人間関係のスキルにつなぐ | 1.014 | = | 工事中 | × | - | - | - | - | 12-29・1.012（+2） | 3 行 |
 | `psychological-safety.html` | 心理的安全性とは | 1.092 | = | 随時更新中（ベータ版） | × | 1.077・12-23（+15） | 1.028→1.060・12-21（+32） | - | 11-14 | - | 4 行 |
@@ -287,14 +287,14 @@
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.049 | = | 工事中 | × | 1.003・12-02（+46） | 1.003→1.034・12-21（+15） | - | - | 12-29・1.044（+5） | - |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制を、海の像につなぐ | 1.060 | = | 工事中 | × | 1.030・12-14（+30） | - | - | - | 12-29・1.058（+2） | 2 行 |
 | `stages-screener.html` | ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる | 1.044 | = | 工事中 | × | 1.041・12-31（+3） | 1.011→1.037・12-21（+7） | - | - | - | 4 行 |
-| `state-figure.html` | 心の状態遷移を描く | 1.009 | = | 工事中 | × | - | - | - | - | - | - |
+| `state-figure.html` | 心の状態遷移を描く | 1.009 | 1.018 | 工事中 | × | - | - | - | - | - | - |
 | `state-loop-cases.html` | 二つの物語で、心の状態の移り変わりを見る | 1.005 | = | 工事中 | × | - | - | - | - | - | - |
-| `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.020 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+11） | - |
+| `state-loop-guide.html` | 恐れと囚われの状態遷移モデルの目次 | 1.020 | 1.021 | 工事中 | × | - | - | - | - | 12-29・1.009（+11） | - |
 | `state-loop.html` | 恐れと囚われの状態遷移モデルとは | 1.044 | = | 工事中 | × | - | - | - | - | - | ○ |
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.047 | = | 工事中 | × | 1.008・12-02（+39） | 1.036→1.037・12-22（+10） | - | - | 12-29・1.043（+4） | - |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | 17 行 |
-| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.025 | 1.024 | 工事中 | × | - | - | - | - | 12-29・1.020（+5） | 27 行 |
+| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.026 | 1.024 | 工事中 | × | 1.025・01-01（+1） | - | - | - | 12-29・1.020（+6） | 27 行 |
 | `symbolic-processing.html` | 記号情報処理とは | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+4） | 19 行 |
 | `talent-management.html` | 人材管理と、このサイトの読み物 | 1.031 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+2） | 2 行 |
 | `tdd-guide.html` | プロジェクトデザインのテスト駆動開発の目次 | 1.002 | = | 工事中 | × | - | - | - | - | 12-29・1.002 | - |
@@ -467,14 +467,14 @@
 | `shape-of-debt-en.html` | What Is the Shape of Debt? | = | Under construction | × | - | - | 1.006 | 3 行 |
 | `signal-en.html` | What Is a Signal? | = | Under construction | × | - | - | 1.017 | 14 行 |
 | `site-architecture-en.html` | Contents: Types of Pages | = | Under construction | × | - | - | 1.112 | ○ |
-| `site-c4-en.html` | Connecting This Site to the C4 Model | = | Under construction | × | - | - | 1.049 | ○ |
+| `site-c4-en.html` | Connecting This Site to the C4 Model | ≠ | Under construction | × | - | - | 1.049 | ○ |
 | `site-design-patterns-en.html` | Connecting This Site to Design Patterns | = | Under construction | × | - | - | 1.031 | ○ |
-| `site-dita-en.html` | Connecting This Site to DITA | = | Under construction | × | - | - | 1.045 | 7 行 |
+| `site-dita-en.html` | Connecting This Site to DITA | ≠ | Under construction | × | - | - | 1.045 | 7 行 |
 | `site-game-world-en.html` | Connecting This Site to a Game World Model | = | Under construction | × | - | - | 1.016 | 2 行 |
 | `site-grimoire-en.html` | Connecting This Site to a Grimoire | = | Under construction | × | - | - | 1.048 | ○ |
 | `site-knowledge-type-en.html` | Knowledge Types: Comparing Pages to Parts of Code | = | Under construction | × | - | - | 1.033 | ○ |
 | `site-multiview-en.html` | Connecting This Site to Four Ways of Drawing a Design | = | Under construction | × | - | - | 1.022 | ○ |
-| `site-uml-en.html` | Connecting This Site to UML | = | Under construction | × | - | - | 1.069 | 4 行 |
+| `site-uml-en.html` | Connecting This Site to UML | ≠ | Under construction | × | - | - | 1.069 | 4 行 |
 | `stage-descriptions-en.html` | Cook-Greuter's Stage Descriptions | = | Updated over time (beta) | × | - | - | 1.012 | ○ |
 | `stages-defense-en.html` | Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea | = | Under construction | × | - | - | 1.058 | 2 行 |
 | `stages-screener-en.html` | Breadth-of-View Screener — Checking Standpoint, Metacognition and Inclusion with 16 Questions | = | Under construction | × | - | - | 1.042 | 4 行 |
