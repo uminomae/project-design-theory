@@ -46,6 +46,12 @@ pjdhiro が、自分の判断のしかたを言葉にします。Claude が、�
 
 <strong>pjdhiro の構想：</strong>最終的には、創造の現状分析フレームワークと心の現状分析手法の二つで、物事の状態を動きの中で捉え、それをメタデザインに結びたい。<!--出どころ:発言 2026-12-31-->
 
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/creation-framework-use.html" data-psum-card>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造の現状分析フレームワーク（やり方）</span><span class="reader-linkcard__sub">二つのうちの一つ。物事のいま、どこで何が起きているかを、三つの手順で見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/creation-framework-use.html</span></span>
+</a>
+</div>
+
 ## 二か月やってみたら
 
 <!--OPEN-->
@@ -228,7 +234,7 @@ pjdhiro がしているのは、アプリの開発でなく、論の開発です
 
 ### メタデザイン
 
-心の動きは「心の現状分析手法」で、物事の動きは「創造の現状分析フレームワーク」で見ます。いま AI が手順どおりに実行できたのは、心の動きのほうだけです。二つを合わせて読めれば、こういう直しを、AI と一緒にできるかもしれません。
+心の動きは「[心の現状分析手法](../reader/psyche-asis.html)」で、物事の動きは「[創造の現状分析フレームワーク](../reader/creation-framework-use.html)」で見ます。いま AI が手順どおりに実行できたのは、心の動きのほうだけです。二つを合わせて読めれば、こういう直しを、AI と一緒にできるかもしれません。
 
 進め方そのものをデザインすることを、メタデザインと呼びます。はじめに置いた構想の行き先は、ここです。
 
