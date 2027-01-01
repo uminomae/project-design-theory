@@ -32,6 +32,7 @@ const SITE_MENU_LINKS = [
   {
     siteId: "gairon",
     href: "/project-design-theory/reader/susumekata.html",
+    hrefEn: "/project-design-theory/reader/susumekata-en.html",
     labelKey: "menu.gairon",
   },
   { siteId: "creation", href: "/project-design-theory/cs/", labelKey: "menu.creation" },
@@ -45,17 +46,20 @@ const SITE_MENU_LINKS = [
   {
     siteId: "about",
     href: "/project-design-theory/reader/about.html",
+    hrefEn: "/project-design-theory/reader/about-en.html",
     labelKey: "menu.about",
   },
   // Love駆動開発も Sites に（pjdhiro 2026-11-26「Love駆動開発呼びたいものβもSITESに入れて」）
   {
     siteId: "love-driven-dev",
     href: "/project-design-theory/reader/love-driven-dev.html",
+    hrefEn: "/project-design-theory/reader/love-driven-dev-en.html",
     labelKey: "menu.loveDrivenDev",
   },
   {
     siteId: "ai-collab",
     href: "/project-design-theory/ai-collab/shelf-ai-collab.html",
+    hrefEn: "/project-design-theory/ai-collab/shelf-ai-collab-en.html",
     labelKey: "menu.aiCollab",
   },
 ];
@@ -78,6 +82,7 @@ function readingMenuItems() {
 const TOOL_MENU_LINKS = [
   {
     href: "/project-design-theory/reader/stages-screener.html",
+    hrefEn: "/project-design-theory/reader/stages-screener-en.html",
     labelKey: "menu.toolScreener",
   },
 ];
@@ -107,6 +112,7 @@ export function getMenuItems({ currentSite = "home", context = "main" } = {}) {
     ...siteLinks.map((item) => ({
       type: "link",
       href: item.href,
+      hrefEn: item.hrefEn,
       labelKey: item.labelKey,
       className: item.siteId === currentSite ? "menu-current" : undefined,
     })),
@@ -955,20 +961,20 @@ export const TRANSLATIONS = {
     "menu.awareness": "CONSCIOUSNESS",
     "menu.readings": "Readings",
     "menu.loveDrivenDev": "What I Want to Call Love-Driven Development β",
-    "menu.about": "ABOUT THIS SITE (JA)",
-    "menu.gairon": "INTRODUCTION TO PROJECT DESIGN (JA)",
-    "menu.aiCollab": "WAYS OF COLLABORATING WITH AI (JA)",
+    "menu.about": "ABOUT THIS SITE: CONTENTS",
+    "menu.gairon": "PROJECT DESIGN THEORY: CONTENTS",
+    "menu.aiCollab": "WAYS OF COLLABORATING WITH AI",
     "menu.tools": "Tools",
     "menu.toolScreener": "Breadth-of-View Screener",
     "controls.topBarAria": "Site controls",
     "controls.languageAria": "Language switcher",
     "hero.titleName": "Project Design",
     "hero.noticeLead":
-      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.',
+      'Many times, I have experienced <a href="./reader/love-driven-dev-en.html" hreflang="en">what I want to call Love-Driven Development</a>.',
     "hero.noticeScope":
       'A project is an event that also includes "<a href="#direction">what we are drawn into (Falling)</a>."',
     "hero.noticeGuide":
-      'How do we carry forward something that changes as it moves? We explore this in the <a href="./reader/susumekata.html">Introduction</a>.',
+      'How do we carry forward something that changes as it moves? We explore this in the <a href="./reader/susumekata-en.html" hreflang="en">Contents of Project Design Theory</a>.',
     "heroGallery.label": "Figures",
     "heroGallery.overviewTitleFirst": "What is project",
     "heroGallery.overviewTitleLast": " design?",
@@ -1028,7 +1034,7 @@ export const TRANSLATIONS = {
     "overview.flow.readTitle": "How to read “The flow of project design”",
     "overview.flow.read1": "The driving source sits at the top. When it is Love, the whole is Love-Driven Development.",
     "overview.flow.read2": "Circles and boxes are Being / state / resource. Arrows are Doing / behavior / change.",
-    "overview.flow.read3": "For a fuller reading, see the page <a href=\"./reader/design-flow.html\">The flow of project design</a> (in Japanese).",
+    "overview.flow.read3": "For a fuller reading, see the page <a href=\"./reader/design-flow-en.html\" hreflang=\"en\">Contents: The Flow of Project Design</a>.",
     "overview.make.cap": "This is how the flow above is itself made. Raising the contrast is for putting things into words. In pjdhiro's view, when you are involved with other people, as in empathy or collaboration, experiencing from within the vortex, as if drawn into it, matters more.",
     "overview.make.readTitle": "How to read “How to make a design flow”",
     "overview.make.read1": "The red boxes are what the maker does.",
@@ -1739,7 +1745,7 @@ export const TRANSLATIONS = {
       '"Design a creative process using the 5-stage model (Field → Wave → Edge → Vortex → Bundle)"',
     "howto.era.heading": "D. How to Use This Site in the AI Era",
     "howto.era.desc":
-      "As AI lowers the cost of checking, “correct-looking” answers that were never checked may come to light. What sets people apart then may be the judgment to decide what to choose, and the capacity to accept one’s own mistakes. The reader “<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>” (in Japanese) sets out this view and what this site can help with.",
+      "As AI lowers the cost of checking, “correct-looking” answers that were never checked may come to light. What sets people apart then may be the judgment to decide what to choose, and the capacity to accept one’s own mistakes. The reader “<a href=\"./reader/capacity-after-ai-en.html\" hreflang=\"en\">In the age of AI, which skills make the difference?</a>” sets out this view and what this site can help with.",
     "howto.map.heading": "Why One URL Is Enough",
     "howto.map.desc":
       "The four theories live in one repo (pd/, cs/, as/, ks/). The LLM follows them to find knowledge that fits your purpose.",
