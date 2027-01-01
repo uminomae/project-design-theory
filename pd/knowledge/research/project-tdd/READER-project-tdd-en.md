@@ -38,7 +38,7 @@ On this page, “naive” means that it is possible to start without tools or au
 
 Under the definition on the page “What Is Test-Driven Development?”, human judgment falls outside what counts as a test. That is because the expected result has not been decided beforehand. This site extends the use of the word *test* to include it.
 
-The reason for checking after each decision is to shorten the gap between making a decision and finding out whether it was right. The focus on this gap comes from the preface to the 2002 textbook by Kent Beck, who popularized test-driven development (“[How has it been described?](test-driven-development.html#tdd-sayings)” (in Japanese)). Beck writes about programming. Extending this to making diagrams and choosing words, and allowing a person's [sense of fit](about.html#shikkuri) (in Japanese) to serve as a check, is this site's reinterpretation.
+The reason for checking after each decision is to shorten the gap between making a decision and finding out whether it was right. The focus on this gap comes from the preface to the 2002 textbook by Kent Beck, who popularized test-driven development (“[How has it been described?](test-driven-development.html#tdd-sayings)” (in Japanese)). Beck writes about programming. Extending this to making diagrams and choosing words, and allowing a person's [sense of fit](about-en.html#shikkuri) to serve as a check, is this site's reinterpretation.
 
 The names are kept separate to avoid confusion. Takuto Wada, who translated Beck's article into Japanese, writes that if Beck's view is respected, it would be a mistake to call writing automated tests or simply writing tests first “test-driven development” (“[How does it differ from similar terms?](test-driven-development.html#tdd-neighbors)” (in Japanese)).
 
@@ -137,7 +137,7 @@ Which words will sit right cannot be written down beforehand. A person looks and
 
 Two tests come into play each time a line is drawn to connect two words. First, the line is checked against the rules already in place. If it fails to fit, the connection is redrawn. Next, a person looks at the line and decides whether it sits right. The rules fall under “a predetermined answer is the test,” and the person under “human judgment is the test.”
 
-For example, when words are connected on [this site](about.html) (in Japanese), the rules of [knowledge types](knowledge-type-en.html), the [C4 model](c4-model-en.html), [UML](uml-en.html) and [DITA](dita-en.html) are called up. If it is impossible to say which of the two sides the name of the line is about, the connection is redrawn. A line may fit every rule and still fail to sit right. Sometimes the rules themselves are revised then.
+For example, when words are connected on [this site](about-en.html), the rules of [knowledge types](knowledge-type-en.html), the [C4 model](c4-model-en.html), [UML](uml-en.html) and [DITA](dita-en.html) are called up. If it is impossible to say which of the two sides the name of the line is about, the connection is redrawn. A line may fit every rule and still fail to sit right. Sometimes the rules themselves are revised then.
 
 Set alongside the steps of test-driven development that Kent Beck described in a 2023 article, the comparison looks like this.
 

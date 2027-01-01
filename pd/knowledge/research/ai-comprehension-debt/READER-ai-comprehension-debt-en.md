@@ -102,14 +102,14 @@ In Claude's view, though, the shield can protect only the places that a machine 
 
 Seen in this form, the rules and blueprints are on the side of the capacity to repay. This is because, in place of a person judging things one by one, the rules and checks bring what Claude writes into line beforehand.
 
-One part of the capacity to repay is the flow by which rules are turned into mechanisms. It is described in <a href="ai-10x-2027.html#ch-gov" hreflang="ja">the chapter on governance</a> of the note “AI collaboration status test” (in Japanese).
+One part of the capacity to repay is the flow by which rules are turned into mechanisms. It is described in <a href="ai-10x-2027-en.html#ch-gov">the chapter on governance</a> of the note “AI collaboration status test” (in Japanese).
 
 <div class="tablefit cols-3">
 
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
 | Recast it in financial terms (own capital, borrowing, the capacity to repay, the part that cannot be repaid) | — | [What Is Debt?](../reader/debt-en.html) |
-| Move human judgment into rules and checks to increase the capacity to repay | [AI collaboration status test: the chapter on governance](ai-10x-2027.html#ch-gov) (in Japanese) | — |
+| Move human judgment into rules and checks to increase the capacity to repay | [AI collaboration status test: the chapter on governance](ai-10x-2027-en.html#ch-gov) | — |
 | Mark the part that cannot be repaid as under construction, or place it in a layer that only AI reads | — | — |
 
 </div>
@@ -205,8 +205,8 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Will AI Settle the Comprehension Debt Built Up over Time? (in Japanese)</span><span class="reader-linkcard__sub">A reader that traces the word and the form of comprehension debt through history and the mind.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="ai-10x-2027.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI collaboration status test: a one-person repo with Claude Code against Gil's 2027 forecast (in Japanese)</span><span class="reader-linkcard__sub">A test that holds this repo up against Elad Gil's forecast for 2027, in the order of the sections of the post.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-10x-2027-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast</span><span class="reader-linkcard__sub">A test that holds this repo up against Elad Gil's forecast for 2027, in the order of the sections of the post.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">42 Days of AI Collaboration, the Approach: Use AI's Weak Points and Write the Core Yourself</span><span class="reader-linkcard__sub">How core and periphery are divided, and how the work divides between AI and person as seen in the counts of the records.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2-en.html</span></span>
@@ -235,4 +235,4 @@ The numbers and facts on this page were taken from the following pages of this s
 - [What Is Debt?](../reader/debt-en.html)
 - [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html)
 - [42 days of AI collaboration, the approach: use AI's weak points and write the core yourself](ai-42days-2-en.html)
-- [AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast](ai-10x-2027.html) (in Japanese)
+- [AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast](ai-10x-2027-en.html)

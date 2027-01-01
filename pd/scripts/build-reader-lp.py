@@ -1075,6 +1075,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らすの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-10x-2027/READER-ai-10x-2027-en.md",
+        ROOT / "scripts/reader-ai-10x-2027-en-template.html",
+        ROOT / "ai-collab/ai-10x-2027-en.html",
+        "flow",
+    ),
+    (
         # AI 協働状況のテスト：Boris Cherny の 12 項目（分類「AI 協働のやり方」のノート・カテゴリ テスト・推敲中・内容確定・2026-12-24）。日本語だけ
         ROOT / "knowledge/research/ai-cherny-12/READER-ai-cherny-12.md",
         ROOT / "scripts/reader-ai-cherny-12-template.html",
@@ -2601,6 +2608,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サービス設計12箇条を、このサイトにつなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/service-design-12/READER-service-design-12-en.md",
+        ROOT / "scripts/reader-service-design-12-en-template.html",
+        ROOT / "reader/service-design-12-en.html",
+        "flow",
+    ),
+    (
         # サービス設計12箇条とは（工事中・外部ライブラリ）。条の中身と成り立ち（2026-12-28）
         ROOT / "knowledge/research/service-design-12/READER-what-is-service-design-12.md",
         ROOT / "scripts/reader-what-is-service-design-12-template.html",
@@ -2980,6 +2994,13 @@ PAGES = [
         ROOT / "knowledge/research/site-about/READER-about.md",
         ROOT / "scripts/reader-about-template.html",
         ROOT / "reader/about.html",
+        "flow",
+    ),
+    (
+        # このサイトについて - 目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/site-about/READER-about-en.md",
+        ROOT / "scripts/reader-about-en-template.html",
+        ROOT / "reader/about-en.html",
         "flow",
     ),
     (

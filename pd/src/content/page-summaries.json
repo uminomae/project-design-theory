@@ -20,7 +20,24 @@
      "label": "注意",
      "text": "pjdhiro の実践の一事例です。先の見立ては当てるためでなく、構えを置くために読んでいます。見立ての項目を repo に当てた読みは、Claude の読みです。本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "AI Collaboration Status Test: A One-Person Repo with Claude Code Against Gil's 2027 Forecast",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When what Gil wrote would come in 2027 is held, section by section, against a repo of one person and an AI, what can be seen?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Evals, guardrails for the work and an entrance for AI to read are running in this repo in a small form, as the rules and mechanisms that guide the AI (the harness). There is not yet any automation that could be called a swarm. The closer the work is to planning, the further apart the judgments of the AI and the person are. The faster things are made with AI, the more there grows a gap in which understanding does not keep up with what was made (comprehension debt). Whether the power to repay it is keeping up has not been measured yet."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case from pjdhiro's practice. The forecast is read not in order to predict correctly but in order to prepare a stance. The reading that holds the items of the forecast against the repo is Claude's. pjdhiro's views are written so that the end of the sentence shows they are pjdhiro's; the other sentences are written by Claude."
+     }
+    ]
+   }
   },
   "ai-collab/ai-42days-1.html": {
    "title": "AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする",
@@ -759,7 +776,16 @@
      "label": "このページ",
      "text": "このサイトが何を書いているサイトか、どこから読むとよいかの道案内です。このサイトが何か・作っている pjdhiro はどんな人か・途中でどう使えるか・どう作っているかと、読む前の注意、このサイトを外の物差しで測った結果、AI に読ませて使う入口と、お問い合わせの入口を、ここにまとめています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "About This Site: Contents",
+    "overview": [
+     {
+      "label": "This page",
+      "text": "A guide to what this site writes about and where it is good to start reading. Gathered here are what this site is, what kind of person its maker, pjdhiro, is, how the site can be used while the theory is still being made, how it is made, what to note before reading, the results of measuring this site with outside yardsticks, the entrance for having an AI read and use it, and the entrance for contact."
+     }
+    ]
+   }
   },
   "reader/acceptance-names.html": {
    "title": "受容と呼ばれるものを、深さのグラデーションにつなぐ",
@@ -7200,7 +7226,20 @@
      "label": "今の答え",
      "text": "一条ずつを、このサイトの言葉に読み替えます。気になる条の行から、読み替えのもとになったページと、その条を実際にやるためのページへ進めます。条そのものの説明は「サービス設計12箇条とは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting the 12 Principles of Service Design to This Site",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The 12 principles show the people who make administrative services, in short words, what to head for. When you get stuck on the way there, which part of this site can help?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Each article is reread in the words of this site. From the row of the article you are interested in, you can go to the pages the rereading is based on and to a page for actually carrying the article out. The articles themselves are explained in \"What Are the 12 Principles of Service Design?\"."
+     }
+    ]
+   }
   },
   "reader/service12-lib.html": {
    "title": "サービス設計12箇条で使う、小さなやり方",
@@ -7671,7 +7710,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (538 of the 544 public HTML pages counted). 62 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (573 of the 579 public HTML pages counted). 64 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
      }
     ]
    }
@@ -7917,7 +7956,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (564 of the 573 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (570 of the 579 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }

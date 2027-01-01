@@ -2,8 +2,10 @@
 # 訳した・日本語版に合わせ直したときに python3 scripts/en-editions.py stamp <ページ> で足す（手で書かない）。中身を読むのは git show <blob の番号>
 # 「履歴から」の行は 2026-12-29 に git の履歴から引いた：ページに書いた版か、英語版を足した commit を起点に、日英を同じ commit で直した所まで進めた。その先の英語版だけの直しで日本語版に追いついた分は、拾えていないことがある
 abilities	0ad70ebb0cbebdf4a6cf2a8a167337cb33f6420d	1.068	2027-01-01
+about	ba4c6ae397c94cb362a496fc630285a2d5248d89	1.069	2027-01-01
 acceptance-names	2f49af0d8cb1370a82fba82e52865bb5b018ffa5	1.016	2027-01-01
 agile	5408fe021715cf855daad1f6f25811a610cbc270	1.023	2027-01-01
+ai-10x-2027	600c2d8d687eef7879d2586a1c3783a577440e67	1.057	2027-01-01
 ai-42days-1	bdbe4a573f735e06102df31dd9703add65c6a6cb	1.026	2027-01-01
 ai-42days-2	14497f922c6e6e6eab1a2d6fe1584afe4dc71dcd	1.018	2027-01-01
 ai-42days-3	0daf9de5b933ea48e50c2fbb0f11022d89f11997	1.025	2027-01-01
@@ -183,6 +185,7 @@ saintification	241b42508cc7e0c52bfffaaf5de021db00f2b91d	1.014	2026-12-29
 self-other-boundary	3c3d1be35993ad9d6b74af5023f1901d900a3b60	1.052	2027-01-01
 self-realization	145e65b6179bd8f90d03592f6bfb4b794fec1dd8	1.068	2027-01-01
 self-stage-circle	d1a373fb87cac1c25128e5bbccfc1e6b172d56d1	1.080	2027-01-01
+service-design-12	72c6db8f6da4fb8bdf3af4906498b23acfb37a86	1.019	2027-01-01
 service12-lib	232cb591750cfde14a129c4f867d8610f598e929	1.011	2027-01-01
 shadow	1fafbe5e4d4487db8f4f2de13be301dfd24d7a8a	1.041	2027-01-01
 shape-of-debt	e912d6b640210a7ed17d77ea5be41217113df4cf	1.011	2027-01-01

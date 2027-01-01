@@ -101,3 +101,4 @@
 - design-rules・design-words・what-to-use-when：言葉の使い分けの表は design-words-en.json から組む（印は DESIGN-WORDS-EN）。デザイン方法論・デザイン論・デザイン理論は、dezain hōhōron・dezain-ron・dezain riron の読みを添えて分けた。
 - kaken-map・site-evaluation・uml-overview：図と一覧の字は、kaken は科研費の公の英語の区分名、UML 全体図は src/content/uml-overview-en.json。英語の一語は箱の中で割らず、字を小さくして置く。共有画像は英語の図の画面から作った。
 - witness・anxiety・state-loop-guide：目撃者＝the witness（サンスクリットの sākṣin の訳語として）。不安のページの「守り」は protection、「防衛」は defense。森田の引用は日本語の原文から Claude が訳した。
+- about・ai-10x-2027・service-design-12：HOME の「このサイトについて」のカード二枚も英語版へつないだ。サービス設計12箇条の条の名は what-is-service-design-12-en にそろえる。

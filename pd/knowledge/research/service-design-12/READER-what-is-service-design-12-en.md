@@ -162,7 +162,7 @@ The twelve articles do not seem to be a procedure to be cleared one after anothe
 
 <a id="wsd-site"></a>The articles show what to head for, and do not write about the way there. This site connects from the side of what happens in people's minds along that way.
 
-- [Connecting the 12 Principles of Service Design to This Site](service-design-12.html) (in Japanese) (under construction): a table that rereads the twelve articles in the words of this site.
+- [Connecting the 12 Principles of Service Design to This Site](service-design-12-en.html) (under construction): a table that rereads the twelve articles in the words of this site.
 - [Putting Article 1 of the 12 Principles of Service Design into Practice](service-design-12-1.html) (in Japanese) (under construction): the steps up to turning conjectures about users into things to look into.
 - [Putting Article 2 of the 12 Principles of Service Design into Practice](service-design-12-2.html) (in Japanese) (under construction): the steps for noticing where one only thinks one has understood, and for looking, one case at a time, at what is happening on the ground.
 - [What Is Requirements Definition?](requirements-definition-en.html) (under construction): the work that comes after the planning chapter in which the 12 principles stand.

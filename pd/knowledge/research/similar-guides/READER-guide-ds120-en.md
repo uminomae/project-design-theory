@@ -13,7 +13,7 @@ date: 2027-01-01
 
 <p class="reader-summary__title">Overview</p>
 
-Among the Steps of Part 3, only those that have to do with the human mind are listed. Steps on costs, procurement, quality and the like are left to DS-120. Chapter 5, on requirements definition, has not been connected yet (🚧 Under construction). The 12 principles of service design, on which the chapter on planning rests, are connected principle by principle in "[Connecting the 12 Principles of Service Design to This Site](service-design-12.html)" (in Japanese) (under construction). Other guides are lined up in "[Other Guides and This Site: Contents](project-guides-en.html)".
+Among the Steps of Part 3, only those that have to do with the human mind are listed. Steps on costs, procurement, quality and the like are left to DS-120. Chapter 5, on requirements definition, has not been connected yet (🚧 Under construction). The 12 principles of service design, on which the chapter on planning rests, are connected principle by principle in "[Connecting the 12 Principles of Service Design to This Site](service-design-12-en.html)" (under construction). Other guides are lined up in "[Other Guides and This Site: Contents](project-guides-en.html)".
 
 ## Where each item connects
 

@@ -331,6 +331,20 @@
         }
       ]
     },
+    "ai-10x-2027-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case from pjdhiro's practice. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method.",
+        "Do not state the future as settled: the forecast is read not in order to predict correctly but in order to prepare a stance. Do not state the future as settled on the strength of an AI's reading.",
+        "Keep it apart from Claude's reading: the reading that applied the items of the forecast to the repo, the overlay of S curves in Chapter 7 and the sorting by three kinds of taste in Chapter 10 are Claude's reading.",
+        "Keep pjdhiro's words apart from Claude's explanation: pjdhiro's views are written so that the end of the sentence shows they are pjdhiro's, and the other sentences are Claude's explanation.",
+        "Do not merge the readings at each stage into one: how it is read changes with the reader's stage.",
+        {
+          "text": "When to use it and what to return are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#ks-ai"
+        }
+      ]
+    },
     "ai-comprehension-debt.html": {
       "lang": "ja",
       "items": [

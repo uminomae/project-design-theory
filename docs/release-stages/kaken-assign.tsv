@@ -4,6 +4,7 @@
 # 照合し直した記録（判定を変えた行と理由）：kaken-recheck-20261127.md。
 # 創造とは（cs）の 30 分野の行は 2026-11-27 に外した（pjdhiro「創造とは、は調べただけなので外して。」）。外す前の行は commit a1d9dcba のこのファイルにある。
 page	about	-	reader/about.html	このサイトについての道案内（中身は呼ぶ先のページの側）
+page	about-en	-	reader/about-en.html	英語版
 page	abilities	-	reader/abilities.html	並びのページ（能力のジャンルの入口）
 page	abilities-en	-	reader/abilities-en.html	英語版
 page	analogy	80030 10040	reader/analogy.html	類推の構造写像・問題解決の転移
@@ -188,6 +189,7 @@ page	ai-42days-3-en	-	ai-collab/ai-42days-3-en.html	英語版
 page	ai-use-2months	-	ai-collab/ai-use-2months.html	AI 協働のやり方のノート（カテゴリ ログ）。区分に入らない
 page	ai-ojt	-	ai-collab/ai-ojt.html	AI 協働のやり方のノート（カテゴリ 全体の進め方）。区分に入らない
 page	ai-10x-2027	-	ai-collab/ai-10x-2027.html	AI 協働のやり方のノート（カテゴリ 事例）。区分に入らない
+page	ai-10x-2027-en	-	ai-collab/ai-10x-2027-en.html	英語版
 page	ai-cherny-12	-	ai-collab/ai-cherny-12.html	AI 協働のやり方のノート（カテゴリ テスト）。区分に入らない
 page	ai-cherny-12-en	-	ai-collab/ai-cherny-12-en.html	英語版
 page	ai-comprehension-debt	-	ai-collab/ai-comprehension-debt.html	AI 協働のやり方のノート（カテゴリ 全体の進め方・事例）。区分に入らない
@@ -360,6 +362,7 @@ page	test-driven-development	-	reader/test-driven-development.html	テスト駆�
 page	requirements-help	-	reader/requirements-help.html	要件定義の標準とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
 page	requirements-help-en	-	reader/requirements-help-en.html	英語版
 page	service-design-12	-	reader/service-design-12.html	サービス設計12箇条とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
+page	service-design-12-en	-	reader/service-design-12-en.html	英語版
 page	service-design-12-1	-	reader/service-design-12-1.html	やり方のページ（主に扱う小区分は置かない）
 page	service-design-12-2	-	reader/service-design-12-2.html	やり方のページ（主に扱う小区分は置かない）
 page	listening-mind	-	reader/listening-mind.html	やり方のページ（主に扱う小区分は置かない）

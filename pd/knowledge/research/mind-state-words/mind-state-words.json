@@ -21335,6 +21335,94 @@
         }
       ]
     },
+    "method-service-design-12-03-en": {
+      "about": "method-service-design-12-03 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-preocc",
+            "sp-oth-2"
+          ],
+          "reading": "They may hear that their area will be taken from them, or that someone is looking for faults. They are likely to choose what they show"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-lead",
+            "conf-rules-2"
+          ],
+          "reading": "They are likely to check first whether the people above have agreed. They may hesitate to speak up about the work of another section"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-oth-1",
+            "ex-rules"
+          ],
+          "reading": "They may want to show that their own step was finished correctly. Faults in the other steps are likely to stand out to them"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "tm-ach-2",
+            "ach-frame"
+          ],
+          "reading": "They may start looking for the time the whole takes and for the places where it is stuck. Shortening it is likely to come first"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-process",
+            "pl-oth-2"
+          ],
+          "reading": "They may be more interested in the relationships among the people there than in the order of the steps"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-self-1",
+            "st-stake"
+          ],
+          "reading": "They are likely to look for people who have not been called yet. They may read the steps before and after as making each other"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "tm-ca",
+            "ca-maps"
+          ],
+          "reading": "They may ask anew what is called the beginning and what is called the end"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-time",
+            "un-grain"
+          ],
+          "reading": "In a single notification form, they may see the whole of that person's life"
+        }
+      ]
+    },
     "method-service-design-12-04": {
       "about": "サービス設計12箇条の第4条で、「みなさんにとって、良い形にします。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
       "page_check": "none",
@@ -21420,6 +21508,94 @@
             "un-names"
           ],
           "reading": "「みなさん」と「こちら」の境に、こだわらないかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-04-en": {
+      "about": "method-service-design-12-04 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-trust",
+            "sp-preocc"
+          ],
+          "reading": "They may think, \"So what will be taken from me?\" The better the talk sounds, the more they are likely to look for what is behind it"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-oth-1",
+            "conf-main"
+          ],
+          "reading": "If \"all of you\" includes their own group, they are likely to feel reassured. If they feel it does not, they may drift away without being able to say so"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-oth-1",
+            "ex-oth-6"
+          ],
+          "reading": "They are likely to ask who decided it was \"good\", and by what standard. They may dislike being lumped together"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-ideal",
+            "ach-control-2"
+          ],
+          "reading": "They are likely to take it that a good form can be decided on. They may think that even people who oppose it will understand if it is explained"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-rules-2",
+            "pl-diff"
+          ],
+          "reading": "They may be concerned about whose voices disappear in the one phrase \"all of you\""
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-oth-2",
+            "st-design"
+          ],
+          "reading": "They may see that what gets better and what is damaged are both present even within one and the same person"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-rules",
+            "ca-shadow"
+          ],
+          "reading": "They may also turn their eyes to what the side that is trying to make things good wants"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-oth-1",
+            "un-names"
+          ],
+          "reading": "They may not be particular about the border between \"all of you\" and \"us\""
         }
       ]
     },
@@ -21511,6 +21687,94 @@
         }
       ]
     },
+    "method-service-design-12-05-en": {
+      "about": "method-service-design-12-05 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-preocc",
+            "sp-rules"
+          ],
+          "reading": "They may read it as something unfavorable having been hidden. They are likely to check whether they will lose out later"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-instr",
+            "tm-conf-2"
+          ],
+          "reading": "If there is just one thing settled to do, it is likely to be a help. They may worry that there was a rule in the explanation that disappeared"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-detail",
+            "ex-auth"
+          ],
+          "reading": "They are likely to notice first that the exceptions are missing. They may ask where the detailed version is"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-result",
+            "ach-urgent"
+          ],
+          "reading": "Because it finishes quickly, they are likely to see it as a good fix. They may notice only later that rework comes up where it was cut"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-diff",
+            "pl-problem"
+          ],
+          "reading": "They may ask for whom it is easier to understand. They are likely to picture the people who relied on the explanation that disappeared"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-paradox",
+            "st-intangible"
+          ],
+          "reading": "They may consider whether the simplicity of the entrance and the intricacy further back can both be kept"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-maps",
+            "ca-dismantle"
+          ],
+          "reading": "Their eyes may turn to the way simplified words fix yet another way of seeing"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-names",
+            "un-goal"
+          ],
+          "reading": "They may look at it without being particular about either adding or taking away"
+        }
+      ]
+    },
     "method-service-design-12-06": {
       "about": "サービス設計12箇条の第6条で、「AI が確認しました。問題はありません。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
       "page_check": "none",
@@ -21596,6 +21860,94 @@
             "un-goal"
           ],
           "reading": "答えに寄りかからず、目の前の一件を、そのまま見直すかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-06-en": {
+      "about": "method-service-design-12-06 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-2",
+            "sp-causal"
+          ],
+          "reading": "They may feel they are being watched. If it is wrong, they are likely to say it is the AI's fault"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-rules",
+            "conf-boat"
+          ],
+          "reading": "They are likely to take it that the official check is done. Even if something feels odd, they may find it hard to say so"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-auth",
+            "ex-rules"
+          ],
+          "reading": "They are likely to ask by what standard it was checked. They may dismiss it, holding that their own eyes are surer"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-measure",
+            "ach-urgent"
+          ],
+          "reading": "They are likely to want to know in numbers how often it is right. If the rate is high, they may move on"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-distrust",
+            "pl-rules-2"
+          ],
+          "reading": "They may doubt whose yardstick is being used to say there are \"no problems\""
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-limits",
+            "st-lead-2"
+          ],
+          "reading": "They are likely to separate what may be entrusted from what people take on. They may think starting from who will be in trouble if it misses"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-uncert",
+            "ca-rules"
+          ],
+          "reading": "They may find it stranger that one can state flatly that \"there are no problems\""
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-self-1",
+            "un-goal"
+          ],
+          "reading": "Without leaning on the answer, they may look again at the one case in front of them just as it is"
         }
       ]
     },
@@ -21687,6 +22039,94 @@
         }
       ]
     },
+    "method-service-design-12-07-en": {
+      "about": "method-service-design-12-07 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-2",
+            "sp-preocc"
+          ],
+          "reading": "They may hear that the public office will come to know even how they normally use the app"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-main",
+            "conf-model"
+          ],
+          "reading": "If the people around them start using it, they are likely to use it too. When fewer people go to the counter, they may feel it is harder to go there"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-eff",
+            "ex-noq"
+          ],
+          "reading": "They may feel that the way they have mastered is surer. Flaws in the new screen are likely to catch their eye"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-urgent",
+            "ach-result"
+          ],
+          "reading": "If it reduces effort, they are likely to switch at once. The reasons of people who do not switch may be hard for them to see"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-self-1",
+            "pl-diff"
+          ],
+          "reading": "They may think of the people who have decided not to use that app, and of those who cannot"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-history",
+            "st-oth-7"
+          ],
+          "reading": "They may take a long view of what in people's lives will change in exchange for the convenience"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-rules",
+            "tm-ca"
+          ],
+          "reading": "Their eyes may turn to when the app you \"always\" use became the one you \"always\" use"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-oth-1",
+            "un-goal"
+          ],
+          "reading": "They may use the counter or the screen, whichever suits the moment"
+        }
+      ]
+    },
     "method-service-design-12-08": {
       "about": "サービス設計12箇条の第8条で、「新しく作らず、今ある仕組みを使ってください。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
       "page_check": "none",
@@ -21772,6 +22212,94 @@
             "un-catalyst"
           ],
           "reading": "誰が作ったかにこだわらず、働けばそれでよいと見るかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-08-en": {
+      "about": "method-service-design-12-08 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-preocc",
+            "sp-dep"
+          ],
+          "reading": "They may hear it as an excuse for not wanting to pay for it. They are likely to look for who gains from the arrangement"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-rules",
+            "conf-rules-2"
+          ],
+          "reading": "If they hear that others use it too, they are likely to feel reassured. Where it differs from their own way, they may be in trouble without saying so"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-delegate",
+            "ex-solo"
+          ],
+          "reading": "They may feel they are not being allowed to use their skill. They are likely to list the faults of what exists and say it is better to make a new one"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-control",
+            "ach-rules"
+          ],
+          "reading": "If it finishes quickly, they are likely to agree. Where it does not fit, they may find a reason and modify it"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-room",
+            "pl-self-1"
+          ],
+          "reading": "They may look at whose form of work that system takes for granted"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-design",
+            "st-creative"
+          ],
+          "reading": "They are likely to think in combinations of what to borrow and what to make. They may also look at whether they can get out of it later"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-dismantle",
+            "ca-dispensable"
+          ],
+          "reading": "They may picture even the time when that system will no longer be needed"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-goal",
+            "un-catalyst"
+          ],
+          "reading": "Without being particular about who made it, they may see it as fine as long as it works"
         }
       ]
     },
@@ -21863,6 +22391,94 @@
         }
       ]
     },
+    "method-service-design-12-09-en": {
+      "about": "method-service-design-12-09 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-oth-3",
+            "sp-oth-2"
+          ],
+          "reading": "They may be wary that if they give an opinion their name will be remembered. They may also see it as already decided and keep silent"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-feedback",
+            "conf-boat"
+          ],
+          "reading": "They may hold back, wondering whether an opinion will sound like criticism. If they are on the side making it public, they are likely to hesitate to show something unfinished"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-oth-3",
+            "ex-oth-2"
+          ],
+          "reading": "They are likely to point out errors in detail. If they are on the side making it public, they may feel it a burden to respond to the opinions of people who do not know the subject well"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-trust",
+            "ach-oth-2"
+          ],
+          "reading": "They are likely to pick out the opinions that help the goal and take them in. With opinions that miss the point, they may want to draw a line early"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-rules",
+            "pl-text"
+          ],
+          "reading": "They may try to treat every voice equally. It may also happen that no one is left to pull things together"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-rules",
+            "st-stake"
+          ],
+          "reading": "They are likely to prepare another way of asking for people who do not speak up. They may take on deciding in the end"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-oth-4",
+            "ca-rules"
+          ],
+          "reading": "They may show even that they are undecided, just as it is"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-conflict",
+            "un-oth-3"
+          ],
+          "reading": "They may leave clashing voices as they are, without hurrying to pull them together"
+        }
+      ]
+    },
     "method-service-design-12-10": {
       "about": "サービス設計12箇条の第10条で、「前回の形を見直します。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
       "page_check": "none",
@@ -21948,6 +22564,94 @@
             "un-time"
           ],
           "reading": "前回も今回も、一続きのものとして見るかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-10-en": {
+      "about": "method-service-design-12-10 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-causal",
+            "sp-def"
+          ],
+          "reading": "They may hear that someone will be held responsible. It is likely to begin with talk of how it is not their fault"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-main-2",
+            "conf-feedback"
+          ],
+          "reading": "They may worry that the person who decided will lose face. The person who raised it may also seem to stick out"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-crit",
+            "ex-main-3"
+          ],
+          "reading": "It may sound like a denial of their own work. They are likely to explain in detail why the previous form was right"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "tm-ach-2",
+            "ach-dep"
+          ],
+          "reading": "If it is for moving on to the next goal, they are likely to accept it. They may blame themselves for what they could not achieve"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "tm-pl",
+            "pl-process"
+          ],
+          "reading": "They may care less about the conclusion of the review than about who reviews and how"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-limits",
+            "st-oth-2"
+          ],
+          "reading": "They are likely to see that the earlier judgment, too, had its reasons at the time. They may think of continuing and changing side by side"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-seeds",
+            "ca-dismantle"
+          ],
+          "reading": "They may make the new form, too, as something to be taken apart in time"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-goal",
+            "un-time"
+          ],
+          "reading": "They may see last time and this time as one continuous thing"
         }
       ]
     },
@@ -22039,6 +22743,94 @@
         }
       ]
     },
+    "method-service-design-12-11-en": {
+      "about": "method-service-design-12-11 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "tm-sp",
+            "sp-dep"
+          ],
+          "reading": "\"This far\" may sound like an excuse for not doing the rest. They are likely to count only what they can get now"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-lead",
+            "conf-instr"
+          ],
+          "reading": "They are likely to feel reassured that the range is settled. If the range changes later, they may feel that a promise has been broken"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "tm-ex",
+            "ex-right"
+          ],
+          "reading": "They may want to make the result of the first stage perfect. Mismatches with later stages are likely to be put off"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "tm-ach",
+            "ach-fear-2"
+          ],
+          "reading": "They are likely to draw a line to five years ahead and measure the present position on it. If it falls behind, impatience may appear"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "tm-pl",
+            "pl-idealist"
+          ],
+          "reading": "They may see that the second stage cannot be known until the time comes. They are likely to overlook how hard it will be"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "tm-st",
+            "st-wise"
+          ],
+          "reading": "They are likely to ask what the first stage is for. They may look for what will remain even when the person in charge changes"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "tm-ca",
+            "ca-futile"
+          ],
+          "reading": "They may treat the very division into stages as a provisional yardstick"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-lifework",
+            "un-goal"
+          ],
+          "reading": "Without being particular about the form of the ending, they may put their effort into the present step"
+        }
+      ]
+    },
     "method-service-design-12-12": {
       "about": "サービス設計12箇条の第12条で、「新しいシステムが完成しました。」が段階ごとにどう聞こえそうか。一言は Claude が作った例。根拠は原典の記述、聞こえ方は Claude の推測。まとめのページには出さない",
       "page_check": "none",
@@ -22124,6 +22916,94 @@
             "un-goal"
           ],
           "reading": "システムとサービスを、分けて見ないかもしれない"
+        }
+      ]
+    },
+    "method-service-design-12-12-en": {
+      "about": "method-service-design-12-12 の英語版（Claude の訳・2026-12-29）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage",
+          "form": "no"
+        },
+        {
+          "head": "Source statements used as the basis",
+          "type": "items",
+          "key": "basis"
+        },
+        {
+          "head": "How this remark may sound (inference)",
+          "type": "text",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "basis": [
+            "sp-things",
+            "sp-dep"
+          ],
+          "reading": "They are likely to look at what is in it for them. It may sound like talk of the makers' achievement"
+        },
+        {
+          "stage": "conformist",
+          "basis": [
+            "conf-lead",
+            "conf-appear"
+          ],
+          "reading": "If using it is the rule, they are likely to use it. Even if they feel it does not suit them, they may not say so aloud"
+        },
+        {
+          "stage": "expert",
+          "basis": [
+            "ex-eff",
+            "ex-oth-2"
+          ],
+          "reading": "They are likely to judge how well it is made. If they are on the side that made it, they may be hurt when its quality is not recognized"
+        },
+        {
+          "stage": "achiever",
+          "basis": [
+            "ach-result",
+            "ach-measure"
+          ],
+          "reading": "They are likely to ask, in numbers, what got better and by how much. They may also see the completion as the outcome itself"
+        },
+        {
+          "stage": "pluralist",
+          "basis": [
+            "pl-process",
+            "pl-diff"
+          ],
+          "reading": "They may be caught by the one word \"complete\". They are likely to care about whether the voices of the people who use it will go on being taken in"
+        },
+        {
+          "stage": "strategist",
+          "basis": [
+            "st-lead",
+            "st-recipient"
+          ],
+          "reading": "They may try to see how the lives of the people who use it have changed. Whether the wishes of those who receive it are being taken lightly is likely to be a point for review"
+        },
+        {
+          "stage": "construct-aware",
+          "basis": [
+            "ca-dispensable",
+            "ca-seeds"
+          ],
+          "reading": "They may think even of the day when it will no longer be needed"
+        },
+        {
+          "stage": "unitive",
+          "basis": [
+            "un-names",
+            "un-goal"
+          ],
+          "reading": "They may not see the system and the service as separate things"
         }
       ]
     }

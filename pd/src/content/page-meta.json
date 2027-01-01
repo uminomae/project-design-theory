@@ -39,6 +39,9 @@
   }
  },
  "uml": {
+  "ai-collab/ai-10x-2027-en.html": [
+   "results"
+  ],
   "ai-collab/ai-10x-2027.html": [
    "results"
   ],
@@ -104,6 +107,9 @@
   ],
   "ai-collab/site-history.html": [
    "instances"
+  ],
+  "reader/about-en.html": [
+   "class"
   ],
   "reader/about.html": [
    "class"
@@ -1076,6 +1082,9 @@
   ],
   "reader/service-design-12-2.html": [
    "operations"
+  ],
+  "reader/service-design-12-en.html": [
+   "interface"
   ],
   "reader/service-design-12.html": [
    "interface"

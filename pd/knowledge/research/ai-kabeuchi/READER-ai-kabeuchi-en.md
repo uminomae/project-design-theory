@@ -311,8 +311,8 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 <a class="reader-linkcard glow-link" href="../reader/love-trajectory-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="../reader/about.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">About This Site: Contents (in Japanese)</span><span class="reader-linkcard__sub">How to load the site's manuscripts into an AI as a knowledge base.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/about-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">About This Site: Contents</span><span class="reader-linkcard__sub">How to load the site's manuscripts into an AI as a knowledge base.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about-en.html</span></span>
 </a>
 </div>
 

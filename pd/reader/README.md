@@ -187,6 +187,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `requirements-help.html` | `knowledge/research/requirements-help/READER-requirements-help.md`（要件定義の標準を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。標準ごとに、プロジェクトデザインとの境目とつなぎ先を並べる） |
 | `requirements-help-en.html` | `knowledge/research/requirements-help/READER-requirements-help-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `service-design-12.html` | `knowledge/research/service-design-12/READER-service-design-12.md`（サービス設計12箇条を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。外の指針を条ごとにこのサイトへつなぐ） |
+| `service-design-12-en.html` | `knowledge/research/service-design-12/READER-service-design-12-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `what-is-service-design-12.html` | `knowledge/research/service-design-12/READER-what-is-service-design-12.md`（サービス設計12箇条とは・2026-12-28・工事中・noindex・外部ライブラリの概念ページ） |
 | `what-is-service-design-12-en.html` | `knowledge/research/service-design-12/READER-what-is-service-design-12-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `service-design-12-1.html` | `knowledge/research/service-design-12/READER-service-design-12-1.md`（サービス設計12箇条の第1条を、実際にやる・2026-12-28・工事中・noindex・やり方。第1条の言葉を働きごとに分けた手順） |
@@ -477,6 +478,8 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `site-evaluation-en.html` | `knowledge/research/site-evaluation/READER-site-evaluation-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `uml-overview-en.html` | `knowledge/research/site-about/READER-uml-overview-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `witness-en.html` | `knowledge/research/witness/READER-witness-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `about-en.html` | `knowledge/research/site-about/READER-about-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `ai-10x-2027-en.html` | `knowledge/research/ai-10x-2027/READER-ai-10x-2027-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

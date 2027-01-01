@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/service-design-12-en.html directly.
+  Source: knowledge/research/service-design-12/READER-service-design-12-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of service-design-12.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: service-design-12.html, "サービス設計12箇条を、このサイトにつなぐ") of "Connecting the 12 Principles of Service Design to This Site". An adapter that rereads the "12 Principles of Service Design" of Japan's Digital Agency, article by article, in the words of this site. It lines up in one table the pages each rereading is based on and the place to open when actually carrying the article out. It also sets down what can be seen across the articles and what this site does not deal with.
+  The rereading is Claude's reading and is not the view of those who set the 12 principles. The content and history of the articles are in "What Are the 12 Principles of Service Design?", and the steps for Article 1 are in "Putting Article 1 of the 12 Principles of Service Design into Practice" (in Japanese). The tables from Article 2 to Article 12 are unfinished. Choosing technology, designing points of contact and contracts are not dealt with. When to use it: when you are designing a service along the 12 principles and want to know which page of this site an article connects to.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：サービス設計12箇条の一条ずつを、このサイトの言葉で読み替えて並べる説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="the 12 principles read in the words of this site">
+    <meta name="pd-adapts-members" content="第1条 利用者のニーズから出発する | 第2条 事実を詳細に把握する | 第3条 エンドツーエンドで考える | 第4条 全ての関係者に気を配る | 第5条 サービスはシンプルにする | 第6条 デジタル技術を徹底的に活用する | 第7条 利用者の日常体験に溶け込む | 第8条 自分で作りすぎない | 第9条 オープンにサービスを作る | 第10条 何度も繰り返す | 第11条 一遍にやらず、一貫してやる | 第12条 情報システムではなくサービスを作る | reader/what-is-service-design-12.html | reader/service-design-12-1.html | reader/guide-ds120.html | reader/requirements-help.html | reader/project-pattern-adapter.html">
+    <meta name="pd-adapts-ground" content="same-object | the 12 principles and this site look at the same work of making, together with people, something meant for people; it is read that the articles look at what to value, and this site at how things sound differently to each receiver, how the minds of those who try to act move, how a conception is put together and how work is entrusted">
+    <title>Connecting the 12 Principles of Service Design to This Site | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/service-design-12-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/service-design-12.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/service-design-12-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="An adapter that rereads the &quot;12 Principles of Service Design&quot; of Japan&#x27;s Digital Agency, article by article, in the words of this site. It lines up in one table the pages each rereading is based on and the place to open when actually carrying the article out. It also sets down what can be seen across the articles and what this site does not deal with.">
+    <meta property="og:title" content="Connecting the 12 Principles of Service Design to This Site">
+    <meta property="og:description" content="An adapter that rereads the &quot;12 Principles of Service Design&quot; of Japan&#x27;s Digital Agency, article by article, in the words of this site. It lines up in one table the pages each rereading is based on and the place to open when actually carrying the article out. It also sets down what can be seen across the articles and what this site does not deal with.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/service-design-12-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/service-design-12-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Connecting the 12 Principles of Service Design to This Site. A part in the middle joining two openings of different shapes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/service-design-12-en.png">
+    <meta name="twitter:title" content="Connecting the 12 Principles of Service Design to This Site">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Connecting the 12 Principles of Service Design to This Site",
+          "description": "An adapter that rereads the \"12 Principles of Service Design\" of Japan's Digital Agency, article by article, in the words of this site. It lines up in one table the pages each rereading is based on and the place to open when actually carrying the article out. It also sets down what can be seen across the articles and what this site does not deal with.",
+          "keywords": "12 Principles of Service Design, service design, Digital Agency of Japan, administrative services, project design, Project Design Theory, DS-100, DS-120, adapter",
+          "url": "https://uminomae.github.io/project-design-theory/reader/service-design-12-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/service-design-12-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "12 Principles of Service Design"}, {"@type": "Thing", "name": "project design"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Partner in the dialogue. Raised the question"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/service-design-12.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="service-design-12.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="service-design-12-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: service-design-12.html, "サービス設計12箇条を、このサイトにつなぐ") of "Connecting the 12 Principles of Service Design to This Site". An adapter that rereads the "12 Principles of Service Design" of Japan's Digital Agency, article by article, in the words of this site. It lines up in one table the pages each rereading is based on and the place to open when actually carrying the article out. It also sets down what can be seen across the articles and what this site does not deal with. The rereading is Claude's reading and is not the view of those who set the 12 principles. The content and history of the articles are in "What Are the 12 Principles of Service Design?", and the steps for Article 1 are in "Putting Article 1 of the 12 Principles of Service Design into Practice" (in Japanese). The tables from Article 2 to Article 12 are unfinished. Choosing technology, designing points of contact and contracts are not dealt with. When to use it: when you are designing a service along the 12 principles and want to know which page of this site an article connects to. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/service-design-12/READER-service-design-12-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-31.</b> The original is <a href="service-design-12.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>Connecting the 12 Principles of Service Design to This Site</h1>
+                <p class="reader-subtitle">Reading the twelve articles in the words of this site</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sd-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude, at pjdhiro's request, rereads the Digital Agency of Japan's "12 Principles of Service Design" (サービス設計12箇条) in the words of this site.</p>
+<p>Question: When you try to carry out the 12 principles and get stuck, which part of this site can help?</p>
+<p>Answer for now: Many of the articles can be reread as movements in the minds of the people who make a service and the people who use it, and from there they seem to connect to pages on this site.</p>
+<p>Outline: The page looks at a table of rereadings of the twelve articles, and goes on to what can be seen by lining them up and to what this site does not deal with.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/service-design-12-en.png" width="1200" height="630" alt="Connecting the 12 Principles of Service Design to This Site. A part in the middle joining two openings of different shapes" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>The 12 principles show the people who make administrative services, in short words, what to head for. When you get stuck on the way there, which part of this site can help?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Each article is reread in the words of this site. From the row of the article you are interested in, you can go to the pages the rereading is based on and to a page for actually carrying the article out. The articles themselves are explained in "<a href="what-is-service-design-12-en.html">What Are the 12 Principles of Service Design?</a>".</p>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes for LLMs</summary><ul><li>"Read this way in the words of this site" is Claude's reading. It is not the view of those who set the 12 principles, nor has it been confirmed that pjdhiro interprets every article this way. Do not use it in place of the text of the articles.</li><li>The content and history of the articles are held by "What Are the 12 Principles of Service Design?", and the steps for Article 1 by "Putting Article 1 of the 12 Principles of Service Design into Practice".</li><li>Article 6 is read only from the side of the people who use the technology, and Article 7 only for what happens to the people whose everyday life the service blends into. Do not use them as answers about choosing technology or designing points of contact.</li><li>The tables from Article 2 to Article 12 are unfinished. Whether proceeding as they say goes well has not been checked.</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="reading-the-twelve-articles-in-the-words-of-this-site" open><summary><h2 class="sec-h2">Reading the twelve articles in the words of this site</h2></summary><div class="secbody">
+
+
+<p><a id="sd-table"></a>On the left is the name of the article, in the middle its rereading in the words of this site, and on the right the place to open when actually carrying it out. The names of the articles are translated by Claude.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>Read this way in the words of this site</th>
+<th>When actually doing it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Article">Article 1: Start from the needs of users</td>
+<td data-label="Read this way in the words of this site">Notice that you are looking from the provider's viewpoint, and turn your conjectures about users, without settling on one, into something to look into as <a href="hypothesis-thinking-en.html#ht-dewey">hypotheses</a></td>
+<td data-label="When actually doing it"><a href="service-design-12-1.html">How to do Article 1</a> (in Japanese) (🚧 in progress)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 2: Grasp the facts in detail</td>
+<td data-label="Read this way in the words of this site">Notice <a href="knowledge-trust-en.html#in-research-on-cognition-it-was-held-to-be-hard-to-see-that-one-is-relying">the self that thinks it has understood</a>, set it aside, and go and look at <a href="holding-en.html">what is not known</a>, one thing at a time</td>
+<td data-label="When actually doing it"><a href="service-design-12-2.html">How to do Article 2</a> (in Japanese) (🚧 in progress)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 3: Think end to end</td>
+<td data-label="Read this way in the words of this site">Between views that differ from one person in charge to another, <a href="project-pattern-adapter-en.html#ppa-steps">place a table of correspondence</a></td>
+<td data-label="When actually doing it"><a href="#sd-3-table">Table for Article 3</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 4: Pay attention to everyone involved</td>
+<td data-label="Read this way in the words of this site">See whose loss someone's gain becomes. Say first <a href="loss-first-en.html">what will not be lost</a>, and hold on to the places that cannot be solved</td>
+<td data-label="When actually doing it"><a href="#sd-4-table">Table for Article 4</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 5: Keep the service simple</td>
+<td data-label="Read this way in the words of this site">Separate what to put in front from what to place further back, and <a href="project-pattern-facade-en.html#1-raise-the-contrast-reduce-the-noise-and-bring-out-the-difference-from-the-surroundings">raise the contrast</a></td>
+<td data-label="When actually doing it"><a href="#sd-5-table">Table for Article 5</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 6: Make thorough use of digital technology</td>
+<td data-label="Read this way in the words of this site">Neither swallow the answers of technology whole nor turn them away at the door; <a href="trust-en.html#in-research-on-people-and-machines-it-was-written-of-as-something-to-be-fitted">trust it in keeping with what it can really do</a></td>
+<td data-label="When actually doing it"><a href="#sd-6-table">Table for Article 6</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 7: Blend into users' everyday experience</td>
+<td data-label="Read this way in the words of this site">For the people whose familiar ways will change, <a href="nemawashi-en.html#nw-origin">let new roots grow</a> before moving anything</td>
+<td data-label="When actually doing it"><a href="#sd-7-table">Table for Article 7</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 8: Do not make too much yourself</td>
+<td data-label="Read this way in the words of this site">Separate what to entrust from what to keep yourself, and <a href="letting-design-en.html#lt-2">hand over the aim and the range</a></td>
+<td data-label="When actually doing it"><a href="#sd-8-table">Table for Article 8</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 9: Make services openly</td>
+<td data-label="Read this way in the words of this site">Before inviting people with different standpoints, <a href="method-stages-en.html#how-to-decide">decide first how things will be decided</a></td>
+<td data-label="When actually doing it"><a href="#sd-9-table">Table for Article 9</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 10: Repeat many times</td>
+<td data-label="Read this way in the words of this site">So that fixing does not turn into blaming, <a href="decision-stopping-en.html#in-dynamic-adaptive-policy-pathways">decide first what will trigger a review</a></td>
+<td data-label="When actually doing it"><a href="#sd-10-table">Table for Article 10</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 11: Not all at once, but consistently</td>
+<td data-label="Read this way in the words of this site">Place first <a href="ldd-input-en.html#ldd-design-field">the rules that will not change</a>, and let the rest be changeable</td>
+<td data-label="When actually doing it"><a href="#sd-11-table">Table for Article 11</a> (🚧 draft)</td>
+</tr>
+<tr>
+<td data-label="Article">Article 12: Make services, not information systems</td>
+<td data-label="Read this way in the words of this site">Check what the wish to make something comes from, <a href="psyche-asis-en.html#pa-zero">resetting the side that sees</a></td>
+<td data-label="When actually doing it"><a href="#sd-12-table">Table for Article 12</a> (🚧 draft)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="what-can-be-seen-by-lining-them-up" open><summary><h2 class="sec-h2">What can be seen by lining them up</h2></summary><div class="secbody">
+
+
+<p><a id="sd-found"></a>When the twelve rereadings are lined up, the same things came up several times across the articles.</p>
+<ul>
+<li><strong>The fear of losing</strong>: being blamed (Article 2), losing familiar ways (Article 7), admitting mistakes (Article 10).</li>
+<li><strong>Looking at one's own side first</strong>: Articles 1, 2 and 12 all check first the answers and feelings that the makers already hold.</li>
+<li><strong>What stays even after handing over</strong>: what one keeps oneself (Article 8), how things are decided (Article 9) and the rules that will not change (Article 11) stay in one's own hands.</li>
+</ul>
+<p>Going to see the benefit of the people who use the service in Article 12 brings one back to the entrance of Article 1. The twelve articles may be readable as one movement that goes around in a circle, cut at twelve places. This is Claude's reading.</p>
+</div></details><details class="sec" id="what-this-site-does-not-deal-with" open><summary><h2 class="sec-h2">What this site does not deal with</h2></summary><div class="secbody">
+
+
+<p><a id="sd-out"></a>How to choose technology, how to make points of contact, how to measure benefits, and contracts and procedures cannot be moved forward with this site alone. They are left to the government's guides. Where to connect for each step (Step) of the work in the same guide is in "<a href="guide-ds120-en.html">Finding Pages on This Site from the Digital Agency DS-120</a>", and where to connect for each standard of requirements definition is in "<a href="requirements-help-en.html">Connecting the Standards of Requirements Definition to This Site</a>".</p>
+</div></details><details class="sec" id="tables-for-each-article-draft"><summary><h2 class="sec-h2">Tables for each article (draft)</h2></summary><div class="secbody">
+<p><a id="sd-stroke"></a>🚧 Under construction. The steps for Article 1 have been roughed out from start to finish, and the page for Article 2 is now being made. As drafts for the articles that do not have a page yet, tables are placed here that line up, for each goal in the text of the article, what to take care over, look into and consider, and the methods and concepts to use.</p>
+<details class="acc"><summary>Note — the limits of the tables of stages</summary>
+
+<p>The order of the stages is not a ranking of better and worse ("<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>"). The tables are not for sorting people by stage either. The example remarks were made up by Claude. How they sound is Claude's inference from the original source's descriptions of the stages.</p>
+</details>
+
+<h3 id="article-1-start-from-the-needs-of-users">Article 1: Start from the needs of users</h3>
+<p><a id="sd-1"></a>It is in "<a href="service-design-12-1.html">Putting Article 1 of the 12 Principles of Service Design into Practice</a>" (in Japanese).</p>
+<h3 id="article-2-grasp-the-facts-in-detail">Article 2: Grasp the facts in detail</h3>
+<p><a id="sd-2"></a>It is now being made in "<a href="service-design-12-2.html">Putting Article 2 of the 12 Principles of Service Design into Practice</a>" (in Japanese).</p>
+<h3 id="article-3-think-end-to-end">Article 3: Think end to end</h3>
+<p><a id="sd-3"></a>Beginning and end are decided by the person looking. This table widens the range, joins the breaks, and finds the people who are paying with their effort there.</p>
+<div id="sd-3-table" data-peek data-peek-title="Table for Article 3"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Do not cut out only the procedure</td>
+<td data-label="What to take care over, look into and consider">Who drew the range you are looking at now, and for what? Is the way screens and counters are divided a copy of the way responsibilities are divided?</td>
+<td data-label="Methods and concepts to use"><a href="creation-framework-use-en.html#cfu-scale">Decide the scale of time and space</a>. Concept: <a href="ldd-viewpoints-en.html#systems-reflect-the-shape-of-the-organization-that-builds-them">the shape of the organization that makes a system shows in the system</a></td>
+<td data-label="What you get">The present range, and the wider range to look at</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Think from the time the need arises</td>
+<td data-label="What to take care over, look into and consider">What happened to that person before the procedure? What state was their mind in at that time?</td>
+<td data-label="Methods and concepts to use"><a href="psyche-asis-en.html#pa-merge">Blend in, come back, and look separately</a>. Concept: <a href="state-loop-en.html#five-states">state transitions of the mind</a></td>
+<td data-label="What you get">The event at the beginning, and how their mind was then</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Look as far as after the service is provided</td>
+<td data-label="What to take care over, look into and consider">After the procedure was finished, was that person's trouble over? To whom did the remaining effort pass?</td>
+<td data-label="Methods and concepts to use"><a href="decision-guide-en.html#dg-6">Take in again what comes after acting</a>. Concept: <a href="comprehension-debt.html#払ったのは決める場から遠い人が多い">people far from where things are decided pay</a> (in Japanese)</td>
+<td data-label="What you get">The effort that remains afterwards, and the people paying it</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Include the services of other agencies and of the private sector</td>
+<td data-label="What to take care over, look into and consider">Do things not connect because the words differ, because the meanings differ, or because the interests differ?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-adapter-en.html#ppa-steps">Place a table of correspondence in between</a>. Concepts: <a href="knowledge-boundaries-en.html#how-did-carlile-divide-knowledge-boundaries">three boundaries of knowledge</a>, <a href="boundary-objects-en.html#what-kind-of-thing-is-a-boundary-object">boundary objects</a></td>
+<td data-label="What you get">For each break, a table of correspondence and the places that do not correspond</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">5 See the whole course of action as one flow</td>
+<td data-label="What to take care over, look into and consider">Do lines with the same name (copying out, waiting and so on) come up again and again? Beneath those lines, is there work hidden that does not have a name yet?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-facade-en.html#5-repeat-go-around-the-three-once-more">Go over the connecting lines again and again</a>. Concept: <a href="shape-of-debt-en.html#finding-only-the-shape-in-the-example">the shape of debt</a></td>
+<td data-label="What you get">One sheet from beginning to end, and the breaks to fix</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 3, and how "Please show us the steps before and after yours as well" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows">The way of proceeding the guide shows</h4>
+<p>DS-120 recommends a journey map, which lines up users' actions along time. It writes in not only actions but also feelings, such as being at a loss or getting angry. For places that cross organizations, it gives this order: meet and talk with the staff concerned many times, and hold a meeting once they have begun to agree on the direction.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before calling on the people responsible for other parts, in the fourth row.</p>
+<blockquote class="reader-callout">
+<p>Please show us the steps before and after yours as well.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">Being dominated, manipulated, deceived (p.27); The more one is known, the more one is taken advantage of (p.26)</td>
+<td data-label="How this remark may sound (inference)">They may hear that their area will be taken from them, or that someone is looking for faults. They are likely to choose what they show</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Expecting direction from above (p.31); Our way is right (p.34)</td>
+<td data-label="How this remark may sound (inference)">They are likely to check first whether the people above have agreed. They may hesitate to speak up about the work of another section</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Does it measure up to one’s own ideas and standards? (p.35); One right way (pp.37–38)</td>
+<td data-label="How this remark may sound (inference)">They may want to show that their own step was finished correctly. Faults in the other steps are likely to stand out to them</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">Proceeding by plan, and reviewing; The very way a problem is framed (p.42)</td>
+<td data-label="How this remark may sound (inference)">They may start looking for the time the whole takes and for the places where it is stuck. Shortening it is likely to come first</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">From outcomes to process and relationships; Conduct that differs from situation to situation (p.57)</td>
+<td data-label="How this remark may sound (inference)">They may be more interested in the relationships among the people there than in the order of the steps</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">A widened awareness (p.64); Choosing whom to involve (p.66)</td>
+<td data-label="How this remark may sound (inference)">They are likely to look for people who have not been called yet. They may read the steps before and after as making each other</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">Time and the ego, too, are constructs (p.73); Making maps that take in the whole (pp.77–78)</td>
+<td data-label="How this remark may sound (inference)">They may ask anew what is called the beginning and what is called the end</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">A moment that holds past and future (p.89); Seeing a world in a grain of sand (p.87)</td>
+<td data-label="How this remark may sound (inference)">In a single notification form, they may see the whole of that person's life</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h4 id="what-is-left-to-the-guides">What is left to the guides</h4>
+<p>How to draw a journey map is left to DS-120 and to the 2018 guidebook.</p>
+</details>
+
+<h3 id="article-4-pay-attention-to-everyone-involved">Article 4: Pay attention to everyone involved</h3>
+<p><a id="sd-4"></a>Even when one says "everyone", the people who have not been called are not visible. This table finds the people left out, asks what they will lose, and leaves the unsolvable places unsolved.</p>
+<div id="sd-4-table" data-peek data-peek-title="Table for Article 4"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Turn your eyes to everyone involved</td>
+<td data-label="What to take care over, look into and consider">When you say "all of you", who is left out? Which side has no one touched yet?</td>
+<td data-label="Methods and concepts to use"><a href="blind-men-elephant-en.html#be-five">Ask one another which part each has touched</a>. Concept: <a href="nonaka-complement-hs-en.html#nh-words">good for whom?</a></td>
+<td data-label="What you get">A list of the people involved that includes those not called to the meetings</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Analyze what effects will appear</td>
+<td data-label="What to take care over, look into and consider">Who gains what, and who loses what? What cannot be said in front of many people?</td>
+<td data-label="Methods and concepts to use"><a href="nemawashi-en.html#nw-link">Ask people one by one before deciding</a>, <a href="defense-mechanisms-en.html#a-way-of-listening-that-reflects-back-is-less-likely-to-call-up-resistance">listen and say it back</a>. Concept: <a href="protected-holes-en.html#how-can-the-kinds-of-fear-be-provisionally-defined">kinds of fear</a></td>
+<td data-label="What you get">For each person involved, what they gain, what they lose and what stays</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Aim for a form that benefits all sides</td>
+<td data-label="What to take care over, look into and consider">Beneath the demands that clash, is there no wish that can be met together? When none is found, who will end up taking it on in silence?</td>
+<td data-label="Methods and concepts to use"><a href="negotiation-en.html#ng-details">Separate demands from wishes</a>, <a href="negotiation-en.html#ng-sayings">look for a solution that meets both</a>. Concept: <a href="holding-en.html#ho-support">holding (hōji)</a></td>
+<td data-label="What you get">Proposals that meet both, and a list marked "not solved yet"</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Bring the benefit also to people who cannot use digital devices</td>
+<td data-label="What to take care over, look into and consider">What are the reasons they cannot use them? When someone else uses them on their behalf, does the person keep the sense of "I can do it myself"?</td>
+<td data-label="Methods and concepts to use"><a href="loss-first-en.html">Say First What Will Not Be Lost</a>, <a href="project-pattern-facade-en.html#the-paths-that-go-straight-inside-are-not-closed">do not close the paths that go straight there</a>. Concept: <a href="anxiety-en.html#control-after-dissociation-and-learning-anxiety">learning anxiety</a></td>
+<td data-label="What you get">A path that reaches the benefit without touching a screen, and the words that point to it</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 4, and how "We will make it good for all of you" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-1">The way of proceeding the guide shows</h4>
+<p>DS-120 carries an example in which, when a mark-sheet form was dropped and replaced by online application, the work of the business operators who had built automatic output onto the mark sheet actually grew. It also writes that one should decide from the results of looking into things, without being swayed by a remark from a person with a strong voice.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-1">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before inviting people to talk, in the second row.</p>
+<blockquote class="reader-callout">
+<p>We will make it good for all of you.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">Always oneself, and then everyone else (p.25); Being dominated, manipulated, deceived (p.27)</td>
+<td data-label="How this remark may sound (inference)">They may think, "So what will be taken from me?" The better the talk sounds, the more they are likely to look for what is behind it</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Mutual reliance as a member of the group (p.30); Having no place in the group, or being driven out (p.34)</td>
+<td data-label="How this remark may sound (inference)">If "all of you" includes their own group, they are likely to feel reassured. If they feel it does not, they may drift away without being able to say so</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Does it measure up to one’s own ideas and standards? (p.35); Wanting to be accepted for being special (p.37)</td>
+<td data-label="How this remark may sound (inference)">They are likely to ask who decided it was "good", and by what standard. They may dislike being lumped together</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">One’s own position as best for everyone (p.42); When in charge, deciding one-sidedly in what one sees as everyone’s interest (pp.48–49)</td>
+<td data-label="How this remark may sound (inference)">They are likely to take it that a good form can be decided on. They may think that even people who oppose it will understand if it is explained</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">Many supporters of radical pluralism see every hierarchy as oppression; Difference itself at the center of concern (p.59)</td>
+<td data-label="How this remark may sound (inference)">They may be concerned about whose voices disappear in the one phrase "all of you"</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">One may be the one who harms and the one who is harmed (p.63); Two values that depend on each other (pp.66–67)</td>
+<td data-label="How this remark may sound (inference)">They may see that what gets better and what is damaged are both present even within one and the same person</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">The habit of judging good and bad (pp.80–81); The shadow at the root of the change agent (p.84)</td>
+<td data-label="How this remark may sound (inference)">They may also turn their eyes to what the side that is trying to make things good wants</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">Open boundaries (p.87); No distinctions at the source (p.88)</td>
+<td data-label="How this remark may sound (inference)">They may not be particular about the border between "all of you" and "us"</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>How words inviting people to talk sound is also in a table (<a href="mind-state-words-en.html#msw-word-negotiation" data-peek-remote>How "negotiation" is received</a>).</p>
+<h4 id="what-is-left-to-the-guides-1">What is left to the guides</h4>
+<p>Listing the people involved, and the requirements for considering people with disabilities and others, are left to DS-120 and to the guidelines on accessibility.</p>
+</details>
+
+<h3 id="article-5-keep-the-service-simple">Article 5: Keep the service simple</h3>
+<p><a id="sd-5"></a>"What is needed" cannot be narrowed down until one decides for whom. This table first settles on one entrance, and then separates what to put in front, what to place further back and what to drop.</p>
+<div id="sd-5-table" data-peek data-peek-title="Table for Article 5"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Easy to understand</td>
+<td data-label="What to take care over, look into and consider">An entrance for whom, to start what? How does the same explanation sound to different people?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-facade-en.html#1-raise-the-contrast-reduce-the-noise-and-bring-out-the-difference-from-the-surroundings">Raise the contrast</a>, <a href="project-pattern-facade-en.html#ppf-sheet">write the entrance sheet</a>. Concept: <a href="developmental-stages-en.html#ds-threat">developmental stages</a></td>
+<td data-label="What you get">One line saying "for whom, to start what", and the words to put in front</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Easy to use</td>
+<td data-label="What to take care over, look into and consider">Where do people's hands stop? Where they stop, is there a choice that the makers left without being able to decide it?</td>
+<td data-label="Methods and concepts to use"><a href="creation-framework-patterns-en.html#2-write-the-edge--put-the-two-that-collide-into-one-sentence">Put the two things that clash into one sentence</a>. Concept: <a href="shape-of-debt-en.html#finding-only-the-shape-in-the-example">the shape of debt</a></td>
+<td data-label="What you get">The places where people's hands stop, and what the makers are to decide first</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 First-time users can finish by themselves</td>
+<td data-label="What to take care over, look into and consider">When they make a mistake, do they feel it is their own fault? Can they go on to the next step without an explanation?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-adapter-en.html#5-pass-something-small-through--try-just-one-case-and-correct-the-table">Try just one case, and correct it</a>. Concept: <a href="anxiety-en.html#control-after-dissociation-and-learning-anxiety">learning anxiety</a></td>
+<td data-label="What you get">The places where first-time users got lost, and the corrected words</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Limit both the information shown and the information asked for to what is needed</td>
+<td data-label="What to take care over, look into and consider">If it is removed, who will be in trouble, and in what situation? What is the remaining sense that something is off about removing it telling you?</td>
+<td data-label="Methods and concepts to use"><a href="ldd-input-en.html#where-does-design-come-in">Decide what to keep, and choose what to let go</a>, <a href="creation-framework-patterns-en.html#an-example-from-organizing-information--giving-handover-documents-an-entrance">leave the contents, and attach an entrance in front</a>. Concept: <a href="decision-circle-en.html#dci-turn">a provisional idea of seeing the act of deciding with a circle</a></td>
+<td data-label="What you get">Three lists: put in front, place further back, drop</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 5, and how "To make it easier to understand, we cut the explanation in half" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-2">The way of proceeding the guide shows</h4>
+<p>DS-120 writes that adding a new way of doing things while leaving the present system in place easily turns into laying one roof on top of another. It has one review whether the effort asked of users is the least possible, and whether there is too much information from the public office.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-2">How might the same remark sound at each stage?</h4>
+<p>This is a table for checking how the words are received after choosing them in the first row.</p>
+<blockquote class="reader-callout">
+<p>To make it easier to understand, we cut the explanation in half.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">Being dominated, manipulated, deceived (p.27); Rules mostly followed for immediate advantage or to avoid punishment (p.25)</td>
+<td data-label="How this remark may sound (inference)">They may read it as something unfavorable having been hidden. They are likely to check whether they will lose out later</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Clear instructions preferred; What is concrete and visible (p.34)</td>
+<td data-label="How this remark may sound (inference)">If there is just one thing settled to do, it is likely to be a help. They may worry that there was a rule in the explanation that disappeared</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Attention goes to detail; Standing out by expert knowledge (p.37)</td>
+<td data-label="How this remark may sound (inference)">They are likely to notice first that the exceptions are missing. They may ask where the detailed version is</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">Rewarded by good results (p.45); The urgency of time passing (p.47)</td>
+<td data-label="How this remark may sound (inference)">Because it finishes quickly, they are likely to see it as a good fix. They may notice only later that rework comes up where it was cut</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">Difference itself at the center of concern (p.59); Working out what to treat as the problem (p.56)</td>
+<td data-label="How this remark may sound (inference)">They may ask for whom it is easier to understand. They are likely to picture the people who relied on the explanation that disappeared</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">Holding paradoxes and questions that cannot be solved (p.71); Measuring by more than one yardstick (p.65)</td>
+<td data-label="How this remark may sound (inference)">They may consider whether the simplicity of the entrance and the intricacy further back can both be kept</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">Making maps that take in the whole (pp.77–78); Taking apart what was just built (p.83)</td>
+<td data-label="How this remark may sound (inference)">Their eyes may turn to the way simplified words fix yet another way of seeing</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">No distinctions at the source; Not attached to goals (p.88)</td>
+<td data-label="How this remark may sound (inference)">They may look at it without being particular about either adding or taking away</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h4 id="what-is-left-to-the-guides-2">What is left to the guides</h4>
+<p>To drop a system or a procedure itself, one has to deal with the laws it rests on and with who has the authority to decide. What DS-120 asks for includes going as far as that review.</p>
+</details>
+
+<h3 id="article-6-make-thorough-use-of-digital-technology">Article 6: Make thorough use of digital technology</h3>
+<p><a id="sd-6"></a>When technology is brought in, change also happens on the side of the people who use it. This table decides, in order, who receives the benefit, how much can be lost, the steps people keep, and what to protect.</p>
+<div id="sd-6-table" data-peek data-peek-title="Table for Article 6"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Use technology to raise the benefit</td>
+<td data-label="What to take care over, look into and consider">With that technology, whose day changes, and where in it? Where along the way does it go back to paper or manual work?</td>
+<td data-label="Methods and concepts to use"><a href="creation-framework-use-en.html#cfu-scale">Decide the scale of time and space</a>. Concept: <a href="value-en.html#ldd-value">value is born in the consciousness of the person who receives it</a></td>
+<td data-label="What you get">One sentence on who receives the benefit, and in what situation things change for them</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Consider new technologies</td>
+<td data-label="What to take care over, look into and consider">If it does not work out, what will be lost? How much can you afford to lose? Are you accepting its answers without checking them?</td>
+<td data-label="Methods and concepts to use"><a href="psyche-effectuation-en.html#pe-loss">Decide first how much you can afford to lose</a>. Concepts: <a href="cognitive-surrender-en.html#cs-offload">cognitive surrender</a>, <a href="trust-en.html#in-research-on-people-and-machines-it-was-written-of-as-something-to-be-fitted">trust in keeping with real ability</a></td>
+<td data-label="What you get">The range to try, and a record of cases where it was right and cases where it missed</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Review the work and move it to digital</td>
+<td data-label="What to take care over, look into and consider">Are you copying the present steps onto a screen just as they are? Which parts do people still have to understand themselves?</td>
+<td data-label="Methods and concepts to use"><a href="situation-analysis-en.html#put-the-current-state-alongside-where-one-wants-to-be">Set the present state beside the state you want</a>, <a href="letting-design-en.html#lt-1">separate what to entrust from what to keep yourself</a>. Concept: <a href="production-apparatus.html#工場の電化の四十年">the forty years of factory electrification</a> (in Japanese)</td>
+<td data-label="What you get">Steps to drop, steps to move, steps people keep</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Build in safety and privacy as a means to value</td>
+<td data-label="What to take care over, look into and consider">What are you protecting, and whose is it? Where could it break? How do users come to know that it is protected?</td>
+<td data-label="Methods and concepts to use"><a href="vulnerability-questions-en.html#vk-questions">Six questions for seeing the whole from how it breaks</a>. Concept: <a href="anshin-en.html#does-anshin-loosen-protection-or-harden-it">the two directions of anshin (peace of mind)</a></td>
+<td data-label="What you get">What to protect, and the questions to check with specialists</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 6, and how "AI has checked it" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-3">The way of proceeding the guide shows</h4>
+<p>DS-120 recommends reviewing whether patrols by people, inspections by eye and the like can be done with sensors or AI. Near the same section it also writes that proceeding on the idea that bringing in AI will somehow work out, without a clear purpose, makes results hard to get.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-3">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before handing people an answer that technology produced, in the second row.</p>
+<blockquote class="reader-callout">
+<p>AI has checked it. There are no problems.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">The more one is known, the more one is taken advantage of; Not feeling responsible for failure (p.26)</td>
+<td data-label="How this remark may sound (inference)">They may feel they are being watched. If it is wrong, they are likely to say it is the AI's fault</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Following the rules without questioning them (p.32); Not making waves (p.31)</td>
+<td data-label="How this remark may sound (inference)">They are likely to take it that the official check is done. Even if something feels odd, they may find it hard to say so</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Standing out by expert knowledge (p.37); One right way (pp.37–38)</td>
+<td data-label="How this remark may sound (inference)">They are likely to ask by what standard it was checked. They may dismiss it, holding that their own eyes are surer</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">Control through knowledge, measurement and prediction (p.50); The urgency of time passing (p.47)</td>
+<td data-label="How this remark may sound (inference)">They are likely to want to know in numbers how often it is right. If the rate is high, they may move on</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">Hard to trust common sense and reasoning (p.55); Many supporters of radical pluralism see every hierarchy as oppression (p.59)</td>
+<td data-label="How this remark may sound (inference)">They may doubt whose yardstick is being used to say there are "no problems"</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">The limits of what can be controlled (p.64); Deciding with knowledge of the situation (p.66)</td>
+<td data-label="How this remark may sound (inference)">They are likely to separate what may be entrusted from what people take on. They may think starting from who will be in trouble if it misses</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">A not-knowing that reaches everywhere (p.76); The habit of judging good and bad (pp.80–81)</td>
+<td data-label="How this remark may sound (inference)">They may find it stranger that one can state flatly that "there are no problems"</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">Watching without getting caught up in it (pp.86–87); Not attached to goals (p.88)</td>
+<td data-label="How this remark may sound (inference)">Without leaning on the answer, they may look again at the one case in front of them just as it is</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h4 id="what-is-left-to-the-guides-3">What is left to the guides</h4>
+<p>Which technology to choose, and how to design information security and privacy, are not written on this site. It is necessary to consult other government guidelines and specialist materials.</p>
+</details>
+
+<h3 id="article-7-blend-into-users-everyday-experience">Article 7: Blend into users' everyday experience</h3>
+<p><a id="sd-7"></a>When a service blends in, there are people whose familiar ways change. This table counts even the burden on people's feelings, and makes chances to try things in a small way before changing them.</p>
+<div id="sd-7-table" data-peek data-peek-title="Table for Article 7"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Lower the cost of using it</td>
+<td data-label="What to take care over, look into and consider">Besides money and time, is having to learn anew, or meeting a self that cannot do it, a burden?</td>
+<td data-label="Methods and concepts to use"><a href="psyche-asis-en.html#pjdhiro-splits-the-phenomenon-into-internal-and-external-factors--holes-pressure-tolerance">Separate internal factors from external factors</a>. Concept: <a href="anxiety-en.html#control-after-dissociation-and-learning-anxiety">learning anxiety</a></td>
+<td data-label="What you get">A list of costs that includes the burden on people's feelings</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Deliver it in more situations</td>
+<td data-label="What to take care over, look into and consider">Where in the day, and while doing what, does that person remember this errand?</td>
+<td data-label="Methods and concepts to use"><a href="creation-framework-use-en.html#cfu-scale">Decide the scale of time and space</a>, <a href="psyche-asis-en.html#pa-merge">blend in, come back, and look separately</a></td>
+<td data-label="What you get">A list of the situations in which the errand arises</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Fuse it with private services</td>
+<td data-label="What to take care over, look into and consider">Which word in the other party's service does the public office's word correspond to? Which places do not correspond? Who will be in trouble because of that mismatch?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-adapter-en.html#ppa-steps">Place a table of correspondence in between</a>. Concept: <a href="boundary-objects-en.html#what-kind-of-thing-is-a-boundary-object">boundary objects</a></td>
+<td data-label="What you get">A table of correspondence between words, and the places that do not correspond</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Provide it together with things people already use every day</td>
+<td data-label="What to take care over, look into and consider">Has the familiar tool become a part of that person? Before the change, is there a chance to try the new one in a small way? Until when will the old path remain?</td>
+<td data-label="Methods and concepts to use"><a href="loss-first-en.html">Say First What Will Not Be Lost</a>, <a href="nemawashi-en.html#nw-origin">let new roots grow before moving</a>, <a href="project-pattern-facade-en.html#the-paths-that-go-straight-inside-are-not-closed">do not close the paths that go straight there</a>. Concept: <a href="inseparable-abilities.html#ia-tacit">tacit knowing</a> (in Japanese)</td>
+<td data-label="What you get">Chances to try beforehand, and guidance to the path that remains</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 7, and how "You will be able to do the procedure from the app you always use" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-4">The way of proceeding the guide shows</h4>
+<p>DS-120 gives the example of e-Gov, where companies can make online applications directly from the labor-management and accounting software they normally use.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-4">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before announcing the change, in the fourth row.</p>
+<blockquote class="reader-callout">
+<p>You will be able to do the procedure from the app you always use.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">The more one is known, the more one is taken advantage of (p.26); Being dominated, manipulated, deceived (p.27)</td>
+<td data-label="How this remark may sound (inference)">They may hear that the public office will come to know even how they normally use the app</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Having no place in the group, or being driven out (p.34); The same car as the boss (p.31)</td>
+<td data-label="How this remark may sound (inference)">If the people around them start using it, they are likely to use it too. When fewer people go to the counter, they may feel it is harder to go there</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Refining procedures, raising efficiency (p.38); Telling others it will be fine if they do as one does (p.39)</td>
+<td data-label="How this remark may sound (inference)">They may feel that the way they have mastered is surer. Flaws in the new screen are likely to catch their eye</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">The urgency of time passing (p.47); Rewarded by good results (p.45)</td>
+<td data-label="How this remark may sound (inference)">If it reduces effort, they are likely to switch at once. The reasons of people who do not switch may be hard for them to see</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">Moving to the side that looks at culture (p.55); Difference itself at the center of concern (p.59)</td>
+<td data-label="How this remark may sound (inference)">They may think of the people who have decided not to use that app, and of those who cannot</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">A view of history and an outlook over a lifetime (pp.62–63); Recognizing the other’s autonomy (p.71)</td>
+<td data-label="How this remark may sound (inference)">They may take a long view of what in people's lives will change in exchange for the convenience</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">The habit of judging good and bad (pp.80–81); Time and the ego, too, are constructs (p.73)</td>
+<td data-label="How this remark may sound (inference)">Their eyes may turn to when the app you "always" use became the one you "always" use</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">Open boundaries (p.87); Not attached to goals (p.88)</td>
+<td data-label="How this remark may sound (inference)">They may use the counter or the screen, whichever suits the moment</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h4 id="what-is-left-to-the-guides-4">What is left to the guides</h4>
+<p>This site is not enough for which points of contact to choose, how to connect to outside services, or how to read usage data. What this table deals with is only what happens to the people whose everyday life the service blends into.</p>
+</details>
+
+<h3 id="article-8-do-not-make-too-much-yourself">Article 8: Do not make too much yourself</h3>
+<p><a id="sd-8"></a>Even after deciding not to make something, the wish to make it and the responsibility after entrusting it remain. This table goes from looking at what already exists to putting into words what is to be handed over.</p>
+<div id="sd-8-table" data-peek data-peek-title="Table for Article 8"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Use what exists now</td>
+<td data-label="What to take care over, look into and consider">What is at hand and around you? In what circumstances did the arrangement elsewhere work well? Where does it differ from your own problem?</td>
+<td data-label="Methods and concepts to use"><a href="effectuation-en.html#ef-2001">Start from what is at hand</a>, <a href="ldd-input-en.html#ldd-use">check the setting in which the method was born</a>. Concept: <a href="structural-similarity-en.html#ss-vs-elephant">structural similarity</a></td>
+<td data-label="What you get">A list of what looks usable and of the places that do not fit</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Ask whether you need to make it yourself</td>
+<td data-label="What to take care over, look into and consider">What state do you want to bring about? From whose wish does the feeling of wanting to make it come?</td>
+<td data-label="Methods and concepts to use"><a href="psyche-asis-en.html#pa-zero">Reset the side that sees, through shikan (stopping and seeing)</a>. Concepts: <a href="kousou.html">kōsō (conceiving)</a> (in Japanese), <a href="survival-trust-signals-en.html#as-entangled">what one thought one was pursuing</a></td>
+<td data-label="What you get">"Make, use, or do not make", and the reason</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Entrust it to private services</td>
+<td data-label="What to take care over, look into and consider">What is it for, how far may it be changed, and from what point should you be consulted? If you no longer understand what is inside, whom will you ask?</td>
+<td data-label="Methods and concepts to use"><a href="letting-design-en.html#lt-1">Separate what to entrust from what to keep yourself</a>, <a href="letting-design-en.html#lt-2">hand over the aim and the range</a>. Concept: <a href="knowledge-trust-en.html#kt-shadow">who knows what</a></td>
+<td data-label="What you get">A sheet of what to hand over, and the paths you keep open for yourself</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Avoid excessive functions</td>
+<td data-label="What to take care over, look into and consider">From whose fear, and what kind of fear, did the wish to add that function come? If it is left unmade, can the people who use it add it themselves?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-facade-en.html#1-raise-the-contrast-reduce-the-noise-and-bring-out-the-difference-from-the-surroundings">Raise the contrast</a>. Concepts: <a href="protected-holes-en.html#how-can-the-kinds-of-fear-be-provisionally-defined">kinds of fear</a>, <a href="metadesign-en.html#md-ser">letting it grow without finishing it</a></td>
+<td data-label="What you get">Functions not to add, and room to add them later</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">5 Make it something that can be shared with others</td>
+<td data-label="What to take care over, look into and consider">Can another organization use it without an explanation? What needs to be made uniform so that the rest can be changed freely?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-adapter-en.html#5-pass-something-small-through--try-just-one-case-and-correct-the-table">Try just one case, and correct it</a>. Concept: <a href="ldd-input-en.html#ldd-design-field">design rules</a></td>
+<td data-label="What you get">The rules to be made uniform, and the places that may be changed</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 8, and how "Please use the system we have now rather than making a new one" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-5">The way of proceeding the guide shows</h4>
+<p>Right after this article, DS-120 places an item titled "Do not leave everything to outsiders" (外部に丸投げしない; translated by Claude). It says that even when work is contracted out, it is the organization running the project itself that sets the policy, manages progress and goes on improving after the start.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-5">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before telling people that it has been decided not to make something, in the second row.</p>
+<blockquote class="reader-callout">
+<p>Please use the system we have now rather than making a new one.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">Being dominated, manipulated, deceived; Not getting what one wants (p.27)</td>
+<td data-label="How this remark may sound (inference)">They may hear it as an excuse for not wanting to pay for it. They are likely to look for who gains from the arrangement</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Following the rules without questioning them (p.32); Our way is right (p.34)</td>
+<td data-label="How this remark may sound (inference)">If they hear that others use it too, they are likely to feel reassured. Where it differs from their own way, they may be in trouble without saying so</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Delegating, yet asking for one’s own way of doing it; Wanting to get results alone (p.38)</td>
+<td data-label="How this remark may sound (inference)">They may feel they are not being allowed to use their skill. They are likely to list the faults of what exists and say it is better to make a new one</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">A high estimate of what can be controlled (p.48); Bending rules with reasons (pp.48–49)</td>
+<td data-label="How this remark may sound (inference)">If it finishes quickly, they are likely to agree. Where it does not fit, they may find a reason and modify it</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">Bringing in value, given room and time (p.57); Moving to the side that looks at culture (p.55)</td>
+<td data-label="How this remark may sound (inference)">They may look at whose form of work that system takes for granted</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">Two values that depend on each other (pp.66–67); Thinking outside the frame (p.69)</td>
+<td data-label="How this remark may sound (inference)">They are likely to think in combinations of what to borrow and what to make. They may also look at whether they can get out of it later</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">Taking apart what was just built; When one is no longer needed (p.83)</td>
+<td data-label="How this remark may sound (inference)">They may picture even the time when that system will no longer be needed</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">Not attached to goals; A catalyst in people’s lives (p.88)</td>
+<td data-label="How this remark may sound (inference)">Without being particular about who made it, they may see it as fine as long as it works</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>How the single remark "I'll leave it to you" sounds is also in a table (<a href="mind-state-words-en.html#msw-word-letting-design" data-peek-remote>How "entrusting" is received</a>). For how to receive what comes back, "<a href="letting-design-en.html#lt-5">How to Have Others Design</a>" is the continuation.</p>
+<h4 id="what-is-left-to-the-guides-5">What is left to the guides</h4>
+<p>The rules for contracts, procurement and acceptance inspection are left to the chapters on procurement in DS-100 and DS-120.</p>
+</details>
+
+<h3 id="article-9-make-services-openly">Article 9: Make services openly</h3>
+<p><a id="sd-9"></a>Just leaving the door open may not bring people in. This table lowers the difficulty of speaking up, lines up the disagreements, and goes as far as deciding how things will be decided and how bad news will be put out.</p>
+<div id="sd-9-table" data-peek data-peek-title="Table for Article 9"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Bring in users and the people involved</td>
+<td data-label="What to take care over, look into and consider">Who has not come? What do the people who came feel would get them into trouble if they said it? Is the question of a size that people can tackle?</td>
+<td data-label="Methods and concepts to use"><a href="method-stages-en.html#care-for-anxiety">Build care for anxiety into the way of proceeding</a>, <a href="nemawashi-en.html#nw-link">ask people one by one before deciding</a>. Concept: <a href="psychological-safety-en.html#that-it-can-be-created-by-declaring-please-say-anything">psychological safety</a></td>
+<td data-label="What you get">A list of people to call on, and questions that are easy to answer</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Take in opinions</td>
+<td data-label="What to take care over, look into and consider">Do the disagreements come from having touched different parts? Has everything come down to a single line of opposition? Who decides in the end?</td>
+<td data-label="Methods and concepts to use"><a href="blind-men-elephant-en.html#be-five">Ask one another which part each has touched</a>, <a href="method-stages-en.html#how-to-decide">decide first how things will be decided</a>. Concepts: <a href="boundary-objects-en.html#cooperation-holds-even-without-agreement">boundary objects</a>, <a href="three-and-seven-en.html#what-causes-a-deadlock-is-not-the-number-of-people-but-the-dividing-line">the dividing line</a></td>
+<td data-label="What you get">A table that lines up opinions with the situations people touched, and how things are decided</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Make public the course of events and the reasons for decisions</td>
+<td data-label="What to take care over, look into and consider">Which proposals were not chosen? What sense that something is off remains even after deciding?</td>
+<td data-label="Methods and concepts to use"><a href="decision-guide-en.html#dg-4">Decide after looking at the remaining sense that something is off</a>. Concept: <a href="holding-en.html#ho-support">holding (hōji)</a></td>
+<td data-label="What you get">A record of the proposal chosen, those not chosen, and where you are still undecided</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Make public the state of things after the start</td>
+<td data-label="What to take care over, look into and consider">When bad numbers are put out, who feels they will be blamed? While chasing those numbers, what goes out of sight?</td>
+<td data-label="Methods and concepts to use"><a href="method-design-en.html#by-what-to-measure-progress">Decide by what to measure progress</a>. Concepts: <a href="forgiveness-salvation-en.html#guilt-turns-toward-apology-and-shame-gives-rise-to-avoidance">shame and guilt</a>, <a href="good-self-destruction-en.html#gs-target">the danger of chasing the measured number too far</a></td>
+<td data-label="What you get">The numbers to make public, and what those numbers do not show</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 9, and how "We are making our deliberations public while they are still under way" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-6">The way of proceeding the guide shows</h4>
+<p>DS-120 mentions making a proposal public at the draft stage and inviting opinions, and holding workshops that gather people with different standpoints. It also writes that showing basic information beforehand makes it easier to sort out opinions.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-6">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before putting out words that invite opinions, in the first row.</p>
+<blockquote class="reader-callout">
+<p>We are making our deliberations public while they are still under way. Please send us your opinions.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">Friend or enemy (p.27); The more one is known, the more one is taken advantage of (p.26)</td>
+<td data-label="How this remark may sound (inference)">They may be wary that if they give an opinion their name will be remembered. They may also see it as already decided and keep silent</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Taking feedback as criticism; Not making waves (p.31)</td>
+<td data-label="How this remark may sound (inference)">They may hold back, wondering whether an opinion will sound like criticism. If they are on the side making it public, they are likely to hesitate to show something unfinished</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Adding an opinion to come out on top (p.38); Hurt by criticism (p.37)</td>
+<td data-label="How this remark may sound (inference)">They are likely to point out errors in detail. If they are on the side making it public, they may feel it a burden to respond to the opinions of people who do not know the subject well</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">Able to hear feedback (p.43); Putting feelings and motives to use for goals (p.49)</td>
+<td data-label="How this remark may sound (inference)">They are likely to pick out the opinions that help the goal and take them in. With opinions that miss the point, they may want to draw a line early</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">All views seem equally valid (p.53); Taken too far, no one steps forward to decide any more (p.59)</td>
+<td data-label="How this remark may sound (inference)">They may try to treat every voice equally. It may also happen that no one is left to pull things together</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">Weighing several views and bringing them together; Choosing whom to involve (p.66)</td>
+<td data-label="How this remark may sound (inference)">They are likely to prepare another way of asking for people who do not speak up. They may take on deciding in the end</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">Connecting by showing vulnerability (p.84); The habit of judging good and bad (pp.80–81)</td>
+<td data-label="How this remark may sound (inference)">They may show even that they are undecided, just as it is</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">Witnessing conflicts (p.88); Connected with all living things (p.89)</td>
+<td data-label="How this remark may sound (inference)">They may leave clashing voices as they are, without hurrying to pull them together</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>How the word meeting sounds is also in a table (<a href="mind-state-words-en.html#msw-word-meeting" data-peek-remote>How "meeting" is received</a>).</p>
+<h4 id="what-is-left-to-the-guides-6">What is left to the guides</h4>
+<p>The procedures for inviting public comments, and the judgment of what information may be made public, are left to laws and to the government's guidelines.</p>
+</details>
+
+<h3 id="article-10-repeat-many-times">Article 10: Repeat many times</h3>
+<p><a id="sd-10"></a>A second step sometimes looks like a denial of the first. This table decides the conditions for review first, takes opinions as being about what was done, and doubts even the way of fixing itself.</p>
+<div id="sd-10-table" data-peek data-peek-title="Table for Article 10"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Do it as a trial</td>
+<td data-label="What to take care over, look into and consider">How far off may the result be? Where must it not be tried?</td>
+<td data-label="Methods and concepts to use"><a href="psyche-effectuation-en.html#pe-loss">Decide first how much you can afford to lose</a>, <a href="decision-stopping-en.html#in-dynamic-adaptive-policy-pathways">decide first what will trigger a review</a></td>
+<td data-label="What you get">The range to try, and the conditions for review</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Take in opinions and review</td>
+<td data-label="What to take care over, look into and consider">When you hear a harsh opinion, what wells up in you? Is the opinion aimed at what was done, or does it sound as if it were aimed at a person?</td>
+<td data-label="Methods and concepts to use"><a href="emotional-processing-mine-en.html#epm-steps">Notice, separate, and accept</a>, <a href="defense-mechanisms-en.html#a-way-of-listening-that-reflects-back-is-less-likely-to-call-up-resistance">listen and say it back</a>. Concept: <a href="forgiveness-salvation-en.html#guilt-turns-toward-apology-and-shame-gives-rise-to-avoidance">shame and guilt</a></td>
+<td data-label="What you get">A list of points to review, reworded as things done</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Repeat many times and raise the quality</td>
+<td data-label="What to take care over, look into and consider">Does the same mismatch come up again even after fixing? Is the last fix written down?</td>
+<td data-label="Methods and concepts to use"><a href="asis-tobe-loops-en.html#atl-when">Clues for reviewing the method</a>, <a href="no-road-ahead-en.html#nr-fail">go back to the fork in the road</a></td>
+<td data-label="What you get">A record of what was fixed, and the places where the method itself is to be doubted</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Go on improving after the start</td>
+<td data-label="What to take care over, look into and consider">Who looks at what, and when? What has gone unnoticed because people have got used to it?</td>
+<td data-label="Methods and concepts to use"><a href="design-flow-en.html">Go around the loop of the flow once more</a>. Concept: <a href="good-self-destruction-en.html#gs-keep">the danger of going on protecting what is good now</a></td>
+<td data-label="What you get">The day of the review, who looks, and what they look at</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 10, and how "We will review the way we did it last time" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-7">The way of proceeding the guide shows</h4>
+<p>DS-120 gives as a rule of thumb "aim for 60 points" (translated by Claude), without going for a hundred from the start. The idea is to fix sixty percent of what remains, and to go on layering that. It also writes that if one stands on the premise of "infallibility", that the administration does not make mistakes, then fixing something comes to mean admitting a past error, and it can no longer be fixed.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-7">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before announcing the review, in the second row.</p>
+<blockquote class="reader-callout">
+<p>We will review the way we did it last time.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">Not feeling responsible for failure (p.26); Blaming others, and projection (p.27)</td>
+<td data-label="How this remark may sound (inference)">They may hear that someone will be held responsible. It is likely to begin with talk of how it is not their fault</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Not being approved of by people who matter (p.34); Taking feedback as criticism (p.31)</td>
+<td data-label="How this remark may sound (inference)">They may worry that the person who decided will lose face. The person who raised it may also seem to stick out</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Criticism as a rebuke to the whole person (p.37); Losing certainty (p.40)</td>
+<td data-label="How this remark may sound (inference)">It may sound like a denial of their own work. They are likely to explain in detail why the previous form was right</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">Proceeding by plan, and reviewing (p.42); Guilt at having fallen short of one’s ideals (p.50)</td>
+<td data-label="How this remark may sound (inference)">If it is for moving on to the next goal, they are likely to accept it. They may blame themselves for what they could not achieve</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">The future cannot really be known (p.61); From outcomes to process and relationships (p.57)</td>
+<td data-label="How this remark may sound (inference)">They may care less about the conclusion of the review than about who reviews and how</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">The limits of what can be controlled (p.64); One may be the one who harms and the one who is harmed (p.63)</td>
+<td data-label="How this remark may sound (inference)">They are likely to see that the earlier judgment, too, had its reasons at the time. They may think of continuing and changing side by side</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">Sowing seeds of the unknown (p.84); Taking apart what was just built (p.83)</td>
+<td data-label="How this remark may sound (inference)">They may make the new form, too, as something to be taken apart in time</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">Not attached to goals (p.88); A moment that holds past and future (p.89)</td>
+<td data-label="How this remark may sound (inference)">They may see last time and this time as one continuous thing</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<h4 id="what-is-left-to-the-guides-7">What is left to the guides</h4>
+<p>How to set indicators for improvement, and watching over the service while it is running, are left to the chapter on operation in DS-120. Whether parts that concern people's safety or rights may be put out at 60 points needs a separate judgment.</p>
+</details>
+
+<h3 id="article-11-not-all-at-once-but-consistently">Article 11: Not all at once, but consistently</h3>
+<p><a id="sd-11"></a>Dividing things up to proceed and holding to one line look as if they face opposite ways. This table separates what will not change from what may be changed, and puts things in a form that can be handed over even when the person in charge changes.</p>
+<div id="sd-11-table" data-peek data-peek-title="Table for Article 11"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Make the vision clear</td>
+<td data-label="What to take care over, look into and consider">What draws you to begin? How do the words of the vision sound to different people?</td>
+<td data-label="Methods and concepts to use"><a href="project-pattern-facade-en.html#6-lift-up-put-what-sits-right-on-top">Put on top what sits right</a>. Concepts: <a href="kousou.html">kōsō (conceiving)</a> (in Japanese), <a href="lack-en.html#ldd-kesson">lack</a></td>
+<td data-label="What you get">One sentence of the vision, and why it is needed</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Think about priorities and divide into stages</td>
+<td data-label="What to take care over, look into and consider">What do you gain first, and what do you put off? Who pays for what was put off?</td>
+<td data-label="Methods and concepts to use"><a href="method-stages-en.html#the-length-of-the-units">Decide the length of the units</a>, <a href="method-stages-en.html#how-the-plan-is-set">decide how the plan is set</a>. Concept: <a href="shape-of-debt-en.html#finding-only-the-shape-in-the-example">the shape of debt</a></td>
+<td data-label="What you get">The boundaries between stages, and a list of what was put off</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Build up course corrections</td>
+<td data-label="What to take care over, look into and consider">When things did not go as planned, which gave way, expectation or trust? Back to which fork in the road do you go?</td>
+<td data-label="Methods and concepts to use"><a href="no-road-ahead-en.html#nr-fail">Go back to the fork in the road</a>, <a href="decision-stopping-en.html#in-dynamic-adaptive-policy-pathways">decide first what will trigger a review</a>. Concept: <a href="trust-en.html#ldd-expect">the difference between expectation and trust</a></td>
+<td data-label="What you get">A record of the day of the change and the reason for it</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Work consistently</td>
+<td data-label="What to take care over, look into and consider">What will not change even when the person in charge changes? What spilled out of the written plan?</td>
+<td data-label="Methods and concepts to use"><a href="letting-design-en.html#lt-4">Hand over even the clues for reviewing</a>. Concepts: <a href="ldd-input-en.html#ldd-design-field">design rules</a>, <a href="comprehension-debt-term-en.html#cdt-naur">theory tied to people</a></td>
+<td data-label="What you get">The rules that will not change, and handover days on which people work side by side</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 11, and how "This fiscal year, as the first stage, we will go this far" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-8">The way of proceeding the guide shows</h4>
+<p>DS-120 writes that when problems that had not been visible come to light in the middle of planning, goals and policies should be reviewed too. When the person in charge changes, it recommends handing on not only what was decided but also the course of events and the "passion" (熱い想い; translated by Claude) behind why this project is being carried forward.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-8">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before announcing the range of the first stage, in the second row.</p>
+<blockquote class="reader-callout">
+<p>This fiscal year, as the first stage, we will go this far.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">A person of action (pp.24–25); Not getting what one wants (p.27)</td>
+<td data-label="How this remark may sound (inference)">"This far" may sound like an excuse for not doing the rest. They are likely to count only what they can get now</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Expecting direction from above (p.31); Clear instructions preferred (p.34)</td>
+<td data-label="How this remark may sound (inference)">They are likely to feel reassured that the range is settled. If the range changes later, they may feel that a promise has been broken</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Beginning to grasp things in linear time (pp.36–37); Doing things right (p.37)</td>
+<td data-label="How this remark may sound (inference)">They may want to make the result of the first stage perfect. Mismatches with later stages are likely to be put off</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">Picturing a span of 5 to 10 years (p.41); Losing momentum and control (p.50)</td>
+<td data-label="How this remark may sound (inference)">They are likely to draw a line to five years ahead and measure the present position on it. If it falls behind, impatience may appear</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">The future cannot really be known (p.61); Overlooking difficulties (p.57)</td>
+<td data-label="How this remark may sound (inference)">They may see that the second stage cannot be known until the time comes. They are likely to overlook how hard it will be</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">Moved by a larger purpose (p.64); Deciding wisely across ages and regions (p.70)</td>
+<td data-label="How this remark may sound (inference)">They are likely to ask what the first stage is for. They may look for what will remain even when the person in charge changes</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">Time and the ego, too, are constructs (p.73); The futility of describing things with maps (p.78)</td>
+<td data-label="How this remark may sound (inference)">They may treat the very division into stages as a provisional yardstick</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">One’s irreplaceable life work (p.89); Not attached to goals (p.88)</td>
+<td data-label="How this remark may sound (inference)">Without being particular about the form of the ending, they may put their effort into the present step</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Both vision and plan seem likely to become different things depending on who hears them (<a href="mind-state-words.html#msw-word-kousou" data-peek-remote>How "kōsō (conceiving)" is received</a> (in Japanese), <a href="mind-state-words-en.html#msw-word-susumekata-plan" data-peek-remote>How "plan" is received</a>, both in Japanese).</p>
+<h4 id="what-is-left-to-the-guides-8">What is left to the guides</h4>
+<p>The boundaries set by budgets and fiscal years, and how to write a plan for each stage, are left to DS-100 and DS-120.</p>
+</details>
+
+<h3 id="article-12-make-services-not-information-systems">Article 12: Make services, not information systems</h3>
+<p><a id="sd-12"></a>Making something becomes the purpose before one knows it. This table begins from the people who receive the benefit, tells the wish to make something apart from other wishes, and decides where people's hands are needed.</p>
+<div id="sd-12-table" data-peek data-peek-title="Table for Article 12"></div>
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Goal in the text of the article</th>
+<th>What to take care over, look into and consider</th>
+<th>Methods and concepts to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Goal in the text of the article">1 Think first of the benefit</td>
+<td data-label="What to take care over, look into and consider">By whom, and in what situation, is the benefit felt? When can the benefit not be received?</td>
+<td data-label="Methods and concepts to use"><a href="psyche-asis-en.html#pa-merge">Blend in, come back, and look separately</a>. Concept: <a href="value-en.html#ldd-value">value is born in the consciousness of the person who receives it</a></td>
+<td data-label="What you get">One sentence on who receives the benefit and in what situation</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">2 Do not be fixed on making it into a system</td>
+<td data-label="What to take care over, look into and consider">Is some other wish mixed into the wish to make it? If you did not make it, how would you reach the same benefit?</td>
+<td data-label="Methods and concepts to use"><a href="psyche-asis-en.html#pa-zero">Reset the side that sees, through shikan (stopping and seeing)</a>. Concepts: <a href="survival-trust-signals-en.html#as-entangled">what one thought one was pursuing</a>, <a href="ldd-creation-en.html#ldd-vortex">the vortex and the sea</a></td>
+<td data-label="What you get">Functions that can be taken out, and a proposal that does without making a system</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">3 Combine it with services provided by people</td>
+<td data-label="What to take care over, look into and consider">What cannot be fully taken in by a screen? By whom can the people who take on that role be supported?</td>
+<td data-label="Methods and concepts to use"><a href="letting-design-en.html#lt-1">Separate what to entrust from what to keep yourself</a>. Concepts: <a href="empathy.html#相手の心を推し量る心の理論と視点取得">empathy that thinks and works out the other's feelings, and empathy that is caught from them</a> (in Japanese), <a href="holding-en.html#ho-support">holding (hōji)</a></td>
+<td data-label="What you get">The screen's area, people's area, and the means of supporting those people</td>
+</tr>
+<tr>
+<td data-label="Goal in the text of the article">4 Deliver the best service</td>
+<td data-label="What to take care over, look into and consider">What counts as best? Are you deciding by one yardstick alone? How did a day in the life of the people who use it change?</td>
+<td data-label="Methods and concepts to use"><a href="decision-guide-en.html#dg-3">Hold it against values on many axes</a>, <a href="asis-tobe-loops-en.html#atl-when">clues for reviewing the method</a>. Concept: <a href="good-self-destruction-en.html#gs-target">the danger of chasing the measured number too far</a></td>
+<td data-label="What you get">Notes on what changed, and the place to review next</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — how the guide proceeds for Article 12, and how "The new system is complete" sounds</summary>
+
+<h4 id="the-way-of-proceeding-the-guide-shows-9">The way of proceeding the guide shows</h4>
+<p>DS-120 describes a state in which "making the system becomes the purpose" (translated by Claude). It also recommends cooling down once and reviewing when the plan is coming together. This is because the people who make a plan grow strongly attached to it, and it easily becomes a proposal that tries too hard.</p>
+<h4 id="how-might-the-same-remark-sound-at-each-stage-9">How might the same remark sound at each stage?</h4>
+<p>This is a table to look at before announcing the completion, in the first row.</p>
+<blockquote class="reader-callout">
+<p>The new system is complete.</p>
+</blockquote>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis</th>
+<th>How this remark may sound (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">自己保護（2/3）</td>
+<td data-label="Source statements used as the basis">Things that show one’s position of power (p.25); Not getting what one wants (p.27)</td>
+<td data-label="How this remark may sound (inference)">They are likely to look at what is in it for them. It may sound like talk of the makers' achievement</td>
+</tr>
+<tr>
+<td data-label="Stage">順応（3）</td>
+<td data-label="Source statements used as the basis">Expecting direction from above (p.31); Judging by clothes and ways of speaking (p.32)</td>
+<td data-label="How this remark may sound (inference)">If using it is the rule, they are likely to use it. Even if they feel it does not suit them, they may not say so aloud</td>
+</tr>
+<tr>
+<td data-label="Stage">専門家（3/4）</td>
+<td data-label="Source statements used as the basis">Refining procedures, raising efficiency (p.38); Hurt by criticism (p.37)</td>
+<td data-label="How this remark may sound (inference)">They are likely to judge how well it is made. If they are on the side that made it, they may be hurt when its quality is not recognized</td>
+</tr>
+<tr>
+<td data-label="Stage">達成者（4）</td>
+<td data-label="Source statements used as the basis">Rewarded by good results (p.45); Control through knowledge, measurement and prediction (p.50)</td>
+<td data-label="How this remark may sound (inference)">They are likely to ask, in numbers, what got better and by how much. They may also see the completion as the outcome itself</td>
+</tr>
+<tr>
+<td data-label="Stage">多元（4/5）</td>
+<td data-label="Source statements used as the basis">From outcomes to process and relationships (p.57); Difference itself at the center of concern (p.59)</td>
+<td data-label="How this remark may sound (inference)">They may be caught by the one word "complete". They are likely to care about whether the voices of the people who use it will go on being taken in</td>
+</tr>
+<tr>
+<td data-label="Stage">戦略家（5）</td>
+<td data-label="Source statements used as the basis">Leading as service and stewardship (p.64); May make light of what the receiver asks for (p.69)</td>
+<td data-label="How this remark may sound (inference)">They may try to see how the lives of the people who use it have changed. Whether the wishes of those who receive it are being taken lightly is likely to be a point for review</td>
+</tr>
+<tr>
+<td data-label="Stage">構成への気づき（5/6）</td>
+<td data-label="Source statements used as the basis">When one is no longer needed (p.83); Sowing seeds of the unknown (p.84)</td>
+<td data-label="How this remark may sound (inference)">They may think even of the day when it will no longer be needed</td>
+</tr>
+<tr>
+<td data-label="Stage">ユニティブ（6）</td>
+<td data-label="Source statements used as the basis">No distinctions at the source; Not attached to goals (p.88)</td>
+<td data-label="How this remark may sound (inference)">They may not see the system and the service as separate things</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>How the word "outcome" sounds is also in a table (<a href="mind-state-words-en.html#msw-word-susumekata-outcome" data-peek-remote>How "outcome" is received</a>). For what comes before deciding whether to make a system, "<a href="method-design-en.html">Designing How a Project Proceeds</a>" is the continuation.</p>
+<h4 id="what-is-left-to-the-guides-9">What is left to the guides</h4>
+<p>How to measure benefits in money or time, and the calculation of cost-effectiveness, are left to DS-120.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions"><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+<ul>
+<li>The 12 principles are written for administrative services. In private business, or in a project carried out alone, which articles' rereadings would change?</li>
+<li>Between knowing an article and being able to act as it says, what is there?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+<p><a id="sd-method"></a>Claude chose the rereadings by looking over the titles, overviews and headings of the public pages of this site and opening the text of the pages to connect to. It has not been confirmed that pjdhiro interprets every article this way.</p>
+</div></details><details class="sec" id="sources" open><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+
+
+<p><a id="sd-sources"></a>All were checked by reading the text of the public PDFs, which are in Japanese except for Cook-Greuter (2013). Unless noted otherwise, page numbers are the running numbers of the PDF.</p>
+<ul>
+<li>Digital Agency (デジタル庁) (2026), 『デジタル・ガバメント推進標準ガイドライン』 (Standard Guidelines for Promoting Digital Government), DS-100 (revised June 2026). Names of the twelve articles, pp.49–50 (printed page numbers). <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/54d8725e/20260715_resources_standard_guidelines_guideline_01.pdf">Official PDF</a></li>
+<li>Digital Agency (2026), 『デジタル・ガバメント推進標準ガイドライン解説書』 (Commentary on the Standard Guidelines for Promoting Digital Government), DS-110 (revised 2026-06-12). Section on the 12 principles, pp.97–98. <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/50952dae/20260715_resources_standard_guidelines_guideline_03.pdf">Official PDF</a></li>
+<li>Digital Agency (2026), 『デジタル・ガバメント推進標準ガイドライン実践ガイドブック』 (Practical Guidebook to the Standard Guidelines for Promoting Digital Government), DS-120 (revised 2026-06-12). Chapter on planning services and operations, pp.131–183. Pages for each article: Article 1, pp.138–143; Article 2, pp.146–153; Article 3, pp.143–145 and 168; Article 4, pp.166–167; Article 5, pp.174–175; Article 6, pp.175–176; Article 7, p.167; Article 8, pp.176–177; Article 9, pp.173–174; Article 10, pp.178–180; Article 11, p.178; Article 12, pp.174–176. Handover, p.128. <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/0af5ce68/20260715_resources_standard_guidelines_guideline_05.pdf">Official PDF</a></li>
+<li>Decision of the Minister for Digital Transformation (2021), 『情報システムの整備及び管理の基本的な方針』 (Basic Policy on the Development and Management of Information Systems) (24 December 2021). The walls in people's awareness, and the explanation of each article, pp.7–8. <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/06ecbaa1-128e-4435-856d-591adb3369ea/20211224_development_management_02.pdf">Official PDF</a></li>
+<li>Cabinet decision (2020), 『デジタル・ガバメント実行計画』 (Digital Government Execution Plan) (25 December 2020). Section 2.1, 「『サービス設計 12 箇条』に基づくサービスデザイン思考の導入・展開」 (Introducing and spreading service design thinking based on the "12 Principles of Service Design"). <a href="https://web.archive.org/web/2022/https://cio.go.jp/sites/default/files/uploads/documents/2020_dg_all.pdf">Wayback record</a></li>
+<li>Cook-Greuter, S. R. (2013) <em>Nine Levels of Increasing Embrace in Ego Development</em>. The basis of the tables of how remarks sound, for each article. Page numbers are those printed in the paper and are shown in the tables. <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Copy at Wayback</a></li>
+<li>Cabinet Secretariat, National Strategy Office of Information and Communications Technology (内閣官房 情報通信技術（IT）総合戦略室) (2018), 『サービスデザイン実践ガイドブック（β版）』 (Practical Guidebook of Service Design, beta version) (19 March 2018). Explanation of each article, pp.9–12; diagram of how the articles relate, p.13. <a href="https://web.archive.org/web/20191216130637/https://cio.go.jp/sites/default/files/uploads/documents/guidebook_servicedesign.pdf">Wayback record</a></li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="what-is-service-design-12-en.html">What Are the 12 Principles of Service Design?</a> ・
+                <a href="service-design-12-1.html" hreflang="ja">Putting Article 1 of the 12 Principles of Service Design into Practice (in Japanese)</a> ・
+                <a href="guide-ds120-en.html">Finding Pages on This Site from the Digital Agency DS-120</a> ・
+                <a href="requirements-help-en.html">Connecting the Standards of Requirements Definition to This Site</a> ・
+                <a href="method-design-en.html">Designing How a Project Proceeds — Which Management Method to Take</a> ・
+                <a href="design-rules.html" hreflang="ja">Contents: The Method of Project Design (in Japanese)</a> ・
+                <a href="service-design-12.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

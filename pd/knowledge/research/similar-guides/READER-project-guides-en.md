@@ -99,7 +99,7 @@ The side of the mind is written about in other guides too. Which guide writes wh
 
 Which guide to consult for procedures and templates is gathered in "[Choosing by what you are looking for](#pg-choose)".
 
-For standards of requirements definition, "[Connecting the Standards of Requirements Definition to This Site](requirements-help-en.html)" (under construction) lines up where each standard connects. For the Digital Agency's 12 principles of service design, "[Connecting the 12 Principles of Service Design to This Site](service-design-12.html)" (in Japanese) (under construction) lines up where each principle connects.
+For standards of requirements definition, "[Connecting the Standards of Requirements Definition to This Site](requirements-help-en.html)" (under construction) lines up where each standard connects. For the Digital Agency's 12 principles of service design, "[Connecting the 12 Principles of Service Design to This Site](service-design-12-en.html)" (under construction) lines up where each principle connects.
 
 The proposal for putting together a way of proceeding from the descriptions of developmental stages has not been checked for its effect.
 

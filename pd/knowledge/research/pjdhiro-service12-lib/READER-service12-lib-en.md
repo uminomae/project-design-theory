@@ -91,7 +91,7 @@ date: 2027-01-01
 
 They were taken out of the steps of “[Putting Article 1 of the 12 Principles of Service Design into Practice](service-design-12-1.html)” (in Japanese) and “[Putting Article 2 of the 12 Principles of Service Design into Practice](service-design-12-2.html)” (in Japanese). The way they were taken out and the text are Claude's proposal, and they have not been tried in an actual workplace.
 
-The content of the twelve articles is in “[What Are the 12 Principles of Service Design?](what-is-service-design-12-en.html)”, and a reading of them in the words of this site is in “[Connecting the 12 Principles of Service Design to This Site](service-design-12.html)” (in Japanese).
+The content of the twelve articles is in “[What Are the 12 Principles of Service Design?](what-is-service-design-12-en.html)”, and a reading of them in the words of this site is in “[Connecting the 12 Principles of Service Design to This Site](service-design-12-en.html)”.
 
 ## Sources
 
