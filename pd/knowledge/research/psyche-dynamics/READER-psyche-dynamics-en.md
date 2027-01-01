@@ -266,7 +266,7 @@ Going back is not described only as failure. Klein writes that, in young childre
 
 There are two ways of shifting to the same place: adding to the driving forces, and reducing the restraining ones. Lewin held that, even when the place reached is the same, tension is relatively high in the first case and relatively low in the second (1947, reprint p. 217). He was writing about the pace of work in a factory; applying it to the mind is this page's reading.
 
-What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages.html)" (in Japanese). The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
+What loosens a defense is described in "[What are psychological defense mechanisms?](defense-mechanisms.html)" (in Japanese), and going back to an earlier stage in adulthood in "[the stages of ego development](developmental-stages-en.html)". The "earlier stage" Freud speaks of, however, is a stage in the development of the sexual drive (libido). It uses a different yardstick from the stages of ego development.
 
 ### What are the factors, and which page does each lead to?
 
@@ -281,7 +281,7 @@ What loosens a defense is described in "[What are psychological defense mechanis
 | Defenses | Falling silent. Changing the subject | [Psychological defense mechanisms](defense-mechanisms.html) (in Japanese) |
 | How they face each other | Wanting to say it, yet unable to | [Conflict](conflict-en.html) |
 | The side one is not aware of | Not knowing oneself why one fell silent | [The unconscious](unconscious-en.html) |
-| Going back to an earlier stage | Shrinking like a child who has been scolded | [The stages of ego development](developmental-stages.html) (in Japanese) |
+| Going back to an earlier stage | Shrinking like a child who has been scolded | [The stages of ego development](developmental-stages-en.html) |
 
 </div>
 
@@ -407,7 +407,7 @@ The five factors of pressure, fear, grip, tolerance and support are the terms of
 
 </div>
 
-All but one of these are in the chapters of "[People Side of Current State Analysis](psyche-asis-en.html)". What draws one in was added from "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)"; it is looked at in "[What Is Falling?](falling.html)" (in Japanese), the differences in what fear tries to protect in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)".
+All but one of these are in the chapters of "[People Side of Current State Analysis](psyche-asis-en.html)". What draws one in was added from "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)"; it is looked at in "[What Is Falling?](falling-en.html)", the differences in what fear tries to protect in "[the kinds of fear](protected-holes-en.html)", and the two signals in "[the signals of survival and trust](survival-trust-signals-en.html)".
 
 The chapter on looking at the dynamics lines up three dynamics, according to what is used as factors. The two columns on the left are taken from that chapter. The right-hand column is Claude's reading.
 

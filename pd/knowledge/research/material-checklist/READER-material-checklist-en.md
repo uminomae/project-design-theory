@@ -56,7 +56,7 @@ For each of the ten viewpoints, one of the five marks below is given.
 
 </div>
 
-The elements of the Fundamental Competencies for Working Persons are placed in A. B, E and F are looked at with regard to the elements placed in A. For example, if A is flexibility, one looks at whether the definition of flexibility is explained and whether situations for using flexibility are shown. The names of the twelve elements of the Fundamental Competencies for Working Persons are in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese), and the definitions are in the table of the interim report ("From which documents" below).
+The elements of the Fundamental Competencies for Working Persons are placed in A. B, E and F are looked at with regard to the elements placed in A. For example, if flexibility is the element placed in A, one looks at whether the definition of flexibility is explained and whether situations for using flexibility are shown. The names of the twelve elements of the Fundamental Competencies for Working Persons are in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese), and the definitions are in the table of the interim report ("From which documents" below).
 
 ## About this evaluation (why, what, who, when, from which documents, how they were changed, the order in which things were decided)
 
@@ -66,9 +66,9 @@ How this evaluation was decided is set down here so that it can be traced later.
 
 <details><summary>Why — is it suitable as teaching material for training the Fundamental Competencies for Working Persons?</summary>
 
-pjdhiro wants to show that this site is useful to people in working life today. As the first yardstick for that, the Fundamental Competencies for Working Persons (社会人基礎力) of the Ministry of Economy, Trade and Industry were chosen.
+pjdhiro wants to show that this site is useful to people in working life today. As the first yardstick for that, the Fundamental Competencies for Working Persons (社会人基礎力) of the Ministry of Economy, Trade and Industry were chosen by pjdhiro.
 
-The Fundamental Competencies for Working Persons are a framework of the basic abilities needed for working with a variety of people in the workplace and the local community (three competencies and twelve competency elements). Whether they have grown is evaluated by looking at a person's actions. They cannot be used as they are to evaluate a page. Nor can this site confirm whether the people who read it have grown. So it was decided to look at the pages as supplementary teaching material. The question is the following one.
+The Fundamental Competencies for Working Persons are a framework of the basic abilities needed for working with a variety of people in the workplace and the local community (three competencies and twelve competency elements). Whether a person's competencies have grown is evaluated by looking at that person's actions. The framework cannot be used as it is to evaluate a page. Nor can this site confirm whether the competencies of the people who read it have grown. So it was decided to look at the pages as supplementary teaching material. The question is the following one.
 
 <strong>pjdhiro's question (translated by Claude):</strong> "Is it suitable as teaching material for training the Fundamental Competencies for Working Persons?"
 
@@ -76,7 +76,7 @@ The Fundamental Competencies for Working Persons are a framework of the basic ab
 
 <details><summary>What, who, when — what is looked at is the content, and two give the marks</summary>
 
-- **What**: the content of the pages. Whether the people who read them have grown, or found them useful, is not looked at.
+- **What**: the content of the pages. Whether the competencies of the people who read them have grown, or whether they found the pages useful, is not looked at.
 - **Who**: two, the AI that wrote the page (Claude) and a separately appointed reviewer (an AI), give marks independently. The reviewer is handed only the viewpoints, the meanings of the marks and the page, and is not shown the marks given by the writing side. For each mark, the supporting sentence or the reason is recorded. Where the two marks differ, both are kept. pjdhiro decides whether to adopt the marks.
 - **When**: the checklist was made on November 28, 2026. Applying it to pages is still to come.
 
@@ -124,8 +124,8 @@ Articles made for school subjects and for course benefits cannot be applied to t
 | Authorization standards, Chapter 3: conditions for each subject | Left out | There are no subjects |
 | Benefit designation standards 2-1-I(1)(i): "education and training that is for hobbies or general culture" is not eligible. The guidelines explain this as "that which has little connection with an occupation and that which is difficult to make use of in an occupation" | Changed (E) | It is an article for narrowing what the benefits cover, but whether something can be put to use at work is needed for seeing whether it is teaching material for training the Fundamental Competencies for Working Persons, so it was made a viewpoint |
 | Benefit designation standards 2-1-I(1)(ii): "education and training at an introductory or basic level" is not eligible | Left out | It is an article for narrowing what the benefits cover, not a viewpoint on how good or bad teaching material is. Supplementary teaching material may be at an introductory level |
-| Benefit designation standards 2-1-I(1)(iii): in general education and training, preparation for licenses, qualifications and examinations that are not generally recognized in society as evaluating vocational ability is not eligible | Left out | Qualifications are not made a goal |
-| Benefit designation standards 2-1-I(2)(ii): one of the two options for the goals of general education and training. Corresponding to (i) (acquiring a public vocational qualification, or a degree such as a master's or doctorate), "that in which the training goals are clear and the training effect can be measured objectively" | First half changed (A), second half left out | This site cannot confirm whether the people who read it have grown, so measurement of the effect was left out |
+| Benefit designation standards 2-1-I(1)(iii): in general education and training, preparation for the examinations of licenses, qualifications and certifications that are not generally recognized in society as evaluating vocational ability is not eligible | Left out | Qualifications are not made a goal |
+| Benefit designation standards 2-1-I(2)(ii): one of the two options for the goals of general education and training. Corresponding to (i) (acquiring a public vocational qualification, or a degree such as a master's or doctorate), "that in which the training goals are clear and the training effect can be measured objectively" | First half changed (A), second half left out | This site cannot confirm whether the competencies of the people who read it have grown, so measurement of the effect was left out |
 | Benefit designation standards 2-2-RO: "the content, the persons for whom it is intended, the goals and the standards for completion are made clear" | Changed (A) | A page has no completion, so the standards for completion were left out |
 | Benefit designation standards 2-4 and the guidelines, "Teaching materials": appropriate in light of content and cost. Textbooks and the like are those whose "content, level and intended range are suitable, and whose terms, notation and so on are easy to understand" | Slightly changed (I) | There is no cost, so that was left out and the rest was applied |
 | Regulations on programs for developing practical vocational ability, Article 2-1: "to define concretely and clearly, and make public, the types of occupation intended and the abilities that can be acquired" | Changed (A) | The types of occupation were replaced with people in working life in general, and the abilities that can be acquired were made the elements of the Fundamental Competencies for Working Persons. This is where those competencies are tied in |
@@ -137,7 +137,7 @@ Articles made for school subjects and for course benefits cannot be applied to t
 
 </div>
 
-The way △ and × are separated is also this site's rereading. The original marks separate whether it was known to be necessary (△) or was not known (×). Teaching material has no "being known", so they were separated by whether this site's records list it as an issue.
+The way △ and × are separated is also this site's rereading. The original marks separate whether the one being diagnosed knew it to be necessary (△) or did not know (×). Teaching material does not itself know anything, so the two were separated by whether this site's records list it as an issue.
 
 </details>
 
@@ -148,8 +148,8 @@ The way △ and × are separated is also this site's rereading. The original mar
 | Date | What was decided |
 |---|---|
 | 2026-11-27 | The first yardstick was set as whether the site is useful to people in working life today, and the Fundamental Competencies for Working Persons were chosen |
-| 2026-11-27 | With those competencies, whether the people who read have grown cannot be evaluated, so it was narrowed down to evaluation as supplementary teaching material |
-| 2026-11-28 | Once, whether a single page met three viewpoints (definition, examples of use, looking back) was tried, but this was thrown away. It was known before trying that the pages have no examples of use and no looking back. What should have been asked was not whether a page meets the standards, but what standards and marks would make evaluation possible |
+| 2026-11-27 | With this framework, whether the competencies of readers have grown cannot be evaluated, so it was narrowed down to evaluation as supplementary teaching material |
+| 2026-11-28 | Once, whether a single page met three viewpoints (definition, examples of the competency in action, reflection) was tried, but this was thrown away. It was known before trying that the pages have no examples of the competency in action and nothing for reflection. What should have been asked was not whether a page meets the standards, but what standards and marks would make evaluation possible |
 | 2026-11-28 | The question was set as "Is it suitable as teaching material for training the Fundamental Competencies for Working Persons?", and public standards for evaluating teaching material were read and compared |
 | 2026-11-28 | Three were settled on as the basis, the authorization standards for textbooks, the designation standards of the Education and Training Benefits, and the regulations on programs for developing practical vocational ability, and they were changed article by article |
 | 2026-11-28 | Five marks were settled on: four grades and "not applied". It was set out as a draft to work from |

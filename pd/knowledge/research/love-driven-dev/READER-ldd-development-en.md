@@ -17,7 +17,7 @@ date: 2026-12-23
 <p class="reader-lead"><span class="reader-lead__label">Question</span>The words "business development" suggest the act of intentionally starting a business and moving it along as one wishes. Does development really proceed that way?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>The sequence of envisioning, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. This page calls development the whole, including the processes not written in that sequence.</p>
+<p>The sequence of conceiving, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. This page calls development the whole, including the processes not written in that sequence.</p>
 </div>
 
 ## Lining up two kinds of "development" at three places
@@ -59,7 +59,7 @@ Lined up like this, "business development" may have the aspect of being a name f
 
 What Mintzberg and Waters followed were the strategies of organizations. The range pjdhiro points to with the word development is not limited to organizations; it extends to change within one person, to families, and to the movements of society.
 
-The sequence of envisioning, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. In the same time that sequence proceeds, processes not written in the sequence also proceed. Among them are things that have not yet happened: what will likely happen, and what may happen.
+The sequence of conceiving, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. In the same time that sequence proceeds, processes not written in the sequence also proceed. Among them are things that have not yet happened: what will likely happen, and what may happen.
 
 ## In Love-Driven Development, one also stands on the side of being developed
 
@@ -85,7 +85,7 @@ The "development" of this page places the driving source in what I want to call 
 |---|---|
 | What | Not limited to businesses and products. Organizations, the projects of life and family, and oneself too |
 | Who | One person, a group of people, or society. Even the people making something sometimes cannot tell whether they are making it or it is arising from what surrounds them |
-| When | Neither its beginning nor its end is settled as one. Since before the vision is put into words. Beneath envisioning, planning and executing while they go on. Also toward what will likely happen and what may happen |
+| When | Neither its beginning nor its end is settled as one. Since before the vision is put into words. Beneath conceiving, planning and executing while they go on. Also toward what will likely happen and what may happen |
 | Where | In the workplace, at home, in communities and society. Between people, and within oneself |
 | Why | The question is the driving source. "Love-Driven Development: What I Want to Call Love" answered that it may be what I want to call Love ([That is the driving source of projects](ldd-love-en.html#ldd-conclusion)) |
 | How | It may be moved along intentionally, or grow and change without intention. It proceeds by procedures that can be written in words and numbers. It also proceeds by what one does unconsciously, what is tacit, what is irrational, by feelings and motivation, and by readiness of mind. Force majeure and events not well understood also pile up. It also proceeds by dealing with what cannot be known ahead (dealing with uncertainty) |
@@ -108,11 +108,11 @@ The body receives signals, feelings move, relationships between people change, a
 
 <!--OPEN-->
 
-<a id="ldd-development-shadow"></a>The places that tend to spill out of the sequence of envisioning, planning and executing are looked at in three parts.
+<a id="ldd-development-shadow"></a>The places that tend to spill out of the sequence of conceiving, planning and executing are looked at in three parts.
 
 ### When does development begin, and when does it end?
 
-The sequence of envisioning, planning and executing can be given a beginning and an end. Setting deadlines and drawing divisions lets one check progress. But those divisions are cut out by people from what is happening and attached to it. Processes not written in the sequence begin before the divisions and continue after them.
+The sequence of conceiving, planning and executing can be given a beginning and an end. Setting deadlines and drawing divisions lets one check progress. But those divisions are cut out by people from what is happening and attached to it. Processes not written in the sequence begin before the divisions and continue after them.
 
 The beginning is in most cases seen afterward. As seen in "[What begins to move before a vision is put into words](ldd-concept-en.html#ldc-before)" of "Definition of Love-Driven Development", dots may connect looking back, as if preparation within one person had already begun. The field may fluctuate first, and one may start moving riding it.
 
@@ -134,7 +134,7 @@ For this stance, pjdhiro named one word to apply.
 
 <a id="ldd-taisho"></a><strong>pjdhiro's view (translated by Claude):</strong> On this, I think the word *taisho* (dealing with things) might be good. For now.
 
-Dealing with things is not directed only at what has already happened. pjdhiro sees envisioning as something done including not only what is happening but also what will likely happen and what may happen, and calls dealing with what has not yet happened dealing with uncertainty.
+Dealing with things is not directed only at what has already happened. pjdhiro sees conceiving as something done including not only what is happening but also what will likely happen and what may happen, and calls dealing with what has not yet happened dealing with uncertainty.
 
 ### In the projects of life and family too
 

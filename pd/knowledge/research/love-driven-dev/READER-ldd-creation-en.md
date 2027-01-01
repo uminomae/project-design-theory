@@ -18,7 +18,7 @@ This page is the chapter "What shape does creation take?" of Part 2 of the reade
 
 <!--OPEN-->
 
-pjdhiro says of the outcomes of design and envisioning, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "Exploring Creation", writes about that flow. Love-Driven Development uses this shape of creation as a basis, through the later chapters.
+pjdhiro says of the outcomes of design and conceiving, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "Exploring Creation", writes about that flow. Love-Driven Development uses this shape of creation as a basis, through the later chapters.
 
 ### <span class="toc-sec"></span>Creation proceeds through field, wave, edge, vortex and bundle
 

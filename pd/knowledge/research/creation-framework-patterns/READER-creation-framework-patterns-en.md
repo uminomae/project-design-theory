@@ -15,7 +15,7 @@ date: 2027-01-01
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>A design pattern gives a name to a pair: a design problem met again and again, and a way of solving it. Even if one remembers the names, the names do not tell which of them fits the trouble in front of one. How can one search for a pattern from the side of the trouble?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>A design pattern gives a name to a pair: a design problem met again and again, and a way of solving it. Even if one remembers the names, the names do not tell which of them fits the trouble in front of one. How can one search for a pattern by starting from the trouble?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>The Current State Analysis Framework for Creation is pjdhiro's framework of thinking, which looks at the movement by which things come into being with five words: field, wave, edge, vortex and bundle. Of these, the edge points to the border where different things meet and collide.</p>
@@ -36,7 +36,7 @@ date: 2027-01-01
 |---|---|---|
 | Field | A stable state, like the sea before waves rise | The form that is working now without trouble |
 | Wave | Differences arise in the field and rise as a sway | What has changed, or what one has come to want to change |
-| Edge | The border where different things meet and collide | What and what cannot give way, on both sides |
+| Edge | The border where different things meet and collide | Which two things are both non-negotiable |
 | Vortex | Rises as one whole. The two remain distinguishable, yet it is as if they were one | How the two work as one while both remain |
 | Bundle | A gathering that remains as a new form. It becomes the next field | What remains, and what trouble it seems likely to bring next |
 
@@ -64,7 +64,7 @@ Apply the five words, and set the two that collide side by side, as in "I want t
 
 There is one question to check.
 
-- Is it true of both that they cannot give way?
+- Are the two both really non-negotiable?
 
 ### 3. Look it up in the table — find a close row
 
@@ -93,7 +93,7 @@ There is one question to check.
 
 ### Why the edge is looked at first
 
-In <a href="https://www.artima.com/articles/how-to-use-design-patterns">an article of 2005</a>, Gamma recommends not putting patterns in from the start, but using them once the problem has become clear. The order of looking at the edge first points in the same direction as this recommendation.
+In <a href="https://www.artima.com/articles/how-to-use-design-patterns">an article of 2005</a>, Gamma recommends not putting patterns in from the start, but using them once the problem has started to become clear. The order of looking at the edge first points in the same direction as this recommendation.
 
 ### An example from a program — changing the payment company
 
@@ -131,8 +131,8 @@ A form that does not get that far is to rewrite the documents as one short bookl
 
 | What collides with what (edge) | Pattern | How the two become one while both remain (vortex) |
 |---|---|---|
-| The parts that form a set should match, but which set to use should not be fixed in advance | Abstract Factory | With a single opening for making them, the whole set of parts can be swapped |
-| The procedure of assembly should stay the same, but the result should vary | Builder | Things of different shapes come out of one procedure |
+| The parts that form a set should match, but which set to use should not be fixed in advance | Abstract Factory | The interface for making them stays one and the same, while the whole set of parts can be swapped |
+| The procedure of assembly should stay the same, but the result should vary | Builder | Things of different forms come out of one procedure |
 | Things are made within a common flow, but what to make cannot be decided there | Factory Method | The flow is placed above and the judgment of what to make below, and they move as one continuous whole |
 | The same thing is wanted, but with small changes | Prototype | A sample is copied, and the copy is altered |
 | It should be usable from anywhere, but having two would be a problem | Singleton | Only one is made, and everyone uses it (hard to match with the vortex; see the note after the tables) |
@@ -163,15 +163,15 @@ A form that does not get that far is to rewrite the documents as one short bookl
 |---|---|---|
 | Something is to be requested, but the side that requests does not know who can take it on | Chain of Responsibility | The request is passed along in order, and stops at the one who can take it on |
 | The side that requests and the side that carries out should not be directly connected | Command | The request becomes a thing of its own, and can be stored up or recorded between the two |
-| The short sentences people write and the procedure that runs a machine differ in form | Interpreter | A grammar is set, and the written sentences are read and run as they are |
+| The short sentences people write and the procedure that runs a machine differ in form | Interpreter | A grammar is set, and the sentences are interpreted and run just as they were written |
 | The things inside should be seen in order, but how the inside is made should not be shown | Iterator | The role of going through is placed separately, and things are received in order without knowing how the inside is made |
-| They need to exchange with one another, but connecting them directly gets tangled | Mediator | Each stays separate, and the exchanges are gathered in one go-between |
+| They need to interact with one another, but if they are connected directly, they get tangled | Mediator | Each stays separate, and the interactions are gathered in one go-between |
 | An earlier state should be restored, but the state inside should not be shown | Memento | The state is handed over for keeping without showing what is inside, and restored later |
-| When one changes, the others should be brought in line, but they should not step into one another's content | Observer | The fact of the change is announced, and each adjusts by itself |
+| When one changes, the others should be brought in line, but none of them should reach into the inner workings of the others | Observer | The fact of the change is announced, and each adjusts by itself |
 | It is one and the same thing, but its behavior differs with its state | State | The behavior is divided state by state, and from outside it is still used as one thing |
 | The purpose is the same, but the way of doing it should be replaceable | Strategy | The way of doing it is made into a part, and swapped while the side that uses it stays as it is |
 | The skeleton of the procedure does not change, but some steps differ from case to case | Template Method | Gaps are left in the skeleton, and the lower level fills in only the steps that differ |
-| New operations should keep being added, but how the elements are made should not be changed | Visitor | The operations are gathered separately, and go around the elements to do their work |
+| New operations should keep being added, but how the elements are made should not be changed | Visitor | The operations are gathered separately, and visit each element in turn to do their work |
 
 </div>
 
@@ -192,11 +192,11 @@ A form that does not get that far is to rewrite the documents as one short bookl
 
 <div class="tablefit cols-3 ks-stack">
 
-| Pattern it looks like | How it can be used in design | To be added |
+| Pattern it looks like | How it can be used in design | Notes |
 |---|---|---|
 | Facade | One can begin looking at intricate things with the five words as an entrance | It is not a typical example of Facade. It is a view that one might try using it that way |
 | State | The question one asks can be changed according to which stage things appear to be in now | What a State diagram can draw is the side on which the stages look like steps taken one after another. The five stages also look as if they happen at the same time |
-| Composite | Both the whole of a design and its parts can be looked at with the same five words | The range looked at at one time is settled as one |
+| Composite | Both the whole of a design and its parts can be looked at with the same five words | Settle on a single range to look at each time |
 | Template Method | The skeleton of the procedure is fixed, and the content is filled in for each design | The five words do not always appear in order |
 
 </div>
@@ -207,7 +207,7 @@ A form that does not get that far is to rewrite the documents as one short bookl
 
 - Can an edge be written for every pattern because this way of seeing suits design? Or is it because any trouble at all can be written as an edge?
 - Even when the sentence of the edge is the same, the pattern that fits sometimes differs. What separates them?
-- Besides the 23, are there patterns to be found from the side of organizing information?
+- Besides the 23, are there patterns to be found by starting from the organizing of information?
 
 ## About this page
 

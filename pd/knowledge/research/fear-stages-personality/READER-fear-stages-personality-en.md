@@ -53,7 +53,7 @@ Assumptions are premises that this page adopts without checking. To each is adde
 #### Fear is used broadly, and left vague
 
 - **What is set down**: fear is not defined anew as an emotion. Something like a weak place that the mind unconsciously tries to protect (a hole one wants to protect) is provisionally called fear. The dread and the anxiety that well up near a hole are not melted into one word. The distinction is kept, and both are treated as things that happen around fear.
-- **Where it came from**: the provisional definition in "[What Are the Kinds of Fear?](protected-holes.html#ph-definition)" (in Japanese) (this site's way of putting it). The view that separates dread from anxiety is in Shinya Nitta's way of writing, that anxiety is one typical case of dissociation and dread one typical case of defense (Claude's translation; the original is in Japanese), and can be read in "[What Is Anxiety](anxiety.html#守りがはがれると何が出てくるのか)" (in Japanese).
+- **Where it came from**: the provisional definition in "[What Are the Kinds of Fear?](protected-holes-en.html#ph-definition)" (this site's way of putting it). The view that separates dread from anxiety is in Shinya Nitta's way of writing, that anxiety is one typical case of dissociation and dread one typical case of defense (Claude's translation; the original is in Japanese), and can be read in "[What Is Anxiety](anxiety.html#守りがはがれると何が出てくるのか)" (in Japanese).
 - **When it would be seen to have missed**: when it is found that the line of dread and the line of anxiety are connected with stages and types in entirely different ways. In that case, bundling them in one word would be seen as the source of the mix-up, and the words would be separated.
 
 #### The image that likens the mind to the sea is taken as a foothold
@@ -65,7 +65,7 @@ Assumptions are premises that this page adopts without checking. To each is adde
 #### The stages of development and Riso's Levels of Development are treated as different yardsticks
 
 - **What is set down**: the stages of development (Cook-Greuter and others) are an ordering of the complexity of making meaning, that is, of what one can look at as an object. The Levels of Development (Riso and Hudson) are steps of health within one type. Both use the word "development", but they are not laid over each other as one yardstick.
-- **Where it came from**: the way the two original sources are written (Cook-Greuter 2013, and the explanation of the Enneagram Institute), and the table in "[What Are the Kinds of Fear?](protected-holes.html#自我の発達段階と発達のレベルリソはどこが違うか)" (in Japanese) that writes the two separately.
+- **Where it came from**: the way the two original sources are written (Cook-Greuter 2013, and the explanation of the Enneagram Institute), and the table in "[What Are the Kinds of Fear?](protected-holes-en.html#where-do-stages-of-ego-development-and-levels-of-development-riso-differ)" that writes the two separately.
 - **When it would be seen to have missed**: when the two are measured in the same people and found to move almost identically. In the search made for this page, no study was found that measured the two in the same people and compared them.
 
 #### The names of types and disorders are read as names for what shows prominently, not as kinds of people or diagnoses
@@ -130,7 +130,7 @@ Hypotheses are views about the connections that have not yet been checked. Those
 
 #### The two multiply together, as if the stage were the size of a vessel and the level the health inside the vessel
 
-- **Where it came from**: Claude's proposal (the reading tried in "[What Are the Kinds of Fear?](protected-holes.html#発達の段階と性格は恐れでどうつながるか)" (in Japanese)). It was put together from the way Cook-Greuter writes, that as ego development goes on, more mature defenses are seen to be used, but that maladjustment and pathology can occur at any stage.
+- **Where it came from**: Claude's proposal (the reading tried in "[What Are the Kinds of Fear?](protected-holes-en.html#how-are-the-stages-of-development-and-personality-connected-by-fear)"). It was put together from the way Cook-Greuter writes, that as ego development goes on, more mature defenses are seen to be used, but that maladjustment and pathology can occur at any stage.
 - **When it would be seen to have missed**: when it is found that the two fall into a single line, with people at later stages also being at higher levels. In that case, the premise of treating the stages of development and Riso's Levels of Development as different yardsticks would also be fixed.
 
 <details><summary>Sources</summary>
@@ -187,7 +187,7 @@ The theories of stages write in detail, stage by stage, about what looks like a 
 Views that cross two of the four are on the following three pages. This page takes those three as a foothold, and connects them by fear.
 
 - **Stages of development × defense**: "[Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea](stages-defense-en.html)". The image that likens the mind to the sea, and the view that the first step enters through the classification of personality disorders. The kinds of holes one wants to protect are counted anew from the fears of the four views, in the conclusion of Part 2 of this page. The question of whether the same holes are there at every stage is also checked on this page.
-- **Types of personality × heaviness of protection**: "[What Are the Kinds of Fear?](protected-holes.html)" (in Japanese). The definition of the kinds of fear, the difference between the stages of ego development and Riso's Levels of Development, and the sketch that crosses types with levels.
+- **Types of personality × heaviness of protection**: "[What Are the Kinds of Fear?](protected-holes-en.html)". The definition of the kinds of fear, the difference between the stages of ego development and Riso's Levels of Development, and the sketch that crosses types with levels.
 - **Types of personality × personality disorders**: the whole of "What Is the Enneagram?". The root fear of each type, the research that has examined whether types and disorders resemble each other, and Riso's Levels of Development.
 
 ## How does fear look in the stages of development?

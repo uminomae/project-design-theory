@@ -113,7 +113,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 情報処理 | Information processing |  | 208 | 278 |  | 10 |  |  | end | 0.85 |  |  |
 | 思考とは↗ | Thinking↗ | reader/thinking.html | 208 | 291 |  | 10 |  |  | end |  |  |  |
 | 欠損駆動思考（ks）↗ | Lack-driven thinking (ks)↗ | ks/ | 208 | 304 |  | 10 |  |  | end |  |  |  |
-| 心の状態で誤解される言葉の目次↗ | How words are misread by state of mind↗ | reader/mind-state-words.html | 208 | 317 |  | 10 |  |  | end |  |  |  |
+| 心の状態で誤解される言葉の目次↗ | Words misread by state↗ | reader/mind-state-words.html | 208 | 317 |  | 10 |  |  | end |  |  |  |
 | 感情処理とは↗ | Emotional processing↗ | reader/emotional-processing.html | 334 | 278 |  | 10 |  |  |  |  |  |  |
 | 不安とは↗ | Anxiety↗ | reader/anxiety.html | 334 | 291 |  | 10 |  |  |  |  |  |  |
 | 心理的防衛機制とは↗ | Defense mechanisms↗ | reader/defense-mechanisms.html | 334 | 304 |  | 10 |  |  |  |  |  |  |
@@ -126,12 +126,12 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 作業 | Work |  | 650 | 551 |  | 12 | 11 | 700 | middle |  |  | work |
 | 現状を分析する | Analyze |  | 650 | 338 |  | 12 | 11 | 700 | middle |  |  | analyze |
-| 構想する | Envision |  | 650 | 392 |  | 12 | 11 | 700 | middle |  |  | envision |
+| 構想する | Conceive |  | 650 | 392 |  | 12 | 11 | 700 | middle |  |  | envision |
 | 設計する | Design |  | 650 | 446 |  | 12 | 11 | 700 | middle |  |  | design |
 | 実行する | Execute |  | 650 | 500 |  | 12 | 11 | 700 | middle |  |  | execute |
 | 入れ子<br>（フローで、フローを直す） | Nesting: the flow<br>improves the flow |  | 658 | 523 |  | 9 |  |  | middle | 0.85 |  |  |
 | フィードバック・<br>改善 | Feedback /<br>improvement |  | 591 | 474 |  | 9 |  |  | end |  |  |  |
-| 構想とは↗ | Envisioning↗ | reader/kousou.html | 590 | 414 |  | 10 |  |  | end |  |  |  |
+| 構想とは↗ | Conceiving↗ | reader/kousou.html | 590 | 414 |  | 10 |  |  | end |  |  |  |
 | デザインとは↗ | Design↗ | reader/design.html | 590 | 428 |  | 10 |  |  | end |  |  |  |
 | 入力 | Input |  | 745 | 176 |  | 11 |  | 600 | middle |  |  |  |
 | 要求 | Request |  | 656 | 215 |  | 11 |  |  |  |  |  | request |
@@ -141,14 +141,14 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | アウトプット | Outputs |  | 761 | 478 |  | 9 |  |  | middle | 0.85 |  | outputs |
 | アウトカム | Outcomes |  | 761 | 490 |  | 9 |  |  | middle | 0.85 |  | outcome |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 650 | 580 |  | 9 |  |  | middle |  |  |  |
-| 経営学と金融の目次↗ | `Management science and finance↗` | reader/shelf-org.html | 650 | 595 |  | 10 |  |  | middle |  |  |  |
+| 経営学と金融の目次↗ | `Management studies and finance↗` | reader/shelf-org.html | 650 | 595 |  | 10 |  |  | middle |  |  |  |
 | プロジェクトマネジメントとは↗ | Project management↗ | reader/project-management.html | 650 | 610 |  | 10 |  |  | middle |  |  |  |
 
 ### 環境
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 鍵 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 外部・<br>環境 | External /<br>environment |  | 828 | 64 |  | 13 | 9 | 700 | middle |  |  | env |
+| 外部・<br>環境 | External /<br>environment |  | 828 | 64 |  | 13 | 8 | 700 | middle |  |  | env |
 
 ### 環境の側の見方（駆動源のそば・環境の枠のそば）
 

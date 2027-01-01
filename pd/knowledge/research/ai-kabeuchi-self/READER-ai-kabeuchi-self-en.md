@@ -258,7 +258,7 @@ For example, when you pass this page's URL or manuscript to Claude or ChatGPT an
 - When you want to put your own ways of judging or thinking into words through dialogue with an AI
 - When you are unsure how to treat what an AI wrote about you
 
-#### Do not round it into one
+#### Do not merge them into one
 
 - This is one case. Do not average it, and do not read it as a procedure that fits everyone or as a recommended method
 - Do not use it as a diagnosis or a procedure for judging people

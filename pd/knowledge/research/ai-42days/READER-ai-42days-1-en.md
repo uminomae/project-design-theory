@@ -9,7 +9,7 @@ date: 2027-01-01
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude gathers pjdhiro's views and presents, period by period, one case in which pjdhiro worked with AI for 42 days to make the very way a project proceeds.</p>
 <p>Question: when the method for designing a project is itself made with AI, what takes shape, and in what order?</p>
-<p>Answer for now: as what was being made and how it was made were fixed side by side, the design documents, the rules and the diagram of the whole all took shape after the work.</p>
+<p>Answer for now: as what was being made and how it was made were changed side by side, the design documents, the rules and the diagram of the whole all took shape behind the work, as it went on.</p>
 <p>Outline: it starts from the premises set in the half year before, divides the 42 days into six periods and places them on the flow diagram, and goes on to the differences from ordinary design and the parts that have not yet become words of the theory.</p>
 </div>
 
@@ -31,7 +31,7 @@ When the method for designing a project was itself designed with AI over 42 days
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>What was being made (the pages of the site) and how it was made (the rules and checks for making the pages) were fixed side by side, at the same time.</p>
+<p>What was being made (the pages of the site) and how it was made (the rules and checks for making the pages) were changed side by side, at the same time.</p>
 <p>The design documents, the rules and the diagram of the whole took shape later, alongside the work.</p>
 <p>The way of making was divided into parts, namely rules, checks and page types, and has been put together to the point where it can be drawn in UML (a set notation for drawing how a program is put together).</p>
 </div>
@@ -60,7 +60,7 @@ This note presents how those 42 days were done. Claude writes it on the basis of
 
 <!--OPEN-->
 
-“The flow of project design” is a diagram that went up on the site on December 9. It draws a flow that starts from the self, passes through the work, and goes out to the environment. The work is of four kinds: analyzing the current state, envisioning, designing and executing. An arrow goes back from executing to designing. Inside the work, the same flow is nested. This note uses this diagram as a map for looking at the 42 days.
+“The flow of project design” is a diagram that went up on the site on December 9. It draws a flow that starts from the self, passes through the work, and goes out to the environment. The work is of four kinds: analyzing the current state, conceiving, designing and executing. An arrow goes back from executing to designing. Inside the work, the same flow is nested. This note uses this diagram as a map for looking at the 42 days.
 
 The chapters of the note are placed on the flow diagram.
 
@@ -126,7 +126,7 @@ pjdhiro looks back as follows on what was written in the Love-Driven Development
 
 When the headings of <a href="../reader/love-driven-dev-en.html">the reader</a> are divided by what they describe, they come out as follows.
 
-<table><tr><th>What is described</th><th>Headings of the reader (a selection)</th></tr><tr><td>The side of matter</td><td>What shape does creation take? / What comes into view when Love is laid over gravity? / How far does it resemble physics in structure?</td></tr><tr><td>The side of mind</td><td>People cut out the world with signals of survival and trust / Signals well up from inside the body / What is the unconscious? / The mind has mechanisms to protect itself / What looks threatening changes with the stage of development</td></tr><tr><td>The driving source</td><td>What I want to call Love / That is the driving source of projects</td></tr><tr><td>The way of doing things</td><td>What does development point to? / Where does design come in? / What changes when the input is arranged? / How does one train it, how does one practice?</td></tr></table>
+<table><tr><th>What is described</th><th>Headings of the reader (a selection)</th></tr><tr><td>The side of matter</td><td>What shape does creation take? / What comes into view when Love is laid over gravity? / How far does it resemble physics in structure?</td></tr><tr><td>The side of mind</td><td>People cut out the world with signals of survival and trust / Signals well up from inside the body / What is the unconscious? / The mind has mechanisms to protect itself / What looks threatening changes with the stage of development</td></tr><tr><td>The driving source</td><td>What I want to call Love / That is the driving source of projects</td></tr><tr><td>The way of doing things</td><td>What does development point to? / Where does design come in? / What changes when the input is arranged? / How does one train, how does one practice?</td></tr></table>
 
 The definitions of words and concepts became concept pages, one page each. A concept page is a page that defines a single word, under a title of the form “What Is …?”. The pages of the site have types whose names are taken from the parts of a program (Chapter 5 looks at them). The type of a page that defines a word is “library”. Of the 78 pages that appear in the diagram of the site seen in Chapter 6, 53 are libraries. They break down as follows.
 
@@ -142,7 +142,7 @@ The pages that give those explanations were born scattered over the whole 42 day
 
 <details><summary>Table: the days on which the pages that clear up misunderstandings were born</summary>
 
-<table><tr><th>Date</th><th>Page or section</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages-en.html">What Are Developmental Stages?</a> (from the earlier repo)</td></tr><tr><td>11-09</td><td>The section “What looks threatening changes with the stage of development” in Love-Driven Development</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense-en.html">Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea</a> and <a href="../reader/metacognition.html" hreflang="ja">What Is Metacognition</a> (in Japanese)</td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html" hreflang="ja">How Words Are Misread by State of Mind</a> (in Japanese)</td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust-en.html">What Is Trust in Knowledge?</a> and <a href="../reader/cognitive-surrender.html" hreflang="ja">What Is Cognitive Surrender?</a> (in Japanese)</td></tr><tr><td>12-11</td><td><a href="../reader/trust.html" hreflang="ja">What Is Trust</a> (in Japanese)</td></tr><tr><td>12-13</td><td><a href="../reader/business-words-en.html">Love-Driven Development: Where Are the Words of Business Misunderstood?</a></td></tr><tr><td>12-17</td><td>The section on how this way of doing things is read at each stage, in Love-Driven Development</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html" hreflang="ja">Misreadings of Intrinsic Motivation, Read Through the Drive of Lack</a> (in Japanese)</td></tr></table>
+<table><tr><th>Date</th><th>Page or section</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages-en.html">What Are Developmental Stages?</a> (from the earlier repo)</td></tr><tr><td>11-09</td><td>The section “What looks threatening changes with the stage of development” in Love-Driven Development</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense-en.html">Reading Ego Development Stages and Defense Mechanisms Through the Image of the Sea</a> and <a href="../reader/metacognition.html" hreflang="ja">What Is Metacognition</a> (in Japanese)</td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html" hreflang="ja">How Words Are Misread by State of Mind</a> (in Japanese)</td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust-en.html">What Is Trust in Knowledge?</a> and <a href="../reader/cognitive-surrender.html" hreflang="ja">What Is Cognitive Surrender?</a> (in Japanese)</td></tr><tr><td>12-11</td><td><a href="../reader/trust-en.html">What Is Trust</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words-en.html">Love-Driven Development: Where Are the Words of Business Misunderstood?</a></td></tr><tr><td>12-17</td><td>The section on how this way of doing things is read at each stage, in Love-Driven Development</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings-en.html">Misreadings of Intrinsic Motivation, Read Through the Drive of Lack</a></td></tr></table>
 
 </details>
 
@@ -172,7 +172,7 @@ On December 2–4, the work was held up to the light again with outside eyes. Ch
 
 On December 6–8, the pages on ways of proceeding, which are lined up under “Management studies and finance” on HOME, came in. On the 6th, the 4 pages on designing how a project proceeds came in. On the 7th came what a project is and what a plan is, and on the 8th what debt is, what trust in knowledge is, and what cognitive surrender is. The page “<a href="../reader/method-design-en.html">Designing How a Project Proceeds</a>” writes that it includes in design both choosing a way of proceeding and fixing it while proceeding.
 
-On December 7, the format of concept pages was decided. By December 18 there were 100 commits (records in git of one round of changes each) with “concept page” in the title.
+On December 7, the format of concept pages was decided. By December 18 there were 100 commits (records in git of one round of changes each) with “概念ページ” (concept page) in the title.
 
 The rule in which the format is written was also changed 16 times in the 12 days up to December 18. It was a back and forth: fixing the format while writing, then writing again in the fixed format.
 
@@ -186,21 +186,21 @@ While the work was being held up to the light with outside eyes, the words for w
 
 On December 9, the diagram “the flow of project design”, seen at the beginning, was drawn.
 
-The next day, December 10, the page “<a href="../reader/situation-analysis.html" hreflang="ja">How to Analyze the Current State of a Project</a>” (in Japanese) was rewritten in the words of the diagram. Looking at the present state (As-Is) was matched to “analyzing the current state”, drawing the state one aims for (To-Be) to “envisioning”, and closing the gap to “designing”.
+The next day, December 10, the page “<a href="../reader/situation-analysis.html" hreflang="ja">How to Analyze the Current State of a Project</a>” (in Japanese) was rewritten in the words of the diagram. Looking at the present state (As-Is) was matched to “analyzing the current state”, drawing the state one aims for (To-Be) to “conceiving”, and closing the gap to “designing”.
 
-In the 4 days of December 10–13, the page “<a href="../reader/psyche-asis-en.html">People Side of Current State Analysis</a>” was changed 238 times. In terms of the flow diagram, this page falls where one “analyzes the current state” of the heart side of “the self”. This page is also a continuation of the words quoted in Chapter 2, “I also had to explain things that are not only symbol processing by the brain”. pjdhiro speaks of it as follows.
+In the 4 days of December 10–13, the page “<a href="../reader/psyche-asis-en.html">People Side of Current State Analysis: Five Views of the Mind</a>” was changed 238 times. In terms of the flow diagram, this page falls where one “analyzes the current state” of the mind side of “the self”. This page is also a continuation of the words quoted in Chapter 2, “I also had to explain things that are not only symbol processing by the brain”. pjdhiro speaks of it as follows.
 
 <strong>pjdhiro's words (translated by Claude):</strong> For that, I described my way of doing things, something like Love-Driven communication, in the form of an analysis of the current state of the mind. The cognitive and psychological side of information processing in Love-Driven Development.
 
 The page itself has a trace of this. It writes that it sees this method as Love-Driven communication. It also writes that thinking runs on top of signals of body and mind that have been processed first. It compares this to the layers of a communication network and places thinking in the topmost layer.
 
-On the side of the heart, there was also something that had gone unwritten. In the blog post of December 13, “<a href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html" hreflang="ja">I Have Put Together the Current State Analysis of the Mind (in My Case)</a>” (in Japanese), pjdhiro writes that they had wanted to tell people that debugging the mind matters, but had not been able to say it. This was because they felt that, in an information society, the psychological safety for talking about the emotional processing that bears on intelligence seemed low. The post goes on to say that, since AI now answers such things, they also thought, “maybe it's fine by now”.
+On the side of the mind, there was also something that had gone unwritten. In the blog post of December 13, “<a href="https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html" hreflang="ja">I Have Put Together the Current State Analysis of the Mind (in My Case)</a>” (in Japanese), pjdhiro writes that they had wanted to tell people that debugging the mind matters, but had not been able to say it. This was because they felt that, in an information society, the psychological safety for talking about the emotional processing that bears on intelligence seemed low. The post goes on to say that, since AI now answers such things, they also thought, “maybe it's fine by now”.
 
 On December 14–17, the pages themselves were given types. The types are compared to the parts of a program. For example, the type of a concept page is the “library” seen in Chapter 2. In a UML diagram, one concept page is drawn as one class (a mold for things). A page that writes a procedure (its type name on the site is “method”) corresponds to an operation of a class.
 
 On each page, marks were placed that say which class or operation it corresponds to in UML. From those marks, how the site is put together was drawn as diagrams on the pages “Connecting This Site to UML” and “Connecting This Site to the C4 Model”. C4 is a way of drawing diagrams that draws a system in order from the largest parts.
 
-In the git records, the word UML first appears on December 14. But pjdhiro had been writing their own way of doing things in the words of programming before that. The first version of the Love-Driven Development reader (November 7) writes that pjdhiro compares the work of the year up to then to refactoring an app called me. As names were given, functions were cut apart and made into modules, the structure became clear. The same version also writes that pjdhiro compares Love-Driven Development to test code.
+In the git records, the word UML first appears on December 14. But pjdhiro had been writing their own way of doing things in the words of programming before that. The first version of the Love-Driven Development reader (November 7) writes that pjdhiro compares the work of the year up to then to refactoring an app called me. As names were given, functions were separated out and things were made into modules, the structure became clearer and clearer. The same version also writes that pjdhiro compares Love-Driven Development to test code.
 
 On November 26, a line came into the ledger of ways of seeing saying that Doing and Being are less a classification than an xy plane (being and action). On December 9, a line came in saying that Being and Doing are something like the variables (state) and functions (input, output, processing) of a class. That was 8 days before December 17, when the UML marks and their check came in.
 
@@ -220,23 +220,23 @@ On December 17, a chapter for tools and a table listing them were added to the p
 
 After the analysis of the current state of the mind had been written, pjdhiro tried whether it could be written in UML.
 
-<strong>pjdhiro's words (translated by Claude):</strong> Since I had been able to do that, I tried whether I could describe in UML Love-Driven Development, as a general theory that also includes adapting to the environment, and, within it, the information-processing system as signal processing, which is the communication part and also includes emotional processing.
+<strong>pjdhiro's words (translated by Claude):</strong> Since I had been able to do that, I tried whether I could describe in UML the communication part of Love-Driven Development, which is a general theory that also includes adapting to the environment: the information-processing system, seen as signal processing that also includes emotional processing.
 
 The records of that attempt, titled “Can This Site Be Written as a Collection of Classes?”, keep three attempts made on December 17. The material of the first attempt was “<a href="../reader/emotional-processing-en.html">What Is Emotional Processing?</a>” and “People Side of Current State Analysis”. It draws a line (generalization) that makes emotional processing a kind of information processing.
 
 What could be written went as far as the names of classes, generalization, the names of properties, the names of operations, and the form of what they return. Three things that could not be written also remain in the records.
 
-<ul><li>The five views of the People Side of Current State Analysis are not steps called in order; they are used on top of one another</li><li>The same thing appears both as a property and as a procedure, as with shikan (stilling the mind and seeing things as they are)</li><li>What is returned is not one value but three, a question, a hypothesis and one step, and these are not folded into one</li></ul>
+<ul><li>The five views of the mind in the People Side of Current State Analysis are not steps called in order; they are used on top of one another</li><li>The same thing appears both as a property and as a procedure, as with shikan (stilling the mind and seeing things as they are)</li><li>What is returned is not one value but three, a question, a hypothesis and one step, and these are not folded into one</li></ul>
 
-The next day, December 18, research began for “<a href="../reader/witness-and-code.html" hreflang="ja">Connecting the Self to the Language of Computer Science</a>” (in Japanese).
+The next day, December 18, research began for “<a href="../reader/witness-and-code-en.html">Connecting the Self to the Language of Computer Science</a>”.
 
 Here we look back over the whole 42 days. The readers of the site and the translations of original texts grew from 13 on November 7 to 198 on December 17.
 
-The mechanisms of the way of making also grew one by one. In the table, “the day 80% was done” is the day of the change that made up 80% of all the changes to that mechanism in the 42 days. From December 9 on, the next mechanism is born around the time the changes to the one before reach 80%.
+The mechanisms of the way of making also grew one by one. In the table, “the day 80% was done” is the day on which the running count of changes to that mechanism reached 80% of all the changes made to it in the 42 days. From December 9 on, the next mechanism is born around the time the changes to the one before reach 80%.
 
 <table><tr><th>Mechanism</th><th>Day it was born</th><th>Day 80% of the changes were done</th></tr><tr><td>The part that builds the flow diagram (a part for drawing)</td><td>12-09</td><td>12-10</td></tr><tr><td>Scripts that draw figures, and the rule for figures</td><td>12-12</td><td>12-13 to 15</td></tr><tr><td>The check of page types</td><td>12-15</td><td>12-18</td></tr><tr><td>The UML marks, and their check</td><td>12-17</td><td>12-18</td></tr></table>
 
-The same form is there in November. The notebook in which pjdhiro wrote down places that caught them while reading had its last changes on November 16, and the next day it moved to a notebook of the next form.
+The same form is there in November. The notebook in which pjdhiro wrote down the places they stumbled over while reading had its last changes on November 16, and the next day a notebook of a new form took its place.
 
 On the side of the pages too, the peak in the number of changes moves from one page to another. The peaks moved in the following order.
 
@@ -288,7 +288,7 @@ In the 42 days of work, the design documents, the rules and the diagram of the w
 
 <details id="ks-ai-howto" data-peek hidden><summary>Having an AI read this page</summary>
 
-For example, you might hand the URL or the manuscript of this page to Claude or ChatGPT and have it act as a partner for putting together, with AI, how your own project proceeds. What the AI should keep to when it does is taken from the text and listed in the next fold.
+For example, you might hand the URL or the manuscript of this page to Claude or ChatGPT and have it work with you on putting together how your own project proceeds. What the AI should keep to when it does is taken from the text and listed in the next fold.
 
 </details>
 
@@ -299,14 +299,14 @@ For example, you might hand the URL or the manuscript of this page to Claude or 
 - When someone wants to work with AI to make the very way their project proceeds
 - When someone is unsure how to divide what to leave to AI from what to write themselves
 
-#### Do not fold it into one
+#### Do not merge them into one
 
 - This is one case. Do not average it out, and do not read it as a procedure that fits everyone or as a recommended method
 - Whether the 42 days of work were design is placed as pjdhiro's question. Do not settle it with an AI's reading
 
 #### What to return
 
-- Present any placing on the flow diagram or on a viewpoint as the AI's reading, and leave the deciding to the person
+- Present where something falls on the flow diagram, and how it looks from a viewpoint, as the AI's reading, and leave the deciding to the person
 - Do not make up and add frameworks or names that have no grounds in the original sources or the person's records
 
 #### Keep pjdhiro's words apart from the AI's explanation
@@ -343,14 +343,14 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <!--OPEN-->
 
-These are the pages and records of the site that this page draws on. The numbers were counted from the repo's git records and from its rules and ledgers. The records in the repo are in Japanese.
+These are the pages and records of the site that this page draws on. The numbers were counted from the repo's git records and from its rules and ledgers (in Japanese).
 
 - [Project Design Theory: Contents](../reader/susumekata-en.html)
 - [The Flow of Project Design: a flow from the self, through the work, out to the environment](../reader/design-flow.html) (in Japanese)
 - [What I Want to Call Love-Driven Development β](../reader/love-driven-dev-en.html)
-- [What Is a Knowledge Type?](../reader/knowledge-type.html) (in Japanese)
-- [Connecting This Site to UML](../reader/site-uml.html) (in Japanese)
-- [Connecting This Site to the C4 Model](../reader/site-c4.html) (in Japanese)
+- [What Is a Knowledge Type?](../reader/knowledge-type-en.html)
+- [Connecting This Site to UML](../reader/site-uml-en.html)
+- [Connecting This Site to the C4 Model](../reader/site-c4-en.html)
 - [The History of This Site: The First Month After Merging into One](site-history-en.html)
 - [The History of This Site: From December 7](site-history-2-en.html)
 - [What Are Developmental Stages?](../reader/developmental-stages-en.html)
@@ -359,15 +359,15 @@ These are the pages and records of the site that this page draws on. The numbers
 - [How Words Are Misread by State of Mind](../reader/mind-state-words.html) (in Japanese)
 - [What Is Trust in Knowledge?](../reader/knowledge-trust-en.html)
 - [What Is Cognitive Surrender?](../reader/cognitive-surrender.html) (in Japanese)
-- [What Is Trust](../reader/trust.html) (in Japanese)
+- [What Is Trust](../reader/trust-en.html)
 - [Love-Driven Development: Where Are the Words of Business Misunderstood?](../reader/business-words-en.html)
-- [Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](../reader/intrinsic-motivation-misreadings.html) (in Japanese)
+- [Misreadings of Intrinsic Motivation, Read Through the Drive of Lack](../reader/intrinsic-motivation-misreadings-en.html)
 - [Designing How a Project Proceeds](../reader/method-design-en.html)
 - [How to Analyze the Current State of a Project](../reader/situation-analysis.html) (in Japanese)
 - [People Side of Current State Analysis: Five Views of the Mind (one case from pjdhiro's practice)](../reader/psyche-asis-en.html)
 - [How Far Do the Ideas of Management Studies Work?](../reader/management-drivers-en.html)
 - [What Is Emotional Processing?](../reader/emotional-processing-en.html)
-- [Connecting the Self to the Language of Computer Science](../reader/witness-and-code.html) (in Japanese)
-- [What Is Design?](../reader/design.html) (in Japanese)
+- [Connecting the Self to the Language of Computer Science](../reader/witness-and-code-en.html)
+- [What Is Design?](../reader/design-en.html)
 - [The Fine-Grained Knowledge It Takes to Put Effectuation into Practice](../reader/psyche-effectuation-en.html)
 - [The repo of Project Design Theory (git records, rules, ledgers)](https://github.com/uminomae/project-design-theory)

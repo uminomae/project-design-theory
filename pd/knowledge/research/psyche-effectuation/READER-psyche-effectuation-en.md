@@ -237,7 +237,7 @@ Effectuation gives the names of things to use as clues when deciding, but the pa
 - Do not return the rows of the tables as steps that must all be done. Some people succeed without knowing them, and some fail even though they know them
 - The column "What to ask books and experts" is an explanation that has not been checked against primary sources. When using it, check it against primary sources in that field or with an expert
 
-#### Do not round it into one
+#### Do not merge them into one
 
 - Do not write the names of the five metaphors as words of the papers. The place where the names appear together as a set is effectuation.org
 

@@ -164,7 +164,7 @@ Sources: [Bryde, Unterhitzenberger and Joby (2018)](https://doi.org/10.1016/j.ij
 
 When reading a situation, the frameworks of analysis of management studies (7S, the BCG matrix and so on) may come to mind. Within the range consulted, the original sources of the frameworks set out where in a situation to look. Only one paper had tested by experiment the effect of using one, and its result was that <a href="method-frameworks-en.html#mf-bcg" data-peek-remote>the group shown the BCG matrix chose the less profitable option more often than the group not shown it</a>. The idea of using the frameworks as tools for checking what has been overlooked is on the next page.
 
-A page for a closer look: “<a href="method-frameworks-en.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (in Japanese; it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
+A page for a closer look: “<a href="method-frameworks-en.html">When and How to Use the Analytical Frameworks of Management Studies</a>” (it lines up separately the original sources of the frameworks and the papers that tested them, and sets out how to use them as tools for checking)
 
 A page that lines up methods for analyzing the current state (SWOT, PESTEL, 7S and others), divided into those that look at the environment, input, organization, people's minds, work and output, and those that set things against each other: “<a href="situation-analysis.html">Contents: Analyzing the Current State of a Project</a>” (in Japanese)
 

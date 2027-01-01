@@ -18,9 +18,9 @@ date: 2027-01-01
 <p class="reader-lead"><span class="reader-lead__label">Question</span>People whose words and ways of seeing differ gather in a project. Sometimes one also wants to borrow knowledge from another field. To connect them without rewriting either side, what should be designed?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a <a href="design-patterns.html" hreflang="ja">design pattern</a> (in Japanese) called Adapter.</p>
+<p>In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a <a href="design-patterns-en.html">design pattern</a> called Adapter.</p>
 <p>In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that writes what the words of one side correspond to on the other side.</p>
-<p>Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of <a href="blind-men-elephant.html" hreflang="ja">the blind men and the elephant</a> (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of <a href="structural-similarity.html" hreflang="ja">structural similarity</a> (in Japanese). If it is neither, the table cannot be made.</p>
+<p>Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of <a href="blind-men-elephant.html" hreflang="ja">the blind men and the elephant</a> (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of <a href="structural-similarity-en.html">structural similarity</a>. If it is neither, the table cannot be made.</p>
 <p>Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through.</p>
 </div>
 
@@ -41,7 +41,7 @@ In the thinking of Adapter, both sides are left as they are, and one thing is pl
 <tr><td>It converts just as was decided</td><td>People read it and use it. The answer reached through the connection is a guess until it is checked</td></tr>
 </tbody></table></div></div>
 
-Project design takes as its object not only the content of a project but also the design of the very way it proceeds ("[The Frame of Project Design](theory-frame.html)", in Japanese). Deciding whom to connect with whom, and by what, is part of designing how things proceed. Adapter is one of the patterns that can be used for that design.
+Project design takes as its object not only the content of a project but also the design of the very way it proceeds ("[The Frame of Project Design](theory-frame-en.html)"). Deciding whom to connect with whom, and by what, is part of designing how things proceed. Adapter is one of the patterns that can be used for that design.
 
 ## What is connecting the two sides?
 
@@ -51,7 +51,7 @@ Project design takes as its object not only the content of a project but also th
 
 **The blind men and the elephant: looking at the same thing from different places.** In this story about one elephant, the person who touched a leg says it is like a pillar, and the person who touched an ear says it is like a winnowing basket ("[The Blind Men and the Elephant](blind-men-elephant.html)", in Japanese). The answers differ, but there is one elephant. If the people of the shop and the people who make programs are talking about lunchtime at the same shop, it is this shape.
 
-**Structural similarity: separate things have the same shape.** What builds up in code and what remains in the mind are separate things. Even so, the course of events, in which gaps that were put off build up and come to the surface in situations of pressure, looks as if it overlaps ("[What Is Structural Similarity?](structural-similarity.html)", in Japanese). When one wants to borrow the knowledge of one field in another, it is this shape.
+**Structural similarity: separate things have the same shape.** What builds up in code and what remains in the mind are separate things. Even so, the course of events, in which gaps that were put off build up and come to the surface in situations of pressure, looks as if it overlaps ("[What Is Structural Similarity?](structural-similarity-en.html)"). When one wants to borrow the knowledge of one field in another, it is this shape.
 
 The two differ both in how they connect and in what the places that do not correspond mean.
 
@@ -62,7 +62,7 @@ The two differ both in how they connect and in what the places that do not corre
 <tr><td>What to check first</td><td>Whether they are really talking about the same thing</td><td>How far they overlap, and from where they differ</td></tr>
 </tbody></table></div></div>
 
-The two sometimes work together. The same example can sometimes be read as either shape ("[Examples that are hard to tell apart](structural-similarity.html#ss-hard-case)", in Japanese). If they are mistaken for each other, one may come to believe that separate things are the same thing, or go ahead separately although it is the same thing that is being talked about.
+The two sometimes work together. The same example can sometimes be read as either shape ("[Examples that are hard to tell apart](structural-similarity-en.html#ss-hard-case)"). If they are mistaken for each other, one may come to believe that separate things are the same thing, or go ahead separately although it is the same thing that is being talked about.
 
 Why Adapter can do without rewriting either side can also be explained from here. In the shape of the blind men and the elephant, the words of each side speak of one side of the thing. In the shape of structural similarity, the words of each side are about its own thing. In either case, there is no need to decide that the words of one are right and to correct the other.
 
@@ -182,7 +182,7 @@ Matching this to the roles in Adapter is this page's reading. The content of the
 
 Carlile holds that when a boundary where interests differ is dealt with by transferring knowledge, disagreement and rigidity arise. It may be better, before making a table, to talk over which side lets go of what.
 
-When fear is at work, too, a table alone may have difficulty reaching people. In that case, "[Say First What Will Not Be Lost](loss-first.html)" (in Japanese) comes first.
+When fear is at work, too, a table alone may have difficulty reaching people. In that case, "[Say First What Will Not Be Lost](loss-first-en.html)" comes first.
 
 ## Examples within this site
 
@@ -190,11 +190,11 @@ When fear is at work, too, a table alone may have difficulty reaching people. In
 
 On this site there are pages that connect arguments from other fields by a shape they share. They are examples of connecting not person and person but knowledge and knowledge.
 
-- [The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes.html) (in Japanese): connects arguments whose words differ with a table of the same course of events
-- [Thinking About Structural Similarity from the Fundamental Theorem of Algebra](fundamental-theorem-of-algebra-analogy.html) (in Japanese): provisionally matches the characters of mathematics to the question of driving sources. It also lists [the places that do not correspond](fundamental-theorem-of-algebra-analogy.html#当たらない所) (in Japanese)
+- [The Shape of Debt Across Code, Management, Mind and Comprehension](debt-shapes-en.html): connects arguments whose words differ with a table of the same course of events
+- [Thinking About Structural Similarity from the Fundamental Theorem of Algebra](fundamental-theorem-of-algebra-analogy-en.html): provisionally matches the characters of mathematics to the question of driving sources. It also lists [the places that do not correspond](fundamental-theorem-of-algebra-analogy-en.html#where-it-does-not-apply)
 - [Mintzberg's Schools, Seen Through Driving Sources and the Flow of Creation](mintzberg-schools-en.html): connects an outside argument to the angles of this site
 
-Where Adapter and the other patterns are found on this site is in "[Connecting This Site to Design Patterns](site-design-patterns.html)" (in Japanese).
+Where Adapter and the other patterns are found on this site is in "[Connecting This Site to Design Patterns](site-design-patterns-en.html)".
 
 ## How is this way of working read at different stages?
 
@@ -225,8 +225,8 @@ These pages explain the two ways of seeing that connect the two sides, and the w
 <a class="reader-linkcard glow-link" href="blind-men-elephant.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">The Blind Men and the Elephant (in Japanese)</span><span class="reader-linkcard__sub">People who have touched separate places of one object hold different answers.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/blind-men-elephant.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="structural-similarity.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Structural Similarity? (in Japanese)</span><span class="reader-linkcard__sub">Between separate things, the way the parts are connected looks as if it overlaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity.html</span></span>
+<a class="reader-linkcard glow-link" href="structural-similarity-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Structural Similarity?</span><span class="reader-linkcard__sub">Between separate things, the way the parts are connected looks as if it overlaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/structural-similarity-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="analogy.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Analogy? (in Japanese)</span><span class="reader-linkcard__sub">How research has spoken of the working that overlays relations between things far apart.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/analogy.html</span></span>
@@ -237,7 +237,7 @@ These pages explain the two ways of seeing that connect the two sides, and the w
 
 <!--OPEN-->
 
-This page was written by Claude at pjdhiro's request (2026-12-24). The five steps, the example of the restaurant and the table of how the page is read at each stage were made by Claude, and there is as yet no record of trying them in a real project. The example of the museum and the three boundaries were checked against the text of the originals on their respective concept pages. The history and bibliography of design patterns are in "[What Is a Design Pattern?](design-patterns.html)" (in Japanese). Claude is responsible for the text.
+This page was written by Claude at pjdhiro's request (2026-12-24). The five steps, the example of the restaurant and the table of how the page is read at each stage were made by Claude, and there is as yet no record of trying them in a real project. The example of the museum and the three boundaries were checked against the text of the originals on their respective concept pages. The history and bibliography of design patterns are in "[What Is a Design Pattern?](design-patterns-en.html)". Claude is responsible for the text.
 
 <details><summary>Sources</summary>
 

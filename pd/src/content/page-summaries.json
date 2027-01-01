@@ -51,7 +51,7 @@
      },
      {
       "label": "Current answer",
-      "text": "What was being made (the pages of the site) and how it was made (the rules and checks for making the pages) were fixed side by side, at the same time. The design documents, the rules and the diagram of the whole took shape later, alongside the work. The way of making was divided into parts, namely rules, checks and page types, and has been put together to the point where it can be drawn in UML (a set notation for drawing how a program is put together)."
+      "text": "What was being made (the pages of the site) and how it was made (the rules and checks for making the pages) were changed side by side, at the same time. The design documents, the rules and the diagram of the whole took shape later, alongside the work. The way of making was divided into parts, namely rules, checks and page types, and has been put together to the point where it can be drawn in UML (a set notation for drawing how a program is put together)."
      },
      {
       "label": "Note",
@@ -89,7 +89,7 @@
      },
      {
       "label": "Current answer",
-      "text": "AI has weak points: it reads things in an average way, its predictions miss, and it repeats the same errors. The site's notes on AI collaboration write about six ways in which those weak points were turned to use. Comprehension debt was handled by having pjdhiro write the core of the theory themselves and leaving the periphery to AI. When the session records are counted, it can be read that Claude's recommendations mostly went through in writing, in checking against things, and in gathering errors into types and fixing them. In deciding what to take as the scope, how to put it together and where to place it, pjdhiro's judgment often diverged."
+      "text": "AI has weak points, such as reading things in an average way, missing in its predictions, and repeating the same errors. The site's notes on AI collaboration write about six ways in which those weak points were turned to use. Comprehension debt was handled by having pjdhiro write the core of the theory themselves and leaving the periphery to AI. When the session records are counted, it can be read that Claude's recommendations were mostly accepted in the work of writing, of checking against sources and records, and of gathering errors into types and fixing them. In deciding what to take as the scope, how to put it together and where to place it, pjdhiro's judgment often diverged."
      },
      {
       "label": "Note",
@@ -127,7 +127,7 @@
      },
      {
       "label": "Current answer",
-      "text": "When the theory's claims were held against the trail of the 42 days, no claim failed. But many of the claims were written while looking at this work, so it is a test that is hard to fail. When what was made in git is set down onto the flow diagram and other viewpoints are layered on it, the trail shows what is made and how it is made being fixed at the same time, while the way of doing things was divided into parts and carried to the point where it can be drawn as diagrams."
+      "text": "When the theory's claims were held against the trail of the 42 days, no claim failed. But many of the claims were written while looking at this work, so it is a test that is hard to fail. When what was made in git is set down onto the flow diagram and other viewpoints are layered on it, a trail can be seen: while what is made and how it is made were changed at the same time, the way of doing things was divided into parts and carried to the point where it can be drawn as diagrams."
      },
      {
       "label": "Note",
@@ -465,7 +465,7 @@
     "title": "The History of This Site: The First Month After Merging into One",
     "overview": [
      {
-      "text": "This site began on November 7, 2026, when a site that had been divided into four was merged into one."
+      "text": "This site began on November 7, 2026, when four separate sites were merged into one."
      },
      {
       "text": "This page briefly follows the first month of work from then to December 6, through events and numbers. The main writer was Claude Opus 5.5, and the pages of readers and of translations of original texts grew from 13 to 133."
@@ -1596,7 +1596,7 @@
     "overview": [
      {
       "label": "Question",
-      "text": "A design pattern gives a name to a pair: a design problem met again and again, and a way of solving it. Even if one remembers the names, the names do not tell which of them fits the trouble in front of one. How can one search for a pattern from the side of the trouble?"
+      "text": "A design pattern gives a name to a pair: a design problem met again and again, and a way of solving it. Even if one remembers the names, the names do not tell which of them fits the trouble in front of one. How can one search for a pattern by starting from the trouble?"
      },
      {
       "label": "Current answer",
@@ -4001,7 +4001,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The sequence of envisioning, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. This page calls development the whole, including the processes not written in that sequence."
+      "text": "The sequence of conceiving, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. This page calls development the whole, including the processes not written in that sequence."
      }
     ]
    }
@@ -4859,7 +4859,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The original sources of the frameworks this page checked settle which parts of an organization, its performance or its market to look at. Among those checked, only one paper tested by experiment the effect of using a framework, and its result was in the direction of misleading judgment. The others were the way an original source checked itself, a test of a theory's predictions, a trial of a procedure, a meta-analysis of the link between principles and performance, and a review citing criticisms. So this page sets out the following idea: use frameworks, before deciding the way of proceeding and while proceeding, to check whether anything has been overlooked in reading the situation, and confirm the conclusions with the conditions written in the papers on methods and with how things are in the place itself. No paper that tested this way of using them has been found yet."
+      "text": "The original sources of the frameworks this page checked settle which parts of an organization, its performance or its market to look at. Among those checked, only one paper tested by experiment the effect of using a framework, and its result was in the direction of misleading judgment. The others were the check that an original source itself offers, a test of a theory's predictions, a trial of a procedure, a meta-analysis of the link between principles and performance, and a review citing criticisms. So this page sets out the following idea: use frameworks, before deciding the way of proceeding and while proceeding, to check whether anything has been overlooked in reading the situation, and confirm the conclusions with the conditions written in the papers on methods and with how things are in the place itself. No paper that tested this way of using them has been found yet."
      }
     ]
    }
@@ -5482,7 +5482,7 @@
      },
      {
       "label": "Current answer",
-      "text": "In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a design pattern (in Japanese) called Adapter. In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that writes what the words of one side correspond to on the other side. Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of the blind men and the elephant (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of structural similarity (in Japanese). If it is neither, the table cannot be made. Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through."
+      "text": "In software design there is a way of putting one part between things whose interfaces do not match, so that both can be used as they are. It is a design pattern called Adapter. In a project, a table of correspondence can be placed as what corresponds to this part. It is a table that writes what the words of one side correspond to on the other side. Two ways of seeing support the table. If the two sides are looking at one and the same thing from different places, it is the shape of the blind men and the elephant (in Japanese). If the way things are connected looks as if it overlaps between separate things, it is the shape of structural similarity. If it is neither, the table cannot be made. Even when the two are connected, the answer that comes out is not necessarily right. This way of working goes as far as listing the places that do not correspond, and checking by passing something small through."
      }
     ]
    }
@@ -6550,7 +6550,7 @@
     },
     {
      "label": "今の答え",
-     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 470 枚のうち 464 枚）。そのページだけの部品を持つのは 52 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
+     "text": "ページの本体（知識ベース）は、手元・GitHub Pages・読み手の LLM の三か所に置かれます。中身は、ページの種類ごとのまとまり（C4 の component）に分かれ、種類どうしがリンクで頼り合います。ブラウザで動く部分（JavaScript）は、目次・検索の共通の部品まで数えれば、ほぼ全部のページが持ちます（数えた公開の HTML 485 枚のうち 479 枚）。そのページだけの部品を持つのは 52 枚です。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6562,7 +6562,7 @@
      },
      {
       "label": "Current answer",
-      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (464 of the 470 public HTML pages counted). 52 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
+      "text": "The body of the pages (the knowledge base) is placed in three locations: pjdhiro's own machine, GitHub Pages and the reader's LLM. Its content divides into groups by kind of page (read here as C4 components), and the kinds depend on one another through links. Almost every page loads JavaScript, which runs in the browser, if the shared parts for contents and search are counted too (479 of the 485 public HTML pages counted). 52 pages load parts beyond the shared ones. The four levels of C4 and the people who use the system were each applied to something on this site. The meaning of the words was widened in two places: where code is read as the text of a page, and where component is read as a kind of page (chapter \"Rereading: applying the C4 levels to this site\")."
      }
     ]
    }
@@ -6784,7 +6784,7 @@
     },
     {
      "label": "今の答え",
-     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 470 枚のうち 461 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
+     "text": "論の概念は、一つの概念を一つのクラスとして、概念ページごとに定義の図にしました。ページをまたぐ論の流れは、一枚の活動図にしました。 組み立ては、三つの面に分かれます。ファイルの面では、ほぼ全部のページが、正本の原稿から作られる、人が読む文書です（数えた公開の HTML 485 枚のうち 476 枚）。使われ方の面では、読み手と LLM が入口から読み、読み手は自分を測り、束から選びます。ページどうしの面では、読み物が概念ページの語を頼り、英語版や訳が元のページとつながります。 要素と印は UML 2.5.1 の標準のものを先に使い、このサイトが足した印は、図に使う «区別»・«つながり»・«読み» と、記述の種類だけです（章「読み替え：UML の要素と印を、このサイトに当てる」）。"
     }
    ],
    "en": {
@@ -6796,7 +6796,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (461 of the 470 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
+      "text": "Each concept of the theory was drawn as one class, in a figure of the definition on its concept page. The flow of the theory, which goes across pages, was made into one activity diagram. The structure divides into three faces: the site's files, how it is used, and how its pages connect with one another. As files, almost every page is a document that people read, made from a master source (476 of the 485 public HTML pages counted). In use, readers and LLMs read from the entrances, and readers measure themselves and choose from sets. As for how pages connect, the reading pages depend on the terms of concept pages, and English editions and translations are connected with the pages they come from. For elements and marks, the standard ones of UML 2.5.1 were used first, and the marks added by this site are only «区別» (distinction), «つながり» (connection) and «読み» (reading), used in the figures, and the kinds of statement (chapter \"Rereading: applying the elements and marks of UML to this site\")."
      }
     ]
    }

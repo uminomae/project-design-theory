@@ -112,7 +112,7 @@ Claude read the text of the eight papers and lined up, paper by paper, the words
 | 1996 (with Katsuhiro Umemoto and Dai Senoo) | Organizational intention ("The knowledge spiral is driven by organizational intention" p.210) |
 | 2000 (with Toyama and Konno) | Ba, and love, care, trust and commitment (p.25, p.28). Dialectic is taken as the key that leads knowledge creation |
 | 2003 (with Toyama) | Dialectic (the dualities of agent and structure, and of tacit and explicit knowledge, move it, p.9) |
-| 2005 (with Toyama) | Dreams and ideals ("envision different futures, which are based on their own dreams and ideals" p.420) |
+| 2005 (with Toyama) | Dreams and ideals ("conceive different futures, which are based on their own dreams and ideals" p.420) |
 | 2021 (with Takeuchi) | Practical wisdom, the beliefs and ideals of the founder (or successor), the common good |
 
 </div>

@@ -87,7 +87,7 @@ An example of actually lining up theories from many fields in this way is the "[
 
 <a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.
 
-<strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
+<strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not to prove a claim; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
@@ -269,7 +269,7 @@ For example, you might hand this page's URL or manuscript to Claude or ChatGPT a
 - When you gather theories from many fields and look for a common shape
 - When you handle an AI's answers across a range too wide to check in full
 
-#### Do not fold it into one
+#### Do not merge them into one
 
 - Do not derive a conclusion from one theory or one answer. Line up several sides
 - Do not push theories from different contexts into one average. Keep the differences between sides, and the directions in which they pull, as they are

@@ -890,14 +890,14 @@ export const TRANSLATIONS = {
     "toc.close": "Close",
     "section.overview.title": "What is project design",
     "overview.p1":
-      "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
+      "The work of conceiving, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of conceiving and caring for what lies ahead.",
     "overview.p2":
       'On this site, we set the frame with the objects, scope, and domain (see <a href="./reader/theory-frame-en.html" hreflang="en">the frame of project design</a>), and draw the movement within it in the figure of the flow of project design.',
     "overview.p3":
       "This site is for people interested in how to design the way a project is run: project designers, project managers, business owners, team leads, and researchers of methodology.",
     "overview.flow.title": "The flow of project design",
     /* figure-notes:en */
-    "overview.flow.cap": "The flow runs from the self (head, heart, and body) through the work (analyze, envision, design, execute) out to the external environment. Green labels are pages on this site; click to open them.",
+    "overview.flow.cap": "The flow runs from the self (head, heart, and body) through the work (analyze, conceive, design, execute) out to the external environment. Green labels are pages on this site; click to open them.",
     "overview.flow.readTitle": "How to read “The flow of project design”",
     "overview.flow.read1": "The driving source sits at the top. When it is Love, the whole is Love-Driven Dev.",
     "overview.flow.read2": "Circles and boxes are Being / state / resource. Arrows are Doing / behavior / change.",
@@ -921,7 +921,7 @@ export const TRANSLATIONS = {
     "repo.frame.href": "./reader/theory-frame-en.html",
     "repo.frameDesc": "Objects, scope and domain, and the principles of action, environmental adaptation and communication for looking at what we do: the frame of what project design covers",
     "section.doing.title": "What We Do - Doing",
-    "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for survival and trust (the two signals explored in What Is Consciousness) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
+    "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for survival and trust (the two signals explored in What Is Consciousness) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), conceiving and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
     "doing.communication.caseDesc":
       "Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.",
     "doing.creationFramework.desc": "A framework of pjdhiro's: five words (field, wave, edge, vortex, bundle) for looking at things, to grasp what is happening where right now",
@@ -991,7 +991,7 @@ export const TRANSLATIONS = {
     "log.waveVortex.q": "Is the universe made of \"things\" or of \"flows\"?",
     "log.waveVortex.a": "It checks how far physics and the history of ideas support the intuition that the universe is made of phenomena like vortices in the sea, keeping evidence, interpretation and conjecture apart.",
     "log.waveVortex.t": "Vortices between waves (Exploring Creation, in Japanese)",
-    "doing.sub.environment": "Management science and finance",
+    "doing.sub.environment": "Management studies and finance",
     "doing.sub.abilities": "Contents: Abilities",
     "doing.sub.abilities.href": "./reader/abilities-en.html",
     "doing.sub.emotional": "Movements of the mind",
@@ -1492,7 +1492,7 @@ export const TRANSLATIONS = {
     "howto.map.colTitle": "Page Title",
     "howto.map.colContent": "Content Overview",
     "howto.map.pd":
-      "Theory of project envisioning, design, and execution encompassing Falling, Being, and Doing",
+      "A theory of conceiving, designing and executing projects, encompassing Falling, Being, and Doing",
     "howto.map.cs.title": "Exploring Creation",
     "howto.map.cs":
       "What structure and process does something follow when it comes into being? An exploration that sets theories from many fields side by side and writes them in stages",

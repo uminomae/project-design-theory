@@ -16,8 +16,8 @@ date: 2027-01-01
 For those who were looking for the whole question of which management method to take, there is another page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="method-design.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds — Which Management Method to Take (in Japanese)</span><span class="reader-linkcard__sub">Looks over, as a general discussion, how to choose and how to put together a way of proceeding (a management method)</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
+<a class="reader-linkcard glow-link" href="method-design-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Designing How a Project Proceeds</span><span class="reader-linkcard__sub">Looks over, as a general discussion, how to choose and how to put together a way of proceeding (a management method)</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design-en.html</span></span>
 </a>
 </div>
 
@@ -26,7 +26,7 @@ For those who were looking for the whole question of which management method to 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>When reading the situation of a project, when and how should the analytical frameworks of management studies be used?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-The original sources of the frameworks this page checked settle which parts of an organization, its performance or its market to look at. Among those checked, only one paper tested by experiment the effect of using a framework, and its result was in the direction of misleading judgment. The others were the way an original source checked itself, a test of a theory's predictions, a trial of a procedure, a meta-analysis of the link between principles and performance, and a review citing criticisms. So this page sets out the following idea: use frameworks, before deciding the way of proceeding and while proceeding, to check whether anything has been overlooked in reading the situation, and confirm the conclusions with the conditions written in the papers on methods and with how things are in the place itself. No paper that tested this way of using them has been found yet.
+The original sources of the frameworks this page checked settle which parts of an organization, its performance or its market to look at. Among those checked, only one paper tested by experiment the effect of using a framework, and its result was in the direction of misleading judgment. The others were the check that an original source itself offers, a test of a theory's predictions, a trial of a procedure, a meta-analysis of the link between principles and performance, and a review citing criticisms. So this page sets out the following idea: use frameworks, before deciding the way of proceeding and while proceeding, to check whether anything has been overlooked in reading the situation, and confirm the conclusions with the conditions written in the papers on methods and with how things are in the place itself. No paper that tested this way of using them has been found yet.
 </div>
 
 <details><summary>Key points — definition of the term, this page's viewpoint, when this page expects them to be used</summary>
@@ -73,14 +73,14 @@ Sources: [Waterman, Peters and Phillips (1980)](https://doi.org/10.1016/0007-681
 
 <!--OPEN-->
 
-Papers testing whether using a framework raises results were looked for. Among those checked, only one, on the BCG matrix, tested by experiment the effect of using it. The others are the way an original source checked itself, a test of a theory's predictions, a trial of a procedure, a meta-analysis of the link between principles and performance, and a review citing criticisms.
+Papers testing whether using a framework raises results were looked for. Among those checked, only one, on the BCG matrix, tested by experiment the effect of using it. The others are the check that an original source itself offers, a test of a theory's predictions, a trial of a procedure, a meta-analysis of the link between principles and performance, and a review citing criticisms.
 
 <div id="mf-7s-check" data-peek-title="How the 7S was checked (Waterman and colleagues, 1980)">
-<p><b>How the original source checked itself</b>: the original source of the 7S writes that it was tried in teaching, in workshops and in solving problems in practice, and was of great help. The check the original source offers is its report of those trials (Waterman and colleagues, 1980, p.17).</p>
+<p><b>The check the original source offers</b>: the original source of the 7S writes that it was tried in teaching, in workshops and in solving problems in practice, and was of great help. The check the original source offers is its report of those trials (Waterman and colleagues, 1980, p.17).</p>
 </div>
 
 <div id="mf-bcg" data-peek-title="Experiments using the BCG matrix (Armstrong and Brodie, 1994)">
-<p><b>Experiments in which judgment was misled</b>: in a series of experiments, 1,015 people in total in six countries were asked to choose between investment proposals. In the main comparison, 64% of the group that was given an explanation of the BCG matrix chose the clearly less profitable proposal. In the control group, which was given no explanation of a method, 45% chose it too. Among those classed as having used the BCG matrix in their analysis, whichever group they had been assigned to, it was 87% (Armstrong and Brodie, 1994, p.73; Tables 1 and 2 on p.7 of the authors' version). The authors see that, even when it is used as an aid to diagnosis, the harm seems to exceed the benefit, and recommend not using matrix methods (p.11 of the authors' version).</p>
+<p><b>Experiments in which judgment was misled</b>: in a series of experiments, 1,015 people in total in six countries were asked to choose between investment proposals. In the main comparison, 64% of the group that was given an explanation of the BCG matrix chose the clearly less profitable proposal. In the control group, which was given no explanation of a method, 45% chose it too. Among those classed as having used the BCG matrix in their analysis, whichever group they had been assigned to, it was 87% (Armstrong and Brodie, 1994, p.73; Tables 1 and 2 on p.7 of the authors' version). The authors take the view that, even when it is used as an aid to diagnosis, the harm seems to exceed the benefit, and recommend not using matrix methods of this kind (p.11 of the authors' version).</p>
 </div>
 
 <div id="mf-pestel" data-peek-title="Criticism of PESTEL (Andersen, 2026)">
@@ -92,7 +92,7 @@ Papers testing whether using a framework raises results were looked for. Among t
 </div>
 
 <div id="mf-jtbd" data-peek-title="The procedure of Jobs-to-be-Done theory (Lucassen and colleagues, 2018)">
-<p><b>The procedure is not settled</b>: a paper that tried out a procedure for writing requirements from the things customers want to get done (jobs) writes that Jobs-to-be-Done theory is not one clear framework with settled tasks and products, but a collection of principles from which various ways of doing things have arisen (Lucassen and colleagues, 2018, p.240).</p>
+<p><b>The procedure is not settled</b>: a paper that tried out a procedure for writing requirements from the things customers want to get done (jobs) writes that Jobs-to-be-Done theory is not one clear framework with settled tasks and deliverables, but a collection of principles from which various ways of doing things have arisen (Lucassen and colleagues, 2018, p.240).</p>
 </div>
 
 <div id="mf-effectuation" data-peek-title="A meta-analysis of effectuation (Read and colleagues, 2009)">
@@ -114,16 +114,16 @@ Sources: [Armstrong and Brodie (1994)](https://doi.org/10.1016/0167-8116(94)9003
 From the papers so far, this page sets out when and how to use frameworks as follows.
 
 - **When**: when reading the situation, before deciding the way of proceeding. When checking that reading again, while proceeding.
-- **How**: use them to check whether anything has been overlooked. For each side that a framework called to mind, confirm it with the conditions of suitable settings written in the papers on methods, and with how things are in the place itself.
-- **What to be careful about**: do not take a framework's answer (the name of a quadrant, or the move it recommends) as the conclusion just as it is. In the experiments on the BCG matrix, more of the group given the explanation of it chose the less profitable proposal than of the group given no explanation of a method. Do not make filling in every item the purpose. As in the criticism of PESTEL, merely lining up factors does not decide which of them to give priority. The review of PESTEL recommends deciding criteria for priority, and introduces from the literature on strategy an idea of looking, for each factor, at the direction and strength of its influence (Andersen, 2026, p.5, p.12).
+- **How**: use them to check whether anything has been overlooked. For each side that a framework called to mind, check it against the conditions, written in the papers on methods, under which a method suits a setting, and against how things are in the place itself.
+- **What to be careful about**: do not take a framework's answer (the name of a quadrant, or the move it recommends) as the conclusion just as it is. In the experiments on the BCG matrix, the less profitable proposal was chosen by a larger share of the group given an explanation of it than of the group given no explanation of a method. Do not make filling in every item the purpose. As in the criticism of PESTEL, merely lining up factors does not decide which of them to give priority. The review of PESTEL recommends deciding criteria for priority, and introduces from the literature on strategy an idea of looking, for each factor, at the direction and strength of its influence (Andersen, 2026, p.5, p.12).
 
-If the frameworks checked on this page are matched with the sides of reading the situation in the general discussion, the result is, for example, as follows. The matching was set by this page.
+If the frameworks checked on this page are matched with the sides to look at when reading the situation, as given in the general discussion of management methods, the result is, for example, as follows. The matching was set by this page.
 
 <div class="tablefit cols-2">
 
 | Side to check | Framework to apply |
 |---|---|
-| The inside of the organization, and the side of the people | The seven of the 7S |
+| The inside of the organization, and the people side | The seven items of the 7S |
 | What to measure progress by | The four perspectives of the balanced scorecard |
 | The external environment and the market | The division of PESTEL, and the two names red oceans and blue oceans |
 | What the people involved (customers) are asking for | The things customers want to get done, from Jobs-to-be-Done theory |
@@ -133,4 +133,4 @@ If the frameworks checked on this page are matched with the sides of reading the
 ## Held questions
 
 - In reading the situation, which frameworks, when combined, reduce what is overlooked the most?
-- Are there papers that tested frameworks not at the level of a company's strategy but at the unit of how a project proceeds?
+- Are there papers that tested frameworks not at the level of a company's strategy but at the level of a project's way of proceeding?

@@ -217,7 +217,7 @@ If the center cannot be seen from oneself, seeing it means dividing the self tha
 
 *Shikan* is a Buddhist practice that pairs calming the mind with observing things as they are. pjdhiro likens it to the work of setting the mind to 0 and going to look at the 1 that has been set, and points with the mind at what wells up. The history of *shikan*, and pjdhiro's words on *shikan*, are gathered on the separate page "[What is shikan?](shikan.html)" (in Japanese).
 
-At the end of dividing, the layer changes. The I that envisions, plans and decides can be written in classical terms. When that I is divided, the observing I and the observed I can no longer be divided, and from there on it becomes a different sensation. What is felt beyond that, pjdhiro writes as follows.
+At the end of dividing, the layer changes. The I that conceives, plans and decides can be written in classical terms. When that I is divided, the observing I and the observed I can no longer be divided, and from there on it becomes a different sensation. What is felt beyond that, pjdhiro writes as follows.
 
 <strong>pjdhiro's image (translated by Claude):</strong> ……After only the one who observes and the one observed remain, rather than a sense of stability from the two fusing, what is close is a feeling of calm, as if the presence of a mother, connected by an umbilical cord to the top of the head of the I that can only look, brings stability. ……Boundlessness is the sense that what lies beyond cannot be seen. As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know. If you include the circulation of the nutrients and oxygen the mother takes in, what lies beyond is connected with the whole universe.
 
@@ -1784,7 +1784,7 @@ The body of this chapter has been moved to a separate page.
 - The situations pjdhiro names in that chapter: when the side that commissions a project looks at it; when one wants to process anxiety without relying on the defenses of haste or avoiding responsibility; when people interested in Zen or meditation meet it as a different viewpoint; when one does not want to be caught by one face of things in decision-making
 - The same chapter also says that it is not needed in every kind of work. It comes alive when the situation that one's way of working presupposes and the situation in front of one are out of step
 
-### Do not fold it into one
+### Do not merge them into one
 
 - Love is a word placed for now with two faces: the face of a force one feels drawn by, and the face of the nature of the field people are in. Both are only faces, and the page sets them beside other faces too ("[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)"). Do not lean toward one face
 - Out of care that the more clearly something is expressed, the more it is misunderstood one-sidedly, the page places its words and hypotheses not as what I want to call Love itself, but as a finger pointing at it ([the finger and the moon](ldd-concept-en.html#ldd-finger))

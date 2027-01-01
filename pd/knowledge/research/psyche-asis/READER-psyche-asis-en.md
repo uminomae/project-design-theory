@@ -72,12 +72,12 @@ What goes on the As-Is side is a guess, written as a guess. It does not settle w
 This page deals with looking at the current state of a person's mind. In <a href="design-flow.html">the flow of project design</a> (in Japanese), this corresponds to Analyze.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-views" data-zoom data-zoom-title="The five views of analyzing the mind's current state, placed on the skeleton of the design flow">
-<img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 look at the dynamics (factors in combination) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. In the legend below, a bracket groups 2, 3 and 4 with the note Holding: bear not knowing. A dashed line around Envision to Execute is marked Responses (related links)." loading="lazy">
+<img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 look at the dynamics (factors in combination) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. In the legend below, a bracket groups 2, 3 and 4 with the note Holding: bear not knowing. A dashed line around Conceive to Execute is marked Responses (related links)." loading="lazy">
 </figure>
 
 <details><summary>Figure notes</summary>
 
-<ul><li>The whole flow can be seen on the page <a href="design-flow.html">the flow of project design</a> (in Japanese).</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with the other person belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding.html">holding</a> (in Japanese), which bears not knowing. While the details cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly.</li><li>Responses apply to the later steps, Envision to Execute.</li></ul>
+<ul><li>The whole flow can be seen on the page <a href="design-flow.html">the flow of project design</a> (in Japanese).</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with the other person belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding.html">holding</a> (in Japanese), which bears not knowing. While the details cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly.</li><li>Responses apply to the later steps, Conceive to Execute.</li></ul>
 
 </details>
 
@@ -280,7 +280,7 @@ Splitting them into three and naming them is Claude's arrangement. The three see
 
 ### In pjdhiro's case: seeing the grip of protecting as shifts of state
 
-pjdhiro sees the first dynamics as shifts in the state of the mind. There are five factors: fear, pressure, tolerance, support, and the grip of protecting. Pressure pushes; tolerance and support hold up. When that balance changes, the grip tightens or loosens, and the way of responding can change. The details are in "[What are the state transitions of the mind?](state-loop-en.html)" (in Japanese, under construction).
+pjdhiro sees the first dynamics as shifts in the state of the mind. There are five factors: fear, pressure, tolerance, support, and the grip of protecting. Pressure pushes; tolerance and support hold up. When that balance changes, the grip tightens or loosens, and the way of responding can change. The details are in "[What are the state transitions of the mind?](state-loop-en.html)" (under construction).
 
 ### The means of protecting: three axes
 
@@ -399,7 +399,7 @@ When you paste an instruction into an AI project's instruction field (system pro
 - When it works like stepping on the brake against going too far. It does not suit being used as a tool to quickly satisfy status or honor (the chapter on aim and cautions)
 - When entrepreneurs and executives, and the consultants who support them, are doing an As-Is/To-Be analysis (the scope at the top). On the As-Is side, add it to frameworks that look at the business and the market, such as SWOT and Porter's five forces, as one more that looks at the current state of the minds of the people involved and of one's own. On the To-Be side, it may help to check whether the observer's self-interest has crept into the picture of where to go, and to see how the people involved take a change while the gap is closed. Do not use it as a procedure for drawing the To-Be, do not fill in the people involved with personality types, and answer in the three forms under "What to return"<!--出どころ:decisions 2026-12-21-->
 
-### Do not fold it into one
+### Do not merge them into one
 
 - The three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them and read the page only as shikan or mindfulness, as a clinical observation method, or as an interpersonal analysis for spotting the other's openings
 - The three sources are not the same as the three axes in the chapter on looking at the dynamics (evil and weakness, defense and control, self and other)
