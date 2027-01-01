@@ -566,6 +566,26 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "consciousness-hypothesis.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "意識の記録との照らし合わせ（引いた研究の文だけ）"
+      }
+    ],
+    "consciousness.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.023",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "意識の記録との照らし合わせ（引いた研究の文だけ）"
+      }
+    ],
     "creation-definition-en.html": [
       {
         "kind": "ai",

@@ -23,7 +23,7 @@
 | HOME `pd/index.html` | - | ○ | = | 12-25 |
 | 創造の探索 `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
-| 意識とは `as/index.html` | - | ○ | = | 12-16 |
+| 意識とは `as/index.html` | - | ○ | ≠ | 12-16 |
 
 ## 読み物（検索に出す）
 
@@ -36,7 +36,7 @@
 | `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.052 | = | 随時更新中（ベータ版） | ○ | 1.041・12-25（+11） | - | - | 12-14・1.007（+45） | - | 27 行 |
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.076 | = | 随時更新中（ベータ版） | ○ | 1.062・12-25（+14） | - | - | 12-14・1.016（+60） | - | 69 行 |
 | `ai-ojt.html` | AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディ | 1.061 | = | 随時更新中（ベータ版） | ○ | 1.060・12-31（+1） | - | - | - | - | - |
-| `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.038 | = | 随時更新中（ベータ版） | ○ | 1.024・01-01（+14） | - | - | 01-01・1.028（+11） | - | - |
+| `ai-use-2months.html` | AI で判断を言葉にする — AI協働の構想：二か月やってみたら | 1.038 | 1.039 | 随時更新中（ベータ版） | ○ | 1.024・01-01（+14） | - | - | 01-01・1.028（+11） | - | - |
 | `asis-tobe-loops.html` | プロジェクトデザインフローの作り方 — デザインの方法を、どう作り、いつ見直すか | 1.054 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.029（+26） | 12-30・1.040（+14） | 3 行 |
 | `business-words.html` | Love駆動開発：事業の言葉を、心の言葉につなぐ | 1.053 | = | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | - | - | 12-16・1.010（+43） | - | 63 行 |
 | `creation-framework-use.html` | 創造の現状分析フレームワーク（やり方） — 物事のいまどこで何が起きているかを、三つの手順で見る | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+9） | - | - | 12-22・1.010（+26） | 12-30・1.035 | 1 行 |
@@ -104,8 +104,8 @@
 | `comprehension-debt-term.html` | 理解負債とは | 1.077 | = | 工事中 | × | 1.058・12-25（+19） | - | - | - | 12-29・1.070（+7） | 36 行 |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.286 | = | 工事中 | × | 1.014・12-02（+272） | - | 1.263・12-23（+23） | - | 12-30・1.278（+8） | - |
 | `conflict.html` | 葛藤とは | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.016（+7） | 1 行 |
-| `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.026 | = | 工事中 | × | - | - | - | - | 12-30・1.022（+4） | - |
-| `consciousness.html` | 意識の定義 | 1.023 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+3） | - |
+| `consciousness-hypothesis.html` | 心と身体の間の仮説 | 1.027 | 1.026 | 工事中 | × | 1.026・01-01（+1） | - | - | - | 12-30・1.022（+5） | - |
+| `consciousness.html` | 意識の定義 | 1.025 | 1.023 | 工事中 | × | 1.023・01-01（+2） | - | - | - | 12-29・1.020（+5） | - |
 | `creation-definition-five-stages.html` | 創造の定義を、創造の5段階につなぐ | 1.011 | = | 工事中 | × | - | - | - | - | 12-29・1.009（+2） | 16 行 |
 | `creation-definition.html` | 創造の定義 | 1.027 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+12） | 15 行 |
 | `creation-framework-patterns.html` | 創造の現状分析フレームワークの使い方：情報のデザインパターン | 1.002 | = | 工事中 | × | - | - | - | - | 12-29・1.002 | - |
@@ -213,7 +213,7 @@
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.030 | = | 工事中 | × | 1.027・12-31（+3） | 1.003→1.026・12-21（+4） | - | - | - | - |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.063 | = | 工事中 | × | 1.055・12-31（+8） | 1.023→1.047・12-21（+16） | - | - | 12-30・1.056（+7） | 26 行 |
 | `middle-voice.html` | 中動とは | 1.047 | = | 工事中 | × | 1.018・12-13（+29） | - | - | 12-01・1.006（+41） | 12-29・1.041（+6） | - |
-| `mind-in-thinking.html` | 思考は心理の影響を受けるのか | 1.033 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+4） | - |
+| `mind-in-thinking.html` | 思考は心理の影響を受けるのか | 1.034 | 1.033 | 工事中 | × | - | - | - | - | 12-29・1.029（+5） | - |
 | `mind-state-words.html` | 心の状態で誤解される言葉の目次 | 1.060 | = | 工事中 | × | 1.055・12-25（+5） | 1.016→1.028・12-14（+32） | - | - | 12-29・1.060 | - |
 | `mintzberg-schools.html` | ミンツバーグの学派を、駆動源と創造の流れにつなぐ | 1.047 | = | 工事中 | × | 1.011・12-02（+36） | 1.011→1.039・12-21（+8） | - | - | 12-29・1.047 | 63 行 |
 | `naive-tdd.html` | 「素朴なテスト駆動開発」のやり方 | 1.004 | = | 工事中 | × | - | - | - | - | 12-29・1.004 | - |
@@ -294,7 +294,7 @@
 | `structural-similarity.html` | 構造類似とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-29・1.015（+3） | ○ |
 | `subtraction-kinds.html` | 引き算とは | 1.047 | = | 工事中 | × | 1.008・12-02（+39） | 1.036→1.037・12-22（+10） | - | - | 12-29・1.043（+4） | - |
 | `surrounding-power.html` | 「個人の能力と思われている周囲の力」とは | 1.018 | = | 工事中 | × | - | - | - | - | 12-30・1.012（+6） | 17 行 |
-| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+4） | 24 行 |
+| `survival-trust-signals.html` | 生存と信頼の信号とは | 1.025 | 1.024 | 工事中 | × | - | - | - | - | 12-29・1.020（+5） | 27 行 |
 | `symbolic-processing.html` | 記号情報処理とは | 1.024 | = | 工事中 | × | - | - | - | - | 12-29・1.020（+4） | 19 行 |
 | `talent-management.html` | 人材管理と、このサイトの読み物 | 1.031 | = | 工事中 | × | - | - | - | - | 12-29・1.029（+2） | 2 行 |
 | `tdd-guide.html` | プロジェクトデザインのテスト駆動開発の目次 | 1.002 | = | 工事中 | × | - | - | - | - | 12-29・1.002 | - |
@@ -432,8 +432,8 @@
 | `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | = | Under construction | × | - | - | 1.005 | 5 行 |
 | `looking-closer-en.html` | What Is a Gravity Well: What Happens When You Look Ever Closer? | = | Under construction | × | - | - | 1.031 | 9 行 |
 | `loss-first-en.html` | Say First What Will Not Be Lost | = | Under construction | × | - | - | 1.012 | ○ |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1883 行 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 | - | 1.029 | 1 行 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1883 行 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.029 | 1 行 |
 | `love-trajectory-en.html` | A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI | = | Updated over time (beta) | × | - | - | 1.047 | 4 行 |
 | `man-en.html` | Reading Math Functions in the Style of Man Pages | = | Under construction | × | - | - | 1.045 | 2 行 |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | - | 1.040 | 3 行 |
@@ -481,7 +481,7 @@
 | `state-loop-en.html` | What Is the Fear-and-Grip State Transition Model? | = | Under construction | × | - | - | 1.044 | ○ |
 | `structural-similarity-en.html` | What Is Structural Similarity? | = | Under construction | × | - | - | 1.016 | ○ |
 | `surrounding-power-en.html` | What Is the Power of the Surroundings Taken for Personal Ability? | = | Under construction | × | - | - | 1.007 | 17 行 |
-| `survival-trust-signals-en.html` | Signals of Survival and Trust | = | Under construction | × | - | - | 1.015 | 24 行 |
+| `survival-trust-signals-en.html` | Signals of Survival and Trust | ≠ | Under construction | × | - | - | 1.015 | 27 行 |
 | `susumekata-en.html` | Project Design Theory: Contents | = | Updated over time (beta) | × | - | - | 1.184 | 6 行 |
 | `symbolic-processing-en.html` | What Is Symbolic Information Processing? | = | Under construction | × | - | - | 1.016 | 19 行 |
 | `talent-management-en.html` | Talent Management, and the Readers of This Site | = | Under construction | × | - | - | 1.029 | 2 行 |
