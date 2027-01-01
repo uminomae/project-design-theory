@@ -333,19 +333,35 @@ pjdhiro にとって、この制約は、数学の定理や物理の法則のよ
 
 どちらも、ステートパターンの例として書かれたものではありません。手順に当てたのは、Claude の読みです。
 
-<div><div class="tablefit ks-stack"><table><thead><tr><th>手順</th><th>サービス：初めて習い事を探す人</th><th>画面：買い物の記録の一覧</th></tr></thead><tbody>
-<tr><td>1　集める</td><td>探した人に話を聞き、その時々の考えと気持ちを集める</td><td>五つの状態を、そのまま借りる</td></tr>
-<tr><td>2　指さす</td><td>「この人は、二つの教室で迷っている」</td><td>「この一覧は、空である」</td></tr>
-<tr><td>3　絞る</td><td>持ち主は、代表の人物像（ペルソナ）。状態は、分かっていることと、不安の大きさで見る</td><td>持ち主は、一覧の画面。状態は、中身の量と、通信の結果で見る。見る人の状態は、別に書く</td></tr>
-<tr><td>4　置く</td><td>知る前から、通い続けるまで</td><td>初めて開いた時から、記録がそろうまで</td></tr>
-<tr><td>5　掘る</td><td>体験の日、通っている人の声、電話の窓口</td><td>見本、短い案内、やり直しのボタン</td></tr>
-<tr><td>6　描く</td><td>段ごとに、だれがどう声をかけるかを書き添える</td><td>状態ごとの画面と、移るきっかけの操作を描く</td></tr>
-<tr><td>7　通す</td><td>一人に、申し込みまで通して使ってもらう</td><td>五つの画面を、順に出してみる</td></tr>
+サービスの例には、宮沢賢治の童話『注文の多い料理店』を使います。結末まで触れます。山で迷った二人の紳士が、一軒の西洋料理店を見つけます。扉を開けるたびに、髪を整える、鉄砲を置く、クリームを塗る、と客への注文が書かれています。二人は良いほうに読んで従いますが、料理されるのは自分たちだと、体に塩をもみ込めという注文の所で気づきます。
+
+<div><div class="tablefit ks-stack"><table><thead><tr><th>手順</th><th>サービス：『注文の多い料理店』の客</th><th>画面：買い物の記録の一覧</th></tr></thead><tbody>
+<tr><td>1　集める</td><td>店の札と、客の言葉を、起きた順に集める。状態は、『走れメロス』と同じ四つの名前を借りる</td><td>五つの状態を、そのまま借りる</td></tr>
+<tr><td>2　指さす</td><td>扉を進む二人は、「守っている」。店の注文を、良いほうに読み続ける</td><td>「この一覧は、空である」</td></tr>
+<tr><td>3　絞る</td><td>持ち主は、客の二人。ここでは一人として見る。状態は、「恐れ」「囚われ」「耐性」「圧」「支え」の五つで見る</td><td>持ち主は、一覧の画面。状態は、中身の量と、通信の結果で見る。見る人の状態は、別に書く</td></tr>
+<tr><td>4　置く</td><td>今の姿は、山で迷い、腹が空いた所。ありたい姿は、何か食べること。途中で、遁げることに変わる</td><td>初めて開いた時から、記録がそろうまで</td></tr>
+<tr><td>5　掘る</td><td>助けは、もう一人と気づきを確かめ合うことと、犬と猟師。鉄砲や眼鏡は、自分で手放していく</td><td>見本、短い案内、やり直しのボタン</td></tr>
+<tr><td>6　描く</td><td>下の図。店との接点と、心の状態を、二段に並べる</td><td>状態ごとの画面と、移るきっかけの操作を描く</td></tr>
+<tr><td>7　通す</td><td>結末までたどると、店の予定どおりに進む間、ずっと「守っている」が続いていた</td><td>五つの画面を、順に出してみる</td></tr>
 </tbody></table></div></div>
 
-習い事と買い物の記録は、Claude が作った例です。
+買い物の記録は、Claude が作った例です。
 
-二つを比べると、[動かせない所](#psh-constraint)の現れ方が違います。画面の切り替えは作れますが、記録を付け続けたくなるかは作れません。迷っている人は、案内を渡しても、そのとおりには移りません。矢印は、起こせることとしてでなく、起こりうることとして描きます。
+<figure class="glow-card reader-figure" id="psh-ryouri-fig" data-zoom data-zoom-title="『注文の多い料理店』：店との接点と、心の状態"><p class="fig-title"><b>『注文の多い料理店』：店との接点と、心の状態</b> <a class="info-i" href="#psh-ryouri-reading" aria-label="この図の読み方について"></a></p><img class="fig-wide" src="../assets/img/state-touch-ryouriten.svg" alt="二人の紳士の心の状態遷移（一日の単位）。上の段が接点、下の段が心の状態。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。目標は「何か食べる」から「遁げる」へ変わる。料理店との接点は 15 個。" width="1476" height="1052" loading="lazy"><img class="fig-narrow" src="../assets/img/state-touch-ryouriten-narrow.svg" alt="二人の紳士の心の状態遷移（一日の単位）。上の段が接点、下の段が心の状態。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。目標は「何か食べる」から「遁げる」へ変わる。料理店との接点は 15 個。" width="430" height="2668" loading="lazy"><figcaption>店との接点（やりとり）と、心の状態を、起きた順に並べた図。接点の書き方は <a href="https://cjml.no/">CJML</a> v3.0（© SINTEF）に倣い、記号を字に替え、心の状態を足した。この図は <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>。</figcaption></figure>
+
+<details id="psh-ryouri-reading" data-peek hidden><summary>この図の読み方</summary>
+
+- 丸と四角は、店との接点です。縁の色は、だれから始めたかを表します。
+- 接点のうち、店の予定から外れたものは、分けて書いてあります。どこまでが店の予定かは、札の並びから Claude が読みました。
+- 本人の言葉は、物語の原文です。
+- 心の状態は、Claude の読みです。診断でも、測った値でもありません。
+- 並びは起きた順で、時間の長さは表していません。
+
+</details>
+
+香水の扉まで、接点は店の予定どおりに進みます。二人の言葉も「作法の厳しい家だ」「じつに用意周到だね」と、店をほめています。接点と言葉だけを見ると、うまくいっているサービスに見えます。心の状態の段を足すと、その間ずっと「守っている」と読めます。満足しているように見える時にも、状態は別に確かめる必要があるかもしれません。
+
+二つを比べると、[動かせない所](#psh-constraint)の現れ方が違います。画面の切り替えは作れますが、記録を付け続けたくなるかは作れません。店は札を並べられますが、客がどの札でおかしいと気づくかは決められません。矢印は、起こせることとしてでなく、起こりうることとして描きます。
 
 ## このやり方が、できた時の話
 
@@ -421,7 +437,9 @@ pjdhiro にとって、この制約は、数学の定理や物理の法則のよ
 <details><summary>出典</summary>
 
 - Hurff, S. (2016). [The mechanics of interface design](https://www.oreilly.com/content/mechanics-interface-design). O'Reilly.
+- SINTEF Digital (2026). [Customer Journey Modeling Language (CJML) v3.0](https://cjml.no/cjml/). CC BY-SA 4.0.
 - Kaplan, K. (2016). [When and How to Create Customer Journey Maps](https://www.nngroup.com/articles/customer-journey-mapping/). Nielsen Norman Group.
+- 宮沢賢治『注文の多い料理店』（[青空文庫](https://www.aozora.gr.jp/cards/000081/files/43754_17659.html)）
 - Refactoring.Guru. [State](https://refactoring.guru/design-patterns/state).
 - 17-214, Carnegie Mellon University (2022). [Design Patterns Tour](https://cmu-17-214.github.io/s2022/slides/20220419-design-patterns-tour.pdf). 授業の資料。
 

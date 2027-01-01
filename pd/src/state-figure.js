@@ -8,6 +8,8 @@
  *   check(読み)      → 直してほしい所の一覧（空なら描ける）
  *   draw(読み)       → 広い版の SVG（1280×720。値の文が長いときだけ下へ伸びる）
  *   drawNarrow(読み) → 狭い版の SVG（幅 430。五つの値も図の中に入る）
+ *
+ * 場面に「接点」（相手とのやりとりの並び・無くてもよい）があるときの広い版は、二段の図 drawTouch（state-figure-touch.js）が描く。狭い版はここで描く。
  */
 export const PROPS = ['恐れ', '囚われ', '耐性', '圧', '支え'];
 export const LEVELS = {
@@ -16,12 +18,17 @@ export const LEVELS = {
   圧: ['小さい', '迫る', '続くが、収まる', '超える', '読めない'],
 };
 export const MAX_SCENES = 6;
+/** 接点：だれが始めたか（縁の色）と、相手の予定に照らしてどうだったか（CJML v3.0 の compliance の四つと、読めない）。五つの値は増やさない */
+export const FROM = { 相手: '#0f766e', 本人: '#c2570c', ほか: '#6d4aa3' };
+export const PLAN = { planned: '予定どおり', adhoc: '予定に無かった', missing: '起きなかった', failing: '成り立たなかった', unread: '予定かは読めない' };
+export const MAX_TOUCH = 16;
+export const CREDIT = '接点の書き方は、CJML v3.0（© SINTEF、CC BY-SA 4.0、cjml.no）に倣い、記号を字に替え、心の状態を足した。この図も CC BY-SA 4.0 とする';
 export const UNREAD = '読めない';
 export const NO_NAME = '名前が無い';
 
-const INK = '#0f172a', MID = '#334155', NAVY = '#2e3a6e', RUST = '#a04a2a', WHITE = '#ffffff';
-const PALE = '#eef2f7', PANEL = '#f8fafc', LINE = '#c3ccd8', WARM = '#fbf1ec';
-const FONT = 'Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif';
+export const INK = '#0f172a', MID = '#334155', NAVY = '#2e3a6e', RUST = '#a04a2a', WHITE = '#ffffff';
+export const PALE = '#eef2f7', PANEL = '#f8fafc', LINE = '#c3ccd8', WARM = '#fbf1ec';
+export const FONT = 'Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif';
 
 /** 囚われと、圧（耐性・支えと比べた大きさ）だけから、状態の名前を出す。build-state-core-svg.py の judge と同じ決まり */
 export function judge(hold, press) {
@@ -32,7 +39,9 @@ export function judge(hold, press) {
 
 const isText = v => typeof v === 'string' && v.trim() !== '';
 const isPair = v => Array.isArray(v) && v.length > 0 && v.length <= 2 && isText(v[0]) && v.every(s => typeof s === 'string');
-const nameOf = s => judge(s.囚われ[0], s.圧[0]);
+export const nameOf = s => judge(s.囚われ[0], s.圧[0]);
+export const touchesOf = d => d.場面.flatMap(s => s.接点 ?? []);
+export const hasTouch = d => touchesOf(d).length > 0;
 const blank = s => s.恐れ === UNREAD && s.支え === UNREAD && ['囚われ', '耐性', '圧'].every(p => s[p][0] === UNREAD);
 
 function checkValues(at, v, out) {
@@ -41,6 +50,25 @@ function checkValues(at, v, out) {
     if (!isPair(v?.[p])) out.push(`${at}：${p}が無い`);
     else if (!LEVELS[p].includes(v[p][0])) out.push(`${at}：${p}の「${v[p][0]}」は、決めた言葉に無い`);
   }
+}
+
+function checkTouches(d, scenes, out) {
+  let n = 0;
+  scenes.forEach((s, i) => {
+    if (s?.接点 == null) return;
+    if (!Array.isArray(s.接点)) return out.push(`場面 ${i + 1}：接点の形が違う`);
+    n += s.接点.length;
+    s.接点.forEach((t, k) => {
+      const at = `場面 ${i + 1} の接点 ${k + 1}`;
+      if (!isText(t?.名)) out.push(`${at}：名が無い`);
+      if (!Object.hasOwn(FROM, t?.から)) out.push(`${at}：からは「相手」「本人」「ほか」のどれか`);
+      if (!isText(t?.形)) out.push(`${at}：形が無い`);
+      if (!Object.hasOwn(PLAN, t?.予定)) out.push(`${at}：予定は ${Object.keys(PLAN).join('・')} のどれか`);
+      if (t?.言葉 != null && typeof t.言葉 !== 'string') out.push(`${at}：言葉の形が違う`);
+    });
+  });
+  if (n > MAX_TOUCH) out.push(`接点が ${n} 個ある。合わせて ${MAX_TOUCH} 個までで描く`);
+  if (n && !isText(d.相手)) out.push('接点があるのに、相手が無い');
 }
 
 /** 図に描けない所を、読める文で返す。空なら描ける */
@@ -55,6 +83,7 @@ export function check(d) {
     if (!isText(s?.名)) out.push(`場面 ${i + 1}：名が無い`);
     checkValues(`場面 ${i + 1}`, s, out);
   });
+  checkTouches(d, scenes, out);
   moves.forEach((m, i) => {
     const at = `矢印 ${i + 1}`;
     if (m?.能動 != null && !isPair(m.能動)) out.push(`${at}：能動の形が違う`);
@@ -76,7 +105,7 @@ export function check(d) {
 }
 
 /* ---------- 字 ---------- */
-const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const em = c => /[\u0020-\u007e\uff61-\uff9f]/.test(c) ? 0.58 : 1;
 export const widthOf = (s, size) => [...s].reduce((n, c) => n + em(c), 0) * size;
 const HEAD_NG = /[、。，．」』）】!?！？・ーぁぃぅぇぉっゃゅょァィゥェォッャュョ…]/, TAIL_NG = /[「『（【]/;
@@ -123,12 +152,12 @@ function ballRows(s, max) {
   return rows;
 }
 
-function text(x, y, s, { size = 16, fill = INK, bold = false, anchor = 'middle', halo = true } = {}) {
+export function text(x, y, s, { size = 16, fill = INK, bold = false, anchor = 'middle', halo = true } = {}) {
   const b = bold ? ' font-weight="700"' : '';
   const h = halo ? ` stroke="${WHITE}" stroke-width="5" stroke-linejoin="round" paint-order="stroke"` : '';
   return `<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" font-size="${size}" fill="${fill}" text-anchor="${anchor}"${b}${h}>${esc(s)}</text>`;
 }
-const stroke = (d, color, w, dash, marker) =>
+export const stroke = (d, color, w, dash, marker) =>
   `<path d="${d}" fill="none" stroke="${color}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ''}${marker ? ` marker-end="url(#${marker})"` : ''}/>`;
 
 function ball(x, y, rows, { r = 42, color = INK, fill = PALE, dash = '', size = 17 } = {}) {
@@ -246,9 +275,10 @@ function columns(d) {
   });
   return cols;
 }
-function tablePart(d, top) {
-  const cols = columns(d), left = 78, right = 1262, w = (right - left) / cols.length, x = i => left + w * i, out = [], size = 14, pad = 12;
-  const rows = [{ h: 24, cells: cols.map((c, i) => ({ x: x(i), lines: [c.head], bold: true, fill: c.move ? RUST : INK })) }];
+/** W は図の幅。named のときは、状態の名の下に場面の名も書く */
+export function tablePart(d, top, W = 1280, named = false) {
+  const cols = columns(d), left = 78, right = W - 18, w = (right - left) / cols.length, x = i => left + w * i, out = [], size = 14, pad = 12;
+  const rows = [{ h: named ? 44 : 24, cells: cols.map((c, i) => ({ x: x(i), lines: named && c.sub ? [c.head, c.sub] : [c.head], bold: true, fill: c.move ? RUST : INK })) }];
   for (const p of PROPS) {
     const vals = cols.map(c => cell(c.v, p)), cells = [];
     for (let i = 0; i < vals.length;) {                       // 同じ値が続く所は、一つにまとめる（恐れだけ）
@@ -261,11 +291,11 @@ function tablePart(d, top) {
     rows.push({ p, h: Math.max(p === '恐れ' ? 24 : 38, 17 * Math.max(...cells.map(c => c.lines.length)) + 8), cells });
   }
   const height = rows.reduce((n, r) => n + r.h, 0);
-  out.push(`<rect x="16" y="${top}" width="1248" height="${height}" rx="10" fill="${PANEL}" stroke="${LINE}" stroke-width="1.5"/>`);
+  out.push(`<rect x="16" y="${top}" width="${W - 32}" height="${height}" rx="10" fill="${PANEL}" stroke="${LINE}" stroke-width="1.5"/>`);
   cols.forEach((c, i) => c.move && out.push(`<rect x="${(x(i) - 8).toFixed(0)}" y="${top}" width="${w.toFixed(0)}" height="${height}" fill="${WARM}"/>`));
   let y = top;
   rows.forEach((r, k) => {
-    if (k) out.push(`<path d="M16,${y} H1264" stroke="${LINE}"/>`);
+    if (k) out.push(`<path d="M16,${y} H${W - 16}" stroke="${LINE}"/>`);
     const base = n => y + r.h / 2 + 5 - 8.5 * (n - 1);
     if (r.p) out.push(text(26, base(1), r.p, { size, bold: true, anchor: 'start', halo: false }));
     for (const c of r.cells) c.lines.forEach((s, i) => out.push(text(c.x, base(c.lines.length) + 17 * i, s, { size, fill: c.fill, bold: c.bold, anchor: 'start', halo: false })));
@@ -276,13 +306,13 @@ function tablePart(d, top) {
 
 const markers = (id, set) => `<defs>${Object.entries(set).map(([k, [c, q]]) =>
   `<marker id="${id}${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="${q}" markerHeight="${q}" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`).join('')}</defs>`;
-const titleOf = d => `${d.人}の心の状態遷移（${d.幅}の単位）`;
+export const titleOf = d => `${d.人}の心の状態遷移（${d.幅}の単位）`;
 const LEAD = '右上の目標へ動くあいだに、状態が変わっていく。当てはめは Claude の読みで、診断ではない';
-function altOf(d) {
+export function altOf(d) {
   const goal = d.目標.あと != null ? `目標は「${d.目標.はじめ}」から「${d.目標.あと}」へ変わる。` : `目標は「${d.目標.はじめ}」。`;
-  return `${titleOf(d)}。左下が現状、右上が目標・成果。${d.場面.map(s => `${s.名}は${nameOf(s)}`).join('、')}。${goal}`;
+  return `${titleOf(d)}。左下が現状、右上が目標・成果。${d.場面.map(s => `${s.名}は${nameOf(s)}`).join('、')}。${goal}${hasTouch(d) ? `${d.相手}との接点は ${touchesOf(d).length} 個。` : ''}`;
 }
-const must = d => { const bad = check(d); if (bad.length) throw new Error(bad.join('／')); return structuredClone(d); };
+export const must = d => { const bad = check(d); if (bad.length) throw new Error(bad.join('／')); return structuredClone(d); };
 let serial = 0;
 
 export function draw(input) {
@@ -330,6 +360,20 @@ export function drawNarrow(input) {
     }
     return from;
   };
+  // 接点。丸の色がだれから始めたか、添えた字が予定との合い方
+  const touches = (list, from) => {
+    o.push(text(TX, from, `${d.相手}とのやりとり`, { size: 14, bold: true, anchor: 'start', halo: false }));
+    from += 20;
+    for (const t of list) {
+      const c = FROM[t.から], off = t.予定 !== 'planned';
+      o.push(t.形 === '動作' ? `<rect x="${TX + 1}" y="${from - 11}" width="12" height="12" rx="3" fill="${WHITE}" stroke="${c}" stroke-width="3.5"/>` : `<circle cx="${TX + 7}" cy="${from - 5}" r="6" fill="${WHITE}" stroke="${c}" stroke-width="3.5"/>`);
+      from = put(from, `${t.名}（${t.から === '相手' ? d.相手 : t.から === '本人' ? d.人 : 'ほかの者'}から・${t.形}）`, { x: TX + 22, max: wide - 22, size: 14 });
+      if (off) from = put(from, PLAN[t.予定], { x: TX + 22, max: wide - 22, size: 14, fill: t.予定 === 'failing' ? '#b91c1c' : MID, bold: true });
+      if (t.言葉) from = put(from, quoted(t.言葉), { x: TX + 22, max: wide - 22, size: 14, fill: MID });
+      from += 4;
+    }
+    return from;
+  };
   d.場面.forEach((s, i) => {
     const top = y, name = nameOf(s), m = d.矢印[i];
     o.push(stateBall(X, top + 14, name, 38));
@@ -337,6 +381,7 @@ export function drawNarrow(input) {
     y = put(top + 10, s.名, { size: 16, bold: true });
     if (s.添え) y = put(y, s.添え, { size: 14, fill: MID });
     if (!blank(s)) y = values(s, y + 4, d.場面[i - 1]);
+    if (s.接点?.length) y = touches(s.接点, y + 10);
     if (!m) { y = Math.max(y, top + 70) + 16; return; }
     let a = Math.max(top + 58, 0), b = y + 14;
     if (m.能動 != null) {
@@ -356,9 +401,13 @@ export function drawNarrow(input) {
   y = put(y + 4, (g.あと != null ? 'はじめ：' : '') + g.はじめ, { x: 28, max: W - 56, size: 14.5, fill: MID });
   if (g.あと != null) y = put(y + 2, `途中から：${g.あと}`, { x: 28, max: W - 56, size: 14.5, fill: MID });
   o[slot] = `<rect x="12" y="${box.toFixed(0)}" width="406" height="${(y - box).toFixed(0)}" rx="10" fill="${WHITE}" stroke="${INK}" stroke-width="2.5"/>`;
+  if (hasTouch(d)) y = put(y + 26, CREDIT, { x: 12, max: W - 24, size: 13, fill: MID });
   const H = Math.ceil(y + 14);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="${FONT}" role="img" aria-label="${esc(altOf(d))}"><rect width="${W}" height="${H}" fill="${WHITE}"/>${markers(id, { n: [NAVY, 17], r: [RUST, 17] })}${o.join('\n')}</svg>`;
 }
+
+/** 本人の言葉は、かぎ括弧を付けて見せる */
+export const quoted = s => s.trim().startsWith('「') ? s.trim() : `「${s.trim()}」`;
 
 // 比べる前に、空白とふりがな（《…》・かなだけの括弧）を外す
 const plain = s => s.replace(/《[^》]*》|[（(][ぁ-ゖァ-ヺー\s]+[）)]|[｜|\s]/g, '');
@@ -369,7 +418,7 @@ export function missingQuotes(d, source) {
     if (typeof v === 'string') for (const [, q] of v.matchAll(/「([^「」]+)」/g)) { if (!q.split(/…+/).every(t => body.includes(plain(t).replace(/。$/, '')))) found.add(q); }
     else if (v && typeof v === 'object') Object.values(v).forEach(visit);
   };
-  visit([d.場面, d.矢印]);
+  visit([d.場面, d.矢印, touchesOf(d).filter(t => t.言葉).map(t => quoted(t.言葉))]);
   return [...found];
 }
 

@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 2668" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img" aria-label="二人の紳士の心の状態遷移（一日の単位）。左下が現状、右上が目標・成果。山で迷うは揺れている、扉を進むは守っている、塩の扉は揺れている、鍵穴の前は読めない、草の中はいつも通り。目標は「何か食べる」から「遁げる」へ変わる。料理店との接点は 15 個。"><rect width="430" height="2668" fill="#ffffff"/><defs><marker id="sn1n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e3a6e"/></marker><marker id="sn1r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a04a2a"/></marker></defs><text x="12" y="28" font-size="18" fill="#0f172a" text-anchor="start" font-weight="700">二人の紳士の心の状態遷移（一日の単位）</text>
+<text x="12" y="51" font-size="14" fill="#334155" text-anchor="start">上から下へ、目標に向かう。当てはめは Claude の読みで、</text>
+<text x="12" y="70" font-size="14" fill="#334155" text-anchor="start">診断ではない</text>
+<circle cx="62" cy="137" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="62" y="132" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">揺れて</text><text x="62" y="153" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<text x="122" y="111" font-size="14" fill="#334155" text-anchor="start">現状（As-Is）</text>
+<text x="122" y="133" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">山で迷う</text>
+<text x="122" y="154" font-size="14" fill="#334155" text-anchor="start">「ああ困ったなあ」</text>
+<text x="122" y="177" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">恐れ</text>
+<text x="174" y="177" font-size="14" fill="#334155" text-anchor="start">害されること。「もう途方もない</text>
+<text x="174" y="196" font-size="14" fill="#334155" text-anchor="start">ことになってしまう」</text>
+<text x="122" y="215" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">囚われ</text>
+<text x="174" y="215" font-size="14" fill="#334155" text-anchor="start">中くらい。困ったと、口に出している</text>
+<text x="122" y="234" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">耐性</text>
+<text x="174" y="234" font-size="14" fill="#334155" text-anchor="start">ぎりぎり。「何か喰べたくて倒れそう</text>
+<text x="174" y="253" font-size="14" fill="#334155" text-anchor="start">なんだ」</text>
+<text x="122" y="272" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">圧</text>
+<text x="174" y="272" font-size="14" fill="#334155" text-anchor="start">迫る。道を失い、寒く、腹が空く</text>
+<text x="122" y="291" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">支え</text>
+<text x="174" y="291" font-size="14" fill="#334155" text-anchor="start">案内の人とはぐれ、犬も倒れた</text>
+<text x="122" y="336" font-size="13" fill="#2e3a6e" text-anchor="start">能動</text>
+<text x="122" y="354" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">玄関に立つ</text>
+<text x="122" y="375" font-size="14" fill="#2e3a6e" text-anchor="start">札を見つけて</text>
+<path d="M62,181 V390" fill="none" stroke="#2e3a6e" stroke-width="6" marker-end="url(#sn1n)"/>
+<text x="122" y="408" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="122" y="426" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">大よろこび</text>
+<text x="122" y="447" font-size="14" fill="#a04a2a" text-anchor="start">大歓迎と読んで</text>
+<path d="M62,398 V476" fill="none" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#sn1r)"/>
+<circle cx="62" cy="520" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="62" y="515" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">守って</text><text x="62" y="536" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<text x="122" y="516" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">扉を進む</text>
+<text x="122" y="537" font-size="14" fill="#334155" text-anchor="start">良いほうに読む</text>
+<text x="122" y="560" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">囚われ</text>
+<text x="174" y="560" font-size="14" fill="#334155" text-anchor="start">強い。合理化。「よほど偉いひとが</text>
+<text x="174" y="579" font-size="14" fill="#334155" text-anchor="start">始終来ているんだ」</text>
+<text x="122" y="598" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">耐性</text>
+<text x="174" y="598" font-size="14" fill="#334155" text-anchor="start">ぎりぎり。空腹のまま。クリームを、</text>
+<text x="174" y="617" font-size="14" fill="#334155" text-anchor="start">こっそり喰べる</text>
+<text x="122" y="636" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">圧</text>
+<text x="174" y="636" font-size="14" fill="#334155" text-anchor="start">続くが、収まる。注文が続く。まだ、</text>
+<text x="174" y="655" font-size="14" fill="#334155" text-anchor="start">従えば進める</text>
+<text x="122" y="674" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">支え</text>
+<text x="174" y="674" font-size="14" fill="#334155" text-anchor="start">鉄砲も眼鏡も、自分で手放していく</text>
+<text x="122" y="703" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">料理店とのやりとり</text>
+<circle cx="129" cy="718" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="723" font-size="14" fill="#0f172a" text-anchor="start">お入りください（料理店から・札）</text>
+<rect x="123" y="735" width="12" height="12" rx="3" fill="#ffffff" stroke="#c2570c" stroke-width="3.5"/>
+<text x="144" y="746" font-size="14" fill="#0f172a" text-anchor="start">戸を押して入る（二人の紳士から・動作）</text>
+<text x="144" y="765" font-size="14" fill="#334155" text-anchor="start">「ただでご馳走するんだぜ」</text>
+<circle cx="129" cy="783" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="788" font-size="14" fill="#0f172a" text-anchor="start">注文の多い店です（料理店から・札）</text>
+<text x="144" y="807" font-size="14" fill="#334155" text-anchor="start">「なかなかはやってるんだ」</text>
+<circle cx="129" cy="825" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="830" font-size="14" fill="#0f172a" text-anchor="start">髪を整え、泥を落せ（料理店から・札）</text>
+<text x="144" y="849" font-size="14" fill="#334155" text-anchor="start">「作法の厳しい家だ」</text>
+<circle cx="129" cy="867" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="872" font-size="14" fill="#0f172a" text-anchor="start">鉄砲と弾丸を置け（料理店から・札）</text>
+<text x="144" y="891" font-size="14" fill="#334155" text-anchor="start">「よほど偉いひとが始終来ているんだ」</text>
+<circle cx="129" cy="909" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="914" font-size="14" fill="#0f172a" text-anchor="start">帽子、外套、靴をとれ（料理店から・札）</text>
+<circle cx="129" cy="932" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="937" font-size="14" fill="#0f172a" text-anchor="start">金物類を置け（料理店から・札）</text>
+<circle cx="129" cy="955" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="960" font-size="14" fill="#0f172a" text-anchor="start">クリームを塗れ（料理店から・札）</text>
+<text x="144" y="979" font-size="14" fill="#334155" text-anchor="start">「じつに用意周到だね」</text>
+<circle cx="129" cy="997" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="1002" font-size="14" fill="#0f172a" text-anchor="start">香水を振りかけろ（料理店から・札）</text>
+<text x="144" y="1021" font-size="14" fill="#334155" text-anchor="start">「まちがえたんだ」</text>
+<text x="122" y="1070" font-size="13" fill="#2e3a6e" text-anchor="start">能動</text>
+<text x="122" y="1088" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">注文に従う</text>
+<text x="122" y="1109" font-size="14" fill="#2e3a6e" text-anchor="start">脱ぎ、塗る</text>
+<path d="M62,564 V1124" fill="none" stroke="#2e3a6e" stroke-width="6" marker-end="url(#sn1n)"/>
+<text x="122" y="1142" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="122" y="1160" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">ぎょっとする</text>
+<text x="122" y="1181" font-size="14" fill="#a04a2a" text-anchor="start">顔を見合せる</text>
+<path d="M62,1132 V1210" fill="none" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#sn1r)"/>
+<circle cx="62" cy="1254" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="62" y="1249" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">揺れて</text><text x="62" y="1270" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">いる</text>
+<text x="122" y="1250" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">塩の扉</text>
+<text x="122" y="1271" font-size="14" fill="#334155" text-anchor="start">「どうもおかしいぜ」</text>
+<text x="122" y="1294" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">囚われ</text>
+<text x="174" y="1294" font-size="14" fill="#334155" text-anchor="start">中くらい。良い読みが止まり、</text>
+<text x="174" y="1313" font-size="14" fill="#334155" text-anchor="start">おかしいと言い合う</text>
+<text x="122" y="1332" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">耐性</text>
+<text x="174" y="1332" font-size="14" fill="#334155" text-anchor="start">ぎりぎり。がたがたふるえだす</text>
+<text x="122" y="1351" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">圧</text>
+<text x="174" y="1351" font-size="14" fill="#334155" text-anchor="start">迫る。塩をもみ込めという注文</text>
+<text x="122" y="1370" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">支え</text>
+<text x="174" y="1370" font-size="14" fill="#334155" text-anchor="start">もう一人と、気づきを確かめ合う</text>
+<text x="122" y="1399" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">料理店とのやりとり</text>
+<circle cx="129" cy="1414" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="1419" font-size="14" fill="#0f172a" text-anchor="start">塩をもみ込め（料理店から・札）</text>
+<text x="144" y="1438" font-size="14" fill="#b91c1c" text-anchor="start" font-weight="700">成り立たなかった</text>
+<text x="144" y="1457" font-size="14" fill="#334155" text-anchor="start">「どうもおかしいぜ」</text>
+<text x="122" y="1506" font-size="13" fill="#2e3a6e" text-anchor="start">能動</text>
+<text x="122" y="1524" font-size="16" fill="#2e3a6e" text-anchor="start" font-weight="700">戸を押す</text>
+<text x="122" y="1545" font-size="14" fill="#2e3a6e" text-anchor="start">「遁げ……。」</text>
+<path d="M62,1298 V1560" fill="none" stroke="#2e3a6e" stroke-width="6" marker-end="url(#sn1n)"/>
+<text x="122" y="1578" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="122" y="1596" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">ふるえだす</text>
+<text x="122" y="1617" font-size="14" fill="#a04a2a" text-anchor="start">ものが言えない</text>
+<path d="M62,1568 V1646" fill="none" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#sn1r)"/>
+<circle cx="62" cy="1690" r="38" fill="#ffffff" stroke="#334155" stroke-width="3.5" stroke-dasharray="6 5"/><text x="62" y="1696" font-size="17" fill="#334155" text-anchor="middle" font-weight="700">？</text>
+<text x="122" y="1686" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">鍵穴の前</text>
+<text x="122" y="1707" font-size="14" fill="#334155" text-anchor="start">声もなく泣く</text>
+<text x="122" y="1730" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">囚われ</text>
+<text x="174" y="1730" font-size="14" fill="#334155" text-anchor="start">読めない。守り方が、文章に見えない</text>
+<text x="122" y="1749" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">耐性</text>
+<text x="174" y="1749" font-size="14" fill="#334155" text-anchor="start">尽きる。「あんまり心を痛めたため</text>
+<text x="174" y="1768" font-size="14" fill="#334155" text-anchor="start">に」</text>
+<text x="122" y="1787" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">圧</text>
+<text x="174" y="1787" font-size="14" fill="#334155" text-anchor="start">超える。戸は動かず、</text>
+<text x="174" y="1806" font-size="14" fill="#334155" text-anchor="start">青い眼玉がのぞく</text>
+<text x="122" y="1825" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">支え</text>
+<text x="174" y="1825" font-size="14" fill="#334155" text-anchor="start">無い。鉄砲は、前の扉に置いてきた</text>
+<text x="122" y="1854" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">料理店とのやりとり</text>
+<rect x="123" y="1863" width="12" height="12" rx="3" fill="#ffffff" stroke="#c2570c" stroke-width="3.5"/>
+<text x="144" y="1874" font-size="14" fill="#0f172a" text-anchor="start">うしろの戸を押す（二人の紳士から・</text>
+<text x="144" y="1893" font-size="14" fill="#0f172a" text-anchor="start">動作）</text>
+<text x="144" y="1912" font-size="14" fill="#334155" text-anchor="start" font-weight="700">予定に無かった</text>
+<text x="144" y="1931" font-size="14" fill="#334155" text-anchor="start">「遁げ……。」</text>
+<circle cx="129" cy="1949" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="1954" font-size="14" fill="#0f172a" text-anchor="start">おなかにおはいり（料理店から・札）</text>
+<text x="144" y="1973" font-size="14" fill="#b91c1c" text-anchor="start" font-weight="700">成り立たなかった</text>
+<text x="144" y="1992" font-size="14" fill="#334155" text-anchor="start">「うわあ。」</text>
+<circle cx="129" cy="2010" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3.5"/>
+<text x="144" y="2015" font-size="14" fill="#0f172a" text-anchor="start">「早く」と呼ぶ（料理店から・声）</text>
+<text x="144" y="2034" font-size="14" fill="#334155" text-anchor="start" font-weight="700">予定に無かった</text>
+<text x="122" y="2085" font-size="13" fill="#a04a2a" text-anchor="start">Falling</text>
+<text x="122" y="2103" font-size="16" fill="#a04a2a" text-anchor="start" font-weight="700">安心する</text>
+<text x="122" y="2124" font-size="14" fill="#a04a2a" text-anchor="start">元気がつく</text>
+<path d="M62,1738 V2153" fill="none" stroke="#a04a2a" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#sn1r)"/>
+<circle cx="62" cy="2197" r="38" fill="#eef2f7" stroke="#0f172a" stroke-width="3.5"/><text x="62" y="2192" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">いつも</text><text x="62" y="2213" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="700">通り</text>
+<text x="122" y="2193" font-size="16" fill="#0f172a" text-anchor="start" font-weight="700">草の中</text>
+<text x="122" y="2214" font-size="14" fill="#334155" text-anchor="start">「やっと安心しました」</text>
+<text x="122" y="2237" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">囚われ</text>
+<text x="174" y="2237" font-size="14" fill="#334155" text-anchor="start">中くらい。山鳥を買って帰る。</text>
+<text x="174" y="2256" font-size="14" fill="#334155" text-anchor="start">はじめの考えに戻る</text>
+<text x="122" y="2275" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">耐性</text>
+<text x="174" y="2275" font-size="14" fill="#334155" text-anchor="start">読めない。顔だけは、もとに戻らない</text>
+<text x="122" y="2294" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">圧</text>
+<text x="174" y="2294" font-size="14" fill="#334155" text-anchor="start">小さい。店はけむりのように消えた</text>
+<text x="122" y="2313" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">支え</text>
+<text x="174" y="2313" font-size="14" fill="#334155" text-anchor="start">犬と猟師。団子をたべる</text>
+<text x="122" y="2342" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700">料理店とのやりとり</text>
+<rect x="123" y="2351" width="12" height="12" rx="3" fill="#ffffff" stroke="#6d4aa3" stroke-width="3.5"/>
+<text x="144" y="2362" font-size="14" fill="#0f172a" text-anchor="start">犬が飛び込む（ほかの者から・動作）</text>
+<text x="144" y="2381" font-size="14" fill="#334155" text-anchor="start" font-weight="700">予定に無かった</text>
+<circle cx="129" cy="2399" r="6" fill="#ffffff" stroke="#6d4aa3" stroke-width="3.5"/>
+<text x="144" y="2404" font-size="14" fill="#0f172a" text-anchor="start">猟師が呼ぶ（ほかの者から・声）</text>
+<text x="144" y="2423" font-size="14" fill="#334155" text-anchor="start" font-weight="700">予定に無かった</text>
+<text x="144" y="2442" font-size="14" fill="#334155" text-anchor="start">「おおい、ここだぞ」</text>
+<rect x="12" y="2481" width="406" height="93" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+<text x="28" y="2509" font-size="15" fill="#0f172a" text-anchor="start" font-weight="700">目標・成果（To-Be）</text>
+<text x="28" y="2533" font-size="14.5" fill="#334155" text-anchor="start">はじめ：何か食べる</text>
+<text x="28" y="2555" font-size="14.5" fill="#334155" text-anchor="start">途中から：遁げる</text>
+<text x="12" y="2600" font-size="13" fill="#334155" text-anchor="start">接点の書き方は、CJML v3.0（© SINTEF、CC BY-SA 4.0、</text>
+<text x="12" y="2618" font-size="13" fill="#334155" text-anchor="start">cjml.no）に倣い、記号を字に替え、心の状態を足した。</text>
+<text x="12" y="2636" font-size="13" fill="#334155" text-anchor="start">この図も CC BY-SA 4.0 とする</text></svg>

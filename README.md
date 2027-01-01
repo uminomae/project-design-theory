@@ -174,4 +174,4 @@ https://pjdhiro-shelf.pages.dev/ （非公開・ログインが要る）
 
 ## ライセンス
 
-MIT（`LICENSE`）。
+MIT（`LICENSE`）。CJML v3.0（© SINTEF）に倣った二段の図（`pd/assets/img/state-touch-*.svg`・`pd/knowledge/research/cjml-state/fig-two-rows.svg` と、`pd/src/state-figure-touch.js` が描く図）だけは CC BY-SA 4.0。
