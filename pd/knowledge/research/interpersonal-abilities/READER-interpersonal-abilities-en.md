@@ -34,7 +34,7 @@ Over about a hundred years, abilities for relating to people have been studied f
 
 The table in the closing chapter, "[What comes into view when they are lined up](#ia-across)", is the joint between outside research and interpersonal skills. The list of pages that belong to interpersonal skills is in "[Contents: Interpersonal Skills](interpersonal-skills-en.html)".
 
-How the cognitive abilities measured by tests have been divided is in "[Contents: Cognitive Abilities](cognitive-abilities-en.html)". The names that are now beginning to be called abilities on the side of work and education are in "[Abilities newly drawing attention](emerging-abilities.html)" (in Japanese).
+How the cognitive abilities measured by tests have been divided is in "[Contents: Cognitive Abilities](cognitive-abilities-en.html)". The names that are now beginning to be called abilities on the side of work and education are in "[Abilities newly drawing attention](emerging-abilities-en.html)".
 
 ## As one form of cognitive ability: social intelligence
 
@@ -131,7 +131,7 @@ What corresponds to abilities for relating to people is "collaboration", which c
 
 Here abilities for relating to people are placed, along the five domains of personality, as skills that each person develops. The three in engaging with others (sociability, assertiveness and energy), however, are dispositions on the side of extraversion. When they were matched with the pages of this site, no section was found that corresponds to sociability or assertiveness, and energy too remained only a candidate ("[This site's range, measured by public competency frameworks](competency-frameworks.html#cf-ss)" (in Japanese)).
 
-In the United States between 1980 and 2012, jobs that require much interaction with people came to make up a larger share of workers (Deming 2017). This is in "[Abilities newly drawing attention](emerging-abilities.html#ea-work)" (in Japanese). The "ability to work in a team" in Japan's Fundamental Competencies for Working Persons (社会人基礎力) is in "[Japan's frameworks](emerging-abilities.html#ea-japan)" (in Japanese) on the same page.
+In the United States between 1980 and 2012, jobs that require much interaction with people came to make up a larger share of workers (Deming 2017). This is in "[Abilities newly drawing attention](emerging-abilities-en.html#ea-work)". The "ability to work in a team" in Japan's Fundamental Competencies for Working Persons (社会人基礎力) is in "[Japan's frameworks](emerging-abilities-en.html#ea-japan)" on the same page.
 
 The whole current of renaming what had been called personality or character as non-cognitive abilities or soft skills is in "[What Are Soft Skills and Non-Cognitive Skills?](soft-skills-en.html)".
 

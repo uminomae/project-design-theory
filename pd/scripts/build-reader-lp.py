@@ -1744,6 +1744,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 生産装置の変化の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/production-apparatus/READER-production-apparatus-en.md",
+        ROOT / "scripts/reader-production-apparatus-en-template.html",
+        ROOT / "reader/production-apparatus-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/society-stages/READER-society-stages.md",
         ROOT / "scripts/reader-society-stages-template.html",
         ROOT / "reader/society-stages.html",
@@ -2511,6 +2518,13 @@ PAGES = [
         ROOT / "knowledge/research/emerging-abilities/READER-emerging-abilities.md",
         ROOT / "scripts/reader-emerging-abilities-template.html",
         ROOT / "reader/emerging-abilities.html",
+        "flow",
+    ),
+    (
+        # 能力とは：新しく注目されている能力の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/emerging-abilities/READER-emerging-abilities-en.md",
+        ROOT / "scripts/reader-emerging-abilities-en-template.html",
+        ROOT / "reader/emerging-abilities-en.html",
         "flow",
     ),
     (

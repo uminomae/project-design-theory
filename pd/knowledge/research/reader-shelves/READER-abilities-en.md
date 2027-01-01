@@ -63,7 +63,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
   - [Contents: Interpersonal Skills](interpersonal-skills-en.html) (under construction): where should one start reading the pages that deal with interpersonal skills?
 - [What Is Ability: The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions-en.html) (under construction): when ability is there and yet does not work, why is that?
 - [What Is Ability: Where Thought, Psyche, and Bodily Knowing Cannot Be Separated](inseparable-abilities.html) (in Japanese) (under construction): what have the theories that see the workings of the head as impossible to cut off from the mind and the body said?
-- [What Is Ability: Abilities Newly Drawing Attention](emerging-abilities.html) (in Japanese) (under construction): besides what tests have measured, what has now begun to be called an ability? Why now?
+- [What Is Ability: Abilities Newly Drawing Attention](emerging-abilities-en.html) (under construction): besides what tests have measured, what has now begun to be called an ability? Why now?
 - [What Is the Power of the Surroundings Taken for Personal Ability?](surrounding-power-en.html) (under construction): might part of what one takes to be one's own power be the power of colleagues and the workplace?
 
 ## Looking at abilities

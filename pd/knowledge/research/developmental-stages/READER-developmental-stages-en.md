@@ -577,7 +577,7 @@ Knowing a word and looking from that stage are also different things. Cook-Greut
 
 It is also written that a person may pass a test on a complex theory and yet hold that theory while remaining at the Achiever stage (p.43). The more the same word spreads, the more people there may be who receive that word while remaining at their respective stages.
 
-pjdhiro does not see this way of spreading only as someone's mistake. Words born at a later stage spread through explanations that satisfy two wishes, the wish to know and the wish to digest what one learns as the one right answer. The satisfaction is genuine, and misunderstanding spreads with it. pjdhiro sees this flow as perhaps a stagnation that is necessary for the evolution of the world ("[How the Production Apparatus Changes](production-apparatus.html#pa-flow)", in Japanese).
+pjdhiro does not see this way of spreading only as someone's mistake. Words born at a later stage spread through explanations that satisfy two wishes, the wish to know and the wish to digest what one learns as the one right answer. The satisfaction is genuine, and misunderstanding spreads with it. pjdhiro sees this flow as perhaps a stagnation that is necessary for the evolution of the world ("[How the Production Apparatus Changes](production-apparatus-en.html#pa-flow)").
 
 Examples of words of which, in the course of spreading, only the good part of the original meaning was left are lined up in "[Saintification: Words That Kept Only Their Good Meaning](saintification-en.html)".
 

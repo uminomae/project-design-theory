@@ -233,6 +233,6 @@ The following pages on this site bear on the question raised here. They cannot b
 
 <b>Looking at the same turning point from the side of how things are made</b>
 
-- [How the Production Apparatus Changes](production-apparatus.html) (in Japanese): How misunderstandings have reinforced one another through the mass production of words, and what happens when AI enters the picture. Together with this page, it forms the entry point to [Contents: The Turn Toward an AI Society](ai-society.html) (in Japanese).
+- [How the Production Apparatus Changes](production-apparatus-en.html): How misunderstandings have reinforced one another through the mass production of words, and what happens when AI enters the picture. Together with this page, it forms the entry point to [Contents: The Turn Toward an AI Society](ai-society.html) (in Japanese).
 
 The whole site can also be used by having AI read it. “Have AI read it” on the home page gives ways to ask AI to do this.

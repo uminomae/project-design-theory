@@ -34,7 +34,7 @@ This page is one of the pages about abilities, and is called from "[Contents: Ab
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This page lines up what researchers have said and what they have measured. It is not for measuring anyone's dispositions or stamina, or for recommending how to make the power work. In the Japanese original, the translations from English are by Claude.</p>
 
-The ways of dividing the abilities of the head that have been measured by tests are in "[Contents: Cognitive Abilities](cognitive-abilities-en.html)", and the names that have now newly begun to be called abilities are in "[What Is Ability? Abilities Newly Drawing Attention](emerging-abilities.html)" (in Japanese). What this page looks at is what decides whether those abilities actually work in a given situation.
+The ways of dividing the abilities of the head that have been measured by tests are in "[Contents: Cognitive Abilities](cognitive-abilities-en.html)", and the names that have now newly begun to be called abilities are in "[What Is Ability? Abilities Newly Drawing Attention](emerging-abilities-en.html)". What this page looks at is what decides whether those abilities actually work in a given situation.
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
 

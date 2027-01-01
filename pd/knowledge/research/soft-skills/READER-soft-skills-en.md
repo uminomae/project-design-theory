@@ -34,7 +34,7 @@ What lies outside the cognitive abilities measured by tests has been given many 
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This page lines up what researchers have called these abilities and how they have measured them. It does not measure anyone's abilities or decide which abilities matter. In the Japanese original, the translations of English texts are by Claude.</p>
 
-What has begun to be called an ability now, and why now, are lined up in “[What Is Ability: Abilities Newly Drawing Attention](emerging-abilities.html)” (in Japanese), from original sources on the side of work, education and computing. The following chapters trace in turn how the names lined up there as renamings were given, and how they are measured.
+What has begun to be called an ability now, and why now, are lined up in “[What Is Ability: Abilities Newly Drawing Attention](emerging-abilities-en.html)”, from original sources on the side of work, education and computing. The following chapters trace in turn how the names lined up there as renamings were given, and how they are measured.
 
 <details><summary>Key points — definition, this page's viewpoint, conditions where it works</summary>
 
@@ -58,7 +58,7 @@ The economist Heckman and colleagues write, in a report of 2014 written at the r
 
 The report also writes that the names differ in what they imply. “Traits” suggests something that does not change, or that is inherited from parents. “Skills” suggests something that can be acquired by learning.
 
-The report's view is that, in reality, how far something can be changed is a continuum, and that both cognitive abilities and other abilities can change over a lifetime. A very similar list of names is also in a paper of 2012 by Heckman and Kautz, two of the report's authors, and it is looked at, as the renaming of things that have been there from long ago, in a chapter of “[What Is Ability: Abilities Newly Drawing Attention](emerging-abilities.html#ea-rename)” (in Japanese).
+The report's view is that, in reality, how far something can be changed is a continuum, and that both cognitive abilities and other abilities can change over a lifetime. A very similar list of names is also in a paper of 2012 by Heckman and Kautz, two of the report's authors, and it is looked at, as the renaming of things that have been there from long ago, in a chapter of “[What Is Ability: Abilities Newly Drawing Attention](emerging-abilities-en.html#ea-rename)”.
 
 Doubts about this name have also come from the side that has used it. The same Heckman and colleagues, in a paper written in 2008 with the psychologist Duckworth and others, wrote that they avoid calling personality traits “non-cognitive”.
 

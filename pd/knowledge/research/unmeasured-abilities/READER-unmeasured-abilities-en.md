@@ -65,7 +65,7 @@ When this literature is set side by side, methods of measuring look as if they h
 
 How forming a hypothesis has been treated as a form of reasoning is in "[What Is Reasoning?](reasoning-en.html)" and "[Connecting Peirce's Creative Love and Abduction with What pjdhiro Wants to Call Love](peirce-love-abduction-en.html)", and the whole of the power to produce new ideas, test them and make them better is in "[What Is Creative Thinking?](creative-thinking-en.html)". The working of thinking about "thinking" (metacognition) does not appear in the table of CHC's broad abilities. It is looked at in "[What Is Metacognition](metacognition.html)" (in Japanese).
 
-The dispositions that set "thinking" in motion, and what has newly begun to be called an ability, are looked at in "[The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions-en.html)" and "[Abilities Newly Drawing Attention](emerging-abilities.html)" (in Japanese). The pages on abilities, including dispositions of the mind, powers of the body and abilities for relating to people, are lined up in "[Contents: Abilities](abilities-en.html)".
+The dispositions that set "thinking" in motion, and what has newly begun to be called an ability, are looked at in "[The Dispositions and Stamina That Set Thinking in Motion](thinking-dispositions-en.html)" and "[Abilities Newly Drawing Attention](emerging-abilities-en.html)". The pages on abilities, including dispositions of the mind, powers of the body and abilities for relating to people, are lined up in "[Contents: Abilities](abilities-en.html)".
 
 <details><summary>Sources</summary>
 

@@ -208,7 +208,7 @@ If one sees what lies between the individual and society as a nesting like that 
 - If the repetition of the order of the stages is seen not as a copy but as a relation of nesting, what corresponds to a stage of the individual, and what to a stage of society? Is there something that can be called repetition even when the form differs between the part and the whole, as with cells and tissue?
 - Is there a theory that has described separation and inclusion on the side of society not as an order of stages but as the process of a single event (institutions divide, and the meaning that wraps them is gathered together anew, and so on)?
 - Does it happen that the depths of a manager's mind are reflected in the organization of the company? In the psychoanalytic theories that have written of the defenses of organizations, can an order of stages be seen?
-- How far can the shifts in the mode of production ([How the Production Apparatus Changes](production-apparatus.html), in Japanese) be used as the divisions between stages of society?
+- How far can the shifts in the mode of production ([How the Production Apparatus Changes](production-apparatus-en.html)) be used as the divisions between stages of society?
 
 ## About this page
 

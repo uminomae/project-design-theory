@@ -219,6 +219,7 @@
 "personality": ["concept", "性格", ["定義", "働き", "形づくるもの"], []],
 "plan": ["concept", "計画", ["時", "考えるもの", "二つの面", "外れるわけ", "あてにするもの"], ["計画する"]],
 "production-apparatus": ["own-lib", "生産装置の変化", "いつも起きること・情報の生産で起きること・インターネットから AI へ", 0],
+"production-apparatus-en": ["own-lib", "How the Production Apparatus Changes", "What always happens, what happens in the production of information, and the move from the internet to AI", 0],
 "project": ["concept", "プロジェクト", ["独自", "一時的", "向かう先", "不確かさ", "成果の幅", "見方"], []],
 "project-guides": ["map", "ほかのガイドと、このサイト - 目次", "", 0],
 "project-guides-en": ["map", "Other Guides and This Site: Contents", "", 0],

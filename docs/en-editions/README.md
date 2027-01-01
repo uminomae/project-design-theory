@@ -102,3 +102,4 @@
 - kaken-map・site-evaluation・uml-overview：図と一覧の字は、kaken は科研費の公の英語の区分名、UML 全体図は src/content/uml-overview-en.json。英語の一語は箱の中で割らず、字を小さくして置く。共有画像は英語の図の画面から作った。
 - witness・anxiety・state-loop-guide：目撃者＝the witness（サンスクリットの sākṣin の訳語として）。不安のページの「守り」は protection、「防衛」は defense。森田の引用は日本語の原文から Claude が訳した。
 - about・ai-10x-2027・service-design-12：HOME の「このサイトについて」のカード二枚も英語版へつないだ。サービス設計12箇条の条の名は what-is-service-design-12-en にそろえる。
+- emerging-abilities・production-apparatus：日本の答申・報告書の名は、日本語の題に英訳を角括弧で添えた。production-apparatus の「束」は bundle。

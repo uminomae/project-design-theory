@@ -2530,7 +2530,30 @@
      "label": "注意",
      "text": "このページは、名前を付けた側が何を言ったかを並べるもので、どの能力が大事かを決めたり、誰かの能力を測ったりするものではありません。英文の訳と、日本語の名前の訳は Claude です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Ability? Abilities Newly Drawing Attention",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Besides the cognitive abilities measured by tests, what has begun to be called an ability? Why now?"
+     },
+     {
+      "text": "The question on this page arose from the following words of pjdhiro's, spoken during a conversation about how the name vector came from the name for the imaginary part of a quaternion, and how one line of development toward vector calculation began there. Claude read the original sources and wrote the answer."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): Until the discovery of quaternions, the deductive power to build up from one dimension was needed. Now, in a world where quaternions are computed in an instant, deducing from quaternions is a difference of circumstances, not a difference of ability. The power to question premises takes priority, not the power of deduction. Just as there is no longer any need to be a strong walker."
+     },
+     {
+      "label": "Current answer",
+      "text": "Over the past thirty years or so, frameworks in three areas, work, education and computing, have taken up one name for an ability after another. These include social skills, collaboration, resilience, curiosity, social and emotional skills, and AI literacy. Names for abilities for “thinking” have also been taken up, including critical thinking, analytical thinking, creative thinking, the ability to solve complex problems, thinking and acting reflectively, the ability to think things through, the abilities to think, judge and express oneself, and computational thinking. In many of the frameworks read for this page, the names for abilities for “thinking” do not stand alone. They are listed together with names for abilities for relating to people, dispositions of the mind and abilities for using tools. Names for forms of reasoning, such as deduction and induction, hardly appear at all. The explanations given by those who named the abilities for why now seem to fall into roughly four forms. The first is to name what remains of the work that computers and AI have become able to take on. The second is to give the speed of change and the difficulty of seeing what lies ahead as the reason. The third is to name what is needed to work with machines. The fourth is to give names for abilities to what has long been called personality or character. Set side by side, many of the new names for abilities seem to be based on what machines can do, rather than on the workings inside a person's head. Names came from work that is hard to replace with machines: Research in economics. Skills employers say are growing and declining: Surveys by the World Economic Forum. Education moves from the amount of knowledge to competency: Frameworks from the OECD, P21 and the European Union. Names given in Japanese schools and workplaces: Zest for life, Fundamental Competencies for Working Persons, and the three pillars of qualities and abilities. The ability to think with computers and AI: Computational thinking and AI literacy. Giving new names to what has long been there: Non-cognitive skills and social and emotional skills. List of names: The names read for this page are listed in chronological order. What were the names of abilities for “thinking” grouped with?: The abilities for “thinking” are picked out from the names and carried back to the other facets in “What Is Thinking?” Why now?: What becomes visible when the names are set side by side, and an answer to pjdhiro's view."
+     },
+     {
+      "label": "Note",
+      "text": "This page sets out what those who named the abilities said. It does not decide which abilities matter or measure anyone's abilities. The English renderings of the Japanese texts and names are Claude's."
+     }
+    ]
+   }
   },
   "reader/emotion-history.html": {
    "title": "感情とは：感情は、どう言われてきたか",
@@ -6276,7 +6299,20 @@
      "label": "今の答え",
      "text": "三つの目で見ると、次のように見えてきます。 一つ目に、生産装置が変わるときには、新しい装置を古い装置のやり方で使う時期が、くり返し起きてきたようです。 二つ目に、情報の生産では、製品が言葉です。言葉は材料のように規格にできず、同じ字面でも受け取る人の発達の段階で中身が変わる、とこのサイトは見ています。 それでも字面は量産され、知りたい欲求と、唯一の正解として消化したい欲求に応える解説のサービスが、言葉を多くの人に届けてきました。満足は本物で、その噛み合いが続いた先に、誤解の蔓延が来ます。 pjdhiro は、この流れを、創造の段階の束（新たな安定）として、安定でもあり停滞への道でもある、世界の進化にとって必要な停滞と見ています。 三つ目に、AI で字面を作る費用がごく小さくなると、イノベーションのジレンマのようなことが起きるのではないか、というのがこのページの仮説です。AI は、停滞した束に来る次の揺らぎにあたるのかもしれません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How the Production Apparatus Changes",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What happens when the production apparatus changes? What is happening at the turn from an information society to an AI society?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Seen from three viewpoints, this is what comes into view. First, when the production apparatus changes, there seems to have been a recurring period in which the new apparatus is used in the same way as the old one. Second, in the production of information, the product is words. This site takes the view that words cannot be standardized like materials, and that even when the wording is the same, the content changes with the developmental stage of the person receiving it. Even so, the wording has been mass-produced. Services that explain things have brought words to many people by satisfying the wish to know and the wish to digest what one learns as the one right answer. The satisfaction is genuine. When this fit continues, misunderstanding becomes widespread. pjdhiro sees this flow as the bundle (a new stability) in the stages of creation. They see it as both stability and a path toward stagnation, a stagnation necessary for the evolution of the world. Third, this page's hypothesis is that something like the innovator's dilemma may arise when AI makes the cost of producing the wording very small. AI may be the next fluctuation to reach a bundle that has stagnated."
+     }
+    ]
+   }
   },
   "reader/project-guides.html": {
    "title": "ほかのガイドと、このサイト - 目次",
@@ -8078,7 +8114,7 @@
       "text": "This page lines up what researchers have called these abilities and how they have measured them. It does not measure anyone's abilities or decide which abilities matter. In the Japanese original, the translations of English texts are by Claude."
      },
      {
-      "text": "What has begun to be called an ability now, and why now, are lined up in “What Is Ability: Abilities Newly Drawing Attention” (in Japanese), from original sources on the side of work, education and computing. The following chapters trace in turn how the names lined up there as renamings were given, and how they are measured."
+      "text": "What has begun to be called an ability now, and why now, are lined up in “What Is Ability: Abilities Newly Drawing Attention”, from original sources on the side of work, education and computing. The following chapters trace in turn how the names lined up there as renamings were given, and how they are measured."
      }
     ]
    }
