@@ -162,6 +162,13 @@
         "commit": "ecdbd849b995f6bb94738698fe2209c4eb734f7b",
         "version": "1.024",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "616a059cb78466a388dc2373352e97b387d3cf80",
+        "version": "1.038",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "analogy.html": [
