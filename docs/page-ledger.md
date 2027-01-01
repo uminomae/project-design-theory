@@ -49,7 +49,7 @@
 | `ldd-unconscious.html` | Love駆動開発：信頼や愛の感じは、どこから来るのか | 1.034 | 1.033 | 随時更新中（ベータ版） | ○ | 1.027・12-25（+7） | 1.027→1.033・01-01（+1） | - | 12-16・1.008（+26） | - | 47 行 |
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.053 | 1.052 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | 1.039→1.052・01-01（+1） | - | 12-16・1.014（+39） | - | 83 行 |
 | `love-driven-dev-refs.html` | Love駆動開発の出典の目次 | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.030・12-25（+5） | - | - | 12-16・1.008（+27） | - | 1 行 |
-| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.474 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+185） | - | - | 12-14・1.378（+96） | 12-29・1.464（+10） | 1883 行 |
+| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.475 | 1.474 | 随時更新中（ベータ版） | ○ | 1.474・01-02（+1） | - | - | 12-14・1.378（+97） | 12-29・1.464（+11） | 1882 行 |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.050 | 1.049 | 随時更新中（ベータ版） | ○ | 1.049・01-02（+1） | 1.006→1.015・12-14（+35） | - | 12-13・1.015（+35） | 12-30・1.047（+3） | ○ |
 | `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.013 | 1.012 | 随時更新中（ベータ版） | ○ | 1.012・01-01（+1） | - | - | 12-26・1.006（+8） | 12-30・1.009（+4） | ○ |
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.028 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+25） | 12-29・1.015（+13） | 25 行 |
@@ -197,7 +197,7 @@
 | `ldd-compare.html` | Love駆動開発：ほかの人の論と、どこが違って見えるか | 1.005 | = | 工事中 | × | - | - | - | - | - | 4 行 |
 | `ldd-development.html` | Love駆動開発：開発という語を、この論につなぐ | 1.013 | = | 工事中 | × | - | - | - | - | - | 5 行 |
 | `ldd-drivers.html` | Love駆動開発：経営学の駆動源を、この論につなぐ | 1.010 | = | 工事中 | × | - | - | - | - | - | 10 行 |
-| `ldd-input.html` | Love駆動開発：入力を整える | 1.037 | = | 工事中 | × | - | - | - | - | - | 52 行 |
+| `ldd-input.html` | Love駆動開発：入力を整える | 1.038 | 1.037 | 工事中 | × | - | - | - | - | - | 53 行 |
 | `ldd-love.html` | Love駆動開発：Love と呼びたいもの | 1.025 | = | 工事中 | × | - | - | - | - | - | 29 行 |
 | `ldd-practice.html` | Love駆動開発：鍛える・修行する | 1.011 | = | 工事中 | × | - | - | - | - | - | 29 行 |
 | `leadership-guide.html` | リーダーシップの目次 | 1.001 | = | 工事中 | × | - | - | - | - | - | - |
@@ -428,7 +428,7 @@
 | `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 45 行 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - | - | 1.005 | 5 行 |
 | `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | = | Under construction | × | - | - | 1.006 | 10 行 |
-| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - | - | 1.024 | 52 行 |
+| `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - | - | 1.024 | 53 行 |
 | `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | = | Under construction | × | - | - | 1.015 | 29 行 |
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 | - | 1.024 | 21 行 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 29 行 |
@@ -438,7 +438,7 @@
 | `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | = | Under construction | × | - | - | 1.005 | 5 行 |
 | `looking-closer-en.html` | What Is a Gravity Well: What Happens When You Look Ever Closer? | = | Under construction | × | - | - | 1.031 | 9 行 |
 | `loss-first-en.html` | Say First What Will Not Be Lost | = | Under construction | × | - | - | 1.012 | ○ |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1883 行 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 | - | 1.312 | 1882 行 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.029 | 1 行 |
 | `love-trajectory-en.html` | A Year of Making the App Called Me Readable — Putting One's Own Way of Working into Words, with AI | ≠ | Updated over time (beta) | × | - | - | 1.050 | ○ |
 | `man-en.html` | Reading Math Functions in the Style of Man Pages | = | Under construction | × | - | - | 1.045 | 2 行 |
