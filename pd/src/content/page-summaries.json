@@ -867,7 +867,20 @@
     {
      "text": "このサイトの一旦の定義 → 感情"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Acceptance?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word “acceptance” refer to?"
+     },
+     {
+      "label": "Current answer",
+      "text": "It refers to accepting something, but what is accepted differs from one theory to another. It may be death, an emotion, or the bad sides of oneself, among other things (How acceptance has been described). This site provisionally defines acceptance as accepting the reality of what happened with one's emotions as well as with one's head. (Provisional definition)"
+     }
+    ]
+   }
   },
   "reader/agile.html": {
    "title": "アジャイルとは",
@@ -914,7 +927,20 @@
      "label": "今の答え",
      "text": "まだ答えはありません。今は、変わり目を二つの側から見ています。一つは、物や情報を作り、確かめ、届ける仕組み（生産装置）の側です。もう一つは、人の側で、道具が多くを引き受けるようになったとき、何が人の差として残るかです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: The Turn Toward an AI Society",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of society is an AI society? What is happening at the turn from the information society?"
+     },
+     {
+      "label": "Current answer",
+      "text": "There is no answer yet. For now, the turn is looked at from two sides. One is the side of the arrangements that make, check and deliver things and information (the production apparatus). The other is the side of people: when tools come to take on much of the work, what remains as the difference between people."
+     }
+    ]
+   }
   },
   "reader/analogy.html": {
    "title": "類推とは",

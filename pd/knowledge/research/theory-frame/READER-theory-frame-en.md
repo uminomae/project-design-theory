@@ -51,7 +51,7 @@ Communication (symbolic information processing + emotional processing) and envir
 
 ### Principles of action
 
-- [Accept](acceptance.html) (in Japanese) diverse values
+- [Accept](acceptance-en.html) diverse values
 - Achieve balance
 - Always adapt to the situation
 

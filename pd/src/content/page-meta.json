@@ -117,6 +117,9 @@
   "reader/about.html": [
    "class"
   ],
+  "reader/acceptance-en.html": [
+   "class"
+  ],
   "reader/acceptance-names-en.html": [
    "interface"
   ],

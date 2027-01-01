@@ -434,6 +434,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/acceptance-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
@@ -456,6 +461,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/agile.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/ai-society-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

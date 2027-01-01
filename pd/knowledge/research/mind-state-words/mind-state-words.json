@@ -10596,6 +10596,107 @@
       }
     },
     {
+      "id": "acceptance-en-self-protective",
+      "word": "acceptance-en",
+      "stage": "self-protective",
+      "text": "Acceptance may be received as something like admitting defeat. The bad things that happened may look like someone else's fault, and it may feel as if accepting them would let others take advantage",
+      "basis": {
+        "items": [
+          "sp-def",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "acceptance-en-conformist",
+      "word": "acceptance-en",
+      "stage": "conformist",
+      "text": "Acceptance may be received as going along with what has been decided without making waves. Feelings of dislike may be held down, and it may feel, even to the person, as if they had already accepted it",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-boat",
+          "conf-rules"
+        ]
+      }
+    },
+    {
+      "id": "acceptance-en-expert",
+      "word": "acceptance-en",
+      "stage": "expert",
+      "text": "Acceptance may be received as understanding the reason and being convinced. Once it can be explained by logic, the frustration that remains may be hard to notice",
+      "basis": {
+        "items": [
+          "ex-def",
+          "exp-emo-2",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "acceptance-en-achiever",
+      "word": "acceptance-en",
+      "stage": "achiever",
+      "text": "Acceptance may be received as something like giving up while there are still things that can be done. Even when accepting, the person may want to get it over with quickly so as to move on to the next thing, and may blame themself when it does not get over with",
+      "basis": {
+        "items": [
+          "ach-society",
+          "ach-dep",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "acceptance-en-pluralist",
+      "word": "acceptance-en",
+      "stage": "pluralist",
+      "text": "Acceptance may be received as feeling what one is feeling now, just as it is, without judging it. Trying to accept everyone's way of feeling, the person may at times find it hard to speak up about their own dislike",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "pl-oth-3",
+          "pl-oth-5"
+        ]
+      }
+    },
+    {
+      "id": "acceptance-en-strategist",
+      "word": "acceptance-en",
+      "stage": "strategist",
+      "text": "Acceptance may be received as taking on both the good sides and the troublesome sides, knowing that there are things that cannot be made to go as one wishes. To that extent, becoming a self that can accept may turn into yet another goal",
+      "basis": {
+        "items": [
+          "st-limits",
+          "str-emo-3",
+          "str-emo-4"
+        ]
+      }
+    },
+    {
+      "id": "acceptance-en-construct-aware",
+      "word": "acceptance-en",
+      "stage": "construct-aware",
+      "text": "No sooner has the person said \"I have accepted it\" than they may notice their own habit of wanting to settle it that way. Their interest may turn toward watching the feelings come and go, without deciding whether they have accepted it or not",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "acceptance-en-unitive",
+      "word": "acceptance-en",
+      "stage": "unitive",
+      "text": "Acceptance may be received not as something to be done from now on, but as one's way of being now, in which one watches what is happening as it goes on, without trying to solve it or cancel it out",
+      "basis": {
+        "items": [
+          "un-conflict",
+          "un-self-2"
+        ]
+      }
+    },
+    {
       "id": "anshin-self-protective",
       "word": "anshin",
       "stage": "self-protective",
@@ -28072,6 +28173,58 @@
         {
           "stage": "unitive",
           "reading": "acceptance-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "acceptance-en",
+      "page": "acceptance-en",
+      "lang": "en",
+      "term": "\"Acceptance\"",
+      "title": "How \"acceptance\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How acceptance may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"acceptance\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The rows for Strategist and Unitive also use statements that speak directly of accepting. On the Strategist stage, the original source notes that accepting everything just as it is is not yet part of the stance at this stage (p.70). The other rows use the statements on the handling of emotion, ways of protecting oneself, how one relates to rules, and so on. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to acceptance. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "acceptance-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "acceptance-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "acceptance-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "acceptance-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "acceptance-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "acceptance-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "acceptance-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "acceptance-en-unitive"
         }
       ],
       "kind": "test"

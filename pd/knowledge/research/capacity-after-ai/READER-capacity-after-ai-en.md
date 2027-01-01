@@ -55,7 +55,7 @@ Which skills are likely to make a difference between people in the age of AI? Wh
 
 **The ability to let go and rebuild: Discarding the right answer when it falls apart and rebuilding.** For example, halfway through preparing a document, it may become clear that the premise was wrong. Rebuilding starts from the premise, without holding on to what has already been written.
 
-**Acceptance: Not pretending not to have seen one's own mistake.** For example, on finding that a figure given at a meeting was wrong, one can take the initiative and say, “I got it wrong.” This means accepting it emotionally as well as understanding it intellectually (“[What Is Acceptance?](acceptance.html)” (in Japanese)).
+**Acceptance: Not pretending not to have seen one's own mistake.** For example, on finding that a figure given at a meeting was wrong, one can take the initiative and say, “I got it wrong.” This means accepting it emotionally as well as understanding it intellectually (“[What Is Acceptance?](acceptance-en.html)”).
 
 **The ability to hold on to something: Holding on to it without knowing the answer.** For example, when something still feels off about both proposals, the feeling itself can be written down instead of settling on a proposal that same day. This is examined in detail in “[What Is Holding (Hōji)?](holding-en.html)”.
 
@@ -233,6 +233,6 @@ The following pages on this site bear on the question raised here. They cannot b
 
 <b>Looking at the same turning point from the side of how things are made</b>
 
-- [How the Production Apparatus Changes](production-apparatus-en.html): How misunderstandings have reinforced one another through the mass production of words, and what happens when AI enters the picture. Together with this page, it forms the entry point to [Contents: The Turn Toward an AI Society](ai-society.html) (in Japanese).
+- [How the Production Apparatus Changes](production-apparatus-en.html): How misunderstandings have reinforced one another through the mass production of words, and what happens when AI enters the picture. Together with this page, it forms the entry point to [Contents: The Turn Toward an AI Society](ai-society-en.html).
 
 The whole site can also be used by having AI read it. “Have AI read it” on the home page gives ways to ask AI to do this.

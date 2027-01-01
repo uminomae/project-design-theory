@@ -48,7 +48,7 @@ The steps are put together on one page, "[Seeing Movements of the Mind as State 
 - Where one is wavering: [What Is Anxiety](anxiety-en.html)
 - Where one is protecting: [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html)
 - Where one is holding: [What Is Holding (Hōji)?](holding-en.html)
-- Where one is changing (the movement in which the “grip” loosens): [What Is Acceptance?](acceptance.html) (in Japanese)
+- Where one is changing (the movement in which the “grip” loosens): [What Is Acceptance?](acceptance-en.html)
 - The state one is already in by the time one notices: [What Is Falling?](falling-en.html)
 - What one is trying to protect: [What Are the Kinds of Fear?](protected-holes-en.html); [What Is the Enneagram?](enneagram-en.html)
 - What changes over years: [What Are Developmental Stages?](developmental-stages-en.html)

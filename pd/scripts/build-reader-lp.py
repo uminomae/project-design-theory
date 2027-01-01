@@ -1989,6 +1989,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 社会への変わり目の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-society/READER-ai-society-en.md",
+        ROOT / "scripts/reader-ai-society-en-template.html",
+        ROOT / "reader/ai-society-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/comprehension-debt/READER-comprehension-debt.md",
         ROOT / "scripts/reader-comprehension-debt-template.html",
         ROOT / "reader/comprehension-debt.html",
@@ -3891,6 +3898,13 @@ PAGES = [
         ROOT / "knowledge/research/acceptance/READER-acceptance.md",
         ROOT / "scripts/reader-acceptance-template.html",
         ROOT / "reader/acceptance.html",
+        "flow",
+    ),
+    (
+        # 受容とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/acceptance/READER-acceptance-en.md",
+        ROOT / "scripts/reader-acceptance-en-template.html",
+        ROOT / "reader/acceptance-en.html",
         "flow",
     ),
     (

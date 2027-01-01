@@ -13,7 +13,7 @@ date: 2027-01-01
 <p>Outline: the page starts with a provisional definition, lines up the ways self-acceptance has been described, and looks at how it differs from self-acceptance in appearance only and where it overlaps with mature acceptance.</p>
 </div>
 
-One page looks at what happens after self-acceptance. Another reads what is called acceptance in a different way. What the original word "acceptance" has referred to is covered in "[What Is Acceptance?](acceptance.html)" (in Japanese).
+One page looks at what happens after self-acceptance. Another reads what is called acceptance in a different way. What the original word "acceptance" has referred to is covered in "[What Is Acceptance?](acceptance-en.html)".
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-realization-en.html">

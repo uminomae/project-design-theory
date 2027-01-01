@@ -8,6 +8,7 @@
 "acceptance-names-en": ["adapter", "Reading Kinds of Acceptance by Depth", "Matching them to a gradation from escaping reality to having it sink in", 0],
 "agile": ["concept", "アジャイル", ["名が指す範囲", "価値の置き方", "根"], []],
 "ai-society": ["map", "AI 社会への変わり目の目次", "情報社会との変わり目で起きていること", 0],
+"ai-society-en": ["map", "Contents: The Turn Toward an AI Society", "What is happening at the turn from the information society", 0],
 "analogy": ["concept", "類推", ["研究での絞り方", "似ている点", "系統性", "比べ方の中の位置", "思い出しにくさ", "育ち", "仮説が生まれる所", "構造が似ているもの"], ["思い出す", "対応づける", "推測する", "一般化する", "二つの例を比べる"]],
 "angle-rotation": ["concept", "角度", ["読み方", "凸多角形の外角の和", "cos と sin", "一般角", "弧度法", "加法定理", "古代の言い方", "近代の定義の三つの群", "ベクトルの角"], []],
 "anshin": ["concept", "安心", ["日常の意味", "支えるもの", "二つの向き"], ["心を安んじる", "安心する"]],

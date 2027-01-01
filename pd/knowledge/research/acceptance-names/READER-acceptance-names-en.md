@@ -16,8 +16,8 @@ date: 2027-01-01
 What each theory says can be found on the following page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="acceptance.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Acceptance? (in Japanese)</span><span class="reader-linkcard__sub">What has been called “acceptance” in dictionaries and in the work of Kübler-Ross, Shinya Nitta, Hayes and colleagues, and Ryff, and Klein's account of mourning.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance.html</span></span>
+<a class="reader-linkcard glow-link" href="acceptance-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Acceptance?</span><span class="reader-linkcard__sub">What has been called “acceptance” in dictionaries and in the work of Kübler-Ross, Shinya Nitta, Hayes and colleagues, and Ryff, and Klein's account of mourning.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/acceptance-en.html</span></span>
 </a>
 </div>
 
@@ -108,7 +108,7 @@ There are two representative examples. They are “acceptance of death” and �
 
 ### <span class="toc-sec"></span>What moves in the mind when something is accepted?
 
-<a id="acn-dynamics"></a>What moves in the mind before acceptance sinks in? Klein's account of mourning offers a clue. As mourning progresses, the good person in the mind returns, manic defenses (defenses that deny or minimize distress or danger) loosen, and hatred recedes. The original account is in “[What moves in the mind as mourning progresses (Klein)](acceptance.html#ac-mourning)” (in Japanese).
+<a id="acn-dynamics"></a>What moves in the mind before acceptance sinks in? Klein's account of mourning offers a clue. As mourning progresses, the good person in the mind returns, manic defenses (defenses that deny or minimize distress or danger) loosen, and hatred recedes. The original account is in “[What moves in the mind as mourning progresses (Klein)](acceptance-en.html#ac-mourning)”.
 
 On this basis, the page reads acceptance as the following movement. One becomes able to grieve for what was lost. The good person in the mind, who seemed to have been destroyed, returns. With that person's support, hatred and self-blame recede. The working of forgiveness and the acceptance of what happened overlap in this movement.
 
@@ -175,7 +175,7 @@ The following table matches what has been called acceptance to the gradation. Fo
 
 ### Acceptance of death
 
-This is read as falling at the deep end. The original account is in “[Acceptance of death (Kübler-Ross)](acceptance.html#ac-death)” (in Japanese).
+This is read as falling at the deep end. The original account is in “[Acceptance of death (Kübler-Ross)](acceptance-en.html#ac-death)”.
 
 This site sees acceptance of death as acceptance of sadness. It comes after mourning what will be lost. What is lost is not limited to life. pjdhiro writes that they think these five stages fit quite well for acceptance other than of death too (“[How do acceptance and trust differ?](trust-en.html#how-do-acceptance-and-trust-differ)”).
 
@@ -183,7 +183,7 @@ There is hardly any feeling in the stage of acceptance as Kübler-Ross describes
 
 ### Acceptance of disappointed expectations
 
-This is read as falling at the deep end. This site calls Shinya Nitta's “[Resignation after being betrayed](acceptance.html#ac-teinen)” (in Japanese) acceptance of disappointed expectations. It means letting go and accepting the reality that things have not turned out as imagined.
+This is read as falling at the deep end. This site calls Shinya Nitta's “[Resignation after being betrayed](acceptance-en.html#ac-teinen)” acceptance of disappointed expectations. It means letting go and accepting the reality that things have not turned out as imagined.
 
 pjdhiro sees the first steps toward acceptance after being betrayed as the mind's protection loosening and moving toward mature defenses. This does not mean no longer expecting anything. pjdhiro's view of how to live with expectations is in “[How do acceptance and trust differ?](trust-en.html#how-do-acceptance-and-trust-differ)”.
 
@@ -208,7 +208,7 @@ In both courses, there is a point of despondency before acceptance. Telling some
 
 ### Acceptance in mourning
 
-<a id="acn-sending"></a>This is read as falling at the deep end. The original account is in “[What moves in the mind as mourning progresses (Klein)](acceptance.html#ac-mourning)” (in Japanese). Klein did not discuss it using the word acceptance.
+<a id="acn-sending"></a>This is read as falling at the deep end. The original account is in “[What moves in the mind as mourning progresses (Klein)](acceptance-en.html#ac-mourning)”. Klein did not discuss it using the word acceptance.
 
 Acceptance of death was described as a stage for the person who is dying. Acceptance in mourning is the acceptance of the person seeing them off. Placing the three side by side brings out the differences. The arrangement is Claude's proposal.
 
@@ -252,17 +252,17 @@ There are passages that may offer clues. Klein saw the desire for success as lin
 
 <strong>There is some overlap with the stage that follows the one in which achievement is valued.</strong> pjdhiro places acceptance in saying farewell at a stage after the one called Achiever in ego development. Cook-Greuter writes of the Achiever's despondency mainly as guilt over failing to meet goals or live up to ideals (p.50). Cook-Greuter writes that at the next stage, the Pluralist stage, interest shifts from “doing” to “being” and “feeling,” and that people are drawn to the process of discovery more than to reaching the goal (pp.55–56). The sadness of realizing that the road walked together mattered more than what was accomplished resembles this shift.
 
-Cook-Greuter, however, is not writing about bereavement. Nor does this mean that someone at a stage before Achiever cannot grieve when seeing someone off. As Stroebe and colleagues urge, it is also important to refrain from imposing this on someone who has lost a loved one as a course they are expected to follow (“[Acceptance of death](acceptance.html#ac-death)” (in Japanese)).
+Cook-Greuter, however, is not writing about bereavement. Nor does this mean that someone at a stage before Achiever cannot grieve when seeing someone off. As Stroebe and colleagues urge, it is also important to refrain from imposing this on someone who has lost a loved one as a course they are expected to follow (“[Acceptance of death](acceptance-en.html#ac-death)”).
 
 ### Acceptance in ACT
 
-This is read as a way toward the deep end. The original account is in “[Holding what arises](acceptance.html#ac-act)” (in Japanese).
+This is read as a way toward the deep end. The original account is in “[Holding what arises](acceptance-en.html#ac-act)”.
 
 In this site's terms, it corresponds to accepting feelings. Its focus differs from that of accepting the reality of what happened emotionally. Since the first movement can lead to the second, this is read as a way to practice moving toward the deep end.
 
 ### Ryff's self-acceptance
 
-This alone does not settle where it falls. The original account is in “[Self-acceptance (Ryff)](acceptance.html#ac-ryff)” (in Japanese).
+This alone does not settle where it falls. The original account is in “[Self-acceptance (Ryff)](acceptance-en.html#ac-ryff)”.
 
 Sometimes a person has accepted the event but goes on blaming themselves for having brought it about. There is a range of depths when acceptance is directed toward oneself too. It extends from acknowledging in one's head “This is the kind of person I am” to the point where there is no need to hide one's weaknesses.
 
@@ -270,7 +270,7 @@ Sometimes a person has accepted the event but goes on blaming themselves for hav
 
 ### Giving up
 
-“Giving up” is another expression that points to different things. pjdhiro writes that acceptance is achieved by giving up, by letting go. Kübler-Ross, on the other hand, writes that acceptance of death does not mean throwing in the towel (“[Acceptance of death](acceptance.html#ac-death)” (in Japanese)).
+“Giving up” is another expression that points to different things. pjdhiro writes that acceptance is achieved by giving up, by letting go. Kübler-Ross, on the other hand, writes that acceptance of death does not mean throwing in the towel (“[Acceptance of death](acceptance-en.html#ac-death)”).
 
 The two need not conflict. The first, “giving up,” can be read as letting go of the effort to make things turn out as imagined. The second, throwing in the towel, can be read as ceasing to fight after losing hope. From the outside, both may look like doing nothing anymore.
 
@@ -319,7 +319,7 @@ Claude is responsible for the text of this page. The views that acceptance range
 - hiro “About Acceptance: Discussion & Guide” (2023-09-10, in English). [pjdhiro.blogspot.com/2023/09/understanding-acceptance.html](https://pjdhiro.blogspot.com/2023/09/understanding-acceptance.html)
 - Klein, M. (1940). Mourning and its relation to manic-depressive states. The version read was the reprint in *Contributions to Psycho-Analysis 1921–1945* (1948, Hogarth Press), available as a [copy on the Internet Archive](https://archive.org/details/klein-1948-contributions). Pages cited in the reprint: p.319 and p.322 (triumph), p.328 (what painful experiences and mourning have in common, keeping the person who died in mind), pp.329–330 (how mourning proceeds in waves, the help of someone who shares the grief)
 - The articles used to check the scenes in *Frieren: Beyond Journey's End* are listed in the sources for “[Following the Changes of the Mind in Two Stories](state-loop-cases-en.html#slc-sources)” (under construction). The original work has not been read.
-- The bibliographic details for Kübler-Ross, Stroebe and colleagues, Shinya Nitta, Hayes and colleagues, and Ryff are listed in the sources for “[What Is Acceptance?](acceptance.html#出典)” (in Japanese).
+- The bibliographic details for Kübler-Ross, Stroebe and colleagues, Shinya Nitta, Hayes and colleagues, and Ryff are listed in the sources for “[What Is Acceptance?](acceptance-en.html#sources)”.
 - The bibliographic details for the definition of reality testing and the two ways of classifying escape are listed in the sources for the respective sections of “[What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html#dfm-reality)”.
 - The bibliographic details for Carveth, Klein, Figlio, and Schumann are listed in the sources for that chapter of “[What Are Forgiveness and Salvation?](forgiveness-salvation-en.html#fs-evade)”.
 - The bibliographic details and the pages read for Schein (1995) and Edmondson (1999) are listed in the sources for that chapter of “[What Is Psychological Safety](psychological-safety-en.html#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment)”.

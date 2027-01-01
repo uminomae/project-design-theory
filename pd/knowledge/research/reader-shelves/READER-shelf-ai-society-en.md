@@ -23,7 +23,7 @@ The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japan
 
 <!--OPEN-->
 
-- [Contents: The Turn Toward an AI Society](ai-society.html) (in Japanese) (under construction): what kind of society is an AI society? What is happening at the turn from the information society?
+- [Contents: The Turn Toward an AI Society](ai-society-en.html) (under construction): what kind of society is an AI society? What is happening at the turn from the information society?
 - [How the Production Apparatus Changes](production-apparatus-en.html) (under construction): what happens when the production apparatus changes? It looks at how, again and again, there have been periods in which a new apparatus is used in the same way as the old one was.
 - [What Is Comprehension Debt?](comprehension-debt-term-en.html) (under construction): between what and what is comprehension debt the gap? Who has used this term, and since when?
 - [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html) (in Japanese) (under construction): from long ago, there have been times when people's understanding did not keep up with the things they use. If that gap is seen as comprehension debt, will AI settle it? Why have people moved ahead even at the cost of taking on debt?

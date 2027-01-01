@@ -131,7 +131,7 @@ When words cannot be found, people call the feeling "this". Gendlin writes that 
 
 <a id="jf-hayes"></a>In a paper on ACT, a form of psychotherapy, Hayes and colleagues used the term experiential avoidance. It means trying to change the form or frequency of what arises in the mind, even when doing so causes harm.
 
-Acceptance is offered as an alternative. The example given is that of a person with anxiety feeling the anxiety fully, as a feeling, without defense. Feeling here is described as part of acceptance, in which one actively embraces what is there while aware of it. Acceptance in ACT is covered in "[What Is Acceptance?](acceptance.html#ac-act)" (in Japanese).
+Acceptance is offered as an alternative. The example given is that of a person with anxiety feeling the anxiety fully, as a feeling, without defense. Feeling here is described as part of acceptance, in which one actively embraces what is there while aware of it. Acceptance in ACT is covered in "[What Is Acceptance?](acceptance-en.html#ac-act)".
 
 </details>
 
@@ -193,7 +193,7 @@ Claude provisionally set out the differences in the second column based on the e
 | Emotion | A name for what wells up, such as sadness or anger. A heaviness whose name is unknown can still be felt | [What Is Emotion?](emotion-en.html) |
 | Noticing | Knowing "Oh, I'm irritated right now". When there is only feeling, it may still be too early to say that | [What Is Metacognition?](metacognition.html) (in Japanese) |
 | Empathy | Directed toward the other person's feelings. In just feeling, whose feelings they are has yet to be distinguished | [What Is Empathy?](empathy.html) (in Japanese) |
-| Accepting | Accepting the reality of what happened emotionally as well. Feeling does not necessarily lead to this | [What Is Acceptance?](acceptance.html) (in Japanese) |
+| Accepting | Accepting the reality of what happened emotionally as well. Feeling does not necessarily lead to this | [What Is Acceptance?](acceptance-en.html) |
 
 </div>
 

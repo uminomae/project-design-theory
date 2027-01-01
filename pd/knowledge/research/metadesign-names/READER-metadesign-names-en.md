@@ -112,7 +112,7 @@ In terms of the three levels, this page sees it as increasing the number of peop
 
 This is based on Virilio's use. It is not that people design something; people are the ones who are shaped. Three things were adjusted.
 
-The first is that "information technology" was read as "AI". The original was written about information technology, in a book that came out in 1995. This site looks at "[the turn toward an AI society](ai-society.html)" (in Japanese) from two sides, that of the mechanisms being made and that of people. This term bears on the side of people.
+The first is that "information technology" was read as "AI". The original was written about information technology, in a book that came out in 1995. This site looks at "[the turn toward an AI society](ai-society-en.html)" from two sides, that of the mechanisms being made and that of people. This term bears on the side of people.
 
 The second is that fear was replaced with uncertainty. Virilio feared that information processing would come to shape human perceptual and cognitive systems (as introduced in Giaccardi, 2005, p. 5). This site does not set out from the premise that the future can be predicted. It is possible that, as people go on using AI, human cognition and information processing will change and the workings of the brain will be affected too. But neither how they will change, nor whether that is a good thing, is known yet.
 

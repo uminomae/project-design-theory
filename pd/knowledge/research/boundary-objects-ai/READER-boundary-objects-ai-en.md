@@ -150,7 +150,7 @@ On Wikipedia, knowledge at the margins is put aside as residual, and in a group 
 
 The second is the giving of authority. In the museum, the director tried to establish a centre of authority and made the rules. On Wikipedia, rules made by consensus and the administrators decided the form of the articles.
 
-Between research institutions and companies, the recombining of coalitions moved the work forward. In a group of AI agents, authority moves from social relations to the setting of permissions and the rules for checking. The turning point looked at in "[Contents: The Turn Toward an AI Society](ai-society.html)" (in Japanese) may also be readable as a turning point in who decides the form of boundary objects.
+Between research institutions and companies, the recombining of coalitions moved the work forward. In a group of AI agents, authority moves from social relations to the setting of permissions and the rules for checking. The turning point looked at in "[Contents: The Turn Toward an AI Society](ai-society-en.html)" may also be readable as a turning point in who decides the form of boundary objects.
 
 The third is comprehension debt. Being able to work while purposes and interpretations stay unaligned also means moving ahead with gaps in understanding left as they are. There may be both a side on which collaboration holds because the gaps remain, and a side on which the gaps pile up and become debt.
 

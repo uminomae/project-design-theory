@@ -270,7 +270,7 @@ In seeing everything from receiving to putting out as one flow, it is the same a
 | Input | Settling oneself; noticing | Bringing the mind back into order and, with one's own bodily reactions and sense of something being off as clues, catching feelings and thoughts within awareness | [What Is Shikan](shikan-en.html); [What Is a Signal?](signal-en.html) |
 | Input | Receiving from the other person | Emotional contagion. Receiving emotional stimuli from the outside environment and from involvement with people | [What Is Emotional Contagion?](emotional-contagion-en.html); [What Is Empathy](empathy.html#気持ちがうつる情動伝染) (in Japanese) |
 | Processing | Dividing and knowing (separation) | Emotional metacognition and psychological boundaries. Watching emotions and seeing one's own reactions from outside. Separating other people's emotions from one's own | [What Is Metacognition](metacognition.html) (in Japanese); [What Is the Self-Other Boundary?](self-other-boundary-en.html) |
-| Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance.html) (in Japanese); [What Is Holding (Hōji)?](holding-en.html) |
+| Processing | Accepting and holding (inclusion) | Acceptance. Not denying the emotion, and accepting that it is there | [What Is Acceptance?](acceptance-en.html); [What Is Holding (Hōji)?](holding-en.html) |
 | Processing | Digesting | Value. Sensing value from intricate movements of the mind | [What Is Value?](value-en.html); [What Are Forgiveness and Salvation?](forgiveness-salvation-en.html) |
 | Output | Passing on | Interpretation and compassion. Putting out the emotion after processing | [What Is Interpretation?](interpretation-en.html); [What Is Compassion?](compassion-en.html) |
 | Output | Accumulating, leaking | What cannot be fully processed accumulates or leaks (projection, acting out and so on) | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) |
@@ -339,7 +339,7 @@ The content of the term for this stage is in "[What Is Value?](value-en.html)".
 
 In this stage, one does not deny the emotion and accepts that the emotion is there. This becomes a way toward accepting, in one's emotions too, the reality that has happened. pjdhiro sees acceptance as having sides that resemble resignation and endurance, but also sees that being together with the emotion calms the mind and becomes a foundation for building trust and confidence.
 
-The content of the term for this stage is in "[What Is Acceptance?](acceptance.html)" (in Japanese). Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance-en.html)", and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Reading Kinds of Acceptance by Depth](acceptance-names-en.html)".
+The content of the term for this stage is in "[What Is Acceptance?](acceptance-en.html)". Accepting oneself is in "[What Is Self-Acceptance?](self-acceptance-en.html)", and a way of reading that tells apart by depth the things called acceptance, such as the acceptance of death and giving up, is in "[Reading Kinds of Acceptance by Depth](acceptance-names-en.html)".
 
 </details>
 
