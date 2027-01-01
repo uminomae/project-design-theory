@@ -491,6 +491,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `ai-10x-2027-en.html` | `knowledge/research/ai-10x-2027/READER-ai-10x-2027-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 | `just-feeling-en.html` | `knowledge/research/just-feeling/READER-just-feeling-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `self-acceptance-en.html` | `knowledge/research/self-acceptance/READER-self-acceptance-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `ai-ojt-en.html` | `knowledge/research/ai-ojt/READER-ai-ojt-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（noindex。検索に出すかは pjdhiro の判定） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

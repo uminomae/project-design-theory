@@ -107,3 +107,4 @@
 - kousou・project-management：「構想」は働きを kōsō (conceiving)、できた考えを conception と訳す。辞書の語釈は日本語の題に読みを添えて英訳した。P2M の定義は Claude の訳と記した。
 - just-feeling・self-acceptance・inseparable-abilities：ただ感じる＝just feeling、現場力＝on-site capability (genba-ryoku)。念処経の一句は英訳を確かめられず間接の文にした。西田の引用は Claude の訳と記した。
 - love-history・love-adapter：歎異抄・愛語は日本語の原文を併記し、英訳は Claude の訳。孟子はレッグ訳、聖書・プラトン・スピノザなどは本文に記した英訳。「Love」と「愛」の使い分けは日本語版の分け方に合わせた。
+- ai-ojt：七つの手順の図（定義の図）は英語版に置かず、日本語版の図へ案内する。流れの図と輪の図は、組み立ての道具が日本語の図で上書きするので、印を外して英語の図を直に置いた。共有画像は英語の字で作り直した。

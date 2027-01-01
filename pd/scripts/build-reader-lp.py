@@ -1061,6 +1061,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI に OJT：ファサードパターンのやり方を表出化した七週間のケーススタディの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/ai-ojt/READER-ai-ojt-en.md",
+        ROOT / "scripts/reader-ai-ojt-en-template.html",
+        ROOT / "ai-collab/ai-ojt-en.html",
+        "flow",
+    ),
+    (
         # AI協働の構想（分類「AI 協働のやり方」のノート・カテゴリ ログ・随時更新中・2026-12-30。12-31 に検索に出した）。日本語だけ
         ROOT / "knowledge/research/ai-use-2months/READER-ai-use-2months.md",
         ROOT / "scripts/reader-ai-use-2months-template.html",

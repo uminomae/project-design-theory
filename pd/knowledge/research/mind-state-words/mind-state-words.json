@@ -21419,6 +21419,83 @@
         }
       ]
     },
+    "method-ai-ojt-en": {
+      "about": "method-ai-ojt の英語版（Claude の訳・2027-01-01）。日本語の表を直したら、同じ作業で合わせる",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "How it may be read",
+          "type": "text",
+          "key": "reading"
+        },
+        {
+          "head": "What can be used with that reading",
+          "type": "text",
+          "key": "use"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "impulsive",
+          "label": "Impulsive",
+          "reading": "Reads circling words and joining them with lines as a kind of play, like doodling, that can be started right away",
+          "use": "With the “Example of a request” in Chapter 3, putting in just one word one always uses is enough to start asking for the first page"
+        },
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "reading": "Reads it as a means of cutting one's own work and having AI move ahead of one",
+          "use": "The table in Chapter 10 can be used as a note that separates what to leave to AI from what to keep in one's own hands"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "reading": "Reads the seven steps as the right form, to be kept in order. The words “Show them how” look like a model for those who teach",
+          "use": "With the first page as the example and the order of the chapters kept the same, it becomes easier for anyone on the team to ask for pages with the same structure"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "reading": "Looks at whether the use of classes and UML is accurate, and whether the way the percentages were counted is sound",
+          "use": "The way of counting behind “of the 18 lines, 3” in Chapter 4 can be used as a yardstick for checking whether the lines in one's own diagrams connect concepts to one another"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "reading": "Reads it as a method for handing one's own way of working over to AI and increasing results sooner",
+          "use": "“What to ask of one's own knowledge at each of the seven steps” and the conditions under which this works, in the back matter, can be used as a list of what to have ready before starting"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "reading": "Reads it as a record of how one person singled things out, and wonders whether the circles and lines would differ for someone else",
+          "use": "It can be used as material for each person to circle the same subject, set the results side by side, and talk over the differences in what each saw as one thing"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "reading": "Reads it as one system in which people, AI, rules and checks affect one another and change even the way of working",
+          "use": "The movement between defining concepts and describing relations in Chapter 9 can be used as the core of a system that keeps reviewing both what is made and how it is made"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "reading": "Reads the concepts singled out, and the seven steps too, as cuts drawn afterward. Attention also turns to what the lines drawn have made hard to see",
+          "use": "The note that matching the events to the steps is Claude's reading can be used as a clue for looking separately at what happened and at the thread added in looking back"
+        },
+        {
+          "stage": "unitive",
+          "label": "Unitive",
+          "reading": "While keeping the one who teaches and the one who is taught apart, receives both as appearances of one and the same activity",
+          "use": "What remained for the one taught and for the one who taught, in Chapter 10, can be used as a way of watching over how one way of working takes shape"
+        }
+      ]
+    },
     "emotion-naming": {
       "about": "感情を言い表す言葉の細かさ（Cook-Greuter 2013 の要約）。自我の発達段階とは と 信頼とは の両方が、ここから出す。items は重なる記述で、文のほうが広い行もある",
       "page_check": "none",

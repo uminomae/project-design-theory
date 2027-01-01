@@ -270,6 +270,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - URL: https://uminomae.github.io/project-design-theory/ai-collab/ai-ojt.html
 - One-line: A seven-week case study (7 November to 25 December 2026) of how pjdhiro, while building this site with the AI Claude, taught it by on-the-job training a way of designing that had until then been intuitive: the facade pattern, a simple entrance placed in front of intricate contents. An article in the guide "Ways of Collaborating with AI: Contents". The flow that went well is told scene by scene, in the order of seven steps, and each scene is restated from viewpoints added one at a time: on-the-job training, how to build a facade, knowledge management (externalizing tacit knowledge), object orientation and test-driven development. Failures are kept in folded notes. The viewpoint readings are Claude's; it is one case, not a method to recommend, and no before-and-after measure of the teaching exists. Japanese only.
 - Status: updated over time (beta). Written by Claude; pjdhiro's words are quoted and marked.
+- English version: https://uminomae.github.io/project-design-theory/ai-collab/ai-ojt-en.html — "On-the-Job Training for AI: A Seven-Week Case Study of Putting the Facade Pattern Way of Working into Words", translated by Claude (2027-01-01). The Japanese page may be newer.
 
 ### AI協働の構想：二か月やってみたら、できそうなことが見えてきた
 - URL: https://uminomae.github.io/project-design-theory/ai-collab/ai-use-2months.html

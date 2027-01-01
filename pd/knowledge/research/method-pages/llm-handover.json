@@ -263,6 +263,24 @@
         }
       ]
     },
+    "ai-ojt-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is a case of seven weeks of making one site. Do not read it as steps that fit everyone, or as a recommended method.",
+        "Do not widen the scope: what is written is the way of working of the facade pattern, including the adapter pattern. “The method of designing the design method” is the name of a genre and does not mean steps that apply to every design method.",
+        "Read it as a sketch map: the seven steps are a flow drawn in looking back. They are not a record in the order things happened, and matching the events to the steps is Claude's reading.",
+        "Do not declare that it got across: what is written as having got across to the AI is the form of the pages and diagrams. It is not written that its judgment grew. There are no figures comparing before and after the teaching.",
+        {
+          "text": "Do not reduce the readings by stage to one: the table in the section “[[How might this way of working be read, depending on the stage of development?]]” sets out how it may be read at each stage of development and what can be used with that reading as it is. Every reading is placed there as one that can be used as it is. Do not draw them toward one reading or divide them into right and wrong readings.",
+          "href": "#oj-stages"
+        },
+        "Keep the person's words and Claude's explanation apart: the cards bearing pjdhiro's name are their own words, and the other sentences are Claude's explanation.",
+        {
+          "text": "When to use it and what to return are in the closing section “[[When AI uses this page]]”.",
+          "href": "#oj-ai"
+        }
+      ]
+    },
     "ai-42days-3.html": {
       "lang": "ja",
       "items": [

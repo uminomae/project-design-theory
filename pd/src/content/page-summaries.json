@@ -377,7 +377,30 @@
     {
      "text": "教えたやり方は、七つの手順です。次の左の図は、その手順を、だれが行い、何に向け、どのページにつながるかで描いています。右の図は、作る途中でずれに気づいたとき、どう直して進んだかです。いまは眺めるだけでかまいません。手順の名前と、輪の直し方は、9 章で説明します。"
     }
-   ]
+   ],
+   "en": {
+    "title": "On-the-Job Training for AI: A Seven-Week Case Study of Putting the Facade Pattern Way of Working into Words",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How did pjdhiro teach the AI Claude the way they intuitively go about designing?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The way to teach was to show how it was done and have Claude try it. Given the page structure and an example, Claude went on to make one page after another with the same chapter structure and the same way of drawing diagrams. A person still checks the judgments about what to single out and what to connect it to, one page at a time. What pjdhiro taught was the Facade pattern. It is a way of putting a simple entry point in front of complicated material. Single out a concept, write up its contents, connect it with lines, and put an entry point in place. In the course of teaching, the way pjdhiro had been designing intuitively also took the form of words and diagrams (externalization)."
+     },
+     {
+      "label": "Note",
+      "text": "This is one case on one site. The quotation boxes bearing pjdhiro's name contain their own words. Claude wrote the surrounding text, arranged the events and restated them from each viewpoint."
+     },
+     {
+      "text": "This article follows the work from the beginnings of the Love-Driven Development page to the point when it became the entry point to the site. In the map below, the left column shows the scenes in the work, and the right column shows the viewpoints added as each scene is described."
+     },
+     {
+      "text": "The method taught consists of seven steps. A diagram in the Japanese version shows who carries out each step, what it is directed at and which page it leads to. The diagram below shows how the work was corrected and carried forward when a mismatch was noticed along the way. A glance at them is enough for now. Chapter 9 explains the names of the steps and how the fixes are made in the loops."
+     }
+    ]
+   }
   },
   "ai-collab/ai-use-2months.html": {
    "title": "AI協働の構想：二か月やってみたら、できそうなことが見えてきた",
