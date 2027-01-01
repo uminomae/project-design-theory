@@ -7571,7 +7571,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.036",
+   "version": "1.037",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -7617,6 +7617,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
@@ -7632,7 +7633,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.037",
+   "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html",
@@ -7642,6 +7643,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
@@ -8121,7 +8123,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -8131,6 +8133,7 @@
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/unconscious.html"
    ]

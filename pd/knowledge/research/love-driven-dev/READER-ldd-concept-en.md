@@ -43,11 +43,11 @@ date: 2026-12-23
 
 <a id="ldd-answer"></a>**Love-Driven Development is pjdhiro's naive first-hand theory: it looks one step further back for why goals, motivation and visions arise, and tries to analyze the phenomena happening there and to cope with them. What moves them is placed, provisionally, as what pjdhiro wants to call Love.**
 
-Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who cannot see touch different parts of an elephant, and each says it is a different creature). The driving sources (what moves a project) that management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is what moves those from behind them.
+Love-Driven Development does not limit Love to romantic love, and for now places it in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field that people are in. pjdhiro sees both as right, and each as one aspect, like what each of the people who touched the elephant said in [the parable of the blind men and the elephant](ldd-drivers-en.html#ldd-blind-elephant) (people who touch different parts of one elephant give different answers: it is like a pot, it is like a pillar). The driving sources (what moves a project) that management studies has looked at were things of a size people can see with their eyes and talk about in words, like markets, goals, motivation and the entrepreneur's mind. What I want to call Love is placed, provisionally, as what moves those from behind them.
 
 <details><summary>More — what moves behind, before a vision is put into words</summary>
 
-Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
+Something can seem to begin to be born while there is not yet a vision put into words or a shared intention.
 
 The chapter "[What aspects does what I want to call Love have?](ldd-love-en.html#ldd-love-faces)" of "What I Want to Call Love" looks at these two aspects alongside other aspects.
 
@@ -169,7 +169,7 @@ As a theory close to the process of development, pjdhiro names the philosopher W
 
 <a id="ldd-wilber"></a><strong>pjdhiro's view (translated by Claude):</strong> I think Wilber's integral theory is close too. The process of development. I don't remember the driving source
 
-In a 1997 paper, Wilber looked at consciousness and its development from four aspects: the inside of one person (intention), the outside of one person (behavior), the inside of a group (culture), and the outside of a group (society). Every aspect, Wilber writes, unfolds through a dozen or so stages. And he wrote that inner consciousness can continue a process of transcending while including the earlier stages.
+In a 1997 paper, Wilber looked at consciousness and its development from four aspects: the inside of one person (intention), the outside of one person (behavior), the inside of a group (culture), and the outside of a group (society). Every aspect, Wilber writes, unfolds through at least a dozen major stages. And he wrote that inner consciousness can continue a process of transcending while including the earlier stages.
 
 In excerpts from a book that he later put on the author's site, the same view is written moment by moment. The whole of the previous moment is handed to the present moment as something given. It exists before the present moment registers it. But it does not stay merely given. The present moment takes it up, includes and transcends it, and reworks it.
 

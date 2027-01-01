@@ -72,11 +72,11 @@ These are the original sources of the five cases, and the records for each field
 - Life science (fertilization): [Reichmann et al. (2018)](https://doi.org/10.1126/science.aar7462).
 - Chemistry (the BZ reaction): [Field & Noyes (1974)](https://doi.org/10.1063/1.1681288). Theory 3 in [the chemistry record](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D03-chemistry.md) (in Japanese).
 - Psychology (Klein): Klein (1946, [1940](https://archive.org/details/ijp-xxi-1940-2)). The difference between idealization and trust is looked at in the chapter "[How do idealization and trust differ?](love-driven-dev-en.html#ldd-idealize)".
-- A plain case (romantic love): Niehuis et al. compared married and cohabiting couples in a single survey, and Murray et al. followed newlywed couples over the first three years of marriage. [Niehuis et al. (2013)](https://www.bgsu.edu/content/dam/BGSU/college-of-arts-and-sciences/NCFMR/documents/WP/WP-13-05.pdf), [Murray et al. (2011)](https://doi.org/10.1177/0956797611403155).
+- A plain case (romantic love): Niehuis et al. compared married and cohabiting couples in a single survey, and Murray et al. followed couples who had been married two to six months for three years. [Niehuis et al. (2013)](https://www.bgsu.edu/content/dam/BGSU/college-of-arts-and-sciences/NCFMR/documents/WP/WP-13-05.pdf), [Murray et al. (2011)](https://doi.org/10.1177/0956797611403155).
 - Management studies (innovation): Schumpeter ([1912](https://doi.org/10.3790/978-3-428-51746-6), [1939](https://archive.org/details/in.ernet.dli.2015.150123), [1942](https://archive.org/details/in.ernet.dli.2015.190072)) is theory 1 in [the economics record](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D21-economics.md), and Nonaka et al. ([1996](https://doi.org/10.1016/0160-791X(96)00001-2), [2000](https://doi.org/10.1016/S0024-6301(99)00115-6)) theory 1 in [the business management record](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md) (in Japanese).
 - Management studies (organizational evolution): [March (1991)](https://doi.org/10.1287/orsc.2.1.71). Theory 5 in the business management record.
 
-Under art, myth is also included: the story in the first volume of the *Kojiki* in which Izanagi and Izanami walk around the heavenly pillar and give birth to the land (the original is in *Kokushi taikei* vol. 7, 1898, pp.10–11, [National Diet Library Digital Collections](https://dl.ndl.go.jp/pid/991097)). Lining it up on the five stages is Claude's reading. pjdhiro touches on this story in [Applying a folk tale to understand the spinor field](https://uminomae.github.io/pjdhiro/20250616baToMinwa/) (2025, in Japanese).
+Myth, too, has a story that can be read in this order: the story in the first volume of the *Kojiki* in which Izanagi and Izanami walk around the heavenly pillar and give birth to the land (the original is in *Kokushi taikei* vol. 7, 1898, pp.10–11, [National Diet Library Digital Collections](https://dl.ndl.go.jp/pid/991097)). Lining it up on the five stages is Claude's reading. pjdhiro touches on this story in [Applying a folk tale to understand the spinor field](https://uminomae.github.io/pjdhiro/20250616baToMinwa/) (2025, in Japanese).
 
 </details>
 
@@ -84,7 +84,7 @@ Under art, myth is also included: the story in the first volume of the *Kojiki* 
 
 ### <span class="toc-sec"></span>Where is the driving source?
 
-Yet what "Exploring Creation" asks about is the structure and process of how things come into being. What produces the waves until something swirls into a vortex — that is, the driving source — is not asked there.
+Yet what "Exploring Creation" asks about is the structure and process of how things come into being. What produces the waves until something swirls into a vortex — that is, the driving source — lies outside the five stages. "Exploring Creation" has begun to look at it as the next question, in "[What drives creation?](../cs/reader/creative-drivers.html)" (in Japanese; under construction).
 
 Then how do the vortices that can be seen and have names relate to the waves and the field beneath them? pjdhiro sees words and symbols as one-sided cuttings that point to vortices of the field, and sees vortices as continuous with waves, and waves with the field. It is not that a vortex has a cause for wanting to become a vortex; the sea produces the waves (the fold "[Words are names for the vortices seen between the waves](#ldd-vortex)"). Try reading the consciousness, trust, value and vision that appear later as names given to vortices between the waves. What Love-Driven Development tries to see is what gives rise to those waves.
 
@@ -108,7 +108,7 @@ pjdhiro condenses the five stages of creation seen in this chapter as "the field
 
 Following what produces the waves until something swirls into a vortex means changing scale. What the management studies table looked at — markets, organizations, groups, the human mind — were all of a size people can see with their eyes and talk about in words.
 
-In the sea analogy, vortices are continuous with waves, and waves with the sea. Then what produces the waves? Most waves on the sea are raised by wind. That wind arises from the unevenness with which the sun warms the atmosphere. The tides are caused by the pull of the moon and the sun. If you look at a vortex and think it turns by its own power, you miss what produces the waves.
+In the sea analogy, vortices are continuous with waves, and waves with the sea. Then what produces the waves? Most waves on the sea are raised by wind. That wind arises from the unevenness with which the sun warms the earth's surface. The tides are caused by the pull of the moon and the sun. If you look at a vortex and think it turns by its own power, you miss what produces the waves.
 
 What people gave names to were forms easy to perceive. Then what decides how easy something is to perceive? Visible light is a very narrow band within electromagnetic waves. People have given color names only within that band. A bat that explores its surroundings with ultrasound probably cuts the world into entirely different shapes. How the world is cut out is decided by how the one cutting receives it.
 

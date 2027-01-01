@@ -43,10 +43,10 @@
 | `creation-framework.html` | 創造の現状分析フレームワークとは — 物事が生まれる動きを、五つの語で見る枠 | 1.054 | = | 随時更新中（ベータ版） | ○ | 1.033・12-25（+21） | - | - | 12-22・1.006（+49） | 12-29・1.051（+3） | 94 行 |
 | `decision-guide.html` | 意思決定のやり方 — 決める前から決めたあとまでの、六つの動き | 1.018 | 1.017 | 随時更新中（ベータ版） | ○ | 1.017・01-01（+1） | - | - | 12-26・1.006（+13） | 12-30・1.011（+7） | ○ |
 | `good-intentions.html` | 私は、良くしようとして、壊していないか — 良かれと思ってしたことが、裏目に出るとき | 1.004 | 1.003 | 随時更新中（ベータ版） | ○ | 1.003・01-01（+1） | - | - | 12-29・1.003（+2） | - | - |
-| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.036 | = | 随時更新中（ベータ版） | ○ | 1.026・12-25（+10） | - | - | 12-21・1.002（+35） | - | 40 行 |
-| `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+10） | - | - | 12-16・1.008（+29） | - | 42 行 |
+| `ldd-concept.html` | Love駆動開発の定義 — 何を駆動源と見て、何を指す名前か | 1.037 | 1.036 | 随時更新中（ベータ版） | ○ | 1.026・12-25（+11） | 1.026→1.035・01-01（+2） | - | 12-21・1.002（+36） | - | 41 行 |
+| `ldd-creation.html` | Love駆動開発：創造は、どんな形をしているのか | 1.038 | 1.037 | 随時更新中（ベータ版） | ○ | 1.027・12-25（+11） | 1.027→1.037・01-01（+1） | - | 12-16・1.008（+30） | - | 45 行 |
 | `ldd-physics.html` | Love駆動開発：物理と、構造はどこまで似ているか | 1.034 | = | 随時更新中（ベータ版） | ○ | 1.028・12-25（+6） | - | - | 12-16・1.010（+24） | - | 21 行 |
-| `ldd-unconscious.html` | Love駆動開発：信頼や愛の感じは、どこから来るのか | 1.033 | = | 随時更新中（ベータ版） | ○ | 1.027・12-25（+6） | - | - | 12-16・1.008（+25） | - | 47 行 |
+| `ldd-unconscious.html` | Love駆動開発：信頼や愛の感じは、どこから来るのか | 1.034 | 1.033 | 随時更新中（ベータ版） | ○ | 1.027・12-25（+7） | 1.027→1.033・01-01（+1） | - | 12-16・1.008（+26） | - | 47 行 |
 | `ldd-viewpoints.html` | Love駆動開発：五つの視点で見る | 1.053 | 1.052 | 随時更新中（ベータ版） | ○ | 1.039・12-25（+14） | 1.039→1.052・01-01（+1） | - | 12-16・1.014（+39） | - | 83 行 |
 | `love-driven-dev-refs.html` | Love駆動開発の出典の目次 | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.030・12-25（+5） | - | - | 12-16・1.008（+27） | - | 1 行 |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.474 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+185） | - | - | 12-14・1.378（+96） | 12-29・1.464（+10） | 1883 行 |
@@ -424,15 +424,15 @@
 | `kousou-guide-en.html` | How to Do Kōsō (Conceiving) | = | Under construction | × | - | - | 1.002 | 3 行 |
 | `lack-en.html` | What Is Lack? | = | Under construction | × | - | - | 1.010 | 12 行 |
 | `ldd-compare-en.html` | Love-Driven Development: Where It Looks Different from Other People's Theories | = | Under construction | × | - | - | 1.001 | 4 行 |
-| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | = | Under construction | × | - | - | 1.024 | 40 行 |
-| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | = | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 42 行 |
+| `ldd-concept-en.html` | Definition of Love-Driven Development — What it sees as the driving source, and what the name points to | ≠ | Under construction | × | - | - | 1.024 | 41 行 |
+| `ldd-creation-en.html` | Love-Driven Development: What shape does creation take? | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 45 行 |
 | `ldd-development-en.html` | Love-Driven Development: How It Sees Development | = | Under construction | × | - | - | 1.005 | 5 行 |
 | `ldd-drivers-en.html` | Love-Driven Development: What Has Management Studies Seen as the Driving Source? | = | Under construction | × | - | - | 1.006 | 10 行 |
 | `ldd-input-en.html` | Love-Driven Development: Arranging the Input | = | Under construction | × | - | - | 1.024 | 52 行 |
 | `ldd-love-en.html` | Love-Driven Development: What I Want to Call Love | = | Under construction | × | - | - | 1.015 | 29 行 |
 | `ldd-physics-en.html` | Love-Driven Development: How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | 12-16 | - | 1.024 | 21 行 |
 | `ldd-practice-en.html` | Love-Driven Development: Training and Practice | = | Under construction | × | - | - | 1.007 | 29 行 |
-| `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | = | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 47 行 |
+| `ldd-unconscious-en.html` | Love-Driven Development: What is the unconscious? | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.001 | 47 行 |
 | `ldd-viewpoints-en.html` | Love-Driven Development: Seen from five viewpoints | ≠ | Updated over time (beta) | ○ | 12-16 | - | 1.014 | 83 行 |
 | `leadership-en.html` | What Is Leadership? | = | Under construction | × | - | - | 1.038 | 146 行 |
 | `letting-design-en.html` | How to Have Others Design — What to Hand Over When Entrusting Design to People or AI | = | Under construction | × | - | - | 1.005 | 5 行 |

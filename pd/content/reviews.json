@@ -1947,6 +1947,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.026",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.035",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.026"
       }
     ],
     "ldd-creation.html": [
@@ -1956,6 +1965,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.027",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.037",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.027"
       }
     ],
     "ldd-physics.html": [
@@ -1981,6 +1999,15 @@
         "commit": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
         "version": "1.027",
         "model": "Claude Fable 5.2"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.033",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0286e5c92b45669ea036ccef0af231c4dcba3b63",
+        "base_version": "1.027"
       }
     ],
     "ldd-viewpoints.html": [
