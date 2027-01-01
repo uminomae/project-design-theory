@@ -2341,6 +2341,15 @@
         "model": "ChatGPT (GPT-6.2 Sol)"
       }
     ],
+    "metadesign-names.html": [
+      {
+        "kind": "ai",
+        "date": "2027-01-01",
+        "commit": "d58f1c666a3194ce665716daca5d6260e242ad60",
+        "version": "1.012",
+        "model": "ChatGPT（GPT-6.2 Sol）"
+      }
+    ],
     "method-conditions-en.html": [
       {
         "kind": "ai",

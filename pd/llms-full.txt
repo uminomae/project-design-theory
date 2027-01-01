@@ -142,7 +142,7 @@ What is metadesign? A concept page that sets metadesign, provisionally, as takin
 #### メタデザインを、名前で読み分ける
 URL: https://uminomae.github.io/project-design-theory/reader/metadesign-names.html
 
-Which metadesign is meant? The page gives names to three uses of one word: on this site, designing the way of designing something; environments that let users take part in design; and technology that shapes human perception. It also separates designing by oneself, having AI design, and having readers design. The names are coined on this site, not by the cited authors. Status: updated over time (beta). Written by Claude; pjdhiro's views are marked. English version: https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html — "Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What?", translated by Claude (2026-12-29). The Japanese page may be newer.
+Which metadesign is meant? The page gives names to three uses of one word: on this site, designing the way of designing something; environments that let people take part in design; and technology that shapes human perception. It also separates designing by oneself, having AI design, and having readers design. The names are coined on this site, not by the cited authors. Status: updated over time (beta). Written by Claude; pjdhiro's views are marked. English version: https://uminomae.github.io/project-design-theory/reader/metadesign-names-en.html — "Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What?", translated by Claude (2027-01-01). The Japanese page may be newer.
 
 #### 意思決定のやり方
 URL: https://uminomae.github.io/project-design-theory/reader/decision-guide.html

@@ -51,7 +51,7 @@
 | `love-driven-dev-refs.html` | Love駆動開発の出典の目次 | 1.035 | = | 随時更新中（ベータ版） | ○ | 1.030・12-25（+5） | - | - | 12-16・1.008（+27） | - | 1 行 |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.474 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+185） | - | - | 12-14・1.378（+96） | 12-29・1.464（+10） | 1883 行 |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.049 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+43） | 1.006→1.015・12-14（+34） | - | 12-13・1.015（+34） | 12-30・1.047（+2） | 4 行 |
-| `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.012 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.006（+7） | 12-30・1.009（+3） | 1 行 |
+| `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.013 | 1.012 | 随時更新中（ベータ版） | ○ | 1.012・01-01（+1） | - | - | 12-26・1.006（+8） | 12-30・1.009（+4） | ○ |
 | `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.028 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+25） | 12-29・1.015（+13） | 25 行 |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.011 | = | 随時更新中（ベータ版） | ○ | 1.004・12-25（+7） | - | - | - | 12-29・1.009（+2） | 2 行 |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.050 | = | 随時更新中（ベータ版） | ○ | 1.038・12-25（+12） | - | 1.009・12-13（+41） | 12-22・1.037（+14） | 12-29・1.045（+5） | 1 行 |
@@ -445,7 +445,7 @@
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | - | 1.040 | 3 行 |
 | `meeting-en.html` | What Is a Meeting? | = | Under construction | × | - | - | 1.020 | 23 行 |
 | `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | = | Updated over time (beta) | × | - | - | 1.015 | 25 行 |
-| `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | = | Updated over time (beta) | × | - | - | 1.010 | 1 行 |
+| `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | ≠ | Updated over time (beta) | × | - | - | 1.013 | ○ |
 | `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | 3 行 |
 | `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 31 行 |
 | `method-stages-en.html` | Designing the Way Forward from Members' Developmental Stages | = | Under construction | × | - | - | 1.056 | 26 行 |

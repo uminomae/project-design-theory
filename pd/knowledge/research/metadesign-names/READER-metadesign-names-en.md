@@ -1,7 +1,7 @@
 ---
 title: "Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What?"
-status: English edition of READER-metadesign-names.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
-date: 2026-12-29
+status: English edition of READER-metadesign-names.md, translated by Claude (2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+date: 2027-01-01
 ---
 
 # Telling kinds of metadesign apart by name
@@ -13,7 +13,7 @@ date: 2026-12-29
 <p>Outline: after a table of three terms, the page explains one at a time what was adjusted so that each could be used on this site.</p>
 </div>
 
-The two things being connected each have a page of their own.
+The uses so far, and the use on this site, each have a page of their own.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="metadesign-en.html">
@@ -30,7 +30,7 @@ The two things being connected each have a page of their own.
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>On this site the word is used in this sense: <b>metadesign of X = the method of designing the design method of X</b>. A design method is whatever answers the question "How do you design that?" Design flows and Gantt charts are among them.</p>
-<p>In other theories, letting people join in the design, and technology going on to shape human perception, are also called metadesign. Each is given a different name here to keep them apart.</p>
+<p>In other theories, letting people join in the design is also called metadesign. One author also gave the name to what comes after society has changed to fit the mold of technology. Starting from these two, this page gives each a different name to keep them apart.</p>
 </div>
 
 <a id="mdn-terms"></a>
@@ -60,7 +60,7 @@ The second is that what applied fields have called the "design of a design proce
 |---|---|---|
 | Process | In what order does it go? | Design flow |
 | Tools | What is used to think with and to make things visible? | Gantt chart |
-| Rules | What is decided in advance? | [Design rules](ldd-input-en.html#ldd-thinking) |
+| Rules | What is decided in advance so that parts made separately can be joined? | [Design rules](ldd-input-en.html#ldd-thinking) |
 
 </div>
 
@@ -86,27 +86,27 @@ What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asi
 
 <div class="tablefit cols-3 ks-stack">
 
-| Topic | Who designs | On this site |
+| Topic | Who actually does the designing | On this site |
 |---|---|---|
 | The flow of the design flow | Oneself | What is being done while this site is made. It is written out in "[How the Project Design Flow Is Made](asis-tobe-loops-en.html)" |
-| How to have AI do it | AI | The whole of the repository that holds this site, from its documents and rules to the mechanisms that put the AI to work (the harness), such as work procedures and automatic checks |
+| How to have AI do it | AI | The whole of the place that holds the manuscripts and mechanisms of this site (the repository), from its documents and rules to the mechanisms that put the AI to work (the harness), such as work procedures and automatic checks |
 | How to have readers do it | Readers | All the pages of this site, written for readers |
 
 </div>
 
-The first differs from the other two in what one acts on. When you do the designing yourself, you work on the thing being made. When you have others design, you work with the ones who design. You have to think about what to entrust, what to convey, how long to wait and at what point to judge, so a person who is good at design is not necessarily good at having others do it. The same holds when entrusting work to someone who reports to you. What one does when entrusting is set out in "[How to Have Others Design](letting-design-en.html)".
+The first differs from the other two in what one acts on. How they differ, and what one does when entrusting, is set out in "[How to Have Others Design](letting-design-en.html)".
 
-The three nest inside one another. Readers too, if they rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
+The three topics (oneself, AI, readers) nest inside one another. Readers too, if they rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
 
 What the three have in common is the timing of reviewing the method. Having others do it means handing over not only the method but also how to see when that method should be reviewed. The clues are set out in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)".
 
 ## Metadesign that lets people join in
 
-This is the use found in Fischer and Giaccardi and others. What was adjusted is how "users" is read. In the original theory it refers mainly to people who use software and the like (2006, p. 1). In a project there are, besides the people who use what is made, people who carry it forward together. So "users" was widened to "people", to include those who take part and those who carry the project forward together.
+This is the use found in Fischer and Giaccardi and others. What was adjusted is how "users" is read. The original theory has in mind people who use a system coming to design together with those who make it (2006, p. 1). In a project there are, besides the people who use what is made, people who carry it forward together. So "users" was widened to "people", to include those who take part and those who carry the project forward together.
 
-What this name covers is only a part of the original theory. The two authors divide the meaning of the term meta-design into three: "designing design", "designing together" and "designing the 'in-between'" (p. 20). The first overlaps with "metadesign of X". This name is used for the second, designing together.
+What this name covers is only a part of the original theory. The two authors divide the meaning of the term meta-design into three: "designing design", "designing together" and "designing the 'in-between'", and write that the three depend on one another (pp. 20–21). The first overlaps with "metadesign of X". This name is used for the second, designing together.
 
-In terms of the three levels, this page sees it as increasing the number of people who can join in the design in 1. In the case of an event, it corresponds to preparing a place where the people taking part can add their own activities on the day.
+In terms of the table of three levels for an event, this page sees it as increasing the number of people who can join in 1 (the design of the project). In the case of an event, it corresponds to preparing a place where the people taking part and the people running the event can add activities together on the day.
 
 ## Metadesign that shapes human perception
 
@@ -114,7 +114,7 @@ This is based on Virilio's use. It is not that people design something; people a
 
 The first is that "information technology" was read as "AI". The original was written about information technology, in a book that came out in 1995. This site looks at "[the turn toward an AI society](ai-society.html)" (in Japanese) from two sides, that of the mechanisms being made and that of people. This term bears on the side of people.
 
-The second is that fear was replaced with uncertainty. Virilio feared that information processing would come to shape human perceptual and cognitive systems (as introduced in Giaccardi, 2005, p. 5). This site does not set out from the premise that the future can be predicted. It is possible that, as people go on using AI, human cognition and information processing will change and the workings of the brain will be affected too. But neither how they will change, nor whether that is a good thing, is known yet.
+The second is that fear was replaced with uncertainty. According to Giaccardi, Virilio feared the coming of a kind of design that would shape human perceptual and cognitive systems through information processing (2005, p. 5). This site does not set out from the premise that the future can be predicted. It is possible that, as people go on using AI, human cognition and information processing will change and the workings of the brain will be affected too. But neither how they will change, nor whether that is a good thing, is known yet.
 
 The third is where the name is applied. Virilio gave the name metadesign to what comes after society has changed to fit the mold of technology (same source, p. 5). This name is applied to what comes before that, the process of being shaped.
 
@@ -134,4 +134,4 @@ Claude is responsible for the text of this page. pjdhiro decided the meaning of 
 ## Sources
 
 - Giaccardi, E. (2005). Metadesign as an emergent design culture. *Leonardo*, 38(4), 342–349. [DOI 10.1162/0024094054762098](https://doi.org/10.1162/0024094054762098). Copy read: [the author's manuscript on the author's site (Internet Archive)](https://web.archive.org/web/20060611205854/http://x.i-dat.org/~eg/research/pdf/Giaccardi_Leonardo05.pdf). Passages used: pp. 5 (Virilio) and 7 (design of a design process) of the manuscript
-- Fischer, G., & Giaccardi, E. (2006). Meta-design: A framework for the future of end-user development. In Lieberman, H., Paternò, F., & Wulf, V. (Eds.), *End User Development*, Springer, 427–457. [DOI 10.1007/1-4020-5386-X_19](https://doi.org/10.1007/1-4020-5386-X_19). Copy read: [the authors' manuscript held at L3D, University of Colorado](https://l3d.colorado.edu/wp-content/uploads/2011/09/EUD-meta-design-online.pdf). Passages used: pp. 1 (users) and 20 (three meanings) of the manuscript
+- Fischer, G., & Giaccardi, E. (2006). Meta-design: A framework for the future of end-user development. In Lieberman, H., Paternò, F., & Wulf, V. (Eds.), *End User Development*, Springer, 427–457. [DOI 10.1007/1-4020-5386-X_19](https://doi.org/10.1007/1-4020-5386-X_19). Copy read: [the authors' manuscript held at L3D, University of Colorado](https://l3d.colorado.edu/wp-content/uploads/2011/09/EUD-meta-design-online.pdf). Passages used: pp. 1 (users) and 20–21 (three meanings) of the manuscript
