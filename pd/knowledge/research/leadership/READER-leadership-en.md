@@ -375,7 +375,7 @@ Being seen as a leader can have mixed into it not only trust but also [idealizat
 
 <!--OPEN-->
 
-<a id="ld-related"></a>To choose among the related pages by what you want to know, there is "[リーダーシップの目次](leadership-guide.html)" (Contents: Leadership; in Japanese). The word leadership also appears on the following pages.
+<a id="ld-related"></a>To choose among the related pages by what you want to know, there is "[リーダーシップの目次](leadership-guide-en.html)" (Contents: Leadership; in Japanese). The word leadership also appears on the following pages.
 
 - [Connecting Mintzberg's Schools to Driving Sources and the Flow of Creation](mintzberg-schools-en.html): a paper that follows the formation of strategy as the intertwining of three forces, environment, leadership and organization
 - [Aiming for Ikujiro Nonaka's Ideal: What to Watch Out For](nonaka-complement-en.html): a paper on SECI, *ba* and leadership

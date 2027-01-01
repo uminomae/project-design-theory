@@ -1301,6 +1301,13 @@ PAGES = [
         "flow",
     ),
     (
+        # リーダーシップの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-leadership-guide-en.md",
+        ROOT / "scripts/reader-leadership-guide-en-template.html",
+        ROOT / "reader/leadership-guide-en.html",
+        "flow",
+    ),
+    (
         # リーダーシップを、能力・行動・現象に読み分ける（アダプタ・工事中・noindex・2026-12-29）
         ROOT / "knowledge/research/leadership-names/READER-leadership-names.md",
         ROOT / "scripts/reader-leadership-names-template.html",
@@ -3069,6 +3076,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の現状分析手法の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-psyche-asis-guide-en.md",
+        ROOT / "scripts/reader-psyche-asis-guide-en-template.html",
+        ROOT / "reader/psyche-asis-guide-en.html",
+        "flow",
+    ),
+    (
         # 英語の短い版（全訳ではない・2026-12-11 pjdhiro の承認）。日本語版に毎回は追いつかない。英訳した日本語版の版はテンプレートに書く
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-en.md",
         ROOT / "scripts/reader-psyche-asis-en-template.html",
@@ -3272,6 +3286,13 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-holding-guide.md",
         ROOT / "scripts/reader-holding-guide-template.html",
         ROOT / "reader/holding-guide.html",
+        "flow",
+    ),
+    (
+        # 抱持の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-holding-guide-en.md",
+        ROOT / "scripts/reader-holding-guide-en-template.html",
+        ROOT / "reader/holding-guide-en.html",
         "flow",
     ),
     (
@@ -3513,6 +3534,13 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-tdd-guide.md",
         ROOT / "scripts/reader-tdd-guide-template.html",
         ROOT / "reader/tdd-guide.html",
+        "flow",
+    ),
+    (
+        # プロジェクトデザインのテスト駆動開発の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-tdd-guide-en.md",
+        ROOT / "scripts/reader-tdd-guide-en-template.html",
+        ROOT / "reader/tdd-guide-en.html",
         "flow",
     ),
     (

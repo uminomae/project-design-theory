@@ -167,6 +167,6 @@ Lined up here are pages about what the mind protects itself from, and how.
 
 <a id="is-competency"></a>**Public frameworks of ability**<br>Which pages of this site deal with each item of Japan's Fundamental Competencies for Working Persons and of the OECD's social and emotional skills is in "[The Scope of This Site, Measured by Public Competency Frameworks](competency-frameworks.html)" (in Japanese).
 
-<a id="is-leadership"></a>**Leadership**<br>The word leadership appears in several readers on this site. Which page to start reading from is in "[Contents: Leadership](leadership-guide.html)" (in Japanese).
+<a id="is-leadership"></a>**Leadership**<br>The word leadership appears in several readers on this site. Which page to start reading from is in "[Contents: Leadership](leadership-guide-en.html)".
 
 <a id="is-decision"></a>In situations that involve people, deciding also comes along. Deciding is dealt with in "[What Is Decision-Making?](decision-making.html)" (in Japanese).

@@ -213,6 +213,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `holding-names.html` | `knowledge/research/holding-names/READER-holding-names.md`（抱持を、「〇〇の抱持」につなぐ・アダプタ・名は仮・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
 | `holding-names-en.html` | `knowledge/research/holding-names/READER-holding-names-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `holding-guide.html` | `knowledge/research/reader-shelves/READER-holding-guide.md`（抱持の目次・目次・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
+| `holding-guide-en.html` | `knowledge/research/reader-shelves/READER-holding-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `attention.html` | `knowledge/research/attention/READER-attention.md`（注意とは・副題「意識の入り口で、何が起きているのか」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。「AI の時代に、差になるスキルは何か」の注意の節から分けて広げた。ひな形 `scripts/reader-attention-template.html`） |
 | `judgment.html` | `knowledge/research/judgment/READER-judgment.md`（判断力とは・副題「意思決定とデザインをする力」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。ひな形 `scripts/reader-judgment-template.html`） |
 | `judgment-ai-era.html` | `knowledge/research/judgment-ai-era/READER-judgment-ai-era.md`（AI 時代の判断力・2026-12-26・工事中・noindex・枠だけ。目次。ひな形 `scripts/reader-judgment-ai-era-template.html`） |
@@ -223,7 +224,9 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `leadership.html` | `knowledge/research/leadership/READER-leadership.md`（リーダーシップとは・副題「集団の内から、人に働きかけること」・2026-12-14・工事中・noindex。リーダーシップの語を定義する概念ページ。WEF のスキルの案内のページで当たるページが無かったのを受けて作った。HOME の棚「経営学と組織」と、能力の棚の「人と関わる力」の子に置く） |
 | `leadership-en.html` | `knowledge/research/leadership/READER-leadership-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `leadership-guide.html` | `knowledge/research/reader-shelves/READER-leadership-guide.md`（リーダーシップの目次・目次・2026-12-30・工事中・noindex。HOME の「リーダーシップとは」の子） | flow |
+| `leadership-guide-en.html` | `knowledge/research/reader-shelves/READER-leadership-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `psyche-asis-guide.html` | `knowledge/research/reader-shelves/READER-psyche-asis-guide.md`（心の現状分析手法の目次・目次・2026-12-30・工事中・noindex。HOME の「心の現状分析手法（私の場合）」の子） | flow |
+| `psyche-asis-guide-en.html` | `knowledge/research/reader-shelves/READER-psyche-asis-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `leadership-names.html` | `knowledge/research/leadership-names/READER-leadership-names.md`（リーダーシップを、能力・行動・現象に読み分ける・アダプタ・2026-12-29・工事中・noindex。HOME の「リーダーシップとは」の子） | flow |
 | `leadership-names-en.html` | `knowledge/research/leadership-names/READER-leadership-names-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `falling-names.html` | `knowledge/research/falling-names/READER-falling-names.md`（Falling を、「〇〇な Falling」に読み分ける・アダプタ・名は仮・2026-12-30・工事中・noindex。HOME の「Falling とは」の子） | flow |
@@ -333,6 +336,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `psyche-dynamics-en.html` | `knowledge/research/psyche-dynamics/READER-psyche-dynamics-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `state-loop-guide.html` | `knowledge/research/reader-shelves/READER-state-loop-guide.md`（恐れと囚われの状態遷移モデルの目次・目次・2026-12-27・工事中・noindex） | flow |
 | `tdd-guide.html` | `knowledge/research/reader-shelves/READER-tdd-guide.md`（プロジェクトデザインのテスト駆動開発の目次・目次・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `tdd-guide-en.html` | `knowledge/research/reader-shelves/READER-tdd-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `state-loop-cases.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases.md`（二つの物語で、心の状態の移り変わりを見る・記録・2026-12-30・工事中・noindex・題は仮。図と表は `scripts/build-state-core-svg.py`） | flow |
 | `state-loop-cases-en.html` | `knowledge/research/state-loop-cases/READER-state-loop-cases-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `state-figure.html` | `knowledge/research/state-figure/READER-state-figure.md`（心の状態遷移を描く・道具・2026-12-31・工事中・noindex・題は仮。アプリの形で、画面は雛形、説明は i の窓。動きは `src/reader-state-figure.js`、図は `src/state-figure.js`） | flow |

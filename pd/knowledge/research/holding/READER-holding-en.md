@@ -147,8 +147,8 @@ The application is on hold. It is still undecided whether holding can be seen as
 <a class="reader-linkcard glow-link" href="holding-names-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting Holding to “the Holding of X”</span><span class="reader-linkcard__sub">Four kinds of holding: of a sense that something is off, of not knowing, of self and other, and of emotions that have arisen.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/holding-names-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="holding-guide.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Holding: Contents (in Japanese)</span><span class="reader-linkcard__sub">Choose the page to read from the situation that troubles you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/holding-guide.html</span></span>
+<a class="reader-linkcard glow-link" href="holding-guide-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Holding: Contents</span><span class="reader-linkcard__sub">Choose the page to read from the situation that troubles you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/holding-guide-en.html</span></span>
 </a>
 </div>
 

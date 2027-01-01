@@ -3343,7 +3343,16 @@
      "label": "問い",
      "text": "すぐに答えが出ないことや、片づかない気持ちを、しばらく持っておきたいとき、どのページから読めばよいのでしょうか。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Holding: Contents",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Which page is a good place to start when one wants to keep hold, for a while, of something that has no immediate answer or of feelings that remain unsettled?"
+     }
+    ]
+   }
   },
   "reader/holding-names.html": {
    "title": "抱持を、「〇〇の抱持」につなぐ",
@@ -4628,7 +4637,19 @@
     {
      "text": "どのページをどの段に置くかは、Claude の仮の案です。二つの段にまたがるページもあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Leadership: Contents",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When someone says “Leadership is needed,” the talk may be about developing one's own abilities, about how to influence others, or about the workplace or team. Which page fits what one wants to know?"
+     },
+     {
+      "text": "Which page goes in which section is Claude's provisional proposal. Some pages span two sections."
+     }
+    ]
+   }
   },
   "reader/leadership-names.html": {
    "title": "リーダーシップを、能力・行動・現象に読み分ける",
@@ -6160,7 +6181,19 @@
     {
      "text": "心の現状分析手法は、人の心のいまの状態を、五つの見方を重ねて見る、pjdhiro のやり方です。どのページをどの段に置くかは、Claude の仮の案です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: People Side of Current State Analysis",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When one wants to look at the present of one's own mind, or of the minds of the people involved, which is the better place to start, the quick reference or the detailed explanation?"
+     },
+     {
+      "text": "People Side of Current State Analysis is pjdhiro's way of looking at the current state of a person's mind by layering five views. Which page goes in which section is Claude's provisional proposal."
+     }
+    ]
+   }
   },
   "reader/psyche-asis-loop.html": {
    "title": "心の動きを、状態の移り変わりで見る（私の場合）",
@@ -8001,7 +8034,16 @@
      "label": "問い",
      "text": "どうなれば出来上がりかを、作る前には書けないものがあります。そういうものを、確かめながら作りたいとき、どのページから読めばよいのでしょうか。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Test-Driven Development in Project Design",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "For some things, it is impossible to write down what would count as finished before making them. When the aim is to make something like that and check it along the way, which page is a good place to start?"
+     }
+    ]
+   }
   },
   "reader/test-driven-development.html": {
    "title": "テスト駆動開発とは",
