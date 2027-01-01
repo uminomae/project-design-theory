@@ -2073,6 +2073,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 角度とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/angle-rotation/READER-angle-rotation-en.md",
+        ROOT / "scripts/reader-angle-rotation-en-template.html",
+        ROOT / "reader/angle-rotation-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reasoning/READER-reasoning.md",
         ROOT / "scripts/reader-reasoning-template.html",
         ROOT / "reader/reasoning.html",
@@ -2484,6 +2491,13 @@ PAGES = [
         ROOT / "knowledge/research/personality/READER-personality.md",
         ROOT / "scripts/reader-personality-template.html",
         ROOT / "reader/personality.html",
+        "flow",
+    ),
+    (
+        # 性格とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/personality/READER-personality-en.md",
+        ROOT / "scripts/reader-personality-en-template.html",
+        ROOT / "reader/personality-en.html",
         "flow",
     ),
     (

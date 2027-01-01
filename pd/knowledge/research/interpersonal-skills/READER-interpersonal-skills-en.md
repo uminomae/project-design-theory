@@ -102,7 +102,7 @@ Lined up here are pages about what the mind protects itself from, and how.
 #### Understanding: looking at the state of one's own mind and the other person's
 
 - [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html): one case of pjdhiro's way of looking at what state the mind of the person in front of one, or one's own mind, is in now. It serves for analyzing oneself and for analyzing the other person.
-- [What Is Personality?](personality.html) (in Japanese): looks at personality from the view that divides it by types and the view that measures it by the strength of traits.
+- [What Is Personality?](personality-en.html): looks at personality from the view that divides it by types and the view that measures it by the strength of traits.
 
 #### Conveying: getting words and knowledge across to the other person, and receiving them
 

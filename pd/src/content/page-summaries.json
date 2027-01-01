@@ -926,7 +926,29 @@
     {
      "text": "説明は、中学の数学で読める言葉で書きます。それぞれの段で、学校のどこで習うかを添えます。回る点の影が波になることや、eiθ がなぜ円の上の点になるかのように、ほかのページでくわしく書いたことは、そのページを指します。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is an Angle?",
+    "overview": [
+     {
+      "text": "In a dialogue that was looking one by one at the formulas of the complex plane, when the e of Euler's formula was being followed as the joint between the world of the number line and the world of the plane, pjdhiro spoke as follows."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): It is a matter of where one is looking at things from, though. If you think it through from the number line, it is hard to understand. After all, we are the ones who perceive a world with more dimensions than that. Starting from three dimensions is what's normal."
+     },
+     {
+      "label": "Question",
+      "text": "Can the angle, which is learned at school in pieces over many years, be reread as one connected thread?"
+     },
+     {
+      "label": "Current answer",
+      "text": "On the plane, a rod of length 1 is turned around 0. The cos and sin of trigonometric ratios are the horizontal and vertical positions of the tip of the rod. Trigonometric functions are the waves drawn by the horizontal and vertical positions of the tip of a rod that goes on turning. Radian measure is measuring the amount turned by the distance along the circle. Multiplying by a complex number turns points on the plane. eiθ is the point that has advanced a distance θ along a circle of radius 1."
+     },
+     {
+      "text": "The explanation is written in words that can be read with junior high school mathematics. At each step it is added where in school the thing is learned. For what is written in detail on other pages, such as that the shadow of a point going around a circle becomes a wave, or why eiθ is a point on the circle, this page points to those pages."
+     }
+    ]
+   }
   },
   "reader/anshin.html": {
    "title": "安心とは",
@@ -2729,7 +2751,7 @@
       "text": "Every chapter writes the view (pjdhiro's hypothesis, and how this page places things) first, and what happens in mathematics after it. The heads of paragraphs carry the marks View and In mathematics. The fold-out sections marked “More” are paragraphs of mathematics. Historical facts checked against the original sources are also written in the “In mathematics” paragraphs."
      },
      {
-      "text": "The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “What is an angle?” (in Japanese)."
+      "text": "The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “What is an angle?”."
      }
     ]
    }
@@ -5725,7 +5747,26 @@
     {
      "text": "心の現状分析手法.出来事を、性格と発達に照らし合わせる() → 性格"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Personality?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What does the word personality refer to, and how has it been divided?"
+     },
+     {
+      "text": "pjdhiro sees personality as follows."
+     },
+     {
+      "text": "pjdhiro's view (translated by Claude): Personality can also be called the strength and tendencies of psychological defense. People have psychological patterns for a given moment (like methods or functions in an emotion-processing library), and use them constantly. Because the same pattern of processing seems to run in similar situations, it becomes the bias called personality. The impression of a personality should differ between home and the workplace, with whether the other person is older or younger, and so on."
+     },
+     {
+      "label": "Current answer",
+      "text": "The dictionary of psychology of the American Psychological Association defines personality as a lasting configuration of characteristics and behavior that makes up a person's own way of adjusting to life. A view that divides people into types and a view that measures by the strength of several traits stand side by side. The way of dividing personality disorders, too, is moving from a classification that lines up types toward a classification that describes them by combining severity and traits. Some of the types remain in the new classifications too."
+     }
+    ]
+   }
   },
   "reader/plan.html": {
    "title": "計画とは",

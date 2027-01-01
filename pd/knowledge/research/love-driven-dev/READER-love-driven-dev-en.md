@@ -571,7 +571,7 @@ pjdhiro wrote about the relation between how such movements come out and persona
 
 Psychoanalysis has called the mind's moves to protect itself from anxiety and pain defense mechanisms (each defense mechanism is gathered on the separate page "[What are psychological defense mechanisms?](defense-mechanisms.html)", in Japanese; under construction). Vaillant renamed these moves involuntary coping mechanisms and wrote that, like fever, they are not a sign of illness but a coping response. Which move comes out cannot be chosen, and is not visible to the person using it. Vaillant arranged defenses into levels and also placed that arrangement on a continuum of the maturity of personality. The difference between despairing, blaming others and accepting after an expectation is betrayed can also be read as a difference in how defense comes out. The fox that called the grapes sour can also be read not as having chosen an excuse, but as having been protected by such a move from the disappointment of not reaching them.
 
-What psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified) is gathered on the separate page "[What is personality?](personality.html)", and how the Enneagram types and personality disorders resemble each other on "[What is the Enneagram?](enneagram-en.html)" (both in Japanese; under construction).
+What psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified) is gathered on the separate page "[What is personality?](personality-en.html)", and how the Enneagram types and personality disorders resemble each other on "[What is the Enneagram?](enneagram-en.html)" (both in Japanese; under construction).
 
 <details><summary>Sources</summary>
 
@@ -1951,7 +1951,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [What Is Psychological Safety](psychological-safety-en.html): looks at what the words psychological safety point to from two viewpoints, defense against anxiety and stages of development.
 - [What is the multiplication of rotations?](rotation-multiplication-en.html): prerequisite knowledge on the imaginary axis and the multiplication of rotation.
 - [What are psychological defense mechanisms?](defense-mechanisms.html) (in Japanese): looks at the mind's moves to protect itself, by what it protects against and how.
-- [What is personality?](personality.html) (in Japanese): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
+- [What is personality?](personality-en.html): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
 - [What are developmental stages?](developmental-stages-en.html): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
 - [What is anshin?](anshin-en.html): follows the word *anshin* (reassurance) in the order of its history.
 - [Peirce's creative love, and abduction](peirce-love-abduction-en.html): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.

@@ -129,6 +129,9 @@
   "reader/analogy.html": [
    "class"
   ],
+  "reader/angle-rotation-en.html": [
+   "class"
+  ],
   "reader/angle-rotation.html": [
    "class"
   ],
@@ -857,6 +860,9 @@
   ],
   "reader/peirce-love-abduction.html": [
    "interface"
+  ],
+  "reader/personality-en.html": [
+   "class"
   ],
   "reader/personality.html": [
    "class"

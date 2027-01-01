@@ -165,7 +165,7 @@ On seeing anxiety and courage as a pair, pjdhiro also says this.
 
 <strong>pjdhiro's view (translated by Claude):</strong> That anxiety and courage come as a set is, I think, something only people with certain personalities can understand.
 
-For a person who feels anxiety as something they want, first of all, to remove, being within it without removing it may be equal to courage. To a person who does not feel so strong a wish to remove anxiety, the words that anxiety and courage are a pair probably do not mean much. The way of seeing differences between people is looked at in "[What Is Personality?](personality.html)" (in Japanese).
+For a person who feels anxiety as something they want, first of all, to remove, being within it without removing it may be equal to courage. To a person who does not feel so strong a wish to remove anxiety, the words that anxiety and courage are a pair probably do not mean much. The way of seeing differences between people is looked at in "[What Is Personality?](personality-en.html)".
 
 ### <span class="toc-sec"></span>Teaching being with anxiety as a means (ACT)
 

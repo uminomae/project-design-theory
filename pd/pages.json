@@ -2096,6 +2096,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
+   "path": "pd/reader/angle-rotation-en.html",
+   "title": "What Is an Angle? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdExplainer",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
    "path": "pd/reader/angle-rotation.html",
    "title": "角度とは | Project Design",
@@ -2105,10 +2127,9 @@
    "authorship": "claude-request",
    "ditaType": "pdExplainer",
    "status": "draft",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html",
@@ -3146,7 +3167,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra-analogy-en.html",
@@ -5263,7 +5284,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/influences-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html"
    ]
   },
@@ -5364,7 +5385,7 @@
     "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty-en.html",
     "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
@@ -5565,7 +5586,7 @@
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-use-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html"
@@ -7135,7 +7156,7 @@
     "https://uminomae.github.io/project-design-theory/reader/negative-capability-en.html",
     "https://uminomae.github.io/project-design-theory/reader/negotiation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/nemawashi-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
@@ -9356,7 +9377,7 @@
     "https://uminomae.github.io/project-design-theory/reader/management-drivers-en.html",
     "https://uminomae.github.io/project-design-theory/reader/mintzberg-schools-en.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html",
@@ -9630,7 +9651,7 @@
     "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential-en.html",
@@ -11238,6 +11259,29 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/personality-en.html",
+   "path": "pd/reader/personality-en.html",
+   "title": "What Is Personality? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/personality.html",
    "path": "pd/reader/personality.html",
    "title": "性格とは | Project Design",
@@ -11247,12 +11291,11 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.075",
+   "version": "1.076",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/guide-da.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills-en.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -11729,7 +11772,7 @@
     "https://uminomae.github.io/project-design-theory/reader/enneagram-en.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
-    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense-en.html"
    ]
   },
@@ -12430,7 +12473,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -12762,7 +12805,7 @@
     "https://uminomae.github.io/project-design-theory/reader/complex-plane-en.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/three-and-seven-en.html"
    ]
@@ -12964,7 +13007,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/forgiveness-salvation.html",
-    "https://uminomae.github.io/project-design-theory/reader/personality.html",
+    "https://uminomae.github.io/project-design-theory/reader/personality-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-well-being-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-acceptance.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html"
@@ -15991,7 +16034,7 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
+    "https://uminomae.github.io/project-design-theory/reader/angle-rotation-en.html",
     "https://uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html"
    ]
   },

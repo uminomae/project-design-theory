@@ -50,7 +50,7 @@ Squaring and √ are written just as “doubling the angle” and “halving the
 
 Every chapter writes the view (pjdhiro's hypothesis, and how this page places things) first, and what happens in mathematics after it. The heads of paragraphs carry the marks <span class="step-mark">View</span> and <span class="step-mark step-mark--math">In mathematics</span>. The fold-out sections marked “More” are paragraphs of mathematics. Historical facts checked against the original sources are also written in the “In mathematics” paragraphs.
 
-The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “[What is an angle?](angle-rotation.html)” (in Japanese).
+The explanations are written in words that can be read with high school mathematics. Fine points of calculation, and matters off the main line, are placed in fold-out sections and in the supplements at the end. For a review of trigonometric ratios, trigonometric functions, radians and complex numbers, as angles for handling rotation, there is “[What is an angle?](angle-rotation-en.html)”.
 
 <!--PART:Beginning|The Zen circle, and the unit circle-->
 

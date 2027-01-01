@@ -17,8 +17,8 @@ If you are starting to read, the way in is the reader on Euler's identity, and t
 <a class="reader-linkcard glow-link" href="euler-unfolded-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Euler's Identity Folded Up</span><span class="reader-linkcard__sub">A way in that opens up Euler's identity from the question of whether the Zen circle and the unit circle might be alike.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/euler-unfolded-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="angle-rotation.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is an Angle? (in Japanese)</span><span class="reader-linkcard__sub">It rereads the angle, which is learned in separate pieces at school, along a single line: as the amount of how far something has turned.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/angle-rotation.html</span></span>
+<a class="reader-linkcard glow-link" href="angle-rotation-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is an Angle?</span><span class="reader-linkcard__sub">It rereads the angle, which is learned in separate pieces at school, along a single line: as the amount of how far something has turned.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/angle-rotation-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="rotation-multiplication-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is the Multiplication of Rotations?</span><span class="reader-linkcard__sub">A review of the premise that multiplying by −1 reverses the direction and multiplying by i turns it by 90 degrees.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/rotation-multiplication-en.html</span></span>

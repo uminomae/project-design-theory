@@ -136,7 +136,7 @@ To that was added what was unfolded on the page "[What Euler's identity folded u
 
 - [Euler's formula](euler-formula-en.html): explains, in words that can be read with junior high school mathematics, that e<sup>iθ</sup> is the point reached by going a distance θ round the circle of radius 1 (definition and explanation).
 - [What Euler's identity folded up](euler-unfolded-en.html): starting from the question of whether the Zen circle and the unit circle are alike, it starts from the unit circle, then looks at the identity again in terms of quaternions to unfold it, and checks the assumptions (the axis of rotation, the order of multiplication, the rotating number that comes back after two turns) and the views on the sphere and on the map. The colored lines of this entry come from here.
-- [What is an angle?](angle-rotation.html) (in Japanese): a review that reads an angle as an amount of turning.
+- [What is an angle?](angle-rotation-en.html): a review that reads an angle as an amount of turning.
 - [Reading the Zen circle with high-school math](zen-circle-hs-en.html): follows, with high school mathematics only, that the turning is counterclockwise at speed 1 only when the base is e, and the view on the sphere.
 
 <details><summary>More — code for checking the numbers of the entry on the spot</summary>

@@ -14025,6 +14025,108 @@
       }
     },
     {
+      "id": "personality-en-self-protective",
+      "word": "personality-en",
+      "stage": "self-protective",
+      "text": "Personality may be received as a label for telling whether the other person is an ally, is useful, or is dangerous. When their own personality is spoken of, the person may feel that a weak point has been struck",
+      "basis": {
+        "items": [
+          "sp-oth-3",
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "personality-en-conformist",
+      "word": "personality-en",
+      "stage": "conformist",
+      "text": "Personality may be received as whether someone is a good or a bad person, or is pleasant or not. The person may feel that they must keep a personality that everyone likes",
+      "basis": {
+        "items": [
+          "conf-oth-3",
+          "conf-oth-4",
+          "conf-main"
+        ]
+      }
+    },
+    {
+      "id": "personality-en-expert",
+      "word": "personality-en",
+      "stage": "expert",
+      "text": "Personality may be received as something to be identified correctly by types and tests. One's own type may also become a sign of being special and different from others",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-main",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "personality-en-achiever",
+      "word": "personality-en",
+      "stage": "achiever",
+      "text": "Personality may be received as something for building on strengths and correcting weaknesses. The person may tend to see it as something that can be changed by effort",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-control",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "personality-en-pluralist",
+      "word": "personality-en",
+      "stage": "pluralist",
+      "text": "Personality may be received as many faces, which show differently depending on the situation and the other person. Being called by a type may feel like being pushed into a frame",
+      "basis": {
+        "items": [
+          "pl-oth-2",
+          "pl-parts",
+          "pl-box"
+        ]
+      }
+    },
+    {
+      "id": "personality-en-strategist",
+      "word": "personality-en",
+      "stage": "strategist",
+      "text": "Personality may be received as a shape acquired in the course of one's life so far, and one that is still growing now",
+      "basis": {
+        "items": [
+          "st-history",
+          "st-oth-3",
+          "st-self-1"
+        ]
+      }
+    },
+    {
+      "id": "personality-en-construct-aware",
+      "word": "personality-en",
+      "stage": "construct-aware",
+      "text": "The very story “this is the kind of personality I have” may come to be seen as a narrative one keeps making oneself",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "personality-en-unitive",
+      "word": "personality-en",
+      "stage": "unitive",
+      "text": "Personality may become something neither to correct nor to be proud of, but something that can be accepted as it is, in oneself and in others",
+      "basis": {
+        "items": [
+          "un-self-2",
+          "un-oth-3"
+        ]
+      }
+    },
+    {
       "id": "survival-trust-signals-self-protective",
       "word": "survival-trust-signals",
       "stage": "self-protective",
@@ -27353,6 +27455,58 @@
         {
           "stage": "unitive",
           "reading": "personality-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "personality-en",
+      "page": "personality-en",
+      "lang": "en",
+      "term": "\"Personality\"",
+      "title": "How \"personality\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How personality may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"personality\" (<em>seikaku</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on how oneself and others are seen, ways of protecting oneself, control and uncertainty, and so on. The original source does not directly describe how the word personality is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to personality. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "personality-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "personality-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "personality-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "personality-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "personality-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "personality-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "personality-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "personality-en-unitive"
         }
       ],
       "kind": "test"

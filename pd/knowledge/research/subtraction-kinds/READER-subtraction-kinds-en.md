@@ -66,7 +66,7 @@ When x is moved from 4 through 0 to −4, the two roots come closer on the real 
 
 <!--OPEN-->
 
-A difference of [angles](angle-rotation.html) (in Japanese) returns to 0 at 360 degrees. The direction at 10 degrees and the direction at 370 degrees are the same direction.
+A difference of [angles](angle-rotation-en.html) returns to 0 at 360 degrees. The direction at 10 degrees and the direction at 370 degrees are the same direction.
 
 Yet there are things that do not come back after one turn. They are the roots of the previous section.
 

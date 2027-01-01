@@ -83,3 +83,4 @@
 - debt・cognitive-surrender：負債の図の英語の字は `cd-debt-figure.js`・`cd-debt-3d.js` の `tr(日本語, 英語)`。債務者は debtor、債権者は creditor。クラス図の目印（`#fig-debt-definition`）へのリンクは、英語版に図が無いので日本語版のまま。
 - situation-analysis・project-tdd・psychological-well-being：project-tdd の「入口の言葉」は entrance。psychological-well-being の面の名は原典の語（positive relations with others など）。
 - anshin・leadership-names・acceptance-names：安心は本文で *anshin*、山岸の語は assurance (*anshin*)。辞書と報告書の引用は日本語の題を残して Claude の訳を添えた。
+- personality・angle-rotation：性格は personality、パーソナリティ障害の区分の名は DSM-5・ICD-11 の英語。動く図（angle-add・angle-faces）の字も英語。
