@@ -1,5 +1,5 @@
 ---
-title: What I Want to Call Love-Driven Development — Sources and references
+title: Contents: Sources for Love-Driven Development
 issue: 付箋帳 i20261212192438z2i
 status: The end-of-page "Sources and references" of the English Love-Driven Development page, split off because the page was too long to load (2026-12-13). The list is built from the sources in each chapter of the original page (collect_refs in build-reader-lp.py)
 date: 2026-12-13

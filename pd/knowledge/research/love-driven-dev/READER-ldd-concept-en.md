@@ -332,7 +332,7 @@ The sources at the end, in the chapter "Sources", are only those checked against
 
 When a project moves, people are thinking and feeling something. That is looked at in light of how nerves work. Nerves, too, are made of the same matter as everything else in the universe and follow the same laws of physics. So when the way thinking and feeling move is set beside the behavior of gravity and quanta, there are places where the shapes look similar. Those similar shapes are used as clues to infer the invisible driving source.
 
-Much of the knowledge cited is what the four explorations have each researched. The papers and books cited are gathered in "[Sources and references](love-driven-dev-refs-en.html#ldd-refs)" of the original reader, and the pages of the four explorations in "[Links](love-driven-dev-en.html#ldd-links)".
+Much of the knowledge cited is what the four explorations have each researched. The papers and books cited are gathered in "[Contents: Sources for Love-Driven Development](love-driven-dev-refs-en.html#ldd-refs)" of the original reader, and the pages of the four explorations in "[Links](love-driven-dev-en.html#ldd-links)".
 
 Love-Driven Development also has the aspect of confirming, from the viewpoint of Western science, what has long been taught in Eastern thought, because that is how pjdhiro has thought.
 

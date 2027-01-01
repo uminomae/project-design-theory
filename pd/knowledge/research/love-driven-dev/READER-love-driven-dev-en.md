@@ -832,7 +832,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | What the mind protects itself from and how, and when that protection loosens (a chapter of Part 4, moved out) | [What Are Psychological Defense Mechanisms?](defense-mechanisms-en.html) | Standard library |
 | What looks threatening at each stage, and how one protects oneself (a chapter of Part 4, moved out) | [What Are Developmental Stages?](developmental-stages-en.html) | Standard library |
 | Why pjdhiro went looking in many fields, and the year until Love-Driven Development came into being (brought together with the closing chapter on background and history) | [A Year of Making the App Called Me Readable](love-trajectory-en.html) | Record |
-| The sources (papers and books) placed in each chapter, listed by field | [Sources and references](love-driven-dev-refs-en.html) | Self-made library |
+| The sources (papers and books) placed in each chapter, listed by field | [Contents: Sources for Love-Driven Development](love-driven-dev-refs-en.html) | Self-made library |
 
 </div>
 
@@ -866,7 +866,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev-refs-en.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development: Sources and references</span><span class="reader-linkcard__sub">The sources placed in each chapter, gathered by field.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Contents: Sources for Love-Driven Development</span><span class="reader-linkcard__sub">The sources placed in each chapter, gathered by field.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html</span></span>
 </a>
 </div>
 

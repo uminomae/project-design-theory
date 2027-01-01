@@ -975,7 +975,7 @@ export const TRANSLATIONS = {
     "hero.noticeLead":
       'Many times, I have experienced <a href="./reader/love-driven-dev-en.html" hreflang="en">what I want to call Love-Driven Development</a>.',
     "hero.noticeScope":
-      'A project is an event that also includes "<a href="#direction">what we are drawn into (Falling)</a>."',
+      'A project is an event that also includes "<a href="#direction">what draws us in until we end up that way (Falling)</a>."',
     "hero.noticeGuide":
       'How do we carry forward something that changes as it moves? We explore this in the <a href="./reader/susumekata-en.html" hreflang="en">Contents of Project Design Theory</a>.',
     "heroGallery.label": "Figures",
@@ -1428,7 +1428,7 @@ export const TRANSLATIONS = {
     "shelfItem.lddCreation": "<a href=\"./reader/ldd-creation-en.html\" hreflang=\"en\">Love-Driven Development: What shape does creation take?</a>",
     "shelfItem.lddPhysics": "<a href=\"./reader/ldd-physics-en.html\" hreflang=\"en\">Love-Driven Development: How far does it resemble physics in structure?</a>",
     "shelfItem.lddUnconscious": "<a href=\"./reader/ldd-unconscious-en.html\" hreflang=\"en\">Love-Driven Development: Where Do the Feelings of Trust and Love Come From?</a>",
-    "shelfItem.lddRefs": "<a href=\"./reader/love-driven-dev-refs-en.html\" hreflang=\"en\">What I Want to Call Love-Driven Development: Sources and references</a>",
+    "shelfItem.lddRefs": "<a href=\"./reader/love-driven-dev-refs-en.html\" hreflang=\"en\">Contents: Sources for Love-Driven Development</a>",
     "shelfItem.man": "Connecting Math Functions to the Style of Man Pages",
     "shelfItem.man.href": "./reader/man-en.html",
     "shelfItem.orthogonalAxisTools": "What Is an Orthogonal Axis?",
