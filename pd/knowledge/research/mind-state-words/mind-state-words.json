@@ -19871,6 +19871,110 @@
       }
     },
     {
+      "id": "attention-en-self-protective",
+      "word": "attention-en",
+      "stage": "self-protective",
+      "text": "Being told \"pay attention\" may be received as being blamed, or as a sign that one is about to be deceived. Attention may look like keeping watch on the other person so as not to be taken advantage of",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "attention-en-conformist",
+      "word": "attention-en",
+      "stage": "conformist",
+      "text": "Attention may be received as being careful so as not to be scolded. The mind may turn easily toward what the people around are looking at",
+      "basis": {
+        "items": [
+          "conf-feedback",
+          "conf-appear",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "attention-en-expert",
+      "word": "attention-en",
+      "stage": "expert",
+      "text": "Attention may be received as the power not to overlook small errors. On being told that they did not notice something, the person may feel that their skill has been doubted",
+      "basis": {
+        "items": [
+          "ex-detail",
+          "ex-right",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "attention-en-achiever",
+      "word": "attention-en",
+      "stage": "achiever",
+      "text": "Attention may be received as a limited resource to be allocated for the sake of a goal. The person's eye may go to ways of concentrating on what matters and cutting off the rest",
+      "basis": {
+        "items": [
+          "ach-urgent",
+          "ach-measure",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "attention-en-pluralist",
+      "word": "attention-en",
+      "stage": "pluralist",
+      "text": "What attention turns to may be received as something that has been decided by the culture one grew up in and the position one holds. The person may want to turn attention to what is happening now in their own body and feelings",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "plu-emo-1",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "attention-en-strategist",
+      "word": "attention-en",
+      "stage": "strategist",
+      "text": "It may look like something to be checked, comparing with a number of ways of seeing what one's own attention is picking out and what it is leaving out. Having been drawn by a strong feeling may also be read as a clue",
+      "basis": {
+        "items": [
+          "st-self-1",
+          "st-rules",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "attention-en-construct-aware",
+      "word": "attention-en",
+      "stage": "construct-aware",
+      "text": "The person's eye may rest on the habit of giving a name and deciding good or bad the moment attention has turned to something. It may look like watching thoughts and feelings come and go",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-self-1",
+          "ca-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "attention-en-unitive",
+      "word": "attention-en",
+      "stage": "unitive",
+      "text": "Attention may be received less as choosing something and turning toward it than as watching what is happening without being caught by it. In one small thing, the person may see the whole",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-grain",
+          "un-goal"
+        ]
+      }
+    },
+    {
       "id": "judgment-self-protective",
       "word": "judgment",
       "stage": "self-protective",
@@ -32938,6 +33042,58 @@
         {
           "stage": "unitive",
           "reading": "attention-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "attention-en",
+      "page": "attention-en",
+      "lang": "en",
+      "term": "\"Attention\"",
+      "title": "How \"attention\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How attention may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"attention\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The statements used as the basis are those on how one sees people, rules and being right, control, the handling of emotion, and so on. The original source does not directly describe how the word attention is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to attention. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "attention-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "attention-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "attention-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "attention-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "attention-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "attention-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "attention-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "attention-en-unitive"
         }
       ],
       "kind": "test"

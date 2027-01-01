@@ -29,7 +29,7 @@ Sources: Kotobank, "[能力 (ability)](https://kotobank.jp/word/%E8%83%BD%E5%8A%
 
 </details>
 
-The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: The Ego](shelf-self-en.html), [Contents: Love and the Driving Source](shelf-love.html) (in Japanese), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese), [Contents: Problems of the AI Society](shelf-ai-society-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
+The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: The Ego](shelf-self-en.html), [Contents: Love and the Driving Source](shelf-love-en.html), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese), [Contents: Problems of the AI Society](shelf-ai-society-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
 
 ## What has been counted as cognitive ability
 

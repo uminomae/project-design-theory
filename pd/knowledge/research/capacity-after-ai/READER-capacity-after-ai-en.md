@@ -164,7 +164,7 @@ Even if AI reduces the effort of checking, people still have to decide what to p
 
 In 1971, Herbert Simon wrote that an abundance of information leaves its recipients short of attention. The more answers AI produces, the more likely the first question will be which ones to pay attention to.
 
-Is attention, then, one measure of the amount of thinking? When thinking, the mind is directed toward its object. Yet the mind can turn toward something before thinking, as when a sound draws attention. In the age of AI, resources may become scarce both in the amount of thinking and at the point before thinking begins. How attention works at the entrance to consciousness and the bibliographic details of Simon's work appear in “[What Is Attention?](attention.html)” (in Japanese).
+Is attention, then, one measure of the amount of thinking? When thinking, the mind is directed toward its object. Yet the mind can turn toward something before thinking, as when a sound draws attention. In the age of AI, resources may become scarce both in the amount of thinking and at the point before thinking begins. How attention works at the entrance to consciousness and the bibliographic details of Simon's work appear in “[What Is Attention?](attention-en.html)”.
 
 ### The mind's capacity
 

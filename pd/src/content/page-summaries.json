@@ -1163,7 +1163,20 @@
      "label": "今の答え",
      "text": "注意は、いくつもあるものの中から、あるものへ心が向くことです。目に入っていても、注意が向かなければ気づかないことがあります。考えることも、感じ取ることも、決めることも、気づいたものから始まるとすれば、注意はその手前で効いています。 ただし、注意と意識は同じものではなさそうです。研究では、見えないようにした刺激にも、注意が働くことが示されています。狙って向ける注意がほとんど無くても意識に上るものがあるかは、論が分かれています。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Attention?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Something was right in front of one's eyes, yet went unnoticed. What happens at such times? What does the working called attention do?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Attention is the mind turning toward one thing among many. Something can be in sight and still go unnoticed if attention does not turn toward it. If thinking, sensing and deciding all begin with what has been noticed, attention is at work before that. Yet attention and consciousness seem to be different things. Research has shown that attention also works on stimuli made invisible. Theories differ on whether anything rises to consciousness with almost no deliberately directed attention."
+     }
+    ]
+   }
   },
   "reader/beauty.html": {
    "title": "美とは",
@@ -7687,7 +7700,19 @@
     {
      "text": "このページは、Love と呼ばれてきたもの、人生の駆動源、美、Love駆動開発を一つずつ見るモジュールの並びです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Love and the Driving Source",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How has what drives people been spoken of, as Love, as beauty, or as the driving source of a life?"
+     },
+     {
+      "text": "This page is a list of modules that look one by one at what has been called Love, the driving sources of a life, beauty, and Love-Driven Development."
+     }
+    ]
+   }
   },
   "reader/shelf-mind.html": {
    "title": "心の動きの目次",

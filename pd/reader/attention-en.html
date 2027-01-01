@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/attention-en.html directly.
+  Source: knowledge/research/attention/READER-attention-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of attention.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: attention.html, "注意とは") of "What Is Attention?". A concept page explaining the term attention (under construction). Starting from pjdhiro's question “I wonder if attention is thinking?”, the page sets research on awareness and attention alongside the accounts given by the dictionary, James and Simon, and provisionally defines attention as the mind turning toward one thing among many.
+  This concept page presents Claude's provisional definition of attention in response to pjdhiro's question and compares the view of attention as the entrance to consciousness with research. It leaves open whether attention is part of thinking and does not treat attention alone as sufficient to explain what rises to consciousness.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is Attention? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/attention-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/attention.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/attention-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page explaining the term attention (under construction). Starting from pjdhiro&#x27;s question “I wonder if attention is thinking?”, the page sets research on awareness and attention alongside the accounts given by the dictionary, James and Simon, and provisionally defines attention as the mind turning toward one thing among many.">
+    <meta property="og:title" content="What Is Attention?">
+    <meta property="og:description" content="A concept page explaining the term attention (under construction). Starting from pjdhiro&#x27;s question “I wonder if attention is thinking?”, the page sets research on awareness and attention alongside the accounts given by the dictionary, James and Simon, and provisionally defines attention as the mind turning toward one thing among many.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/attention-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="What Is Attention?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Attention?",
+          "description": "A concept page explaining the term attention (under construction). Starting from pjdhiro's question “I wonder if attention is thinking?”, the page sets research on awareness and attention alongside the accounts given by the dictionary, James and Simon, and provisionally defines attention as the mind turning toward one thing among many.",
+          "keywords": "attention, consciousness, awareness, selective attention, is attention thinking, James, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/attention-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/attention-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Attention", "url": "https://uminomae.github.io/project-design-theory/reader/attention-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Attention"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/attention.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="attention.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="attention-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: attention.html, "注意とは") of "What Is Attention?". A concept page explaining the term attention (under construction). Starting from pjdhiro's question “I wonder if attention is thinking?”, the page sets research on awareness and attention alongside the accounts given by the dictionary, James and Simon, and provisionally defines attention as the mind turning toward one thing among many. This concept page presents Claude's provisional definition of attention in response to pjdhiro's question and compares the view of attention as the entrance to consciousness with research. It leaves open whether attention is part of thinking and does not treat attention alone as sufficient to explain what rises to consciousness. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/attention/READER-attention-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still in progress. Chapters marked 🚧 are under construction. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-31.</b> The original is <a href="attention.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Attention?</h1>
+                <p class="reader-subtitle">What is happening at the entrance to consciousness?</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="at-gist"><span class="reader-lead__label">In short</span>
+<p>On this page Claude looks into dictionaries and research, answers a question from pjdhiro, and explains the concept of attention.</p>
+<p>Question: what does the working called attention do?</p>
+<p>Answer for now: the mind turns toward one thing among many. At the entrance to consciousness, this greatly affects what gets in.</p>
+<p>Outline: the page compares the view of attention as the entrance to consciousness with research, looks at how attention has been described and at finer distinctions, and offers a provisional definition.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Something was right in front of one's eyes, yet went unnoticed. What happens at such times? What does the working called attention do?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Attention is the mind turning toward one thing among many. Something can be in sight and still go unnoticed if attention does not turn toward it. If thinking, sensing and deciding all begin with what has been noticed, attention is at work before that.</p>
+<p>Yet attention and consciousness seem to be different things. Research has shown that attention also works on stimuli made invisible. Theories differ on whether anything rises to consciousness with almost no deliberately directed attention.</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, how attention has been described, this page's viewpoint</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">This page's provisional definition</td>
+<td data-label="Content">The mind turning toward one thing among many</td>
+</tr>
+<tr>
+<td data-label="Item">How attention has been described</td>
+<td data-label="Content">For James, the mind clearly grasping one thing. For Simon, something that grows scarce as information increases. For Hohwy, the working that adjusts how certain the discrepancy between prediction and input is taken to be</td>
+</tr>
+<tr>
+<td data-label="Item">This page's viewpoint</td>
+<td data-label="Content">Looking at what happens at the entrance to consciousness</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="is-attention-the-entrance-to-consciousness" open><summary><h2 class="sec-h2">Is attention the entrance to consciousness?</h2></summary><div class="secbody">
+
+
+<p><a id="at-gate"></a>In thinking about what consciousness is, pjdhiro asks the following question about attention.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's question (translated by Claude):</strong> I wonder if attention is thinking? When thinking about what consciousness is, I wanted to define intent as the signal just after it passes through the gate of consciousness. A signal like attention, before it becomes will, significance, value or the like.</p>
+</blockquote>
+<p>A change inside or outside the body rises to consciousness. It has only just risen and has yet to become will, significance, value or the like. The question sees something like attention at that point. How has research described this entrance?</p>
+<p><strong>Something can go unnoticed even when the eyes are directed at it.</strong> In a 2013 paper, Drew and colleagues had 24 radiologists look for small shadows in images of the lungs. In the images of the last person, a picture of a gorilla had been inserted into 5 consecutive slices. The volume of the box enclosing the gorilla was more than 48 times the average volume of the shadows the radiologists were looking for. 83% of the doctors did not notice the gorilla. Measurements of their gaze showed that many of those who missed it had looked directly at the spot where the gorilla was. There seems to be something else between seeing something and noticing it.</p>
+<p><strong>Attention is described as selecting what comes into awareness.</strong> Anderson and colleagues begin their 2011 paper with a sentence saying that attention selects which aspects of sensory input are brought into awareness.</p>
+<p><strong>Yet attention may not always be the gatekeeper.</strong> In a 2010 review, van Boxtel and colleagues discussed two things separately. When several things compete, deliberately directed attention plays a large part in gating access to consciousness. Even so, not everything that is seen is affected in the same way. Attention also works on stimuli made invisible.</p>
+<p>Compared with the research, the view of attention as an entrance fits situations where several things compete. Most of daily life consists of such situations. On the other hand, attention alone cannot explain whether something rises to consciousness.</p>
+<p>On this site, a figure in “<a href="consciousness-hypothesis-en.html#ch-rise">Hypotheses on What Lies Between Mind and Body</a>” shows a large difference between prediction and actual measurement passing through a gate and rising to consciousness. In another figure, an arrow labeled “attention” is drawn as one kind of intent (something like an arrow along which the mind turns). Both are figures of pjdhiro's hypotheses.</p>
+<details class="acc"><summary>More — how far are attention and consciousness separate?</summary>
+
+<p>Van Boxtel and colleagues organize perception and behavior into four cells, with attention on one axis and consciousness on the other.</p>
+<ul>
+<li>Attention to stimuli made invisible: several experiments are cited in which directing attention to a stimulus that the person cannot see strengthens its effect on a later response.</li>
+<li>Consciousness with almost no attention: some findings show that the gist of a scene, for instance, rises to consciousness with almost no deliberately directed attention. The authors themselves say that whether attention was <em>entirely</em> absent is the more contentious question.</li>
+</ul>
+<p>There is also an opposing view. The same review introduces the argument made by Dehaene and colleagues in 2006 that events are not consciously perceived without deliberately directed attention.</p>
+</details>
+
+</div></details><details class="sec" id="how-has-attention-been-described-until-now" open><summary><h2 class="sec-h2">How has attention been described until now?</h2></summary><div class="secbody">
+
+
+<p><a id="at-sayings"></a>What attention is taken to be differs from one theory to another.</p>
+<p><strong>The dictionary: taking care and choosing one thing.</strong> Alongside taking care, being cautious and giving a warning, <em>デジタル大辞泉</em> [Digital Daijisen] lists the mental activity of selecting one object and concentrating consciousness on it to bring it into clear focus. At the same time, other things are suppressed and set aside.</p>
+<p><strong>James: the mind clearly grasping one thing.</strong> In <em>The Principles of Psychology</em> (1890), the psychologist William James began the passage explaining attention by saying that everyone knows what attention is. It is the mind's clear and vivid grasp of one among several possible objects or trains of thought at the same time. It also involves withdrawing from some things to deal effectively with others.</p>
+<p><strong>Simon: something that grows scarce as information increases.</strong> <a id="at-scarce"></a>Herbert Simon wrote in 1971 that when information becomes abundant, what information consumes grows scarce, namely the attention of its recipients. For example, the more notifications there are, the more necessary it becomes to choose which ones to attend to. Here, attention is a resource whose allocation calls for thought.</p>
+<p><strong>Hohwy: the working that adjusts the certainty of a signal.</strong> In a 2012 paper, the philosopher Hohwy took as his starting point the theory that the brain predicts incoming signals. Hohwy saw attention as the working that adjusts how certain the discrepancy between a prediction and the actual input is taken to be. Attention and perception together determine what content rises to consciousness.</p>
+<p><strong>The argument for doing away with the single word attention.</strong> In 2019, Hommel and colleagues published a paper titled “No one knows what attention is”. They point out that one word has too many meanings and refers both to the phenomenon to be explained and to the mechanism used to explain it. They propose giving up its use as the name of a single working and investigating the various mechanisms involved in selection.</p>
+</div></details><details class="sec" id="where-did-the-word-attention-come-from" open><summary><h2 class="sec-h2">Where did the word attention come from?</h2></summary><div class="secbody">
+
+
+<p>The English word attention comes from the Latin <em>attendere</em>. Its original meaning is to stretch toward something. According to an etymological dictionary, it appeared in English at the end of the 14th century in the sense of directing the mind toward an object.</p>
+<p>For the Japanese word <em>chūi</em> (attention), <em>精選版 日本国語大辞典</em> [Selected Edition of the Dictionary of the Japanese Language] gives examples of the sense of taking care and spreading one's mind over things (<em>kokoro o kubaru</em>) from an English–Japanese dictionary of 1862 and Tsubouchi Shōyō's <em>当世書生気質</em> [The Ways of Students Today] (1885–86). The same entry also includes the psychological sense of an effort to perceive something clearly.</p>
+<p>Both expressions, stretching and spreading, have in them a movement from oneself toward something.</p>
+</div></details><details class="sec" id="why-was-the-word-attention-singled-out" open><summary><h2 class="sec-h2">Why was the word attention singled out?</h2></summary><div class="secbody">
+
+
+<p><a id="at-why"></a>Because what reaches the eyes and ears does not match what the person experiences.</p>
+<p>James opposed the idea that experience consists in having whatever reaches the senses imprinted just as it is. Countless things in the outside world reach the senses without entering one's experience. This is because they hold no interest for the person. James wrote, “My experience is what I agree to attend to”. James also wrote that without selection by interest, experience would be utter chaos.</p>
+<p>Two people who were in the same place can come away having seen different things. One reading is that to describe this difference, a name was needed for the working between what reached the senses and what was experienced (this page's reading).</p>
+</div></details><details class="sec" id="fine-points-hidden-in-the-shadow-of-attention" open><summary><h2 class="sec-h2">Fine points hidden in the shadow of attention</h2></summary><div class="secbody">
+
+
+<p><a id="at-shadow"></a>Different things fall under the single word attention.</p>
+<p><strong>Directing attention and having it drawn.</strong> When looking for a key, one directs one's own attention. When there is a sudden sound, attention is drawn to it. In an experiment by Anderson and colleagues, a color previously associated with a reward drew attention and slowed the search even though it was irrelevant to the current task and did not stand out. The experience of what mattered can take effect ahead of one's intentions.</p>
+<p><strong>Staying alert, choosing a direction and taking charge.</strong> In a 2012 review, Petersen and Posner revisited three long-established networks of brain activity that support attention: staying alert and ready, orienting, and exercising executive control. They then added two new networks.</p>
+<p><strong>Keeping attention going and bringing it back.</strong> James wrote that attention sustained by one's own will lasts no more than a few seconds at a time. It seems continuous because attention is repeatedly brought back to the subject whenever it wanders. James also wrote that the ability to bring wandering attention back oneself, again and again, is “the very root of judgment, character, and will”.</p>
+<p>The practice of bringing attention back goes back a long way. A way of sitting while bringing the mind back to the breath appears in “<a href="shikan-en.html">What Is Shikan (Stopping and Seeing)?</a>”.</p>
+</div></details><details class="sec" id="how-can-attention-be-provisionally-defined" open><summary><h2 class="sec-h2">How can attention be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p><a id="at-definition"></a>This page provisionally defines attention as follows.</p>
+<p><strong>Attention is the mind turning toward one thing among many.</strong></p>
+<p>When attention turns toward something, that thing often becomes clear to the senses and other things recede. This is left out of the definition, however. The mind can be turned toward something whose content is still unclear, as when attention turns toward a lack of understanding or a sense that something is off.</p>
+<p>The wording “turns toward” is used in place of “directs” to include both times when one directs one's own attention and times when it is drawn. The thing in question may be a sound or a view outside, a bodily sensation or a thought that has come to mind.</p>
+<p><a id="at-thinking"></a>Is attention, then, thinking? When thinking, the mind is turned toward the object of thought. Yet it can turn toward something before thinking, as when a sound draws attention. Attention works both in the midst of thinking and before it begins. Whether it can be called part of thinking remains a question here. The signal pjdhiro wants to call intent may be closer to the part that comes before thinking.</p>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p><a id="at-five"></a>How does attention arise? What has been written in the chapters so far can be arranged in the five stages of creation.</p>
+<p>Claude's conjecture: could attention be read as corresponding to the “vortex”? A signal that has arrived meets what matters to the person now. At that point, a movement arises in which the mind turns toward one thing.</p>
+<ul>
+<li><strong>Field</strong>: the wakeful mind and body. Signals from inside and outside the body flow constantly. Most go unnoticed.</li>
+<li><strong>Wave</strong>: a difference arises in the flow. It is a stimulus such as a sudden sound, a pain somewhere in the body or a thought that comes to mind unexpectedly.</li>
+<li><strong>Edge</strong>: a signal that has arrived meets what matters to the person now. This may be something being sought, an interest or an experience of having been rewarded before. Several signals compete here.</li>
+<li><strong>Vortex</strong>: the mind turns toward one thing. This is attention. Often, what the mind turns toward becomes clear and other things recede. What has receded has not disappeared. The mind returns each time it wanders, and attention is sustained as though it were continuous.</li>
+<li><strong>Bundle</strong>: what attention turned toward remains as the person's experience. The experience of what mattered influences what draws attention next and becomes part of the field again.</li>
+</ul>
+<p>A signal can arrive without becoming a vortex. The eyes of <a href="#at-gate">the doctors looking at the lung images</a> were directed at the spot where the gorilla was. Yet they were looking for small shadows, and many did not notice the gorilla.</p>
+<p>When something important has been overlooked, looking back at what was being sought at the time may also offer a clue, alongside trying to concentrate harder.</p>
+<p>Some things are still unclear.</p>
+<ul>
+<li><strong>Can the field be called consciousness or mind?</strong> 🚧 Under construction. Since attention also works on things that do not rise to consciousness, it seems difficult to call consciousness alone the field. “<a href="consciousness-hypothesis-en.html#ch-five">Hypotheses on What Lies Between Mind and Body</a>” sees consciousness itself as the vortex. There is as yet no concept page for the word mind (<em>seishin</em>).</li>
+<li><strong>Do brain waves correspond to the wave?</strong> 🚧 Under construction. Research on brain waves has yet to be examined for this page.</li>
+</ul>
+</div></details><details class="sec" id="what-does-attention-refer-to-on-this-site" open><summary><h2 class="sec-h2">What does attention refer to on this site?</h2></summary><div class="secbody">
+
+
+<p><a id="at-site"></a>On this site, attention is viewed at the point where signals rise to consciousness. What comes before and after appears on separate pages.</p>
+<ul>
+<li>What flows through the body before rising to consciousness: <a href="signal-en.html">What Is a Signal?</a></li>
+<li>What is picked out as important at the entrance. Whether survival is possible and connection can be sustained: <a href="survival-trust-signals-en.html">Signals of Survival and Trust</a></li>
+<li>A figure depicting a hypothesis about how the entrance works: <a href="consciousness-hypothesis-en.html">Hypotheses on What Lies Between Mind and Body</a></li>
+<li>What has been said about what rises to consciousness: <a href="consciousness-en.html">Definition of Consciousness</a></li>
+<li>A sound that was always there yet went unnoticed: <a href="breath-filter-en.html">The Sound of Breathing That Had Not Been Heard</a></li>
+<li>Quieting the mind and noticing small changes: <a href="shikan-en.html">What Is Shikan (Stopping and Seeing)?</a></li>
+<li>Noticing what is occupying one's attention: <a href="metacognition.html">What Is Metacognition?</a> (in Japanese)</li>
+<li>Thinking and deciding from what has been noticed: <a href="thinking-en.html">What Is Thinking?</a> and <a href="judgment.html">What Is Judgment?</a> (in Japanese)</li>
+</ul>
+<p>Attention as something that grows scarce in the age of AI is touched on in “<a href="capacity-after-ai-en.html#attention-may-come-before-thinking">In the age of AI, which skills make the difference?</a>”.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p><a id="at-stages"></a>It can be conjectured that the word attention may be received in different ways depending on the stage of development of the mind. The same words, “Pay more attention,” may sound like a reprimand, a remark about skill, or an invitation to check what one is overlooking. The table below pairs the description in the original source for each stage with a conjecture drawn from it.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Source statements used as the basis (Cook-Greuter) (short headings and pages)</th>
+<th>How attention may be received (inference)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage">Self-protective</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: The more one is known, the more one is taken advantage of (p.26). Rules and rightness: Rules mostly followed for immediate advantage or to avoid punishment (p.25). Anxiety and fear: Being dominated, manipulated, deceived (p.27)</td>
+<td data-label="How attention may be received (inference)">Being told "pay attention" may be received as being blamed, or as a sign that one is about to be deceived. Attention may look like keeping watch on the other person so as not to be taken advantage of</td>
+</tr>
+<tr>
+<td data-label="Stage">Conformist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Taking feedback as criticism (p.31); Worth that depends on others’ approval (p.34). Rules and rightness: Judging by clothes and ways of speaking (p.32)</td>
+<td data-label="How attention may be received (inference)">Attention may be received as being careful so as not to be scolded. The mind may turn easily toward what the people around are looking at</td>
+</tr>
+<tr>
+<td data-label="Stage">Expert</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Criticism as a rebuke to the whole person (p.37). Rules and rightness: Doing things right (p.37). Organizations: Attention goes to detail (p.37)</td>
+<td data-label="How attention may be received (inference)">Attention may be received as the power not to overlook small errors. On being told that they did not notice something, the person may feel that their skill has been doubted</td>
+</tr>
+<tr>
+<td data-label="Stage">Achiever</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Time: The urgency of time passing (p.47). Control and uncertainty: Control through knowledge, measurement and prediction (p.50); A high estimate of what can be controlled (p.48)</td>
+<td data-label="How attention may be received (inference)">Attention may be received as a limited resource to be allocated for the sake of a goal. The person's eye may go to ways of concentrating on what matters and cutting off the rest</td>
+</tr>
+<tr>
+<td data-label="Stage">Pluralist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Moving to the side that looks at culture (p.55); One’s own view is one interpretation too (p.59). Feelings: Relying on here-and-now experience and sensation (p.56)</td>
+<td data-label="How attention may be received (inference)">What attention turns to may be received as something that has been decided by the culture one grew up in and the position one holds. The person may want to turn attention to what is happening now in their own body and feelings</td>
+</tr>
+<tr>
+<td data-label="Stage">Strategist</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: A widened awareness (p.64). Feelings: Strong feelings as clues (p.69). Rules and rightness: Weighing several views and bringing them together (p.66)</td>
+<td data-label="How attention may be received (inference)">It may look like something to be checked, comparing with a number of ways of seeing what one's own attention is picking out and what it is leaving out. Having been drawn by a strong feeling may also be read as a clue</td>
+</tr>
+<tr>
+<td data-label="Stage">Construct-aware / Ego-aware</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Watching thoughts and feelings come and go (p.82). Feelings: The shifting of thoughts and feelings (p.80). Rules and rightness: The habit of judging good and bad (pp.80–81)</td>
+<td data-label="How attention may be received (inference)">The person's eye may rest on the habit of giving a name and deciding good or bad the moment attention has turned to something. It may look like watching thoughts and feelings come and go</td>
+</tr>
+<tr>
+<td data-label="Stage">Unitive</td>
+<td data-label="Source statements used as the basis (Cook-Greuter) (short headings and pages)">Self and others: Watching without getting caught up in it (pp.86–87). Time: Seeing a world in a grain of sand (p.87). Control and uncertainty: Not attached to goals (p.88)</td>
+<td data-label="How attention may be received (inference)">Attention may be received less as choosing something and turning toward it than as watching what is happening without being caught by it. In one small thing, the person may see the whole</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How "attention" is received</summary>
+
+<p>This table infers how the word "attention" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).</p>
+<p>The statements used as the basis are those on how one sees people, rules and being right, control, the handling of emotion, and so on. The original source does not directly describe how the word attention is received. The facet name at the head of the basis column shows which feature was used as the basis.</p>
+<p>The inference column is Claude's inference, applying the basis in the same row to attention. The original source has no table of this form.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+</div></details><details class="sec" id="held-questions" open><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>Is attention thinking?</li>
+<li>Before attention turns toward something, what determines what it will turn toward?</li>
+<li>How can the signal just after it rises to consciousness, before it becomes will, significance, value or the like, be described?</li>
+</ul>
+</div></details><details class="sec" id="about-this-page"><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+<p>Claude wrote this page by consulting dictionaries and original sources, starting from pjdhiro's question. For James, Claude read the relevant passages in the chapter on attention in English. For Drew and colleagues, Anderson and colleagues, Petersen and Posner, and Hommel and colleagues, Claude read the abstracts and the relevant passages. For van Boxtel and colleagues, Claude read the abstract and the passage laying out the relationship between attention and consciousness. None of these works was read in full. In the Japanese original, the translations are by Claude.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<details class="acc"><summary>Sources</summary>
+
+<p>Sources: the entries from <em>デジタル大辞泉</em> [Digital Daijisen] and <em>精選版 日本国語大辞典</em> [Selected Edition of the Dictionary of the Japanese Language] under “<a href="https://kotobank.jp/word/%E6%B3%A8%E6%84%8F-97000">注意</a>” [Attention] on Kotobank (checked against the text). Online Etymology Dictionary, “attention” (checked against the text in the <a href="https://web.archive.org/web/2024/https://www.etymonline.com/word/attention">2024 Wayback record</a>).</p>
+<p>Sources: James, W. (1890) <em>The Principles of Psychology</em>, Vol. 1, Ch. XI “Attention” (relevant passages checked against the <a href="http://psychclassics.yorku.ca/James/Principles/prin11.htm">transcription at Classics in the History of Psychology</a> and <a href="https://www.gutenberg.org/ebooks/57628">Project Gutenberg #57628</a>. Public domain). On experience, “My experience is what I agree to attend to” (p.402). The explanation of attention is on pp.403–404. The statement that it lasts no more than a few seconds is on p.420. The ability to bring wandering attention back is “the very root of judgment, character, and will” (p.424).</p>
+<p>Sources: Simon, H. A. (1971) "Designing Organizations for an Information-Rich World", in M. Greenberger (Ed.), <em>Computers, Communications, and the Public Interest</em>, Johns Hopkins Press, pp.40–41 (checked against the text of a copy of the document from the Carnegie Mellon University Libraries in the <a href="https://web.archive.org/web/20150722072757/http://digitalcollections.library.cmu.edu/awweb/awarchive?type=file&amp;item=33748">Internet Archive record</a>).</p>
+<p>Sources: Drew, T., Võ, M. L.-H., &amp; Wolfe, J. M. (2013) "The Invisible Gorilla Strikes Again: Sustained Inattentional Blindness in Expert Observers", <em>Psychological Science</em> 24(9), 1848–1853 (<a href="https://doi.org/10.1177/0956797613479386">DOI 10.1177/0956797613479386</a>. Abstract and introduction checked against the text of the author's version at <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612/">PMC3964612</a>). Anderson, B. A., Laurent, P. A., &amp; Yantis, S. (2011) "Value-driven attentional capture", <em>PNAS</em> 108(25), 10367–10371 (<a href="https://doi.org/10.1073/pnas.1104047108">DOI 10.1073/pnas.1104047108</a>. Abstract checked against the text at <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3121816/">PMC3121816</a>). van Boxtel, J. J. A., Tsuchiya, N., &amp; Koch, C. (2010) "Consciousness and attention: on sufficiency and necessity", <em>Frontiers in Psychology</em> 1, 217 (<a href="https://doi.org/10.3389/fpsyg.2010.00217">DOI 10.3389/fpsyg.2010.00217</a>. Relevant passages checked against the text at <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3153822/">PMC3153822</a>). Hohwy, J. (2012) "Attention and conscious perception in the hypothesis testing brain", <em>Frontiers in Psychology</em> 3, 96 (<a href="https://doi.org/10.3389/fpsyg.2012.00096">DOI 10.3389/fpsyg.2012.00096</a>. Relevant passages checked against the text. Attention is “the optimization of precision expectations” (p.1)).</p>
+<p>Sources: Petersen, S. E., &amp; Posner, M. I. (2012) "The Attention System of the Human Brain: 20 Years After", <em>Annual Review of Neuroscience</em> 35, 73–89 (<a href="https://doi.org/10.1146/annurev-neuro-062111-150525">DOI 10.1146/annurev-neuro-062111-150525</a>. Relevant passages checked against the text of the author's version at <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/">PMC3413263</a>). Hommel, B., Chapman, C. S., Cisek, P., Neyedli, H. F., Song, J.-H., &amp; Welsh, T. N. (2019) "No one knows what attention is", <em>Attention, Perception, &amp; Psychophysics</em> 81, 2288–2303 (<a href="https://doi.org/10.3758/s13414-019-01846-w">DOI 10.3758/s13414-019-01846-w</a>. Abstract and introduction checked against the text at <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6848248/">PMC6848248</a>).</p>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="consciousness-en.html">Definition of Consciousness</a> ・
+                <a href="attention.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

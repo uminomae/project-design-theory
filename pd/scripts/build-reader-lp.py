@@ -124,6 +124,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 注意とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/attention/READER-attention-en.md",
+        ROOT / "scripts/reader-attention-en-template.html",
+        ROOT / "reader/attention-en.html",
+        "flow",
+    ),
+    (
         # 判断力という語の概念ページ（2026-12-26）。意思決定とデザインの別の言い方として置く
         ROOT / "knowledge/research/judgment/READER-judgment.md",
         ROOT / "scripts/reader-judgment-template.html",
@@ -2895,6 +2902,13 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-shelf-love.md",
         ROOT / "scripts/reader-shelf-love-template.html",
         ROOT / "reader/shelf-love.html",
+        "flow",
+    ),
+    (
+        # Love と駆動源の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-love-en.md",
+        ROOT / "scripts/reader-shelf-love-en-template.html",
+        ROOT / "reader/shelf-love-en.html",
         "flow",
     ),
     (

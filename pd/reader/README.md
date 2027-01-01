@@ -229,6 +229,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `holding-guide.html` | `knowledge/research/reader-shelves/READER-holding-guide.md`（抱持の目次・目次・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
 | `holding-guide-en.html` | `knowledge/research/reader-shelves/READER-holding-guide-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `attention.html` | `knowledge/research/attention/READER-attention.md`（注意とは・副題「意識の入り口で、何が起きているのか」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。「AI の時代に、差になるスキルは何か」の注意の節から分けて広げた。ひな形 `scripts/reader-attention-template.html`） |
+| `attention-en.html` | `knowledge/research/attention/READER-attention-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `judgment.html` | `knowledge/research/judgment/READER-judgment.md`（判断力とは・副題「意思決定とデザインをする力」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。ひな形 `scripts/reader-judgment-template.html`） |
 | `judgment-ai-era.html` | `knowledge/research/judgment-ai-era/READER-judgment-ai-era.md`（AI 時代の判断力・2026-12-26・工事中・noindex・枠だけ。目次。ひな形 `scripts/reader-judgment-ai-era-template.html`） |
 | `judgment-ai-era-en.html` | `knowledge/research/judgment-ai-era/READER-judgment-ai-era-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
@@ -340,6 +341,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `business-design-syllabus-en.html` | `knowledge/research/business-design-syllabus/READER-business-design-syllabus-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-mind.html` | `knowledge/research/reader-shelves/READER-shelf-mind.md`（心の動きの目次。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-love.html` | `knowledge/research/reader-shelves/READER-shelf-love.md`（Love と駆動源を見るページ（2026-11-26 に「Love と愛、創造」から改めた）。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
+| `shelf-love-en.html` | `knowledge/research/reader-shelves/READER-shelf-love-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-self.html` | `knowledge/research/reader-shelves/READER-shelf-self.md`（自我の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「私を見る」の見出しから張る・2026-11-26 に心の動きから分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-self-en.html` | `knowledge/research/reader-shelves/READER-shelf-self-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-number.html` | `knowledge/research/reader-shelves/READER-shelf-number.md`（数と回転の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「数と回転」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
