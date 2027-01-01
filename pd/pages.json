@@ -400,7 +400,7 @@
     "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
@@ -711,7 +711,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term-en.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
    ]
   },
@@ -763,7 +763,7 @@
     "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-en.html",
@@ -2868,6 +2868,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
+   "path": "pd/reader/cognitive-surrender-en.html",
+   "title": "What Is Cognitive Surrender? | Project Design",
+   "lang": "en",
+   "knowledgeType": "ext-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/reasoning-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
    "path": "pd/reader/cognitive-surrender.html",
    "title": "認知の降伏とは | Project Design",
@@ -2877,7 +2900,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.051",
+   "version": "1.052",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3112,7 +3135,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai-en.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shape-of-debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
@@ -3685,6 +3708,29 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
+   "path": "pd/reader/debt-en.html",
+   "title": "What Is Debt? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+    "https://uminomae.github.io/project-design-theory/reader/shape-of-debt-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
    "path": "pd/reader/debt-shapes-en.html",
    "title": "Connecting Technical, Management, Mind and Comprehension Debt to the Shape of Debt | Project Design",
@@ -3699,7 +3745,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term-en.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shape-of-debt-en.html"
    ],
@@ -3767,7 +3813,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.062",
+   "version": "1.063",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3843,7 +3889,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
     "https://uminomae.github.io/project-design-theory/reader/asis-tobe-loops-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-stopping-en.html",
@@ -4226,7 +4272,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/abilities-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/euler-formula-en.html",
@@ -13135,8 +13181,8 @@
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html"
    ]
@@ -13856,6 +13902,7 @@
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-en.html",
     "https://uminomae.github.io/project-design-theory/reader/debt-shapes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -16586,7 +16633,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/blind-men-elephant-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
@@ -17396,7 +17443,7 @@
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects-en.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
     "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",

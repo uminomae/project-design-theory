@@ -54,7 +54,7 @@ Noticing and holding are separate ("[Where does the sense that something is off 
 |---|---|
 | The side of the words | [Love-Driven Development: Arranging the Input](ldd-input-en.html) |
 | The side of the other person's mind | [People Side of Current State Analysis: Five Views of the Mind](psyche-asis-en.html) |
-| What happens when things are taken in without checking | [What Is Cognitive Surrender?](cognitive-surrender.html) (in Japanese; the example is output from AI) |
+| What happens when things are taken in without checking | [What Is Cognitive Surrender?](cognitive-surrender-en.html) (the example is output from AI) |
 
 </div>
 

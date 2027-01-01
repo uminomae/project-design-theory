@@ -30,7 +30,7 @@ The shape on the side of the mind, on the other hand, does not have the name of 
 
 So this page sets the content, not the names, in the same columns. What the columns share is the shape of debt. The shape itself is explained in "[What Is the Shape of Debt?](shape-of-debt-en.html)", while looking at one example from a company.
 
-"[What Is Debt?](debt.html)" (in Japanese) provisionally defines debt as something in which the borrower receives first and promises to hand over a fixed amount later ("[How can debt be provisionally defined?](debt.html#負債を一旦どう定義するか)" (in Japanese)). This page checks, with the same columns, whether the shape of that promise can also be seen in gaps with different names.
+"[What Is Debt?](debt-en.html)" provisionally defines debt as something in which the borrower receives first and promises to hand over a fixed amount later ("[How can debt be provisionally defined?](debt-en.html#how-can-debt-be-provisionally-defined)"). This page checks, with the same columns, whether the shape of that promise can also be seen in gaps with different names.
 
 ## The list — five debts lined up in the same columns
 

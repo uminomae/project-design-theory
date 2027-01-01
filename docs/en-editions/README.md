@@ -80,3 +80,4 @@
 - self-stage-circle・shikan・holding：円の図の英語の字は `pd/reader/self-stage-circle-en.json`。止観は shikan (stopping and seeing)、抱持は holding。shikan と holding のやり方は、印でなく畳みで置いた。
 - society-stages・self-other-boundary・negotiation：self-other-boundary の pjdhiro の図（画像）は日本語のまま置き、題と、本文が触れる四つの組み合わせを英語で添えた。
 - requirements-definition・what-is-service-design-12・service12-lib：行政の文書の名は日本語の題に英語の訳を添えた。service12-lib の部品の英語は `pjdhiro-service12-lib-en.json`（`service12_lib_markup.py` が読む）。
+- debt・cognitive-surrender：負債の図の英語の字は `cd-debt-figure.js`・`cd-debt-3d.js` の `tr(日本語, 英語)`。債務者は debtor、債権者は creditor。クラス図の目印（`#fig-debt-definition`）へのリンクは、英語版に図が無いので日本語版のまま。

@@ -2549,6 +2549,88 @@
       }
     },
     {
+      "id": "comprehension-debt-en-self-protective",
+      "word": "comprehension-debt-en",
+      "stage": "self-protective",
+      "text": "Borrowing may be felt as being held in the other party's grip. If one borrows, it is as a means of gaining what is right in front of one",
+      "basis": {
+        "items": [
+          "sp-main"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-en-conformist",
+      "word": "comprehension-debt-en",
+      "stage": "conformist",
+      "text": "It may be received first by its negative side, with not paying back felt as falling out of the group",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-en-expert",
+      "word": "comprehension-debt-en",
+      "stage": "expert",
+      "text": "Debt may look like a flaw in the rightness of one's own skill, an error to be fixed",
+      "basis": {
+        "items": [
+          "ex-main",
+          "ex-main-3"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-en-achiever",
+      "word": "comprehension-debt-en",
+      "stage": "achiever",
+      "text": "Its positive side may be seen first, as leverage for reaching a goal. At the same time, out of fear of losing control, one may try to bind it with a repayment plan",
+      "basis": {
+        "items": [
+          "ach-dep"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-en-pluralist",
+      "word": "comprehension-debt-en",
+      "stage": "pluralist",
+      "text": "It may be seen as a relationship, a question of who takes it on and who pays, from both the borrowing side and the lending side",
+      "basis": {
+        "items": [
+          "pl-dep-a"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-en-strategist",
+      "word": "comprehension-debt-en",
+      "stage": "strategist",
+      "text": "It may be seen as a form in which one chooses which debts to take on and how much, holding both the side of paying back and the side of moving ahead",
+      "basis": {
+        "items": [
+          "st-main",
+          "st-main-3",
+          "st-main-4"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-en-construct-aware",
+      "word": "comprehension-debt-en",
+      "stage": "construct-aware",
+      "text": "The very word debt may be seen as a word people made, whose name was handed over from the analogy of borrowed money",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-main"
+        ]
+      }
+    },
+    {
       "id": "empathy-self-protective",
       "word": "empathy",
       "stage": "self-protective",
@@ -14151,6 +14233,109 @@
       }
     },
     {
+      "id": "cognitive-surrender-en-self-protective",
+      "word": "cognitive-surrender-en",
+      "stage": "self-protective",
+      "text": "Entrusting things to AI may be received as a way to gain something easily. Even when there is an error, the person may feel it can be blamed on the AI",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-causal",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-en-conformist",
+      "word": "cognitive-surrender-en",
+      "stage": "conformist",
+      "text": "If everyone uses it and the people above approve of it, the AI's answer may be received as something one may follow without question",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-lead",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-en-expert",
+      "word": "cognitive-surrender-en",
+      "stage": "expert",
+      "text": "Cognitive surrender may be received as something that happens to people who lack knowledge. The more the person thinks they can see through errors, the harder it may be to notice what they themselves have overlooked",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-noq",
+          "ex-main-3"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-en-achiever",
+      "word": "cognitive-surrender-en",
+      "stage": "achiever",
+      "text": "Cognitive surrender may be received as a problem of balance between speed and quality. The person may decide on the trouble of checking by whether it is worth it for the results",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-urgent",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-en-pluralist",
+      "word": "cognitive-surrender-en",
+      "stage": "pluralist",
+      "text": "The AI's answer, too, may be received as one of the interpretations made from someone's way of seeing. The person may be concerned about whose voice has disappeared in the answer",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-self-1",
+          "pl-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-en-strategist",
+      "word": "cognitive-surrender-en",
+      "stage": "strategist",
+      "text": "Cognitive surrender may be received as something that happens to oneself too. The person may decide separately what to entrust and what to take on themselves",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-self-1",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-en-construct-aware",
+      "word": "cognitive-surrender-en",
+      "stage": "construct-aware",
+      "text": "The person may notice that, since before following the AI's answers, they had also been following their own words and frames",
+      "basis": {
+        "items": [
+          "ca-self-1",
+          "ca-maps",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "cognitive-surrender-en-unitive",
+      "word": "cognitive-surrender-en",
+      "stage": "unitive",
+      "text": "What is witnessed may be not which wins, the AI's answer or one's own thought, but the whole movement in which answers are born and come to be used",
+      "basis": {
+        "items": [
+          "un-conflict",
+          "un-self-1"
+        ]
+      }
+    },
+    {
       "id": "information-processing-self-protective",
       "word": "information-processing",
       "stage": "self-protective",
@@ -21536,6 +21721,52 @@
       "kind": "test"
     },
     {
+      "id": "comprehension-debt-en",
+      "page": "debt-en",
+      "lang": "en",
+      "term": "\"Debt\"",
+      "title": "How \"debt\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How debt may be received (inference)"
+      },
+      "notes": [
+        "The basis column lines up, in short form, the anxieties and fears Cook-Greuter (2013) wrote for each stage. The Construct-aware row also includes the statement that one notices that even purposes and time were made by people. The inference column is Claude's inference, from the basis in the same row, of which side of the word debt seems likely to be seen first. Cook-Greuter writes of anxiety and fear under different headings depending on the stage: “main anxiety”, “depression”, “fear”. The author writes that the descriptions of the last two stages (Construct-aware and Unitive) are more provisional than those up to the Strategist, because few people fall there and they rest on a sentence completion test (p.74).",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages</a>”, in Japanese). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "comprehension-debt-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "comprehension-debt-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "comprehension-debt-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "comprehension-debt-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "comprehension-debt-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "comprehension-debt-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "comprehension-debt-en-construct-aware"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "comprehension-debt-gap",
       "page": "comprehension-debt-term",
       "lang": "ja",
@@ -27127,6 +27358,58 @@
         {
           "stage": "unitive",
           "reading": "cognitive-surrender-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "cognitive-surrender-en",
+      "page": "cognitive-surrender-en",
+      "lang": "en",
+      "term": "\"Cognitive surrender\"",
+      "title": "How \"cognitive surrender\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How cognitive surrender may be received (inference)"
+      },
+      "notes": [
+        "This table infers, on the basis of the descriptions of the stages in Cook-Greuter (2013), how the term \"cognitive surrender\" may be received.",
+        "For the basis, statements on how self and others are seen, how people relate to rules, control and uncertainty, and so on were used. The original source does not directly state how the term \"cognitive surrender\" is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to cognitive surrender. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "cognitive-surrender-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "cognitive-surrender-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "cognitive-surrender-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "cognitive-surrender-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "cognitive-surrender-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "cognitive-surrender-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "cognitive-surrender-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "cognitive-surrender-en-unitive"
         }
       ],
       "kind": "test"

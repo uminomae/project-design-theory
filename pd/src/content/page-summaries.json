@@ -1376,7 +1376,20 @@
     {
      "text": "降伏する() → 推論"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Cognitive Surrender?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of tendency is it to end up taking in the output of AI without checking it, and how does it happen inside the person using it?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Shaw and Nave gave the name cognitive surrender to the tendency to hand over judgment, effort and responsibility to the output of AI. In three preregistered experiments, participants followed the error in 73.2% of the trials in which the AI returned a wrong answer. Osmani sees ways of entrusting things to AI as one continuous band, and writes that as trust (or laziness) grows, people drift down the band without noticing. Borrowing Kegan's view of subject and object, this page provisionally reads it as a form of being moved by the output while not being able to treat it as something one can look at for oneself (object)."
+     }
+    ]
+   }
   },
   "reader/compassion.html": {
    "title": "慈悲とは",
@@ -1847,7 +1860,20 @@
      "label": "今の答え",
      "text": "負債は、貸し手と借り手の間の約束です。借り手が先に受け取り、決まった額をあとで渡します。会計の目では、借り手がいつか返す額に見えます。金融の目では、不確かな先の価値を、貸し手と株主とで分け合う約束に見えます。貸し手は上限のある確かな側を、株主は床のある不確かな側を取ります。 同じ約束でも、どちらの側から見るかで、返す負担にも梃子にも見えるのではないか、とこのページは読みます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Debt?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What kind of promise is debt, and between whom? Why does it look both like a burden to pay back and like leverage for moving ahead?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Debt is a promise between a lender and a borrower. The borrower receives first and hands over a fixed amount later. Through the eyes of accounting, it looks like an amount the borrower will pay back some day. Through the eyes of finance, it looks like a promise to share out uncertain future value between the lender and the shareholders. The lender takes the certain side, which has a ceiling; the shareholders take the uncertain side, which has a floor. This page reads it this way: the same promise may look like a burden to pay back or like leverage, depending on which side it is seen from."
+     }
+    ]
+   }
   },
   "reader/decision-circle.html": {
    "title": "決めることを、円と二つの軸で見る（仮案１）",

@@ -121,7 +121,7 @@ Even with the same shape, how things look while the gap is building up differs.
 
 <!--OPEN-->
 
-The page "[What Is Debt?](debt.html)" (in Japanese) defines debt as a promise: the borrower receives money or goods first, and promises to hand over a fixed amount later. The shape of debt borrows this promise as an analogy.
+The page "[What Is Debt?](debt-en.html)" defines debt as a promise: the borrower receives money or goods first, and promises to hand over a fixed amount later. The shape of debt borrows this promise as an analogy.
 
 <div><div class="tablefit ks-stack"><table><thead><tr><th></th><th>Debt (a promise)</th><th>The shape of debt (a course of events)</th></tr></thead><tbody>
 <tr><td>What is gained first</td><td>Money or goods</td><td>Moving ahead</td></tr>
@@ -154,7 +154,7 @@ It can be inferred that the term the shape of debt may be received in different 
 
 <!--WORD-TABLE:shape-of-debt-en-->
 
-How the word "debt" may be received depending on the stage is in "[What Is Debt?](debt.html#db-stages)" (in Japanese).
+How the word "debt" may be received depending on the stage is in "[What Is Debt?](debt-en.html#db-stages)".
 
 ## Held questions
 

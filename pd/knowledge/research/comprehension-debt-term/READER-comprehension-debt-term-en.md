@@ -109,7 +109,7 @@ Sources: Jeremy ([post on X by @jeremytwei](https://x.com/jeremytwei/status/2015
 
 The page that looks for a gap of the same shape outside software (in management, the mind, stages of development and changes in society), and asks why people go forward even to the point of taking on debt, is [Will AI Settle the Comprehension Debt Built Up over Time?](comprehension-debt.html) (in Japanese).
 
-The concept page that looks at "debt" itself, which the term comprehension debt borrows, as a promise between a lender and a borrower is [What Is Debt?](debt.html) (in Japanese).
+The concept page that looks at "debt" itself, which the term comprehension debt borrows, as a promise between a lender and a borrower is [What Is Debt?](debt-en.html).
 
 <details><summary>Sources</summary>
 
@@ -185,9 +185,9 @@ pjdhiro suspects that the essential problem may be that society stands on knowle
 
 One more reason is that comprehension debt can be looked at in the way debt is looked at in finance.
 
-That debt is not only borrowed money to be paid back but also a lever for going forward, and that the places where the word debt comes up may also be sources of value, are placed as pjdhiro's view in the held questions of the concept page "[What Is Debt?](debt.html#db-views)" (in Japanese).
+That debt is not only borrowed money to be paid back but also a lever for going forward, and that the places where the word debt comes up may also be sources of value, are placed as pjdhiro's view in the held questions of the concept page "[What Is Debt?](debt-en.html#db-views)".
 
-The question of the driving source that makes people go forward even to the point of taking on debt is in "[What does debt refer to within project design?](debt.html#db-site)" (in Japanese) on the same page. Here are two points that pjdhiro sees in relation to comprehension debt.
+The question of the driving source that makes people go forward even to the point of taking on debt is in "[What does debt refer to within project design?](debt-en.html#db-site)" on the same page. Here are two points that pjdhiro sees in relation to comprehension debt.
 
 - Who bears it: talk of debt becomes talk of who takes on the benefits enjoyed and the risks. If we borrow the time for understanding from our own future selves, the loss comes back to us. If we borrow on the trust of people who rely on us, the loss moves to the people who relied on us
 - One side of the elephant that the blind men touch: debt looks likely to be one side from which to see the themes this site has been following (driving source, the mind's protection, stages of development, trust)
@@ -244,7 +244,7 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http:/
 
 </details>
 
-The stage tables, two on this page and one on "What Is Debt?", each look at something different. They are what the word debt brings to mind ([which comes into view first, the side of paying back or the side of going forward](debt.html#db-stages), in Japanese), the way of handling a gap within oneself ([the table just above](#cdt-gap-stages)), and the way of receiving a problem that has been given the name comprehension debt ([the first table](#cdt-stages)).
+The stage tables, two on this page and one on "What Is Debt?", each look at something different. They are what the word debt brings to mind ([which comes into view first, the side of paying back or the side of going forward](debt-en.html#db-stages)), the way of handling a gap within oneself ([the table just above](#cdt-gap-stages)), and the way of receiving a problem that has been given the name comprehension debt ([the first table](#cdt-stages)).
 
 ## Held questions
 

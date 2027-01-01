@@ -168,7 +168,7 @@ The neural theory that looks at signals of safety from the side of the body is t
 
 Research on people and machines has written of trust as something to be fitted to what the other is actually capable of, so that it is neither too much nor too little. In a 2004 paper John Lee and Katrina See defined trust as the attitude that the other (which may be a machine or a person) will help achieve one's goals in a situation of uncertainty and vulnerability.
 
-They separate the two: trust is an attitude, and reliance is a behavior. The changes that come from leaving things to AI are looked at in the concept page "[What Is Cognitive Surrender?](cognitive-surrender.html)" (in Japanese).
+They separate the two: trust is an attitude, and reliance is a behavior. The changes that come from leaving things to AI are looked at in the concept page "[What Is Cognitive Surrender?](cognitive-surrender-en.html)".
 
 <details><summary>Sources</summary>
 
@@ -814,7 +814,7 @@ Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Developm
 - The guide page "[Contents: Interpersonal Skills](interpersonal-skills-en.html)": it lines up the pages to read for each example of why interpersonal skills matter.
 - The concept page "[What Are Interpersonal Skills?](what-is-interpersonal-skills-en.html#is-why)": it thinks about why human relationships matter from the view that information and knowledge are carried through people's emotions and trust.
 - "[Connecting Trust to Interpersonal Skills](trust-interpersonal-en.html)": it applies the chapters of this page to the four stages in the provisional definition of interpersonal skills (under construction).
-- The concept page "[What Is Cognitive Surrender?](cognitive-surrender.html)" (in Japanese): it looks at experiments that examined the tendency to follow wrong answers from AI, and at Osmani's view that as trust grows, the way one leaves things to AI changes without one noticing.
+- The concept page "[What Is Cognitive Surrender?](cognitive-surrender-en.html)": it looks at experiments that examined the tendency to follow wrong answers from AI, and at Osmani's view that as trust grows, the way one leaves things to AI changes without one noticing.
 
 ## How to do it
 

@@ -3001,6 +3001,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 負債とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/debt/READER-debt-en.md",
+        ROOT / "scripts/reader-debt-en-template.html",
+        ROOT / "reader/debt-en.html",
+        "flow",
+    ),
+    (
         # 知への信頼とは（工事中・題は仮）。分かっているはずの人を信じて理解を借りる信じ方を定義する概念ページ。
         # 間にある概念の節「知への信頼」から指す（2026-12-08）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/knowledge-trust/READER-knowledge-trust.md",
@@ -3021,6 +3028,13 @@ PAGES = [
         ROOT / "knowledge/research/cognitive-surrender/READER-cognitive-surrender.md",
         ROOT / "scripts/reader-cognitive-surrender-template.html",
         ROOT / "reader/cognitive-surrender.html",
+        "flow",
+    ),
+    (
+        # 認知の降伏とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/cognitive-surrender/READER-cognitive-surrender-en.md",
+        ROOT / "scripts/reader-cognitive-surrender-en-template.html",
+        ROOT / "reader/cognitive-surrender-en.html",
         "flow",
     ),
     (

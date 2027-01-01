@@ -46,7 +46,7 @@ This note looks at comprehension debt as borrowing. What it asks is where to bor
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
 | Call the gap between what was made and the understanding of it comprehension debt | — | [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html) |
-| See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) / [What is debt?](../reader/debt.html) (in Japanese) |
+| See comprehension debt as borrowing, from the side of repaying someday and the side of moving ahead | — | [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese) / [What is debt?](../reader/debt-en.html) |
 
 </div>
 
@@ -108,7 +108,7 @@ One part of the capacity to repay is the flow by which rules are turned into mec
 
 | What this chapter does | Pages that give a method | Pages that explain the thinking |
 |---|---|---|
-| Recast it in financial terms (own capital, borrowing, the capacity to repay, the part that cannot be repaid) | — | [What is debt?](../reader/debt.html) (in Japanese) |
+| Recast it in financial terms (own capital, borrowing, the capacity to repay, the part that cannot be repaid) | — | [What is debt?](../reader/debt-en.html) |
 | Move human judgment into rules and checks to increase the capacity to repay | [AI collaboration status test: the chapter on governance](ai-10x-2027.html#ch-gov) (in Japanese) | — |
 | Mark the part that cannot be repaid as under construction, or place it in a layer that only AI reads | — | — |
 
@@ -232,7 +232,7 @@ The numbers and facts on this page were taken from the following pages of this s
 
 - [Will AI Settle the Comprehension Debt Built Up over Time?](../reader/comprehension-debt.html) (in Japanese)
 - [What Is Comprehension Debt?](../reader/comprehension-debt-term-en.html)
-- [What is debt?](../reader/debt.html) (in Japanese)
+- [What is debt?](../reader/debt-en.html)
 - [What I Want to Call Love-Driven Development](../reader/love-driven-dev-en.html)
 - [42 days of AI collaboration, the approach: use AI's weak points and write the core yourself](ai-42days-2-en.html)
 - [AI collaboration status test: a one-person repo with Claude Code against Gil's 2027 forecast](ai-10x-2027.html) (in Japanese)
