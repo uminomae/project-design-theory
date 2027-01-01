@@ -73,6 +73,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
+import howto_lib_markup  # noqa: E402
 import svg_text_fit  # noqa: E402
 import uml_class_list  # noqa: E402
 import uml_class_marks  # noqa: E402
@@ -256,7 +257,8 @@ def main():
         if f"<!--FIGURE:{fid}-->" not in md:
             errs.append(f"{rel}：<!--FIGURE:{fid}--> の印が無い")
         try:
-            svg = uml_form_marks.draw_page(md, f.get("page"))
+            # 組み立てと同じに、小さなやり方の印（HOWTO）をリンクに開いてから描く。手順の中の印も、図の線になる（2026-12-31）
+            svg = uml_form_marks.draw_page(howto_lib_markup.expand(md)[0], f.get("page"))
         except ValueError as e:
             errs.append(f"{rel}：印から図を描けない：{e}")
             continue

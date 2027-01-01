@@ -274,7 +274,7 @@ Seen as state transitions, this becomes as follows.
 
 <!--FIGURE:state-loop-between-en-->
 
-The other person's being shaken passes over to oneself. If one can go on holding, that becomes support for the other. If one turns to protecting and hurries them, that becomes pressure for the other.
+The other person's being shaken passes over to oneself. If one can go on holding, that becomes support for the other. Noticing the shaking that has passed over and going on listening while holding it is what this site calls “[empathy that melts in and holds](empathy-holding.html)” (in Japanese). If one turns to protecting and hurries them, that becomes pressure for the other.
 
 Seen this way, the field is no longer only a container that surrounds people from outside. Here, the way one person's state shifts and comes back round again is called a loop. **The field is made of the loops of other people.**
 

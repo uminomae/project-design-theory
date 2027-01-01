@@ -69,6 +69,8 @@ In later dialogues, pjdhiro also calls the same thing the “self-other boundary
 
 What pjdhiro pairs here are two things: other people's emotions passing over (emotional contagion), and the state in which one cannot separate what passed over from what is one's own (self and other not yet separated). The view is that, not when there is one of the two but when the two overlap, phenomena that matter in projects, such as empathy and value judgments, occur.
 
+How far one can tell whether an emotion that has arisen is one's own or has passed over from another person differs from moment to moment. This page calls that degree “telling apart”. The end at which one cannot tell them apart at all is self and other not yet separated. In the terms of the research looked at just below, it is close to the “distinction between self and other”.
+
 ### Empathy needs a distinction between self and other
 
 In psychology, too, there are theories that write of empathy as a pair of sharing emotions and distinguishing self and other. They place being able to separate as the condition of empathy.
@@ -199,6 +201,18 @@ In how secure people saw others, no such biases were found. The two authors also
 
 “Invasive melting” and “separation anxiety” in the diagram may be drawing places close to these two directions. But the two are looking at different things. Safety in the diagram is whether one can feel safe being with that person, that is, the side of the relationship. The attachment styles of Mikulincer and colleagues are how that person tends to hold relationships with people, that is, the side of the person.
 
+### Melting, and being unable to tell apart, are looked at separately
+
+<a id="sb-two"></a>When the boundary is melted, does one always become unable to tell one's own emotions from the other person's? How far the boundary melts, and the “telling apart” looked at in the chapter “[From self and other not yet separated, toward separating](#sb-undifferentiated)”, can probably be looked at as different things. It was Claude who divided them into two and set them side by side.
+
+For example, suppose that your chest grows tight while you are listening to a friend confide in you. If you are convinced that it is you who are sad, the boundary is melted and you are not telling the two apart. If it is just as painful but you can think, “This pain may have come from my friend”, the boundary is melted and telling apart is working as well.
+
+When pjdhiro looks at another person's mind, too, it can be read as close to this latter case. They first melt in and feel from the other person's side, and then look at their own feeling and the other person's feeling separately. Dividing while feeling, and dividing afterward on looking back, go on at the same time (“[Melting in, returning, and looking separately](psyche-asis.html#pa-contagion)” (in Japanese)).
+
+The time it takes, after melting in, to return to a place where one can tell apart also seems to vary. One may melt and return within seconds, return every hour or so, or not return for several months. When one can divide while feeling, the two look as if they are there at the same time. Here this is called “the time until returning”, and the page does not decide that the shorter it is, the better.
+
+So becoming able to tell apart does not necessarily mean making the boundary harder.
+
 <details><summary>More — key sentences of the original</summary>
 
 <div class="tablefit cols-2">
@@ -245,6 +259,8 @@ In what order to do what is 🚧 under construction. Only the following way of d
 ## What is not yet known
 
 - The four combinations in the diagram are divided by the safety of the other person (the side of the relationship). How far do they overlap with the results of research on attachment styles (the side of the person)?
+- How far do melting and telling apart move separately? Does the deeper one melts make it harder to tell apart?
+- When one keeps the self-other boundary to suit the situation, how do other workings, such as [*shikan*](shikan-en.html) and [holding](holding-en.html), take part?
 - Does the softness of a boundary grow through stress and change, as in the comparison with muscles? Is there research that has written so?
 
 <details><summary>Where this comes from</summary>

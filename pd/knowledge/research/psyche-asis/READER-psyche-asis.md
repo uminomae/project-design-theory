@@ -228,6 +228,12 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 実際には、感じながら分けることと、あとで振り返って分けることが、同時に進みます。ここでは簡単のために順に書いています。<!--出どころ:発言 2026-12-11-->
 
+<details><summary>注 — どうやって溶け込むか</summary>
+
+溶け込むことにやり方があるとしても、まだ言葉で記述できません。pjdhiro の場合、できるのは、溶け込んでいるかどうかに注意を向けることくらいです。溶け込むことは、なってしまうことに近く（<a href="empathy.html#em-merge">共感とは：溶け込んでしまう</a>）、それが起きているかを、止観で確かめています。<!--出どころ:発言 2026-12-31-->この章に書いてあるのは、溶け込んでいるときの感じ方と、そのあとの分け方です。
+
+</details>
+
 自分の感じと相手の感じを分けるとき、pjdhiro は次のようにしています。
 
 <strong>pjdhiro のやり方：</strong>私は、止観と睡眠夢で、自分の内側から湧くものを蓄積で持ちます。リストというかデータベースのように。他者といるときに、その時だけイレギュラーなものが湧いたら、自分の内側から湧いたのか、他者から侵入されたものかを一度疑うようにしています。もちろん、それを確かめることはできません。<!--出どころ:発言 2026-12-23-->
@@ -264,12 +270,14 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 ### 自他の境と、共感
 
+溶け込むことを「共感」と呼ぶかどうかは、「共感」をどの広さで使うかで変わります（「[共感は、広くも狭くも定義されてきた](empathy.html#em-width)」）。同じ出来事を、共感と呼ぶ人と、巻き込まれと呼ぶ人もいます（「[誤解は、どこで生まれるのか](empathy.html#em-misunderstanding)」）。深く溶け込むことと、自分と相手の境がはっきりしていることの、両方がある共感は、「[溶け込んで、抱持する共感](empathy-holding.html)」と名を付けて、別のページに置いています（工事中）。
+
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-other-boundary.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自他境界とは</span><span class="reader-linkcard__sub">溶け込んだあと、自分の感情と人の感情を分けるときに</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-other-boundary.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="empathy.html#em-misunderstanding">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">共感とは：誤解は、どこで生まれるのか</span><span class="reader-linkcard__sub">同じ出来事を、共感と呼ぶ人と、巻き込まれと呼ぶ人がいる。その食い違い</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/empathy.html#em-misunderstanding</span></span>
+<a class="reader-linkcard glow-link" href="empathy-holding.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">「溶け込んで、抱持する共感」とは</span><span class="reader-linkcard__sub">深く溶け込むことと、自分と相手を見分けることの、両方がある共感（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/empathy-holding.html</span></span>
 </a>
 </div>
 

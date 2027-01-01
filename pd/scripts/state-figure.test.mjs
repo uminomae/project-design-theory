@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { PROPS, LEVELS, MAX_SCENES, MAX_TOUCH, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
+import { PROPS, LEVELS, MAX_SCENES, MAX_TOUCH, MOST_TOUCH, tidy, FROM, PLAN, CREDIT, judge, nameOf, check, draw, drawNarrow, hasTouch, touchesOf, overlap, wrap, widthOf, missingQuotes } from '../src/state-figure.js';
 import { drawTouch } from '../src/state-figure-touch.js';
 import { toCsv, toCjml } from '../src/state-figure-export.js';
 
@@ -129,6 +129,14 @@ test('仮に置いた「中くらい」は、名前に（仮）が付き、ほ�
   bad(story([temp({ 圧: ['迫る', ''] }), scene('二', '強い', '迫る')], [fall()]), '圧が小さい場面だけ');
   bad(story([temp(), scene('二', 'ゆるい', '小さい')], [turn('ゆるい')]), '仮に置いた囚われ');
   assert.deepEqual(check(story([scene('一', '強い', '迫る'), temp()], [turn('ゆるい')])), []);      // 次が仮なら、強まり直したとは見ない
+  // 置きまちがいは、値を足さずに直し、知らせて描く。元の読みは変えない
+  const odd = story([temp({ 圧: ['迫る', ''] }), scene('二', 'ゆるい', '小さい')], [turn('ゆるい')]), { d, notes } = tidy(odd);
+  assert.deepEqual([d.場面[0].囚われ[0], d.矢印[0].動き, '値' in d.矢印[0], notes.length], ['読めない', 'Falling', false, 2]);
+  assert.deepEqual(check(d), []);
+  assert.equal(odd.矢印[0].動き, '変わっている');
+  const fine = story([scene('一', '強い', '迫る'), scene('二', 'ゆるい', '小さい')], [turn('ゆるい')]);
+  assert.deepEqual(tidy(fine), { d: fine, notes: [] });
+  for (const x of [null, [], {}, { 場面: '字', 矢印: [null] }, { 場面: [null] }]) assert.ok(check(tidy(x).d).length);
 });
 
 test('終わりの、全部が読めない場面だけは、六つに数えない', () => {
@@ -186,6 +194,13 @@ test('詳しい手順は、二つのリンクの文から同じ公開の URL で
   const detail = await read(`${DIR}ask-detail.txt`);
   for (const w of [...PROPS, ...LEVELS.囚われ, ...LEVELS.圧, '変わっている', 'Falling', '頼む文に従います']) assert.ok(detail.includes(w), w);
   assert.ok((await read(`${DIR}READER-state-figure.md`)).includes(url));
+  // 恐れへ辿る 81 の状況は、心の現状分析手法のページが見せる表の写し。元を直したら、ここも直す
+  const grid = JSON.parse(await read('src/content/enneagram-81.json'));
+  grid.types.forEach((t, i) => {
+    assert.ok(detail.includes(`${t.n} 恐れ：${t.fear}／願い：${t.desire}`), t.name);
+    assert.ok(detail.includes(grid.titles[i].map((s, k) => `${k + 1}${s}`).join('・')), t.name);
+  });
+  for (const f of ['ask-figure.txt', 'ask-figure-link.txt', 'ask-touch-link.txt', 'ask-detail.txt']) for (const w of ['推測：', '出どころは読めない']) assert.ok((await read(`${DIR}${f}`)).includes(w), `${f}：${w}`);
 });
 
 test('リンクに入れる英語の文は、決めた言葉を全部持ち、URL を付けても長さの限りに収まる', async () => {
@@ -282,7 +297,11 @@ test('接点の形が違えば、図にせず、直す所を返す', () => {
   bad(two('札'), '接点の形');
   bad(two([null]), '名が無い');
   bad(two([touch()], { 相手: '' }), '相手が無い');
-  bad(two(Array.from({ length: MAX_TOUCH + 1 }, () => touch())), `${MAX_TOUCH} 個まで`);
+  bad(two(Array.from({ length: MOST_TOUCH + 1 }, () => touch())), `${MAX_TOUCH} 個まで`);
+  const many = two(Array.from({ length: MAX_TOUCH + 2 }, () => touch()));      // 少し超えたときは、描いて知らせる
+  assert.deepEqual(check(many), []);
+  assert.match(tidy(many).notes.join(), new RegExp(`接点が ${MAX_TOUCH + 2} 個`));
+  assert.ok(drawTouch(many).startsWith('<svg'));
   const d = two([touch({ 名: '<img onerror=x>', 形: '"><script>', 言葉: '<script>' })], { 相手: '<img>' });
   for (const svg of [drawTouch(d), drawNarrow(d)]) assert.ok(!/<script|<img/.test(svg));
   assert.deepEqual(missingQuotes(two([touch({ 言葉: '無い言葉' })]), 'ある文章'), ['無い言葉']);

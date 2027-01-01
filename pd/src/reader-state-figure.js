@@ -1,7 +1,7 @@
 // reader-state-figure.js — 「心の状態遷移を描く」のページの動き（2026-12-31）。
 // 入れた物語に頼む文を付けたリンクで、claude.ai を開く。返った値（JSON）を受け取り、図の部品（state-figure.js）で描く。
 // 画面には文章を出さず、説明は i の窓（#sf-help）に置く。サイトは何も受け取らない。Claude を呼ぶのは、読む人が claude.ai で送ったときだけ。HTML は pd/scripts/state_figure_markup.py が組む。
-import { check, draw, drawNarrow, hasTouch, missingQuotes } from './state-figure.js';
+import { check, draw, drawNarrow, hasTouch, missingQuotes, tidy } from './state-figure.js';
 import { drawTouch } from './state-figure-touch.js';
 import { toCsv, toCjml } from './state-figure-export.js';
 
@@ -79,10 +79,10 @@ const parse = (s) => { try { return JSON.parse(s.slice(s.indexOf('{'), s.lastInd
 
 function receive(raw) {
     if (raw.trim() === story.value.trim() || ['prompt', 'prompt-touch'].some((id) => raw.trim().startsWith($(id).textContent.slice(0, 20)))) return say('drawsay', 'まだ、頼む文のままです。Claude の回答をコピーしてください。', true);
-    const d = parse(raw);
+    let d = parse(raw);
     if (!d || typeof d !== 'object') return say('drawsay', '回答を読み取れません。{ から } までをコピーしてください。', true);
     if (d.描けない) return say('drawsay', `Claude の回答：${d.描けない}`, true);
-    const bad = check(d);
+    const tidied = tidy(d), bad = check(d = tidied.d);
     if (bad.length) {
         fixing = FIX(bad);
         main('ask');
@@ -91,7 +91,8 @@ function receive(raw) {
     fixing = null;
     const text = story.value.trim(), unseen = !text || urlOf(text), lost = unseen ? [] : missingQuotes(d, text);
     say('asksay', '');
-    say('drawsay', lost.length ? `文章に見つからない引用：「${lost.join('」「')}」` : unseen ? '引用は、元の文章と照らしていません。' : '', Boolean(lost.length));
+    const quotes = lost.length ? `文章に見つからない引用：「${lost.join('」「')}」` : unseen ? '引用は、元の文章と照らしていません。' : '';
+    say('drawsay', [...tidied.notes, quotes].filter(Boolean).join(' '), Boolean(lost.length));
     $('back').value = '';   // 空にして、案内の字に戻す。次の回答を、そのまま貼れる
     $('asktext').hidden = true;
     main('ask');

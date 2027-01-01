@@ -2748,6 +2748,34 @@ PAGES = [
         "flow",
     ),
     (
+        # 共感を、「溶け込んで、抱持する共感」につなぐ（アダプタ・足場・工事中・noindex・2026-12-30・#301）
+        ROOT / "knowledge/research/empathy/READER-empathy-names.md",
+        ROOT / "scripts/reader-empathy-names-template.html",
+        ROOT / "reader/empathy-names.html",
+        "flow",
+    ),
+    (
+        # 「溶け込んで、抱持する共感」とは（クラス・自作ライブラリ・工事中・noindex・2026-12-31・#301）
+        ROOT / "knowledge/research/empathy/READER-empathy-holding.md",
+        ROOT / "scripts/reader-empathy-holding-template.html",
+        ROOT / "reader/empathy-holding.html",
+        "flow",
+    ),
+    (
+        # 「溶け込んで、抱持する共感」のやり方（やり方・工事中・noindex・2026-12-31・#301）
+        ROOT / "knowledge/research/empathy/READER-empathy-holding-howto.md",
+        ROOT / "scripts/reader-empathy-holding-howto-template.html",
+        ROOT / "reader/empathy-holding-howto.html",
+        "flow",
+    ),
+    (
+        # 共感の目次（目次・工事中・noindex・2026-12-30・#301）
+        ROOT / "knowledge/research/reader-shelves/READER-empathy-guide.md",
+        ROOT / "scripts/reader-empathy-guide-template.html",
+        ROOT / "reader/empathy-guide.html",
+        "flow",
+    ),
+    (
         # 共感を、人間関係のスキルにつなぐの英語版（2026-12-29・Claude の訳・noindex）
         ROOT / "knowledge/research/empathy/READER-empathy-interpersonal-en.md",
         ROOT / "scripts/reader-empathy-interpersonal-en-template.html",

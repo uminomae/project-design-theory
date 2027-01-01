@@ -1036,6 +1036,33 @@
         "model": "Claude Fable 5.2"
       }
     ],
+    "empathy-guide.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-31",
+        "commit": "1e8b10ad7aa44ad7fe6143cf7b0047a49da925bd",
+        "version": "1.003",
+        "model": "Claude Fable 5.2"
+      }
+    ],
+    "empathy-holding-howto.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-31",
+        "commit": "1e8b10ad7aa44ad7fe6143cf7b0047a49da925bd",
+        "version": "1.002",
+        "model": "Claude Fable 5.2"
+      }
+    ],
+    "empathy-holding.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-31",
+        "commit": "1e8b10ad7aa44ad7fe6143cf7b0047a49da925bd",
+        "version": "1.002",
+        "model": "Claude Fable 5.2"
+      }
+    ],
     "empathy-interpersonal-en.html": [
       {
         "kind": "ai",
@@ -1043,6 +1070,15 @@
         "commit": "bda670058a62fd35405919aa9309a622cabcce01",
         "version": "bda670058",
         "model": "ChatGPT (GPT-6.2 Sol)"
+      }
+    ],
+    "empathy-names.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-31",
+        "commit": "1e8b10ad7aa44ad7fe6143cf7b0047a49da925bd",
+        "version": "1.006",
+        "model": "Claude Fable 5.2"
       }
     ],
     "empathy.html": [
