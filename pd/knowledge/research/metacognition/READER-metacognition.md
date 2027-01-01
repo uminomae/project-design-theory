@@ -63,6 +63,7 @@
 | 論 | 書かれていること |
 |---|---|
 | [フラベル](#mc-flavell)（心理学・1979） | 認知（覚える・分かる・考えるなどの頭の働き）についての知識と認知 |
+| [ベイカーとブラウン](#mc-baker)（読むことの心理学・1980） | 分かっていないことに気づいて、読む速さを落とし、手を打つ |
 | [キーガンの主体と客体](#mc-kegan)（発達心理学・2000） | 自分がそれと一体だったもの（主体）が、眺めて扱えるもの（客体）になる |
 | [pjdhiro の止観](#mc-pjdhiro)（自分の中を観ていく修行） | 自分の中に湧いたものを、心で指さしていく |
 
@@ -77,6 +78,16 @@
 <a id="mc-flavell"></a>発達心理学者のフラベルは、1979 年の論文を、子どもが自分の記憶をどれだけ見張れるかの研究から書き起こしています。そのうえで、こうした課題の結果から、幼い子どもは、認知の現象についての知識と認知、つまりメタ認知が限られていて、自分の記憶や理解を見張ることも比較的少ないことが示唆されてきた、と書きました。フラベルのメタ認知は、自分の認知だけでなく、人一般の認知や課題・方略についての知識も含む広い語です。このページは、そのうち、自分の考えに向く働きを取り、同じ見方を感情にも当てます。感情に当てるのは、フラベルではなく、このページです。
 
 フラベルが挙げる例は、身近なものです。自分は綴りより算数が得意だ、と思っていること。相手の言ったことが分かっていない、と急に感じること（p.906）。
+
+</details>
+
+<details><summary>詳しく — つまずきが、気づくきっかけになる（ベイカーとブラウン）</summary>
+
+<a id="mc-baker"></a>心理学者のベイカーとブラウンは、1980 年の報告で、読むときのメタ認知を、自分が分かっているかどうかを見張る働きから説明しました。慣れた読み手にとって、この見張りは、ふだんは意識に上りません。二人はブラウンの区別を引き、慣れた読み手は自動操縦のように読み進めていて、きっかけになる出来事が、分かっていないことを知らせる、と書きます（p.9）。
+
+きっかけの例は、二つ挙がっています。こうだろうと思っていたことが、外れそうだと気づいたとき。知らない概念が、放っておけないほど続いたとき。すると読み手は、読む速さを落とし、分からない所をはっきりさせることに、時間と手間を回します（p.10）。
+
+二人が書いているのは、本を読む場面です。
 
 </details>
 
@@ -107,7 +118,7 @@ pjdhiro は、止観で自分の中を観ていく作業を、こう説明して
 
 <details><summary>出典</summary>
 
-出典：Flavell (1979) "[Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry](https://doi.org/10.1037/0003-066X.34.10.906)", *American Psychologist* 34(10):906–911（ジョージア大学の授業の頁に置かれた[誌面の走査](https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf)で本文照合済。p.906 の「young children are quite limited in their knowledge and cognition about cognitive phenomena, or in their metacognition」）。／Kegan (2000) "What 'form' transforms? A constructive-developmental approach to transformative learning", Mezirow & Associates *Learning as Transformation*, Jossey-Bass（Illeris (ed.) (2009) *Contemporary Theories of Learning*, Routledge の第 3 章の再録で本文照合済。再録は、章の頭の紹介に「a slightly abridged version」とあるとおり、少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025 年 1 月 21 日〕。再録の版の p.45 の「That which is "object" we can look at, take responsibility for, reflect upon, exercise control over」「That which is "subject" we are run by, identified with, fused with, at the effect of」「We "have" object; we "are" subject」と、発達を「what was "subject" in our knowing becomes "object"」の過程とする段。2000 年の初出の版の頁は確かめていない）。
+出典：Flavell (1979) "[Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry](https://doi.org/10.1037/0003-066X.34.10.906)", *American Psychologist* 34(10):906–911（ジョージア大学の授業の頁に置かれた[誌面の走査](https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf)で本文照合済。p.906 の「young children are quite limited in their knowledge and cognition about cognitive phenomena, or in their metacognition」）。／Kegan (2000) "What 'form' transforms? A constructive-developmental approach to transformative learning", Mezirow & Associates *Learning as Transformation*, Jossey-Bass（Illeris (ed.) (2009) *Contemporary Theories of Learning*, Routledge の第 3 章の再録で本文照合済。再録は、章の頭の紹介に「a slightly abridged version」とあるとおり、少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025 年 1 月 21 日〕。再録の版の p.45 の「That which is "object" we can look at, take responsibility for, reflect upon, exercise control over」「That which is "subject" we are run by, identified with, fused with, at the effect of」「We "have" object; we "are" subject」と、発達を「what was "subject" in our knowing becomes "object"」の過程とする段。2000 年の初出の版の頁は確かめていない）。／Baker & Brown (1980) "[Metacognitive Skills and Reading](https://files.eric.ed.gov/fulltext/ED195932.pdf)", Technical Report No. 188, Center for the Study of Reading, University of Illinois（ERIC ED195932。報告書の走査で本文照合済。p.9 の「proceed merrily on automatic pilot, until a triggering event alerts him to a comprehension failure」と、p.10 のきっかけの二つの例）。
 
 </details>
 
@@ -218,22 +229,25 @@ pjdhiro は、止観で自分の中を観ていく作業を、こう説明して
 <!--CP:five-stages-->
 <!--OPEN-->
 
-<a id="mc-five"></a>メタ認知は、どのように生まれるのでしょうか。[キーガンの主体と客体](#mc-kegan)の記述を、創造の5段階に並べてみます。
+<a id="mc-five"></a>メタ認知は、どのように生まれるのでしょうか。[キーガンの主体と客体](#mc-kegan)と、[ベイカーとブラウンの、つまずきのきっかけ](#mc-baker)の記述を、創造の5段階に並べてみます。
 
 Claude の見立て：メタ認知は「渦」に当たる、と読めるのではないか。考えや感情と一体になっていた自分と、眺められるようになった考えや感情とが出会う所から、現れるからです。
 
-- **場**：🚧 工事中。
-- **波**：🚧 工事中。二つが分かれて見え始めるきっかけを、原典で確かめています。
+- **場**：自分と、自分の考えや感情とが、まだ分かれて見えていません。考えずに、すらすらと進んでいます。
+- **波**：考えずに進めていたことが、つまずきで止まります。
 - **縁**：考えや感情と一体になって動かされている自分と、眺めて扱える物事になりかけた考えや感情とが、向かい合います。
 - **渦**：メタ認知は、自分の考えや感情を、対象として見ることです。
-- **束**：🚧 工事中。
+- **束**：対象として見られるものが、少しずつ増えていきます。
 
-キーガンが書いたのは、年の単位で進む発達の話です。その場で怒りに気づくような短い動きにも同じ形を読んだのは、Claude です。
+キーガンが書いたのは、年の単位で進む発達の話です。ベイカーとブラウンが書いたのは、本を読んでいる、その場の話です。時間の幅の違う二つを一つの流れに並べ、怒りに気づくような感情の場面にも同じ形を読んだのは、Claude です。
 
 <details><summary>出典 — 段を、どこから取ったか</summary>
 
+- **場**：「[主体だったものが、客体になる](#mc-kegan)」の段の、その中から見ているあいだは見えないこと。すらすらと進むようすは「[つまずきが、気づくきっかけになる](#mc-baker)」の段。ベイカーとブラウン（1980）p.9
+- **波**：同じ「つまずきが、気づくきっかけになる」の段。pp.9–10
 - **縁**：「[主体だったものが、客体になる](#mc-kegan)」の段。キーガン（2000）の再録の版 p.45
 - **渦**：[一旦の定義](#mc-definition)の文
+- **束**：「主体だったものが、客体になる」の段の、少しずつ客体になっていく過程。キーガン（2000）の再録の版 p.45
 
 </details>
 
@@ -288,5 +302,5 @@ Claude の見立て：メタ認知は「渦」に当たる、と読めるので�
 
 <details><summary>出典の確かめ方</summary>
 
-このページは Claude が原典を読んで書いた要約です。語の来歴と、段階ごとの受け取られ方の章は、2026-12-29 に足しました。「気持ちに、名前を付ける」の手順は、このページの中身をもとに Claude が書いた案です。英語の訳は Claude です。フラベル 1979 は授業の頁に置かれた誌面の走査で、キーガン 2000 は 2009 年の論集に再録された版の写しで読みました。キーガンの段は、2000 年の章を少し縮めて再録した版の頁で引いています。
+このページは Claude が原典を読んで書いた要約です。語の来歴と、段階ごとの受け取られ方の章は、2026-12-29 に足しました。「気持ちに、名前を付ける」の手順は、このページの中身をもとに Claude が書いた案です。英語の訳は Claude です。フラベル 1979 は授業の頁に置かれた誌面の走査で、キーガン 2000 は 2009 年の論集に再録された版の写しで、ベイカーとブラウン 1980 は報告書の走査で読みました。キーガンの段は、2000 年の章を少し縮めて再録した版の頁で引いています。
 </details>
