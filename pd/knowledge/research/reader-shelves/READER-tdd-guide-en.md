@@ -48,4 +48,4 @@ date: 2027-01-01
 <div class="reader-branch"><b>A Design Pattern for Projects: Facade</b><a href="project-pattern-facade-en.html#ppf-tdd">Go on while checking one thing at a time</a><span>When using “naive test-driven development” to work through the six steps</span></div>
 
 - Making and remaking the “way of proceeding” itself: [How the Project Design Flow Is Made](asis-tobe-loops-en.html).
-- Seeing the whole of how the making is done: [Contents: The Method of Project Design](design-rules.html) (in Japanese) (under construction).
+- Seeing the whole of how the making is done: [Contents: The Method of Project Design](design-rules-en.html) (under construction).

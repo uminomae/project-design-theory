@@ -2215,7 +2215,34 @@
     {
      "text": "デザインの進め方のデザインを指す語、メタデザインの意味を探していた方には、「メタデザインとは」があります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: The Method of Project Design",
+    "overview": [
+     {
+      "text": "This contents page gathers what is used when making a method of project design and when making it over again. Of the three kinds of design on this site, it corresponds to the top one, 3 (how the design flow is made)."
+     },
+     {
+      "text": "How to read the diagram, and how to tell the three levels apart, are in “How the Project Design Flow Is Made”."
+     },
+     {
+      "label": "Question",
+      "text": "How should a project be envisioned, and how should it be designed? And the method for doing so: how is it made, and how should it be made over again?"
+     },
+     {
+      "text": "Lined up here are pages that bear on how the method of designing a project is itself made. They are of many kinds: agreements, named ways of solving, ways of seeing, and records. They are not called by one name all together; for each, the word that fits it is used (how to choose is in “telling similar words apart”, which opens in a pop-up window). Each can be read on its own."
+     },
+     {
+      "text": "If you were looking for which management method to choose and how to combine them, there is “Designing How a Project Proceeds”."
+     },
+     {
+      "text": "If you were looking for a method you can use, starting from what is troubling you, there is “What to Use When”."
+     },
+     {
+      "text": "If you were looking for the meaning of metadesign, a word that points to designing the way of proceeding in design, there is “What Is Metadesign?”."
+     }
+    ]
+   }
   },
   "reader/design-words.html": {
    "title": "デザインの言葉の使い分けの目次",
@@ -2232,7 +2259,20 @@
      "label": "今の答え",
      "text": "一つの総称に決めず、いま指しているものに合う言葉を、その都度選びます。もとの分野では、指すものの大きさが違います。約束ごとを指す言葉、名前の付いた解き方を指す言葉、裏付けまでそろった知識を指す言葉があります。デザインの知識は、それらを広く含むように見えます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Which Design Word to Use When",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Design rules, design patterns, design theory. How should one tell apart and use these words that look alike?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Rather than settling on one umbrella name, each time one chooses the word that fits what one is pointing to at that moment. In the fields they come from, the words point to things of different sizes. Some point to agreements, some to named ways of solving, and some to knowledge that comes complete with its justification. Design knowledge looks as if it widely includes all of them."
+     }
+    ]
+   }
   },
   "reader/design.html": {
    "title": "デザインとは",
@@ -9255,7 +9295,25 @@
     {
      "text": "デザインの方法そのものを、作る、作り直すやり方を探していた方には、「プロジェクトデザインの方法の目次」があります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What to Use When",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When one runs into trouble in the middle of a project, which pages of this site can serve as tools?"
+     },
+     {
+      "text": "Look for the row closest to the trouble you are having now, and open the page it leads to. The pages it leads to are pages on how to do things and pages on ways of seeing things. Each of them can be read on its own."
+     },
+     {
+      "text": "When two or more rows apply, open the closest one first."
+     },
+     {
+      "text": "If you were looking for how to make or remake the method of design itself, there is \"Contents: The Method of Project Design\"."
+     }
+    ]
+   }
   },
   "reader/witness-and-code.html": {
    "title": "自己を、計算機科学の言葉につなぐ",

@@ -104,7 +104,7 @@ The aim of each one is in the list in "[Connecting This Site to Design Patterns]
 
 All three are based on chapter 5, "Related Work" (pp.9–10), of the <a href="https://web.archive.org/web/2015/http://www.cs.duke.edu/courses/fall00/cps108/readings/patterns-orig.pdf">paper of 1993</a>.
 
-How they differ from words with similar names, such as design rules and design theory, is in "[Design rules, design patterns and the like: which word to use when](design-words.html)" (in Japanese).
+How they differ from words with similar names, such as design rules and design theory, is in "[Design rules, design patterns and the like: which word to use when](design-words-en.html)".
 
 ### What this does not say
 

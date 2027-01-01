@@ -98,3 +98,4 @@
 - shelf-project-patterns・shelf-ai-society・shelf-translations：ほかの棚への一覧のうち、英語版の無い棚は日本語版へ張った。英語版ができたら張り直す。
 - guide-essence・guide-icb4・guide-charter・guide-pm2・guide-praxis・guide-da・guide-ds120・project-guides：手引きの用語（way of working など）は、その手引きの英語の用語。日本の手引き二つの題は日本語のまま置き、英訳を添えた。
 - mind-state-words：言葉の表は、英語版の表のある言葉だけを、英語のつづりの順で並べられる（道具は stage_table_markup.py の MIND-STATE-SUMMARY-EN）。英語版のページが増えると、組み直しで増える。畳みの目印（#msw-word-…）は日本語版と同じ。
+- design-rules・design-words・what-to-use-when：言葉の使い分けの表は design-words-en.json から組む（印は DESIGN-WORDS-EN）。デザイン方法論・デザイン論・デザイン理論は、dezain hōhōron・dezain-ron・dezain riron の読みを添えて分けた。

@@ -50,7 +50,7 @@ The terms were made on this site for telling the uses apart, and are not the wor
 
 Two things were adjusted.
 
-The first is that "of X" was added. "Metadesign" alone gets mixed up with the other uses, and does not say what the method is a method for. In place of X goes the name of what is being designed. What this site mainly deals with is "metadesign of projects": not the design method of a project itself, but the method for making that method and for reworking it. The page "[Project Design Methods: Contents](design-rules.html)" (in Japanese) gathers what is used for this.
+The first is that "of X" was added. "Metadesign" alone gets mixed up with the other uses, and does not say what the method is a method for. In place of X goes the name of what is being designed. What this site mainly deals with is "metadesign of projects": not the design method of a project itself, but the method for making that method and for reworking it. The page "[Project Design Methods: Contents](design-rules-en.html)" gathers what is used for this.
 
 The second is that what applied fields have called the "design of a design process" was included in it (Giaccardi, 2005, p. 7). This site uses "design method" in a broad sense. Which aspect of it comes into view changes with the kind of answer given, and process is one of those aspects.
 

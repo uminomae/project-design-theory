@@ -169,7 +169,7 @@ When the vortex will happen, and what form it will take, cannot be decided by th
 
 <!--OPEN-->
 
-<a id="md-in-site"></a>This site deals with designing the method of project design, that is, with how a method for designing projects is itself made and revised ("[Project Design Methods: Contents](design-rules.html)", in Japanese). Set beside metadesign, there are places where the two are alike.
+<a id="md-in-site"></a>This site deals with designing the method of project design, that is, with how a method for designing projects is itself made and revised ("[Project Design Methods: Contents](design-rules-en.html)"). Set beside metadesign, there are places where the two are alike.
 
 <div class="tablefit cols-2">
 

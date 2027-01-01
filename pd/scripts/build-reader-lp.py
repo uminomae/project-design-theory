@@ -1420,10 +1420,24 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザインの方法の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/design-rules/READER-design-rules-en.md",
+        ROOT / "scripts/reader-design-rules-en-template.html",
+        ROOT / "reader/design-rules-en.html",
+        "flow",
+    ),
+    (
         # こんなときは（困りごとからやり方を逆引きする目次・工事中・noindex・2026-12-26）
         ROOT / "knowledge/research/what-to-use-when/READER-what-to-use-when.md",
         ROOT / "scripts/reader-what-to-use-when-template.html",
         ROOT / "reader/what-to-use-when.html",
+        "flow",
+    ),
+    (
+        # 困りごとから引く目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/what-to-use-when/READER-what-to-use-when-en.md",
+        ROOT / "scripts/reader-what-to-use-when-en-template.html",
+        ROOT / "reader/what-to-use-when-en.html",
         "flow",
     ),
     (
@@ -1432,6 +1446,13 @@ PAGES = [
         ROOT / "knowledge/research/design-words/READER-design-words.md",
         ROOT / "scripts/reader-design-words-template.html",
         ROOT / "reader/design-words.html",
+        "flow",
+    ),
+    (
+        # デザインの言葉の使い分けの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/design-words/READER-design-words-en.md",
+        ROOT / "scripts/reader-design-words-en-template.html",
+        ROOT / "reader/design-words-en.html",
         "flow",
     ),
     (
