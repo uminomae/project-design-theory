@@ -15,7 +15,7 @@ date: 2027-01-01
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span><a href="test-driven-development.html">Test-driven development</a> (in Japanese) was originally a term for making programs. For addition on a calculator, a test is written beforehand that says “Enter 2 and 3 and the result is 5,” and the program is made to pass it. When giving handover materials the words of their entrance, it is impossible to write down in advance which words will fit. Even so, each choice can be checked and made again if it does not sit right. What should this way of proceeding be called?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span><a href="test-driven-development-en.html">Test-driven development</a> was originally a term for making programs. For addition on a calculator, a test is written beforehand that says “Enter 2 and 3 and the result is 5,” and the program is made to pass it. When giving handover materials the words of their entrance, it is impossible to write down in advance which words will fit. Even so, each choice can be checked and made again if it does not sit right. What should this way of proceeding be called?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>This site will call it “naive test-driven development.” Like the original test-driven development, it proceeds by checking one thing at a time. The difference is that human judgment answers whether something fits in place of a written test.</p>
@@ -32,15 +32,15 @@ What to do and who does it are described in “[How to Practice “Naive Test-Dr
 
 “Human judgment serves as the test” means that in place of a written test, a person looks and decides whether something fits. The person making the judgment may be the person making the thing or someone else. For the words of an entrance, answers include “It sits right” and “The reader got lost.”
 
-Here, what serves as the test is there before anything is made. That is because the person who will judge is already there. What is missing beforehand is the answer to what would make it right. The answer comes when that person looks at what has been made. In terms of the table that divides what goes into a test into four parts (“[What goes into a test?](test-driven-development.html#tdd-details)” (in Japanese)), “what makes the judgment” is there beforehand, and the “expected result” cannot be written down beforehand.
+Here, what serves as the test is there before anything is made. That is because the person who will judge is already there. What is missing beforehand is the answer to what would make it right. The answer comes when that person looks at what has been made. In terms of the table that divides what goes into a test into four parts (“[What goes into a test?](test-driven-development-en.html#tdd-details)”), “what makes the judgment” is there beforehand, and the “expected result” cannot be written down beforehand.
 
 On this page, “naive” means that it is possible to start without tools or automation.
 
 Under the definition on the page “What Is Test-Driven Development?”, human judgment falls outside what counts as a test. That is because the expected result has not been decided beforehand. This site extends the use of the word *test* to include it.
 
-The reason for checking after each decision is to shorten the gap between making a decision and finding out whether it was right. The focus on this gap comes from the preface to the 2002 textbook by Kent Beck, who popularized test-driven development (“[How has it been described?](test-driven-development.html#tdd-sayings)” (in Japanese)). Beck writes about programming. Extending this to making diagrams and choosing words, and allowing a person's [sense of fit](about-en.html#shikkuri) to serve as a check, is this site's reinterpretation.
+The reason for checking after each decision is to shorten the gap between making a decision and finding out whether it was right. The focus on this gap comes from the preface to the 2002 textbook by Kent Beck, who popularized test-driven development (“[How has it been described?](test-driven-development-en.html#tdd-sayings)”). Beck writes about programming. Extending this to making diagrams and choosing words, and allowing a person's [sense of fit](about-en.html#shikkuri) to serve as a check, is this site's reinterpretation.
 
-The names are kept separate to avoid confusion. Takuto Wada, who translated Beck's article into Japanese, writes that if Beck's view is respected, it would be a mistake to call writing automated tests or simply writing tests first “test-driven development” (“[How does it differ from similar terms?](test-driven-development.html#tdd-neighbors)” (in Japanese)).
+The names are kept separate to avoid confusion. Takuto Wada, who translated Beck's article into Japanese, writes that if Beck's view is respected, it would be a mistake to call writing automated tests or simply writing tests first “test-driven development” (“[How does it differ from similar terms?](test-driven-development-en.html#tdd-neighbors)”).
 
 ### What is it useful for?
 
@@ -50,7 +50,7 @@ The names are kept separate to avoid confusion. Takuto Wada, who translated Beck
 
 <!--OPEN-->
 
-<a id="ptd-scope"></a>“[What Is Test-Driven Development?](test-driven-development.html#tdd-axis)” (in Japanese) divides ways of proceeding into three according to where the answer to what would make something right can be found before it is made. This site distinguishes the three by the following names.
+<a id="ptd-scope"></a>“[What Is Test-Driven Development?](test-driven-development-en.html#tdd-axis)” divides ways of proceeding into three according to where the answer to what would make something right can be found before it is made. This site distinguishes the three by the following names.
 
 The names differ according to what serves as the test. In the first two, the answer or object to compare against is there before anything is made. In the third, there is no answer to compare against, and the person who will judge is already there. All three keep the same promise. The promise is to make one decision, check it, and use what is learned to make the next decision.
 
@@ -74,7 +74,7 @@ Having a person look and check does not necessarily put it in the third group. C
 
 ### Which accounts fit where?
 
-<a id="ptd-sort"></a>The approaches lined up in “[Comparing accounts on the same points](test-driven-development.html#tdd-compare)” (in Japanese) and “[How are screens, images and videos checked?](test-driven-development.html#tdd-visual)” (in Japanese) are placed in the three groups. What goes into each group is the way of checking. These names apply when that way of checking is used to make things one at a time and what is learned guides the next decision.
+<a id="ptd-sort"></a>The approaches lined up in “[Comparing accounts on the same points](test-driven-development-en.html#tdd-compare)” and “[How are screens, images and videos checked?](test-driven-development-en.html#tdd-visual)” are placed in the three groups. What goes into each group is the way of checking. These names apply when that way of checking is used to make things one at a time and what is learned guides the next decision.
 
 <div class="tablefit cols-2">
 
@@ -88,17 +88,17 @@ Having a person look and check does not necessarily put it in the third group. C
 
 A/B testing (a way of checking by giving users two versions and comparing the numbers) spans all three, so it is left out of this table. The reason is examined in “[What falls outside the three names](#ptd-ab).”
 
-The original accounts do not call the approaches in the bottom two groups test-driven development. Some in the top group, such as Project Mercury and evaluation-driven development, are not called that either. In every case, it is this site that calls them so. One account has been found that describes visual checking as close to the practice of test-driven development (Coleman). The reason for leaving out Beck's broader wording is given in “[What distinguishes the types?](test-driven-development.html#tdd-axis)” (in Japanese).
+The original accounts do not call the approaches in the bottom two groups test-driven development. Some in the top group, such as Project Mercury and evaluation-driven development, are not called that either. In every case, it is this site that calls them so. One account has been found that describes visual checking as close to the practice of test-driven development (Coleman). The reason for leaving out Beck's broader wording is given in “[What distinguishes the types?](test-driven-development-en.html#tdd-axis)”.
 
-Hansson wrote an article rejecting test-driven development. Judging the quality of a design by whether it has become clearer than before is close to “naive test-driven development,” while his refusal to call it test-driven development goes the other way. The two articles read here do not describe a way of proceeding in which each decision is followed by a check (“[Where did the term test-driven development come from?](test-driven-development.html#tdd-origin)” (in Japanese)).
+Hansson wrote an article rejecting test-driven development. Judging the quality of a design by whether it has become clearer than before is close to “naive test-driven development,” while his refusal to call it test-driven development goes the other way. The two articles read here do not describe a way of proceeding in which each decision is followed by a check (“[Where did the term test-driven development come from?](test-driven-development-en.html#tdd-origin)”).
 
 ### The approaches mix within a single piece of work
 
-<a id="ptd-mix"></a>Some parts of what is being made can be decided by tests, and others are entrusted to human judgment (“[How much is decided by tests and where does human judgment take over?](test-driven-development.html#tdd-judge)” (in Japanese)). On a registration screen, “The form cannot be submitted if the name field is empty” makes a predetermined answer the test. For “Does it feel pleasant to use?”, human judgment is the test in this site's terminology. If the reason it feels unpleasant can be put into words during development, those words become the test from then on.
+<a id="ptd-mix"></a>Some parts of what is being made can be decided by tests, and others are entrusted to human judgment (“[How much is decided by tests and where does human judgment take over?](test-driven-development-en.html#tdd-judge)”). On a registration screen, “The form cannot be submitted if the name field is empty” makes a predetermined answer the test. For “Does it feel pleasant to use?”, human judgment is the test in this site's terminology. If the reason it feels unpleasant can be put into words during development, those words become the test from then on.
 
 ### What falls outside the three names
 
-<a id="ptd-ab"></a>Some things fall outside the three names. A/B testing is one of them (“[How much is decided by tests and where does human judgment take over?](test-driven-development.html#tdd-ab)” (in Japanese)). For a registration screen, visitors are randomly assigned either the current screen or a screen with fewer input fields, and the proportions who complete registration are compared. How much the proportion must rise for the new version to be adopted can be written down beforehand. What kind of screen will raise it remains unknown until it is used.
+<a id="ptd-ab"></a>Some things fall outside the three names. A/B testing is one of them (“[How much is decided by tests and where does human judgment take over?](test-driven-development-en.html#tdd-ab)”). For a registration screen, visitors are randomly assigned either the current screen or a screen with fewer input fields, and the proportions who complete registration are compared. How much the proportion must rise for the new version to be adopted can be written down beforehand. What kind of screen will raise it remains unknown until it is used.
 
 The answer comes back differently from the way it does when “human judgment is the test.” With human judgment, someone looks and decides whether something fits. In A/B testing, the behavior of many people who have never been asked whether it is good is counted. A person looks at the numbers and decides whether to adopt it. This site leaves it spanning the three without settling on a single name.
 
@@ -167,7 +167,7 @@ Claude lined up the wording of the two pages and matched the steps. The comparis
 
 <!--OPEN-->
 
-<a id="ptd-together"></a>Accounts from elsewhere differ in how much weight they give to tests or to people in guiding design. Some, like Beck and Martin, write about both (“[Comparing accounts on the same points](test-driven-development.html#tdd-compare)” (in Japanese)). This site, too, does not settle on one or the other, and takes the view that people and tests guide design together. That is because what a person decides after looking becomes the next question to check, and that question helps with the next decision.
+<a id="ptd-together"></a>Accounts from elsewhere differ in how much weight they give to tests or to people in guiding design. Some, like Beck and Martin, write about both (“[Comparing accounts on the same points](test-driven-development-en.html#tdd-compare)”). This site, too, does not settle on one or the other, and takes the view that people and tests guide design together. That is because what a person decides after looking becomes the next question to check, and that question helps with the next decision.
 
 For the entrance to the summer festival, suppose the word “venue” does not sit right. Thinking about why brings the question “Will first-time visitors be confused?” into words. Starting with the next word, that question can be applied first. A person looks again at what the question fails to uncover.
 
@@ -216,7 +216,7 @@ These are the weak points Claude sees. Because a person looks and decides, the a
 
 ### How to handle what cannot be checked
 
-<a id="ptd-testable"></a>Both test-driven development and “naive test-driven development” leave some things that cannot be checked (“[What cannot be said even if every test passes](test-driven-development.html#tdd-limits)” (in Japanese)). Even when human judgment serves as the check, some situations remain unseen.
+<a id="ptd-testable"></a>Both test-driven development and “naive test-driven development” leave some things that cannot be checked (“[What cannot be said even if every test passes](test-driven-development-en.html#tdd-limits)”). Even when human judgment serves as the check, some situations remain unseen.
 
 It is hard to return a project to the same state and try again. When something that cannot be checked comes to light, the following are examples of how to handle it.
 
@@ -252,6 +252,6 @@ Claude is responsible for the text of this page. The following are based on pjdh
 
 ## Sources
 
-The original sources on test-driven development and the paper by Kohavi and colleagues on A/B testing are listed in the sources for “[What Is Test-Driven Development?](test-driven-development.html)” (in Japanese). The original source on boundary objects is listed in the sources for “[What Are Boundary Objects?](boundary-objects-en.html)”. This page adds the following source.
+The original sources on test-driven development and the paper by Kohavi and colleagues on A/B testing are listed in the sources for “[What Is Test-Driven Development?](test-driven-development-en.html)”. The original source on boundary objects is listed in the sources for “[What Are Boundary Objects?](boundary-objects-en.html)”. This page adds the following source.
 
 - O'Reilly, B. “[How to Implement Hypothesis-Driven Development](https://barryoreilly.com/explore/blog/how-to-implement-hypothesis-driven-development/)” (2013-10-21). Passages used: the paragraph on experimental thinking and test-driven development, writing down what to look at when making a judgment before trying something out, and examples of ways to collect data.

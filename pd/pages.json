@@ -5329,10 +5329,29 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-dynamics-en.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/emotion-history-en.html",
+   "path": "pd/reader/emotion-history-en.html",
+   "title": "What Is Emotion? How Emotion Has Been Described | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdSurvey",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-en.html"
    ]
   },
   {
@@ -5345,12 +5364,11 @@
    "authorship": "claude-request",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -8659,7 +8677,7 @@
     "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emerging-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy-interpersonal-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -12098,6 +12116,7 @@
     "https://uminomae.github.io/project-design-theory/reader/surrounding-power-en.html",
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/time-en.html",
     "https://uminomae.github.io/project-design-theory/reader/trust-en.html",
@@ -12310,7 +12329,7 @@
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html"
    ]
   },
   {
@@ -13422,7 +13441,7 @@
     "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
     "https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-en.html"
    ],
    "adapts": {
@@ -18860,7 +18879,7 @@
     "https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html"
    ]
   },
   {
@@ -18888,6 +18907,30 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html",
+   "path": "pd/reader/test-driven-development-en.html",
+   "title": "What Is Test-Driven Development? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/tdd-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/stage-descriptions-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
    "path": "pd/reader/test-driven-development.html",
    "title": "テスト駆動開発とは | Project Design",
@@ -18897,15 +18940,13 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html",
-    "https://uminomae.github.io/project-design-theory/reader/tdd-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -19557,7 +19598,7 @@
     "https://uminomae.github.io/project-design-theory/reader/einstein-rosen-bridge-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emerging-abilities-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotion-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotion-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotion-history-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-contagion-en.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing-en.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
@@ -19653,7 +19694,7 @@
     "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals-en.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata-en.html",
     "https://uminomae.github.io/project-design-theory/reader/symbolic-processing-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html",
     "https://uminomae.github.io/project-design-theory/reader/theory-frame-en.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking-en.html",

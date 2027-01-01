@@ -163,6 +163,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `emotion.html` | `knowledge/research/emotion/READER-emotion.md`（感情とは・工事中・noindex。感情の語の受け止め方、各説への一覧表、見方の共通点、力動の試作への案内） | flow |
 | `emotion-en.html` | `knowledge/research/emotion/READER-emotion-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `emotion-history.html` | `knowledge/research/emotion/READER-emotion-history.md`（感情は、どう言われてきたか・工事中・noindex。デカルトから近年の心理学・神経科学まで、一覧表の15項目の詳説と出典） | flow |
+| `emotion-history-en.html` | `knowledge/research/emotion/READER-emotion-history-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `falling.html` | `knowledge/research/falling/READER-falling.md`（Falling とは・副題「引かれてなってしまうことの定義と図」・2026-12-05・工事中・noindex。定義と図の部品：定義の一文と、それを図で示した「能動・受動と Falling を、自他と認知の円に置く（試し）」だけを置く。論は足していない。HOME の Falling の節の棚の先頭と、Love と駆動源の目次の一項に置く） |
 | `falling-en.html` | `knowledge/research/falling/READER-falling-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `protected-holes.html` | `knowledge/research/protected-holes/READER-protected-holes.md`（恐れの種類とは・副題「型と重さで、いまの心の状態を見直す」・2026-12-07・工事中・noindex・叩き台。三つの切り分け〔九・十・五〕と発達のレベル〔リソ〕を並べ、型 × レベルを状態の見取りとして読む。型 × レベルの見取りの中身は工事中。HOME・棚・サイトマップに載せず、性格とは・心理的防衛機制とは・発達段階と心理的防衛機制から一文で指す） | flow |
@@ -185,6 +186,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `requirements-definition.html` | `knowledge/research/requirements-definition/READER-requirements-definition.md`（要件定義とは・副題「世間の標準は、何を決めているか」・2026-12-27・工事中・noindex。標準ライブラリの概念ページ） |
 | `requirements-definition-en.html` | `knowledge/research/requirements-definition/READER-requirements-definition-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `test-driven-development.html` | `knowledge/research/test-driven-development/READER-test-driven-development.md`（テスト駆動開発とは・副題「作る前に置いたテストが、次の一歩を決める」・2026-12-28・工事中・noindex。標準ライブラリの概念ページ） |
+| `test-driven-development-en.html` | `knowledge/research/test-driven-development/READER-test-driven-development-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `requirements-help.html` | `knowledge/research/requirements-help/READER-requirements-help.md`（要件定義の標準を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。標準ごとに、プロジェクトデザインとの境目とつなぎ先を並べる） |
 | `requirements-help-en.html` | `knowledge/research/requirements-help/READER-requirements-help-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `service-design-12.html` | `knowledge/research/service-design-12/READER-service-design-12.md`（サービス設計12箇条を、このサイトにつなぐ・2026-12-27・工事中・noindex・アダプタ。外の指針を条ごとにこのサイトへつなぐ） |

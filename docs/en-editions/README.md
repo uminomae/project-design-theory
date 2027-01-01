@@ -103,3 +103,4 @@
 - witness・anxiety・state-loop-guide：目撃者＝the witness（サンスクリットの sākṣin の訳語として）。不安のページの「守り」は protection、「防衛」は defense。森田の引用は日本語の原文から Claude が訳した。
 - about・ai-10x-2027・service-design-12：HOME の「このサイトについて」のカード二枚も英語版へつないだ。サービス設計12箇条の条の名は what-is-service-design-12-en にそろえる。
 - emerging-abilities・production-apparatus：日本の答申・報告書の名は、日本語の題に英訳を角括弧で添えた。production-apparatus の「束」は bundle。
+- test-driven-development・emotion-history：シラバス・ベックの文は英語の原文。和田卓人の訳と解説は日本語の題のまま英訳を添えた。確かめられない三つの引用は引用符を外した（ベックの「再発見」、リッテルとウェバーの対の語、ジェームズとマラニョンの短い句）。

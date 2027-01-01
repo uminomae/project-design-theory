@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/test-driven-development-en.html directly.
+  Source: knowledge/research/test-driven-development/READER-test-driven-development-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of test-driven-development.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: test-driven-development.html, "テスト駆動開発とは") of "What Is Test-Driven Development?". A concept page defining the term test-driven development (under construction). It is a way of developing something one piece at a time, guided by the results of tests put in place before building. The page compares the working of a test in this context with ordinary software testing. It looks at kinds of tests and test-driven development, how they have been described, their history, similar terms, what goes into a single test, what is left to people, comparisons of accounts, ways of checking screens and videos, axes for distinguishing the kinds and what cannot be said.
+  This concept page defines test-driven development and the test it uses in programming and IT systems development. It does not define the project's adaptation of the term, “naive test-driven development.”
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is Test-Driven Development? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/test-driven-development.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page defining the term test-driven development (under construction). It is a way of developing something one piece at a time, guided by the results of tests put in place before building. The page compares the working of a test in this context with ordinary software testing. It looks at kinds of tests and test-driven development, how they have been described, their history, similar terms, what goes into a single test, what is left to people, comparisons of accounts, ways of checking screens and videos, axes for distinguishing the kinds and what cannot be said.">
+    <meta property="og:title" content="What Is Test-Driven Development?">
+    <meta property="og:description" content="A concept page defining the term test-driven development (under construction). It is a way of developing something one piece at a time, guided by the results of tests put in place before building. The page compares the working of a test in this context with ordinary software testing. It looks at kinds of tests and test-driven development, how they have been described, their history, similar terms, what goes into a single test, what is left to people, comparisons of accounts, ways of checking screens and videos, axes for distinguishing the kinds and what cannot be said.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="What Is Test-Driven Development?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Test-Driven Development?",
+          "description": "A concept page defining the term test-driven development (under construction). It is a way of developing something one piece at a time, guided by the results of tests put in place before building. The page compares the working of a test in this context with ordinary software testing. It looks at kinds of tests and test-driven development, how they have been described, their history, similar terms, what goes into a single test, what is left to people, comparisons of accounts, ways of checking screens and videos, axes for distinguishing the kinds and what cannot be said.",
+          "keywords": "test-driven development, TDD, Test-Driven Development, test, software testing, test-first, test case, test oracle, Kent Beck, Takuto Wada, ISTQB, SWEBOK, concept page, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Test-Driven Development", "url": "https://uminomae.github.io/project-design-theory/reader/test-driven-development-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Concept pages of Project Design Theory", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Test-Driven Development"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="test-driven-development.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="test-driven-development-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: test-driven-development.html, "テスト駆動開発とは") of "What Is Test-Driven Development?". A concept page defining the term test-driven development (under construction). It is a way of developing something one piece at a time, guided by the results of tests put in place before building. The page compares the working of a test in this context with ordinary software testing. It looks at kinds of tests and test-driven development, how they have been described, their history, similar terms, what goes into a single test, what is left to people, comparisons of accounts, ways of checking screens and videos, axes for distinguishing the kinds and what cannot be said. This concept page defines test-driven development and the test it uses in programming and IT systems development. It does not define the project's adaptation of the term, “naive test-driven development.” Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/test-driven-development/READER-test-driven-development-en.md">the English manuscript on GitHub</a><br>
+                Note: The two chapters “Applied to the five stages of creation” and “How might it be received, depending on the stage of development?” and the question of who first used the name are still under construction. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-30.</b> The original is <a href="test-driven-development.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Test-Driven Development?</h1>
+                <p class="reader-subtitle">A test put in place before building determines the next step</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="tdd-gist"><span class="reader-lead__label">In short</span>
+<p>At pjdhiro's request, Claude looked into the preface to a textbook, the syllabus for a tester qualification and explanations of the subject. This page explains the term test-driven development and what a test means in this context.</p>
+<p>Question: what is test-driven development, and how does a test in this context differ from an ordinary software test?</p>
+<p>Answer for now: it is a way of developing something one piece at a time, guided by the results of tests put in place before each piece is built. A test here checks how the work turned out and also determines what to do next.</p>
+<p>Outline: the page gives provisional definitions of the two terms, then looks at how they have been described, their history and how they differ from similar terms. It goes on to what goes into a test, kinds of tests, kinds of test-driven development and how to distinguish them, and what tests cannot tell us. At the end there is one way of proceeding and a guide to methods described elsewhere. For a quick trial, start with <a href="#tdd-howto">How to do it</a>.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>In test-driven development, what “drives” development? Is a test here the same thing as an ordinary software test?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>The term says that a test put in place before something is built drives development. For addition on a calculator, the expected result is decided in advance. “Enter 2 and 3 and the result is 5.” If what has been built fails the test, it is made to pass. Once it passes, the code may be tidied up without changing how the program behaves. Then the next test is chosen.</p>
+<p>A test here is a kind of ordinary software test. It checks whether the result is as expected. What differs is when the test is put in place and how it is used. It is put in place before the work is done, and its answer determines what to do next.</p>
+<p>The term has been described in a range of ways. The preface to the 2002 textbook by Kent Beck, who popularized it, gives both a broad description and two rules. In a 2023 article, Beck describes it as five steps. How this site distinguishes the kinds of test-driven development by name is covered in <a href="project-tdd-en.html">Connecting Test-Driven Development to “Naive Test-Driven Development”</a>.</p>
+</div>
+
+<details class="acc"><summary>Key points — definitions, similar terms, what cannot be said</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">Test-driven development</td>
+<td data-label="What it means">A way of developing something guided by the results of tests put in place before it is built (<a href="#tdd-definition">definition</a>)</td>
+</tr>
+<tr>
+<td data-label="Item">A test in this context</td>
+<td data-label="What it means">Something that compares the result decided in advance with the actual result and determines what to do next (<a href="#tdd-test">definition</a>)</td>
+</tr>
+<tr>
+<td data-label="Item">Similar terms</td>
+<td data-label="What it means">Automated testing, developer testing, test-first (<a href="#tdd-neighbors">differences</a>)</td>
+</tr>
+<tr>
+<td data-label="Item">What cannot be said</td>
+<td data-label="What it means">Even if all the tests pass, it cannot be said that there are no errors</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-can-test-driven-development-be-provisionally-defined" open><summary><h2 class="sec-h2">How can test-driven development be provisionally defined?</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-definition"></a>This page provisionally defines test-driven development as follows.</p>
+<p><strong>Test-driven development is a way of developing something one piece at a time by setting out in a test what would count as correct before building it, then following the results of the test.</strong></p>
+<p>On three points, this definition draws on the following accounts.</p>
+<ul>
+<li><strong>The test determines which way to go:</strong> The syllabus for the ISTQB software tester qualification lists test-driven development as one way of using tests to guide development. It also says that the test is written first.</li>
+<li><strong>Results come back between decisions:</strong> In the preface to his 2002 textbook, Beck writes that working code gives feedback between one decision and the next.</li>
+<li><strong>One at a time:</strong> In Beck's 2023 steps, just one situation is chosen from a list of situations to check and turned into a test.</li>
+</ul>
+<p>This one sentence leaves some parts of test-driven development out.</p>
+<ul>
+<li><strong>Tidying up:</strong> Many of the accounts cited also include a step after the test passes to revise the code without changing its behavior (refactoring) or to remove duplication. In Beck's 2023 steps, this is optional.</li>
+<li><strong>Running automatically:</strong> Beck and Takuto Wada, who translated Beck's article into Japanese, describe tests as automated tests that run as programs.</li>
+<li><strong>What happens before development proceeds by testing:</strong> This sentence leaves that open. For example, one way of proceeding is to spend a week designing on paper and then proceed by testing. Beck writes that this too is test-driven development.</li>
+</ul>
+<h3 id="what-is-a-test-in-test-driven-development">What is a test in test-driven development?</h3>
+<p><a id="tdd-test"></a>Test is a broad term. Here the provisional definition is limited to its working in test-driven development.</p>
+<p><strong>A test in test-driven development is something that takes the expected result for the next thing to be built, decided in advance, compares it with the actual result and reports whether the two match. That answer determines what to do next.</strong></p>
+<p>Here it is alongside ordinary software testing.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What to look at</th>
+<th>Ordinary software testing</th>
+<th>A test in test-driven development</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What to look at">When is it put in place?</td>
+<td data-label="Ordinary software testing">At any stage of development</td>
+<td data-label="A test in test-driven development">Before building</td>
+</tr>
+<tr>
+<td data-label="What to look at">What is it for?</td>
+<td data-label="Ordinary software testing">To check whether the software behaves as expected</td>
+<td data-label="A test in test-driven development">To check whether the result is as expected and use the answer to decide what to do next</td>
+</tr>
+<tr>
+<td data-label="What to look at">What does a mismatch mean?</td>
+<td data-label="Ordinary software testing">Something has been found that does not behave as expected</td>
+<td data-label="A test in test-driven development">Something has been found that has yet to be built or needs to be rebuilt</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The result can also determine what comes next in ordinary testing. In test-driven development, the test is put in place before building, and this is done for each piece.</p>
+<p>The column “A test in test-driven development” describes what the test does between the time it is written and the time something is built to pass it. A test that has passed stays in place afterward. When the next piece is built or the code is tidied up, it checks whether anything that passed before has broken. There it does the same job as in the “Ordinary software testing” column.</p>
+<details class="acc"><summary>Note — where the table comes from</summary>
+
+<p>The “Ordinary software testing” column is based on the introduction to the testing chapter of SWEBOK, a guide to the body of knowledge in software engineering. SWEBOK describes testing as selecting a finite number of situations from a usually infinite range of behaviors, running the software and checking whether it behaves as expected. The row “When is it put in place?” draws on the same introduction's explanation that testing is involved at every stage of development. Claude chose how to divide up the points to look at. SWEBOK also covers tests in test-driven development under software testing.</p>
+</details>
+
+</div></details><details class="sec" id="how-has-test-driven-development-been-described" open><summary><h2 class="sec-h2">How has test-driven development been described?</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-sayings"></a>The same name can cover a wider or narrower range of things.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>How they described it</th>
+<th>What they see as central</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Who">Beck (preface to the 2002 textbook)</td>
+<td data-label="How they described it">Awareness of the gap between making a decision and getting feedback during programming, and techniques for managing that gap</td>
+<td data-label="What they see as central">The gap between making a decision and getting feedback</td>
+</tr>
+<tr>
+<td data-label="Who">Beck (the two rules in the same preface)</td>
+<td data-label="How they described it">Automated tests drive development. Write new code only when an automated test fails, and remove duplication</td>
+<td data-label="What they see as central">When new code may be written and what to remove</td>
+</tr>
+<tr>
+<td data-label="Who">Beck (“Canon TDD,” 2023)</td>
+<td data-label="How they described it">Make a list of situations, turn one into a working test, build enough to pass all the tests including the earlier ones, tidy up if needed, and repeat until the list is empty</td>
+<td data-label="What they see as central">The sequence of five steps</td>
+</tr>
+<tr>
+<td data-label="Who">ISTQB (2024 syllabus)</td>
+<td data-label="How they described it">Test cases guide coding in place of extensive design. Write the test first, write code to satisfy it, then tidy up both</td>
+<td data-label="What they see as central">Guiding development</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The “gap” is, for example, the time between deciding how to implement addition on a calculator and finding out that it gives 5 (an example supplied by Claude).</p>
+<p>Techniques for managing the gap are a broad description. The two rules and the five steps are narrower descriptions that specify what to do. This page's provisional definition is broader than the five steps because it leaves out tidying up. The distinction between broad and narrow descriptions and the column “What they see as central” are Claude's reading. In the 2023 article, Beck himself writes that he had thought he had made it as clear as possible in the textbook too.</p>
+<p>In the same article, Beck writes that if a different way of proceeding works well, it is fine, though it is not test-driven development as set out in the steps. He also writes that criticizing something that differs from the steps does not amount to criticizing test-driven development. Wada writes that as the name spread, its meaning grew diluted and discussions began to go at cross-purposes. The named kinds are covered in <a href="#tdd-kinds">What kinds of test-driven development are there?</a></p>
+</div></details><details class="sec" id="where-did-the-term-test-driven-development-come-from" open><summary><h2 class="sec-h2">Where did the term test-driven development come from?</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-origin"></a>This chapter looks at the history of the method. Beck describes what he did as rediscovering it. He writes that this happened no earlier than 1994 and that by October 1995 he was showing it to others. The textbook came out in 2002. Its title is <em>Test-Driven Development: By Example</em>.</p>
+<p>Writing tests before building something predates this name. Larman and Basili trace the history of building something incrementally through repeated cycles. The practice of working in cycles goes back to quality control work in the 1930s. It was also used in developing the X-15 aircraft in the 1950s. Some of those with that experience joined the US crewed spaceflight program, Project Mercury. In this project in the early 1960s, software was built in short iterations of about half a day. Before each small addition, tests were planned and written.</p>
+<p>Opposing views also appeared. In 2014, David Heinemeier Hansson wrote an article titled “TDD is dead. Long live testing.” He rejects writing tests first on the grounds that it harms the design. He keeps automated tests.</p>
+<p>In a follow-up article six days later, he writes about what he uses to decide instead. He acknowledges that difficulty testing can point to poor design. He judges whether the design has improved by whether it is clearer than before. He also writes that design should guide testing, rather than testing guiding design. This means that the design indicates which layers to test more thoroughly. His position is that tests can be added once the design is satisfactory.</p>
+<p><a id="tdd-name"></a>It was not possible to establish who first used the name “test-driven development.” Tracing the English expression <em>test-driven</em> through surviving posts in online discussion forums turns up the following in order.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>Expressions found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="When">August 2000</td>
+<td data-label="Expressions found">test driven programming and test driven design</td>
+</tr>
+<tr>
+<td data-label="When">October 2001</td>
+<td data-label="Expressions found">Test Driven Development. Two people use it in separate forums</td>
+</tr>
+<tr>
+<td data-label="When">February 2002</td>
+<td data-label="Expressions found">A discussion group bearing this name is formed</td>
+</tr>
+<tr>
+<td data-label="When">November 2002</td>
+<td data-label="Expressions found">Beck's textbook uses it in the title</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Both writers in 2001 use the name without explaining it. It may have been familiar before then. No record from the time was found in which Beck wrote that he had coined the name. The rediscovery mentioned earlier concerns the method, not the name.</p>
+<details class="acc"><summary>Note — scope of the search</summary>
+
+<p>The search covered part of Usenet (a network of message boards at the time), a 2002 snapshot of C2 Wiki, a shared notebook for programmers, archived Yahoo! groups, and the preface and acknowledgments of Beck's textbook. The posts on the message board for the language Smalltalk and in the former Yahoo! group for extreme programming could not be read. Earlier examples may be there.</p>
+</details>
+
+</div></details><details class="sec" id="why-was-the-term-test-driven-development-singled-out" open><summary><h2 class="sec-h2">Why was the term test-driven development singled out?</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-why"></a>In the preface, Beck describes test-driven development as a way of dealing with fear during programming. According to Beck, when people grow afraid while working on something difficult with no end in sight, they hesitate, become less willing to talk and begin to avoid feedback.</p>
+<p>Beck likens a passing test to the ratchet used when hauling a heavy bucket up from a well. With a ratchet, it is possible to take a rest partway up.</p>
+<p>The test here supports the person doing the work in moving on to the next step. This use of a test may have needed a name of its own (this page's reading).</p>
+</div></details><details class="sec" id="how-does-it-differ-from-similar-terms" open><summary><h2 class="sec-h2">How does it differ from similar terms?</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-neighbors"></a>Three terms are easily confused with it. In Wada's account, all three are necessary for test-driven development, but they are insufficient on their own.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>What it refers to</th>
+<th>How it differs from test-driven development</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Term">Automated testing</td>
+<td data-label="What it refers to">Tests written as programs using testing tools</td>
+<td data-label="How it differs from test-driven development">Includes tests written by anyone at any time. They need not be put in place before building</td>
+</tr>
+<tr>
+<td data-label="Term">Developer testing</td>
+<td data-label="What it refers to">Tests written by the people who build the software themselves</td>
+<td data-label="How it differs from test-driven development">Includes tests written after the software is built</td>
+</tr>
+<tr>
+<td data-label="Term">Test-first</td>
+<td data-label="What it refers to">Writing tests before building</td>
+<td data-label="How it differs from test-driven development">Says nothing about proceeding one piece at a time or tidying up</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The three names each pick out a part of test-driven development from a different angle. What is used to check the work? Who writes the test? When is it written?</p>
+<p>Claude drew up the comparison in the “How it differs” column and this way of looking at the terms based on Wada's explanation. Wada also writes that, if Beck's view is respected, it would be a mistake to call just these three things “test-driven development.” The distinctions vary from book to book. SWEBOK lists test-driven development as another name for test-first programming.</p>
+</div></details><details class="sec" id="what-lies-hidden-under-test-driven-development" open><summary><h2 class="sec-h2">What lies hidden under test-driven development?</h2></summary><div class="secbody">
+
+
+<p>Under this one name, the page looks separately at what goes into a test, the kinds of tests and development, what is left to human judgment, comparisons of accounts, the axes for distinguishing the kinds, research on what works and what cannot be said.</p>
+<h3 id="what-goes-into-a-test">What goes into a test?</h3>
+<p><a id="tdd-details"></a>Several things come under the single word “test.” Here they are divided into four. Suppose the task is to build addition into a calculator.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>What goes into it</th>
+<th>What it is</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What goes into it">Situation</td>
+<td data-label="What it is">What is entered and what state the system is in</td>
+<td data-label="Example">Enter 2 and 3</td>
+</tr>
+<tr>
+<td data-label="What goes into it">Expected result</td>
+<td data-label="What it is">What would count as correct. Decided before building</td>
+<td data-label="Example">The result is 5</td>
+</tr>
+<tr>
+<td data-label="What goes into it">What makes the judgment</td>
+<td data-label="What it is">A person or machine that determines whether the results match (a test oracle)</td>
+<td data-label="Example">A program that compares the number returned with 5</td>
+</tr>
+<tr>
+<td data-label="What goes into it">Answer</td>
+<td data-label="What it is">Match or mismatch. Sometimes it cannot be decided</td>
+<td data-label="Example">Mismatch, since addition has yet to be built</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>In this example, the first answer is “mismatch.” Addition is then built, and if the answer changes to “match,” the work moves on to the next situation. Sometimes the answer is “match” from the start, as with a test added to keep existing behavior from breaking.</p>
+<p>The division into four is Claude's arrangement. The points that a test oracle can be a person or a machine and that a decision may be impossible come from SWEBOK. This applies to tests in general. Accounts that describe tests in test-driven development as automated tests were covered in the <a href="#tdd-definition">provisional definition</a>.</p>
+<h3 id="what-kinds-of-tests-are-there">What kinds of tests are there?</h3>
+<p><a id="tdd-test-kinds"></a>There are many kinds of software tests. The ones listed here show differences in what they look at.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>What it looks at</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Test">Acceptance test</td>
+<td data-label="What it looks at">Whether the software meets the needs and expectations of its users</td>
+</tr>
+<tr>
+<td data-label="Test">Regression test</td>
+<td data-label="What it looks at">Whether the software still passes previously passed tests after a change, or behaves the same way as the previous version</td>
+</tr>
+<tr>
+<td data-label="Test">Test that captures current behavior</td>
+<td data-label="What it looks at">How the software actually behaves now</td>
+</tr>
+<tr>
+<td data-label="Test">Test that checks whether the program stops unexpectedly</td>
+<td data-label="What it looks at">Things that apply to most programs, such as whether they stop partway through</td>
+</tr>
+<tr>
+<td data-label="Test">Exploratory testing</td>
+<td data-label="What it looks at">A person learns while using the software, thinks about what to try next and judges whether anything they find is unusual</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>“Test that checks whether the program stops unexpectedly” is this page's name for it. There is no established name here.</p>
+<p><a id="tdd-characterization"></a>Michael Feathers introduces the test that captures current behavior (Characterization Test). Before fixing a program whose inner workings are poorly understood, the actual behavior is recorded without judging whether it is correct. After the fix, it is possible to tell whether the behavior has changed.</p>
+<p>In his steps for test-driven development, Beck lists copying the answer returned by what has been built straight into the expected result as a mistake. This gives no independent check. Feathers's method also copies the answer returned, but the situation differs. It captures the behavior of a program whose inner workings are unknown before it is fixed (Claude put the two side by side). Feathers writes that this can feel like cheating. He sees value in being able to tell right away whether the behavior has changed.</p>
+<p>What determines whether the results match varies by test. A survey of research on test oracles by Barr and colleagues divides the research into four kinds.</p>
+<ul>
+<li>Checking against a formal specification</li>
+<li>Drawing on other things, such as documentation or an earlier version</li>
+<li>Relying on things that go without saying, such as the program not stopping partway through</li>
+<li>Trying to reduce the effort involved when a machine cannot make the judgment and a person has to look</li>
+</ul>
+<p>A criterion may move from one category to another. The paper says that a criterion drawn from something else can over time become a criterion in a specification.</p>
+<p>The way of distinguishing kinds of test-driven development is covered in <a href="#tdd-axis">What distinguishes the kinds?</a></p>
+<h3 id="how-much-is-decided-by-tests-and-where-does-human-judgment-take-over">How much is decided by tests and where does human judgment take over?</h3>
+<p><a id="tdd-judge"></a>Some aspects of what is being built can be decided by tests. Others are left to human judgment. How much falls to each depends on what is being built. For a membership registration screen, the work can be divided into four.</p>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>How a match or mismatch is decided</th>
+<th>On the registration screen</th>
+<th>Can it be written in advance?</th>
+<th>Is it a test?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="How a match or mismatch is decided">A machine decides</td>
+<td data-label="On the registration screen">A submission with the name left blank cannot go through</td>
+<td data-label="Can it be written in advance?">Yes</td>
+<td data-label="Is it a test?">A test</td>
+</tr>
+<tr>
+<td data-label="How a match or mismatch is decided">A person checks against conditions set in advance</td>
+<td data-label="On the registration screen">Are the elements arranged as in the sample?</td>
+<td data-label="Can it be written in advance?">Yes</td>
+<td data-label="Is it a test?">A test</td>
+</tr>
+<tr>
+<td data-label="How a match or mismatch is decided">A person judges whether it is good</td>
+<td data-label="On the registration screen">Does it give a good impression? Does it feel good to use?</td>
+<td data-label="Can it be written in advance?">What to look at can be written down. The answer cannot</td>
+<td data-label="Is it a test?">Human judgment, not a test</td>
+</tr>
+<tr>
+<td data-label="How a match or mismatch is decided">It cannot be decided at the time</td>
+<td data-label="On the registration screen">Will members stay for a long time with this screen?</td>
+<td data-label="Can it be written in advance?">A prediction can be written down. The answer comes later</td>
+<td data-label="Is it a test?">Cannot yet be decided</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The “Is it a test?” column applies this page's definition in <a href="#tdd-test">What is a test?</a>. The first two count as tests because the expected result can be decided in advance and compared with the actual result during the work. In the fourth case, even if a prediction can be written in advance, no answer comes back during the work.</p>
+<p><a id="tdd-ab"></a>For aspects of the fourth case that show up in numbers within a few weeks, there is also a way to check early. This is A/B testing. Users are randomly divided into two groups. One group sees the current screen and the other sees the new screen. The two are compared using the same measure, such as the proportion of users who complete registration.</p>
+<p>The 2009 paper by Kohavi and colleagues describes the following. The term test-driven development does not appear.</p>
+<ul>
+<li><strong>What to decide in advance:</strong> Those involved agree on what to measure before the trial. Measures related to longer-term goals, such as the number of return visits, are also included.</li>
+<li><strong>How long the trial lasts:</strong> Usually a few weeks.</li>
+<li><strong>What can be learned:</strong> Which is better and by how much. The reason remains unknown.</li>
+</ul>
+<p>All four can be mixed together on a single screen. In work on the screen and how it feels to use, the last two are looked at after the screen is built.</p>
+<p>Some parts of usability evaluation are also said to remain in human hands. In 2001, Ivory and Hearst surveyed a wide range of ways to automate usability evaluation. They see automated evaluation as a supplement to human evaluation that cannot take its place. They also write that subjective measures such as user satisfaction are difficult to predict by automated methods.</p>
+<p>The kind of work also makes a difference. In 1973, Rittel and Webber compared problems in urban and policy planning with the problems scientists and engineers had mainly dealt with.</p>
+<ul>
+<li><strong>Problems scientists and engineers had mainly dealt with:</strong> What needs to be done is clear, and it is possible to tell whether the problem has been solved.</li>
+<li><strong>Planning problems:</strong> Answers are judged as good or bad rather than right or wrong. Judgments also differ from person to person. There is no immediate test and no definitive test.</li>
+</ul>
+<p>This is a rough distinction between the two kinds of work. Human judgment still has a place in engineering. Some aspects of building a screen can also be decided by tests.</p>
+<details class="acc"><summary>Note — where the division into four comes from</summary>
+
+<p>The division into four is Claude's arrangement. The points that a person or a machine can make the judgment and that a decision may be impossible come from SWEBOK. In SWEBOK, however, an inability to decide means that the test result does not establish whether there is a match. It covers more than cases where time has to pass before the answer is known. Claude also supplied the registration screen example. Ivory and Hearst's survey dates from 2001 and does not include evaluation by today's AI.</p>
+</details>
+
+<h3 id="what-kinds-of-test-driven-development-are-there">What kinds of test-driven development are there?</h3>
+<p><a id="tdd-kinds"></a>Several ways of proceeding have names of their own within test-driven development or close to it. The ones found are listed here.</p>
+<p>A program works through several components calling one another. The first two approaches differ in whether the other components are real or stand-ins when one component is checked.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>What sets it apart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Kind">Classical school</td>
+<td data-label="What sets it apart">Check the component connected to real components wherever possible. Use stand-ins such as mocks only when the real components are difficult to work with</td>
+</tr>
+<tr>
+<td data-label="Kind">Mockist school</td>
+<td data-label="What sets it apart">Always replace other components that perform a conspicuous function, such as sending email, with mocks (a kind of stand-in) for the check</td>
+</tr>
+<tr>
+<td data-label="Kind">Acceptance test-driven development (ATDD)</td>
+<td data-label="What sets it apart">People in different roles, such as users, developers and testers, create tests based on acceptance criteria before building</td>
+</tr>
+<tr>
+<td data-label="Kind">Behavior-driven development (BDD)</td>
+<td data-label="What sets it apart">The desired behavior is written in everyday language that those involved can understand</td>
+</tr>
+<tr>
+<td data-label="Kind">Evaluation-driven development</td>
+<td data-label="What sets it apart">Evaluations that measure what an AI agent is expected to be able to do are created first. Programs, AI and people are used for scoring</td>
+</tr>
+<tr>
+<td data-label="Kind">Visual TDD</td>
+<td data-label="What sets it apart">Situations to check for a screen component are written down first. A person looks to see whether the appearance matches the design sample</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>In all six, what needs to be satisfied is decided before building. In some, a person checks whether there is a match. In evaluation-driven development, an expert may look at the result and score it (Claude compared the six).</p>
+<p>The article that evaluation-driven development comes from does not describe it as a kind of test-driven development. It is listed alongside test-driven development because creating the evaluation first is similar.</p>
+<p>The ISTQB syllabus says that tests in acceptance test-driven development may be run manually. Visual TDD is introduced as a way of proceeding when a design sample is available. Situations such as “when there are no posts in the comments section” are written down first. A person then looks to see whether the screen in that situation matches the sample.</p>
+<details class="acc"><summary>Note — where the table comes from</summary>
+
+<ul>
+<li>Classical and mockist schools: based on Fowler's explanation. He also writes that many mockists dislike these labels.</li>
+<li>Acceptance test-driven development: in SWEBOK, it is part of test-driven development in the broad sense. In the ISTQB syllabus, it is listed side by side with test-driven development, together with behavior-driven development.</li>
+<li>Behavior-driven development: Fowler writes that it grew out of the mockist school. North, who started it, saw many misunderstandings of test-driven development as coming from the word “test” and renamed it using “behavior.”</li>
+<li>Evaluation-driven development: the term appears in an article by Anthropic.</li>
+<li>Visual TDD: based on Coleman's introduction. The situations are drawn up together in advance. Whether to proceed one at a time is left open. This differs from Beck's 2023 steps.</li>
+</ul>
+</details>
+
+<h3 id="comparing-accounts-on-the-same-points">Comparing accounts on the same points</h3>
+<p><a id="tdd-compare"></a>A few accounts have been added to those covered so far, bringing the total to seventeen. They are lined up on the same points in the table below, which opens on request.</p>
+<ul>
+<li><strong>Where the kinds divide:</strong> The differences show up in what the result is compared with and when that is decided. The distinctions are covered in <a href="#tdd-axis">What distinguishes the kinds?</a></li>
+<li><strong>What guides design:</strong> Among the accounts found, none said that design was unnecessary. What differs is how much weight is given to tests and how much to people.</li>
+</ul>
+<details class="acc"><summary>Table — comparing seventeen accounts on the same points</summary>
+
+<p>Reading down the columns “What is it compared with to check for a match?” and “When is that decided?” shows where the kinds divide. The last column lists what each account says guides design. Design here means deciding how a program is used and how it is built internally.</p>
+<div class="tablefit cols-6 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Account</th>
+<th>What is it compared with to check for a match?</th>
+<th>When is that decided?</th>
+<th>Who or what tells the difference?</th>
+<th>What is checked?</th>
+<th>What guides design?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Account">Project Mercury (early 1960s)</td>
+<td data-label="What is it compared with to check for a match?">Tests written in advance</td>
+<td data-label="When is that decided?">Before each small addition</td>
+<td data-label="Who or what tells the difference?">Not stated</td>
+<td data-label="What is checked?">Software</td>
+<td data-label="What guides design?">Not stated</td>
+</tr>
+<tr>
+<td data-label="Account">Beck's broad description (2002)</td>
+<td data-label="What is it compared with to check for a match?">Not stated</td>
+<td data-label="When is that decided?">Not stated</td>
+<td data-label="Who or what tells the difference?">Not stated</td>
+<td data-label="What is checked?">Decisions made during programming</td>
+<td data-label="What guides design?">What guides design is not stated. Design can be done on paper first, followed by development guided by tests</td>
+</tr>
+<tr>
+<td data-label="Account">Beck's two rules (2002)</td>
+<td data-label="What is it compared with to check for a match?">Automated tests</td>
+<td data-label="When is that decided?">Before writing code</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">The program</td>
+<td data-label="What guides design?">The design grows incrementally as results come back from working code. The program is built from separate components to make testing easier</td>
+</tr>
+<tr>
+<td data-label="Account">Beck's five steps (2023)</td>
+<td data-label="What is it compared with to check for a match?">Results written into automated tests</td>
+<td data-label="When is that decided?">Before writing code</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">Program behavior</td>
+<td data-label="What guides design?">How the program is used is decided mainly when writing tests. Its internal structure is decided when tidying up</td>
+</tr>
+<tr>
+<td data-label="Account">Martin's three laws (2014)</td>
+<td data-label="What is it compared with to check for a match?">A failing unit test (a test of a component)</td>
+<td data-label="When is that decided?">Before writing code</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">Program components</td>
+<td data-label="What guides design?">Tests lead to a design in which components are kept separate. About once an hour, a person looks at the whole and decides where to draw the boundaries</td>
+</tr>
+<tr>
+<td data-label="Account">Shore's textbook (2nd edition)</td>
+<td data-label="What is it compared with to check for a match?">Tests and predictions of what will happen when the program runs</td>
+<td data-label="When is that decided?">Tests before writing code. Predictions before running the program</td>
+<td data-label="Who or what tells the difference?">A machine handles the tests. A person compares the results with the predictions</td>
+<td data-label="What is checked?">Program behavior</td>
+<td data-label="What guides design?">Writing tests leads to design from the user's point of view</td>
+</tr>
+<tr>
+<td data-label="Account">ISTQB syllabus (2024)</td>
+<td data-label="What is it compared with to check for a match?">Test cases</td>
+<td data-label="When is that decided?">Before writing code</td>
+<td data-label="Who or what tells the difference?">Not stated</td>
+<td data-label="What is checked?">The program</td>
+<td data-label="What guides design?">Test cases guide coding in place of extensive design</td>
+</tr>
+<tr>
+<td data-label="Account">Classical school</td>
+<td data-label="What is it compared with to check for a match?">Results written into tests</td>
+<td data-label="When is that decided?">Before writing code</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">A component. The other components are real wherever possible</td>
+<td data-label="What guides design?">Tests give less guidance than in the mockist school. A common way of proceeding is to decide what the components that deal with the subject matter need before designing the screen</td>
+</tr>
+<tr>
+<td data-label="Account">Mockist school</td>
+<td data-label="What is it compared with to check for a match?">The way calls are made, as written into tests</td>
+<td data-label="When is that decided?">Before writing code</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">A component. The other components are stand-ins</td>
+<td data-label="What guides design?">Even the interactions with other components are decided when writing tests</td>
+</tr>
+<tr>
+<td data-label="Account">Acceptance test-driven development</td>
+<td data-label="What is it compared with to check for a match?">Tests based on acceptance criteria</td>
+<td data-label="When is that decided?">Before building the feature</td>
+<td data-label="Who or what tells the difference?">A machine or a person</td>
+<td data-label="What is checked?">The functionality users need</td>
+<td data-label="What guides design?">What guides design is not stated. Tests are created from acceptance criteria as design proceeds</td>
+</tr>
+<tr>
+<td data-label="Account">Behavior-driven development</td>
+<td data-label="What is it compared with to check for a match?">Behavior written in everyday language</td>
+<td data-label="When is that decided?">Before building</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">Component behavior and the functionality users need</td>
+<td data-label="What guides design?">Behavior that does not fit the pattern for test names can suggest that it belongs in another component</td>
+</tr>
+<tr>
+<td data-label="Account">Evaluation-driven development</td>
+<td data-label="What is it compared with to check for a match?">Evaluations that measure what the agent is expected to be able to do</td>
+<td data-label="When is that decided?">Before the agent can do it</td>
+<td data-label="Who or what tells the difference?">A machine, AI or a person</td>
+<td data-label="What is checked?">How the AI performs</td>
+<td data-label="What guides design?">Not stated</td>
+</tr>
+<tr>
+<td data-label="Account">Visual TDD</td>
+<td data-label="What is it compared with to check for a match?">A design sample</td>
+<td data-label="When is that decided?">Before building</td>
+<td data-label="Who or what tells the difference?">The human eye</td>
+<td data-label="What is checked?">The screen's appearance</td>
+<td data-label="What guides design?">Not stated. A sample of the screen design is already available</td>
+</tr>
+<tr>
+<td data-label="Account">Test that captures current behavior</td>
+<td data-label="What is it compared with to check for a match?">Results returned by the current program</td>
+<td data-label="When is that decided?">Captured by running the program before fixing it</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">Current behavior</td>
+<td data-label="What guides design?">Not stated</td>
+</tr>
+<tr>
+<td data-label="Account">REPL-driven design</td>
+<td data-label="What is it compared with to check for a match?">Not stated. The program is run with production data and the output is examined</td>
+<td data-label="When is that decided?">No mention of writing anything in advance</td>
+<td data-label="Who or what tells the difference?">A person</td>
+<td data-label="What is checked?">The result of a function</td>
+<td data-label="What guides design?">An idea is tried out first to check whether it fits</td>
+</tr>
+<tr>
+<td data-label="Account">A/B testing (Kohavi and colleagues, 2009)</td>
+<td data-label="What is it compared with to check for a match?">The current and new versions are compared using the same measure</td>
+<td data-label="When is that decided?">What to measure is decided before the trial. Which is better is decided afterward</td>
+<td data-label="Who or what tells the difference?">Users' actions are counted and statistics are used to see whether there is a difference</td>
+<td data-label="What is checked?">Whether the new version is better than the current one</td>
+<td data-label="What guides design?">Program design is not discussed. Trial results are a major factor in deciding product plans</td>
+</tr>
+<tr>
+<td data-label="Account">Hansson's two articles (2014)</td>
+<td data-label="What is it compared with to check for a match?">Whether the design is clearer than before</td>
+<td data-label="When is that decided?">Not stated. Tests are added once the design is satisfactory</td>
+<td data-label="Who or what tells the difference?">A person can be understood to judge the design. A machine handles the tests added later</td>
+<td data-label="What is checked?">Program design and the behavior of the system as a whole</td>
+<td data-label="What guides design?">Decisions are made in pursuit of clarity. The design guides which parts to test more thoroughly</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>“Not stated” means that the information was not found in the text read.</p>
+<p>In the design column, many accounts describe designing incrementally while building in place of doing all the design in advance. Judging by which side is emphasized, ISTQB falls on the side of tests guiding design and Hansson on the side of people deciding.</p>
+<p>Some accounts describe both. Martin writes that tests lead to a design in which components are kept separate. He also writes that about once an hour a person pauses the work to decide where the boundaries lie in the whole. Beck writes that the program is built from separate components to make testing easier. He also writes that how the program is used is decided when writing tests. In Shore's account, writing tests leads people to design from the user's point of view. This division is Claude's reading.</p>
+<p>In his 2023 article, Beck lists talking about design as a single thing as the first misunderstanding. He distinguishes the design of how the program is used from the design of its internal structure. In the steps, what is decided when writing tests is mainly how the program is used. The internal structure is decided when tidying up.</p>
+<p>The following three accounts were added to the table.</p>
+<ul>
+<li><strong>Martin's three laws:</strong> The rules call for writing a failing test first and writing just enough code to pass it.</li>
+<li><strong>Shore's textbook:</strong> It says that when it is difficult to think ahead, a trial version is built to explore the possibilities and then rebuilt using test-driven development.</li>
+<li><strong>REPL-driven design:</strong> A REPL is a tool that gives a result as soon as a line is entered. The work proceeds by trying things out there. Martin compares this with test-driven development and writes that next time he will go back to test-driven development.</li>
+</ul>
+<p>Claude chose the points of comparison. The contents were taken from the text of each original source (see “Sources” below). The point about keeping components separate in Martin's design column comes from his 2020 article on REPL-driven design. The classical and mockist schools are described in Fowler's article.</p>
+</details>
+
+<h3 id="how-are-screens-images-and-videos-checked">How are screens, images and videos checked?</h3>
+<p><a id="tdd-visual"></a>It is difficult to put into words what would count as correct for the appearance of a screen, an image or a video. Of seven ways of checking, some had something to compare against in advance and others did not. If there is something to compare against, such as a previous photograph or the original video, the differences are examined. If there is nothing to compare against, a person looks and decides.</p>
+<details class="acc"><summary>Table — seven ways of checking and examples</summary>
+
+<p>The methods are divided into those for program screens and those for images and videos, then lined up on the same points. The accounts of image and video evaluation are outside test-driven development. They are included as examples of ways for people to check by looking. Storybook, Playwright and Jest are tools for checking screens and programs. ITU-T is an international organization that sets standards for telecommunications.</p>
+<div class="tablefit cols-5 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Way of checking</th>
+<th>What is it compared with to check for a match?</th>
+<th>When is that decided?</th>
+<th>Who or what tells the difference?</th>
+<th>What is checked?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Way of checking">Test-driven development for screens (Shubin 2015)</td>
+<td data-label="What is it compared with to check for a match?">Rules for the position and size of components written from a sketch</td>
+<td data-label="When is that decided?">Before building the screen</td>
+<td data-label="Who or what tells the difference?">A machine</td>
+<td data-label="What is checked?">Screen layout</td>
+</tr>
+<tr>
+<td data-label="Way of checking">Comparing screenshots (Storybook guide)</td>
+<td data-label="What is it compared with to check for a match?">A previously approved screenshot</td>
+<td data-label="When is that decided?">After a person first checks it visually against the design</td>
+<td data-label="Who or what tells the difference?">A machine finds differences. A person decides whether the change was intentional</td>
+<td data-label="What is checked?">The screen's appearance</td>
+</tr>
+<tr>
+<td data-label="Way of checking">Comparing with previous output (Playwright and Jest)</td>
+<td data-label="What is it compared with to check for a match?">A screenshot or output from the first run</td>
+<td data-label="When is that decided?">On the first run</td>
+<td data-label="Who or what tells the difference?">A machine finds differences. A person decides whether the change was intentional</td>
+<td data-label="What is checked?">The screen's appearance or the output</td>
+</tr>
+<tr>
+<td data-label="Way of checking">Looking at the screen's appearance (introduction to Koskela 2007)</td>
+<td data-label="What is it compared with to check for a match?">Not stated</td>
+<td data-label="When is that decided?">Not stated</td>
+<td data-label="Who or what tells the difference?">The human eye</td>
+<td data-label="What is checked?">How colors and shapes are rendered and how elements are arranged</td>
+</tr>
+<tr>
+<td data-label="Way of checking">Watching the original video first, then the video to be rated (ITU-T Recommendation P.910)</td>
+<td data-label="What is it compared with to check for a match?">The original video</td>
+<td data-label="When is that decided?">Available before evaluation</td>
+<td data-label="Who or what tells the difference?">A person</td>
+<td data-label="What is checked?">How much worse it looks than the original</td>
+</tr>
+<tr>
+<td data-label="Way of checking">Watching videos one at a time and scoring them (ITU-T Recommendation P.910)</td>
+<td data-label="What is it compared with to check for a match?">Nothing is shown for comparison</td>
+<td data-label="When is that decided?">When watched</td>
+<td data-label="Who or what tells the difference?">A person</td>
+<td data-label="What is checked?">Video quality on a five-point scale from “excellent” to “bad”</td>
+</tr>
+<tr>
+<td data-label="Way of checking">Choosing the better of two videos (evaluation of AI-generated videos, Zhang and colleagues 2024)</td>
+<td data-label="What is it compared with to check for a match?">The other video. What to look at is decided in advance</td>
+<td data-label="When is that decided?">When watched</td>
+<td data-label="Who or what tells the difference?">A person</td>
+<td data-label="What is checked?">Image quality, naturalness of movement, whether the video matches the prompt, preference and other points</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>There are examples of treating the appearance of a screen separately. The introduction to Koskela's textbook says that the inner workings are built with ordinary test-driven development and that rendering and layout are usually best checked by eye. If tests specify even the fine details of positioning on a screen, a slight change in appearance can break many tests. The introduction also gives examples of checking the overall layout or a small, clearly defined piece of rendering with tests.</p>
+<p>Comparing with a previous screenshot or output shows whether something has changed. Whether the first screen was good has to be checked separately. Jest's explanation says that this method does not guide how the program is built.</p>
+<p>When people watch videos, there are ways to avoid relying on one person's answer. For viewing in a room with standardized conditions, P.910 calls for scores from at least 24 people per video. In the evaluation of AI-generated videos, five people watched each pair. On all six points examined, the answers of those who had read the guide and examples beforehand agreed more closely than those of people who had yet to read them.</p>
+<p>The arrangement of the table is Claude's. For Koskela's textbook, the publisher's introduction to Chapter 8 and the questions it provides were read. The chapter itself could not be read. Zhang and colleagues' paper was read partway through the section reporting the evaluation results.</p>
+</details>
+
+<h3 id="what-distinguishes-the-kinds">What distinguishes the kinds?</h3>
+<p><a id="tdd-axis"></a>This page divides the kinds into three according to <strong>where the answer to what would count as correct is to be found before building</strong>. This view combines two points from the two tables folded away above, what the result is compared with and when that is decided. This made it possible to place most accounts in one group.</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Where the answer is</th>
+<th>Way of proceeding</th>
+<th>Accounts that fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Where the answer is">Written down</td>
+<td data-label="Way of proceeding">The desired result is written down before building or provided as a sample</td>
+<td data-label="Accounts that fit">Project Mercury, Beck's two rules, Beck's five steps, Martin's three laws, Shore's textbook, the ISTQB syllabus, classical school, mockist school, acceptance test-driven development, behavior-driven development, evaluation-driven development, Visual TDD, test-driven development for screens</td>
+</tr>
+<tr>
+<td data-label="Where the answer is">In something that already exists</td>
+<td data-label="Way of proceeding">A copy of the previous or original item is kept for comparison</td>
+<td data-label="Accounts that fit"><a href="#tdd-characterization">Test that captures current behavior</a>, comparing screenshots, comparing with previous output, watching the original video first, then the video to be rated</td>
+</tr>
+<tr>
+<td data-label="Where the answer is">Nowhere yet</td>
+<td data-label="Way of proceeding">It becomes clear when something is built and looked at</td>
+<td data-label="Accounts that fit">REPL-driven design, Hansson's view of design, looking at the screen's appearance, watching videos one at a time and scoring them, choosing the better of two videos</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The third group includes both cases where the answer does not yet exist and cases where the account says nothing about writing the answer in advance. REPL-driven design is the latter.</p>
+<p>A/B testing does not fit into a single group. How much the proportion has to rise for the new version to be adopted can be written down in advance. If the aim is to check that nothing has changed after rebuilding, the answer for comparison is in the current version. What kind of screen will raise the proportion remains unknown until users try it. A/B testing spans all three groups depending on what is being checked.</p>
+<p>Hansson's account takes the side that rejects test-driven development. It is included in this group because he judges the quality of the design by whether it has become clearer than before. Claude reads this as a person making the judgment. The tests added later do not fall into this group.</p>
+<p>One account fits nowhere. Beck's broad description leaves open where the answer is.</p>
+<p>In the material read, apart from Beck's broad description, every account that called itself test-driven development fell into the “Written down” group. Martin compares REPL-driven design, where the answer is left unwritten in advance, with test-driven development as a separate way of proceeding. Shore places building a trial version to explore the possibilities before test-driven development. Feathers's article also leaves the name test-driven development out of its description of tests that capture current behavior. The introduction to Koskela's textbook likewise distinguishes checking the screen's appearance by eye from the parts built using test-driven development.</p>
+<p>One account comes close. Coleman writes that when only what goes on the screen is written down in advance and the result is checked by eye, the screen tends to be built naturally in the style of test-driven development. The method he names Visual TDD is the one that provides a sample in advance.</p>
+<p>Even in the third group, what to look at can be decided in advance. When people are asked to choose the better video, they are told beforehand what to look at, such as image quality and naturalness of movement. What is missing in advance is the answer to which one is right.</p>
+<p>The three can also be mixed within a single account or piece of work. Even in an evaluation comparing two videos, the prompt is already there for the question of whether the video matches it. When in doubt, take out one thing to check at a time and look at where the answer is.</p>
+<p>For example, suppose an old summary table is being rebuilt. “The total must match the invoice” can be written down before building. To check whether the same numbers come out as in the previous table, the numbers are copied from that table for comparison. Whether the new table is easy to read remains unknown until it is built.</p>
+<p>The answer can also move during the work. If the reason that could only be expressed as “hard to read” comes to be put into words as “must fit on one screen,” it can be written down in advance next time.</p>
+<p>The other points did not divide the accounts up well. Dividing them by whether a machine or a person tells the difference puts acceptance test-driven development and evaluation-driven development in both groups. Dividing them by whether a test is put in place before changing the code puts tests that state the desired result and tests that capture current behavior in the same group.</p>
+<details class="acc"><summary>Note — where this axis comes from</summary>
+
+<p>Claude drew the axis and the division into three from the comparison tables. The fourfold division in the paper by Barr and colleagues discussed above also provided a clue. In the method of comparing screenshots, a person checks just the first screenshot against the design. Here the method was grouped by how comparisons are made afterward. Watching the original video first, then the video to be rated, was placed in the second group because there is an original to compare against. It also spans the third group because a person scores how much worse the video has become.</p>
+</details>
+
+<p>What each is called on this site is covered in <a href="project-tdd-en.html#ptd-scope">Which ones fit?</a>.</p>
+<h3 id="what-makes-the-difference">What makes the difference?</h3>
+<p><a id="tdd-evidence"></a>In a 2018 review of research, Karac and Turhan write that working on small, clearly defined tasks at short, regular intervals has a more favorable effect on quality and productivity than the order in which tests are written. Among the studies they cite are one involving 39 practitioners and their own experiment comparing different ways of describing the task.</p>
+<p>A table in the same article lists six reviews of earlier research. Five report an improvement in quality. The remaining one reports an improvement or no change. On productivity, four find the result inconclusive and two point toward a decline. Karac and Turhan conclude that, at least compared with other iterative ways of proceeding, there is no solid evidence that test-driven development is always better.</p>
+<p>They also cite research showing that the steps were often left unfollowed. Of the projects that said they used test-driven development, 12% followed the steps. In another study that recorded the work as it happened, even when tests were written first, the shape of the program to be built had been considered before the tests were written.</p>
+<h3 id="what-cannot-be-said-even-if-every-test-passes">What cannot be said even if every test passes</h3>
+<p><a id="tdd-limits"></a>Even if all the tests pass, it cannot be said that there are no errors. SWEBOK cites Dijkstra's observation that testing can establish the presence of errors but cannot establish their absence. The ISTQB syllabus also says that testing everything is impossible except in very simple cases.</p>
+<p>Sometimes the same fault cannot be reproduced. Beck writes that subtle faults arising when several processes run at once cannot reliably be reproduced by running the program. He also relies on human judgment for security.</p>
+<p>Some situations are hard to think of. The people who build Amazon's cloud reported an error that could lead to data loss when failures and recoveries coincided with other operations in a particular order. It had slipped through design reviews, code reviews and tests. It was found when the design was expressed mathematically and checked with a tool.</p>
+<p>How to handle what cannot be checked is covered in <a href="project-tdd-en.html#ptd-testable">How to handle what cannot be checked</a>.</p>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-five"></a>The time from putting a single test in place until it passes and work moves on to the next one might be read as the process of the “<a href="https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html">Five Stages of Creation</a>” (field, wave, edge, vortex, bundle). Here the stages are applied to adding addition to a calculator. Claude made this comparison.</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Five stages</th>
+<th>In test-driven development</th>
+<th>On the calculator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Five stages">Field</td>
+<td data-label="In test-driven development">What works now. All the earlier tests pass</td>
+<td data-label="On the calculator">A number appears on the screen when it is entered</td>
+</tr>
+<tr>
+<td data-label="Five stages">Wave</td>
+<td data-label="In test-driven development">One more thing comes to be wanted that is not there yet</td>
+<td data-label="On the calculator">It would be nice to be able to add numbers too</td>
+</tr>
+<tr>
+<td data-label="Five stages">Edge</td>
+<td data-label="In test-driven development">The result decided on in advance and the actual result come up against each other and differ</td>
+<td data-label="On the calculator">5 is supposed to appear, but it doesn't</td>
+</tr>
+<tr>
+<td data-label="Five stages">Vortex</td>
+<td data-label="In test-driven development">Something that matches the result decided on begins to work as a whole</td>
+<td data-label="On the calculator">Entering 2 and 3 gives 5</td>
+</tr>
+<tr>
+<td data-label="Five stages">Bundle</td>
+<td data-label="In test-driven development">The earlier tests and the new test all pass. This becomes the next field</td>
+<td data-label="On the calculator">Numbers appear and addition works too. Subtraction can come next</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>In this view, putting the test in place first amounts to making the discrepancy visible before building anything. When work gets stuck, this might offer a clue to where things stand.</p>
+<ul>
+<li><strong>When no discrepancy is visible:</strong> What would count as correct may not have been decided yet.</li>
+<li><strong>When the discrepancy persists and nothing moves forward:</strong> What was decided on all at once may be too big.</li>
+<li><strong>When a test that passed before fails again:</strong> The new part conflicts with something that was already there. This can be read as being at the edge again.</li>
+</ul>
+<p>The stages can look as though they follow one another in order or happen at the same time. Sometimes the test passes from the start and no discrepancy appears. Sometimes the discrepancy remains unresolved and work stops.</p>
+</div></details><details class="sec" id="where-does-this-connect-with-project-design" open><summary><h2 class="sec-h2">Where does this connect with project design?</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-site"></a>For things like a project's diagrams or wording, where the expected result cannot be written down in advance, a way of making them while checking one thing at a time is covered in <a href="project-tdd-en.html">Connecting Test-Driven Development to “Naive Test-Driven Development”</a>.</p>
+<p>This site also uses “test code” as the name of a type of page that describes checks to make before or during use (“<a href="knowledge-type-en.html">What Is a Knowledge Type?</a>”). This is different from the tests on this page.</p>
+</div></details><details class="sec" id="how-might-it-be-received-depending-on-the-stage-of-development" open><summary><h2 class="sec-h2">How might it be received, depending on the stage of development?</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-stages"></a>When someone recommends writing a test before building something, what the recommendation is taken to mean may differ depending on the person's stage of development.</p>
+<p>What follows is a conjecture made on this page. Each row pairs it with the description it draws on by the developmental researcher Cook-Greuter. The full set of features for each stage is in “<a href="stage-descriptions-en.html#stage-features" data-peek-remote>Features of the stages</a>”.</p>
+<div id="tdd-stages-table" data-peek-title="How &quot;test-driven development&quot; is received">
+
+<div class="tablefit ks-stack cases even">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>How “test-driven development” may be received, with examples (inference)</th>
+<th>Source statements used as the basis (Cook-Greuter)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote>Self-protective</a></td>
+<td data-label="How “test-driven development” may be received, with examples (inference)">Each time a failure mark appears, it may sound as if there is more material for being blamed. It is likely to be used when not writing a test would lead to trouble.<br>Example: Clears a screen that says “mismatch” before anyone sees it</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">Rules mostly followed for immediate advantage or to avoid punishment</a> (p.25)<br><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">The more one is known, the more one is taken advantage of</a> (p.26)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote>Conformist</a></td>
+<td data-label="How “test-driven development” may be received, with examples (inference)">It may be received as a rule to “write the test first.” Writing by the same steps as everyone else, more than what is being checked, is likely to bring reassurance.<br>Example: Asks first, “How many should I write?”</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">Following the rules without questioning them</a> (p.32)<br><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">Clear instructions preferred</a> (p.34)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote>Expert</a></td>
+<td data-label="How “test-driven development” may be received, with examples (inference)">It may be received as the one correct procedure and become a skill to polish. Correcting anything done in a different order as not being test-driven development is also likely.<br>Example: Tells someone who wrote tests afterward, “That is not test-driven development”</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">One right way</a> (pp.37–38)<br><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">Refining procedures, raising efficiency</a> (p.38)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote>Achiever</a></td>
+<td data-label="How “test-driven development” may be received, with examples (inference)">It may be received as a tool for reducing rework and reaching the goal sooner. The person is likely to check its effect in numbers and stop if it is not worth it.<br>Example: Tries it for a month and looks at whether the number of bugs has gone down</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">Rewarded by good results</a> (p.45)<br><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">Control through knowledge, measurement and prediction</a> (p.50)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote>Pluralist</a></td>
+<td data-label="How “test-driven development” may be received, with examples (inference)">The person may wonder who decided what counts as “correct.” They may also feel that deciding the answer first leaves out other ways of seeing.<br>Example: Before writing tests, talks over “Correct for whom?”</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">All views seem equally valid</a> (p.53)<br><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">Working out what to treat as the problem</a> (p.56)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote>Strategist</a></td>
+<td data-label="How “test-driven development” may be received, with examples (inference)">It may be received as a way of working to be chosen case by case, separating what can be decided by tests from what is left to human judgment.<br>Example: Writes tests first for the calculations and has a person look and decide on the appearance of the screen</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">Weighing several views and bringing them together</a> (p.66)<br><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">The limits of what can be controlled</a> (p.64)</td>
+</tr>
+<tr>
+<td data-label="Stage"><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote>Construct-aware / Ego-aware</a></td>
+<td data-label="How “test-driven development” may be received, with examples (inference)">Drawing the line between match and mismatch in advance may itself look like a frame made by people. While knowing that it is useful, the person is likely to question that line as well.<br>Example: After everything passes, brings up, “Was this the right way to pose the question?”</td>
+<td data-label="Source statements used as the basis (Cook-Greuter)"><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">Time and the ego, too, are constructs</a> (p.73)<br><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">A not-knowing that reaches everywhere</a> (p.76)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>More — about the table of How “test-driven development” is received</summary>
+
+<p>The basis column shows the headings given to the statements and the pages of the original source. Pressing one opens, in a small window, a short summary of that stage and the list of its headings. The examples were made up by Claude to help picture the scene, and they too are inference.</p>
+<p>The basis column takes statements about rules and correctness, control, feelings and looking ahead from the explanation of each stage in Cook-Greuter (2013), and sets them out with numbers and headings. The headings were added by Claude. The original source does not describe how the term test-driven development is received. The author notes that the descriptions of the Construct-aware stage are more provisional than those up to the Strategist, because few people fit them and they rely on a sentence completion test (p.74). The examples are made up. The inference column is Claude's inference, applying the basis in the same row to the term “test-driven development.” Within a single stage too, there can be many ways of receiving it.</p>
+<p>The order of the stages is not a ranking of better and worse (“<a href="developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either.</p>
+</details>
+
+</div>
+
+<p>Even if a team agrees to “write the test first”, its members may talk past each other if some hear this as a rule to follow and others hear it as one way of proceeding among several they can choose from.</p>
+</div></details><details class="sec" id="how-to-do-it" open><summary><h2 class="sec-h2">How to do it</h2></summary><div class="secbody">
+
+
+<p><a id="tdd-howto"></a>What is done in test-driven development can be divided into four parts.</p>
+<ul>
+<li><strong>Put the test in place first:</strong> Before building anything, write down what would count as correct.</li>
+<li><strong>Build it to match the test:</strong> Compare the expected result with the actual result. If they differ, build it so they match.</li>
+<li><strong>Tidy up:</strong> Revise the way the code is written without changing how it works. This is optional.</li>
+<li><strong>Decide what comes next:</strong> Look at the result that comes back and choose the next test.</li>
+</ul>
+<p>The external pages listed at the end of this chapter describe in detail how to proceed with each part.</p>
+<p>Here is one way to do it, with steps for making something in conversation with an LLM. This is used for things like wording or diagrams, where what would count as correct cannot be written down in advance.</p>
+<p>A person looks at the result and decides whether it fits. Under the definition in “<a href="#tdd-test">What is a test?</a>” on this page, a person's judgment when the answer cannot be written down in advance falls outside the scope of a test. This site counts that judgment as a test too and calls the approach “<a href="project-tdd-en.html#ptd-scope">naive test-driven development</a> (test-driven development in which a person's judgment is the test)”. Claude proposed the wording of the steps.</p>
+<details class="ps-sub" id="howto-llm" data-peek><summary>Make it with an LLM, looking and checking</summary><ol><li>Before asking, decide who judges and what they look at. Write it in one sentence, such as “Can a first-time reader choose the place they need?”</li><li>Have the LLM make just one small thing. For example, just one heading.</li><li>The person decided on looks at it and gives back one of “It sits right,” “It does not sit right” or “I don't know yet.” If they can say why, they add a word about it.</li><li>Keep the question and the answer given in a file that the LLM will read next. Until it sits right, have the same thing revised with that as a clue. Once it sits right, ask for the next one. It ends when there is nothing left to ask for.</li></ol><p><strong>What stays in hand</strong><br>The record of questions and answers, and what to ask for next.</p></details>
+
+<p>Choose from the external pages according to what you want to know.</p>
+<ul>
+<li><strong>To read the basic steps in Japanese:</strong> Takuto Wada, “<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a> [Translation: The Definition of Test-Driven Development]”. This gives a translation of Kent Beck's five steps and the translator's commentary.</li>
+<li><strong>To read about the way of proceeding in a textbook:</strong> Shore and Warden, “<a href="https://www.jamesshore.com/v2/books/aoad2/test-driven_development">Test-Driven Development</a>” (in English). This is one section of the book, made publicly available by the authors. It gives five steps and an example.</li>
+<li><strong>To add tests to a program that already works:</strong> Feathers, “<a href="https://michaelfeathers.silvrback.com/characterization-testing">Characterization Testing</a>” (in English). This explains how to write tests that capture current behavior.</li>
+<li><strong>To write tests in terms of scenarios:</strong> North, “<a href="https://dannorth.net/blog/introducing-bdd/">Introducing BDD</a>” (in English). This explains why “test” was renamed “behavior” and how to write scenarios.</li>
+<li><strong>To check how a screen looks:</strong> Coleman, “<a href="https://www.chromatic.com/blog/visual-test-driven-development/">Visual Test Driven Development</a>” (in English). The approach is to write out the scenarios first and then check by eye whether the screen matches the reference design.</li>
+<li><strong>To check how well an AI agent performs:</strong> Anthropic, “<a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a>” (in English). This covers the steps for creating evaluations and three kinds of grading.</li>
+</ul>
+</div></details><details class="sec" id="held-questions"><summary><h2 class="sec-h2">Held questions</h2></summary><div class="secbody">
+<ul>
+<li>Is there an account that calls a person's judgment a test when the expected result cannot be put into words before making something?</li>
+<li>In “one thing at a time”, how big can that one thing be and still have the work count as test-driven development?</li>
+</ul>
+</div></details><details class="sec" id="how-this-page-was-made" open><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+
+
+<p>Claude is responsible for the text of this page. The sources were checked by reading the relevant passages in the publicly available texts. Claude drafted the wording of the two provisional definitions.</p>
+</div></details><details class="sec" id="sources" open><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+
+
+<ul>
+<li>Beck, K. (2002). <em>Test-Driven Development: By Example</em>. Addison-Wesley (published November 2002. The copyright notice gives 2003). Preface (<a href="https://ptgmedia.pearsoncmg.com/images/9780321146533/samplepages/0321146530.pdf">publisher's sample PDF</a>). Passages cited: p.ix (the two rules, feedback between decisions), p.xi (fear, the analogy of the ratchet), p.xii (the gap and the techniques, a week of design on paper, bugs that cannot be reproduced, security and human judgment)</li>
+<li>Beck, K. “<a href="https://newsletter.kentbeck.com/p/canon-tdd">Canon TDD</a>” (2023-12-11). Passages cited: opening (that it is fine to proceed differently, what the criticism is directed at), the steps (including the mistake of copying the value returned), the section on the history</li>
+<li>和田卓人 “<a href="https://t-wada.hatenablog.jp/entry/canon-tdd-by-kent-beck">【翻訳】テスト駆動開発の定義</a> [Translation: The Definition of Test-Driven Development]” (2024-03-08). Passages cited: the translator's commentary (the dilution of the meaning, the three things that are necessary but insufficient, the error in naming)</li>
+<li>ISTQB (2024). <em>Certified Tester Foundation Level Syllabus</em> v4.0.1 (<a href="https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf">PDF</a>). Passages cited: section 1.3 (not everything can be tested), section 2.1.3 (development in which tests are written first, acceptance test-driven development, behavior-driven development. Tests remain in place and support later changes), section 4.5.3 (people in different roles decide in advance, tests may be run manually)</li>
+<li>IEEE Computer Society. <em>Guide to the Software Engineering Body of Knowledge</em> v4.0a (2026) (<a href="https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf">PDF</a>). Passages cited: the explanation of acceptance test-driven development in chapter 1, chapter 4, section 4.16 (test-first), the introduction to chapter 5 (definition of testing), 1.2.7 (test oracle), 1.2.8 (what testing cannot show), 2.1.4 (acceptance testing), 2.2.5 and 6.1.2 (tests in test-driven development)</li>
+<li>Usenet posts (archived in Google Groups). Early examples of the name: <a href="https://groups.google.com/g/comp.software.extreme-programming/c/EU7FSxqmnGw/m/IrTqQ5kr6CEJ">test driven programming</a> (2000-08-14), <a href="https://groups.google.com/g/comp.software.extreme-programming/c/3a14vRk5vsk/m/WMHlyt49PA8J">test driven design</a> (2000-08-23), <a href="https://groups.google.com/g/comp.object/c/qbPzdu7Qt18/m/kUBFfOC_2Z0J">Peter van Rooijen</a> (2001-10-18), <a href="https://groups.google.com/g/comp.lang.java.programmer/c/dyE3gKO2pVk/m/o6OjCP0n5VQJ">Dave Astels</a> (2001-10-23). Dates are as displayed in Japan time</li>
+<li>Yahoo! Groups “<a href="http://web.archive.org/web/20020604034649/http://groups.yahoo.com/group/testdrivendevelopment/">testdrivendevelopment</a>” (archived copy from June 2002). Passage cited: date of creation (2002-02-07)</li>
+<li>Larman, C., &amp; Basili, V. R. (2003). <a href="https://doi.org/10.1109/MC.2003.1204375">Iterative and Incremental Development: A Brief History</a>. <em>Computer</em>, 36(6), 47–56. Passage cited: the section on the period before 1970</li>
+<li>Barr, E. T., Harman, M., McMinn, P., Shahbaz, M., &amp; Yoo, S. (2015). <a href="https://doi.org/10.1109/TSE.2014.2372785">The Oracle Problem in Software Testing: A Survey</a>. <em>IEEE Transactions on Software Engineering</em>, 41(5), 507–525 (<a href="https://earlbarr.com/publications/testoracles.pdf">authors' publicly available version</a>). Passages cited: sections 1 and 3.1 (the four categories of research), the beginning of section 6 (criteria that apply to most programs), the beginning of section 5 (how derived criteria can shift), section 5.3 (regression testing)</li>
+<li>Feathers, M. “<a href="https://michaelfeathers.silvrback.com/characterization-testing">Characterization Testing</a>” (2016-08-08). Passages cited: how to write tests that capture current behavior, why this can seem like cheating and what makes it worthwhile</li>
+<li>Martin, R. C. “<a href="https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html">The Cycles of TDD</a>” (2014-12-17). Passage cited: the three laws</li>
+<li>Martin, R. C. “<a href="https://blog.cleancoder.com/uncle-bob/2020/05/27/ReplDrivenDesign.html">REPL Driven Design</a>” (2020-05-27). Passages cited: the way of proceeding by trying things out with production data, the comparison with test-driven development</li>
+<li>Shore, J., &amp; Warden, S. “<a href="https://www.jamesshore.com/v2/books/aoad2/test-driven_development">Test-Driven Development</a>” in <em>The Art of Agile Development</em> (2nd edition) (authors' publicly available version). Passages cited: the section on how to proceed, comparing the result with the prediction, building something to explore the possibilities and then rebuilding it</li>
+<li>Hansson, D. H. “<a href="https://dhh.dk/2014/tdd-is-dead-long-live-testing.html">TDD is dead. Long live testing.</a>” (2014-04-23). Passages cited: why he rejects writing tests first, the tests he keeps</li>
+<li>Hansson, D. H. “<a href="https://dhh.dk/2014/test-induced-design-damage.html">Test-induced design damage</a>” (2014-04-29). Passages cited: judging design by its clarity, whether design or tests provide the guidance, when to add tests</li>
+<li>Shubin, I. “<a href="https://www.smashingmagazine.com/2015/04/visual-test-driven-development-responsive-interface-design/">Visual Test-Driven Development For Responsive Interface Design</a>” (2015-04-07). Passage cited: the section on drawing a sketch and writing tests</li>
+<li>Storybook “<a href="https://storybook.js.org/tutorials/ui-testing-handbook/react/en/visual-testing/">Visual testing in Storybook</a>” (UI Testing Handbook). Passages cited: checking by eye, comparing screenshots</li>
+<li>Playwright “<a href="https://playwright.dev/docs/test-snapshots">Visual comparisons</a>”. Passage cited: how the first screenshot is made</li>
+<li>Jest “<a href="https://jestjs.io/docs/snapshot-testing">Snapshot Testing</a>”. Passages cited: how the first snapshot is made, the question and answer about the relationship to test-driven development</li>
+<li>Koskela, L. (2007). <em>Test Driven: Practical TDD and Acceptance TDD for Java Developers</em>. Manning. Chapter 8 (<a href="https://www.manning.com/preview/test-driven/chapter-8">publisher's introduction</a>). Passages cited: the introduction to the chapter and the set of questions</li>
+<li>ITU-T (2023). <a href="https://www.itu.int/rec/T-REC-P.910-202310-S">Recommendation P.910</a>: <em>Subjective video quality assessment methods for multimedia applications</em> (October 2023 edition. A newer edition is now available). Passages cited: 8.1 (the method of viewing videos one at a time), the section on the method of comparing with the original video, 10.1 (number of participants)</li>
+<li>Zhang, T., et al. (2024). <a href="https://arxiv.org/abs/2406.08845">Rethinking Human Evaluation Protocol for Text-to-Video Models</a>. arXiv:2406.08845v4. Passages cited: section 1, sections 4.1–4.3 (aspects considered, how selections are made, number of participants, agreement among answers)</li>
+<li>Rittel, H. W. J., &amp; Webber, M. M. (1973). <a href="https://doi.org/10.1007/BF01405730">Dilemmas in a General Theory of Planning</a>. <em>Policy Sciences</em>, 4, 155–169. Passages cited: the comparison of the two kinds of problems, the third and fourth properties of planning problems</li>
+<li>Ivory, M. Y., &amp; Hearst, M. A. (2001). <a href="https://webtango.berkeley.edu/papers/ue-survey/p470-ivory.pdf">The State of the Art in Automating Usability Evaluation of User Interfaces</a>. <em>ACM Computing Surveys</em>, 33(4), 470–516. Passages cited: section 1 and the discussion near the end of what automated evaluation cannot capture</li>
+<li>Fowler, M. “<a href="https://martinfowler.com/bliki/ExploratoryTesting.html">Exploratory Testing</a>” (2019-11-18). Passage cited: the explanation of exploratory testing</li>
+<li>Fowler, M. “<a href="https://martinfowler.com/articles/mocksArentStubs.html">Mocks Aren't Stubs</a>” (2007-01-02). Passage cited: the section “Classical and Mockist Testing” (the two schools, behavior-driven development)</li>
+<li>North, D. “<a href="https://dannorth.net/blog/introducing-bdd/">Introducing BDD</a>” (2006). Passages cited: why “test” was renamed “behavior”, how to write scenarios</li>
+<li>Anthropic “<a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents">Demystifying evals for AI agents</a>” (2026-01-09). Passages cited: the recommendation to use evaluation-driven development, the three kinds of grading</li>
+<li>Coleman, T. “<a href="https://www.chromatic.com/blog/visual-test-driven-development/">Visual Test Driven Development</a>” (2017-05-04). Passages cited: the sections “Visual Testing” and “Visual TDD”</li>
+<li>Karac, I., &amp; Turhan, B. (2018). <a href="https://doi.org/10.1109/MS.2018.2801554">What Do We (Really) Know about Test-Driven Development?</a> <em>IEEE Software</em>, 35(4), 81–85. Passages cited: p.82 (table summarizing the research), p.83 (comparison of intervals and order, the study of 39 people, the authors' own experiment, 12%), p.84 (thinking about the shape of the program in advance, the lack of firm evidence)</li>
+<li>Kohavi, R., Longbotham, R., Sommerfield, D., &amp; Henne, R. M. (2009). <a href="https://doi.org/10.1007/s10618-008-0114-1">Controlled Experiments on the Web: Survey and Practical Guide</a>. <em>Data Mining and Knowledge Discovery</em>, 18, 140–181. Passages cited: section 1 (dividing participants into two groups for comparison), 3.1 (choosing a measure), 3.5.3 (using a test to check that nothing changes after rebuilding), 3.6 (the reason remains unknown, the duration of the test), 6.3 (agreeing on a measure in advance, when no difference appears, when a difference appears but the change is rejected, using results in planning)</li>
+<li>Cook-Greuter, S. R. (2013). <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making</a> (prepublication version made publicly available by the author). Passages cited: those for which page numbers are given in the table of stages</li>
+<li>Newcombe, C., Rath, T., Zhang, F., Munteanu, B., Brooker, M., &amp; Deardeuff, M. (2014). Use of Formal Methods at Amazon Web Services. Amazon.com document (<a href="https://6826.csail.mit.edu/2019/papers/formal-methods-amazon.pdf">PDF</a>). Passages cited: the section “First Big Success at Amazon” (the error that slipped through), the section on writing the design in mathematical form</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="method-design-en.html">Designing How a Project Proceeds</a> ・
+                <a href="test-driven-development.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

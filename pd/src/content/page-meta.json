@@ -387,6 +387,9 @@
   "reader/emotion-en.html": [
    "class"
   ],
+  "reader/emotion-history-en.html": [
+   "class"
+  ],
   "reader/emotion-history.html": [
    "class"
   ],
@@ -1250,6 +1253,9 @@
   ],
   "reader/talent-management.html": [
    "results"
+  ],
+  "reader/test-driven-development-en.html": [
+   "class"
   ],
   "reader/test-driven-development.html": [
    "class"

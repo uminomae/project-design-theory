@@ -19,7 +19,7 @@ date: 2027-01-01
 
 <!--OPEN-->
 
-- For the meaning of the term and the types of test-driven development, see [What Is Test-Driven Development?](test-driven-development.html) (in Japanese) (under construction). The page explains where the term came from, what a test involves in this context, and the three types of test-driven development.
+- For the meaning of the term and the types of test-driven development, see [What Is Test-Driven Development?](test-driven-development-en.html) (under construction). The page explains where the term came from, what a test involves in this context, and the three types of test-driven development.
 
 ## Connect the term to the language of this site
 
@@ -37,7 +37,7 @@ date: 2027-01-01
 
 - To check something while having an LLM make it: the steps are in a chapter of “What Is Test-Driven Development?”.
 
-<div class="reader-branch"><b>What Is Test-Driven Development? (in Japanese)</b><a href="test-driven-development.html#tdd-howto">How to do it</a><span>The steps for making something through dialogue with an LLM</span></div>
+<div class="reader-branch"><b>What Is Test-Driven Development?</b><a href="test-driven-development-en.html#tdd-howto">How to do it</a><span>The steps for making something through dialogue with an LLM</span></div>
 
 ## Pages that use the “way of proceeding or method”
 

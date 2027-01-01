@@ -128,8 +128,8 @@ When readers judge, they are asked to try it out and report where they got lost.
 <a class="reader-linkcard glow-link" href="project-pattern-facade-en.html#ppf-tdd">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">A Design Pattern for Projects: Facade: Go on while checking one thing at a time</span><span class="reader-linkcard__sub">This is used when finding the words for the entrance by checking them one at a time. It is not something that must always be used.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html#ppf-tdd</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="test-driven-development.html#tdd-howto">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Test-Driven Development?: How to do it (in Japanese)</span><span class="reader-linkcard__sub">These are the steps for having an LLM make something and a person look at it and check it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/test-driven-development.html#tdd-howto</span></span>
+<a class="reader-linkcard glow-link" href="test-driven-development-en.html#tdd-howto">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Test-Driven Development?: How to do it</span><span class="reader-linkcard__sub">These are the steps for having an LLM make something and a person look at it and check it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/test-driven-development-en.html#tdd-howto</span></span>
 </a>
 </div>
 

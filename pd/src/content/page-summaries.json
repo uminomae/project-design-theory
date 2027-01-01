@@ -2576,7 +2576,26 @@
     {
      "text": "デカルト以外の哲学者や東洋思想の見方は、ここでは取り上げていません。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Emotion? How Emotion Has Been Described",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "How has emotion been described in psychology and neuroscience over the years? What has been placed at the center of how emotion arises?"
+     },
+     {
+      "label": "Current answer",
+      "text": "After Descartes's work on the passions and Darwin's research on facial expressions, James and Lange took emotion to be the feeling of bodily changes. Cannon reexamined this view from the standpoint of physiology. Schachter and Singer brought bodily arousal and interpretation together. Later came appraisal theories, which hold that emotion arises from the appraisal of events, the view that there are innate basic emotions, Barrett's view that the brain constructs emotions, and Seth's view that emotion is inferred from signals inside the body. The different views have used the same word, “emotion,” to refer to slightly different things: states of the body and brain, feelings as experienced, and concepts expressed in words. In recent years, there have been calls to distinguish these in writing. In Japanese, Mutō and Shirai coined the terms A kanjō, E kanjō and F kanjō (kanjō is the Japanese word usually used for emotion)."
+     },
+     {
+      "text": "The page covers 15 views, mainly from psychology and neuroscience, including those of Descartes and Darwin. The original sources checked and the passages consulted appear at the end of each chapter."
+     },
+     {
+      "text": "The views of philosophers other than Descartes and those of Eastern thought are outside the scope of this page."
+     }
+    ]
+   }
   },
   "reader/emotion.html": {
    "title": "感情とは",
@@ -6463,7 +6482,7 @@
     "overview": [
      {
       "label": "Question",
-      "text": "Test-driven development (in Japanese) was originally a term for making programs. For addition on a calculator, a test is written beforehand that says “Enter 2 and 3 and the result is 5,” and the program is made to pass it. When giving handover materials the words of their entrance, it is impossible to write down in advance which words will fit. Even so, each choice can be checked and made again if it does not sit right. What should this way of proceeding be called?"
+      "text": "Test-driven development was originally a term for making programs. For addition on a calculator, a test is written beforehand that says “Enter 2 and 3 and the result is 5,” and the program is made to pass it. When giving handover materials the words of their entrance, it is impossible to write down in advance which words will fit. Even so, each choice can be checked and made again if it does not sit right. What should this way of proceeding be called?"
      },
      {
       "label": "Current answer",
@@ -8588,7 +8607,20 @@
      "label": "今の答え",
      "text": "この語が言うのは、作る前に置いたテストが、開発を駆動する、ということです。電卓の足し算なら、作る前に「2 と 3 を入れたら 5 が出る」と決めておきます。作ったものがテストに合わなければ、合うように作ります。合えば、動きは変えずに、プログラムの書き方を整えることもあります。そのあと、次のテストを選びます。 そこでいうテストは、ふつうのソフトウェアテストの一つで、期待どおりかを確かめます。違うのは、置く時と使い方です。作る前に置き、その答えで、次にすることを決めます。 この語の言い方には、幅があります。広めたケント・ベックの 2002 年の教科書の序文には、広い言い方と、二つのルールの両方があります。2023 年の記事では、五つの手順として書いています。テスト駆動開発の種類を、このサイトでどう呼び分けるかは、テスト駆動開発を、「素朴なテスト駆動開発」につなぐで見ます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "What Is Test-Driven Development?",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "In test-driven development, what “drives” development? Is a test here the same thing as an ordinary software test?"
+     },
+     {
+      "label": "Current answer",
+      "text": "The term says that a test put in place before something is built drives development. For addition on a calculator, the expected result is decided in advance. “Enter 2 and 3 and the result is 5.” If what has been built fails the test, it is made to pass. Once it passes, the code may be tidied up without changing how the program behaves. Then the next test is chosen. A test here is a kind of ordinary software test. It checks whether the result is as expected. What differs is when the test is put in place and how it is used. It is put in place before the work is done, and its answer determines what to do next. The term has been described in a range of ways. The preface to the 2002 textbook by Kent Beck, who popularized it, gives both a broad description and two rules. In a 2023 article, Beck describes it as five steps. How this site distinguishes the kinds of test-driven development by name is covered in Connecting Test-Driven Development to “Naive Test-Driven Development”."
+     }
+    ]
+   }
   },
   "reader/theory-frame.html": {
    "title": "プロジェクトデザインの枠",

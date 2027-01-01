@@ -2058,6 +2058,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 感情とは：感情は、どう言われてきたかの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/emotion/READER-emotion-history-en.md",
+        ROOT / "scripts/reader-emotion-history-en-template.html",
+        ROOT / "reader/emotion-history-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge.md",
         ROOT / "scripts/reader-einstein-rosen-bridge-template.html",
         ROOT / "reader/einstein-rosen-bridge.html",
@@ -3502,6 +3509,13 @@ PAGES = [
         ROOT / "knowledge/research/test-driven-development/READER-test-driven-development.md",
         ROOT / "scripts/reader-test-driven-development-template.html",
         ROOT / "reader/test-driven-development.html",
+        "flow",
+    ),
+    (
+        # テスト駆動開発とはの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/test-driven-development/READER-test-driven-development-en.md",
+        ROOT / "scripts/reader-test-driven-development-en-template.html",
+        ROOT / "reader/test-driven-development-en.html",
         "flow",
     ),
     (

@@ -18782,6 +18782,97 @@
       "example": "全部通ったあとで、「この問いの立て方でよかったか」と話題にする"
     },
     {
+      "id": "test-driven-development-en-self-protective",
+      "word": "test-driven-development-en",
+      "stage": "self-protective",
+      "text": "Each time a failure mark appears, it may sound as if there is more material for being blamed. It is likely to be used when not writing a test would lead to trouble",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-2"
+        ]
+      },
+      "example": "Clears a screen that says “mismatch” before anyone sees it"
+    },
+    {
+      "id": "test-driven-development-en-conformist",
+      "word": "test-driven-development-en",
+      "stage": "conformist",
+      "text": "It may be received as a rule to “write the test first.” Writing by the same steps as everyone else, more than what is being checked, is likely to bring reassurance",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      },
+      "example": "Asks first, “How many should I write?”"
+    },
+    {
+      "id": "test-driven-development-en-expert",
+      "word": "test-driven-development-en",
+      "stage": "expert",
+      "text": "It may be received as the one correct procedure and become a skill to polish. Correcting anything done in a different order as not being test-driven development is also likely",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      },
+      "example": "Tells someone who wrote tests afterward, “That is not test-driven development”"
+    },
+    {
+      "id": "test-driven-development-en-achiever",
+      "word": "test-driven-development-en",
+      "stage": "achiever",
+      "text": "It may be received as a tool for reducing rework and reaching the goal sooner. The person is likely to check its effect in numbers and stop if it is not worth it",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure"
+        ]
+      },
+      "example": "Tries it for a month and looks at whether the number of bugs has gone down"
+    },
+    {
+      "id": "test-driven-development-en-pluralist",
+      "word": "test-driven-development-en",
+      "stage": "pluralist",
+      "text": "The person may wonder who decided what counts as “correct.” They may also feel that deciding the answer first leaves out other ways of seeing",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-problem"
+        ]
+      },
+      "example": "Before writing tests, talks over “Correct for whom?”"
+    },
+    {
+      "id": "test-driven-development-en-strategist",
+      "word": "test-driven-development-en",
+      "stage": "strategist",
+      "text": "It may be received as a way of working to be chosen case by case, separating what can be decided by tests from what is left to human judgment",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      },
+      "example": "Writes tests first for the calculations and has a person look and decide on the appearance of the screen"
+    },
+    {
+      "id": "test-driven-development-en-construct-aware",
+      "word": "test-driven-development-en",
+      "stage": "construct-aware",
+      "text": "Drawing the line between match and mismatch in advance may itself look like a frame made by people. While knowing that it is useful, the person is likely to question that line as well",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-uncert"
+        ]
+      },
+      "example": "After everything passes, brings up, “Was this the right way to pose the question?”"
+    },
+    {
       "id": "shadow-self-protective",
       "word": "shadow",
       "stage": "self-protective",
@@ -31616,6 +31707,53 @@
       ],
       "kind": "test",
       "compact": true
+    },
+    {
+      "id": "test-driven-development-en",
+      "page": "test-driven-development-en",
+      "lang": "en",
+      "term": "“Test-driven development”",
+      "title": "How “test-driven development” is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How “test-driven development” may be received (inference)"
+      },
+      "notes": [
+        "The basis column takes statements about rules and correctness, control, feelings and looking ahead from the explanation of each stage in Cook-Greuter (2013), and sets them out with numbers and headings. The headings were added by Claude. The original source does not describe how the term test-driven development is received. The author notes that the descriptions of the Construct-aware stage are more provisional than those up to the Strategist, because few people fit them and they rely on a sentence completion test (p.74). The examples are made up. The inference column is Claude's inference, applying the basis in the same row to the term “test-driven development.” Within a single stage too, there can be many ways of receiving it.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "test-driven-development-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "test-driven-development-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "test-driven-development-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "test-driven-development-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "test-driven-development-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "test-driven-development-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "test-driven-development-en-construct-aware"
+        }
+      ],
+      "compact": true,
+      "kind": "test"
     },
     {
       "id": "shadow",

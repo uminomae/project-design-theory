@@ -1239,7 +1239,7 @@ The inference column is Claude's inference, applying the basis in the same row t
 
 </details>
 
-<details class="msw-word" data-yomi="shadow" data-updated="2027-01-01" data-page="65" data-page-title="What Is the Shadow (Jung)?" data-rows="8" data-basis="24"><summary><span class="msw-head">How "shadow" is received<span class="msw-meta">What Is the Shadow (Jung)? · 8 stages · last updated 2027-01-01</span></span></summary>
+<details class="msw-word" data-yomi="shadow" data-updated="2027-01-01" data-page="66" data-page-title="What Is the Shadow (Jung)?" data-rows="8" data-basis="24"><summary><span class="msw-head">How "shadow" is received<span class="msw-meta">What Is the Shadow (Jung)? · 8 stages · last updated 2027-01-01</span></span></summary>
 
 <div id="msw-word-shadow" data-peek-title="How &quot;shadow&quot; is received">
 
@@ -1372,6 +1372,36 @@ This table infers how the term "symbolic information processing" may be received
 The basis uses statements about how emotions are handled, how people relate to rules, the stance toward words and maps, and so on. The original source does not directly describe how the term symbolic information processing is received. The facet name at the head of the basis column shows which feature was used as the basis.
 
 The inference column is Claude's inference, applying the basis in the same row to symbolic information processing. The original source has no table of this form.
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="testdriven development" data-updated="2027-01-01" data-page="65" data-page-title="What Is Test-Driven Development?" data-rows="7" data-basis="14"><summary><span class="msw-head">How “test-driven development” is received<span class="msw-meta">What Is Test-Driven Development? · 7 stages · last updated 2027-01-01</span></span></summary>
+
+<div id="msw-word-test-driven-development" data-peek-title="How “test-driven development” is received">
+
+<p class="msw-where"><span class="msw-where__k">On the page</span><a href="test-driven-development-en.html">What Is Test-Driven Development?</a></p>
+
+<div class="tablefit ks-stack">
+
+| Stage | Source statements used as the basis (Cook-Greuter) (number and heading) | How “test-driven development” may be received (inference) |
+|---|---|---|
+| Self-protective | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Self and others</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-oth-2">4 The more one is known, the more one is taken advantage of</a> (p.26)</li><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-self-protective" data-peek-remote data-peek-mark="sf-sp-rules">11 Rules mostly followed for immediate advantage or to avoid punishment</a> (p.25)</li></ul> | Each time a failure mark appears, it may sound as if there is more material for being blamed. It is likely to be used when not writing a test would lead to trouble |
+| Conformist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-rules">15 Following the rules without questioning them</a> (p.32); <a href="stage-descriptions-en.html#stage-features-conformist" data-peek-remote data-peek-mark="sf-conf-instr">18 Clear instructions preferred</a> (p.34)</li></ul> | It may be received as a rule to “write the test first.” Writing by the same steps as everyone else, more than what is being checked, is likely to bring reassurance |
+| Expert | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-rules">15 One right way</a> (pp.37–38); <a href="stage-descriptions-en.html#stage-features-expert" data-peek-remote data-peek-mark="sf-ex-eff">18 Refining procedures, raising efficiency</a> (p.38)</li></ul> | It may be received as the one correct procedure and become a skill to polish. Correcting anything done in a different order as not being test-driven development is also likely |
+| Achiever | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Feelings</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-result">10 Rewarded by good results</a> (p.45)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-achiever" data-peek-remote data-peek-mark="sf-ach-measure">22 Control through knowledge, measurement and prediction</a> (p.50)</li></ul> | It may be received as a tool for reducing rework and reaching the goal sooner. The person is likely to check its effect in numbers and stop if it is not worth it |
+| Pluralist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-rules">15 All views seem equally valid</a> (p.53)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-pluralist" data-peek-remote data-peek-mark="sf-pl-problem">19 Working out what to treat as the problem</a> (p.56)</li></ul> | The person may wonder who decided what counts as “correct.” They may also feel that deciding the answer first leaves out other ways of seeing |
+| Strategist | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Rules and rightness</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-rules">23 Weighing several views and bringing them together</a> (p.66)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-strategist" data-peek-remote data-peek-mark="sf-st-limits">25 The limits of what can be controlled</a> (p.64)</li></ul> | It may be received as a way of working to be chosen case by case, separating what can be decided by tests from what is left to human judgment |
+| Construct-aware / Ego-aware | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">Time</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-tm-ca">13 Time and the ego, too, are constructs</a> (p.73)</li><li><span class="cell-list__k">Control and uncertainty</span><a href="stage-descriptions-en.html#stage-features-construct-aware" data-peek-remote data-peek-mark="sf-ca-uncert">16 A not-knowing that reaches everywhere</a> (p.76)</li></ul> | Drawing the line between match and mismatch in advance may itself look like a frame made by people. While knowing that it is useful, the person is likely to question that line as well |
+
+</div>
+
+<details class="msw-notes"><summary>About this table</summary>
+
+The basis column takes statements about rules and correctness, control, feelings and looking ahead from the explanation of each stage in Cook-Greuter (2013), and sets them out with numbers and headings. The headings were added by Claude. The original source does not describe how the term test-driven development is received. The author notes that the descriptions of the Construct-aware stage are more provisional than those up to the Strategist, because few people fit them and they rely on a sentence completion test (p.74). The examples are made up. The inference column is Claude's inference, applying the basis in the same row to the term “test-driven development.” Within a single stage too, there can be many ways of receiving it.
 
 </details>
 

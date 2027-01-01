@@ -361,6 +361,7 @@ page	agile-en	-	reader/agile-en.html	英語版
 page	requirements-definition	-	reader/requirements-definition.html	要件定義という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
 page	requirements-definition-en	-	reader/requirements-definition-en.html	英語版
 page	test-driven-development	-	reader/test-driven-development.html	テスト駆動開発という語を定義する標準ライブラリの概念（工事中のため、区分は中身が入ってから当てる）
+page	test-driven-development-en	-	reader/test-driven-development-en.html	英語版
 page	requirements-help	-	reader/requirements-help.html	要件定義の標準とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
 page	requirements-help-en	-	reader/requirements-help-en.html	英語版
 page	service-design-12	-	reader/service-design-12.html	サービス設計12箇条とこのサイトをつなぐアダプタ（工事中のため、区分は中身が決まってから当てる）
@@ -391,6 +392,7 @@ page	ninja-mind-en	-	reader/ninja-mind-en.html	英語版
 page	emotion	10040 10010	reader/emotion.html	感情の語の受け止め方・各説の一覧・発達の段階で変わる感情の扱い・感情の力動（各説の詳説は emotion-history）
 page	emotion-en	-	reader/emotion-en.html	英語版
 page	emotion-history	10040 10010	reader/emotion-history.html	感情の理論の詳説（デカルト・ダーウィン・ジェームズ＝ランゲ説・ヴント・キャノン・二要因説・基本の感情・評価理論・文化と感情・円環と中核感情・構成された感情・ソマティック・マーカー・内受容の推論）
+page	emotion-history-en	-	reader/emotion-history-en.html	英語版
 page	falling	-	reader/falling.html	Falling に関わるページの道案内（中身は呼ぶ先のページの側）
 page	falling-en	-	reader/falling-en.html	英語版
 page	protected-holes	-	reader/protected-holes.html	守りたい穴（脆弱性）・エニアグラムの型と発達のレベル（叩き台・工事中のため、区分は中身が入ってから当てる）
