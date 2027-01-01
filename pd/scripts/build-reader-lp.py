@@ -2716,10 +2716,24 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 社会の諸問題の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-society-en.md",
+        ROOT / "scripts/reader-shelf-ai-society-en-template.html",
+        ROOT / "reader/shelf-ai-society-en.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターンのやり方を並べた棚（2026-12-24）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-project-patterns.md",
         ROOT / "scripts/reader-shelf-project-patterns-template.html",
         ROOT / "reader/shelf-project-patterns.html",
+        "flow",
+    ),
+    (
+        # プロジェクトのデザインパターンの目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-project-patterns-en.md",
+        ROOT / "scripts/reader-shelf-project-patterns-en-template.html",
+        ROOT / "reader/shelf-project-patterns-en.html",
         "flow",
     ),
     (
@@ -2755,6 +2769,13 @@ PAGES = [
         ROOT / "knowledge/research/reader-shelves/READER-shelf-translations.md",
         ROOT / "scripts/reader-shelf-translations-template.html",
         ROOT / "reader/shelf-translations.html",
+        "flow",
+    ),
+    (
+        # 原典の日本語訳の目次の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-translations-en.md",
+        ROOT / "scripts/reader-shelf-translations-en-template.html",
+        ROOT / "reader/shelf-translations-en.html",
         "flow",
     ),
     (

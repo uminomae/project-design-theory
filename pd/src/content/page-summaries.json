@@ -7151,7 +7151,19 @@
     {
      "text": "このページは、AI 社会で起きている問題と、これから起きるかもしれない問題を扱うページの並びです。一つずつ、単独で読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Problems of the AI Society",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When AI comes to write, read and check texts, what problems arise for society and for people?"
+     },
+     {
+      "text": "This page is a list of pages that deal with the problems happening in the AI society and the problems that may happen from now on. Each can be read on its own."
+     }
+    ]
+   }
   },
   "reader/shelf-love.html": {
    "title": "Love と駆動源の目次",
@@ -7252,7 +7264,19 @@
     {
      "text": "このページは、パターンを一つずつ取り上げた、やり方のページの並びです。一つずつ、単独で読めます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Design Patterns for Projects",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "When the design patterns that have been used in software design are used to design the way a project proceeds, what kinds of methods do they become?"
+     },
+     {
+      "text": "This page is a list of how-to pages that each take up one pattern. Each can be read on its own."
+     }
+    ]
+   }
   },
   "reader/shelf-self.html": {
    "title": "自我の目次",
@@ -7330,7 +7354,19 @@
     {
      "text": "このページは、原典の全文や一部を、段ごとに日本語に訳したページの並びです。中心は、パースの論文「進化的な愛」（1893）です。訳を主に置き、もとの文は段ごとの畳みに置いています（鍵の文だけを並べたページは、もとの文を訳の上に出しています）。訳は、どれも人の校閲の前です。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Contents: Japanese Translations of Original Texts",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "What do the original texts cited by the readers say in their own words?"
+     },
+     {
+      "text": "This page is a list of pages that translate original texts into Japanese, whole or in part, paragraph by paragraph. At the center is Peirce's paper “Evolutionary Love” (1893). The translation is placed first, and the original wording is in a fold for each paragraph (the page that lines up only key sentences shows the original wording above the translation). None of the translations has been reviewed by a human yet."
+     }
+    ]
+   }
   },
   "reader/shikan.html": {
    "title": "止観とは",

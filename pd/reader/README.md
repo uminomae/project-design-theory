@@ -328,6 +328,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `shelf-number-en.html` | `knowledge/research/reader-shelves/READER-shelf-number-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-org.html` | `knowledge/research/reader-shelves/READER-shelf-org.md`（経営学と金融の目次。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「経営学と金融」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-translations.html` | `knowledge/research/reader-shelves/READER-shelf-translations.md`（原典の日本語訳の目次。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
+| `shelf-translations-en.html` | `knowledge/research/reader-shelves/READER-shelf-translations-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `abilities.html` | `knowledge/research/reader-shelves/READER-abilities.md`（能力の目次。能力のジャンルの入口。思考とは・頭脳の能力は、どう分けられてきたか〔テストで測る能力＝一部〕・新しく注目されている能力・#206 の M5・M6〔工事中の名前と問い〕・メタ認知とは・AI の時代に、差になるスキルは何かを、題と答える問い一行で並べる。HOME の「モジュール」の小見出し「能力とは」から張る・pjdhiro 2026-11-26「能力という上位概念の下に思考がありますね」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
 | `abilities-en.html` | `knowledge/research/reader-shelves/READER-abilities-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `man.html` | `knowledge/research/man/READER-man.md`（数学の関数を、man の書き方につなぐ。数学の関数を man ページの形の説明書で並べるガイド。最初の一件は exp(z)。各 man から定義と解説のページへ、そのページからここへ戻す。HOME の「数と回転」と、数と回転の目次から張る・DESIGN-INTENT G4・pjdhiro 2026-11-26「ガイドのような独立ページを作って、そこからリンクさせるのがいいと思うけど」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
@@ -367,6 +368,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `design-rules.html` | `knowledge/research/design-rules/READER-design-rules.md`（プロジェクトデザインの方法のデザイン・目次・2026-12-25・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `what-to-use-when.html` | `knowledge/research/what-to-use-when/READER-what-to-use-when.md`（こんなときは・目次・2026-12-26・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `shelf-project-patterns.html` | `knowledge/research/reader-shelves/READER-shelf-project-patterns.md`（プロジェクトのデザインパターンの目次。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
+| `shelf-project-patterns-en.html` | `knowledge/research/reader-shelves/READER-shelf-project-patterns-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `shelf-situation-analysis.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis.md`（現状分析のやり方の目次。やり方のページの題と一行の説明を並べただけの棚・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下。載せたページの下に、前へ・次へが付く） | flow |
 | `shelf-situation-analysis-en.html` | `knowledge/research/reader-shelves/READER-shelf-situation-analysis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `project-guides.html` | `knowledge/research/similar-guides/READER-project-guides.md`（ほかのガイドと、このサイト - 目次・目次・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
@@ -456,6 +458,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `mind-in-thinking-en.html` | `knowledge/research/mind-in-thinking/READER-mind-in-thinking-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `consciousness-hypothesis-en.html` | `knowledge/research/consciousness-hypothesis/READER-consciousness-hypothesis-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `knowledge-map-en.html` | `knowledge/research/knowledge-map/READER-knowledge-map-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
+| `shelf-ai-society-en.html` | `knowledge/research/reader-shelves/READER-shelf-ai-society-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 

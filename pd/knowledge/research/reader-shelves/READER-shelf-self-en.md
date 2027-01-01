@@ -17,7 +17,7 @@ date: 2027-01-01
 
 This page is a list of modules that have to do with the ego. They are lined up in this order: how the ego grows; the watching I and the watched I; where oneself parts from what is not oneself; and ways of seeing that observe these. Each can be read on its own.
 
-The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love.html) (in Japanese), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese), [Contents: Problems of the AI Society](shelf-ai-society.html) (in Japanese) and [Contents: Japanese Translations of Original Texts](shelf-translations.html) (in Japanese).
+The other lists are [Contents: Movements of the Mind](shelf-mind.html) (in Japanese), [Contents: Abilities](abilities-en.html), [Contents: Love and the Driving Source](shelf-love.html) (in Japanese), [Contents: Numbers and Rotation](shelf-number-en.html), [Contents: Management Studies and Finance](shelf-org.html) (in Japanese), [Contents: Problems of the AI Society](shelf-ai-society-en.html) and [Contents: Japanese Translations of Original Texts](shelf-translations-en.html).
 
 ## The path along which the ego grows
 
