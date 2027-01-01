@@ -52,7 +52,7 @@
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.475 | 1.474 | 随時更新中（ベータ版） | ○ | 1.474・01-02（+1） | - | - | 12-14・1.378（+97） | 12-29・1.464（+11） | 1882 行 |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.050 | 1.049 | 随時更新中（ベータ版） | ○ | 1.049・01-02（+1） | 1.006→1.015・12-14（+35） | - | 12-13・1.015（+35） | 12-30・1.047（+3） | ○ |
 | `metadesign-names.html` | メタデザインを、名前で読み分ける — AI の時代に、だれが何をデザインするのか | 1.013 | 1.012 | 随時更新中（ベータ版） | ○ | 1.012・01-01（+1） | - | - | 12-26・1.006（+8） | 12-30・1.009（+4） | ○ |
-| `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.028 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-26・1.004（+25） | 12-29・1.015（+13） | 25 行 |
+| `metadesign.html` | メタデザインとは — デザインの進め方と、使う人が作り変えられる環境をデザインする | 1.029 | 1.028 | 随時更新中（ベータ版） | ○ | 1.028・01-02（+1） | - | - | 12-26・1.004（+26） | 12-29・1.015（+14） | 38 行 |
 | `project-word-misreadings.html` | プロジェクトの語は、どこで取り違えられるか | 1.011 | = | 随時更新中（ベータ版） | ○ | 1.004・12-25（+7） | - | - | - | 12-29・1.009（+2） | 2 行 |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.050 | = | 随時更新中（ベータ版） | ○ | 1.038・12-25（+12） | - | 1.009・12-13（+41） | 12-22・1.037（+14） | 12-29・1.045（+5） | 1 行 |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.326 | 1.325 | 随時更新中（ベータ版） | ○ | 1.325・01-02（+1） | - | 1.214・12-13（+112） | 12-22・1.270（+57） | - | 27 行 |
@@ -444,7 +444,7 @@
 | `man-en.html` | Reading Math Functions in the Style of Man Pages | = | Under construction | × | - | - | 1.045 | 2 行 |
 | `management-drivers-en.html` | How Far Do the Ideas of Management Studies Work? | = | Under construction | × | - | - | 1.040 | 3 行 |
 | `meeting-en.html` | What Is a Meeting? | = | Under construction | × | - | - | 1.020 | 23 行 |
-| `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | = | Updated over time (beta) | × | - | - | 1.015 | 25 行 |
+| `metadesign-en.html` | What Is Metadesign? — Designing How Design Proceeds, and Environments That Users Can Remake | ≠ | Updated over time (beta) | × | - | - | 1.015 | 38 行 |
 | `metadesign-names-en.html` | Telling Kinds of Metadesign Apart by Name — In the Age of AI, Who Designs What? | ≠ | Updated over time (beta) | × | - | - | 1.013 | ○ |
 | `method-conditions-en.html` | Conditions for Applying Project Methods | = | Under construction | × | - | - | 1.039 | 3 行 |
 | `method-design-en.html` | Designing How a Project Proceeds — Which Management Method to Take | = | Under construction | × | - | - | 1.049 | 31 行 |

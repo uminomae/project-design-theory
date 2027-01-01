@@ -29,8 +29,8 @@ date: 2026-12-29
 | Item | Content |
 |---|---|
 | This page's provisional definition | Taking as the object of design what lies one step back from the thing being made: the way design proceeds, or an environment in which people can take part in design |
-| What it has been said to be | In applied fields, the "design of a design process". In the fields of art and information technology, the design of tools and environments with which users can make things themselves |
-| Overlap with this site | Taking the way of proceeding itself as something to review and make. Building environments in which users can become makers is not among the subjects of this site |
+| What it has been said to be | In applied fields, the "design of a design process". In art and information technology, arranging tools and environments so that users can make or remake things themselves |
+| Overlap with this site | Taking the way of proceeding itself as something to review and make. Building environments in which users can become makers is not a main subject of this site's "designing the method of project design" |
 
 </div>
 
@@ -58,7 +58,7 @@ This definition is drawn broadly, so that both of the two main directions seen i
 |---|---|
 | Youngblood (1986) | Creating context, not content. Making environments in which people can cultivate creative conversations and take charge of the context of their own cultural production |
 | De Kerckhove (1995) | Design that puts the tools, not the object being designed, in the hands of users. It defines not the process of interaction itself but the conditions under which the process takes place |
-| Virilio (1995) | A name for what comes after information technology has shaped human perception and cognition. Written in fear of its coming |
+| Virilio (1995) | A name for the state that follows once society has changed to fit the model of technology. Written in fear of information technology coming to shape human perception and cognition |
 | How it is rendered in applied fields | The "design of a design process". In graphic design and industrial design, working at a higher level, on the mechanisms that generate form |
 | Fischer and Giaccardi (2006) | A framework for defining and creating the social and technical foundations on which new forms of collaborative design can take place. Users become co-developers or co-designers |
 | Nakakoji (2011) | The design of information environments for supporting design activity |
@@ -109,13 +109,13 @@ This page's reading is that a separate word was needed in order to tell the desi
 2. **Evolutionary growth:** users add to the seed while solving their own problems. The people who made it are not directly involved. What is added sometimes does not connect well with the rest.
 3. **Reseeding:** the makers and the users deliberately organize what has grown and put it together again. What has been put together again becomes the next seed.
 
-The same paper also has cases that do not go well. Systems that let users design, it says, are often less successful than their makers hoped. When this was examined, not very many people were willing to take on the extra effort of learning in order to remake things.
+The same paper also has cases that do not go well. Systems that let users design, it says, are often less successful than their makers hoped. Adding features for remaking to software that is already complex means still more to learn. When the two examined such systems, not very many people were willing to take on that extra effort. They also write, however, that highly creative people with a problem of their own will struggle to learn tools that are useful to them.
 
 ### How is the word used in the age of AI?
 
 <a id="md-ai"></a>Within the range that was read, it is used as a continuation of research on users remaking software for themselves (end-user development). Two examples are taken here from papers at a workshop in June 2026.
 
-- **Can users keep growing it?** Fogli and colleagues made a system in which caregivers create and revise treatment plans through conversation with a large language model (LLM). The direction, that users should be able to keep growing their own system, is the same as in metadesign until then. On top of that, they write that the system needs to put mechanisms for checking around the LLM, to guard against its errors and against answers that can differ from one time to the next.
+- **Can users keep growing it?** Fogli and colleagues made a system in which caregivers put together and revise a schedule of medication, exercise and the like through conversation with a large language model (LLM). The schedule has to comply with medical prescriptions. The direction, that users should be able to make something and keep revising it themselves, is the same as in metadesign until then. On top of that, they write that the system needs to put mechanisms for checking around the LLM, to guard against its errors and against answers that can differ from one time to the next. Overlaps in the schedule are checked by fixed procedures, and a change is settled only after the caregiver confirms it. Evaluation in real care settings is left as future work.
 - **Can users make changes to it?** Fischer writes that LLMs are trained centrally, that it is hard to see how they work inside, and that their users can do very little to change them. This conflicts with metadesign, which asks that users be able to grow a system. Of systems that use LLMs, Fischer asks, among other things, that it be known which version of which model is in use, and that the community using it be able to keep watch over it.
 
 Both ask how to leave room for users to decide and to correct when the range entrusted to AI has widened (this page's reading).
@@ -143,7 +143,7 @@ Both ask how to leave room for users to decide and to correct when the range ent
 - **Responsibility does not pass to users:** making it possible for users to remake something does not mean transferring the responsibility for good design to them, Fischer and Giaccardi write.
 - **There are also times when people do not want to be makers:** users and makers do not divide into two groups. The same person tries to be on the receiving side in one situation and on the making side in another. They also write that being on the receiving side is not a bad thing.
 - **Makers let go:** to increase what users can decide, makers give up some of their power to decide.
-- **People who put things together again are needed:** if users only keep adding, the connections get worse. In the phase of reseeding, the hands of the makers are needed too.
+- **People who put things together again are needed:** what users add sometimes does not connect well with the rest. In the phase of reseeding, the hands of the makers are needed too.
 
 ## Applied to the five stages of creation
 
@@ -172,7 +172,7 @@ When the vortex will happen, and what form it will take, cannot be decided by th
 | Where they are alike | Where on this site |
 |---|---|
 | Taking the way of proceeding itself as the object of design | In "[Designing How a Project Proceeds](method-design-en.html)", the way of proceeding is chosen and put together part by part. "[How the Project Design Flow Is Made](asis-tobe-loops-en.html)" goes as far as asking how a way of proceeding is made |
-| Not making everything at the start, and correcting while using | On noticing a gap between what was decided and what happened, the range under review is widened in the order of design, method, and way of reviewing |
+| Not making everything at the start, and correcting while using | On noticing a gap between what was decided and what happened, the design is corrected first. If the same gap remains, the method is reviewed, and if it still remains, the way the method is made |
 
 </div>
 
