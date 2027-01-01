@@ -1,0 +1,9 @@
+{
+  "about": "第 7 版を、文を変えずに経済学で試す組。三本は経済学の原典、control は五段階に当たらないはずの対照。pages は PDF の頁",
+  "items": [
+    {"id": "t1", "file": "D21_arthur_1983_competing-technologies-iiasa-wp-83-90.pdf", "pages": [[4, 21]], "cut_after": ["^ACKNOWLED"]},
+    {"id": "t2", "file": "D21_minsky_1992_financial-instability-hypothesis.pdf", "pages": [[2, 9]]},
+    {"id": "t3", "file": "D21_hayek_2002_competition-discovery-procedure.pdf", "pages": [[1, 15]]},
+    {"id": "t4", "file": "D26_witek-et-al_2014_syncopation-body-movement-pleasure.pdf", "pages": [[1, 10]], "cut_after": ["^\\s*Supporting Information\\s*$", "^\\s*Text S1\\b"], "control": true}
+  ]
+}
