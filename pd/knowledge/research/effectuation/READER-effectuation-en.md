@@ -160,7 +160,7 @@ In the 2001 paper, Sarasvathy looks at the success of entrepreneurs apart from t
 The same paper writes that effectuation also has a dark side. Since no goal is set beforehand and the effects are left to emerge from the process, the view is that entrepreneurs and their partners may also create effects that harm the society they live in (the Darden School paper, p. 8).
 
 <a id="ef-saint"></a>**Seeing entrepreneurs only as admirable people**<br>
-The principles were taken from the way of thinking of 30 founders who had created companies ranging in size from 200 million to 6.5 billion dollars (the Darden School paper, p. 2). If one looks only at what is admirable in people who did well, the many failures and the harmful effects may become harder to see. The way words change until only a good meaning remains is looked at in "[Saintification: Words That Kept Only Their Good Meaning](saintification-en.html#entrepreneur)".
+The principles were taken from the way of thinking of 30 founders who had created companies ranging in size from 200 million to 6.5 billion dollars (the Darden School paper, p. 2). If one looks only at what is admirable in people who did well, the many failures and the harmful effects may become harder to see. The way words come to be used only in a good meaning is looked at in "[Saintification: Words Used Only in Their Good Meaning](saintification-en.html#entrepreneur)".
 
 Other fine points are 🚧 under construction.
 

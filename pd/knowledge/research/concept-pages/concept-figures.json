@@ -5523,7 +5523,7 @@
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "良い意味だけが残った、六つの言葉の図"
+      "zoom_title": "良い意味だけで使われる、六つの言葉の図"
     },
     {
       "id": "acceptance-names-uml",

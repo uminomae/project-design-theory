@@ -236,7 +236,7 @@ If the term is used without an outline of what is good about it, it ends as a bu
 
 - **What it pointed to at first**: a monkey that keeps at a puzzle, or a boy who enjoys mowing lawns
 - **The state of being absorbed does not choose between good and bad**: the 1978 paper gives the example of returned soldiers who look back with longing on their experience at the front as the fullest time of their lives. It also argues that pupils who cannot find a challenge in the classroom find one in breaking the rules
-- **Other words that kept only their good meaning**: they are lined up on "[Saintification: Words That Kept Only Their Good Meaning](saintification-en.html)"
+- **Other words used only in their good meaning**: they are lined up on "[Saintification: Words Used Only in Their Good Meaning](saintification-en.html)"
 
 #### What cannot be said yet
 

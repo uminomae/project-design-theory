@@ -78,6 +78,8 @@ For a project that puts on an event, there are the following three levels. The e
 
 </div>
 
+At level 3, changing how the methods are made would be, for example, a person who used to make the methods in 2 by copying the arrangements of the previous event changing to building them up from a written record of how people moved on the day.
+
 What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asis-tobe-loops-en.html)".
 
 "Metadesign of X" is used only for level 3. The similar term "design methodology" can refer to discussion of the methods in 2 and also to discussion of how methods are made in 3, so the word alone does not settle which level is meant. It is too broad for naming the topic of this site, and is used only as a collective name for discussion of methods.
@@ -96,7 +98,7 @@ What corresponds to 3 on this site is "[How the Project Design Flow Is Made](asi
 
 The first differs from the other two in what one acts on. How they differ, and what one does when entrusting, is set out in "[How to Have Others Design](letting-design-en.html)".
 
-The three topics (oneself, AI, readers) nest inside one another. Readers too, if they rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
+The three topics (oneself, AI, readers) nest inside one another. Readers too, if they look again at how the method is made and rework the method they received to fit their own project, are doing metadesign themselves. If they design that method into a form that has the people who report to them, or AI, do it, then the readers are now on the side of having others do it. The table can be read once more with the reader put in place of "oneself".
 
 What the three have in common is the timing of reviewing the method. Having others do it means handing over not only the method but also how to see when that method should be reviewed. The clues are set out in "[When to review the method itself](asis-tobe-loops-en.html#atl-when)".
 

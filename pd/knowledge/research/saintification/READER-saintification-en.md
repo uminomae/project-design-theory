@@ -1,10 +1,10 @@
 ---
-title: "Saintification: Words That Kept Only Their Good Meaning"
+title: "Saintification: Words Used Only in Their Good Meaning"
 status: English edition of READER-saintification.md, translated by Claude (2027-01-01) from the Japanese version last updated on 2027-01-01. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2027-01-01
 ---
 
-# Saintification: words that kept only their good meaning
+# Saintification: words used only in their good meaning
 
 <div class="reader-lead glow-card" id="sf-gist"><span class="reader-lead__label">In short</span>
 <p>On this page Claude, taking up a question from pjdhiro, connects six words, among them intrinsic motivation, empathy and entrepreneur, and lines up the ways their meanings have changed.</p>
@@ -15,11 +15,11 @@ date: 2027-01-01
 
 <p class="reader-summary__title">Overview</p>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>Intrinsic motivation was a term for the state of doing something because it is interesting. It is sometimes taken to point only to admirable, good motivation. In the same way, are there other words that have kept only the good part of their original meaning?</p>
+<p class="reader-lead"><span class="reader-lead__label">Question</span>Intrinsic motivation was a term for the state of doing something because it is interesting. It is sometimes taken to point only to admirable, good motivation. In the same way, are there other words that have come to be used only in a good meaning?</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>A very similar way of changing is found in empathy, charisma, passion, creativity and entrepreneur. Originally each was either the name of a working (something that a mind or a person does), with no good or bad in it, or a word that held both good and bad. Now, for each of them, there are settings in which it is spoken of as a good thing.</p>
-<p>This site calls this way of changing "saintification". When a word is used only in its good meaning, the situations in which the same power works toward trouble fall outside the word.</p>
+<p>This site uses "saintification" for the way a word comes to be used only in its good meaning. It does not mean that the other meanings have disappeared. When a word is used only in its good meaning, the situations in which the same power works toward trouble fall outside the word.</p>
 </div>
 
 ## Intrinsic motivation
@@ -115,8 +115,8 @@ Using a word in its good meaning, and having ideals, are both fine as they are. 
 
 <!--OPEN-->
 
-- When only the good meaning is left, is it because the word spreads, or because there are people who want to spread it?
-- Conversely, what words are there that have kept only a bad meaning?
+- When a word comes to be used only in its good meaning, is it because the word spreads, or because there are people who want to spread it?
+- Conversely, what words are there that have come to be used only in a bad meaning?
 - What examples are there that happened only in Japanese?
 - Does the same leaning appear in what is written by AI, which learned words from texts?
 

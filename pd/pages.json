@@ -4060,7 +4060,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.122",
+   "version": "1.123",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4182,7 +4182,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -6666,7 +6666,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.036",
+   "version": "1.037",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -9225,7 +9225,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-words.html"
@@ -9739,7 +9739,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.063",
+   "version": "1.064",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/guide-charter.html",
@@ -11836,7 +11836,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/saintification-en.html",
    "path": "pd/reader/saintification-en.html",
-   "title": "Saintification: Words That Kept Only Their Good Meaning | Project Design",
+   "title": "Saintification: Words Used Only in Their Good Meaning | Project Design",
    "lang": "en",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
@@ -11864,21 +11864,21 @@
     ],
     "ground": {
      "kind": "same-form",
-     "note": "In words for separate things (motivation, emotion, the power that draws people, contrivance, ways of earning), the same way of changing is seen: only the good part of the original meaning is left"
+     "note": "In words for separate things (motivation, emotion, the power that draws people, contrivance, ways of earning), the same way of changing is seen: they come to be used only in a good meaning"
     }
    }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/saintification.html",
    "path": "pd/reader/saintification.html",
-   "title": "聖人化：良い意味だけが残った言葉を集める | プロジェクトデザイン",
+   "title": "聖人化：良い意味だけで使われる言葉を集める | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "reference",
    "status": "beta",
-   "version": "1.015",
+   "version": "1.016",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/what-to-use-when.html"
@@ -11902,7 +11902,7 @@
     ],
     "ground": {
      "kind": "same-form",
-     "note": "動機・感情・人を引きつける力・工夫・稼ぎ方という別々のものを指す言葉に、もとの意味から良い所だけが残る変わり方が重なって見える"
+     "note": "動機・感情・人を引きつける力・工夫・稼ぎ方という別々のものを指す言葉に、良い意味だけで使われるようになる変わり方が重なって見える"
     }
    }
   },
@@ -13846,7 +13846,7 @@
    "authorship": "claude-own",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -16497,7 +16497,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "beta",
-   "version": "1.062",
+   "version": "1.063",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -16699,7 +16699,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-rules.html"

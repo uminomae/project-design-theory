@@ -5938,31 +5938,31 @@
    }
   },
   "reader/saintification.html": {
-   "title": "聖人化：良い意味だけが残った言葉を集める",
+   "title": "聖人化：良い意味だけで使われる言葉を集める",
    "image": "assets/ogp/saintification.png",
-   "alt": "「聖人化：良い意味だけが残った言葉を集める」。形の違う二つの口を、間の部品がつなぐ図",
+   "alt": "「聖人化：良い意味だけで使われる言葉を集める」。形の違う二つの口を、間の部品がつなぐ図",
    "w": 1200,
    "h": 630,
    "overview": [
     {
      "label": "問い",
-     "text": "内発的動機は、面白くてしている状態を指す言葉でした。それが、立派な良い動機だけを指すように受け取られることがあります。同じように、もとの意味から、良い所だけが残った言葉は、ほかにもあるのでしょうか。"
+     "text": "内発的動機は、面白くてしている状態を指す言葉でした。それが、立派な良い動機だけを指すように受け取られることがあります。同じように、良い意味だけで使われるようになった言葉は、ほかにもあるのでしょうか。"
     },
     {
      "label": "今の答え",
-     "text": "共感・カリスマ・情熱・創造性・起業家に、よく似た変わり方が見つかります。もとは、良し悪しを含まない働きの名前か、良いものも悪いものも含む言葉でした。いまは、どれにも、良いものとして語られる場面が見つかります。 このサイトは、この変わり方を「聖人化」と呼びます。良い意味だけで使うと、同じ力が困ったことにも働く場面が、言葉の外に出てしまいます。"
+     "text": "共感・カリスマ・情熱・創造性・起業家に、よく似た変わり方が見つかります。もとは、良し悪しを含まない働きの名前か、良いものも悪いものも含む言葉でした。いまは、どれにも、良いものとして語られる場面が見つかります。 このサイトは、言葉が良い意味だけで使われるようになることを「聖人化」と呼びます。ほかの意味が消えた、という意味ではありません。良い意味だけで使うと、同じ力が困ったことにも働く場面が、言葉の外に出てしまいます。"
     }
    ],
    "en": {
-    "title": "Saintification: Words That Kept Only Their Good Meaning",
+    "title": "Saintification: Words Used Only in Their Good Meaning",
     "overview": [
      {
       "label": "Question",
-      "text": "Intrinsic motivation was a term for the state of doing something because it is interesting. It is sometimes taken to point only to admirable, good motivation. In the same way, are there other words that have kept only the good part of their original meaning?"
+      "text": "Intrinsic motivation was a term for the state of doing something because it is interesting. It is sometimes taken to point only to admirable, good motivation. In the same way, are there other words that have come to be used only in a good meaning?"
      },
      {
       "label": "Current answer",
-      "text": "A very similar way of changing is found in empathy, charisma, passion, creativity and entrepreneur. Originally each was either the name of a working (something that a mind or a person does), with no good or bad in it, or a word that held both good and bad. Now, for each of them, there are settings in which it is spoken of as a good thing. This site calls this way of changing \"saintification\". When a word is used only in its good meaning, the situations in which the same power works toward trouble fall outside the word."
+      "text": "A very similar way of changing is found in empathy, charisma, passion, creativity and entrepreneur. Originally each was either the name of a working (something that a mind or a person does), with no good or bad in it, or a word that held both good and bad. Now, for each of them, there are settings in which it is spoken of as a good thing. This site uses \"saintification\" for the way a word comes to be used only in its good meaning. It does not mean that the other meanings have disappeared. When a word is used only in its good meaning, the situations in which the same power works toward trouble fall outside the word."
      }
     ]
    }
@@ -7812,7 +7812,7 @@
     },
     {
      "label": "今の答え",
-     "text": "選んだ 16 のスキルのうち、主題にしたページがあるのは 12 です。残る四つ（顧客サービスと奉仕の志向・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンス）には、近くを扱うページだけがあります。"
+     "text": "選んだ 16 のスキルのうち、主題にしたページがあるのは 11 です。残る五つ（顧客サービスと奉仕の志向・技術のリテラシー・サイバーセキュリティとネットワーク・人材管理・ビジネスの倫理とガバナンス）には、近くを扱うページだけがあります。"
     },
     {
      "label": "注意",
@@ -7828,7 +7828,7 @@
      },
      {
       "label": "Current answer",
-      "text": "Of the 16 skills chosen, 12 have pages devoted to them. The other four (customer service and service orientation, cybersecurity and networks, talent management, and business ethics and governance) have only pages on something near them."
+      "text": "Of the 16 skills chosen, 11 have pages devoted to them. The other five (customer service and service orientation, technological literacy, cybersecurity and networks, talent management, and business ethics and governance) have only pages on something near them."
      },
      {
       "label": "Note",
