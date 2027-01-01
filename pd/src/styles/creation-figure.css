@@ -5,3 +5,5 @@
 /* 入れ子の分だけ縦に伸びる図なので、拡大は幅いっぱいにして縦に送る */
 .sf-screen .sf-zoom .sf-fig { overflow: auto; }
 .sf-screen .sf-zoom .sf-fig svg { height: auto; }
+/* 狭い画面では、題と印を一行に収めるため、版はしまう（最終更新の日は i の窓にある） */
+@media (max-width: 400px) { .sf .reader-hero .reader-version { display: none; } }

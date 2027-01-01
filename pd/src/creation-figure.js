@@ -55,6 +55,9 @@ function checkRange(r, outer) {
     if (max && (n > max || (s.読み === '見える' && n < 2))) out.push(`${k}：「二つ」の数が合わない`);
     if (k === '束' && s.次の場 != null && !isText(s.次の場)) out.push('束：次の場の形が違う');
   }
+  // 渦は、同じ範囲の縁から立ち上がるものだけを数える。縁より強くは読まない
+  const rank = k => SEEN.indexOf(r.段?.[k]?.読み);
+  if (rank('縁') >= 0 && rank('渦') >= 0 && rank('渦') < rank('縁')) out.push(`渦：縁が「${r.段.縁.読み}」なのに、渦が「${r.段.渦.読み}」になっている`);
   for (const k of ['終わり方', '収まらない所']) if (!isBlank(r[k]) && !isText(r[k])) out.push(`${k}の形が違う`);
   if (!outer) { if (r.外での姿 != null) out.push('いちばん大きい範囲に「外での姿」がある'); return out; }
   const link = r.外での姿, s = outer.段?.[link?.段];
