@@ -2,7 +2,7 @@
 file_id: EV-A17
 area_id: A17
 title: 意識は生きものに根ざすか
-last_updated: 2026-12-22
+last_updated: 2027-01-01
 status: reviewed
 ---
 

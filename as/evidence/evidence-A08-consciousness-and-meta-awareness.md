@@ -2,7 +2,7 @@
 file_id: EV-A08
 area_id: A08
 title: "意識とメタ意識の区別：論ごとの照合の記録"
-last_updated: 2026-11-10
+last_updated: 2027-01-01
 status: reviewed
 ---
 
