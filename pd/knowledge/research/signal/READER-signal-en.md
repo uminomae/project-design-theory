@@ -1,6 +1,6 @@
 ---
 title: "What Is a Signal?"
-status: English edition of READER-signal.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-signal.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-30. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -101,7 +101,25 @@ This site's provisional definition looks at what flows through the body. Nerve i
 
 <!--OPEN-->
 
-🚧 Under construction
+<a id="sg-five"></a>Claude's reading: might a signal be read as corresponding to the "wave" in the five stages of creation? The wave is where a difference arises and a stirring is passed on. The stages are tentatively applied here to the story of how the physiologist Otto Loewi confirmed, with the hearts of frogs, the way the action of a nerve is passed on to what comes next.
+
+- **Field**: A frog's heart, filled with fluid, is beating.
+- **Wave**: The nerve connected to the heart is stimulated. The working of the heart changes.
+- **Edge**: The fluid from that heart is moved into another heart, one used for testing. The action of the nerve that took place in the first heart, and a heart not connected to that nerve, face each other in the fluid.
+- **Vortex**: The test heart responds in exactly the same way as when the same nerve is stimulated. Though the nerve is not touching it, it is as if the action of the nerve were there.
+- **Bundle**: It is shown that the nerve does not act on the heart directly, but gives off a chemical substance, and that this substance changes the working of the heart. Later the same mechanism goes on to be found in other places too.
+
+In this story the signal passed across while changing its form, from nerve to substance. When one feels that something is not getting across, a clue may lie not only in sending it again more strongly but also in looking at what it changes its form into on the way.
+
+If the two do not meet, no vortex arises. If the fluid had not been moved, the test heart would probably have gone on beating as before.
+
+This story is an experiment on a fixed mechanism inside the body, not a process of making something new. It was applied to the five stages in order to look at the path by which something is passed on. The stages of the vortex and the bundle can also be read as events not on the side of the heart but on the side of the people who confirmed it.
+
+<details><summary>Sources</summary>
+
+Sources: Loewi, O. (1936). [The chemical transmission of nerve action](https://www.nobelprize.org/prizes/medicine/1936/loewi/lecture/). Nobel Lecture, December 12, 1936 (checked in the text on the official site of the Nobel Prize, a version without page numbers. The statement that in 1921 a substance was given off when the nerve of a frog's heart was stimulated, and that moving it with the fluid of the heart into a test heart brought the same response, and the conclusion that the nerve does not act directly, are in the paragraph "In the year 1921" near the beginning). The paraphrases are by Claude.
+
+</details>
 
 ## What does a signal refer to within this site?
 
@@ -115,7 +133,9 @@ This site's provisional definition looks at what flows through the body. Nerve i
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the word signal may be received in different directions depending on the stage of development of the mind. The same phrase, "The body is giving off a signal", can sound like having a weakness seen, like a malfunction to be fixed, or like an important message. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:signal-en-->
 
 ## Held questions
 
@@ -125,7 +145,7 @@ This site's provisional definition looks at what flows through the body. Nerve i
 - At what point do things that come from outside the body (light and sound) become signals within the body?
 - Where is the border between where the brain interprets signals as symbols and where it does not?
 
-## How this page was made
+## About this page
 
 🚧 Under construction
 

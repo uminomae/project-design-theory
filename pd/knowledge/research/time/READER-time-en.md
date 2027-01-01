@@ -1,6 +1,6 @@
 ---
 title: "What Is Time?"
-status: English edition of READER-time.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-23. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-time.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -45,7 +45,9 @@ The direction of time is looked at on a separate page.
 
 <!--OPEN-->
 
-<a id="tm-sayings"></a>What time is has been asked since ancient times, but the answers have not come together into one. In Book 11 of the *Confessions*, Augustine wrote: what, then, is time? If no one asks me, I know; if I want to explain it to someone who asks, I do not know. The table below lines up, from the original sources that were read, what time has been said to be. The column "What time was said to be" is this page's short summary of what each original says; the original sentences are under "More" below the table.
+<a id="tm-sayings"></a>What time is has been asked since ancient times, but the answers have not come together into one. In Book 11 of the *Confessions*, Augustine wrote: what, then, is time? If no one asks me, I know; if I want to explain it to someone who asks, I do not know.
+
+The table below lines up, from the original sources that were read, what time has been said to be. The column "What time was said to be" is this page's short summary of what each original says; the original sentences are under "More" below the table.
 
 <div class="tablefit cols-2">
 
@@ -65,7 +67,11 @@ The direction of time is looked at on a separate page.
 
 </div>
 
-Lined up like this, the descriptions seem to divide by whether time is written from the side of things and events or from the side of the mind that receives them (this page's reading). Aristotle, Newton, Leibniz, Einstein and Eddington write from the side of motion, events and clocks. Augustine, Kant, Bergson and James write from the side of mind, consciousness and perception. Within the side of things too, the entry "Time" in the *Stanford Encyclopedia of Philosophy* sets out a division between the standpoint that sees time as something like an empty container unaffected by events (Newton and others) and the standpoint that takes time back to the relations among events (Aristotle, Leibniz and others). The same entry does not settle on one definition of time, but lines up the questions about time in ten-odd groups.
+Lined up like this, the descriptions seem to divide by whether time is written from the side of things and events or from the side of the mind that receives them (this page's reading).
+
+Aristotle, Newton, Leibniz, Einstein and Eddington write from the side of motion, events and clocks. Augustine, Kant, Bergson and James write from the side of mind, consciousness and perception.
+
+Within the side of things too, the entry "Time" in the *Stanford Encyclopedia of Philosophy* sets out a division between the standpoint that sees time as something like an empty container unaffected by events (Newton and others) and the standpoint that takes time back to the relations among events (Aristotle, Leibniz and others). The same entry does not settle on one definition of time, but lines up the questions about time in ten-odd groups.
 
 There are also descriptions that do not fit on either side. Dōgen wrote without dividing time and being into two. McTaggart's two series are still discussed in philosophy today, as the difference between a view that orders time into past and future with now as the reference point and a view that orders it only by before and after.
 
@@ -98,7 +104,9 @@ Sources: Aristotle, *Physics* (checked against the text in [the Greek text, Gree
 
 <a id="tm-origin"></a>The Japanese word *jikan* (時間) became settled in the Meiji era as the translation of the English word time. *Seisen-ban Nihon Kokugo Daijiten* notes in its entry that it is a translation of time, and for the sense of a length between one point in time and another it gives a newspaper of 1874 as the earliest example.
 
-According to the note on the word's history in the same dictionary, at the beginning of the Meiji era *toki* (時), *jikoku* (時刻) and other words were used to translate time. In the first edition of an English-Japanese dictionary of 1873, *jikan* was given as a translation of space. *Tetsugaku jii* (哲学字彙, a dictionary of philosophical terms) of 1881 assigned *jikan* to time and *kūkan* (空間) to space. The note writes that in a Japanese-English dictionary of 1886 a distinction in use can be seen: *jikan* for speaking of a length or an interval, and *jikoku* for speaking of a particular point in time.
+According to the note on the word's history in the same dictionary, at the beginning of the Meiji era *toki* (時), *jikoku* (時刻) and other words were used to translate time. In the first edition of an English-Japanese dictionary of 1873, *jikan* was given as a translation of space.
+
+*Tetsugaku jii* (哲学字彙, a dictionary of philosophical terms) of 1881 assigned *jikan* to time and *kūkan* (空間) to space. The note writes that in a Japanese-English dictionary of 1886 a distinction in use can be seen: *jikan* for speaking of a length or an interval, and *jikoku* for speaking of a particular point in time.
 
 <details><summary>Sources</summary>
 
@@ -132,7 +140,7 @@ Sources: "[時間](https://kotobank.jp/word/時間)" (*jikan*), *Britannica Koku
 
 <!--OPEN-->
 
-🚧 Under construction
+🚧 Under construction. <a id="tm-five"></a>How time comes about cannot be written yet. This page has not yet placed a definition of time. The five stages of creation, too, already use time when they are written of as moving from stage to stage.
 
 ## What does time refer to within this site?
 
@@ -146,7 +154,9 @@ Sources: "[時間](https://kotobank.jp/word/時間)" (*jikan*), *Britannica Koku
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the word time may be received in different directions depending on the stage of development of the mind. The same phrase, "Let's take our time", can sound like being kept waiting, like talk of a schedule, or like being here and now. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:time-en-->
 
 ## Held questions
 
@@ -154,7 +164,7 @@ Sources: "[時間](https://kotobank.jp/word/時間)" (*jikan*), *Britannica Koku
 
 🚧 Under construction
 
-## How this page was made
+## About this page
 
 This page is a skeleton of a concept page defining the word time, into which Claude, having read the original sources, wrote how time has been described, the history of the word and the fine points. Only theories whose text was checked in the original are included, and pages and sections are given in the "Sources" fold of each chapter. In the Japanese original, the translations of the source texts are Claude's. The arrangement that divides the descriptions into the side of things and the side of the mind is also Claude's, and "this page's reading" is added so that this can be seen. A provisional definition for this site has not yet been placed.
 

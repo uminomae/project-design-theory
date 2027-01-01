@@ -1,6 +1,6 @@
 ---
 title: "What Is Agile?"
-status: English edition of READER-agile.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-agile.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -82,7 +82,11 @@ Lined up like this, the first dictionary entry is a general word for quickness o
 
 <a id="ag-origin"></a>The English word agile is an adjective for quickness of movement. The Online Etymology Dictionary writes that it is a word from the 1580s, which came from French agile and from Latin agilis (quick). Agilis is a word that came from agere (to set in motion, to keep in movement).
 
-"Agile" as the name of development methods spread from a gathering in February 2001. According to Highsmith's record, during 2000 methods such as XP, Adaptive Software Development, Crystal and Scrum were called "Light" methods. No one, however, was fond of this name. In February 2001, 17 people gathered at Snowbird in Utah, in the United States, put together the manifesto, and named themselves the "Agile Alliance". The only concern about the word agile, Highsmith writes, was one from Fowler, that most Americans did not know how to pronounce it. Larman and Basili write that from this gathering came the Agile Alliance and the now popular phrase "agile methods" (printed pages 9–10).
+"Agile" as the name of development methods spread from a gathering in February 2001. According to Highsmith's record, during 2000 methods such as XP, Adaptive Software Development, Crystal and Scrum were called "Light" methods. No one, however, was fond of this name.
+
+In February 2001, 17 people gathered at Snowbird in Utah, in the United States, put together the manifesto, and named themselves the "Agile Alliance". The only concern about the word agile, Highsmith writes, was one from Fowler, that most Americans did not know how to pronounce it.
+
+Larman and Basili write that from this gathering came the Agile Alliance and the now popular phrase "agile methods" (printed pages 9–10).
 
 The Japanese word *ajairu* (アジャイル) is the English word written in katakana. The official Japanese translation of the manifesto is by Kenji Hiranabe.
 
@@ -103,11 +107,19 @@ The Japanese word *ajairu* (アジャイル) is the English word written in kata
 
 </div>
 
-The paper by Takeuchi and Nonaka likened ways of proceeding in new product development to two things. One is a relay race, in which groups of specialists, one for each function, pass the baton from phase to phase. The other is rugby, in which a team of selected people from different fields works together from beginning to end and moves forward as one while passing the ball around. For the competition ahead, which demands speed and flexibility, the paper wrote, the rugby way may fit better. The companies studied were Fuji-Xerox, Canon, Honda, NEC, Epson, Brother, 3M, Xerox and Hewlett-Packard. The word scrum appears in the title of the section that lines up the six characteristics, "Moving the Scrum Downfield".
+The paper by Takeuchi and Nonaka likened ways of proceeding in new product development to two things. One is a relay race, in which groups of specialists, one for each function, pass the baton from phase to phase. The other is rugby, in which a team of selected people from different fields works together from beginning to end and moves forward as one while passing the ball around.
 
-The six characteristics the paper lined up are built-in instability, self-organizing project teams, overlapping development phases, "multilearning", subtle control, and organizational transfer of learning. On self-organizing, the paper writes that when a team is placed in a state of "zero information", where prior knowledge does not apply, the process begins to create an order of its own, and at some point the team begins to create its own concept. As an example of overlapping phases, it gives the "sashimi" way of proceeding at Fuji-Xerox. In this way of proceeding, the phases of development are overlapped one slice at a time, like slices of sashimi arranged on a plate.
+For the competition ahead, which demands speed and flexibility, the paper wrote, the rugby way may fit better. The companies studied were Fuji-Xerox, Canon, Honda, NEC, Epson, Brother, 3M, Xerox and Hewlett-Packard.
 
-Schwaber's paper writes that Takeuchi and Nonaka were the first to observe, at Fuji-Xerox, Canon, Honda and other companies, variants of the Scrum approach by small, high-performing teams. On that basis Schwaber writes that the authors call their own approach the "SCRUM methodology", after the scrum in rugby. The references of the paper also list Nonaka and Takeuchi's book of 1995, *The Knowledge-Creating Company*.
+The word scrum appears in the title of the section that lines up the six characteristics, "Moving the Scrum Downfield".
+
+The six characteristics the paper lined up are built-in instability, self-organizing project teams, overlapping development phases, "multilearning", subtle control, and organizational transfer of learning.
+
+On self-organizing, the paper writes that when a team is placed in a state of "zero information", where prior knowledge does not apply, the process begins to create an order of its own, and at some point the team begins to create its own concept. As an example of overlapping phases, it gives the "sashimi" way of proceeding at Fuji-Xerox. In this way of proceeding, the phases of development are overlapped one slice at a time, like slices of sashimi arranged on a plate.
+
+Schwaber's paper writes that Takeuchi and Nonaka were the first to observe, at Fuji-Xerox, Canon, Honda and other companies, variants of the Scrum approach by small, high-performing teams. On that basis Schwaber writes that the authors call their own approach the "SCRUM methodology", after the scrum in rugby.
+
+The references of the paper also list Nonaka and Takeuchi's book of 1995, *The Knowledge-Creating Company*.
 
 In a piece from 2004, Sutherland looks back on when the first Scrum was started at Easel Corporation. The team was already building software little by little, in repeated cycles, Sutherland writes, when the way of building and running a team that Takeuchi and Nonaka described caught their eye. Sutherland also writes that the idea of building a team that is itself empowered, in which everyone can see the whole of the product every day, seemed to be the right one.
 
@@ -137,7 +149,9 @@ Sutherland (2004) and Larman and Basili (2003) name Fujitsu, alongside Honda and
 
 <a id="ag-why"></a>The word agile was needed because the view that treats software development as something that can be planned and estimated in advance and then carried out accordingly was not going well.
 
-Schwaber's 1995 paper writes, at its opening, that the accepted idea that the way development proceeds is well understood and can be planned, estimated and successfully completed had in practice proved incorrect. Scrum takes development to be an unpredictable, complicated process that can only be described roughly, as an overall progression. The paper borrows, from the control of industrial processes, the distinction between defined processes and processes that proceed by checking against experience (boxes whose inside cannot be seen), and writes that it treats large parts of development as controlled boxes whose inside cannot be seen.
+Schwaber's 1995 paper writes, at its opening, that the accepted idea that the way development proceeds is well understood and can be planned, estimated and successfully completed had in practice proved incorrect. Scrum takes development to be an unpredictable, complicated process that can only be described roughly, as an overall progression.
+
+The paper borrows, from the control of industrial processes, the distinction between defined processes and processes that proceed by checking against experience (boxes whose inside cannot be seen), and writes that it treats large parts of development as controlled boxes whose inside cannot be seen.
 
 Sutherland's piece of 2004 writes that the reason the first Scrum was started was a deadline on which the company's survival depended. For years the company's CEO had been receiving plans supported by Gantt charts. Sutherland writes that the CEO, too, agreed that no plan had ever delivered the needed functions by the due date.
 
@@ -183,7 +197,9 @@ The application is on hold. Whether agile can be seen as one process of the five
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the word agile may be received in different directions depending on the stage of development of the mind. The same phrase, "Let's do it in an agile way", can sound like another way of leaving everything to someone else, like a form that should be kept to, or like a promise to move forward while everyone learns. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:agile-en-->
 
 ## Held questions
 

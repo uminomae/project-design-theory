@@ -1,6 +1,6 @@
 ---
 title: "What Is the C4 Model?"
-status: English edition of READER-c4-model.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-c4-model.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -81,7 +81,7 @@ The diagrams that apply it to this site are on the following page.
 
 <!--OPEN-->
 
-🚧 Under construction
+🚧 Under construction. <a id="c4-five"></a>How the C4 model came about cannot be written yet. It can be read up to the point where the whole seen from afar and the contents seen from close by face each other, but what rises from there cannot be said from the statements on the official site.
 
 ## What does the C4 model draw within this site?
 
@@ -101,7 +101,9 @@ What to do in what order is 🚧 under construction.
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term C4 model may be received in different directions depending on the stage of development of the mind. The same phrase, "Show it to me with the C4 model", can sound like a demand to show what is inside, like a rule that all four diagrams must be there, or like an invitation to move closer and farther to suit the other person. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:c4-model-en-->
 
 ## Held questions
 
@@ -109,7 +111,7 @@ What to do in what order is 🚧 under construction.
 
 🚧 Under construction
 
-## How this page was made
+## About this page
 
 <div><p>The name, the purpose for which it was made and the parts were checked by opening the text of six pages of the official site c4model.com (top, questions and answers, introduction, abstractions, diagrams, notation) (2026-12-17). The definitions of each level, the kinds of diagrams and the thinking on extension were moved from the page that applies the model, "Connecting This Site to the C4 Model", and were checked again by opening the abstraction page for each level, the page for each diagram, and the questions and answers page on abstractions (2026-12-18). In the Japanese original, the translations are by Claude. Claude is responsible for the text.</p></div>
 

@@ -1,6 +1,6 @@
 ---
 title: "What Is the Shape of Debt?"
-status: English edition of READER-shape-of-debt.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-shape-of-debt.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -150,7 +150,11 @@ Applying the stages is on hold. Whether the shape of debt can be seen as one pro
 
 <!--OPEN-->
 
-🚧 Under construction. How the word "debt" may be received depending on the stage is in "[What Is Debt?](debt.html#db-stages)" (in Japanese).
+It can be inferred that the term the shape of debt may be received in different directions depending on the stage of development of the mind. The same question, "What was put off until later?", can sound like a voice calling someone to account, like a check for gaps in the work, or like noticing a place that cannot be seen. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:shape-of-debt-en-->
+
+How the word "debt" may be received depending on the stage is in "[What Is Debt?](debt.html#db-stages)" (in Japanese).
 
 ## Held questions
 

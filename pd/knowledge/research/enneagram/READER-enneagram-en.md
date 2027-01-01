@@ -1,6 +1,6 @@
 ---
 title: "What Is the Enneagram?"
-status: English edition of READER-enneagram.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-enneagram.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -66,7 +66,9 @@ What kind of typology has the Enneagram been said to be?
 
 </div>
 
-Lined up in this way, the Enneagram in Ouspensky's record is spoken of not as types of human personality but as a symbol that expresses things and phenomena as processes. The page of the Enneagram Institute writes separately of this symbol and of the system of personality types. It says that the one who first put the system of types together was Ichazo, and that Gurdjieff taught nothing of a system for understanding character connected with the symbol. From Ichazo on, what is said of it seems to move toward the human mind: a map of the processes of the mind, character structures, habits of attention, and the fear and desire of each type (this page's reading). This page's provisional definition is in "[How can the Enneagram be provisionally defined?](#how-can-the-enneagram-be-provisionally-defined)".
+Lined up in this way, the Enneagram in Ouspensky's record is spoken of not as types of human personality but as a symbol that expresses things and phenomena as processes. The page of the Enneagram Institute writes separately of this symbol and of the system of personality types. It says that the one who first put the system of types together was Ichazo, and that Gurdjieff taught nothing of a system for understanding character connected with the symbol.
+
+From Ichazo on, what is said of it seems to move toward the human mind: a map of the processes of the mind, character structures, habits of attention, and the fear and desire of each type (this page's reading). This page's provisional definition is in "[How can the Enneagram be provisionally defined?](#how-can-the-enneagram-be-provisionally-defined)".
 
 <details><summary>More — key sentences of the originals</summary>
 
@@ -86,7 +88,9 @@ Sources: Ouspensky, P. D. (1950) *In Search of the Miraculous: Fragments of an U
 
 ### Strengths and passions
 
-The page of the Enneagram Institute explains Ichazo's system with a pair for each type, a "Virtue" and a "Passion". It says that the virtue can be seen as the focus of what is good in the type. The "strengths" of this page point to this virtue. It explains the passion as the way in which the ego deals emotionally with the pain of having lost the connection with one's own essence. It also writes that this works for a time, but is in the end a misdirected way of dealing with it.
+The page of the Enneagram Institute explains Ichazo's system with a pair for each type, a "Virtue" and a "Passion". It says that the virtue can be seen as the focus of what is good in the type. The "strengths" of this page point to this virtue.
+
+It explains the passion as the way in which the ego deals emotionally with the pain of having lost the connection with one's own essence. It also writes that this works for a time, but is in the end a misdirected way of dealing with it.
 
 In the introduction to *Character and Neurosis*, Naranjo describes the core of character with two aspects. On the side of motivation is the passion, and on the side of a leaning in cognition is the fixation.
 
@@ -130,9 +134,13 @@ According to the explanation by Alexander and Schnipke and the page of the Ennea
 - **1970**: Claudio Naranjo, John Lilly and others went to Arica in Chile and studied with Ichazo.
 - **The early 1970s**: Naranjo and Lilly adjusted this system and introduced it to the United States. The two recognized its worth for describing personality, and its links with the psychoanalytic training they had received.
 
-The word enneagram itself existed earlier, as the name of a figure. The English dictionary *Merriam-Webster* divides the meaning of enneagram into two. One is a regular geometric figure with nine points. The other is a system that divides personality into types on the basis of a nine-pointed star shape within a circle. It gives 1851 as the earliest known use, in the meaning of the figure. The dictionary *Dictionary.com* divides the word into ennea- (nine) and -gram.
+The word enneagram itself existed earlier, as the name of a figure. The English dictionary *Merriam-Webster* divides the meaning of enneagram into two.
 
-As a name for Gurdjieff's symbol, chapter 14 of Ouspensky's *In Search of the Miraculous* is an early one among what could be read for this page. In the parts that quote Gurdjieff's lectures, the diagram is called a "symbol" or a circle divided into nine, and the word enneagram does not appear. The word first appears on p.293, in Ouspensky's own narration. In the words of Gurdjieff quoted after that, the word is used. The book has no sentence saying that this symbol is to be named the enneagram.
+One is a regular geometric figure with nine points. The other is a system that divides personality into types on the basis of a nine-pointed star shape within a circle. It gives 1851 as the earliest known use, in the meaning of the figure. The dictionary *Dictionary.com* divides the word into ennea- (nine) and -gram.
+
+As a name for Gurdjieff's symbol, chapter 14 of Ouspensky's *In Search of the Miraculous* is an early one among what could be read for this page. In the parts that quote Gurdjieff's lectures, the diagram is called a "symbol" or a circle divided into nine, and the word enneagram does not appear.
+
+The word first appears on p.293, in Ouspensky's own narration. In the words of Gurdjieff quoted after that, the word is used. The book has no sentence saying that this symbol is to be named the enneagram.
 
 The word for the types of personality was made after that. In the introduction of 1994, Naranjo writes "ennea-types" as short for personality types according to the enneagram. The page of the Enneagram Institute writes that in Ichazo's own terms the 108 diagrams were "enneagons".
 
@@ -182,7 +190,9 @@ The difference between models that divide by type and models that measure by dim
 
 ### Stages of ego development after a course
 
-The psychiatrist Daniels and colleagues write that Loevinger's theory of ego development (looked at in "[What Are Developmental Stages?](developmental-stages-en.html)") and the Enneagram overlap. The overlap is that both see the ego as the framework with which a person makes meaning, and see that framework as able to grow toward a wider view of the world and deeper empathy. They also write that, though the form of the ego differs by type, what is common to the path of growth of every type is that awareness and empathy increase and identification with the ego decreases.
+The psychiatrist Daniels and colleagues write that Loevinger's theory of ego development (looked at in "[What Are Developmental Stages?](developmental-stages-en.html)") and the Enneagram overlap. The overlap is that both see the ego as the framework with which a person makes meaning, and see that framework as able to grow toward a wider view of the world and deeper empathy.
+
+They also write that, though the form of the ego differs by type, what is common to the path of growth of every type is that awareness and empathy increase and identification with the ego decreases.
 
 Daniels and colleagues measured the stages of ego development of 122 adults who took courses on the Enneagram, before the course and 18 months later, with Loevinger's sentence completion test (in the version revised by Cook-Greuter).
 
@@ -224,9 +234,17 @@ pjdhiro writes of the following impression of Riso's Enneagram.
 
 <strong>pjdhiro's impression (translated by Claude):</strong> In the Enneagram there was a classification similar to the classification of personality disorders.
 
-There are others who wrote something close to this. According to Alexander and Schnipke, Naranjo wrote a theory that each of the nine types, under stress, corresponds to one of the personality disorders described in the DSM. The explanation by the two sums up that in such proposed models every type, when unhealthy, corresponds to one of the ten personality disorders of DSM-5. The example they give is that an unhealthy type 3 may show traits of narcissistic personality disorder. Riso and Hudson's institute too matches types with the names of disorders on its page for each type ("[Ways of using it that pjdhiro pays attention to](#ways-of-using-it-that-pjdhiro-pays-attention-to)" below). Alexander and Schnipke also write that the alternative model in DSM-5 resembles the Enneagram, in that it writes separately of healthy and unhealthy levels of traits.
+There are others who wrote something close to this. According to Alexander and Schnipke, Naranjo wrote a theory that each of the nine types, under stress, corresponds to one of the personality disorders described in the DSM.
 
-There is also research that examined the relation between types and disorders with numbers. In Turkey, Yilmaz and colleagues gave 117 outpatients diagnosed with personality disorders a self-report scale that measures nine types, and a structured interview that looks at the 12 personality disorders of DSM-III-R (SCID-II). In their model of nine types (nine types of temperament), the list of features of each type closely resembles the nine types of the Enneagram (this page's reading). The body of the paper does not name the Enneagram, but its explanation of this model cites a 2014 paper by the same authors whose title speaks of going from the Enneagram to a model of nine types of temperament, as a proposal. As a result, the scores of every type correlated significantly with the score of at least one personality disorder (the total of the interview items). In multiple regression analysis, 19–41% of the variation in the scores of the types was explained by the scores of the personality disorders (adjusted values). The disorder with the largest positive correlation for each type (for types 2 and 4, the second largest as well) is as follows.
+The explanation by the two sums up that in such proposed models every type, when unhealthy, corresponds to one of the ten personality disorders of DSM-5. The example they give is that an unhealthy type 3 may show traits of narcissistic personality disorder.
+
+Riso and Hudson's institute too matches types with the names of disorders on its page for each type ("[Ways of using it that pjdhiro pays attention to](#ways-of-using-it-that-pjdhiro-pays-attention-to)" below). Alexander and Schnipke also write that the alternative model in DSM-5 resembles the Enneagram, in that it writes separately of healthy and unhealthy levels of traits.
+
+There is also research that examined the relation between types and disorders with numbers. In Turkey, Yilmaz and colleagues gave 117 outpatients diagnosed with personality disorders a self-report scale that measures nine types, and a structured interview that looks at the 12 personality disorders of DSM-III-R (SCID-II).
+
+In their model of nine types (nine types of temperament), the list of features of each type closely resembles the nine types of the Enneagram (this page's reading). The body of the paper does not name the Enneagram, but its explanation of this model cites a 2014 paper by the same authors whose title speaks of going from the Enneagram to a model of nine types of temperament, as a proposal.
+
+As a result, the scores of every type correlated significantly with the score of at least one personality disorder (the total of the interview items). In multiple regression analysis, 19–41% of the variation in the scores of the types was explained by the scores of the personality disorders (adjusted values). The disorder with the largest positive correlation for each type (for types 2 and 4, the second largest as well) is as follows.
 
 <div class="tablefit cols-3 ks-stack">
 
@@ -244,9 +262,13 @@ There is also research that examined the relation between types and disorders wi
 
 </div>
 
-The pairs of type 1 with obsessive-compulsive and type 3 with narcissistic point in the same direction as the example of Alexander and Schnipke and the pairs one would expect from the features of the types (this page's reading). Naranjo's own book, however, lines up the types by their fixed numbers on the circle of the Enneagram. It assigns type 1 to obsessive-compulsive, while for type 3 it writes that the DSM-III of the time has no corresponding type, and it assigns narcissistic to type 7. Yilmaz and colleagues conclude that knowing the type of temperament helps in the diagnosis of personality disorders and in seeing a leaning toward a disorder.
+The pairs of type 1 with obsessive-compulsive and type 3 with narcissistic point in the same direction as the example of Alexander and Schnipke and the pairs one would expect from the features of the types (this page's reading). Naranjo's own book, however, lines up the types by their fixed numbers on the circle of the Enneagram. It assigns type 1 to obsessive-compulsive, while for type 3 it writes that the DSM-III of the time has no corresponding type, and it assigns narcissistic to type 7.
 
-There is also research on healthy people. In Turkey, Akça and colleagues gave 203 people, who were family members of people who had come to a psychiatric outpatient clinic and university students (the conditions included being healthy and not receiving treatment with psychotropic drugs), a self-report scale that measures the nine types and subtypes of the Enneagram, and a questionnaire that measures beliefs of personality disorders (PBQ-SF). The beliefs are habits of thinking about oneself, relations with people, and the world that are regarded as specific to each disorder. When the relation between the two sets was looked at with canonical correlation, the authors took up four combinations as meaningful.
+Yilmaz and colleagues conclude that knowing the type of temperament helps in the diagnosis of personality disorders and in seeing a leaning toward a disorder.
+
+There is also research on healthy people. In Turkey, Akça and colleagues gave 203 people, who were family members of people who had come to a psychiatric outpatient clinic and university students (the conditions included being healthy and not receiving treatment with psychotropic drugs), a self-report scale that measures the nine types and subtypes of the Enneagram, and a questionnaire that measures beliefs of personality disorders (PBQ-SF).
+
+The beliefs are habits of thinking about oneself, relations with people, and the world that are regarded as specific to each disorder. When the relation between the two sets was looked at with canonical correlation, the authors took up four combinations as meaningful.
 
 - Higher scores for types 1 and 6 went together with stronger obsessive-compulsive beliefs.
 - Higher scores for types 2, 3, 7 and 8 went together with stronger histrionic, narcissistic and antisocial beliefs.
@@ -303,7 +325,9 @@ The table below shows the 81 cells made by crossing the nine types with the nine
 <noscript><p>Type 1 Perfectionist: 1 Laughs and corrects slips; 2 Quietly rereads; 3 Keeps the promised finish; 4 Volunteers to inspect; 5 Dictates the fix; 6 Redoes others' work; 7 Cuts off over one slip; 8 Keeps erasing the same spot; 9 Throws it all away</p><p>Type 2 Helper: 1 At ease with a no; 2 Says a brief word; 3 Steps in where short-handed; 4 Takes on organizing get-togethers; 5 Does it before asked; 6 Hurt when not invited; 7 Splits people up and makes them choose; 8 Keeps waiting for replies; 9 Cuts every tie at once</p><p>Type 3 Achiever: 1 Can say "I can't"; 2 Enjoys trying things; 3 Shares the results; 4 Chases the numbers; 5 Picks the showy jobs; 6 Avoids talk of losing; 7 Claims others' work as their own; 8 Cannot leave the rankings; 9 Ruins it rather than lose</p><p>Type 4 Individualist: 1 Savors ordinary days; 2 Waits for the right words; 3 Offers another view; 4 Puts a personal mark on things; 5 Goes quiet, hoping others will sense why; 6 Refuses the usual; 7 Runs down others' joys; 8 Retraces an old remark; 9 Breaks what one made</p><p>Type 5 Investigator: 1 Starts without knowing all; 2 Rephrases the question; 3 Stays until others understand; 4 Talks only of strong points; 5 Knows but does not tell; 6 Builds a wall of papers; 7 Leaves people stranded; 8 Cannot stop calculating; 9 Discards stored knowledge</p><p>Type 6 Loyalist: 1 Decides without precedent; 2 Can voice a worry; 3 Hands out a list of likely troubles; 4 Looks for precedent; 5 Tests if someone is on their side; 6 Asks for too many checks; 7 Lets a colleague take the blame; 8 Goes back to check the lock; 9 Breaks one's own shelter</p><p>Type 7 Enthusiast: 1 Can sit with boredom; 2 Finds the fun part; 3 Brings an inviting idea; 4 Leaves no blank in the diary; 5 Jokes the subject away; 6 Makes the event bigger; 7 Leaves others the cleanup; 8 Afraid to stop; 9 Gives up one's place</p><p>Type 8 Challenger: 1 Can leave it to others; 2 Declines briefly; 3 Steps in to say no for others; 4 Speaks first; 5 Holds the deciding seat; 6 Insists all is fine; 7 Shuts someone out of the group; 8 Keeps hunting for betrayal; 9 Drives allies away</p><p>Type 9 Peacemaker: 1 Can say what one wants; 2 Does not rush others; 3 Writes views side by side; 4 Looks for the middle; 5 Puts off the answer; 6 Checks on every mood; 7 Says "no one asked"; 8 Guards an identical day; 9 Leaves without a word</p><p>The descriptions of the nine levels for each type are in the Levels of Development section on the Enneagram Institute's page for the type: <a href="https://www.enneagraminstitute.com/type-1/">type 1</a>, <a href="https://www.enneagraminstitute.com/type-2/">type 2</a>, <a href="https://www.enneagraminstitute.com/type-3/">type 3</a>, <a href="https://www.enneagraminstitute.com/type-4/">type 4</a>, <a href="https://www.enneagraminstitute.com/type-5/">type 5</a>, <a href="https://www.enneagraminstitute.com/type-6/">type 6</a>, <a href="https://www.enneagraminstitute.com/type-7/">type 7</a>, <a href="https://www.enneagraminstitute.com/type-8/">type 8</a>, <a href="https://www.enneagraminstitute.com/type-9/">type 9</a></p></noscript>
 </div>
 
-The titles of the cells (portraits) and "How it shows", which appears when a cell is pressed, are examples made by this page. They were written by thinking of scenes from work and gatherings, only from the root fear and root desire of each type and the names of the levels. They are neither translations nor summaries of the descriptions of the levels in the books or on the pages of the Enneagram Institute. The contents of the nine levels for each type can be read in the chapters on each type in Don Richard Riso and Russ Hudson, 『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』 (Enneagram, new edition, basics: nine types for knowing yourself; KADOKAWA; in Japanese).
+The titles of the cells (portraits) and "How it shows", which appears when a cell is pressed, are examples made by this page. They were written by thinking of scenes from work and gatherings, only from the root fear and root desire of each type and the names of the levels. They are neither translations nor summaries of the descriptions of the levels in the books or on the pages of the Enneagram Institute.
+
+The contents of the nine levels for each type can be read in the chapters on each type in Don Richard Riso and Russ Hudson, 『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』 (Enneagram, new edition, basics: nine types for knowing yourself; KADOKAWA; in Japanese).
 
 - **What it explains**: the explanation writes that these levels explain the differences between people of the same type, and how people change both for the better and for the worse. It also writes that to see a person accurately, one needs to see where the person is at that time among the levels of the type, and in which range, healthy, average or unhealthy, the person is moving.
 - **Going down, and going up**: the explanation writes that the further down the levels a person goes, the more the person is caught by the ego, and the more defensive, reactive and automatic the personality becomes. In the other direction, it writes that moving up toward health happens together with being more present, in mind and body, here and now, and that one becomes less fixed in the defensive structures of the personality.
@@ -327,7 +351,7 @@ Sources: The Enneagram Institute, "[How the Enneagram System Works](https://www.
 
 <!--OPEN-->
 
-The application is on hold. It is not yet settled whether the phenomenon that the Enneagram points to can be seen as one process of the five stages of creation (field, wave, edge, vortex, bundle).
+🚧 Under construction. How the Enneagram came into being cannot yet be written here. This is because the ways in which the diagram and the word were brought forward differ from one speaker to another, and cannot be put together into a single way of coming into being.
 
 ## Ways of using it that pjdhiro pays attention to
 
@@ -374,7 +398,9 @@ What to do, and in what order, is 🚧 under construction.
 
 <!--OPEN-->
 
-🚧 Under construction.
+It can be inferred that the word Enneagram may be received in different directions depending on the stage of development of the mind. The same question, "which number are you?", may be heard as a question that gets hold of a weakness, as a question that looks for companions, or as a way in to seeing what one has been hiding. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:enneagram-en-->
 
 ## Held questions
 
@@ -383,7 +409,7 @@ What to do, and in what order, is 🚧 under construction.
 - How far does the view that sees personality as the strength and tendencies of psychological defense overlap with the passions of the Enneagram?
 - How do the levels of health within a type and the stages of ego development relate within one person?
 
-## How this page was made
+## About this page
 
 This page separates out, in the form of a concept page, the chapters on the Enneagram that had been in Parts 2 and 3 of "What Is Personality". It carries only theories whose text was checked in the original sources, and pages and sections are given in the "Sources" of each chapter. In the Japanese original, the translations of the names of the types and levels were written by Claude. The comparisons of one theory with another were also written by Claude, and to make this clear, "this page's reading" is added to them. pjdhiro's words are quoted as "pjdhiro's impression" and "pjdhiro's view".
 

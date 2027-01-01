@@ -1,6 +1,6 @@
 ---
 title: "What Is Lack?"
-status: English edition of READER-lack.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-lack.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -157,7 +157,15 @@ Lack is easily mistaken for the gap between the predictions the brain makes mome
 
 <!--OPEN-->
 
-🚧 Under construction.
+<a id="lk-five"></a>Claude's reading: might lack be read as corresponding to the "wave" in the five stages of creation? The stages are tentatively applied here to [the scene of the match in the first chapter](#feeling-that-something-does-not-fit-while-unable-to-say-what).
+
+- **Field**: The match is made ready. There is little to lose by losing, and there is a prospect of winning.
+- **Wave**: There is a very bad feeling around the chest. What is bad about it cannot be said. Here is the lack.
+- **Edge**: The estimate that there is no reason good enough to decline, and the bad feeling, stand side by side as if colliding. Horatio tells Hamlet to follow the feeling.
+- **Vortex**: Hamlet says "the readiness is all" and goes to the match. The bad feeling has not gone away, and has become one with the deciding.
+- **Bundle**: The poison on the foil and what the king had plotted come to light. Hamlet, on the point of death, asks Horatio to pass this story on.
+
+Noticing the feeling of lack does not always lead to a good ending. Hamlet said aloud what he felt, and then did not follow it. Even a feeling that does not become words has someone to receive it, if it is spoken aloud.
 
 ## What does lack refer to within this site?
 
@@ -166,11 +174,21 @@ Lack is easily mistaken for the gap between the predictions the brain makes mome
 - [Kesson-Driven Thinking](../ks/?lang=en): a way of thinking, and a stance of mind, driven by such things as the feeling of lack or a sense of something being off. There, this lack is called kesson.
 - [What I Want to Call Love](ldd-love-en.html#ldd-conclusion): sees the driving source of a project in lack, as the gap between Love and oneself.
 
+## Falling
+
+<!--OPEN-->
+
+- **Coming to feel it**: without trying to, one comes to feel a lack. It may be because what one wants to call Love is driving.
+
+Written here is the side of what comes to be of itself ([Falling](falling-en.html)). What can be begun after feeling it is in the chapter "[Conceiving and planning begin from a lack](#conceiving-and-planning-begin-from-a-lack)".
+
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
 
-🚧 Under construction.
+It can be inferred that the word lack may be received in different directions depending on the stage of development of the mind. The same phrase, "Something is missing", can sound like having been robbed of something, like being blamed, or like news of something about to begin. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:lack-en-->
 
 ## Held questions
 
@@ -196,7 +214,7 @@ This page was made by moving the chapter "When signals and thoughts part, one fe
 
 <!--REF:Psychology-->
 
-Sources: Shakespeare, *Hamlet*, Act 5, Scene 2 (checked against [the full English text published by MIT](https://shakespeare.mit.edu/hamlet/full.html): the wager; the words about gaining nothing but shame and the odd hits; "how ill all's here about my heart"; Horatio's words to stop him; Laertes's reply; the poison on the foil and the king's plot).
+Sources: Shakespeare, *Hamlet*, Act 5, Scene 2 (checked against [the full English text published by MIT](https://shakespeare.mit.edu/hamlet/full.html): the wager; the words about gaining nothing but shame and the odd hits; "how ill all's here about my heart"; Horatio's words to stop him; "the readiness is all"; Laertes's reply; the poison on the foil and the king's plot; the request made on the point of death).
 
 <!--REF:Psychology-->
 

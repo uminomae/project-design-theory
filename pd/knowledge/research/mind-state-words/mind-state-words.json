@@ -9596,6 +9596,109 @@
       }
     },
     {
+      "id": "compassion-en-self-protective",
+      "word": "compassion-en",
+      "stage": "self-protective",
+      "text": "Compassion may be received as an opening that the weak let show, or as a move for which something will be asked in return later",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-oth-2",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "compassion-en-conformist",
+      "word": "compassion-en",
+      "stage": "conformist",
+      "text": "Compassion may be received as a kindness that a good person ought to have. It may lean toward the companions close at hand, and one may find it hard to notice oneself having felt irritation",
+      "basis": {
+        "items": [
+          "conf-love-ex",
+          "conf-oth-2",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "compassion-en-expert",
+      "word": "compassion-en",
+      "stage": "expert",
+      "text": "Compassion may be received as something like being swept along by emotion and bending right judgment. One may ask of oneself and of others that the standard be met first",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-oth-1",
+          "exp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "compassion-en-achiever",
+      "word": "compassion-en",
+      "stage": "achiever",
+      "text": "Compassion may be received as solving troubles and producing results. In front of someone who does not change even when helped, one may easily lose sight of the point of going on",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-oth-2",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "compassion-en-pluralist",
+      "word": "compassion-en",
+      "stage": "pluralist",
+      "text": "Compassion may be received as taking in how the other person feels without judging it. The division into a side that helps and a side that is helped may feel as if it creates an above and a below",
+      "basis": {
+        "items": [
+          "pl-oth-5",
+          "pl-oth-3",
+          "pl-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "compassion-en-strategist",
+      "word": "compassion-en",
+      "stage": "strategist",
+      "text": "Compassion may be received as helping the other person to grow by themselves. To that extent, one may also at times end up making light of what the other person is asking for now",
+      "basis": {
+        "items": [
+          "st-oth-3",
+          "st-oth-7",
+          "st-recipient"
+        ]
+      }
+    },
+    {
+      "id": "compassion-en-construct-aware",
+      "word": "compassion-en",
+      "stage": "construct-aware",
+      "text": "Compassion may be received as being together while knowing that the self on the helping side is wounded too. One may quickly notice the image of \"compassionate me\"",
+      "basis": {
+        "items": [
+          "ca-oth-3",
+          "ca-oth-5",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "compassion-en-unitive",
+      "word": "compassion-en",
+      "stage": "unitive",
+      "text": "Compassion may be received less as something that someone directs at someone than as a working that happens of itself within the connection with all living things",
+      "basis": {
+        "items": [
+          "un-oth-3",
+          "un-oth-1"
+        ]
+      }
+    },
+    {
       "id": "emotional-contagion-self-protective",
       "word": "emotional-contagion",
       "stage": "self-protective",
@@ -9698,6 +9801,108 @@
       }
     },
     {
+      "id": "emotional-contagion-en-self-protective",
+      "word": "emotional-contagion-en",
+      "stage": "self-protective",
+      "text": "Emotional contagion may be received as something like having one's mind manipulated by the other person. One's own irritation may look as if it came from the other person's being angry",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-emo-1",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "emotional-contagion-en-conformist",
+      "word": "emotional-contagion-en",
+      "stage": "conformist",
+      "text": "Coming to have the same feeling as everyone may be received as proof of being one of the group. Without noticing that it was caught, the person may think that they had felt that way from the start",
+      "basis": {
+        "items": [
+          "conf-oth-1",
+          "conf-def",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotional-contagion-en-expert",
+      "word": "emotional-contagion-en",
+      "stage": "expert",
+      "text": "Emotional contagion may be received as something that gets in the way of cool judgment and should be held down. The person may end up able to argue, with reasoning, that they themselves have not caught it",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "exp-emo-2",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "emotional-contagion-en-achiever",
+      "word": "emotional-contagion-en",
+      "stage": "achiever",
+      "text": "Emotional contagion may be received as something that can be used to create the mood of a setting and move people. Feelings the person has caught, too, may be looked at in terms of whether they serve the goal",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-emo-1",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "emotional-contagion-en-pluralist",
+      "word": "emotional-contagion-en",
+      "stage": "pluralist",
+      "text": "A feeling one has caught may be received as an important message that the body took in before the head. At times it may become unclear which feeling is one's own",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-body-1",
+          "pl-parts"
+        ]
+      }
+    },
+    {
+      "id": "emotional-contagion-en-strategist",
+      "word": "emotional-contagion-en",
+      "stage": "strategist",
+      "text": "A strong feeling one has caught may be received as a clue to what is happening between the other person and oneself",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "str-body-1",
+          "st-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "emotional-contagion-en-construct-aware",
+      "word": "emotional-contagion-en",
+      "stage": "construct-aware",
+      "text": "It may be the very division into one's own feeling and the other person's feeling, made when one says it was \"caught\", that becomes the question",
+      "basis": {
+        "items": [
+          "ca-emo-1",
+          "ca-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "emotional-contagion-en-unitive",
+      "word": "emotional-contagion-en",
+      "stage": "unitive",
+      "text": "That feelings come and go may be received as a natural flow through a boundary that was open from the start",
+      "basis": {
+        "items": [
+          "un-oth-1",
+          "uni-emo-2"
+        ]
+      }
+    },
+    {
       "id": "interpretation-self-protective",
       "word": "interpretation",
       "stage": "self-protective",
@@ -9791,6 +9996,107 @@
       "word": "interpretation",
       "stage": "unitive",
       "text": "解釈は、名づける前の、分かれていない所に、いっとき線を引くこととして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-self-protective",
+      "word": "interpretation-en",
+      "stage": "self-protective",
+      "text": "Interpretation may be received as a trick for bending a story to one's own convenience. On hearing the other person's interpretation, the person may feel that the other is trying to deceive them",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-conformist",
+      "word": "interpretation-en",
+      "stage": "conformist",
+      "text": "Interpretation may be received as the correct reading approved by the people above or by the group. To state a different interpretation may be felt as disturbing the harmony",
+      "basis": {
+        "items": [
+          "conf-rules-2",
+          "conf-boat",
+          "conf-lead"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-expert",
+      "word": "interpretation-en",
+      "stage": "expert",
+      "text": "Interpretation may be received as something a knowledgeable person gets right. To be told \"that is only an interpretation\" may sound as if the whole of oneself had been denied",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-auth",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-achiever",
+      "word": "interpretation-en",
+      "stage": "achiever",
+      "text": "Interpretation may be received as gathering facts and choosing what explains them best. After choosing, the person may tend to think that it should look that way to everyone",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-ideal",
+          "ach-like-me"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-pluralist",
+      "word": "interpretation-en",
+      "stage": "pluralist",
+      "text": "Interpretation may be received as something there is as much of as there are people looking, each equally important. Hesitation may remain about settling on one",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-rules",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-strategist",
+      "word": "interpretation-en",
+      "stage": "strategist",
+      "text": "Interpretation may be received as comparing and combining a number of ways of seeing, and making a reading that works in that setting",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-oth-5"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-construct-aware",
+      "word": "interpretation-en",
+      "stage": "construct-aware",
+      "text": "It may be the mind's habit of being unable not to interpret that comes into view. Even a well-made interpretation may be something the person wants to let go of as soon as it is made",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-maps",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "interpretation-en-unitive",
+      "word": "interpretation-en",
+      "stage": "unitive",
+      "text": "Interpretation may be received as drawing a line for a while in a place that is not divided, before any naming",
       "basis": {
         "items": [
           "uni-emo-2",
@@ -9901,6 +10207,108 @@
       }
     },
     {
+      "id": "lack-en-self-protective",
+      "word": "lack-en",
+      "stage": "self-protective",
+      "text": "Lack may be received as not getting what one wants. The person may feel that something is missing because someone took it or is getting in the way",
+      "basis": {
+        "items": [
+          "sp-dep",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "lack-en-conformist",
+      "word": "lack-en",
+      "stage": "conformist",
+      "text": "Lack may be received as not being up to the level of other people, or as not being able to join the group. Even with a sense that something is off, the person may go along without saying so",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-oth-4",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "lack-en-expert",
+      "word": "lack-en",
+      "stage": "expert",
+      "text": "Lack may be received as an error to be corrected, or as a want of rigor. A sense that something is off, when one cannot say what is missing, may look as if it were not worth taking up",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "lack-en-achiever",
+      "word": "lack-en",
+      "stage": "achiever",
+      "text": "Lack may be received as the difference between the goal and the present. The person may hurry to set up ways of filling it, and blame themselves if it is not filled",
+      "basis": {
+        "items": [
+          "ach-dep",
+          "ach-urgent",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "lack-en-pluralist",
+      "word": "lack-en",
+      "stage": "pluralist",
+      "text": "Lack may be received as an important sense that something is off, one that could not be spoken of within the frames used so far. It may at times overlap with a feeling that the true self has not been found yet",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "pl-dep-c",
+          "pl-problem"
+        ]
+      }
+    },
+    {
+      "id": "lack-en-strategist",
+      "word": "lack-en",
+      "stage": "strategist",
+      "text": "Lack may be received as not yet having fulfilled one's own potential. The person may also be able to hold it as a question that cannot be solved, and make it a clue",
+      "basis": {
+        "items": [
+          "st-dep",
+          "st-paradox",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "lack-en-construct-aware",
+      "word": "lack-en",
+      "stage": "construct-aware",
+      "text": "Lack may be received as the remaining of what words and maps cannot fully draw. It may be one's own movement to fill it that comes into view",
+      "basis": {
+        "items": [
+          "ca-futile",
+          "ca-self-1",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
+      "id": "lack-en-unitive",
+      "word": "lack-en",
+      "stage": "unitive",
+      "text": "It may be received that what divided lack from fullness was a line one had drawn oneself",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-conflict"
+        ]
+      }
+    },
+    {
       "id": "negative-capability-self-protective",
       "word": "negative-capability",
       "stage": "self-protective",
@@ -9996,6 +10404,109 @@
       "word": "negative-capability",
       "stage": "unitive",
       "text": "不確かさの中にいることは、特別な力としてでなく、起きていることを見届けている、ふだんのありようとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-conflict",
+          "un-goal"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-self-protective",
+      "word": "negative-capability-en",
+      "stage": "self-protective",
+      "text": "Remaining without knowing may be received as a dangerous state in which one will be outwitted. The person may feel that whoever moves first wins",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "tm-sp",
+          "sp-uncert"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-conformist",
+      "word": "negative-capability-en",
+      "stage": "conformist",
+      "text": "Saying that one does not know may be received as a state of trouble, in which clear instructions have not been given. The person may wait for someone who has the answer to decide",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-lead",
+          "conf-uncert"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-expert",
+      "word": "negative-capability-en",
+      "stage": "expert",
+      "text": "Not giving an answer may be received as a lack of study, or as running away. The person may be unsettled, as if losing certainty",
+      "basis": {
+        "items": [
+          "ex-main-3",
+          "ex-rules",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-achiever",
+      "word": "negative-capability-en",
+      "stage": "achiever",
+      "text": "Negative capability may be received as one of the abilities to acquire in order to produce results. The person may want to set a deadline, asking how long they should wait",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-urgent",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-pluralist",
+      "word": "negative-capability-en",
+      "stage": "pluralist",
+      "text": "Not settling on one answer may be received as a desirable attitude that values every way of seeing. Even when it is time to decide, it may become easier to choose not to decide",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-process",
+          "pl-text"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-strategist",
+      "word": "negative-capability-en",
+      "stage": "strategist",
+      "text": "Being in uncertainty may be received as holding a question that cannot be solved, and even so deciding when it is needed",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-limits",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-construct-aware",
+      "word": "negative-capability-en",
+      "stage": "construct-aware",
+      "text": "Not knowing may be received not as something to endure but as something that spreads everywhere. The person may notice the habit of wanting to name it an \"ability\"",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "ca-seeds",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "negative-capability-en-unitive",
+      "word": "negative-capability-en",
+      "stage": "unitive",
+      "text": "Being in uncertainty may be received not as a special power but as an ordinary way of being, in which one watches what is happening through to the end",
       "basis": {
         "items": [
           "un-conflict",
@@ -10210,6 +10721,109 @@
       }
     },
     {
+      "id": "vulnerability-en-self-protective",
+      "word": "vulnerability-en",
+      "stage": "self-protective",
+      "text": "Vulnerability may be received as a weakness that will be struck if it becomes known. When it is pointed out, the person may feel that the other has come to attack",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-oth-3",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "vulnerability-en-conformist",
+      "word": "vulnerability-en",
+      "stage": "conformist",
+      "text": "Vulnerability may be received as a fault that brings shame in front of everyone. Even on finding one, the person may feel that saying so would make waves, and keep silent",
+      "basis": {
+        "items": [
+          "conf-feedback",
+          "conf-boat",
+          "conf-main"
+        ]
+      }
+    },
+    {
+      "id": "vulnerability-en-expert",
+      "word": "vulnerability-en",
+      "stage": "expert",
+      "text": "Vulnerability may be received as an error to be corrected. To be told of a weak place in one's work may sound as if the whole of oneself were being blamed",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-crit",
+          "ex-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "vulnerability-en-achiever",
+      "word": "vulnerability-en",
+      "stage": "achiever",
+      "text": "Vulnerability may be received as a risk to be measured, ranked and acted on. The person may tend to see it as something that can be removed if action is taken",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-control",
+          "ach-trust"
+        ]
+      }
+    },
+    {
+      "id": "vulnerability-en-pluralist",
+      "word": "vulnerability-en",
+      "stage": "pluralist",
+      "text": "Vulnerability may be received as raising the question of whose eyes see it as weakness. At times a different worth may be seen in what has been called weakness",
+      "basis": {
+        "items": [
+          "pl-problem",
+          "pl-oth-4",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "vulnerability-en-strategist",
+      "word": "vulnerability-en",
+      "stage": "strategist",
+      "text": "Vulnerability may be received as a clue to how the whole relates to the forces acting on it. On the footing that not all of it can be removed, the person may decide which parts to take on",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-design",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "vulnerability-en-construct-aware",
+      "word": "vulnerability-en",
+      "stage": "construct-aware",
+      "text": "Vulnerability may be received as the place where one shows one's own weakness and connects with people. The very view that divides strong from weak may become a question",
+      "basis": {
+        "items": [
+          "ca-oth-4",
+          "ca-oth-5",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "vulnerability-en-unitive",
+      "word": "vulnerability-en",
+      "stage": "unitive",
+      "text": "Vulnerability may be watched without attachment, as the openness of a boundary that was to be protected",
+      "basis": {
+        "items": [
+          "un-oth-1",
+          "un-self-1"
+        ]
+      }
+    },
+    {
       "id": "development-self-protective",
       "word": "development",
       "stage": "self-protective",
@@ -10305,6 +10919,109 @@
       "word": "development",
       "stage": "unitive",
       "text": "開発は、人が作り出すというより、長い営みの流れに少し手を添えることとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-drop",
+          "un-goal"
+        ]
+      }
+    },
+    {
+      "id": "development-en-self-protective",
+      "word": "development-en",
+      "stage": "self-protective",
+      "text": "Development may be received as being first to take something untouched and making it one's own. If it does not go well, it may look as if someone got in the way",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-things",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "development-en-conformist",
+      "word": "development-en",
+      "stage": "conformist",
+      "text": "Development may be received as building something up exactly according to the specifications and rules handed down from above",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-lead",
+          "tm-conf"
+        ]
+      }
+    },
+    {
+      "id": "development-en-expert",
+      "word": "development-en",
+      "stage": "expert",
+      "text": "Development may be received as raising the level of finish with correct procedures and high skill. Users' unexpected ways of using it may look like mistakes",
+      "basis": {
+        "items": [
+          "ex-eff",
+          "ex-rules",
+          "ex-detail"
+        ]
+      }
+    },
+    {
+      "id": "development-en-achiever",
+      "word": "development-en",
+      "stage": "achiever",
+      "text": "Development may be received as setting goals and deadlines and reaching results as planned. What was not in the schedule may easily look like a detour",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-result",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "development-en-pluralist",
+      "word": "development-en",
+      "stage": "pluralist",
+      "text": "Development may be received as asking for whom, and in whose eyes, something is being \"made better\". More value may be seen in the process of making together than in the results",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-problem",
+          "pl-idealist"
+        ]
+      }
+    },
+    {
+      "id": "development-en-strategist",
+      "word": "development-en",
+      "stage": "strategist",
+      "text": "Development may be received as taking on both: carrying things forward by plan, and what grows unexpectedly",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-design",
+          "st-history"
+        ]
+      }
+    },
+    {
+      "id": "development-en-construct-aware",
+      "word": "development-en",
+      "stage": "construct-aware",
+      "text": "The very yardstick used when saying that something is \"made better\" may come to be seen as a line drawn by people. As soon as something is made, there may be a wish to take it apart and make it again",
+      "basis": {
+        "items": [
+          "ca-dismantle",
+          "ca-rules",
+          "ca-sowhat"
+        ]
+      }
+    },
+    {
+      "id": "development-en-unitive",
+      "word": "development-en",
+      "stage": "unitive",
+      "text": "Development may be received less as people creating something than as lending a small hand to the flow of a long undertaking",
       "basis": {
         "items": [
           "un-drop",
@@ -10620,6 +11337,108 @@
       }
     },
     {
+      "id": "surrounding-power-en-self-protective",
+      "word": "surrounding-power-en",
+      "stage": "self-protective",
+      "text": "To be told of \"the power of the surroundings\" may be received as having one's own share reduced. Only when things have not gone well may the surroundings be blamed",
+      "basis": {
+        "items": [
+          "sp-things",
+          "sp-causal",
+          "sp-main"
+        ]
+      }
+    },
+    {
+      "id": "surrounding-power-en-conformist",
+      "word": "surrounding-power-en",
+      "stage": "conformist",
+      "text": "\"The power of the surroundings\" may be received as a courtesy that ought to be spoken. While the person says it is thanks to everyone, what each one did may be hard to see",
+      "basis": {
+        "items": [
+          "conf-oth-1",
+          "conf-emo-2",
+          "conf-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "surrounding-power-en-expert",
+      "word": "surrounding-power-en",
+      "stage": "expert",
+      "text": "To be told of \"the power of the surroundings\" may be received as having one's own skill denied. Results that were not achieved alone may feel as if they were worth less",
+      "basis": {
+        "items": [
+          "ex-solo",
+          "ex-main",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "surrounding-power-en-achiever",
+      "word": "surrounding-power-en",
+      "stage": "achiever",
+      "text": "\"The power of the surroundings\" may be received as a resource to be arranged and used in order to raise results. Even so, the person may tend to see their own effort as what decides the result in the end",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-result",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "surrounding-power-en-pluralist",
+      "word": "surrounding-power-en",
+      "stage": "pluralist",
+      "text": "\"The power of the surroundings\" may be received as noticing that differences in upbringing and position have been called ability",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-rules-2",
+          "pl-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "surrounding-power-en-strategist",
+      "word": "surrounding-power-en",
+      "stage": "strategist",
+      "text": "\"The power of the surroundings\" may be received as a mutual relationship, in which oneself, too, is on the side that supports those around",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-oth-3",
+          "st-stake"
+        ]
+      }
+    },
+    {
+      "id": "surrounding-power-en-construct-aware",
+      "word": "surrounding-power-en",
+      "stage": "construct-aware",
+      "text": "It may be the line drawn between the individual and the surroundings that becomes the question",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "surrounding-power-en-unitive",
+      "word": "surrounding-power-en",
+      "stage": "unitive",
+      "text": "Both one's own power and the power of the surroundings may be received as single drops within one and the same undertaking",
+      "basis": {
+        "items": [
+          "un-drop",
+          "un-oth-1"
+        ]
+      }
+    },
+    {
       "id": "value-self-protective",
       "word": "value",
       "stage": "self-protective",
@@ -10714,6 +11533,108 @@
       "word": "value",
       "stage": "unitive",
       "text": "価値は、つけるものでなく、どんなに小さなものにも初めからあるものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "value-en-self-protective",
+      "word": "value-en",
+      "stage": "self-protective",
+      "text": "Value may be received as whether or not one gains right now. Things that show off strength may be felt to have worth",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-things"
+        ]
+      }
+    },
+    {
+      "id": "value-en-conformist",
+      "word": "value-en",
+      "stage": "conformist",
+      "text": "Value may be received as whether everyone recognizes something as good. The marks on one's belongings and appearance may become the signs of value",
+      "basis": {
+        "items": [
+          "conf-oth-4",
+          "conf-model",
+          "conf-appear"
+        ]
+      }
+    },
+    {
+      "id": "value-en-expert",
+      "word": "value-en",
+      "stage": "expert",
+      "text": "Value may be received as whether something meets the standards of good workmanship and correctness. Even if the people who use it are pleased, it may be hard to acknowledge if it is loosely made",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-right",
+          "ex-detail"
+        ]
+      }
+    },
+    {
+      "id": "value-en-achiever",
+      "word": "value-en",
+      "stage": "achiever",
+      "text": "Value may be received as results that can be measured and compared. What does not show up in numbers may easily be put off",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-result",
+          "ach-ideal"
+        ]
+      }
+    },
+    {
+      "id": "value-en-pluralist",
+      "word": "value-en",
+      "stage": "pluralist",
+      "text": "Value may be received as something that differs for each person and culture, and that cannot be compared and ranked",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-self-1",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "value-en-strategist",
+      "word": "value-en",
+      "stage": "strategist",
+      "text": "Value may be received as a balance among a number of yardsticks. Two values that depend on each other may be dealt with without settling on one of them",
+      "basis": {
+        "items": [
+          "st-intangible",
+          "st-design",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "value-en-construct-aware",
+      "word": "value-en",
+      "stage": "construct-aware",
+      "text": "Before feeling that something has value, the person may notice their own habit of judging things good or bad",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-oth-1",
+          "ca-sowhat"
+        ]
+      }
+    },
+    {
+      "id": "value-en-unitive",
+      "word": "value-en",
+      "stage": "unitive",
+      "text": "Value may be received not as something one attaches but as something present from the start in even the smallest thing",
       "basis": {
         "items": [
           "un-grain",
@@ -11028,6 +11949,107 @@
       }
     },
     {
+      "id": "insight-en-self-protective",
+      "word": "insight-en",
+      "stage": "self-protective",
+      "text": "Insight may be received as a power to see through to what the other person is really thinking and to get ahead of them",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "insight-en-conformist",
+      "word": "insight-en",
+      "stage": "conformist",
+      "text": "Insight may be received as something that important or experienced people have. What one has noticed oneself may be hard to bring up until it has been recognized",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-oth-4",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "insight-en-expert",
+      "word": "insight-en",
+      "stage": "expert",
+      "text": "Insight may be received as hitting on the right answer with specialist knowledge. A noticing for which one cannot line up grounds may tend to be dismissed as a mere idea",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-right",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "insight-en-achiever",
+      "word": "insight-en",
+      "stage": "achiever",
+      "text": "Insight may be received as grasping, from data, the key points that lead to results. A noticing that cannot be put to use may be hard to call insight",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-frame",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "insight-en-pluralist",
+      "word": "insight-en",
+      "stage": "pluralist",
+      "text": "Insight may be received as the way things look to that person, coming from the seer's position and the sense of the body",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "insight-en-strategist",
+      "word": "insight-en",
+      "stage": "strategist",
+      "text": "Insight may be received as the connections among several ways of seeing coming into view all at once. One may also check the bias on the side of the self that saw it",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-creative",
+          "st-self-1"
+        ]
+      }
+    },
+    {
+      "id": "insight-en-construct-aware",
+      "word": "insight-en",
+      "stage": "construct-aware",
+      "text": "Insight may be received as letting go of what one thought one had seen, as soon as one has seen it",
+      "basis": {
+        "items": [
+          "ca-dismantle",
+          "ca-uncert",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "insight-en-unitive",
+      "word": "insight-en",
+      "stage": "unitive",
+      "text": "Insight may be received as the whole being visible within small things",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-self-1"
+        ]
+      }
+    },
+    {
       "id": "unconscious-self-protective",
       "word": "unconscious",
       "stage": "self-protective",
@@ -11122,6 +12144,108 @@
       "word": "unconscious",
       "stage": "unitive",
       "text": "意識と無意識は、境の無い一つの動きに、あとから付けた二つの名として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-self-protective",
+      "word": "unconscious-en",
+      "stage": "self-protective",
+      "text": "To be told \"you are doing it unconsciously\" may be received as a false accusation meant to get hold of a weakness. When the person says it themselves, it may become the claim that they cannot be blamed because it was not on purpose",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2",
+          "sp-causal"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-conformist",
+      "word": "unconscious-en",
+      "stage": "conformist",
+      "text": "The unconscious may be received as talk of something strange that has nothing to do with oneself. Even when told that there is a feeling they do not want to admit, the person may truly feel that there is none",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-expert",
+      "word": "unconscious-en",
+      "stage": "expert",
+      "text": "The unconscious may be received as something to be explained with specialist knowledge. Even if the person can point out the unconscious of others, when it comes to themselves they may easily set it aside with reasoning",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "exp-emo-3",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-achiever",
+      "word": "unconscious-en",
+      "stage": "achiever",
+      "text": "The unconscious may look like something to be tracked down and fixed, as the cause that gets in the way of the goal. It may also be received as a power that leads to results if used well",
+      "basis": {
+        "items": [
+          "ach-self-1",
+          "ach-emo-1",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-pluralist",
+      "word": "unconscious-en",
+      "stage": "pluralist",
+      "text": "The unconscious may be received as a part within oneself that has not yet found a voice. Attention may also turn to how the culture one grew up in has shaped one without one's knowing",
+      "basis": {
+        "items": [
+          "pl-parts",
+          "pl-self-1",
+          "plu-body-1"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-strategist",
+      "word": "unconscious-en",
+      "stage": "strategist",
+      "text": "The unconscious may be received as a part of oneself that can be neither removed nor fully controlled. A strong feeling may be read as a message from there",
+      "basis": {
+        "items": [
+          "st-limits",
+          "str-emo-2",
+          "st-self-1"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-construct-aware",
+      "word": "unconscious-en",
+      "stage": "construct-aware",
+      "text": "The line that divides the conscious from the unconscious, too, may be received as one of the maps that draw the mind. The person may see that one's own shadow remains however far one goes",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-shadow",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "unconscious-en-unitive",
+      "word": "unconscious-en",
+      "stage": "unitive",
+      "text": "The conscious and the unconscious may be received as two names given afterward to one movement that has no boundary",
       "basis": {
         "items": [
           "uni-emo-2",
@@ -11233,6 +12357,109 @@
       }
     },
     {
+      "id": "signal-en-self-protective",
+      "word": "signal-en",
+      "stage": "self-protective",
+      "text": "The body's signals may be received as a weakness that must not be seen by the other person. The signals the other person gives off may be read as an opening to take advantage of",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-oth-1",
+          "tm-sp"
+        ]
+      }
+    },
+    {
+      "id": "signal-en-conformist",
+      "word": "signal-en",
+      "stage": "conformist",
+      "text": "The body's signals may be received as a trouble that makes one unable to do the same as everyone else. Even on noticing that it is hard, the person may deny it and go along with those around",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-boat",
+          "conf-main"
+        ]
+      }
+    },
+    {
+      "id": "signal-en-expert",
+      "word": "signal-en",
+      "stage": "expert",
+      "text": "A signal may be received as a working of the body whose mechanism can be explained correctly. Ill health that does not show up in the figures may easily be put down to imagination",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-auth",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "signal-en-achiever",
+      "word": "signal-en",
+      "stage": "achiever",
+      "text": "A signal may be received as a message for putting the body in order for the sake of a goal. When a deadline is near, it may easily be put off",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-measure",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "signal-en-pluralist",
+      "word": "signal-en",
+      "stage": "pluralist",
+      "text": "A signal may be received as an important voice, something the body knows before the head does",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-body-1",
+          "pl-distrust"
+        ]
+      }
+    },
+    {
+      "id": "signal-en-strategist",
+      "word": "signal-en",
+      "stage": "strategist",
+      "text": "A signal may be received as a clue to what is happening now. Neither following it as it is nor holding it down, the person may act after checking what it means",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "str-body-1",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "signal-en-construct-aware",
+      "word": "signal-en",
+      "stage": "construct-aware",
+      "text": "Attention may also turn to the self that is giving meaning to the signal. Even a reading that felt certain may be questioned again",
+      "basis": {
+        "items": [
+          "ca-emo-2",
+          "ca-body-1",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "signal-en-unitive",
+      "word": "signal-en",
+      "stage": "unitive",
+      "text": "A signal may be received as a movement that arises and passes on, before it is divided into what is one's own and what is outside",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-oth-1"
+        ]
+      }
+    },
+    {
       "id": "symbolic-processing-self-protective",
       "word": "symbolic-processing",
       "stage": "self-protective",
@@ -11328,6 +12555,109 @@
       "word": "symbolic-processing",
       "stage": "unitive",
       "text": "言葉は、分かれていないものに付けた仮の名として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "uni-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-self-protective",
+      "word": "symbolic-processing-en",
+      "stage": "self-protective",
+      "text": "Words may be received as tools for moving the other person or for protecting oneself. The person may first probe whether there is some aim behind the words",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc",
+          "sp-uncert"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-conformist",
+      "word": "symbolic-processing-en",
+      "stage": "conformist",
+      "text": "Words may be received as something to be used with the same meaning as everyone else. When something is not understood, it may be taken in the meaning given by the people above",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-lead"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-expert",
+      "word": "symbolic-processing-en",
+      "stage": "expert",
+      "text": "Processing symbols may be received as reading correctly and writing correctly, according to the definitions. Attention may go first to errors in the use of words",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-detail",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-achiever",
+      "word": "symbolic-processing-en",
+      "stage": "achiever",
+      "text": "Processing symbols may be received as taking out the main points and conveying them quickly and accurately. Whether it got across may be judged by whether the other person acted",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-result",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-pluralist",
+      "word": "symbolic-processing-en",
+      "stage": "pluralist",
+      "text": "Even the same words may be received as changing their meaning with the position of the person who reads them. What does not become words may be easier to trust than words",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-distrust",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-strategist",
+      "word": "symbolic-processing-en",
+      "stage": "strategist",
+      "text": "Processing symbols may be received as choosing words again in anticipation of the frame through which the other person will read them",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-iskill",
+          "st-recipient"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-construct-aware",
+      "word": "symbolic-processing-en",
+      "stage": "construct-aware",
+      "text": "The person may feel that something spills out the moment it is put into words. They may see something comical in the fact that, even so, there is no way but to write in words",
+      "basis": {
+        "items": [
+          "ca-futile",
+          "ca-maps",
+          "ca-def"
+        ]
+      }
+    },
+    {
+      "id": "symbolic-processing-en-unitive",
+      "word": "symbolic-processing-en",
+      "stage": "unitive",
+      "text": "Words may be received as provisional names given to what is not divided",
       "basis": {
         "items": [
           "un-names",
@@ -11436,6 +12766,106 @@
       }
     },
     {
+      "id": "beauty-en-self-protective",
+      "word": "beauty-en",
+      "stage": "self-protective",
+      "text": "A beautiful thing may be received as something that makes one look strong if one has it. Whether one wants it may come first",
+      "basis": {
+        "items": [
+          "sp-things",
+          "sp-dep"
+        ]
+      }
+    },
+    {
+      "id": "beauty-en-conformist",
+      "word": "beauty-en",
+      "stage": "conformist",
+      "text": "Beauty may be received as a matter of whether everyone says it is beautiful. Neat dress and belongings may become the sign of beauty",
+      "basis": {
+        "items": [
+          "conf-appear",
+          "conf-model",
+          "conf-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "beauty-en-expert",
+      "word": "beauty-en",
+      "stage": "expert",
+      "text": "Beauty may be received as sureness of technique and the finish of the details. People who feel that it is not beautiful may look as if they have no eye for it",
+      "basis": {
+        "items": [
+          "ex-detail",
+          "ex-oth-1",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "beauty-en-achiever",
+      "word": "beauty-en",
+      "stage": "achiever",
+      "text": "Beauty may be received by whether it is of use for results. A well-ordered appearance may have worth as something that raises credibility or sales",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "beauty-en-pluralist",
+      "word": "beauty-en",
+      "stage": "pluralist",
+      "text": "Beauty may be received as a way of feeling that differs by person and by culture. One may come to want to ask who it is that has been deciding what is good",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-rules-2",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "beauty-en-strategist",
+      "word": "beauty-en",
+      "stage": "strategist",
+      "text": "Beauty may be felt in the way things that run in opposite directions are held within one. While seeing that one's own tastes, too, are something that has grown, one may choose all the same",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-design",
+          "st-history"
+        ]
+      }
+    },
+    {
+      "id": "beauty-en-construct-aware",
+      "word": "beauty-en",
+      "stage": "construct-aware",
+      "text": "The moment one says something is beautiful, one may notice oneself making what is not beautiful",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "beauty-en-unitive",
+      "word": "beauty-en",
+      "stage": "unitive",
+      "text": "Beauty may be received not as something to pick out but as something that comes to be seen in every small thing",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-self-1"
+        ]
+      }
+    },
+    {
       "id": "time-self-protective",
       "word": "time",
       "stage": "self-protective",
@@ -11529,6 +12959,107 @@
       "word": "time",
       "stage": "unitive",
       "text": "時間は、過去と未来も含んだ、いまの広がりとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-time",
+          "un-grain"
+        ]
+      }
+    },
+    {
+      "id": "time-en-self-protective",
+      "word": "time-en",
+      "stage": "self-protective",
+      "text": "Time may be received as gain or loss right now. Waiting for a return further ahead may feel close to having something taken away",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-rules",
+          "sp-dep"
+        ]
+      }
+    },
+    {
+      "id": "time-en-conformist",
+      "word": "time-en",
+      "stage": "conformist",
+      "text": "Time may be received as the set tasks of each day, and as the appointed hours that everyone keeps",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "tm-conf-2",
+          "conf-rules"
+        ]
+      }
+    },
+    {
+      "id": "time-en-expert",
+      "word": "time-en",
+      "stage": "expert",
+      "text": "Time may be received as something that lines up in a straight line and is to be used without waste. The person may see it as something that can be shortened by polishing procedures",
+      "basis": {
+        "items": [
+          "tm-ex",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "time-en-achiever",
+      "word": "time-en",
+      "stage": "achiever",
+      "text": "Time may be received as something to be allotted by counting back from a goal several years ahead. The person may tend to feel that there is never enough of it",
+      "basis": {
+        "items": [
+          "tm-ach",
+          "tm-ach-2",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "time-en-pluralist",
+      "word": "time-en",
+      "stage": "pluralist",
+      "text": "Time may be received as the experience of now, which flows differently from person to person. Since what lies ahead cannot be known, the person may feel that they do not want to be tied to a plan",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "plu-emo-1",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "time-en-strategist",
+      "word": "time-en",
+      "stage": "strategist",
+      "text": "Time may be received by laying one's own lifetime over the flow from earlier generations to the next",
+      "basis": {
+        "items": [
+          "st-history",
+          "st-trust-next",
+          "st-wise"
+        ]
+      }
+    },
+    {
+      "id": "time-en-construct-aware",
+      "word": "time-en",
+      "stage": "construct-aware",
+      "text": "Time may be received as a device people made in order to line up events. One's own story, lined up there, may look like something made too",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-maps"
+        ]
+      }
+    },
+    {
+      "id": "time-en-unitive",
+      "word": "time-en",
+      "stage": "unitive",
+      "text": "Time may be received as the breadth of now, which includes the past and the future as well",
       "basis": {
         "items": [
           "un-time",
@@ -11734,6 +13265,109 @@
       "word": "survival-trust-signals",
       "stage": "unitive",
       "text": "自分が生きることと、ほかの生きるものとつながっていることは、分かれていないものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-oth-3",
+          "un-drop"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-self-protective",
+      "word": "survival-trust-signals-en",
+      "stage": "self-protective",
+      "text": "What matters is staying alive, and connection may be received in terms of whether it can be used for that. Trusting people may look like the danger of being taken advantage of",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-oth-2",
+          "sp-trust"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-conformist",
+      "word": "survival-trust-signals-en",
+      "stage": "conformist",
+      "text": "Being connected may be received as being, in itself, staying alive. The very idea of thinking of the two separately may not ring true",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-oth-1",
+          "conf-main-3"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-expert",
+      "word": "survival-trust-signals-en",
+      "stage": "expert",
+      "text": "The two signals may first be questioned on whether the division has grounds. The wish for connection may look like the weakness of not being able to stand alone",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-solo",
+          "ex-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-achiever",
+      "word": "survival-trust-signals-en",
+      "stage": "achiever",
+      "text": "The two signals may be received as a matter of the balance between results at work and human relationships. It may be easy to see both as things that can be obtained with effort and ingenuity",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-oth-2",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-pluralist",
+      "word": "survival-trust-signals-en",
+      "stage": "pluralist",
+      "text": "The signal of trust may be received as an important voice that has been made light of until now. It may become harder to bring up worries about money or safety",
+      "basis": {
+        "items": [
+          "pl-distrust",
+          "pl-oth-5",
+          "pl-idealist"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-strategist",
+      "word": "survival-trust-signals-en",
+      "stage": "strategist",
+      "text": "The two signals may be received as things that rely on each other and at times pull against each other. One may decide after checking which of them is sounding",
+      "basis": {
+        "items": [
+          "st-design",
+          "str-emo-2",
+          "st-lead-2"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-construct-aware",
+      "word": "survival-trust-signals-en",
+      "stage": "construct-aware",
+      "text": "One may notice that it is the one who looks who divided it into two. One may question again whether what was felt to be a signal was not one's usual habit",
+      "basis": {
+        "items": [
+          "ca-emo-2",
+          "ca-maps",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "survival-trust-signals-en-unitive",
+      "word": "survival-trust-signals-en",
+      "stage": "unitive",
+      "text": "One's own living, and being connected with other living things, may be received as not being divided",
       "basis": {
         "items": [
           "un-oth-3",
@@ -11948,6 +13582,109 @@
       }
     },
     {
+      "id": "information-processing-en-self-protective",
+      "word": "information-processing-en",
+      "stage": "self-protective",
+      "text": "Information may be received as something that gives an advantage to whoever holds it. Processing may sound like choosing what to hand over and what to hide",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "information-processing-en-conformist",
+      "word": "information-processing-en",
+      "stage": "conformist",
+      "text": "Information processing may be received as the work of taking in what comes and passing it on as set. Even on noticing that a voice is stiff, the person may find it hard to say so",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "information-processing-en-expert",
+      "word": "information-processing-en",
+      "stage": "expert",
+      "text": "Information processing may be received as the work of the head, solving things correctly and quickly. Emotions may look like noise that gets in the way of processing",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-eff",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "information-processing-en-achiever",
+      "word": "information-processing-en",
+      "stage": "achiever",
+      "text": "Information processing may be received as a flow of gathering, measuring and deciding for the sake of a goal. Information about emotions, too, may be used if it serves results",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-oth-2",
+          "ach-trust"
+        ]
+      }
+    },
+    {
+      "id": "information-processing-en-pluralist",
+      "word": "information-processing-en",
+      "stage": "pluralist",
+      "text": "The same signal may be received as taking on different meanings depending on the person who receives it and the setting. Not only words but the sense of the body, too, may be counted as information",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "plu-emo-2",
+          "plu-body-1"
+        ]
+      }
+    },
+    {
+      "id": "information-processing-en-strategist",
+      "word": "information-processing-en",
+      "stage": "strategist",
+      "text": "The side that decodes with the head and the side that receives with the mind may be received as two that rely on each other. Strong feelings, too, may be counted as messages to be read",
+      "basis": {
+        "items": [
+          "st-design",
+          "str-emo-2",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "information-processing-en-construct-aware",
+      "word": "information-processing-en",
+      "stage": "construct-aware",
+      "text": "The view called information processing may itself be received as one of the maps that liken the mind to a machine. The person may see that, in the course of decoding, what is not on the map drops out",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-futile",
+          "ca-body-1"
+        ]
+      }
+    },
+    {
+      "id": "information-processing-en-unitive",
+      "word": "information-processing-en",
+      "stage": "unitive",
+      "text": "The side that receives and the side that passes on may be received as divisions drawn afterwards in a single flow",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-drop"
+        ]
+      }
+    },
+    {
       "id": "emotional-processing-self-protective",
       "word": "emotional-processing",
       "stage": "self-protective",
@@ -12051,6 +13788,109 @@
       }
     },
     {
+      "id": "emotional-processing-en-self-protective",
+      "word": "emotional-processing-en",
+      "stage": "self-protective",
+      "text": "Emotional processing may be received as not letting a weakness show. Anger that has arisen may look like the fault of the person who caused it",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-oth-2",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing-en-conformist",
+      "word": "emotional-processing-en",
+      "stage": "conformist",
+      "text": "Emotional processing may be received as getting rid of an unpleasant feeling soon and going back to being the same as everyone. If one cannot get rid of it, it may feel like something that is not allowed",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-emo-2",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing-en-expert",
+      "word": "emotional-processing-en",
+      "stage": "expert",
+      "text": "Emotional processing may be received as work to be cleared away by the correct procedure. One may be inclined to feel that it is done once the reason can be explained",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-def",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing-en-achiever",
+      "word": "emotional-processing-en",
+      "stage": "achiever",
+      "text": "Emotional processing may be received as a technique of looking at and putting one's feelings in order so as to move on. It may tend to become a question of by when to get it done",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "ach-emo-2",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing-en-pluralist",
+      "word": "emotional-processing-en",
+      "stage": "pluralist",
+      "text": "Emotional processing may be received as trying to stay, just as one is, with what the body is feeling now. One may feel that something is off about words that clear it away in a hurry",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-emo-2",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing-en-strategist",
+      "word": "emotional-processing-en",
+      "stage": "strategist",
+      "text": "Emotional processing may be received as reading the message of a painful feeling while still holding it. One may not find it strange for feelings that disagree to be there together",
+      "basis": {
+        "items": [
+          "str-emo-3",
+          "str-emo-2",
+          "str-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing-en-construct-aware",
+      "word": "emotional-processing-en",
+      "stage": "construct-aware",
+      "text": "The very phrase, processing emotion, may be questioned. One may look again from the point where the self that processes and the emotion that is processed were divided",
+      "basis": {
+        "items": [
+          "ca-emo-1",
+          "ca-emo-2",
+          "ca-maps"
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing-en-unitive",
+      "word": "emotional-processing-en",
+      "stage": "unitive",
+      "text": "Emotions may be watched over, without trying to change them, as things that come and go",
+      "basis": {
+        "items": [
+          "un-self-1",
+          "un-self-2"
+        ]
+      }
+    },
+    {
       "id": "gravity-well-self-protective",
       "word": "gravity-well",
       "stage": "self-protective",
@@ -12146,6 +13986,109 @@
       "word": "gravity-well",
       "stage": "unitive",
       "text": "中心と、その周りを回るものは、一つの場の動きとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-drop",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-self-protective",
+      "word": "gravity-well-en",
+      "stage": "self-protective",
+      "text": "The gravity well may be received as a trap that one cannot get out of once one has fallen in. The person may look for the other party, asking who is doing the pulling",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-preocc",
+          "sp-causal"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-conformist",
+      "word": "gravity-well-en",
+      "stage": "conformist",
+      "text": "The gravity well may be received as a metaphor for the center that everyone goes around. Not straying from it may look like safety",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-lead",
+          "ro-trust"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-expert",
+      "word": "gravity-well-en",
+      "stage": "expert",
+      "text": "Whether the gravity well is correct as a term of physics may become a concern. A figure that puts love at the center may look like a use that does not stand to reason",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-achiever",
+      "word": "gravity-well-en",
+      "stage": "achiever",
+      "text": "The gravity well may be received as a tool for finding what is drawing people in. The person may think that, once it is found, it can be put to good use",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-control",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-pluralist",
+      "word": "gravity-well-en",
+      "stage": "pluralist",
+      "text": "It may be received as meaning that oneself, too, has been going around in the hollow of the field one grew up in. What is seen at the center may be thought to differ from person to person",
+      "basis": {
+        "items": [
+          "pl-self-1",
+          "pl-oth-4",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-strategist",
+      "word": "gravity-well-en",
+      "stage": "strategist",
+      "text": "The gravity well may be received as a metaphor for thinking about how to move among forces that one cannot fully decide for oneself",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox",
+          "tm-st"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-construct-aware",
+      "word": "gravity-well-en",
+      "stage": "construct-aware",
+      "text": "The picture of the well, too, may be received as one of the maps drawn of something that cannot be seen. Attention may turn to the point that the self who is looking is the center hardest to see",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-self-1",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "gravity-well-en-unitive",
+      "word": "gravity-well-en",
+      "stage": "unitive",
+      "text": "The center and the things that go around it may be received as the movement of one field",
       "basis": {
         "items": [
           "un-drop",
@@ -12360,6 +14303,109 @@
       }
     },
     {
+      "id": "three-axes-en-self-protective",
+      "word": "three-axes-en",
+      "stage": "self-protective",
+      "text": "To have three ways of seeing lined up may be received as an evasion of the answer. The person may choose one by which of them brings a gain",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules",
+          "sp-uncert"
+        ]
+      }
+    },
+    {
+      "id": "three-axes-en-conformist",
+      "word": "three-axes-en",
+      "stage": "conformist",
+      "text": "The three axes may be received as a correct form to be learned and followed. When the three disagree, the person may be at a loss as to which to follow",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "three-axes-en-expert",
+      "word": "three-axes-en",
+      "stage": "expert",
+      "text": "The three axes may be received as a frame of analysis, to be defined precisely and used for different purposes. Not writing the very place they point to may look like a lack of rigor",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "three-axes-en-achiever",
+      "word": "three-axes-en",
+      "stage": "achiever",
+      "text": "The three axes may be received as a means of reducing oversights and coming closer to a conclusion. The person may ask what gets decided by them",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-frame",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "three-axes-en-pluralist",
+      "word": "three-axes-en",
+      "stage": "pluralist",
+      "text": "Each of the three may be received as one of the places where a viewer can stand. Why those three, and which ways of seeing were not included, may become a concern",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-rules",
+          "pl-problem"
+        ]
+      }
+    },
+    {
+      "id": "three-axes-en-strategist",
+      "word": "three-axes-en",
+      "stage": "strategist",
+      "text": "The three axes may be received as a way of looking at one thing without throwing away the ways of seeing that disagree",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-paradox",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "three-axes-en-construct-aware",
+      "word": "three-axes-en",
+      "stage": "construct-aware",
+      "text": "The three axes, too, may be received as one of the ways in which words try to point to what they cannot fully point to. Attention may turn to what it was decided not to write",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-futile",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "three-axes-en-unitive",
+      "word": "three-axes-en",
+      "stage": "unitive",
+      "text": "Both the directions of the light and the place that is lit may be received as names given afterward",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-grain"
+        ]
+      }
+    },
+    {
       "id": "julia-set-self-protective",
       "word": "julia-set",
       "stage": "self-protective",
@@ -12460,6 +14506,106 @@
       }
     },
     {
+      "id": "julia-set-en-self-protective",
+      "word": "julia-set-en",
+      "stage": "self-protective",
+      "text": "When a difficult mathematical term is brought out, it may be received as an attempt to talk one into something",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "julia-set-en-conformist",
+      "word": "julia-set-en",
+      "stage": "conformist",
+      "text": "The Julia set may be received as a topic only for people who understand it. It may be hard to say that one does not understand",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-boat",
+          "conf-appear"
+        ]
+      }
+    },
+    {
+      "id": "julia-set-en-expert",
+      "word": "julia-set-en",
+      "stage": "expert",
+      "text": "The Julia set may be received as a term that should be used according to its definition. When it is used as a metaphor for the mind or creation, it may look like an error",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "julia-set-en-achiever",
+      "word": "julia-set-en",
+      "stage": "achiever",
+      "text": "The point that a shape comes out of a fixed formula may be received as a clue to seeing ahead. The person may ask what it can be used for",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-control",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "julia-set-en-pluralist",
+      "word": "julia-set-en",
+      "stage": "pluralist",
+      "text": "The point that a small difference at the start changes where things go may be received as overlapping with the differences in people's paths",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "julia-set-en-strategist",
+      "word": "julia-set-en",
+      "stage": "strategist",
+      "text": "That a shape which cannot be fully foreseen comes out of a single rule may be received as a clue for thinking about the limits of control",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "julia-set-en-construct-aware",
+      "word": "julia-set-en",
+      "stage": "construct-aware",
+      "text": "The self that is drawn to the beauty of the shape, and the limits of what can be drawn with a formula, may be seen together",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-self-1",
+          "ca-futile"
+        ]
+      }
+    },
+    {
+      "id": "julia-set-en-unitive",
+      "word": "julia-set-en",
+      "stage": "unitive",
+      "text": "That a shape like the whole appears in a part may be received as overlapping with seeing a world in a grain of sand",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-drop"
+        ]
+      }
+    },
+    {
       "id": "quantum-field-theory-self-protective",
       "word": "quantum-field-theory",
       "stage": "self-protective",
@@ -12549,6 +14695,103 @@
       "word": "quantum-field-theory",
       "stage": "unitive",
       "text": "粒子が場のゆれである、という説明が、一滴と池の関わりに重なって受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-drop",
+          "un-names"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-self-protective",
+      "word": "quantum-field-theory-en",
+      "stage": "self-protective",
+      "text": "Quantum field theory may be received as talk that is of no use to oneself right now. At times the person may brace themselves, feeling pressed with words of authority",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-conformist",
+      "word": "quantum-field-theory-en",
+      "stage": "conformist",
+      "text": "Quantum field theory may be received as something correct that great scholars have decided. Talk of a field that cannot be seen may be hard to grasp",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "tm-conf-2"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-expert",
+      "word": "quantum-field-theory-en",
+      "stage": "expert",
+      "text": "Quantum field theory may be received as a territory that requires specialist knowledge. When it is used in a metaphor, its correctness may become a concern",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-right",
+          "ex-detail"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-achiever",
+      "word": "quantum-field-theory-en",
+      "stage": "achiever",
+      "text": "Quantum field theory may be received as a well-made theory that has been confirmed by measurement. Attention may turn to what it can explain and what it can be used for",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-result"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-pluralist",
+      "word": "quantum-field-theory-en",
+      "stage": "pluralist",
+      "text": "Whether to take particles as the basis or fields as the basis may be received as a difference in ways of seeing. At times it may be laid over the idea that relations come first",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-strategist",
+      "word": "quantum-field-theory-en",
+      "stage": "strategist",
+      "text": "It may be received as a clue for looking at both the individual things and the field in which they appear",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-construct-aware",
+      "word": "quantum-field-theory-en",
+      "stage": "construct-aware",
+      "text": "Both field and particle may be received as among the words that draw the world. Even a map that fits well may be seen as not being the world itself",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-futile"
+        ]
+      }
+    },
+    {
+      "id": "quantum-field-theory-en-unitive",
+      "word": "quantum-field-theory-en",
+      "stage": "unitive",
+      "text": "The explanation that a particle is a vibration of a field may be received as overlapping with the relation between a drop and the pond",
       "basis": {
         "items": [
           "un-drop",
@@ -12865,6 +15108,108 @@
       }
     },
     {
+      "id": "uml-en-self-protective",
+      "word": "uml-en",
+      "stage": "self-protective",
+      "text": "UML may be received as symbols from which only those who understand them gain. For the trouble of being made to draw it, there may seem to be nothing in it for oneself",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "uml-en-conformist",
+      "word": "uml-en",
+      "stage": "conformist",
+      "text": "UML may be received as something one draws because it is the rule. It may be hard to tell those around that one cannot read the diagrams",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-boat"
+        ]
+      }
+    },
+    {
+      "id": "uml-en-expert",
+      "word": "uml-en",
+      "stage": "expert",
+      "text": "UML may be received as a specialist skill in which one is tested on using the symbols correctly. An error in the kind of arrow may be the first thing to come into view",
+      "basis": {
+        "items": [
+          "ex-detail",
+          "ex-right",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "uml-en-achiever",
+      "word": "uml-en",
+      "stage": "achiever",
+      "text": "UML may be received as a tool for conveying a design and reducing rework. The person may decide that it is enough to draw only the diagrams that are useful",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-rules",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "uml-en-pluralist",
+      "word": "uml-en",
+      "stage": "pluralist",
+      "text": "UML may be received as one way of seeing things. The circumstances of people and settings that do not fit into boxes and lines may become a concern",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-problem",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "uml-en-strategist",
+      "word": "uml-en",
+      "stage": "strategist",
+      "text": "UML may be received as a provisional foothold that lets people in different positions look at the same thing while they talk",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-stake",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "uml-en-construct-aware",
+      "word": "uml-en",
+      "stage": "construct-aware",
+      "text": "UML, too, may be received as one of the languages that cut the world into boxes. Attention may turn to what became invisible through the cutting",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-futile",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "uml-en-unitive",
+      "word": "uml-en",
+      "stage": "unitive",
+      "text": "The boxes and lines may be received as boundaries attached, only while drawing, to what was one thing from the start",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-names"
+        ]
+      }
+    },
+    {
       "id": "c4-model-self-protective",
       "word": "c4-model",
       "stage": "self-protective",
@@ -12959,6 +15304,108 @@
       "word": "c4-model",
       "stage": "unitive",
       "text": "いちばん細かい所にも、全体の形が見えるものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-grain",
+          "un-drop"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-self-protective",
+      "word": "c4-model-en",
+      "stage": "self-protective",
+      "text": "To be told to produce a diagram for each level may be received as a demand to show one's whole hand",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-conformist",
+      "word": "c4-model-en",
+      "stage": "conformist",
+      "text": "The C4 model may be received as a rule to produce all four diagrams together. Even if it is written that two are enough, the person may be unsettled when the set is not complete",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-expert",
+      "word": "c4-model-en",
+      "stage": "expert",
+      "text": "The correctness of the definitions, that is, how far one level extends, may become a concern. It may look as if it counts only when drawn down to the finest level",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-achiever",
+      "word": "c4-model-en",
+      "stage": "achiever",
+      "text": "The C4 model may be received as a tool for choosing the fineness each audience needs and conveying things quickly",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-rules",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-pluralist",
+      "word": "c4-model-en",
+      "stage": "pluralist",
+      "text": "Attention may turn to the way what is drawn changes with whom the diagram is shown to. Where in the diagram the people who use the system are placed may also become a concern",
+      "basis": {
+        "items": [
+          "pl-oth-2",
+          "pl-problem",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-strategist",
+      "word": "c4-model-en",
+      "stage": "strategist",
+      "text": "It may be received as a way of going back and forth between near and far, and looking without throwing either away",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-design",
+          "st-stake"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-construct-aware",
+      "word": "c4-model-en",
+      "stage": "construct-aware",
+      "text": "The way the levels are divided, too, may be received as decided by the eye level of the person who made it. The person may look for what falls between one level and the next",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-sowhat",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "c4-model-en-unitive",
+      "word": "c4-model-en",
+      "stage": "unitive",
+      "text": "It may be received as something in which the shape of the whole can be seen even in the finest place",
       "basis": {
         "items": [
           "un-grain",
@@ -13069,6 +15516,108 @@
       }
     },
     {
+      "id": "dita-en-self-protective",
+      "word": "dita-en",
+      "stage": "self-protective",
+      "text": "To be told to write in separate types may be received as having the freedom to write as one likes taken away",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "dita-en-conformist",
+      "word": "dita-en",
+      "stage": "conformist",
+      "text": "DITA may be received as a rule for everyone to write in the same form. When the types are fixed, the person may be spared from hesitating",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "ro-trust"
+        ]
+      }
+    },
+    {
+      "id": "dita-en-expert",
+      "word": "dita-en",
+      "stage": "expert",
+      "text": "Whether the types are told apart correctly, whether this is a concept or a task, may become a concern",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "dita-en-achiever",
+      "word": "dita-en",
+      "stage": "achiever",
+      "text": "DITA may be received as a system for using what was written once many times over and reducing the work",
+      "basis": {
+        "items": [
+          "ach-result",
+          "ach-measure",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "dita-en-pluralist",
+      "word": "dita-en",
+      "stage": "pluralist",
+      "text": "Whether the writer's voice, or the connection with what comes before and after, drops out when a text is divided into parts may become a concern",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-problem",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "dita-en-strategist",
+      "word": "dita-en",
+      "stage": "strategist",
+      "text": "It may be received as a way of assembling that makes use of both: each piece can be read by itself, and the whole has a flow",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-rules",
+          "st-stake"
+        ]
+      }
+    },
+    {
+      "id": "dita-en-construct-aware",
+      "word": "dita-en",
+      "stage": "construct-aware",
+      "text": "Dividing documents into types may be received as ending up deciding the range of what can be written as well",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-futile",
+          "ca-dismantle"
+        ]
+      }
+    },
+    {
+      "id": "dita-en-unitive",
+      "word": "dita-en",
+      "stage": "unitive",
+      "text": "Both the parts and the bundle may be received as things that become one at the moment they are read",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-time"
+        ]
+      }
+    },
+    {
       "id": "knowledge-type-self-protective",
       "word": "knowledge-type",
       "stage": "self-protective",
@@ -13163,6 +15712,108 @@
       "word": "knowledge-type",
       "stage": "unitive",
       "text": "種類は、要るときに付け、要らなくなれば外せる名として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-goal"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-self-protective",
+      "word": "knowledge-type-en",
+      "stage": "self-protective",
+      "text": "Having a tag of a type attached may be received as being watched and tied down",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-conformist",
+      "word": "knowledge-type-en",
+      "stage": "conformist",
+      "text": "The knowledge type may be received as a tag for putting things correctly on the appointed shelf. Pages that have no shelf may be hard to handle",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr",
+          "conf-diverse"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-expert",
+      "word": "knowledge-type-en",
+      "stage": "expert",
+      "text": "The knowledge type may be received as a classification that should be settled as exactly one, according to the definitions. A page that corresponds to two may look like an error in the definitions",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-detail",
+          "ex-crit"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-achiever",
+      "word": "knowledge-type-en",
+      "stage": "achiever",
+      "text": "The knowledge type may be received as a marker for managing pages and reducing the work of searching",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-result",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-pluralist",
+      "word": "knowledge-type-en",
+      "stage": "pluralist",
+      "text": "It may be received that the way of dividing contains the view of the person who divided. The pages that did not go on any shelf may become more of a concern",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-problem",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-strategist",
+      "word": "knowledge-type-en",
+      "stage": "strategist",
+      "text": "The classification may be received as a provisional frame that is corrected while it is used. For pages in which types are mixed, too, the person may think about how to use them as they are",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-paradox",
+          "st-intangible"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-construct-aware",
+      "word": "knowledge-type-en",
+      "stage": "construct-aware",
+      "text": "Attention may turn to the point that, as soon as a type is attached, a page comes to be read only as that type",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-rules",
+          "ca-futile"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-type-en-unitive",
+      "word": "knowledge-type-en",
+      "stage": "unitive",
+      "text": "A type may be received as a name that is attached when it is needed and can be taken off when it is no longer needed",
       "basis": {
         "items": [
           "un-names",
@@ -13274,6 +15925,109 @@
       }
     },
     {
+      "id": "effectuation-en-self-protective",
+      "word": "effectuation-en",
+      "stage": "self-protective",
+      "text": "Starting with what is at hand may be received as taking what can be had now. Teaming up with others may look like having one's share reduced",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-oth-3",
+          "sp-dep"
+        ]
+      }
+    },
+    {
+      "id": "effectuation-en-conformist",
+      "word": "effectuation-en",
+      "stage": "conformist",
+      "text": "Starting without deciding on a goal may be received as an unreliable way of doing things, with no decision from those above",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-instr",
+          "conf-uncert"
+        ]
+      }
+    },
+    {
+      "id": "effectuation-en-expert",
+      "word": "effectuation-en",
+      "stage": "expert",
+      "text": "Effectuation may be received as a way that leaves out proper planning and analysis. When it goes well, it may look like chance",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-eff",
+          "ex-main-3"
+        ]
+      }
+    },
+    {
+      "id": "effectuation-en-achiever",
+      "word": "effectuation-en",
+      "stage": "achiever",
+      "text": "Effectuation may be received as one more method, to be used selectively when one cannot see ahead. One may come to want to compare how much result it brings",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-rules"
+        ]
+      }
+    },
+    {
+      "id": "effectuation-en-pluralist",
+      "word": "effectuation-en",
+      "stage": "pluralist",
+      "text": "That the destination changes with whom one starts may be received as overlapping with valuing the process",
+      "basis": {
+        "items": [
+          "pl-process",
+          "tm-pl",
+          "pl-room"
+        ]
+      }
+    },
+    {
+      "id": "effectuation-en-strategist",
+      "word": "effectuation-en",
+      "stage": "strategist",
+      "text": "Effectuation may be received as a way of deciding in which one makes the destination together with the people involved, while holding what cannot be controlled",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-stake",
+          "st-creative"
+        ]
+      }
+    },
+    {
+      "id": "effectuation-en-construct-aware",
+      "word": "effectuation-en",
+      "stage": "construct-aware",
+      "text": "The division itself, between starting from means and starting from goals, may be what is questioned",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-seeds",
+          "ca-uncert"
+        ]
+      }
+    },
+    {
+      "id": "effectuation-en-unitive",
+      "word": "effectuation-en",
+      "stage": "unitive",
+      "text": "It may be received as the ordinary activity of doing what is needed now with what is at hand",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-lifework"
+        ]
+      }
+    },
+    {
       "id": "agile-self-protective",
       "word": "agile",
       "stage": "self-protective",
@@ -13369,6 +16123,109 @@
       "word": "agile",
       "stage": "unitive",
       "text": "アジャイルは、変わり続ける流れに、そのつど応じることとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-goal",
+          "un-self-1"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-self-protective",
+      "word": "agile-en",
+      "stage": "self-protective",
+      "text": "Agile may be received as a rewording for making people work without deciding anything. If promises are loose, it may look as if one may do as one likes too",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules",
+          "sp-causal"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-conformist",
+      "word": "agile-en",
+      "stage": "conformist",
+      "text": "Agile may be received as the correct form that everyone follows. If the person keeps to gathering every morning and putting up sticky notes, they may feel that they are doing it",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-rules-2",
+          "conf-appear"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-expert",
+      "word": "agile-en",
+      "stage": "expert",
+      "text": "Agile may be received as a specialist method for running procedures correctly. When it differs from the form written in the books, the person may want to say that this is not it",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-rules",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-achiever",
+      "word": "agile-en",
+      "stage": "achiever",
+      "text": "Agile may be received as a way of proceeding that divides the work into short spans, measures, and comes closer to results quickly. Speed may look like its greatest advantage",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-trust",
+          "ach-urgent"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-pluralist",
+      "word": "agile-en",
+      "stage": "pluralist",
+      "text": "Agile may be received as a way of thinking that values people and talking things over more than procedures. When rules increase, the person may feel that the original spirit has been lost",
+      "basis": {
+        "items": [
+          "pl-process",
+          "pl-rules-2",
+          "pl-room"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-strategist",
+      "word": "agile-en",
+      "stage": "strategist",
+      "text": "Agile may be received as a way of dealing with both deciding and changing, on the footing that what lies ahead cannot be fully decided",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-design",
+          "st-stake"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-construct-aware",
+      "word": "agile-en",
+      "stage": "construct-aware",
+      "text": "Attention may turn to the point that, the moment the name agile is attached, it ends up as something to be kept to",
+      "basis": {
+        "items": [
+          "ca-dismantle",
+          "ca-maps",
+          "ca-sowhat"
+        ]
+      }
+    },
+    {
+      "id": "agile-en-unitive",
+      "word": "agile-en",
+      "stage": "unitive",
+      "text": "Agile may be received as responding, each time, to a flow that goes on changing",
       "basis": {
         "items": [
           "un-goal",
@@ -13480,6 +16337,109 @@
       }
     },
     {
+      "id": "shape-of-debt-en-self-protective",
+      "word": "shape-of-debt-en",
+      "stage": "self-protective",
+      "text": "To be asked about what was put off may be received as being made to take the blame. Troubles that have come to the surface may look like the fault of other people",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-causal",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-en-conformist",
+      "word": "shape-of-debt-en",
+      "stage": "conformist",
+      "text": "To admit that something was put off may feel like not having kept the rules. If those around are the same, it may be hard to bring it up",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-boat",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-en-expert",
+      "word": "shape-of-debt-en",
+      "stage": "expert",
+      "text": "The shape of debt may be received as a sign that correct procedures were skipped. It may look as if it would not have happened had things been done properly from the start",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-eff",
+          "ex-rules"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-en-achiever",
+      "word": "shape-of-debt-en",
+      "stage": "achiever",
+      "text": "The shape of debt may be received as something to be managed by deciding when and how much to pay back. It may look like a burden worth taking on in order to move ahead quickly",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "tm-ach-2",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-en-pluralist",
+      "word": "shape-of-debt-en",
+      "stage": "pluralist",
+      "text": "What is seen as having been put off may be received as differing by position. The voices of the people who were put off may be the first concern",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-problem",
+          "pl-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-en-strategist",
+      "word": "shape-of-debt-en",
+      "stage": "strategist",
+      "text": "The shape of debt may be received as a course of events that arises between two things that depend on each other, moving ahead and putting in order. That its size cannot be known in advance may be taken into account as well",
+      "basis": {
+        "items": [
+          "st-design",
+          "st-limits",
+          "tm-st"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-en-construct-aware",
+      "word": "shape-of-debt-en",
+      "stage": "construct-aware",
+      "text": "Attention may turn to the point that seeing a gap at all comes from having decided in advance how things ought to be",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-rules",
+          "ca-self-1"
+        ]
+      }
+    },
+    {
+      "id": "shape-of-debt-en-unitive",
+      "word": "shape-of-debt-en",
+      "stage": "unitive",
+      "text": "Both building up and coming to the surface may be received as single movements within a flow",
+      "basis": {
+        "items": [
+          "un-drop",
+          "un-conflict"
+        ]
+      }
+    },
+    {
       "id": "enneagram-self-protective",
       "word": "enneagram",
       "stage": "self-protective",
@@ -13575,6 +16535,109 @@
       "word": "enneagram",
       "stage": "unitive",
       "text": "九つの型は、一つのものの九つの現れとして受け取られるのかもしれない。型を直そうとせずに、そのまま見ているのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-self-2"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-self-protective",
+      "word": "enneagram-en",
+      "stage": "self-protective",
+      "text": "Having one's type known may be received as having a weakness known. It may look as if, by knowing the other person's type, one could move them as one likes",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-conformist",
+      "word": "enneagram-en",
+      "stage": "conformist",
+      "text": "The Enneagram may be received as a way of finding companions of the same type. One may wish one's type to be one that looks good to others",
+      "basis": {
+        "items": [
+          "conf-oth-1",
+          "conf-oth-4",
+          "conf-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-expert",
+      "word": "enneagram-en",
+      "stage": "expert",
+      "text": "The Enneagram may be received as a classification to be questioned on whether it is accurate and whether it can be measured correctly. One's eye may turn to what is special about one's own type",
+      "basis": {
+        "items": [
+          "ex-right",
+          "ex-crit",
+          "ex-oth-6"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-achiever",
+      "word": "enneagram-en",
+      "stage": "achiever",
+      "text": "The Enneagram may be received as a tool for knowing one's own and others' motives and making use of them in work and relationships. The levels of health may look like goals to be raised step by step",
+      "basis": {
+        "items": [
+          "ach-oth-2",
+          "ach-self-1",
+          "ach-measure"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-pluralist",
+      "word": "enneagram-en",
+      "stage": "pluralist",
+      "text": "One may feel, in the dividing of people into nine, the tightness of being fitted into a frame. One may value the point that there are different selves in different situations",
+      "basis": {
+        "items": [
+          "pl-box",
+          "pl-oth-2",
+          "pl-diff"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-strategist",
+      "word": "enneagram-en",
+      "stage": "strategist",
+      "text": "The type may be received as a clue for seeing both one's passion and one's strengths. One may also see the sides one does not want to admit as one's own",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "st-self-1",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-construct-aware",
+      "word": "enneagram-en",
+      "stage": "construct-aware",
+      "text": "The very movement of applying a type may come into view as a habit of protecting oneself. The name of a type may become a map used only when it is needed",
+      "basis": {
+        "items": [
+          "ca-maps",
+          "ca-self-1",
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "enneagram-en-unitive",
+      "word": "enneagram-en",
+      "stage": "unitive",
+      "text": "The nine types may be received as nine manifestations of one thing. One may be looking at the type just as it is, without trying to fix it",
       "basis": {
         "items": [
           "un-names",
@@ -13872,6 +16935,110 @@
       "word": "shadow",
       "stage": "unitive",
       "text": "光と影は、もとは分かれていないものに付けた二つの名として受け取られるのかもしれない。影の側も、変えようとせずに見届けるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "un-self-2",
+          "un-conflict"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-self-protective",
+      "word": "shadow-en",
+      "stage": "self-protective",
+      "text": "Being told \"you have a shadow\" may be received as having a weakness seized on. The other person's shadow, for its part, may look like an opening to take advantage of",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-def",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-conformist",
+      "word": "shadow-en",
+      "stage": "conformist",
+      "text": "The shadow may be received as a bad mind that must not exist. It may be felt to be something that one's own group does not have and that outsiders have",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-def",
+          "conf-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-expert",
+      "word": "shadow-en",
+      "stage": "expert",
+      "text": "The shadow may look like a technical term of psychology that asks whether one knows its correct meaning. When one's own shadow is pointed out, one may be inclined to explain it away with reasoning",
+      "basis": {
+        "items": [
+          "ex-auth",
+          "ex-crit",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-achiever",
+      "word": "shadow-en",
+      "stage": "achiever",
+      "text": "The shadow may look like a weak point that gets in the way of goals, to be found and fixed. Where it cannot be fully fixed, it may tend to be left unseen",
+      "basis": {
+        "items": [
+          "ach-def",
+          "ach-self-1",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-pluralist",
+      "word": "shadow-en",
+      "stage": "pluralist",
+      "text": "The shadow may be received as one of the different voices within oneself. One's attention may also turn to how the culture one grew up in has decided what to call shadow and push away",
+      "basis": {
+        "items": [
+          "pl-parts",
+          "pl-self-1",
+          "pl-self-2"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-strategist",
+      "word": "shadow-en",
+      "stage": "strategist",
+      "text": "The shadow may look like a part of oneself that one has cut off and that is to be taken on again. It may be connected with the view that one can also be on the side that hurts people",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "str-emo-1",
+          "str-emo-4"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-construct-aware",
+      "word": "shadow-en",
+      "stage": "construct-aware",
+      "text": "One may see a shadow in the very thought that the self that has taken on its shadow is the higher one. The line that divides light and shadow may also look like one of the maps that depict the mind",
+      "basis": {
+        "items": [
+          "ca-shadow",
+          "ca-rules",
+          "ca-maps"
+        ]
+      }
+    },
+    {
+      "id": "shadow-en-unitive",
+      "word": "shadow-en",
+      "stage": "unitive",
+      "text": "Light and shadow may be received as two names attached to what was not originally divided. The side of shadow, too, may be watched over without trying to change it",
       "basis": {
         "items": [
           "un-names",
@@ -20729,6 +23896,58 @@
       "kind": "test"
     },
     {
+      "id": "compassion-en",
+      "page": "compassion-en",
+      "lang": "en",
+      "term": "\"Compassion\"",
+      "title": "How \"compassion\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How compassion may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"compassion\" (<em>jihi</em>) may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how oneself and others are seen, how people relate to rules, how emotions are handled, and so on. The original source does not directly describe how the word compassion is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to compassion. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "compassion-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "compassion-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "compassion-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "compassion-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "compassion-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "compassion-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "compassion-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "compassion-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "emotional-contagion",
       "page": "emotional-contagion",
       "lang": "ja",
@@ -20777,6 +23996,58 @@
         {
           "stage": "unitive",
           "reading": "emotional-contagion-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "emotional-contagion-en",
+      "page": "emotional-contagion-en",
+      "lang": "en",
+      "term": "\"Emotional contagion\"",
+      "title": "How \"emotional contagion\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How emotional contagion may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"emotional contagion\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how emotions are handled, how people see themselves and others, how people protect themselves, and so on. The original source does not directly describe how the term emotional contagion is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to emotional contagion. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "emotional-contagion-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "emotional-contagion-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "emotional-contagion-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "emotional-contagion-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "emotional-contagion-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "emotional-contagion-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "emotional-contagion-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "emotional-contagion-en-unitive"
         }
       ],
       "kind": "test"
@@ -20835,6 +24106,58 @@
       "kind": "test"
     },
     {
+      "id": "interpretation-en",
+      "page": "interpretation-en",
+      "lang": "en",
+      "term": "\"Interpretation\"",
+      "title": "How \"interpretation\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How interpretation may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"interpretation\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people see themselves and others, how people relate to rules, the stance toward words and maps, and so on. The original source does not directly describe how the word interpretation is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to interpretation. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "interpretation-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "interpretation-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "interpretation-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "interpretation-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "interpretation-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "interpretation-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "interpretation-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "interpretation-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "lack",
       "page": "lack",
       "lang": "ja",
@@ -20888,6 +24211,58 @@
       "kind": "test"
     },
     {
+      "id": "lack-en",
+      "page": "lack-en",
+      "lang": "en",
+      "term": "\"Lack\"",
+      "title": "How \"lack\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How lack may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"lack\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about fear, how people see themselves, control and uncertainty, and so on. The original source does not directly describe how the word lack is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to lack. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "lack-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "lack-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "lack-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "lack-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "lack-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "lack-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "lack-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "lack-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "negative-capability",
       "page": "negative-capability",
       "lang": "ja",
@@ -20936,6 +24311,58 @@
         {
           "stage": "unitive",
           "reading": "negative-capability-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "negative-capability-en",
+      "page": "negative-capability-en",
+      "lang": "en",
+      "term": "\"Negative capability\"",
+      "title": "How \"negative capability\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How negative capability may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"negative capability\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about the stance toward uncertainty, how people protect themselves, how people relate to rules, and so on. The original source does not directly describe how the term negative capability is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to negative capability. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "negative-capability-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "negative-capability-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "negative-capability-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "negative-capability-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "negative-capability-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "negative-capability-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "negative-capability-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "negative-capability-en-unitive"
         }
       ],
       "kind": "test"
@@ -21047,6 +24474,58 @@
       "kind": "test"
     },
     {
+      "id": "vulnerability-en",
+      "page": "vulnerability-en",
+      "lang": "en",
+      "term": "\"Vulnerability\"",
+      "title": "How \"vulnerability\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How vulnerability may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"vulnerability\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people see themselves and others, how people protect themselves, control and uncertainty, and so on. The original source does not directly describe how the word vulnerability is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to vulnerability. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "vulnerability-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "vulnerability-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "vulnerability-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "vulnerability-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "vulnerability-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "vulnerability-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "vulnerability-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "vulnerability-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "development",
       "page": "development",
       "lang": "ja",
@@ -21095,6 +24574,58 @@
         {
           "stage": "unitive",
           "reading": "development-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "development-en",
+      "page": "development-en",
+      "lang": "en",
+      "term": "\"Development\"",
+      "title": "How \"development\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How development may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"development\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how time is understood, control and uncertainty, how people see themselves and others, and so on. The original source does not directly describe how the word development is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to development. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "development-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "development-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "development-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "development-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "development-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "development-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "development-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "development-en-unitive"
         }
       ],
       "kind": "test"
@@ -21259,6 +24790,58 @@
       "kind": "test"
     },
     {
+      "id": "surrounding-power-en",
+      "page": "surrounding-power-en",
+      "lang": "en",
+      "term": "\"The power of the surroundings\"",
+      "title": "How \"the power of the surroundings\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the power of the surroundings may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"the power of the surroundings\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people see themselves and others, fear, control and uncertainty, and so on. The original source does not directly describe how the term the power of the surroundings is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the power of the surroundings. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "surrounding-power-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "surrounding-power-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "surrounding-power-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "surrounding-power-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "surrounding-power-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "surrounding-power-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "surrounding-power-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "surrounding-power-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "value",
       "page": "value",
       "lang": "ja",
@@ -21307,6 +24890,58 @@
         {
           "stage": "unitive",
           "reading": "value-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "value-en",
+      "page": "value-en",
+      "lang": "en",
+      "term": "\"Value\"",
+      "title": "How \"value\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How value may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"value\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people relate to rules, how people see themselves and others, control and uncertainty, and so on. The original source does not directly describe how the word value is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to value. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "value-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "value-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "value-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "value-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "value-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "value-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "value-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "value-en-unitive"
         }
       ],
       "kind": "test"
@@ -21471,6 +25106,58 @@
       "kind": "test"
     },
     {
+      "id": "insight-en",
+      "page": "insight-en",
+      "lang": "en",
+      "term": "\"Insight\"",
+      "title": "How \"insight\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How insight may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"insight\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people see themselves and others, how they relate to rules, their stance toward words and maps, and so on. The original source does not directly describe how the word insight is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to insight. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "insight-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "insight-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "insight-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "insight-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "insight-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "insight-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "insight-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "insight-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "unconscious",
       "page": "unconscious",
       "lang": "ja",
@@ -21519,6 +25206,58 @@
         {
           "stage": "unitive",
           "reading": "unconscious-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "unconscious-en",
+      "page": "unconscious-en",
+      "lang": "en",
+      "term": "\"Unconscious\"",
+      "title": "How \"unconscious\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the unconscious may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"the unconscious\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people see themselves, control and uncertainty, how people protect themselves, and so on. The original source does not directly describe how the word the unconscious is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the unconscious. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "unconscious-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "unconscious-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "unconscious-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "unconscious-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "unconscious-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "unconscious-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "unconscious-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "unconscious-en-unitive"
         }
       ],
       "kind": "test"
@@ -21577,6 +25316,58 @@
       "kind": "test"
     },
     {
+      "id": "signal-en",
+      "page": "signal-en",
+      "lang": "en",
+      "term": "\"Signal\"",
+      "title": "How \"signal\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How signal may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"signal\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how emotions are handled, how emotions are seen, control and uncertainty, and so on. The original source does not directly describe how the word signal is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to signal. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "signal-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "signal-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "signal-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "signal-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "signal-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "signal-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "signal-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "signal-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "symbolic-processing",
       "page": "symbolic-processing",
       "lang": "ja",
@@ -21625,6 +25416,58 @@
         {
           "stage": "unitive",
           "reading": "symbolic-processing-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "symbolic-processing-en",
+      "page": "symbolic-processing-en",
+      "lang": "en",
+      "term": "\"Symbolic information processing\"",
+      "title": "How \"symbolic information processing\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How symbolic information processing may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"symbolic information processing\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how emotions are handled, how people relate to rules, the stance toward words and maps, and so on. The original source does not directly describe how the term symbolic information processing is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to symbolic information processing. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "symbolic-processing-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "symbolic-processing-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "symbolic-processing-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "symbolic-processing-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "symbolic-processing-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "symbolic-processing-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "symbolic-processing-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "symbolic-processing-en-unitive"
         }
       ],
       "kind": "test"
@@ -21683,6 +25526,58 @@
       "kind": "test"
     },
     {
+      "id": "beauty-en",
+      "page": "beauty-en",
+      "lang": "en",
+      "term": "\"Beauty\"",
+      "title": "How \"beauty\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How beauty may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"beauty\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people relate to rules, how they see themselves and others, how they see emotions, and so on. The original source does not directly describe how the word beauty is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to beauty. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "beauty-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "beauty-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "beauty-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "beauty-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "beauty-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "beauty-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "beauty-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "beauty-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "time",
       "page": "time",
       "lang": "ja",
@@ -21731,6 +25626,58 @@
         {
           "stage": "unitive",
           "reading": "time-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "time-en",
+      "page": "time-en",
+      "lang": "en",
+      "term": "\"Time\"",
+      "title": "How \"time\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How time may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"time\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how time is understood, control and uncertainty, how people see themselves, and so on. The original source does not directly describe how the word time is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to time. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "time-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "time-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "time-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "time-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "time-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "time-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "time-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "time-en-unitive"
         }
       ],
       "kind": "test"
@@ -21842,6 +25789,58 @@
       "kind": "test"
     },
     {
+      "id": "survival-trust-signals-en",
+      "page": "survival-trust-signals-en",
+      "lang": "en",
+      "term": "\"Signals of survival and trust\"",
+      "title": "How \"signals of survival and trust\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the signals of survival and trust may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"signals of survival and trust\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about fear, how oneself and others are seen, control and uncertainty, and so on. The original source does not directly describe how the term signals of survival and trust is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the signals of survival and trust. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "survival-trust-signals-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "survival-trust-signals-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "survival-trust-signals-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "survival-trust-signals-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "survival-trust-signals-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "survival-trust-signals-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "survival-trust-signals-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "survival-trust-signals-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "cognitive-surrender",
       "page": "cognitive-surrender",
       "lang": "ja",
@@ -21948,6 +25947,58 @@
       "kind": "test"
     },
     {
+      "id": "information-processing-en",
+      "page": "information-processing-en",
+      "lang": "en",
+      "term": "\"Information processing\"",
+      "title": "How \"information processing\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How information processing may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"information processing\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how emotions are handled, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term information processing is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to information processing. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "information-processing-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "information-processing-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "information-processing-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "information-processing-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "information-processing-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "information-processing-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "information-processing-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "information-processing-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "emotional-processing",
       "page": "emotional-processing",
       "lang": "ja",
@@ -22001,6 +26052,58 @@
       "kind": "test"
     },
     {
+      "id": "emotional-processing-en",
+      "page": "emotional-processing-en",
+      "lang": "en",
+      "term": "\"Emotional processing\"",
+      "title": "How \"emotional processing\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How emotional processing may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"emotional processing\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how emotions are handled, how emotions are seen, how people protect themselves, and so on. The original source does not directly describe how the term emotional processing is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to emotional processing. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "emotional-processing-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "emotional-processing-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "emotional-processing-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "emotional-processing-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "emotional-processing-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "emotional-processing-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "emotional-processing-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "emotional-processing-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "gravity-well",
       "page": "gravity-well",
       "lang": "ja",
@@ -22049,6 +26152,58 @@
         {
           "stage": "unitive",
           "reading": "gravity-well-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "gravity-well-en",
+      "page": "gravity-well-en",
+      "lang": "en",
+      "term": "\"Gravity well\"",
+      "title": "How \"gravity well\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the gravity well may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"the gravity well\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about control and uncertainty, how people see themselves, frames for seeing, and so on. The original source does not directly describe how the term the gravity well is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the gravity well. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "gravity-well-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "gravity-well-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "gravity-well-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "gravity-well-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "gravity-well-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "gravity-well-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "gravity-well-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "gravity-well-en-unitive"
         }
       ],
       "kind": "test"
@@ -22160,6 +26315,58 @@
       "kind": "test"
     },
     {
+      "id": "three-axes-en",
+      "page": "three-axes-en",
+      "lang": "en",
+      "term": "\"Illuminating with three axes\"",
+      "title": "How \"illuminating with three axes\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How illuminating with three axes may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"illuminating with three axes\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about frames for seeing, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term illuminating with three axes is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to illuminating with three axes. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "three-axes-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "three-axes-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "three-axes-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "three-axes-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "three-axes-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "three-axes-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "three-axes-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "three-axes-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "julia-set",
       "page": "julia-set",
       "lang": "ja",
@@ -22213,6 +26420,58 @@
       "kind": "test"
     },
     {
+      "id": "julia-set-en",
+      "page": "julia-set-en",
+      "lang": "en",
+      "term": "\"Julia set\"",
+      "title": "How \"Julia set\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the Julia set may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"the Julia set\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about frames for seeing, control and uncertainty, how emotions are handled, and so on. The original source does not directly describe how the term the Julia set is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the Julia set. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "julia-set-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "julia-set-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "julia-set-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "julia-set-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "julia-set-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "julia-set-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "julia-set-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "julia-set-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "quantum-field-theory",
       "page": "quantum-field-theory",
       "lang": "ja",
@@ -22261,6 +26520,58 @@
         {
           "stage": "unitive",
           "reading": "quantum-field-theory-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "quantum-field-theory-en",
+      "page": "quantum-field-theory-en",
+      "lang": "en",
+      "term": "\"Quantum field theory\"",
+      "title": "How \"quantum field theory\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How quantum field theory may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"quantum field theory\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about frames for seeing, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term quantum field theory is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to quantum field theory. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "quantum-field-theory-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "quantum-field-theory-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "quantum-field-theory-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "quantum-field-theory-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "quantum-field-theory-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "quantum-field-theory-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "quantum-field-theory-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "quantum-field-theory-en-unitive"
         }
       ],
       "kind": "test"
@@ -22425,6 +26736,58 @@
       "kind": "test"
     },
     {
+      "id": "uml-en",
+      "page": "uml-en",
+      "lang": "en",
+      "term": "\"UML\"",
+      "title": "How \"UML\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How UML may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"UML\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about frames for seeing, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term UML is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to UML. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "uml-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "uml-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "uml-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "uml-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "uml-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "uml-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "uml-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "uml-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "c4-model",
       "page": "c4-model",
       "lang": "ja",
@@ -22473,6 +26836,58 @@
         {
           "stage": "unitive",
           "reading": "c4-model-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "c4-model-en",
+      "page": "c4-model-en",
+      "lang": "en",
+      "term": "\"C4 model\"",
+      "title": "How \"C4 model\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the C4 model may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"the C4 model\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about frames for seeing, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term the C4 model is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the C4 model. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "c4-model-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "c4-model-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "c4-model-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "c4-model-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "c4-model-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "c4-model-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "c4-model-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "c4-model-en-unitive"
         }
       ],
       "kind": "test"
@@ -22531,6 +26946,58 @@
       "kind": "test"
     },
     {
+      "id": "dita-en",
+      "page": "dita-en",
+      "lang": "en",
+      "term": "\"DITA\"",
+      "title": "How \"DITA\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How DITA may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"DITA\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about frames for seeing, control and uncertainty, how people are seen, and so on. The original source does not directly describe how the term DITA is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to DITA. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "dita-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "dita-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "dita-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "dita-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "dita-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "dita-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "dita-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "dita-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "knowledge-type",
       "page": "knowledge-type",
       "lang": "ja",
@@ -22579,6 +27046,58 @@
         {
           "stage": "unitive",
           "reading": "knowledge-type-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "knowledge-type-en",
+      "page": "knowledge-type-en",
+      "lang": "en",
+      "term": "\"Knowledge type\"",
+      "title": "How \"knowledge type\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How knowledge type may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"knowledge type\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about frames for seeing, how people are seen, control and uncertainty, and so on. The original source does not directly describe how the term knowledge type is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to knowledge type. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "knowledge-type-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "knowledge-type-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "knowledge-type-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "knowledge-type-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "knowledge-type-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "knowledge-type-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "knowledge-type-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "knowledge-type-en-unitive"
         }
       ],
       "kind": "test"
@@ -22637,6 +27156,58 @@
       "kind": "test"
     },
     {
+      "id": "effectuation-en",
+      "page": "effectuation-en",
+      "lang": "en",
+      "term": "\"Effectuation\"",
+      "title": "How \"effectuation\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How effectuation may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"effectuation\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about control and uncertainty, how time is seen, how people are seen, and so on. The original source does not directly describe how the word effectuation is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to effectuation. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "effectuation-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "effectuation-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "effectuation-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "effectuation-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "effectuation-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "effectuation-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "effectuation-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "effectuation-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "agile",
       "page": "agile",
       "lang": "ja",
@@ -22685,6 +27256,58 @@
         {
           "stage": "unitive",
           "reading": "agile-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "agile-en",
+      "page": "agile-en",
+      "lang": "en",
+      "term": "\"Agile\"",
+      "title": "How \"agile\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How agile may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"agile\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about control and uncertainty, how organizations are seen, how people are seen, and so on. The original source does not directly describe how the word agile is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to agile. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "agile-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "agile-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "agile-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "agile-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "agile-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "agile-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "agile-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "agile-en-unitive"
         }
       ],
       "kind": "test"
@@ -22743,6 +27366,58 @@
       "kind": "test"
     },
     {
+      "id": "shape-of-debt-en",
+      "page": "shape-of-debt-en",
+      "lang": "en",
+      "term": "\"The shape of debt\"",
+      "title": "How \"the shape of debt\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the shape of debt may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the term \"the shape of debt\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about control and uncertainty, how time is seen, how people protect themselves, and so on. The original source does not directly describe how the term the shape of debt is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the shape of debt. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "shape-of-debt-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "shape-of-debt-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "shape-of-debt-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "shape-of-debt-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "shape-of-debt-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "shape-of-debt-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "shape-of-debt-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "shape-of-debt-en-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
       "id": "enneagram",
       "page": "enneagram",
       "lang": "ja",
@@ -22791,6 +27466,58 @@
         {
           "stage": "unitive",
           "reading": "enneagram-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "enneagram-en",
+      "page": "enneagram-en",
+      "lang": "en",
+      "term": "\"Enneagram\"",
+      "title": "How \"Enneagram\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the Enneagram may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"Enneagram\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people are seen, how people protect themselves, the frames through which things are seen, and so on. The original source does not directly describe how the word Enneagram is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the Enneagram. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "enneagram-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "enneagram-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "enneagram-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "enneagram-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "enneagram-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "enneagram-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "enneagram-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "enneagram-en-unitive"
         }
       ],
       "kind": "test"
@@ -22945,6 +27672,58 @@
         {
           "stage": "unitive",
           "reading": "shadow-unitive"
+        }
+      ],
+      "kind": "test"
+    },
+    {
+      "id": "shadow-en",
+      "page": "shadow-en",
+      "lang": "en",
+      "term": "\"Shadow\"",
+      "title": "How \"shadow\" is received",
+      "heads": {
+        "basis": "Source statements used as the basis (Cook-Greuter)",
+        "reading": "How the shadow may be received (inference)"
+      },
+      "notes": [
+        "This table infers how the word \"shadow\" may be received, on the basis of the descriptions of the stages in Cook-Greuter (2013).",
+        "The basis uses statements about how people are seen, how people protect themselves, frames of seeing, and so on. In the original source there are places where the word shadow appears as a feature of a stage (p.49, p.62, p.67, p.84), but it does not directly describe how the word shadow is received. The facet name at the head of the basis column shows which feature was used as the basis.",
+        "The inference column is Claude's inference, applying the basis in the same row to the shadow. The original source has no table of this form.",
+        "The order of the stages is not a ranking of better and worse (“<a href=\"developmental-stages-en.html#the-stages-are-not-a-ranking-of-better-and-worse\" data-peek-remote>What Are Developmental Stages?</a>”). The table is not for judging people either."
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "shadow-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "shadow-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "shadow-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "shadow-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "shadow-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "shadow-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "shadow-en-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "shadow-en-unitive"
         }
       ],
       "kind": "test"

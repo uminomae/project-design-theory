@@ -1,6 +1,6 @@
 ---
 title: "What Is the Power of the Surroundings Taken for Personal Ability?"
-status: English edition of READER-surrounding-power.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-surrounding-power.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -104,6 +104,8 @@ In a Japanese dictionary, *nōryoku* (ability) is the power to accomplish things
 
 The two are not a matter of choosing one or the other. Both seem to be included in a single result.
 
+The form of taking what tends to be seen as one person's nature, and looking at it as something between that person and the surroundings, also appears in "[What Is Leadership?](leadership-en.html)".
+
 ## Fine points hidden in the shadow of "the power of the surroundings"
 
 <!--OPEN-->
@@ -126,22 +128,22 @@ The three columns on the left are Claude's reading; the column on the right is w
 
 ### What is "the power of the surroundings" doing?
 
-What "the power of the surroundings" does can, it seems, be divided into two. Colleagues and psychological safety in the table above correspond to "helping people put their ability to use", and the role corresponds to "making people look as if they have ability".
+The working of "the power of the surroundings" can, it seems, be divided into two. Colleagues and psychological safety in the table above correspond to "pushing up results", and the role corresponds to "making appearances bigger".
 
 <div class="tablefit cols-4 ks-stack">
 
-| What it is doing | Ability itself | Results | After the surroundings change |
+| Working | Ability itself | Results | After the surroundings change |
 |---|---|---|---|
-| Helping people put their ability to use | Taken not to change | Go up | Results may drop |
-| Making people look as if they have ability | Taken not to change | Do not change (in the quiz, the written scores) | Only the look may go back to what it was |
+| Pushing up results | Taken not to change | Go up | Results may drop |
+| Making appearances bigger | Taken not to change | Do not change (in the quiz, the written scores) | Only the look may go back to what it was |
 
 </div>
 
-Read all the way through, the quiz experiment goes like this. Where it comes from is the role of questioner. The role makes the person look as if they have ability. The person then looks more knowledgeable than they actually are, and that knowledge is taken for the person's own ability.
+Read all the way through, the quiz experiment goes like this. Where it comes from is the role of questioner. The role makes appearances bigger. The person then looks more knowledgeable than they actually are, and that knowledge is taken for the person's own ability.
 
 <details><summary>Note — reading these as the power of the surroundings</summary>
 
-Lining up the three as examples of "the power of the surroundings", and dividing what it does into two, are Claude's reading. The original research does not use this term or this division. Taking ability itself not to change in the example of the star analysts is also a provisional way of placing it. There may also be a share in which ability grew through learning from colleagues.
+Lining up the three as examples of "the power of the surroundings", and dividing its working into two, are Claude's reading. The original research does not use this term or this division. Taking ability itself not to change in the example of the star analysts is also a provisional way of placing it. There may also be a share in which ability grew through learning from colleagues.
 
 </details>
 
@@ -179,21 +181,36 @@ When evaluating people, hiring them or entrusting them with work, one can add on
 
 Applying the stages is on hold. Whether "the power of the surroundings" can be seen as one process of the five stages of creation (field, wave, edge, vortex, bundle) has not been judged yet.
 
+The view that sees being calm at all times not as an ability but from the present state and the field around it is in "[What Is the Fear-and-Grip State Transition Model?](state-loop-en.html)".
+
 ## Where does "the power of the surroundings" appear within this site?
 
 <!--OPEN-->
 
-There is no page yet that uses this term within its argument. The pages related to it are the following three.
+There is no page yet that uses this term within its argument. The pages related to it are the following five.
 
 - [Contents: Abilities](abilities-en.html): the way in to the pages that have to do with abilities. It leads to this page from its opening explanation of "ability" in a dictionary and an encyclopedia
 - [What Is Decision-Making?](decision-making.html) (in Japanese): in what environment skilled intuition grows
 - [What Is Psychological Safety](psychological-safety-en.html): how news is received when safety is lacking
+- [What Is the Fear-and-Grip State Transition Model?](state-loop-en.html): looks not at a person's character or ability but at the present state and the field around it
+- [What Is Leadership?](leadership-en.html): looks at leadership not as the nature of the one person who leads but as something at work between the person who leads and the group
+
+## Workings
+
+<!--OPEN-->
+
+- **Pushing up results**: where there are colleagues and psychological safety, results go up even though ability is the same.
+- **Making appearances bigger**: when a person takes on a role, they look higher than they actually are even though ability is the same.
+
+Both are written as phenomena at work on the side of the environment. They are looked at separately from the ability and will of the person, and also from whether the people around meant to support them. They are not placed among the ways of speaking seen from the person's side (active, passive, and [Falling](falling-en.html)). To see them as phenomena on the side of the environment is pjdhiro's view.
 
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
 
-🚧 Under construction.
+It can be inferred that the term "the power of the surroundings" may be received in different directions depending on the stage of development of the mind. The same phrase, "It is also thanks to those around you", can sound like words that take away credit, like good manners, or like an explanation of how something came about. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:surrounding-power-en-->
 
 ## Held questions
 

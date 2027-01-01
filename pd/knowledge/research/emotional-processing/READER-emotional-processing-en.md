@@ -1,6 +1,6 @@
 ---
 title: "What Is Emotional Processing?"
-status: English edition of READER-emotional-processing.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-emotional-processing.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -147,13 +147,17 @@ Emotional processing as this site uses it is a way of speaking that pjdhiro bega
 
 <!--OPEN-->
 
-Rachman stated that people process most unpleasant events well, but that when they cannot absorb an emotional disturbance, feelings intrude often and it becomes hard to concentrate on daily matters (as introduced in Martino et al. 2019). A state in which memories intrude again and again is seen as a sign that the event has not yet been processed enough (as introduced in Gay et al. 2017). Emotional processing can be read as having been a term for looking at this difference between when things settle and when they do not (Claude's reading).
+<a id="ep-why-rachman"></a>Rachman stated that people process most unpleasant events well, but that when they cannot absorb an emotional disturbance, feelings intrude often and it becomes hard to concentrate on daily matters (as introduced in Martino et al. 2019).
+
+A state in which memories intrude again and again is seen as a sign that the event has not yet been processed enough (as introduced in Gay et al. 2017). Emotional processing can be read as having been a term for looking at this difference between when things settle and when they do not (Claude's reading).
 
 <a id="ep-why"></a>On this site there is a different reason. pjdhiro sees that something is missed when communication in projects is looked at through symbolic information processing alone.
 
 <strong>pjdhiro's view (translated by Claude):</strong> Communication has, broadly, two sides. There is the side of words and information, caught with the ears and eyes, and the side of emotion, felt through the reactions of the mind.
 
-Symbolic information processing is connecting input, processing and output, and linking pieces of work together as in a process diagram. Gantt charts, which show the schedule of work, and the WBS (work breakdown structure), which divides the scope of work, are also placed on this side. pjdhiro sees this side as the one that project textbooks such as the PMBOK Guide have treated in detail. pjdhiro also sees conveying and understanding information through words and symbols as something treated in detail in logic and sociology too, with information science at the center. On their own blog, pjdhiro has left out explanation of the side of symbolic information processing and written with the focus on emotional processing.
+Symbolic information processing is connecting input, processing and output, and linking pieces of work together as in a process diagram. Gantt charts, which show the schedule of work, and the WBS (work breakdown structure), which divides the scope of work, are also placed on this side. pjdhiro sees this side as the one that project textbooks such as the PMBOK Guide have treated in detail.
+
+pjdhiro also sees conveying and understanding information through words and symbols as something treated in detail in logic and sociology too, with information science at the center. On their own blog, pjdhiro has left out explanation of the side of symbolic information processing and written with the focus on emotional processing.
 
 Some people see the workings of the brain and the workings of the mind as separate things. When communication is talked about, too, information and emotion are sometimes spoken of separately, and communication between computers has no emotion. On the other hand, taking the broad view of processing signals, pjdhiro sees people as processing symbols and emotions at the same time, each relying on the other. Emotional processing is a term that, from that view, singles out one aspect of information processing in the broad sense of processing signals.
 
@@ -221,7 +225,31 @@ Sources: ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Informatio
 
 <!--OPEN-->
 
-🚧 Under construction
+<a id="ep-five"></a>How does emotional processing come into being? Let us line up what was written in [the table from input to output](#ep-general-flow) and in [why the term was singled out](#ep-why-rachman) along the five stages of creation.
+
+Claude's reading: might emotional processing correspond to the vortex? An emotion that has arisen intrudes on other experiences and behavior and collides with them, and from there a flow of transformation is born.
+
+- **Field**: one has not yet come into contact with the disturbing event. Nor does one feel that anything is being disrupted.
+- **Wave**: one comes into contact with the event. Its meaning is estimated quickly, without awareness, and emotion arises.
+- **Edge**: the emotion that has arisen intrudes on other experiences and behavior. The feeling and the matter at hand collide, and it can become hard to concentrate.
+- **Vortex**: as one feels the emotion, notices it and names it, what was received changes form and goes out as words and behavior. This flow of transformation, from the input in which emotion arises to the output, is emotional processing.
+- **Bundle**: the disturbance settles, and other experiences and behavior go on without being disrupted. When the emotion is avoided or held down for a long time, it can also remain in a form in which thoughts intrude again and again.
+
+Not every emotional processing settles in a good form. Some of it, like the "no" phase of small children, goes on while colliding with the people around ([desired emotional processing](#ep-desired)).
+
+When a feeling intrudes again and again, the clue may lie not only in concentrating once more on the matter at hand but also in seeing whether there is an event that has not yet been fully felt.
+
+What Rachman wrote about is the emotion that arises from unpleasant events. Whether the same can be said of happy emotions has not yet been looked at on this page. It is Claude who read the place where emotion intrudes and collides as the edge.
+
+<details><summary>Sources — where the five stages were taken from</summary>
+
+- **Field**: written by Claude, from the descriptions of the wave and the edge below, as the state before the intrusion occurs
+- **Wave**: "Input" and "Processing: appraisal" in [the table from input to output](#ep-general-flow). The model of Baker and colleagues (as introduced in Martino et al. 2019)
+- **Edge**: the intrusion of feelings, in [why the term was singled out](#ep-why-rachman). Rachman 1980 (as introduced in the same paper)
+- **Vortex**: the sentence of the [provisional definition](#ep-definition)
+- **Bundle**: Rachman's definition in [emotional processing as used in research](#ep-research), and "When something remains" in [the table from input to output](#ep-general-flow)
+
+</details>
 
 ## What does emotional processing refer to within this site?
 
@@ -398,6 +426,7 @@ The two columns can be read as not flowing separately but crossing at the double
 
 <!--OPEN-->
 
+- **Processing emotion**: repeating the taking in, sorting out and digesting of emotion. The five below are what happens within it.
 - **Appraising**: estimating the meaning of the event quickly, without awareness.
 - **Experiencing**: feeling the emotion as one whole.
 - **Noticing**: noticing the emotion and telling it apart.
@@ -406,11 +435,23 @@ The two columns can be read as not flowing separately but crossing at the double
 
 What to do in what order is in "[The Process of Emotional Processing](emotional-processing-mine-en.html)".
 
+Emotional processing also has a side of ending up. It is placed separately in the next chapter.
+
+## Falling
+
+<!--OPEN-->
+
+- **Arising**: one comes into contact with an event, and emotion arises.
+
+What is written here is the side of ending up ([Falling](falling-en.html)). What one can do after the emotion has arisen is in "[The Process of Emotional Processing](emotional-processing-mine-en.html)".
+
 ## How might it be received, depending on the stage of development?
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term emotional processing may be received in different directions depending on the stage of development of the mind. The same remark, "let's process that emotion", may be heard as advice to hide a weakness, as an instruction to clear it away quickly, or as permission to go on holding it. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:emotional-processing-en-->
 
 ## Held questions
 

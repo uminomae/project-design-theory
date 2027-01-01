@@ -1,6 +1,6 @@
 ---
 title: "What Is Negative Capability?"
-status: English edition of READER-negative-capability.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-29. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-negative-capability.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -71,7 +71,17 @@ However, the same sentence can also be read as saying that one holds back the ur
 
 ## Applied to the five stages of creation
 
-🚧 Under construction.
+<a id="nc-five"></a>Claude's reading: might negative capability be read as corresponding to being able to stay at the "edge" in the five stages of creation? The edge is the boundary where different things meet and collide. If it is cleared away in a hurry, no vortex arises. The stages are tentatively applied here to the scene of [the letter that named this term](#nc-letter).
+
+- **Field**: Keats walks to the pantomime with friends, and walks back.
+- **Wave**: With Dilke, Keats talks over various subjects.
+- **Edge**: It was not a dispute, Keats writes. Different ideas stand side by side, with no winner or loser decided.
+- **Vortex**: Several things fit together neatly in the mind, and all at once Keats is struck by a certain quality.
+- **Bundle**: Keats gives that quality a name, and writes it in the letter to the brothers.
+
+What was named and the scene in which it was named are alike in form. Keats does not write that the two talked in order to find an answer. While they were talking, things fitted together. After a discussion that reaches no conclusion, a clue may lie not only in hurrying to sum it up but also in holding on to what was said just as it is, without deciding which side is right.
+
+The letter does not say that a vortex always arises if one stays at the edge. In places, what is not in the letter has been filled in. It is Claude who read different ideas as standing side by side.
 
 ## Where this site uses this material
 
@@ -84,12 +94,14 @@ However, the same sentence can also be read as saying that one holds back the ur
 
 ## How might it be received, depending on the stage of development?
 
-🚧 Under construction.
+It can be inferred that the term negative capability may be received in different directions depending on the stage of development of the mind. The same explanation, "the power to remain without knowing", can sound like the weakness of being unable to decide, like strength of endurance, or like an ability one wants to acquire. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:negative-capability-en-->
 
 ## Held questions
 
 🚧 Under construction.
 
-## How this page was made
+## About this page
 
 🚧 Under construction.

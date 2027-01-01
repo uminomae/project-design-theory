@@ -1,6 +1,6 @@
 ---
 title: "What Is Symbolic Information Processing?"
-status: English edition of READER-symbolic-processing.md, translated by Claude (2026-12-29) from the Japanese version last updated on 2026-12-28. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
+status: English edition of READER-symbolic-processing.md, translated by Claude (2026-12-29, brought up to date on 2027-01-01) from the Japanese version last updated on 2026-12-31. The version it was translated from is recorded in docs/en-editions/translated-from.tsv. The UML marks and the figure drawn from them stay on the Japanese page only. Links to pages without an English edition go to the Japanese page with "(in Japanese)". When the Japanese page changes, change this page in the same piece of work.
 date: 2026-12-29
 ---
 
@@ -10,7 +10,7 @@ date: 2026-12-29
 <p>On this page Claude, at pjdhiro's request, explains the concept of "symbolic information processing", the counterpart of emotional processing.</p>
 <p>Question: in symbolic information processing as this site uses the term, what is received, what is done, and what is passed on?</p>
 <p>Answer for now: it is information processing seen mainly in terms of symbols such as words, numbers and diagrams. A message is received, decoded and interpreted; what is to be conveyed is encoded and passed on as a message.</p>
-<p>Outline: the page starts from a provisional definition and from what the term means within this site.</p>
+<p>Outline: the page starts from a provisional definition, goes on to what the term means within this site and to how to do it, and ends with what is not yet known.</p>
 </div>
 
 Its counterpart, emotional processing, and information processing, which contains the two, are on the following pages.
@@ -75,7 +75,9 @@ The flow from input to output is in the left column of the flow chart that pjdhi
 
 **Research on broadcasting: encoding and decoding do not necessarily match.** In a paper of 1973, Stuart Hall looked at television communication at two moments: encoding by the maker and decoding by the receiver. The codes of encoding and decoding may not be perfectly symmetrical. Hall writes that the degrees of understanding and misunderstanding depend both on how symmetrical the positions of the maker and the receiver are and on how far their codes are the same. Hall puts forward for discussion four "ideal-type" positions from which receivers decode: the dominant code; the professional code, which broadcasters use when they transmit a message; the "negotiated" code, which acknowledges the dominant definitions while mixing in exceptions for one's own situation; and the oppositional code, with which a viewer who understands the message well decodes it in a wholly contrary way, within a different frame.
 
-The "decoding, interpretation and encoding" of this site's provisional definition is close in wording to Hall's encoding and decoding. What Hall looked at is what goes on between different people, a maker and a receiver. This site's definition looks at one person, from receiving to passing on. As for the connection between symbols and the senses that Harnad asked about, this site pictures it as the brain interpreting visual and auditory signals as symbols.
+The "decoding, interpretation and encoding" of this site's provisional definition is close in wording to Hall's encoding and decoding. What Hall looked at is what goes on between different people, a maker and a receiver.
+
+This site's definition looks at one person, from receiving to passing on. As for the connection between symbols and the senses that Harnad asked about, this site pictures it as the brain interpreting visual and auditory signals as symbols.
 
 ## Where did the term symbolic information processing come from?
 
@@ -99,13 +101,33 @@ The "decoding, interpretation and encoding" of this site's provisional definitio
 
 <!--OPEN-->
 
-🚧 Under construction
+<a id="sp-five"></a>Claude's reading: might symbolic information processing be read as corresponding to the "vortex" in the five stages of creation? The vortex is where two things come together as if they were one, while they can still be told apart. As a scene in which a symbol and what the symbol points to are tied together, the stages are tentatively applied here to the story of the well-house that Helen Keller wrote in her autobiography.
+
+- **Field**: Helen, who can use neither her eyes nor her ears, is imitating the movements of her teacher's fingers. Doll, hat, cup. She can spell the letters in the palm of a hand, but does not know that they are words.
+- **Wave**: The teacher tries to teach her the difference between "mug" and "water", but Helen keeps confusing them. As this is repeated she grows irritated, and throws her new doll to the floor.
+- **Edge**: At the well-house, cool water flows over one of her hands. Into the other hand the teacher spells the letters of "water". What she is touching directly, and the finger movements that had only been the copying of a spelling, face each other in the two hands of one person.
+- **Vortex**: She understands that w-a-t-e-r is the cool, wonderful something flowing over her hand. The movement of the letters and the water are tied into one.
+- **Bundle**: Everything has a name, and each name gives birth to a new thought, Helen writes. That day she learns many words.
+
+Even after she could imitate the spelling correctly, Helen went on for some weeks without knowing that these were words. When an explanation is conveyed correctly and still is not understood, a clue may lie not only in adding words but also in touching, together, what those words point to.
+
+Even when the two face each other, they are sometimes not tied together. Becoming better at spelling alone is one such case.
+
+What was looked at here is the scene in which a symbol and a meaning are tied together for the first time. It is not being said that the everyday decoding, interpretation and encoding that come after this follow this path every time.
+
+<details><summary>Sources</summary>
+
+Sources: Keller, H. (1903). *The Story of My Life*, Part I, Chapter IV (checked in the [full text at the University of Pennsylvania's digital library](https://digital.library.upenn.edu/women/keller/life/life.html). The imitating of the finger movements, the confusion of "mug" and "water", the doll, the well-house, and each name giving birth to a new thought are all in the same chapter). The paraphrases are by Claude.
+
+</details>
 
 ## What does symbolic information processing refer to within this site?
 
 <!--OPEN-->
 
-<a id="sp-site"></a>pjdhiro sees communication in projects as divided into the aspect of words and information and the aspect of emotion. In pjdhiro's view, conveying and understanding information through words and symbols has been dealt with in detail, mainly in information science and also in logic and sociology. That view is in the chapter on why the term emotional processing was singled out, in "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)". The symbolic information processing of this page corresponds to that aspect of words and information.
+<a id="sp-site"></a>pjdhiro sees communication in projects as divided into the aspect of words and information and the aspect of emotion. In pjdhiro's view, conveying and understanding information through words and symbols has been dealt with in detail, mainly in information science and also in logic and sociology.
+
+That view is in the chapter on why the term emotional processing was singled out, in "[What Is Emotional Processing?](emotional-processing-en.html#ep-why)". The symbolic information processing of this page corresponds to that aspect of words and information.
 
 The two run side by side and depend on each other. Its counterpart, emotional processing, is covered by "[What Is Emotional Processing?](emotional-processing-en.html)".
 
@@ -127,7 +149,9 @@ What to do in what order is 🚧 under construction.
 
 <!--OPEN-->
 
-🚧 Under construction
+It can be inferred that the term symbolic information processing may be received in different directions depending on the stage of development of the mind. The same phrase, "Let's take in the meaning of the words correctly", can sound like holding someone to what they said, like keeping to the rules, or like looking at the differences between one reader and another. The table below pairs, stage by stage, the statements of the original source with an inference from them.
+
+<!--WORD-TABLE:symbolic-processing-en-->
 
 ## Held questions
 
@@ -136,7 +160,7 @@ What to do in what order is 🚧 under construction.
 - Can "What Is Thinking?" be placed within the large grouping of symbolic information processing?
 - Where can symbolic information processing and emotional processing be divided, and where can they not?
 
-## How this page was made
+## About this page
 
 🚧 Under construction
 
