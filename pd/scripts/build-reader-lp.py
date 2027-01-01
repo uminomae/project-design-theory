@@ -1329,6 +1329,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトのデザインパターン：ステートの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto-en.md",
+        ROOT / "scripts/reader-project-pattern-state-howto-en-template.html",
+        ROOT / "reader/project-pattern-state-howto-en.html",
+        "flow",
+    ),
+    (
         # プロジェクトのデザインパターン：アダプター（やり方・工事中・noindex・2026-12-24）
         ROOT / "knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md",
         ROOT / "scripts/reader-project-pattern-adapter-template.html",

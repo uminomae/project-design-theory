@@ -71,7 +71,7 @@ The steps are put together on one page, "[Seeing Movements of the Mind as State 
 The following pages deal with the flow of work and with shifts in the state of an organization.
 
 - Choosing a method for analyzing the current state: [Contents: Analyzing the Current State of a Project](situation-analysis-en.html)
-- Designing, in a project, how to respond for each state: [A Design Pattern for Projects: State](project-pattern-state-howto.html) (in Japanese) (under construction)
+- Designing, in a project, how to respond for each state: [A Design Pattern for Projects: State](project-pattern-state-howto-en.html) (under construction)
 - Writing the flow of work with boxes and arrows: [Contents: The Flow of Project Design](design-flow-en.html)
 
 <div class="reader-branch"><b>What Is Project Management?</b><a href="project-management-en.html#how-is-the-way-of-proceeding-said-to-be-chosen">How is the way of proceeding said to be chosen?</a><span>Choosing a way of proceeding to fit the situation</span></div>

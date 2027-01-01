@@ -383,6 +383,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `state-figure.html` | `knowledge/research/state-figure/READER-state-figure.md`（心の状態遷移を描く・道具・2026-12-31・随時更新中・検索に出す〔2027-01-01〕・題は仮。アプリの形で、画面は雛形、説明は i の窓。動きは `src/reader-state-figure.js`、図は `src/state-figure.js`） | flow |
 | `state-figure-stable.html` | `knowledge/research/state-figure-stable/READER-state-figure-stable.md`（心の状態遷移を描くの安定版・2027-01-01・版 1.009 の写しで、直さない。入れ替え方は `knowledge/research/state-figure/README.md`） |
 | `project-pattern-state-howto.html` | `knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto.md`（プロジェクトのデザインパターン：ステート・やり方・2026-12-30・工事中・noindex。前の `project-pattern-state.html` は転送のページ） | flow |
+| `project-pattern-state-howto-en.html` | `knowledge/research/project-pattern-state-howto/READER-project-pattern-state-howto-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `project-pattern-adapter.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter.md`（プロジェクトのデザインパターン：アダプター・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-pattern-adapter-en.html` | `knowledge/research/project-pattern-adapter/READER-project-pattern-adapter-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `project-pattern-facade.html` | `knowledge/research/project-pattern-facade/READER-project-pattern-facade.md`（プロジェクトのデザインパターン：ファサード・やり方・2026-12-24・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |

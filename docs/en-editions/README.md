@@ -118,3 +118,4 @@
 - glossary・shelf-mind・shelf-org：目次三枚は日本語版と行ごとにそろえた。HOME の棚の題から英語版へ送る。用語集は、英語版の無い語だけ日本語版へ送る。
 - metacognition：英語の引用に付く日本語訳の行（訳：）は、英語の言い直しになるので外し、日本語版には訳があると一文で書いた。
 - empathy-names・empathy-holding・empathy-holding-howto・empathy-guide：名の英語は “empathy that melts in and holds”。定義文は listening-mind-en と同じ文にした。property の「持つ」は、抱持の holding と紛れないよう contents とした。HOME の棚の題も同じ名にそろえた。
+- project-pattern-state-howto：図二枚（state-touch-ryouriten-en.svg・-narrow-en.svg）を作った。図と本文の物語の言葉は、日本語の正本にある引用を Claude が訳した。「動かせない」は文脈で cannot be moved と cannot be brought about に分けた。

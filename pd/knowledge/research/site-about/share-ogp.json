@@ -242,6 +242,7 @@
 "project-pattern-facade-en": ["proc", "A Design Pattern for Projects: Facade", "Finding the entrance, with the places where lines gather as clues", 6],
 "project-pattern-state": ["proc", "プロジェクトのデザインパターン：ステート", "人と、いまの状態を、分けて書く", 6],
 "project-pattern-state-howto": ["proc", "プロジェクトのデザインパターン：ステート", "動かせない所の手前を、設計する", 7],
+"project-pattern-state-howto-en": ["proc", "A Design Pattern for Projects: State", "Designing what comes before the point where nothing more can be changed", 7],
 "project-tdd": ["adapter", "テスト駆動開発を、「素朴なテスト駆動開発」につなぐ", "人の判断がテストになる作り方に、名前を付ける", 0],
 "project-tdd-en": ["adapter", "Connecting Test-Driven Development to “Naive Test-Driven Development”", "Naming a way of making things in which human judgment is the test", 0],
 "project-word-misreadings": ["test", "プロジェクトの語は、どこで取り違えられるか", "同じ語の、分かれる受け取り方と、ずれる所", 0],

@@ -6844,7 +6844,20 @@
      "label": "今の答え",
      "text": "ステートパターンは、プロジェクトでは、人にも、サービスにも、画面にも使えます。状態の種類を集め、いまの状態を指さします。次に、今の姿とありたい姿の間を埋める、資源と機会を挙げ、状態の移り方を図に描きます。 土台に置くのは、創造の5段階です。どんなものも、「場」「波」「縁」「渦」「束」と移りながら生まれてくる、と見る枠です。対象を一つに決めて細かくすると、その対象のための状態のモデルになります。 pjdhiro は、状態の移り変わりそのものは、どれだけ設計しても動かせないと見ています。設計できるのは、移る手前に何を置くかと、移ったあとにどう応じるかです。"
     }
-   ]
+   ],
+   "en": {
+    "title": "A Design Pattern for Projects: State",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "The same person may agree to do something yesterday and turn down the same request today. The same screen may be useful at one time and look empty at another. When the other party is still the same, what should be looked at and what should be decided in advance?"
+     },
+     {
+      "label": "Current answer",
+      "text": "In a project, the State pattern can be used for people, services and screens. Gather the kinds of states and identify the current state. Next, list the resources and opportunities that bridge the gap between how things are now and how they are meant to be. Draw a diagram of how the states change. The foundation is the five stages of creation. This framework sees everything as coming into being through a succession of “field,” “wave,” “edge,” “vortex” and “bundle.” Choosing one subject and looking at it in more detail gives a model of states for that subject. pjdhiro takes the view that no amount of design can bring about the transition itself. What can be designed is what to put in place before the transition and how to respond afterward."
+     }
+    ]
+   }
   },
   "reader/project-tdd.html": {
    "title": "テスト駆動開発を、「素朴なテスト駆動開発」につなぐ",

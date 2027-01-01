@@ -14516,6 +14516,36 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto-en.html",
+   "path": "pd/reader/project-pattern-state-howto-en.html",
+   "title": "A Design Pattern for Projects: State | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creation-framework-use-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-cases-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/state-loop-en.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html",
    "path": "pd/reader/project-pattern-state-howto.html",
    "title": "プロジェクトのデザインパターン：ステート | Project Design",
@@ -14525,14 +14555,11 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-project-patterns.html",
-    "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/uml-overview-en.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-overview.html"
    ],
    "calls": [
@@ -17205,7 +17232,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto-en.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html"
    ]
   },
@@ -19688,7 +19715,7 @@
     "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop-en.html",
@@ -21096,7 +21123,7 @@
     "https://uminomae.github.io/project-design-theory/reader/project-management-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-state-howto-en.html",
     "https://uminomae.github.io/project-design-theory/reader/protected-holes-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis-loop-en.html",

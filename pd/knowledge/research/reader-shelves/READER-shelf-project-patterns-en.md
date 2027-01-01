@@ -25,5 +25,5 @@ What the term design pattern means is explained in [What Is a Design Pattern?](d
 
 - [A Design Pattern for Projects: Adapter](project-pattern-adapter-en.html) (under construction): to connect people and knowledge whose words and ways of seeing differ, without rewriting either side, what should one design?
 - [A Design Pattern for Projects: Facade](project-pattern-facade-en.html) (under construction): to let even people who do not know everything inside a complicated undertaking get started on it, what kind of entrance should one make?
-- [A Design Pattern for Projects: State](project-pattern-state-howto.html) (in Japanese) (under construction): when a way of relating that went well yesterday does not fit today, what should one design?
+- [A Design Pattern for Projects: State](project-pattern-state-howto-en.html) (under construction): when a way of relating that went well yesterday does not fit today, what should one design?
 - [State: writing the person and the present state separately](site-design-patterns-en.html#sdp-state): when the same person's way of responding changes from day to day, how can one write down that change without making it a matter of personality?
