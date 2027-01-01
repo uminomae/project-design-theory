@@ -19,7 +19,7 @@ date: 2027-01-01
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>In the dictionary, <em>hōji</em> is to embrace and keep hold of something. The example given is a scene in which a person's body is held.</p>
-<p>In psychology there are theories that write about the environment that holds a baby, and about bearing an emotion that has arisen. Within the range that was read, they do not call it <em>hōji</em>. How this site tells kinds of holding apart by name is looked at in <a href="holding-names.html">Connecting holding to “the holding of X”</a> (in Japanese).</p>
+<p>In psychology there are theories that write about the environment that holds a baby, and about bearing an emotion that has arisen. Within the range that was read, they do not call it <em>hōji</em>. How this site tells kinds of holding apart by name is looked at in <a href="holding-names-en.html">Connecting holding to “the holding of X”</a>.</p>
 </div>
 
 <details><summary>Key points — definition, nearby words, points for looking separately</summary>
@@ -46,7 +46,7 @@ date: 2027-01-01
 
 The first sentence is the dictionary's explanation. The second was placed there by Claude, who widened the explanation in order to set the nearby theories side by side.
 
-This site has used the word holding for carrying and keeping a sense that something is off, or a not knowing. That definition is in "[Defining “the holding of X”](holding-names.html#hon-definition)" (in Japanese).
+This site has used the word holding for carrying and keeping a sense that something is off, or a not knowing. That definition is in "[Defining “the holding of X”](holding-names-en.html#hon-definition)".
 
 ## How has holding been described until now?
 
@@ -110,7 +110,7 @@ The example the dictionary quotes is from a novel of the Meiji era. How the word
 
 <!--OPEN-->
 
-<a id="ho-two"></a><a id="the-two-cases-of-holding"></a>When the four theories are set side by side, even the same "holding" differs on the following four points. Dividing it by these four is Claude's arrangement. Which point changes, and how, differs with the way of thinking or the setting that holding connects to, so they are looked at one by one in "[How does holding change with what it connects to?](holding-names.html#hon-in-class)" (in Japanese).
+<a id="ho-two"></a><a id="the-two-cases-of-holding"></a>When the four theories are set side by side, even the same "holding" differs on the following four points. Dividing it by these four is Claude's arrangement. Which point changes, and how, differs with the way of thinking or the setting that holding connects to, so they are looked at one by one in "[How does holding change with what it connects to?](holding-names-en.html#hon-in-class)".
 
 <div class="tablefit ks-stack">
 
@@ -123,13 +123,13 @@ The example the dictionary quotes is from a novel of the Meiji era. How the word
 
 </div>
 
-This site also counts, among the ways of holding, looking while keeping both of two views, and embracing just as it is what cannot yet be divided. They are looked at in "[How to hold](holding-names.html#hon-manner)" (in Japanese).
+This site also counts, among the ways of holding, looking while keeping both of two views, and embracing just as it is what cannot yet be divided. They are looked at in "[How to hold](holding-names-en.html#hon-manner)".
 
 ### What supports carrying and keeping
 
 <a id="ho-support"></a>Winnicott saw that a baby is held because the environment provides for it. In Bion's theory there is a mother who receives the feelings the baby cannot bear. Neither of them writes of holding as something done by one person's strength alone.
 
-As for what supports an adult in carrying and keeping a sense that something is off, or an emotion, pjdhiro's view is placed in "[What supports carrying and keeping](holding-names.html#hon-support)" (in Japanese). How this relates to the stages of development is gathered in "[What Are Developmental Stages?](developmental-stages-en.html)".
+As for what supports an adult in carrying and keeping a sense that something is off, or an emotion, pjdhiro's view is placed in "[What supports carrying and keeping](holding-names-en.html#hon-support)". How this relates to the stages of development is gathered in "[What Are Developmental Stages?](developmental-stages-en.html)".
 
 ## Applied to the five stages of creation
 
@@ -144,8 +144,8 @@ The application is on hold. It is still undecided whether holding can be seen as
 <a id="ho-in-site"></a>This site names each kind of holding after what is held, as "the holding of X", and reads them as distinct. The names are still provisional.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="holding-names.html" hreflang="ja">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting holding to “the holding of X” (in Japanese)</span><span class="reader-linkcard__sub">Four kinds of holding: of a sense that something is off, of not knowing, of self and other, and of emotions that have arisen.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/holding-names.html</span></span>
+<a class="reader-linkcard glow-link" href="holding-names-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Connecting Holding to “the Holding of X”</span><span class="reader-linkcard__sub">Four kinds of holding: of a sense that something is off, of not knowing, of self and other, and of emotions that have arisen.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/holding-names-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="holding-guide.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Holding: Contents (in Japanese)</span><span class="reader-linkcard__sub">Choose the page to read from the situation that troubles you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/holding-guide.html</span></span>
@@ -182,7 +182,7 @@ It can be inferred that the word holding may be received in different directions
 
 ## About this page
 
-Claude is responsible for the text of this page. Treating holding as a general word, and putting this site's own reading of it on a separate page, are both based on pjdhiro's view. The earlier version, written on 2026-12-11, contained this site's own reading. The definition, the two cases and the view of what supports holding were moved on 2026-12-30 to "[Connecting Holding to “the Holding of X”](holding-names.html)" (in Japanese).
+Claude is responsible for the text of this page. Treating holding as a general word, and putting this site's own reading of it on a separate page, are both based on pjdhiro's view. The earlier version, written on 2026-12-11, contained this site's own reading. The definition, the two cases and the view of what supports holding were moved on 2026-12-30 to "[Connecting Holding to “the Holding of X”](holding-names-en.html)".
 
 ## Sources
 

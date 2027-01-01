@@ -286,7 +286,7 @@ Leadership also has a side that one ends up in. It is placed separately, in the 
 
 What is written here is the side one ends up in ([Falling](falling-en.html)). Seeing this side in leadership is pjdhiro's view.<!--出どころ:発言 2026-12-30-->
 
-The side of influencing people is in "Influence people", under "How to do it" above. The coming into line itself is dealt with in "[Leadership as a phenomenon](leadership-names-en.html#leadership-as-phenomenon)".
+The side of influencing people is in "Influence people", under "How to do it" above. The coming into line itself is dealt with in "[Leadership as phenomenon](leadership-names-en.html#leadership-as-phenomenon)".
 
 ## How might it be received, depending on the stage of development?
 

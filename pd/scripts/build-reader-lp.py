@@ -1322,10 +1322,24 @@ PAGES = [
         "flow",
     ),
     (
+        # Falling を、「〇〇な Falling」に読み分けるの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/falling-names/READER-falling-names-en.md",
+        ROOT / "scripts/reader-falling-names-en-template.html",
+        ROOT / "reader/falling-names-en.html",
+        "flow",
+    ),
+    (
         # 「素朴なテスト駆動開発」のやり方（やり方・工事中・noindex・2026-12-29）
         ROOT / "knowledge/research/naive-tdd/READER-naive-tdd.md",
         ROOT / "scripts/reader-naive-tdd-template.html",
         ROOT / "reader/naive-tdd.html",
+        "flow",
+    ),
+    (
+        # 「素朴なテスト駆動開発」のやり方の英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/naive-tdd/READER-naive-tdd-en.md",
+        ROOT / "scripts/reader-naive-tdd-en-template.html",
+        ROOT / "reader/naive-tdd-en.html",
         "flow",
     ),
     (
@@ -3244,6 +3258,13 @@ PAGES = [
         ROOT / "knowledge/research/holding-names/READER-holding-names.md",
         ROOT / "scripts/reader-holding-names-template.html",
         ROOT / "reader/holding-names.html",
+        "flow",
+    ),
+    (
+        # 抱持を、「〇〇の抱持」につなぐの英語版（2027-01-01・Claude の訳・noindex）
+        ROOT / "knowledge/research/holding-names/READER-holding-names-en.md",
+        ROOT / "scripts/reader-holding-names-en-template.html",
+        ROOT / "reader/holding-names-en.html",
         "flow",
     ),
     (

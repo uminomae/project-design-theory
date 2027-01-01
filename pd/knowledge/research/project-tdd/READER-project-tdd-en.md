@@ -28,7 +28,7 @@ date: 2027-01-01
 
 <a id="ptd-definition"></a><strong>“Naive test-driven development (test-driven development in which human judgment is the test)” is a way of proceeding when it is impossible to write down beforehand what would make something right. Human judgment serves as the test. Each time a decision is made, the result is examined and checked, and what is learned guides the next decision.</strong>
 
-What to do and who does it are described in “[How to Practice “Naive Test-Driven Development”](naive-tdd.html)” (in Japanese).
+What to do and who does it are described in “[How to Practice “Naive Test-Driven Development”](naive-tdd-en.html)”.
 
 “Human judgment serves as the test” means that in place of a written test, a person looks and decides whether something fits. The person making the judgment may be the person making the thing or someone else. For the words of an entrance, answers include “It sits right” and “The reader got lost.”
 

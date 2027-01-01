@@ -211,6 +211,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `holding.html` | `knowledge/research/holding/READER-holding.md`（抱持とは・標準ライブラリ・2026-12-11、2026-12-30 に一般の語のページへ書き直し・工事中・noindex） | flow |
 | `holding-en.html` | `knowledge/research/holding/READER-holding-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `holding-names.html` | `knowledge/research/holding-names/READER-holding-names.md`（抱持を、「〇〇の抱持」につなぐ・アダプタ・名は仮・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
+| `holding-names-en.html` | `knowledge/research/holding-names/READER-holding-names-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `holding-guide.html` | `knowledge/research/reader-shelves/READER-holding-guide.md`（抱持の目次・目次・2026-12-30・工事中・noindex。HOME の「抱持とは」の子） | flow |
 | `attention.html` | `knowledge/research/attention/READER-attention.md`（注意とは・副題「意識の入り口で、何が起きているのか」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。「AI の時代に、差になるスキルは何か」の注意の節から分けて広げた。ひな形 `scripts/reader-attention-template.html`） |
 | `judgment.html` | `knowledge/research/judgment/READER-judgment.md`（判断力とは・副題「意思決定とデザインをする力」・2026-12-26・工事中・noindex。標準ライブラリの概念ページ。ひな形 `scripts/reader-judgment-template.html`） |
@@ -226,6 +227,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `leadership-names.html` | `knowledge/research/leadership-names/READER-leadership-names.md`（リーダーシップを、能力・行動・現象に読み分ける・アダプタ・2026-12-29・工事中・noindex。HOME の「リーダーシップとは」の子） | flow |
 | `leadership-names-en.html` | `knowledge/research/leadership-names/READER-leadership-names-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `falling-names.html` | `knowledge/research/falling-names/READER-falling-names.md`（Falling を、「〇〇な Falling」に読み分ける・アダプタ・名は仮・2026-12-30・工事中・noindex。HOME の「Falling とは」の子） | flow |
+| `falling-names-en.html` | `knowledge/research/falling-names/READER-falling-names-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `effectuation.html` | `knowledge/research/effectuation/READER-effectuation.md`（エフェクチュエーションとは・副題「手元の手段から始めて、作れる結果を選ぶこと」・2026-12-14・工事中・noindex。エフェクチュエーションの語を定義する概念ページ。ノート psyche-effectuation.html と互いにリンクする。HOME の棚「経営学と組織」のリーダーシップとはの次。ひな形 `scripts/reader-effectuation-template.html`） |
 | `effectuation-en.html` | `knowledge/research/effectuation/READER-effectuation-en.md`（英語版・2026-12-29。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `ninja-mind.html` | `knowledge/research/ninja-mind/READER-ninja-mind.md`（忍術の伝書に書かれた、心の持ち方・副題「萬川集海・正忍記・忍秘伝を、写本で読む」・2026-12-11・工事中・noindex。三つの伝書の心の持ち方の条を、書ごとに翻字・大意・写本のコマへのリンク・読みの印で並べる。心の現状分析手法の四つの「忍術では」の畳みから呼ぶ。HOME・棚には、まだ置かない） |
@@ -343,6 +345,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `project-tdd.html` | `knowledge/research/project-tdd/READER-project-tdd.md`（テスト駆動開発を、「素朴なテスト駆動開発」につなぐ・アダプタ・題は仮・2026-12-28・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
 | `project-tdd-en.html` | `knowledge/research/project-tdd/READER-project-tdd-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `naive-tdd.html` | `knowledge/research/naive-tdd/READER-naive-tdd.md`（「素朴なテスト駆動開発」のやり方・やり方・2026-12-29・工事中・noindex。HOME の「プロジェクトの進め方をデザインする」の下） | flow |
+| `naive-tdd-en.html` | `knowledge/research/naive-tdd/READER-naive-tdd-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `creation-framework-patterns.html` | `knowledge/research/creation-framework-patterns/READER-creation-framework-patterns.md`（創造の現状分析フレームワークの使い方：情報のデザインパターン・やり方・2026-12-26・工事中・noindex。HOME にも、ほかのページにもリンクを置かない） | flow |
 | `creation-framework-patterns-en.html` | `knowledge/research/creation-framework-patterns/READER-creation-framework-patterns-en.md`（英語版・2027-01-01。Claude の全訳。日本語版を直したら同じ作業で合わせる） | flow（**工事中＝noindex**） |
 | `asis-tobe-loops.html` | `knowledge/research/asis-tobe-loops/READER-asis-tobe-loops.md`（プロジェクトデザインフローの作り方〔2026-12-25 に組み直し。はじめの題は「As-Is から To-Be への途中で、ずれに気づいたら」〕・自作ライブラリ・2026-12-24・随時更新中。HOME の「プロジェクトの進め方をデザインする」の下） | flow |

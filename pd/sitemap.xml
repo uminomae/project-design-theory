@@ -939,6 +939,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/falling-names-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/falling-names.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.5</priority>
@@ -1091,6 +1096,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/holding-guide.html</loc>
     <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/holding-names-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1596,6 +1606,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/mintzberg-schools.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

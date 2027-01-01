@@ -2837,7 +2837,20 @@
      "label": "今の答え",
      "text": "このサイトでは、厳密な Falling・becoming と類似の Falling・意識化で能動にもなる Falling の三つに、仮に分けます。分ける軸は、だれにとって Falling なのか、です。 あとの二つは、ページの本文や原典に書いてあることから付けられます。初めの一つは、書いてある言葉からは決められないので、人が判定するまで空けておきます。 三つは、もれなく重なりなく分けたものではありません。Falling という語の定義は「Falling とは」にあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Distinguishing Kinds of Falling by Name",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "“I fell in love.” “I ended up getting angry.” “Before I knew it, I was asleep.” Each is told as something one ended up in. Yet the sentences alone do not tell whether it happens that way for everyone, whether it is simply a matter of wording, or whether it can be changed once it is noticed. How can the different kinds of Falling be distinguished in words?"
+     },
+     {
+      "label": "Current answer",
+      "text": "This site provisionally distinguishes three kinds: Falling in the strict sense, Falling similar to becoming, and Falling that can also become active with awareness. The distinction turns on whom it is Falling for. The last two names can be assigned from what is written on the page or in the original source. The first cannot be decided from the words on the page, so it is left blank until a person makes the judgment. The three are not a division without gaps or overlaps. The definition of Falling appears in “What Is Falling?”"
+     }
+    ]
+   }
   },
   "reader/falling.html": {
    "title": "Falling とは",
@@ -3347,7 +3360,20 @@
      "label": "今の答え",
      "text": "すぐに片づけずに持ち続ける所は、同じです。抱えているものが違います。会議では違和感を、友だちの話では、胸の重さが自分のものか相手のものか決まらないまま、抱えていることがあります。 このサイトでは、抱えるもので「〇〇の抱持」と呼び分けることにします。名は仮で、これから直します。文の一部なのか名前なのかが分かるように、しばらくのあいだ、名前には「」を付けます。"
     }
-   ]
+   ],
+   "en": {
+    "title": "Connecting Holding to “the Holding of X”",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "Holding means keeping something in one's embrace. Both a lingering unease about a proposal at a meeting and a heaviness in the chest on hearing a friend's story can be described as “holding something.” Is the same thing being done in both cases?"
+     },
+     {
+      "label": "Current answer",
+      "text": "What is the same is that something continues to be held without being settled right away. What is held differs. At the meeting, it may be a sense that something is off. In the case of the friend's story, one may be holding the heaviness in the chest while it is still not settled whether it is one's own or the other person's. On this site, the kinds are called apart by what is held, as “the holding of X”. The names are provisional and will be revised. For a while, the names will appear in quotation marks so that it is clear whether something is part of a sentence or a name."
+     }
+    ]
+   }
   },
   "reader/holding.html": {
    "title": "抱持とは",
@@ -3374,7 +3400,7 @@
      },
      {
       "label": "Current answer",
-      "text": "In the dictionary, hōji is to embrace and keep hold of something. The example given is a scene in which a person's body is held. In psychology there are theories that write about the environment that holds a baby, and about bearing an emotion that has arisen. Within the range that was read, they do not call it hōji. How this site tells kinds of holding apart by name is looked at in Connecting holding to “the holding of X” (in Japanese)."
+      "text": "In the dictionary, hōji is to embrace and keep hold of something. The example given is a scene in which a person's body is held. In psychology there are theories that write about the environment that holds a baby, and about bearing an emotion that has arisen. Within the range that was read, they do not call it hōji. How this site tells kinds of holding apart by name is looked at in Connecting holding to “the holding of X”."
      }
     ]
    }
@@ -5415,7 +5441,20 @@
      "label": "今の答え",
      "text": "始める前に、作る者と、見て判断する者を決めます。作る者が一つ決めるたびに、判断する者が見て、合うか合わないかを答えます。その答えで、同じものを直すか、次の一つへ進むかを決めます。 「素朴なテスト駆動開発」の定義と、そう呼ぶわけはテスト駆動開発を、「素朴なテスト駆動開発」につなぐにあります。"
     }
-   ]
+   ],
+   "en": {
+    "title": "How to Practice “Naive Test-Driven Development”",
+    "overview": [
+     {
+      "label": "Question",
+      "text": "For some things, such as a single character in a poem or the wording of a table of contents, what would make them right cannot be written down in advance. What can be done, and in what order, to check them as they are made?"
+     },
+     {
+      "label": "Current answer",
+      "text": "Before starting, decide who will make it and who will look at it and judge it. Each time the maker decides on one thing, the judge looks at it and says whether it fits. That answer determines whether to revise the same thing or move on to the next one. The definition of “naive test-driven development” and the reason for calling it that are in Connecting Test-Driven Development to “Naive Test-Driven Development”."
+     }
+    ]
+   }
   },
   "reader/negative-capability.html": {
    "title": "ネガティブ・ケイパビリティとは",

@@ -139,7 +139,7 @@ Have a newcomer use the finished tree. If the place where they got lost is one w
 
 ### Go on while checking one thing at a time
 
-<a id="ppf-tdd"></a>Each time one word or line is decided, one looks and checks, and decides the next with what has been learned. This site calls this way of proceeding “[naive test-driven development (test-driven development in which human judgment is the test)](naive-tdd.html)” (in Japanese). Carrying out the six steps just as they are is one case of it.
+<a id="ppf-tdd"></a>Each time one word or line is decided, one looks and checks, and decides the next with what has been learned. This site calls this way of proceeding “[naive test-driven development (test-driven development in which human judgment is the test)](naive-tdd-en.html)”. Carrying out the six steps just as they are is one case of it.
 
 It is not something that is always needed for making an entrance. If you know the inside well and have an idea of the words that will come on top, there is also an order in which the words are lined up first and the lines are joined afterward. Which way to proceed is chosen by the person who designs the project.
 

@@ -89,7 +89,7 @@ There are also uses of *ochiru* that speak of missing out or of a drop in degree
 
 <!--OPEN-->
 
-It is the name of a third way of seeing, set beside what we do (Doing) and what is happening (Being). The reason the name was not made Becoming, in pjdhiro's view, is that the core is the part about being as if drawn in. pjdhiro also sees it as a way of keeping what comes to be of itself for a person at any stage (Falling in the strict sense) apart from what resembles becoming. How to say which Falling is meant is in "[Telling Falling Apart as "X Falling"](falling-names.html)" (in Japanese).
+It is the name of a third way of seeing, set beside what we do (Doing) and what is happening (Being). The reason the name was not made Becoming, in pjdhiro's view, is that the core is the part about being as if drawn in. pjdhiro also sees it as a way of keeping what comes to be of itself for a person at any stage (Falling in the strict sense) apart from what resembles becoming. How to say which Falling is meant is in "[Telling Falling Apart as "X Falling"](falling-names-en.html)".
 In the Japanese title, *hikarete natte shimau koto* (引かれてなってしまうこと: being drawn in and coming to be so without meaning to), *hikarete* (being drawn in) carries the core, and *natte shimau* (coming to be so without meaning to) carries the side of becoming.
 
 ## Why was the word Falling needed?

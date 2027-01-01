@@ -5521,13 +5521,47 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/acceptance-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/falling-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
     "https://uminomae.github.io/project-design-theory/reader/middle-voice.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions-en.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design-en.html"
    ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/falling-names-en.html",
+   "path": "pd/reader/falling-names-en.html",
+   "title": "Distinguishing Kinds of Falling by Name | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou.html",
+    "https://uminomae.github.io/project-design-theory/reader/production-apparatus.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-stage-circle-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html"
+   ],
+   "adapts": {
+    "hub": "Say which kind of Falling it is by name",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/falling.html",
+     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "The single word Falling refers to things of different scope depending on who ends up that way. Names are assigned to distinguish them."
+    }
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/falling-names.html",
@@ -5539,7 +5573,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html"
@@ -6539,7 +6573,7 @@
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
     "https://uminomae.github.io/project-design-theory/reader/holding-guide.html",
-    "https://uminomae.github.io/project-design-theory/reader/holding-names.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-names-en.html",
     "https://uminomae.github.io/project-design-theory/reader/lack-en.html",
     "https://uminomae.github.io/project-design-theory/reader/negative-capability-en.html"
    ]
@@ -6570,6 +6604,40 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/holding-names-en.html",
+   "path": "pd/reader/holding-names-en.html",
+   "title": "Connecting Holding to “the Holding of X” | Project Design",
+   "lang": "en",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "concept",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/ks/signal-layers.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/falling-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/holding-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/negative-capability-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/self-other-boundary-en.html"
+   ],
+   "adapts": {
+    "hub": "Continuing to hold something without settling it right away",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/holding.html",
+     "https://uminomae.github.io/project-design-theory/reader/negative-capability.html",
+     "https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html"
+    ],
+    "ground": {
+     "kind": "same-word",
+     "note": "The single word holding refers to different things that differ in what is held, so names are used to distinguish them."
+    }
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/holding-names.html",
    "path": "pd/reader/holding-names.html",
    "title": "抱持を、「〇〇の抱持」につなぐ | Project Design",
@@ -6579,7 +6647,7 @@
    "authorship": "claude-request",
    "ditaType": "concept",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/holding-guide.html",
@@ -10782,6 +10850,24 @@
    }
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html",
+   "path": "pd/reader/naive-tdd-en.html",
+   "title": "How to Practice “Naive Test-Driven Development” | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/project-tdd-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
    "path": "pd/reader/naive-tdd.html",
    "title": "「素朴なテスト駆動開発」のやり方 | Project Design",
@@ -10791,7 +10877,7 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/tdd-guide.html",
@@ -11636,7 +11722,7 @@
     "https://uminomae.github.io/project-design-theory/reader/design-flow-en.html",
     "https://uminomae.github.io/project-design-theory/reader/design-patterns-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-adapter-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/site-design-patterns-en.html",
@@ -11727,7 +11813,7 @@
     "https://uminomae.github.io/project-design-theory/reader/c4-model-en.html",
     "https://uminomae.github.io/project-design-theory/reader/dita-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-type-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
+    "https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html",
     "https://uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html",
     "https://uminomae.github.io/project-design-theory/reader/test-driven-development.html",
     "https://uminomae.github.io/project-design-theory/reader/uml-en.html"

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ This is the template of a generated file. Do not edit reader/naive-tdd-en.html directly.
+  Source: knowledge/research/naive-tdd/READER-naive-tdd-en.md
+  Rebuild: python3 scripts/build-reader-lp.py
+  - English edition of naive-tdd.html (translated by Claude, 2027-01-01). Kept out of search (noindex) until pjdhiro decides. When the Japanese page changes, change this page in the same piece of work.
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION (for an LLM with no context; hidden from human readers)
+  ============================================================================
+  This is the English edition (under construction; Japanese original: naive-tdd.html, "「素朴なテスト駆動開発」のやり方") of "How to Practice “Naive Test-Driven Development”". A way to make something while checking it, when what would make it right cannot be written down in advance (under construction). The page describes three steps (decide on one thing, look and check, and use what was learned to decide what comes next) and two roles, maker and judge, and follows them through the old story behind the word “polishing.”
+  This page gives only the steps and who takes them. The definition and the reason for the name are in project-tdd-en.html and are not repeated here. The makers and judges given as examples are representative and do not exclude others.
+  Claude is responsible for the text and the translation.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：先に答えを書けないものを作るため、三つの手順（一つ決める・見て確かめる・分かったことで次を決める）を順に進む">
+    <title>How to Practice “Naive Test-Driven Development” | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/naive-tdd.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A way to make something while checking it, when what would make it right cannot be written down in advance (under construction). The page describes three steps (decide on one thing, look and check, and use what was learned to decide what comes next) and two roles, maker and judge, and follows them through the old story behind the word “polishing.”">
+    <meta property="og:title" content="How to Practice “Naive Test-Driven Development”">
+    <meta property="og:description" content="A way to make something while checking it, when what would make it right cannot be written down in advance (under construction). The page describes three steps (decide on one thing, look and check, and use what was learned to decide what comes next) and two roles, maker and judge, and follows them through the old story behind the word “polishing.”">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/naive-tdd-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="How to Practice “Naive Test-Driven Development”. A single line crossing two groups">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/naive-tdd-en.png">
+    <meta name="twitter:title" content="How to Practice “Naive Test-Driven Development”">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2027-01-01">
+    <meta property="article:modified_time" content="2027-01-01">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "How to Practice “Naive Test-Driven Development”",
+          "description": "A way to make something while checking it, when what would make it right cannot be written down in advance (under construction). The page describes three steps (decide on one thing, look and check, and use what was learned to decide what comes next) and two roles, maker and judge, and follows them through the old story behind the word “polishing.”",
+          "keywords": "naive test-driven development, test-driven development, human judgment, how to check, agent, Project Design Theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/naive-tdd-en.html",
+          "inLanguage": "en",
+          "datePublished": "2027-01-01",
+          "dateModified": "2027-01-01",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Naive test-driven development"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/naive-tdd.html",
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="naive-tdd.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="naive-tdd-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition (under construction; Japanese original: naive-tdd.html, "「素朴なテスト駆動開発」のやり方") of "How to Practice “Naive Test-Driven Development”". A way to make something while checking it, when what would make it right cannot be written down in advance (under construction). The page describes three steps (decide on one thing, look and check, and use what was learned to decide what comes next) and two roles, maker and judge, and follows them through the old story behind the word “polishing.” This page gives only the steps and who takes them. The definition and the reason for the name are in project-tdd-en.html and are not repeated here. The makers and judges given as examples are representative and do not exclude others. Translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2027-01-01<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/naive-tdd/READER-naive-tdd-en.md">the English manuscript on GitHub</a><br>
+                Note: This page is still partway through. It has not yet been reviewed by a person. <b>Translated by Claude on 2027-01-01 from the Japanese version last updated on 2026-12-29.</b> The original is <a href="naive-tdd.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>How to Practice “Naive Test-Driven Development”</h1>
+                <p class="reader-subtitle">Decide on one thing, look and check, then decide what comes next</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ntd-gist"><span class="reader-lead__label">In short</span>
+<p>At pjdhiro's request, Claude describes what is done in “naive test-driven development” and who does it.</p>
+<p>Question: How should one go about making something when what would make it right cannot be written down in advance?</p>
+<p>Answer for now: Decide on one thing, have a person look at it and check it, then use what was learned to decide what comes next.</p>
+<p>Outline: The page lays out the three steps, follows them through the old story behind the word “polishing,” then looks at who takes the steps and where they are used.</p>
+</div>
+
+<figure class="reader-og"><img src="../assets/ogp/naive-tdd-en.png" width="1200" height="630" alt="How to Practice “Naive Test-Driven Development”. A single line crossing two groups" decoding="async"></figure>
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>For some things, such as a single character in a poem or the wording of a table of contents, what would make them right cannot be written down in advance. What can be done, and in what order, to check them as they are made?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>Before starting, decide who will make it and who will look at it and judge it. Each time the maker decides on one thing, the judge looks at it and says whether it fits. That answer determines whether to revise the same thing or move on to the next one.</p>
+<p>The definition of “naive test-driven development” and the reason for calling it that are in <a href="project-tdd-en.html#ptd-definition">Connecting Test-Driven Development to “Naive Test-Driven Development”</a>.</p>
+</div>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="the-three-steps" open><summary><h2 class="sec-h2">The three steps</h2></summary><div class="secbody">
+
+
+<p><a id="ntd-steps"></a>The numbers show the approximate order. The steps may overlap, and one may go back. Before starting, though, decide who will judge and what they will look at, and write this down in one sentence. If that decision comes after the work is done, what to look at may end up being chosen to suit what was made.</p>
+<h3 id="1-decide-on-one-thing--keep-it-small-and-choose-just-one">1　Decide on one thing — Keep it small and choose just one</h3>
+<p>The maker decides on just one thing and puts it in a form that can be seen. If it is a word, write it down. If it is a shape, draw it. Leave the rest undecided for now or keep it as it was.</p>
+<p>The question for checking is this one.</p>
+<ul>
+<li>Is it small enough to tell what needs fixing if it does not fit?</li>
+</ul>
+<h3 id="2-look-and-check--does-it-fit">2　Look and check — Does it fit?</h3>
+<p>The judge looks at what was decided on or tries it out. The judge then gives one of three answers: it fits, it does not fit, or it is still unclear. If the judge can say why, they add a few words.</p>
+<p>The questions for checking are these two.</p>
+<ul>
+<li>Is the person chosen before the work began the one looking at it?</li>
+<li>If the reason cannot be put into words, has it been left that way? Or has a reason been forced into being?</li>
+</ul>
+<h3 id="3-use-what-was-learned-to-decide-what-comes-next--revise-or-move-on">3　Use what was learned to decide what comes next — Revise or move on?</h3>
+<p>What happens next depends on the answer.</p>
+<ul>
+<li><strong>It fits</strong>: Settle on it and move on to the next thing.</li>
+<li><strong>It does not fit</strong>: Put something else in the same place and look again.</li>
+<li><strong>It is still unclear</strong>: Change how it is checked or who looks at it, then look again. It is also fine to set it aside and decide on something else first.</li>
+</ul>
+<p>The questions for checking are these two.</p>
+<ul>
+<li>Is what was learned from the answer being used to decide what comes next?</li>
+<li>Is there anything left to decide? If there is nothing left, stop.</li>
+</ul>
+</div></details><details class="sec" id="example--following-the-steps-through-the-old-story-behind-polishing" open><summary><h2 class="sec-h2">Example — Following the steps through the old story behind “polishing”</h2></summary><div class="secbody">
+
+
+<p><a id="ntd-case"></a>Reworking a piece of writing over and over is called “polishing” (推敲, <em>suikō</em>). The word comes from this story about Jia Dao, a poet of the Tang dynasty. Claude applied the steps to the story.</p>
+<h3 id="the-story">The story</h3>
+<p>While riding a donkey, Jia Dao came up with two lines of poetry. “A bird roosts in a tree in the pond, and a monk knocks at a gate under the moon.”</p>
+<p>But he could not settle on one character. Does the monk “push” (推) the gate or “knock” (敲) at it? The lines make sense with either character. On the donkey, Jia Dao made the motion of pushing the gate, then the motion of knocking at it. So absorbed was he that he wandered into the procession of the governor of the capital and was seized by officials.</p>
+<p>The governor was Han Yu, who was also known as a poet. Jia Dao explained that he had been unable to settle on one character and had lost sight of his surroundings. Han Yu stopped his horse, thought for a while, and answered, “The character for ‘knock’ is better.” The two rode back side by side, talking about poetry.</p>
+<h3 id="how-the-story-fits-the-steps">How the story fits the steps</h3>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>First round: Jia Dao checks for himself</th>
+<th>Second round: Han Yu takes a look</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Step">1　Decide on one thing</td>
+<td data-label="First round: Jia Dao checks for himself">Choose just the one character that tells what the monk does at the gate. The candidates are “push” (推) and “knock” (敲). Leave the other characters as they are.</td>
+<td data-label="Second round: Han Yu takes a look">The same character and the same two candidates</td>
+</tr>
+<tr>
+<td data-label="Step">2　Look and check</td>
+<td data-label="First round: Jia Dao checks for himself">Try out the gestures. The answer is “It is still unclear.”</td>
+<td data-label="Second round: Han Yu takes a look">Han Yu thinks it over and answers, “The character for ‘knock’ is better.”</td>
+</tr>
+<tr>
+<td data-label="Step">3　Decide what comes next</td>
+<td data-label="First round: Jia Dao checks for himself">The character is still undecided, and Jia Dao keeps wavering.</td>
+<td data-label="Second round: Han Yu takes a look">The choice is “knock” (敲).</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Which character would fit was not written down anywhere before the poem was made. The judgment of the person who looked at the character settled the choice. This is what it means for human judgment to serve as the test in this way of proceeding.</p>
+<h3 id="what-is-missing-from-the-story">What is missing from the story</h3>
+<ul>
+<li><strong>Choosing the judge before starting</strong>: It was by chance that Jia Dao could have Han Yu look. Had that been decided, he might have been able to have someone look sooner, without going on wavering by himself.</li>
+<li><strong>The reason</strong>: The story does not say why Han Yu chose “knock” (敲). Even without a reason that can be put into words, the answer gives a clue about how to move on.</li>
+</ul>
+<details class="acc"><summary>Sources</summary>
+
+<p>The story follows “賈忤旨” [Jia Goes Against the Emperor's Wishes] in volume 8 of 何光遠『鑑誡録』 [He Guangyuan, <em>A Record of Examples and Warnings</em>] (<a href="https://zh.wikisource.org/wiki/鑑誡錄/卷八">original text on Chinese Wikisource</a>). The Japanese in the original page is Claude's translation, and the English here follows that Japanese. Much the same story appears in <a href="https://zh.wikisource.org/wiki/苕溪漁隱叢話/前集19">volume 19 of the first collection</a> of 胡仔『苕渓漁隠叢話』 [Hu Zai, <em>Collected Remarks by the Fisherman Recluse of Tiao Creek</em>].</p>
+<p>Whether this actually happened is unknown. In <a href="https://zh.wikisource.org/wiki/韻語陽秋/卷三">volume 3</a> of 葛立方『韻語陽秋』 [Ge Lifang, <em>Critiques of Verse</em>], Ge Lifang raises a doubt: Han Yu should already have known Jia Dao.</p>
+</details>
+
+</div></details><details class="sec" id="who-takes-the-steps" open><summary><h2 class="sec-h2">Who takes the steps?</h2></summary><div class="secbody">
+
+
+<p><a id="ntd-who"></a>There are two roles.</p>
+<div class="tablefit cols-4 ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>What they do</th>
+<th>Who or what can take the role</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Role">Maker</td>
+<td data-label="What they do">Decide on one thing. Use the answer to decide what comes next.</td>
+<td data-label="Who or what can take the role">Anything with intelligence. It can be a person or an AI.</td>
+<td data-label="Examples">A project designer, an agent, and others</td>
+</tr>
+<tr>
+<td data-label="Role">Judge</td>
+<td data-label="What they do">Look at it and say whether it fits.</td>
+<td data-label="Who or what can take the role">A person</td>
+<td data-label="Examples">A project designer, a reader, and others</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>The judge is a person because this way of proceeding uses human judgment as the test. One person may take both roles. What tends to happen then is described in “<a href="project-tdd-en.html#weak-points">Weak points</a>”.</p>
+<p>When readers judge, they are asked to try it out and report where they got lost.</p>
+</div></details><details class="sec" id="where-is-it-used" open><summary><h2 class="sec-h2">Where is it used?</h2></summary><div class="secbody">
+
+
+<p><a id="ntd-where"></a>On this site, it is used on the following two pages.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="project-pattern-facade-en.html#ppf-tdd">
+<img class="reader-linkcard__thumb" src="../assets/ogp/project-pattern-facade-en.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Design Pattern for Projects: Facade: Go on while checking one thing at a time</span><span class="reader-linkcard__sub">This is used when finding the words for the entrance by checking them one at a time. It is not something that must always be used.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/project-pattern-facade-en.html#ppf-tdd</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="test-driven-development.html#tdd-howto">
+<img class="reader-linkcard__thumb" src="../assets/ogp/test-driven-development.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Test-Driven Development?: How to do it (in Japanese)</span><span class="reader-linkcard__sub">These are the steps for having an LLM make something and a person look at it and check it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/test-driven-development.html#tdd-howto</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="about-this-page" open><summary><h2 class="sec-h2">About this page</h2></summary><div class="secbody">
+
+
+<p>Claude is responsible for the text of this page. Limiting the role of maker to something with intelligence, such as a person or an AI, and giving project designers, agents and readers as examples are based on pjdhiro's view. Dividing the work into two roles, the questions to check, and the application to the old story are Claude's proposals. There is as yet no record of measuring how well these steps work.</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="method-design-en.html">Designing How a Project Proceeds</a> ・
+                <a href="test-driven-development.html" hreflang="ja">What Is Test-Driven Development? (in Japanese)</a> ・
+                <a href="naive-tdd.html" hreflang="ja" lang="ja">日本語版</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
