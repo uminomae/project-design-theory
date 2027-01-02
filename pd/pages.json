@@ -4228,7 +4228,7 @@
    "authorship": "claude-request",
    "ditaType": "task",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",

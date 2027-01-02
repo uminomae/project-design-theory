@@ -100,6 +100,14 @@ test('束は「見える」でも、影響し合いの見えない所を持て�
   assert.ok(check(d).some(m => m.includes('渦：見えない所があるのに')));
 });
 
+test('束と読めないときは、どうなったら束と言えるかを、図の枠の中に出す', () => {
+  const d = copy(samples.frieren), rs = d.入れ子.filter(r => r.段.束.読み !== '見える');
+  assert.ok(rs.length);
+  for (const f of [draw, drawNarrow]) assert.equal(f(d).replace(/<[^>]+>/g, '').split('こうなれば束：').length - 1, rs.length);
+  rs[0].段.束.見えない所 = '?';   // 難しければ、それだけでよい
+  assert.deepEqual(check(d), []);
+});
+
 test('縁で出会う二つの行が離れているときは、矢印でなく、一本の線で結ぶ', () => {
   const d = copy(samples.mitsui), r = middle(d), dots = s => (s.match(/r="8"/g) ?? []).length, before = dots(draw(d));
   r.段.縁.側 = r.段.縁.側.filter(a => a.だれ !== 2);
