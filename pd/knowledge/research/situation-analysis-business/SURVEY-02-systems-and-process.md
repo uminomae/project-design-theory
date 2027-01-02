@@ -84,6 +84,7 @@
 
 - Bertalanffy (1968) *General System Theory* と、Bertalanffy (1972)・Boulding (1956)。開ける写しが見つからなかった。1950 年の論文で代えた。
 - Volk (2017) *Quarks to Culture* と、2020 年の論文の本文（誌のサイトの証明書の誤りで、手元に取れなかった）
-- Troncale (1978) の、生成を段に分けた論。段の並びを持つと 2012 年の論文が書く（PDF の p.12）。五段階に近いかを見るには、これがいちばん先。
+- Troncale (1978b) "Origins of Hierarchical Levels: An Emergent Evolutionary Process Based on Systems Concepts"（*Proceedings of the 22nd Annual Meeting of the SGSR*, 84–94）。生成を段に分けた論で、段の並びを持つと 2012 年の論文が書く（PDF の p.12）。五段階に近いかを見るには、これがいちばん先。2027-01-02 に探したが、本文の写しは見つからなかった。著者のサイト（https://lentroncale.com/sys-science-research/emergence-research/ ）に案内があるが、確認画面で止まり、自動では開けない。ブラウザで人が開く必要がある。
+  - 2012 年の論文が書く範囲では、対になるもの（相反する二つ）が、ほかの過程と合わさって、多くのシステムの最初の起源に加わり、生成の過程の鍵になる段だとする（PDF の p.11）。波・縁に近いかもしれない。
 - Jantsch、Laszlo、Koestler、Bateson。近い論の候補だが、この回では読んでいない。
 - Feistel (2024) は、創造の探索の精読ノートがあるので読み直していない。
