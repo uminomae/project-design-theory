@@ -19763,7 +19763,7 @@
    "authorship": "claude-request",
    "ditaType": "task",
    "status": "beta",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-guide-en.html",
@@ -19778,7 +19778,8 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/state-figure-stable.html",
     "https://uminomae.github.io/project-design-theory/reader/state-loop-cases.html",
-    "https://uminomae.github.io/project-design-theory/reader/state-loop.html"
+    "https://uminomae.github.io/project-design-theory/reader/state-loop.html",
+    "https://uminomae.github.io/project-design-theory/reader/survival-trust-signals.html"
    ]
   },
   {
@@ -20220,7 +20221,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/as/",

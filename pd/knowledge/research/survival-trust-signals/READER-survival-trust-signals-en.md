@@ -61,7 +61,9 @@ pjdhiro had knowledge in the head from books on psychoanalysis, developmental ps
 
 <details><summary>More — why trust is placed separately from survival</summary>
 
-The signals of survival have to do with keeping the physical body alive. Bodily danger and hunger are examples. In medical terms, they belong to areas outside psychiatry. They are separate from psychological defense mechanisms. In this theory they are treated as events that influence the depths of the mind. The view that divides flight, fight and freeze from psychological defenses also appears in "[What Is Psychological Safety](psychological-safety-en.html#where-does-the-word-reptile-appear)".
+The signals of survival have to do with keeping the physical body alive. Bodily danger and hunger are examples. In medical terms, they belong to areas outside psychiatry. pjdhiro provisionally places them as signals that arrive at the gate of consciousness. In the figures of "[Hypotheses on What Lies Between Mind and Body](consciousness-hypothesis-en.html#ch-rise)", of the signals from the body and from outside, those that pass the gate rise into consciousness.
+
+<a id="st-after-gate"></a>What dynamics move the mind after a signal passes the gate has not been worked out yet. This page writes them apart from psychological defense mechanisms for now. How the two connect is left open. The view that divides flight, fight and freeze from psychological defenses also appears in "[What Is Psychological Safety](psychological-safety-en.html#where-does-the-word-reptile-appear)".
 
 The signals of trust have to do with attachment, belonging, trust and intersubjectivity. Intersubjectivity is a word for experience and meaning being shared between people. This page also asks how consciousness arises within the relations between people.
 
@@ -260,6 +262,8 @@ It can be inferred that the term signals of survival and trust may be received i
 "Objects of metacognition" and "embracing" in the question are words used as the axes that divide stages on the prerequisite page "[What Are Developmental Stages?](developmental-stages-en.html#how-far-does-it-embrace)": what one can see as an object, and how much one can hold without dividing it off.
 
 This question is being looked into with research in neurophenomenology (a view that sets descriptions of experience against findings on the workings of nerves) and psychology as material. The records of what was looked into are in "What has been explored" of "[What Is Consciousness](../as/?lang=en#as-records-en)".
+
+After the signals of survival and trust pass the gate of consciousness, by what dynamics do they move the mind? ([Why trust is placed separately from survival](#st-after-gate))
 
 <details><summary>More — uncertainty and anxiety</summary>
 
