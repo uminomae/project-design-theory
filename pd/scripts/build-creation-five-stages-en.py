@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""創造の五段階の図（Ver.1.3）の英語版を作る。
+"""創造の五段階の図（Ver.1.4）の英語版を作る。
 
-日本語の図 assets/img/creation-five-stages-v1-3.jpg は変えない。絵を写し、字だけを消して英語で書き直す。
+日本語の図 assets/img/creation-five-stages-v1-4.jpg（build-creation-five-stages.py が作る）は変えない。絵を写し、字だけを消して英語で書き直す。
 英語の字は cs/knowledge/schema/five-stages.en.md の表に合わせる。
-出力: assets/img/creation-five-stages-v1-3-en.jpg・assets/ogp/creation-framework-en.jpg（1200×630）
+出力: assets/img/creation-five-stages-v1-4-en.jpg・assets/ogp/creation-framework-en.jpg（1200×630）
 使い方: python3 scripts/build-creation-five-stages-en.py（macOS の Avenir Next を使う）
 """
 from pathlib import Path
@@ -12,8 +12,8 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "assets/img/creation-five-stages-v1-3.jpg"
-OUT = ROOT / "assets/img/creation-five-stages-v1-3-en.jpg"
+SRC = ROOT / "assets/img/creation-five-stages-v1-4.jpg"
+OUT = ROOT / "assets/img/creation-five-stages-v1-4-en.jpg"
 OGP = ROOT / "assets/ogp/creation-framework-en.jpg"
 FONT = "/System/Library/Fonts/Avenir Next.ttc"
 FACE = {"bold": 0, "demi": 2, "medium": 5}
@@ -23,7 +23,7 @@ COLS, ROWS = [612, 864, 1117, 1370], [757, 815, 874, 933, 992, 1051, 1109]
 
 # (x0, y0, x1, y1, 字は明るいか)
 ERASE = [(520, 15, 1480, 145, False), (60, 180, 335, 365, True), (450, 185, 800, 360, False),
-         (835, 180, 1175, 365, False), (1272, 185, 1575, 328, False), (1272, 328, 1628, 360, False), (1704, 185, 2002, 360, True),
+         (835, 180, 1175, 365, False), (1272, 185, 1575, 328, False), (1272, 328, 1628, 360, False), (1704, 185, 2030, 382, True),
          (630, 1115, 1350, 1148, False)]
 ERASE += [(COLS[c] + 4, ROWS[r] + 5, COLS[c + 1] - 4, ROWS[r + 1] - 5, False) for r in range(6) for c in range(3) if r or c]
 
@@ -32,7 +32,7 @@ STAGES = [
     (455, "2  Wave", DARK, GREY, ["Differences arise in the field", "and rise as a sway. The situation", "changes; the differences part", "and face each other."]),
     (850, "3  Edge", DARK, GREY, ["The border where different", "things meet and collide.", "New relations and rules", "arise there."]),
     (1281, "4  Vortex", DARK, GREY, ["Rises as one whole. The two", "remain distinguishable, yet", "it is as if they were one."]),
-    (1710, "5  Bundle", WHITE, WHITE, ["Vortices affect one another", "and remain together as", "a new form. It becomes", "the next field."]),
+    (1710, "5  Bundle", WHITE, WHITE, ["Several vortices that appear in", "the same era as the field sways.", "When they affect one another", "and remain as a new form,", "it becomes the next field."]),
 ]
 TABLE = [["", "Structure", "Process"], ["Field", "Nothing (hard to perceive)", "Drifting"],
          ["Wave", "Sway, opposition", "Separation"], ["Edge", "Border, relation", "Meeting, collision"],
@@ -79,7 +79,9 @@ def main():
     for (x, head, c1, c2, lines), lim in zip(STAGES, limits):
         put(d, (x, 230), head, font("bold", 46), c1, "ls", lim)
         for i, t in enumerate(lines):
-            put(d, (x, 277 + i * 27), t, font("demi", 23), c2, "ls", lim)
+            # 五行になる束は、渦の絵に重ならないように字を小さくする
+            size, step = (21, 25) if len(lines) > 4 else (23, 27)
+            put(d, (x, 277 + i * step), t, font("demi", size), c2, "ls", lim)
     for r, row in enumerate(TABLE):
         for c, t in enumerate(row):
             if t:

@@ -71,7 +71,7 @@
 
 <a id="cf-words"></a>五つの語は、pjdhiro の体感から来たもので、「創造の探索」が 30 の分野を調べる前からありました。定義は、「創造の探索」の暫定の定義から写しました（「[創造の五段階](../cs/reader/five-stages.html)」）。
 
-<figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.3）"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3。「創造の探索」の図）</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="創造の五段階 — 構造とプロセス（Ver.1.4）"><img src="../assets/img/creation-five-stages-v1-4.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：場が揺らぎ、同じ時代に現れた、いくつもの渦の集まり。影響し合い、新しい形として残ると、次の場になる）。五つの段は、段階を踏んでいるようにも、同時に起きているようにも見える。" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.4。「創造の探索」の図）</figcaption></figure>
 
 見極める点の多くは、同じページから取りました。縁の「何と何が向かい合い、ぶつかっているか」の問い、渦の「渦巻く形」、束の「解散」の所は、そのページには無く、このページで足したものです。
 
